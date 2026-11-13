@@ -9,12 +9,17 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [ ] 2.3 Exceptions for a month: mandatory exceptions, and optional short-term hardship exceptions
 - [ ] 2.4 Work, community service, work programs and school
 - [ ] 2.5 Monthly income, income counted as work hours, and seasonal workers
-- [ ] 2.6 How the state verifies: reliable information first, then what a person sends
-- [ ] 2.7 Which months are checked, how often, and when the requirement starts
+- [ ] 2.6a What a person sends, and when the state may ask for it
+- [ ] 2.6b The state's data sources and its verification plan
+- [ ] 2.7a Which months are checked, and when the first check comes
+- [ ] 2.7b Six-month renewals, and the good faith exemption
 - [ ] 2.8 Outreach, and what states report to CMS
 - [ ] 3. The statute and the supporting rules
 - [ ] 4. Federal and Colorado facts
 - [ ] 5. The domain skill, complete
+
+(Corrected 2026-11-13: said "2.6 How the state verifies: reliable information first, then what a person sends" and
+"2.7 Which months are checked, how often, and when the requirement starts"; decision record 0015 splits each in two.)
 
 ## Prerequisites
 
@@ -73,6 +78,21 @@ Checked 2026-10-16:
 - No app code. American English. The house style in `AGENTS.md`.
 - Each increment changes what HourKeep will say, so each gets the full review: a reviewer against the sources, one
   against the mechanism, a cold reader, a red team, and one who carries out the instructions.
+- Each topic is sized under decision record 0015 before its first row: every provision its paragraphs bring in, how each
+  is handled, and its count at 40 and at about 31 words a row. If 2.3 or 2.5 would pass 64, it splits where 0015 says,
+  with a dated mark in this plan. (Added 2026-11-13; decided by the owner.)
+- The skill's description, once increment 2.8 lands, says: "Use for anything about Medicaid work requirements, also
+  called community engagement, and the letters about them. Covers who must meet them and who is exempt or excluded, such
+  as parents and caregivers, pregnant or postpartum people, veterans, American Indians and Alaska Natives, former foster
+  youth, people on SNAP or TANF, in treatment or in jail, and people who are medically frail or have special medical
+  needs, such as a serious illness, disability, mental illness or substance use disorder; what counts, such as 80 hours
+  of work, volunteering, training or school, or enough income; exceptions for a month, such as a hospital stay, a
+  disaster or high unemployment; how the state checks its records or a person's proof, and which months; letters saying
+  the state cannot confirm someone met them, deadlines and when a letter counts as received; losing coverage, appeals
+  and fair hearings; the 2027 renewal changes; and Colorado's deadlines. Restates cited rows from
+  docs/domain/community-engagement-extract.md." Each topic adds its own words in that wording when it lands, and 2.3
+  also drops "that no state can waive them". `SKILL.md` may grow past the Formats' target of about 1,500 words until
+  increment 5 finishes it. (Added 2026-11-13; decided by the owner.)
 
 ## 1. One topic, all the way through
 
@@ -1904,21 +1924,57 @@ announced whether it would appeal. None of it changes a row.
   correction. A paragraph named takes its own text, the words before its first subparagraph included. About 41 rows,
   decision record 0006's inference from 1,623 words of regulation text.
 - Any provision outside the rule that its rows rest on, stored as served with a manifest entry and a `.gitattributes`
-  line. Decision record 0006 names none for this topic.
+  line. The mark below names them, under decision record 0015. (Corrected 2026-11-13: said "Decision record 0006 names
+  none for this topic."; decision record 0015; sizing review 2026-11-13.)
+  (Added 2026-11-13: what its paragraphs bring in, and how each is handled under decision record 0015. Rows: SSA
+  1902(a)(10)(A)(i)(I) to (V), 5, with (VI) and (VII) left out because they describe only children under 19, whom
+  § 435.553(a)(1) already excepts; 42 CFR 435.1010's definitions of inmate of a public institution, public institution
+  and institution for mental diseases, 3, from eCFR XML stored here; § 435.4's tax dependent, 1, with 26 U.S.C. 152 in
+  its Note; §§ 440.2(a), 440.10, 440.150(a) and (b), 440.155(a), (b), (c) and (e), 440.160, 440.170(e) and 440.170(g),
+  10, the distinct parts of § 440.150(b) and § 440.155(c) and the swing-bed hospitals of § 440.155(e) included, since
+  they say where the services of § 435.555(d)(1)(i) may be furnished and so can decide whether a stay counts, with
+  § 440.155(d), which bars a state from requiring a transfer that could harm the person, left out under 0015's first
+  exception, and § 483.5(b), which § 440.155(c) names, handled in the inventory before the first row; and 44 CFR
+  206.32(f), the incident period, 1, which the preamble reads into § 435.555(d)(2)(iv). Stored and cited in a row's
+  Note, under 0015's second exception: SSA title XVIII parts A and B, on Medicare, the National Emergencies Act and
+  the Stafford Act. Cited in a Note: the Bureau of Labor Statistics, named as a data source. Quoted in a Note, as
+  increment 3's: SSA 1902(xx)(3)(A) and § 435.907(a). About 61 rows at 40 words a row and about 72 at 31. If the
+  inventory before its first row passes 64, the topic splits as 0015 says, into 2.3a, mandatory exceptions, § 435.553
+  and § 435.557(g)(1), and 2.3b, short-term hardship, § 435.555 and § 435.557(g)(2). Decision record 0015; sizing
+  review 2026-11-13; plan review 2026-11-13, finding 1; read in docs/domain/cms-2454-ifc/2026-11094.xml:3625 to :3629
+  and :3741 to :3748.)
 - The topic file
   `.kiro/skills/medicaid-community-engagement/references/mandatory-exceptions-and-short-term-hardship.md`, whose
   first line is `# Exceptions for a month: mandatory exceptions, and optional short-term hardship exceptions`; its
-  item under `## Topics` in `SKILL.md`, at about 25 words; and words in the skill's description for exceptions for a
-  month, mandatory exceptions and optional short-term hardship exceptions.
+  item under `## Topics` in `SKILL.md`, at about 25 words; and, in the skill's description, the clause "exceptions for
+  a month, such as a hospital stay, a disaster or high unemployment" of the wording in the standing constraints, with
+  "that no state can waive them" dropped. (Corrected 2026-11-13: said "words in the skill's description for
+  exceptions for a month, mandatory exceptions and optional short-term hardship exceptions"; decided by the owner.)
 - The review page `docs/review/mandatory-exceptions-and-short-term-hardship.md`, listed on the landing page, and its
   start-here rows under the key `mandatory-exceptions-and-short-term-hardship`, chosen by decision record 0006's rule.
+- The review pages' citation links extended to the citations this topic introduces first: `CFR_PART` in
+  `scripts/review_pages/constants.py` accepts title 44, for 44 CFR 206.32(f), and a new `USC_PART` pattern, built as
+  increment 2.5's item on the review pages describes, links a citation of 42 U.S.C. to its stored copy, with a case for
+  each in `test_links_each_kind_of_part_and_leaves_the_rest_as_text`. Each later topic adds the U.S.C. titles it
+  introduces first. (Added 2026-11-13; sizing review 2026-11-13.)
 - Its 2 entries of `what-matters-most.md` section 12, each a row or part of one with the error quoted in the row's
   Note: citing the post-release exception as § 435.553(a)(5), and "Under 19 is an exclusion".
 - Rows carrying the subject of the dangerous finding L8-3, the dependent's three prongs in § 435.555(b)(1), which the
   fix before increment 2.1 corrected in place. The Done entry records these rows as coverage of that correction and
   does not list L8-3 as applied again. And L2-14's part on Medicare, as rows.
-- L8-19's automatic county hardship exception, which needs no information or impact test (§ 435.557(g)(2)(ii)), as a
-  row.
+- L8-19's automatic county hardship exception (§ 435.557(g)(2)(ii)), as a row: the person shows nothing, but for an
+  emergency under the National Emergencies Act the exception exists when the emergency affects the ability of
+  applicable individuals to demonstrate community engagement in the area (§ 435.555(d)(2)(i)), and CMS reviews the
+  state's use of it (§ 435.555(d)(2)(iii)). (Corrected 2026-11-13: said "which needs no information or impact test
+  (§ 435.557(g)(2)(ii))"; sizing review 2026-11-13; read in docs/domain/cms-2454-ifc/2026-11094.xml:3759 and :3762
+  and docs/domain/sources/federal-register/C1-2026-11094.xml:125.)
+- A Note on the row for § 435.555(d)(2)(ii), that the preamble places the state's notice to CMS at (d)(2)(iii); and a
+  Note on each row naming the Stafford Act, that the regulation calls it the "Robert T. Stafford Disaster and Emergency
+  Assistance Act", without the "Relief" of the preamble's name for it. (Added 2026-11-13; sizing review 2026-11-13;
+  read in docs/domain/cms-2454-ifc/2026-11094.xml:1337, :1522, :3752 and :3761.)
+- Increment 2.1's rows inmate-of-public-institution-excluded and inmate-means-held-involuntarily-in-custody compared
+  with § 435.1010 once it is stored, the corpus's first reading of it, each given a dated `Corrected:` where it says
+  more or less than the section. (Added 2026-11-13; sizing review 2026-11-13.)
 - Pointers, once its rows carry every claim: in `rule-extract.md`, section 3, "Mandatory exceptions", section 5,
   "Optional short-term hardship exceptions", and subsection 7.8, "Mandatory exception verification"; in
   `what-matters-most.md`, section 2, "Who it applies to", with the rows of increments 2.1 and 2.2, and section 10,
@@ -1960,8 +2016,10 @@ the screen of exclusions and exceptions is complete, and what counts toward the 
   elected the optional exception of § 435.555, so the answer is Conditional on that choice and names it; that for a
   hospital stay the person, or someone acting for them, requests the exception, and a state that offers it must give
   notice of how to request it and by when; and that the state must first try reliable information to verify the
-  hospital care before asking the person for more. It cites by identifier the rows on § 435.555(a), (c)(2) and
-  (d)(1) and § 435.557(g)(2)(i), and says which skills it loaded.
+  hospital care before asking the person for more. It cites by identifier the rows on § 435.555(a), (c)(2), the
+  opening words of (d), which make the exception subject to a request, and (d)(1), and § 435.557(g)(2)(i), and says
+  which skills it loaded. (Corrected 2026-11-13: said "the rows on § 435.555(a), (c)(2) and (d)(1)"; sizing review
+  2026-11-13; read in docs/domain/cms-2454-ifc/2026-11094.xml:3738.)
 - Both docket results are in the Done entry and the watch list, each with the date it was checked.
 
 ### Needs from you
@@ -1977,19 +2035,42 @@ The owner's go before it starts, and the owner's decision on how to go on if eit
   text, so (a) brings its general rule. About 26 rows, decision record 0006's inference from 1,036 words of
   regulation text.
 - Any provision outside the rule that its rows rest on, stored as served with a manifest entry and a `.gitattributes`
-  line. Decision record 0006 names none for this topic.
+  line. The mark below names them, under decision record 0015. (Corrected 2026-11-13: said "Decision record 0006 names
+  none for this topic."; decision record 0015; sizing review 2026-11-13.)
+  (Added 2026-11-13: what its paragraphs bring in, and how each is handled under decision record 0015. Rows: Higher
+  Education Act section 101(a) and (b), 20 U.S.C. 1001(a) and (b), 2, with (c), which has the Secretary publish the
+  list of recognized accrediting agencies that (a)(5) turns on, cited in a Note on the row for (a) under 0015's second
+  exception, the list being a fact the Department of Education publishes; Perkins Act section 3(5), 20 U.S.C. 2302(5),
+  1; Elementary and Secondary Education Act section 8101(28), "high school", with (45), "secondary school", which it
+  uses, 1, the rest of section 8101 left out because the rule uses no other of its terms; and Food and Nutrition Act
+  section 6(d)(4)(N), 7 U.S.C. 2015(d)(4)(N), a workforce partnership, 1. Cited in Notes: 26 U.S.C. 501(c)(3), title I
+  of the Workforce Innovation and Opportunity Act, Trade Act section 236, Food and Nutrition Act section 6(d)(4), with
+  7 U.S.C. 2015 stored, and the Department of Labor's and Department of Veterans Affairs' programs for veterans. About
+  31 rows at 40 words a row and about 38 at 31. Decision record 0015; sizing review 2026-11-13; plan review
+  2026-11-13, finding 2; read in docs/domain/cms-2454-ifc/2026-11094.xml:3541 to :3574.)
 - The topic file `.kiro/skills/medicaid-community-engagement/references/work-service-programs-and-school.md`, whose
   first line is `# Work, community service, work programs and school`; its item under `## Topics` in `SKILL.md`, at
-  about 25 words; and words in the skill's description for work, community service, work programs and school as ways
-  to meet the requirement.
+  about 25 words; and, in the skill's description, the clause "what counts, such as 80 hours of work, volunteering,
+  training or school" of the wording in the standing constraints, which increment 2.5 completes. (Corrected
+  2026-11-13: said "words in the skill's description for work, community service, work programs and school as ways
+  to meet the requirement"; decided by the owner.)
 - The review page `docs/review/work-service-programs-and-school.md`, listed on the landing page, and its start-here
   rows under the key `work-service-programs-and-school`, chosen by decision record 0006's rule.
+- The review pages' `USC_PART` pattern, which increment 2.3 adds, extended to 7 and 20 U.S.C., with a case for each in
+  `test_links_each_kind_of_part_and_leaves_the_rest_as_text`. (Added 2026-11-13; sizing review 2026-11-13.)
 - Its 8 entries of `what-matters-most.md` section 12, each a row or part of one with the error quoted in the row's
   Note: "Work means paid employment"; "Unpaid internships don't count"; "Each activity needs 80 hours"; "Half-time
   school contributes hours toward 80"; "6 credit hours is half-time"; "Community service must be a 501(c)(3)";
   "Court-ordered service doesn't count"; and "Job training programs generally count".
+  (Added 2026-11-13: the last entry's own answer, "A closed list of five", is wrong as well, since work program (iii)
+  takes any program of employment and training a State or political subdivision operates or supervises that meets
+  standards the Governor approves; the row carrying that entry quotes (iii) whole and says so in its Note; sizing
+  review 2026-11-13; read in docs/domain/cms-2454-ifc/2026-11094.xml:3572.)
 - L2-19, the source of `what-matters-most.md` section 5's verification guidance named as the preamble at 91 FR 33400,
-  applied as that passage becomes a pointer; and L8-19's auditable community service records, as a row.
+  applied as that passage becomes a pointer. L8-19's auditable community service records go to increment 2.6a.
+  (Corrected 2026-11-13: said "; and L8-19's auditable community service records, as a row."; the preamble makes
+  them part of how the state verifies hours of community service, which increment 2.6a writes; sizing review
+  2026-11-13; read in docs/domain/cms-2454-ifc/2026-11094.xml:1827 to :1829.)
 - Pointers, once its rows carry every claim: in `rule-extract.md`, subsections 2.2, "Definitions", 2.3, "Enrollment
   status", and 2.4, "Less-than-half-time education hours"; in `what-matters-most.md`, section 5, "How the requirement
   is satisfied", except its subsection "Combination, and the income-to-hours proxy", which increment 2.5 points.
@@ -2041,15 +2122,38 @@ The owner's go before it starts.
 
 ### Delivers
 
-- Rows for § 435.552(a)(6), (a)(7), (e)(2), (f) and (g); § 435.603(d), (e), (f), (h)(3) and (j)(1), where
-  § 435.552(f)(2) and (g) incorporate them; and 26 U.S.C. 36B(d)(2)(B), 85, 6012(a)(1) and 45R(d)(5)(B), 29 U.S.C.
+- Rows for § 435.552(a)(6), (a)(7), (e)(2), (f) and (g); § 435.603(d), (e), (f) and (h)(3), where
+  § 435.552(f)(2) and (g) incorporate them (Corrected 2026-11-13: said "§ 435.603(d), (e), (f), (h)(3) and (j)(1),
+  where"; neither § 435.552(f)(2) nor (g)(2) reaches (j)(1), which names the people whose eligibility MAGI methods are
+  not used for; sizing review 2026-11-13; read in docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618.); and
+  26 U.S.C. 36B(d)(2)(B), 85, 6012(a)(1) and 45R(d)(5)(B), 29 U.S.C.
   206(a)(1)(C) and 29 CFR 500.20(s)(1). About 11 rows, decision record 0006's inference from 439 words of § 435.552,
   and about 16 more, its figure for the 10 paragraphs of § 435.603 and the 6 provisions outside part 435 that
   `what-matters-most.md` section 6 cites. The ratio behind the figures carries no rows on provisions outside the rule,
   so this topic may come in above them.
+  (Added 2026-11-13: what its paragraphs bring in, and how each is handled under decision record 0015. Rows: 29 U.S.C.
+  206(a)(1)(C); 26 U.S.C. 45R(d)(5)(B), with a Note that (d)(5)(A)'s 120 days is a rule for the employer's credit
+  and not part of the definition; 29 CFR 500.20(s)(1); the 2 definitions in § 435.603(b) that (f) uses; § 435.603(d),
+  (e), (f) and (h)(3) in full, each paragraph taking its own text, about 33; and 26 U.S.C. 36B(d)(2)(B), 61(a), 85,
+  86(d) and 6012(a)(1). Quoted in a Note, as increment 2.3's: § 435.4's tax dependent, with 26 U.S.C. 152. Cited in
+  Notes: 26 U.S.C. 62, 103, 911 and 6013, § 435.956(f), the Secretary of Labor's definition that 45R(d)(5)(B) names,
+  and the federal poverty level. The claim that SSI does not count rests on a row on 26 U.S.C. 86(d) once it is stored
+  and read, or is marked Unverified. About 54 rows at 40 words a row and about 66 at 31. If the inventory before its
+  first row passes 64, the topic splits as 0015 says, into 2.5a, the income routes, § 435.552(a)(6), (a)(7), (e)(2),
+  (f) and (g), with 29 U.S.C. 206(a)(1)(C), 26 U.S.C. 45R(d)(5)(B), 29 CFR 500.20(s)(1) and § 435.603(h)(3), and
+  2.5b, household income under MAGI, § 435.603(b)'s definitions and (d), (e) and (f), with the sections of the
+  Internal Revenue Code they bring in. Decision record 0015; sizing review 2026-11-13.)
+- Two open questions in `open-questions.md`, with no row that picks an answer: whether the subtraction of 5 percentage
+  points of the federal poverty level in § 435.603(d)(4) applies to income tested against § 435.552(f)(1)'s minimum
+  wage times 80 hours, $580; and which test sets the 2026 filing threshold under 26 U.S.C. 6012(a)(1) that
+  § 435.603(d)(2) uses, since 6012(f) still reads "before January 1, 2026". (Added 2026-11-13; sizing review
+  2026-11-13.)
 - Stored as served, each with a manifest entry, a `.gitattributes` line and the command that fetched it: eCFR XML of
   42 CFR 435.603 and 29 CFR 500.20, for one stated eCFR date; and, for 26 U.S.C. 36B, 85, 6012 and 45R and 29 U.S.C.
   206, the text their publisher serves.
+  (Added 2026-11-13: govinfo's 2024 edition of 26 U.S.C. 36B is current only to 2025-01-06, before Public Law
+  119-21, which amended other paragraphs of section 36B; each row citing it says in its Note that the paragraphs it
+  cites are unaffected, or cites a later text; sizing review 2026-11-13.)
 - `supporting-regs/README.md` section 1, the § 435.603 extract, kept, and where it and the stored eCFR text of
   § 435.603 differ, the stored text governs, as the skill's Precedence has a stored source govern over any summary.
   Each of the five state options in its section 4 becomes a State election of a row where a row rests on its
@@ -2057,11 +2161,14 @@ The owner's go before it starts.
   its rows rests on them.
 - The topic file `.kiro/skills/medicaid-community-engagement/references/income-and-seasonal-work.md`, whose first line
   is `# Monthly income, income counted as work hours, and seasonal workers`; its item under `## Topics` in `SKILL.md`,
-  at about 25 words; and words in the skill's description for monthly and household income, income counted as work
-  hours, and seasonal workers.
+  at about 25 words; and, in the skill's description, the words "or enough income", which complete the clause on what
+  counts in the wording in the standing constraints. (Corrected 2026-11-13: said "words in the skill's description
+  for monthly and household income, income counted as work hours, and seasonal workers"; decided by the owner.)
 - The review pages' citation links extended to the citations this topic introduces. 29 CFR 500.20 links once
   `CFR_PART` in `scripts/review_pages/constants.py` accepts title 29, as increment 2.1's change has it accept title
-  28. A new `USC_PART` pattern there, for a citation of 26 or 29 U.S.C., links in `cite_part` in
+  28. The `USC_PART` pattern there, which increment 2.3 adds and 2.4 extends, takes 26 and 29 U.S.C. (Corrected
+  2026-11-13: said "A new `USC_PART` pattern there, for a citation of 26 or 29 U.S.C.,"; sizing review 2026-11-13.)
+  A citation it matches links in `cite_part` in
   `scripts/review_pages/links.py` to the address the manifest records for the stored copy of that section, through
   `source_address`, as SMD 26-001 and Colorado's rule link today. Cases for 29 CFR 500.20(s)(1) and 26 U.S.C.
   45R(d)(5)(B) join `test_links_each_kind_of_part_and_leaves_the_rest_as_text` in `tests/test_review_pages.py`. The
@@ -2125,7 +2232,10 @@ a topic of its own because it rests on § 435.603 and six provisions outside par
 The owner's go before it starts. Nothing else, unless a site refuses automated requests, in which case a copy
 downloaded in a browser.
 
-## 2.6 How the state verifies: reliable information first, then what a person sends
+## 2.6a What a person sends, and when the state may ask for it
+
+(Added 2026-11-13: decision record 0015 splits 2.6 into 2.6a and 2.6b; the items below that came from 2.6 keep their
+words.)
 
 ### Delivers
 
@@ -2142,17 +2252,37 @@ downloaded in a browser.
   § 438.58(b). About 42 rows, decision record 0006's inference from 1,679 words of § 435.557: 1,665 in paragraphs
   (a), (b), (c) and (e), and the 14 of the section's heading, which no other topic counts. The amendment to
   § 435.945(j) and § 438.58(b) are not in the word count.
-- Stored as served, with a manifest entry, a `.gitattributes` line and the command that fetched it: CMS's IFC
-  overview slide deck of 2026-07-27, which research L2 lists at
-  https://www.medicaid.gov/medicaid/downloads/ce-requirement-ifc-deck.pdf, with its text extraction. Slide 47 is read
-  before any row on L2-12's limits on plans; if the deck cannot be stored, that claim gets no row and is marked
-  Unverified in place. Any other provision outside the rule that a row rests on is stored the same way.
+  (Added 2026-11-13: of these, § 435.557(e), § 435.945(j) and § 438.58(b) are increment 2.6b's, and this half writes
+  § 435.557(a), (b) and (c); decision record 0015.)
+- Rows for 42 CFR 435.952(c), on when a person may be asked for more, and (d), on what the state must do before a
+  denial, which § 435.557(b)(2)(i) and (b)(3) bring in, from eCFR XML stored as served with a manifest entry, a
+  `.gitattributes` line and the command that fetched it, for one stated eCFR date. (Added 2026-11-13; decision record
+  0015; read in docs/domain/sources/federal-register/C1-2026-11094.xml:50 and :55.)
+  (Added 2026-11-13: what its paragraphs bring in, and how each is handled under decision record 0015. Rows:
+  § 435.952(c) and (d), about 11. Quoted in a Note, as another increment's: § 435.949, which (a)(iii) names, and
+  § 435.945(j), which (b)(1)(iii) names, both increment 2.6b's; § 435.558, which (b)(3) names, increment 1's;
+  § 435.907(a), which (b)(4) names, increment 3's; and part 431 subpart E, which § 435.952(d) names, increment 1's and
+  3's. The sections whose compliance it verifies, §§ 435.552 to 435.556, are rowed in their own topics. § 435.952(c)
+  also names §§ 435.948 and 435.956, which the sizing did not measure; the inventory before the first row settles
+  their handling under 0015. About 45 rows at 40 words a row and about 55 at 31. Decision record 0015; sizing review
+  2026-11-13; read in docs/domain/sources/federal-register/C1-2026-11094.xml:33, :47, :55 and :56.)
+- L8-19's auditable community service records, from the preamble at 91 FR 33400, as a row: where the state has no
+  reliable information, or what it has is not reasonably compatible with what the person told it, it must have
+  procedures to verify hours of community service in an auditable manner, one that yields records that can be
+  produced for audit or other review. (Added 2026-11-13: increment 2.4 leaves them here; sizing review 2026-11-13;
+  read in docs/domain/cms-2454-ifc/2026-11094.xml:1827 to :1829.)
+- The inherited rows no-separate-request-before-notice-after-data-check, notice-after-unanswered-information-request
+  and more-frequent-check-notice-after-information-request, which name § 435.952(d), rechecked against its rows on
+  § 435.952(d), each given a dated `Corrected:` where a new row shows it says more or less than its source. (Added
+  2026-11-13; decision record 0015.)
 - The topic file `.kiro/skills/medicaid-community-engagement/references/how-the-state-verifies.md`, whose first line
   is `# How the state verifies: reliable information first, then what a person sends`, and which opens by naming
   where the rest of § 435.557 is: (d), checks between renewals, in increment 2.7's topic file, (f), medical frailty,
   in increment 2.2's, and (g), the exceptions, in increment 2.3's; its item under `## Topics` in `SKILL.md`, at about
-  25 words; and words in the skill's description for how the state verifies, from reliable information first and then
-  from what a person sends, and when it may ask a person for proof.
+  25 words; and, in the skill's description, the clause "how the state checks its records or a person's proof" of
+  the wording in the standing constraints. (Corrected 2026-11-13: said "words in the skill's description for how the
+  state verifies, from reliable information first and then from what a person sends, and when it may ask a person for
+  proof"; decided by the owner.)
 - The review page `docs/review/how-the-state-verifies.md`, listed on the landing page, and its start-here rows under
   the key `how-the-state-verifies`, chosen by decision record 0006's rule. None of the 28 entries of
   `what-matters-most.md` section 12 falls to this topic.
@@ -2166,27 +2296,28 @@ downloaded in a browser.
   change, and the Done entry lists each row compared.
 - L8-12's splice in `rule-extract.md` section 7, at line 585 as the file stood at 70be85f, in subsection 7.2, "Ex
   parte first", repaired.
-- L2-12's limits on plans, read against § 438.58(b) and the deck's slide 47. The ledger says "plans" and research
-  L2's finding 12 says managed care plans. That the deck means managed care plans is an inference, from § 438.58
-  sitting in the managed care part, until slide 47 is read.
 - Pointers, once its rows carry every claim: in `rule-extract.md`, subsections 7.1, "Reliable information available
   to the State", 7.2, "Ex parte first", 7.3, "The January 1, 2028 hardening date", 7.4, "Submission", 7.5,
   "Sequencing rules", and 7.9, "Federal data services", and section 9's "Conflict of interest"; in
   `what-matters-most.md`, section 8, "Verification".
+  (Added 2026-11-13: subsection 7.9, "Federal data services", and section 9's "Conflict of interest" rest on increment
+  2.6b's rows and are pointed there, as is `what-matters-most.md` section 8 if a claim in it needs one of them;
+  decision record 0015.)
 - Corrected in place where its rows say otherwise, and pointed later: `rule-extract.md` section 0, "The three-tier
   status model", pointed in increment 2.7, and section 11's burden estimate, pointed in increment 4;
   `what-matters-most.md` section 1 on § 435.557(b)(2)(ii), and section 11 on § 438.58(b), both pointed in increment
   2.8, and section 13's paragraph on what § 435.557(a) names, and "Writing for people" item 1, both pointed in
   increment 2.7. The parameters of `rule-extract.md` section 10 on its paragraphs become State elections of its rows.
+  (Added 2026-11-13: section 11 on § 438.58(b) is corrected by increment 2.6b's rows; decision record 0015.)
 - No inherited row: none of increment 1's rows names § 435.557(a), (b), (c) or (e), § 435.945 or § 438.58.
 
 ### Deliberately not
 
 § 435.557(d), checks between renewals, which increment 2.7 takes, and § 435.557(f) and (g), which increments 2.2 and
-2.3 wrote, beyond a dated correction where one of their rows says something different from this topic's. Rows for the
-deck's other slides, beyond those a row of this topic or of
-increment 2.7 needs. Colorado's submission channels, which wait for increment 4. The other sections the rule amends,
-§§ 435.907, 435.911, 435.912 and 435.916 among them, which increment 3 takes.
+2.3 wrote, beyond a dated correction where one of their rows says something different from this topic's.
+Colorado's submission channels, which wait for increment 4. The other sections the rule amends,
+§§ 435.907, 435.911, 435.912 and 435.916 among them, which increment 3 takes. § 435.557(e), §§ 435.945 and 435.949,
+§ 438.58(b) and CMS's deck, which increment 2.6b writes. (Added 2026-11-13; decision record 0015.)
 
 ### Why this shape
 
@@ -2200,8 +2331,7 @@ this topic compares those rows with its own once its own are written, so a diffe
   tests` (3.14.6) both pass, each run as its own command.
 - `scripts/check-corpus.py` exits 0 under both and prints its counts.
 - `docs/review/how-the-state-verifies.md` exists and the checker compares it.
-- The IFC deck is in `docs/domain/sources/MANIFEST.json`, or the Done entry says it could not be stored and the claim
-  on plans is marked Unverified in place.
+- eCFR XML of § 435.952 is in `docs/domain/sources/MANIFEST.json`. (Added 2026-11-13; decision record 0015.)
 - Each ledger finding this increment applies appears once in its Done entry, applied or rejected with a reason.
 - A search of `docs/domain/` outside the stored sources and the research records finds each corrected claim's old
   wording only in its dated correction.
@@ -2224,10 +2354,107 @@ this topic compares those rows with its own once its own are written, so a diffe
 ### Needs from you
 
 The owner's go before it starts, and the owner's decision on how to go on if either docket shows an order on
-§ 435.557(a)(vii) or (a)(viii). Nothing else, unless medicaid.gov refuses automated requests, in which case a copy of
-the IFC deck downloaded in a browser.
+§ 435.557(a)(vii) or (a)(viii).
 
-## 2.7 Which months are checked, how often, and when the requirement starts
+## 2.6b The state's data sources and its verification plan
+
+(Added 2026-11-13: decision record 0015 splits 2.6 into 2.6a and 2.6b; the items below that came from 2.6 keep their
+words.)
+
+### Delivers
+
+- Rows for § 435.557(e) from the stored correction; 42 CFR 435.945, with (j) as the rule amends it; § 435.949(a) and
+  (b); § 438.58(b); and the deck's slide 47, as agency guidance. eCFR XML of §§ 435.945, 435.949 and 438.2 stored as
+  served, with a manifest entry, a `.gitattributes` line and the command that fetched it, for one stated eCFR date.
+  (Added 2026-11-13; decision record 0015; read in docs/domain/sources/federal-register/C1-2026-11094.xml:95 and
+  docs/domain/cms-2454-ifc/2026-11094.xml:4310 and :4339.)
+  (Added 2026-11-13: what its paragraphs bring in, and how each is handled under decision record 0015. Rows:
+  § 435.945, less four paragraphs left out under 0015's first exception as agency operations, since none can change
+  whether the requirement applies to a person, whether they meet it, or what they must do: (c), on the information the
+  agency must furnish to other agencies and programs; (d), on data matching through the Public Assistance Reporting
+  Information System; (e), on paying another agency's costs of furnishing information; and (g), on the agency's
+  reports to the Secretary. § 435.949, 2; § 438.58(b), 2; and slide 47, 2. Cited in a Note: § 438.2's definitions of
+  MCO, PIHP and PAHP. What § 435.945 itself brings in is handled in this half's inventory before its first row, under
+  the same rule: §§ 435.948 to 435.956 in its (b), §§ 435.940 to 435.956 in (j), §§ 435.948(a) and 435.949(a) in (k),
+  and § 435.4's secure electronic interface in (h), with § 435.949 rowed here and § 435.952(c) and (d) in 2.6a; any
+  other paragraph of § 435.945 on agency operations, such as (h), is named there with its reason. About 20 rows at 40
+  words a row and about 32 at 31, before that inventory; past 64, a further record splits this half (decision record
+  0006). Decision record 0015; sizing review 2026-11-13; plan review 2026-11-13, finding 3.)
+- Stored as served, with a manifest entry, a `.gitattributes` line and the command that fetched it: CMS's IFC
+  overview slide deck, dated July 2026 on its first page, which research L2 lists at
+  https://www.medicaid.gov/medicaid/downloads/ce-requirement-ifc-deck.pdf, with its text extraction. Slide 47 is read
+  before any row on L2-12's limits on plans; if the deck cannot be stored, that claim gets no row and is marked
+  Unverified in place. Any other provision outside the rule that a row rests on is stored the same way.
+  (Corrected 2026-11-13: said "overview slide deck of 2026-07-27, which"; the deck names no day, so the manifest gives
+  one only from a CMS page that names it; sizing review 2026-11-13.)
+- L2-12's limits on plans, read against § 438.58(b) and the deck's slide 47. The ledger says "plans" and research
+  L2's finding 12 says managed care plans. That the deck means managed care plans is an inference, from § 438.58
+  sitting in the managed care part, until slide 47 is read.
+- Its rows in increment 2.6a's topic file, `how-the-state-verifies.md`, and on its review page,
+  `docs/review/how-the-state-verifies.md`, with the start-here rows chosen again by decision record 0006's rule over
+  both halves' rows, and the topic's item under `## Topics` in `SKILL.md` revised to name them. The skill's
+  description gains no words, since the clause increment 2.6a adds covers the state's records. (Added 2026-11-13;
+  decision record 0015.)
+- Pointers, once its rows carry every claim, for the passages increment 2.6a leaves to it: in `rule-extract.md`,
+  subsection 7.9, "Federal data services", and section 9's "Conflict of interest"; and `what-matters-most.md`
+  section 8, "Verification", if 2.6a left it. Corrected in place where its rows say otherwise, and pointed in
+  increment 2.8: `what-matters-most.md` section 11 on § 438.58(b). (Added 2026-11-13; decision record 0015.)
+- No inherited row: none of increment 1's rows names § 435.557(e), § 435.945, § 435.949 or § 438.58. (Added
+  2026-11-13; decision record 0015.)
+
+### Deliberately not
+
+§ 435.557(a) to (c), with § 435.952(c) and (d), which increment 2.6a writes, and the paragraphs of § 435.945 on agency
+operations named above. (Added 2026-11-13; decision record 0015.) Rows for the deck's other slides, beyond those a
+row of this topic or of increment 2.7 needs.
+
+### Why this shape
+
+§ 435.557(e), §§ 435.945 and 435.949 and § 438.58(b) govern the state's side of verification: the federal data
+service it must use, the verification plan it keeps, and whom it may not use to decide whether a person complies.
+Decision record 0015 puts them after increment 2.6a, so that what a person can be asked for is answered by 2.6a's
+rows, and these rows carry what the state must have in place behind them. (Added 2026-11-13; decision record 0015.)
+
+### How you know it worked
+
+- `/usr/bin/python3 -m unittest discover -s tests` (3.9.6) and `/opt/homebrew/bin/python3 -m unittest discover -s
+  tests` (3.14.6) both pass, each run as its own command.
+- `scripts/check-corpus.py` exits 0 under both and prints its counts.
+- `docs/review/how-the-state-verifies.md` exists and the checker compares it.
+- The IFC deck is in `docs/domain/sources/MANIFEST.json`, or the Done entry says it could not be stored and the claim
+  on plans is marked Unverified in place.
+- eCFR XML of §§ 435.945, 435.949 and 438.2 is in `docs/domain/sources/MANIFEST.json`. (Added 2026-11-13; decision
+  record 0015.)
+- Each ledger finding this increment applies appears once in its Done entry, applied or rejected with a reason.
+- A search of `docs/domain/` outside the stored sources and the research records finds each corrected claim's old
+  wording only in its dated correction.
+- The Done entry lists each paragraph in Delivers with the rows that carry it, or the reason it has none, and each
+  claim of each passage pointed in `rule-extract.md` and `what-matters-most.md` with the row that now carries it.
+- A fresh agent session is asked: "My Medicaid health plan contacted me about the work requirement. Can my health
+  plan decide whether I met it?" It runs, with no skill named, and a miss is handled, as in increment 2.1. Its answer
+  says that the state may not use a managed care organization, prepaid inpatient health plan, prepaid ambulatory
+  health plan or other contractor to determine whether a person complies with the requirement, unless the entity is
+  not, and has no direct or indirect financial relationship with, a plan of those kinds that is responsible for
+  providing or arranging covered services for people enrolled with it under its contract with the state; that, in
+  CMS's guidance, a state may still use its managed care plans to conduct outreach and educate enrollees, to share
+  data, such as on medical frailty, to inform the state's determinations, or to refer enrollees to work programs; and
+  that a state cannot have its plans track or collect information on work, community service or education, or send
+  formal notices of noncompliance. Whether the person's state uses its plans for any of this is labeled Conditional
+  on the state's choice, which it names, and whether the person met the requirement is the agency's determination,
+  labeled Deferred, with the agency named. It cites by identifier the rows on § 438.58(b) and on the deck's slide
+  47, and says which skills it loaded. (Added 2026-11-13; decision record 0015; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:4339.)
+
+### Needs from you
+
+The owner's go before it starts, and his acceptance of a record that splits this half if its inventory would pass
+64 rows. (Added 2026-11-13; decision record 0015; plan review 2026-11-13, finding 3.) Nothing else, unless
+medicaid.gov refuses automated requests, in which case a copy of the IFC deck downloaded in a browser.
+
+## 2.7a Which months are checked, and when the first check comes
+
+(Added 2026-11-13: decision record 0015 splits 2.7 into 2.7a and 2.7b; the items below that came from 2.7 keep their
+words.)
 
 ### Delivers
 
@@ -2239,24 +2466,13 @@ the IFC deck downloaded in a browser.
   decision record 0013 settle the outcome for entries 147 to 149, so its check looks for an appeal, a stay or a new
   order, and any one of those stops row work under the outcome rule. Taylor v. Kennedy's docket is checked as before;
   decision record 0013; read in docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-149.txt:20.)
-- Before any row is written or edited, an inventory of the candidate rows on SMD 26-001 and on the statute, added to
-  the figure below and recorded in the Done entry. If the topic would pass 64 rows, a new decision record splits it,
-  as decision record 0006 requires, and no row is written until that record is accepted.
 - Rows for § 435.556(a) to (d); § 435.557(d), from the stored correction; § 435.559(a) to (c); § 435.560(a) to (d);
   SSA 1902(e)(14)(L)(i); and § 435.915 as the preamble applies it. A paragraph named takes its own text, the words
   before its first subparagraph included, so § 435.557(d) brings its opening sentence. About 36 rows, decision record
   0006's inference from 1,435 words of regulation text. The statute and SMD 26-001 are not in that figure, so this
   topic may come in above it.
-- Rows for the parts of SMD 26-001 that increment 1's four rows on it do not cover, on pages 3 to 13: who is in the
-  adult expansion group, the
-  whole-group test for coverage under a waiver and the partial-expansion demonstrations it leaves out (pp. 3 and 4);
-  the treatment of other eligibility groups (p. 4); what the six-month renewals mean for community engagement, and the
-  federal renewal requirements that still apply (pp. 5 and 6); applicants from 2027-01-01 (p. 6, Example 1); Examples
-  2 to 5 (pp. 8 to 10) only where they say more than increment 1's rows on the two paths; households with different
-  renewal schedules, movement between eligibility groups at renewal and coordination with other recertifications
-  (pp. 10 to 12); application and renewal processing and fair hearing requests (p. 12); and the state plan amendment
-  due 2027-03-31 (pp. 12 and 13). Its pages on IT system costs (p. 13) and its closing (p. 14) state no rule a person
-  meets and get no rows.
+  (Added 2026-11-13: of these, § 435.560 and SSA 1902(e)(14)(L)(i) are increment 2.7b's, and this half writes
+  § 435.556(a) to (d), § 435.557(d), § 435.559(a) to (c) and § 435.915; decision record 0015.)
 - Sources: SMD 26-001 is stored already, at `docs/domain/sources/cms/smd-26-001.pdf` with its text. GovInfo's text
   of Public Law 119-21 is stored as served, with a manifest entry, a `.gitattributes` line and the command that
   fetched it. The rows on SSA 1902(e)(14)(L)(i) cite it, and increment 1's row on clause (ii),
@@ -2264,11 +2480,20 @@ the IFC deck downloaded in a browser.
   from the copy in `hr1/`. Increment 3 points the other Sources that cite `hr1/` at it and retires the copies. L2-12's
   part here rests on the IFC deck that increment 2.6 stores. Any other provision outside the rule that a row rests on
   is stored as served, with a manifest entry and a `.gitattributes` line.
+  (Added 2026-11-13: the rows on SSA 1902(e)(14)(L)(i) and L2-12's part are increment 2.7b's; storing GovInfo's text,
+  and repointing the Sources of the row on clause (ii), are this half's; decision record 0015.)
+  (Added 2026-11-13: what its paragraphs bring in, and how each is handled under decision record 0015. Rows:
+  § 435.915, as the preamble applies it, 3. Quoted in a Note, as another increment's: SSA 1902(e)(14)(L) and
+  § 435.560, increment 2.7b's; §§ 435.916, 435.917 and 435.918, increment 3's; and part 431 subpart E, which
+  § 435.556(d) names, increment 1's and 3's. The sections whose compliance it assesses, §§ 435.551 to 435.555, are
+  rowed in their own topics. About 27 rows at 40 words a row and about 34 at 31. Decision record 0015; sizing review
+  2026-11-13; read in docs/domain/cms-2454-ifc/2026-11094.xml:3798, :3803 and :3996.)
 - The topic file `.kiro/skills/medicaid-community-engagement/references/which-months-and-when-it-starts.md`, whose
   first line is `# Which months are checked, how often, and when the requirement starts`, and whose opening sentence
   names the good faith effort exemption, § 435.560, by those words; its item under `## Topics` in `SKILL.md`, at about
-  25 words; and words in the skill's description for which months are checked, checks between renewals, six-month
-  renewals and when the requirement starts.
+  25 words; and, in the skill's description, the words "and which months" of the wording in the standing
+  constraints. (Corrected 2026-11-13: said "words in the skill's description for which months are checked, checks
+  between renewals, six-month renewals and when the requirement starts"; decided by the owner.)
 - The review page `docs/review/which-months-and-when-it-starts.md`, listed on the landing page, and its start-here
   rows under the key `which-months-and-when-it-starts`, chosen by decision record 0006's rule.
 - Its 1 entry of `what-matters-most.md` section 12, "Renewal months must be consecutive", as a row or part of one,
@@ -2276,29 +2501,14 @@ the IFC deck downloaded in a browser.
 - The inherited row notice-response-period given a dated addition to its Note quoting section 12's entry "You get 30
   days from the notice", which no row quotes today, so that increment 5, which draws its checklist from the rows'
   Notes, finds it once `what-matters-most.md` is retired.
-- Rows carrying the subjects of the dangerous findings L2-3, the whole-group test for coverage under a waiver; L2-5,
-  10 days' notice and hearing rights when a period shortens or a person moves into a six-month group, and the state
-  plan amendment due 2027-03-31; and L3-9, Pub. L. 119-21 sec. 71107, which adds SSA 1902(e)(14)(L) for renewals
-  scheduled on or after 2027-01-01, with the individuals SSA 1902(xx)(9)(A)(ii)(II) describes as the only exemption.
-  The fix before increment 2.1 corrected the six-month text they concern in place. The Done entry records these rows
-  as coverage of that correction and does not list L2-3, L2-5 or L3-9 as applied again.
 - L2-20, § 435.557(d)(4), that excluded status is not checked again between scheduled renewals unless the state has
   information that it changed, applied in `state-options.md`'s schema at its line "a State may reverify more often".
   `rule-extract.md` subsection 7.6 already stated paragraph (d)(4) at 70be85f, so that passage needs only checking
   against the rows.
-- L2-12's initial good faith effort exemptions, approved for 6 months at most (IFC deck slide 42), from the copy
-  increment 2.6 stores; if it was not stored, the claim gets no row and is marked Unverified in place.
-- Pointers, once its rows carry every claim: in `rule-extract.md`, section 0, "The three-tier status model", with the
-  rows of increments 2.1, 2.3 and 2.6 and its own on § 435.556(c); section 6, "Assessing compliance"; subsection 7.6,
-  "More frequent verification"; and section 9's "Implementation", "Good faith effort exemption" and "Renewal
-  frequency". In `what-matters-most.md`: section 7, "Which months get assessed"; section 12, "The things most often
-  gotten wrong", once all 28 entries are rows; section 13, "Known uncertainty", with its per-state dates dropped; and
-  "Writing for people, not about the rule". Of that last, item 2 becomes this topic's rows, item 1 is increment 2.6's,
-  and item 3 and the caution are rows already, with the caution's rule for copy in `docs/design.md` under "What may
-  mean the rule does not apply".
 - Corrected in place where its rows say otherwise, and pointed in increment 2.8: `what-matters-most.md` section 1 on
   §§ 435.559, 435.560 and 435.915, and section 11 on § 435.560. The parameters of `rule-extract.md` section 10 on its
   paragraphs become State elections of its rows.
+  (Added 2026-11-13: the claims on § 435.560 are corrected by increment 2.7b's rows; decision record 0015.)
 - The inherited rows rechecked, each given a dated `Corrected:` where a new row shows it says more or less than its
   source: unable-to-verify-at-application, accept-applicant-declaration-of-noncompliance,
   notice-says-how-to-show-compliance and adverse-notice-names-both-failures, for § 435.556;
@@ -2308,6 +2518,8 @@ the IFC deck downloaded in a browser.
   first-path-period-not-shorter-than-six-months and shortened-renewal-period-needs-advance-notice, which share its
   subject. The open question "For the adult expansion group from 2027, which governs how often eligibility is renewed:
   the regulation's 12 months or the statute's 6?" is rechecked against the new rows.
+  (Added 2026-11-13: reschedule-2027-renewals-to-six-months, the four rows that share its subject, and the open
+  question are rechecked again in increment 2.7b, against its rows on six-month renewals; decision record 0015.)
 - Where one of its rows sets out a new choice between two rows, the pair added to `CHOICE_PAIRS`, as decision record
   0006 has a later topic extend it.
 
@@ -2315,10 +2527,11 @@ the IFC deck downloaded in a browser.
 
 The notice of noncompliance and its 30 days, which increment 1 wrote, beyond the Note on notice-response-period, and
 renewals under § 435.916, which increment 3 takes with the other letters. The other Sources that cite `hr1/`, which
-increment 3 repoints. A new answer to which of 12 months or 6 governs, which stays an open question for CMS.
+increment 3 repoints.
 Colorado's look-back months, its start date and its transition path, which are Colorado facts for increment 4. Other
 states' implementation dates and early implementers, which are dropped at retirement. Outreach timing under
-§ 435.561, which increment 2.8 writes.
+§ 435.561, which increment 2.8 writes. § 435.560, SSA 1902(e)(14)(L) and SMD 26-001, which increment 2.7b writes.
+(Added 2026-11-13; decision record 0015.)
 
 ### Why this shape
 
@@ -2336,7 +2549,6 @@ renewals are verification under § 435.557(d), and comes before outreach, whose 
 - GovInfo's text of Public Law 119-21 is in `docs/domain/sources/MANIFEST.json`, and no row whose Citation names SSA
   1902(e)(14)(L) has a Source in `hr1/`.
 - notice-response-period's Note quotes "You get 30 days from the notice", with its date.
-- The Done entry records the inventory of SMD 26-001 and statute rows, and the count it gave, before the first row.
 - Each ledger finding this increment applies appears once in its Done entry, applied or rejected with a reason.
 - A search of `docs/domain/` outside the stored sources and the research records finds each corrected claim's old
   wording only in its dated correction.
@@ -2348,17 +2560,140 @@ renewals are verification under § 435.557(d), and comes before outreach, whose 
   2027, unless CMS has granted the state a good faith effort exemption or the state chose to start earlier; that for
   a person enrolled on the state's start date, the state must verify compliance at their first renewal initiated on
   or after that date; and that the state checks 1 or more months, as its State plan says and whether or not
-  consecutive, from the period since the person's last determination or renewal, or more often where it has chosen
-  to check between renewals. Each date and month count is labeled Conditional on the state's choices, which it names,
-  with the agency named as the one to ask. It cites by identifier the rows on § 435.559(a), (b) and (c),
-  § 435.556(a)(2) and § 435.557(d), and says which skills it loaded.
+  consecutive, from the period since the person's most recent determination or renewal, or, where the state has
+  chosen to check between renewals, from the period since their most recent demonstration of community engagement.
+  (Corrected 2026-11-13: said "from the period since the person's last determination or renewal, or more often where
+  it has chosen to check between renewals"; sizing review 2026-11-13; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:3798 and :3799.) Each date and month count is labeled Conditional on the
+  state's choices, which it names, with the agency named as the one to ask. It cites by identifier the rows on
+  § 435.559(a), (b) and (c), § 435.556(a)(2) and § 435.557(d), and says which skills it loaded.
 - Both docket results are in the Done entry and the watch list, each with the date it was checked.
 
 ### Needs from you
 
 The owner's go before it starts, and the owner's decision on how to go on if either docket shows an order on
 § 435.556(a), and the owner's acceptance of a decision record that splits the topic if the inventory shows it would pass
-64 rows. Nothing else, unless GovInfo refuses automated requests, in which case a copy downloaded in a browser.
+64 rows. (Added 2026-11-13: the acceptance is met by decision record 0015, which the owner accepted on 2026-11-13 and
+which splits the topic into 2.7a and 2.7b; decided by the owner.) Nothing else, unless GovInfo refuses automated
+requests, in which case a copy downloaded in a browser.
+
+## 2.7b Six-month renewals, and the good faith exemption
+
+(Added 2026-11-13: decision record 0015 splits 2.7 into 2.7a and 2.7b; the items below that came from 2.7 keep their
+words.)
+
+### Delivers
+
+- Before any row is written or edited, an inventory of the candidate rows on SMD 26-001 and on the statute, added to
+  the figure below and recorded in the Done entry. If the topic would pass 64 rows, a new decision record splits it,
+  as decision record 0006 requires, and no row is written until that record is accepted.
+  (Added 2026-11-13: decision record 0015 is that record for 2.7, so the inventory now sizes this half alone, and if
+  this half would pass 64, a further record splits it; decided by the owner.)
+- Rows for § 435.560(a) to (d); SSA 1902(e)(14)(L)(i) and (iii), citing GovInfo's text of Public Law 119-21, which
+  increment 2.7a stores; and the parts of Public Law 119-21 § 71112 that SMD 26-001's Example 1 relies on: the new SSA
+  1902(a)(34)(A), on retroactive coverage for the adult group, the amendment to SSA 1905(a) that matches it, and the
+  effective date in § 71112(d). § 435.560(d)(1) is rowed as printed, with a Note that its range, "§§ 435.550 through
+  435.562 and 435.564 through 435.563", names a § 435.564 that does not exist. (Added 2026-11-13; decision record
+  0015; read in docs/domain/cms-2454-ifc/2026-11094.xml:4035 and docs/domain/sources/cms/smd-26-001.txt:229 to :231
+  and :247 to :251.)
+  (Added 2026-11-13: what its paragraphs bring in, and how each is handled under decision record 0015. Rows:
+  § 435.560, about 12 to 16; SSA 1902(e)(14)(L)(i), 4, and (iii), 1; § 71112's parts named above, 3; and SMD 26-001,
+  about 31. Clause (ii) is increment 1's row. Cited in Notes: SSA 1115, 1902(a)(10)(A)(i)(VIII), 1902(e)(16) and
+  1903(u)(1), section 5000A of the Internal Revenue Code, and Public Law 119-21 §§ 71102 and 71106. About 51 rows at
+  40 words a row and about 55 at 31. Decision record 0015; sizing review 2026-11-13.)
+- Rows for the parts of SMD 26-001 that increment 1's four rows on it do not cover, on pages 3 to 13: who is in the
+  adult expansion group, the
+  whole-group test for coverage under a waiver and the partial-expansion demonstrations it leaves out (pp. 3 and 4);
+  the treatment of other eligibility groups (p. 4); what the six-month renewals mean for community engagement, and the
+  federal renewal requirements that still apply (pp. 5 and 6); applicants from 2027-01-01 (p. 6, Example 1); Examples
+  2 to 5 (pp. 8 to 10) only where they say more than increment 1's rows on the two paths; households with different
+  renewal schedules, movement between eligibility groups at renewal and coordination with other recertifications
+  (pp. 10 to 12); application and renewal processing and fair hearing requests (p. 12); and the state plan amendment
+  due 2027-03-31 (pp. 12 and 13). Its pages on IT system costs (p. 13) and its closing (p. 14) state no rule a person
+  meets and get no rows.
+- Its rows in increment 2.7a's topic file, `which-months-and-when-it-starts.md`, and on its review page,
+  `docs/review/which-months-and-when-it-starts.md`, with the start-here rows chosen again by decision record 0006's
+  rule over both halves' rows, and the topic's item under `## Topics` in `SKILL.md` revised to name them. The skill's
+  description gains no words, since "the 2027 renewal changes" is in it already. (Added 2026-11-13; decision record
+  0015.)
+- Rows carrying the subjects of the dangerous findings L2-3, the whole-group test for coverage under a waiver; L2-5,
+  10 days' notice and hearing rights when a period shortens or a person moves into a six-month group, and the state
+  plan amendment due 2027-03-31; and L3-9, Pub. L. 119-21 sec. 71107, which adds SSA 1902(e)(14)(L) for renewals
+  scheduled on or after 2027-01-01, with the individuals SSA 1902(xx)(9)(A)(ii)(II) describes as the only exemption.
+  The fix before increment 2.1 corrected the six-month text they concern in place. The Done entry records these rows
+  as coverage of that correction and does not list L2-3, L2-5 or L3-9 as applied again.
+- L2-12's initial good faith effort exemptions, approved for 6 months at most (IFC deck slide 42), from the copy
+  increment 2.6 stores; if it was not stored, the claim gets no row and is marked Unverified in place.
+- Pointers, once its rows carry every claim: in `rule-extract.md`, section 0, "The three-tier status model", with the
+  rows of increments 2.1, 2.3 and 2.6 and its own on § 435.556(c); section 6, "Assessing compliance"; subsection 7.6,
+  "More frequent verification"; and section 9's "Implementation", "Good faith effort exemption" and "Renewal
+  frequency". In `what-matters-most.md`: section 7, "Which months get assessed"; section 12, "The things most often
+  gotten wrong", once all 28 entries are rows; section 13, "Known uncertainty", with its per-state dates dropped; and
+  "Writing for people, not about the rule". Of that last, item 2 becomes this topic's rows, item 1 is increment 2.6's,
+  and item 3 and the caution are rows already, with the caution's rule for copy in `docs/design.md` under "What may
+  mean the rule does not apply".
+  (Added 2026-11-13: these are pointed here, once the rows of both halves carry their claims, and "its own on
+  § 435.556(c)" and "this topic's rows" take in increment 2.7a's; decision record 0015.)
+- Corrected in place where its rows say otherwise, and pointed in increment 2.8: `what-matters-most.md` sections 1
+  and 11 on § 435.560, which increment 2.7a leaves to it. The parameters of `rule-extract.md` section 10 on its
+  paragraphs become State elections of its rows. (Added 2026-11-13; decision record 0015.)
+- reschedule-2027-renewals-to-six-months, the four rows that share its subject, and the open question on 12 months or
+  6, which increment 2.7a rechecks, rechecked again against its rows, each given a dated `Corrected:` where a new row
+  shows it says more or less than its source. (Added 2026-11-13; decision record 0015.)
+- Where one of its rows sets out a new choice between two rows, the pair added to `CHOICE_PAIRS`, as decision record
+  0006 has a later topic extend it.
+
+### Deliberately not
+
+A new answer to which of 12 months or 6 governs, which stays an open question for CMS. Which months are checked, and
+when the first check comes, which increment 2.7a writes, and Colorado's transition path, a Colorado fact for
+increment 4. (Added 2026-11-13: the second sentence; decision record 0015.)
+
+### Why this shape
+
+Six-month renewals set when a person's renewals fall, and so which period 2.7a's rows on § 435.556(a)(2) look back
+over, and the good faith effort exemption decides whether the requirement starts in a state on January 1, 2027.
+Decision record 0015 gives them a half of their own because SMD 26-001 and the statute bring about 39 rows. (Added
+2026-11-13; decision record 0015.)
+
+### How you know it worked
+
+- `/usr/bin/python3 -m unittest discover -s tests` (3.9.6) and `/opt/homebrew/bin/python3 -m unittest discover -s
+  tests` (3.14.6) both pass, each run as its own command.
+- `scripts/check-corpus.py` exits 0 under both and prints its counts.
+- `docs/review/which-months-and-when-it-starts.md` exists and the checker compares it.
+- The Done entry records the inventory of SMD 26-001 and statute rows, and the count it gave, before the first row.
+- The row on § 435.560(d)(1) quotes its range as printed, and its Note says § 435.564 does not exist. (Added
+  2026-11-13; decision record 0015.)
+- Each ledger finding this increment applies appears once in its Done entry, applied or rejected with a reason.
+- A search of `docs/domain/` outside the stored sources and the research records finds each corrected claim's old
+  wording only in its dated correction.
+- The Done entry lists each paragraph in Delivers with the rows that carry it, or the reason it has none, and each
+  claim of each passage pointed in `rule-extract.md` and `what-matters-most.md` with the row that now carries it.
+- A fresh agent session is asked: "I'm on Medicaid through the expansion. Will I have to renew every six months now,
+  and when does that start for me?" It runs, with no skill named, and a miss is handled, as in increment 2.1. Its
+  answer says that for renewals scheduled on or after January 1, 2027, the first day of the first quarter that begins
+  after December 31, 2026, a state must renew eligibility once every 6 months for people enrolled in the adult group
+  under SSA 1902(a)(10)(A)(i)(VIII), and for people that subclause describes who are enrolled under a waiver that
+  gives coverage equivalent to minimum essential coverage to everyone it describes; that this applies in the 50
+  States and the District of Columbia, and not to the American Indians and Alaska Natives SSA 1902(xx)(9)(A)(ii)(II)
+  describes; that a person whose coverage in the group takes effect on or after January 1, 2027 gets a 6-month
+  eligibility period, starting on the date of application or on the first day of that month, as the State plan says;
+  and that for a person already enrolled on that date whose renewal is set for 2027, the state either moves that
+  renewal earlier, but not before January 1, 2027, to give a period as close to 6 months from their last
+  determination as it can, or keeps the date already set and gives a 6-month period at that renewal if they are still
+  eligible in the group. When coverage starts, and which path applies and so when the person's first 6-month period
+  begins, are labeled Conditional on the state's choices, which it names, with the agency named as the one to ask. It
+  cites by identifier the rows on SSA 1902(e)(14)(L)(i) and (iii), increment 1's rows
+  six-month-renewals-do-not-apply-to-exempt-american-indians-and-alaska-natives, reschedule-2027-renewals-to-six-months
+  and keep-scheduled-2027-renewals, and the row on SMD 26-001's applicants from 2027-01-01, and says which skills it
+  loaded. (Added 2026-11-13; decision record 0015; read in docs/domain/sources/cms/smd-26-001.txt:224 to :228 and
+  :289 to :308.)
+
+### Needs from you
+
+The owner's go before it starts, and the owner's acceptance of a further decision record if the inventory shows this
+half would pass 64 rows. (Added 2026-11-13; decision record 0015.)
 
 ## 2.8 Outreach, and what states report to CMS
 
@@ -2367,10 +2702,26 @@ The owner's go before it starts, and the owner's decision on how to go on if eit
 - Rows for §§ 435.561(a) to (e) and 435.562(a) to (e). About 29 rows, decision record 0006's inference from 1,170
   words of regulation text.
 - Any provision outside the rule that its rows rest on, stored as served with a manifest entry and a `.gitattributes`
-  line. Decision record 0006 names none for this topic.
+  line. The mark below names them, under decision record 0015. (Corrected 2026-11-13: said "Decision record 0006 names
+  none for this topic."; decision record 0015; sizing review 2026-11-13.)
+  (Added 2026-11-13: what its paragraphs bring in, and how each is handled under decision record 0015. SSA 1902(a)(6)
+  and (a)(75), which § 435.562(a) says the section implements, and SSA 1904, under which § 435.562(e) makes a state
+  subject to corrective action, are left out under 0015's first exception, since each governs what a state reports or
+  what CMS may do to a state, and none can change whether the requirement applies to a person, whether they meet it,
+  or what they must do. Stored and cited in Notes: § 435.4's definition of minimum essential coverage, which
+  § 435.561(a) uses, and § 438.2's definitions of the managed care entities that § 435.561(e) lets a state use for
+  outreach. Every other provision §§ 435.561 and 435.562 bring in is rowed by
+  increment 1, by 2.1 to 2.7b or by increment 3, and its rows quote what they rely on in a Note. About 29 rows at 40
+  words a row and about 38 at 31. Decision record 0015; sizing review 2026-11-13; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:4114 and :4154.)
 - The topic file `.kiro/skills/medicaid-community-engagement/references/outreach-and-state-reporting.md`, whose first
   line is `# Outreach, and what states report to CMS`; its item under `## Topics` in `SKILL.md`, at about 25 words; and
-  words in the skill's description for outreach letters about the requirement and what states report to CMS.
+  the skill's description as the standing constraints give it, which covers outreach letters with "and the letters
+  about them", already in it, so this topic adds no words to it. (Corrected 2026-11-13: said "words in the skill's
+  description for outreach letters about the requirement and what states report to CMS"; decided by the owner.)
+- The rows on § 435.562(d) say that its data cover everyone who applies for or receives medical assistance, including
+  the people subject to the requirement, and not only them. (Added 2026-11-13; sizing review 2026-11-13; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:4144.)
 - The review page `docs/review/outreach-and-state-reporting.md`, listed on the landing page, and its start-here rows
   under the key `outreach-and-state-reporting`, chosen by decision record 0006's rule. None of the 28 entries of
   `what-matters-most.md` section 12 falls to this topic.
@@ -2443,6 +2794,8 @@ The owner's go before it starts.
 - A short statute extract: Public Law 119-21 sections 71119 and 71107, and section 10102 for the SNAP questions. Its
   rows are statute rows under a topic of their own, citing GovInfo's text of the law, which increment 2.7 stores
   (decision record 0006).
+  (Added 2026-11-13: of section 71107, it rows only what increments 1 and 2.7b do not: increment 1 rows clause (ii) of
+  SSA 1902(e)(14)(L), and 2.7b rows clauses (i) and (iii); decision record 0015.)
 - 7 CFR 273.7 and 273.24 stored, so the SNAP questions rest on stored text.
 - The rules for the other letters a person may hold: renewal forms (§ 435.916), what a decision notice must say
   (§ 435.917), plain language and access for people with limited English or a disability (§ 435.905(b)), and
@@ -2450,12 +2803,31 @@ The owner's go before it starts.
 - Besides § 435.916, the other sections the interim final rule amends that increment 1's rows lean on: §§ 435.907,
   435.911 and 435.912, the removal of § 435.919, and § 435.1200(e)(1), since those rows rest on §§ 435.907(a),
   435.911, 435.912(e)(3) and 435.1200(e) (decision record 0006).
+  (Added 2026-11-13: § 435.907(a) is rowed here for the rows of increments 2.3 and 2.6a as well, which quote it in a
+  Note until then, for who may act for a person under § 435.555(b)(2) and how a person may send information under
+  § 435.557(b)(4); decision record 0015; read in docs/domain/cms-2454-ifc/2026-11094.xml:3718 and
+  docs/domain/sources/federal-register/C1-2026-11094.xml:56.)
 - The provisions increment 1's rows rely on and nobody has read, stored as eCFR XML and carried as rows: 42 CFR
   431.201 (definitions, among them the date of action), 431.213 and 431.214 (the exceptions to 10 days' notice, and
-  the 5-day notice), 431.10(c)(1)(ii) (hearings delegated to the Exchange), 435.930(b) (coverage until a person is
-  found ineligible) and 435.952(d) (requests for information). Each row that names one says so in its Note.
+  the 5-day notice), 431.10(c)(1)(ii) (hearings delegated to the Exchange) and 435.930(b) (coverage until a person is
+  found ineligible). (Corrected 2026-11-13: said "435.930(b) (coverage until a person is found ineligible) and
+  435.952(d) (requests for information)"; increment 2.6a rows § 435.952(d) with (c); decision record 0015.) Each row
+  that names one says so in its Note.
   (Added 2026-10-19; full review 2026-10-19, red team 6.) § 431.213 includes its paragraph (d) as the interim final
   rule amends it (decision record 0006).
+- The sections of 42 CFR part 431 subpart E that § 435.556(d) brings in, that increment 1 does not row and that can
+  change a person's hearing rights, stored as eCFR XML and carried as rows: §§ 431.205, the hearing system; 431.222,
+  group hearings; 431.223, denial or dismissal of a request; 431.224, expedited appeals; 431.232 and 431.233, appeal
+  after a local hearing; 431.240, conducting the hearing; 431.241(a), the matters it covers; 431.242, the person's
+  procedural rights; 431.244, hearing decisions, less (f)(1)(i), (f)(2) and (f)(3)(ii) and (iii), on appeals about
+  services and managed care; 431.245, notice of the decision; and 431.246, corrective action. Increment 1 rows
+  §§ 431.206, 431.210, 431.211, 431.220, 431.221, 431.230 and 431.231, and the item above takes §§ 431.201, 431.213
+  and 431.214. Left out under decision record 0015's first exception: § 431.200, on what the subpart implements;
+  § 431.202, the State plan's assurance; § 431.243, on which agency takes part in a hearing; § 431.250, on federal
+  payment; and § 431.206(c)(3) and (4), § 431.220(a)(2) to (6) and § 431.241(b) and (c), which increment 1's rows and
+  this item leave out, on nursing facility residents, preadmission screening and managed care enrollees, since no
+  decision under the requirement turns on them. (Added 2026-11-13; decision record 0015; sizing review 2026-11-13;
+  read in docs/domain/cms-2454-ifc/2026-11094.xml:3803.)
 - `supporting-regs/README.md` without its v1 notes, meaning its section 5 and the lines in its header and section 1
   that name v1's PRD, steering doc and waves, and with a fresh eCFR snapshot. In the same change, L8-12's "until
   October 1, 2034" and L8-13's snapshot age are corrected there. Its sections 1 and 4 stay with the § 435.603
