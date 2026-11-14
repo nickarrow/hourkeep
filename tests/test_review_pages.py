@@ -411,6 +411,8 @@ MANIFEST = {"sources": [
      "cited_url": "not recorded", "retrievals": [{"served_url": "https://example.gov/8.000.pdf"}]},
     {"path": "docs/domain/sources/colorado/10-ccr-2505-10-8.100-draft-2026-09-28.pdf",
      "cited_url": "not recorded", "retrievals": [{"served_url": "https://example.gov/draft-8.100.pdf"}]},
+    {"path": "docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html",
+     "cited_url": "https://example.gov/sec1396a.htm", "retrievals": [{"served_url": "https://example.gov/1396a.htm"}]},
 ]}
 
 
@@ -445,6 +447,11 @@ class CitationLinkTest(unittest.TestCase):
             ("SSA 16140", "SSA 16140"),
             ("Pub. L. 119-21, sec. 71107", "[Pub. L. 119-21](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/"
              "PLAW-119publ21.htm), sec. 71107"),
+            ("42 U.S.C. 1396a(a)(10)(A)(i)(I)",
+             "[42 U.S.C. 1396a(a)(10)(A)(i)(I)](https://example.gov/sec1396a.htm)"),
+            ("42 U.S.C. 1396a-1", "42 U.S.C. 1396a-1"),
+            ("42 U.S.C. 1396b(a)", "42 U.S.C. 1396b(a)"),
+            ("7 U.S.C. 1396a(a)", "7 U.S.C. 1396a(a)"),
             ("eCFR 2026-10-15", "eCFR 2026-10-15"),
             ("42 CFR 431.221(d); eCFR 2026-10-14",
              "[42 CFR 431.221(d)](https://www.ecfr.gov/current/title-42/section-431.221#p-431.221%28d%29); "
@@ -453,6 +460,17 @@ class CitationLinkTest(unittest.TestCase):
         for citation, expected in cases:
             with self.subTest(citation=citation):
                 self.assertLinks(citation, expected)
+
+    def test_a_usc_section_with_a_letter_after_its_hyphen_does_not_link_to_the_section_without_it(self):
+        manifest = {"sources": [
+            {"path": "docs/domain/sources/govinfo/42-usc-1320a-7-2024-edition-2026-11-14.html",
+             "cited_url": "https://example.gov/sec1320a-7.htm",
+             "retrievals": [{"served_url": "https://example.gov/1320a-7.htm"}]},
+        ]}
+        self.assertLinks("42 U.S.C. 1320a-7b(b)", "42 U.S.C. 1320a-7b(b)", manifest=manifest)
+
+    def test_a_number_before_the_usc_title_is_not_read_as_title_42(self):
+        self.assertLinks("142 U.S.C. 1396a", "142 U.S.C. 1396a")
 
     def test_a_part_citing_colorados_draft_8100_links_to_the_stored_draft(self):
         self.assertLinks("10 CCR 2505-10 8.100.4.G.4, draft, not adopted",

@@ -235,6 +235,18 @@ governs is an open question.
 
 ## Inmates, and pregnancy and postpartum
 
+Two sources conflict here, and the conflict is an open question: for inmate-means-held-involuntarily-in-custody, the
+preamble says public institutions do not include educational or vocational training institutions, child care
+institutions, or medical institutions, institutions for mental diseases among them, while 42 CFR 435.1010, as
+public-institution-defined gives it, leaves out of a public institution a medical institution, an intermediate care
+facility, a publicly operated community residence that serves no more than 16 residents, and a child-care institution
+only with respect to children for whom foster care maintenance payments are made under title IV-E and children
+receiving AFDC foster care under title IV-A. The row's Note sets the two side by side, and
+neither is picked here. CMS letter SHO 16-007, which the preamble cites, gives a third list, leaving out a child care
+institution, a publicly operated community residence that serves no more than 16 residents, and a public educational
+or vocational training institution for a person there to secure training, and whether its readings decide who is an
+inmate here where they go beyond 42 CFR 435.1010 is a second open question; none of the three is picked.
+
 - An inmate of a public institution, as § 435.1010 defines one, is a specified excluded individual.
   [inmate-of-public-institution-excluded] 42 CFR 435.554(c)(9); 91 FR 33472
 - The preamble says that means someone in custody and held involuntarily through operation of law enforcement, such

@@ -282,8 +282,9 @@ secondary, a news report for one and a KFF brief for three, and confirmed 36, co
 1 (research ledger, Ledger A). Some of the errors would lead a person to do less than the rule requires. Those on
 notices of noncompliance and fair hearings were corrected on 2026-10-17 to 2026-10-19, when that topic's rows landed
 (epic 0001, increment 1), those on who the requirement applies to on 2026-10-23, when that topic's rows landed
-(increment 2.1), and those on people who are medically frail on 2026-10-29 to 2026-11-04, when theirs landed (increment
-2.2). Ahead of the other topics, a fix before increment 2.1 corrected, on 2026-10-23, the ones the research
+(increment 2.1), those on people who are medically frail on 2026-10-29 to 2026-11-04, when theirs landed (increment
+2.2), and those on the mandatory exceptions on 2026-11-13 to 2026-11-14, when theirs landed (increment 2.3a). Ahead
+of the other topics, a fix before increment 2.1 corrected, on 2026-10-23, the ones the research
 ledger rates dangerous and those about an event or a publication that no topic covers (decision record 0006); the rest
 wait for their own topics. Before HourKeep tells anyone anything, `docs/domain/` becomes one verified extract, files of
 state facts each with its source and date, and a HourKeep domain skill, the instructions AI agents working on HourKeep

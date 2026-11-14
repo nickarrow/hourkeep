@@ -2915,10 +2915,15 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a person in jail who is told they must still meet the requirement may
   gather proof nobody can ask of them, and a person in a medical institution, told they count as an inmate, may not
-  meet it. § 435.1010 is stored only in the derived copy docs/domain/supporting-regs/42cfr-supporting-sections.txt and
-  was not read for this row; what the preamble says it means is in inmate-means-held-involuntarily-in-custody. The
-  months after release are a mandatory exception, § 435.553(b), which increment 2.3 takes. Whether a person is an
-  inmate of a public institution is the agency's determination.
+  meet it. What § 435.1010 says is in inmate-of-a-public-institution-defined and public-institution-defined, read in
+  eCFR's copy of 2026-11-10; what the preamble says it means is in inmate-means-held-involuntarily-in-custody. The
+  months after release are a mandatory exception, § 435.553(b), in
+  inmate-in-the-3-months-before-the-month-is-a-mandatory-exception. Whether a person is an inmate of a public
+  institution is the agency's determination.
+- Corrected: 2026-11-13: the Note said "§ 435.1010 is stored only in the derived copy
+  docs/domain/supporting-regs/42cfr-supporting-sections.txt and was not read for this row" and "which increment 2.3
+  takes"; § 435.1010 is now stored and was read, and the Rule says neither more nor less than the section; read in
+  docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:8 and :40.
 
 ### inmate-means-held-involuntarily-in-custody
 
@@ -2939,7 +2944,28 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a person in an institution for mental diseases who is told they are an
   inmate may not meet the requirement, and a person held in a local jail, told only prisons count, may gather proof
   nobody can ask of them. The preamble adopts § 435.1010's long-standing definitions (:1267, :1276), which this row
-  paraphrases as the preamble gives them; § 435.1010 was not read. Lines 1267 and 1270 are on 91 FR 33378.
+  paraphrases as the preamble gives them. Its footnote 80, on the reading that an inmate is in custody and held
+  involuntarily (:1268), cites CMCS SHO letter #16-007 of April 28, 2016 (:1280 to :1282), stored as
+  docs/domain/sources/cms/sho-16-007.pdf; what the letter says on who is an inmate, in each setting it names, is in
+  inmate-held-involuntarily-whatever-the-custody-label and the rows after it, and whether its readings decide who is
+  an inmate for § 435.554(c)(9) beyond this one is an open question.
+  Read against § 435.1010, the Rule says more and less than the section. The
+  section's test is living in a public institution, and a person there for a temporary period pending other
+  arrangements is not an inmate (inmate-of-a-public-institution-defined); the preamble says when it considers a
+  person an inmate. The section leaves a child-care institution out of public institution only with respect to
+  children for whom foster care maintenance payments are made under title IV-E and children receiving AFDC foster
+  care under title IV-A, where the preamble leaves out child care institutions; it names no educational or
+  vocational training institution among its exclusions, and says instead that a person in one for education or
+  training is not an inmate; it also leaves out intermediate care facilities and publicly operated community
+  residences that serve no more than 16 residents, which the preamble does not name; and it does not say whether an
+  institution for mental diseases is a medical institution (public-institution-defined). Which governs where they
+  differ is the open question on which places are not public institutions. Lines 1267 and 1270 are on 91 FR 33378.
+- Corrected: 2026-11-13: the Note said "§ 435.1010 was not read."; § 435.1010 is now stored, and read against it
+  the Rule, which gives the preamble's words, says more and less than the section, as the Note now says; read in
+  docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:8 to :10 and :40 to :46.
+- Corrected: 2026-11-14: the Note said "paraphrases as the preamble gives them." with nothing after it on the
+  preamble's footnote 80, which cites CMCS SHO letter #16-007, now stored; full review 2026-11-14, red team R4-10;
+  read in docs/domain/cms-2454-ifc/2026-11094.xml:1280 to :1282.
 
 ### pregnant-or-postpartum-excluded
 
@@ -4296,3 +4322,1212 @@ that person met it, is the agency's decision, and nothing here decides it.
   758), which is CMS's intention, gets no row and goes on the skill's watch list. Taylor v. Kennedy, D. Md.
   1:26-cv-03705, challenges the stable recovery carve-out (ledger L1-12). Whether a person is in stable recovery is
   the agency's determination.
+
+## Exceptions for a month: mandatory exceptions, and optional short-term hardship exceptions
+
+### mandatory-exception-deemed-to-have-met-the-requirement-for-the-month
+
+- Rule: A State must deem an applicable individual to have demonstrated community engagement under § 435.552 for a
+  month if, for part or all of that month, the individual was in one of the four groups of § 435.553(a), or if, at
+  any point during the 3-month period ending on the first day of that month, the individual was an inmate of a
+  public institution, as § 435.553(b) says.
+- Citation: 42 CFR 435.553 introductory text, (a) and (b); 91 FR 33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3623 "A State must deem an applicable individual to have demonstrated community engagement under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3623 "for a month if"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3624 "(a) For part or all of that month, the individual was:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3629 "(b) At any point during the 3-month period ending on the first day of that month, the individual was an inmate of a public institution."
+- Source: docs/domain/hr1/119hr1enr-title7-part3.md:592 "The State shall deem an applicable individual to have demonstrated community engagement under paragraph (2) for a month"
+- Tier: regulation
+- State election: no
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told an exception covers a month it does not may not meet the
+  requirement for that month, and a person told no exception reaches them may gather proof of hours for a month the
+  State must deem met. The regulation says "must"; the statute says the State "shall deem" (SSA 1902(xx)(3)(A),
+  :592), and no stored source lets a State decline it. A person deemed to have demonstrated community engagement is
+  still an applicable individual, as specified-excluded-individuals-are-not-deemed-compliant says, and is deemed only
+  for the months the exception is met, as deemed-only-for-the-months-an-exception-is-met says. Which months are
+  checked is § 435.556, which increment 2.7a takes. The groups are
+  under-19-for-part-of-the-month-is-a-mandatory-exception, medicare-part-a-or-b-is-a-mandatory-exception,
+  mandatory-coverage-group-is-a-mandatory-exception and
+  specified-excluded-individual-is-a-mandatory-exception, and the months after release are
+  inmate-in-the-3-months-before-the-month-is-a-mandatory-exception. The section is on 91 FR 33471, between the page
+  markers on lines 3593 and 3666. Whether a person met an exception for a month is the agency's determination.
+
+### under-19-for-part-of-the-month-is-a-mandatory-exception
+
+- Rule: A State must deem an applicable individual to have demonstrated community engagement for a month if, for
+  part or all of that month, the individual was under the age of 19 years.
+- Citation: 42 CFR 435.553(a)(1); 91 FR 33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3624 "(a) For part or all of that month, the individual was:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3625 "(1) Under the age of 19 years;"
+- Source: docs/domain/hr1/119hr1enr-title7-part3.md:600 "under the age of 19;"
+- Tier: regulation
+- State election: no
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person who turned 19 during a month, told only months spent wholly
+  under 19 count, may gather proof for a month the State must deem met, and a person told being under 19 excludes
+  them from the requirement may not meet it in the months after they turn 19. what-matters-most.md section 12 lists
+  the error "Under 19 is an exclusion"; the correction is that it is a mandatory exception, § 435.553(a)(1). Under
+  19 is not among the categories of § 435.554(c) in specified-excluded-individual-meets-one-category, and an
+  applicable individual is at least 19 (docs/domain/cms-2454-ifc/2026-11094.xml:3512 "At least 19 and under 65 years
+  of age"), so the exception covers a reviewed month in which a person who is an applicable individual when assessed
+  was under 19 for part or all of it. Under 19 is not an exclusion because it reaches a month, not the person. The
+  adult group leaves out people under 19 (docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:6 "Are age 19 or
+  older and under age 65"), people entitled to or enrolled for Medicare (:8) and people described in an earlier
+  mandatory group (docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:51 "are not described in a
+  previous subclause of this clause"), so this exception and those of (a)(2) and (a)(3) reach mostly months reviewed
+  before a person became an applicable individual, and parts of months (an inference). The requirement's own age
+  range is in applicable-individual-under-the-state-plan. Whether a person was under 19 for part of a month is the
+  agency's determination.
+
+### medicare-part-a-or-b-is-a-mandatory-exception
+
+- Rule: A State must deem an applicable individual to have demonstrated community engagement for a month if, for
+  part or all of that month, the individual was entitled to or enrolled for Medicare benefits under part A, or
+  enrolled for benefits under part B, of title XVIII of the Act.
+- Citation: 42 CFR 435.553(a)(2); 91 FR 33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3624 "(a) For part or all of that month, the individual was:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3626 "(2) Entitled to or enrolled for Medicare benefits under part A or enrolled for benefits under part B of title XVIII of the Act;"
+- Source: docs/domain/hr1/119hr1enr-title7-part3.md:602 "entitled to, or enrolled for, benefits under part A of title XVIII, or enrolled for benefits under part B of title XVIII"
+- Tier: regulation
+- State election: no
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person who could enroll in part B and has not, told qualifying is
+  enough, may not meet the requirement, and a person enrolled in part B for part of a month, told they need part A,
+  may gather proof for a month the State must deem met. For part A, entitlement or enrollment is enough; for part B,
+  only enrollment. Research L2 found CMS's renew-info pages say "have or qualify for Medicare (Part A ... and/or
+  Part B ...)", wider than this paragraph for part B (ledger L2-14, research L2 section E6); the pages are not
+  stored. Entitlement to part A and enrollment in part B are facts the State holds, so under decision record 0015
+  these, among the provisions that set them, are stored and cited here and have no rows: 42 U.S.C. 426, section 226
+  of the Act, docs/domain/sources/govinfo/42-usc-426-2024-edition-2026-11-13.html:17 "Individuals over 65 years" and
+  :25 "Individuals under 65 years"; 42 U.S.C. 426-1, section 226A, on end stage renal disease,
+  docs/domain/sources/govinfo/42-usc-426-1-2024-edition-2026-11-14.html:22 "is medically determined to have end
+  stage renal disease; and" and :25 "be entitled to benefits under part A and eligible to enroll under part B"; 42
+  U.S.C. 1395i-2 and 1395i-2a, sections 1818 and 1818A, under which a person not otherwise entitled to part A may be
+  eligible to enroll in it, docs/domain/sources/govinfo/42-usc-1395i-2-2024-edition-2026-11-14.html:20 "has
+  attained the age of 65," and :23 "is not otherwise entitled to benefits under this part," and
+  docs/domain/sources/govinfo/42-usc-1395i-2a-2024-edition-2026-11-14.html:20 "has not attained the age of 65;"
+  and :24 "is not otherwise entitled to benefits under this part,", each followed by "shall be eligible to enroll
+  in the insurance program established by this part" (1395i-2 :25, 1395i-2a :26); and 42 U.S.C. 1395o, section
+  1836, which says who is eligible to enroll in part B,
+  docs/domain/sources/govinfo/42-usc-1395o-2024-edition-2026-11-13.html:20 "is entitled to hospital insurance
+  benefits under part A, or" and :23 "is eligible to enroll in the insurance program established by this part".
+  Section 1836(b), 42 U.S.C. 1395o(b), lets a person whose entitlement to part A ends after a kidney transplant
+  under 42 U.S.C. 426-1(b)(2) (426-1 :33) enroll or be deemed enrolled in part B "solely for purposes of coverage
+  of immunosuppressive drugs" (1395o :26), and makes them ineligible for it in any period in which they are
+  "enrolled under a State plan (or waiver of such plan) under subchapter XIX and is eligible to receive benefits
+  for immunosuppressive drugs" (:29, :32). No stored source says whether that enrollment is enrollment for benefits
+  under part B for this paragraph, so this row waits on the open question on part B for immunosuppressive drugs.
+  Being eligible to enroll in part B is not being enrolled. The preamble says a State would generally have this
+  information from its eligibility determination (docs/domain/cms-2454-ifc/2026-11094.xml:1996, 91 FR 33409).
+  The adult group leaves out people entitled to or enrolled for Medicare
+  (docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:8 "Are not entitled to or enrolled for Medicare benefits
+  under part A or B"), so this exception reaches mostly months reviewed before a person became an applicable
+  individual, and parts of months (an inference), as under-19-for-part-of-the-month-is-a-mandatory-exception sets
+  out. Whether a person was entitled to or enrolled in Medicare for part of a month is the agency's determination.
+
+### mandatory-coverage-group-is-a-mandatory-exception
+
+- Rule: A State must deem an applicable individual to have demonstrated community engagement for a month if, for
+  part or all of that month, the individual was described in any of the mandatory coverage groups in subclauses (I)
+  through (VII) of section 1902(a)(10)(A)(i) of the Act under the Medicaid State plan.
+- Citation: 42 CFR 435.553(a)(3); 91 FR 33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3624 "(a) For part or all of that month, the individual was:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3627 "(3) Described in any mandatory coverage groups in subclauses (I) through (VII) of section 1902(a)(10)(A)(i) of the Act under the Medicaid State plan; or,"
+- Source: docs/domain/hr1/119hr1enr-title7-part3.md:604 "described in any of subclauses (I) through (VII) of subsection (a)(10)(A)(i)"
+- Tier: regulation
+- State election: no
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person described in one of the groups for part of a month, told only
+  people enrolled in it count, may gather proof for a month the State must deem met, and a person in none of them,
+  told any Medicaid group counts, may not meet the requirement. The paragraph says "described in", not enrolled in.
+  Subclauses (I) to (V) are rows: mandatory-group-receiving-cash-assistance,
+  mandatory-group-receiving-ssi-or-qualified-severely-impaired, mandatory-group-qualified-pregnant-women-or-children,
+  mandatory-group-described-in-subsection-l1a-or-b and mandatory-group-qualified-family-members. Subclauses (VI) and
+  (VII) have none, because they describe children who have attained one year of age but not 6, and children who
+  have attained 6 but not 19 (docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:49 and :50,
+  through subsection (l)(1)(C) and (D), :565 and :566), whom under-19-for-part-of-the-month-is-a-mandatory-exception
+  already reaches. The preamble says a State would generally screen for and have this information as part of the
+  eligibility determination (docs/domain/cms-2454-ifc/2026-11094.xml:1996, 91 FR 33409). The adult group leaves out
+  people described in an earlier subclause (docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:51
+  "are not described in a previous subclause of this clause"), so this exception reaches mostly months reviewed
+  before a person became an applicable individual, and parts of months (an inference), as
+  under-19-for-part-of-the-month-is-a-mandatory-exception sets out. Whether a person was described in a group for
+  part of a month is the agency's determination.
+
+### specified-excluded-individual-is-a-mandatory-exception
+
+- Rule: A State must deem an applicable individual to have demonstrated community engagement for a month if, for
+  part or all of that month, the individual was a specified excluded individual as § 435.554 defines it.
+- Citation: 42 CFR 435.553(a)(4); 91 FR 33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3624 "(a) For part or all of that month, the individual was:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3628 "(4) A specified excluded individual as defined at"
+- Source: docs/domain/hr1/119hr1enr-title7-part3.md:596 "was a specified excluded individual (as defined in paragraph (9)(A)(ii)); or"
+- Tier: regulation
+- State election: no
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person whose exclusion ended partway through the period reviewed, told
+  only their status today counts, may gather proof for months the State must deem met, and a person told an
+  exclusion that ended still excludes them may not meet the requirement in the months after it. The categories are
+  in specified-excluded-individual-meets-one-category, and the rows of the topic on who the requirement applies to
+  carry each one. The paragraph reaches a person who is an applicable individual now and was a specified excluded
+  individual in a month reviewed, as mandatory-exception-covers-a-reviewed-month-after-an-exclusion-ends says; a
+  person who is a specified excluded individual now is not deemed compliant, as
+  specified-excluded-individuals-are-not-deemed-compliant says. Whether a person was a specified excluded
+  individual for part of a month is the agency's determination.
+
+### inmate-in-the-3-months-before-the-month-is-a-mandatory-exception
+
+- Rule: A State must deem an applicable individual to have demonstrated community engagement for a month if, at any
+  point during the 3-month period ending on the first day of that month, the individual was an inmate of a public
+  institution.
+- Citation: 42 CFR 435.553(b); 91 FR 33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3629 "(b) At any point during the 3-month period ending on the first day of that month, the individual was an inmate of a public institution."
+- Source: docs/domain/hr1/119hr1enr-title7-part3.md:606 "at any point during the 3-month period ending on the first day of such month, the individual was an inmate of a public institution"
+- Tier: regulation
+- State election: no
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person released from jail, told the exception covers only the months
+  they were held, may gather proof for months the State must deem met, and a person released longer ago, told any
+  past incarceration counts, may not meet the requirement. what-matters-most.md section 12 lists the error "Citing
+  the post-release exception as § 435.553(a)(5)"; the correction is that it is § 435.553(b). Unlike paragraph (a),
+  this paragraph looks at the 3 months before the month, not the month itself. Who is an inmate of a public
+  institution is in inmate-of-a-public-institution-defined and public-institution-defined, and the preamble's
+  worked example in post-release-exception-counts-from-when-incarceration-ended. While a person is an inmate, they
+  are a specified excluded individual under inmate-of-public-institution-excluded. The preamble says States must
+  establish connections with other State or local agencies that provide reliable information on a person's status
+  as an inmate in those 3 months (docs/domain/cms-2454-ifc/2026-11094.xml:1996, 91 FR 33409). Whether a person was
+  an inmate of a public institution, and in which months, is the agency's determination.
+
+### mandatory-group-receiving-cash-assistance
+
+- Rule: Section 1902(a)(10)(A)(i)(I) of the Act, which 42 CFR 435.553(a)(3) brings in, describes all individuals who
+  are receiving aid or assistance under any plan of the State approved under title I, X, XIV or XVI, or part A or
+  part E of title IV, of the Act (subchapters in the Code), including individuals eligible under title XIX by reason
+  of section 602(a)(37), 606(h) or 673(b) of title 42, or considered by the State to be receiving such aid as
+  authorized under section 682(e)(6) of title 42.
+- Citation: SSA 1902(a)(10)(A)(i)(I); 42 U.S.C. 1396a(a)(10)(A)(i)(I)
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:43 "(i) all individuals"
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:44 "who are receiving aid or assistance under any plan of the State approved under subchapter I, X, XIV, or XVI, or part A or part E of subchapter IV"
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:44 "or considered by the State to be receiving such aid as authorized under section 682(e)(6)"
+- Tier: statute
+- State election: yes; the state chooses whether, under section 1931(b)(2) of the Act, to lower its income
+  standards for part A of title IV, but not below those of its plan under that part on May 1, 1988, whether to
+  increase its income or resource standards over a period beginning after July 16, 1996 by no more than the rise in
+  the Consumer Price Index for all urban consumers over that period, and whether to use income and resource
+  methodologies less restrictive than its plan's as of July 16, 1996; where it has not chosen, the income and
+  resource standards and methodologies, and the eligibility requirements, of its part A plan as in effect as of
+  July 16, 1996 apply
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule: a change to 42 CFR 435.553(a)(3); CMS guidance
+- Note: Could go either way, so dangerous: a person receiving aid under one of these plans for part of a month,
+  told only a full month counts, may gather proof for a month the State must deem met, and a person receiving cash
+  assistance under a State program under part A of title IV today, told that alone places them in this subclause,
+  may not meet the requirement. Under section 1931(a) of the Act, 42 U.S.C. 1396u-1(a), a reference in title XIX to
+  a provision of part A of title IV, or a State plan under it, is a reference to that provision or plan as in
+  effect as of July 16, 1996 (docs/domain/sources/govinfo/42-usc-1396u-1-2024-edition-2026-11-14.html:18 "shall be
+  considered a reference to such a provision or plan as in effect as of July 16, 1996"); under section
+  1931(b)(1)(A), an individual is treated as receiving aid or assistance under a State plan approved under part A
+  "only if the individual meets" that plan's income and resource standards and its eligibility requirements under
+  sections 606(a) to (c) and 607(a) of title 42, as in effect as of July 16, 1996 (:22 to :26), and under
+  (b)(1)(B) the plan's income and resource methodologies as of that date are used (:27). Section 1931(b)(2) gives
+  the State the options its State election names (:28 to :32), and section 1931(g) applies the section
+  notwithstanding any other provision of the chapter (:57). Whether a person meets those standards is a fact the
+  State holds from its eligibility determination, as the preamble says, so under decision record 0015 section
+  1931(a) and (b) are stored and cited here and have no rows. Part E of title IV is foster care and adoption
+  assistance (an inference from the Act's structure; no stored source on this line names it). Titles I, X, XIV and
+  XVI and part E of title IV are cited by title and not stored: whether a person receives aid under a plan of the
+  State approved under them is a fact the State holds from its own records, so under decision record 0015 they have
+  no rows, and the preamble says a State would generally have this information from its eligibility determination
+  (docs/domain/cms-2454-ifc/2026-11094.xml:1996, 91 FR 33409). Footnote 1, on sections 602(a)(37), 606(h) and
+  682(e)(6), says "See References in Text note below" (:3283). Those notes say that section 602 was repealed and a
+  new section 602 enacted that "no longer contains subsec. (a)(37)", that section 606 was repealed and a new section
+  606 enacted that "no longer contains a subsec. (h)", and that section 682 was repealed by Public Law 104-193 in
+  1996 (:1075 to :1077), so the subclause's references to sections 602(a)(37), 606(h) and 682(e)(6) name provisions
+  that no longer exist. The statute is
+  quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06 (line 9); its manifest entry
+  records that a search of Public Law 119-21 for these subclauses found no amendment, a search for strings and not
+  a reading of the law. Whether a person was described in this subclause for part of a month is the agency's
+  determination.
+
+### mandatory-group-receiving-ssi-or-qualified-severely-impaired
+
+- Rule: Section 1902(a)(10)(A)(i)(II) of the Act, which 42 CFR 435.553(a)(3) brings in, describes all individuals
+  (aa) with respect to whom supplemental security income benefits are being paid under title XVI, or were being paid
+  as of the date of the enactment of section 211(a) of the Personal Responsibility and Work Opportunity
+  Reconciliation Act of 1996 and would continue to be paid but for the enactment of that section; (bb) who are
+  qualified severely impaired individuals, as section 1905(q) of the Act (42 U.S.C. 1396d(q)) defines them; or (cc)
+  who are under 21 years of age and with respect to whom supplemental security income benefits would be paid under
+  title XVI if subparagraphs (A) and (B) of 42 U.S.C. 1382(c)(7) were applied without regard to the phrase "the
+  first day of the month following".
+- Citation: SSA 1902(a)(10)(A)(i)(II); 42 U.S.C. 1396a(a)(10)(A)(i)(II)
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:43 "(i) all individuals"
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:45 "with respect to whom supplemental security income benefits are being paid under subchapter XVI"
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:45 "and would continue to be paid but for the enactment of that section), (bb) who are qualified severely impaired individuals (as defined in section 1396d(q) of this title), or (cc) who are under 21 years of age"
+- Tier: statute
+- State election: no
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule: a change to 42 CFR 435.553(a)(3); CMS guidance
+- Note: Could go either way, so dangerous: a person paid SSI for part of a month, told only a full month counts, may
+  gather proof for a month the State must deem met, and a person who applied for SSI and is not paid it, told an
+  application is enough, may not meet the requirement. Payment of supplemental security income and a person's
+  status under 42 U.S.C. 1396d(q) and 1382(c)(7) are facts the State holds, so under decision record 0015 those
+  provisions are stored and cited here and have no rows; the preamble says a State would generally have this
+  information from its eligibility determination (docs/domain/cms-2454-ifc/2026-11094.xml:1996, 91 FR 33409).
+  Section 1905(q) defines a qualified severely impaired individual as one under age 65 who, for the month before the
+  first month the subsection applies to them, received a payment it names and was eligible for medical assistance
+  under the State plan, and for whom the Commissioner of Social Security makes the determinations of its paragraph
+  (2) (docs/domain/sources/govinfo/42-usc-1396d-2024-edition-2026-11-14.html:198 "means an individual under age
+  65", :199 to :201 and :203 "with respect to whom the Commissioner of Social Security determines that"). The
+  payments it names include a supplementary payment under 42 U.S.C. 1382e or section 212 of Public Law 93-66
+  (:200), which are not stored, so this row does not say whether making one is a choice the State makes; whether a
+  person received one is a fact the State holds. Section 1611(c)(7), 42 U.S.C. 1382(c)(7), makes an application
+  for supplemental security income effective on the later of the first day of the month following the date it is
+  filed or the first day of the month following the date the person becomes eligible
+  (docs/domain/sources/govinfo/42-usc-1382-2024-edition-2026-11-14.html:48 to :50), so (cc) reaches a person under
+  21 for whom those benefits would be paid from the month of filing or of becoming eligible (an inference from the
+  phrase the subclause sets aside).
+  Section 211(a) of the Personal
+  Responsibility and Work Opportunity Reconciliation Act of 1996 is Public Law 104-193 (:45), not stored. The
+  statute is quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06 (line 9). Whether a
+  person was described in this subclause for part of a month is the agency's determination.
+
+### mandatory-group-qualified-pregnant-women-or-children
+
+- Rule: Section 1902(a)(10)(A)(i)(III) of the Act, which 42 CFR 435.553(a)(3) brings in, describes all individuals
+  who are qualified pregnant women or children as section 1905(n) of the Act (42 U.S.C. 1396d(n)) defines them.
+- Citation: SSA 1902(a)(10)(A)(i)(III); 42 U.S.C. 1396a(a)(10)(A)(i)(III)
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:43 "(i) all individuals"
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:46 "(III) who are qualified pregnant women or children as defined in section 1396d(n) of this title,"
+- Tier: statute
+- State election: yes; the state chooses the income and resource requirements of its State plan under part A of
+  title IV, which section 1905(n) applies and which under section 1931 of the Act are those of that plan as in
+  effect as of July 16, 1996 with the changes section 1931(b)(2) lets the State make, and it chooses whether to
+  designate a birth date earlier than September 30, 1983 for the children of section 1905(n)(2); where it has not
+  chosen, the requirements of its part A plan as in effect as of July 16, 1996 apply, and the children are those
+  born after September 30, 1983
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule: a change to 42 CFR 435.553(a)(3); CMS guidance
+- Note: Could go either way, so dangerous: a person who was pregnant for part of a month, told only a full month
+  counts, may gather proof for a month the State must deem met, and a person told any pregnancy in the past counts
+  may not meet the requirement. A person who is pregnant is also a specified excluded individual under
+  pregnant-or-postpartum-excluded. Section 1905(n), 42 U.S.C. 1396d(n), defines a qualified pregnant woman as one
+  who would be eligible for aid to families with dependent children under part A of title IV if her child had been
+  born and was living with her, the pregnancy medically verified, or who is a member of a family that would be
+  eligible for aid under the State plan under that part pursuant to section 607, or who otherwise meets the income
+  and resources requirements of a State plan under that part
+  (docs/domain/sources/govinfo/42-usc-1396d-2024-edition-2026-11-14.html:140 to :143); and a qualified child as one
+  "who has not attained the age of 19, who was born after September 30, 1983 (or such earlier date as the State may
+  designate), and who meets the income and resources requirements of the State plan under part A" (:145). Under
+  section 1931(a) of the Act, those references to part A and its State plan are to the plan as in effect as of July
+  16, 1996 (docs/domain/sources/govinfo/42-usc-1396u-1-2024-edition-2026-11-14.html:18), as
+  mandatory-group-receiving-cash-assistance sets out. Section 1931(a) begins "Subject to the succeeding provisions
+  of this section" (:18), and section 1931(b)(2) gives its options "For purposes of applying this section, a State"
+  (:29); that those options reach the part A requirements section 1905(n) applies, as this row's State election
+  says, is an inference from those two phrases. A child under 19 is also reached by
+  under-19-for-part-of-the-month-is-a-mandatory-exception. Whether a person is a qualified pregnant woman or child
+  is a fact the State holds from its eligibility determination, as the preamble says
+  (docs/domain/cms-2454-ifc/2026-11094.xml:1996, 91 FR 33409), so under decision record 0015 the definition is
+  stored and cited here and has no row. The statute is quoted from govinfo's United States Code, 2024 Edition,
+  current through 2025-01-06 (line 9). Whether a person was described in this subclause for part of a month is the
+  agency's determination.
+
+### mandatory-group-described-in-subsection-l1a-or-b
+
+- Rule: Section 1902(a)(10)(A)(i)(IV) of the Act, which 42 CFR 435.553(a)(3) brings in, describes all individuals
+  who are described in subparagraph (A) or (B) of section 1902(l)(1), women during pregnancy and during the 60-day
+  period beginning on the last day of the pregnancy, and infants under one year of age, who are not described in any
+  of subclauses (I) through (III) of section 1902(a)(10)(A)(i), and whose family income does not exceed the minimum
+  income level the State is required to establish under section 1902(l)(2)(A) for such a family. On or after April 1,
+  1990, under section 1902(l)(2)(A)(ii)(II), that level is 133 percent of the poverty line, or, if greater, the
+  percentage of clause (iv), which applies to a State that, as of December 19, 1989, had established a percentage
+  greater than 133 percent, or had enacted legislation authorizing, or appropriating funds, to provide for one.
+- Citation: SSA 1902(a)(10)(A)(i)(IV); 42 U.S.C. 1396a(a)(10)(A)(i)(IV)
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:43 "(i) all individuals"
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:47 "(IV) who are described in subparagraph (A) or (B) of subsection (l)(1) and whose family income does not exceed the minimum income level the State is required to establish under subsection (l)(2)(A) for such a family;"
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:563 "(A) women during pregnancy (and during the 60-day period beginning on the last day of the pregnancy),"
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:564 "(B) infants under one year of age,"
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:568 "who are not described in any of subclauses (I) through (III) of subsection (a)(10)(A)(i)"
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:572 "(II) April 1, 1990, 133 percent, or, if greater, the percentage provided under clause (iv)."
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:579 "(iv) In the case of a State which, as of December 19, 1989, has established under clause (i), or has enacted legislation authorizing, or appropriating funds, to provide for, a percentage (of the income official poverty line) that is greater than 133 percent, the percentage provided under clause (ii) for medical assistance on or after April 1, 1990, shall not be less than"
+- Tier: statute
+- State election: yes; the state chooses whether, as of December 19, 1989, to establish, or to enact legislation
+  authorizing or appropriating funds for, a percentage of the poverty line greater than 133 percent, which under
+  section 1902(l)(2)(A)(iv) makes the minimum income level not less than that percentage; where it has not chosen,
+  the minimum income level on or after April 1, 1990 is 133 percent
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule: a change to 42 CFR 435.553(a)(3); CMS guidance
+- Note: Could go either way, so dangerous: a person in the 60 days after a pregnancy ended, told the group ends with
+  the pregnancy, may gather proof for a month the State must deem met, and a person whose family income is above
+  the level, told the group reaches every pregnant woman, may not meet the requirement. The subclause's level is the
+  minimum the State is required to establish under section 1902(l)(2)(A). Under clause (i) the State establishes a
+  level not less than the percentage of clause (ii) and not more than 185 percent of the poverty line (:569); under
+  clause (ii)(II) that percentage, on or after April 1, 1990, is 133 percent, or, if greater, the percentage of
+  clause (iv) (:572); and under clause (iv), for a State that as of December 19, 1989 had established a percentage
+  greater than 133 percent, or enacted legislation authorizing or appropriating funds for one, the percentage is not
+  less than the one its State plan amendment specified as of that date or, if none, the one its legislation or
+  appropriations set (:579 to :581). Family income and the level are facts the State holds, so under decision
+  record 0015 subsection (l)(2)(A) is cited here and has no row. The postpartum exclusion is
+  pregnant-or-postpartum-excluded, which follows section 1902(e)(5) and (16) and runs longer. The statute is quoted
+  from govinfo's United States Code, 2024 Edition, current through 2025-01-06 (line 9). Whether a person was
+  described in this subclause for part of a month is the agency's determination.
+
+### mandatory-group-qualified-family-members
+
+- Rule: Section 1902(a)(10)(A)(i)(V) of the Act, which 42 CFR 435.553(a)(3) brings in, describes all individuals who
+  are qualified family members as section 1905(m)(1) of the Act (42 U.S.C. 1396d(m)(1)) defines them. Under section
+  1905(m)(2), no individual is a qualified family member for any period after September 30, 1998.
+- Citation: SSA 1902(a)(10)(A)(i)(V); 42 U.S.C. 1396a(a)(10)(A)(i)(V)
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:43 "(i) all individuals"
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:48 "(V) who are qualified family members as defined in section 1396d(m)(1) of this title,"
+- Source: docs/domain/sources/govinfo/42-usc-1396d-2024-edition-2026-11-14.html:137 "(2) No individual shall be a qualified family member for any period after September 30, 1998."
+- Tier: statute
+- State election: no
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule: a change to 42 CFR 435.553(a)(3); CMS guidance
+- Note: Dangerous: a person told they are a qualified family member, or that any family member counts, may not meet
+  the requirement. Under section 1905(m)(2) no individual is one for any period after September 30, 1998, so the
+  error in the other direction, a qualified family member told they are not one, cannot arise in a month the
+  requirement reaches, and this subclause describes nobody in those months. Section 1905(m)(1) defines a qualified
+  family member as an individual, other than a qualified pregnant woman or child, who is a member of a family that
+  would be receiving aid under the State plan under part A of title IV pursuant to section 607 if the State had not
+  exercised the option under section 607(b)(2)(B)(i)
+  (docs/domain/sources/govinfo/42-usc-1396d-2024-edition-2026-11-14.html:136); that option turned on a choice the
+  State made, but after September 30, 1998 the choice changes nothing, so State election is no. Under decision
+  record 0015 the definition is stored and cited here and has no row of its own. The statute is quoted from
+  govinfo's United States Code, 2024 Edition, current through 2025-01-06 (line 9). Whether a person was described in
+  this subclause for part of a month is the agency's determination.
+
+### inmate-of-a-public-institution-defined
+
+- Rule: 42 CFR 435.1010 gives its definitions for purposes of FFP. Under it, an inmate of a public institution means
+  a person who is living in a public institution. An individual is not considered an inmate if they are in a public
+  educational or vocational training institution for purposes of securing education or vocational training, or if
+  they are in a public institution for a temporary period pending other arrangements appropriate to their needs.
+- Citation: 42 CFR 435.1010, definition of inmate of a public institution; eCFR 2026-11-10
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:4 "For purposes of FFP, the following definitions apply:"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:8 "means a person who is living in a public institution. An individual is not considered an inmate if"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:9 "He is in a public educational or vocational training institution for purposes of securing education or vocational training; or"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:10 "He is in a public institution for a temporary period pending other arrangements appropriate to his needs."
+- Tier: regulation
+- State election: no
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule: a change to 42 CFR 435.553(b) or 435.554(c)(9)
+- Note: Could go either way, so dangerous: a person held in a public institution only until other arrangements are
+  made, told they were an inmate, may count on the months after it and not meet the requirement, and a person
+  released from a jail, told a short stay does not count, may gather proof for months the State must deem met. The
+  section gives its definitions for purposes of FFP (:4), and the community engagement rules bring this one in by
+  cross-reference. § 435.554(c)(9) brings the definition in by "as defined at" § 435.1010
+  (docs/domain/cms-2454-ifc/2026-11094.xml:3691); § 435.553(b) names an inmate of a public institution without
+  citing it, and the preamble's footnote 43, on its discussion of § 435.553(b), gives incarcerated the meaning of
+  inmate of a public institution as § 435.1010 defines it (:724, 91 FR 33364), so the definition's reach into
+  § 435.553(b) rests on the preamble. What a public institution is, is in public-institution-defined. The
+  preamble's reading, that it considers a person an inmate if they are in custody and held involuntarily through
+  operation of law enforcement, is in inmate-means-held-involuntarily-in-custody; the section's own test is living
+  in a public institution. The source note on line 57 ends "Redesignated at 71 FR 39225, July 12, 2006". Whether a
+  person was an inmate of a public institution is the agency's determination.
+
+### public-institution-defined
+
+- Rule: 42 CFR 435.1010 gives its definitions for purposes of FFP. Under it, a public institution means an
+  institution that is the responsibility of a governmental unit or over which a governmental unit exercises
+  administrative control. It does not include a medical institution as § 435.1010 defines it; an intermediate care
+  facility as §§ 440.140 and 440.150 define it; a publicly operated community residence that serves no more than 16
+  residents, as § 435.1010 defines it; or a child-care institution as § 435.1010 defines it, with respect to both
+  children for whom foster care maintenance payments are made under title IV-E of the Act and children receiving
+  AFDC foster care under title IV-A of the Act.
+- Citation: 42 CFR 435.1010, definition of public institution; eCFR 2026-11-10
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:4 "For purposes of FFP, the following definitions apply:"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:40 "means an institution that is the responsibility of a governmental unit or over which a governmental unit exercises administrative control."
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:41 "(a) A medical institution as defined in this section;"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:42 "(b) An intermediate care facility as defined in"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:43 "(c) A publicly operated community residence that serves no more than 16 residents, as defined in this section; or"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:44 "(d) A child-care institution as defined in this section with respect to"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:45 "(1) Children for whom foster care maintenance payments are made under title IV-E of the Act; and"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:46 "foster care under title IV-A of the Act."
+- Tier: regulation
+- State election: no
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule: a change to 42 CFR 435.553(b) or 435.554(c)(9)
+- Note: Could go either way, so dangerous: a person who lived in a public medical institution, such as a state
+  hospital, told it was a public institution, may count on the months after it and not meet the requirement, and a
+  person released from a county jail, told only state or federal prisons count, may gather proof for months the
+  State must deem met. The section gives its definitions for purposes of FFP (:4), and binds every part of this one
+  to its definition of institution, in institution-defined. The community engagement rules bring this definition in
+  through inmate of a public institution, a person living in a public institution (:8), which § 435.554(c)(9) brings
+  in by "as defined at" § 435.1010 (docs/domain/cms-2454-ifc/2026-11094.xml:3691) and the preamble's footnote 43
+  brings into § 435.553(b) (:724), as inmate-of-a-public-institution-defined sets out. The
+  definitions the exclusions name are in medical-institution-defined, child-care-institution-defined,
+  publicly-operated-community-residence-defined and publicly-operated-community-residence-excludes-listed-facilities;
+  the community residence's cross-reference to 20 CFR 416.231(b)(6)(i), a section eCFR holds no version of, is an
+  open question. For the intermediate care facility, § 440.150 defines ICF/IID services:
+  docs/domain/sources/ecfr/2026-11-12/42-cfr-440.150.xml:4 "means those items and services furnished in an
+  intermediate care facility for Individuals with Intellectual Disabilities if the following conditions are met",
+  with five conditions (:5 to :9) and a distinct part of another facility (:10 to :15); its rows are increment
+  2.3b's, from that copy. § 440.140 defines services only "for individuals age 65 or older in institutions for
+  mental diseases" (docs/domain/sources/ecfr/2026-11-12/42-cfr-440.140.xml:3), and no paragraph of it defines
+  intermediate care facility services (:4 to :7). An applicable individual is under 65
+  (docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:6; docs/domain/cms-2454-ifc/2026-11094.xml:3512), and so
+  was under 65 throughout the 3 months before the month (an inference), so § 440.140 cannot change whether
+  § 435.553(b) reaches them, and under decision record 0015's first exception it has no row. The preamble says public
+  institutions do not
+  include educational or vocational training institutions, child care institutions, or medical institutions,
+  institutions for mental diseases among them (docs/domain/cms-2454-ifc/2026-11094.xml:1270, 91 FR 33378), as
+  inmate-means-held-involuntarily-in-custody gives it. The two differ: the section leaves a child-care institution
+  out only with respect to the two groups of children, names no educational or vocational training institution
+  among its exclusions, where :9 instead says a person in one for education or training is not an inmate, and
+  names intermediate care facilities and community residences, which the preamble does not. Which governs is the
+  open question on which places are not public institutions. Whether a place is a public institution, and whether
+  a person lived in one, is the agency's determination.
+
+### institution-defined
+
+- Rule: 42 CFR 435.1010 gives its definitions for purposes of FFP. Under it, an institution means an establishment
+  that furnishes, in single or multiple facilities, food, shelter, and some treatment or services to four or more
+  persons unrelated to the proprietor.
+- Citation: 42 CFR 435.1010, definition of institution; eCFR 2026-11-10
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:4 "For purposes of FFP, the following definitions apply:"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:14 "means an establishment that furnishes (in single or multiple facilities) food, shelter, and some treatment or services to four or more persons unrelated to the proprietor."
+- Tier: regulation
+- State election: no
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule: a change to 42 CFR 435.553(b) or 435.554(c)(9)
+- Note: Could go either way, so dangerous: a person who lived in a governmental home with two others, told it was a
+  public institution, may count on the months after it and not meet the requirement, and a person released from a
+  county jail, told only a place that treats its residents is an institution, may gather proof for months the State
+  must deem met. The section gives its definitions for purposes of FFP (:4). Public institution (:40) and medical
+  institution (:20) each begin "means an institution", so this definition's conditions bind both, in
+  public-institution-defined and medical-institution-defined. The community engagement rules bring it in through
+  public institution, and so through inmate of a public institution, which § 435.554(c)(9) brings in by "as defined
+  at" § 435.1010 (docs/domain/cms-2454-ifc/2026-11094.xml:3691) and the preamble's footnote 43 brings into
+  § 435.553(b) (:724), as inmate-of-a-public-institution-defined sets out. The four persons must all be
+  unrelated to the proprietor. Whether a place is an institution is the agency's determination.
+
+### medical-institution-defined
+
+- Rule: 42 CFR 435.1010 gives its definitions for purposes of FFP. Under it, a medical institution means an
+  institution that is organized to provide medical care, including nursing and convalescent care; has the necessary
+  professional personnel, equipment, and facilities to manage the medical, nursing, and other health needs of
+  patients on a continuing basis in accordance with accepted standards; is authorized under State law to provide
+  medical care; and is staffed by professional personnel who are responsible to the institution for professional
+  medical and nursing services. The services must include adequate and continual medical care and supervision by a
+  physician; registered nurse or licensed practical nurse supervision and services and nurses' aid services,
+  sufficient to meet nursing care needs; and a physician's guidance on the professional aspects of operating the
+  institution. A public institution does not include one.
+- Citation: 42 CFR 435.1010, definition of medical institution; eCFR 2026-11-10
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:4 "For purposes of FFP, the following definitions apply:"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:20 "means an institution that"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:21 "(a) Is organized to provide medical care, including nursing and convalescent care;"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:22 "Has the necessary professional personnel, equipment, and facilities to manage the medical, nursing, and other health needs of patients on a continuing basis in accordance with accepted standards;"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:23 "(c) Is authorized under State law to provide medical care; and"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:24 "Is staffed by professional personnel who are responsible to the institution for professional medical and nursing services. The services must include adequate and continual medical care and supervision by a physician;"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:41 "(a) A medical institution as defined in this section;"
+- Tier: regulation
+- State election: yes; the state chooses which institutions its law authorizes to provide medical care; where it has
+  not chosen, an institution State law does not authorize to provide medical care is not a medical institution
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule: a change to 42 CFR 435.553(b) or 435.554(c)(9)
+- Note: Could go either way, so dangerous: a person who lived in a public hospital, told it was a public
+  institution, may count on the months after it and not meet the requirement, and a person released from a public
+  facility that gives some medical care and does not meet all four conditions, told it was a medical institution,
+  may gather proof for months the State must deem met. The four conditions are joined by "and" (:23), so an
+  institution meets all of them, and the definition's opening, "an institution", binds it to institution-defined.
+  The section gives its definitions for purposes of FFP (:4), and the community engagement rules bring this one in
+  through public institution's exclusion of it (:41), and so through inmate of a public institution, which
+  § 435.554(c)(9) brings in by "as defined at" § 435.1010 (docs/domain/cms-2454-ifc/2026-11094.xml:3691) and the
+  preamble's footnote 43 brings into § 435.553(b) (:724), as inmate-of-a-public-institution-defined sets out.
+  The preamble names institutions for mental diseases among medical institutions
+  (docs/domain/cms-2454-ifc/2026-11094.xml:1270, 91 FR 33378) and § 435.1010 does not say whether one is; that is in
+  the open question on which places are not public institutions. Whether a place is a medical institution is the
+  agency's determination.
+
+### child-care-institution-defined
+
+- Rule: 42 CFR 435.1010 gives its definitions for purposes of FFP. Under it, a child-care institution means a
+  nonprofit private child-care institution, or a public child-care institution that accommodates no more than
+  twenty-five children, which is licensed by the State in which it is situated, or has been approved by the agency
+  of the State responsible for licensing or approval of institutions of this type as meeting the standards
+  established for licensing. The term does not include detention facilities, forestry camps, training schools or any
+  other facility operated primarily for the detention of children who are determined to be delinquent. A public
+  institution does not include a child-care institution with respect to both children for whom foster care
+  maintenance payments are made under title IV-E of the Act and children receiving AFDC foster care under title IV-A
+  of the Act.
+- Citation: 42 CFR 435.1010, definition of child-care institution; eCFR 2026-11-10
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:4 "For purposes of FFP, the following definitions apply:"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:6 "means a nonprofit private child-care institution, or a public child-care institution that accommodates no more than twenty-five children, which is licensed by the State in which it is situated"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:6 "or has been approved by the agency of the State responsible for licensing or approval of institutions of this type, as meeting the standards established for licensing."
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:6 "The term does not include detention facilities, forestry camps, training schools or any other facility operated primarily for the detention of children who are determined to be delinquent."
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:44 "(d) A child-care institution as defined in this section with respect to"
+- Tier: regulation
+- State election: yes; the state chooses which child-care institutions it licenses, or approves as meeting its
+  standards for licensing; where it has not chosen, an institution the State has neither licensed nor approved is
+  not a child-care institution
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule: a change to 42 CFR 435.553(b) or 435.554(c)(9)
+- Note: Could go either way, so dangerous: a person who lived in a licensed public child-care institution while
+  foster care maintenance payments were made for them under title IV-E, told it was a public institution, may count
+  on the months after it and not meet the requirement, and a person released from a juvenile detention facility,
+  told it was a child-care institution, may gather proof for months the State must deem met. The section gives its
+  definitions for purposes of FFP (:4), and the community engagement rules bring this one in through public
+  institution's exclusion of it (:44), and so through inmate of a public institution, which § 435.554(c)(9) brings
+  in by "as defined at" § 435.1010 (docs/domain/cms-2454-ifc/2026-11094.xml:3691) and the preamble's footnote 43
+  brings into § 435.553(b) (:724), as inmate-of-a-public-institution-defined sets out. The section leaves the
+  institution out of public institution only with respect to the two groups of children
+  (docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:44 to :46); for anyone else, a public child-care
+  institution is a public institution if it meets public-institution-defined. Section
+  435.553(b) looks at the 3 months before a month in which a person is an applicable individual, who is age 19 or
+  older (docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:6), and no stored source says whether foster care
+  maintenance payments under title IV-E are made for a person who is 18 or older, so no source rules out that the
+  exclusion reaches those 3 months, and under decision record 0015 this row is written rather than left out. A
+  person who was in foster care at 18 and enrolled in Medicaid while in it may instead be a specified excluded
+  individual under former-foster-care-child-excluded, with the criteria in
+  former-foster-care-criteria-apply-whatever-the-age-18-date. "AFDC" is the section's word; no stored source says
+  whether any child receives AFDC foster care under title IV-A today. Whether a place is a child-care institution,
+  and whether payments were made for a person, is the agency's determination.
+
+### publicly-operated-community-residence-defined
+
+- Rule: 42 CFR 435.1010 gives its definitions for purposes of FFP. Under it, a publicly operated community residence
+  that serves no more than 16 residents is defined in 20 CFR 416.231(b)(6)(i), and the section repeats a summary of
+  that definition for the information of readers: in general, a publicly operated community residence is publicly
+  operated as 20 CFR 416.231(b)(2) defines it; is designed or has been changed to serve no more than 16 residents
+  and is serving no more than 16; and provides some services beyond food and shelter, such as social services, help
+  with personal living activities, or training in socialization and life skills, and occasional medical or remedial
+  care, as 45 CFR 228.1 defines it, may also be provided. A public institution does not include one.
+- Citation: 42 CFR 435.1010, definition of publicly operated community residence that serves no more than 16
+  residents, paragraph (a); eCFR 2026-11-10
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:4 "For purposes of FFP, the following definitions apply:"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:47 "is defined in 20 CFR 416.231(b)(6)(i). A summary of that definition is repeated here for the information of readers."
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:48 "(a) In general, a publicly operated community residence means"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:49 "(1) It is publicly operated as defined in 20 CFR 416.231(b)(2)."
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:50 "(2) It is designed or has been changed to serve no more than 16 residents and it is serving no more than 16; and"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:51 "(3) It provides some services beyond food and shelter such as social services, help with personal living activities, or training in socialization and life skills. Occasional medical or remedial care may also be provided as defined in 45 CFR 228.1; and"
+- Source: docs/domain/sources/ecfr/2026-11-12/20-cfr-416.231-versions.json:1 "416.231"
+- Tier: regulation
+- State election: no
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule: a change to 42 CFR 435.553(b) or 435.554(c)(9)
+- Note: Could go either way, so dangerous: a person who lived in a county-run group home serving 12 residents, told
+  it was a public institution, may count on the months after it and not meet the requirement, and a person released
+  from a larger public facility, told it was a community residence, may gather proof for months the State must deem
+  met. The section gives its definitions for purposes of FFP (:4), and the community engagement rules bring this one
+  in through public institution's exclusion of it (:43), and so through inmate of a public institution, which
+  § 435.554(c)(9) brings in by "as defined at" § 435.1010 (docs/domain/cms-2454-ifc/2026-11094.xml:3691) and the
+  preamble's footnote 43 brings into § 435.553(b) (:724), as inmate-of-a-public-institution-defined sets out. The
+  section's own words say the summary is repeated for the information of readers
+  (docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:47), so the definition
+  it gives force to is that of 20 CFR 416.231(b)(6)(i), and (a)(1) names 20 CFR 416.231(b)(2). eCFR's versioner
+  lists no version of 20 CFR 416.231 (docs/domain/sources/ecfr/2026-11-12/20-cfr-416.231-versions.json, line 1, an
+  empty content_versions), and its manifest entry records that the govinfo annual editions probed, from 1997 to
+  2016, served no such section, so both cross-references point to no section eCFR holds today. That is the open question
+  on what defines
+  the community residence. The SSI rules give a definition of their own at 20 CFR 416.211(c)
+  (docs/domain/sources/ecfr/2026-11-12/20-cfr-416.211.xml:10 to :24) and say at 20 CFR 416.201 that a public
+  institution does not include such a residence (docs/domain/sources/ecfr/2026-11-12/20-cfr-416.201.xml:11); no
+  stored source says 416.211(c) took the place of 416.231(b)(6)(i). 45 CFR 228.1 is named only for care that "may
+  also be provided" (:51), so it cannot change whether a residence meets (a)(3), and under decision record 0015's
+  first exception it is not stored and has no row. The facilities that are never such a residence are in
+  publicly-operated-community-residence-excludes-listed-facilities. Whether a place is a publicly operated community
+  residence is the agency's determination.
+
+### publicly-operated-community-residence-excludes-listed-facilities
+
+- Rule: 42 CFR 435.1010 gives its definitions for purposes of FFP. Under the summary in it, a publicly operated
+  community residence does not include the following facilities, even though they accommodate 16 or fewer
+  residents: residential facilities located on the grounds of, or immediately adjacent to, any large institution or
+  multiple purpose complex; educational or vocational training institutions that primarily provide an approved,
+  accredited, or recognized program to individuals residing there; correctional or holding facilities for
+  individuals who are prisoners, have been arrested or detained pending disposition of charges, or are held under
+  court order as material witnesses or juveniles; and hospitals, nursing facilities, and intermediate care
+  facilities for individuals with intellectual disabilities.
+- Citation: 42 CFR 435.1010, definition of publicly operated community residence that serves no more than 16
+  residents, paragraph (b); eCFR 2026-11-10
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:4 "For purposes of FFP, the following definitions apply:"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:52 "(b) A publicly operated community residence does not include the following facilities, even though they accommodate 16 or fewer residents:"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:53 "Residential facilities located on the grounds of, or immediately adjacent to, any large institution or multiple purpose complex."
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:54 "Educational or vocational training institutions that primarily provide an approved, accredited, or recognized program to individuals residing there."
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:55 "Correctional or holding facilities for individuals who are prisoners, have been arrested or detained pending disposition of charges, or are held under court order as material witnesses or juveniles."
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:56 "(4) Hospitals, nursing facilities, and intermediate care facilities for individuals with intellectual disabilities."
+- Tier: regulation
+- State election: no
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule: a change to 42 CFR 435.553(b) or 435.554(c)(9)
+- Note: Could go either way, so dangerous: a person released from a county jail that holds 16 or fewer, told it was
+  a community residence, may gather proof for months the State must deem met, and a person who lived in a small
+  public group home away from any large institution, told such homes are never community residences, may count on
+  the months after it and not meet the requirement. This paragraph is part of the summary the section repeats for
+  the information of readers (:47), so it carries the open question on what defines the community residence, set
+  out in publicly-operated-community-residence-defined. The section gives its definitions for purposes of FFP (:4),
+  and the community engagement rules bring this paragraph in through the community residence, which public
+  institution leaves out (:43), and so through inmate of a public institution, which § 435.554(c)(9) brings in by
+  "as defined at" § 435.1010 (docs/domain/cms-2454-ifc/2026-11094.xml:3691) and the preamble's footnote 43 brings
+  into § 435.553(b) (:724), as inmate-of-a-public-institution-defined sets out. 20 CFR 416.211(c)(5), the SSI
+  rules' own list, uses other words, such as "A jail or other facility"
+  (docs/domain/sources/ecfr/2026-11-12/20-cfr-416.211.xml:23). A hospital, a nursing facility or an intermediate
+  care facility left out here may still be left out of public institution as a medical institution or an
+  intermediate care facility, under public-institution-defined (an inference from the two lists). Whether a place is
+  one of these facilities is the agency's determination.
+
+### inmate-held-involuntarily-whatever-the-custody-label
+
+- Rule: CMS letter SHO 16-007, on the exclusion of Medicaid payment for services to inmates, says CMS considers an
+  individual of any age to be an inmate if they are in custody and held involuntarily through operation of law
+  enforcement authorities in a public institution, other than a child care institution, a publicly operated
+  community residence that serves no more than 16 residents, or a public educational or vocational training
+  institution for purposes of securing educational or vocational training. It reads child care institutions and
+  publicly operated community residences as a separate category, not public institutions for identifying who is an
+  inmate. Whatever label is attached to a custody status, an important consideration of whether an individual is an
+  inmate is their legal ability to exercise personal freedom.
+- Citation: CMS SHO 16-007, Q1, p. 3
+- Source: docs/domain/sources/cms/sho-16-007.txt:70 "CMS considers an individual of any age to be an inmate if the individual is in custody and held"
+- Source: docs/domain/sources/cms/sho-16-007.txt:71 "involuntarily through operation of law enforcement authorities in a public institution, other than"
+- Source: docs/domain/sources/cms/sho-16-007.txt:72 "a child care institution, publicly operated community residence that serves no more than 16"
+- Source: docs/domain/sources/cms/sho-16-007.txt:73 "residents, or a public educational or vocational training institution for purposes of securing"
+- Source: docs/domain/sources/cms/sho-16-007.txt:67 "we interpret such institutions to be in a separate category and"
+- Source: docs/domain/sources/cms/sho-16-007.txt:68 "therefore not included as public institutions for the purposes of identifying who is in an inmate"
+- Source: docs/domain/sources/cms/sho-16-007.txt:85 "Regardless of the label"
+- Source: docs/domain/sources/cms/sho-16-007.txt:86 "attached to any particular custody status, an important consideration of whether an individual is"
+- Source: docs/domain/sources/cms/sho-16-007.txt:87 "is his or her legal ability to exercise personal freedom."
+- Tier: agency guidance
+- State election: no
+- Verified: 2026-11-14, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance; final rule
+- Note: Could go either way, so dangerous: a person held involuntarily in a public child care institution, told they
+  were an inmate, may count on the months after it and not meet the requirement, and a person held in a facility
+  whose custody status goes by another name, told only a jail or a prison counts, may gather proof for months the
+  State must deem met. The letter, dated April 28, 2016, answers questions on federal financial participation, FFP,
+  under the exclusion of Medicaid payment for services to inmates (sho-16-007.txt:57 to :60), and predates the
+  community engagement requirement. The preamble's footnote 80 cites it for the reading that an inmate is in
+  custody and held involuntarily through operation of law enforcement (docs/domain/cms-2454-ifc/2026-11094.xml:1267
+  and :1281, 91 FR 33378), which inmate-means-held-involuntarily-in-custody gives, and the preamble adopts
+  § 435.1010's definition for § 435.554(c)(9) (:1276). The letter's list differs from both: it leaves out every child
+  care institution, as the preamble does, where § 435.1010 leaves one out only for two groups of children in foster
+  care (public-institution-defined); it leaves out a public educational or vocational training institution only for
+  a person there to secure education or training, as § 435.1010 does (inmate-of-a-public-institution-defined), where
+  the preamble leaves such institutions out whole; and it names neither a medical institution nor an intermediate
+  care facility. Which governs is the open question on which places are not public institutions, and whether the
+  letter's other readings decide who is an inmate for § 435.554(c)(9) and § 435.553(b) is the open question on its
+  reach. Whether a person was an inmate of a public institution is the agency's determination.
+
+### correctional-institutions-include-contracted-and-penal-settings
+
+- Rule: CMS letter SHO 16-007 says a public institution includes a correctional institution. Correctional
+  institutions include facilities operated by, or under contract with, the United States, a state, a territory, a
+  political subdivision of a state or territory, or an Indian tribe for the confinement or rehabilitation of persons
+  charged with or convicted of a criminal offense or other persons held involuntarily in lawful custody through
+  operation of law enforcement authorities. They include state or federal prisons, local jails, detention
+  facilities, or other penal settings, such as boot camps and wilderness camps. Correctional institutions may
+  provide medical and related services, but they are organized for the primary purpose of involuntary confinement,
+  so they are never medical institutions.
+- Citation: CMS SHO 16-007, Q1, p. 3
+- Source: docs/domain/sources/cms/sho-16-007.txt:65 "A public institution includes a correctional"
+- Source: docs/domain/sources/cms/sho-16-007.txt:74 "Correctional institutions include facilities operated by, or"
+- Source: docs/domain/sources/cms/sho-16-007.txt:75 "under contract with, the United States, a state, a territory, a political subdivision of a state or"
+- Source: docs/domain/sources/cms/sho-16-007.txt:76 "territory, or an Indian tribe for the confinement or rehabilitation of persons charged with or"
+- Source: docs/domain/sources/cms/sho-16-007.txt:77 "convicted of a criminal offense or other persons held involuntarily in lawful custody through"
+- Source: docs/domain/sources/cms/sho-16-007.txt:78 "Correctional institutions include state or federal"
+- Source: docs/domain/sources/cms/sho-16-007.txt:79 "prisons, local jails, detention facilities, or other penal settings (e.g., boot camps, wilderness"
+- Source: docs/domain/sources/cms/sho-16-007.txt:81 "organized for the primary purpose of involuntary confinement. Thus, correctional institutions"
+- Source: docs/domain/sources/cms/sho-16-007.txt:82 "are never considered to be medical institutions"
+- Tier: agency guidance
+- State election: no
+- Verified: 2026-11-14, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance; final rule
+- Note: Could go either way, so dangerous: a person released from a privately run facility that confines people
+  under contract with a county, told it was not a public institution, may gather proof for months the State must
+  deem met, and a person who lived in a facility a government contracts with for something other than confinement,
+  told every facility under contract counts, may count on the months after it and not meet the requirement. The
+  letter is guidance on FFP under the payment exclusion for inmates, which the preamble's footnote 80 cites, as
+  inmate-held-involuntarily-whatever-the-custody-label sets out. § 435.1010's public institution is one that is the
+  responsibility of a governmental unit or over which a governmental unit exercises administrative control
+  (docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:40), and it says nothing of a facility under contract;
+  whether one a private entity runs under contract is a public institution for § 435.554(c)(9) and § 435.553(b) is
+  the open question on the letter's reach. That a correctional institution is never a medical institution bears on
+  public-institution-defined, whose exclusions begin with a medical institution (:41). Whether a place is a
+  correctional institution, and whether a person was held in one, is the agency's determination.
+
+### parole-probation-or-pretrial-release-is-not-being-an-inmate
+
+- Rule: CMS letter SHO 16-007 says individuals who are on parole, probation, or have been released to the community
+  pending trial, including those under pre-trial supervision, are not considered inmates, and so are not subject to
+  the prohibition on providing Medicaid covered services to inmates.
+- Citation: CMS SHO 16-007, Q2, p. 4
+- Source: docs/domain/sources/cms/sho-16-007.txt:93 "Individuals who are on parole, probation, or have been released to the community"
+- Source: docs/domain/sources/cms/sho-16-007.txt:94 "pending trial (including those under pre-trial supervision) are not considered inmates"
+- Tier: agency guidance
+- State election: no
+- Verified: 2026-11-14, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance; final rule
+- Note: Could go either way, so dangerous: a person on parole after prison, told they are still an inmate, may count
+  on an exclusion that does not reach them and not meet the requirement, and a person released on parole, told the
+  months after release count only from when parole ends, may gather proof for months the State must deem met. The
+  letter is guidance on FFP under the payment exclusion for inmates, which the preamble's footnote 80 cites, as
+  inmate-held-involuntarily-whatever-the-custody-label sets out; whether its readings decide who is an inmate for
+  § 435.554(c)(9) and § 435.553(b) is the open question on its reach. Read with § 435.553(b), which looks at any
+  point in the 3-month period ending on the first day of a month (docs/domain/cms-2454-ifc/2026-11094.xml:3629),
+  release on parole or probation, or pending trial, ends the time as an inmate, and the 3 months count from it (an
+  inference). The letter also calls people in transitional or supervisory arrangements not inmates
+  (sho-16-007.txt:135). When a person's incarceration ended is the agency's determination.
+
+### halfway-house-residents-need-freedom-of-movement-and-association
+
+- Rule: CMS letter SHO 16-007 says FFP is available for covered services for Medicaid-eligible individuals living in
+  state or local corrections-related supervised community residential facilities, whether operated by a
+  governmental entity or a private entity, unless the individual does not have freedom of movement and association
+  while residing there. For FFP to be available, the facility would have to operate so that residents have that
+  freedom under three tenets: residents are not precluded from working outside the facility in employment available
+  to individuals who are not under justice system supervision; residents can use community resources, such as
+  libraries, grocery stores, recreation and education, at will; and residents can seek health care treatment in the
+  broader community to the same or similar extent as other Medicaid enrollees in the state. At will is consistent
+  with house rules, such as a residence closed or locked during certain hours or residents required to report at
+  certain times and sign in and out, and a person's supervisory requirements may restrict travelling to or
+  frequenting certain locations. The state Medicaid agency must ensure that the facility meets these requirements.
+- Citation: CMS SHO 16-007, Q3, p. 4
+- Source: docs/domain/sources/cms/sho-16-007.txt:101 "FFP is available for covered services for Medicaid-eligible individuals living in state or"
+- Source: docs/domain/sources/cms/sho-16-007.txt:102 "local corrections-related supervised community residential facilities (whether operated by a"
+- Source: docs/domain/sources/cms/sho-16-007.txt:103 "governmental entity or a private entity) unless the individual does not have freedom of"
+- Source: docs/domain/sources/cms/sho-16-007.txt:106 "have to operate in such a way as to ensure that individuals living there have freedom of"
+- Source: docs/domain/sources/cms/sho-16-007.txt:107 "movement and association according to the following tenets: (1) residents are not precluded"
+- Source: docs/domain/sources/cms/sho-16-007.txt:108 "from working outside the facility in employment available to individuals who are not under"
+- Source: docs/domain/sources/cms/sho-16-007.txt:109 "justice system supervision; (2) residents can use community resources (libraries, grocery stores,"
+- Source: docs/domain/sources/cms/sho-16-007.txt:110 "recreation, education, etc.) at will; and (3) residents can seek health care treatment in the"
+- Source: docs/domain/sources/cms/sho-16-007.txt:111 "broader community to the same or similar extent as other Medicaid enrollees in the state."
+- Source: docs/domain/sources/cms/sho-16-007.txt:113 "where, for example, the residence may be closed or locked during certain hours or"
+- Source: docs/domain/sources/cms/sho-16-007.txt:114 "where residents are required to report during certain times and sign in and out."
+- Source: docs/domain/sources/cms/sho-16-007.txt:115 "supervisory requirements may restrict travelling to or frequenting certain locations"
+- Source: docs/domain/sources/cms/sho-16-007.txt:118 "residential facility, the state Medicaid agency must ensure that the facility meets the"
+- Tier: agency guidance
+- State election: no
+- Verified: 2026-11-14, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance; final rule
+- Note: Could go either way, so dangerous: a person who lived in a halfway house where they worked outside and came
+  and went under house rules, told they were an inmate there, may count on the months after it and not meet the
+  requirement, and a person who lived in one they could not leave, told a halfway house never counts, may gather
+  proof for months the State must deem met. The letter answers this under its section on the inmate definition
+  (sho-16-007.txt:56) and in terms of FFP, and does not say in this answer whether a resident without that freedom
+  is an inmate; reading it as saying who is one is an inference. The letter is guidance on FFP under the payment
+  exclusion for inmates, which the preamble's footnote 80 cites, as
+  inmate-held-involuntarily-whatever-the-custody-label sets out. § 435.1010 asks whether a person lives in a public
+  institution (docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:8 and :40), and names no test of freedom of
+  movement; whether the letter's test decides who is an inmate for § 435.554(c)(9) and § 435.553(b) is the open
+  question on its reach. Whether a facility met the tenets, and whether a person was an inmate there, is the
+  agency's determination.
+
+### residential-reentry-center-residents-receive-no-benefits
+
+- Rule: CMS letter SHO 16-007 says FFP is not available for Medicaid-covered services to individuals residing in
+  federal Residential Reentry Centers, because the Department of Justice's Bureau of Prisons retains responsibility
+  for payment of their health care services. Residents previously enrolled in their state Medicaid program would
+  have benefits suspended while serving a duly adjudicated term of incarceration in a federal facility or a
+  Residential Reentry Center. Residents not previously enrolled could apply to their intended release state of
+  residency for an eligibility determination while incarcerated, but would not be eligible to receive Medicaid
+  benefits until their status changed to home confinement, parole, probation, or full-term release.
+- Citation: CMS SHO 16-007, Q4, pp. 4-5
+- Source: docs/domain/sources/cms/sho-16-007.txt:122 "The Department of Justice, Bureau of Prisons (BOP) retains responsibility for"
+- Source: docs/domain/sources/cms/sho-16-007.txt:123 "payment of health care services rendered to individuals in Residential Re-entry Centers (RRCs)."
+- Source: docs/domain/sources/cms/sho-16-007.txt:124 "RRC residents previously enrolled in their state Medicaid program would have benefits"
+- Source: docs/domain/sources/cms/sho-16-007.txt:125 "suspended while serving a duly adjudicated term of incarceration in a federal facility or RRC."
+- Source: docs/domain/sources/cms/sho-16-007.txt:128 "RRC residents not previously enrolled in their state Medicaid program would be able to apply to"
+- Source: docs/domain/sources/cms/sho-16-007.txt:130 "would not be eligible to receive Medicaid benefits until their status changed to home"
+- Source: docs/domain/sources/cms/sho-16-007.txt:131 "confinement, parole, probation, or full-term release."
+- Tier: agency guidance
+- State election: no
+- Verified: 2026-11-14, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance; final rule
+- Note: Could go either way, so dangerous: a person who moved from a federal prison to a reentry center, told the
+  months after release count from when they left the prison, may gather proof for months the State must deem met,
+  and a person told a reentry center counts where it does not may count on the months after it and not meet the
+  requirement. The letter treats a stay in such a center as part of a term of incarceration (sho-16-007.txt:125)
+  and does not use the word inmate in this answer; that a resident was an inmate there is an inference. No stored
+  source defines a Residential Reentry Center. The letter is guidance on FFP under the payment exclusion for
+  inmates, which the preamble's footnote 80 cites, as inmate-held-involuntarily-whatever-the-custody-label sets out;
+  whether its readings decide who is an inmate for § 435.554(c)(9) and § 435.553(b) is the open question on its
+  reach. When a person's incarceration ended is the agency's determination.
+
+### home-confinement-is-not-a-public-institution
+
+- Rule: CMS letter SHO 16-007 says an individual's private place of residence generally would not meet the
+  definition of a public institution, despite the involuntary nature of home confinement, and FFP is available for
+  covered Medicaid benefits furnished to eligible individuals living at home under home confinement.
+- Citation: CMS SHO 16-007, Q6, p. 5
+- Source: docs/domain/sources/cms/sho-16-007.txt:141 "private place of residence generally would not meet the definition"
+- Source: docs/domain/sources/cms/sho-16-007.txt:142 "despite the"
+- Source: docs/domain/sources/cms/sho-16-007.txt:143 "involuntary nature of the home confinement scenario."
+- Source: docs/domain/sources/cms/sho-16-007.txt:144 "the approved state plan for covered Medicaid benefits furnished to eligible individuals living at"
+- Source: docs/domain/sources/cms/sho-16-007.txt:145 "home under home confinement."
+- Tier: agency guidance
+- State election: no
+- Verified: 2026-11-14, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance; final rule
+- Note: Could go either way, so dangerous: a person released from jail to home confinement, told the months after
+  release count from when home confinement ends, may count on months it does not reach and not meet the
+  requirement, and a person whose confinement was in a place that is a public institution, told home confinement
+  never counts, may gather proof for months the State must deem met. The letter says "generally", and does not say
+  when a place of home confinement would be a public institution. § 435.1010's test is living in a public
+  institution (docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:8), which this reading follows. The letter
+  is guidance on FFP under the payment exclusion for inmates, which the preamble's footnote 80 cites, as
+  inmate-held-involuntarily-whatever-the-custody-label sets out; whether its readings decide who is an inmate for
+  § 435.554(c)(9) and § 435.553(b) is the open question on its reach. When a person's incarceration ended is the
+  agency's determination.
+
+### voluntary-temporary-stay-in-a-public-institution-is-not-being-an-inmate
+
+- Rule: CMS letter SHO 16-007 says an individual is not considered an inmate when residing in a public institution
+  voluntarily. In its example, an individual living voluntarily in a detention center for a temporary period after
+  their case has been adjudicated, while arrangements are made for their transfer to a community residence, is not
+  an inmate. The voluntary nature of the residence is critical: an individual would be considered an inmate during
+  temporary involuntary residence in a public institution imposed by the justice system, for example when confined
+  pending trial, but not when free to leave and residing in a public institution for a temporary period pending
+  other arrangements appropriate to their needs, consistent with 42 CFR 435.1010.
+- Citation: CMS SHO 16-007, Q7, p. 5
+- Source: docs/domain/sources/cms/sho-16-007.txt:149 "An individual is not considered an inmate when residing in a public institution"
+- Source: docs/domain/sources/cms/sho-16-007.txt:151 "is living voluntarily in a"
+- Source: docs/domain/sources/cms/sho-16-007.txt:152 "detention center for a temporary period of time after his case has been adjudicated and"
+- Source: docs/domain/sources/cms/sho-16-007.txt:153 "arrangements are being made for his transfer to a community residence. The voluntary nature"
+- Source: docs/domain/sources/cms/sho-16-007.txt:154 "of the residence is critical; an individual would be considered an inmate during temporary"
+- Source: docs/domain/sources/cms/sho-16-007.txt:155 "involuntary residence in a public institution imposed by the justice system (for example when"
+- Source: docs/domain/sources/cms/sho-16-007.txt:156 "confined pending trial) but not when the individual is free to leave"
+- Source: docs/domain/sources/cms/sho-16-007.txt:157 "institution for a temporary period pending other arrangements appropriate to his needs"
+- Tier: agency guidance
+- State election: no
+- Verified: 2026-11-14, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance; final rule
+- Note: Could go either way, so dangerous: a person held in jail for a week pending trial, told a short stay
+  pending other arrangements does not count, may gather proof for months the State must deem met, and a person who
+  stayed on voluntarily in a detention center after their case ended, told they were an inmate in those days, may
+  count on the months after it and not meet the requirement. § 435.1010 says a person in a public institution for
+  a temporary period pending other arrangements appropriate to their needs is not an inmate
+  (docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:10) and says nothing of whether the stay is voluntary;
+  the letter adds that it must be, and that a temporary stay the justice system imposes makes a person an inmate.
+  The letter is guidance on FFP under the payment exclusion for inmates, which the preamble's footnote 80 cites, as
+  inmate-held-involuntarily-whatever-the-custody-label sets out; whether its addition decides who is an inmate for
+  § 435.554(c)(9) and § 435.553(b) is the open question on its reach. Whether a stay was voluntary, and whether a
+  person was an inmate, is the agency's determination.
+
+### involuntary-residential-treatment-facility-is-a-correctional-institution
+
+- Rule: CMS letter SHO 16-007 says FFP is not available for mental health or substance use disorder services,
+  furnished exclusively to inmates, in a residential treatment facility for inmates who are involuntarily residing
+  there by operation of law enforcement authorities, since the facility would be a correctional institution, even
+  if a private entity operated it under contract.
+- Citation: CMS SHO 16-007, Q8, pp. 5-6
+- Source: docs/domain/sources/cms/sho-16-007.txt:160 "FFP available for mental health or substance use disorder services, furnished exclusively to"
+- Source: docs/domain/sources/cms/sho-16-007.txt:161 "inmates, in a residential treatment facility?"
+- Source: docs/domain/sources/cms/sho-16-007.txt:164 "FFP is not available for services in a residential treatment facility for inmates who"
+- Source: docs/domain/sources/cms/sho-16-007.txt:165 "are involuntarily residing in the facility by operation of law enforcement authorities, since this"
+- Source: docs/domain/sources/cms/sho-16-007.txt:166 "facility would be a correctional institution (even if it were operated by a private entity under"
+- Tier: agency guidance
+- State election: no
+- Verified: 2026-11-14, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance; final rule
+- Note: Could go either way, so dangerous: a person ordered by law enforcement into a private residential treatment
+  program, told it was a medical institution and not a public institution, may gather proof for months the State
+  must deem met, and a person who entered a treatment facility of their own accord, told it was a correctional
+  institution, may count on the months after it and not meet the requirement. § 435.1010 leaves a medical
+  institution out of public institution (docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:41), and the
+  preamble says public institutions do not include medical institutions, institutions for mental diseases among
+  them (docs/domain/cms-2454-ifc/2026-11094.xml:1270); the letter makes such a facility a correctional institution
+  by who resides there and why. The letter's next paragraph, on the separate payment exclusion for patients in
+  institutions for mental diseases (sho-16-007.txt:168 to :170), is not on who is an inmate and has no row here. The
+  letter is guidance on FFP under the payment exclusion for inmates, which the preamble's footnote 80 cites, as
+  inmate-held-involuntarily-whatever-the-custody-label sets out; whether its readings decide who is an inmate for
+  § 435.554(c)(9) and § 435.553(b) is the open question on its reach. Whether a facility is a correctional
+  institution, and whether a person was held in one, is the agency's determination.
+
+### medical-institution-serving-mainly-inmates-is-a-correctional-institution
+
+- Rule: CMS letter SHO 16-007 says hospitals, nursing facilities, or other medical institutions operated primarily
+  or exclusively to serve inmates are considered correctional institutions, and FFP would not be available for
+  their services. Medical institutions under the exception to the general exclusion must be operated as medical
+  institutions generally available to the public, be organized primarily for the provision of medical care, meet
+  federal requirements, and meet the additional requirements of the definition of medical institution at 42 CFR
+  435.1010.
+- Citation: CMS SHO 16-007, Q27, pp. 12-13
+- Source: docs/domain/sources/cms/sho-16-007.txt:424 "Hospitals, nursing facilities, or other medical institutions operated primarily or"
+- Source: docs/domain/sources/cms/sho-16-007.txt:425 "exclusively to serve inmates are considered correctional institutions and FFP would not be"
+- Source: docs/domain/sources/cms/sho-16-007.txt:426 "Nursing facilities and all medical institutions under this exception to the"
+- Source: docs/domain/sources/cms/sho-16-007.txt:427 "general exclusion must be operated as medical institutions generally available to the public,"
+- Source: docs/domain/sources/cms/sho-16-007.txt:428 "organized primarily for the provision of medical care, meet federal requirements discussed in"
+- Source: docs/domain/sources/cms/sho-16-007.txt:429 "meet the additional requirements of the definition of medical institution at 42 CFR"
+- Tier: agency guidance
+- State election: no
+- Verified: 2026-11-14, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance; final rule
+- Note: Could go either way, so dangerous: a person held in a prison hospital, told it was a medical institution and
+  so not a public institution, may gather proof for months the State must deem met, and a person who was a patient
+  in a public hospital open to everyone, told it was a correctional institution because of a guarded ward, may count
+  on the months after it and not meet the requirement. The exception the letter speaks of is the payment
+  exclusion's exception for inpatients in a medical institution (sho-16-007.txt:58 to :60), not a mandatory
+  exception. § 435.1010 leaves a medical institution, as it defines it, out of public institution
+  (docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:41), and its definition does not ask whether the
+  institution serves the public (medical-institution-defined); the letter makes one operated primarily or
+  exclusively for inmates a correctional institution, and so a public institution (sho-16-007.txt:65). The letter
+  is guidance on FFP under the payment exclusion for inmates, which the preamble's footnote 80 cites, as
+  inmate-held-involuntarily-whatever-the-custody-label sets out; whether its readings decide who is an inmate for
+  § 435.554(c)(9) and § 435.553(b) is the open question on its reach. The letter's other conditions on inpatient
+  care for inmates (sho-16-007.txt:431 to :455) are on payment, not on who is an inmate, and have no row here.
+  Whether an institution is a correctional institution is the agency's determination.
+
+### mandatory-exception-verified-as-paragraph-b2-says
+
+- Rule: States must comply with the requirements in § 435.557(b)(2) when verifying qualification for a mandatory
+  exception under § 435.553, except where the State elects the option of § 435.557(g)(1) not to seek further
+  information from the individual.
+- Citation: 42 CFR 435.557(g)(1); 91 FR 39030
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:120 "Verification of mandatory and optional exceptions."
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:121 "(1) States must comply with the requirements in paragraph (b)(2) of this section when verifying qualification for a mandatory exception under"
+- Tier: regulation
+- State election: yes; the state chooses whether to elect the option not to seek further information from the
+  individual where they indicated on a form or in a change report that they qualify and there is no reliable
+  information available to the State; where it has not chosen, § 435.557(b)(2) applies and the agency must seek
+  additional information from the individual
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person who claims an exception the State's information does not show,
+  told the State will not ask for anything, may not answer a request and may not meet the requirement, and a person
+  whose exception the State's information shows, told they must send proof, may gather documents the State would
+  not ask for. § 435.557(b)(2), which this paragraph applies, says:
+  docs/domain/sources/federal-register/C1-2026-11094.xml:49 "when there is no reliable information available to the
+  State or the reliable information available to the State is not reasonably compatible with the information
+  provided by or on behalf of the individual, the agency must seek additional information from the individual to
+  verify the individual has demonstrated or is deemed to have demonstrated community engagement". Under (b)(2)(i),
+  before January 1, 2028, the agency may require documentation or accept other information as provided in
+  § 435.952(c) (:50); under (b)(2)(ii), from that date, it must require documentation whenever documentation is
+  reasonably available (:51); and under (b)(2)(iii) it must accept other information where there is no reasonably
+  available documentation and may not deny or terminate eligibility solely because the individual cannot produce
+  documentation that does not exist or is not reasonably available (:53, :54). § 435.557(a) defines reliable
+  information available to the State: :29 "information necessary for determining eligibility to which the agency has
+  access or should have access". Verification in general, § 435.557(a) to (c), is increment 2.6a's. The preamble
+  says States must establish connections with other State or local agencies that provide reliable information on a
+  person's status as an inmate of a public institution (docs/domain/cms-2454-ifc/2026-11094.xml:1996, 91 FR 33409).
+  Line 121 is on 91 FR 39030, between the page markers on lines 100 and 147. Whether a person qualifies for an
+  exception, and whether information is reliable or reasonably compatible, is the agency's determination.
+
+### state-may-elect-not-to-seek-more-on-a-mandatory-exception
+
+- Rule: If the individual provided information on an application, renewal or other State form, or when reporting a
+  change in circumstances in accordance with § 435.557(b)(4), indicating they qualify for a mandatory exception, and
+  there is no reliable information available to the State, the State may elect the option under section
+  1902(xx)(3)(A) of the Act not to seek further information from the applicable individual.
+- Citation: 42 CFR 435.557(g)(1); 91 FR 39030
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:121 "except that if the individual provided information on an application, renewal or other State form, or when reporting a change in circumstances in accordance with paragraph (b)(4) of this section indicating they qualify for an exception and there is no reliable information available to the State, the State may elect the option under section 1902(xx)(3)(A) of the Act not to seek further information from the applicable individual."
+- Source: docs/domain/hr1/119hr1enr-title7-part3.md:592 "and may elect to not require an individual to verify information resulting in such deeming"
+- Tier: regulation
+- State election: yes; the state chooses whether to elect the option not to seek further information from the
+  individual where they indicated on a form or in a change report that they qualify and there is no reliable
+  information available to the State; where it has not chosen, § 435.557(b)(2) applies and the agency must seek
+  additional information from the individual
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment
+- Note: Could go either way, so dangerous: a person in a State that has not elected the option, told their word on
+  the form is enough, may not answer a request and may not meet the requirement, and a person in a State that has,
+  told they must send proof, may gather documents the State will not ask for. The option reaches only the case where
+  there is no reliable information available to the State; where that information is inconsistent with what the
+  person said, the preamble's reading is
+  inconsistent-information-on-a-mandatory-exception-needs-documentation-from-2028.
+  § 435.557(b)(4), which the paragraph names, says:
+  docs/domain/sources/federal-register/C1-2026-11094.xml:56 "The agency must accept information and documentation
+  related to the community engagement requirement under this subpart from the individuals and via the modalities
+  specified at" § 435.907(a), which increment 3 takes. § 435.557(a) defines reliable information available to the
+  State: :29 "information necessary for determining eligibility to which the agency has access or should have
+  access". The statute, SSA 1902(xx)(3)(A), which increment 3 takes, lets the State "elect to not require an
+  individual to verify information resulting in such deeming" (docs/domain/hr1/119hr1enr-title7-part3.md:592); the
+  preamble says CMS interprets it to allow this only where the individual so indicated and there is no reliable
+  information available to the State (docs/domain/cms-2454-ifc/2026-11094.xml:1997, 91 FR 33409). The preamble also
+  says States may require documentation, if it is reasonably available, where there is no reliable information
+  available to the State, and are encouraged to do so (:1997). No state fact records whether Colorado elected the
+  option. Whether a person qualifies for an exception is the agency's determination.
+
+### mandatory-exception-covers-a-reviewed-month-after-an-exclusion-ends
+
+- Rule: The preamble reads the statute's "a month" and "such month" in the mandatory exceptions as any month in the
+  State's review period: a month in the review period at application, a month in the individual's eligibility
+  period at renewal, and, at State option, a month in the alternative review period of a more frequent
+  verification. Because compliance is assessed for a period before the application or renewal date, the exceptions
+  protect, for example, beneficiaries who were excluded from the requirement and whose exclusion ends, or who were
+  in another eligibility group and, after a redetermination, move to a group of applicable individuals. An
+  individual who is no longer a specified excluded individual, and was one in part or all of 1 or more months
+  during the review period, meets the criteria for the mandatory exception in those months.
+- Citation: Preamble to 42 CFR 435.553(a); 91 FR 33363-33364, 33379
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:706 "to refer to any month in the State's review period"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:706 "a month during an individual's eligibility period at renewal, and, at State option, a month during the relevant alternative review period"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:710 "for beneficiaries who were previously excluded from the requirement to demonstrate community engagement but whose exclusion ends"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:710 "transition to an eligibility group consisting of applicable individuals"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1330 "previously was a specified excluded individual in part or all of 1 or more months during the review period. If so, the individual would meet the criteria for the mandatory exception in those months."
+- Tier: preamble
+- State election: yes; the state chooses whether to verify more often than at each renewal, which adds the months
+  of the alternative review period; where it has not chosen, the months are those reviewed at application and at
+  renewal
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a parent whose child turned 14 during the period reviewed, told only
+  their status at renewal counts, may gather proof for months the State must deem met, and the same parent, told the
+  exception covers them from then on, may not meet the requirement afterwards. The preamble's example is that
+  parent: excluded while the child was 13, an applicable individual at renewal once the child turned 14, and deemed
+  compliant for the review period, after which "Going forward, the individual would be subject to the community
+  engagement requirement" (:711, 91 FR 33364). Its second example has a renewal due in September, a review period
+  of April to September and a State that requires 2 months; the parent is deemed for April, May and June, the months
+  the child was under 14 for part or all of the month (:1331, 91 FR 33379). Line 706 runs onto 91 FR 33364 at the
+  page marker on line 707, after the words quoted. The review period and the months a State requires are § 435.556,
+  which increment 2.7a takes. Whether a person was excluded in a month reviewed is the agency's determination.
+
+### deemed-only-for-the-months-an-exception-is-met
+
+- Rule: The preamble says an applicable individual can be deemed compliant only for the month or months in which
+  they meet the mandatory exception criteria. A State that requires applicable individuals to demonstrate compliance
+  for more than 1 month during the review period will need to verify that the individual is excepted, demonstrates
+  community engagement, or meets a combination of these for the total number of months the State specifies.
+- Citation: Preamble to 42 CFR 435.553; 91 FR 33364, 33379
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:734 "We note that an applicable individual can be deemed compliant only for the month(s) in which the individual meets the mandatory exception criteria."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:734 "will need to verify that an applicable individual is excepted, demonstrates community engagement, or meets a combination of these community engagement criteria for the total number of months specified by the State in the review period."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1332 "they are deemed to demonstrate community engagement for any month the exception applies during the review period"
+- Tier: preamble
+- State election: yes; the state chooses how many months of the review period an individual must show; where it has
+  not chosen, this row names no default
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a person excepted for one month in a State that requires two, told the
+  exception covers the whole period, may not meet the requirement for the other month, and a person told months of
+  exception and months of work cannot be added together may gather proof for more months than the State asks. In
+  the preamble's example, 3 deemed months of a 6-month review period meet a State's requirement of 2 months
+  (:1331, 91 FR 33379). Line 734 is on 91 FR 33364 and line 1332 on 91 FR 33379. How many months a State requires,
+  and which months it reviews, is § 435.556, which increment 2.7a takes. Whether a person met an exception in a month,
+  and how many months they showed, is the agency's determination.
+
+### post-release-exception-counts-from-when-incarceration-ended
+
+- Rule: The preamble says that, unlike the other mandatory exceptions, which apply in the month the individual meets
+  them, the exception for individuals who were inmates of a public institution applies to a 3-month period before
+  the month in which the State reviews the individual for compliance, and the State will need to determine when the
+  individual's incarceration ended in relation to the month or months for which it is determining compliance. In its
+  example, an individual released on March 15 applies on June 1 in a State with a 1-month review period at
+  application; the State assesses May, so it determines whether the individual was an inmate in February, March or
+  April, and because they were an inmate in March, it deems them to have met the requirement.
+- Citation: Preamble to 42 CFR 435.553(b); 91 FR 33364
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:716 "applies to a 3-month period prior to the month in which the State reviews the individual for compliance with community engagement"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:733 "it will need to determine when an individual's incarceration ended in relation to the month(s) for which the State is determining compliance"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:733 "Accordingly, the State would determine whether the individual was an inmate in February, March, or April."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:733 "Because the individual was an inmate in March, the State would deem the individual to have met the community engagement requirement"
+- Tier: preamble
+- State election: yes; the state chooses its review period, the months it assesses at application and at renewal
+  under § 435.556, and each month assessed sets the 3 months counted back from it; where it has not chosen, this
+  row names no default, since increment 2.7a takes § 435.556
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a person released in March, told the exception ends the month they were
+  released, may gather proof for a month the State must deem met, and a person released earlier than the 3 months
+  before a reviewed month, told it still applies, may not meet the requirement. The month the preamble calls "the
+  month in which the State reviews the individual for compliance" (:716) is each month the State assesses, not the
+  month the review is done: § 435.553(b) counts "the 3-month period ending on the first day of that month" (:3629),
+  and in the example that month is May, the month assessed for a June 1 application (:733), not June. The
+  example's 1-month review period is that State's choice, under § 435.556, which increment 2.7a takes, so another
+  State's months may differ. The
+  preamble gives "incarcerated" the meaning of inmate of a public institution as § 435.1010 defines it (:724), and
+  notes that section 1902(a)(84)(A) of the Act has States suspend rather than terminate Medicaid eligibility during
+  incarceration (:730); that section is not stored. The paragraph is
+  inmate-in-the-3-months-before-the-month-is-a-mandatory-exception.
+  Lines 716 and 733 are on 91 FR 33364, between the page markers on lines 707 and 738. When a person's incarceration
+  ended, and which months the State deems met, is the agency's determination.
+
+### specified-excluded-individuals-are-not-deemed-compliant
+
+- Rule: The preamble says individuals who meet the criteria for a mandatory exception are still applicable
+  individuals, subject to the community engagement requirement and deemed to demonstrate it for any month the
+  exception applies during the review period, while specified excluded individuals are not applicable individuals.
+  If the State determines that an individual is a specified excluded individual in the month of application or when
+  it processes the renewal, or, if elected by the State, at the time of a more frequent verification of compliance,
+  it must not determine whether the individual met the requirement or met criteria for one of the mandatory
+  exceptions in the prior months, and States must not deem specified excluded individuals compliant with the
+  requirement.
+- Citation: Preamble to 42 CFR 435.553(a)(4); 91 FR 33364-33365, 33379
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1328 "Therefore, individuals who meet the criteria for a mandatory exception are still, by definition, considered applicable individuals, while specified excluded individuals are not."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1332 "Applicable individuals who meet a mandatory exception are subject to the community engagement requirement"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1329 "it must not determine whether the individual met the community engagement requirement or met criteria for one of the mandatory exceptions in the prior month(s)"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:737 "If a State determines someone to be a specified excluded individual at application, renewal, or, if elected by the State, at the time of a more frequent verification of community engagement compliance, it must not determine whether that person met the community engagement requirement"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:739 "Therefore, States must not deem specified excluded individuals compliant with the community engagement requirement."
+- Tier: preamble
+- State election: yes; the state chooses whether to verify compliance more often than at application and renewal,
+  which adds a third time at which this applies; where it has not chosen, the times are application and renewal
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a person deemed for past months, told they are excluded, may not meet the
+  requirement in the months after, and a person who is a specified excluded individual now, told they must show
+  months of exception or work, may gather proof nobody can ask of them. The preamble ties the second sentence to
+  § 435.556(c), which increment 2.7a takes: docs/domain/cms-2454-ifc/2026-11094.xml:3802 "A State may not apply the
+  requirements in paragraph (a) of this section to a specified excluded individual defined at" § 435.554. The
+  deeming of § 435.553(a)(4) does not apply where the State has already determined the person is a specified
+  excluded individual at application, renewal or a more frequent verification (:737, 91 FR 33364). That community
+  engagement is not a condition of eligibility for specified excluded individuals is
+  specified-excluded-individual-not-subject-to-community-engagement. Line 737 runs onto 91 FR 33365 at the page
+  marker on line 738, and lines 1328 to 1332 are on 91 FR 33379. Whether a person is a specified excluded individual
+  or meets an exception is the agency's determination.
+
+### inconsistent-information-on-a-mandatory-exception-needs-documentation-from-2028
+
+- Rule: The preamble says that if reliable information available to the State is inconsistent with information the
+  applicable individual provided about a mandatory exception, beginning on January 1, 2028, the State must require
+  documentation, or other information if documentation is not reasonably available. That documentation or other
+  information is not required to verify the underlying information resulting in the deeming of compliance, but to
+  resolve the inconsistency.
+- Citation: Preamble to 42 CFR 435.557(g)(1); 91 FR 33409
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1997 "If reliable information available to the State is inconsistent with information provided by the applicable individual, beginning on January 1, 2028, the State must require documentation or other information if documentation is not reasonably available."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1997 "This documentation or other information is not required for the purpose of verifying the underlying information resulting in the deeming of compliance but rather to resolve the inconsistency."
+- Tier: preamble
+- State election: no
+- Verified: 2026-11-13, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a person whose answer on a form differs from the State's records, told
+  their word is enough, may not send what the State asks for and may not meet the requirement, and a person told
+  they need documents that do not exist may give up on an exception they meet. The Rule reads the preamble's
+  "documentation or other information if documentation is not reasonably available" as documentation where it is
+  reasonably available and other information where it is not, as § 435.557(b)(2)(ii) and (iii)(A) say:
+  docs/domain/sources/federal-register/C1-2026-11094.xml:51 "the agency must require documentation whenever
+  documentation is reasonably available" and :53 "Accept information other than documentation to verify an
+  individual's eligibility when there is no reasonably available documentation"; that reading is an inference.
+  Before 2028, under § 435.557(b)(2)(i), the agency may require documentation or accept other information as
+  provided in § 435.952(c) (:50). § 435.557(a) defines reliable information available to the State: :29
+  "information necessary for determining eligibility to which the agency has access or should have access". Where
+  there is no reliable information at all, the State's option is
+  state-may-elect-not-to-seek-more-on-a-mandatory-exception.
+  Whether information is inconsistent, and whether documentation is reasonably available, is the agency's
+  determination.

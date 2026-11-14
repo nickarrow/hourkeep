@@ -13,7 +13,8 @@ from corpus_check.constants import STATE_ELECTION
 from .constants import (
     CCR_DRAFT_PART, CCR_DRAFT_SOURCE, CCR_PART, CCR_SOURCE, CFR_LISTED, CFR_PARAGRAPH, CFR_PART, CFR_SECTION_SIGN,
     CFR_TITLE, CFR_TITLE_42, CFR_URL, COURT_CASES, DOCKET_ENTRY_PART, EMAIL, FR_PART, FR_URL, GOOGLE_FORM_FOR,
-    ISSUE_FORM, NOT_RECORDED, PUBLIC_LAW_PART, PUBLIC_LAW_URL, SMD_PART, SMD_SOURCE, SSA_PART, SSA_URL,
+    ISSUE_FORM, NOT_RECORDED, PUBLIC_LAW_PART, PUBLIC_LAW_URL, SMD_PART, SMD_SOURCE, SSA_PART, SSA_URL, USC_PART,
+    USC_SOURCE,
 )
 
 IF_WRONG = {
@@ -87,6 +88,8 @@ def cite_part(part: str, manifest: dict, entries: Optional[str] = None) -> str:
          lambda match: source_address(manifest, lambda path: CCR_DRAFT_SOURCE.match(path) is not None)),
         (SSA_PART, lambda match: SSA_URL[match.group(1)]),
         (PUBLIC_LAW_PART, lambda match: PUBLIC_LAW_URL),
+        (USC_PART, lambda match: source_address(manifest, re.compile(
+            USC_SOURCE.format(*(re.escape(group) for group in match.group(1, 2)))).match)),
         (DOCKET_ENTRY_PART,
          lambda match: entry_address(manifest, entries.format(match.group(1))) if entries is not None else None),
     )

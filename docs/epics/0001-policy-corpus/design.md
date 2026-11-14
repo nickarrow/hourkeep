@@ -518,8 +518,10 @@ It prints how many rows it checked, how many of them say `Verified: no` and how 
 sources, state facts, facts marked `not published`, warnings and skill items it matched. If the skill is absent it
 says so and checks the rest, since deleting a skill is allowed. If `docs/review/` is absent, it says so on a line of
 its own and checks the rest. It does not check that an open question's Source quotes words on its cited line. It
-cannot tell whether a skill item's words match its row's meaning; review does
-that.
+does not check the words a row's Note quotes either, though decision record 0015 puts in a Note the citation of a
+provision that names a fact the state holds or a public body publishes, and the words a topic relies on from a
+provision another increment owns. (Added 2026-11-14: the Note's quotes; full review 2026-11-14, mechanism R2-3.) It
+cannot tell whether a skill item's words match its row's meaning; review does that.
 
 It finds the repository root from its own path, so it runs from any working directory. It lists files with
 `git ls-files -z --cached --others --exclude-standard`, which leaves out what git ignores, and asks
@@ -583,7 +585,11 @@ in "§ 431.206(c)(2), (c)(3) or (c)(4)", stays text, and so does any Colorado se
 8.100 links to the address the manifest records for the stored draft. A citation of the Social Security Act links to the
 section's page in SSA's Compilation, whatever paragraph it names: `SSA 1614` to
 https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm and `SSA 1902` to
-https://www.ssa.gov/OP_Home/ssact/title19/1902.htm; a citation of any other section of the Act stays text. In a citation
+https://www.ssa.gov/OP_Home/ssact/title19/1902.htm; a citation of any other section of the Act stays text. A citation of
+42 U.S.C. links to the address the manifest records for the stored copy of its section in
+`docs/domain/sources/govinfo/`, whatever paragraph it names, so `42 U.S.C. 1396a(a)(10)(A)(i)(I)` links to the stored
+copy of section 1396a; a section not stored, or a citation of another title, stays text, and so does a U.S.C. citation
+in an open question's text, as a Social Security Act citation does. In a citation
 that names the docket number of Massachusetts v. Oz, 1:26-cv-12962, each `docket entry <n>` links to the address its
 RECAP copy in `docs/domain/sources/courts/`, the copy the rows cite, was fetched from, that copy's manifest
 `served_url`, since the address the manifest cites for each RECAP copy is the case's docket page; govinfo's copy of

@@ -133,60 +133,109 @@ Arkansas a soft launch with no disenrollment before January 2027. Iowa December 
 
 ## 2. Who it applies to — three tiers with different legal effects
 
-This is the single most important structural fact, and collapsing it into "exempt / not exempt" loses
-information that changes what a State is permitted to do.
+Now rows applicable-individual-defined, applicable-individual-under-the-state-plan,
+specified-excluded-individual-not-subject-to-community-engagement, specified-excluded-individual-meets-one-category,
+caretaker-relative-defined, dependent-child-defined, disabled-individual-defined, family-caregiver-defined,
+guardian-defined, parent-defined, mandatory-exception-deemed-to-have-met-the-requirement-for-the-month,
+specified-excluded-individuals-are-not-deemed-compliant in docs/domain/community-engagement-extract.md (2026-11-13).
 
-| Tier | Provision | Effect |
-|---|---|---|
-| **Specified excluded individual** | **§ 435.554(c)(1)–(10)** | **Not an applicable individual at all.** Community engagement is not a condition of eligibility, and § 435.556(c) **prohibits** the State from assessing compliance |
-| **Mandatory exception** | **§ 435.553(a)(1)–(4), (b)** | Still an applicable individual, but **deemed to have demonstrated** community engagement for the month. Triggered by **part or all** of a month |
-| **Optional short-term hardship** | **§ 435.555** | Same deeming effect, but **only if the State elected it** |
-| **Outside § 435.551 entirely** | § 435.551 with § 435.119 | Not in the group the requirement attaches to. Age 65+ is here — **not** an exclusion within it |
+- This is the single most important structural fact, and collapsing it into "exempt / not exempt" loses
+  information that changes what a State is permitted to do.
+- Specified excluded individual: § 435.556(c) **prohibits** the State from assessing compliance. The section says a
+  State may not apply its paragraph (a) to a specified excluded individual, on 91 FR 33474. (Added 2026-11-13; read
+  in docs/domain/cms-2454-ifc/2026-11094.xml:3802.)
+- Optional short-term hardship, § 435.555: Same deeming effect, but **only if the State elected it**. The section
+  says so on 91 FR 33472. (Added 2026-11-13; read in docs/domain/cms-2454-ifc/2026-11094.xml:3700.)
+- Outside § 435.551 entirely, § 435.551 with § 435.119: Age 65+ is here — **not** an exclusion within it.
+  § 435.119 covers individuals age 19 or older and under age 65. (Added 2026-11-13; read in
+  docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:6.)
 
 > ### Watch the paragraph structure of § 435.554
 >
-> **(a)** holds the six supporting **definitions** — caretaker relative, dependent child, disabled
-> individual, family caregiver, guardian, parent — alphabetical and unnumbered. **(b)** is the operative
-> exclusion sentence. **(c)(1)–(c)(10)** are the ten categories.
+> Now rows caretaker-relative-defined, dependent-child-defined, disabled-individual-defined,
+> family-caregiver-defined, guardian-defined, parent-defined,
+> specified-excluded-individual-not-subject-to-community-engagement, specified-excluded-individual-meets-one-category
+> in docs/domain/community-engagement-extract.md (2026-11-13).
 >
-> Confirmed in the preamble at 91 FR 33364 ff.: *"We define the terms caretaker relative, dependent child,
-> disabled individual, family caregiver, guardian and parent at § 435.554(a)"*; former foster care
-> *"implemented at new § 435.554(c)(1)"*; American Indians at *"the new § 435.554(c)(2)"*; caregivers at
-> § 435.554(c)(3); inmates at § 435.554(c)(9).
->
-> **Citing the categories as (a)(1)–(a)(10) is wrong** and lands on unrelated provisions. This project made
-> that error in 43 places, because the numbering was inferred from an unnumbered list in a summary rather
-> than read from the rule.
+> - **(a)** holds the six supporting **definitions** — caretaker relative, dependent child, disabled
+>   individual, family caregiver, guardian, parent — alphabetical and unnumbered. § 435.554(a) gives them in that
+>   order, each under its term with no paragraph number, on 91 FR 33471. (Added 2026-11-13; read in
+>   docs/domain/cms-2454-ifc/2026-11094.xml:3636, :3644, :3648, :3652, :3656 and :3660.)
+> - Confirmed in the preamble at 91 FR 33364 ff.: *"We define the terms caretaker relative, dependent child,
+>   disabled individual, family caregiver, guardian and parent at § 435.554(a)"*; former foster care
+>   *"implemented at new § 435.554(c)(1)"*; American Indians at *"the new § 435.554(c)(2)"*; caregivers at
+>   § 435.554(c)(3); inmates at § 435.554(c)(9). The preamble's words for (a), (c)(2) and (c)(3) are on 91 FR
+>   33366, for (c)(9) on 91 FR 33378, and for former foster care it says "We implement this definition at new"
+>   § 435.554(c)(1), on 91 FR 33365. (Added 2026-11-13; read in docs/domain/cms-2454-ifc/2026-11094.xml:781,
+>   :771, :1276 and :760.)
+> - **Citing the categories as (a)(1)–(a)(10) is wrong** and lands on unrelated provisions. This project made
+>   that error in 43 places, because the numbering was inferred from an unnumbered list in a summary rather
+>   than read from the rule. (Unverified 2026-11-13: no stored source holds that such a citation lands on
+>   unrelated provisions, or that the project made the error in 43 places; searched docs/domain/ outside
+>   sources/ for "43 places", which only this line holds.)
 
 ### The ten exclusion categories — § 435.554(c)
 
-| # | Category | Notes that change outcomes |
-|---|---|---|
-| **(c)(1)** | **Former foster care children** | Under 26; in foster care under **any** State's responsibility at 18 (or higher State-elected age); enrolled in Medicaid in **any** State while in care. CMS applies the SUPPORT Act criteria **regardless of when the person turned 18** (91 FR 33365). Frequently has no screening question at all |
-| **(c)(2)** | **American Indians** | Uses the existing definition at **42 CFR 447.51** — Indian, Urban Indian, California Indian, IHS-eligible. **States must not, and may not, reverify this status** (91 FR 33366). Say so once |
-| **(c)(3)** | **Parent, guardian, caretaker relative, or family caregiver** of a dependent child 13 or under, or of a disabled individual | The largest and most misunderstood category. See § 3 below |
-| **(c)(4)** | **Veteran with a disability rated as total** | **Temporary or permanent**, under 38 U.S.C. 1155. Preamble is explicit that **TDIU** veterans — paid at the 100% rate because their disabilities prevent them working — *"must be treated by States in the same manner"* as those with a combined 100% rating (91 FR 33372). A question asking only about a "100% rating" silently excludes them |
-| **(c)(5)** | **Medically frail or otherwise has special medical needs** | One of **five groups**, each as it defines itself. On 2026-10-29 a federal court vacated and set aside the rule's added condition that the person's condition significantly impair their ability to comply, and enjoined CMS from applying it to the plaintiff States, Colorado among them; whether the vacatur reaches the other States is an open question. See § 4 below (Corrected 2026-10-29: said "Two-part test with a **functional** gate. See § 4 below"; decision record 0013; read in docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 and :29 and docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:15.) |
-| **(c)(6)** | **Compliant with TANF work requirements** | SSA § 407. The test **is** compliance. States define compliance differently; CMS says States *should not rely on or require reporting from the individual* (91 FR 33377) (Corrected 2026-10-23: said "(91 FR 33385)"; read in docs/domain/cms-2454-ifc/2026-11094.xml:1236.) |
-| **(c)(7)** | **Member of a household receiving SNAP who is not exempt from a SNAP work requirement** | **Read the construction.** The test is being **subject to** SNAP work requirements — *not* complying with them — and it keys on **household** receipt, not the individual's own |
-| **(c)(8)** | **Participating in a drug addiction or alcoholic treatment and rehabilitation program** | 7 U.S.C. 2012(h). States **may** set a minimum time commitment — a State election |
-| **(c)(9)** | **Inmate of a public institution** | Uses the long-standing definition at **§ 435.1010**. States are expected to use correctional data they already receive |
-| **(c)(10)** | **Pregnant or entitled to postpartum coverage** | SSA § 1902(e)(5) or **(e)(16)**. Most States now run **12-month** postpartum coverage under (e)(16), so "60 days" understates it badly |
+Now rows former-foster-care-child-excluded, former-foster-care-criteria-apply-whatever-the-age-18-date,
+american-indian-excluded, indian-defined-at-447-51, urban-indian-criteria-at-447-51,
+parent-guardian-caretaker-relative-or-family-caregiver-excluded, dependent-child-defined, disabled-individual-defined,
+veteran-with-total-disability-rating-excluded, veteran-paid-at-total-rate-for-unemployability-excluded,
+medically-frail-or-special-medical-needs-excluded, medically-frail-defined, medically-frail-impairment-phrase-vacated,
+tanf-work-requirement-compliant-excluded, snap-household-member-not-exempt-from-work-requirement-excluded,
+snap-exclusion-covers-general-and-time-limit-work-requirements, treatment-program-participant-excluded,
+treatment-program-defined-by-food-and-nutrition-act, inmate-of-public-institution-excluded,
+inmate-means-held-involuntarily-in-custody, inmate-of-a-public-institution-defined, public-institution-defined,
+pregnant-or-postpartum-excluded, postpartum-period-runs-from-the-end-of-pregnancy in
+docs/domain/community-engagement-extract.md (2026-11-13).
+
+- **(c)(1) Former foster care children.** Frequently has no screening question at all. (Unverified 2026-11-13: no
+  stored source holds this; searched docs/domain/cms-2454-ifc/2026-11094.xml for "screening question", whose hits
+  are on family caregivers and children with disabilities.)
+- **(c)(2) American Indians.** **States must not, and may not, reverify this status** (91 FR 33366). Say so once.
+  The preamble says so on 91 FR 33366. (Added 2026-11-13; read in docs/domain/cms-2454-ifc/2026-11094.xml:771.)
+- **(c)(3) Parent, guardian, caretaker relative, or family caregiver.** The largest and most misunderstood
+  category. See § 3 below. (Unverified 2026-11-13: no stored source holds that it is the largest category;
+  searched docs/domain/cms-2454-ifc/2026-11094.xml for "largest" and "most misunderstood", which found neither.)
+- **(c)(4) Veteran with a disability rated as total.** A question asking only about a "100% rating" silently
+  excludes them. The preamble's reading of veterans paid at the 100 percent rate for individual unemployability is
+  on 91 FR 33372. (Added 2026-11-13; read in docs/domain/cms-2454-ifc/2026-11094.xml:991.)
+- **(c)(5) Medically frail or otherwise has special medical needs.** See § 4 below.
+- **(c)(6) Compliant with TANF work requirements.** States define compliance differently; CMS says States *should
+  not rely on or require reporting from the individual* (91 FR 33377) (Corrected 2026-10-23: said
+  "(91 FR 33385)"; read in docs/domain/cms-2454-ifc/2026-11094.xml:1236.)
+- **(c)(7) Member of a household receiving SNAP who is not exempt from a SNAP work requirement.** **Read the
+  construction.**
+- **(c)(9) Inmate of a public institution.** States are expected to use correctional data they already receive. The
+  preamble says States should use existing connections with other State agencies and local governments to access
+  these data, including from jails and prisons, on 91 FR 33408. (Added 2026-11-13; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:1986.)
+- **(c)(10) Pregnant or entitled to postpartum coverage.** Most States now run **12-month** postpartum coverage
+  under (e)(16), so "60 days" understates it badly. The preamble says that as of May 2026, 48 States, the District
+  of Columbia and the U.S. Virgin Islands had elected 12-month extended postpartum coverage, on 91 FR 33378.
+  (Added 2026-11-13; read in docs/domain/cms-2454-ifc/2026-11094.xml:1316.)
 
 ### The mandatory exceptions — § 435.553
 
-- **(a)(1)** under age 19
-- **(a)(2)** entitled to or enrolled for Medicare Part A, or enrolled for Part B
-- **(a)(3)** described in a mandatory coverage group at SSA § 1902(a)(10)(A)(i)(I)–(VII)
-- **(a)(4)** **was a specified excluded individual**
-- **(b)** was an **inmate of a public institution at any point in the 3-month period ending on the first day
-  of that month** — note this is **(b)**, not (a)(5). Preamble: *"New § 435.553(b) implements section
-  1902(xx)(3)(A)(ii) of the Act, which establishes an exception for incarcerated individuals"* (91 FR 33363)
+Now rows mandatory-exception-deemed-to-have-met-the-requirement-for-the-month,
+under-19-for-part-of-the-month-is-a-mandatory-exception, medicare-part-a-or-b-is-a-mandatory-exception,
+mandatory-coverage-group-is-a-mandatory-exception, specified-excluded-individual-is-a-mandatory-exception,
+inmate-in-the-3-months-before-the-month-is-a-mandatory-exception,
+mandatory-exception-covers-a-reviewed-month-after-an-exclusion-ends, deemed-only-for-the-months-an-exception-is-met,
+post-release-exception-counts-from-when-incarceration-ended, specified-excluded-individuals-are-not-deemed-compliant
+in docs/domain/community-engagement-extract.md (2026-11-13).
 
-> **§ 435.553(a)(4) is the transition protection, and it is easy to miss.** Because *prior exclusion* is
-> itself a mandatory exception, someone who **loses** exclusion status is deemed compliant for every month in
-> the review period during which they were excluded. A parent whose child turns 14 mid-period is protected
-> for the earlier months. Nobody will volunteer this on your behalf — ask for it.
+- **(b)**: note this is **(b)**, not (a)(5). Preamble: *"New § 435.553(b) implements section 1902(xx)(3)(A)(ii) of
+  the Act, which establishes an exception for incarcerated individuals"* (91 FR 33364) (Corrected 2026-11-13: said
+  "(91 FR 33363)"; read in docs/domain/cms-2454-ifc/2026-11094.xml:713.)
+
+> **§ 435.553(a)(4) is the transition protection, and it is easy to miss.** A parent whose child turns 14
+> mid-period is protected for the earlier months. The State must deem a month that a mandatory exception covers, and
+> a person whose facts the agency's records may not show should tell the agency. (Corrected 2026-11-14: said "Nobody
+> will volunteer this on your behalf — ask for it."; full review 2026-11-14, corpus against source R3-4 and red team
+> R4-4; read in docs/domain/cms-2454-ifc/2026-11094.xml:704, :706, :1329 and :3623, and
+> docs/domain/sources/cms/smd-26-006.txt:26 and :27.) The
+> preamble gives that parent as its example on 91 FR 33364 and 33379. (Added 2026-11-13; read in
+> docs/domain/cms-2454-ifc/2026-11094.xml:711 and :1331.)
 
 ---
 
@@ -693,7 +742,7 @@ project's own documents or code at least once.
 | "The whole household's income counts" | (d)(2) **excludes** members not required to file, on a **filing-threshold test, not an age test** | § 435.603(d)(2) |
 | "Money from family counts" | Only a narrow **State option**: cash support above nominal amounts from the person **claiming you as a tax dependent**, and only for (f)(2)(i) individuals | § 435.603(d)(3), (f)(2)(i) |
 | Citing the exclusions as § 435.554(a)(1)–(10) | The categories are **(c)(1)–(c)(10)**; **(a)** is definitions | 91 FR 33364 ff. |
-| Citing the post-release exception as § 435.553(a)(5) | It is **§ 435.553(b)** | 91 FR 33363 |
+| Citing the post-release exception as § 435.553(a)(5) | It is **§ 435.553(b)** | 91 FR 33364 (Corrected 2026-11-13: said "91 FR 33363"; read in docs/domain/cms-2454-ifc/2026-11094.xml:713.) |
 | "Work means paid employment" | Three components: money, **in-kind**, **unpaid** | § 435.552(b) |
 | "Unpaid internships don't count" | They **do** | § 435.552(b); 91 FR 33355 |
 | "Each activity needs 80 hours" | 80 is a **monthly total across activities** | § 435.552(a)(5), (e)(1) |

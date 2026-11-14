@@ -1,6 +1,6 @@
 ---
 name: medicaid-community-engagement
-description: Use for anything about Medicaid work requirements, also called community engagement, and the letters about them. Covers who must meet them and who is exempt or excluded, such as parents and caregivers, pregnant or postpartum people, veterans, American Indians and Alaska Natives, former foster youth, people on SNAP or TANF, in treatment or in jail, and people who are medically frail or have special medical needs, such as a serious illness, disability, mental illness or substance use disorder; that no state can waive them; letters saying the state cannot confirm someone met them, deadlines and when a letter counts as received; losing coverage, appeals and fair hearings; the 2027 renewal changes; and Colorado's deadlines. Restates cited rows from docs/domain/community-engagement-extract.md.
+description: Use for anything about Medicaid work requirements, also called community engagement, and the letters about them. Covers who must meet them and who is exempt or excluded, such as parents and caregivers, pregnant or postpartum people, veterans, American Indians and Alaska Natives, former foster youth, people on SNAP or TANF, in treatment or in jail, and people who are medically frail or have special medical needs, such as a serious illness, disability, mental illness or substance use disorder; exceptions for a month; letters saying the state cannot confirm someone met them, deadlines and when a letter counts as received; losing coverage, appeals and fair hearings; the 2027 renewal changes; and Colorado's deadlines. Restates cited rows from docs/domain/community-engagement-extract.md.
 ---
 
 # Medicaid community engagement
@@ -21,6 +21,10 @@ of their facts as met, names every category their facts may point to and what ea
 Deferred and says what to do next. The hhs-benefits skill, `.kiro/skills/hhs-benefits/SKILL.md`, defines the three
 labels, Computed, Conditional and Deferred, under "Label every number shown to a person". (Added 2026-10-19; full
 review 2026-10-19, cold reader a3.) Where an answer turns on a choice the state makes, say which choice.
+Before naming the calendar months a rule reaches for a person, label them Conditional and say why: the months that
+count turn on when the requirement started for that person, which turns on the year and the state's start date, and
+on which months the state chooses to review. (Added 2026-11-14; full review 2026-11-14, cold reader R5-S4 and red
+team R4-9.)
 
 When you answer a question from the rule items, name each row you relied on by its identifier, so the answer can be
 checked against the extract, and say which skills you loaded. The deadline a person meets is the one printed on their
@@ -39,6 +43,9 @@ cross-check.
 - [People who are medically frail or have special medical needs](references/medically-frail-or-special-medical-needs.md):
   who is medically frail after the 2026-10-29 court ruling, the State's list of conditions, and how the State
   verifies the status. Read it before answering any question about those.
+- [Exceptions for a month: mandatory exceptions, and optional short-term hardship exceptions](references/mandatory-exceptions-and-short-term-hardship.md):
+  mandatory exceptions (under 19, on Medicare, recently in jail or prison) and how the state checks them; hardship
+  exceptions come with increment 2.3b. Read it before answering those.
 
 ## Precedence
 
@@ -94,7 +101,10 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   vacated, stable recovery in § 435.554(c)(5)(i)(B), and the 12-month limit and the one sworn statement of
   § 435.557(f)(1). Under its order of 2026-10-14, entry 28, the government's cross-motion is due 2026-11-03 and the
   last brief 2026-12-02, with no hearing set and no ruling promised before 2027-01-01
-  (`docs/domain/research/2026-10-16-policy/L3-statute-litigation.md`, lines 135 and 136). Event: an order on a
+  (`docs/domain/research/2026-10-16-policy/L3-statute-litigation.md`, lines 135 and 136). The government filed its
+  cross-motion on 2026-11-03 as entry 74, a motion to dismiss with, as entry 74.1, a memorandum in support of a
+  cross-motion to dismiss or for summary judgment; the last brief is still due 2026-12-02. (Added 2026-11-13; RECAP
+  docket check of 2026-11-13, entries 68 to 74 by their descriptions, not stored.) Event: an order on a
   challenged provision. Rows: `medically-frail-defined`, `medically-frail-impairment-phrase-vacated`,
   `medically-frail-substance-use-disorder`, `stable-recovery-read-as-five-consecutive-years` and every row whose
   Note says Taylor v. Kennedy still challenges its provision. (Corrected 2026-10-29: said "with no ruling promised
@@ -132,6 +142,26 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   (decision record 0013). Rows: `state-may-check-exclusions-in-own-records-first`,
   `documents-state-may-seek-for-frailty`, `stable-recovery-read-as-five-consecutive-years` and those the open
   question on the vacatur's reach names.
+- 2026-12-11: CMS's letter SMD 26-006, dated 2026-11-13, asks the states that intend to use its optional "hold
+  harmless" period beginning 2027-01-01 to notify CMS by this date (`docs/domain/sources/cms/smd-26-006.txt`, lines
+  105 and 106). The period runs through 2027-06-30, and during it a state that elects it "may suspend denials of
+  eligibility and disenrollments when applicable individuals do not demonstrate compliance with community
+  engagement" (lines 50 to 52). The period "applies to applications received and renewals initiated through and
+  including June 30, 2027 (or shorter hold harmless period implemented by the state)" (lines 64 to 66). "For
+  applications submitted and renewals initiated after the hold harmless period ends in the state", the state must
+  deny or terminate eligibility when an applicable individual is determined ineligible because they have not met the
+  requirement, and before it does, it must comply with all applicable regulatory requirements, the noncompliance
+  procedures of 42 CFR 435.558 among them (lines 94 to 99). The period applies only to the requirement of section
+  1902(xx)(1) of the Act and 42 CFR 435.559 to condition eligibility on community engagement, not to the
+  requirement's other aspects (lines 76 to 79), and a state requests it in its mitigation plan, CMS approving its use
+  as part of that plan (lines 100 to 103). Event: a state elects the period, Colorado above all, or CMS says more
+  about it. Rows: `adult-group-eligibility-subject-to-community-engagement`, which rests on 42 CFR 435.559, and the
+  rows on § 435.559 that increment 2.7a adds; every row citing 42 CFR 435.558, all in the topic on notices of
+  noncompliance and fair hearings; the four SMD 26-001 rows, from `reschedule-2027-renewals-to-six-months` to
+  `shortened-renewal-period-needs-advance-notice`; and the rows the item on CMS's response to the ruling names, since
+  the letter's footnote 3 speaks of the portion of the regulations a court vacated (lines 86 to 88). The letter's own
+  rows come in increment 2.7b. (Added 2026-11-13; read in docs/domain/sources/cms/smd-26-006.txt:50, :64, :76, :94,
+  :100 and :106.)
 - CMS's anticipated five-year lookback, to verify that a person is not in recovery from a substance use disorder for
   5 years or more, notwithstanding the 12-month limit; no row carries it
   (`docs/domain/sources/cms/implementing-medical-frailty-deck-2026-09-08.txt`, lines 755 to 758). Event: guidance or
@@ -162,7 +192,19 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
 - 2034-10-01: 42 CFR 431.231(d) sunsets, and the paragraph says CMS will follow rulemaking procedures so that
   replacement policies take effect that day.
   Row: `reinstate-when-whereabouts-become-known`.
-- SNAP's pending rule, RIN 0584-AF10, under OIRA review since 2025-10-24 (ledger L7-10). No row in this topic.
+- 2026-12-10: comments close on SNAP's proposed rules 2026-22936, "Supplemental Nutrition Assistance Program:
+  Reforming Categorical Eligibility", RIN 0584-AF10, published 2026-11-10, and 2026-22944, "Modification to Work
+  Requirements for Able-Bodied Adults", RIN 0584-AF09, which changes the time limit's exceptions, both in 7 CFR 273.
+  Event: a final rule on either. Rows: `snap-household-member-not-exempt-from-work-requirement-excluded` and
+  `snap-exclusion-covers-general-and-time-limit-work-requirements`, in the topic on who the requirement applies to.
+  (Corrected 2026-11-13: said "SNAP's pending rule, RIN 0584-AF10, under OIRA review since 2025-10-24 (ledger L7-10).
+  No row in this topic."; Federal Register documents 2026-22936 and 2026-22944, read through its API on 2026-11-13,
+  not stored.)
+- 2026-11-16: CMS and the Department of Education's Federal Student Aid publish notice of a new matching program,
+  Federal Register document 2026-23237, "Privacy Act; Matching Program", so that CMS and state agencies can verify
+  educational enrollment for community engagement under section 1902(xx) of the Act. Event: its publication, and the
+  matching program's start. Rows: none yet; it bears on the rows on school and on verification that increments 2.4
+  and 2.6b write. (Added 2026-11-13; the Federal Register's public inspection copy, read 2026-11-13, not stored.)
 - A final rule or a further correction notice for the interim final rule. Every row citing 42 CFR 435.558, and the
   seven preamble rows.
 - The next eCFR check of the part 431 sections, read as of 2026-10-15. Every row citing 42 CFR part 431.

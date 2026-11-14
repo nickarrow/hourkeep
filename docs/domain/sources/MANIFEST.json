@@ -284,6 +284,32 @@
       "note": "Made at 2026-10-29T21:51:41Z; 33 pages, each opened by a line [[page N]]. PDFKit can separate a paragraph's label from its text, so read the cited slide on the rendered page. Page 10 begins on line 111, page 12 on line 145, page 20 on line 367 and page 31 on line 743. Byte-identical by SHA-256 to the extraction made of the probe copy that day."
     },
     {
+      "path": "docs/domain/sources/cms/sho-16-007.pdf",
+      "sha256": "3f4c8cc56d0b9e23bec0b37bdf78402eaee09bdd05d0083df8a00a9020d6329e",
+      "kind": "verbatim",
+      "cited_url": "https://www.medicaid.gov/federal-policy-guidance/downloads/sho16007.pdf",
+      "retrievals": [
+        {
+          "served_url": "https://www.medicaid.gov/federal-policy-guidance/downloads/sho16007.pdf",
+          "command": "curl -sS --fail -L --http2 --compressed --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7' -H 'Accept-Language: en-US,en;q=0.9' -H 'Accept-Encoding: gzip, deflate' -H 'Referer: https://www.medicaid.gov/federal-policy-guidance/index.html' -H 'sec-ch-ua: \"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"' -H 'sec-ch-ua-mobile: ?0' -H 'sec-ch-ua-platform: \"macOS\"' -H 'Sec-Fetch-Dest: document' -H 'Sec-Fetch-Mode: navigate' -H 'Sec-Fetch-Site: same-origin' -H 'Sec-Fetch-User: ?1' -H 'Upgrade-Insecure-Requests: 1' -o docs/domain/sources/cms/sho-16-007.pdf -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.medicaid.gov/federal-policy-guidance/downloads/sho16007.pdf'",
+          "retrieved": "2026-11-14T01:03:03Z"
+        }
+      ],
+      "superseded": [],
+      "note": "CMCS letter SHO # 16-007, \"To Facilitate successful re-entry for individuals transitioning from incarceration to their communities\", dated April 28, 2016 and signed by Vikki Wachino, Director (extraction lines 6 to 10 and 40 to 43). 14 pages: the letter on pages 1 and 2 and its Questions and Answers on pages 3 to 14. The interim final rule's preamble cites this address in footnote 80 (docs/domain/cms-2454-ifc/2026-11094.xml:1280 to :1282, 91 FR 33378). The address answered 200 application/pdf, 190,346 bytes, with no redirect, to the Chrome header set in the command, over HTTP/2, and the file on disk is 190,346 bytes. The bytes match, by SHA-256, a scratch copy fetched from the same address with the same headers at 2026-11-14T01:00:21Z. medicaid.gov's federal policy guidance listing was not found to link it: a search address on that page answered 404, and the listing was not searched further."
+    },
+    {
+      "path": "docs/domain/sources/cms/sho-16-007.txt",
+      "sha256": "8d58b1d6af79e7d3495f46e1aaee4c2773c8742af5d1fce56aac0f2837a6649f",
+      "kind": "derived",
+      "cited_url": "not recorded",
+      "retrievals": [],
+      "superseded": [],
+      "derived_from": "docs/domain/sources/cms/sho-16-007.pdf",
+      "derivation": "swift scripts/extract-pdf-text.swift docs/domain/sources/cms/sho-16-007.pdf > docs/domain/sources/cms/sho-16-007.txt, run from the repository root; script SHA-256 acc232701cc1f8e2858dcc4615960e1af322ebad22ed61c1d9848c423996d577; macOS 26.7.3 (25G342); Apple Swift version 6.2 (swiftlang-6.2.0.19.9 clang-1700.3.19.1)",
+      "note": "Made at 2026-11-14T01:03:11Z; 14 pages, each opened by a line [[page N]], 470 lines and 36,233 bytes. Pages 2 to 14 begin on lines 36, 53, 88, 126, 162, 200, 238, 276, 313, 351, 386, 422 and 456. Each page after the first repeats a running head, Page N, State Health Official and State Medicaid Director, on the line after its page marker. PDFKit puts footnote 2's marker on a line of its own (line 180) and the footnotes of page 6 at its end (lines 196 to 199). Byte-identical by SHA-256 to the extraction made of the scratch copy that day."
+    },
+    {
       "path": "docs/domain/sources/cms/smd-26-001.pdf",
       "sha256": "50f47fe6d3b6a0274fa7e5383c4ed7dfd574ddc478317f0a983853d6edd5bba2",
       "kind": "verbatim",
@@ -308,6 +334,32 @@
       "derived_from": "docs/domain/sources/cms/smd-26-001.pdf",
       "derivation": "swift scripts/extract-pdf-text.swift docs/domain/sources/cms/smd-26-001.pdf > docs/domain/sources/cms/smd-26-001.txt, run from the repository root; script SHA-256 acc232701cc1f8e2858dcc4615960e1af322ebad22ed61c1d9848c423996d577; macOS 26.7.1 (25G241); Apple Swift version 6.2 (swiftlang-6.2.0.19.9 clang-1700.3.19.1)",
       "note": "Made twice, both runs' times recorded to the second as 2026-10-17T07:23:40Z, so the two runs may have overlapped, to identical bytes. (Corrected 2026-10-19: said \"Made at 2026-10-17T07:23:40Z and again at 2026-10-17T07:23:40Z\"; full review 2026-10-19, against the mechanism F9.) 14 pages, each opened by a line [[page N]]. PDFKit can separate a paragraph's label from its text, so read the cited paragraph on the rendered page. The script's comments changed on 2026-10-19, and with them its SHA-256 in the derivation, which was ba4a255b8bd66a24143ac26e5630e5a44fa625b62788c21647179a7f1401c0ef; a rerun at 2026-10-19T17:09:46Z gave identical bytes. (Added 2026-10-19; full review 2026-10-19, against the mechanism F2 and F8.)"
+    },
+    {
+      "path": "docs/domain/sources/cms/smd-26-006.pdf",
+      "sha256": "9afc56d8ba71256491e5fa0cbc5cc0bde9916b6e03c3b7918e86d721792991be",
+      "kind": "verbatim",
+      "cited_url": "https://www.medicaid.gov/Federal-Policy-Guidance/Downloads/smd26006.pdf",
+      "retrievals": [
+        {
+          "served_url": "https://www.medicaid.gov/Federal-Policy-Guidance/Downloads/smd26006.pdf",
+          "command": "curl -sS --fail -L --http2 --compressed --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7' -H 'Accept-Language: en-US,en;q=0.9' -H 'Accept-Encoding: gzip, deflate' -H 'Referer: https://www.medicaid.gov/resources-for-states/working-families-tax-cut-legislation/community-engagement' -H 'sec-ch-ua: \"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"' -H 'sec-ch-ua-mobile: ?0' -H 'sec-ch-ua-platform: \"macOS\"' -H 'Sec-Fetch-Dest: document' -H 'Sec-Fetch-Mode: navigate' -H 'Sec-Fetch-Site: same-origin' -H 'Sec-Fetch-User: ?1' -H 'Upgrade-Insecure-Requests: 1' -o docs/domain/sources/cms/smd-26-006.pdf -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.medicaid.gov/Federal-Policy-Guidance/Downloads/smd26006.pdf'",
+          "retrieved": "2026-11-13T22:38:09Z"
+        }
+      ],
+      "superseded": [],
+      "note": "CMS letter SMD 26-006, \"Optional Hold Harmless Period for Community Engagement Implementation\", dated 2026-11-13 and signed by Daniel Brillman (extraction lines 6 to 10 and 145). 4 pages. medicaid.gov's community engagement page, https://www.medicaid.gov/resources-for-states/working-families-tax-cut-legislation/community-engagement, read at 2026-11-13T22:16:36Z and not stored, links this address under the heading Interim Final Rule as \"SMDL: Optional Hold Harmless Period for Community Engagement Implementation (Posted 11/13/2026)\". The address answered 200 application/pdf, 170,600 bytes, with no redirect, to the Chrome header set in the command, and the file on disk is 170,600 bytes. The bytes match, by SHA-256, a scratch copy fetched from the same address with the same headers at 2026-11-13T22:17:03Z. Footnote 3 gives Massachusetts v. Oz as No. 26-12692-RGS, where the docket is 1:26-cv-12962."
+    },
+    {
+      "path": "docs/domain/sources/cms/smd-26-006.txt",
+      "sha256": "d06dc478d7668b313eff397da8607721a0f32ef7c0103ebf7a8e120dc94887c6",
+      "kind": "derived",
+      "cited_url": "not recorded",
+      "retrievals": [],
+      "superseded": [],
+      "derived_from": "docs/domain/sources/cms/smd-26-006.pdf",
+      "derivation": "swift scripts/extract-pdf-text.swift docs/domain/sources/cms/smd-26-006.pdf > docs/domain/sources/cms/smd-26-006.txt, run from the repository root; script SHA-256 acc232701cc1f8e2858dcc4615960e1af322ebad22ed61c1d9848c423996d577; macOS 26.7.3 (25G342); Apple Swift version 6.2 (swiftlang-6.2.0.19.9 clang-1700.3.19.1)",
+      "note": "Made at 2026-11-13T22:38:16Z; 4 pages, each opened by a line [[page N]], 146 lines and 11,100 bytes. Page 2 begins on line 44, page 3 on line 89 and page 4 on line 130. PDFKit puts each footnote's number at the start of its first line, as on lines 38 and 86, and footnote 3's marker in the text at the start of line 68, and it splits the case number No. 26-12692-RGS across lines 87 and 88, so read a cited footnote on the rendered page. Byte-identical by SHA-256 to the extraction made of the scratch copy that day."
     },
     {
       "path": "docs/domain/sources/colorado/10-ccr-2505-10-8.000-effective-2026-07-10.pdf",
@@ -662,6 +714,102 @@
       "note": "eCFR date 2026-10-21 is the up_to_date_as_of of both title 28 and title 42 in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-10-23T02:52:48Z, so the sections increment 2.1 stores share it; title 42's latest_amended_on and latest_issue_date were 2026-10-13. The XML names no date of its own (_SUBSTITUTE_DATE_) and, unlike the other two, holds no source note. It answered 200, text/xml, with no redirect. The definition of Indian opens on line 12 and its four numbered parts follow on lines 13 to 20. No HourKeep document cites an address for this file."
     },
     {
+      "path": "docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml",
+      "sha256": "7f5855ef2c810dfcad19c1a956f61a163c604a56ebdec357fe29cca6749c36a4",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-10/title-42.xml?part=435&section=435.1010",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-10/title-42.xml?part=435&section=435.1010'",
+          "retrieved": "2026-11-13T22:42:34Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-10",
+      "note": "eCFR date 2026-11-10 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-13T22:42:27Z, where latest_amended_on was 2026-11-09 and latest_issue_date 2026-11-10. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 3339, the compressed transfer, and the stored file is 9427 bytes. Section 435.1010, Definitions relating to institutional status: Inmate of a public institution is line 8, with its exclusions (a) and (b) on lines 9 and 10; Institution, line 14; Medical institution, line 20; Public institution, line 40, with its exclusions on lines 41 to 46. The source note on line 57 ends 'Redesignated at 71 FR 39225, July 12, 2006'. Its definitions, from Active treatment to the source note, with tags removed and spaces made uniform, read word for word as the sizing copy fetched from eCFR's renderer for the current date at about 21:47 UTC that day (.agents/sizing-2026-11-13/fetched/2.3/42-cfr-435.1010.html, scratch). No HourKeep document cites an address for this file."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/20-cfr-416.201.xml",
+      "sha256": "aa41b3adfafed810790390614e83436a092cc156b1e73026f1c446586362c958",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-20.xml?part=416&section=416.201",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/20-cfr-416.201.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-20.xml?part=416&section=416.201'",
+          "retrieved": "2026-11-13T23:44:06Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 20's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-13T23:44:05Z, where latest_amended_on was 2026-10-30 and latest_issue_date 2026-10-30. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 2007, the compressed transfer. Section 416.201, General definitions and terms used in this subpart, of the Social Security Administration's rules on supplemental security income: Institution is line 8, Medical treatment facility line 9, Public institution line 11, whose second sentence says the term does not include a publicly operated community residence which serves 16 or fewer residents. The source note on line 17 begins '47 FR 3103, Jan. 22, 1982'. Stored for the open question on the cross-reference in 42 CFR 435.1010 to 20 CFR 416.231(b)(6)(i). No HourKeep document cites an address for this file. The stored file is 4901 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/20-cfr-416.211.xml",
+      "sha256": "fafecfcb489cf4919af220a9fc6aa3eb2fe822bed38591b269b0e9dd49660a68",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-20.xml?part=416&section=416.211",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/20-cfr-416.211.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-20.xml?part=416&section=416.211'",
+          "retrieved": "2026-11-13T23:44:11Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 20's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-13T23:44:05Z, where latest_amended_on was 2026-10-30 and latest_issue_date 2026-10-30. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 2425, the compressed transfer. Section 416.211, You are a resident of a public institution: paragraph (c), Exception for publicly operated community residences which serve no more than 16 residents, runs from line 10 to line 24, with (c)(2) on services at line 11, (c)(3) on serving no more than 16 residents at line 16, (c)(4), publicly operated, at line 19, and (c)(5), the facilities which are not a publicly operated community residence, at lines 20 to 24. The source note on line 28 begins '47 FR 3103, Jan. 22, 1982'. Stored for the open question on the cross-reference in 42 CFR 435.1010 to 20 CFR 416.231(b)(6)(i); no stored source says this paragraph took the place of that one. No HourKeep document cites an address for this file. The stored file is 7574 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/20-cfr-416.231-versions.json",
+      "sha256": "43f32c751a0e7acccdef2cd63304ce5a4cdb2be682100a864ca62a37b98eeb87",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/versions/title-20.json?section=416.231",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/20-cfr-416.231-versions.json -w 'versions %{http_code} %{content_type} %{size_download} %{num_redirects}\\n' 'https://www.ecfr.gov/api/versioner/v1/versions/title-20.json?section=416.231'",
+          "retrieved": "2026-11-13T23:44:11Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR's versioner list of the versions of 20 CFR 416.231 it holds, fetched when title 20's up_to_date_as_of in titles.json was 2026-11-12 (read at 2026-11-13T23:44:05Z); the list itself names no date. It answered 200, application/json; charset=utf-8, with no redirect, and is one line with no newline: content_versions is empty and result_count is \"0\". The same query for part 416 at 2026-11-13T23:43Z (not stored) gave 1171 versions, the earliest dated 2016-12-19, and none for a section numbered 416.23x, so the versioner holds no version of 416.231 at any date it covers. govinfo's annual editions of 20 CFR, volume 2, for 1997, 1998, 1999, 2000, 2003, 2008, 2012 and 2016 served section 416.201 and redirected the address for section 416.231 to https://www.govinfo.gov/error (probes at 2026-11-13T23:43Z, not stored). Stored for the open question on the cross-reference in 42 CFR 435.1010 to 20 CFR 416.231(b)(6)(i). The stored file is 84 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/42-cfr-440.140.xml",
+      "sha256": "ff91e558e38d79c8465300fe3d842fdcff66d067de0f0b216ead34a106fbaecb",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=440&section=440.140",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/42-cfr-440.140.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=440&section=440.140'",
+          "retrieved": "2026-11-13T23:44:05Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-13T23:44:05Z, where latest_amended_on was 2026-11-09 and latest_issue_date 2026-11-10. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 709, the compressed transfer. Section 440.140, Inpatient hospital services, nursing facility services, and intermediate care facility services for individuals age 65 or older in institutions for mental diseases: its heading is line 3, paragraph (a), inpatient hospital services, line 4, and paragraph (b), nursing facility services, line 7; no paragraph defines intermediate care facility services. The source note on line 8 reads '59 FR 56234, Nov. 10, 1994, as amended at 71 FR 39229, July 12, 2006'. Fetched because 42 CFR 435.1010's definition of public institution leaves out an intermediate care facility as defined in sections 440.140 and 440.150 (docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:42). No HourKeep document cites an address for this file. The stored file is 1506 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/42-cfr-440.150.xml",
+      "sha256": "358c919ad789d8b799ba1c5d268ad508006303190539bf33bfe5738e8b804dd9",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=440&section=440.150",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/42-cfr-440.150.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=440&section=440.150'",
+          "retrieved": "2026-11-13T23:44:06Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-13T23:44:05Z, where latest_amended_on was 2026-11-09 and latest_issue_date 2026-11-10. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 950, the compressed transfer. Section 440.150, Intermediate care facility (ICF/IID) services: paragraph (a) is line 4, with (a)(1) to (5) on lines 5 to 9; paragraph (b) is line 10, with (b)(1) to (5) on lines 11 to 15; the source note on line 16 reads '59 FR 56234, Nov. 10, 1994'. Stored in increment 2.3a for public-institution-defined's Note; its rows, icf-iid-services-defined and icf-iid-services-in-a-distinct-part, are increment 2.3b's, from this copy. No HourKeep document cites an address for this file. The stored file is 1926 bytes."
+    },
+    {
       "path": "docs/domain/sources/federal-register/C1-2026-11094.xml",
       "sha256": "ecece41810ab13c3bd27fb38d2d175489456d37195ef7a7011626c57215e4347",
       "kind": "verbatim",
@@ -677,6 +825,21 @@
       "note": "Federal Register document C1-2026-11094, 91 FR 39028-39031, published 2026-06-29, which corrects 2026-11094. cited_url as docs/domain/research/2026-10-16-policy/L1-federal-rule-text.md:52 gives it. The address is the full_text_xml_url of the API record https://www.federalregister.gov/api/v1/documents/C1-2026-11094.json, read at 2026-10-17T05:15:09Z. Line 136 holds \"30 calendar days\", between PRTPAGE 39030 (line 100) and 39031 (line 147)."
     },
     {
+      "path": "docs/domain/sources/govinfo/42-usc-1382-2024-edition-2026-11-14.html",
+      "sha256": "0dccd5cd82b405e7ce4c11b25576b488e5fa2cd0e9f363398fd45fe6510745b8",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVI-partA-sec1382.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVI-partA-sec1382.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/42-usc-1382-2024-edition-2026-11-14.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVI-partA-sec1382.htm'",
+          "retrieved": "2026-11-14T00:49:30Z"
+        }
+      ],
+      "superseded": [],
+      "note": "42 U.S.C. 1382, Eligibility for benefits, which is section 1611 of the Social Security Act (source credit, line 142: \"title XVI, &sect;1611\"), in the United States Code, 2024 Edition (line 3), whose comment on line 10 gives currentthrough:20250106. The address answered 200 text/html, 140,964 bytes, with no redirect. Subsection (c), Period for determination of benefits, opens on line 34; paragraph (c)(7) is lines 48 to 50, its subparagraphs (A) and (B) lines 49 and 50. The latest amendment the source credit gives is Pub. L. 115-123, of 2018-02-09. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for 'section 1611' and '1382' found no amendment to it, a search for strings and not a reading of the law. At about 2026-11-14T00:49:31Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title42/html/USCODE-2025-title42-chap7-subchapXVI-partA-sec1382.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored under decision record 0015 for increment 2.3a's rows on 42 CFR 435.553(a)(2) and (a)(3) (full review 2026-11-14, rows R1-7, red team R4-2 and R4-5). No HourKeep document cites an address for this file."
+    },
+    {
       "path": "docs/domain/sources/govinfo/42-usc-1382c-2024-edition-2026-10-29.html",
       "sha256": "12d3636371c861fb005dabd9a2f302d24d2b0ebd04780a48254ced4e894f429b",
       "kind": "verbatim",
@@ -690,6 +853,126 @@
       ],
       "superseded": [],
       "note": "42 U.S.C. 1382c, Definitions, which is section 1614 of the Social Security Act (source credit, line 93: \"title XVI, &sect;1614\"), in the United States Code, 2024 Edition (line 3), whose comment on line 10 gives currentthrough:20250106. The address answered 200 text/html, 59,402 bytes, with no redirect. The 2024 edition is the latest govinfo serves for the section: at 2026-10-29T21:49Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title42/html/USCODE-2025-title42-chap7-subchapXVI-partA-sec1382c.htm, redirected once to https://www.govinfo.gov/error. Paragraph (a)(2), blindness, is line 23, and paragraph (a)(3), disability, lines 24 to 49. The latest amendment the source credit (line 93) and the Amendments note (line 102) give is Pub. L. 108-203, title IV, section 434(a), of 2004-03-02, to (a)(1)(B)(ii). uscode.house.gov's current release point, which its page says is current through Public Law 119-136 (October 22, 2026), was read at https://uscode.house.gov/us/usc/119-136/t42/s1382c/ at 2026-10-29T21:50:32Z and is not stored; the site's view.xhtml and download.shtml addresses answered 404, and its banner says it runs in a temporary format. That page gives the same latest amendment, and its text of the section from (a)(2) to the end of its last subsection, (f), compared word by word with this copy's after tags and entities were removed and dashes and spaces made uniform, differs only by a word joiner, U+2060, that it puts before each dash. So neither source shows an amendment to (a)(2) or (a)(3) after this edition, through Public Law 119-136. The bytes match, by SHA-256, a probe copy fetched from the same address at about 17:50 UTC that day."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/42-usc-1395i-2-2024-edition-2026-11-14.html",
+      "sha256": "ac4aee710f58c13842359c67e0180528cf082599072cb0a4fbe8ffea8a381121",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partA-sec1395i-2.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partA-sec1395i-2.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/42-usc-1395i-2-2024-edition-2026-11-14.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partA-sec1395i-2.htm'",
+          "retrieved": "2026-11-14T00:49:31Z"
+        }
+      ],
+      "superseded": [],
+      "note": "42 U.S.C. 1395i-2, Hospital insurance benefits for uninsured elderly individuals not otherwise eligible, which is section 1818 of the Social Security Act (source credit, line 113: \"title XVIII, &sect;1818\"), in the United States Code, 2024 Edition (line 3), whose comment on line 10 gives currentthrough:20250106. The address answered 200 text/html, 37,155 bytes, with no redirect. Subsection (a), Individuals eligible to enroll, is lines 18 to 25. The latest amendment the source credit gives is Pub. L. 117-108, of 2022-04-06. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for 'section 1818' and '1395i-2' found no amendment to it, a search for strings and not a reading of the law. At about 2026-11-14T00:49:31Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title42/html/USCODE-2025-title42-chap7-subchapXVIII-partA-sec1395i-2.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored under decision record 0015 for increment 2.3a's rows on 42 CFR 435.553(a)(2) and (a)(3) (full review 2026-11-14, rows R1-7, red team R4-2 and R4-5). No HourKeep document cites an address for this file."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/42-usc-1395i-2a-2024-edition-2026-11-14.html",
+      "sha256": "7466a8438929d05b7f903ce35334dd00ac75a794950e3aae07a740e6e41655b6",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partA-sec1395i-2a.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partA-sec1395i-2a.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/42-usc-1395i-2a-2024-edition-2026-11-14.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partA-sec1395i-2a.htm'",
+          "retrieved": "2026-11-14T00:49:31Z"
+        }
+      ],
+      "superseded": [],
+      "note": "42 U.S.C. 1395i-2a, Hospital insurance benefits for disabled individuals who have exhausted other entitlement, which is section 1818A of the Social Security Act (source credit, line 54: \"title XVIII, &sect;1818A\"), in the United States Code, 2024 Edition (line 3), whose comment on line 10 gives currentthrough:20250106. The address answered 200 text/html, 10,288 bytes, with no redirect. Subsection (a), Eligibility, is lines 18 to 26. The latest amendment the source credit gives is Pub. L. 116-260, of 2020-12-27. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for 'section 1818' and '1395i-2' found no amendment to it, a search for strings and not a reading of the law. At about 2026-11-14T00:49:31Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title42/html/USCODE-2025-title42-chap7-subchapXVIII-partA-sec1395i-2a.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored under decision record 0015 for increment 2.3a's rows on 42 CFR 435.553(a)(2) and (a)(3) (full review 2026-11-14, rows R1-7, red team R4-2 and R4-5). No HourKeep document cites an address for this file."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/42-usc-1395o-2024-edition-2026-11-13.html",
+      "sha256": "9660d17646025751db1c60be409c857822096c9b869d335c3d3d0ddbcd54db02",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partB-sec1395o.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partB-sec1395o.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/42-usc-1395o-2024-edition-2026-11-13.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partB-sec1395o.htm'",
+          "retrieved": "2026-11-13T22:42:34Z"
+        }
+      ],
+      "superseded": [],
+      "note": "42 U.S.C. 1395o, Eligible individuals, which is section 1836 of the Social Security Act (source credit, line 46: \"title XVIII, &sect;1836\"), in the United States Code, 2024 Edition (line 3), whose comment on line 10 gives currentthrough:20250106. The address answered 200 text/html, 7,806 bytes, with no redirect. Subsection (a), In general, opens on line 18, and (b), Individuals eligible for immunosuppressive drug coverage, on line 24. The latest amendment the source credit gives is Pub. L. 116-260, of 2020-12-27. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for 'section 1836' and '1395o' found no amendment to it, a search for strings and not a reading of the law. At 2026-11-13T22:42:48Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title42/html/USCODE-2025-title42-chap7-subchapXVIII-partB-sec1395o.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. The bytes match, by SHA-256, the sizing copy fetched from the same address at about 21:48 UTC that day (.agents/sizing-2026-11-13/fetched/2.3/, scratch). No HourKeep document cites an address for this file."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html",
+      "sha256": "f4c255820fa765cd0d0f0b1f7aeb8466ae379e62ce1a0ea8135caa6e2d3b6126",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396a.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396a.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396a.htm'",
+          "retrieved": "2026-11-13T22:42:34Z"
+        }
+      ],
+      "superseded": [],
+      "note": "42 U.S.C. 1396a, State plans for medical assistance, which is section 1902 of the Social Security Act (source credit, line 1019: \"title XIX, &sect;1902\"), in the United States Code, 2024 Edition (line 3), whose comment on line 9 gives currentthrough:20250106. The address answered 200 text/html, 923,562 bytes, with no redirect. Paragraph (a)(10) opens on line 41, (A) on 42 and clause (i) on 43; subclauses (I) to (V) are lines 44 to 48. The latest amendment the source credit gives is Pub. L. 118-42, of 2024-03-09. This edition predates Public Law 119-21 and holds no subsection (xx) (grep -c '(xx)' prints 0), so it cannot stand for that law's text. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for '1902(a)(10)(A)(i)' with subclauses (I) to (V) found no amendment to it, a search for strings and not a reading of the law. At 2026-11-13T22:42:48Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title42/html/USCODE-2025-title42-chap7-subchapXIX-sec1396a.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. The bytes match, by SHA-256, the sizing copy fetched from the same address at about 21:48 UTC that day (.agents/sizing-2026-11-13/fetched/2.3/, scratch). No HourKeep document cites an address for this file."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/42-usc-1396d-2024-edition-2026-11-14.html",
+      "sha256": "1e24811f43de15ec7105be7b8951887871fd1bbc47a174ea98178a7e7150e308",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396d.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396d.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/42-usc-1396d-2024-edition-2026-11-14.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396d.htm'",
+          "retrieved": "2026-11-14T00:49:30Z"
+        }
+      ],
+      "superseded": [],
+      "note": "42 U.S.C. 1396d, Definitions, which is section 1905 of the Social Security Act (source credit, line 462: \"title XIX, &sect;1905\"), in the United States Code, 2024 Edition (line 3), whose comment on line 9 gives currentthrough:20250106. The address answered 200 text/html, 276,699 bytes, with no redirect. Subsection (m), Qualified family member, is lines 135 to 137; (n), Qualified pregnant woman or child, lines 138 to 145; and (q), Qualified severely impaired individual, lines 197 to 209. The latest amendment the source credit gives is Pub. L. 118-42, of 2024-03-09. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for 'section 1905' and '1396d' found amendments to subsection (a) (line 8803) and (ii)(3) (line 8851) and a new subsection (kk) (lines 8779 and 8780), and none to (m), (n) or (q), a search for strings and not a reading of the law. At about 2026-11-14T00:49:31Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title42/html/USCODE-2025-title42-chap7-subchapXIX-sec1396d.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored under decision record 0015 for increment 2.3a's rows on 42 CFR 435.553(a)(2) and (a)(3) (full review 2026-11-14, rows R1-7, red team R4-2 and R4-5). No HourKeep document cites an address for this file."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/42-usc-1396u-1-2024-edition-2026-11-14.html",
+      "sha256": "a6ea4c2213e0f38b851ae78a631c88a01d52fd15fa52c0d7386b0458de24de53",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396u-1.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396u-1.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/42-usc-1396u-1-2024-edition-2026-11-14.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396u-1.htm'",
+          "retrieved": "2026-11-14T00:49:30Z"
+        }
+      ],
+      "superseded": [],
+      "note": "42 U.S.C. 1396u-1, Assuring coverage for certain low-income families, which is section 1931 of the Social Security Act (source credit, line 69: \"title XIX, &sect;1931\"), in the United States Code, 2024 Edition (line 3), whose comment on line 9 gives currentthrough:20250106. The address answered 200 text/html, 13,965 bytes, with no redirect. Subsection (a) is lines 17 and 18, and (b), Application of pre-welfare-reform eligibility criteria, lines 19 to 42, its paragraph (2), State option, lines 28 to 32. The latest amendment the source credit gives is Pub. L. 106-113, of 1999-11-29. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for 'section 1931' and '1396u-1' found no amendment to it, a search for strings and not a reading of the law. At about 2026-11-14T00:49:31Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title42/html/USCODE-2025-title42-chap7-subchapXIX-sec1396u-1.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored under decision record 0015 for increment 2.3a's rows on 42 CFR 435.553(a)(2) and (a)(3) (full review 2026-11-14, rows R1-7, red team R4-2 and R4-5). No HourKeep document cites an address for this file."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/42-usc-426-1-2024-edition-2026-11-14.html",
+      "sha256": "d2496d5b5b8e0486f6a8e0f82c18abf1bc6638b5e5f8503761ca59cf4a53e847",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapII-sec426-1.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapII-sec426-1.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/42-usc-426-1-2024-edition-2026-11-14.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapII-sec426-1.htm'",
+          "retrieved": "2026-11-14T00:49:30Z"
+        }
+      ],
+      "superseded": [],
+      "note": "42 U.S.C. 426-1, End stage renal disease program, which is section 226A of the Social Security Act (source credit, line 41: \"title II, &sect;226A\"), in the United States Code, 2024 Edition (line 3), whose comment on line 9 gives currentthrough:20250106. The address answered 200 text/html, 13,603 bytes, with no redirect. Subsection (a), Entitlement to benefits, is lines 17 to 25. The latest amendment the source credit gives is Pub. L. 116-260, of 2020-12-27. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for 'section 226A' and '426-1' found no amendment to it, a search for strings and not a reading of the law. At about 2026-11-14T00:49:31Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title42/html/USCODE-2025-title42-chap7-subchapII-sec426-1.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored under decision record 0015 for increment 2.3a's rows on 42 CFR 435.553(a)(2) and (a)(3) (full review 2026-11-14, rows R1-7, red team R4-2 and R4-5). No HourKeep document cites an address for this file."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/42-usc-426-2024-edition-2026-11-13.html",
+      "sha256": "2e3a6dc694934a65451bd2e83d6462550334eb2d8d018d95cdd694fa189e0747",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapII-sec426.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapII-sec426.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/42-usc-426-2024-edition-2026-11-13.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapII-sec426.htm'",
+          "retrieved": "2026-11-13T22:42:34Z"
+        }
+      ],
+      "superseded": [],
+      "note": "42 U.S.C. 426, Entitlement to hospital insurance benefits, which is section 226 of the Social Security Act (source credit, line 68: \"title II, &sect;226\"), in the United States Code, 2024 Edition (line 3), whose comment on line 9 gives currentthrough:20250106. The address answered 200 text/html, 56,323 bytes, with no redirect. Subsection (a), Individuals over 65 years, opens on line 17, and (b), Individuals under 65 years, on line 25. The latest amendment the source credit gives is Pub. L. 114-74, of 2015-11-02. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for 'section 226' and 'U.S.C. 426' found no amendment to it, a search for strings and not a reading of the law. At 2026-11-13T22:42:48Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title42/html/USCODE-2025-title42-chap7-subchapII-sec426.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. The bytes match, by SHA-256, the sizing copy fetched from the same address at about 21:48 UTC that day (.agents/sizing-2026-11-13/fetched/2.3/, scratch). No HourKeep document cites an address for this file."
     },
     {
       "path": "docs/domain/sources/govinfo/massachusetts-v-oz-1-26-cv-12962-147.pdf",

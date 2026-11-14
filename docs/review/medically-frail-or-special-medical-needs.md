@@ -158,7 +158,7 @@ On 2026-10-29, in Massachusetts v. Oz, a federal court vacated and set aside the
 ### blind-as-defined-in-section-1614
 
 - The rule: Section 1614(a)(2) of the Social Security Act, whose definition 42 CFR 435.554(c)(5)(i)(A) incorporates for an individual who is blind, considers an individual blind if they have central visual acuity of 20/200 or less in the better eye with the use of a correcting lens. An eye with a limitation in the fields of vision such that the widest diameter of the visual field subtends an angle no greater than 20 degrees is considered as having a central visual acuity of 20/200 or less. An individual is also considered blind if they are blind as defined under a State plan approved under title X or XVI of the Act (subchapter X or XVI in the Code) as in effect for October 1972 and received aid under that plan, on the basis of blindness, for December 1973, so long as they are continuously blind as so defined.
-- From: [SSA 1614(a)(2)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); 42 U.S.C. 1382c(a)(2)
+- From: [SSA 1614(a)(2)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); [42 U.S.C. 1382c(a)(2)](https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVI-partA-sec1382c.htm)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-10-29 by an AI agent reading the stored text.
@@ -168,7 +168,7 @@ On 2026-10-29, in Massachusetts v. Oz, a federal court vacated and set aside the
 ### disabled-as-defined-in-section-1614
 
 - The rule: Section 1614(a)(3)(A) and (B) of the Social Security Act, whose definition 42 CFR 435.554(c)(5)(i)(A) incorporates for an individual who is disabled, consider an individual disabled if they are unable to engage in any substantial gainful activity by reason of any medically determinable physical or mental impairment which can be expected to result in death or which has lasted or can be expected to last for a continuous period of not less than twelve months. They are determined to be under a disability only if their physical or mental impairment or impairments are of such severity that they are not only unable to do their previous work but cannot, considering their age, education, and work experience, engage in any other kind of substantial gainful work which exists in the national economy, regardless of whether such work exists in the immediate area in which they live, whether a specific job vacancy exists for them, or whether they would be hired if they applied for work. Work which exists in the national economy means work which exists in significant numbers either in the region where the individual lives or in several regions of the country.
-- From: [SSA 1614(a)(3)(A)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); [SSA 1614(a)(3)(B)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); 42 U.S.C. 1382c(a)(3)(A)-(B)
+- From: [SSA 1614(a)(3)(A)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); [SSA 1614(a)(3)(B)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); [42 U.S.C. 1382c(a)(3)(A)-(B)](https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVI-partA-sec1382c.htm)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-10-29 by an AI agent reading the stored text.
@@ -178,7 +178,7 @@ On 2026-10-29, in Massachusetts v. Oz, a federal court vacated and set aside the
 ### disabling-impairment-medically-demonstrable
 
 - The rule: For section 1614(a)(3) of the Social Security Act, a physical or mental impairment is an impairment that results from anatomical, physiological, or psychological abnormalities which are demonstrable by medically acceptable clinical and laboratory diagnostic techniques.
-- From: [SSA 1614(a)(3)(D)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); 42 U.S.C. 1382c(a)(3)(D)
+- From: [SSA 1614(a)(3)(D)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); [42 U.S.C. 1382c(a)(3)(D)](https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVI-partA-sec1382c.htm)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-10-29 by an AI agent reading the stored text.
@@ -188,7 +188,7 @@ On 2026-10-29, in Massachusetts v. Oz, a federal court vacated and set aside the
 ### substantial-gainful-activity-criteria
 
 - The rule: The Commissioner of Social Security prescribes by regulation the criteria for when services performed or earnings derived from services demonstrate an individual's ability to engage in substantial gainful activity, and an individual whose services or earnings meet those criteria is found not to be disabled, notwithstanding section 1614(a)(3)(B) of the Social Security Act. Where an individual's disability is severe enough to result in a functional limitation requiring assistance for them to work, their earnings exclude the cost to them of attendant care services, medical devices, equipment, prostheses, and similar items and services necessary for that purpose, as the Commissioner's regulations determine, whether or not the assistance is also needed for their normal daily functions, and subject to reasonable limits the Commissioner may prescribe. Routine drugs and routine medical services are not excluded unless necessary for the control of the disabling condition. Determinations on substantial gainful activity are made without regard to the legality of the activity.
-- From: [SSA 1614(a)(3)(E)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); 42 U.S.C. 1382c(a)(3)(E)
+- From: [SSA 1614(a)(3)(E)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); [42 U.S.C. 1382c(a)(3)(E)](https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVI-partA-sec1382c.htm)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-10-29 by an AI agent reading the stored text.
@@ -198,7 +198,7 @@ On 2026-10-29, in Massachusetts v. Oz, a federal court vacated and set aside the
 ### disabled-under-former-state-plan
 
 - The rule: Notwithstanding section 1614(a)(3)(A) through (E) of the Social Security Act, an individual is also considered disabled for title XVI if they are permanently and totally disabled as defined under a State plan approved under title XIV or XVI of the Act (subchapter XIV or XVI in the Code) as in effect for October 1972 and received aid under that plan, on the basis of disability, for December 1973 and for at least one month before July 1973, so long as they are continuously disabled as so defined.
-- From: [SSA 1614(a)(3)(F)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); 42 U.S.C. 1382c(a)(3)(F)
+- From: [SSA 1614(a)(3)(F)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); [42 U.S.C. 1382c(a)(3)(F)](https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVI-partA-sec1382c.htm)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-10-29 by an AI agent reading the stored text.
@@ -208,7 +208,7 @@ On 2026-10-29, in Massachusetts v. Oz, a federal court vacated and set aside the
 ### combined-effect-of-impairments-considered
 
 - The rule: In determining whether an individual's physical or mental impairment or impairments are of a sufficient medical severity to be the basis of eligibility under section 1614 of the Social Security Act, the Commissioner of Social Security considers the combined effect of all of the individual's impairments, without regard to whether any such impairment, if considered separately, would be of such severity. If the Commissioner finds a medically severe combination of impairments, the combined impact of the impairments is considered throughout the disability determination process.
-- From: [SSA 1614(a)(3)(G)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); 42 U.S.C. 1382c(a)(3)(G)
+- From: [SSA 1614(a)(3)(G)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); [42 U.S.C. 1382c(a)(3)(G)](https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVI-partA-sec1382c.htm)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-10-29 by an AI agent reading the stored text.
@@ -218,7 +218,7 @@ On 2026-10-29, in Massachusetts v. Oz, a federal court vacated and set aside the
 ### title-ii-disability-rules-apply-to-section-1614
 
 - The rule: In determinations of disability under title XVI of the Social Security Act, the provisions of 42 U.S.C. 421(h), 421(k) and 423(d)(5) apply in the same manner as they apply to determinations of disability under title II. If an individual is eligible for title XVI benefits by reason of disability for the month before the month in which they attain the age of 18 years, the Commissioner of Social Security redetermines that eligibility by applying the criteria used in determining initial eligibility for individuals who are age 18 or older, either during the 1-year period beginning on their 18th birthday or, in lieu of a continuing disability review, whenever the Commissioner determines that their case is subject to that redetermination; paragraph (4) does not apply to it.
-- From: [SSA 1614(a)(3)(H)(i)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); [SSA 1614(a)(3)(H)(iii)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); 42 U.S.C. 1382c(a)(3)(H)
+- From: [SSA 1614(a)(3)(H)(i)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); [SSA 1614(a)(3)(H)(iii)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); [42 U.S.C. 1382c(a)(3)(H)](https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVI-partA-sec1382c.htm)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-10-29 by an AI agent reading the stored text.
@@ -228,7 +228,7 @@ On 2026-10-29, in Massachusetts v. Oz, a federal court vacated and set aside the
 ### drug-addiction-or-alcoholism-material-not-disabled
 
 - The rule: Notwithstanding section 1614(a)(3)(A) of the Social Security Act, an individual is not considered disabled for title XVI if alcoholism or drug addiction would, but for this rule, be a contributing factor material to the Commissioner of Social Security's determination that the individual is disabled.
-- From: [SSA 1614(a)(3)(J)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); 42 U.S.C. 1382c(a)(3)(J)
+- From: [SSA 1614(a)(3)(J)](https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm); [42 U.S.C. 1382c(a)(3)(J)](https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVI-partA-sec1382c.htm)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-10-29 by an AI agent reading the stored text.

@@ -50,16 +50,21 @@ boolean. The rule has **three legally distinct statuses** with different effects
 | Tier | CFR | Term | Legal effect | Key consequence |
 |---|---|---|---|---|
 | 1 | § 435.554 | **Specified excluded individual** | **Not an applicable individual at all.** Community engagement is not a condition of eligibility | State is **prohibited** from assessing compliance (§ 435.556(c)). Takes precedence over everything |
-| 2 | § 435.553 | **Mandatory exception** | Still an applicable individual, but **deemed to have demonstrated** community engagement for a month | Applies per-month, for **part or all** of a month |
+| 2 | § 435.553 | **Mandatory exception** | Still an applicable individual, but **deemed to have demonstrated** community engagement for a month | Applies per-month: under (a), for **part or all** of a month; under (b), for a month if the individual was an inmate of a public institution at any point in the 3-month period ending on its first day (Corrected 2026-11-13: said "Applies per-month, for **part or all** of a month"; read in docs/domain/cms-2454-ifc/2026-11094.xml:3624 and :3629.) |
 | 3 | § 435.555 | **Optional short-term hardship exception** | Deemed to have demonstrated, **at State option only** | Must not be applied to specified excluded individuals (§ 435.555(f)) |
 
 Ordering rule (§ 435.557(c)(2)): the agency **must** determine specified excluded status whenever it
 has sufficient information, **regardless of whether the individual also demonstrates community
 engagement** or meets an exception. Exclusion always wins.
 
-Interaction (§ 435.553(a)(4)): being a specified excluded individual **is itself** a mandatory
-exception. So when someone loses exclusion status, they are deemed compliant for every month in the
-review period during which they were excluded. This is the rule's main transition protection.
+Interaction (§ 435.553(a)(4)): having been a specified excluded individual for part or all of a month
+**is itself** a mandatory exception for that month, for an applicable individual; the State must not deem compliant
+a person who is a specified excluded individual in the month of application, when it processes the renewal or, if
+elected by the State, at the time of a more frequent verification of compliance.
+(Corrected 2026-11-13: said "being a specified excluded individual **is itself** a mandatory exception."; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:3628, :1329, :737 and :739.) So when someone loses exclusion status, they are
+deemed compliant for every month in the review period during which they were excluded. This is the rule's main
+transition protection.
 
 ---
 
@@ -287,24 +292,16 @@ workers employed exclusively during holiday seasons.
 
 ## 3. Mandatory exceptions — § 435.553
 
-A State **must deem** an applicable individual to have demonstrated community engagement for a month if:
-
-**(a) for part or all of that month**, the individual was:
-1. under the age of 19;
-2. entitled to or enrolled for Medicare Part A, or enrolled for Part B;
-3. described in **any mandatory coverage group in subclauses (I) through (VII) of § 1902(a)(10)(A)(i)**;
-4. a **specified excluded individual** as defined at § 435.554.
-
-**(b)** at any point during the **3-month period ending on the first day of that month**, the
-individual was an **inmate of a public institution**.
-
-Note the asymmetry: (b) is a **look-back** window, unlike (a) which is same-month.
-
-CMS worked example for (b): released March 15; applies June 1; State has 1-month review period →
-review month is May → check whether the individual was an inmate at any point in February, March, or
-April → yes (March) → deemed compliant.
-
-"A month" and "such month" mean **any month in the State's review period**.
+Now rows mandatory-exception-deemed-to-have-met-the-requirement-for-the-month,
+under-19-for-part-of-the-month-is-a-mandatory-exception, medicare-part-a-or-b-is-a-mandatory-exception,
+mandatory-coverage-group-is-a-mandatory-exception, specified-excluded-individual-is-a-mandatory-exception,
+inmate-in-the-3-months-before-the-month-is-a-mandatory-exception, mandatory-group-receiving-cash-assistance,
+mandatory-group-receiving-ssi-or-qualified-severely-impaired, mandatory-group-qualified-pregnant-women-or-children,
+mandatory-group-described-in-subsection-l1a-or-b, mandatory-group-qualified-family-members,
+inmate-of-a-public-institution-defined, public-institution-defined,
+mandatory-exception-covers-a-reviewed-month-after-an-exclusion-ends, deemed-only-for-the-months-an-exception-is-met,
+post-release-exception-counts-from-when-incarceration-ended, specified-excluded-individuals-are-not-deemed-compliant
+in docs/domain/community-engagement-extract.md (2026-11-13).
 
 ---
 
@@ -600,9 +597,9 @@ docs/domain/community-engagement-extract.md (2026-10-29).
 
 ### 7.8 Mandatory exception verification — § 435.557(g)
 
-If the individual indicated on an application, renewal, other State form, or change report that they
-qualify for a mandatory exception and there is **no reliable information available**, the State **may
-elect** the option under § 1902(xx)(3)(A) **not to seek further information**.
+Now rows mandatory-exception-verified-as-paragraph-b2-says, state-may-elect-not-to-seek-more-on-a-mandatory-exception,
+inconsistent-information-on-a-mandatory-exception-needs-documentation-from-2028 in
+docs/domain/community-engagement-extract.md (2026-11-13).
 
 ### 7.9 Federal data services — § 435.557(e)
 

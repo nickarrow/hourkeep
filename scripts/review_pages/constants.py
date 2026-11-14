@@ -87,6 +87,12 @@ SSA_URL = {
 SSA_PART = re.compile(r"SSA (" + "|".join(re.escape(section) for section in SSA_URL) + r")\b[^\s;,]*")
 PUBLIC_LAW_PART = re.compile(r"Pub\. L\. 119-21")
 PUBLIC_LAW_URL = "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+# A section of the United States Code links to the address the manifest records for its stored copy in govinfo/,
+# whatever paragraph it names. A U.S.C. part's groups are its title, 42 so far, and its section, such as 1396a,
+# 1396a-1 or 1320a-7b, and the copy is found by both: USC_SOURCE takes them, escaped. A section not stored, or another
+# title, stays text, and a number before the title, as in 142 U.S.C., is not read as 42.
+USC_PART = re.compile(r"\b(42) U\.S\.C\. (\d+[a-z]*(?:-\d+[a-z]*)?)[^\s;,]*")
+USC_SOURCE = r"^docs/domain/sources/govinfo/{}-usc-{}-\d{{4}}-edition-[^/]*\.html$"
 # A docket entry, "docket entry <n>", in a citation that names the number of a case whose entries are stored, links to
 # the address its RECAP copy in courts/, the copy the rows cite, was fetched from: that copy's manifest served_url,
 # since the address the manifest cites for each RECAP copy is the case's docket page. Each case's RECAP copies, keyed
@@ -123,6 +129,26 @@ ORIENTATION = {
         "memorandum, the court's written reasons, differ. Whether a person is medically frail is the agency's "
         "determination."
     ),
+    "mandatory-exceptions-and-short-term-hardship": (
+        "This page holds the mandatory exceptions. A mandatory exception covers a month at a time: the State "
+        "must treat a person as having met the requirement for that month, as "
+        "mandatory-exception-deemed-to-have-met-the-requirement-for-the-month sets out. A person who meets one is "
+        "still an applicable individual, which is not the same as being excluded. The exceptions reach a month in "
+        "which a person was, for part or all of it, under 19, entitled to or enrolled for Medicare part A or enrolled "
+        "for part B, described in a mandatory coverage group, or a specified excluded individual, and a month in "
+        "which, at any point in the 3 months ending on its first day, they were an inmate of a public institution. "
+        "The page also holds the definitions the exceptions bring in, among them "
+        "inmate-of-a-public-institution-defined and public-institution-defined, and what CMS letter SHO 16-007 says "
+        "about who is an inmate. The optional hardship exceptions for a short time, in 42 CFR 435.555, are not on "
+        "this page yet. Increment 2.3b adds them. Whether enrolling in part B only for coverage of immunosuppressive "
+        "drugs counts for the Medicare exception is an open question. Which places are not public institutions is "
+        "another open question, since the rule, its preamble and the letter name different places. Whether the "
+        "letter's readings, written for "
+        "the Medicaid payment exclusion, decide who is an inmate where they go beyond the rule is a third open "
+        "question. What defines the publicly operated community residence that the rule leaves out of public "
+        "institution is a fourth open question. Whether a person met an exception, and for which months, is the "
+        "agency's determination."
+    ),
 }
 # The open questions an orientation names, keyed by topic file, each by its title, in the order the words "open
 # question" stand in the orientation; each of those links to its question's heading on the open questions page. An
@@ -133,6 +159,16 @@ ORIENTATION_QUESTIONS = {
         "sue, in CMS's practice?",
         "Which describes the six months in Massachusetts v. Oz: the order's bar on penalties for errors or delays in "
         "implementing the rule, or the memorandum's stay of enforcement for decisions on medical frailty?",
+    ),
+    "mandatory-exceptions-and-short-term-hardship": (
+        "Is a person enrolled in part B solely for coverage of immunosuppressive drugs enrolled for benefits under "
+        "part B for the Medicare exception?",
+        "Which places are not public institutions for the inmate exclusion and the post-release exception: those 42 "
+        "CFR 435.1010 lists, or those the preamble names?",
+        "Do the readings of CMCS SHO letter #16-007, written for the Medicaid payment exclusion, decide who is an "
+        "inmate for the inmate exclusion and the post-release exception where they go beyond 42 CFR 435.1010?",
+        "What defines the publicly operated community residence that 42 CFR 435.1010 leaves out of public "
+        "institution, which cites a section eCFR holds no version of?",
     ),
 }
 
@@ -203,5 +239,13 @@ START_HERE = {
         "missing-claims-cannot-defeat-frailty-exclusion",
         "frailty-documentation-or-sworn-statement-before-2028",
         "one-sworn-statement-per-period-of-enrollment-from-2028",
+    ),
+    "mandatory-exceptions-and-short-term-hardship": (
+        "mandatory-exception-deemed-to-have-met-the-requirement-for-the-month",
+        "under-19-for-part-of-the-month-is-a-mandatory-exception",
+        "medicare-part-a-or-b-is-a-mandatory-exception",
+        "inmate-in-the-3-months-before-the-month-is-a-mandatory-exception",
+        "inmate-of-a-public-institution-defined",
+        "public-institution-defined",
     ),
 }

@@ -361,7 +361,17 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   not answer. Getting it wrong could go either way: a person in a state that did not sue, in one of the five groups,
   told the words still apply, may meet a requirement that does not apply to them, and one told they do not apply,
   where CMS still applies them, may not meet one that does. Colorado was a plaintiff, so the question does not
-  reach a Colorado person.
+  reach a Colorado person. CMS's letter SMD 26-006, dated 2026-11-13, says in footnote 1 "The term “states” in this
+  letter refers to the 50 states and the District of Columbia." Its footnote 3 is marked on the sentence "States
+  choosing to use the hold harmless period will be expected to work towards full compliance with the statute and
+  applicable regulations." and says "The obligation to work towards full compliance with the statute and applicable
+  regulations does not include an obligation to implement the portion of the regulations recently vacated by a court.
+  See Massachusetts v. Oz, No. 26-12692-RGS, 2026 WL 3257397, at *5–6 (D. Mass. Oct. 29, 2026)." So the letter's
+  states are the 50 states and the District of Columbia, and footnote 3 qualifies the expectation that a state using
+  the hold harmless period works toward full compliance. The letter does not say whether a state that does not use
+  the period must implement the vacated words, and it does not quote the words it means; it cites the opinion
+  "at *5–6". It gives the case's number as 26-12692, where the docket is 1:26-cv-12962. (Added 2026-11-13; read in
+  docs/domain/sources/cms/smd-26-006.txt:38, :66 to :68 and :86 to :88.)
 
 ### Which describes the six months in Massachusetts v. Oz: the order's bar on penalties for errors or delays in implementing the rule, or the memorandum's stay of enforcement for decisions on medical frailty?
 
@@ -406,3 +416,136 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   either way: a person told the list must match nothing in particular may not ask to be considered when a list
   leaves out a condition that fits a group, and one told the list settles the five groups may rely on a listed
   condition that fits none.
+
+### Which places are not public institutions for the inmate exclusion and the post-release exception: those 42 CFR 435.1010 lists, or those the preamble names?
+
+- Why it is open: the sources conflict. 42 CFR 435.1010 leaves out of public institution a medical institution, an
+  intermediate care facility, a publicly operated community residence that serves no more than 16 residents, and a
+  child-care institution only with respect to children for whom foster care maintenance payments are made under
+  title IV-E and children receiving AFDC foster care under title IV-A, while the preamble says public institutions do
+  not include educational or vocational training institutions, child care
+  institutions, or medical institutions, institutions for mental diseases among them. CMCS SHO letter #16-007,
+  which the preamble cites for its reading of inmate, gives a third list: a child care institution, a publicly
+  operated community residence that serves no more than 16 residents, and a public educational or vocational
+  training institution for a person there to secure education or training.
+- Who can answer: CMS
+- Raised: 2026-11-13, by rows public-institution-defined, inmate-means-held-involuntarily-in-custody and
+  medical-institution-defined; 2026-11-14, by row inmate-held-involuntarily-whatever-the-custody-label
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:44 "(d) A child-care institution as defined in this section with respect to"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:45 "(1) Children for whom foster care maintenance payments are made under title IV-E of the Act; and"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:9 "He is in a public educational or vocational training institution for purposes of securing education or vocational training; or"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1270 "Public institutions do not include educational or vocational training institutions; child care institutions; or medical institutions, including institutions for mental diseases (IMDs)"
+- Source: docs/domain/sources/cms/sho-16-007.txt:72 "a child care institution, publicly operated community residence that serves no more than 16"
+- Source: docs/domain/sources/cms/sho-16-007.txt:73 "residents, or a public educational or vocational training institution for purposes of securing"
+- Note: The preamble says it adopts the existing definition at § 435.1010 for the exclusion of § 435.554(c)(9)
+  (docs/domain/cms-2454-ifc/2026-11094.xml:1276, 91 FR 33378), and § 435.553(b) reaches the definition through the
+  preamble's footnote 43 (:724). The two differ for a person living in a public child-care institution who is not a
+  child for whom foster care payments are made, and for a person living in a public educational or vocational
+  training institution for some purpose other than education or training; the preamble also names no intermediate
+  care facility or community residence, and § 435.1010 does not say whether an institution for mental diseases is a
+  medical institution. Where the two differ most in practice is a public institution for mental diseases that is
+  not a medical institution, since § 435.1010 defines an institution for mental diseases as "a hospital, nursing
+  facility, or other institution of more than 16 beds" (docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:15):
+  the preamble leaves it out of public institution and § 435.1010 does not (an inference). Getting it wrong could go
+  either way: a person told a place was not a public institution may
+  gather proof for months the State must deem met under § 435.553(b), and a person told it was may count on an
+  exclusion or an exception that does not reach them and not meet the requirement. How many people live in such
+  places is not known from any stored source. The letter, written in 2016 on the exclusion of Medicaid payment for
+  services to inmates, reads child care institutions and community residences as a separate category, not public
+  institutions (docs/domain/sources/cms/sho-16-007.txt:66 to :69), so it leaves out every child care institution,
+  as the preamble does, and an educational or vocational training institution only for a person there to secure
+  education or training, as § 435.1010 does; it names neither a medical institution nor an intermediate care
+  facility in that list, and says a correctional institution is never a medical institution (:81 to :82).
+
+### What defines the publicly operated community residence that 42 CFR 435.1010 leaves out of public institution, which cites a section eCFR holds no version of?
+
+- Why it is open: the sources are silent. 42 CFR 435.1010 says the publicly operated community residence that
+  serves no more than 16 residents is defined in 20 CFR 416.231(b)(6)(i), and repeats a summary of it only for the
+  information of readers, while eCFR's versioner lists no version of 20 CFR 416.231, and no stored source says
+  which text now holds the definition.
+- Who can answer: CMS
+- Raised: 2026-11-13, by rows publicly-operated-community-residence-defined,
+  publicly-operated-community-residence-excludes-listed-facilities and public-institution-defined
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:47 "is defined in 20 CFR 416.231(b)(6)(i). A summary of that definition is repeated here for the information of readers."
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:49 "(1) It is publicly operated as defined in 20 CFR 416.231(b)(2)."
+- Source: docs/domain/sources/ecfr/2026-11-12/20-cfr-416.231-versions.json:1 "416.231"
+- Source: docs/domain/sources/ecfr/2026-11-12/20-cfr-416.211.xml:10 "Exception for publicly operated community residences which serve no more than 16 residents"
+- Source: docs/domain/sources/ecfr/2026-11-12/20-cfr-416.201.xml:11 "does not include a publicly operated community residence which serves 16 or fewer residents."
+- Note: The versioner's answer for 20 CFR 416.231 has an empty content_versions and a result_count of 0, and its
+  versions for part 416 begin 2016-12-19; govinfo's annual editions of 20 CFR for 1997, 1998, 1999, 2000, 2003,
+  2008, 2012 and 2016 served no section 416.231 (probes recorded in the manifest entry, not stored). So no stored
+  source shows 20 CFR 416.231 holding the definition at any date, or says when it did. The SSI rules define the
+  residence at 20 CFR 416.211(c),
+  whose source note begins with 47 FR 3103, January 22, 1982 (20-cfr-416.211.xml:28), and § 435.1010's own source
+  note lists amendments from 47 FR 28655, July 1, 1982 (42-cfr-435.1010.xml:57). Reading the cross-reference as
+  meaning 20 CFR 416.211(c) is an inference, and no stored source says which governs; the two texts differ, as in
+  416.211(c)(5)(iii), "A jail or other facility" (:23), against the summary's correctional or holding facilities
+  (42-cfr-435.1010.xml:55). Getting it wrong could go either way: a person told a small public residence was a
+  public institution may count on months after it under § 435.553(b) and not meet the requirement, and a person
+  told a public facility was such a residence may gather proof for months the State must deem met. This is a broken
+  cross-reference of the kind the corpus found in § 435.554(c)(3) and (c)(5)(ii).
+
+### Is a person enrolled in part B solely for coverage of immunosuppressive drugs enrolled for benefits under part B for the Medicare exception?
+
+- Why it is open: the sources are silent. 42 CFR 435.553(a)(2) makes being enrolled for benefits under part B of
+  title XVIII a mandatory exception for a month, and 42 U.S.C. 1395o(b)(1) lets a person whose entitlement to part A
+  ends after a kidney transplant enroll or be deemed enrolled in part B solely for coverage of immunosuppressive
+  drugs, while no stored source says whether that enrollment is enrollment for benefits under part B for
+  § 435.553(a)(2).
+- Who can answer: CMS
+- Raised: 2026-11-14, by row medicare-part-a-or-b-is-a-mandatory-exception
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3626 "(2) Entitled to or enrolled for Medicare benefits under part A or enrolled for benefits under part B of title XVIII of the Act;"
+- Source: docs/domain/sources/govinfo/42-usc-1395o-2024-edition-2026-11-13.html:26 "is eligible to enroll or to be deemed to have enrolled in the medical insurance program established by this part solely for purposes of coverage of immunosuppressive drugs"
+- Source: docs/domain/sources/govinfo/42-usc-1395o-2024-edition-2026-11-13.html:29 "shall not be eligible for enrollment in the program for purposes of coverage described in such paragraph with respect to any period in which the individual"
+- Source: docs/domain/sources/govinfo/42-usc-1395o-2024-edition-2026-11-13.html:32 "(iii) is enrolled under a State plan (or waiver of such plan) under subchapter XIX and is eligible to receive benefits for immunosuppressive drugs described in this subsection under such plan (or such waiver);"
+- Source: docs/domain/sources/govinfo/42-usc-426-1-2024-edition-2026-11-14.html:33 "except for eligibility for enrollment under part B solely for purposes of coverage of immunosuppressive drugs"
+- Note: Section 1836(b)(2)(A)(iii) of the Act makes a person ineligible for this enrollment for any period in which
+  they are enrolled under a Medicaid State plan, or a waiver of it, and eligible to receive benefits for the drugs
+  under it, so the question arises mostly in months reviewed at application, before the person is enrolled in
+  Medicaid (an inference). Getting it wrong could go either way: a person enrolled in part B only for these drugs,
+  told that is not enrollment for benefits under part B, may gather proof for a month the State must deem met, and
+  a person told it is may count on an exception that does not reach them and not meet the requirement. How many
+  people are enrolled this way is not known from any stored source.
+
+### Do the readings of CMCS SHO letter #16-007, written for the Medicaid payment exclusion, decide who is an inmate for the inmate exclusion and the post-release exception where they go beyond 42 CFR 435.1010?
+
+- Why it is open: the sources are silent. The preamble cites the letter, in its footnote 80, only for the reading
+  that an inmate is in custody and held involuntarily through operation of law enforcement, and adopts the
+  definition of 42 CFR 435.1010 for § 435.554(c)(9); § 435.553(b) reaches that definition through the preamble's
+  footnote 43. No stored source says whether the letter's other readings, given for federal financial
+  participation under the payment exclusion for inmates, decide who is an inmate for either paragraph.
+- Who can answer: CMS
+- Raised: 2026-11-14, by rows inmate-means-held-involuntarily-in-custody,
+  inmate-held-involuntarily-whatever-the-custody-label, correctional-institutions-include-contracted-and-penal-settings,
+  parole-probation-or-pretrial-release-is-not-being-an-inmate,
+  halfway-house-residents-need-freedom-of-movement-and-association,
+  residential-reentry-center-residents-receive-no-benefits, home-confinement-is-not-a-public-institution,
+  voluntary-temporary-stay-in-a-public-institution-is-not-being-an-inmate,
+  involuntary-residential-treatment-facility-is-a-correctional-institution and
+  medical-institution-serving-mainly-inmates-is-a-correctional-institution
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1267 "We consider an individual to be an inmate of a public institution if the individual is in custody and held involuntarily through operation of law enforcement"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1281 "CMCS SHO letter #16-007"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1276 "for the community engagement exclusion at the new"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:8 "means a person who is living in a public institution. An individual is not considered an inmate if"
+- Source: docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:40 "means an institution that is the responsibility of a governmental unit or over which a governmental unit exercises administrative control."
+- Source: docs/domain/sources/cms/sho-16-007.txt:58 "The inmate coverage exclusion applies to Medicaid"
+- Source: docs/domain/sources/cms/sho-16-007.txt:75 "under contract with, the United States, a state, a territory, a political subdivision of a state or"
+- Source: docs/domain/sources/cms/sho-16-007.txt:103 "governmental entity or a private entity) unless the individual does not have freedom of"
+- Source: docs/domain/sources/cms/sho-16-007.txt:125 "suspended while serving a duly adjudicated term of incarceration in a federal facility or RRC."
+- Source: docs/domain/sources/cms/sho-16-007.txt:154 "of the residence is critical; an individual would be considered an inmate during temporary"
+- Source: docs/domain/sources/cms/sho-16-007.txt:425 "exclusively to serve inmates are considered correctional institutions and FFP would not be"
+- Note: Where the letter goes beyond § 435.1010, it counts a facility operated under contract with a
+  government, including by a private entity, as a correctional institution (sho-16-007.txt:74 to :75, :166), where
+  § 435.1010's public institution is the responsibility of a governmental unit or under its administrative control
+  (42-cfr-435.1010.xml:40). It tests a corrections-related halfway house by the residents' freedom of movement and
+  association (sho-16-007.txt:101 to :111). It treats a stay in a federal Residential Reentry Center as part of a
+  term of incarceration (:125, :130 to :131). It makes a stay in a public institution temporary and pending other
+  arrangements only when voluntary (:154 to :157), where § 435.1010's exception names no such condition
+  (42-cfr-435.1010.xml:10). And it makes a medical institution operated primarily or exclusively for inmates a
+  correctional institution (sho-16-007.txt:424 to :425), where § 435.1010 leaves a medical institution out of public
+  institution (42-cfr-435.1010.xml:41). Its readings on parole, probation, pretrial release and home confinement
+  (sho-16-007.txt:93 to :94, :141 to :145) agree with § 435.1010's test of living in a public institution (an
+  inference). Getting it wrong could go either way: a person told a place the letter counts did not count may
+  gather proof for months the State must deem met under § 435.553(b), and a person told it counted may count on an
+  exclusion or an exception that does not reach them and not meet the requirement. How many people have lived in
+  such places is not known from any stored source.

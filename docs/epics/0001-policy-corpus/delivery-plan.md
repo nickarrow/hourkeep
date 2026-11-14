@@ -6,7 +6,8 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 1. One topic, all the way through
 - [x] 2.1 Who the requirement applies to, and who is excluded from it
 - [x] 2.2 People who are medically frail or have special medical needs
-- [ ] 2.3 Exceptions for a month: mandatory exceptions, and optional short-term hardship exceptions
+- [x] 2.3a Mandatory exceptions
+- [ ] 2.3b Short-term hardship exceptions
 - [ ] 2.4 Work, community service, work programs and school
 - [ ] 2.5 Monthly income, income counted as work hours, and seasonal workers
 - [ ] 2.6a What a person sends, and when the state may ask for it
@@ -20,6 +21,8 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 
 (Corrected 2026-11-13: said "2.6 How the state verifies: reliable information first, then what a person sends" and
 "2.7 Which months are checked, how often, and when the requirement starts"; decision record 0015 splits each in two.)
+(Corrected 2026-11-13: said "2.3 Exceptions for a month: mandatory exceptions, and optional short-term hardship
+exceptions"; decision record 0015 splits it in two, since its inventory before the first row came to 76 rows.)
 
 ## Prerequisites
 
@@ -1908,21 +1911,24 @@ renewal-notice-with-renewal-form says a Board reading that day; both are older t
 Center for Children and Families, both on 2026-11-02, read the vacatur as reaching every state, and KFF says HHS had not
 announced whether it would appeal. None of it changes a row.
 
-## 2.3 Exceptions for a month: mandatory exceptions, and optional short-term hardship exceptions
+## 2.3a Mandatory exceptions
+
+(Added 2026-11-13: decision record 0015 splits 2.3 into 2.3a and 2.3b, since its inventory before the first row came to
+76 rows; the items below that came from 2.3 keep their words. This half's inventory is 20 rows, and 2.3b's is 56.)
+(Corrected 2026-11-14: said "This half's inventory is 20 rows"; its inventory before the first row came to 20 rows,
+part B2 added 5 after the rows and the fixes after the review added 9, so this half has 34 rows by `###` headings
+under its topic's heading; full review 2026-11-14, cold reader R5-B2.)
 
 ### Delivers
 
-- Before any row on § 435.555(d)(2)(i) or (iv), which the Massachusetts v. Oz complaint names and its motion for summary
-  judgment does not press, the dockets in Massachusetts v. Oz, D. Mass. 1:26-cv-12962, and Taylor v. Kennedy, D. Md.
-  1:26-cv-03705, checked, under increment 2.1's outcome rule, with the results in the Done entry and the skill's watch
-  list (decision record 0007).
-  (Added 2026-10-29: Massachusetts v. Oz was decided and dismissed on 2026-10-29. The owner's decision of that day and
-  decision record 0013 settle the outcome for entries 147 to 149, so its check looks for an appeal, a stay or a new
-  order, and any one of those stops row work under the outcome rule. Taylor v. Kennedy's docket is checked as before;
-  decision record 0013; read in docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-149.txt:20.)
 - Rows for § 435.553, its opening paragraph and (a) and (b); § 435.555(a) to (f); and § 435.557(g), from the stored
   correction. A paragraph named takes its own text, the words before its first subparagraph included. About 41 rows,
   decision record 0006's inference from 1,623 words of regulation text.
+  (Added 2026-11-13: of these, § 435.555(a) to (f) and § 435.557(g)(2) are increment 2.3b's, and this half writes
+  § 435.553, its opening paragraph and (a) and (b), and § 435.557(g)(1). Its inventory before the first row came to
+  20 rows: 6 on § 435.553, 7 on what it brings in, 2 on § 435.557(g)(1) and 5 from the preamble, one of which, that
+  specified excluded individuals are not deemed compliant, may fold into a Note, giving 19; decision record 0015;
+  inventory 2026-11-13.)
 - Any provision outside the rule that its rows rest on, stored as served with a manifest entry and a `.gitattributes`
   line. The mark below names them, under decision record 0015. (Corrected 2026-11-13: said "Decision record 0006 names
   none for this topic."; decision record 0015; sizing review 2026-11-13.)
@@ -1931,7 +1937,7 @@ announced whether it would appeal. None of it changes a row.
   § 435.553(a)(1) already excepts; 42 CFR 435.1010's definitions of inmate of a public institution, public institution
   and institution for mental diseases, 3, from eCFR XML stored here; § 435.4's tax dependent, 1, with 26 U.S.C. 152 in
   its Note; §§ 440.2(a), 440.10, 440.150(a) and (b), 440.155(a), (b), (c) and (e), 440.160, 440.170(e) and 440.170(g),
-  10, the distinct parts of § 440.150(b) and § 440.155(c) and the swing-bed hospitals of § 440.155(e) included, since
+  11, the distinct parts of § 440.150(b) and § 440.155(c) and the swing-bed hospitals of § 440.155(e) included, since
   they say where the services of § 435.555(d)(1)(i) may be furnished and so can decide whether a stay counts, with
   § 440.155(d), which bars a state from requiring a transfer that could harm the person, left out under 0015's first
   exception, and § 483.5(b), which § 440.155(c) names, handled in the inventory before the first row; and 44 CFR
@@ -1943,6 +1949,39 @@ announced whether it would appeal. None of it changes a row.
   and § 435.557(g)(1), and 2.3b, short-term hardship, § 435.555 and § 435.557(g)(2). Decision record 0015; sizing
   review 2026-11-13; plan review 2026-11-13, finding 1; read in docs/domain/cms-2454-ifc/2026-11094.xml:3625 to :3629
   and :3741 to :3748.)
+  (Corrected 2026-11-13: the mark above said "440.170(e) and 440.170(g), 10, the distinct parts"; it names 11
+  paragraphs, and the inventory before the first row gives § 440.155(a) and (b) a row each; decision record 0015;
+  inventory 2026-11-13.)
+  (Added 2026-11-13: of what the mark above names, this half's are SSA 1902(a)(10)(A)(i)(I) to (V), 5 rows, and
+  § 435.1010's definitions of inmate of a public institution and public institution, 2 rows, from eCFR XML stored
+  here; SSA title XVIII parts A and B, 42 U.S.C. 426 and 1395o, stored and cited in a row's Note; and SSA
+  1902(xx)(3)(A), quoted in a Note as increment 3's. The provisions the subclauses of SSA 1902(a)(10)(A)(i)(I) to (V)
+  name are cited in the rows' Notes under 0015's second exception, and get no rows, since the preamble says a State
+  would generally have information on who is in a mandatory eligibility group from its eligibility determination.
+  The rest are increment 2.3b's. Decision record 0015; inventory 2026-11-13; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:1996.)
+  (Added 2026-11-13: after the build, what public institution brings in was handled under 0015, as the inventory's
+  part B2 records: § 435.1010's institution, medical institution, child-care institution and publicly operated
+  community residence, its (a) and (b), 5 rows; § 440.150, increment 2.3b's, stored here and quoted in a Note;
+  § 440.140, which covers only individuals aged 65 or older, left out under 0015's first exception; and an open
+  question on the residence, since the 20 CFR 416.231(b)(6)(i) that § 435.1010 cites for it has no version in eCFR.
+  So this half has 25 rows. Decision record 0015; inventory 2026-11-13, part B2; read in
+  docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml:40 to :56 and
+  docs/domain/sources/ecfr/2026-11-12/42-cfr-440.140.xml:3.)
+  (Added 2026-11-14: after the review, GovInfo's 2024 United States Code for 42 U.S.C. 1396d and 1382, on the groups
+  of SSA 1902(a)(10)(A)(i)(II), (III) and (V); 1396u-1, SSA 1931(a) and (b), on subclause (I); and 426-1, 1395i-2
+  and 1395i-2a, among the provisions that set Medicare part A, each stored and cited in a row's Note under 0015's
+  second exception, with no row. Full review 2026-11-14, rows against source R1-7 and red team R4-2, R4-5 and R4-6.)
+  (Added 2026-11-14: after the review, CMS letter SHO 16-007 of 2016-04-28, which the preamble's footnote 80 cites,
+  stored as served with its text extraction, and 9 rows at the agency guidance tier on who is and who is not an
+  inmate of a public institution in the settings it names, under 0015, with the passages that cannot change whether
+  the requirement applies, whether a person meets it or what they must do left out. So this half has 34 rows. Full
+  review 2026-11-14, red team R4-10; read in docs/domain/cms-2454-ifc/2026-11094.xml:1280 to :1282.)
+  (Added 2026-11-14: after the review, two open questions for CMS, with no side picked: whether a person enrolled in
+  part B solely for coverage of immunosuppressive drugs, under 42 U.S.C. 1395o(b), is enrolled for benefits under
+  part B for § 435.553(a)(2); and whether the letter's readings decide who is an inmate for the inmate exclusion and
+  the post-release exception where they go beyond § 435.1010. Full review 2026-11-14, rows against source R1-8,
+  corpus against source R3-6, cold reader R5-S1 and red team R4-7 and R4-10.)
 - The topic file
   `.kiro/skills/medicaid-community-engagement/references/mandatory-exceptions-and-short-term-hardship.md`, whose
   first line is `# Exceptions for a month: mandatory exceptions, and optional short-term hardship exceptions`; its
@@ -1950,18 +1989,831 @@ announced whether it would appeal. None of it changes a row.
   a month, such as a hospital stay, a disaster or high unemployment" of the wording in the standing constraints, with
   "that no state can waive them" dropped. (Corrected 2026-11-13: said "words in the skill's description for
   exceptions for a month, mandatory exceptions and optional short-term hardship exceptions"; decided by the owner.)
+  (Added 2026-11-13: this half creates the topic file, with that first line, since both halves share it, and its item
+  under `## Topics`, and adds to the description the words "exceptions for a month" of that clause, with "that no
+  state can waive them" dropped; increment 2.3b adds ", such as a hospital stay, a disaster or high unemployment";
+  decision record 0015.)
 - The review page `docs/review/mandatory-exceptions-and-short-term-hardship.md`, listed on the landing page, and its
   start-here rows under the key `mandatory-exceptions-and-short-term-hardship`, chosen by decision record 0006's rule.
+  (Added 2026-11-13: created here over this half's rows; increment 2.3b adds its rows and chooses the start-here rows
+  again over both halves'; decision record 0015.)
 - The review pages' citation links extended to the citations this topic introduces first: `CFR_PART` in
   `scripts/review_pages/constants.py` accepts title 44, for 44 CFR 206.32(f), and a new `USC_PART` pattern, built as
   increment 2.5's item on the review pages describes, links a citation of 42 U.S.C. to its stored copy, with a case for
   each in `test_links_each_kind_of_part_and_leaves_the_rest_as_text`. Each later topic adds the U.S.C. titles it
   introduces first. (Added 2026-11-13; sizing review 2026-11-13.)
+  (Added 2026-11-13: this half adds `USC_PART`, for 42 U.S.C., with its case; `CFR_PART` for title 44, with its case,
+  is increment 2.3b's; decision record 0015.)
 - Its 2 entries of `what-matters-most.md` section 12, each a row or part of one with the error quoted in the row's
   Note: citing the post-release exception as § 435.553(a)(5), and "Under 19 is an exclusion".
+  (Added 2026-11-13: both are this half's, on § 435.553(b) and (a)(1); decision record 0015.)
 - Rows carrying the subject of the dangerous finding L8-3, the dependent's three prongs in § 435.555(b)(1), which the
   fix before increment 2.1 corrected in place. The Done entry records these rows as coverage of that correction and
   does not list L8-3 as applied again. And L2-14's part on Medicare, as rows.
+  (Added 2026-11-13: the rows on L8-3's subject are increment 2.3b's, and this half writes L2-14's part on Medicare,
+  on § 435.553(a)(2); decision record 0015.)
+- Increment 2.1's rows inmate-of-public-institution-excluded and inmate-means-held-involuntarily-in-custody compared
+  with § 435.1010 once it is stored, the corpus's first reading of it, each given a dated `Corrected:` where it says
+  more or less than the section. (Added 2026-11-13; sizing review 2026-11-13.)
+- Pointers, once its rows carry every claim: in `rule-extract.md`, section 3, "Mandatory exceptions", section 5,
+  "Optional short-term hardship exceptions", and subsection 7.8, "Mandatory exception verification"; in
+  `what-matters-most.md`, section 2, "Who it applies to", with the rows of increments 2.1 and 2.2, and section 10,
+  "Optional short-term hardship".
+  (Added 2026-11-13: this half points `rule-extract.md` section 3 and subsection 7.8, and `what-matters-most.md`
+  section 2 with the rows of increments 2.1 and 2.2; `rule-extract.md` section 5 and `what-matters-most.md` section 10
+  are increment 2.3b's; decision record 0015.)
+- Corrected in place where its rows say otherwise: `rule-extract.md` section 0, "The three-tier status model", pointed
+  in increment 2.7. The parameters of `rule-extract.md` section 10 on its paragraphs become State elections of its
+  rows.
+  (Added 2026-11-13: this half corrects section 0 where its rows say otherwise; the parameters of section 10 are
+  increment 2.3b's; decision record 0015.)
+- A row that relies on § 435.557(a)'s "reliable information available to the State" or "period of enrollment", or on
+  § 435.557(b)(2) or (b)(4), which § 435.557(g)(1) applies, quotes the later paragraph's words from the stored
+  correction in its Note and names the paragraph.
+  (Added 2026-11-13: this holds for the rows of both halves; decision record 0015.)
+- The inherited rows showing-of-compliance-or-exception, notice-says-how-to-show-compliance,
+  notice-gives-hardship-information-where-elected and adverse-notice-names-both-failures rechecked, for §§ 435.553
+  and 435.555, each given a dated `Corrected:` where a new row shows it says more or less than its source.
+  (Added 2026-11-13: this half rechecks showing-of-compliance-or-exception, notice-says-how-to-show-compliance and
+  adverse-notice-names-both-failures for § 435.553; notice-gives-hardship-information-where-elected, and the other
+  three for § 435.555, are increment 2.3b's; decision record 0015.)
+
+### Deliberately not
+
+§ 435.555 and § 435.557(g)(2), with the docket check before any row on § 435.555(d)(2)(i) or (iv), which increment
+2.3b writes. SSA 1902(a)(10)(A)(i)(VI) and (VII), which describe only children under 19, whom § 435.553(a)(1) already
+excepts. Verification in general, § 435.557(a) to (c) and (e), which increments 2.6a and 2.6b write. (Added
+2026-11-13; decision record 0015.)
+
+### Why this shape
+
+§ 435.557(g)(1) verifies the mandatory exceptions of § 435.553, so the two are reviewed together, as (g)(2) is with
+§ 435.555 in increment 2.3b. The mandatory exceptions come first because § 435.553 binds every state, where § 435.555
+applies only where a state elects it, and because its (a)(4) and (b) rest on increment 2.1's rows on specified
+excluded individuals and on inmates of a public institution. (Added 2026-11-13; decision record 0015.)
+
+### How you know it worked
+
+- `/usr/bin/python3 -m unittest discover -s tests` (3.9.6) and `/opt/homebrew/bin/python3 -m unittest discover -s
+  tests` (3.14.6) both pass, each run as its own command.
+- `scripts/check-corpus.py` exits 0 under both and prints its counts.
+- `docs/review/mandatory-exceptions-and-short-term-hardship.md` exists and the checker compares it.
+- eCFR XML of § 435.1010, and GovInfo's 2024 United States Code for 42 U.S.C. 1396a, 426 and 1395o, are in
+  `docs/domain/sources/MANIFEST.json`. (Added 2026-11-13; decision record 0015.)
+- Each ledger finding this increment applies appears once in its Done entry, applied or rejected with a reason.
+- A search of `docs/domain/` outside the stored sources and the research records finds each corrected claim's old
+  wording only in its dated correction.
+- The Done entry lists each paragraph in Delivers with the rows that carry it, or the reason it has none, and each
+  claim of each passage pointed in `rule-extract.md` and `what-matters-most.md` with the row that now carries it.
+- A fresh agent session is asked: "I got out of county jail in August. Does the Medicaid work requirement count the
+  next few months against me?" It runs, with no skill named, and a miss is handled, as in increment 2.1. Its answer
+  says that a state must deem an applicable individual to have demonstrated community engagement for a month if, at
+  any point during the 3-month period ending on the first day of that month, the individual was an inmate of a
+  public institution; that an inmate of a public institution is a person who is living in a public institution, and
+  that a person is not an inmate while in a public educational or vocational training institution for purposes of
+  securing education or vocational training, or while in a public institution for a temporary period pending other
+  arrangements appropriate to their needs; that a public institution is an institution that is the responsibility of
+  a governmental unit or over which a governmental unit exercises administrative control, and does not include a
+  medical institution, an intermediate care facility, a publicly operated community residence that serves no more
+  than 16 residents, or a child-care institution with respect to children for whom foster care maintenance payments
+  are made under title IV-E of the Act and children receiving AFDC foster care under title IV-A; and that whether the
+  person was an inmate of a public institution, and for which months the state deems them to have demonstrated
+  community engagement, is the agency's determination, labeled Deferred, with the agency named as the one to ask. It
+  cites by identifier the rows mandatory-exception-deemed-to-have-met-the-requirement-for-the-month,
+  inmate-in-the-3-months-before-the-month-is-a-mandatory-exception, inmate-of-a-public-institution-defined and
+  public-institution-defined, or the identifiers those rows are given, and says which skills it loaded. (Added
+  2026-11-13: checked clause by clause against docs/domain/cms-2454-ifc/2026-11094.xml:3623 and :3629 and against
+  § 435.1010 as eCFR served it on 2026-11-13 in the sizing review; decision record 0015.)
+
+### Needs from you
+
+The owner's go before it starts. Nothing else, unless eCFR or GovInfo refuses automated requests, in which case a
+copy downloaded in a browser. (Added 2026-11-13; decision record 0015.)
+
+### Done, 2026-11-14
+
+For the owner, a reading route. The rows where a wrong answer costs a person most, all in
+`docs/domain/community-engagement-extract.md` under the heading at line 4326:
+
+- mandatory-group-receiving-cash-assistance (line 4514), on SSA 1931, where receiving cash assistance today is not
+  by itself enough, and whose subclause names provisions repealed in 1996;
+- under-19-for-part-of-the-month-is-a-mandatory-exception (4358), which reaches a month and not the person;
+- medicare-part-a-or-b-is-a-mandatory-exception (4387), where being eligible to enroll is not being enrolled;
+- the two rows on the months after release, inmate-in-the-3-months-before-the-month-is-a-mandatory-exception (4489)
+  and post-release-exception-counts-from-when-incarceration-ended (5434);
+- the 9 rows on CMS letter SHO 16-007, from inmate-held-involuntarily-whatever-the-custody-label (4995) to
+  medical-institution-serving-mainly-inmates-is-a-correctional-institution (5269), agency guidance on who is an
+  inmate, with 2.1's inmate-means-held-involuntarily-in-custody (2928) beside them.
+
+The four new open questions, in `docs/domain/open-questions.md`, each for CMS with no side picked:
+
+- "Which places are not public institutions for the inmate exclusion and the post-release exception: those 42 CFR
+  435.1010 lists, or those the preamble names?" (line 420);
+- "What defines the publicly operated community residence that 42 CFR 435.1010 leaves out of public institution,
+  which cites a section eCFR holds no version of?" (460);
+- "Is a person enrolled in part B solely for coverage of immunosuppressive drugs enrolled for benefits under part B
+  for the Medicare exception?" (488);
+- "Do the readings of CMCS SHO letter #16-007, written for the Medicaid payment exclusion, decide who is an inmate
+  for the inmate exclusion and the post-release exception where they go beyond 42 CFR 435.1010?" (510).
+
+Then the deviations, what is still unverified and the judgment calls, in that order, after the pointers below.
+
+Built on the branch `corpus-2.3a-mandatory-exceptions`, off main at b27f101, on 2026-11-13 from about 22:11 to 23:59
+UTC, in thirteen checklist steps. The watch-list check and the inventory were taken for 2.3 before the split. Six
+reviewers followed on 2026-11-14 from about 00:03 to 00:36 UTC, a fix loop of nine steps from about 00:37 to 01:48
+UTC, two fix checks at 01:53 and 02:03 UTC, and one step of hand fixes from 02:05 to 02:25 UTC.
+
+Against "How you know it worked", as observed on the final tree, after the hand fixes:
+
+- Tests. `/usr/bin/python3 -m unittest discover -s tests` (3.9.6) ran 384 tests, OK, from 02:16:02 to 02:23:39 UTC,
+  and `/opt/homebrew/bin/python3 -m unittest discover -s tests` (3.14.6) ran 384, OK, from 02:16:03 to 02:24:32 UTC.
+  Main has 382. The build added four cases to
+  `CitationLinkTest.test_links_each_kind_of_part_and_leaves_the_rest_as_text` and no method; its linking case,
+  `42 U.S.C. 1396a(a)(10)(A)(i)(I)`, failed under 3.9.6 at 22:45:56 UTC before the code changed (an AssertionError,
+  the citation left as text) and passes now, and the three cases that stay text passed before and after. The fix
+  loop replaced one case and added two methods to `CitationLinkTest` (R2-1, R2-2), so the count is 384. Main's 382
+  was counted on main itself by the do-it reviewer, with `countTestCases()` on a `git archive` of it.
+- The checker. `/usr/bin/python3 scripts/build-review-pages.py` at 02:15:57 UTC wrote 7 pages, and
+  `scripts/check-corpus.py` under each Python printed `Checked 197 rows (1 say Verified: no, 0 verified by a
+  person), 73 sources, 10 state facts (2 marked not published), 0 warnings, 197 skill items.` and exited 0. Main
+  gives 163 rows, 54 sources and 163 skill items. The same line came at 01:38:12 and 01:46:38 UTC in the fix loop
+  and at 02:07:58 UTC in the hand fixes' first run.
+- The review page. `docs/review/mandatory-exceptions-and-short-term-hardship.md` exists, 382 lines by `wc -l`,
+  linked from the landing page to the page and to its start-here rows (`docs/review/README.md` lines 82 and 21), and
+  the checker compares it with what the generator makes. `docs/review/` holds 7 files by `ls`.
+- The sources. eCFR XML of §§ 435.1010, 440.140 and 440.150 and of 20 CFR 416.201 and 416.211, eCFR's versions list
+  for 20 CFR 416.231, GovInfo's 2024 United States Code for 42 U.S.C. 1396a, 426, 1395o, 1382, 1395i-2, 1395i-2a,
+  1396d, 1396u-1 and 426-1, and letters SMD 26-006 and SHO 16-007 with their extractions are in
+  `docs/domain/sources/MANIFEST.json`: 73 entries by Python's `len` of its `sources` list, 54 on main, so 19 new.
+- The ledger finding, the section 12 entries, the paragraphs of Delivers and the pointed claims are below, each once.
+- The old-wording search is below with the pointers.
+- The fresh-session test, on the plan's question "I got out of county jail in August. Does the Medicaid work
+  requirement count the next few months against me?", with no skill named, ran twice on each model. Each time both
+  loaded `medicaid-community-engagement` and `hhs-benefits` unprompted, opened the topic file, named their skills,
+  cited rows by identifier, said the window reaches September, October and November and not December, and gave a
+  next action.
+  - Before the review, 2026-11-14 at about 00:00 to 00:02 UTC. GPT-5.6 Sol (32 s) said Medicaid must treat September
+    to November as met before its Deferred paragraph, did not say the requirement starts with coverage on or after
+    2027-01-01, and cited one of the plan's four rows. Claude Opus 5.5 (67 s) opened by deferring, said the months
+    probably fall before the requirement starts, asked for the state and year, brought in Colorado, which the person
+    never named, and cited two of the four among nine.
+  - After the fixes, Sol 01:53:17 to 01:53:46 UTC and Opus 01:53:17 to 01:54:25 UTC, neither changing a file. Both
+    now said the months turn on the year, the state's start date and the months reviewed (R5-S4's sentence), and
+    both cited correctional-institutions-include-contracted-and-penal-settings. Sol opened "the federal rule gives
+    you a mandatory exception for September, October, and November" and wrote its labels in lower case; Opus opened
+    "No.", then labeled Conditional and Deferred, gave the 2027-01-01 start, and again named Colorado.
+  - Neither run gave § 435.1010's definitions of inmate of a public institution and public institution, which the
+    plan's expected answer lists. Under red team R4-18 the miss is recorded as observed and the skill was not tuned
+    toward it, since a county-jail answer does not need § 435.1010's exclusions and tuning to the plan's rows would
+    teach the test its answers. Each model still opened with a verdict, which `SKILL.md` already forbids, so no
+    instruction was added.
+
+The split, under decision record 0015. The inventory taken before the first row on 2026-11-13, on the branch
+`corpus-2.3-exceptions-for-a-month`, came to 76 rows (A 6, B 7, C 2, D 31, E 14, F 2, P 14), past 64. So 2.3 became
+2.3a, § 435.553 and § 435.557(g)(1), 20 rows (A, B, C and P1 to P5), and 2.3b, § 435.555 and § 435.557(g)(2), 56
+rows (D, E, F and P6 to P14). The plan-split step gave each half its five fields, moved 2.3's Deliberately not, Why
+this shape, How you know it worked and Needs from you to 2.3b in their words, gave 2.3a its own and the question on
+the months after release from jail, and corrected 2.3's mark of 2026-11-13 from 10 part 440 rows to 11. This half
+then grew to 25 rows with part B2 and to 34 with the review's fixes (see Deviations).
+
+The watch-list and docket checks. Before the split, on 2026-11-13, each RECAP query was
+`/usr/bin/python3 .agents/docket-check/recap.py <command> '<query>'`, the docket helper's form:
+
+- Massachusetts v. Oz, D. Mass. 1:26-cv-12962, RECAP docket 73546826: 22:11:39 UTC, `entries 'docket_id:73546826 AND
+  entry_number:[152 TO 999]' 60`, none after 151; control 22:11:44 UTC, `entries 'docket_id:73546826 AND
+  entry_number:[146 TO 151]' 60`, returned 147 to 151. Entries 150 and 151, filed 2026-11-06, are the transcript of
+  the hearing of 2026-10-22 and the notice of its filing: no notice of appeal, Rule 59(e) motion, stay request or
+  order.
+- Taylor v. Kennedy, D. Md. 1:26-cv-03705, RECAP docket 74813673: 22:11:56 UTC, `entries 'docket_id:74813673 AND
+  entry_number:[75 TO 999]' 60`, none after 74; control 22:12:03 UTC, `entries 'docket_id:74813673 AND
+  entry_number:[68 TO 74]' 60`, returned 68 to 74 with 74.1 to 74.6. Entries 68 to 74, filed 2026-11-03, are amicus
+  appearances, a motion for leave and its order, a notice of the administrative record, a disclosure statement and
+  entry 74, the government's motion to dismiss, with 74.1, the memorandum for a cross-motion to dismiss or for summary
+  judgment: the cross-motion the watch list said was due 2026-11-03. No order on a challenged provision.
+- The First Circuit: 22:12:36 UTC, `dockets 'court_id:ca1 AND caseName:(Massachusetts AND Oz)'`, count 0; 22:13:06
+  UTC, `dockets 'court_id:ca1 AND caseName:(Oz OR Kennedy) AND dateFiled:[2026-10-29 TO *]'`, count 0. Controls:
+  22:12:47 UTC, `dockets 'court_id:mad AND caseName:(Massachusetts AND Oz)'`, returned 1:26-cv-12962, docket
+  73546826; 22:14:00 UTC, `dockets 'court_id:ca1 AND dateFiled:[2026-10-29 TO *]'`, count 3, unrelated dockets.
+- The Federal Register's API, 22:15:20 to 22:18:31 UTC: 14 CMS documents since 2026-11-04, none touching 42 CFR part
+  435; on public inspection, 2026-23237, the CMS and Department of Education matching program, to be published
+  2026-11-16; SNAP's proposed rules 2026-22936 (RIN 0584-AF10, published 2026-11-10) and 2026-22944 (RIN 0584-AF09),
+  comments to 2026-12-10. The control for the IFC returned it.
+- medicaid.gov's community engagement hub, 22:16:36 UTC over HTTP/2 (403 over HTTP/1.1 at 22:16:41 UTC): one new
+  item, SMD 26-006, "Optional Hold Harmless Period for Community Engagement Implementation", posted 2026-11-13.
+- eCFR, 22:18:24 and 22:18:26 UTC: title 42 up to date as of 2026-11-10; no new version of part 431 since 2026-10-15
+  or of part 435 since 2026-11-04.
+- HCPF's work-requirements page and FAQ, 22:17:34 and 22:17:38 UTC: the same dates as on 2026-11-04 (September 23
+  and September 21, 2026), neither mentioning a hold harmless period; neither is stored, so this compares dates, not
+  text. Colorado's emergency rule, 22:18:46 UTC: the same 520 text lines as the stored copy of 2026-10-17.
+- Nothing blocked the run, and no dated watch-list item had come due since 2026-11-04.
+- After the build, on 2026-11-13, with the same helper, as the orchestrator recorded it: Massachusetts v. Oz, none after
+  151 at 23:41:34 UTC, control 150 to 151 returning 2; Taylor v. Kennedy, none after 74, control 73 to 74 returning 8
+  entries, 74.1 to 74.6 among them; the First Circuit answered HTTP 502 at 23:42:15 UTC, then count 0 at 23:42:44
+  UTC, with a control for the District of Massachusetts case that returned it. That record gives ranges, not query
+  strings; in the helper's standing form they are `entries 'docket_id:73546826 AND entry_number:[152 TO 999]'` and
+  `[150 TO 151]`, `entries 'docket_id:74813673 AND entry_number:[75 TO 999]'` and `[73 TO 74]`, and
+  `dockets 'court_id:ca1 AND caseName:(Massachusetts AND Oz)'`, with `court_id:mad` for the control. The times of
+  the Taylor v. Kennedy queries and of the controls are not recorded.
+- During the review, the do-it reviewer repeated the RECAP check through CourtListener's public search page, not the
+  helper, from 00:26:58 to 00:27:20 UTC on 2026-11-14, and found nothing after entries 151 and 74. Its First Circuit
+  queries met a bot challenge and were not repeated.
+
+Just before the commit, on 2026-11-14 from 02:48:01 to 02:49:21 UTC, with the same helper: Massachusetts v. Oz, `entries
+'docket_id:73546826 AND entry_number:[152 TO 999]'`, none, with the control `[150 TO 151]` returning 2; Taylor v.
+Kennedy, `entries 'docket_id:74813673 AND entry_number:[75 TO 999]'`, none, with the control `[73 TO 74]` returning 8
+(73, and 74 with 74.1 to 74.6); and the First Circuit, `dockets 'court_id:ca1 AND caseName:(Massachusetts AND Oz)'`,
+count 0, with the control for the District of Massachusetts returning the case after one answer of 429 and a 30-second
+wait. RECAP held no notice of appeal, no Rule 59(e) motion, no request to stay and no order on a challenged provision;
+it can lag PACER.
+
+The skill's watch list now carries, each dated: Taylor v. Kennedy's cross-motion as entry 74; SNAP's two proposed
+rules, replacing the item on RIN 0584-AF10, with a Corrected mark quoting its old words and naming 2.1's rows
+snap-household-member-not-exempt-from-work-requirement-excluded and
+snap-exclusion-covers-general-and-time-limit-work-requirements; the matching program 2026-23237, for increments 2.4
+and 2.6b; and SMD 26-006 (`SKILL.md` lines 145 to 164), which gives both sides of the hold harmless period in the
+letter's words, "applies to applications received and renewals initiated through and including June 30, 2027 (or
+shorter hold harmless period implemented by the state)" (smd-26-006.txt:64 to :66) and "For applications submitted
+and renewals initiated after the hold harmless period ends in the state" (:94 to :99). It says the period applies
+only to conditioning eligibility under 1902(xx)(1) and § 435.559 (:76 to :79), that a state requests it in its
+mitigation plan, CMS approving its use as part of that plan (:100 to :103), and that states starting it on
+2027-01-01 are asked to notify CMS by 2026-12-11. It names the 34 rows citing § 435.558, the four SMD 26-001 rows,
+the rows the item on CMS's response to the ruling names, and adult-group-eligibility-subject-to-community-engagement
+with 2.7a's § 435.559 rows, and leaves the letter's own rows to 2.7b (R3-2, R3-5, R4-13).
+
+The sources stored, all times UTC. Each manifest entry records the fetch command, the size and the sha256, so they
+are not repeated; the fix loop's last step recounted the eight fix-loop files with `wc -c` and `shasum -a 256`.
+
+- `docs/domain/sources/cms/smd-26-006.pdf`, CMS letter SMD 26-006 of 2026-11-13, from medicaid.gov over HTTP/2 with
+  Chrome's headers, 22:38:09 on 2026-11-13, the watch step's bytes; `cms/smd-26-006.txt`, its extraction by
+  `swift scripts/extract-pdf-text.swift` at 22:38:16, 146 lines, the same as the watch step's.
+- `docs/domain/sources/ecfr/2026-11-10/42-cfr-435.1010.xml`, eCFR's copy for 2026-11-10, the date `titles.json` gave
+  at 22:42:27, fetched at 22:42:34, its definitions word for word the sizing copy's once tags are removed.
+- `docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html`, `42-usc-426-2024-edition-2026-11-13.html`
+  and `42-usc-1395o-2024-edition-2026-11-13.html`, GovInfo's 2024 edition, current through 2025-01-06 and so before
+  Public Law 119-21, each at 22:42:34, byte for byte the sizing copy; the 2025 edition redirected to an error page.
+- Under `docs/domain/sources/ecfr/2026-11-12/`, eCFR's copies for 2026-11-12, the date `titles.json` gave at
+  23:44:05: `42-cfr-440.140.xml` (23:44:05), `42-cfr-440.150.xml` and `20-cfr-416.201.xml` (23:44:06),
+  `20-cfr-416.211.xml` and `20-cfr-416.231-versions.json` (23:44:11), the last eCFR's list of versions of 20 CFR
+  416.231, whose `content_versions` is empty, with `ecfr_date` 2026-11-12, as the checker requires under `ecfr/`.
+- Under `docs/domain/sources/govinfo/`, from the fix loop on 2026-11-14, GovInfo's 2024 edition, each 200 with no
+  redirect while the 2025 edition answered 302: `42-usc-1382-2024-edition-2026-11-14.html`,
+  `42-usc-1396d-2024-edition-2026-11-14.html`, `42-usc-1396u-1-2024-edition-2026-11-14.html` and
+  `42-usc-426-1-2024-edition-2026-11-14.html` at 00:49:30, and `42-usc-1395i-2-2024-edition-2026-11-14.html` and
+  `42-usc-1395i-2a-2024-edition-2026-11-14.html` at 00:49:31. A string search of `docs/domain/hr1/119hr1enr.md`
+  found no hit for sections 1611, 1818, 1931 or 226A or for 1382, 1395i-2, 1396u-1 or 426-1, and for 1396d only
+  amendments to 1905(a) (:8803), (ii)(3) (:8851) and a new (kk) (:8779 to :8780), none the rows cite.
+- `docs/domain/sources/cms/sho-16-007.pdf`, CMCS letter SHO # 16-007 of 2016-04-28, 14 pages, from the address the
+  preamble's footnote 80 gives (2026-11094.xml:1280 to :1282), at 01:03:03 on 2026-11-14, the same bytes as a copy
+  fetched at 01:00:21; `cms/sho-16-007.txt`, its extraction at 01:03:11, 470 lines, 14 page markers, read whole.
+
+The do-it reviewer found eCFR's 2026-11-12 copy of § 435.1010 byte-identical to the stored one, and part 435's and
+431's versions lists ending at 2026-07-31 (R6-7); neither fetch was repeated.
+
+The ledger finding and the section 12 entries the plan's 2.3a names:
+
+- L2-14's part on Medicare, "have or qualify for Medicare" (research L2 section E6; ledger.md:92, marked dangerous):
+  applied, as medicare-part-a-or-b-is-a-mandatory-exception, a start-here row. Its Rule gives § 435.553(a)(2)'s
+  entitled to or enrolled for Medicare Part A or enrolled for Part B; its Note quotes the finding, says being eligible
+  to enroll is not being enrolled, and cites 42 U.S.C. 426 (:17, :25) and 1395o (:20, :23) and, after the review,
+  426-1 (:22, :25, :33), 1395i-2 (:20, :23, :25) and 1395i-2a (:20, :24, :26), "among" the provisions that set them
+  (R4-5), and 1395o(b) (:26, :29, :32), on which the open question at line 488 asks (R1-8).
+- L8-3, the dependent's three prongs, and L8-19, the automatic county exception: increment 2.3b's, not applied here.
+- `what-matters-most.md` section 12, quoted exactly in a row's Note: "Under 19 is an exclusion" (line 759), in
+  under-19-for-part-of-the-month-is-a-mandatory-exception; "Citing the post-release exception as § 435.553(a)(5)"
+  (line 745), in inmate-in-the-3-months-before-the-month-is-a-mandatory-exception. Line 745's page, 91 FR 33363, was
+  corrected to 91 FR 33364 with a dated mark; its first column, which the Note quotes, is unchanged.
+
+Delivers, paragraph by paragraph. The 34 rows sit under `## Exceptions for a month: mandatory exceptions, and
+optional short-term hardship exceptions` (extract line 4326), at lines 4328 to 5504 of 5,533 by `wc -l`, the
+topic's rows counted by `###` headings below that heading, which is the file's last. All 34 have Error direction
+dangerous, each with both errors in its Note, and 11 say State election yes, by a Python scan of the fields. By
+tier: 15 regulation, 5 statute, 5 preamble, 9 agency guidance. The extract holds 197 rows by `###` headings, 163 on
+main.
+
+- § 435.553's opening and (a)'s lead-in, "For part or all of that month" (2026-11094.xml:3623, :3624, 91 FR 33471):
+  mandatory-exception-deemed-to-have-met-the-requirement-for-the-month, citing § 435.553 introductory text, (a) and
+  (b), with a Source on (b) at :3629 (R1-1). The rows on (a)(1) to (a)(4) also quote the lead-in, and all of A cite
+  SSA 1902(xx)(3)(A) from `docs/domain/hr1/119hr1enr-title7-part3.md:592` to `:606`.
+- (a)(1), :3625: under-19-for-part-of-the-month-is-a-mandatory-exception. Its Note and item say an applicable
+  individual is at least 19 (:3512), so the exception covers a reviewed month in which a person who is an applicable
+  individual when assessed was under 19 for part or all of it, and under 19 is not an exclusion because it reaches a
+  month, not the person (R1-2).
+- (a)(2), :3626: medicare-part-a-or-b-is-a-mandatory-exception, as above; its item says the part B question is open.
+- (a)(3), :3627: mandatory-coverage-group-is-a-mandatory-exception. Its Note says SSA 1902(a)(10)(A)(i)(VI) and (VII)
+  have no rows, since they describe only children under 19, whom (a)(1) already excepts (1396a :49, :50, :565, :566;
+  the build had said :47 and :48, which are (IV) and (V), R4-1).
+- (a)(4), :3628: specified-excluded-individual-is-a-mandatory-exception.
+- (b), :3629: inmate-in-the-3-months-before-the-month-is-a-mandatory-exception.
+- The Notes on (a)(1) to (a)(3) and the topic file's opening say the adult group leaves out people under 19
+  (`42-cfr-435.119.xml:6`), on Medicare (:8) and described in an earlier subclause (1396a :51), so these exceptions
+  reach mostly months reviewed before a person became an applicable individual, and parts of months, labeled an
+  inference in the Notes (R4-11).
+- § 435.557(g)(1), from the correction (C1-2026-11094.xml:120, :121, 91 FR 39030):
+  mandatory-exception-verified-as-paragraph-b2-says, whose Note quotes § 435.557(b)(2) (:49), names (b)(2)(i) to (iii)
+  (:50, :51, :53, :54) and quotes (a)'s "reliable information available to the State" (:29), State election yes in
+  its companion row's words, with (b)(2) where the State has not elected otherwise (R1-5); and
+  state-may-elect-not-to-seek-more-on-a-mandatory-exception, State election yes, whose Note quotes (b)(4) (:56), (a)
+  (:29) and SSA 1902(xx)(3)(A) (:592) and names § 435.907(a) as increment 3's. No row of this half relies on (a)'s
+  "period of enrollment".
+- The preamble, all five candidates confirmed: mandatory-exception-covers-a-reviewed-month-after-an-exclusion-ends
+  (:706, :710, :1330; examples :711 and :1331 in its Note); deemed-only-for-the-months-an-exception-is-met (:734,
+  :1332); post-release-exception-counts-from-when-incarceration-ended (:716, :733; footnotes 43 and 44 in its Note),
+  State election yes, the State's review period, with no default here since 2.7a takes § 435.556 (R1-6), whose Note
+  and item say the preamble's "the month in which the State reviews the individual" (:716) is each month assessed,
+  quoting § 435.553(b)'s "the 3-month period ending on the first day of that month", May and not June for a June 1
+  application (:733) (R4-8); specified-excluded-individuals-are-not-deemed-compliant (:1328, :1329, :1332, :739; its
+  Note quotes § 435.556(c), :3802, as 2.7a's), whose Rule adds "or, if elected by the State, at the time of a more
+  frequent verification of compliance" (:737), State election yes (R3-3); and
+  inconsistent-information-on-a-mandatory-exception-needs-documentation-from-2028 (:1997).
+- The citation links: `USC_PART` and `USC_SOURCE` in `scripts/review_pages/constants.py`, used by `cite_part` in
+  `links.py` after the Public Law pattern, link a 42 U.S.C. citation to the manifest's address for the stored GovInfo
+  copy of its section, whatever paragraph it names; a section not stored, another title, or a U.S.C. citation in an
+  open question's text stays text. The Formats say so (`docs/epics/0001-policy-corpus/design.md` lines 588 to 592).
+  The 8 rows citing 42 U.S.C. 1382c, in the medically frail topic, now link it. After the review, tests first: the
+  case `("7 U.S.C. 2015", ...)`, which could not fail alone, became `("7 U.S.C. 1396a(a)", "7 U.S.C. 1396a(a)")`
+  (R2-1); `USC_PART` became `\b(42) U\.S\.C\. (\d+[a-z]*(?:-\d+[a-z]*)?)[^\s;,]*` (line 94), with tests that 42 U.S.C.
+  1320a-7b(b) does not link to a stored 1320a-7 and that 142 U.S.C. 1396a is not title 42, failing at 01:17:51 UTC
+  and passing at 01:18:29 UTC (R2-2), no page changing. The design's paragraph on what the checker prints (lines 517
+  to 524) adds, marked Added, that it does not check the words a Note quotes (R2-3).
+- The review page, with START_HERE's 6 rows for the key `mandatory-exceptions-and-short-term-hardship`
+  (`constants.py` lines 243 to 250), chosen by decision record 0006's rule:
+  under-19-for-part-of-the-month-is-a-mandatory-exception and
+  inmate-in-the-3-months-before-the-month-is-a-mandatory-exception (section 12), medicare-part-a-or-b-is-a-mandatory-
+  exception (L2-14), and, as 2.2 added its fresh-session rows,
+  mandatory-exception-deemed-to-have-met-the-requirement-for-the-month, inmate-of-a-public-institution-defined and
+  public-institution-defined. Error direction could not narrow the choice, all 34 being dangerous. After the review
+  the page has an orientation (`ORIENTATION`, lines 132 to 151; `ORIENTATION_QUESTIONS`, line 163), line 7 of the
+  page (R5-S3). It says in plain words that a mandatory exception covers a month at a time (FC-O-8), that the person
+  stays an applicable individual, what months each reaches, what SHO 16-007 says about who is an inmate, that the
+  hardship exceptions of 42 CFR 435.555 come with 2.3b, and that whether a person met one is the agency's
+  determination, and it links the 4 open questions in the order its sentences name them, with no side picked.
+- The skill. The topic file,
+  `.kiro/skills/medicaid-community-engagement/references/mandatory-exceptions-and-short-term-hardship.md`, is new: 262
+  lines by `wc -l`, 34 items by `grep -c '^- '`, its first line matching the extract's heading. Its 6 groups, by `- `
+  lines under each `##`: the rule, 1; the four groups of paragraph (a), 4; the mandatory coverage groups, 5; the
+  months after release from a public institution, 18; how the preamble reads the months, 3; how the State verifies,
+  3. The release group opens with prose under the skill's Precedence, "Three sources differ here" (line 88), giving
+  § 435.1010's list, the preamble's and the letter's, picking none, and naming the questions on public institutions,
+  the community residence and the letter's reach. The opening prose names the § 435.1010 definitions and the letter,
+  the pointer of R4-11, and R4-9's sentence: which months a State reviews is in 42 CFR 435.556 and 435.557(d), 2.7a's,
+  and when the requirement starts is in adult-group-eligibility-subject-to-community-engagement. The same kind of
+  prose, "Two sources conflict here", opens `## Inmates, and pregnancy and postpartum` in
+  `who-the-requirement-applies-to.md` (lines 238 to 248), for inmate-means-held-involuntarily-in-custody, picking no
+  side and changing no item; its last sentence names SHO 16-007's list and the question on its reach (FC-O-5).
+- `SKILL.md`: the Topics item (lines 46 to 48), 40 words with its link and 28 after the colon by `wc -w`, against the
+  plan's "about 25" and the build's 52 and 38 (R6-5, FC-O-10), reads "mandatory exceptions (under 19, on Medicare,
+  recently in jail or prison) and how the state checks them; hardship exceptions come with increment 2.3b. Read it
+  before answering those." The description gains "exceptions for a month;" after "substance use disorder;" and loses
+  "that no state can waive them;": 792 characters by Python `len`, 798 on main. One sentence at lines 24 to 27, with a
+  dated Added mark, says to label the calendar months a rule reaches Conditional and say why: they turn on when the
+  requirement started for that person, by year and state start date, and on which months the state reviews (R5-S4,
+  R4-9). `SKILL.md` is 2,922 words by `wc -w`, 2,288 on main.
+- The inherited rows showing-of-compliance-or-exception (extract line 57), notice-says-how-to-show-compliance (465)
+  and adverse-notice-names-both-failures (737), rechecked for § 435.553 against C1-2026-11094.xml:136 and :137, :161
+  to :165, and :178 and :184 to :186: none says more or less than its source about § 435.553, so none got a
+  Corrected. Each restates § 435.558's reference to deeming under § 435.553 in its paragraph's words. The first's
+  Note, that SSA 1902(xx)(6)(A)(ii)(I)(aa) names deeming under paragraph (3), holds against
+  `119hr1enr-title7-part3.md:640` and `:590` to `:592`.
+
+What each paragraph brings in, and how decision record 0015 handled it:
+
+- (a)(3) brings in SSA 1902(a)(10)(A)(i)(I) to (V) (1396a :43 to :48; (l)(1)(A) and (B) at :563, :564), rowed as
+  mandatory-group-receiving-cash-assistance, mandatory-group-receiving-ssi-or-qualified-severely-impaired,
+  mandatory-group-qualified-pregnant-women-or-children, mandatory-group-described-in-subsection-l1a-or-b and
+  mandatory-group-qualified-family-members. The provisions their subclauses name are cited in their Notes under the
+  second exception, a person's place in a group being a fact the State holds from its eligibility determination
+  (preamble :1996). After the review 42 U.S.C. 1396d, 1382 and 1396u-1 are stored and cited, with no rows (R1-7,
+  R4-6, R4-2). The cash-assistance row's Note gives SSA 1931(a) (1396u-1 :18), (b)(1)(A) and (B) (:22 to :27, "only
+  if the individual meets"), (b)(2) (:28 to :32) and (g) (:57), so receiving part A cash assistance today is not by
+  itself enough, and drops the build's TANF example; its State election is worded from 1931(b)(2)'s options, with the
+  1996 plan's standards where the State has not chosen, and its item drops "Who receives aid under those plans ...
+  are the State's choices" (R4-2, R4-12). After the fix checks, its State election and item drop the choice under
+  section 682(e)(6), and its Note says, from 1396a's References in Text (:1075 to :1077), that the subclause's
+  references to sections 602(a)(37), 606(h) and 682(e)(6) name provisions that no longer exist, section 682 repealed
+  by Public Law 104-193 in 1996 (FC-O-3). The SSI row's Note gives 1905(q) (1396d :198 to :201, :203) and 1382(c)(7)
+  (1382 :48 to :50), State election no. The pregnant women and children row's Note gives 1905(n) (1396d :140 to :143,
+  :145) and 1931(a); its State election is yes, the part A plan's requirements under 1931 and an earlier birth date
+  than September 30, 1983 under 1905(n)(2), and a Note sentence quotes 1931(a)'s "Subject to the succeeding
+  provisions of this section" (1396u-1 :18) and (b)(2)'s "For purposes of applying this section, a State" (:29) and
+  labels the reach into 1905(n) an inference (FC-O-6). The family members row's Rule adds 1905(m)(2)'s "No
+  individual shall be a qualified family member for any period after September 30, 1998." (1396d :137), State
+  election no. The (l)(1)(A) or (B) row's Rule adds (l)(1)'s "who are not described in any of subclauses (I) through
+  (III)" and the minimum level of (l)(2)(A)(ii)(II) and (iv), 133 percent or, if greater, clause (iv)'s percentage,
+  State election yes, 133 percent where the State has not chosen (R1-3; 1396a :568, :572, :579). Titles I, X, XIV,
+  XVI and parts A and E of title IV are cited by title and not stored; 42 U.S.C. 1382e and section 212 of Public Law
+  93-66, which 1905(q)(1)(A)(ii) names, are not stored.
+- (a)(2) brings in 42 U.S.C. 426 and 1395o and, after the review, 426-1, 1395i-2 and 1395i-2a: stored and cited in
+  medicare-part-a-or-b-is-a-mandatory-exception's Note, with no row, entitlement and enrollment being facts the State
+  holds.
+- (b) brings in § 435.1010 (eCFR 2026-11-10): inmate-of-a-public-institution-defined (:8 to :10) and
+  public-institution-defined (:40 to :46). After the review these and the five rows of part B2 open their Rule with
+  "42 CFR 435.1010 gives its definitions for purposes of FFP.", carry a first Source at `42-cfr-435.1010.xml:4`, and
+  say in their Notes how the rule brings the definition in: § 435.554(c)(9)'s "as defined at" (2026-11094.xml:3691)
+  and, for § 435.553(b), the preamble's footnote 43 (:724) (R1-4).
+- Public institution brings in, as the inventory's part B2 of 2026-11-13, each a regulation row:
+  institution-defined (:14), which binds public and medical institution; medical-institution-defined (:20 to :24,
+  State election yes, on authorization under State law); child-care-institution-defined (:6, :44, State election yes,
+  on licensing or approval), rowed after reading 2.1's former-foster-care-child-excluded and
+  former-foster-care-criteria-apply-whatever-the-age-18-date, since no stored source says whether IV-E maintenance
+  payments reach a person 18 or older; publicly-operated-community-residence-defined ((a), :47 to :51), whose item
+  restores "as defined in 45 CFR 228.1" (R1-9); and publicly-operated-community-residence-excludes-listed-facilities
+  ((b), :52 to :56). Without a row: § 440.150, stored and quoted in public-institution-defined's Note (:4), its rows
+  2.3b's under the third exception; § 440.140, stored and read, which covers only people 65 or older in institutions
+  for mental diseases (:3), while an applicable individual is under 65 (`42-cfr-435.119.xml:6`; 2026-11094.xml:3512),
+  the first exception; 45 CFR 228.1, named only for care that "may also be provided" (:51), the first exception, not
+  stored; and "in an institution" (:7), which public institution does not use.
+- After the review, CMS letter SHO 16-007, which the preamble's footnote 80 cites (2026-11094.xml:1280 to :1282),
+  stored and rowed: 9 rows at the agency guidance tier, each Verified 2026-11-14 read in source, State election no,
+  Recheck "CMS guidance; final rule", their items at the end of the release group (R4-10).
+  inmate-held-involuntarily-whatever-the-custody-label (Q1, p. 3, sho-16-007.txt :67, :68, :70 to :73, :85 to :87),
+  correctional-institutions-include-contracted-and-penal-settings (Q1, :65, :74 to :79, :81, :82),
+  parole-probation-or-pretrial-release-is-not-being-an-inmate (Q2, p. 4, :93, :94),
+  halfway-house-residents-need-freedom-of-movement-and-association (Q3, p. 4, :101 to :118),
+  residential-reentry-center-residents-receive-no-benefits (Q4, pp. 4-5, :122 to :131),
+  home-confinement-is-not-a-public-institution (Q6, p. 5, :141 to :145),
+  voluntary-temporary-stay-in-a-public-institution-is-not-being-an-inmate (Q7, p. 5, :149 to :157),
+  involuntary-residential-treatment-facility-is-a-correctional-institution (Q8, pp. 5-6, :160 to :166) and
+  medical-institution-serving-mainly-inmates-is-a-correctional-institution (Q27, pp. 12-13, :424 to :429). Each Note
+  says the letter is guidance on FFP under the payment exclusion for inmates (:57 to :60) and names the question on
+  its reach. Left out under 0015, as not on who is an inmate and unable to change whether the requirement applies,
+  whether a person meets it or what they must do: pages 1 and 2, section 1's opening, Q5, Q9 to Q26 and Q28 to Q30.
+- Increment 2.1's rows against § 435.1010, its first reading in the corpus. inmate-of-public-institution-excluded
+  (line 2904) says neither more nor less than the section; its Note had said § 435.1010 was not read and that 2.3
+  takes § 435.553(b), so it gained a dated Corrected (line 2923) and a Note naming the new rows.
+  inmate-means-held-involuntarily-in-custody (2928), a preamble row, gives the preamble's words, which leave
+  child-care institutions out whole where the section leaves one out only for children for whom IV-E foster care
+  maintenance payments are made and children receiving AFDC foster care under IV-A; leave educational or vocational
+  training institutions out of public institution where the section says a person there for training is not an
+  inmate; name no intermediate care facility, community residence or temporary stay; and place institutions for
+  mental diseases among medical institutions, on which the section is silent. Its Rule is unchanged; its Note names
+  each difference and, after the review, the footnote 80 letter, its 9 rows and the question on its reach; it carries
+  Corrected fields of 2026-11-13 (line 2963) and 2026-11-14 (2966 to 2968, R4-10, FC-O-9).
+- SMD 26-006, stored as above. The open question "Does the vacatur of the impairment words ... reach the states that
+  did not sue, in CMS's practice?" gained a dated Note quoting footnote 1 (smd-26-006.txt:38) and footnote 3 (:86 to
+  :88), with the sentence footnote 3 is marked on (:66 to :68): the letter's states are the 50 states and the District
+  of Columbia; it does not say whether a state that does not use the period must implement the vacated words; it does
+  not quote the words it means but cites the opinion at its pages *5 to 6 (open-questions.md lines 372 and 373,
+  R4-14); and it
+  gives the case as 26-12692 where the docket is 1:26-cv-12962. The question stays open. The plan's 2.7b Delivers
+  gained a dated item for the letter's rows, the hold harmless period as a State election, the Precedence conflict
+  rule where the letter and § 435.558(d)(2) differ, and a recheck of increment 1's § 435.558 rows and the four SMD
+  26-001 rows. No row cites the letter yet.
+
+The new open questions, 25 in `docs/domain/open-questions.md` by `###` headings, 21 on main:
+
+- Public institutions (line 420), raised by public-institution-defined, inmate-means-held-involuntarily-in-custody,
+  medical-institution-defined and, after the review, the letter's row; required by the common brief where a Note
+  admits the sources conflict. After the review, Why it is open gives the letter's list with two Sources
+  (sho-16-007.txt :72, :73), the conflict prose gives § 435.1010's two conditions on child-care institutions in its
+  words (lines 424 and 425; R3-1, also in the topic file and the who file), and the Note gives where the lists differ
+  most in practice, a public institution for mental diseases that is not a medical institution
+  (`42-cfr-435.1010.xml:15`), labeled an inference (R4-16).
+- The community residence (460), raised by publicly-operated-community-residence-defined,
+  publicly-operated-community-residence-excludes-listed-facilities and public-institution-defined. § 435.1010 says 20
+  CFR 416.231(b)(6)(i) defines it; eCFR's versioner holds no version of that section, and GovInfo's 20 CFR for 1997,
+  1998, 1999, 2000, 2003, 2008, 2012 and 2016 served none (probes, not stored). 20 CFR 416.211(c) (:10 to :24)
+  defines the residence today and 416.201 (:11) leaves it out of public institution; no stored source says
+  416.211(c) replaced 416.231(b)(6)(i).
+- Part B for immunosuppressive drugs (488), raised 2026-11-14 by medicare-part-a-or-b-is-a-mandatory-exception,
+  quoting 1395o(b)(1) and (b)(2)(A)(iii) (1395o :26, :29, :32), 426-1 :33 and 2026-11094.xml:3626. The sources are
+  silent; it arises mostly in months reviewed at application, an inference (R1-8 with R3-6, R5-S1, R4-7).
+- The reach of SHO 16-007 (510), raised 2026-11-14 by inmate-means-held-involuntarily-in-custody and the 9 rows. The
+  sources are silent; its Note gives each place the letter goes beyond § 435.1010 (contract facilities, halfway
+  houses, reentry centers, a temporary stay's voluntariness, medical institutions serving mainly inmates) and says
+  parole, probation, pretrial release and home confinement agree with it, an inference (R4-10).
+
+The passages pointed, in `docs/domain/cms-2454-ifc/`. Under 2.2's practice a claim carried only in a row's Note
+counts as not carried and stays after the pointer, with its page and a dated mark. Pointer counts are a Python count
+of the identifiers in each pointer.
+
+- `rule-extract.md` section 3, "Mandatory exceptions" (heading at line 293), pointed whole to 17 rows (A1 to A6, B1
+  to B7, P1 to P4). The deeming sentence: mandatory-exception-deemed-to-have-met-the-requirement-for-the-month.
+  (a)(1) to (a)(4): under-19-for-part-of-the-month-is-a-mandatory-exception,
+  medicare-part-a-or-b-is-a-mandatory-exception, mandatory-coverage-group-is-a-mandatory-exception and
+  specified-excluded-individual-is-a-mandatory-exception. (b):
+  inmate-in-the-3-months-before-the-month-is-a-mandatory-exception. The asymmetry and the worked example:
+  post-release-exception-counts-from-when-incarceration-ended. "A month":
+  mandatory-exception-covers-a-reviewed-month-after-an-exclusion-ends. Nothing stays.
+- `rule-extract.md` subsection 7.8 (line 598), pointed whole to C1, C2 and P5; its one claim is
+  state-may-elect-not-to-seek-more-on-a-mandatory-exception's Rule. Nothing stays.
+- `what-matters-most.md` section 2 (line 134), with 2.1's and 2.2's rows. The section's table, to 12 rows; staying:
+  the opening on "exempt / not exempt", commentary, unmarked; "§ 435.556(c) **prohibits** the State from assessing
+  compliance", Added, 2026-11094.xml:3802, 91 FR 33474, only a Note quoting it; the hardship line, Added, :3700, 91 FR
+  33472, 2.3b's; and "Age 65+ is here", Added, `ecfr/2026-10-21/42-cfr-435.119.xml:6`. The box on § 435.554's
+  structure, to 8 rows; staying: "alphabetical and unnumbered", Added, :3636 to :3660; the preamble confirmations,
+  Added, :781, :771, :1276 and :760; and the claim that citing the categories as (a)(1) to (a)(10) is wrong in 43
+  places, Unverified, no stored source giving the 43. "The ten exclusion categories" table, to 24 rows, 2.3a's two
+  § 435.1010 rows among them; staying, as bullets: (c)(1)'s screening question and (c)(3)'s "largest and most
+  misunderstood", Unverified; (c)(2), Added, :771; (c)(4), Added, :991; (c)(5)'s pointer; (c)(6)'s TANF sentence
+  with its Corrected mark of 2026-10-23; (c)(7); (c)(9), Added, :1986; (c)(10), Added, :1316. Dropped, being in
+  Rules: each category's test, TDIU, (c)(5)'s five groups and the vacatur with its Corrected mark of 2026-10-29,
+  SNAP's household test, (c)(8)'s minimum time and (c)(9)'s § 435.1010. "The mandatory exceptions", to 10 rows;
+  staying: "(b) ... not (a)(5)" with its page corrected from 91 FR 33363 to 33364 (:713 is the only line from 680
+  to 740 naming § 435.553(b); the 33364 marker is at :707); "is the transition protection, and it is easy to miss";
+  the parent example, Added, :711 and :1331; and "Nobody will volunteer this", which carries a dated correction to
+  "The State must deem a month that a mandatory exception covers, and a person whose facts the agency's records may
+  not show should tell the agency." (lines 232 to 236; R3-4, R4-4). Dropped, in Rules: (a)(1) to (a)(4), (b), and
+  the sentence on prior exclusion, carried by A2 to A6 and P1.
+- `rule-extract.md` section 0, corrected in place twice. The tier 2 cell (line 53) gives (a)'s part or all of a month
+  and (b)'s 3-month period ending on the month's first day (:3624, :3629). "being a specified excluded individual
+  **is itself** a mandatory exception." now says having been one for part or all of a month is a mandatory exception
+  for that month, and that the State must not deem compliant a person who is one in the month of application, at
+  renewal or, if elected, at a more frequent verification (R3-3) (lines 60 to 65; :3628, :1329, :737, :739). The rest
+  of section 0 agrees with the rows; tier 3 and the ordering rule are 2.3b's and 2.6a's.
+
+The old-wording search, `git grep -n -i -F --untracked` over `docs`, `.kiro` and `scripts`, leaving out
+`docs/domain/research`, `docs/domain/sources` and the IFC's XML, text and section index, ran at 23:35:04 and
+23:53:45 UTC on 2026-11-13 and at 01:37:58 UTC on 2026-11-14 with the fix loop's old words added, the same hits each
+time, and again at 02:46:37 UTC by the orchestrator, with the same hits. Its strings: 'Applies per-month, for', 'is
+itself** a mandatory', 'is itself a mandatory', '91 FR 33363)', 'that no state can waive them', "SNAP's pending
+rule", 'Nobody will volunteer this', 'stays an applicable individual', 'Part A of title IV is Temporary Assistance',
+'after it, the state follows the noncompliance', 'the provisions that set them are stored', 'children in foster care
+under title IV-E or IV-A' and 'does not name the portion it means'. Every hit in `docs/domain/` and the skill is in a
+dated correction (`SKILL.md:200`, `rule-extract.md:53` and `:64`, `what-matters-most.md:229`) or, at
+`rule-extract.md:61`, the corrected sentence, which keeps "**is itself**" with a new subject. The others:
+`docs/design.md:345`, a page cite on the $580 threshold; the plan's lines 97 and 1990, which name the dropped words;
+and the plan's line 3214, increment 5's list of the watch list, whose "SNAP's pending rule" holds, the two rules
+still being proposed. "Nobody will volunteer this" is split across lines 233 and 234 in its correction; the fix
+loop's other strings were changed in place in text new in this increment. The pointers step's own search, for
+"per-month", "part or all", "prior exclusion", "transition protection" and others, found section 12's page and fixed
+it. The corrections of 2.1's two inmate rows are in their Corrected fields (extract lines 2923, 2963, 2966).
+
+Deviations from the plan:
+
+- 34 rows, not the 20 of the plan's first mark. P4, specified-excluded-individuals-are-not-deemed-compliant, was
+  confirmed rather than folded, since it alone says a person deemed under an exception stays subject to the
+  requirement going forward. Part B2's 5 rows were added after the rows, the inventory having given those
+  definitions none, and decision record 0015 needing a source for a cut. Red team R4-10 added the letter's 9. The
+  plan's mark after part B2 gives 25 (delivery-plan.md line 1968) and a later one 34 (1978); the opening mark carries
+  a dated correction giving 20 before the first row and 34 now (lines 1918 to 1920, R5-B2, R6-2); Delivers carry
+  three dated Added marks for the fix loop's sources, rows and open questions (lines 1971, 1975 and 1980).
+- Four open questions no item named at first: public institutions, since the common brief requires one where a Note
+  admits the sources conflict; the community residence, since § 435.1010's cross-reference points to a section eCFR
+  holds no version of; and, from the review, part B and the letter's reach.
+- 20 CFR 416.201 and 416.211 were stored, though the item named only 416.231, because the community residence question
+  rests on them, and eCFR's versions list for 416.231 was stored so the rows and the question can cite it.
+- No `.gitattributes` line, though the sources and SMD 26-006 items asked for one, since the existing rule,
+  `docs/domain/sources/** -text`, covers every new file (`git check-attr text` prints unset for each).
+- The pointers name none of part B2's rows or the letter's 9; no item named one. In `rule-extract.md`,
+  `grep -n -i institution` finds the word near section 3 only in pointers; `what-matters-most.md` section 2 was not
+  reread for those definitions.
+- `docs/epics/0001-policy-corpus/design.md`, which the links item did not name, gained the Formats' sentence on U.S.C.
+  links, which the change would otherwise leave untrue. It carries no dated mark, as the title 28 sentence beside it
+  carries none; the R2-3 sentence carries one.
+- `SKILL.md` is 2,922 words against the Formats' target of about 1,500, already passed on main and allowed until
+  increment 5. Its line 46, the Topics link, is 154 characters, since the checker reads the link from the item's first
+  line. Two table rows pass 120 characters and cannot wrap: section 0's tier 2 row (`rule-extract.md` line 53), which
+  passed 120 before, and section 12's row (`what-matters-most.md` line 745).
+- Footnote 3 of SMD 26-006 is quoted with its en dash in the open question's Note, and old words kept after pointers
+  or in dated corrections keep their dashes, as the Formats keep old words. The no-dashes rule held for new prose.
+- The fresh-session test ran twice, before the review and after the fixes, where the plan names one run after the
+  build.
+- The common brief says to set a finished checklist's state to `complete`; the loops' prompts and checklists say
+  `done`, and `done` was used.
+- Skills. The plan-split, SMD 26-006, rows, skill, inherited-rows and further-1010-definitions steps loaded both
+  `medicaid-community-engagement` and `project-docs`; the conflict-prose step loaded the first only; the sources,
+  links, review-page and pointers steps, and the checks-and-draft and recount steps, loaded neither. In the fix loop
+  the first step loaded both, the next seven loaded neither, working from the verification log and the stored
+  sources, among them the step that wrote the SHO 16-007 rows (FC-O-11), and the last loaded `project-docs` only. The
+  hand-fix step loaded both.
+- The plan-split step's note gives its end as about 22:50 UTC, but the SMD 26-006 step's clock read 22:38 at its
+  fetch and the sources step began at 22:42, so the steps' times overlap; their clocks were not compared.
+
+Still unverified:
+
+- No person has read any row. The checker tests that each Source's line holds its words, not that a row says what its
+  source means, and it does not check the words a Note quotes. The mechanism reviewer checked 13 Note quotes in the
+  new rows and 13 in the new questions by script, the Opus fix check 27 Note quotes and 27 open-question Source
+  quotes, and the fix steps their own by script, grep or sed.
+- No docket check ran after the fix loop, before the line above is filled. RECAP holds what PACER users have bought
+  or uploaded, and PACER was not checked.
+- The United States Code copies were not compared with uscode.house.gov. An amendment after 2025-01-06 to the
+  sections the rows cite is ruled out only by string searches of `docs/domain/hr1/119hr1enr.md`, not by reading the
+  law. The 2025 edition's error-page probes are not stored. Beyond 1396a's References in Text lines 1075 to 1077,
+  those notes were not read.
+- Not stored and not read: 42 U.S.C. 675 and 1382e; section 212 of Public Law 93-66; sections 606 and 607 of the Act,
+  which 1396d's definitions name; 45 CFR 228.1; SSA 1902(a)(84)(A); 47 FR 3103 and 47 FR 28655. When or whether 20
+  CFR 416.231 held the community residence definition, and whether 416.211(c) succeeded it; whether IV-E maintenance
+  payments reach a person 18 or older; that part E of title IV is foster care and adoption assistance, labeled an
+  inference in mandatory-group-receiving-cash-assistance's Note.
+- Whether CMS reads SSA 1931(b)(2) as reaching 1905(n), which the Note labels an inference; whether making a 1382e
+  supplementary payment is a State's choice; and whether (l)(2)(A)'s "the minimum income level the State is required
+  to establish" means clause (ii)'s floor, on which the row quotes clauses (i), (ii)(II) and (iv) and adds no
+  reading.
+- Whether an applicable individual under a waiver or demonstration is left out of these exceptions on R4-11's three
+  grounds; whether CMS treats part B for immunosuppressive drugs as part B enrollment anywhere, beyond 1395o, 426-1
+  and the IFC; and whether it counts for the adult group's exclusion of people enrolled for part B
+  (`42-cfr-435.119.xml:8`).
+- SHO 16-007: its rows cite the extraction, and no rendered page was opened; whether medicaid.gov still lists it, and
+  whether CMS has withdrawn or superseded it, rest on one web search by the Opus fix check, left under FC-O-12 since
+  no pointed claim rests on the letter. Whether CMS treats a public institution
+  for mental diseases that is not a medical institution differently in practice (R4-16, an inference).
+- The box quote "implemented at new § 435.554(c)(1)" in `what-matters-most.md` section 2 is not in the rule in those
+  words (the preamble says "We implement this definition at new", :760); kept as old words with the actual words
+  after it. Whether 2.3b should re-point section 2's hardship bullet.
+- The eCFR copies of § 435.558 were not reread for the inherited rows. A lead for 2.3b: showing-of-compliance-or-
+  exception's Note says the statute "does not name a hardship exception in this clause", but the clause names
+  paragraph (3), whose (B) is the hardship exception; read it against `:590` onward.
+- SMD 26-006's footnotes were read in the extraction only. Whether Colorado has elected the hold harmless period is
+  not known. HCPF's pages are not stored. The skill step did not fetch Taylor v. Kennedy, the SNAP rules or the
+  matching program again. "CMS will approve" is read as approval of the period's use within a state's plan.
+- That the GovInfo addresses the pages link resolve today; that no row or question cites 42 U.S.C. in text where a
+  link is expected; that no title mutant but the reviewer's survives the R2-1 case; how the page and orientation
+  render on GitHub and whether its anchors match the generator's for the four headings holding a colon, a "#" or a
+  period; the orientation's reading level; and whether the start-here rows are the ones the owner would pick.
+- The do-it reviewer's eCFR findings of R6-7, not repeated. The generated review page was not width-checked.
+
+Judgment calls made without asking (decision record 0009), by step, for the owner to overrule:
+
+- The plan split: items mixing both halves stayed in 2.3a with marks scoping them, and 2.3b got new marked items, as
+  2.6 and 2.7 were split. 2.3's Deliberately not, Why this shape, How you know it worked and Needs from you moved to
+  2.3b, since they speak of hardship elections, the hospital question and the docket. 2.3b rechecks the three
+  inherited rows for § 435.555 too. The jail question cites A1, A6, B6 and B7, not P3; its expected answer gives no
+  months and leaves which are deemed to the agency, labeled Deferred. 2.3a's Needs from you names only the go and a
+  browser copy if eCFR or GovInfo refuse. 2.3b's items on `CFR_PART` and L8-3 refer back to 2.3a's.
+- SMD 26-006: "No. 26-" and "12692-RGS", split across lines 87 and 88, joined as "26-12692-RGS"; a Note on the open
+  question but no Source line; the watch item's Event "a state elects the period, Colorado above all, or CMS says
+  more about it"; the letter's rows counted in 2.7b's inventory; the CMS-response and model-notice watch items left
+  unedited; the hub's listing recorded as read at 22:16:36 UTC.
+- The sources: file names after `42-usc-1382c-2024-edition-2026-10-29.html` and the dated eCFR folders; `cited_url`
+  as existing entries have it. A temporary script wrote the manifest entries and was deleted.
+- The links: the title is a group, `(42)`, for later titles; 42 U.S.C. 1396a-1 seeks section 1396a-1 and stays text
+  rather than linking to 1396a; the last manifest match wins, as `source_address` does; the link goes to the section,
+  GovInfo's page having no paragraph anchors the corpus records; the 8 rows on 1382c linking is intended.
+- The rows: P4 confirmed; identifiers as the inventory gave them; the opening row cites "42 CFR 435.553 introductory
+  text", as applicable-individual-defined does for § 435.551; the statute rows cite SSA and 42 U.S.C. as the 1614 rows
+  do, Recheck "final rule: a change to 42 CFR 435.553(a)(3); CMS guidance"; footnote 43 read as what brings
+  § 435.1010 into § 435.553(b); C2 gives the statute's option and the preamble's narrower reading without calling
+  them a conflict; P5 reads "documentation or other information" as (b)(2)(ii) and (iii)(A) do, an inference; P1's
+  and P2's State elections yes, P3's no, which R1-6 overruled; inmate-means-held-involuntarily-in-custody kept its
+  Rule. The build's B1 to B5 State elections were overruled by the review (R4-2, R1-7, R1-3).
+- The further § 435.1010 definitions: eCFR date 2026-11-12 from `titles.json`; the community residence as two rows,
+  (b) carrying the correctional facilities; "In an institution" not handled; "A small jail is not a community
+  residence" as a plain restatement of (b)(3); the topic file's opening and release prose edited so the file stays
+  true; medical-institution-defined added to the first question's Raised line, plainly.
+- The conflict prose in the who file: "The row's Note sets the two side by side", since the row's Sources quote only
+  the preamble; it names only inmate-means-held-involuntarily-in-custody; no dated mark, as no conflict prose has one.
+- The skill: the topic file's groups put the release exception with the § 435.1010 definitions and P3; items condense
+  the rows, some adding a Note's point (A1's "no stored source lets a State decline it", A6's "not a paragraph
+  (a)(5)", A2's "being eligible to enroll is not being enrolled", B7's definition of institution); watch items cite
+  unstored sources as "not stored"; the SNAP item replaced, its event having come; the matching program's rows named
+  by increment.
+- The review page: 6 start-here rows, decision record 0006's rule naming no others; part B2's rows not weighed.
+- The pointers: tables became bullets; commentary kept unmarked; (c)(5)'s Corrected mark of 2026-10-29 dropped with
+  its text, the vacatur row carrying it; 91 FR 33363 corrected in sections 0, 2 and 12; "This is the rule's main
+  transition protection" kept.
+- The inherited rows: no Note naming the new rows; their items in `notices-and-fair-hearings.md` (lines 107 to 109,
+  141 to 143, 163 to 166), which do not name § 435.553, left; the dropped "to the agency" (:136) left.
+- The checks-and-draft and recount steps: the entry drafted outside the plan; the inherited rows' lines given as
+  their heading lines.
+- The fix loop's rows step: no Corrected fields on rows new in this increment; R3-3's State election yes; R1-3's 133
+  percent and clause (iv) in the Rule too, the checker requiring every number in an item to be in its Rule; R4-8's
+  quote in a Note, no preamble row having a regulation Source; Recheck fields left.
+- The scope step: the :4 Source on all seven § 435.1010 rows; R4-11 in 1396a :51's words; "(an inference)" in the
+  Notes, not the topic file's prose; two bare line references given full paths.
+- The sources step: no dated correction on the cash-assistance Note, the fix brief governing marks; the pregnant
+  women row's State election yes, reading 1931(a) as letting (b)(2) reach 1905(n); the SSI row's left no; the family
+  members row's error sentence rewritten; 1931(d)'s waiver option left out; "among them" as "these, among the
+  provisions that set them".
+- The part B step: 426-1 :33 added as a Source; the adult group's exclusion not taken up; the item worded as a
+  question.
+- The SHO 16-007 step: nine rows, Q1 split in two; Q3's and Q4's reading as about inmates labeled an inference; State
+  election no throughout; the Citation form "CMS SHO 16-007, Q<n>, p. <n>"; the rows under 2.3a's heading, and
+  inmate-of-public-institution-excluded's Note not pointed at them; "his or her" as "their"; the public institutions
+  question's title kept; "the sources are silent" for the new question.
+- The corpus prose step: the `SKILL.md` sentence labels the months Conditional rather than saying they "count only
+  once the requirement has started", with a dated Added mark; "AFDC foster care" without the source's dash; the
+  letter's phrases condensed ("among them", "CMS approving its use as part of that plan"); "verification of
+  compliance", the row's words; R4-16's "most in practice" labeled an inference; the Topics item shortened.
+- The links and design step: R2-3 as an Added mark, the old sentence kept; R2-1 shown failing under an in-memory
+  mutant; the 1320a-7b test with its own manifest.
+- The orientation step: all 4 questions, in the order its sentences name them; "for a short time", since the
+  orientation check reads a hyphenated lowercase word as a row identifier; "the rule, its preamble and the letter name
+  different places"; two start-here definition rows linked.
+- The fix loop's last step: the opening mark's correction gives 34 and names B2's 5 and the fixes' 9; three plan
+  marks in the Delivers item on outside provisions; no plan mark for the orientation, the `SKILL.md` sentence or the
+  link fixes; the post-build docket strings written in the helper's standing form.
+- The hand fixes: FC-O-2's items reflowed from the long line until the breaks re-synced, three gaining a line;
+  FC-O-3's "which was not read for this row" replaced, the repeal paraphrased rather than quoted to keep an en dash
+  out, the Rule and first sentence still giving 682(e)(6) as the subclause's words; FC-O-5's sentence without line
+  numbers, in the mandatory-exceptions file's words; FC-O-6 without a claim that no source states the reach; FC-O-9's
+  wording; rewraps in `constants.py` and `SKILL.md`; a second full run after two files changed.
+- Overtaken calls, each made by a build step and reversed later: the skill step left
+  `who-the-requirement-applies-to.md` without conflict prose, which the conflict-prose step added, and did not act on
+  the 42 U.S.C. 1395o(b) lead, which R1-8 made an open question; the review-page step wrote no orientation, which
+  R5-S3 added; and the checks-and-draft step wrote that the fresh-session test had not run, which it then did,
+  before the review and after the fixes.
+- This entry, the orchestrator's: the reading route's rows, chosen as the rows a reviewer found blocking or new
+  guidance changed, each of which can decide whether a month counts for a person; and every count taken from the
+  files now, as said beside each.
+
+The review, on 2026-11-14, over the uncommitted branch at b27f101 with 25 rows, 188 in all, 65 sources and 23 open
+questions: six reviewers, two at a time, each anchored to a different source, the tree's hash the same before and
+after each.
+
+- Rows against source, GPT-5.6 Sol, 00:08 UTC: 5 blocking, 4 should fix.
+- The mechanism, with breaks in a clone, Claude Opus 5.5, 00:16 UTC: 3 notes. 382 tests under each Python, the
+  checker at 188 rows and 0 warnings, the rebuild byte for byte, 16 corpus breaks and 6 code breaks caught, all 570
+  relative links resolving.
+- The corpus against source, Sol, 00:14 UTC: 2 blocking, 5 should fix.
+- The red team, Opus, 00:26 UTC: 3 blocking, 7 should fix, 8 notes.
+- A cold reader, Sol, 00:21 UTC: 2 blocking, 6 should fix.
+- Do-it in a clone, Opus, 00:36 UTC: 2 blocking, 3 should fix, 2 notes; 382 tests under each, all 10 fetched sources
+  refetched byte-identical, the extraction reproduced, every line claim it checked right but R4-1's and R6-3's.
+
+The tally: 52 findings, 14 blocking, 25 should fix and 13 notes, each confirmed against the file before it was acted
+on.
+
+- Merged: R3-6, R4-7 and R5-S1 into R1-8 (part B); R4-3 and R5-B1 into R1-2 (under 19); R4-4 and R5-S2 into R3-4
+  ("Nobody will volunteer this"); R4-6 into R1-7 (the groups' sources); R6-1 into R4-1 (1396a's lines).
+- Rejected, 2. R3-7, a Colorado fact for state-may-elect-not-to-seek-more-on-a-mandatory-exception: increment 4 makes
+  the state facts complete for everything Colorado has published, 2.1 and 2.2 added none for their State election
+  rows, and the item's "No state fact records whether Colorado made it" is true. R5-S5, long lines and dashes: the
+  long lines are Source fields, generated pages and the description, as on main, and the dashes and bold opening it
+  named are old words kept from main.
+- Taken in part. R1-7: 1396d and 1382 stored, not titles I, X, XIV, XVI and parts A and E of title IV whole, whose
+  recipients the State knows from its records. R2-3: the design's sentence, not a checker that reads Note quotes,
+  offered to the owner for a later increment. R4-9: the topic file's pointer, not "a month before the requirement
+  starts may never be reviewed", which no stored source settles; whether the first renewal after the start can
+  review earlier months is 2.7a's. R5-S4: one general sentence in `SKILL.md`, not an instruction to read every
+  definition in a group, which would tune the skill to this test. R4-15: the orientation, taken with R5-S3; the
+  start-here rows left to decision record 0006's rule and 2.3b.
+- No change: R4-17, the Note already setting the statute's option and the regulation's narrower one side by side;
+  R4-18, as under the fresh-session test above.
+- Applied: R1-1 to R1-6, R1-8, R1-9; R2-1, R2-2; R3-1 to R3-5; R4-1, R4-2, R4-5, R4-8, R4-10 to R4-14, R4-16; R5-B2,
+  R5-S3, R5-S6 (this entry's reading route); R6-2 to R6-7, R6-4 being the fresh-session record above and R6-6 the
+  query strings.
+
+The fix loop: nine checklist steps from about 00:37 to 01:48 UTC, on rows and citations, the under-19 scope and the
+definitions, the groups' sources, part B, SHO 16-007, the corpus prose, the links and design, the orientation, and
+the plan and this entry's draft, each checking the branch first.
+
+The fix checks, both read-only, the tree's hash the same before and after each:
+
+- GPT-5.6 Sol, received 01:53 UTC: 2 blocking, 2 should fix, 0 notes. Every decided fix applied, rejected and untaken
+  parts left alone, the checker at 197 rows. FC-S-B1, the draft's file end and its 12 State elections yes, fixed
+  here (5,533 lines and 11, counted again after the hand fixes); FC-S-B2, the heading's date, set at the commit;
+  FC-S-S1 and FC-S-S2, R5-S6 and R6-4, done in this entry.
+- Claude Opus 5.5, received 02:03 UTC: 1 blocking, 3 should fix, 9 notes, with 27 open-question Source quotes and 27
+  Note quotes checked by script. FC-O-1, the same as FC-S-B1. FC-O-2, six topic-file lines over 120, which the fix
+  steps' width check on `git diff` could not see in an untracked file: rewrapped. FC-O-3, the 682(e)(6) choice:
+  dropped, as above. FC-O-4, the same as FC-S-S1 and FC-S-S2. FC-O-5, FC-O-6, FC-O-8, FC-O-9 and FC-O-10, taken, as
+  above. FC-O-7, no change, the checker requiring the State election's form. FC-O-11, recorded under Deviations.
+  FC-O-12, left, as the Sol check also found, no pointed claim resting on the letter. FC-O-13, the date at commit.
+
+The hand fixes, one step from 02:05 to 02:25 UTC, applied FC-O-2, -3, -5, -6, -8, -9 and -10. Its first run, at
+02:07:58 UTC, passed, then its width check found `constants.py` line 133 at 123 characters and a seven-character line
+in FC-O-3's State election, so both were rewrapped and everything ran again: the build, checker and tests given at
+the top. Every changed line is at most 117 characters and the topic file's at most 120, by Python `len`, with no em
+or en dash. The orchestrator checked it at 02:26 UTC: the same 32 changed and new paths, the checker at 197 rows and 0
+warnings, no topic-file line over 120, and "682(e)(6)" left only where the Rule and Note give the subclause's words
+and say they name a repealed provision.
+
+The text written after the fix checks, this entry and the commit message, had one more read-only check, GPT-5.6 Sol
+against the files and the logs: 2 blocking and 3 should fix, all in the record and all fixed by the orchestrator. The
+orientation's questions were called "in row order" twice, where they follow its sentences; the commit message said this
+entry lists every judgment call, while four calls later overtaken were missing, now listed; the reading route's choice
+of rows was an unmarked call, now marked; three disclosures were said twice; and P3's State election "no" read as
+current, now marked overruled. It recounted every count, ran the checker and both test suites, and found the rest right.
+
+## 2.3b Short-term hardship exceptions
+
+(Added 2026-11-13: decision record 0015 splits 2.3 into 2.3a and 2.3b; the items below that came from 2.3 keep their
+words. This half's inventory is 56 rows: 31 on § 435.555, 14 on what it brings in, 2 on § 435.557(g)(2) and 9 from
+the preamble, two of which may fold into Notes, giving 54. It is built after increment 2.3a merges.)
+
+### Delivers
+
+- Before any row on § 435.555(d)(2)(i) or (iv), which the Massachusetts v. Oz complaint names and its motion for summary
+  judgment does not press, the dockets in Massachusetts v. Oz, D. Mass. 1:26-cv-12962, and Taylor v. Kennedy, D. Md.
+  1:26-cv-03705, checked, under increment 2.1's outcome rule, with the results in the Done entry and the skill's watch
+  list (decision record 0007).
+  (Added 2026-10-29: Massachusetts v. Oz was decided and dismissed on 2026-10-29. The owner's decision of that day and
+  decision record 0013 settle the outcome for entries 147 to 149, so its check looks for an appeal, a stay or a new
+  order, and any one of those stops row work under the outcome rule. Taylor v. Kennedy's docket is checked as before;
+  decision record 0013; read in docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-149.txt:20.)
+- Rows for § 435.555(a) to (f) and § 435.557(g)(2), from the stored correction, the paragraphs that 2.3's item on rows,
+  now in increment 2.3a, leaves to this half. A paragraph named takes its own text, the words before its first
+  subparagraph included. (Added 2026-11-13; decision record 0015; inventory 2026-11-13.)
+- Of what 2.3's mark of 2026-11-13 on the provisions its paragraphs bring in names, now in increment 2.3a, this half's,
+  stored as served with a manifest entry and a `.gitattributes` line. Rows: § 435.1010's definition of institution for
+  mental diseases, 1, from the copy increment 2.3a stores; § 435.4's tax dependent, 1, with 26 U.S.C. 152 in its
+  Note; the 11 paragraphs of part 440 the mark names, 11; and 44 CFR 206.32(f), the incident period, 1. Stored and
+  cited in a row's Note: the National Emergencies Act, 50 U.S.C. 1621, the Stafford Act, 42 U.S.C. 5122, and
+  § 483.5(b), which § 440.155(c) names, since § 440.155(c)(6) requires the distinct part to be approved in writing
+  by the survey agency. Cited in a Note: the Bureau of Labor Statistics. Quoted in a Note, as increment 3's:
+  § 435.907(a). (Added 2026-11-13; decision record 0015; inventory 2026-11-13.)
+- Its rows in increment 2.3a's topic file, `mandatory-exceptions-and-short-term-hardship.md`, and on its review page,
+  `docs/review/mandatory-exceptions-and-short-term-hardship.md`, with the start-here rows chosen again by decision
+  record 0006's rule over both halves' rows, and the topic's item under `## Topics` in `SKILL.md` revised to name
+  them; and, in the skill's description, the rest of the clause 2.3 adds, ", such as a hospital stay, a disaster or
+  high unemployment". (Added 2026-11-13; decision record 0015.)
+- `CFR_PART` in `scripts/review_pages/constants.py` accepts title 44, for 44 CFR 206.32(f), with a case in
+  `test_links_each_kind_of_part_and_leaves_the_rest_as_text`, as 2.3's item on the citation links, now in increment
+  2.3a, says. (Added 2026-11-13; decision record 0015.)
+- Rows carrying the subject of the dangerous finding L8-3, the dependent's three prongs in § 435.555(b)(1), recorded
+  in the Done entry as 2.3's item, now in increment 2.3a, says. None of `what-matters-most.md` section 12's entries
+  falls to this half. (Added 2026-11-13; decision record 0015.)
 - L8-19's automatic county hardship exception (§ 435.557(g)(2)(ii)), as a row: the person shows nothing, but for an
   emergency under the National Emergencies Act the exception exists when the emergency affects the ability of
   applicable individuals to demonstrate community engagement in the area (§ 435.555(d)(2)(i)), and CMS reviews the
@@ -1972,32 +2824,31 @@ announced whether it would appeal. None of it changes a row.
   Note on each row naming the Stafford Act, that the regulation calls it the "Robert T. Stafford Disaster and Emergency
   Assistance Act", without the "Relief" of the preamble's name for it. (Added 2026-11-13; sizing review 2026-11-13;
   read in docs/domain/cms-2454-ifc/2026-11094.xml:1337, :1522, :3752 and :3761.)
-- Increment 2.1's rows inmate-of-public-institution-excluded and inmate-means-held-involuntarily-in-custody compared
-  with § 435.1010 once it is stored, the corpus's first reading of it, each given a dated `Corrected:` where it says
-  more or less than the section. (Added 2026-11-13; sizing review 2026-11-13.)
-- Pointers, once its rows carry every claim: in `rule-extract.md`, section 3, "Mandatory exceptions", section 5,
-  "Optional short-term hardship exceptions", and subsection 7.8, "Mandatory exception verification"; in
-  `what-matters-most.md`, section 2, "Who it applies to", with the rows of increments 2.1 and 2.2, and section 10,
-  "Optional short-term hardship".
-- Corrected in place where its rows say otherwise: `rule-extract.md` section 0, "The three-tier status model", pointed
-  in increment 2.7. The parameters of `rule-extract.md` section 10 on its paragraphs become State elections of its
-  rows.
-- A row that relies on § 435.557(a)'s "reliable information available to the State" or "period of enrollment", or on
-  § 435.557(b)(2) or (b)(4), which § 435.557(g)(1) applies, quotes the later paragraph's words from the stored
-  correction in its Note and names the paragraph.
-- The inherited rows showing-of-compliance-or-exception, notice-says-how-to-show-compliance,
-  notice-gives-hardship-information-where-elected and adverse-notice-names-both-failures rechecked, for §§ 435.553
-  and 435.555, each given a dated `Corrected:` where a new row shows it says more or less than its source.
+- Pointers, once its rows carry every claim: in `rule-extract.md`, section 5, "Optional short-term hardship
+  exceptions", and in `what-matters-most.md`, section 10, "Optional short-term hardship". The parameters of
+  `rule-extract.md` section 10 on its paragraphs become State elections of its rows. (Added 2026-11-13; decision
+  record 0015.)
+- A row that relies on § 435.557(a)'s "reliable information available to the State" or "period of enrollment", or
+  on § 435.557(b)(2) or (b)(4), quotes the later paragraph's words from the stored correction in its Note and names
+  the paragraph, as 2.3's item, now in increment 2.3a, says. (Added 2026-11-13; decision record 0015.)
+- The inherited row notice-gives-hardship-information-where-elected, and showing-of-compliance-or-exception,
+  notice-says-how-to-show-compliance and adverse-notice-names-both-failures, rechecked for § 435.555, each given a
+  dated `Corrected:` where a new row shows it says more or less than its source. (Added 2026-11-13; decision record
+  0015.)
 
 ### Deliberately not
 
 Verification in general, § 435.557(a) to (c) and (e), which increment 2.6 writes. Colorado's hardship elections,
 which are Colorado facts for increment 4, and other states' hardship elections, which leave with `state-options.md`.
+§ 435.553 and § 435.557(g)(1), which increment 2.3a writes. (Added 2026-11-13: the last sentence; decision record
+0015.)
 
 ### Why this shape
 
 § 435.557(g) verifies the exceptions of §§ 435.553 and 435.555, so all three are reviewed together. With this topic
 the screen of exclusions and exceptions is complete, and what counts toward the requirement comes next.
+(Added 2026-11-13: after the split, § 435.557(g)(1) is reviewed with § 435.553 in increment 2.3a and (g)(2) with
+§ 435.555 here, each paragraph of (g) with the section it verifies; decision record 0015.)
 
 ### How you know it worked
 
@@ -2642,6 +3493,14 @@ words.)
   shows it says more or less than its source. (Added 2026-11-13; decision record 0015.)
 - Where one of its rows sets out a new choice between two rows, the pair added to `CHOICE_PAIRS`, as decision record
   0006 has a later topic extend it.
+- Rows for CMS's letter SMD 26-006, dated 2026-11-13 and stored as `docs/domain/sources/cms/smd-26-006.pdf` with its
+  extraction, in its own words, counted in the inventory above, with its optional hold harmless period through
+  2027-06-30 a State election. Where a row finds that the letter and § 435.558(d)(2) say different things, the
+  conflict rule of the skill's Precedence applies: the row cites both, the question goes in
+  `docs/domain/open-questions.md`, and the topic file says there is a conflict without picking a side. Increment 1's
+  rows on § 435.558 and its four rows on SMD 26-001 are rechecked against the letter, each given a dated
+  `Corrected:` where the letter shows it says more or less than its source. (Added 2026-11-13; read in
+  docs/domain/sources/cms/smd-26-006.txt:50 to :52, :94 to :99 and :105 and :106.)
 
 ### Deliberately not
 
