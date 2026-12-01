@@ -19,6 +19,7 @@ One row helps. If you have a few minutes, start with these rows:
 - [Who the requirement applies to, and who is excluded from it: start here](who-the-requirement-applies-to.md#start-here)
 - [People who are medically frail or have special medical needs: start here](medically-frail-or-special-medical-needs.md#start-here)
 - [Exceptions for a month: mandatory exceptions, and optional short-term hardship exceptions: start here](mandatory-exceptions-and-short-term-hardship.md#start-here)
+- [Work, community service, work programs and school: start here](work-service-programs-and-school.md#start-here)
 
 For each row, check three things:
 
@@ -80,5 +81,6 @@ HourKeep is not part of any government. It cannot see or change anyone's Medicai
 - [Who the requirement applies to, and who is excluded from it](who-the-requirement-applies-to.md)
 - [People who are medically frail or have special medical needs](medically-frail-or-special-medical-needs.md)
 - [Exceptions for a month: mandatory exceptions, and optional short-term hardship exceptions](mandatory-exceptions-and-short-term-hardship.md)
+- [Work, community service, work programs and school](work-service-programs-and-school.md)
 - [Open questions](open-questions.md)
 - [State facts](state-facts.md)

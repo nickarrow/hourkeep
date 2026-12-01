@@ -1076,6 +1076,38 @@
       "note": "eCFR date 2026-11-12 is title 44's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-14T03:20:35Z, where latest_amended_on was 2026-06-22 and latest_issue_date 2026-06-22. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 966, the compressed transfer. 44 CFR 206.32, Definitions: paragraph (d), FEMA-State Agreement, is line 8; (e), Incident, line 9; and (f), Incident period, line 10. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 2007 bytes."
     },
     {
+      "path": "docs/domain/sources/ecfr/2026-11-27/34-cfr-600.2.xml",
+      "sha256": "a6d16a84c5d8e547c7c05aab83ccb71c08651fc1de37974eec9e0ee819b08d02",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-27/title-34.xml?part=600&section=600.2",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-27/34-cfr-600.2.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-27/title-34.xml?part=600&section=600.2'",
+          "retrieved": "2026-12-01T17:28:33Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-27",
+      "note": "eCFR date 2026-11-27 is title 34's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-01T17:28:24Z, where latest_amended_on was 2026-11-16 and latest_issue_date 2026-11-16. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 6731, the compressed transfer. Section 600.2, Definitions, of the Department of Education's rules on institutional eligibility: Clock hour is line 30 and Credit hour line 43, an amount of student work 'defined by an institution, as approved by the institution's accrediting agency or State approval agency', except as provided in 34 CFR 668.8(k) and (l). The source note begins on line 119. Stored because § 668.2's definitions use the credit hour, for the rows on § 435.552(d). Stored in increment 2.4, for the rows on 42 CFR 435.552. No HourKeep document cites an address for this file. The stored file is 21569 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-27/34-cfr-668.2.xml",
+      "sha256": "15b3bf3a8ab510f002ca089cc27a4528a0d0c6ad9874f42b3ab99d442527d081",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-27/title-34.xml?part=668&section=668.2",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-27/34-cfr-668.2.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-27/title-34.xml?part=668&section=668.2'",
+          "retrieved": "2026-12-01T17:28:33Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-27",
+      "note": "eCFR date 2026-11-27 is title 34's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-01T17:28:24Z, where latest_amended_on was 2026-11-16 and latest_issue_date 2026-11-16. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 11074, the compressed transfer. Section 668.2, General definitions, of the Department of Education's Student Assistance General Provisions: Full-time student is line 141, and Half-time student line 161, whose paragraph (1) is a half-time academic workload 'as determined by the institution' and whose paragraph (2), line 162, is for a student enrolled solely in a program of study by correspondence. The source note on line 277 is '[59 FR 22418, Apr. 29, 1994]'. Stored for the preamble's reading of § 435.552(c) and (a)(4) on half-time study. Stored in increment 2.4, for the rows on 42 CFR 435.552. No HourKeep document cites an address for this file. The stored file is 41574 bytes."
+    },
+    {
       "path": "docs/domain/sources/federal-register/C1-2026-11094.xml",
       "sha256": "ecece41810ab13c3bd27fb38d2d175489456d37195ef7a7011626c57215e4347",
       "kind": "verbatim",
@@ -1089,6 +1121,126 @@
       ],
       "superseded": [],
       "note": "Federal Register document C1-2026-11094, 91 FR 39028-39031, published 2026-06-29, which corrects 2026-11094. cited_url as docs/domain/research/2026-10-16-policy/L1-federal-rule-text.md:52 gives it. The address is the full_text_xml_url of the API record https://www.federalregister.gov/api/v1/documents/C1-2026-11094.json, read at 2026-10-17T05:15:09Z. Line 136 holds \"30 calendar days\", between PRTPAGE 39030 (line 100) and 39031 (line 147)."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/19-usc-2271-2024-edition-2026-12-01.html",
+      "sha256": "51682596fd7c0a5c4115b7a492394a7633000d04f33b026b5f968f5b40e5f695",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title19/html/USCODE-2024-title19-chap12-subchapII-part2-subparta-sec2271.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title19/html/USCODE-2024-title19-chap12-subchapII-part2-subparta-sec2271.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/19-usc-2271-2024-edition-2026-12-01.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title19/html/USCODE-2024-title19-chap12-subchapII-part2-subparta-sec2271.htm'",
+          "retrieved": "2026-12-01T19:30:20Z"
+        }
+      ],
+      "superseded": [],
+      "note": "19 U.S.C. 2271, Petitions, the Trade Act of 1974's section 221, in the United States Code, 2024 Edition (line 3), whose comment on line 11 gives currentthrough:20250106. The section head is line 16 and the source credit line 34. The note 'Termination of Assistance', line 38, points on line 39 to the Termination Date note, which is line 117; line 118 says no trade adjustment assistance, vouchers, allowances, or other payments or benefits may be provided under this part after June 30, 2022, except as otherwise provided, see section 285 of Pub. L. 93-618, as modified by section 406(a)(7) of Pub. L. 114-27, 'set out as notes preceding this section'. This page does not set out section 285: the notes preceding the section are on the page for part 2 of the subchapter, docs/domain/sources/govinfo/19-usc-chapter-12-subchapter-ii-part-2-2024-edition-2026-12-01.html. The References in Text note is line 46, the Codification note line 50 and the Amendments note line 57. Stored under full review 2026-12-01, red team R4-7, for the Note on the work program under the Trade Act's section 236. The address answered 200, text/html, 43447 bytes, with no redirect. GovInfo's link service, https://www.govinfo.gov/link/uscode/19/2271?type=usc&year=2024&link-type=html, redirected once to this address at 2026-12-01T19:29:47Z, and the file was then fetched from it directly. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, at 2026-12-01T19:31:59Z for 'Trade Act', '2271' and '19 U.S.C. 22' found no amendment of the Trade Act of 1974, a search for strings and not a reading of the law. At 2026-12-01T19:30:20Z the 2025 edition's address, the same address with 2025 for 2024, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.4, for the rows on 42 CFR 435.552. No HourKeep document cites an address for this file. The stored file is 43447 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/19-usc-2296-2024-edition-2026-12-01.html",
+      "sha256": "e86ae07a6507d8d8039e33f1819ebae28e040f9e40a5fff74734e62addcecbd5",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title19/html/USCODE-2024-title19-chap12-subchapII-part2-subpartb-divsnII-sec2296.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title19/html/USCODE-2024-title19-chap12-subchapII-part2-subpartb-divsnII-sec2296.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/19-usc-2296-2024-edition-2026-12-01.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title19/html/USCODE-2024-title19-chap12-subchapII-part2-subpartb-divsnII-sec2296.htm'",
+          "retrieved": "2026-12-01T17:28:24Z"
+        }
+      ],
+      "superseded": [],
+      "note": "19 U.S.C. 2296, Training, the Trade Act of 1974's section 236, in the United States Code, 2024 Edition (line 3), whose comment on line 12 gives currentthrough:20250106. The source credit is line 92 and the note 'Termination of Assistance', line 96, points on line 97 to the Termination Date note, which is line 237; line 238 says no trade adjustment assistance or other payments or benefits may be provided under this part after June 30, 2022, except as otherwise provided. The References in Text note is line 104, and line 110 says the section reflects the July 1, 2021, reversion to provisions in effect on Jan. 1, 2014. Stored for a Note on the work program under section 236. The address answered 200, text/html, 49357 bytes, with no redirect. GovInfo's link service, https://www.govinfo.gov/link/uscode/19/2296?type=usc&year=2024&link-type=html, redirected once to this address at 2026-12-01T17:27:50Z, and the file was then fetched from it directly. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, found no amendment of this section (increment 2.4's inventory, 2026-11-14), a search for strings and not a reading of the law. At 2026-12-01T17:28:43Z the 2025 edition's address, the same address with 2025 for 2024, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.4, for the rows on 42 CFR 435.552. No HourKeep document cites an address for this file. The stored file is 49357 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/19-usc-chapter-12-subchapter-ii-part-2-2024-edition-2026-12-01.html",
+      "sha256": "cbde367518730c65d5b28841e8f365c836342330063d445e2fc635200bae8c3b",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title19/html/USCODE-2024-title19-chap12-subchapII-part2.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title19/html/USCODE-2024-title19-chap12-subchapII-part2.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/19-usc-chapter-12-subchapter-ii-part-2-2024-edition-2026-12-01.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title19/html/USCODE-2024-title19-chap12-subchapII-part2.htm'",
+          "retrieved": "2026-12-01T19:31:23Z"
+        }
+      ],
+      "superseded": [],
+      "note": "19 U.S.C. chapter 12, subchapter II, Part 2, Adjustment Assistance for Workers, in the United States Code, 2024 Edition (line 3), whose comment on line 9 gives currentthrough:20250106. The page holds the part's heading, line 14, with the notes set out preceding section 2271, and then the part's sections, 2271 from line 196 and 2296 from line 1391. Among the notes: section 406 of Pub. L. 114-27, line 28, whose subsection (a), line 29, applies the provisions of chapters 2, 3, 5, and 6 of title II of the Trade Act of 1974 as in effect on January 1, 2014, from July 1, 2021, subject to subsection (b), and whose paragraph (7), line 49, modifies section 285; subsection (b), Exceptions, line 63, under which the provisions as in effect on June 29, 2015 continue to apply to workers certified under petitions filed before July 1, 2021 (line 64). The Termination Date note, line 112, sets out section 285 of Pub. L. 93-618, its source on line 113. Its subsection (a), Assistance for Workers, line 114, says in paragraph (1), line 115, that except as provided in paragraph (2), trade adjustment assistance, vouchers, allowances, and other payments or benefits may not be provided under chapter 2 after December 31, 2007, and in paragraph (2), Exception, line 116, that a worker shall continue to receive trade adjustment assistance benefits and other benefits under chapter 2 for any week for which the worker meets the eligibility requirements of that chapter, if on or before that date the worker is (A) certified as eligible and (B) otherwise eligible (lines 117 and 118). The bracketed note on line 126 gives section 406(a)(7) of Pub. L. 114-27, under which, beginning July 1, 2021, subject to section 406(b), section 285 as in effect on Jan. 1, 2014 is applied in subsection (a) by substituting 'June 30, 2022' for 'December 31, 2007' wherever appearing (line 127). Stored under full review 2026-12-01, red team R4-7, because the Termination Date note of 19 U.S.C. 2271 and 2296 points to these notes for section 285, and the page for 19 U.S.C. 2271 does not set it out. The address answered 200, text/html, 478868 bytes, with no redirect; it was first read into /tmp at 2026-12-01T19:30:51Z, and the stored file, fetched again at 2026-12-01T19:31:23Z, is byte for byte the same. At 2026-12-01T19:31:23Z the 2025 edition's address, the same address with 2025 for 2024, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the part. Stored in increment 2.4, for the rows on 42 CFR 435.552. No HourKeep document cites an address for this file. The stored file is 478868 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html",
+      "sha256": "58b11868f544031e7cc3cbd41d01a5cb4ba591a1dc0db799cb17a63e7cd15ae6",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap28-subchapI-partA-sec1001.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap28-subchapI-partA-sec1001.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap28-subchapI-partA-sec1001.htm'",
+          "retrieved": "2026-12-01T17:28:22Z"
+        }
+      ],
+      "superseded": [],
+      "note": "20 U.S.C. 1001, General definition of institution of higher education, in the United States Code, 2024 Edition (line 3), whose comment on line 10 gives currentthrough:20250106. Subsection (a), Institution of higher education, is line 18, its definition opening on line 19; subsection (b), Additional institutions included, is line 25, opening on line 26. Both open 'For purposes of this chapter, other than subchapter IV'. The source credit is line 35 and the Amendments note line 51. The page carries no References in Text note. The address answered 200, text/html, 127050 bytes, with no redirect. GovInfo's link service, https://www.govinfo.gov/link/uscode/20/1001?type=usc&year=2024&link-type=html, redirected once to this address at 2026-12-01T17:27:50Z, and the file was then fetched from it directly. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, found no amendment of this section (increment 2.4's inventory, 2026-11-14), a search for strings and not a reading of the law. At 2026-12-01T17:28:41Z the 2025 edition's address, the same address with 2025 for 2024, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.4, for the rows on 42 CFR 435.552. The review pages link this address. The stored file is 127050 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/20-usc-1003-2024-edition-2026-12-01.html",
+      "sha256": "9f488fd128167ec309d9f2c6a1629c7431cc063503df5fe86129ad443bd920a8",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap28-subchapI-partA-sec1003.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap28-subchapI-partA-sec1003.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/20-usc-1003-2024-edition-2026-12-01.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap28-subchapI-partA-sec1003.htm'",
+          "retrieved": "2026-12-01T17:28:22Z"
+        }
+      ],
+      "superseded": [],
+      "note": "20 U.S.C. 1003, Additional definitions, in the United States Code, 2024 Edition (line 3), whose comment on line 10 gives currentthrough:20250106. Paragraph (13), Nonprofit, is line 65, its definition line 66; paragraph (21), State; Freely Associated States, is line 83, its (A) State line 84. The source credit is line 98, the References in Text note line 106 and the Amendments note line 137. The address answered 200, text/html, 25640 bytes, with no redirect. GovInfo's link service, https://www.govinfo.gov/link/uscode/20/1003?type=usc&year=2024&link-type=html, redirected once to this address at 2026-12-01T17:27:50Z, and the file was then fetched from it directly. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, found no amendment of this section (increment 2.4's inventory, 2026-11-14), a search for strings and not a reading of the law. At 2026-12-01T17:28:41Z the 2025 edition's address, the same address with 2025 for 2024, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.4, for the rows on 42 CFR 435.552. The review pages link this address. The stored file is 25640 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/20-usc-1091-2024-edition-2026-12-01.html",
+      "sha256": "fe00c4e3fa3160040abebe1f018f752af83ad0cfc77a616e7f4500f3b94121e9",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap28-subchapIV-partG-sec1091.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap28-subchapIV-partG-sec1091.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/20-usc-1091-2024-edition-2026-12-01.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap28-subchapIV-partG-sec1091.htm'",
+          "retrieved": "2026-12-01T17:28:22Z"
+        }
+      ],
+      "superseded": [],
+      "note": "20 U.S.C. 1091, Student eligibility, in the United States Code, 2024 Edition (line 3), whose comment on line 10 gives currentthrough:20250106. Subsection (d), Students who are not high school graduates, is line 60. The source credit is line 235, the References in Text note line 243 and the Amendments note line 255. Stored for a Note, since 20 U.S.C. 1001(a)(1) names section 1091(d). The address answered 200, text/html, 85856 bytes, with no redirect. GovInfo's link service, https://www.govinfo.gov/link/uscode/20/1091?type=usc&year=2024&link-type=html, redirected once to this address at 2026-12-01T17:27:50Z, and the file was then fetched from it directly. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, found no amendment of this section (increment 2.4's inventory, 2026-11-14), a search for strings and not a reading of the law. At 2026-12-01T17:28:41Z the 2025 edition's address, the same address with 2025 for 2024, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.4, for the rows on 42 CFR 435.552. No HourKeep document cites an address for this file. The stored file is 85856 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/20-usc-2302-2024-edition-2026-12-01.html",
+      "sha256": "7e0d7a3d93c4b2655114c12e9b8c24103df2a8aae807dbac66fd85096ff4bfaf",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap44-sec2302.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap44-sec2302.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/20-usc-2302-2024-edition-2026-12-01.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap44-sec2302.htm'",
+          "retrieved": "2026-12-01T17:28:22Z"
+        }
+      ],
+      "superseded": [],
+      "note": "20 U.S.C. 2302, Definitions, the Carl D. Perkins Career and Technical Education Act's section 3, in the United States Code, 2024 Edition (line 3), whose comment on line 8 gives currentthrough:20250106. Paragraph (5), Career and technical education, is line 36, its definition opening on line 37; paragraph (43), Recognized postsecondary credential, is line 220, which gives the term the meaning in section 3102 of title 29 on line 221. The source credit is line 266, the References in Text note line 274 and the Amendments note line 288. The address answered 200, text/html, 52229 bytes, with no redirect. GovInfo's link service, https://www.govinfo.gov/link/uscode/20/2302?type=usc&year=2024&link-type=html, redirected once to this address at 2026-12-01T17:27:50Z, and the file was then fetched from it directly. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, found no amendment of this section (increment 2.4's inventory, 2026-11-14), a search for strings and not a reading of the law. At 2026-12-01T17:28:41Z the 2025 edition's address, the same address with 2025 for 2024, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.4, for the rows on 42 CFR 435.552. The review pages link this address. The stored file is 52229 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/20-usc-7801-2024-edition-2026-12-01.html",
+      "sha256": "4e8ce29846d0664b195c7dd99c98626dd9486945c27271851740e11e2bc17476",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap70-subchapVIII-partA-sec7801.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap70-subchapVIII-partA-sec7801.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/20-usc-7801-2024-edition-2026-12-01.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title20/html/USCODE-2024-title20-chap70-subchapVIII-partA-sec7801.htm'",
+          "retrieved": "2026-12-01T17:28:22Z"
+        }
+      ],
+      "superseded": [],
+      "note": "20 U.S.C. 7801, Definitions, the Elementary and Secondary Education Act's section 8101, in the United States Code, 2024 Edition (line 3), whose comment on line 10 gives currentthrough:20250106. Paragraph (28), High school, is line 197, its definition opening on line 198; paragraph (45), Secondary school, is line 283, its definition line 284. The source credit is line 306, the References in Text note line 314 and the Amendments note line 322. The address answered 200, text/html, 58306 bytes, with no redirect. GovInfo's link service, https://www.govinfo.gov/link/uscode/20/7801?type=usc&year=2024&link-type=html, redirected once to this address at 2026-12-01T17:27:50Z, and the file was then fetched from it directly. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, found no amendment of this section (increment 2.4's inventory, 2026-11-14), a search for strings and not a reading of the law. At 2026-12-01T17:28:41Z the 2025 edition's address, the same address with 2025 for 2024, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.4, for the rows on 42 CFR 435.552. The review pages link this address. The stored file is 58306 bytes."
     },
     {
       "path": "docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html",
@@ -1119,6 +1271,81 @@
       ],
       "superseded": [],
       "note": "26 U.S.C. 152, Dependent defined, in the United States Code, 2024 Edition (line 3), whose comment on line 11 gives currentthrough:20250106. Subsection (a), In general, is line 19; (b), Exceptions, line 23; (c), Qualifying child, line 36; (d), Qualifying relative, line 67; (e) line 110; and (f) line 145. The source credit begins on line 195. The page carries no References in Text note. The address answered 200 text/html, 40900 bytes, with no redirect. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for 'Section 152 ' and 'section 152(' found no amendment to it, only provisions that use its definitions, a search for strings and not a reading of the law. At 2026-11-14T03:21:21Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title26/html/USCODE-2025-title26-subtitleA-chap1-subchapB-partV-sec152.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 40900 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/26-usc-501-2024-edition-2026-12-01.html",
+      "sha256": "c43a0c1870410831e8772fa4cd7f03793450d08404121e7db9c27922495fc38a",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapF-partI-sec501.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapF-partI-sec501.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/26-usc-501-2024-edition-2026-12-01.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapF-partI-sec501.htm'",
+          "retrieved": "2026-12-01T17:28:23Z"
+        }
+      ],
+      "superseded": [],
+      "note": "26 U.S.C. 501, Exemption from tax on corporations, certain trusts, etc., in the United States Code, 2024 Edition (line 3), whose comment on line 11 gives currentthrough:20250106. Subsection (c), List of exempt organizations, is line 23, and its paragraph (3) line 33. The source credit is line 548, the References in Text note line 556 and the Amendments note line 579. Stored for the Note on 501(c)(3) in the rows on community service. The address answered 200, text/html, 176928 bytes, with no redirect. GovInfo's link service, https://www.govinfo.gov/link/uscode/26/501?type=usc&year=2024&link-type=html, redirected once to this address at 2026-12-01T17:27:50Z, and the file was then fetched from it directly. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, found no amendment of this section (increment 2.4's inventory, 2026-11-14), a search for strings and not a reading of the law. At 2026-12-01T17:28:43Z the 2025 edition's address, the same address with 2025 for 2024, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.4, for the rows on 42 CFR 435.552. No HourKeep document cites an address for this file. The stored file is 176928 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/26-usc-508-2024-edition-2026-12-01.html",
+      "sha256": "4498a3b7656a0b8a3febde6e14de5bfc31423f986148214e208b543bae31e94c",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapF-partII-sec508.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapF-partII-sec508.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/26-usc-508-2024-edition-2026-12-01.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapF-partII-sec508.htm'",
+          "retrieved": "2026-12-01T19:30:20Z"
+        }
+      ],
+      "superseded": [],
+      "note": "26 U.S.C. 508, Special rules with respect to section 501(c)(3) organizations, in the United States Code, 2024 Edition (line 3), whose comment on line 11 gives currentthrough:20250106. Subsection (a), New organizations must notify Secretary that they are applying for recognition of section 501(c)(3) status, is line 19, its text opening on line 20 'Except as provided in subsection (c), an organization organized after October 9, 1969, shall not be treated as an organization described in section 501(c)(3)', with paragraphs (1) and (2) on lines 21 and 22. Subsection (c), Exceptions, is line 25; its paragraph (1), Mandatory exceptions, line 26, says on line 27 that subsections (a) and (b) shall not apply to (A), on line 28, churches, their integrated auxiliaries, and conventions or associations of churches, or (B), on line 29, any organization which is not a private foundation (as defined in section 509(a)) and the gross receipts of which in each taxable year are normally not more than $5,000. The source credit is line 58 and the Amendments note line 66. The page carries no References in Text note. Stored for the Note on 501(c)(3) in the rows on community service, under full review 2026-12-01, red team R4-6. The address answered 200, text/html, 14103 bytes, with no redirect. GovInfo's link service, https://www.govinfo.gov/link/uscode/26/508?type=usc&year=2024&link-type=html, redirected once to this address at 2026-12-01T19:30:12Z, after a first try at 2026-12-01T19:28:47Z timed out, and the file was then fetched from it directly. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, at 2026-12-01T19:31:59Z for 'section 508 of the Internal', 'section 508 of such Code' and '26 U.S.C. 508' found nothing, and its sections 508 are of the Federal Crop Insurance Act, a search for strings and not a reading of the law. At 2026-12-01T19:30:20Z the 2025 edition's address, the same address with 2025 for 2024, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.4, for the rows on 42 CFR 435.552. No HourKeep document cites an address for this file. The stored file is 14103 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/29-usc-3102-2024-edition-2026-12-01.html",
+      "sha256": "0b8f22ed86819b7cdb8786d273494147c1456a886f25e5212ff4d5267b83b3cc",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap32-sec3102.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap32-sec3102.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/29-usc-3102-2024-edition-2026-12-01.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap32-sec3102.htm'",
+          "retrieved": "2026-12-01T17:28:23Z"
+        }
+      ],
+      "superseded": [],
+      "note": "29 U.S.C. 3102, Definitions, the Workforce Innovation and Opportunity Act's section 3, in the United States Code, 2024 Edition (line 3), whose comment on line 8 gives currentthrough:20250106. Paragraph (52), Recognized postsecondary credential, is line 226, its definition line 227. The source credit is line 271, the References in Text note line 279 and the Amendments note line 289. Public Law 119-21 cites 3102(52) in a new provision of title 26 and does not amend it (increment 2.4's inventory). The address answered 200, text/html, 44299 bytes, with no redirect. GovInfo's link service, https://www.govinfo.gov/link/uscode/29/3102?type=usc&year=2024&link-type=html, redirected once to this address at 2026-12-01T17:27:50Z, and the file was then fetched from it directly. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, found no amendment of this section (increment 2.4's inventory, 2026-11-14), a search for strings and not a reading of the law. At 2026-12-01T17:28:42Z the 2025 edition's address, the same address with 2025 for 2024, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.4, for the rows on 42 CFR 435.552. The review pages link this address. The stored file is 44299 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/29-usc-3111-2024-edition-2026-12-01.html",
+      "sha256": "19018bd653ebd356ef2eb08c8a909094f826d5a1567ab86dbcec7ba2b16fd3fe",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap32-subchapI-partA-subpart1-sec3111.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap32-subchapI-partA-subpart1-sec3111.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/29-usc-3111-2024-edition-2026-12-01.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap32-subchapI-partA-subpart1-sec3111.htm'",
+          "retrieved": "2026-12-01T17:28:23Z"
+        }
+      ],
+      "superseded": [],
+      "note": "29 U.S.C. 3111, State workforce development boards, in the United States Code, 2024 Edition (line 3), whose comment on line 11 gives currentthrough:20250106. Subsection (a), In general, is line 19. The source credit is line 117 and the References in Text note line 125. Stored for a Note on the work programs under the Workforce Innovation and Opportunity Act's title I. The address answered 200, text/html, 20411 bytes, with no redirect. GovInfo's link service, https://www.govinfo.gov/link/uscode/29/3111?type=usc&year=2024&link-type=html, redirected once to this address at 2026-12-01T17:27:50Z, and the file was then fetched from it directly. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, found no amendment of this section (increment 2.4's inventory, 2026-11-14), a search for strings and not a reading of the law. At 2026-12-01T17:28:42Z the 2025 edition's address, the same address with 2025 for 2024, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.4, for the rows on 42 CFR 435.552. No HourKeep document cites an address for this file. The stored file is 20411 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/29-usc-3152-2024-edition-2026-12-01.html",
+      "sha256": "8a3e2bd130980396eb0be20393677ada4759a1b343adf71b4b5bb8f9f66569a0",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap32-subchapI-partB-subpart1-sec3152.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap32-subchapI-partB-subpart1-sec3152.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/29-usc-3152-2024-edition-2026-12-01.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap32-subchapI-partB-subpart1-sec3152.htm'",
+          "retrieved": "2026-12-01T17:28:23Z"
+        }
+      ],
+      "superseded": [],
+      "note": "29 U.S.C. 3152, Identification of eligible providers of training services, in the United States Code, 2024 Edition (line 3), whose comment on line 11 gives currentthrough:20250106. Subsection (a), Eligibility, is line 19, and subsection (d), List and information to assist participants in choosing providers, line 80. The source credit is line 116 and the References in Text note line 124. Stored for a Note on the work programs under the Workforce Innovation and Opportunity Act's title I. The address answered 200, text/html, 21924 bytes, with no redirect. GovInfo's link service, https://www.govinfo.gov/link/uscode/29/3152?type=usc&year=2024&link-type=html, redirected once to this address at 2026-12-01T17:27:50Z, and the file was then fetched from it directly. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, found no amendment of this section (increment 2.4's inventory, 2026-11-14), a search for strings and not a reading of the law. At 2026-12-01T17:28:42Z the 2025 edition's address, the same address with 2025 for 2024, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.4, for the rows on 42 CFR 435.552. No HourKeep document cites an address for this file. The stored file is 21924 bytes."
     },
     {
       "path": "docs/domain/sources/govinfo/42-usc-1382-2024-edition-2026-11-14.html",
@@ -1314,6 +1541,36 @@
       ],
       "superseded": [],
       "note": "50 U.S.C. 1622, National emergencies, section 202 of the National Emergencies Act (source credit, line 40: \"Pub. L. 94&ndash;412, title II, &sect;202\"), in the United States Code, 2024 Edition (line 3), whose comment on line 9 gives currentthrough:20250106. Subsection (a), termination methods, is lines 17 to 25; (d), automatic termination unless the President publishes in the Federal Register a notice that the emergency is to continue, is lines 36 and 37. The page carries no References in Text note. Stored under decision record 0015's second exception: whether a national emergency continues is a fact the Federal Register publishes. The address answered 200 text/html, 8112 bytes, with no redirect. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for '1622' and 'National Emergencies Act' found no amendment to it; line 9072 names the Act in a new provision, a search for strings and not a reading of the law. At 2026-11-14T03:21:20Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title50/html/USCODE-2025-title50-chap34-subchapII-sec1622.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 8112 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/7-usc-2015-2024-edition-2026-12-01.html",
+      "sha256": "6d90eff9a872e867a7aab31f2cd21251b81e14f10d9107ea077dbe171f2997ce",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title7/html/USCODE-2024-title7-chap51-sec2015.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title7/html/USCODE-2024-title7-chap51-sec2015.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/7-usc-2015-2024-edition-2026-12-01.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title7/html/USCODE-2024-title7-chap51-sec2015.htm'",
+          "retrieved": "2026-12-01T17:28:23Z"
+        }
+      ],
+      "superseded": [],
+      "note": "7 U.S.C. 2015, Eligibility disqualifications, the Food and Nutrition Act of 2008's section 6, in the United States Code, 2024 Edition (line 3), whose comment on line 8 gives currentthrough:20250106. Subsection (d), Conditions of participation, is line 60; its paragraph (4), Employment and training, line 119; (4)(B), Definitions, line 127, with (i), Employment and training program, line 128 and (ii), Workforce partnership, line 142; and (4)(N), Workforce partnerships, line 187. Subsection (o), Work requirement, is line 295. The source credit is line 404, the References in Text note line 416 and the Amendments note line 427. This edition is not the text in force for (f) or (o): Public Law 119-21, sections 10102 and 10108, amended (f), (o)(3) and (o)(4) and added (o)(7), as the 2025 edition stored beside it, docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html, shows. A comparison of the two files' tag-stripped text found (d) and (o)(1) unchanged. The address answered 200, text/html, 150450 bytes, with no redirect. GovInfo's link service, https://www.govinfo.gov/link/uscode/7/2015?type=usc&year=2024&link-type=html, answered 400 with its error page at 2026-12-01T17:27:50Z, where on 2026-11-13 it had redirected to this address (increment 2.4's sizing), so the file was fetched from the address directly. Stored in increment 2.4, for the rows on 42 CFR 435.552. No HourKeep document cites an address for this file. The stored file is 150450 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html",
+      "sha256": "5eba7afad2d57cab7d78485eda9530a938f2f0052d7260f8d4794b726b8b1c6d",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2025-title7/html/USCODE-2025-title7-chap51-sec2015.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2025-title7/html/USCODE-2025-title7-chap51-sec2015.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2025-title7/html/USCODE-2025-title7-chap51-sec2015.htm'",
+          "retrieved": "2026-12-01T17:29:15Z"
+        }
+      ],
+      "superseded": [],
+      "note": "7 U.S.C. 2015, Eligibility disqualifications, in the United States Code, 2025 Edition (line 3), whose comment on line 8 gives currentthrough:20260123. Subsection (d), Conditions of participation, is line 60; (d)(4), Employment and training, line 119; (4)(B)(ii), Workforce partnership, line 142; and (4)(N), Workforce partnerships, line 187. Subsection (o), Work requirement, is line 303, and (o)(1), 'Work program' defined, line 304. The source credit is line 438, the References in Text note line 450 and the Amendments note line 462, whose 2025 entries name Public Law 119-21, section 10108 for (f) and section 10102 for (o)(3), (o)(4)(A)(ii), (o)(4)(C) and (o)(7) and (8). Stored beside the 2024 edition because it carries those amendments; a comparison of the two files' tag-stripped text found (d) and (o)(1) unchanged. The address answered 200, text/html, 155050 bytes, with no redirect. Stored in increment 2.4, for the rows on 42 CFR 435.552. The review pages link this address. The stored file is 155050 bytes."
     },
     {
       "path": "docs/domain/sources/govinfo/massachusetts-v-oz-1-26-cv-12962-147.pdf",

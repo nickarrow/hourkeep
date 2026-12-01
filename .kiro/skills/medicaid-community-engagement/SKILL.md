@@ -1,6 +1,6 @@
 ---
 name: medicaid-community-engagement
-description: Use for anything about Medicaid work requirements, also called community engagement, and the letters about them. Covers who must meet them and who is exempt or excluded, such as parents and caregivers, pregnant or postpartum people, veterans, American Indians and Alaska Natives, former foster youth, people on SNAP or TANF, in treatment or in jail, and people who are medically frail or have special medical needs, such as a serious illness, disability, mental illness or substance use disorder; exceptions for a month, such as a hospital stay, a disaster or high unemployment; letters saying the state cannot confirm someone met them, deadlines and when a letter counts as received; losing coverage, appeals and fair hearings; the 2027 renewal changes; and Colorado's deadlines. Restates cited rows from docs/domain/community-engagement-extract.md.
+description: Use for anything about Medicaid work requirements, also called community engagement, and the letters about them. Covers who must meet them and who is exempt or excluded, such as parents and caregivers, pregnant or postpartum people, veterans, American Indians and Alaska Natives, former foster youth, people on SNAP or TANF, in treatment or in jail, and people who are medically frail or have special medical needs, such as a serious illness, disability, mental illness or substance use disorder; what counts, such as 80 hours of work, volunteering, training or school; exceptions for a month, such as a hospital stay, a disaster or high unemployment; letters saying the state cannot confirm someone met them, deadlines and when a letter counts as received; losing coverage, appeals and fair hearings; the 2027 renewal changes; and Colorado's deadlines. Restates cited rows from docs/domain/community-engagement-extract.md.
 ---
 
 # Medicaid community engagement
@@ -46,6 +46,9 @@ cross-check.
 - [Exceptions for a month: mandatory exceptions, and optional short-term hardship exceptions](references/mandatory-exceptions-and-short-term-hardship.md):
   mandatory exceptions (under 19, on Medicare, recently in jail or prison), optional hardship exceptions (a hospital
   stay, a disaster, high unemployment, medical travel) and how the state checks each. Read it before answering those.
+- [Work, community service, work programs and school](references/work-service-programs-and-school.md): 80 hours a
+  month of work, community service or a work program, school at least half-time, school hours below half-time, and
+  combining activities. Read it before answering those.
 
 ## Precedence
 
@@ -226,8 +229,11 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   notice", on conditions it names. (Corrected 2026-12-01: said "2026-11-16: CMS and the Department of Education's
   Federal Student Aid publish notice of a new matching program", "Privacy Act; Matching Program" and "Event: its
   publication, and the matching program's start."; Federal Register API, read 2026-12-01, not stored.) Rows: none yet;
-  it bears on the rows on school and on verification that increments 2.4 and 2.6b write. (Added 2026-11-13; the Federal
-  Register's public inspection copy, read 2026-11-13, not stored.)
+  it bears on the rows on verification that increment 2.6b writes, since the match reports an enrollment status that
+  the school or institution determines under 42 CFR 435.552(c), school-determines-enrollment-status. (Corrected
+  2026-12-01: said "it bears on the rows on school and on verification that increments 2.4 and 2.6b write."; the
+  notice, 91 FR 73601 to 73602, read 2026-12-01, not stored, gives the match as a way to verify enrollment.) (Added
+  2026-11-13; the Federal Register's public inspection copy, read 2026-11-13, not stored.)
 - A final rule or a further correction notice for the interim final rule. Rows: every row citing a section the
   interim final rule adds or amends, 42 CFR 435.550 through 435.563 among them, and every row whose Tier is
   preamble, all of which rest on the interim final rule's preamble. (Corrected 2026-11-14: said "Every row citing

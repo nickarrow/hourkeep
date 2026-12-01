@@ -63,9 +63,13 @@ export interface PolicyProfile {
    * § 435.552(d)(1) at 91 FR 33470-33471. Carnegie-Unit conversion for less-than-half-time
    * education: monthly hours = creditHours x hoursPerCreditPerWeek x weeksPerMonth. CMS's
    * worked example 6 x 3 x 4.33 = 77.94 (91 FR 33359). Added by W6a with its reader,
-   * `src/lib/education.ts`. The 4.33 here is the Carnegie Unit, NOT the income-side
-   * `PAY_PERIOD_MULTIPLIERS.weekly` (52/12 rounded down, gap 5.4, W7a) — same digits,
-   * different meaning.
+   * `src/lib/education.ts`. The 3 comes from the Carnegie Unit, which the preamble says defines 1 unit
+   * of credit as equal to 3 hours of student work per week, and the 4.33 is the average number of weeks
+   * in a month, calculated by dividing the 52 weeks in a year by the 12 months, in its footnote 33, both
+   * at 91 FR 33358. (Corrected 2026-12-01: said "The 4.33 here is the Carnegie Unit, NOT the income-side
+   * `PAY_PERIOD_MULTIPLIERS.weekly` (52/12 rounded down, gap 5.4, W7a) — same digits, different
+   * meaning."; full review 2026-12-01, corpus R3-1; read in docs/domain/cms-2454-ifc/2026-11094.xml:533
+   * and :546.)
    */
   educationCreditHourConversion: { hoursPerCreditPerWeek: number; weeksPerMonth: number };
   //

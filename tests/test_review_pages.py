@@ -417,6 +417,14 @@ MANIFEST = {"sources": [
      "cited_url": "https://example.gov/sec1621.htm", "retrievals": [{"served_url": "https://example.gov/1621.htm"}]},
     {"path": "docs/domain/sources/govinfo/26-usc-152-2024-edition-2026-11-14.html",
      "cited_url": "https://example.gov/sec152.htm", "retrievals": [{"served_url": "https://example.gov/152.htm"}]},
+    {"path": "docs/domain/sources/govinfo/7-usc-2015-2024-edition-2026-12-01.html",
+     "cited_url": "https://example.gov/sec2015.htm", "retrievals": [{"served_url": "https://example.gov/2015.htm"}]},
+    {"path": "docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html",
+     "cited_url": "https://example.gov/sec1001.htm", "retrievals": [{"served_url": "https://example.gov/1001.htm"}]},
+    {"path": "docs/domain/sources/govinfo/29-usc-3102-2024-edition-2026-12-01.html",
+     "cited_url": "https://example.gov/sec3102.htm", "retrievals": [{"served_url": "https://example.gov/3102.htm"}]},
+    {"path": "docs/domain/sources/govinfo/19-usc-2296-2024-edition-2026-12-01.html",
+     "cited_url": "https://example.gov/sec2296.htm", "retrievals": [{"served_url": "https://example.gov/2296.htm"}]},
 ]}
 
 
@@ -442,6 +450,7 @@ class CitationLinkTest(unittest.TestCase):
             ("44 CFR 206.32(f)",
              "[44 CFR 206.32(f)](https://www.ecfr.gov/current/title-44/section-206.32#p-206.32%28f%29)"),
             ("29 CFR 500.20(s)(1)", "29 CFR 500.20(s)(1)"),
+            ("34 CFR 668.2(b)", "34 CFR 668.2(b)"),
             ("144 CFR 206.32(f)", "144 CFR 206.32(f)"),
             ("91 FR 39030-39031", "[91 FR 39030-39031](https://www.federalregister.gov/citation/91-FR-39030)"),
             ("CMS SMD 26-001, pp. 4, 8", "[CMS SMD 26-001](https://example.gov/smd26001.pdf), pp. 4, 8"),
@@ -464,8 +473,21 @@ class CitationLinkTest(unittest.TestCase):
             ("26 U.S.C. 152(d)(2)", "[26 U.S.C. 152(d)(2)](https://example.gov/sec152.htm)"),
             ("26 U.S.C. 151(d)(5)", "26 U.S.C. 151(d)(5)"),
             ("7 U.S.C. 1396a(a)", "7 U.S.C. 1396a(a)"),
+            ("7 U.S.C. 2015(d)(4)(N)", "[7 U.S.C. 2015(d)(4)(N)](https://example.gov/sec2015.htm)"),
+            ("7 U.S.C. 2016(a)", "7 U.S.C. 2016(a)"),
+            ("7 U.S.C. 1001(a)", "7 U.S.C. 1001(a)"),
+            ("20 U.S.C. 1001(a)(1)", "[20 U.S.C. 1001(a)(1)](https://example.gov/sec1001.htm)"),
+            ("20 U.S.C. 1003(13)", "20 U.S.C. 1003(13)"),
+            ("20 U.S.C. 2015(d)", "20 U.S.C. 2015(d)"),
+            ("29 U.S.C. 3102(52)", "[29 U.S.C. 3102(52)](https://example.gov/sec3102.htm)"),
+            ("29 U.S.C. 3152(d)", "29 U.S.C. 3152(d)"),
+            ("29 U.S.C. 1001(b)", "29 U.S.C. 1001(b)"),
+            ("19 U.S.C. 2296", "19 U.S.C. 2296"),
             ("150 U.S.C. 1621(a)", "150 U.S.C. 1621(a)"),
             ("126 U.S.C. 152", "126 U.S.C. 152"),
+            ("17 U.S.C. 2015(d)", "17 U.S.C. 2015(d)"),
+            ("120 U.S.C. 1001(a)", "120 U.S.C. 1001(a)"),
+            ("129 U.S.C. 3102(52)", "129 U.S.C. 3102(52)"),
             ("eCFR 2026-10-15", "eCFR 2026-10-15"),
             ("42 CFR 431.221(d); eCFR 2026-10-14",
              "[42 CFR 431.221(d)](https://www.ecfr.gov/current/title-42/section-431.221#p-431.221%28d%29); "
@@ -482,6 +504,18 @@ class CitationLinkTest(unittest.TestCase):
              "retrievals": [{"served_url": "https://example.gov/1320a-7.htm"}]},
         ]}
         self.assertLinks("42 U.S.C. 1320a-7b(b)", "42 U.S.C. 1320a-7b(b)", manifest=manifest)
+
+    def test_a_usc_section_stored_in_two_editions_links_to_the_one_last_in_path_order(self):
+        manifest = {"sources": [
+            {"path": "docs/domain/sources/govinfo/7-usc-2015-2024-edition-2026-12-01.html",
+             "cited_url": "https://example.gov/2024/sec2015.htm",
+             "retrievals": [{"served_url": "https://example.gov/2024/2015.htm"}]},
+            {"path": "docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html",
+             "cited_url": "https://example.gov/2025/sec2015.htm",
+             "retrievals": [{"served_url": "https://example.gov/2025/2015.htm"}]},
+        ]}
+        self.assertLinks("7 U.S.C. 2015(o)(2)", "[7 U.S.C. 2015(o)(2)](https://example.gov/2025/sec2015.htm)",
+                         manifest=manifest)
 
     def test_a_number_before_the_usc_title_is_not_read_as_title_42(self):
         self.assertLinks("142 U.S.C. 1396a", "142 U.S.C. 1396a")

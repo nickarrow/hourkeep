@@ -686,3 +686,144 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   legal instrument. Getting it wrong could go either way: a parent asked in the spring of 2027 for their child's
   birth certificate, told the State must take their word until 2028, may not send it and may lose the month, and a
   parent told documents are required from February 2027 may spend weeks getting papers the State could do without.
+
+### Does a work program for veterans need the approval of the Secretary of Agriculture?
+
+- Why it is open: the sources conflict. Section 1902(xx)(9)(D) of the Act, added by Pub. L. 119-21, gives work
+  program the meaning of section 6(o)(1) of the Food and Nutrition Act of 2008, whose fourth kind is a program of
+  employment and training for veterans operated by the Department of Labor or the Department of Veterans Affairs,
+  and approved by the Secretary, whom the preamble names as the Secretary of Agriculture. 42 CFR 435.552(b)'s
+  fourth kind of work program has no such approval, and adds that any employment and training program of the
+  Department of Labor or Veterans Affairs that serves veterans must be an approved work program. One reading is that
+  this second sentence of the regulation's fourth kind supplies the approval the statute names, and the sources do
+  not say whether it does. The preamble says the regulation incorporates the statute's definition with one
+  modification, and the modification it goes on to describe is the subsidiary job search of the third kind; it gives
+  no reading of the change for veterans.
+- Who can answer: CMS
+- Raised: 2026-12-01, by row work-program-for-veterans-dol-or-va
+- Source: docs/domain/hr1/119hr1enr-title7-part3.md:746 "has the meaning given such term in section 6(o)(1) of the Food and Nutrition Act of 2008."
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:309 "(D) a program of employment and training for veterans operated by the Department of Labor or the Department of Veterans Affairs, and approved by the Secretary; and"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3573 "For the purposes of this paragraph, any employment and training program of the Department of Labor or Veterans Affairs that serves veterans must be an approved work program; and"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:482 "and approved by the Secretary of the U.S. Department of Agriculture (USDA)"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:482 "We incorporate this definition into our regulation at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:482 "with one modification as described further in this section."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:484 "we will permit a program of employment and training that meets the definition of work program under"
+- Note: The statute is quoted from govinfo's United States Code, 2025 Edition, current through 2026-01-23, in which
+  section 6(o)(1) reads as in the 2024 Edition. The preamble's discussion of work programs, lines 481 to 500 of
+  the rule's XML (91 FR 33356 to 33357), names veterans only in its restatement of the statute at line 482. No
+  stored source says which programs for veterans the Secretary of Agriculture has approved. Getting it wrong could
+  go either way: a veteran in a Department of Labor program for veterans, told it counts only with the Secretary
+  of Agriculture's approval, may look for other hours the regulation would not ask of them, and a veteran told
+  any such program counts may count hours the statute's approval would not reach.
+
+### Does community service required by a mandate other than a court order count?
+
+- Why it is open: the sources conflict. 42 CFR 435.552(b) defines community service as unpaid work "completed
+  voluntarily or because of a mandate by court order", with a structured program under the auspices of public or
+  nonprofit organizations. The preamble reads community service "completed to fulfill a court order or other
+  mandate" as countable. Service another body requires, such as a school, is not completed by court order, and
+  whether it is completed voluntarily the sources do not say. The statute does not define community service.
+- Who can answer: CMS
+- Raised: 2026-12-01, by rows court-ordered-or-other-mandated-service-counts and community-service-defined
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3539 "means unpaid work, completed voluntarily or because of a mandate by court order, with a structured program that is completed for the direct benefit of the community under the auspices of public or nonprofit organizations"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:479 "Whether community service is completed voluntarily or because of a mandate, such as court-ordered community service, the community service still benefits the community."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:479 "we believe it is appropriate to use community service activities completed to fulfill a court order or other mandate as countable hours towards meeting the Medicaid community engagement requirement."
+- Source: docs/domain/hr1/119hr1enr-title7-part3.md:578 "(B) The individual completes not less than 80 hours of community service."
+- Note: The preamble's passage, line 479 of the rule's XML (91 FR 33356), gives court-ordered service as its one
+  example of a mandate and names no other. Getting it wrong could go either way: a person doing service a school
+  requires, told it does not count, may look for hours they do not need, and a person told it counts may rely on
+  hours the regulation's words do not name.
+
+### Does unpaid help given to a specific individual outside any organization, or through a group that is neither public nor nonprofit, count as unpaid work?
+
+- Why it is open: the sources are silent. 42 CFR 435.552(b) makes unpaid work other than community service a kind of
+  work, and the preamble says unpaid work, unlike community service, "can benefit an individual or private entity and
+  does not need to benefit the community". So the preamble settles that unpaid work can benefit an individual or
+  private entity, and it gives an internship at a private office as unpaid work that is not community service. The
+  preamble also says a person cannot complete community service independently of an organization and that helping a
+  friend move is not community service, but no stored source says whether such help, or help given through a group
+  that is neither public nor nonprofit, such as some mutual aid groups, is unpaid work instead. The preamble gives its
+  examples of unpaid work, a trial period when applying for a job and an internship, as ways to gain job skills and
+  work experience, and introduces them with "including, but not limited to".
+- Who can answer: CMS
+- Raised: 2026-12-01, by rows unpaid-work-other-than-community-service,
+  unpaid-internships-and-job-trial-periods-are-work and community-service-defined
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3561 "(iii) Unpaid work (other than community service as defined in this paragraph (b))."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3539 "under the auspices of public or nonprofit organizations"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:442 "Unpaid and in-kind work are also a way for individuals to obtain necessary job skills and gain work experience prior to attaining paid employment."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:442 "Our definition of work, which does not require that an individual receive payment for duties or activities performed for the benefit of another individual or entity, accommodates situations where individuals engage in unpaid work, including, but not limited to,"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:442 "unpaid work can benefit an individual or private entity and does not need to benefit the community"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:442 "For example, an individual can intern at a private office to gain experience with bookkeeping and records management, but this internship would not be community service."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:471 "This means that an individual cannot complete a community service activity independently of an organization that fits the description in the definition."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:477 "Examples of activities that do not fall within the definition would include: helping to complete a task for a specific individual that is not performed as part of a wider effort benefiting the broader community (for example, helping a friend move or helping an individual with yard work"
+- Note: Lines 442 and 471 of the rule's XML are on 91 FR 33355, line 477 on 91 FR 33356, and lines 3539 and 3561 on
+  91 FR 33470. Getting it wrong could go either way: a person who gives unpaid help through a mutual aid group, told
+  it is neither community service nor work, may look for hours the agency could count as work, and a person told any
+  unpaid help to a friend is work may count hours the agency does not. Whether a person's hours are work is the
+  agency's determination.
+
+### Does the month in which a student's enrollment status begins partway count as a month of enrollment?
+
+- Why it is open: the sources are silent. 42 CFR 435.552(a) has a person demonstrate community engagement "for a
+  month" if they are enrolled in an educational program at least half-time, and (c)(1) has enrollment status begin on
+  the first day of the school term; neither says whether a month in which the term begins partway, such as a term
+  starting on August 21 for a student with no enrollment status before it, is such a month. Paragraph (c)(3) ends
+  status at the end of the month a student leaves, and the preamble's discussion of (c), lines 520 to 525 of the
+  rule's XML, says nothing of the month in which status begins.
+- Who can answer: CMS
+- Raised: 2026-12-01, by rows enrollment-begins-first-day-of-term and educational-program-at-least-half-time
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3523 "An applicable individual demonstrates community engagement for a month if the individual meets one or more of the following conditions:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3528 "(4) The individual is enrolled in an educational program at least half-time."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3580 "(1) The enrollment status of the individual begins on the first day of the school term for the educational program."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3582 "(3) The enrollment status will end at the end of the month that the student is expelled"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3700 "for a month in which, for all or part of such month, the individual experiences any one of the short-term hardship events described in paragraph (d) of this section"
+- Note: 42 CFR 435.555(a), at line 3700, lets a State deem a person to have met the requirement for a month in which,
+  for all or part of such month, they experience a short-term hardship event; § 435.552 has no such words. Lines 3523
+  to 3582 are on 91 FR 33470 and line 3700 on 91 FR 33472. Getting it wrong could go either way: a student whose
+  half-time term starts on August 21, told August counts, may not work the hours August needs, and a student told it
+  does not count may look for hours they do not need. Whether a person was enrolled in a month is the agency's
+  determination.
+
+### Does a student enrolled less than half-time before a school break count their credit hours in a break month?
+
+- Why it is open: the sources are silent. 42 CFR 435.552(c)(2) keeps a student's enrollment status through vacation
+  and recess, based on their status just before the break, and (d)(1)(i) counts "each one credit hour of instruction"
+  for a student enrolled less than half-time; the preamble counts 1 credit hour as 3 education hours a week "during
+  the individual's enrollment". No stored source says whether the credit hours of the term before a break count in a
+  month of the break, when there may be no instruction, and the preamble's reason for the break rule speaks of a
+  student enrolled full-time.
+- Who can answer: CMS
+- Raised: 2026-12-01, by rows enrollment-continues-through-vacation-and-recess and
+  less-than-half-time-credit-hour-times-3-a-week
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3581 "(2) The enrollment status will continue through normal periods of attendance, vacation, and recess."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3581 "During periods of vacation and recess, the enrollment status shall be based on the individual's status just prior to the school break."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3586 "If an applicable individual is enrolled in an educational program for less than half-time as determined by the school, the educational program hours shall be the following:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3589 "(i) Multiply the number of each one credit hour of instruction by 3 to get the total of education hours in a week."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:530 "then 1 credit hour counts as 3 education hours per week during the individual's enrollment"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:524 "For example, if a student is enrolled in an institution of higher education full-time and the institution has a 1-month winter break, it is not reasonable to condition Medicaid eligibility on the individual applying, interviewing, starting a job, and working for not less than 80 hours in that 1-month period before going back to school."
+- Note: Lines 524 and 530 of the rule's XML are on 91 FR 33358, and lines 3581 to 3589 on 91 FR 33470. The row
+  enrollment-continues-through-vacation-and-recess reads the credit hours as counting through the break and marks
+  that reading as an inference. Getting it wrong could go either way: a student enrolled less than half-time with 6
+  credit hours before a summer break, told the break counts none of them, may look for 80 hours of other activities
+  where the rule may ask for 2.06, and a student told the break counts 77.94 hours may do 2.06 hours where the agency
+  asks for 80. Whether a person met the requirement in a month is the agency's determination.
+
+### By when must a student be registered for the next school term for their enrollment status to continue?
+
+- Why it is open: the sources are silent. 42 CFR 435.552(c)(3) ends enrollment status at the end of the month a
+  student "completes the school term and is not registered for the next school term", optional terms such as winter
+  or summer sessions excluded, and does not say by when the student must be registered. The preamble's example, a
+  high school graduate who has enrolled in a community college whose term starts on August 21 and who applies on July
+  1, turns on the words on graduating and does not say by when that enrollment was made.
+- Who can answer: CMS
+- Raised: 2026-12-01, by rows enrollment-ends-at-end-of-month-of-leaving,
+  enrollment-continues-through-vacation-and-recess and school-break-keeps-the-status-before-the-break
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3582 "completes the school term and is not registered for the next school term (excluding optional terms such as winter or summer sessions)"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3582 "or graduates (unless the student is enrolled in another educational program)"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:525 "For example, a full-time high school student graduates from high school on May 15 and has enrolled full-time in a community college, and the community college term starts on August 21."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:525 "The individual applies for Medicaid on July 1 in a State that has a 1-month review period"
+- Note: Line 3582 of the rule's XML is on 91 FR 33470 and line 525 on 91 FR 33358. Getting it wrong could go either
+  way: a community college student who completes a spring term in May and registers for the fall in July, told the
+  summer does not count, may look for hours they do not need, and a student told it counts may rely on months after
+  their status ended. Whether and when a student registered is a fact the school holds, and a person's status is the
+  agency's determination.

@@ -486,9 +486,11 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:21 "Which month(s) will be assessed by the State"
 - Source: docs/domain/hr1/119hr1enr-title7-part3.md:654 "how such individual may make a satisfactory showing of compliance with such requirement"
 - Tier: regulation
-- State election: yes; the state chooses whether it offers the short-term hardship exception under § 435.555, and the
-  number of months required under its State plan; where it has not chosen, the statement covers deeming as specified
-  at § 435.553, and this paragraph sets no number of months
+- State election: yes; the state chooses whether it offers the short-term hardship exception under § 435.555, the
+  number of months required under its State plan, and what § 435.552 and the provisions it brings in leave to it,
+  such as which activities qualify as community service, as the State election fields of the rows on § 435.552
+  name; where it has not chosen, the statement covers deeming as specified at § 435.553, this paragraph sets no
+  number of months, and what applies under § 435.552 is what those rows say
 - Verified: 2026-10-17, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; CMS guidance; state plan amendment
@@ -502,6 +504,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/cms-2454-ifc/2026-11094.xml:3700.) CMS guidance is
   a trigger because the 2026-10-16 research found no CMS model notice of noncompliance (research L6, finding 1).
   Whether a person met the requirement or should be deemed to have met it is the agency's determination.
+- Corrected: 2026-12-01: the State election said "the state chooses whether it offers the short-term hardship
+  exception under § 435.555, and the number of months required under its State plan; where it has not chosen, the
+  statement covers deeming as specified at § 435.553, and this paragraph sets no number of months"; the rows on
+  § 435.552 written in increment 2.4 show that how to show community engagement under § 435.552, which (B) names,
+  turns on choices § 435.552 leaves to the State; read in docs/domain/sources/federal-register/C1-2026-11094.xml:164
+  and docs/domain/cms-2454-ifc/2026-11094.xml:3572 and :477.
 
 ### notice-says-how-to-show-not-applicable
 
@@ -773,9 +781,11 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:39 "Make a satisfactory showing of compliance with the community engagement requirement under"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:40 "including failure to demonstrate the individual meets the criteria"
 - Tier: regulation
-- State election: yes; the state chooses whether it offers the short-term hardship exception under § 435.555, and the
-  number of months required under its State plan; where it has not chosen, the statement names the exceptions under
-  § 435.553, and this paragraph sets no number of months
+- State election: yes; the state chooses whether it offers the short-term hardship exception under § 435.555, the
+  number of months required under its State plan, and what § 435.552 and the provisions it brings in leave to it,
+  such as which activities qualify as community service, as the State election fields of the rows on § 435.552
+  name; where it has not chosen, the statement names the exceptions under § 435.553, this paragraph sets no number
+  of months, and what applies under § 435.552 is what those rows say
 - Verified: 2026-10-18, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling; state plan amendment
@@ -787,6 +797,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   state-may-elect-the-short-term-hardship-exception: docs/domain/cms-2454-ifc/2026-11094.xml:3700 "At State option".
   (Added 2026-11-14; read in docs/domain/cms-2454-ifc/2026-11094.xml:3700.) Whether the individual failed either
   showing is the agency's determination.
+- Corrected: 2026-12-01: the State election said "the state chooses whether it offers the short-term hardship
+  exception under § 435.555, and the number of months required under its State plan; where it has not chosen, the
+  statement names the exceptions under § 435.553, and this paragraph sets no number of months"; the rows on § 435.552
+  written in increment 2.4 show that a satisfactory showing of compliance under § 435.552, which (A) names, turns on
+  choices § 435.552 leaves to the State; read in docs/domain/sources/federal-register/C1-2026-11094.xml:185 and
+  docs/domain/cms-2454-ifc/2026-11094.xml:3572 and :477.
 
 ### check-other-insurance-affordability-programs
 
@@ -2735,9 +2751,11 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Recheck: final rule; correction notice; CMS guidance
 - Note: A caregiver short of 80 hours who is told the hours count for nothing may do more than the requirement asks.
   The preamble says the same where it defines work, at docs/domain/cms-2454-ifc/2026-11094.xml:443 "The unpaid work of
-  a family caregiver as defined at" § 435.554(a) (91 FR 33355). § 435.552(b), which defines work, has no row yet;
-  increment 2.4 takes it. Whether hours of assistance count as unpaid work for a person is the agency's
-  determination.
+  a family caregiver as defined at" § 435.554(a) (91 FR 33355). § 435.552(b)'s unpaid work is
+  unpaid-work-other-than-community-service. Whether hours of assistance count as unpaid work for a person is the
+  agency's determination.
+- Corrected: 2026-12-01: the Note said "§ 435.552(b), which defines work, has no row yet; increment 2.4 takes it.";
+  read in docs/domain/cms-2454-ifc/2026-11094.xml:3561: increment 2.4 wrote the row on § 435.552(b)'s unpaid work.
 
 ### more-than-one-excluded-in-a-residence
 
@@ -7504,3 +7522,1641 @@ that person met it, is the agency's decision, and nothing here decides it.
   caretaker relative or family caregiver exclusion (docs/domain/cms-2454-ifc/2026-11094.xml:1877). Line 2008 is on
   91 FR 33410, after the page marker on line 2005. Whether a person is the individual's dependent is the agency's
   determination.
+
+## Work, community service, work programs and school
+
+### one-or-more-ways-meets-the-requirement-for-a-month
+
+- Rule: An applicable individual demonstrates community engagement for a month if the individual meets one or more
+  of the conditions that § 435.552(a)(1) to (a)(7) list, so meeting any one of them is enough for that month.
+- Citation: 42 CFR 435.552(a); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3523 "An applicable individual demonstrates community engagement for a month if the individual meets one or more of the following conditions:"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told they must meet more than one condition, such as working
+  and going to school, may do more than the rule asks, and a person told that hours spread over several months add
+  up to one month's may do less in a month than it asks. The statute says the same, with the criteria the Secretary
+  sets: docs/domain/hr1/119hr1enr-title7-part3.md:574 "an applicable individual demonstrates community engagement
+  under this paragraph for a month if such individual meets 1 or more of the following conditions with respect to
+  such month, as determined in accordance with criteria established by the Secretary through regulation". The
+  conditions on income, (a)(6) and (a)(7), are increment 2.5's, and which months are reviewed, § 435.556, is
+  increment 2.7a's. Applicable individual is applicable-individual-defined. Line 3523 is on 91 FR 33470, after the
+  page marker on line 3493. Whether a person meets a condition for a month is the agency's determination.
+
+### work-at-least-80-hours
+
+- Rule: An applicable individual who works not less than 80 hours demonstrates community engagement for the month.
+- Citation: 42 CFR 435.552(a)(1); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3525 "(1) The individual works not less than 80 hours."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3523 "demonstrates community engagement for a month if the individual meets one or more of the following conditions"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told they need 80 hours a week, or a full-time job, may do more
+  than the rule asks, and a person told that a few hours less than 80 in the month will do may do less. The statute
+  says the same: docs/domain/hr1/119hr1enr-title7-part3.md:576 "(A) The individual works not less than 80 hours."
+  What counts as work is § 435.552(b)'s definition of work, in this topic. Hours of work may also be combined with
+  other activities under § 435.552(a)(5), combination-of-activities-at-least-80-hours. Whether a person worked 80
+  hours in a month is the agency's determination.
+
+### community-service-at-least-80-hours
+
+- Rule: An applicable individual who completes not less than 80 hours of community service demonstrates community
+  engagement for the month.
+- Citation: 42 CFR 435.552(a)(2); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3526 "(2) The individual completes not less than 80 hours of community service."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3523 "demonstrates community engagement for a month if the individual meets one or more of the following conditions"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told they need more than 80 hours, or that volunteering counts
+  only beside a job, may do more than the rule asks, and a person told that fewer hours will do may do less. The
+  statute says the same: docs/domain/hr1/119hr1enr-title7-part3.md:578 "(B) The individual completes not less than
+  80 hours of community service." What counts as community service is community-service-defined and the three rows
+  after it. Whether a person completed 80 hours of community service in a month is the agency's determination.
+
+### work-program-at-least-80-hours
+
+- Rule: An applicable individual who participates in a work program for not less than 80 hours demonstrates
+  community engagement for the month.
+- Citation: 42 CFR 435.552(a)(3); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3527 "(3) The individual participates in a work program for not less than 80 hours."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3523 "demonstrates community engagement for a month if the individual meets one or more of the following conditions"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told a work program needs more than 80 hours may do more than
+  the rule asks, and a person told that fewer hours will do may do less. The statute says the same:
+  docs/domain/hr1/119hr1enr-title7-part3.md:580 "(C) The individual participates in a work program for not less
+  than 80 hours." The statute gives work program the meaning of section 6(o)(1) of the Food and Nutrition Act of
+  2008, at :746, and § 435.552(b) defines it with five kinds of program, in this topic. Whether a person took part
+  in a work program for 80 hours in a month is the agency's determination.
+
+### educational-program-at-least-half-time
+
+- Rule: An applicable individual who is enrolled in an educational program at least half-time demonstrates
+  community engagement for the month. The paragraph sets no number of hours for that enrollment.
+- Citation: 42 CFR 435.552(a)(4); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3528 "(4) The individual is enrolled in an educational program at least half-time."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3523 "demonstrates community engagement for a month if the individual meets one or more of the following conditions"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a student told they must be full-time, or must also work, may do more
+  than the rule asks, and a student enrolled less than half-time who is told any enrollment is enough on its own
+  may do less. what-matters-most.md section 12 lists the error "Half-time school contributes hours toward 80"; the
+  correction is that enrollment at least half-time meets the requirement for the month on its own, with no number of
+  hours, and States are not permitted to combine its hours with another activity's,
+  no-combining-school-hours-when-at-least-half-time. The statute says the same:
+  docs/domain/hr1/119hr1enr-title7-part3.md:582 "(D) The individual is
+  enrolled in an educational program at least half-time." The enrollment status is determined by the school or
+  institution under § 435.552(c), at docs/domain/cms-2454-ifc/2026-11094.xml:3578 "is determined by the school or
+  institution", and what counts as an educational program is § 435.552(b)'s definition, both in this topic.
+  Enrollment less than half-time counts as hours under § 435.552(d) and (e). Whether a person is enrolled at least
+  half-time is the school's to determine, and whether they met the requirement is the agency's determination.
+
+### combination-of-activities-at-least-80-hours
+
+- Rule: An applicable individual who engages in any combination of work, community service, a work program and an
+  educational program, the activities of § 435.552(a)(1) to (a)(4), for a total of not less than 80 hours
+  demonstrates community engagement for the month.
+- Citation: 42 CFR 435.552(a)(5); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3529 "(5) The individual engages in any combination of the activities described in paragraphs (a)(1) through (4) of this section, for a total of not less than 80 hours"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3523 "demonstrates community engagement for a month if the individual meets one or more of the following conditions"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told each activity needs 80 hours of its own may do more than
+  the rule asks, and a person told a combination may total less than 80 hours may do less. what-matters-most.md section
+  12 lists the error "Each activity needs 80 hours"; the correction is that the 80 hours are a total for the month that
+  any combination of the four activities may reach, though school hours are not combined when enrollment is at least
+  half-time, no-combining-school-hours-when-at-least-half-time. The statute says the
+  same: docs/domain/hr1/119hr1enr-title7-part3.md:584 "(E) The individual engages in any combination of the
+  activities described in subparagraphs (A) through (D), for a total of not less than 80 hours." How the hours are
+  added up is § 435.552(e), in this topic; combining income with hours, (e)(2), is increment 2.5's. Whether a
+  person's combined hours reach 80 in a month is the agency's determination.
+
+### no-combining-school-hours-when-at-least-half-time
+
+- Rule: States are not permitted to combine educational program hours with another activity if the individual is
+  enrolled in an educational program at least half-time. Such enrollment meets § 435.552(a)(4) on its own.
+- Citation: 42 CFR 435.552(a)(5); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3529 "however, States are not permitted to combine educational program hours with another activity if the individual is enrolled in an educational program at least half-time."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3528 "(4) The individual is enrolled in an educational program at least half-time."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: burdensome
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: A student enrolled at least half-time who is told the school only adds hours toward 80 may work or
+  volunteer more than the rule asks. what-matters-most.md section 12 lists the error "Half-time school contributes hours
+  toward 80"; the correction is that such enrollment meets § 435.552(a)(4) on its own and its hours are not combined
+  with another activity's. Told the other way, that the school hours may be combined, the student would
+  do no less, since the enrollment meets § 435.552(a)(4) on its own (an inference from (a)(4) and (a)(5)). The
+  statute's subparagraph (E) has no such clause (docs/domain/hr1/119hr1enr-title7-part3.md:584), and its
+  paragraph (2) has the conditions met "as determined in accordance with criteria established by the Secretary
+  through regulation" (:574). § 435.552(e)(1) says the same from the other side:
+  docs/domain/cms-2454-ifc/2026-11094.xml:3601 "need only be combined with educational program hours if the
+  individual is enrolled in an educational program less than half-time". Whether a person is enrolled at least
+  half-time is the school's to determine under § 435.552(c), and whether they met the requirement is the agency's
+  determination.
+
+### community-service-defined
+
+- Rule: For § 435.552, community service means unpaid work, completed voluntarily or because of a mandate by court
+  order, with a structured program, that is completed for the direct benefit of the community under the auspices
+  of public or nonprofit organizations. It includes embedded activities of the program that allow a person to
+  develop skills necessary to complete the community service. What the organizations include, and what they must
+  do, is § 435.552(b)'s community service (i) and (ii).
+- Citation: 42 CFR 435.552(b); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3535 "For purposes of this section"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3538 "Community service"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3539 "means unpaid work, completed voluntarily or because of a mandate by court order, with a structured program that is completed for the direct benefit of the community under the auspices of public or nonprofit organizations"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3539 "(including embedded activities of the program that allow an individual to develop skills necessary to complete community service)"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance; state rule
+- Note: Could go either way, so dangerous: a person doing court-ordered service who is told only volunteering counts may
+  do more than the rule asks, and a person told that helping a neighbor on their own counts may do less, since the work
+  must be with a structured program under the auspices of a public or nonprofit organization. what-matters-most.md
+  section 12 lists the error "Court-ordered service doesn't count"; the correction is that the definition names unpaid
+  work completed voluntarily or because of a mandate by court order. The definition's own words name no State choice.
+  The preamble's reading, docs/domain/cms-2454-ifc/2026-11094.xml:477 "States are responsible for determining which
+  activities qualify as community service under the definition at" § 435.552(b) (91 FR 33356), is a row of its own,
+  state-decides-which-activities-are-community-service. The definition is modeled on TANF's community service programs
+  at 45 CFR 261.2(h) (:459 and :462, 91 FR 33355), not stored, https://www.ecfr.gov/current/title-45/section-261.2. The
+  statute does not define community service (docs/domain/hr1/119hr1enr-title7-part3.md:578 names it only). The opening
+  words "For purposes of this section" make the definition § 435.552's. The preamble's example of an embedded activity
+  is a computer training class taken to give tech tutoring to seniors, which "would count towards an individual's
+  community service hours" (:475, 91 FR 33356). The preamble reads service done "to fulfill a court order or other
+  mandate" as countable (:479), where the definition names "a mandate by court order", and which governs for another
+  mandate is an open question, court-ordered-or-other-mandated-service-counts. Line 3539 is on 91 FR 33470, after the
+  page marker on line 3493. Whether an activity is community service for a person is the agency's determination.
+
+### community-service-organizations-include-501c3-and-others
+
+- Rule: The public or nonprofit organizations under whose auspices community service is completed include
+  organizations described in section 501(c)(3) of the Internal Revenue Code of 1986, 26 U.S.C. 501(c)(3), and other
+  organizations. Each is still a public or nonprofit organization, as the definition's opening words require.
+- Citation: 42 CFR 435.552(b); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3541 "(i) Include organizations described in section 501(c)(3) of the Internal Revenue Code of 1986 (26 U.S.C. 501(c)(3)) and other organizations."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3539 "under the auspices of public or nonprofit organizations"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told only a 501(c)(3) organization counts may pass over a city
+  agency or a congregation's program and do more than the rule asks, and a person told any organization will do, a
+  for-profit business among them, may complete hours the definition does not reach. what-matters-most.md section 12
+  lists the error "Community service must be a 501(c)(3)"; the correction is that the organizations include 501(c)(3)
+  organizations and other organizations, and the preamble says a State must not restrict community service to 501(c)(3)
+  organizations, state-may-not-limit-community-service-to-501c3-organizations. 26 U.S.C. 501(c)(3), in the stored 2024
+  edition of the United States Code: docs/domain/sources/govinfo/26-usc-501-2024-edition-2026-12-01.html:33 "(3)
+  Corporations, and any community chest, fund, or foundation, organized and operated exclusively for religious,
+  charitable, scientific, testing for public safety, literary, or educational purposes". Whether an organization is
+  described in 501(c)(3) is a fact about the organization, which 26 U.S.C. 508(c)(1) does not make turn on notice to the
+  Secretary for the organizations it names. In the stored 2024 edition, an organization organized after October 9, 1969,
+  docs/domain/sources/govinfo/26-usc-508-2024-edition-2026-12-01.html:20 "shall not be treated as an organization
+  described in section 501(c)(3)" unless it has given notice to the Secretary that it is applying for recognition of
+  such status (line 21), and :27 "Subsections (a) and (b) shall not apply to" churches, their integrated auxiliaries,
+  and conventions or associations of churches (line 28), or an organization that is not a private foundation and whose
+  gross receipts in each taxable year are normally not more than $5,000 (line 29). Whether an organization is a public
+  or nonprofit organization is the agency's determination.
+
+### community-service-organization-oversees-no-partisan-purpose
+
+- Rule: The public or nonprofit organization must provide oversight of the community service activity, and the
+  activity must not serve a partisan purpose.
+- Citation: 42 CFR 435.552(b); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3542 "(ii) Must provide oversight of the activity, which must not serve a partisan purpose"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told volunteering for a candidate's campaign counts may
+  complete hours the definition does not reach, and a person told the organization must supervise every hour in
+  person may pass over a program that oversees its volunteers another way and do more than the rule asks. The
+  preamble reads oversight as what the structured program provides, docs/domain/cms-2454-ifc/2026-11094.xml:471
+  "although our definition does not expressly require that qualifying community service activities be supervised"
+  (91 FR 33355), and gives partisan campaigning as an excluded activity at :477 "Campaigning or volunteering for a
+  partisan political candidate or committee would also be excluded activities" (91 FR 33356). Whether an activity
+  serves a partisan purpose is the agency's determination.
+
+### community-service-organization-tracks-type-dates-hours-and-contact
+
+- Rule: The public or nonprofit organization must have a process in place to track the community service each
+  person completes, including the type of community service activity, the dates and hours it is completed, and a
+  point of contact who can confirm the hours completed.
+- Citation: 42 CFR 435.552(b); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3542 "and have a process in place to track the community service completed by individuals, including the type of community service activity, dates and hours the community service is completed, and a point of contact who can confirm the hours completed."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told any group will do may serve with one that keeps no record
+  of who served, when and for how long, and complete hours the definition does not reach, and a person told they
+  must keep the organization's records themselves may do more than the rule asks. The preamble ties the tracking
+  to the structured program at docs/domain/cms-2454-ifc/2026-11094.xml:471 "the public or nonprofit organization
+  must provide oversight of the activity and have a process in place to track the community service completed by
+  individuals" (91 FR 33355). How the State verifies community service hours is increment 2.6a's (:480, section
+  II.I.6.b of the preamble). Whether an organization's process meets this is the agency's determination.
+
+### educational-program-institution-of-higher-education
+
+- Rule: For § 435.552, an educational program means a program that is one of the four kinds § 435.552(b) lists.
+  The first is an institution of higher education as defined in section 101 of the Higher Education Act of 1965,
+  20 U.S.C. 1001.
+- Citation: 42 CFR 435.552(b); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3544 "Educational program"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3545 "means a program that is one of the following:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3547 "(i) An institution of higher education as defined in section 101 of the Higher Education Act of 1965 (20 U.S.C. 1001);"
+- Tier: regulation
+- State election: yes; the state chooses which institutions are legally authorized in the State in which the
+  institution is located, which may not be the State running the requirement, to provide a program of education
+  beyond secondary education, as 20 U.S.C. 1001(a)(2) asks; where it has not chosen, an institution not legally
+  authorized within the State in which it is located does not meet 1001(a)(2)
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a student at a community college told only a four-year university counts may
+  work or volunteer more than the rule asks, and a student at a school that is not accredited, or is run for profit,
+  told any college counts may count enrollment this kind does not reach. Section 101 has two subsections that define the
+  term, rowed as institution-of-higher-education-five-conditions and institution-of-higher-education-also-includes, and
+  a third, (c), on the list of accrediting agencies, cited in the first of those rows' Note. The statute names this kind
+  first: docs/domain/hr1/119hr1enr-title7-part3.md:740 "(i) an institution of higher education (as defined in section
+  101 of the Higher Education Act of 1965); and". The statute's definition "includes" its two kinds (:738), and the
+  preamble reads it as "not exclusive" and adds a high school and a high school equivalency program
+  (docs/domain/cms-2454-ifc/2026-11094.xml:503, 91 FR 33357); the regulation's list, "one of the following", has the
+  statute's two kinds and those two. The State election comes from 1001(a)(2), the law of the State in which the
+  institution is located. Line 3547 is on 91 FR 33470, after the page marker on line 3493. Whether a person's school is
+  an institution of higher education is the agency's determination.
+
+### institution-of-higher-education-five-conditions
+
+- Rule: Under section 101(a) of the Higher Education Act of 1965, 20 U.S.C. 1001(a), an institution of higher
+  education is an educational institution in any State that meets all five of these conditions: (1) it admits as
+  regular students only persons having a certificate of graduation from a school providing secondary education, or
+  the recognized equivalent of such a certificate, or persons who meet the requirements of 20 U.S.C. 1091(d); (2) it
+  is legally authorized within that State to provide a program of education beyond secondary education; (3) it
+  provides an educational program for which it awards a bachelor's degree, or provides not less than a 2-year
+  program that is acceptable for full credit toward such a degree, or awards a degree that is acceptable for
+  admission to a graduate or professional degree program, subject to review and approval by the Secretary of
+  Education; (4) it is a public or other nonprofit institution; and (5) it is accredited by a nationally recognized
+  accrediting agency or association, or, if not so accredited, it has been granted preaccreditation status by such
+  an agency or association that the Secretary has recognized for the granting of preaccreditation status, and the
+  Secretary has determined that there is satisfactory assurance that it will meet the accreditation standards of
+  such an agency or association within a reasonable time.
+- Citation: HEA sec. 101(a); 20 U.S.C. 1001(a)
+- Source: docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html:19 "means an educational institution in any State that"
+- Source: docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html:20 "(1) admits as regular students only persons having a certificate of graduation from a school providing secondary education, or the recognized equivalent of such a certificate, or persons who meet the requirements of section 1091(d) of this title;"
+- Source: docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html:21 "(2) is legally authorized within such State to provide a program of education beyond secondary education;"
+- Source: docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html:22 "provides an educational program for which the institution awards a bachelor's degree or provides not less than a 2-year program that is acceptable for full credit toward such a degree, or awards a degree that is acceptable for admission to a graduate or professional degree program, subject to review and approval by the Secretary;"
+- Source: docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html:23 "(4) is a public or other nonprofit institution; and"
+- Source: docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html:24 "(5) is accredited by a nationally recognized accrediting agency or association, or if not so accredited, is an institution that has been granted preaccreditation status by such an agency or association that has been recognized by the Secretary for the granting of preaccreditation status, and the Secretary has determined that there is satisfactory assurance that the institution will meet the accreditation standards of such an agency or association within a reasonable time."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3547 "(i) An institution of higher education as defined in section 101 of the Higher Education Act of 1965 (20 U.S.C. 1001);"
+- Tier: statute
+- State election: yes; the state chooses which institutions are legally authorized in the State in which the
+  institution is located, which may not be the State running the requirement, to provide a program of education
+  beyond secondary education; where it has not chosen, an institution not legally authorized within the State in
+  which it is located does not meet paragraph (2)
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance
+- Note: Could go either way, so dangerous: a student at an accredited public community college told it must award a
+  bachelor's degree may do more than the rule asks, since a 2-year program acceptable for full credit toward one meets
+  paragraph (3), and a student at a school run for profit, or one with no accreditation or preaccreditation, told it
+  counts may count enrollment paragraphs (4) and (5) do not reach. Each "and" binds: the institution meets all five.
+  Subsection (a) opens "For purposes of this chapter, other than subchapter IV" (line 19), and § 435.552(b) takes the
+  definition by reference. The list of accrediting agencies paragraph (5) turns on is one the Secretary of Education
+  publishes, under subsection (c), handled under decision record 0015's second exception:
+  docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html:32 "the Secretary shall publish a list of
+  nationally recognized accrediting agencies or associations that the Secretary determines". 20 U.S.C. 1091(d), which
+  paragraph (1) names, sets how a student without a certificate of graduation becomes eligible for assistance under the
+  Act's subchapter IV, docs/domain/sources/govinfo/20-usc-1091-2024-edition-2026-12-01.html:62 "to be eligible for any
+  assistance under subparts 1, 3, and 4 of part A". Its standards are an examination "approved by the Secretary" with a
+  score "specified by the Secretary" ((d)(1)(A)(i), line 64), a process the State prescribes and the Secretary may
+  disapprove ((A)(ii), line 65), the institution's own determination after 6 credit hours ((A)(iii), line 66), and a
+  secondary school education in a home school setting treated as a home school or private school under State law ((B),
+  line 68); (A) is for a student enrolled in an eligible career pathway program, which (d)(2) defines (lines 70 to 77),
+  and which is part of the standards. Whether an institution admits as regular students only persons with a certificate
+  of graduation or its recognized equivalent, or who meet those requirements, and so meets paragraph (1), is a fact the
+  institution, the Secretary and the State hold, stored and cited here under decision record 0015's second exception, so
+  1091(d) has no row (a judgment call under decision record 0015). The Secretary is the Secretary of Education
+  (docs/domain/sources/govinfo/20-usc-1003-2024-edition-2026-12-01.html:76). Nonprofit is
+  nonprofit-institution-under-the-higher-education-act and State is state-under-the-higher-education-act. Quoted from
+  govinfo's United States Code, 2024 Edition, current through 2025-01-06; a search of Public Law 119-21 as enrolled
+  found no amendment of the section (its manifest entry). Whether an institution meets these conditions is a fact the
+  institution and the Department of Education hold, and whether a person's school counts is the agency's determination.
+
+### institution-of-higher-education-also-includes
+
+- Rule: Under section 101(b) of the Higher Education Act of 1965, 20 U.S.C. 1001(b), an institution of higher
+  education also includes (1) any school that provides not less than a 1-year program of training to prepare
+  students for gainful employment in a recognized occupation and that meets paragraphs (1), (2), (4) and (5) of
+  20 U.S.C. 1001(a); and (2) a public or nonprofit private educational institution in any State that, in place of
+  the requirement in 1001(a)(1), admits as regular students individuals who are beyond the age of compulsory school
+  attendance in the State in which the institution is located, or who will be dually or concurrently enrolled in
+  the institution and a secondary school.
+- Citation: HEA sec. 101(b); 20 U.S.C. 1001(b)
+- Source: docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html:26 "also includes"
+- Source: docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html:27 "(1) any school that provides not less than a 1-year program of training to prepare students for gainful employment in a recognized occupation and that meets the provision of paragraphs (1), (2), (4), and (5) of subsection (a); and"
+- Source: docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html:28 "(2) a public or nonprofit private educational institution in any State that, in lieu of the requirement in subsection (a)(1), admits as regular students individuals"
+- Source: docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html:29 "(A) who are beyond the age of compulsory school attendance in the State in which the institution is located; or"
+- Source: docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html:30 "(B) who will be dually or concurrently enrolled in the institution and a secondary school."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3547 "(i) An institution of higher education as defined in section 101 of the Higher Education Act of 1965 (20 U.S.C. 1001);"
+- Tier: statute
+- State election: yes; the state chooses the age of compulsory school attendance in the State in which the
+  institution is located, which may not be the State running the requirement, and which institutions are legally
+  authorized in that State under 1001(a)(2); where it has not chosen, paragraph (2)(A) names no age, and an
+  institution not legally authorized within the State in which it is located does not meet 1001(a)(2)
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance
+- Note: Could go either way, so dangerous: a student in a 1-year program of training for a recognized occupation
+  told only a degree program counts may do more than the rule asks, and a student in a short course that is not a
+  1-year program, or at a school that does not meet 1001(a)(1), (2), (4) and (5), told it counts may count
+  enrollment this subsection does not reach. Paragraph (2)'s words "in lieu of the requirement in subsection
+  (a)(1)" replace that requirement alone, so such an institution still meets 1001(a)(2) to (a)(5) (an inference
+  from those words; the paragraph does not list them). The school of paragraph (1) need not meet 1001(a)(3), which
+  the paragraph leaves out. Secondary school, in (2)(B), is defined in this chapter by 20 U.S.C. 1003(16), which
+  gives the meaning of 20 U.S.C. 7801, rowed in high-school-defined. Subsection (b) opens "For purposes of this
+  chapter, other than subchapter IV" (line 26). Quoted from govinfo's United States Code, 2024 Edition, current
+  through 2025-01-06; a search of Public Law 119-21 as enrolled found no amendment of the section (its manifest
+  entry). Whether a person's school counts is the agency's determination.
+
+### nonprofit-institution-under-the-higher-education-act
+
+- Rule: Under the Higher Education Act, 20 U.S.C. 1003(13), nonprofit, as applied to a school, agency, organization
+  or institution, means one owned and operated by one or more nonprofit corporations or associations, no part of the
+  net earnings of which inures, or may lawfully inure, to the benefit of any private shareholder or individual.
+- Citation: HEA sec. 103(13); 20 U.S.C. 1003(13)
+- Source: docs/domain/sources/govinfo/20-usc-1003-2024-edition-2026-12-01.html:18 "In this chapter:"
+- Source: docs/domain/sources/govinfo/20-usc-1003-2024-edition-2026-12-01.html:66 "means a school, agency, organization, or institution owned and operated by one or more nonprofit corporations or associations, no part of the net earnings of which inures, or may lawfully inure, to the benefit of any private shareholder or individual."
+- Source: docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html:23 "(4) is a public or other nonprofit institution; and"
+- Tier: statute
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance
+- Note: Could go either way, so dangerous: a student at a private nonprofit college told only a public college
+  counts may do more than the rule asks, and a student at a college run for profit told nonprofit means any private
+  school may count enrollment 20 U.S.C. 1001(a)(4) does not reach. The definition applies "In this chapter"
+  (line 18), chapter 28 of title 20, which holds 20 U.S.C. 1001(a)(4) and (b)(2). It reaches the institution of
+  higher education alone: the term nonprofit in the high school's definition, 20 U.S.C. 7801(45), is in another
+  chapter, which defines no nonprofit of its own (high-school-defined). A school for profit may still offer a
+  program of career and technical education, career-and-technical-education-defined, which sets no such condition.
+  Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06; a search of Public Law
+  119-21 as enrolled found no amendment of the section (its manifest entry). Whether an institution is nonprofit is
+  a fact the institution and the Department of Education hold.
+
+### state-under-the-higher-education-act
+
+- Rule: Under the Higher Education Act, 20 U.S.C. 1003(21)(A), a State, in which an institution of higher education
+  must be, includes, in addition to the several States of the United States, the Commonwealth of Puerto Rico, the
+  District of Columbia, Guam, American Samoa, the United States Virgin Islands, the Commonwealth of the Northern
+  Mariana Islands and the Freely Associated States, which 1003(21)(B) names as the Republic of the Marshall
+  Islands, the Federated States of Micronesia and the Republic of Palau.
+- Citation: HEA sec. 103(21); 20 U.S.C. 1003(21)
+- Source: docs/domain/sources/govinfo/20-usc-1003-2024-edition-2026-12-01.html:85 "includes, in addition to the several States of the United States, the Commonwealth of Puerto Rico, the District of Columbia, Guam, American Samoa, the United States Virgin Islands, the Commonwealth of the Northern Mariana Islands, and the Freely Associated States."
+- Source: docs/domain/sources/govinfo/20-usc-1003-2024-edition-2026-12-01.html:87 "means the Republic of the Marshall Islands, the Federated States of Micronesia, and the Republic of Palau."
+- Source: docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html:19 "means an educational institution in any State that"
+- Tier: statute
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance
+- Note: Could go either way, so dangerous: a student enrolled at a university in Puerto Rico or Guam, perhaps
+  online, told only a school in one of the 50 States counts may do more than the rule asks, and a student at a
+  school outside every place the definition names, told any school anywhere counts, may count enrollment
+  20 U.S.C. 1001 does not reach. The statute's own definition of State for the requirement, "1 of the 50 States or
+  the District of Columbia" (docs/domain/hr1/119hr1enr-title7-part3.md:744), says which States run the
+  requirement, and this one says where an institution of higher education may be; the two do not meet (an
+  inference from their words). The definition applies "In this chapter" (line 18). Quoted from govinfo's United
+  States Code, 2024 Edition, current through 2025-01-06; a search of Public Law 119-21 as enrolled found no
+  amendment of the section (its manifest entry). Whether a person's school counts is the agency's determination.
+
+### educational-program-career-and-technical-education
+
+- Rule: The second kind of educational program is a program of career and technical education as defined in
+  section 3(5) of the Carl D. Perkins Career and Technical Education Act of 2006, 20 U.S.C. 2302(5).
+- Citation: 42 CFR 435.552(b); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3548 "(ii) A program of career and technical education as defined in section 3(5) of the Carl D. Perkins Career and Technical Education Act of 2006 (20 U.S.C. 2302(5));"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3545 "means a program that is one of the following:"
+- Tier: regulation
+- State election: yes; the state chooses the challenging State academic standards adopted by a State with which a
+  program at the secondary level is aligned, and, as the State involved, which licenses it recognizes as a
+  recognized postsecondary credential, as career-and-technical-education-defined and
+  recognized-postsecondary-credential-defined say, in the statute's words "a State" and "the State involved", which
+  may not be the State running the requirement; where it has not chosen, the regulation sets no default
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person in a welding or nursing assistant program at a technical
+  school told only a college counts may do more than the rule asks, and a person in a single course that is not a
+  sequence of courses, told it counts, may count a program 20 U.S.C. 2302(5) does not reach. The statute names this
+  kind second, citing section 3 as a whole: docs/domain/hr1/119hr1enr-title7-part3.md:742 "(ii) a program of
+  career and technical education (as defined in section 3 of the Carl D. Perkins Career and Technical Education Act
+  of 2006)". The regulation cites section 3(5), the paragraph that defines the term, as the preamble does
+  (docs/domain/cms-2454-ifc/2026-11094.xml:505, 91 FR 33357). The preamble reads the definition as reaching only
+  those secondary education programs that provide technical skills proficiency (:503). Line 3548 is on 91 FR 33470,
+  after the page marker on line 3493. Whether a person's program is one is the agency's determination.
+
+### career-and-technical-education-defined
+
+- Rule: Under the Perkins Act, 20 U.S.C. 2302(5), career and technical education means organized educational
+  activities that (A) offer a sequence of courses that (i) provides individuals with rigorous academic content and
+  relevant technical knowledge and skills needed to prepare for further education and careers in current or
+  emerging professions, which shall be, at the secondary level, aligned with the challenging State academic
+  standards adopted by a State under 20 U.S.C. 6311(b)(1); (ii) provides technical skill proficiency or a
+  recognized postsecondary credential, which may include an industry-recognized credential, a certificate or an
+  associate degree; and (iii) may include prerequisite courses, other than a remedial course, that meet the
+  requirements of (A); (B) include competency-based, work-based or other applied learning that supports the
+  development of academic knowledge, higher-order reasoning and problem-solving skills, work attitudes,
+  employability skills, technical skills, and occupation-specific skills, and knowledge of all aspects of an
+  industry, including entrepreneurship, of an individual; (C) to the extent practicable, coordinate between
+  secondary and postsecondary education programs through programs of study; and (D) may include career
+  exploration at the high school level or as early as the middle grades.
+- Citation: Perkins Act sec. 3(5); 20 U.S.C. 2302(5)
+- Source: docs/domain/sources/govinfo/20-usc-2302-2024-edition-2026-12-01.html:37 "means organized educational activities that"
+- Source: docs/domain/sources/govinfo/20-usc-2302-2024-edition-2026-12-01.html:38 "(A) offer a sequence of courses that"
+- Source: docs/domain/sources/govinfo/20-usc-2302-2024-edition-2026-12-01.html:39 "(i) provides individuals with rigorous academic content and relevant technical knowledge and skills needed to prepare for further education and careers in current or emerging professions"
+- Source: docs/domain/sources/govinfo/20-usc-2302-2024-edition-2026-12-01.html:39 "which shall be, at the secondary level, aligned with the challenging State academic standards adopted by a State under section 6311(b)(1) of this title;"
+- Source: docs/domain/sources/govinfo/20-usc-2302-2024-edition-2026-12-01.html:40 "(ii) provides technical skill proficiency or a recognized postsecondary credential, which may include an industry-recognized credential, a certificate, or an associate degree; and"
+- Source: docs/domain/sources/govinfo/20-usc-2302-2024-edition-2026-12-01.html:41 "(iii) may include prerequisite courses (other than a remedial course) that meet the requirements of this subparagraph;"
+- Source: docs/domain/sources/govinfo/20-usc-2302-2024-edition-2026-12-01.html:43 "(B) include competency-based, work-based, or other applied learning that supports the development of academic knowledge, higher-order reasoning and problem-solving skills, work attitudes, employability skills, technical skills, and occupation-specific skills, and knowledge of all aspects of an industry, including entrepreneurship, of an individual;"
+- Source: docs/domain/sources/govinfo/20-usc-2302-2024-edition-2026-12-01.html:44 "(C) to the extent practicable, coordinate between secondary and postsecondary education programs through programs of study"
+- Source: docs/domain/sources/govinfo/20-usc-2302-2024-edition-2026-12-01.html:45 "(D) may include career exploration at the high school level or as early as the middle grades"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3548 "(ii) A program of career and technical education as defined in section 3(5) of the Carl D. Perkins Career and Technical Education Act of 2006 (20 U.S.C. 2302(5));"
+- Tier: statute
+- State election: yes; the state chooses the challenging State academic standards adopted by a State under
+  20 U.S.C. 6311(b)(1), with which a program at the secondary level is aligned, in the statute's words "a State",
+  which may not be the State running the requirement; where it has not chosen, the statute sets no default, and the
+  alignment reaches a program at the secondary level alone
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person in a certificate program for a trade, with hands-on training,
+  told only a degree program counts may do more than the rule asks, and a person taking one course, or a course
+  that leads to no technical skill proficiency or credential, told it counts may count activities (A) does not
+  reach. Each "and" binds: the activities offer a sequence of courses meeting (A)(i) and (A)(ii), and include the
+  applied learning of (B); (A)(iii) and (D) say what the activities "may include", and (C) applies "to the extent
+  practicable". Left out under decision record 0015's first exception, because none can exclude a program: the
+  terms defined elsewhere in 2302 that follow "may include" in (A)(i), (A)(ii) and (D), the kinds of applied
+  learning after "or other" in (B), and the examples after "which may include" in (C), each read on lines 39 to 45.
+  Recognized postsecondary credential is recognized-postsecondary-credential-defined. The State academic standards
+  of 20 U.S.C. 6311(b)(1), not stored, are a fact each State publishes, under decision record 0015's second
+  exception. State, in 2302, means "each of the several States of the United States, the District of Columbia, the
+  Commonwealth of Puerto Rico, and each outlying area"
+  (docs/domain/sources/govinfo/20-usc-2302-2024-edition-2026-12-01.html:244). The section opens "Unless
+  otherwise specified, in this chapter:" (line 16). Quoted from govinfo's United States Code, 2024 Edition, current
+  through 2025-01-06; a search of Public Law 119-21 as enrolled found no amendment of the section (its manifest
+  entry). Whether a person's program meets the definition is the agency's determination.
+
+### recognized-postsecondary-credential-defined
+
+- Rule: Under the Perkins Act, 20 U.S.C. 2302(43), a recognized postsecondary credential, one of the two things
+  career and technical education may provide under 2302(5)(A)(ii), has the meaning given in 29 U.S.C. 3102(52): a
+  credential consisting of an industry-recognized certificate or certification, a certificate of completion of an
+  apprenticeship, a license recognized by the State involved or Federal Government, or an associate or
+  baccalaureate degree.
+- Citation: Perkins Act sec. 3(43); 20 U.S.C. 2302(43); WIOA sec. 3(52); 29 U.S.C. 3102(52)
+- Source: docs/domain/sources/govinfo/20-usc-2302-2024-edition-2026-12-01.html:221 "has the meaning given the term in section 3102 of title 29."
+- Source: docs/domain/sources/govinfo/29-usc-3102-2024-edition-2026-12-01.html:227 "means a credential consisting of an industry-recognized certificate or certification, a certificate of completion of an apprenticeship, a license recognized by the State involved or Federal Government, or an associate or baccalaureate degree."
+- Tier: statute
+- State election: yes; the state chooses which licenses it recognizes, as the State involved, in the statute's
+  words, which may not be the State running the requirement; where it has not chosen, a license is a recognized
+  postsecondary credential only if the Federal Government recognizes it
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person in a program that ends in an apprenticeship certificate or a
+  State license told only a degree counts may do more than the rule asks, and a person in a program that ends in a
+  certificate no industry recognizes told it counts may count a program 20 U.S.C. 2302(5)(A)(ii) does not reach,
+  unless the program provides technical skill proficiency, the other branch. 29 U.S.C. 3102 opens "In this Act, and
+  the core program provisions that are not in this Act, except as otherwise expressly provided:" (line 16), and
+  2302(43) brings its paragraph (52) into the Perkins Act. Quoted from govinfo's United States Code, 2024 Edition,
+  current through 2025-01-06; a search of Public Law 119-21 as enrolled found no amendment of either section, its
+  citations of 3102(52) in a new provision of title 26 amending neither (the manifest entries and increment 2.4's
+  inventory). Whether a credential is recognized is a fact the industry, the State or the Federal Government
+  holds, and whether a person's program counts is the agency's determination.
+
+### educational-program-high-school
+
+- Rule: The third kind of educational program is a high school as defined in title VIII of the Elementary and
+  Secondary Education Act, 20 U.S.C. 7801 et seq.
+- Citation: 42 CFR 435.552(b); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3550 "(iii) A high school as defined in title VIII of the Elementary and Secondary Education Act (20 U.S.C. 7801"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3545 "means a program that is one of the following:"
+- Tier: regulation
+- State election: yes; the state chooses how the diploma a high school grants is defined by the State, and what is
+  secondary education as determined under State law, as high-school-defined says, in the statute's words "the
+  State" and "State law", which may not be the State running the requirement; where it has not chosen, the
+  regulation sets no default
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person aged 19 or older still finishing high school told school
+  counts only at a college may do more than the rule asks, and a person in a program that grants no diploma, or
+  that does not include grade 12, told it counts as a high school may count enrollment this kind does not reach.
+  The statute's definition does not name a high school; the preamble adds it, reading the statute's definition as
+  "not exclusive" (docs/domain/cms-2454-ifc/2026-11094.xml:503, 91 FR 33357), and names the definition it uses,
+  20 U.S.C. 7801(28) (:507 and :510). TANF's satisfactory attendance at secondary school, 45 CFR 261.2(l), not
+  stored, https://www.ecfr.gov/current/title-45/section-261.2, is the preamble's model (:503). The words "as
+  defined in title VIII" are read through the definitions section the preamble names, 20 U.S.C. 7801, which is
+  section 8101 of the Act (an inference from :505 and :507). Line 3550 is on 91 FR 33470, after the page marker on
+  line 3493. Whether a person's school is a high school is the agency's determination.
+
+### high-school-defined
+
+- Rule: Under section 8101(28) of the Elementary and Secondary Education Act, 20 U.S.C. 7801(28), a high school is
+  a secondary school that (A) grants a diploma, as defined by the State; and (B) includes, at least, grade 12.
+  Under 7801(45), a secondary school is a nonprofit institutional day or residential school, including a public
+  secondary charter school, that provides secondary education, as determined under State law, except that the term
+  does not include any education beyond grade 12.
+- Citation: ESEA sec. 8101(28); ESEA sec. 8101(45); 20 U.S.C. 7801(28); 20 U.S.C. 7801(45)
+- Source: docs/domain/sources/govinfo/20-usc-7801-2024-edition-2026-12-01.html:198 "means a secondary school that"
+- Source: docs/domain/sources/govinfo/20-usc-7801-2024-edition-2026-12-01.html:199 "(A) grants a diploma, as defined by the State; and"
+- Source: docs/domain/sources/govinfo/20-usc-7801-2024-edition-2026-12-01.html:200 "(B) includes, at least, grade 12."
+- Source: docs/domain/sources/govinfo/20-usc-7801-2024-edition-2026-12-01.html:284 "means a nonprofit institutional day or residential school, including a public secondary charter school, that provides secondary education, as determined under State law, except that the term does not include any education beyond grade 12."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:507 "The definition of high school at 20 U.S.C. 7801(28) is a secondary school"
+- Tier: statute
+- State election: yes; the state chooses how the diploma is defined by the State, and what is secondary education
+  as determined under State law, in the statute's words "the State" and "State law", which may not be the State
+  running the requirement; where it has not chosen, the statute sets no default
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person at a public charter high school told only a traditional public
+  school counts may do more than the rule asks, and a person at a school run for profit, or one that grants no
+  diploma the State defines, told it counts may count enrollment the definition does not reach. Each "and" binds:
+  the school grants a diploma and includes grade 12, and it is a secondary school. The preamble quotes both
+  paragraphs, (28) at docs/domain/cms-2454-ifc/2026-11094.xml:510 and (45) at :515 (91 FR 33357), and it is (45)
+  that excludes education beyond grade 12. 7801 defines no nonprofit, and the Higher Education Act's definition,
+  nonprofit-institution-under-the-higher-education-act, applies in its own chapter, so the word is read in its
+  ordinary meaning here (an inference). A public secondary charter school, which "including" adds, is defined in
+  20 U.S.C. 7221i, not stored; "including" cannot narrow the schools (45) reaches, so it has no row (a judgment
+  call). State, in 7801, "means each of the 50 States, the District of Columbia, the Commonwealth of Puerto Rico,
+  and each of the outlying areas" (docs/domain/sources/govinfo/20-usc-7801-2024-edition-2026-12-01.html:295). The
+  section opens "Except as otherwise provided, in this chapter:" (line 18). Quoted from govinfo's United States
+  Code, 2024 Edition, current through 2025-01-06; a search of Public Law 119-21 as enrolled found no amendment of
+  the section (its manifest entry). The rest of 7801 is left out, because the rule uses no other of its terms (the
+  plan's mark of 2026-11-13). Whether a person's school is a high school is the agency's determination.
+
+### educational-program-state-approved-high-school-equivalency
+
+- Rule: The fourth kind of educational program is a State-approved program of study leading to a certificate of
+  high school equivalence, for an applicable individual who has not received a high school diploma.
+- Citation: 42 CFR 435.552(b); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3554 "(iv) A State-approved program of study leading to a certificate of high school equivalence for an applicable individual who has not received a high school diploma."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3545 "means a program that is one of the following:"
+- Tier: regulation
+- State election: yes; the state chooses which programs of study leading to a certificate of high school
+  equivalence it approves, and the rule does not say which State agency approves; where it has not chosen, no
+  program is one of this kind
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state rule
+- Note: Could go either way, so dangerous: a person in a State-approved GED class at a community college told only
+  a diploma program counts may do more than the rule asks, and a person studying for the test alone, or in a
+  program the State has not approved, or who already has a diploma, told it counts may count study this kind does
+  not reach. The preamble gives "a GED program offered at a community college" as an example of a State-approved
+  program (docs/domain/cms-2454-ifc/2026-11094.xml:510, 91 FR 33357), and reads independent study and self-paced
+  online preparation outside one as not counting, a reading of its own. The statute does not name this kind; the
+  preamble adds it (:503). TANF's course of study leading to a certificate of general equivalence, 45 CFR 261.2(l),
+  not stored, https://www.ecfr.gov/current/title-45/section-261.2, is the preamble's model (:503). Line 3554 is on
+  91 FR 33470, after the page marker on line 3493. Whether a program is State-approved is a fact the State holds,
+  and whether a person's enrollment counts is the agency's determination.
+
+### work-for-money
+
+- Rule: For § 435.552, work means work in exchange for money; work in exchange for goods or services, which the
+  regulation calls in-kind work; and unpaid work other than community service. The first is work in exchange for
+  money.
+- Citation: 42 CFR 435.552(b); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3556 "Work"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3557 "means:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3559 "(i) Work in exchange for money;"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person who is self-employed or drives for an app, told only a job
+  with an employer counts, may do more than the rule asks, and a person told money received without work, such as
+  a pension, counts as work may count hours that are not work. what-matters-most.md section 12 lists the error "Work
+  means paid employment"; the correction is that work has three kinds, work in exchange for money, work in exchange for
+  goods or services and unpaid work other than community service, the last two being work-for-goods-or-services and
+  unpaid-work-other-than-community-service. Income as its own way to meet the requirement,
+  § 435.552(a)(6) and (a)(7), is increment 2.5's. The preamble says a person "does not need to be an employee of a
+  company or organization to meet this definition" and names self-employment and independent contracting as work
+  (docs/domain/cms-2454-ifc/2026-11094.xml:436, 91 FR 33354), and reads the definition as generally aligned with
+  SNAP's definition of working at 7 CFR 273.24, not stored, https://www.ecfr.gov/current/title-7/section-273.24
+  (:445, 91 FR 33355). The statute does not define work (docs/domain/hr1/119hr1enr-title7-part3.md:576 names it
+  only). Line 3559 is on 91 FR 33470, after the page marker on line 3493. Whether a person's hours are work is the
+  agency's determination.
+
+### work-for-goods-or-services
+
+- Rule: The second kind of work is work in exchange for goods or services, which the regulation calls in-kind work.
+- Citation: 42 CFR 435.552(b); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3560 "(ii) Work in exchange for goods or services"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3560 "in-kind"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a building superintendent paid in reduced rent, told only paid work
+  counts, may do more than the rule asks, and a person told that goods or services received without work count
+  may count hours that are not work. what-matters-most.md section 12 lists the error "Work means paid employment"; the
+  correction is that work in exchange for goods or services is work, and so is unpaid work other than community service,
+  unpaid-work-other-than-community-service. The preamble gives the example of a property manager or building
+  superintendent paid in free or reduced rent, and says those hours "would count toward meeting the 80-hour
+  requirement" (docs/domain/cms-2454-ifc/2026-11094.xml:440, 91 FR 33355). Line 3560 is on 91 FR 33470, after the
+  page marker on line 3493. Whether a person's hours are work is the agency's determination.
+
+### unpaid-work-other-than-community-service
+
+- Rule: The third kind of work is unpaid work, other than community service as § 435.552(b) defines it.
+  Community service is a way to meet the requirement of its own, under § 435.552(a)(2).
+- Citation: 42 CFR 435.552(b); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3561 "(iii) Unpaid work (other than community service as defined in this paragraph (b))."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3526 "(2) The individual completes not less than 80 hours of community service."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: an unpaid intern told only paid work counts may do more than the rule
+  asks, and a person told any unpaid activity counts, such as study on their own, may count hours that are not
+  work. what-matters-most.md section 12 lists the error "Work means paid employment"; the correction is that unpaid work
+  other than community service is work, beside work for money and work for goods or services. The preamble names an
+  unpaid trial period when applying for a job and an unpaid internship, and says unpaid
+  work "can benefit an individual or private entity and does not need to benefit the community"
+  (docs/domain/cms-2454-ifc/2026-11094.xml:442, 91 FR 33355); a family caregiver's unpaid caregiving is
+  caregiving-hours-below-80-count-as-unpaid-work, which rests on :443. The open question "Does unpaid help given to a
+  specific individual outside any organization, or through a group that is neither public nor nonprofit, count as unpaid
+  work?" is in docs/domain/open-questions.md. Community service "counts separately as a qualifying activity and thus is
+  not counted as work" (:462), and its hours can still be combined with work's under § 435.552(a)(5). SNAP's definition
+  of unpaid work, 7 CFR 273.24, not stored, https://www.ecfr.gov/current/title-7/section-273.24, has the work verified
+  under standards the State agency sets; the regulation leaves those words out because Medicaid has its own verification
+  requirements (:453, footnote 29, 91 FR 33355), which increment 2.6a writes. Line 3561 is on 91 FR 33470, after the
+  page marker on line 3493. Whether a person's unpaid hours are work is the agency's determination.
+
+### work-program-wioa-title-i
+
+- Rule: For § 435.552, a work program means a program that is one of the five kinds § 435.552(b) lists. The first
+  is a program under title I of the Workforce Innovation and Opportunity Act, Pub. L. 113-128, 29 U.S.C. 3111 et
+  seq.
+- Citation: 42 CFR 435.552(b); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3563 "Work program"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3564 "means a program that is one of the following:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3567 "(i) A program under title I of the Workforce Innovation and Opportunity Act (WIOA) (Pub. L. 113-128) (29 U.S.C. 3111"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person in job training through an American Job Center funded under
+  WIOA title I, told only SNAP's programs count, may do more than the rule asks, and a person in a training program
+  outside the five kinds told any job training counts may count hours a work program does not reach.
+  what-matters-most.md section 12 lists the error "Job training programs generally count"; the correction is that a
+  program is a work program when it is one of the five kinds § 435.552(b) lists, and
+  work-program-state-employment-and-training says why the third kind is open within its words. The statute
+  gives work program the meaning of section 6(o)(1) of the Food and Nutrition Act of 2008
+  (docs/domain/hr1/119hr1enr-title7-part3.md:746), whose first kind is the same:
+  docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:306 "(A) a program under title I of the
+  Workforce Innovation and Opportunity Act". The preamble says the regulation incorporates that definition "with
+  one modification" (docs/domain/cms-2454-ifc/2026-11094.xml:482, 91 FR 33356). Title I is the program's own
+  authority, cited here and not rowed (the plan's mark of 2026-11-13); its first section, 29 U.S.C. 3111, on State
+  workforce development boards, is stored (docs/domain/sources/govinfo/29-usc-3111-2024-edition-2026-12-01.html:16),
+  and the rest of title I is not. Whether a program is one under title I is a fact the program and the Department
+  of Labor hold, and whether a person's participation counts is the agency's determination.
+
+### work-program-trade-act-section-236
+
+- Rule: The second kind of work program is a program under section 236 of the Trade Act of 1974, 19 U.S.C. 2296.
+- Citation: 42 CFR 435.552(b); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3571 "(ii) A program under section 236 of the Trade Act of 1974 (19 U.S.C. 2296);"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3564 "means a program that is one of the following:"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a worker in training approved under the Trade Act told it does not count may
+  do more than the rule asks, and a person told any training after a layoff counts may count hours this kind does not
+  reach. what-matters-most.md section 12 lists the error "Job training programs generally count"; the correction is that
+  a program is a work program when it is one of the five kinds § 435.552(b) lists, and
+  work-program-state-employment-and-training says why the third kind is open within its words. The statute's second kind
+  is the same: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:307 "(B) a program under section 2296
+  of title 19;". Section 236 is training for adversely affected workers, cited here and not rowed (the plan's mark of
+  2026-11-13). Its Termination Date note in the stored 2024 Edition, current through 2025-01-06, says:
+  docs/domain/sources/govinfo/19-usc-2296-2024-edition-2026-12-01.html:238 "No trade adjustment assistance, vouchers,
+  allowances, or other payments or benefits may be provided under this part after June 30, 2022, except as otherwise
+  provided, see section 285 of Pub. L." 93-618, "as modified by section 406(a)(7) of Pub. L." 114-27, "set out as notes
+  preceding section 2271 of this title." (the line writes the dash in each Public Law number as an HTML entity, given
+  here as a hyphen). The stored page for section 2271 carries the same note, ending
+  docs/domain/sources/govinfo/19-usc-2271-2024-edition-2026-12-01.html:118 "set out as notes preceding this section.",
+  and does not set out section 285. Those notes are stored in the 2024 Edition's page for the part,
+  docs/domain/sources/govinfo/19-usc-chapter-12-subchapter-ii-part-2-2024-edition-2026-12-01.html, whose Termination
+  Date note sets out section 285. Its (a)(1), at :115, says trade adjustment assistance, vouchers, allowances, and other
+  payments or benefits "may not be provided under chapter 2 [this part] after December 31, 2007." Its (a)(2), at :116,
+  says "Notwithstanding paragraph (1), a worker shall continue to receive trade adjustment" assistance "benefits and
+  other benefits under chapter 2 for any week for which the worker meets the eligibility requirements of that chapter,
+  if on or before December 31, 2007, the worker is" (A) "certified as eligible for trade adjustment assistance benefits
+  under chapter 2 of this title [this part]; and" (:117) and (B) "otherwise eligible to receive trade adjustment
+  assistance benefits under chapter 2." (:118). Section 406(a)(7) of Pub. L. 114-27 has section 285, "as in effect on
+  Jan. 1, 2014, shall be applied and administered" beginning July 1, 2021, subject to section 406(b) (:126), "in subsec.
+  (a), by substituting" June 30, 2022 for December 31, 2007 wherever appearing (:127). Section 406(b) keeps chapters 2,
+  3, 5 and 6 of title II as in effect on June 29, 2015 "on and after July 1, 2021" (:63) for workers certified "pursuant
+  to petitions filed under section 221 of that Act [19 U.S.C. 2271] before July 1, 2021;" (:64). Section 285 does not
+  name training. That training under section 236, which the part page holds as § 2296 (line 1391), is one of the other
+  benefits under chapter 2 that a worker certified on or before June 30, 2022 and otherwise eligible continues to
+  receive is an inference from those lines. Whether the text set out on lines 114 to 125 is section 285 as in effect on
+  Jan. 1, 2014 was not checked, and the edition does not reflect law after 2025-01-06. Whether a program under section
+  236 runs for a person is a fact the Department of Labor holds, under decision record 0015's second exception, and
+  whether a person's participation counts is the agency's determination.
+
+### work-program-state-employment-and-training
+
+- Rule: The third kind of work program is a program of employment and training operated or supervised by a State
+  or political subdivision of a State that meets standards approved by the Governor of the State, including a
+  program under section 6(d)(4) of the Food and Nutrition Act of 2008, 7 U.S.C. 2015(d)(4), other than a
+  supervised job search program or job search training program. Such a program may include supervised job search
+  or job search training as subsidiary activities, as long as that activity is less than half the required hours
+  of the program.
+- Citation: 42 CFR 435.552(b); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3572 "(iii) A program of employment and training operated or supervised by a State or political subdivision of a State that meets standards approved by the Governor of the State, including a program under subsection (d)(4) of section 6 of the Food and Nutrition Act of 2008 (7 U.S.C. 2015(d)(4)), other than a supervised job search program or job search training program. However, a program under this subsection may include supervised job search or job search training as subsidiary activities as long as such activity is less than half the required hours of the program;"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3564 "means a program that is one of the following:"
+- Tier: regulation
+- State election: yes; the state chooses through its Governor the standards a program operated or supervised by
+  the State or a political subdivision must meet, and the State or political subdivision chooses which programs
+  of employment and training it operates or supervises; where it has not chosen, the regulation sets no default
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance
+- Note: Could go either way, so dangerous: a person in a county-run job training program that meets the Governor's
+  standards, told only SNAP's employment and training counts, may do more than the rule asks, and a person whose program
+  is mostly job search, told it counts, may count hours this kind does not reach. what-matters-most.md section 12 lists
+  the error "Job training programs generally count"; the correction is that a program is a work program when it is one
+  of the five kinds § 435.552(b) lists. Until its correction of 2026-12-01, section 12's own correction called the five
+  a closed list, which was wrong as well, since this kind takes programs by what they are and not by name. The kind is
+  open within its words: any program of employment and training a State or political subdivision operates or supervises
+  that meets standards the Governor approves, of which SNAP's employment and training program under 7 U.S.C. 2015(d)(4)
+  is one ("including"). SNAP's program is stored for this Note, cited and not rowed (the plan's mark of 2026-11-13):
+  paragraph (d)(4), Employment and training, opens at
+  docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:119, and defines an employment and training
+  program at :128, with supervised job search programs and job search training programs among its components at :129 and
+  :130. The statute's third kind stops at "other than a supervised job search program or job search training program"
+  (:308). The sentence on subsidiary activities is the regulation's own, and the preamble says it follows SNAP's
+  regulation at 7 CFR 273.24(a)(3)(iii), not stored, https://www.ecfr.gov/current/title-7/section-273.24, so that job
+  search "is not the primary component" (docs/domain/cms-2454-ifc/2026-11094.xml:484, 91 FR 33356, with footnote 31's
+  case studies at :493). The regulation and the statute are read here as consistent, since a program whose job search is
+  less than half its hours is not a job search program (an inference from their words; the preamble gives no other
+  reading). What the required hours of the program are is the program's to say. Whether a program meets the Governor's
+  standards is a fact the State holds, and whether a person's participation counts is the agency's determination.
+
+### work-program-for-veterans-dol-or-va
+
+- Rule: The fourth kind of work program is a program of employment and training for veterans operated by the
+  Department of Labor or the Department of Veterans Affairs. For this paragraph, any employment and training
+  program of the Department of Labor or Veterans Affairs that serves veterans must be an approved work program.
+- Citation: 42 CFR 435.552(b); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3573 "(iv) A program of employment and training for veterans operated by the Department of Labor or the Department of Veterans Affairs. For the purposes of this paragraph, any employment and training program of the Department of Labor or Veterans Affairs that serves veterans must be an approved work program; and"
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:309 "(D) a program of employment and training for veterans operated by the Department of Labor or the Department of Veterans Affairs, and approved by the Secretary; and"
+- Source: docs/domain/hr1/119hr1enr-title7-part3.md:746 "has the meaning given such term in section 6(o)(1) of the Food and Nutrition Act of 2008."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance
+- Note: Could go either way, so dangerous: a veteran in a Department of Labor or Veterans Affairs program for
+  veterans, told it must also be approved by the Secretary of Agriculture, may do more than the rule asks if the
+  regulation governs, and a veteran told any such program counts may count hours the statute does not reach if
+  its approval governs. what-matters-most.md section 12 lists the error "Job training programs generally count"; the
+  correction is that a program is a work program when it is one of the five kinds § 435.552(b) lists, and
+  work-program-state-employment-and-training says why the third kind is open within its words. The statute gives work
+  program the meaning of 7 U.S.C. 2015(o)(1), whose fourth kind
+  needs the Secretary's approval, and the preamble reads that Secretary as the Secretary of Agriculture
+  (docs/domain/cms-2454-ifc/2026-11094.xml:482, "approved by the Secretary of the U.S. Department of Agriculture
+  (USDA)", 91 FR 33356). The regulation drops the approval and adds its second sentence. The preamble says the
+  regulation incorporates the statute's definition "with one modification as described further in this section"
+  (:482), and the modification it then describes is the subsidiary job search of the third kind (:484); it says
+  nothing else of veterans in its discussion of work programs, :481 to :500. Which governs is the open question
+  "Does a work program for veterans need the approval of the Secretary of Agriculture?", in
+  docs/domain/open-questions.md; this row picks no side. No provision names which programs for veterans the
+  Departments operate (the plan's mark of 2026-11-13). Line 3573 is on 91 FR 33470, after the page marker on line
+  3493. Whether a person's participation counts is the agency's determination.
+
+### work-program-workforce-partnership
+
+- Rule: The fifth kind of work program is a workforce partnership under section 6(d)(4)(N) of the Food and
+  Nutrition Act of 2008, 7 U.S.C. 2015(d)(4)(N).
+- Citation: 42 CFR 435.552(b); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3574 "(v) A workforce partnership under subsection (d)(4)(N) of section 6 of the Food and Nutrition Act of 2008 (7 U.S.C. 2015(d)(4)(N))."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3564 "means a program that is one of the following:"
+- Tier: regulation
+- State election: yes; the state chooses through its SNAP agency whether to certify programs to the Secretary of
+  Agriculture as workforce partnerships, as workforce-partnership-defined says; where it has not chosen, a
+  program the Secretary certifies is still one
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person training with an employer's certified workforce partnership,
+  told only government programs count, may do more than the rule asks, and a person in an employer's program that
+  has not been certified, told it counts, may count hours this kind does not reach. what-matters-most.md section 12
+  lists the error "Job training programs generally count"; the correction is that a program is a work program when it is
+  one of the five kinds § 435.552(b) lists, and work-program-state-employment-and-training says why the third kind is
+  open within its words. The statute's fifth kind is
+  the same: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:310 "(E) a workforce partnership
+  under subsection (d)(4)(N).". What a workforce partnership is, is workforce-partnership-defined, and how it is
+  certified is workforce-partnership-certification. Neither the regulation nor 7 U.S.C. 2015(d)(4)(B)(ii) sets a
+  condition on a participant's own household, though the certification speaks of assisting participants who are
+  members of households participating in SNAP (a reading of their words; a judgment call). Line 3574 is on
+  91 FR 33470, after the page marker on line 3493. Whether a person's participation counts is the agency's
+  determination.
+
+### workforce-partnership-defined
+
+- Rule: Under section 6(d)(4)(B)(ii) of the Food and Nutrition Act of 2008, 7 U.S.C. 2015(d)(4)(B)(ii), a
+  workforce partnership is a program that (aa) is operated by a private employer, an organization representing
+  private employers, or a nonprofit organization providing services relating to workforce development, or by an
+  entity identified as an eligible provider of training services under section 122(d) of the Workforce Innovation
+  and Opportunity Act, 29 U.S.C. 3152(d); (bb) the Secretary certifies, or the State agency certifies to the
+  Secretary, (AA) would assist participants who are members of households participating in the supplemental
+  nutrition assistance program in gaining high-quality, work-relevant skills, training, work, or experience that
+  will increase the ability of the participants to obtain regular employment; (BB) would provide participants
+  with not less than 20 hours per week of training, work, or experience under (AA); (CC) would not use any funds
+  authorized to be appropriated by the Act; (DD) would provide sufficient information, on request by the State
+  agency, for the State agency to determine that participants who are members of households participating in the
+  supplemental nutrition assistance program are fulfilling any applicable work requirement under 2015(d) or (o);
+  (EE) would be willing to serve as a reference for such participants for future employment or work-related
+  programs; and (FF) meets any other criteria established by the Secretary; and (cc) is in compliance with the
+  Fair Labor Standards Act of 1938, 29 U.S.C. 201 et seq., if applicable. A workforce partnership includes a
+  multistate program.
+- Citation: FNA sec. 6(d)(4)(B)(ii); 7 U.S.C. 2015(d)(4)(B)(ii)
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:143 "means a program that"
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:144 "(aa) is operated by"
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:145 "(AA) a private employer, an organization representing private employers, or a nonprofit organization providing services relating to workforce development; or"
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:146 "(BB) an entity identified as an eligible provider of training services under section 122(d) of the Workforce Innovation and Opportunity Act (29 U.S.C. 3152(d));"
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:148 "(bb) the Secretary certifies, or the State agency certifies to the Secretary"
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:149 "would assist participants who are members of households participating in the supplemental nutrition assistance program in gaining high-quality, work-relevant skills, training, work, or experience that will increase the ability of the participants to obtain regular employment;"
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:150 "would provide participants with not less than 20 hours per week of training, work, or experience under subitem (AA);"
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:151 "(CC) would not use any funds authorized to be appropriated by this chapter;"
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:152 "(DD) would provide sufficient information, on request by the State agency, for the State agency to determine that participants who are members of households participating in the supplemental nutrition assistance program are fulfilling any applicable work requirement under this subsection or subsection (o);"
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:153 "(EE) would be willing to serve as a reference for participants who are members of households participating in the supplemental nutrition assistance program for future employment or work-related programs; and"
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:154 "(FF) meets any other criteria established by the Secretary"
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:156 "(cc) is in compliance with the Fair Labor Standards Act of 1938 (29 U.S.C. 201 et seq.), if applicable."
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:158 "includes a multistate program."
+- Tier: statute
+- State election: yes; the state chooses through its SNAP agency whether to certify programs to the Secretary
+  as workforce partnerships; where it has not chosen, a program the Secretary certifies is still one
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person in a certified program run by a nonprofit or a group of
+  employers, told only a program the State runs counts, may do more than the rule asks, and a person in an
+  employer's training program that no one has certified, told it counts, may count hours a workforce partnership
+  does not reach. Each "and" binds: the program meets (aa), (bb) and (cc), and the certification covers each of
+  (AA) to (FF). (AA) and (BB) are each "subject to subparagraph (N)(ii)" (lines 149 and 150), and (FF) goes on "on
+  the condition that the Secretary shall not establish any additional criteria that would impose significant
+  paperwork burdens on the workforce partnership" (line 154). The Secretary is the Secretary of Agriculture, as
+  the preamble reads the same Act (docs/domain/cms-2454-ifc/2026-11094.xml:482); the Act's definitions section,
+  7 U.S.C. 2012, is not stored. The list of eligible providers of training services under 29 U.S.C. 3152(d) is one
+  each State keeps, a fact the State publishes, under decision record 0015's second exception, and 3152 is stored
+  (docs/domain/sources/govinfo/29-usc-3152-2024-edition-2026-12-01.html). Whether the Fair Labor Standards Act
+  applies is the certification's concern under (cc), and the Act is not stored. The definitions apply "In this
+  chapter" (line 127). Quoted from govinfo's United States Code, 2025 Edition, current through 2026-01-23, whose
+  Amendments note names Public Law 119-21 for subsections (f) and (o) and not (d) (its manifest entry). Whether a
+  program is certified is a fact the Secretary and the State agency hold, and whether a person's participation
+  counts is the agency's determination.
+
+### workforce-partnership-certification
+
+- Rule: Under section 6(d)(4)(N)(i) of the Food and Nutrition Act of 2008, 7 U.S.C. 2015(d)(4)(N)(i), in
+  certifying that a program meets (AA) and (BB) of 2015(d)(4)(B)(ii)(I)(bb) to be certified as a workforce
+  partnership, the Secretary or the State agency requires the program to submit sufficient information that
+  describes (I) the services and activities of the program that would provide participants with not less than
+  20 hours per week of training, work, or experience under those subitems; and (II) how the program would provide
+  those services and activities so that they would directly enhance the employability or job readiness of the
+  participant.
+- Citation: FNA sec. 6(d)(4)(N)(i); 7 U.S.C. 2015(d)(4)(N)(i)
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:188 "In certifying that a program meets the requirements of subitems (AA) and (BB) of subparagraph (B)(ii)(I)(bb) to be certified as a workforce partnership, the Secretary or the State agency shall require that the program submit to the Secretary or State agency sufficient information that describes"
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:189 "(I) the services and activities of the program that would provide participants with not less than 20 hours per week of training, work, or experience under those subitems; and"
+- Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:190 "(II) how the program would provide services and activities described in subclause (I) that would directly enhance the employability or job readiness of the participant."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3574 "(v) A workforce partnership under subsection (d)(4)(N) of section 6 of the Food and Nutrition Act of 2008 (7 U.S.C. 2015(d)(4)(N))."
+- Tier: statute
+- State election: yes; the state chooses through its SNAP agency whether to certify programs as workforce
+  partnerships, and if it does, it requires this information; where it has not chosen, the Secretary's
+  certification requires it
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person in a certified workforce partnership who works fewer than
+  20 hours a week in it, told the program's 20 hours a week are theirs to meet, may do more than the rule asks,
+  and a person told a program counts before it is certified may count hours this kind does not reach. The 20 hours
+  a week describe what the program would provide; the person's own hours count under § 435.552(a)(3) and (a)(5), at
+  80 a month (an inference from both texts). Left out under decision record 0015's first exception, because none
+  changes whether a person's participation counts for Medicaid: (N)(ii), a State agency's use of a partnership to
+  supplement its program; (N)(iii), the State agency's list of certified partnerships and its offer of the list to
+  household members, the list a fact the State agency holds, at line 195; (N)(iv), the effect on other workers and
+  on selection; and (N)(v), the limits on reporting, whose (IV), information for the State agency to verify a
+  participant's work requirements, is cited for increment 2.6a at line 208. Quoted from govinfo's United States
+  Code, 2025 Edition, current through 2026-01-23, whose Amendments note names Public Law 119-21 for subsections (f)
+  and (o) and not (d) (its manifest entry). Whether a program is certified is a fact the Secretary and the State
+  agency hold.
+
+### school-determines-enrollment-status
+
+- Rule: An applicable individual's enrollment status in an educational program, full-time, half-time or less than
+  half-time, is determined by the school or institution.
+- Citation: 42 CFR 435.552(c); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3578 "An applicable individual's enrollment status in an educational program (full-time, half-time, less than half-time) is determined by the school or institution."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a student whose school counts them as half-time, told the State counts
+  their credits by a measure of its own, may take on more hours than the rule asks, and a student told any
+  enrollment is half-time may rely on enrollment the school counts as less than half-time. what-matters-most.md section
+  12 lists the error "6 credit hours is half-time"; the correction is that the school or institution determines whether
+  a load is half-time, and 6 credit hours less than half-time count as 77.94 hours a month, below 80,
+  six-credit-hours-less-than-half-time-count-as-77-point-94-hours. The preamble says the
+  State "shall use the enrollment status determined by the school or institution" and "This standard applies to
+  all educational programs under new" § 435.552(b) (docs/domain/cms-2454-ifc/2026-11094.xml:523, 91 FR 33358).
+  Its reasons are the Department of Education's half-time student, which defers to the institution,
+  half-time-student-as-the-institution-determines, and SNAP's student rule at 7 CFR 273.5(b)(10), not stored,
+  https://www.ecfr.gov/current/title-7/section-273.5. The preamble adds that the status is reported to the
+  National Student Clearinghouse, a data source a State can use to verify enrollment (:523), which increment 2.6a
+  writes. The statute says "at least half-time" and does not say who decides
+  (docs/domain/hr1/119hr1enr-title7-part3.md:582). Line 3578 is on 91 FR 33470, after the page marker on line
+  3493. A person's enrollment status is a fact the school or institution holds, and whether their enrollment meets
+  the requirement is the agency's determination.
+
+### enrollment-begins-first-day-of-term
+
+- Rule: The individual's enrollment status begins on the first day of the school term for the educational program.
+- Citation: 42 CFR 435.552(c)(1); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3580 "(1) The enrollment status of the individual begins on the first day of the school term for the educational program."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a student whose term starts on the first day of a month, for example
+  September 1, told their status begins only when the term's add and drop period ends, may look for other hours for that
+  month, which their status covers in full, and a student told it begins when they register may count months before the
+  term's first day. The open question "Does the month in which a student's enrollment status begins partway count as a
+  month of enrollment?" is in docs/domain/open-questions.md. The preamble says the rule follows SNAP's student rules at
+  7 CFR 273.5(c), not stored, https://www.ecfr.gov/current/title-7/section-273.5
+  (docs/domain/cms-2454-ifc/2026-11094.xml:524, 91 FR 33358). What happens between terms is
+  enrollment-continues-through-vacation-and-recess. Line 3580 is on 91 FR 33470, after the page marker on line 3493. The
+  first day of a term is a fact the school holds, and whether a person was enrolled in a month is the agency's
+  determination.
+
+### enrollment-continues-through-vacation-and-recess
+
+- Rule: The enrollment status continues through normal periods of attendance, vacation and recess. During
+  vacation and recess, the enrollment status is based on the individual's status just before the school break.
+- Citation: 42 CFR 435.552(c)(2); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3581 "(2) The enrollment status will continue through normal periods of attendance, vacation, and recess. During periods of vacation and recess, the enrollment status shall be based on the individual's status just prior to the school break."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a full-time student told the summer or winter break is a month with no school
+  may look for 80 hours of work they do not need, and a student who was less than half-time before a break, told the
+  break counts as a month of school on its own, may not add the other hours their status needs. That such a student
+  keeps their less than half-time status through the break, and with it the hours their credit hours count under
+  § 435.552(d), is a reading of (c)(2), which keeps the "status" (line 3581), with (d)(1)(i), which counts "each one
+  credit hour of instruction" (line 3589) (an inference). That inference is one reading of the open question "Does a
+  student enrolled less than half-time before a school break count their credit hours in a break month?", which is in
+  docs/domain/open-questions.md. The preamble's reason is that a break is too short to apply for, start and work 80
+  hours at a job (docs/domain/cms-2454-ifc/2026-11094.xml:524, 91 FR 33358). Its example of a student who graduates from
+  high school and starts community college in the fall is school-break-keeps-the-status-before-the-break. Line 3581 is
+  on 91 FR 33470, after the page marker on line 3493. Whether a period is a vacation or recess is a fact the school
+  holds, and a person's status during it is the agency's determination.
+
+### enrollment-ends-at-end-of-month-of-leaving
+
+- Rule: The enrollment status ends at the end of the month in which the student is expelled, withdraws, completes
+  the school term and is not registered for the next school term (optional terms such as winter or summer
+  sessions excluded), or graduates, unless the student is enrolled in another educational program.
+- Citation: 42 CFR 435.552(c)(3); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3582 "(3) The enrollment status will end at the end of the month that the student is expelled, withdraws, completes the school term and is not registered for the next school term (excluding optional terms such as winter or summer sessions), or graduates (unless the student is enrolled in another educational program)."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a student who withdraws mid-month, told their status ended that day,
+  may look for hours the rest of the month does not need, and a student who finished a term and did not register
+  for the next, told the gap is a break, may count months after their status ended. A student not registered for
+  an optional summer or winter session is not, by that alone, out of school. The preamble's example of a student
+  enrolled in another educational program is a high school graduate already enrolled in a community college whose
+  term has not begun (docs/domain/cms-2454-ifc/2026-11094.xml:525, 91 FR 33358). The open question "By when must a
+  student be registered for the next school term for their enrollment status to continue?" is in
+  docs/domain/open-questions.md. Line 3582 is on 91 FR 33470, after the page marker on line 3493. Whether and when a
+  student left is a fact the school holds, and a person's status is the agency's determination.
+
+### less-than-half-time-credit-hour-times-3-a-week
+
+- Rule: If an applicable individual is enrolled in an educational program less than half-time, as the school
+  determines, the educational program hours are as § 435.552(d) says. For a program that uses credit hours, each
+  credit hour of instruction is multiplied by 3 to get the education hours in a week.
+- Citation: 42 CFR 435.552(d), (d)(1) and (d)(1)(i); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3586 "If an applicable individual is enrolled in an educational program for less than half-time as determined by the school, the educational program hours shall be the following:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3588 "(1) For educational programs that use credit hours:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3589 "(i) Multiply the number of each one credit hour of instruction by 3 to get the total of education hours in a week."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a student taking 4 credit hours, told only time in class counts, may
+  count 4 hours a week where the rule counts 12 and look for hours they do not need, and a student told every
+  credit counts for more than 3 hours a week may come up short. The preamble reads 1 credit hour as 1 hour of
+  instruction and 2 hours of work outside class, based on the Carnegie Unit
+  (docs/domain/cms-2454-ifc/2026-11094.xml:530 and :533, 91 FR 33358, with footnote 34's secondary source at :552),
+  and says the Carnegie Unit is used in the credit hour definition at 34 CFR 600.2, which approximates "One hour of
+  classroom or direct faculty instruction and a minimum of two hours of out-of-class student work each week"
+  (docs/domain/sources/ecfr/2026-11-27/34-cfr-600.2.xml:45), and in the Department of Education's guidance of
+  2011, GEN-11-06, not stored, https://fsapartners.ed.gov/sites/default/files/attachments/dpcletters/GEN1106.pdf
+  (:536, footnote 35 at :561). The regulation states the factor of 3 itself, so neither source changes it. The
+  month's total is weekly-education-hours-times-weeks-in-a-month. Line 3589 is on 91 FR 33470, after the page
+  marker on line 3493. A program's credit hours are a fact the school holds, and a person's hours are the agency's
+  determination.
+
+### weekly-education-hours-times-weeks-in-a-month
+
+- Rule: For a program that uses credit hours, the weekly total under § 435.552(d)(1)(i) is multiplied by 4.33
+  weeks to get the total hours in a 1-month period.
+- Citation: 42 CFR 435.552(d)(1)(ii); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3590 "(ii) Multiply the weekly total as determined under paragraph (d)(1)(i) of this section by 4.33 weeks to get total hours in a 1-month period."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a student told a month is 4 weeks counts 12 hours for each credit hour
+  where the rule counts 12.99 and may look for hours they do not need, and a student told a month is 5 weeks may
+  count hours the rule does not give. The preamble works the figure for 1 credit hour, 3 hours a week "for a total
+  of 12.99 hours in a month" (docs/domain/cms-2454-ifc/2026-11094.xml:533, 91 FR 33358), and footnote 33 gives
+  4.33 as 52 weeks divided by 12 months (:546). This row carries the preamble's 12.99, which the inventory had as
+  a row of its own. Line 3590 is on 91 FR 33470, after the page marker on line 3493. A person's hours in a month
+  are the agency's determination.
+
+### non-credit-hour-programs-count-class-and-activity-hours
+
+- Rule: If an applicable individual is enrolled in an educational program less than half-time, as the school
+  determines, the educational program hours are as § 435.552(d) says. For an educational program that does not use
+  credit hours, the hours spent attending class and participating in educational activities count towards meeting
+  the requirement.
+- Citation: 42 CFR 435.552(d) and (d)(2); 91 FR 33470-33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3592 "(2) For educational programs that do not use credit hours, the hours spent"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3594 "attending class and participating in educational activities will count towards meeting this requirement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3586 "If an applicable individual is enrolled in an educational program for less than half-time as determined by the school"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person in a welding course that counts clock hours, told only time in
+  a classroom counts, may leave out lab or shop hours and look for hours they do not need, and a person told study
+  on their own counts as an educational activity may count hours the program does not. Like the rest of
+  § 435.552(d), it applies when the person is enrolled less than half-time as the school determines. The
+  preamble's examples, in which an hour of hands-on training, lab work or clinical activity counts as an hour, are
+  non-credit-programs-count-hands-on-lab-and-clinical-hours. The preamble says SNAP and TANF use similar standards
+  (docs/domain/cms-2454-ifc/2026-11094.xml:582 and footnote 37 at :592, 91 FR 33359), citing 7 CFR 273.24(a)(1)
+  and (a)(3) and 273.7(e)(4)(i) (:585), not stored, https://www.ecfr.gov/current/title-7/section-273.7. Line 3592
+  is on 91 FR 33470 and line 3594 on 91 FR 33471, either side of the page marker on line 3593. A person's hours are
+  the agency's determination.
+
+### combination-of-activities-defined
+
+- Rule: An applicable individual may demonstrate community engagement for a month by engaging in any combination of
+  the activities in § 435.552(a)(1) to (a)(4), work, community service, a work program and an educational program,
+  for a total of not less than 80 hours.
+- Citation: 42 CFR 435.552(e); 91 FR 33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3599 "An applicable individual may demonstrate community engagement for a month if the individual engages in any combination of activities described in paragraphs (a)(1) through (4) of this section for a total of not less than 80 hours."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person with 50 hours of work and 30 of community service, told each
+  activity needs 80 hours, may look for hours they do not need, and a person told hours from different months, or
+  hours of an activity outside (a)(1) to (a)(4), add to the total may count hours that do not. what-matters-most.md
+  section 12 lists the error "Each activity needs 80 hours"; the correction is that the 80 hours are a total for the
+  month across the activities combined. It says nearly what
+  § 435.552(a)(5) says, combination-of-activities-at-least-80-hours; each paragraph has its own row because each
+  takes its own text (decision record 0006). (e)(1) to (e)(4) say how the hours are combined; (e)(2), the hours
+  for work, community service and a work program determined separately, with its (i) and (ii), is increment 2.5's.
+  The statute: docs/domain/hr1/119hr1enr-title7-part3.md:584. Line 3599 is on 91 FR 33471, after the page marker
+  on line 3593. A person's total is the agency's determination.
+
+### school-hours-combined-only-when-less-than-half-time
+
+- Rule: The hours for work under § 435.552(a)(1), community service under (a)(2) and a work program under (a)(3)
+  need only be combined with educational program hours if the individual is enrolled in an educational program
+  less than half-time.
+- Citation: 42 CFR 435.552(e)(1); 91 FR 33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3601 "(1) The hours for work under paragraph (a)(1) of this section, community service under paragraph (a)(2) of this section, and participating in a work program under paragraph (a)(3) of this section, need only be combined with educational program hours if the individual is enrolled in an educational program less than half-time."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a student enrolled at least half-time, told they must add work or
+  community service hours to their school hours, may do more than the rule asks, and a student enrolled less than
+  half-time, told their school hours need nothing added, may count school alone short of 80. what-matters-most.md
+  section 12 lists the error "Half-time school contributes hours toward 80"; the correction is that school hours are
+  combined with the other activities' when enrollment is less than half-time, and enrollment at least half-time meets
+  the requirement on its own. The preamble's reason
+  is that a student enrolled at least half-time "would already have demonstrated community engagement as specified
+  at" § 435.552(a)(4) (docs/domain/cms-2454-ifc/2026-11094.xml:627, 91 FR 33360),
+  educational-program-at-least-half-time, and no-combining-school-hours-when-at-least-half-time says the same from
+  (a)(5). Line 3601 is on 91 FR 33471, after
+  the page marker on line 3593. Whether a person is enrolled less than half-time is the school's determination
+  under § 435.552(c), and whether their combined hours meet the requirement is the agency's.
+
+### less-than-half-time-hours-calculated-under-d
+
+- Rule: The hours for less than half-time enrollment in an educational program must be calculated as
+  § 435.552(d) provides.
+- Citation: 42 CFR 435.552(e)(3); 91 FR 33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3605 "(3) The hours for less than half-time enrollment in an educational program must be calculated as provided in paragraph (d) of this section."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a student in a credit-hour program, told only hours in class are added,
+  may undercount their school hours and look for hours they do not need, and a student told their school's own
+  count of study time is added may count hours § 435.552(d) does not give. How (d) counts them is
+  less-than-half-time-credit-hour-times-3-a-week, weekly-education-hours-times-weeks-in-a-month and
+  non-credit-hour-programs-count-class-and-activity-hours. Line 3605 is on 91 FR 33471, after the page marker on
+  line 3593. A person's hours are the agency's determination.
+
+### hours-added-together-for-the-total
+
+- Rule: After the agency determines an applicable individual's hours for work, completing community service,
+  participating in a work program and less than half-time enrollment in an educational program, the hours must be
+  added together. Adding them gives the total hours for the combined activities.
+- Citation: 42 CFR 435.552(e)(4); 91 FR 33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3606 "(4) After the agency determines an applicable individual's hours for work, completing community service, participating in a work program, and less than half-time enrollment in an educational program, the hours must be added together. Adding the hours will provide the total hours for the combined activities."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told only their largest activity counts may look for hours
+  they do not need, and a person told hours of one activity count twice, such as community service counted as
+  work and as community service, may count hours that are not there. what-matters-most.md section 12 lists the error
+  "Each activity needs 80 hours"; the correction is that the activities' hours are added together for the month's total.
+  Community service counts separately and not
+  as work (docs/domain/cms-2454-ifc/2026-11094.xml:462, 91 FR 33355), as unpaid-work-other-than-community-service
+  says. The preamble's example adds 4 credit hours, 51.96 hours, to 30 hours of paid work for 81.96 (:628,
+  91 FR 33360); that the State may stop counting there is state-may-stop-counting-once-80-hours-are-shown. Line
+  3606 is on 91 FR 33471, after the page marker on line 3593. A person's total is the agency's determination.
+
+### half-time-student-as-the-institution-determines
+
+- Rule: For the title IV programs of the Higher Education Act, a half-time student is, except as the definition's
+  paragraph (2) provides, an enrolled student carrying a half-time academic workload, as determined by the
+  institution, that amounts to at least half of the workload of the applicable minimum requirement in the
+  definition of a full-time student. Under paragraph (2), a student enrolled solely in a program of study by
+  correspondence is a half-time student if carrying a workload of at least 12 hours of work a week, or earning at
+  least six credit hours per semester, trimester or quarter, and no such student is more than a half-time student.
+  For an undergraduate in a program that measures progress in credit hours and uses standard terms, the full-time
+  minimum is 12 semester hours or 12 quarter hours per academic term.
+- Citation: 34 CFR 668.2(b); eCFR 2026-11-27
+- Source: docs/domain/sources/ecfr/2026-11-27/34-cfr-668.2.xml:161 "an enrolled student who is carrying a half-time academic workload, as determined by the institution, that amounts to at least half of the workload of the applicable minimum requirement outlined in the definition of a full-time student."
+- Source: docs/domain/sources/ecfr/2026-11-27/34-cfr-668.2.xml:162 "(2) A student enrolled solely in a program of study by correspondence who is carrying a workload of at least 12 hours of work per week, or is earning at least six credit hours per semester, trimester, or quarter. However, regardless of the work, no student enrolled solely in correspondence study is considered more than a half-time student."
+- Source: docs/domain/sources/ecfr/2026-11-27/34-cfr-668.2.xml:141 "For an undergraduate student, an institution's minimum standard must equal or exceed one of the following minimum requirements, based on the type of program:"
+- Source: docs/domain/sources/ecfr/2026-11-27/34-cfr-668.2.xml:142 "(1) For a program that measures progress in credit hours and uses standard terms (semesters, trimesters, or quarters), 12 semester hours or 12 quarter hours per academic term."
+- Source: docs/domain/sources/ecfr/2026-11-27/34-cfr-668.2.xml:38 "(b) The following definitions apply to all Title IV, HEA programs:"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; eCFR amendment
+- Note: Could go either way, so dangerous: a student taking 6 semester hours that their school counts as
+  half-time, told 6 hours can never be half-time, may look for hours they do not need, and a student told 6 hours
+  is always half-time may rely on a load their school counts as less than half-time. This definition governs the
+  title IV programs, not § 435.552, under which the school or institution determines enrollment status,
+  school-determines-enrollment-status. It is here because the preamble rests a reading on it: "6 semester hours for
+  an academic term could be sufficient for half-time enrollment", as the institution determines
+  (docs/domain/cms-2454-ifc/2026-11094.xml:574, 91 FR 33359), which is
+  six-semester-hours-can-be-half-time-if-the-institution-says-so. The full-time definition's other minimums, for
+  programs without terms or with nonstandard terms, clock hours, a series of courses, cooperative education,
+  correspondence and subscription-based programs (lines 143 to 153), are not restated, since the preamble names
+  only the standard-term figure and calls the standards "illustrative" (:574). Read from the eCFR's versioner as of
+  2026-11-27 (its manifest entry). A person's enrollment status is a fact the school holds.
+
+### state-must-offer-every-way-to-meet-the-requirement
+
+- Rule: The preamble says the statute requires States to make available all of the ways to demonstrate community
+  engagement that section 1902(xx)(2) of the Act lists, that a State may not make only a subset of them available,
+  such as allowing a work program but not community service, and that applicable individuals must be allowed to
+  demonstrate community engagement by meeting any one or more of the conditions in § 435.552.
+- Citation: Preamble to 42 CFR 435.552(a); 91 FR 33354
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:434 "We note that the statute requires States to make all of the options for demonstrating community engagement listed in section 1902(xx)(2) of the Act available."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:434 "States are not permitted to make only a subset of these options available, such as by allowing individuals to demonstrate community engagement through participation in a work program but not by completing community service."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:434 "Applicable individuals must be allowed to demonstrate community engagement by meeting any one or more of the conditions described at new"
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a person told their State counts only paid work may give up community
+  service or school that would meet the requirement, and a person told the State must therefore find them a place
+  in a work program may wait for one, since the preamble says "We are not requiring States to establish new work
+  programs" (docs/domain/cms-2454-ifc/2026-11094.xml:499, 91 FR 33357). The regulation's own words are
+  one-or-more-ways-meets-the-requirement-for-a-month. Line 434 is on 91 FR 33354, between the page markers on lines
+  418 and 439. Whether a person meets one of the conditions is the agency's determination.
+
+### self-employment-and-independent-contracting-are-work
+
+- Rule: The preamble says a person does not need to be an employee of a company or organization to meet the
+  definition of work, and that working for oneself, by being self-employed through starting or owning a business,
+  or as an independent contractor, meets the definition of work at § 435.552(b).
+- Citation: Preamble to 42 CFR 435.552(b); 91 FR 33354
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:436 "However, an individual does not need to be an employee of a company or organization to meet this definition."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:436 "Many individuals work for themselves by being self-employed due to starting a business, owning a business, or as an independent contractor, and these activities meet the definition of work at"
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a self-employed person told only a job with an employer counts may look
+  for hours they do not need, and a person told that owning a business counts on its own, without hours worked,
+  may count hours that are not there, since the definition is of work and (a)(1) counts hours. The regulation's
+  words are work-for-money and the two rows after it. Income from self-employment as its own way to meet the
+  requirement is § 435.552(a)(6), increment 2.5's, and how the State verifies the hours is increment 2.6a's. Line
+  436 is on 91 FR 33354, between the page markers on lines 418 and 439. Whether a person's hours are work is the
+  agency's determination.
+
+### unpaid-internships-and-job-trial-periods-are-work
+
+- Rule: The preamble says the definition of work does not require that a person be paid for duties or activities
+  performed for the benefit of another individual or entity, and covers unpaid work including, but not limited to,
+  unpaid work as part of a trial period when applying for a job, and unpaid work, such as an internship, to gain
+  experience for a job or industry. Unlike community service, unpaid work can benefit an individual or private
+  entity and does not need to benefit the community.
+- Citation: Preamble to 42 CFR 435.552(b); 91 FR 33355
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:442 "Our definition of work, which does not require that an individual receive payment for duties or activities performed for the benefit of another individual or entity, accommodates situations where individuals engage in unpaid work, including, but not limited to, unpaid work as part of a trial period when applying for a job, or unpaid work, such as an internship, to gain experience for a job or industry."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:442 "In contrast to community service (discussed in section II.C.2. of this IFC), unpaid work can benefit an individual or private entity and does not need to benefit the community."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: an unpaid intern at a private office told the internship does not count
+  may look for hours they do not need, and a person told any unpaid activity counts, such as a hobby done for
+  nobody else, may count hours that are not work, since the work is performed for the benefit of another
+  individual or entity. what-matters-most.md section 12 lists the error "Unpaid internships don't count"; the correction
+  is that they do, the preamble naming unpaid work, such as an internship, to gain experience for a job or industry. The
+  preamble's example is an internship at a private office to gain experience with
+  bookkeeping, which "would not be community service" (docs/domain/cms-2454-ifc/2026-11094.xml:442). The
+  regulation's words are unpaid-work-other-than-community-service. Line 442 is on 91 FR 33355, between the page
+  markers on lines 439 and 474. Whether a person's unpaid hours are work is the agency's determination.
+
+### community-service-only-through-an-organization
+
+- Rule: The preamble says a person cannot complete a community service activity independently of an organization
+  that fits the definition's description. The definition does not expressly require that community service be
+  supervised, and the preamble reads its structured program under the auspices of public or nonprofit
+  organizations as ensuring oversight. The definition lists no fields of community service, so as not to limit
+  States or individuals from seeking community service in emerging fields such as technology.
+- Citation: Preamble to 42 CFR 435.552(b); 91 FR 33355
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:471 "This means that an individual cannot complete a community service activity independently of an organization that fits the description in the definition."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:471 "although our definition does not expressly require that qualifying community service activities be supervised, our requirement that community service be completed with a structured program under the auspices of public or nonprofit organizations ensures that the community service activities are monitored and operated with sufficient oversight."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:471 "We do not include a list of specific fields in our definition because we do not wish to inadvertently limit States or individuals from seeking community service in emerging fields."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a person told community service must be in a field TANF lists, such as
+  health or social service, may pass over service in another field that counts, and a person told picking up
+  litter on their own counts may count hours that are not community service. The preamble compares TANF's
+  definition at 45 CFR 261.2(h), not stored, https://www.ecfr.gov/current/title-45/section-261.2, which lists
+  fields and requires supervision (docs/domain/cms-2454-ifc/2026-11094.xml:471). What the organization must do is
+  community-service-organization-oversees-no-partisan-purpose and
+  community-service-organization-tracks-type-dates-hours-and-contact, which rest on the regulation's own words.
+  Line 471 is on 91 FR 33355, between the page markers on lines 439 and 474. Whether an activity is community
+  service for a person is the agency's determination.
+
+### state-decides-which-activities-are-community-service
+
+- Rule: The preamble says States are responsible for determining which activities qualify as community service
+  under the definition at § 435.552(b). A State assesses whether the activity is with a structured program and
+  directly benefits the community by addressing a community or civic or public need, and the activity must not
+  serve a partisan purpose. Its examples of community service are volunteering at a food bank, mentoring or
+  tutoring youth, supporting seniors through meal delivery and cleaning public parks or grounds. Its examples of
+  what is not community service are activities that directly benefit only specific individuals and are not part of
+  a wider effort benefiting the broader community, such as helping a friend move or helping a person with yard
+  work, as against giving that help for an organization that provides it broadly in the community; attending a
+  child's parent teacher conference or school events; joining a community recreational club, such as a dance or
+  sports club; and campaigning or volunteering for a partisan political candidate or committee.
+- Citation: Preamble to 42 CFR 435.552(b); 91 FR 33356
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:477 "States are responsible for determining which activities qualify as community service under the definition at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:477 "In doing so, States will need to assess whether the activity is with a structured program and if the activity directly benefits the community by addressing a community/civic or public need. The activity must also not serve a partisan purpose."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:477 "For example, community service activities could include volunteering at a food bank, mentoring or tutoring youth, supporting seniors through meal delivery, or cleaning public parks or grounds."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:477 "Examples of activities that do not fall within the definition would include: helping to complete a task for a specific individual that is not performed as part of a wider effort benefiting the broader community (for example, helping a friend move or helping an individual with yard work, versus providing assistance with moving or yard work for an organization that provides that assistance broadly to various members in the community), attending a child's parent teacher conference or school events, or joining a community recreational club (for example, dance or sports club)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:477 "Campaigning or volunteering for a partisan political candidate or committee would also be excluded activities."
+- Tier: preamble
+- State election: yes; the state chooses which activities qualify as community service under the definition, as
+  the preamble says States are responsible for determining; where it has not chosen, this row names no default
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance; state rule
+- Note: Could go either way, so dangerous: a person tutoring with a youth program told only work at a food bank
+  counts may look for hours they do not need, and a person told helping a neighbor or coaching their child's team
+  outside any organization counts may count hours that are not community service. The State's part is limited to
+  the definition: it determines which activities qualify "under the definition", whose words are
+  community-service-defined and the three rows after it, the partisan purpose among them. The preamble also says
+  activities "that are purely recreational in nature" are not community service (line 477). Line 477 is on
+  91 FR 33356, between the page markers on lines 474 and 485. Whether an activity is community service for a
+  person is the agency's determination.
+
+### state-may-not-limit-community-service-to-501c3-organizations
+
+- Rule: The preamble says community service must be completed with a structured program under the auspices of
+  public or nonprofit organizations, but a State must not restrict community service to activities with an
+  organization described in section 501(c)(3) of the Internal Revenue Code as tax exempt. Its examples of
+  organizations that may not be 501(c)(3) organizations are local government agencies, religious nonprofits such
+  as non-denominational ministries, and smaller social service providers.
+- Citation: Preamble to 42 CFR 435.552(b); 91 FR 33356
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:478 "However, a State must not restrict community service to activities with an organization described in section 501(c)(3) of the Code as tax exempt."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:478 "such as local government agencies, religious nonprofits (such as non-denominational ministries), and smaller social service providers."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a person volunteering with a city's parks department told only a
+  501(c)(3) charity counts may look for hours they do not need, and a person told any organization counts because
+  the State may not limit it to 501(c)(3)s may count service with a business, which is neither public nor
+  nonprofit. what-matters-most.md section 12 lists the error "Community service must be a 501(c)(3)"; the correction is
+  that a State must not restrict community service that way, and the organization must still be public or nonprofit. The
+  regulation's words are community-service-organizations-include-501c3-and-others. Line 478 is on
+  91 FR 33356, between the page markers on lines 474 and 485. Whether an organization is public or nonprofit is a
+  fact about the organization, and whether a person's service counts is the agency's determination.
+
+### court-ordered-or-other-mandated-service-counts
+
+- Rule: The preamble says the statute does not require a person to volunteer for community service, and that
+  community service completed voluntarily or because of a mandate, such as court-ordered community service, still
+  benefits the community. It reads community service activities completed to fulfill a court order or other
+  mandate as countable hours toward meeting the requirement.
+- Citation: Preamble to 42 CFR 435.552(b); 91 FR 33356
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:479 "We also note that the statute at section 1902(xx)(2)(B) of the Act does not require individuals to volunteer for community service."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:479 "Whether community service is completed voluntarily or because of a mandate, such as court-ordered community service, the community service still benefits the community."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:479 "we believe it is appropriate to use community service activities completed to fulfill a court order or other mandate as countable hours towards meeting the Medicaid community engagement requirement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3539 "completed voluntarily or because of a mandate by court order"
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a person doing court-ordered service told it does not count may look for
+  hours they do not need, and a person doing service another body requires of them told it counts may count hours the
+  regulation's words do not name. what-matters-most.md section 12 lists the error "Court-ordered service doesn't count";
+  the correction is that it does. The regulation's definition, community-service-defined, names service "completed
+  voluntarily or because of a mandate by court order" (line 3539, 91 FR 33470), and this passage names "a court order or
+  other mandate". The two differ on service a mandate other than a court order requires, such as a school's, and which
+  governs is an open question, picking no side: "Does community service required by a mandate other than a court order
+  count?" in docs/domain/open-questions.md. The service must still meet the rest of the definition, with a structured
+  program under the auspices of a public or nonprofit organization. Line 479 is on 91 FR 33356, between the page markers
+  on lines 474 and 485. Whether a person's service counts is the agency's determination.
+
+### provider-run-programs-and-medicaid-supported-employment-are-not-work-programs
+
+- Rule: The preamble says programs outside the five kinds of work program, such as programs operated by health
+  providers that do not qualify as programs operated or supervised by a State, are not work programs. The supported
+  employment services some States provide, through managed care plans, to people receiving home and
+  community-based services under section 1915(c) waivers or section 1915(i) State plan services are Medicaid-covered
+  employment services, different from work programs as § 435.552(b) defines them, and do not independently satisfy
+  the work program way of meeting the requirement. Managed care plans can help their enrollees, such as by
+  referring them to qualified work programs.
+- Citation: Preamble to 42 CFR 435.552(b); 91 FR 33356
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:482 "We separately note that programs outside of these aforementioned work programs, such as those operated by health providers that do not qualify under the part of the definition related to programs operated or supervised by a State, are not included in this definition."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:482 "these Medicaid-covered employment services are different from work programs as defined at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:482 "and do not independently satisfy the work program community engagement requirement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:482 "managed care plans can provide valuable services to help their enrollees meet community engagement obligations, such as referring managed care enrollees to qualified work programs."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a person in a health provider's program that a State operates or supervises
+  and that meets the Governor's standards, told no provider's program counts, may look for hours they do not need, and a
+  person in supported employment services told the services count as a work program may count hours this kind does not
+  reach. what-matters-most.md section 12 lists the error "Job training programs generally count". Until its correction
+  of 2026-12-01, section 12's correction said that health-provider-run programs and Medicaid supported employment do not
+  count. That said more than the passage, which leaves out a health provider's program when it does not qualify as a
+  program a State operates or supervises, and says supported employment services do not independently satisfy the work
+  program way of meeting the requirement. The passage speaks of the work program kind; work in exchange for money in a
+  supported job is the definition of work's, work-for-money. The third kind of work program, which a provider's program
+  may still meet, is work-program-state-employment-and-training. Line 482 is on 91 FR 33356, between the page markers on
+  lines 474 and 485. Whether a program is a work program, and whether a person's hours count, are the agency's
+  determinations.
+
+### unemployment-insurance-job-search-counts-when-consistent-with-a-work-program
+
+- Rule: The preamble says job search activities conducted to receive unemployment insurance count toward meeting
+  the requirement if they are conducted in a manner consistent with the requirements of the work program.
+- Citation: Preamble to 42 CFR 435.552(b); 91 FR 33357
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:497 "If the unemployment insurance job search activities are conducted in a manner that is consistent with the requirements of the work program, then they will count towards meeting the community engagement requirement."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a person whose unemployment job search is part of a work program, told
+  it never counts, may look for hours they do not need, and a person told any job search for unemployment counts
+  may count hours outside a work program. Within the third kind of work program, supervised job search and job
+  search training count only as subsidiary activities, less than half the program's required hours,
+  work-program-state-employment-and-training. The preamble encourages States to work with their State workforce
+  agencies to share data and align job search activities (line 497). Line 497 is on 91 FR 33357, between the page
+  markers on lines 485 and 521. Whether a person's job search hours count is the agency's determination.
+
+### self-study-outside-a-state-approved-program-does-not-count
+
+- Rule: The preamble says independent study and self-paced online preparation for the high school equivalency test
+  outside a State-approved program do not provide enough structure to count, and that if a State-approved program
+  is not in person, it must be able to monitor and document the program hours.
+- Citation: Preamble to 42 CFR 435.552(b); 91 FR 33357
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:510 "However, independent study and self-paced online preparation outside of a State-approved program do not provide sufficient structure to qualify as an activity for the purposes of community engagement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:510 "In addition, if the program is not in-person, the State-approved program must be able to monitor and document the program hours."
+- Tier: preamble
+- State election: yes; the state chooses which programs of study leading to a certificate of high school
+  equivalence it approves, and the rule does not say which State agency approves; where it has not chosen, no
+  program is one of this kind
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance; state rule
+- Note: Could go either way, so dangerous: a person in a State-approved online GED class told online study never
+  counts may look for hours they do not need, and a person studying alone with an app told it counts may count
+  hours this kind does not reach. The preamble says the monitoring "will help with counting hours for this activity
+  if the individual is enrolled less than half-time, and the program does not use credit hours" (line 510), which
+  is non-credit-hour-programs-count-class-and-activity-hours. The regulation's words are
+  educational-program-state-approved-high-school-equivalency. Line 510 is on 91 FR 33357, between the page markers
+  on lines 485 and 521. Whether a program is State-approved is a fact the State holds, and whether a person's
+  enrollment counts is the agency's determination.
+
+### school-break-keeps-the-status-before-the-break
+
+- Rule: The preamble's example: a full-time high school student graduates on May 15 and has enrolled full-time in
+  a community college whose term starts on August 21, and applies for Medicaid on July 1 in a State with a 1-month
+  review period at application. Because the person is enrolled in the community college, they applied during a
+  school break, and their enrollment status is based on their status before the break, full-time as a high school
+  student, so in the example they have met the requirement.
+- Citation: Preamble to 42 CFR 435.552(c)(2) and (c)(3); 91 FR 33358
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:525 "For example, a full-time high school student graduates from high school on May 15 and has enrolled full-time in a community college, and the community college term starts on August 21."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:525 "The individual applies for Medicaid on July 1 in a State that has a 1-month review period"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:525 "Because the individual is enrolled in community college with a start date of August 21, the individual has applied for Medicaid during a school recess period (school break)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:525 "Prior to the school break, the individual was enrolled full-time as a high school student, so the individual has met the community engagement requirement."
+- Tier: preamble
+- State election: yes; the state chooses in its State plan how many consecutive months before the month of
+  application, from 1 to 3, a person must show, and the example's State chooses 1; where it has not chosen,
+  § 435.556(a)(1) sets no default, and increment 2.7a writes its rows
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance; state plan amendment
+- Note: Could go either way, so dangerous: a high school graduate already enrolled in college for the fall, told
+  the summer is a month with no school, may look for 80 hours of work they do not need, and a graduate not
+  enrolled anywhere, told the summer is a break, may count months after their status ended at the end of May
+  under enrollment-ends-at-end-of-month-of-leaving. The example rests on two rows: the status continues through a
+  break, enrollment-continues-through-vacation-and-recess, and graduation ends it unless the student is enrolled in
+  another educational program. The months a State reviews are § 435.556's, increment 2.7a's. Line 525 is on
+  91 FR 33358, between the page markers on lines 521 and 573. Whether a person met the requirement in a month is
+  the agency's determination.
+
+### six-semester-hours-can-be-half-time-if-the-institution-says-so
+
+- Rule: The preamble gives the Department of Education's standards as illustrative: the full-time standard for a
+  program that measures progress in credit hours is 12 semester hours for an academic term, and a half-time
+  student carries a workload, as the institution determines, of half that. So, as the institution determines,
+  6 semester hours for an academic term could be enough for half-time enrollment, and would then suffice to
+  demonstrate community engagement under § 435.552(a)(4).
+- Citation: Preamble to 42 CFR 435.552(c); 91 FR 33359
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:574 "The following ED standards are illustrative."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:574 "The full-time student standard for a program that measures progress in credit hours is 12 semester hours for an academic term"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:574 "This means that, as determined by the institution, 6 semester hours for an academic term could be sufficient for half-time enrollment, and would suffice to demonstrate community engagement under"
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a student taking 6 semester hours that their school counts as
+  half-time, told it is too few, may look for hours they do not need, and a student told 6 semester hours is
+  always half-time may rely on a load their school counts as less than half-time, which counts 77.94 hours,
+  six-credit-hours-less-than-half-time-count-as-77-point-94-hours. what-matters-most.md section 12 lists the error "6
+  credit hours is half-time"; the correction is that the school decides whether 6 credit hours is half-time. The words
+  "could be sufficient" and "as
+  determined by the institution" leave it to the school, school-determines-enrollment-status. The definition the
+  preamble cites is half-time-student-as-the-institution-determines, whose half is "at least half"
+  (docs/domain/sources/ecfr/2026-11-27/34-cfr-668.2.xml:161). Line 574 is on 91 FR 33359, between the page markers
+  on lines 573 and 606. A person's enrollment status is a fact the school holds.
+
+### six-credit-hours-less-than-half-time-count-as-77-point-94-hours
+
+- Rule: The preamble says that if a person's institution determines that 6 credit or semester hours is not enough
+  for half-time enrollment, a State converts the 6 credit hours to monthly hours under § 435.552(d): 6 credit hours
+  times 3 times 4.33 is 77.94 hours a month, close to but less than the 80 hours needed. The standard applies to all
+  educational programs in § 435.552(b) that use credit hours, high school and high school equivalency programs
+  among them.
+- Citation: Preamble to 42 CFR 435.552(d)(1); 91 FR 33359
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:576 "However, if an individual's institution determines that 6 credit/semester hours is insufficient for half-time enrollment, a State would use our standard to convert that 6 credit/semester hours to monthly hours of educational activity."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:576 "Under our standard, 6 credit hours converts to 77.94 hours of monthly activity for community engagement"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:576 "which is close to, but slightly less than, the 80 hours of activity needed to demonstrate community engagement for a month."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:576 "This standard applies to all educational programs that use credit hours included in the definition at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:576 "We considered adopting a different standard for high school and high school equivalency programs."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a student taking 6 credit hours less than half-time, told it counts as 80,
+  may stop short of the month's total, and a student told less than half-time school counts for nothing may look for all
+  80 hours elsewhere. what-matters-most.md section 12 lists the error "6 credit hours is half-time"; the correction is
+  that the school decides, and 6 credit hours less than half-time count as 77.94 hours, below 80. 80 less 77.94 is 2.06,
+  so 6 such credit hours and at least 2.06 more hours of another activity reach 80 under
+  combination-of-activities-defined (HourKeep's arithmetic, not the preamble's). The preamble's table of credit hours
+  and monthly hours is an image, ER03JN26.019 (line 579), whose figures are not in the stored text. The rule's own steps
+  are less-than-half-time-credit-hour-times-3-a-week and weekly-education-hours-times-weeks-in-a-month. Line 576 is on
+  91 FR 33359, between the page markers on lines 573 and 606. A person's hours are the agency's determination.
+
+### non-credit-programs-count-hands-on-lab-and-clinical-hours
+
+- Rule: The preamble says that for an educational program that does not use credit hours, when a person is
+  enrolled less than half-time, an hour of instruction, hands-on training, lab work or clinical activity each
+  counts as an hour of activity. It expects the standard to apply mostly to programs that train people for
+  industry certifications and require them to learn and practice technical skills, such as welding, phlebotomy,
+  cosmetology and precision machining.
+- Citation: Preamble to 42 CFR 435.552(d)(2); 91 FR 33359
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:582 "For example, 1 hour of instruction will count as 1 hour of activity, 2 hours of hands-on training will count as 2 hours of activity, 3 hours of lab work will count as 3 hours of activity, 4 hours of clinical activity will count as 4 hours of activity, and so forth."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:582 "We believe that this standard will primarily apply to educational programs that train individuals for industry certifications and require individuals to learn and practice technical skills, such as welding, phlebotomy, cosmetology, and precision machining."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a person in a phlebotomy course told only classroom hours count may
+  leave out clinical hours and look for hours they do not need, and a person told practice at home counts may
+  count hours the program does not. The preamble points to TANF's Work Verification Plan Guide, which counts
+  "Actual hours spent in class as well as time spent performing clinical requirements, lab work or other ancillary
+  activities" (docs/domain/cms-2454-ifc/2026-11094.xml:607, 91 FR 33360), not stored,
+  https://acf.gov/sites/default/files/documents/ofa/Work-verification-plan-guidance-valid-thru-2026-10.pdf, and
+  footnote 39 says the guide "expires 10/31/2026" (:614); the preamble's own examples carry the reading. The
+  regulation's words are non-credit-hour-programs-count-class-and-activity-hours. Line 582 is on 91 FR 33359,
+  between the page markers on lines 573 and 606. A person's hours are the agency's determination.
+
+### state-may-stop-counting-once-80-hours-are-shown
+
+- Rule: The preamble says the State might not need to determine a person's total hours for every kind of activity
+  if the person shows they met the 80 hours through any combination of activities. Its example is a person
+  enrolled in community college for 4 credit hours, 51.96 hours, who works for pay for 30 hours and also does
+  community service: their education and work total 81.96 hours, and the preamble encourages a State, in the
+  interest of efficiency, to conclude the person has met the requirement for the month without considering the
+  community service.
+- Citation: Preamble to 42 CFR 435.552(e)(4); 91 FR 33360
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:628 "However, the State might not need to determine an applicable individual's total number of hours for all types of community engagement activity if the applicable individual demonstrates they met the 80-hour requirement through any combination of activities."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:628 "For example, consider an applicable individual who is enrolled in community college for 4 credit hours, which converts to 51.96 hours of activity, works for pay for 30 hours, and participates in community service."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:628 "in the interest of efficiency, we encourage a State to conclude that the individual has met their community engagement requirement for the month and not consider the individual's community service activity, as it is not necessary to meet the community engagement requirement."
+- Tier: preamble
+- State election: yes; the state chooses whether to stop counting a person's activities once the hours it has
+  determined reach 80, as the preamble encourages; where it has not chosen, § 435.552(e)(4) has the agency add
+  the hours it determines
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a person told the State must count every activity may gather proof of
+  hours that are not needed, and a person told they need only report enough hours to reach 80 may fall short if
+  the State does not accept some of those hours, where the hours they left out would have made up the total (an
+  inference). The regulation's words are hours-added-together-for-the-total. Line 628 is on 91 FR 33360, after the
+  page marker on line 606. Whether a person met the requirement for a month is the agency's determination.

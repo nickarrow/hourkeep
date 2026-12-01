@@ -8,7 +8,7 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.2 People who are medically frail or have special medical needs
 - [x] 2.3a Mandatory exceptions
 - [x] 2.3b Short-term hardship exceptions
-- [ ] 2.4 Work, community service, work programs and school
+- [x] 2.4 Work, community service, work programs and school
 - [ ] 2.5 Monthly income, income counted as work hours, and seasonal workers
 - [ ] 2.6a What a person sends, and when the state may ask for it
 - [ ] 2.6b The state's data sources and its verification plan
@@ -3660,6 +3660,696 @@ by decision record 0006's figures.
 ### Needs from you
 
 The owner's go before it starts.
+
+### Done, 2026-12-01
+
+For the owner, a reading route. The rows where a wrong answer costs a person most, all in
+`docs/domain/community-engagement-extract.md` under the topic's heading at line 7526, after 2.3b's rows. Lines are the
+tree's after the hand fixes, by `grep -n`.
+
+- The school rows a person with credit hours reaches: educational-program-at-least-half-time (line 7604),
+  school-determines-enrollment-status (8488), half-time-student-as-the-institution-determines (8744),
+  six-semester-hours-can-be-half-time-if-the-institution-says-so (9059), less-than-half-time-credit-hour-times-3-a-week
+  (8583), weekly-education-hours-times-weeks-in-a-month (8611) and
+  six-credit-hours-less-than-half-time-count-as-77-point-94-hours (9086).
+- Combining activities: combination-of-activities-at-least-80-hours (7629),
+  no-combining-school-hours-when-at-least-half-time (7652), the topic's one burdensome row,
+  combination-of-activities-defined (8656), school-hours-combined-only-when-less-than-half-time (8679) and
+  hours-added-together-for-the-total (8722).
+- Work program (iii), work-program-state-employment-and-training (8299), quoted whole, whose kind takes any program of
+  employment and training a State or political subdivision operates or supervises that meets standards the Governor
+  approves. It corrects section 12's "closed list of five" (`what-matters-most.md:729`, and the heading at :367), which
+  the plan's mark named.
+- Community service: community-service-defined (7677), now State election no, and the preamble's reading of it,
+  state-decides-which-activities-are-community-service (8872), State election yes with no default, both as the review
+  settled them (R5-B1 with R4-2); court-ordered-or-other-mandated-service-counts (8929), which an open question holds
+  up; and work-program-for-veterans-dol-or-va (8338), which another holds up.
+- The Higher Education Act rows whose State elections the review changed to the State in which the institution is
+  located (R4-1, FC-O-S4): educational-program-institution-of-higher-education (7782),
+  institution-of-higher-education-five-conditions (7812) and institution-of-higher-education-also-includes (7869). The
+  same finding put the source's own words for its State in educational-program-career-and-technical-education (7956),
+  career-and-technical-education-defined (7982), recognized-postsecondary-credential-defined (8033),
+  educational-program-high-school (8061) and high-school-defined (8087).
+- The other rows the review changed in substance: non-credit-hour-programs-count-class-and-activity-hours (8630), whose
+  Rule now opens with § 435.552(d)'s less-than-half-time condition (R1-1, FC-O-S3);
+  institution-of-higher-education-five-conditions' Note on 20 U.S.C. 1091(d) (R1-5);
+  community-service-organizations-include-501c3-and-others (7711), on 26 U.S.C. 508(c)(1) (R4-6);
+  work-program-trade-act-section-236 (8254), on section 285 (R4-7, FC-O-N2); enrollment-begins-first-day-of-term (8516),
+  enrollment-continues-through-vacation-and-recess (8537) and enrollment-ends-at-end-of-month-of-leaving (8561), each
+  naming its open question (R4-8, R4-9, R4-15, FC-O-S1, FC-O-S2); unpaid-work-other-than-community-service (8196),
+  likewise (FC-O-S2); educational-program-state-approved-high-school-equivalency (8123) and
+  self-study-outside-a-state-approved-program-does-not-count (9007), which now say the rule does not name the State
+  agency that approves (R4-14); and court-ordered-or-other-mandated-service-counts, whose diversion example is gone
+  (R4-3).
+- Outside the topic: caregiving-hours-below-80-count-as-unpaid-work (heading line 2736), its Note corrected, and the
+  inherited rows notice-says-how-to-show-compliance (472) and adverse-notice-names-both-failures (763), each given a
+  dated Corrected to its State election.
+
+The six new open questions, in `docs/domain/open-questions.md`, each for CMS with no side picked:
+
+- "Does a work program for veterans need the approval of the Secretary of Agriculture?" (line 690), the sources in
+  conflict;
+- "Does community service required by a mandate other than a court order count?" (719), the sources in conflict;
+- "Does unpaid help given to a specific individual outside any organization, or through a group that is neither public
+  nor nonprofit, count as unpaid work?" (737), the sources silent, from R4-4 as FC-O-B1 narrowed it;
+- "Does the month in which a student's enrollment status begins partway count as a month of enrollment?" (765), the
+  sources silent, from R4-8;
+- "Does a student enrolled less than half-time before a school break count their credit hours in a break month?" (787),
+  the sources silent, from R4-9;
+- "By when must a student be registered for the next school term for their enrollment status to continue?" (811), the
+  sources silent, from R4-15.
+
+Built on the branch `corpus-2.4-work-service-programs-and-school`, off main at 408a28d, where 2.3b landed. The docket
+check and the inventory ran on 2026-11-14 from 06:55 to about 07:04 UTC, from the branch
+`corpus-2.3b-short-term-hardship` as the brief allowed; the build's eleven other steps on 2026-12-01 from 17:20 to about
+18:51 UTC. Then the fresh-session test, six reviewers (18:53 to 19:26), a fix loop (19:28 to 20:19), two fix checks
+(20:20 to about 20:32), hand fixes (20:42 to 20:50) and the fresh-session test again (20:51 to 20:59), all UTC.
+
+Against "How you know it worked", as observed on the tree after the hand fixes:
+
+- Tests. After the hand fixes, `/usr/bin/python3 -m unittest discover -s tests` (3.9.6) ran 385 tests, OK, in 170.8 s,
+  and `/opt/homebrew/bin/python3 -m unittest discover -s tests` (3.14.6) ran 385, OK, in 208.6 s; main has 384. Earlier
+  runs: the build's, 384 each, OK, from 18:42:49 UTC (193.5 s) and 18:46:23 UTC (200.1 s); the fix loop's, 385 each, OK,
+  in 159.6 s and 200.4 s, between 20:12 and 20:19 UTC.
+- The test diff, by `git diff main`: 14 cases in `test_links_each_kind_of_part_and_leaves_the_rest_as_text`, 13 from the
+  build (10 for titles 7, 20, 29 and 19, 3 for titles 17, 120 and 129) and R2-7's `("34 CFR 668.2(b)", "34 CFR
+  668.2(b)")`; 4 fixture entries; and R2-6's method
+  `test_a_usc_section_stored_in_two_editions_links_to_the_one_last_in_path_order`. The file has 40 test methods, 39 on
+  main; `CitationLinkTest` has 8. Written first: with the old pattern, 3 subtests of one of its 7 tests failed, the
+  three linking cases (R2-2 corrected the draft's "15 new cases" and "3 of its 7 tests"). R2-7's case failed with 34 in
+  `CFR_PART`, R2-6's under a `break` making the first match win; the code was restored byte for byte by `shasum`.
+- The checker. At 21:04:22 UTC, `scripts/check-corpus.py` under `/usr/bin/python3` (3.9.6) and
+  `/opt/homebrew/bin/python3` (3.14.6) each printed "Checked 318 rows (1 say Verified: no, 0 verified by a person), 112
+  sources, 10 state facts (2 marked not published), 0 warnings, 318 skill items." and exited 0. Main gives 259 rows, 95
+  sources and 259 skill items. At the build it gave 318 rows and 109 sources; the fix loop added 3 sources.
+- The review page. `docs/review/work-service-programs-and-school.md` is 666 lines by `wc -l`, written by
+  `scripts/build-review-pages.py`, which wrote 8 pages; the landing page, `docs/review/README.md`, lists it at lines 22
+  and 84. The checker compares it: reviewer 6 appended one line to it in a clone and the checker exited 1 with "the page
+  differs from what scripts/build-review-pages.py makes; run it".
+- Widths and dashes, by Python's `len` over the 3,373 lines the fix loop's checks item read and the hand fixes' lines:
+  every line over 120 is of a kind main has in the same file, or on its review pages (Source fields, manifest values,
+  the description, 3 rows of section 12, generated review pages, one heading). 4 added lines hold an em dash:
+  `state-options.md:70`, inside R3-1's quote of the old words, and main's headings at `what-matters-most.md` :336, :349
+  and :367.
+- The ledger findings, the old-wording search, Delivers by paragraph and each pointed claim, below.
+- The fresh-session test, the plan's question with no skill named: "I take 6 credit hours at community college and work
+  about 30 hours a month. Does that meet Medicaid's work requirement?" Each run was `agent://wf-coder`, at effort high
+  before the review and effort max after the hand fixes, the level the orchestrator's session passed on. The
+  orchestrator read each session's log for what it loaded and read and for its answer. No run changed the tree.
+  - Before, from 18:51:50 UTC on the build's tree. GPT-5.6 Sol (18 s) loaded `hhs-benefits` and
+    `medicaid-community-engagement`, read the topic file, read no row, and opened "**Conditional:** The result depends
+    on how your community college classifies 6 credit hours." It gave half-time enrollment as meeting the month by
+    itself, and below half-time "6 credits × 3 hours × 4.33 weeks = 77.94 hours", plus 30 work hours, 107.94; labeled
+    the agency's decision Deferred; cited 7 rows, those on (a)(4), (c), (d)(1) and (e) among them; and named its skills.
+    Claude Opus 5.5 (53 s) loaded the same skills, read the topic file and part of `hhs-benefits`, read no row, and
+    opened "Your state's Medicaid agency makes that decision, not me." It gave both ways, the school's call labeled
+    Deferred, the 77.94 and 107.94 labeled Computed, the hours the agency counts Deferred, the months labeled
+    Conditional, and the rules on breaks. It cited 13 rows by the record of the run, which names 12, Sol's 7 among them.
+  - After, from 20:51:47 UTC on the tree after the hand fixes. Sol (43 s) read the topic file and no row, opened "There
+    are two possible paths under the federal rule", labeled the half-time path Conditional, the 77.94 Computed, the
+    combined 107.94 Conditional and the agency's determination Deferred, and cited the same 7 rows. Opus (7 min 5 s)
+    looked up its rows in the extract, the open questions and the rule's XML, labeled the agency's part Deferred and the
+    combined hours Conditional, said CMS has not said by when a student must register or whether a less than half-time
+    student's credit hours count in a break month, giving the person that open question and not the row's inference, and
+    cited 24 rows, each a row of the extract by script, among them 11 of the 12 named before,
+    combination-of-activities-defined no longer among them. It added the income route, $580 a month, saying no row
+    carries income yet.
+  - Against the plan's expected answer, each run met every element: the school decides half-time; at least half-time
+    meets the month alone; below half-time, 3 hours a week a credit hour times 4.33, added to the work hours toward 80;
+    the agency's call labeled Deferred; rows on § 435.552(a)(4), (c), (d)(1) and (e); and its skills named. No run said
+    the requirement starts with coverage on or after 2027-01-01, and neither Sol run said the month must be one the
+    State reviews. Under the owner's call in the plan's Standing constraints each miss is recorded and the skill was not
+    tuned toward the plan's answer.
+  - The overbroad answer, named for the owner as R4-18 decided: Opus before the review listed among those excluded
+    "veterans" and "people in SNAP households". The rows exclude a veteran with a disability rated as total and a SNAP
+    household member who is not exempt from SNAP's work requirements. The words come from the skill's description, which
+    the owner approved and increment 5 finishes, so they are recorded for increment 5 with the earlier weak answers.
+    After the fixes Opus gave the rows' narrower terms, "a veteran the VA rates 100 percent disabled" and "someone in a
+    household that gets SNAP who isn't exempt from SNAP's work rules"; the skill was not changed for that, and the
+    change may come from the effort level or from its reading the rows.
+
+The docket and watch-list checks, before any row (decision record 0007). Each RECAP query ran through `/usr/bin/python3
+.agents/docket-check/recap.py` with the arguments below, a helper that holds an API token and sends the query string to
+CourtListener's v4 search API, type `r`. Without the token, the same query string can be repeated at
+`https://www.courtlistener.com/feed/search/?type=r&q=<query>`, which caps results at 20, as reviewer 6 did. RECAP holds
+only entries somebody bought or the court's feed sent, so each search has a control that finds entries known to exist;
+PACER was not read. On 2026-11-14, times UTC:
+
+- Massachusetts v. Oz, D. Mass. 1:26-cv-12962, docket_id 73546826: 06:55:16, `entries 'docket_id:73546826 AND
+  entry_number:[152 TO 999]' 60`, none; 06:55:34, `entries 'docket_id:73546826 AND entry_date_filed:[2026-11-07 TO *]'
+  60`, none; control 06:55:21, `entries 'docket_id:73546826 AND entry_number:[147 TO 151]' 60`, entries 147 to 151,
+  entry 150 still reading "Redaction Request due 11/27/2026. Redacted Transcript Deadline set for 12/7/2026".
+- Taylor v. Kennedy, Jr., D. Md. 1:26-cv-03705, docket_id 74813673: 06:55:39, `entries 'docket_id:74813673 AND
+  entry_number:[75 TO 999]' 60`, none; 06:55:43, `entries 'docket_id:74813673 AND entry_date_filed:[2026-11-04 TO *]'
+  60`, none; control 06:55:48, `entries 'docket_id:74813673 AND entry_number:[70 TO 74]' 60`, entries 70 to 74.
+- The First Circuit: 06:56:22, `dockets 'court_id:ca1 AND (caseName:(Massachusetts AND Oz) OR caseName:(Taylor AND
+  Kennedy))'`, count 0; 06:57:16, `dockets 'court_id:ca1 AND caseName:Oz'`, count 0; 06:57:20, `dockets 'court_id:ca1
+  AND dateFiled:[2026-10-29 TO *]'`, count 3, neither case; control 06:57:25, `dockets 'court_id:ca1 AND
+  caseName:"Commonwealth of Massachusetts v. Kennedy"'`, count 1, 25-1612. Two broader searches, `dockets 'court_id:ca1
+  AND "community engagement"'` (06:56:27, count 22) and `dockets 'court_id:ca1 AND caseName:Massachusetts'` (06:57:02,
+  count 53), showed neither case in their first 20 results.
+- The Federal Register's API, 06:57:40, `documents.json` from 2026-11-14 for CMS, the Food and Nutrition Service and the
+  Department of Labor: count 0 each, a Saturday; control, CMS from 2026-11-10, count 5. Public inspection, 06:57:48: 108
+  documents, CMS's being 2026-23237, the matching program, and two moratoria; none on CMS-2454-IFC.
+- medicaid.gov's community engagement page, 06:58:25: 200, the same SHA-256 as 2.3b's copy of 03:07:33, latest posting
+  11/13/2026. HCPF's page and FAQ, 06:58:25: "Published September 23, 2026" and "Updated September 21, 2026". None
+  stored.
+
+The recheck of 2026-12-01, before any source or row, after the orchestrator's check of 16:46 to 16:57 UTC in 2.3b's Done
+entry, with the same helper, times UTC:
+
+- Massachusetts v. Oz: 17:20:33, `entries 'docket_id:73546826 AND entry_number:[152 TO 999]' 60`, none; 17:20:55,
+  `entries 'docket_id:73546826 AND entry_date_filed:[2026-11-07 TO *]' 60`, none; control 17:21:03, `entries
+  'docket_id:73546826 AND entry_number:[149 TO 151]' 60`, entries 149 to 151.
+- Taylor v. Kennedy: 17:21:09, `entries 'docket_id:74813673 AND entry_number:[84 TO 999]' 60`, none; 17:21:15, `entries
+  'docket_id:74813673 AND entry_date_filed:[2026-11-18 TO *]' 60`, none; control 17:21:19, `entries 'docket_id:74813673
+  AND entry_number:[82 TO 83]' 60`, entries 82 and 83.
+- The First Circuit: 17:21:54, `dockets 'court_id:ca1 AND caseName:(Massachusetts AND Oz)'`, count 0; 17:22:29, `dockets
+  'court_id:ca1 AND caseName:(Taylor AND Kennedy)'`, count 0; controls 17:22:34, `dockets 'court_id:ca1 AND
+  dateFiled:[2026-11-14 TO *]'`, count 10, neither case, and 17:22:39, `dockets 'court_id:mad AND
+  caseName:(Massachusetts AND Oz)'`, count 1, docket 73546826.
+- The Federal Register's API, 17:23:19, from 2026-12-01 for CMS, the Food and Nutrition Service, Labor, Education and
+  the IRS: count 0 each; controls, CMS from 2026-11-24, count 4, and every agency on 2026-12-01, count 45; the term
+  `"community engagement" medicaid` from 2026-11-14, count 1, 2026-23237. Public inspection, 17:23:20: 70 documents,
+  none from CMS, the Food and Nutrition Service, Education or the IRS, and nothing on CMS-2454-IFC.
+- medicaid.gov's page, 17:23:42: 200, a new hash, its text with tags, scripts and styles stripped identical to
+  2026-11-14's copy, latest posting still 11/13/2026. HCPF, 17:23:42: "Published November 18, 2026" and "Updated
+  November 18, 2026", as 2.3b found. None stored.
+
+Reviewer 6 repeated these through the public feed, 19:19:28 to 19:21:13 UTC, each 200: Massachusetts v. Oz, entries 152
+on and filed 2026-11-07 on, none, controls 149 to 151 and 147 to 151 as before; Taylor v. Kennedy, 84 on and filed
+2026-11-18 on, none, controls 82 to 83, 75 on (entries 75 to 83) and 70 to 74; the First Circuit by
+`caseName:(Massachusetts AND Oz)`, `caseName:(Taylor AND Kennedy)` and `caseName:Oz`, none, and since 2026-11-14, 20
+entries, the feed's cap, on 10 dockets, neither case. The Federal Register at 19:21:58 to 19:22:00, HCPF at 19:22:08 and
+medicaid.gov at 19:22:26 gave the recheck's results, the page's SHA-256 beginning b73b30e591226e39. The helper's
+`dockets` counts of 2026-11-14 (3, 22, 53 and 1) cannot be repeated as counts through the feed, which returns entries.
+
+The outcome under increment 2.1's rule: no notice of appeal, Rule 59(e) motion, request to stay or order in either case,
+and no First Circuit docket, so the build went ahead. No dated watch item fell between the checks. § 435.552's
+paragraphs are not ones either suit challenges by the skill's watch list. One watch item changed, with a dated
+Corrected: the matching program between CMS and the Department of Education's Federal Student Aid, 2026-23237, read at
+17:24:31 UTC from federalregister.gov's full text and not stored, now names the rows on verification that increment 2.6b
+writes alone, since the match reports an enrollment status that the school determines under 42 CFR 435.552(c),
+school-determines-enrollment-status. Under decision record 0015 it gets no row, stored copy or Note here: no paragraph
+of § 435.552 names it, it postdates the rule, and it is a data source for verification, which the plan's Deliberately
+not gives to 2.6.
+
+Before the commit the orchestrator ran the checks again, on 2026-12-01 from 21:01:47 to 21:06:03 UTC, with the same
+helper and endpoints: Massachusetts v. Oz, entries 152 on and filed 2026-11-07 on, none, control 149 to 151; Taylor v.
+Kennedy, entries 84 on, none, and filed 2026-11-18 on, none at the second try after the first timed out, control 82 and
+83; the First Circuit by `caseName:(Massachusetts AND Oz)`, count 0, with controls since 2026-11-14, count 10, and the
+district docket, count 1. The Federal Register's API from 2026-12-01 for CMS, the Food and Nutrition Service and the
+IRS, count 0 each, and the term from 2026-11-25, count 0, with controls the term from 2026-11-01, count 4, and CMS from
+2026-11-24, count 4; public inspection, 70 documents, none from those agencies. medicaid.gov's page, 200, 18,295 bytes,
+latest posting 11/13/2026; HCPF's two pages, each dated November 18, 2026. Nothing new, so no stop under decision record
+0007, and the watch list needed no change.
+
+The sources stored, 17 new entries in `docs/domain/sources/MANIFEST.json`, 112 by Python's `len` of its `sources` list
+against 95 on main; no old entry changed. Each entry records the command, the size and the SHA-256, and the checker
+checks every hash. The fetch times, UTC on 2026-12-01:
+
+- GovInfo's United States Code, 2024 edition, current through 2025-01-06, each in `docs/domain/sources/govinfo/` and
+  named `<title>-usc-<section>-2024-edition-2026-12-01.html`: 20 U.S.C. 1001, 1003, 1091, 2302 and 7801 (17:28:22), 29
+  U.S.C. 3102, 3111 and 3152, 7 U.S.C. 2015 and 26 U.S.C. 501 (17:28:23), and 19 U.S.C. 2296 (17:28:24). GovInfo's link
+  service answered 400 for 7 U.S.C. 2015, so its content address was fetched directly, as its note says.
+- `govinfo/7-usc-2015-2025-edition-2026-12-01.html` (17:29:15), the 2025 edition, current through 2026-01-23, which
+  carries Public Law 119-21. The 2025 address of every other section redirected to GovInfo's error page. A text
+  comparison of the two editions found (d) and (o)(1) unchanged.
+- eCFR's versioner as of 2026-11-27, title 34's date in `titles.json`: `ecfr/2026-11-27/34-cfr-668.2.xml` and
+  `34-cfr-600.2.xml` (17:28:33).
+- Stored by the fix loop: `govinfo/26-usc-508-2024-edition-2026-12-01.html` (19:30:20), for R4-6;
+  `govinfo/19-usc-2271-2024-edition-2026-12-01.html` (19:30:20), for R4-7; and
+  `govinfo/19-usc-chapter-12-subchapter-ii-part-2-2024-edition-2026-12-01.html` (19:31:23), the page holding the notes
+  preceding section 2271, among them section 285 of Pub. L. 93-618, which the 2271 page points to.
+
+Eight GovInfo files had a sizing copy of 2026-11-13, each byte-identical by `cmp`: 19 U.S.C. 2296, 20 U.S.C. 1001, 2302
+and 7801, 26 U.S.C. 501, 29 U.S.C. 3102 and 3111, and the 2024 edition of 7 U.S.C. 2015. 20 U.S.C. 1003 and 1091 and 29
+U.S.C. 3152 had none (R6-2 corrected the draft's nine). The 2025 edition, the eCFR copies and the fix loop's three were
+not compared with any. No `.gitattributes` line was added, since `docs/domain/sources/** -text` covers them. Not stored,
+cited by address in Notes: 7 CFR 273.5, 273.7 and 273.24, 45 CFR 261.2, GEN-11-06, Adler (2020), the TANF Work
+Verification Plan Guide and the other documents of the preamble's footnotes 30, 31, 34, 35, 38 and 39; named in Notes
+and not stored: 20 U.S.C. 6311(b)(1) and 7221i, 7 U.S.C. 2012 and the Fair Labor Standards Act.
+
+The ledger findings. A case-insensitive search of `docs/domain/research/2026-10-16-policy/ledger.md` with `grep -n -i -E
+'435\.552|credit.hour|half.time|community service|work program'` finds 6 lines, 5 findings:
+
+- L2-14 (ledger.md:92), the renew-info pages' "earning at least $580": left to increment 2.5, since the $580 test is §
+  435.552(f)(2), which 2.5 writes (R3-3).
+- L4-20 (:107), the household reading of $580: left to increment 2.5, for the same reason (R3-3).
+- L5-8 (:114), Colorado's credit-hour conversion rounded up to whole hours and job search in a State program capped at
+  39 hours a month: left to increment 4, which the plan gives the two facts on this topic's rows
+  weekly-education-hours-times-weeks-in-a-month and work-program-state-employment-and-training (`delivery-plan.md:5164`
+  to `:5168`) (R6-3).
+- L5-19 (:119), the Spanish letter's rendering of "at least halftime": not applied. It is about a Colorado letter, no
+  row of this topic carries or cites it, by `grep` of the extract and the inventory, and the plan names it nowhere.
+- L8-19 (:127 and :169), whose auditable community service records the plan's mark of 2026-11-13 sends to increment
+  2.6a, since the preamble makes them part of how the State verifies hours (`2026-11094.xml:1827` to `:1829`).
+
+The plan also names L2-19 (ledger.md:47), which the search does not reach: applied. `what-matters-most.md` section 5's
+sentence "CMS's verification guidance adds the organization's name and address and the contact's phone or email." is
+corrected in place, with its date, to name the interim final rule's preamble on 91 FR 33400 and keep to its words (now
+:361 to :365, read in `2026-11094.xml:1829`). The ledger cites line 277; it stood at line 360 on main. No row carries
+it: it is verification, increment 2.6a's.
+
+Section 12's 8 entries (`what-matters-most.md:722` to `:729` now), each quoted exactly in the Note of the rows below, 23
+rows by a Python count of the topic's rows whose Note says "section 12 lists the error":
+
+- "Work means paid employment": work-for-money, work-for-goods-or-services and unpaid-work-other-than-community-service.
+- "Unpaid internships don't count": unpaid-internships-and-job-trial-periods-are-work.
+- "Each activity needs 80 hours": combination-of-activities-at-least-80-hours, combination-of-activities-defined and
+  hours-added-together-for-the-total.
+- "Half-time school contributes hours toward 80": educational-program-at-least-half-time,
+  no-combining-school-hours-when-at-least-half-time and school-hours-combined-only-when-less-than-half-time.
+- "6 credit hours is half-time": school-determines-enrollment-status,
+  six-semester-hours-can-be-half-time-if-the-institution-says-so and
+  six-credit-hours-less-than-half-time-count-as-77-point-94-hours.
+- "Community service must be a 501(c)(3)": community-service-organizations-include-501c3-and-others and
+  state-may-not-limit-community-service-to-501c3-organizations.
+- "Court-ordered service doesn't count": community-service-defined and court-ordered-or-other-mandated-service-counts,
+  whose Note keeps the open question on other mandates.
+- "Job training programs generally count": work-program-wioa-title-i, work-program-trade-act-section-236,
+  work-program-state-employment-and-training, work-program-for-veterans-dol-or-va, work-program-workforce-partnership
+  and provider-run-programs-and-medicaid-supported-employment-are-not-work-programs. The entry's own correction, "A
+  closed list of five", was wrong as well, and work-program-state-employment-and-training says so, in the past tense
+  since R2-3: "Until its correction of 2026-12-01, section 12's own correction called the five a closed list, which was
+  wrong as well, since this kind takes programs by what they are and not by name" (`2026-11094.xml:3572`). The
+  provider-run row's Note says, likewise in the past tense, that the correction's second sentence said more than the
+  passage, which leaves out a provider's program only when it does not qualify as one a State operates or supervises
+  (:482).
+
+Three of section 12's cells were corrected in place, each dated: the 80-hours entry's Cite, "§ 435.552(a)(5), (e)(1)" to
+"(a)(5), (e), (e)(4)" (:724); the 6 credit hours entry's correction, which now says 6 semester hours can be half-time if
+the school says so and convert to 77.94 hours only if it says less than half-time (:726, read in :574 and :576); and the
+job training entry's "A **closed list of five**. Health-provider-run and Medicaid supported employment do **not**", now
+the five kinds with the third open and the words of :482 (:729). The other five entries' Cites were checked against the
+rows and left.
+
+Delivers, paragraph by paragraph. The increment adds 59 rows, by the 59 `+### ` lines and 0 `-### ` lines of `git diff
+main` on the extract, taking it from 259 to 318. By a Python count of the topic's fields: Tier regulation 35, statute 9
+and preamble 15; State election yes 17 and no 42 (18 and 41 at the build, before R5-B1 gave community-service-defined
+no); Error direction dangerous 58 and burdensome 1. The plan's "about 26" was decision record 0006's inference and the
+sizing's mark about 31 to 38; the inventory counted 64 candidates, at 0015's limit of 64 and not past it, and the build
+folded 5. The fix loop added no row. Regulation rows cite 91 FR 33470, and (d)(2) 91 FR 33470-33471 and (e) 91 FR 33471
+(page markers at `2026-11094.xml:3493` and `:3593`).
+
+- (a), its opening words: one-or-more-ways-meets-the-requirement-for-a-month, with the preamble's
+  state-must-offer-every-way-to-meet-the-requirement (:434).
+- (a)(1) to (a)(4): work-at-least-80-hours, community-service-at-least-80-hours, work-program-at-least-80-hours and
+  educational-program-at-least-half-time.
+- (a)(5): combination-of-activities-at-least-80-hours, its first clause, and
+  no-combining-school-hours-when-at-least-half-time, its "however" clause.
+- (a)(6) and (a)(7): none, increment 2.5's, as Delivers says.
+- (b), community service: community-service-defined, with (b)'s opening words; (i)
+  community-service-organizations-include-501c3-and-others; (ii)
+  community-service-organization-oversees-no-partisan-purpose and
+  community-service-organization-tracks-type-dates-hours-and-contact; with the preamble's
+  community-service-only-through-an-organization (:471), state-decides-which-activities-are-community-service (:477),
+  state-may-not-limit-community-service-to-501c3-organizations (:478) and court-ordered-or-other-mandated-service-counts
+  (:479).
+- (b), educational program: (i) educational-program-institution-of-higher-education, (ii)
+  educational-program-career-and-technical-education, (iii) educational-program-high-school and (iv)
+  educational-program-state-approved-high-school-equivalency, with the preamble's
+  self-study-outside-a-state-approved-program-does-not-count (:510).
+- (b), work: (i) work-for-money, (ii) work-for-goods-or-services and (iii) unpaid-work-other-than-community-service,
+  with the preamble's self-employment-and-independent-contracting-are-work (:436) and
+  unpaid-internships-and-job-trial-periods-are-work (:442).
+- (b), work program: (i) work-program-wioa-title-i, (ii) work-program-trade-act-section-236, (iii)
+  work-program-state-employment-and-training, quoted whole, (iv) work-program-for-veterans-dol-or-va and (v)
+  work-program-workforce-partnership, with the preamble's
+  provider-run-programs-and-medicaid-supported-employment-are-not-work-programs (:482) and
+  unemployment-insurance-job-search-counts-when-consistent-with-a-work-program (:497).
+- (c): school-determines-enrollment-status, (c)(1) enrollment-begins-first-day-of-term, (c)(2)
+  enrollment-continues-through-vacation-and-recess and (c)(3) enrollment-ends-at-end-of-month-of-leaving, with the
+  preamble's school-break-keeps-the-status-before-the-break (:525) and
+  six-semester-hours-can-be-half-time-if-the-institution-says-so (:574).
+- (d): less-than-half-time-credit-hour-times-3-a-week, for (d), (d)(1) and (d)(1)(i);
+  weekly-education-hours-times-weeks-in-a-month, (d)(1)(ii); non-credit-hour-programs-count-class-and-activity-hours,
+  cited since FC-O-S3 as (d) and (d)(2); with the preamble's
+  six-credit-hours-less-than-half-time-count-as-77-point-94-hours (:576) and
+  non-credit-programs-count-hands-on-lab-and-clinical-hours (:582).
+- (e): combination-of-activities-defined, its opening words; (e)(1) school-hours-combined-only-when-less-than-half-time;
+  (e)(3) less-than-half-time-hours-calculated-under-d; (e)(4) hours-added-together-for-the-total; with the preamble's
+  state-may-stop-counting-once-80-hours-are-shown (:628). (e)(2): none, increment 2.5's.
+- Stored sources: the 17 above, under 0015, as the next list says.
+- The topic file `.kiro/skills/medicaid-community-engagement/references/work-service-programs-and-school.md`, 361 lines
+  by `wc -l` (340 at the build), under decision record 0016's 800, its first line `# Work, community service, work
+  programs and school`, with 59 rule items by `grep -c '^- '` in 8 `##` groups, and group prose for the two conflicts,
+  each picking no side. `SKILL.md` gains the description's clause "; what counts, such as 80 hours of work,
+  volunteering, training or school", the description 923 characters by Python's `len` (850 on main), and a fifth Topics
+  item, 28 words after its colon by Python's `split`. `SKILL.md` is 3,500 words by `wc -w`, 3,400 on main, past the
+  Formats' target of about 1,500, which the plan's standing constraint allows until increment 5 (R6-6). The skill holds
+  318 rule items by the checker, one for each row.
+- The review page `docs/review/work-service-programs-and-school.md`, 666 lines, listed on the landing page, with 20
+  start-here rows under the key `work-service-programs-and-school` in `scripts/review_pages/constants.py`, an
+  orientation of 4 paragraphs and its 2 open questions.
+- `USC_PART` in `scripts/review_pages/constants.py` extended to titles 7, 20 and 29, with the 14 cases and one method
+  above; `docs/epics/0001-policy-corpus/design.md` names the titles at line 591 and, since R2-6, says at :594 to :596
+  that where the manifest holds more than one edition of a section, the one last in its path order is linked.
+
+What each paragraph brings in, and how decision record 0015 handled it. The plan's mark named 5 rows (20 U.S.C. 1001(a)
+and (b), 2302(5), 7801(28) with (45), and 7 U.S.C. 2015(d)(4)(N)); the inventory found 4 more from those definitions'
+own defined terms, and the preamble rests a reading on one regulation.
+
+- (b)'s educational program (i) brings in Higher Education Act section 101, 20 U.S.C. 1001: rowed as
+  institution-of-higher-education-five-conditions, (a), every "and" kept, and
+  institution-of-higher-education-also-includes, (b). Their terms: 1003(13), "nonprofit", rowed as
+  nonprofit-institution-under-the-higher-education-act, since a for-profit school fails 1001(a)(4); 1003(21), "State",
+  rowed as state-under-the-higher-education-act, since a school outside those places is not an institution under 1001.
+  Cited in Notes: 1001(c), the list of recognized accrediting agencies, a fact the Department of Education publishes
+  (0015's second exception); and 1003(16) and (17).
+- 20 U.S.C. 1091(d), which 1001(a)(1) names ("or persons who meet the requirements of section 1091(d)", 1001 :20), as
+  R1-5 decided: no row. Its standards are an examination "approved by the Secretary" with a score "specified by the
+  Secretary" ((A)(i), 1091 :64), a State's process the Secretary may disapprove ((A)(ii), :65), the institution's own
+  determination after 6 credit hours ((A)(iii), :66) and home schooling under State law ((B), :68), with (d)(2)'s
+  eligible career pathway program (:70 to :77). So whether an institution meets 1001(a)(1) is a fact the institution,
+  the Secretary and the State hold, stored and cited in a Note under 0015's second exception, as 2.3b did for its part
+  440 definitions; the Note of institution-of-higher-education-five-conditions says so (extract :7853 to :7862), a
+  judgment call under 0015, in place of the draft's premise that 1091(d) "bears on whom the institution admits".
+- (ii) brings in Perkins Act section 3(5), 20 U.S.C. 2302(5): rowed as career-and-technical-education-defined, (A) to
+  (D). Its term "recognized postsecondary credential", 2302(43), which gives 29 U.S.C. 3102(52)'s meaning: rowed as
+  recognized-postsecondary-credential-defined. Left out under 0015's first exception: the terms after "may include", "or
+  other" and "to the extent practicable", which cannot exclude a program. Cited in Notes: the challenging State academic
+  standards of 20 U.S.C. 6311(b)(1), and 2302(49) and 3102(56), "State".
+- (iii) brings in ESEA section 8101(28), with (45), which it uses: rowed as high-school-defined. Cited in Notes:
+  7221i(2)'s charter school, which "including" cannot narrow, and 7801(48); 7801 defines no "nonprofit", so the row's
+  Note reads it in its ordinary meaning, an inference.
+- Work program (i), WIOA title I, and (ii), Trade Act section 236: cited in Notes as the programs' own authorities, 29
+  U.S.C. 3111 and 19 U.S.C. 2296 stored. The Trade Act Note quotes 2296's Termination Date note whole (:238, R4-7), says
+  what section 285 provides (part page :115 to :118, :126, :127, :63 and :64), marks as an inference that a worker
+  certified by 2022-06-30 keeps training, and says the 2271 page ends the note "set out as notes preceding this
+  section." (:118, FC-O-N2) without section 285. Whether a program runs is a fact the Department of Labor holds.
+- (iii) names 7 U.S.C. 2015(d)(4), SNAP employment and training, as one such program: cited in its Note, stored.
+- (iv), the Department of Labor's and Veterans Affairs' programs for veterans: no provision named. The statute's 7
+  U.S.C. 2015(o)(1)(D) asks for the Secretary's approval, which the regulation drops: the open question.
+- (v) brings in 7 U.S.C. 2015(d)(4)(N): rowed as workforce-partnership-certification, (N)(i), and its definition,
+  (d)(4)(B)(ii), as workforce-partnership-defined. Left out under 0015's first exception: (N)(ii) to (v), none of which
+  changes whether a person's participation counts. Cited in Notes: (N)(iii)(I)(aa)'s list of certified partnerships, a
+  fact the State agency holds; 29 U.S.C. 3152(d)'s list of eligible training providers, a list the State publishes;
+  (N)(v)(IV), for 2.6a; the Fair Labor Standards Act, not stored.
+- Community service (i) names 26 U.S.C. 501(c)(3): quoted in its row's Note from 501's line 33. Since R4-6 the Note says
+  whether an organization is described in 501(c)(3) is a fact about the organization, which 26 U.S.C. 508(c)(1) does not
+  make turn on notice to the Secretary for churches and for organizations whose gross receipts are normally not more
+  than $5,000 (508 :20, :21 and :27 to :29). TANF's 45 CFR 261.2(h), the model the preamble names, is cited by address.
+- The preamble rests its reading that 6 semester hours could be half-time on 34 CFR 668.2(b), "as determined by the
+  institution" (:574): rowed as half-time-student-as-the-institution-determines, cited since R1-2 as "34 CFR 668.2(b);
+  eCFR 2026-11-27", under the owner's call on guidance the preamble rests a reading on. 34 CFR 600.2's credit hour is
+  quoted in the Note of less-than-half-time-credit-hour-times-3-a-week.
+- Inside the rule, each another increment's under 0015's third exception: § 435.551, applicable individual, 2.1's
+  applicable-individual-defined; § 435.556, the months reviewed, 2.7a's; § 435.554's family caregiver, 2.1's
+  caregiving-hours-below-80-count-as-unpaid-work; the preamble's verification discussion, II.I.6, 2.6a's; outreach
+  naming the work programs, SSA 1902(xx)(8)(A)(i), 2.8's. The statute under § 435.552, SSA 1902(xx)(2) and (9), stays
+  with increment 3 and is quoted in Notes.
+
+The preamble's 20 candidate rows: 15 written, 5 folded into the regulation row each would restate, its passage quoted
+there: in-kind pay such as reduced rent (:440) into work-for-goods-or-services; community service counted apart from
+work (:462) into unpaid-work-other-than-community-service; embedded training (:475) into community-service-defined; the
+status the school reports (:523) into school-determines-enrollment-status; and one credit hour as 12.99 hours a month
+(:533) into weekly-education-hours-times-weeks-in-a-month.
+
+The new open questions, 37 in `docs/domain/open-questions.md` against 31 on main by `grep -c '^### '`, each Who can
+answer CMS and Raised 2026-12-01, each heading with one blank line on either side since R2-4:
+
+- :690, veterans, raised by work-program-for-veterans-dol-or-va; since R4-13 it names, picking no side, the reading that
+  the regulation's second sentence supplies the approval the statute names;
+- :719, other mandates, raised by court-ordered-or-other-mandated-service-counts and community-service-defined;
+- :737, unpaid help, raised by unpaid-work-other-than-community-service,
+  unpaid-internships-and-job-trial-periods-are-work and community-service-defined, narrowed by FC-O-B1 since :442
+  settles unpaid work for an individual or private entity, such as an internship at a private office;
+- :765, the partial month, raised by enrollment-begins-first-day-of-term and educational-program-at-least-half-time;
+- :787, the break month, raised by enrollment-continues-through-vacation-and-recess and
+  less-than-half-time-credit-hour-times-3-a-week;
+- :811, registration, raised by enrollment-ends-at-end-of-month-of-leaving,
+  enrollment-continues-through-vacation-and-recess and school-break-keeps-the-status-before-the-break.
+
+The four silent ones came from the fix loop after the preamble on § 435.552(c) (:518 to :531) settled none; each is
+named in its first Raised row's item and, since FC-O-S2, that row's Note.
+
+The passages pointed, in `docs/domain/cms-2454-ifc/`, each in the Formats' form "Now rows ... in
+docs/domain/community-engagement-extract.md (2026-12-01).", its heading kept. By Python over the pointer lines,
+`rule-extract.md` has 3 naming 47 identifiers and `what-matters-most.md` 5 naming 47, 45 distinct; every one is a `### `
+heading of the extract. The 4 topic rows in no pointer, combination-of-activities-defined,
+less-than-half-time-hours-calculated-under-d, hours-added-together-for-the-total and
+state-may-stop-counting-once-80-hours-are-shown, wait for the passages on (e), which 2.5 points.
+
+- `rule-extract.md` 2.2, "Definitions" (:120), to 35 rows: every row on § 435.552(b) and what it brings in, with
+  self-employment-and-independent-contracting-are-work, unpaid-internships-and-job-trial-periods-are-work and 2.1's
+  caregiving-hours-below-80-count-as-unpaid-work. 2.3, "Enrollment status" (:153), to 7: the four rows on (c),
+  school-break-keeps-the-status-before-the-break, six-semester-hours-can-be-half-time-if-the-institution-says-so and
+  half-time-student-as-the-institution-determines. 2.4, "Less-than-half-time education hours" (:165), to 5: the three
+  rows on (d), six-credit-hours-less-than-half-time-count-as-77-point-94-hours and
+  non-credit-programs-count-hands-on-lab-and-clinical-hours.
+- `what-matters-most.md` section 5's opening (:323) to 8: one-or-more-ways-meets-the-requirement-for-a-month,
+  state-must-offer-every-way-to-meet-the-requirement, the five rows on (a)(1) to (a)(5) and
+  no-combining-school-hours-when-at-least-half-time. "Work is far broader than a paycheck" (:338) to 6; "Community
+  service has a record schema" (:351) to 8; the work program subsection (:372) to 9; "Education: half-time is a cliff"
+  (:384) to 16. Not pointed: "Combination, and the income-to-hours proxy", 2.5's. `rule-extract.md` 2.1 and 2.5 hold no
+  claim the rows contradict, so neither changed; 2.5's "determined separately" is (e)(2), 2.5's.
+
+Each pointed claim, with the row whose Rule carries it: the seven-way table's rows 1 to 5 and "all seven, no subset",
+the rows on (a) with state-must-offer-every-way-to-meet-the-requirement; work's three kinds, work-for-money,
+work-for-goods-or-services and unpaid-work-other-than-community-service; self-employment, business ownership and
+independent contracting, self-employment-and-independent-contracting-are-work; unpaid internships and trial periods,
+unpaid-internships-and-job-trial-periods-are-work; caregiving below the threshold,
+caregiving-hours-below-80-count-as-unpaid-work; community service's definition, voluntary or court-ordered, and embedded
+skills, community-service-defined and court-ordered-or-other-mandated-service-counts; the organization's oversight, the
+partisan bar and tracking, community-service-organization-oversees-no-partisan-purpose and
+community-service-organization-tracks-type-dates-hours-and-contact; 501(c)(3) "and other organizations", no restriction
+to 501(c)(3), and local government, religious nonprofits and small providers,
+community-service-organizations-include-501c3-and-others and
+state-may-not-limit-community-service-to-501c3-organizations; the list of what does not count,
+state-decides-which-activities-are-community-service, with "the partisan bar is regulatory text; the others are
+preamble" carried by the two rows' tiers; the five work programs, SNAP employment and training, and job search as
+subsidiary, the five work program rows, workforce-partnership-defined and workforce-partnership-certification;
+provider-run programs and supported employment under 1915(c) and (i),
+provider-run-programs-and-medicaid-supported-employment-are-not-work-programs; unemployment insurance job search,
+unemployment-insurance-job-search-counts-when-consistent-with-a-work-program; the four educational programs, their
+statutes, and high school's diploma and grade 12, the four educational-program rows and the Higher Education Act,
+Perkins and ESEA definition rows; self-study, self-study-outside-a-state-approved-program-does-not-count; at least
+half-time meets it with no hours and no combining, and less than half-time converts and combines,
+educational-program-at-least-half-time, no-combining-school-hours-when-at-least-half-time and
+school-hours-combined-only-when-less-than-half-time; enrollment status by the school, its start, breaks and end,
+school-determines-enrollment-status and the three rows on (c)(1) to (c)(3); the formulas, and non-credit hours one for
+one with the lab example, the rows on (d) and non-credit-programs-count-hands-on-lab-and-clinical-hours; and 6 credits
+as 77.94 hours, six-credit-hours-less-than-half-time-count-as-77-point-94-hours.
+
+Kept after the pointer, each with its mark. Added, carried only in a Note or not at all: in `rule-extract.md` 2.2,
+work's "any combination" (:140, from `2026-11094.xml:1810`, no row), free or reduced rent for a property manager (:143,
+:440, work-for-goods-or-services' Note) and "(GED)" with "a GED program offered at a community college" (:148, :3554 and
+:510, Notes); in 2.3, the National Student Clearinghouse (:161, :523 and :1834, verification, 2.6's); in 2.4, the
+Carnegie Unit, 1 hour plus 2, 4.33 as 52 divided by 12 (:171, :533 and :546), and the table of 1 to 6 credits (:184),
+whose 12.99 is in a Note, 77.94 and 51.96 in Rules, and 25.98, 38.97 and 64.95 computed, the arithmetic checked. In
+`what-matters-most.md` section 5: table rows 6 and 7, (a)(6) and (a)(7), 2.5's (:333); "any combination" (:343); reduced
+rent (:346); the Carnegie Unit and "1 credit = 12.99 hrs · 3 credits = 38.97 hrs" (:396); "(GED)" (:400). Unverified, no
+source found: "exactly the programs a Medicaid beneficiary is most likely to already be in" (:378 to :380). R5-S1, with
+R4-17, replaced the bold labels and fragments this increment had rewritten with whole sentences carrying the same words
+and marks (`rule-extract.md` :139, :142, :146 and :170; `what-matters-most.md` :397). Dropped with the pointer, where
+the rows say otherwise: "Explicitly included, per the regulatory text", which the rows take from the preamble; "The
+organization must ... not serve a partisan purpose", where the regulation puts the bar on the activity (:3542); "all
+qualify" for local government, religious nonprofits and small providers, which the preamble gives as examples of
+organizations that may not be 501(c)(3) (:478); "do not qualify" for health-provider programs and supported employment
+(:482); "exactly five types", kept by the rows as five kinds.
+
+Corrected in place, each dated: `what-matters-most.md`'s heading "Work program is a closed list of five", now "Work
+program is one of five kinds" (:367, read in :3564 and :3572); section 12's three cells, above; L2-19's sentence, above;
+the kept sentence "Without a contact who can confirm the hours, the evidence may not be accepted.", which the build had
+marked Unverified, corrected from `2026-11094.xml:1829` to say the State must have a process to accept other information
+sufficient, as the State determines, to verify community service participation (:357 to :361, R4-10 and FC-O-N1);
+`state-options.md`'s schema comment, which called 4.33 "the Carnegie Unit", now saying the 3 comes from the Carnegie
+Unit and the 4.33 is 52 weeks divided by 12 months, at 91 FR 33358, with its claim about the income-side multiplier gone
+with the old words (:63 to :72, read in :533 and :546, R3-1 with R4-19); and, in the extract,
+caregiving-hours-below-80-count-as-unpaid-work's Note, which said "§ 435.552(b), which defines work, has no row yet;
+increment 2.4 takes it." and now names unpaid-work-other-than-community-service, with a Corrected field (:2757). The
+Notes at extract lines 5597 and 6255 that call § 435.552 "increment 2.4's" were left, being still true (R6-1 corrected
+the draft's 5579 and 6237, main's lines). `rule-extract.md` section 10's "Which activities qualify as community service,
+435.552(b), State determines" is the State election of state-decides-which-activities-are-community-service; its
+"Income-to-hours proxy" and "Federal minimum wage" are 2.5's.
+
+The old-wording search, at 21:02:48 UTC, `git grep -i -F --untracked -n` over `docs/domain` outside `sources/`,
+`research/`, `cms-2454-ifc/2026-11094.*` and `hr1/119*`, and over `.kiro/skills`, `docs/review` and `scripts`, one
+search for each of "closed list of five", "list of five", "exactly five", "five types", "all qualify", "explicitly
+included", "has no row yet; increment 2.4 takes it", "which defines work", "capture schema", "Health-provider-run",
+"4.33 here is the Carnegie", "Without a contact who can confirm", "CMS's verification guidance adds", "(a)(5), (e)(1)",
+"where it has not chosen, an activity counts", "diversion", "it legally authorizes" and "such State". Each corrected
+claim's old words stand only in its dated correction, with three other hits: "Health-provider-run" in the provider-run
+row's past-tense Note (:8979), "explicitly included" in `supporting-regs/README.md:184` on Alaska Natives, and "such
+State" in two Source quotes; "capture schema" is the kept sentence the owner was left. A second search, `git grep -n -P
+--untracked '552\((a|b|c|d|e)'` over `state-options.md`, `HR1-Impact-Summary.md`, `supporting-regs/README.md`, `states/`
+and `open-questions.md`, the draft's pattern made runnable (R6-4), finds 14 lines: `state-options.md` 58, 60, 63, 100,
+257, 258, 265 and 301, and `open-questions.md` 695, 721, 739, 767, 789 and 813. Line 63 is the corrected Carnegie
+comment; 58, 100, 257, 265 and 301 are (a)(6) or (e)(2), 2.5's; 60 and 258 give 80 hours as § 435.552(a)(1)-(3),
+(5)-(7), which the rows do not contradict; the open-questions lines are this increment's.
+
+The inherited rows, rechecked against § 435.552's paragraphs in this topic, the correction (`C1-2026-11094.xml:161` to
+`:165`, `:178`, `:184` to `:186`) and the eCFR copy (`42-cfr-435.558.xml:22`, `:39`). notice-says-how-to-show-compliance
+(line 472) restates (c)(1)(i)(B)'s "How to show the individual demonstrated community engagement under § 435.552" in the
+paragraph's words, but its State election named the State's choices for (A) and (C) and none for (B), while the rows on
+§ 435.552 show how a person shows community engagement turns on choices § 435.552 and what it brings in leave to the
+State, such as which activities count as community service (:477) and the standards the Governor approves (:3572). Its
+Corrected: the State election now points to the State election fields of the rows on § 435.552 and says what applies
+where the State has not chosen is what those rows say. adverse-notice-names-both-failures (763), the same, for
+(d)(2)(iii)(A)'s "satisfactory showing of compliance with the community engagement requirement under § 435.552"
+(`C1-2026-11094.xml:185`), given the same Corrected. Neither row's item in `notices-and-fair-hearings.md` names a State
+choice, so neither changed; the notices review page was rebuilt.
+
+Deviations from the plan:
+
+- 59 rows against Delivers' "about 26" and the sizing mark's about 31 to 38, from one row a numbered paragraph, the 4
+  definitions the brought-in text uses, 34 CFR 668.2(b) and 15 preamble rows; and 6 open questions where the plan names
+  none, 4 of them from the review.
+- No `.gitattributes` line, where Delivers asks for one: `docs/domain/sources/** -text` covers every stored source.
+- `USC_PART` also accepts title 29, since recognized-postsecondary-credential-defined cites 29 U.S.C. 3102(52). Title 19
+  was not accepted and `CFR_PART` stays at 42, 28 and 44, so 19 U.S.C. 2296 and 34 CFR 668.2(b) stay text.
+- Five stored sources the plan's mark does not name: the 2025 edition of 7 U.S.C. 2015, 34 CFR 600.2, and the fix loop's
+  26 U.S.C. 508, 19 U.S.C. 2271 and the part page holding section 285.
+- The Topics item is 28 words against the plan's about 25.
+- A heading of `what-matters-most.md` corrected in place, two corrections of section 12's correction column beyond the
+  plan's mark on "closed list of five", and `state-options.md`'s comment corrected, which the plan does not name.
+- The orientation writes "half time", "full time" and "less than half time" without the rows' hyphen, because the
+  generator refuses a lowercase hyphenated word that is not an identifier (`IDENTIFIER_SHAPED`,
+  `scripts/corpus_check/constants.py:190`). Changing the check is the owner's call and was not made.
+- The two inherited rows were given Corrected fields to their State election, not to their Rule or Note.
+
+Still unverified:
+
+- RECAP's coverage, PACER not read; Colorado's eDocket for 8.000, not read. The Federal Register's CMS filter misses
+  2026-23237, which lists CMS only as a raw name, so its CMS counts may miss others like it.
+- Any change to a title 19, 20, 26 or 29 section after 2025-01-06, for which GovInfo serves no 2025 edition; the two
+  editions of 7 U.S.C. 2015 compared by text diff, not read in full; whether the part page's section 285 is the text in
+  effect on 2014-01-01 that section 406(a)(7) names, and whether R4-7's training inference holds.
+- Read only in part: 26 U.S.C. 501 at line 33; 34 CFR 668.2 at 38 and 135 to 162, 600.2 at 43 to 47; WIOA title I beyond
+  3111; 3111's and 3152's amendment notes. Not read: the table image ER03JN26.019 (:579). Not stored or read: the
+  documents listed with the sources as not stored, and the IRS's list of exempt organizations, not decided.
+- Not searched: CMS guidance since the rule on which veterans' programs or mandates count; any State's choice of
+  community service activities; whether section 236 training still runs; any stored source outside the rule's XML on the
+  four silent open questions.
+- The checker reads no Note quote or open-question Source quote (R2-8); the Opus fix check matched 33 Source quotes and
+  188 path-and-line quotes by script, and the hand fixes' quote of the 2271 page's :118 was checked by eye. That the
+  scripted reflows and rewraps changed no word was seen in the diff, not proved. That FC-O-S1's "covers in full" follows
+  from anything beyond :3580's "begins on the first day of the school term".
+- Whether "That is the capture schema", left bold, is a claim or a design remark; :342 and :345 of
+  `what-matters-most.md`, fragments of R4-17's kind that no finding named, left for the owner.
+- The review page and the pointers not viewed on GitHub, and the page's reading level not measured. The full suites were
+  not run by this step; the last run is the hand fixes'. The record of Opus's run before the review says 13 rows and
+  names 12. GovInfo's link service, which timed out for reviewer 6, was not repeated.
+
+Judgment calls made without asking (decision record 0009), by step, for the owner to overrule:
+
+- The docket checks: date-filed queries added for unnumbered entries; only the first 20 results of two broad First
+  Circuit searches read; the IRS not queried on 2026-11-14; at the recheck, Taylor v. Kennedy's queries from entry 84
+  and 2026-11-18, Education and the IRS added, medicaid.gov compared by stripped text; the matching program left to 2.6b
+  with no Note on the rows on school.
+- The inventory: one row a numbered paragraph, lead-in words folded into the first item's row, except (a)'s general rule
+  and (e)'s opening words; 1003(13), 1003(21), 2302(43) with 3102(52), and (d)(4)(B)(ii) rowed as definitions the
+  brought-in text uses; 7221i(2) a Note; 2302(5)'s terms after "may include", "or other" and "to the extent practicable"
+  left out; 34 CFR 668.2(b) treated under the owner's call on guidance; the SNAP, TANF and Education models cited by
+  address.
+- The sources: the 2025 edition of 7 U.S.C. 2015 and 34 CFR 600.2 stored; 7221i not; `cited_url` the content address for
+  GovInfo and "not recorded" for eCFR, as existing entries do; line references by `grep -n`. In the fix loop: the part
+  page stored, which R4-7 did not name; R3-4 applied to the 6 entries the review pages link, not 12; the three new notes
+  in the increment's form.
+- The links: title 19 and 34 CFR not accepted; the fixture's real file names with example.gov addresses. In the fix
+  loop: R2-6's case with its own two-entry manifest and 7 U.S.C. 2015(o)(2); the design clause's wording.
+- The rows on (a) and community service: no-combining-school-hours-when-at-least-half-time burdensome, its Note's reason
+  an inference; "Such enrollment meets § 435.552(a)(4) on its own", from (a)(4) and (a)(5) together; "Each is still a
+  public or nonprofit organization" in the 501(c)(3) row, a definition's opening binding its items; the statute's (E)
+  stated as a difference in a Note, not a conflict; community-service-defined's Recheck naming CMS guidance and state
+  rule, kept after its election became no.
+- The rows on school and work programs: State election yes on the higher education, career and technical education,
+  credential, high school and equivalency rows, on work-program-state-employment-and-training and the workforce
+  partnership rows; "sets no default" where no source gives one; inferences marked in
+  institution-of-higher-education-also-includes ("in lieu of"), high-school-defined ("nonprofit"),
+  state-under-the-higher-education-act and workforce-partnership-certification (20 hours a week); job search read as
+  consistent with the statute; the statute's "includes" and the regulation's closed list read as consistent; no question
+  on a participant's SNAP household; the Secretary in 7 U.S.C. 2015 read as Agriculture's from :482.
+- The rows on (c), (d), (e) and the preamble: 5 preamble candidates folded; the half-time definition given whole and
+  only the standard-term minimum of full-time; the Error directions of
+  school-hours-combined-only-when-less-than-half-time, state-must-offer-every-way-to-meet-the-requirement and
+  state-may-stop-counting-once-80-hours-are-shown; state-may-not-limit-community-service-to-501c3-organizations election
+  no; school-break-keeps-the-status-before-the-break's example conclusion kept and its election from § 435.556(a)(1)
+  (:3792); HourKeep's 2.06 labeled as not the preamble's; supported paid work sent to work-for-money; the other-mandates
+  question raised as a conflict.
+- The fix loop's rows: R1-1's Citation first left at (d)(2), which FC-O-S3 then changed; R4-1 applied also to
+  educational-program-career-and-technical-education and to a Note's "the State's own law"; for 2302, 3102 and 7801 only
+  the statute's words; the add and drop example and the inference sentence worded by the step; line 238 quoted in three
+  pieces around its `&ndash;` entities; "notice to the Secretary" in 508's words; 11 Notes reflowed whole.
+- The fix loop's open questions and items: R4-9 and R4-15 kept apart; R4-4 silent, not a conflict; R4-8's Raised and its
+  :3700 contrast; titles and examples the step's own; R4-13's reading worded; each question named in the first Raised
+  row's item only; R4-5's limit without numbers, for the checker's number rule; four items left as worded; R4-11's
+  sentence opening "Section 435.552"; the GED sentences given the regulation's condition; one page for 4.33.
+- Section 12 and the pointers: each entry quoted in the rows the inventory names; correction columns paraphrased; the
+  provider-run Note's "says more than the passage", with no open question; L2-19's correction using the preamble's
+  words; every row on a passage's paragraphs named; Note-only claims kept with Added marks, the credit table whole.
+- The skill and page: each election yes written into its item; the groups' placement of the 668.2 and 77.94 rows; the
+  matching program item naming 2.6b alone; the Topics wording; the 3 of 23 rows left out of start here
+  (work-program-wioa-title-i, work-program-trade-act-section-236 and work-program-workforce-partnership); the (d)(1)
+  rows not start-here rows; the orientation's order.
+- The inherited rows: corrected in their State election, pointing to the rows on § 435.552 with one example; the "did
+  not report hours" example left as an illustration.
+- The hand fixes: FC-O-B1's Why it is open says "help given through a group that is neither public nor nonprofit" where
+  the brief kept "unpaid work for a group", and states the settled point unquoted; the FC-O-S2 sentences' place and
+  form; FC-O-N4's "SNAP" and "a reading of their words and a judgment call"; Notes rewrapped at 120; the main text at
+  extract :2755 left.
+- The orchestrator: R1-5 taken in part, 1091(d) a fact under 0015's second exception, not rows; R5-B1 amended by R4-2,
+  community-service-defined no and the preamble row yes with no default; R4-18's topic-file pointer not taken, as tuning
+  for a fresh-session answer; R3-4's `cited_url` and the older GovInfo entries not changed; R4-13's further reading of
+  "the Secretary" not taken; R2-8 left for a later checker change; R6-7 rejected; the hand fixes' two places where the
+  source overrode the brief accepted; the second fresh-session runs at effort max.
+- This step: the reading route's choice of rows; the old-wording search's terms; the count of 13 rows reported as the
+  record gives it.
+
+The review. Six reviewers ran on 2026-12-01 against the tree after the build (snapshot 07a5c9a4d5a4ad67, unchanged after
+each), each anchored to a different source, each read-only, the two that ran code doing so in a clone:
+
+- Reviewer 1, the rows against their stored sources, GPT-5.6 Sol, 18:53 to 19:00 UTC: 4 blocking, 1 should fix.
+- Reviewer 2, the mechanism, broken in a clone, Claude Opus 5.5, 18:53 to 19:03: 2 blocking, 5 should fix, 2 notes.
+- Reviewer 3, the rest of the corpus against its sources, GPT-5.6 Sol, 19:00 to 19:06: 2 blocking, 2 should fix.
+- Reviewer 4, the red team, three hostile readers, Claude Opus 5.5, 19:04 to 19:18: 1 blocking, 9 should fix, 9 notes.
+- Reviewer 5, the cold reader, three readers never in the room, GPT-5.6 Sol, 19:07 to 19:11: 2 blocking, 1 should fix.
+- Reviewer 6, doing what the plan and draft say in a clone, Claude Opus 5.5, 19:12 to 19:26: 2, 2 and 4 notes.
+
+The orchestrator opened every finding against the files before deciding it. The tally: 48 findings, 35 confirmed, 5
+taken in part, 7 merged and 1 rejected; every report's header matched its numbered findings. Rejected: R6-7, that
+court-ordered-or-other-mandated-service-counts has a Source on a page its Citation does not name, since its Citation
+names the preamble page it restates and that Source supports its Note, as 2.3b's R2-F6 and R2-F7 settled. Merged, each
+into the finding it joined: R2-1 into R1-4 (line 61 for 62); R2-9 into R3-4; R4-2 into R5-B1, which it amends; R4-17
+into R5-S1; R4-19 into R3-1; R5-B2 into R3-2; R6-8 into R2-2. Taken in part, with the part not taken: R1-5, not rows for
+1091(d); R2-8, no checker change in this increment, offered with 2.3a's R2-3 and 2.3b's R2-F8 for a later one that reads
+Note and open-question quotes and a row's Tier against its Citation; R3-4, not `cited_url` and not the GovInfo entries
+of 2.3a and 2.3b, offered as a cleanup of the 9 entries new here whose `cited_url` is a content address while their note
+says "No HourKeep document cites an address for this file" (19 U.S.C. 2271, 2296 and the part page, 20 U.S.C. 1091, 26
+U.S.C. 501 and 508, 29 U.S.C. 3111 and 3152, and the 2024 edition of 7 U.S.C. 2015), with 6 saying "The review pages
+link this address."; R4-18, not a pointer in the topic file's introduction to the topic on who the requirement applies
+to; R5-B1, not State election no for the preamble row. The findings for this entry alone, applied above: R2-2, R3-2,
+R3-3, R4-18's part taken, and R6-1 to R6-6.
+
+The fix loop, nine checklist steps from 19:28 to 20:19 UTC (sources, rows, open questions, topic file, analysis files,
+review page, link tests, layout, checks), applied each decided fix, no more; R2-5 added 119 blank lines around the
+topic's 60 headings. Two fix checks followed, launched at 20:20 UTC, read-only, each anchored to the verification log's
+decided fixes read against the stored sources (tree 7d56c363206489b1 before and after). GPT-5.6 Sol, report at 20:22:49
+UTC: 0 findings. Claude Opus 5.5, report at 20:31:42 UTC: 1 blocking, 4 should fix and 5 notes, all 10 confirmed at
+about 20:40 UTC. FC-O-B1, that the unpaid work question called open what :442 settles, narrowed it; FC-O-S1 gave
+enrollment-begins-first-day-of-term an example whose term starts on a month's first day; FC-O-S2 named the four
+questions in their rows' Notes; FC-O-S3 cited (d) and (d)(2); FC-O-S4 put "in the State in which the institution is
+located" in three elections and their items; FC-O-N1 restored "to verify community service participation"; FC-O-N2 added
+the 2271 page's :118 to the Trade Act Note; FC-O-N4 moved the household reading to the
+work-program-workforce-partnership item. FC-O-N3 is the cleanup count of 9 above, and FC-O-N5 the orchestrator's error,
+a 615-line failure the fix-check brief expected, copied from 2.3b's, where this topic file has 361 lines and 0016 allows
+800.
+
+The hand fixes, Claude Opus 5.5, 20:42 to 20:50 UTC, applied FC-O-B1, S1 to S4, N1, N2 and N4. In two places the source
+overrode the brief, and the orchestrator took both: B1's Why it is open says "help given through a group that is neither
+public nor nonprofit", and N2 quotes the 2271 page's own ending at :118, "set out as notes preceding this section.", not
+line 238's of the 2296 page. The orchestrator read each changed passage against the brief at about 20:52 UTC and found
+them as decided. Their checks: the pages rebuilt; the checker exit 0 under both Pythons; 385 tests OK under both; every
+heading of the extract (324) and the open questions (38) with one blank line on each side; no `such State` left outside
+Source lines. Tree snapshot after: fe55341498ac0ff0.
+
+A narrow check followed, GPT-5.6 Sol, read-only, its report written at 21:22:30 UTC, of the text written after the fix
+checks: the hand fixes, this entry and the commit message, against the tree, the stored sources and the review record
+(tree fe55341498ac0ff0 before and after). It found 2 blocking, both in the commit message, which said that
+`rule-extract.md` subsections 2.1 and 2.5 were corrected and that the fix loop applied the findings this entry's rewrite
+applied. The orchestrator confirmed both against the diff and the verification log and fixed them. It found the hand
+fixes and this entry right, and dropped one timing lead of its own.
 
 ## 2.5 Monthly income, income counted as work hours, and seasonal workers
 

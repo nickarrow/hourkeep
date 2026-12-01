@@ -320,88 +320,85 @@ docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23.)
 
 ## 5. How the requirement is satisfied — seven pathways, § 435.552(a)
 
-**States must make all seven available and may not offer a subset.**
+Now rows one-or-more-ways-meets-the-requirement-for-a-month, state-must-offer-every-way-to-meet-the-requirement,
+work-at-least-80-hours, community-service-at-least-80-hours, work-program-at-least-80-hours,
+educational-program-at-least-half-time, combination-of-activities-at-least-80-hours,
+no-combining-school-hours-when-at-least-half-time in docs/domain/community-engagement-extract.md (2026-12-01).
 
 | # | Pathway | Threshold | Cite |
 |---|---|---|---|
-| 1 | Work | ≥ 80 hours | § 435.552(a)(1) |
-| 2 | Community service | ≥ 80 hours | § 435.552(a)(2) |
-| 3 | Work program participation | ≥ 80 hours | § 435.552(a)(3) |
-| 4 | Educational program **at least half-time** | **no hours required** | § 435.552(a)(4) |
-| 5 | Any combination of 1–4 | ≥ 80 hours total | § 435.552(a)(5) |
 | 6 | Monthly income | ≥ federal minimum wage × 80 | § 435.552(a)(6), (f) |
 | 7 | Seasonal worker average monthly income over the preceding 6 months | ≥ federal minimum wage × 80 | § 435.552(a)(7), (g) |
 
+The regulation gives both at 91 FR 33470. (Added 2026-12-01; read in docs/domain/cms-2454-ifc/2026-11094.xml:3530 and
+:3531.)
+
 ### Work is far broader than a paycheck — § 435.552(b)
 
-Three components, in any combination: **work for money**; **in-kind work** (compensation in goods or
-services); and **unpaid work** other than community service.
+Now rows work-for-money, work-for-goods-or-services, unpaid-work-other-than-community-service,
+self-employment-and-independent-contracting-are-work, unpaid-internships-and-job-trial-periods-are-work,
+caregiving-hours-below-80-count-as-unpaid-work in docs/domain/community-engagement-extract.md (2026-12-01).
 
-Explicitly included, per the regulatory text and the preamble at 91 FR 33354–33355: self-employment,
-business ownership, independent contracting; in-kind compensation such as reduced rent for a property
-manager; **unpaid internships**; **unpaid trial periods when applying for a job**; and sub-threshold family
-caregiving hours.
+Three components, in any combination. The preamble says work includes the three "and any combination of the three" at
+91 FR 33398. (Added 2026-12-01; read in docs/domain/cms-2454-ifc/2026-11094.xml:1810.)
+
+In-kind compensation such as reduced rent for a property manager. The preamble gives the example of a property manager
+or building superintendent paid in free or reduced rent at 91 FR 33355. (Added 2026-12-01; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:440.)
 
 ### Community service has a record schema — § 435.552(b)
 
-Unpaid work, **voluntary or court-ordered** — both count — through a **structured program**, for the direct
-benefit of the community, under public or nonprofit auspices. Embedded skill-building counts.
+Now rows community-service-defined, community-service-organizations-include-501c3-and-others,
+community-service-organization-oversees-no-partisan-purpose,
+community-service-organization-tracks-type-dates-hours-and-contact, community-service-only-through-an-organization,
+state-decides-which-activities-are-community-service, state-may-not-limit-community-service-to-501c3-organizations,
+court-ordered-or-other-mandated-service-counts in docs/domain/community-engagement-extract.md (2026-12-01).
 
-**States may not restrict this to § 501(c)(3) organizations.** The regulatory text includes 501(c)(3)
-organizations *"and other organizations"*; local government agencies, religious nonprofits, and small social
-service providers all qualify.
+**That is the capture schema.** If documentation of community service is not reasonably available, the preamble
+says the State must have a process to accept other information sufficient, as the State determines, to verify
+community service participation, at 91 FR 33400.
+(Corrected 2026-12-01: said "Without a contact who can confirm the hours, the evidence may not be accepted."; full
+review 2026-12-01, red team R4-10; read in docs/domain/cms-2454-ifc/2026-11094.xml:1829.) The interim final rule's
+preamble, on 91 FR 33400, names among the examples of information that may
+support a determination the organization's name and address and the contact's phone number or email address.
+(Corrected 2026-12-01: said "CMS's verification guidance adds the organization's name and address and the
+contact's phone or email."; L2-19; read in docs/domain/cms-2454-ifc/2026-11094.xml:1829.)
 
-The organization must provide oversight, must not serve a partisan purpose, and must have a process to track:
+### Work program is one of five kinds — § 435.552(b)
 
-> **the type of community service activity, dates and hours** … and a **point of contact who can confirm the
-> hours completed**
+(Corrected 2026-12-01: said "Work program is a closed list of five"; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:3564 and :3572.)
 
-**That is the capture schema.** Without a contact who can confirm the hours, the evidence may not be
-accepted. CMS's verification guidance adds the organization's name and address and the contact's phone or
-email.
+Now rows work-program-wioa-title-i, work-program-trade-act-section-236, work-program-state-employment-and-training,
+work-program-for-veterans-dol-or-va, work-program-workforce-partnership, workforce-partnership-defined,
+workforce-partnership-certification, provider-run-programs-and-medicaid-supported-employment-are-not-work-programs,
+unemployment-insurance-job-search-counts-when-consistent-with-a-work-program in
+docs/domain/community-engagement-extract.md (2026-12-01).
 
-**Does not count:** helping one specific person outside a broader community effort; attending your own
-child's school events; recreational clubs; partisan campaigning. *(the partisan bar is regulatory text; the
-others are preamble.)*
-
-### Work program is a closed list of five — § 435.552(b)
-
-1. Title I of WIOA (29 U.S.C. 3111 et seq.)
-2. § 236 of the Trade Act of 1974
-3. A State or local employment and training program meeting Governor-approved standards, **including SNAP
-   E&T**
-4. A DOL or VA veterans employment/training program
-5. SNAP workforce partnerships
-
-**Standalone supervised job search or job search training does not qualify** — but may be a **subsidiary**
-activity if under half the program's required hours. Unemployment-insurance job search can count where
-conducted consistently with work program requirements.
-
-**The trap:** health-provider-operated programs and Medicaid § 1915(c)/(i) **supported employment do not
-qualify** — which are exactly the programs a Medicaid beneficiary is most likely to already be in.
+Health-provider-operated programs and Medicaid § 1915(c)/(i) supported employment are exactly the programs a Medicaid
+beneficiary is most likely to already be in. (Unverified 2026-12-01: no stored source holds this; searched
+docs/domain/cms-2454-ifc/2026-11094.xml for "supported employment", "1915(c)" and "health providers".)
 
 ### Education: half-time is a cliff, not a slope — § 435.552(a)(4), (c), (d)
 
-- **At least half-time → satisfied, zero hours required, and it may NOT be combined** with other activities
-  (§ 435.552(a)(5)).
-- **Less than half-time → convert to hours and combine.**
+Now rows educational-program-at-least-half-time, no-combining-school-hours-when-at-least-half-time,
+school-hours-combined-only-when-less-than-half-time, school-determines-enrollment-status,
+enrollment-begins-first-day-of-term, enrollment-continues-through-vacation-and-recess,
+enrollment-ends-at-end-of-month-of-leaving, less-than-half-time-credit-hour-times-3-a-week,
+weekly-education-hours-times-weeks-in-a-month, six-credit-hours-less-than-half-time-count-as-77-point-94-hours,
+non-credit-hour-programs-count-class-and-activity-hours, educational-program-institution-of-higher-education,
+educational-program-career-and-technical-education, educational-program-high-school,
+educational-program-state-approved-high-school-equivalency, self-study-outside-a-state-approved-program-does-not-count
+in docs/domain/community-engagement-extract.md (2026-12-01).
 
-**Enrollment status is determined by the school** (§ 435.552(c)) — not the State, not the individual. It
-begins the first day of term, **continues through vacation and recess at the pre-break status**, and ends at
-the end of the month of expulsion, withdrawal, non-registration, or graduation.
+Credit-hour conversion for less-than-half-time, § 435.552(d)(1), uses the Carnegie Unit. 1 credit = 12.99 hrs · 3
+credits = 38.97 hrs, each the credit hours times 3 times 4.33. The preamble names the Carnegie Unit and gives 12.99 at
+91 FR 33358. (Added 2026-12-01; read in docs/domain/cms-2454-ifc/2026-11094.xml:533.)
 
-Credit-hour conversion for less-than-half-time, § 435.552(d)(1) — the Carnegie Unit:
-
-```
-monthlyHours = creditHours × 3 × 4.33
-```
-
-1 credit = 12.99 hrs · 3 credits = 38.97 hrs · **6 credits = 77.94 hrs — below 80.** Non-credit-hour programs
-count actual class and activity hours 1:1.
-
-Qualifying: institutions of higher education; career and technical education; **high school**; and
-**State-approved high school equivalency (GED)** programs. Independent self-study outside a State-approved
-program does not qualify.
+State-approved high school equivalency (GED) programs count as educational programs, for an applicable individual who
+has not received a high school diploma. The preamble gives "a GED program offered at a community college" as an
+example of a State-approved program at 91 FR 33357. (Added 2026-12-01; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:3554 and :510.)
 
 ### Combination, and the income-to-hours proxy — § 435.552(e)
 
@@ -724,12 +721,12 @@ project's own documents or code at least once.
 | Citing the post-release exception as § 435.553(a)(5) | It is **§ 435.553(b)** | 91 FR 33364 (Corrected 2026-11-13: said "91 FR 33363"; read in docs/domain/cms-2454-ifc/2026-11094.xml:713.) |
 | "Work means paid employment" | Three components: money, **in-kind**, **unpaid** | § 435.552(b) |
 | "Unpaid internships don't count" | They **do** | § 435.552(b); 91 FR 33355 |
-| "Each activity needs 80 hours" | 80 is a **monthly total across activities** | § 435.552(a)(5), (e)(1) |
+| "Each activity needs 80 hours" | 80 is a **monthly total across activities** | § 435.552(a)(5), (e), (e)(4) (Corrected 2026-12-01: said "§ 435.552(a)(5), (e)(1)"; read in docs/domain/cms-2454-ifc/2026-11094.xml:3529, :3599 and :3606.) |
 | "Half-time school contributes hours toward 80" | It satisfies the requirement **on its own**, needs **zero** hours, and **may not be combined** | § 435.552(a)(4), (a)(5) |
-| "6 credit hours is half-time" | The **school** decides. And 6 credits converts to **77.94** hours, below 80 | § 435.552(c), (d)(1) |
+| "6 credit hours is half-time" | The **school** decides, and 6 semester hours can be half-time if it says so. If it says they are less than half-time, 6 credits convert to **77.94** hours, below 80 (Corrected 2026-12-01: said "The **school** decides. And 6 credits converts to **77.94** hours, below 80"; read in docs/domain/cms-2454-ifc/2026-11094.xml:574 and :576.) | § 435.552(c), (d)(1) |
 | "Community service must be a 501(c)(3)" | States **may not** restrict it that way | § 435.552(b) |
 | "Court-ordered service doesn't count" | It **does** | § 435.552(b) |
-| "Job training programs generally count" | A **closed list of five**. Health-provider-run and Medicaid supported employment do **not** | § 435.552(b) |
+| "Job training programs generally count" | Five kinds, the third taking any program of employment and training a State or political subdivision operates or supervises that meets standards the Governor approves. Programs operated by health providers that do not qualify as programs a State operates or supervises are not work programs, and Medicaid supported employment does **not** independently satisfy the work program way (Corrected 2026-12-01: said "A **closed list of five**. Health-provider-run and Medicaid supported employment do **not**"; read in docs/domain/cms-2454-ifc/2026-11094.xml:3572 and :482.) | § 435.552(b) |
 | "The SNAP test is complying with SNAP work rules" | It is being **subject to** them, and it is **household**-based | § 435.554(c)(7) |
 | "Veterans need a 100% schedular rating" | **Temporary or permanent** total, and **TDIU** counts | § 435.554(c)(4); 91 FR 33372 |
 | "Medically frail means having a listed diagnosis" | Being in **one of five groups**, each as it defines itself. A State's list identifies people and does not define the exclusion, and there is a **request path** for unlisted conditions. On 2026-10-29 a federal court vacated and set aside the rule's added condition that the person's condition significantly impair their ability to comply, and enjoined CMS from applying it to the plaintiff States, Colorado among them; whether the vacatur reaches the other States is an open question (Corrected 2026-10-29: said "Two-part test with a **functional** gate, plus a **request path** for unlisted conditions"; decision record 0013; read in docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 and :29 and docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:15.) | § 435.554(c)(5); Massachusetts v. Oz, D. Mass. 1:26-cv-12962, docket entry 148 |

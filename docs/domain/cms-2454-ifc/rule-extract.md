@@ -117,77 +117,59 @@ An applicable individual demonstrates community engagement **for a month** by me
 
 ### 2.2 Definitions — § 435.552(b)
 
-**Work** — three components, any combination:
-1. work in exchange for money;
-2. work in exchange for goods or services ("in-kind" work);
-3. **unpaid work**, other than community service.
+Now rows community-service-defined, community-service-organizations-include-501c3-and-others,
+community-service-organization-oversees-no-partisan-purpose,
+community-service-organization-tracks-type-dates-hours-and-contact, community-service-only-through-an-organization,
+state-decides-which-activities-are-community-service, state-may-not-limit-community-service-to-501c3-organizations,
+court-ordered-or-other-mandated-service-counts, educational-program-institution-of-higher-education,
+institution-of-higher-education-five-conditions, institution-of-higher-education-also-includes,
+nonprofit-institution-under-the-higher-education-act, state-under-the-higher-education-act,
+educational-program-career-and-technical-education, career-and-technical-education-defined,
+recognized-postsecondary-credential-defined, educational-program-high-school, high-school-defined,
+educational-program-state-approved-high-school-equivalency, self-study-outside-a-state-approved-program-does-not-count,
+work-for-money, work-for-goods-or-services, unpaid-work-other-than-community-service,
+self-employment-and-independent-contracting-are-work, unpaid-internships-and-job-trial-periods-are-work,
+caregiving-hours-below-80-count-as-unpaid-work, work-program-wioa-title-i, work-program-trade-act-section-236,
+work-program-state-employment-and-training, work-program-for-veterans-dol-or-va, work-program-workforce-partnership,
+workforce-partnership-defined, workforce-partnership-certification,
+provider-run-programs-and-medicaid-supported-employment-are-not-work-programs,
+unemployment-insurance-job-search-counts-when-consistent-with-a-work-program in
+docs/domain/community-engagement-extract.md (2026-12-01).
 
-Explicitly included: self-employment, business ownership, independent contracting; in-kind
-compensation such as free or reduced rent for a property manager; unpaid internships; unpaid trial
-periods when applying for a job; and **caregiving hours by a family caregiver who does not qualify
-for the exclusion**.
+Work has three components, in any combination. The preamble says work includes the three "and any combination of the
+three" at 91 FR 33398. (Added 2026-12-01; read in docs/domain/cms-2454-ifc/2026-11094.xml:1810.)
 
-**Community service** — unpaid work, voluntary **or court-ordered**, with a *structured program*,
-for the direct benefit of the community, under the auspices of public or nonprofit organizations.
-Includes embedded skill-building activities needed to perform the service.
+Work explicitly includes in-kind compensation, such as free or reduced rent for a property manager. The preamble gives
+the example of a property manager or building superintendent at 91 FR 33355. (Added 2026-12-01; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:440.)
 
-The organization **must**:
-- provide oversight of the activity;
-- not serve a partisan purpose; and
-- have a process to track: **activity type, dates, hours, and a point of contact who can confirm the hours**.
-
-States **may not** restrict community service to § 501(c)(3) organizations. Local government
-agencies, religious nonprofits, and small social service providers all qualify.
-
-Does **not** include: helping a specific individual outside a broader community effort (helping a
-friend move, a neighbor's yard work); attending your own child's parent-teacher conference or school
-events; recreational clubs; partisan campaigning.
-
-**Work program** — exactly five types:
-1. Title I of WIOA (29 U.S.C. 3111 et seq.);
-2. § 236 of the Trade Act of 1974;
-3. State/political-subdivision employment and training program meeting Governor-approved standards,
-   including SNAP E&T under § 6(d)(4) of the Food and Nutrition Act — **other than** a supervised job
-   search or job search training program. Job search **may** be a subsidiary activity if it is **less
-   than half** the program's required hours;
-4. DOL or VA employment and training program serving veterans;
-5. Workforce partnership under § 6(d)(4)(N) of the Food and Nutrition Act.
-
-Excluded: programs operated by health providers; Medicaid § 1915(c)/§ 1915(i) supported employment
-services (these do not independently satisfy the requirement). Unemployment-insurance job search
-**can** count if conducted consistently with work program requirements.
-
-**Educational program** — four types:
-1. institution of higher education (HEA § 101, 20 U.S.C. 1001);
-2. career and technical education program (Perkins § 3(5), 20 U.S.C. 2302(5));
-3. **high school** (ESEA title VIII, 20 U.S.C. 7801 — grants a diploma, includes at least grade 12);
-4. **State-approved program of study leading to a certificate of high school equivalence** (GED) for
-   someone without a diploma.
-
-Independent study and self-paced online preparation **outside** a State-approved program do **not**
-qualify. Non-in-person State-approved programs must be able to monitor and document hours.
+An educational program can be a State-approved program of study leading to a certificate of high school equivalence
+(GED), for an applicable individual who has not received a high school diploma. The preamble gives "a GED program
+offered at a community college" as an example of a State-approved program at 91 FR 33357. (Added 2026-12-01; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:3554 and :510.)
 
 ### 2.3 Enrollment status — § 435.552(c)
 
-**Determined by the school or institution**, not the State. Full-time / half-time / less than half-time.
+Now rows school-determines-enrollment-status, enrollment-begins-first-day-of-term,
+enrollment-continues-through-vacation-and-recess, enrollment-ends-at-end-of-month-of-leaving,
+school-break-keeps-the-status-before-the-break, six-semester-hours-can-be-half-time-if-the-institution-says-so,
+half-time-student-as-the-institution-determines in docs/domain/community-engagement-extract.md (2026-12-01).
 
-- Begins the **first day of the school term**.
-- Continues through normal attendance, vacation, and recess. During breaks, status is based on the
-  status **just prior to the break**.
-- Ends at the **end of the month** in which the student is expelled, withdraws, completes the term
-  without registering for the next one (excluding optional winter/summer sessions), or graduates
-  (unless enrolled in another educational program).
-
-Verification data source: the **National Student Clearinghouse** (states may connect or purchase).
+Verification data source: the **National Student Clearinghouse** (states may connect or purchase). The preamble says the
+enrollment status the institution determines is reported to the National Student Clearinghouse, a data source States
+can use to verify enrollment, at 91 FR 33358, and that a State may purchase data from it or establish a direct
+connection with it at 91 FR 33400. (Added 2026-12-01; read in docs/domain/cms-2454-ifc/2026-11094.xml:523 and :1834.)
 
 ### 2.4 Less-than-half-time education hours — § 435.552(d)
 
-**Credit-hour programs** (Carnegie Unit standard):
+Now rows less-than-half-time-credit-hour-times-3-a-week, weekly-education-hours-times-weeks-in-a-month,
+six-credit-hours-less-than-half-time-count-as-77-point-94-hours,
+non-credit-hour-programs-count-class-and-activity-hours, non-credit-programs-count-hands-on-lab-and-clinical-hours in
+docs/domain/community-engagement-extract.md (2026-12-01).
 
-```
-weeklyHours  = creditHours × 3          // 1 hr instruction + 2 hrs out-of-class
-monthlyHours = weeklyHours × 4.33       // 52 weeks ÷ 12 months
-```
+Credit-hour programs use the Carnegie Unit standard: 1 hr instruction + 2 hrs out-of-class make the 3 hours a week, and
+4.33 is 52 weeks ÷ 12 months. The preamble says so at 91 FR 33358, the 4.33 in its footnote 33. (Added 2026-12-01; read
+in docs/domain/cms-2454-ifc/2026-11094.xml:533 and :546.)
 
 | Credit hours | Monthly hours |
 |---|---|
@@ -198,8 +180,9 @@ monthlyHours = weeklyHours × 4.33       // 52 weeks ÷ 12 months
 | 5 | 64.95 |
 | 6 | 77.94 |
 
-**Non-credit-hour programs**: actual hours attending class and participating in educational
-activities count 1:1 (1 hour instruction = 1 hour, 3 hours lab = 3 hours, etc.).
+Each figure is the credit hours times 3 times 4.33. The preamble gives 12.99 for 1 credit hour at 91 FR 33358, 77.94
+for 6 at 91 FR 33359 and 51.96 for 4 at 91 FR 33360. (Added 2026-12-01; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:533, :576 and :628.)
 
 ### 2.5 Combination of activities — § 435.552(e)
 

@@ -588,10 +588,12 @@ in "§ 431.206(c)(2), (c)(3) or (c)(4)", stays text, and so does any Colorado se
 section's page in SSA's Compilation, whatever paragraph it names: `SSA 1614` to
 https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm and `SSA 1902` to
 https://www.ssa.gov/OP_Home/ssact/title19/1902.htm; a citation of any other section of the Act stays text. A citation of
-42, 50 or 26 U.S.C. links to the address the manifest records for the stored copy of its section in
+42, 50, 26, 7, 20 or 29 U.S.C. links to the address the manifest records for the stored copy of its section in
 `docs/domain/sources/govinfo/`, whatever paragraph it names, so `42 U.S.C. 1396a(a)(10)(A)(i)(I)` links to the stored
 copy of section 1396a; a section not stored, or a citation of another title, stays text, and so does a U.S.C. citation
-in an open question's text, as a Social Security Act citation does. In a citation
+in an open question's text, as a Social Security Act citation does. Where the manifest holds more than one edition of
+a section, the one last in the manifest's path order, the latest, is linked. (Added 2026-12-01; full review 2026-12-01,
+mechanism R2-6.) In a citation
 that names the docket number of Massachusetts v. Oz, 1:26-cv-12962, each `docket entry <n>` links to the address its
 RECAP copy in `docs/domain/sources/courts/`, the copy the rows cite, was fetched from, that copy's manifest
 `served_url`, since the address the manifest cites for each RECAP copy is the case's docket page; govinfo's copy of

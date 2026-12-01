@@ -90,10 +90,10 @@ SSA_PART = re.compile(r"SSA (" + "|".join(re.escape(section) for section in SSA_
 PUBLIC_LAW_PART = re.compile(r"Pub\. L\. 119-21")
 PUBLIC_LAW_URL = "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
 # A section of the United States Code links to the address the manifest records for its stored copy in govinfo/,
-# whatever paragraph it names. A U.S.C. part's groups are its title, 42, 50 or 26 so far, and its section, such as
-# 1396a, 1396a-1 or 1320a-7b, and the copy is found by both: USC_SOURCE takes them, escaped. A section not stored, or
-# another title, stays text, and a number before the title, as in 142 U.S.C., is not read as 42.
-USC_PART = re.compile(r"\b(42|50|26) U\.S\.C\. (\d+[a-z]*(?:-\d+[a-z]*)?)[^\s;,]*")
+# whatever paragraph it names. A U.S.C. part's groups are its title, 42, 50, 26, 7, 20 or 29 so far, and its section,
+# such as 1396a, 1396a-1 or 1320a-7b, and the copy is found by both: USC_SOURCE takes them, escaped. A section not
+# stored, or another title, stays text, and a number before the title, as in 142 U.S.C., is not read as 42.
+USC_PART = re.compile(r"\b(42|50|26|7|20|29) U\.S\.C\. (\d+[a-z]*(?:-\d+[a-z]*)?)[^\s;,]*")
 USC_SOURCE = r"^docs/domain/sources/govinfo/{}-usc-{}-\d{{4}}-edition-[^/]*\.html$"
 # A docket entry, "docket entry <n>", in a citation that names the number of a case whose entries are stored, links to
 # the address its RECAP copy in courts/, the copy the rows cite, was fetched from: that copy's manifest served_url,
@@ -188,6 +188,54 @@ ORIENTATION = {
         "hardship says through January 31, 2027. Whether a person met an exception, and for which months, is the "
         "agency's determination."
     ),
+    "work-service-programs-and-school": (
+        "This page holds the ways of meeting the requirement for a month in 42 CFR 435.552(a) other than by income: "
+        "work, community service or a work program for at least 80 hours, enrollment in an educational program at "
+        "least half time, or a combination of those activities for a total of at least 80 hours. Meeting any one of "
+        "them is enough for the month, as one-or-more-ways-meets-the-requirement-for-a-month sets out, and the "
+        "preamble reads the statute as requiring a State to make all of them available, in "
+        "state-must-offer-every-way-to-meet-the-requirement. The page also holds the definitions of community "
+        "service, an educational program, work and a work program in § 435.552(b), with the provisions of other "
+        "federal laws they bring in; when enrollment status begins, continues and ends, under (c); how school hours "
+        "count when enrollment is less than half time, under (d); and how activities are added together, under (e). "
+        "Section 435.552(a)(6), (a)(7) and (e)(2), on income and on how hours are determined, and how a State "
+        "verifies hours are not on this page.\n\n"
+        "Work has three kinds: work in exchange for money, work in exchange for goods or services, and unpaid work "
+        "other than community service, as work-for-money, work-for-goods-or-services and "
+        "unpaid-work-other-than-community-service set out. An educational program has four kinds, from an "
+        "institution of higher education to a State-approved program of study leading to a certificate of high "
+        "school equivalency. A work program has five kinds. The third, in "
+        "work-program-state-employment-and-training, is a program of employment and training operated or "
+        "supervised by a State or a political subdivision of a State that meets standards approved by the Governor "
+        "of the State, other than a supervised job search program or job search training program, so it takes "
+        "programs by what they are and not by name.\n\n"
+        "A person's enrollment status, full time, half time or less than half time, is determined by the school or "
+        "institution, as school-determines-enrollment-status sets out. The preamble says that, as the institution "
+        "determines, 6 semester hours for an academic term could be enough to be enrolled half time, in "
+        "six-semester-hours-can-be-half-time-if-the-institution-says-so. Enrollment at least half time meets the "
+        "requirement for the month on its own, and States are not permitted to combine its hours with another "
+        "activity, in no-combining-school-hours-when-at-least-half-time. For enrollment less than half time in a "
+        "program that uses credit hours, each credit hour counts as 3 hours a week, times 4.33 weeks for the month, "
+        "under less-than-half-time-credit-hour-times-3-a-week and weekly-education-hours-times-weeks-in-a-month. "
+        "Those hours are added to the hours of work, community service and a work program toward the 80, under "
+        "hours-added-together-for-the-total. In the preamble's example, 6 credit hours less than half time come to "
+        "77.94 hours a month, in six-credit-hours-less-than-half-time-count-as-77-point-94-hours.\n\n"
+        "Two sources conflict on community service. The rule defines it, in community-service-defined, as unpaid "
+        "work completed voluntarily or because of a mandate by court order, with a structured program for the "
+        "direct benefit of the community under the auspices of public or nonprofit organizations. The preamble "
+        "reads community service completed to fulfill a court order or other mandate as countable, in "
+        "court-ordered-or-other-mandated-service-counts. Whether service that another mandate requires, such as a "
+        "school's, counts is an open question. Two sources also conflict on programs for "
+        "veterans. The statute gives work program the meaning of section 6(o)(1) of the Food and Nutrition Act of "
+        "2008, whose fourth kind is a program of employment and training for veterans operated by the Department of "
+        "Labor or the Department of Veterans Affairs and approved by the Secretary, whom the preamble names as the "
+        "Secretary of Agriculture. The rule's fourth kind, in work-program-for-veterans-dol-or-va, has no such "
+        "approval, and adds that any employment and training program of the Department of Labor or Veterans "
+        "Affairs that serves veterans must be an approved work program. Whether such a program needs that approval "
+        "is another open question. Whether an activity counts, how many hours count and whether a person met the "
+        "requirement for a month are the agency's determination, and a person's enrollment status is the school's "
+        "or institution's."
+    ),
 }
 # The open questions an orientation names, keyed by topic file, each by its title, in the order the words "open
 # question" stand in the orientation; each of those links to its question's heading on the open questions page. An
@@ -218,6 +266,10 @@ ORIENTATION_QUESTIONS = {
         "42 CFR 435.555(b)(1)(i)?",
         "Until when may a State accept other information to verify a dependent's relationship for the travel "
         "hardship when documentation is reasonably available?",
+    ),
+    "work-service-programs-and-school": (
+        "Does community service required by a mandate other than a court order count?",
+        "Does a work program for veterans need the approval of the Secretary of Agriculture?",
     ),
 }
 
@@ -299,5 +351,27 @@ START_HERE = {
         "hardship-dependent-minor-child-living-with-the-individual",
         "hardship-dependent-tax-dependent",
         "hardship-dependent-person-the-individual-is-guardian-for",
+    ),
+    "work-service-programs-and-school": (
+        "educational-program-at-least-half-time",
+        "combination-of-activities-at-least-80-hours",
+        "no-combining-school-hours-when-at-least-half-time",
+        "work-for-money",
+        "work-for-goods-or-services",
+        "unpaid-work-other-than-community-service",
+        "unpaid-internships-and-job-trial-periods-are-work",
+        "community-service-defined",
+        "community-service-organizations-include-501c3-and-others",
+        "state-may-not-limit-community-service-to-501c3-organizations",
+        "court-ordered-or-other-mandated-service-counts",
+        "work-program-state-employment-and-training",
+        "work-program-for-veterans-dol-or-va",
+        "provider-run-programs-and-medicaid-supported-employment-are-not-work-programs",
+        "school-determines-enrollment-status",
+        "six-semester-hours-can-be-half-time-if-the-institution-says-so",
+        "six-credit-hours-less-than-half-time-count-as-77-point-94-hours",
+        "combination-of-activities-defined",
+        "school-hours-combined-only-when-less-than-half-time",
+        "hours-added-together-for-the-total",
     ),
 }
