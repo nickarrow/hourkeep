@@ -112,7 +112,7 @@ def cite(citation: str, manifest: dict) -> str:
 
 
 def cite_in_text(text: str) -> str:
-    """Prose with every 42 or 28 CFR and Federal Register citation in it linked to the official text, as a
+    """Prose with every 42, 28 or 44 CFR and Federal Register citation in it linked to the official text, as a
     Citation's are. The bare sections listed straight after a 42 CFR reference link to title 42 too, and so does a
     section-sign reference where the text names 42 CFR and no other title. A full stop that ends the sentence stays
     outside the link."""

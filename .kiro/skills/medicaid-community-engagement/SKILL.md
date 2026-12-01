@@ -1,6 +1,6 @@
 ---
 name: medicaid-community-engagement
-description: Use for anything about Medicaid work requirements, also called community engagement, and the letters about them. Covers who must meet them and who is exempt or excluded, such as parents and caregivers, pregnant or postpartum people, veterans, American Indians and Alaska Natives, former foster youth, people on SNAP or TANF, in treatment or in jail, and people who are medically frail or have special medical needs, such as a serious illness, disability, mental illness or substance use disorder; exceptions for a month; letters saying the state cannot confirm someone met them, deadlines and when a letter counts as received; losing coverage, appeals and fair hearings; the 2027 renewal changes; and Colorado's deadlines. Restates cited rows from docs/domain/community-engagement-extract.md.
+description: Use for anything about Medicaid work requirements, also called community engagement, and the letters about them. Covers who must meet them and who is exempt or excluded, such as parents and caregivers, pregnant or postpartum people, veterans, American Indians and Alaska Natives, former foster youth, people on SNAP or TANF, in treatment or in jail, and people who are medically frail or have special medical needs, such as a serious illness, disability, mental illness or substance use disorder; exceptions for a month, such as a hospital stay, a disaster or high unemployment; letters saying the state cannot confirm someone met them, deadlines and when a letter counts as received; losing coverage, appeals and fair hearings; the 2027 renewal changes; and Colorado's deadlines. Restates cited rows from docs/domain/community-engagement-extract.md.
 ---
 
 # Medicaid community engagement
@@ -44,8 +44,8 @@ cross-check.
   who is medically frail after the 2026-10-29 court ruling, the State's list of conditions, and how the State
   verifies the status. Read it before answering any question about those.
 - [Exceptions for a month: mandatory exceptions, and optional short-term hardship exceptions](references/mandatory-exceptions-and-short-term-hardship.md):
-  mandatory exceptions (under 19, on Medicare, recently in jail or prison) and how the state checks them; hardship
-  exceptions come with increment 2.3b. Read it before answering those.
+  mandatory exceptions (under 19, on Medicare, recently in jail or prison), optional hardship exceptions (a hospital
+  stay, a disaster, high unemployment, medical travel) and how the state checks each. Read it before answering those.
 
 ## Precedence
 
@@ -87,29 +87,43 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
 
 - 2026-10-29: Massachusetts v. Oz, D. Mass. 1:26-cv-12962, was decided and dismissed in docket entries 147 to 149
   (ledger L1-11). Event: a new order. Rows: every row that cites entry 148 or 147. The States' motion presses the
-  medically frail gate of § 435.554(c)(5)(i) and § 435.557(a)(vii), (a)(viii), (f) and (f)(1); (f) and (f)(1) now
-  have rows, and (a)(vii) and (a)(viii) wait for increment 2.6. Each topic holding a provision either suit
-  challenges, in its complaint or motion, checks both dockets first (decision record 0007). (Corrected 2026-10-23:
-  said "The case challenges the medically frail rules. The research names no row in this topic it would change";
-  full review 2026-10-23, corpus against source 9.)
-  (Corrected 2026-10-29: said "2026-10-22: the summary judgment hearing in Massachusetts v. Oz, D. Mass.
-  1:26-cv-12962 (ledger L1-11). On" and "none with a row yet, and each topic", the sentence on the RECAP check of
-  2026-10-23 being in increment 2.1's Done entry; decision record 0013; read in
+  medically frail gate of § 435.554(c)(5)(i) and § 435.557(a)(vii), (a)(viii), (f) and (f)(1); (f) and (f)(1) now have
+  rows, and (a)(vii) and (a)(viii) wait for increment 2.6. Each topic holding a provision either suit challenges, in its
+  complaint or motion, checks both dockets first (decision record 0007). (Corrected 2026-10-23: said "The case
+  challenges the medically frail rules. The research names no row in this topic it would change"; full review
+  2026-10-23, corpus against source 9.) (Corrected 2026-10-29: said "2026-10-22: the summary judgment hearing in
+  Massachusetts v. Oz, D. Mass. 1:26-cv-12962 (ledger L1-11). On" and "none with a row yet, and each topic", the
+  sentence on the RECAP check of 2026-10-23 being in increment 2.1's Done entry; decision record 0013; read in
   docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23.) Through the exclusions a notice must explain,
-  it could reach `notice-says-how-to-show-not-applicable` (an inference).
-- Taylor v. Kennedy, Jr., D. Md. 1:26-cv-03705 (ledger L1-12), which challenges the words Massachusetts v. Oz
-  vacated, stable recovery in § 435.554(c)(5)(i)(B), and the 12-month limit and the one sworn statement of
-  § 435.557(f)(1). Under its order of 2026-10-14, entry 28, the government's cross-motion is due 2026-11-03 and the
-  last brief 2026-12-02, with no hearing set and no ruling promised before 2027-01-01
+  it could reach `notice-says-how-to-show-not-applicable` (an inference). Entries 150 and 151, of 2026-11-06, are the
+  transcript of the hearing of 2026-10-22 and the notice of its filing, with a redaction request due 2026-11-27 and a
+  redacted transcript deadline of 2026-12-07; RECAP showed no notice of appeal, motion or request to stay, and the First
+  Circuit no docket. (Added 2026-11-14; RECAP docket check of 2026-11-14, entries 147 on, not stored.) On 2026-12-01
+  RECAP held no entry after 151, and the First Circuit still no docket. (Added 2026-12-01; RECAP docket check of
+  2026-12-01, not stored.) Decision record 0007 records that the complaint names § 435.555(d)(2)(i) and (iv), which the
+  States' motion does not press, and the research records that claim as dropped, so that a ruling in the case should not
+  move it (`docs/domain/research/2026-10-16-policy/L3-statute-litigation.md`, line 18; ledger L3-3). A new order, on
+  appeal or remand, could still reach `national-emergency-must-affect-ability-to-meet-the-requirement`,
+  `stafford-act-exception-lasts-through-the-incident-period`, `stafford-act-exception-extended-where-barriers-persist`
+  and `county-hardship-exception-applied-automatically`, which cites (d)(2)(i) (an inference). (Added 2026-11-14;
+  decision record 0007.)
+- Taylor v. Kennedy, Jr., D. Md. 1:26-cv-03705 (ledger L1-12), which challenges the words Massachusetts v. Oz vacated,
+  stable recovery in § 435.554(c)(5)(i)(B), and the 12-month limit and the one sworn statement of § 435.557(f)(1). Under
+  its order of 2026-10-14, entry 28, the government's cross-motion is due 2026-11-03 and the last brief 2026-12-02, with
+  no hearing set and no ruling promised before 2027-01-01
   (`docs/domain/research/2026-10-16-policy/L3-statute-litigation.md`, lines 135 and 136). The government filed its
   cross-motion on 2026-11-03 as entry 74, a motion to dismiss with, as entry 74.1, a memorandum in support of a
   cross-motion to dismiss or for summary judgment; the last brief is still due 2026-12-02. (Added 2026-11-13; RECAP
-  docket check of 2026-11-13, entries 68 to 74 by their descriptions, not stored.) Event: an order on a
-  challenged provision. Rows: `medically-frail-defined`, `medically-frail-impairment-phrase-vacated`,
-  `medically-frail-substance-use-disorder`, `stable-recovery-read-as-five-consecutive-years` and every row whose
-  Note says Taylor v. Kennedy still challenges its provision. (Corrected 2026-10-29: said "with no ruling promised
-  before 2027-01-01 (ledger L1-12). Same reach as Massachusetts v. Oz, by the same inference."; ledger L1-12;
-  decision record 0007.)
+  docket check of 2026-11-13, entries 68 to 74 by their descriptions, not stored.) RECAP held no entry after entry 74 on
+  2026-11-14. (Added 2026-11-14; RECAP docket check of 2026-11-14, not stored.) On 2026-12-01 it held entries 75 to 83:
+  a clerk's notice, amicus filings, a motion to appear pro hac vice and the order granting it, all filed from 2026-11-05
+  to 2026-11-12, and the plaintiffs' reply of 2026-11-17, entry 83. None is an order on a challenged provision. (Added
+  2026-12-01; RECAP docket check of 2026-12-01, entries 75 to 83 by their descriptions, not stored.) Event: an order on
+  a challenged provision. Rows: `medically-frail-defined`, `medically-frail-impairment-phrase-vacated`,
+  `medically-frail-substance-use-disorder`, `stable-recovery-read-as-five-consecutive-years` and every row whose Note
+  says Taylor v. Kennedy still challenges its provision. (Corrected 2026-10-29: said "with no ruling promised before
+  2027-01-01 (ledger L1-12). Same reach as Massachusetts v. Oz, by the same inference."; ledger L1-12; decision record
+  0007.)
 - 2026-12-28: the time to appeal Massachusetts v. Oz ends for any party, 60 days after the judgment under Federal
   Rule of Appellate Procedure 4(a)(1)(B), unless another party's notice of appeal, a motion, an extension or a
   reopening gives more, so a check on or after that day records what the docket held and does not say the ruling
@@ -120,13 +134,15 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `cms-2454-ifc/rule-extract.md`, `what-matters-most.md` and `state-options.md` corrected on 2026-10-29 under
   decision record 0013. (Corrected 2026-11-04: said "4(a)(1)(B) (decision record 0013), so the States may appeal";
   decision record 0014.)
-- A motion to alter or amend the judgment in Massachusetts v. Oz under Federal Rule of Civil Procedure 59(e), due
-  by 2026-11-27, since the 28 days after the judgment end on Thanksgiving Day, or another motion that Federal Rule
-  of Appellate Procedure 4(a)(4)(A) lists. A timely one would have the time to appeal run from the order disposing
-  of the last of them, and move the 2026-12-28 date (decision record 0014). Rows and places: those the 2026-12-28
-  item names. (Corrected 2026-11-04: said "due 28 days after the judgment. A timely one would have the time to
-  appeal run from the order disposing of it, under Federal Rule of Appellate Procedure 4(a)(4)(A)(iv), and move the
-  2026-12-28 date."; decision record 0014.)
+- A motion to alter or amend the judgment in Massachusetts v. Oz under Federal Rule of Civil Procedure 59(e), due by
+  2026-11-27, since the 28 days after the judgment end on Thanksgiving Day, or another motion that Federal Rule of
+  Appellate Procedure 4(a)(4)(A) lists. A timely one would have the time to appeal run from the order disposing of the
+  last of them, and move the 2026-12-28 date (decision record 0014). Rows and places: those the 2026-12-28 item names.
+  (Corrected 2026-11-04: said "due 28 days after the judgment. A timely one would have the time to appeal run from the
+  order disposing of it, under Federal Rule of Appellate Procedure 4(a)(4)(A)(iv), and move the 2026-12-28 date.";
+  decision record 0014.) RECAP held no such motion on 2026-12-01. It can lag the court's own docket: on 2026-11-14 it
+  did not yet hold Taylor v. Kennedy's entries 75 to 82, filed before then. (Added 2026-12-01; RECAP docket check of
+  2026-12-01, not stored.)
 - A request to stay entry 148, and any stay or reversal of it, each an event of its own whenever it comes. A stay or
   a reversal would bring a dated correction to every place the order touches (decision record 0013). Rows: every
   row whose Citation names docket entry 148 or 147. Places: the topic file's opening paragraph, the review page's
@@ -168,8 +184,10 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   a rule that allows it. Rows: `medically-frail-substance-use-disorder`,
   `stable-recovery-read-as-five-consecutive-years` and
   `frailty-verification-uses-no-information-older-than-12-months`.
-- 2026-11-30: comments close on the IRS proposed rule at 91 FR 65494 on the premium tax credit bar (ledger L1-9).
-  Row: `notice-says-consequences-including-premium-tax-credit`.
+- A final rule on the IRS proposed rule at 91 FR 65494 on the premium tax credit bar (ledger L1-9), whose comments
+  closed on 2026-11-30. (Corrected 2026-12-01: said "2026-11-30: comments close on the IRS proposed rule"; the date
+  passed with no IRS document on the premium tax credit since, by the Federal Register's API, read 2026-12-01, not
+  stored.) Row: `notice-says-consequences-including-premium-tax-credit`.
 - 2026-11-27: on a proposed timeline, updated draft language of 10 CCR 2505-10 8.100 is to be submitted to Colorado's
   Medical Services Board; the timeline then has an emergency rule reading at the Board's meeting of 2026-12-11, a
   proposed effective date of 2027-01-01 and permanent adoption 2027-02-12 (ledger L5-1, from an HCPF deck that is not
@@ -182,7 +200,8 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   rule may keep or drop. Colorado's facts on how medical frailty is shown, which increment 4 writes, are read against
   the adopted rule and the injunction in Massachusetts v. Oz. Rows: `medically-frail-defined` and
   `medically-frail-impairment-phrase-vacated`. (Added 2026-10-29; read in
-  docs/domain/sources/colorado/10-ccr-2505-10-8.100-draft-2026-09-28.txt:1213.)
+  docs/domain/sources/colorado/10-ccr-2505-10-8.100-draft-2026-09-28.txt:1213.) HCPF's two pages on the requirement are
+  dated November 18, 2026, and neither names the Board or 8.100. (Added 2026-12-01; read 2026-12-01, not stored.)
 - Colorado's 10 CCR 2505-10 8.000, version 12612, is an emergency rule effective 2026-07-10, by the stored
   rule-information page (`docs/domain/sources/colorado/10-ccr-2505-10-8.000-rule-information-2026-10-17.html`,
   lines 241 and 248). Event: the emergency rule lapses or a permanent rule is filed, eDocket 2026-00296 and
@@ -200,13 +219,20 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   (Corrected 2026-11-13: said "SNAP's pending rule, RIN 0584-AF10, under OIRA review since 2025-10-24 (ledger L7-10).
   No row in this topic."; Federal Register documents 2026-22936 and 2026-22944, read through its API on 2026-11-13,
   not stored.)
-- 2026-11-16: CMS and the Department of Education's Federal Student Aid publish notice of a new matching program,
-  Federal Register document 2026-23237, "Privacy Act; Matching Program", so that CMS and state agencies can verify
-  educational enrollment for community engagement under section 1902(xx) of the Act. Event: its publication, and the
-  matching program's start. Rows: none yet; it bears on the rows on school and on verification that increments 2.4
-  and 2.6b write. (Added 2026-11-13; the Federal Register's public inspection copy, read 2026-11-13, not stored.)
-- A final rule or a further correction notice for the interim final rule. Every row citing 42 CFR 435.558, and the
-  seven preamble rows.
+- The start of a new matching program between CMS and the Department of Education's Federal Student Aid, whose notice
+  CMS published on 2026-11-16, Federal Register document 2026-23237 at 91 FR 73601, "Privacy Act of 1974; Matching
+  Program", so that CMS and state agencies can verify educational enrollment for community engagement under section
+  1902(xx) of the Act. The notice says the program "will commence not sooner than 30 days after publication of this
+  notice", on conditions it names. (Corrected 2026-12-01: said "2026-11-16: CMS and the Department of Education's
+  Federal Student Aid publish notice of a new matching program", "Privacy Act; Matching Program" and "Event: its
+  publication, and the matching program's start."; Federal Register API, read 2026-12-01, not stored.) Rows: none yet;
+  it bears on the rows on school and on verification that increments 2.4 and 2.6b write. (Added 2026-11-13; the Federal
+  Register's public inspection copy, read 2026-11-13, not stored.)
+- A final rule or a further correction notice for the interim final rule. Rows: every row citing a section the
+  interim final rule adds or amends, 42 CFR 435.550 through 435.563 among them, and every row whose Tier is
+  preamble, all of which rest on the interim final rule's preamble. (Corrected 2026-11-14: said "Every row citing
+  42 CFR 435.558, and the seven preamble rows."; full review 2026-11-14, rows R1-S4, corpus R3-S4, red team R4-10
+  and cold reader R5-B2; read in docs/domain/cms-2454-ifc/2026-11094.xml:3408, :3418 and :3460.)
 - The next eCFR check of the part 431 sections, read as of 2026-10-15. Every row citing 42 CFR part 431.
 - A CMS model notice of noncompliance, which the research found none of (ledger L2-17, research L6 finding 1), or
   further CMS guidance. The seven rows

@@ -52,9 +52,11 @@ EMAIL = "policy@hourkeep.app"
 CONDUCT_EMAIL = "conduct@hourkeep.app"  # where a breach of the code of conduct is reported (decision record 0011)
 
 # The parts of a citation the pages link to the official text. Each pattern's whole match becomes the link's words.
-# A CFR part's groups are its title, 42 or 28, its section, and the paragraph it names, if any, such as (a)(1), the
-# first of a range. Title 28 holds 28 CFR 35.108, which 42 CFR 435.554(a) incorporates; another title is text.
-CFR_PART = re.compile(r"(42|28) CFR (\d+\.\d+)((?:\([A-Za-z0-9]+\))*)[^\s;,]*")
+# A CFR part's groups are its title, 42, 28 or 44, its section, and the paragraph it names, if any, such as (a)(1),
+# the first of a range. Title 28 holds 28 CFR 35.108, which 42 CFR 435.554(a) incorporates, and title 44 holds
+# 44 CFR 206.32(f), which 42 CFR 435.555 brings in; another title is text, and a number before the title, as in
+# 144 CFR, is not read as 44.
+CFR_PART = re.compile(r"\b(42|28|44) CFR (\d+\.\d+)((?:\([A-Za-z0-9]+\))*)[^\s;,]*")
 CFR_TITLE_42 = "42"
 CFR_URL = "https://www.ecfr.gov/current/title-{}/section-{}"
 CFR_PARAGRAPH = "#p-{}"  # eCFR's id for a paragraph, the section and paragraph percent-encoded
@@ -88,10 +90,10 @@ SSA_PART = re.compile(r"SSA (" + "|".join(re.escape(section) for section in SSA_
 PUBLIC_LAW_PART = re.compile(r"Pub\. L\. 119-21")
 PUBLIC_LAW_URL = "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
 # A section of the United States Code links to the address the manifest records for its stored copy in govinfo/,
-# whatever paragraph it names. A U.S.C. part's groups are its title, 42 so far, and its section, such as 1396a,
-# 1396a-1 or 1320a-7b, and the copy is found by both: USC_SOURCE takes them, escaped. A section not stored, or another
-# title, stays text, and a number before the title, as in 142 U.S.C., is not read as 42.
-USC_PART = re.compile(r"\b(42) U\.S\.C\. (\d+[a-z]*(?:-\d+[a-z]*)?)[^\s;,]*")
+# whatever paragraph it names. A U.S.C. part's groups are its title, 42, 50 or 26 so far, and its section, such as
+# 1396a, 1396a-1 or 1320a-7b, and the copy is found by both: USC_SOURCE takes them, escaped. A section not stored, or
+# another title, stays text, and a number before the title, as in 142 U.S.C., is not read as 42.
+USC_PART = re.compile(r"\b(42|50|26) U\.S\.C\. (\d+[a-z]*(?:-\d+[a-z]*)?)[^\s;,]*")
 USC_SOURCE = r"^docs/domain/sources/govinfo/{}-usc-{}-\d{{4}}-edition-[^/]*\.html$"
 # A docket entry, "docket entry <n>", in a citation that names the number of a case whose entries are stored, links to
 # the address its RECAP copy in courts/, the copy the rows cite, was fetched from: that copy's manifest served_url,
@@ -130,23 +132,60 @@ ORIENTATION = {
         "determination."
     ),
     "mandatory-exceptions-and-short-term-hardship": (
-        "This page holds the mandatory exceptions. A mandatory exception covers a month at a time: the State "
-        "must treat a person as having met the requirement for that month, as "
-        "mandatory-exception-deemed-to-have-met-the-requirement-for-the-month sets out. A person who meets one is "
-        "still an applicable individual, which is not the same as being excluded. The exceptions reach a month in "
-        "which a person was, for part or all of it, under 19, entitled to or enrolled for Medicare part A or enrolled "
-        "for part B, described in a mandatory coverage group, or a specified excluded individual, and a month in "
-        "which, at any point in the 3 months ending on its first day, they were an inmate of a public institution. "
-        "The page also holds the definitions the exceptions bring in, among them "
-        "inmate-of-a-public-institution-defined and public-institution-defined, and what CMS letter SHO 16-007 says "
-        "about who is an inmate. The optional hardship exceptions for a short time, in 42 CFR 435.555, are not on "
-        "this page yet. Increment 2.3b adds them. Whether enrolling in part B only for coverage of immunosuppressive "
-        "drugs counts for the Medicare exception is an open question. Which places are not public institutions is "
-        "another open question, since the rule, its preamble and the letter name different places. Whether the "
-        "letter's readings, written for "
+        "This page holds the mandatory exceptions of 42 CFR 435.553 and the optional hardship exceptions for a "
+        "short time of 42 CFR 435.555. The page also holds the definitions the exceptions bring in, among them "
+        "inmate-of-a-public-institution-defined and public-institution-defined, and what CMS letter SHO 16-007 "
+        "says about who is an inmate.\n\n"
+        "A mandatory exception covers a month at a time: the State must treat a person as having met the "
+        "requirement for that month, as mandatory-exception-deemed-to-have-met-the-requirement-for-the-month sets "
+        "out. A person who meets one is still an applicable individual, which is not the same as being excluded. "
+        "The exceptions reach a month in which a person was, for part or all of it, under 19, entitled to or "
+        "enrolled for Medicare part A or enrolled for part B, described in a mandatory coverage group, or a "
+        "specified excluded individual, and a month in which, at any point in the 3 months ending on its first "
+        "day, they were an inmate of a public institution.\n\n"
+        "The hardship exceptions apply only in a State that elects them, as "
+        "state-may-elect-the-short-term-hardship-exception sets out. The preamble reads the statute as not letting "
+        "an electing State make one or only some of the events the exclusive basis for the exception, in "
+        "electing-state-offers-every-hardship-event, though some events need a request from the State to CMS, and "
+        "the preamble says an electing State need not request the unemployment event, as "
+        "high-unemployment-county-is-a-hardship-event sets out. A State must not apply them to a specified "
+        "excluded individual. The events reach part or all of a month. They are care such as a stay in a hospital, "
+        "a nursing facility, an intermediate care facility for individuals with intellectual disabilities or a "
+        "psychiatric hospital, or services that prevent such a stay; living in a county with an emergency or "
+        "disaster the President declared under the National Emergencies Act or the Stafford Act, or with an "
+        "unemployment rate at or above the lesser of 8 percent or 1.5 times the national rate, as CMS determines "
+        "on the State's request; and travel by the person or their dependent outside their community for an "
+        "extended period, for medical care, not available there, for a serious or complex medical condition. A "
+        "dependent here may be a minor child living with the person, a tax dependent of any age, or a person for "
+        "whom a court appointed them guardian, as hardship-dependent-minor-child-living-with-the-individual and "
+        "the two rows after it set out. For a stay or travel, the person or someone acting for them asks for the "
+        "exception, and the State must say how and by when to ask, decide in a timely way, give notice of its "
+        "decision and the anticipated date a granted exception ends, and allow an appeal of an adverse decision. "
+        "Before asking the person for more, the State must try the reliable information available to it. For a "
+        "county event, the State applies the exception without a request, as "
+        "county-hardship-exception-applied-automatically sets out.\n\n"
+        "Whether enrolling in part B only for coverage of immunosuppressive drugs counts for the Medicare "
+        "exception is an open question. Which places are not public institutions is another open question, since "
+        "the rule, its preamble and the letter name different places. Whether the letter's readings, written for "
         "the Medicaid payment exclusion, decide who is an inmate where they go beyond the rule is a third open "
         "question. What defines the publicly operated community residence that the rule leaves out of public "
-        "institution is a fourth open question. Whether a person met an exception, and for which months, is the "
+        "institution is a fourth open question. The statute's event is living in a county with an emergency the "
+        "President declared under the National Emergencies Act, and the rule adds that the exception exists when "
+        "the emergency affects people's ability to meet the requirement in the area. The preamble reads the "
+        "statute's events as describing circumstances that affect a person's ability to meet the requirement, and "
+        "rests the test on CMS's authority to set standards for the States' procedures, so whether that test, as "
+        "the preamble reads the statute, is within the statute's event is an open question. The rule has the "
+        "State notify CMS of an exception for a national emergency and CMS review its use, and the preamble "
+        "speaks of areas where CMS has approved one, so whether CMS must approve it before the State applies it "
+        "is another open question. What becomes of the months a State has "
+        "deemed met, if CMS finds its use of that exception did not comply, is an open question too. The rule "
+        "defines a tax dependent by section 152 of the Internal Revenue Code and by a deduction for a personal "
+        "exemption, and whether the clause on the deduction adds a condition while the exemption amount is zero is "
+        "another open question. Whether a minor child away from home for medical care is still living with the "
+        "person, for the travel hardship, is an open question as well. Until when a State may accept other "
+        "information on a dependent's relationship, when documentation is reasonably available, is a last open "
+        "question here, since the rule allows it before January 1, 2028 and the preamble's passage on the travel "
+        "hardship says through January 31, 2027. Whether a person met an exception, and for which months, is the "
         "agency's determination."
     ),
 }
@@ -169,6 +208,16 @@ ORIENTATION_QUESTIONS = {
         "inmate for the inmate exclusion and the post-release exception where they go beyond 42 CFR 435.1010?",
         "What defines the publicly operated community residence that 42 CFR 435.1010 leaves out of public "
         "institution, which cites a section eCFR holds no version of?",
+        "Is the test of an emergency's effect in 42 CFR 435.555(d)(2)(i) within the statute's event?",
+        "Must CMS approve a State's short-term hardship exception for a national emergency before the State applies "
+        "it?",
+        "What becomes of deemed months if CMS finds a national emergency exception did not meet 42 CFR "
+        "435.555(d)(2)(i)?",
+        "While the personal exemption amount is zero, is a person someone's tax dependent under 42 CFR 435.4?",
+        "Is a minor child away from home to receive medical care still living with the applicable individual under "
+        "42 CFR 435.555(b)(1)(i)?",
+        "Until when may a State accept other information to verify a dependent's relationship for the travel "
+        "hardship when documentation is reasonably available?",
     ),
 }
 
@@ -247,5 +296,8 @@ START_HERE = {
         "inmate-in-the-3-months-before-the-month-is-a-mandatory-exception",
         "inmate-of-a-public-institution-defined",
         "public-institution-defined",
+        "hardship-dependent-minor-child-living-with-the-individual",
+        "hardship-dependent-tax-dependent",
+        "hardship-dependent-person-the-individual-is-guardian-for",
     ),
 }

@@ -413,6 +413,10 @@ MANIFEST = {"sources": [
      "cited_url": "not recorded", "retrievals": [{"served_url": "https://example.gov/draft-8.100.pdf"}]},
     {"path": "docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html",
      "cited_url": "https://example.gov/sec1396a.htm", "retrievals": [{"served_url": "https://example.gov/1396a.htm"}]},
+    {"path": "docs/domain/sources/govinfo/50-usc-1621-2024-edition-2026-11-14.html",
+     "cited_url": "https://example.gov/sec1621.htm", "retrievals": [{"served_url": "https://example.gov/1621.htm"}]},
+    {"path": "docs/domain/sources/govinfo/26-usc-152-2024-edition-2026-11-14.html",
+     "cited_url": "https://example.gov/sec152.htm", "retrievals": [{"served_url": "https://example.gov/152.htm"}]},
 ]}
 
 
@@ -435,7 +439,10 @@ class CitationLinkTest(unittest.TestCase):
             ("28 CFR 35.108(a)(1)",
              "[28 CFR 35.108(a)(1)](https://www.ecfr.gov/current/title-28/section-35.108#p-35.108%28a%29%281%29)"),
             ("28 CFR 35.108", "[28 CFR 35.108](https://www.ecfr.gov/current/title-28/section-35.108)"),
+            ("44 CFR 206.32(f)",
+             "[44 CFR 206.32(f)](https://www.ecfr.gov/current/title-44/section-206.32#p-206.32%28f%29)"),
             ("29 CFR 500.20(s)(1)", "29 CFR 500.20(s)(1)"),
+            ("144 CFR 206.32(f)", "144 CFR 206.32(f)"),
             ("91 FR 39030-39031", "[91 FR 39030-39031](https://www.federalregister.gov/citation/91-FR-39030)"),
             ("CMS SMD 26-001, pp. 4, 8", "[CMS SMD 26-001](https://example.gov/smd26001.pdf), pp. 4, 8"),
             ("10 CCR 2505-10 8.057.4.B.1", "[10 CCR 2505-10 8.057.4.B.1](https://example.gov/8.000.pdf)"),
@@ -451,7 +458,14 @@ class CitationLinkTest(unittest.TestCase):
              "[42 U.S.C. 1396a(a)(10)(A)(i)(I)](https://example.gov/sec1396a.htm)"),
             ("42 U.S.C. 1396a-1", "42 U.S.C. 1396a-1"),
             ("42 U.S.C. 1396b(a)", "42 U.S.C. 1396b(a)"),
+            ("50 U.S.C. 1621(a)", "[50 U.S.C. 1621(a)](https://example.gov/sec1621.htm)"),
+            ("50 U.S.C. 1622(d)", "50 U.S.C. 1622(d)"),
+            ("26 U.S.C. 1621(a)", "26 U.S.C. 1621(a)"),
+            ("26 U.S.C. 152(d)(2)", "[26 U.S.C. 152(d)(2)](https://example.gov/sec152.htm)"),
+            ("26 U.S.C. 151(d)(5)", "26 U.S.C. 151(d)(5)"),
             ("7 U.S.C. 1396a(a)", "7 U.S.C. 1396a(a)"),
+            ("150 U.S.C. 1621(a)", "150 U.S.C. 1621(a)"),
+            ("126 U.S.C. 152", "126 U.S.C. 152"),
             ("eCFR 2026-10-15", "eCFR 2026-10-15"),
             ("42 CFR 431.221(d); eCFR 2026-10-14",
              "[42 CFR 431.221(d)](https://www.ecfr.gov/current/title-42/section-431.221#p-431.221%28d%29); "

@@ -1,23 +1,24 @@
 # Exceptions for a month: mandatory exceptions, and optional short-term hardship exceptions
 This file holds the skill's rule items for one topic of the corpus: the mandatory exceptions of 42 CFR 435.553, under
-which a State must deem a person to have met the community engagement requirement for a month; the provisions they
-bring in, the mandatory coverage groups of section 1902(a)(10)(A)(i) of the Social Security Act and the definitions in
-42 CFR 435.1010 of inmate, public institution and the places public institution names, with CMS letter SHO 16-007 on
-who is an inmate; how the preamble reads the months; and how a State verifies a
-mandatory exception under 42 CFR 435.557(g)(1). The optional short-term hardship exceptions of 42 CFR 435.555 have no
-rule items here yet, so this file does not answer questions on them. Each item restates one row of
-`docs/domain/community-engagement-extract.md` in short form, and where an item and its row differ, the row wins.
-Paths that begin with docs/ are from the repository root, not from this skill's folder. Each item ends with its row's
-identifier in square brackets and the row's citation. In these items, the requirement is the community engagement
-requirement. A person who meets a mandatory exception is still an applicable individual and is deemed to have met the
-requirement for that month; a specified excluded individual is not subject to it at all. The adult group leaves out
-people under 19, people entitled to or enrolled for Medicare and people described in an earlier mandatory coverage
-group, so the exceptions of paragraphs (a)(1) to (a)(3) reach mostly months reviewed before a person became an
-applicable individual, and parts of months. Which months a State reviews is in 42 CFR 435.556 and 435.557(d), which
-increment 2.7a takes and which have no rule items here, and when the requirement starts is in
-adult-group-eligibility-subject-to-community-engagement. Whether a person met an
-exception, and for which months, is the agency's determination. A person's facts may point to more than one exception,
-or to an exclusion as well, and an answer names each.
+which a State must deem a person to have met the community engagement requirement for a month; the provisions they bring
+in, the mandatory coverage groups of section 1902(a)(10)(A)(i) of the Social Security Act and the definitions in 42 CFR
+435.1010 of inmate, public institution and the places public institution names, with CMS letter SHO 16-007 on who is an
+inmate; how the preamble reads the months; and how a State verifies a mandatory exception under 42 CFR 435.557(g)(1). It
+also holds the optional short-term hardship exceptions of 42 CFR 435.555, where a State elects them, for a hospital or
+similar stay, a declared emergency or disaster or high unemployment in the county, or travel for care; the provisions
+they bring in and how a State verifies them under 42 CFR 435.557(g)(2). No state fact says whether Colorado does. Each
+item restates one row of `docs/domain/community-engagement-extract.md` in short form, and where an item and its row
+differ, the row wins. Paths that begin with docs/ are from the repository root, not from this skill's folder. Each item
+ends with its row's identifier in square brackets and the row's citation. In these items, the requirement is the
+community engagement requirement. A person who meets a mandatory exception is still an applicable individual and is
+deemed to have met the requirement for that month; a specified excluded individual is not subject to it at all. The
+adult group leaves out people under 19, people entitled to or enrolled for Medicare and people described in an earlier
+mandatory coverage group, so the exceptions of paragraphs (a)(1) to (a)(3) reach mostly months reviewed before a person
+became an applicable individual, and parts of months. Which months a State reviews is in 42 CFR 435.556 and 435.557(d),
+which increment 2.7a takes and which have no rule items here, and when the requirement starts is in
+adult-group-eligibility-subject-to-community-engagement. Whether a person met an exception, and for which months, is the
+agency's determination. A person's facts may point to more than one exception, or to an exclusion as well, and an answer
+names each.
 ## The rule: deemed to have met the requirement for a month
 - A State must deem an applicable individual to have demonstrated community engagement for a month if, for part or
   all of that month, they were in one of the four groups of paragraph (a), or if, at any point during the 3-month
@@ -260,3 +261,360 @@ holds no version of, and repeats only a summary for the information of readers.
   required to verify the information behind the deeming but to resolve the inconsistency.
   [inconsistent-information-on-a-mandatory-exception-needs-documentation-from-2028] Preamble to 42 CFR 435.557(g)(1);
   91 FR 33409
+## The short-term hardship exception, where a State elects it
+- At State option, the agency may deem an applicable individual, as § 435.551 defines it, to have demonstrated community
+  engagement, as § 435.552 defines it, for a month in which, for all or part of that month, they experience any one of
+  the short-term hardship events described in § 435.555(d). Where the State has not elected it, no short-term hardship
+  event deems a month met. [state-may-elect-the-short-term-hardship-exception] 42 CFR 435.555(a); 91 FR 33472
+- The preamble says that, while the short-term hardship exception is optional for States, the statute does not offer
+  States an option to select one or only some of the circumstances it describes to be the exclusive basis for granting
+  it; for example, a State may not limit the exception only to individuals who reside in a county or equivalent unit
+  with an emergency or disaster declared by the President under the National Emergencies Act or the Stafford Act. A
+  State electing the exception must deem an applicable individual to have demonstrated community engagement when the
+  individual experiences any one of the short-term hardship events, though certain events include in their criteria a
+  State request to effectuate them, and the State chooses whether to make those requests to CMS.
+  [electing-state-offers-every-hardship-event] Preamble to 42 CFR 435.555(a); 91 FR 33380
+- A short-term hardship event exists when, for all or part of a month, the criteria for any of the circumstances in
+  § 435.555(d)(1) to (d)(4) are met. For a stay or similar services, (d)(1), and travel for medical care, (d)(4), it is
+  subject to a request by the applicable individual or an individual acting on behalf of the applicable individual.
+  [hardship-event-for-part-of-a-month-subject-to-request] 42 CFR 435.555(d) introductory text; 91 FR 33473
+- A State must not require the applicable individual, or an individual acting on their behalf, to make a request for a
+  declared emergency or disaster, § 435.555(d)(2), or high unemployment, § 435.555(d)(3).
+  [no-request-needed-for-county-hardship-events] 42 CFR 435.555(e); 91 FR 33473
+- A State must not apply the short-term hardship exception of § 435.555(a) to a specified excluded individual, as
+  § 435.554 defines it. [hardship-exception-not-applied-to-specified-excluded-individuals] 42 CFR 435.555(f); 91 FR
+  33473
+## Dependents, and who may act for a person
+- For § 435.555, a dependent means the minor child, minor as State law defines it, of an applicable individual who is
+  living with the applicable individual, or the individual in one of the next two items.
+  [hardship-dependent-minor-child-living-with-the-individual] 42 CFR 435.555(b) introductory text, (b)(1) introductory
+  text and (b)(1)(i); 91 FR 33472
+- A dependent also means the tax dependent of an applicable individual, whether or not the tax dependent is their minor
+  child or lives with them. [hardship-dependent-tax-dependent] 42 CFR 435.555(b)(1)(ii); 91 FR 33472
+- A dependent also means an individual for whom the applicable individual has been appointed a guardian by a court.
+  [hardship-dependent-person-the-individual-is-guardian-for] 42 CFR 435.555(b)(1)(iii); 91 FR 33472
+- For § 435.555, an individual acting on behalf of the applicable individual means any individual from whom a State is
+  required to accept an application under § 435.907(a). [individual-acting-on-behalf-defined] 42 CFR 435.555(b)(2); 91
+  FR 33472
+- 42 CFR 435.4, for part 435, gives tax dependent the same meaning as the term dependent under section 152 of the
+  Internal Revenue Code, as an individual for whom another individual claims a deduction for a personal exemption under
+  section 151 for a taxable year; whether the clause on claiming a deduction has effect while the exemption amount is
+  zero is open. [tax-dependent-defined] 42 CFR 435.4, definition of tax dependent; eCFR 2026-11-12
+## What an electing State must provide: notices, requests and appeals
+- An electing agency must provide what § 435.555(c)(1) and (c)(2) list, including as part of the noncompliance
+  procedures at § 435.558(c)(1). [hardship-procedures-part-of-noncompliance-procedures] 42 CFR 435.555(c) introductory
+  text; 91 FR 33472
+- It must provide notice, as § 435.561(b)(3)(ii) describes, informing applicable individuals that the State offers a
+  short-term hardship exception from the community engagement requirement, and, for the circumstances in (d)(2) and
+  (d)(3), the anticipated end date of the exception. [notice-that-the-state-offers-a-hardship-exception] 42 CFR
+  435.555(c)(1); 91 FR 33472
+- For § 435.555(d)(1) and (d)(4), it must also provide notice of the method by which the applicable individual, or an
+  individual acting on their behalf, may request the exception. [notice-of-how-to-request-a-hardship-exception] 42 CFR
+  435.555(c)(2) introductory text and (c)(2)(i); 91 FR 33472-33473
+- For § 435.555(d)(1) and (d)(4), it must also provide notice of the timeframe for requesting the exception.
+  [notice-of-the-timeframe-for-a-hardship-request] 42 CFR 435.555(c)(2)(ii); 91 FR 33473
+- For § 435.555(d)(1) and (d)(4), it must also provide a timely process for determining whether a request will be
+  granted. [timely-process-to-decide-a-hardship-request] 42 CFR 435.555(c)(2)(iii); 91 FR 33473
+- For § 435.555(d)(1) and (d)(4), it must also give the applicable individual notice of the State's determination, which
+  includes the anticipated end date of the exception, if it is granted.
+  [notice-of-the-hardship-determination-and-end-date] 42 CFR 435.555(c)(2)(iv); 91 FR 33473
+- For § 435.555(d)(1) and (d)(4), it must also provide a process under which the applicable individual, or an individual
+  acting on their behalf, can appeal an adverse determination. [appeal-of-an-adverse-hardship-determination] 42 CFR
+  435.555(c)(2)(v); 91 FR 33473
+- The preamble says CMS considers both a State's deselection of the option from its State plan and the expiration of a
+  short-term hardship event an action under § 431.201, so whenever a State deselects the option, or upon an anticipated
+  expiration of a short-term hardship event, the State must give all impacted beneficiaries a minimum of 10 days advance
+  notice with fair hearing rights consistent with §§ 435.917 to 435.918 and 42 CFR part 431, subpart E, including the
+  outreach content of § 435.561(c). [ending-a-hardship-exception-is-an-action-with-hearing-rights] Preamble to 42 CFR
+  435.555(c); 91 FR 33380
+## A stay in a hospital or similar care, and the definitions it brings in
+- A short-term hardship event exists when the applicable individual receives inpatient hospital services as § 440.10
+  defines them; nursing facility services as § 440.155 defines them; services in an intermediate care facility for
+  individuals with intellectual disabilities as § 440.150 defines them; or inpatient psychiatric hospital services,
+  including the services § 440.160 defines for individuals under the age of 21, without regard to whether such services
+  are in an institution for mental diseases. The State chooses what it counts as inpatient psychiatric hospital services
+  beyond those § 440.160 defines. [hospital-nursing-facility-icf-or-psychiatric-stay-is-a-hardship-event] 42 CFR
+  435.555(d)(1) introductory text and (d)(1)(i); 91 FR 33473
+- It also exists when they receive other services of similar acuity, which include inpatient services furnished in a
+  critical access hospital consistent with § 440.170(g). [critical-access-hospital-stay-is-a-hardship-event] 42 CFR
+  435.555(d)(1)(ii) introductory text and (d)(1)(ii)(A); 91 FR 33473
+- These also include inpatient services furnished in an emergency hospital consistent with § 440.170(e).
+  [emergency-hospital-stay-is-a-hardship-event] 42 CFR 435.555(d)(1)(ii)(B); 91 FR 33473
+- These also include inpatient services furnished in an institution for mental diseases.
+  [institution-for-mental-diseases-stay-is-a-hardship-event] 42 CFR 435.555(d)(1)(ii)(C); 91 FR 33473
+- These also include inpatient services furnished by other facilities that are not covered under Medicaid but are
+  otherwise recognized by the State, which chooses them; the regulation names no facility the State must recognize.
+  [stay-in-a-facility-the-state-recognizes-is-a-hardship-event] 42 CFR 435.555(d)(1)(ii)(D); 91 FR 33473
+- These also include noninstitutional services that the applicable individual receives that, but for the receipt of
+  those services, would likely result in the individual receiving the services specified in § 435.555(d)(1)(i) and
+  (d)(1)(ii)(A) to (D), whether or not they are received in an institutional setting.
+  [noninstitutional-services-that-prevent-a-stay-are-a-hardship-event] 42 CFR 435.555(d)(1)(ii)(E); 91 FR 33473
+- The preamble says a State may sometimes be able to identify those noninstitutional services on a categorical basis,
+  though a complete list is difficult, since many services, such as those authorized for section 1915(c) waivers, are
+  also available to people without such a clinical need. In one scenario that could meet the criteria, a person whose
+  hospital discharge care plan prescribes services that could be provided in one of the institutions specified or at
+  home or in another noninstitutional setting elects the noninstitutional services; they would still have to request the
+  exception, but the State could determine their need categorically. A State could also make individual evaluations for
+  all applicable individuals who assert such needs, and would then have to identify the particular noninstitutional
+  services the person receives that help them avoid the likelihood of requiring one of the institutional services in
+  § 435.555(d)(1)(i) and (d)(1)(ii)(A) to (D). [state-identifies-noninstitutional-services-by-category-or-individually]
+  Preamble to 42 CFR 435.555(d)(1)(ii)(E); 91 FR 33384
+- States must use the definition of inpatient at § 440.2 for any inpatient services described in § 435.555(d)(1)(i) and
+  (d)(1)(ii). [inpatient-as-defined-at-440-2] 42 CFR 435.555(d)(1)(iii); 91 FR 33473
+- Under § 440.2(a), an inpatient is a patient admitted to a medical institution as an inpatient on recommendation of a
+  physician or dentist and who receives room, board and professional services in the institution for a 24 hour period
+  or longer, or is expected by the institution to receive them for a 24 hour period or longer even though it later
+  develops that the patient dies, is discharged or is transferred to another facility and does not actually stay in
+  the institution for 24 hours. [inpatient-defined-24-hours] 42 CFR 440.2(a), definition of inpatient; eCFR 2026-11-12
+- Under § 440.2(a), a patient is an individual who is receiving needed professional services that are directed by a
+  licensed practitioner of the healing arts toward the maintenance, improvement, or protection of health, or lessening
+  of illness, disability, or pain. [patient-defined] 42 CFR 440.2(a), definition of patient; eCFR 2026-11-12
+- Under § 440.10, inpatient hospital services, other than services in an institution for mental diseases, are services
+  ordinarily furnished in a hospital for the care and treatment of inpatients, furnished under the direction of a
+  physician or dentist, in an institution that is maintained primarily for the care and treatment of patients with
+  disorders other than mental diseases, is licensed or formally approved as a hospital by an officially designated
+  authority for State standard-setting, meets the requirements for participation in Medicare as a hospital, and has in
+  effect a utilization review plan, applicable to all Medicaid patients, that meets the requirements of § 482.30, unless
+  the Secretary has granted a waiver. They do not include SNF and ICF services furnished by a hospital with a swing-bed
+  approval. [inpatient-hospital-services-defined] 42 CFR 440.10(a) and (b); eCFR 2026-11-12
+- Under § 440.150(a), ICF/IID services are items and services furnished in an intermediate care facility for Individuals
+  with Intellectual Disabilities if all of these conditions are met: the facility fully meets the requirements for a
+  State license to provide services above the level of room and board; its primary purpose is to furnish health or
+  rehabilitative services to persons with Intellectual Disability or persons with related conditions; it meets the
+  standards in subpart I of part 483; the beneficiary with Intellectual Disability for whom payment is requested is
+  receiving active treatment, as § 483.440 specifies; and it has been certified to meet subpart C of part 442, as
+  evidenced by a valid agreement between the Medicaid agency and the facility for furnishing ICF/IID services and making
+  payments for them under the plan. [icf-iid-services-defined] 42 CFR 440.150(a); eCFR 2026-11-12
+- Under § 440.150(b), ICF/IID services may be furnished in a distinct part of a facility other than an ICF/IID if the
+  distinct part meets all requirements for an ICF/IID, as subpart I of part 483 specifies; is clearly an identifiable
+  living unit, such as an entire ward, wing, floor or building; consists of all beds and related services in the unit;
+  houses all beneficiaries for whom payment is being made for ICF/IID services; and is approved in writing by the survey
+  agency. [icf-iid-services-in-a-distinct-part] 42 CFR 440.150(b); eCFR 2026-11-12
+- Under § 440.155(a), nursing facility services, other than in an institution for mental diseases, are services provided
+  in a facility that fully meets the requirements for a State license to provide, on a regular basis, health-related
+  services to individuals who do not require hospital care, but whose mental or physical condition requires services
+  that are above the level of room and board and can be made available only through institutional facilities; and that
+  has been certified to meet subpart C of part 442, as evidenced by a valid agreement between the Medicaid agency and
+  the facility for providing nursing facility services and making payments for them under the plan.
+  [nursing-facility-services-defined] 42 CFR 440.155(a); eCFR 2026-11-12
+- Under § 440.155(b), nursing facility services include services considered appropriate by the State and provided by a
+  religious nonmedical institution as § 440.170(b) defines it; or provided by a facility located on an Indian
+  reservation that furnishes, on a regular basis, health-related services and is certified by the Secretary to meet the
+  standards in subpart E of part 442. [nursing-facility-services-include-religious-and-reservation-facilities] 42 CFR
+  440.155(b); eCFR 2026-11-12
+- Under § 440.155(c), nursing facility services may include, as the State chooses, services provided in a distinct part,
+  as § 483.5(b) defines it, of a facility other than a nursing facility if the distinct part meets all requirements for
+  a nursing facility; is an identifiable unit, such as an entire ward or contiguous ward, a wing, floor, or building;
+  consists of all beds and related facilities in the unit; houses all beneficiaries for whom payment is being made for
+  nursing facility services, except as § 440.155(d) provides; is clearly identified; and is approved in writing by the
+  survey agency. [nursing-facility-services-in-a-distinct-part] 42 CFR 440.155(c); eCFR 2026-11-12
+- Under § 440.155(e), nursing facility services may include, as the State chooses, services provided in a swing-bed
+  hospital that has an approval to furnish nursing facility services.
+  [nursing-facility-services-in-a-swing-bed-hospital] 42 CFR 440.155(e); eCFR 2026-11-12
+- Under § 440.170(b), services furnished in a religious nonmedical health care institution are services furnished in an
+  institution that is described in section 501(c)(3) of the Internal Revenue Code of 1986 and exempt from taxes under
+  section 501(a); is lawfully operated under all applicable Federal, State, and local laws and regulations; furnishes
+  only nonmedical nursing items and services to patients who choose to rely solely upon a religious method of healing
+  and for whom accepting medical health services would be inconsistent with their religious beliefs; furnishes
+  nonmedical items and services exclusively through nonmedical nursing personnel experienced in caring for the physical
+  needs of nonmedical patients; furnishes them to inpatients on a 24-hour basis; does not furnish, on the basis of its
+  religious beliefs, medical items and services for its patients; is not owned by, is not under common ownership with,
+  or does not have an ownership interest of 5 percent or more in, a provider of medical treatment or services, and is
+  not affiliated with a provider of medical treatment or services or with an individual who has an ownership interest or
+  5 percent or more in a provider of medical treatment or services, the permissible affiliations being described in
+  § 440.170(c) and in religious-nonmedical-institution-permissible-affiliations; has in effect a utilization review plan
+  that provides for the review of admissions to the institution, duration of stays, cases of continuous extended
+  duration, and items and services furnished by the institution, requires that the reviews be made by a committee of the
+  institution that included the individuals responsible for overall administration and for supervision of nursing
+  personnel at the institution, provides that records be maintained of the meetings, decisions, and actions of the
+  utilization review committee, and meets other requirements as CMS finds necessary to establish an effective
+  utilization review plan; provides information CMS may require to implement section 1821 of the Act; and meets the
+  conditions of participation in part 403, subpart G. The State chooses which of these services it considers appropriate
+  as nursing facility services. [religious-nonmedical-health-care-institution-defined] 42 CFR 440.170(b); eCFR
+  2026-11-12
+- Under § 440.170(c), an affiliation is permissible for purposes of § 440.170(b)(7) if it is between one of the
+  following: an individual serving as an uncompensated director, trustee, officer, or other member of the governing body
+  of a religious nonmedical health care institution and a provider of medical treatment or services; an individual who
+  is a director, trustee, officer, employee, or staff member of a religious nonmedical health care institution and
+  another individual, with whom he or she has a family relationship, who is affiliated with, or has an ownership
+  interest in, a provider of medical treatment or services; or the religious nonmedical health care institution and an
+  individual or entity furnishing goods or services as a vendor to both providers of medical treatment or services and
+  religious nonmedical health care institutions. [religious-nonmedical-institution-permissible-affiliations] 42 CFR
+  440.170(c); eCFR 2026-11-12
+- Under § 440.160, inpatient psychiatric services for individuals under age 21 are services provided under the direction
+  of a physician; provided by a psychiatric hospital that undergoes a State survey to determine whether it meets the
+  requirements for participation in Medicare as a psychiatric hospital, as § 482.60 specifies, or is accredited by a
+  national organization whose psychiatric hospital accrediting program CMS has approved, or by a hospital with an
+  inpatient psychiatric program that undergoes a State survey to determine whether it meets the requirements for
+  participation in Medicare as a hospital, as part 482 specifies, or is accredited by a national accrediting
+  organization whose hospital accrediting program CMS has approved, or by a psychiatric facility accredited by the Joint
+  Commission on Accreditation of Healthcare Organizations, the Council on Accreditation of Services for Families and
+  Children, the Commission on Accreditation of Rehabilitation Facilities, or any other accrediting organization with
+  comparable standards that is recognized by the State; and that meet the requirements in § 441.151.
+  [inpatient-psychiatric-services-under-21-defined] 42 CFR 440.160; eCFR 2026-11-12
+- Under § 441.151(a), inpatient psychiatric services for individuals under age 21 must be provided under the direction
+  of a physician; provided by a hospital as § 440.160(b)(1) also describes it, or by a psychiatric facility that is not
+  a hospital and is accredited by the Joint Commission on Accreditation of Healthcare Organizations, the Commission on
+  Accreditation of Rehabilitation Facilities, the Council on Accreditation of Services for Families and Children, or any
+  other accrediting organization with comparable standards that is recognized by the State; provided before the
+  individual reaches age 21, or, if the individual was receiving the services immediately before reaching 21, before the
+  earlier of the date the individual no longer requires the services or the date the individual reaches 22; and
+  certified in writing to be necessary in the setting in which the services will be provided, or are being provided in
+  emergency circumstances, in accordance with § 441.152. Under § 441.151(b), those furnished in a psychiatric
+  residential treatment facility as § 483.352 defines it must satisfy all requirements in subpart G of part 483
+  governing the use of restraint and seclusion. [under-21-psychiatric-services-meet-441-151] 42 CFR 441.151(a) and (b);
+  eCFR 2026-11-12
+- Under § 483.352, for purposes of subpart G of part 483, a psychiatric residential treatment facility is a facility
+  other than a hospital that provides psychiatric services, as described in subpart D of part 441, to individuals under
+  age 21, in an inpatient setting. [psychiatric-residential-treatment-facility-defined] 42 CFR 483.352, definition of
+  Psychiatric Residential Treatment Facility; eCFR 2026-11-12
+- Under § 440.170(e), emergency hospital services are services that are necessary to prevent the death or serious
+  impairment of the health of a beneficiary; and, because of the threat to the life or health of the beneficiary,
+  necessitate the use of the most accessible hospital available that is equipped to furnish the services, even if the
+  hospital does not currently meet the conditions for participation under Medicare or the definitions of inpatient or
+  outpatient hospital services under §§ 440.10 and 440.20. [emergency-hospital-services-defined] 42 CFR 440.170(e); eCFR
+  2026-11-12
+- Under § 440.170(g), critical access hospital (CAH) services are services furnished by a provider that meets the
+  requirements for participation in Medicare as a CAH, under subpart F of part 485, and that are of a type that would be
+  paid for by Medicare when furnished to a Medicare beneficiary. Inpatient CAH services do not include nursing facility
+  services furnished by a CAH with a swing-bed approval. [critical-access-hospital-services-defined] 42 CFR 440.170(g);
+  eCFR 2026-11-12
+- 42 CFR 435.1010 gives its definitions for purposes of FFP. Under it, an institution for mental diseases is a hospital,
+  nursing facility, or other institution of more than 16 beds that is primarily engaged in providing diagnosis,
+  treatment or care of persons with mental diseases, including medical attention, nursing care and related services.
+  Whether an institution is one is determined by its overall character as that of a facility established and maintained
+  primarily for the care and treatment of individuals with mental diseases, whether or not it is licensed as such. An
+  institution for Individuals with Intellectual Disabilities is not one. [institution-for-mental-diseases-defined] 42
+  CFR 435.1010, definition of institution for mental diseases; eCFR 2026-11-10; SSA 1905(i); 42 U.S.C. 1396d(i)
+- 42 CFR 435.1010 gives its definitions for purposes of FFP. Under it, an institution for Individuals with Intellectual
+  Disabilities or persons with related conditions is an institution, or distinct part of an institution, that is
+  primarily for the diagnosis, treatment, or rehabilitation of Individuals with Intellectual Disabilities or persons
+  with related conditions, and provides, in a protected residential setting, ongoing evaluation, planning, 24-hour
+  supervision, coordination, and integration of health or rehabilitative services to help each individual function at
+  their greatest ability. [institution-for-individuals-with-intellectual-disabilities-defined] 42 CFR 435.1010,
+  definition of institution for Individuals with Intellectual Disabilities or persons with related conditions; eCFR
+  2026-11-10
+- 42 CFR 435.1010 gives its definitions for purposes of FFP. Under it, persons with related conditions are individuals
+  with a severe, chronic disability that meets all of these conditions: it is attributable to cerebral palsy or
+  epilepsy, or to any other condition, other than mental illness, found to be closely related to Intellectual Disability
+  because it results in impairment of general intellectual functioning or adaptive behavior similar to that of persons
+  with Intellectual Disability and requires similar treatment or services; it is manifested before the person reaches
+  age 22; it is likely to continue indefinitely; and it results in substantial functional limitations in three or more
+  of these areas of major life activity: self-care, understanding and use of language, learning, mobility,
+  self-direction, and capacity for independent living. [persons-with-related-conditions-defined] 42 CFR 435.1010,
+  definition of persons with related conditions; eCFR 2026-11-10
+## A declared emergency or disaster, or high unemployment, in the county
+Sources conflict, an open question: § 435.555(d)(2)(ii) and (iii) have a State notify CMS of a national emergency plan
+and CMS review its use, neither saying CMS approves; the preamble speaks of a designation CMS approved. Sources also
+conflict, a second open question, on whether § 435.555(d)(2)(i)'s test of an emergency's effect is within the statute's
+event, a county in which there exists an emergency declared by the President pursuant to the National Emergencies Act,
+which has no words on the emergency's effect, while the preamble reads the statute's events as describing circumstances
+that affect an individual's ability to demonstrate community engagement and rests the test on CMS's authority to
+specify standards for the procedures States establish. None is picked on either.
+- A short-term hardship event also exists when the applicable individual resides in a county or equivalent unit of local
+  government in which there exists an emergency or disaster declared by the President pursuant to the National
+  Emergencies Act or the Robert T. Stafford Disaster and Emergency Assistance Act; for a national emergency, the
+  exception exists as § 435.555(d)(2)(i) says, and for a Stafford Act emergency or disaster, it lasts as
+  § 435.555(d)(2)(iv) says. [declared-emergency-or-disaster-in-the-county-is-a-hardship-event] 42 CFR 435.555(d)(2)
+  introductory text; 91 FR 33473
+- A short-term hardship exception based on an emergency declared pursuant to the National Emergencies Act exists when
+  the emergency affects the ability of applicable individuals to demonstrate community engagement in a particular county
+  or other equivalent unit of local government, or multiple counties, or statewide.
+  [national-emergency-must-affect-ability-to-meet-the-requirement] 42 CFR 435.555(d)(2)(i); 91 FR 33473
+- A State must timely notify CMS of its plan to effectuate a short-term hardship exception based on an emergency
+  declared pursuant to the National Emergencies Act. [state-notifies-cms-of-a-national-emergency-exception] 42 CFR
+  435.555(d)(2)(ii); 91 FR 33473
+- CMS will review States' use and implementation of that exception to ensure compliance with § 435.555(d)(2)(i); what
+  follows if it did not comply is open. [cms-reviews-national-emergency-exceptions] 42 CFR 435.555(d)(2)(iii); 91 FR
+  33473
+- The exception for an emergency or disaster declared by the President pursuant to the Robert T. Stafford Disaster and
+  Emergency Assistance Act lasts from the first month in which the incident period begins through at least the end of
+  the month in which the incident period ends. [stafford-act-exception-lasts-through-the-incident-period] 42 CFR
+  435.555(d)(2)(iv), first sentence; 91 FR 33473
+- It may extend beyond the month in which the incident period ends if approved by CMS upon request of the State, based
+  on information the State provides in support of an extended period; the State must base its request on information
+  showing that barriers to demonstrating the community engagement requirement under § 435.552 in the relevant area
+  persist. [stafford-act-exception-extended-where-barriers-persist] 42 CFR 435.555(d)(2)(iv), second sentence; 91 FR
+  33473
+- In FEMA's disaster assistance regulations, where all definitions in the Stafford Act and in 44 CFR 206.2 apply, the
+  incident period is the time interval during which the disaster-causing incident occurs. It will be established by FEMA
+  in the FEMA-State Agreement and published in the Federal Register. [incident-period-defined] 44 CFR 206.32
+  introductory text and (f); eCFR 2026-11-12
+- A short-term hardship event also exists when, through a request from the State to CMS made in an electronic or
+  hard-copy format, the State demonstrates and CMS determines, based on data from the U.S. Bureau of Labor Statistics or
+  another reliable source such as a State labor department, that the applicable individual resides in a county or
+  equivalent unit of local government in which the unemployment rate is at or above the lesser of 8 percent or 1.5 times
+  the national unemployment rate. An electing State chooses whether to request it for a county, and the preamble says an
+  electing State need not request it even where the threshold is reached. [high-unemployment-county-is-a-hardship-event]
+  42 CFR 435.555(d)(3) introductory text, (d)(3)(i) and (d)(3)(ii); 91 FR 33473
+- An electing State must apply an automatic short-term hardship exception to applicable individuals who, for part or all
+  of a month for which they are required to demonstrate community engagement, reside in a county or equivalent unit of
+  local government in which there exists an emergency or disaster as § 435.555(d)(2) specifies, or for which the
+  Secretary has approved an unemployment-based short-term hardship exception as § 435.555(d)(3) specifies, without
+  requesting any additional information from them. For an emergency under the National Emergencies Act, the exception
+  exists when the emergency affects the ability of applicable individuals to demonstrate community engagement in the
+  area, § 435.555(d)(2)(i), and CMS reviews the State's use of it, (d)(2)(iii).
+  [county-hardship-exception-applied-automatically] 42 CFR 435.557(g)(2) introductory text and (g)(2)(ii); 42 CFR
+  435.555(d)(2)(i) and (iii); 91 FR 39030; 91 FR 33473
+## Travel for medical care
+- A short-term hardship event also exists when the applicable individual, or their dependent, must travel outside of
+  their community of residence for an extended period of time, which could be for part or all of a month or longer, to
+  receive medical services necessary to treat a serious or complex medical condition, as § 435.554(c)(5)(i)(E) defines
+  it, that are not available within their community of residence. The condition is defined in
+  medically-frail-serious-or-complex-condition; the words a court vacated are in the opening of § 435.554(c)(5)(i), not
+  in (E), so reading this paragraph to bring in (E)'s words alone is an inference from the preamble.
+  [travel-for-medical-care-is-a-hardship-event] 42 CFR 435.555(d)(4) introductory text; 91 FR 33473
+- If the applicable individual does not travel with the dependent, then, during the month or months in which the
+  dependent must travel, the applicable individual must demonstrate having taken leave from employment or having
+  absented themselves from other community engagement activities for reasons related to the dependent's condition or
+  travel. The paragraph's examples, which it says are not the only ones, are taking the dependent to local medical
+  appointments related to or in preparation for the medical appointment that requires the travel; conducting logistical
+  activities relating to the travel; and maintaining primary responsibility for communicating with the dependent's
+  medical providers. [individual-not-traveling-with-dependent-shows-leave-taken] 42 CFR 435.555(d)(4)(i) introductory
+  text and (d)(4)(i)(A) to (C); 91 FR 33473
+- The preamble leaves what counts as a community for the travel hardship to the State: political subdivisions, or
+  proximity, such as more than 25 miles, a number of hours or an overnight stay, or another reasonable definition.
+  Leaving it should pose some measurable complication without an onerous standard, and a community should not be an
+  entire State. A community of residence means the same, and the State sets the standards to evaluate whether services
+  are not available in it, subject again to the hardship concept. [state-defines-community-for-the-travel-hardship]
+  Preamble to 42 CFR 435.555(d)(4); 91 FR 33387-33388
+- The preamble leaves the travel hardship's extended period of time to the State, consistent with the nature of the
+  exception; since part of a month is enough for any of the hardship circumstances, it could be less than a full month,
+  and States are not permitted to require that it be at least a full month or longer.
+  [state-defines-extended-period-for-the-travel-hardship] Preamble to 42 CFR 435.555(d)(4); 91 FR 33388
+- The State Medicaid Manual says that, for the undue hardship exceptions to the transfer of assets and trust provisions,
+  undue hardship exists when applying those provisions would deprive the individual of medical care such that their
+  health or their life would be endangered, or would deprive them of food, clothing, shelter, or other necessities of
+  life, and does not exist when applying them merely causes the individual inconvenience, or might restrict their
+  lifestyle but would not put them at risk of serious deprivation. For what a hardship is, the preamble draws on the
+  manual only for inconvenience not being one, and leaves the standard for a community in the travel hardship to the
+  State, a measurable complication that is not too onerous; it does not say the manual's test of endangered health or
+  life, or of deprivation of the necessities of life, applies to the short-term hardship exception.
+  [undue-hardship-is-more-than-inconvenience] State Medicaid Manual, Chapter 3, sections 3258.10.C.5 and 3259.8.A
+## How the State verifies a short-term hardship
+Sources conflict, an open question, on how long a State may accept other information to verify a dependent's
+relationship for the travel hardship when documentation is reasonably available: before January 1, 2028, by
+§ 435.557(b)(2)(i), and through December 31, 2027, by the preamble's section II.I.3, which agrees with it, against
+through January 31, 2027, by the preamble's passage on verifying the relationship to a dependent. None is picked.
+- An electing State must attempt to use reliable information available to it before seeking additional information from
+  the person to verify whether, for part or all of a month for which they are required to demonstrate community
+  engagement, they received care specified at § 435.555(d)(1), or they or their dependent had to travel outside of their
+  community of residence for an extended period of time to receive medical services specified at (d)(4).
+  [hardship-stay-or-travel-verified-first-from-reliable-information] 42 CFR 435.557(g)(2) introductory text and
+  (g)(2)(i); 91 FR 39030
+- The preamble says that, for a stay or similar services, a State without reliable information must seek more; beginning
+  on January 1, 2028, with no reliable information, or none reasonably compatible with what was provided by or for the
+  person, it must require documentation, such as from a provider, a medical bill or admission or discharge paperwork, if
+  reasonably available, or other information, as § 435.557(b)(2) requires, if none exists or is reasonably available,
+  and the eligibility record must include sufficient information to substantiate the determination. For travel, from
+  January 1, 2028, with no reliable information, it must require documentation if reasonably available, such as medical
+  records with the dates and location of services, and must also establish procedures to accept other information in the
+  absence of reasonably available documentation. [hardship-stay-or-travel-documentation-from-2028] Preamble to 42 CFR
+  435.557(g)(2)(i); 91 FR 33409-33410
+- The preamble says that, for the travel hardship, the State must also verify the relationship to a dependent who
+  received care, using, to the extent possible, the case record or the State's eligibility system, such as household
+  composition data collected at application; failing that and other reliable information, it must seek more, and from
+  January 1, 2028, obtain documentation if reasonably available, or else have procedures to accept other information
+  sufficient, as the State determines. The latitude to accept other information even when documentation is reasonably
+  available does not reach guardianship, which needs a court order or other legal instrument.
+  [state-verifies-the-relationship-to-a-dependent] Preamble to 42 CFR 435.557(g)(2)(i); 91 FR 33410

@@ -655,37 +655,16 @@ application**, and the return date is the application date. Optional for non-MAG
 
 ## 10. Optional short-term hardship — § 435.555
 
-**A State election.** If elected, the State must offer **all four** event types — no subsets — and must not
-apply hardship to specified excluded individuals (§ 435.555(f)).
-
-| Event | Request required? |
-|---|---|
-| Receiving inpatient/institutional or similar-acuity services | **Yes** |
-| County with a **Presidentially declared** emergency or disaster (NEA or Stafford Act) | **No — automatic** |
-| County unemployment at or above **the lesser of 8% or 1.5× national** | **No — automatic** |
-| Travel outside the community for an extended period for a serious or complex condition | **Yes** |
-
-**The request requirement is scoped in the opening clause of § 435.555(d)**, quoted from the regulatory
-text:
-
-> A short-term hardship event exists when, for all or part of a month, and **subject to a request in the
-> circumstances described in paragraphs (d)(1) and (4)** of this section by an applicable individual or an
-> individual acting on behalf of the applicable individual, the criteria for any of the following
-> circumstances are met
-
-So a request is required for **(d)(1)** institutional services and **(d)(4)** travel, and **is not required
-for (d)(2) emergency/disaster or (d)(3) unemployment** — the State applies those itself.
-**§ 435.555(c)** requires notice telling people a hardship exception exists and its anticipated end date.
-
-The travel event covers the individual **or their dependent**. For this section a dependent is any of three
-(§ 435.555(b)(1)(i) to (iii)): the individual's minor child, as State law defines minor, who lives with them; their
-tax dependent, whether or not a minor child and whether or not living with them; or someone for whom a court has
-appointed them guardian. (Corrected 2026-10-23: said "(a minor child, for this section — § 435.555(b)(1))"; L8-3;
-read in docs/domain/cms-2454-ifc/2026-11094.xml:3707 to :3714.) If the dependent travels alone, the individual must
-show they took leave or absented themselves for related reasons.
-
-**The unemployment event is a second, separate election** on top of electing hardship at all, and requires a
-State request plus CMS approval (§ 435.555(d)(3)).
+Now rows state-may-elect-the-short-term-hardship-exception, electing-state-offers-every-hardship-event,
+hardship-exception-not-applied-to-specified-excluded-individuals,
+hospital-nursing-facility-icf-or-psychiatric-stay-is-a-hardship-event,
+declared-emergency-or-disaster-in-the-county-is-a-hardship-event, high-unemployment-county-is-a-hardship-event,
+travel-for-medical-care-is-a-hardship-event, hardship-event-for-part-of-a-month-subject-to-request,
+no-request-needed-for-county-hardship-events, county-hardship-exception-applied-automatically,
+notice-that-the-state-offers-a-hardship-exception, notice-of-the-hardship-determination-and-end-date,
+hardship-dependent-minor-child-living-with-the-individual, hardship-dependent-tax-dependent,
+hardship-dependent-person-the-individual-is-guardian-for, individual-not-traveling-with-dependent-shows-leave-taken
+in docs/domain/community-engagement-extract.md (2026-11-14).
 
 ---
 

@@ -424,9 +424,10 @@ conflict on a row, prose at the start of the row's group says so, names what eac
 question goes in `docs/domain/open-questions.md`. Rule items sit under `##` group headings named in plain words for what
 the group covers. Every list item in a topic file is a rule item and sits under a `##` heading, so a list item with no
 identifier, or one above the first `##` heading, fails. A rule item names any choice of the state it depends on by what
-the choice does, never "this option", "that option" or "the other option"; that is left to review. A topic file stays
-under 500 lines. A topic file holds at least one rule item, and each row in the extract has exactly one rule item across
-the topic files, in the topic file whose title is the `##` heading the row stands under in the extract.
+the choice does, never "this option", "that option" or "the other option"; that is left to review. A topic file runs to
+at most 800 lines, and a rule item is never shortened to fit. (Corrected 2026-12-01: said "A topic file stays under 500
+lines."; decision record 0016.) A topic file holds at least one rule item, and each row in the extract has exactly one
+rule item across the topic files, in the topic file whose title is the `##` heading the row stands under in the extract.
 
 A rule item has words before its identifier. It may continue on lines indented by exactly two spaces, and is read with
 its lines joined by single spaces. It ends with the row's identifier in square brackets, a space, and the row's
@@ -506,10 +507,11 @@ anything git ignores, and fails, naming each problem, when:
   `scripts/corpus_check/constants.py`, where the pairs are kept
 - the skill's description passes 1,024 characters, or a topic file's title is not the `##` heading of a topic in the
   extract or is the title of another topic file too
-- the skill's main file or a topic file passes 500 lines, a topic file is missing, not linked or holds no rule item, a
-  row has no rule item or more than one, or a rule item names a row that does not exist, gives it a different citation,
-  sits in a topic file whose title is not the `##` heading its row stands under, or states a number its row's Rule does
-  not
+- the skill's main file passes 500 lines or a topic file passes 800 (Corrected 2026-12-01: said "the skill's main file
+  or a topic file passes 500 lines"; decision record 0016.), a topic file is missing, not linked or holds no rule item,
+  a row has no rule item or more than one, or a rule item names a row that does not exist, gives it a different
+  citation, sits in a topic file whose title is not the `##` heading its row stands under, or states a number its row's
+  Rule does not
 - a review page differs from what the generator makes or is missing, or a file in `docs/review/` is one the generator
   does not make, or the generator cannot make the pages, as when a start-here row is not in its topic file or an
   orientation names a row or an open question that does not exist
@@ -573,7 +575,7 @@ them." for `burdensome`, and "only a citation, a date or context would be off." 
 Verified value in words, such as "2026-10-19 by an AI agent reading the stored text.", and a state fact's `checked`
 value in the same words.
 
-A CFR citation of title 42 or title 28 links to its section on eCFR's current section page for that title, so
+A CFR citation of title 42, 28 or 44 links to its section on eCFR's current section page for that title, so
 `28 CFR 35.108`, which 42 CFR 435.554(a) incorporates, links as a 42 CFR citation does; a citation of any other title,
 such as 29 CFR, stays text. One that names a paragraph, such as `42 CFR 435.558(a)(1)`, links to that paragraph, at the
 fragment `#p-` followed by the section and paragraph percent-encoded: `#p-435.558%28a%29%281%29`. A range links to its
@@ -586,7 +588,7 @@ in "§ 431.206(c)(2), (c)(3) or (c)(4)", stays text, and so does any Colorado se
 section's page in SSA's Compilation, whatever paragraph it names: `SSA 1614` to
 https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm and `SSA 1902` to
 https://www.ssa.gov/OP_Home/ssact/title19/1902.htm; a citation of any other section of the Act stays text. A citation of
-42 U.S.C. links to the address the manifest records for the stored copy of its section in
+42, 50 or 26 U.S.C. links to the address the manifest records for the stored copy of its section in
 `docs/domain/sources/govinfo/`, whatever paragraph it names, so `42 U.S.C. 1396a(a)(10)(A)(i)(I)` links to the stored
 copy of section 1396a; a section not stored, or a citation of another title, stays text, and so does a U.S.C. citation
 in an open question's text, as a Social Security Act citation does. In a citation

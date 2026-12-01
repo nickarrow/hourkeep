@@ -144,7 +144,8 @@ NOT_PUBLISHED_KEYS = ("value", CHOICE_KEY, "counts_from")
 # name a row.
 SKILL_FOLDER = ".kiro/skills/medicaid-community-engagement/"
 REFERENCES = SKILL_FOLDER + "references/"
-SKILL_MAX_LINES = 500  # for the main file and for each topic file
+SKILL_MAX_LINES = 500  # for the main file, the Agent Skills specification's figure
+TOPIC_MAX_LINES = 800  # for each topic file, decision record 0016
 SKILL_DESCRIPTION_MAX = 1024  # characters, the limit the Agent Skills specification sets
 TOPICS_HEADING = "## Topics"
 SKILL_HEADINGS = (TOPICS_HEADING, "## Precedence", "## Watch list")  # each exactly once, written exactly so

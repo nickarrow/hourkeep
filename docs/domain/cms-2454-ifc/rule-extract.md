@@ -374,72 +374,52 @@ docs/domain/community-engagement-extract.md (2026-10-29).
 
 ## 5. Optional short-term hardship exceptions — § 435.555
 
-**State option.** Elected and deselected via State plan / SPA.
+Now rows state-may-elect-the-short-term-hardship-exception, electing-state-offers-every-hardship-event,
+high-unemployment-county-is-a-hardship-event, ending-a-hardship-exception-is-an-action-with-hearing-rights,
+hardship-dependent-minor-child-living-with-the-individual, hardship-dependent-tax-dependent,
+hardship-dependent-person-the-individual-is-guardian-for in
+docs/domain/community-engagement-extract.md (2026-11-14).
 
-**Two nested elections, not one.** The all-or-nothing rule bars a State from making a single circumstance
-the **exclusive** basis for hardship — so an electing State cannot offer *only* the disaster event. But
+**State option.** Elected and deselected via State plan / SPA. The preamble says so at 91 FR 33380. (Added
+2026-11-14; read in docs/domain/cms-2454-ifc/2026-11094.xml:1350.)
+
 **§ 435.555(d)(3), the unemployment event, is a second independent election on top of that.** The IFC is
 explicit: a State that has elected hardship "is not required to implement the unemployment-related
 exception when conditions are present," and implementing it "is optional for States that elect the
-short-term hardship exception."
+short-term hardship exception." The preamble says so at 91 FR 33386. (Added 2026-11-14; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:1578.)
 
-**Consequence: never tell someone in an 8%-unemployment county that an exception applies.** Two separate
-State facts must both be true.
-
-**Deselection *and expiration* are each an "action"** under § 431.201, requiring ≥ 10 days advance notice
-and fair-hearing rights, with the § 435.561(c) outreach content attached. **Loss of specified excluded
-individual status is also an "action"** with the same requirements.
-
-**Dependent** (for this section only) — § 435.555(b)(1): a minor child of the applicable individual
-living with them; **or** a tax dependent (whether or not a minor or resident); **or** someone for whom
-the individual has been appointed guardian by a court.
+**Loss of specified excluded individual status is also an "action"** with the same requirements. They are the
+ones ending-a-hardship-exception-is-an-action-with-hearing-rights gives for deselection and expiration, and the
+preamble says so at 91 FR 33392. (Added 2026-11-14; read in docs/domain/cms-2454-ifc/2026-11094.xml:1712.)
 
 ### The four event types — § 435.555(d)
 
-| # | Event | Request required? |
-|---|---|---|
-| 1 | Receiving institutional or similar-acuity services | **Yes** |
-| 2 | County with Presidentially declared emergency or disaster | **No — automatic** |
-| 3 | County with unemployment at or above the lesser of 8% or 1.5× national | **No — automatic** |
-| 4 | Travel outside community for extended period for serious/complex condition | **Yes** |
-
-**(1) Services** — inpatient hospital (§ 440.10); nursing facility (§ 440.155); ICF/IID (§ 440.150);
-inpatient psychiatric including § 440.160 services for under-21 regardless of IMD status. Plus
-"other services of similar acuity": critical access hospital inpatient (§ 440.170(g)); emergency
-hospital inpatient (§ 440.170(e)); IMD inpatient; inpatient at other State-recognized non-Medicaid
-facilities; and **(E) noninstitutional services that, but for their receipt, would likely have
-resulted in the individual receiving the above** — regardless of setting. Use the § 440.2 definition
-of "inpatient."
+Now rows hardship-event-for-part-of-a-month-subject-to-request,
+hospital-nursing-facility-icf-or-psychiatric-stay-is-a-hardship-event,
+critical-access-hospital-stay-is-a-hardship-event, emergency-hospital-stay-is-a-hardship-event,
+institution-for-mental-diseases-stay-is-a-hardship-event,
+stay-in-a-facility-the-state-recognizes-is-a-hardship-event,
+noninstitutional-services-that-prevent-a-stay-are-a-hardship-event, inpatient-as-defined-at-440-2,
+declared-emergency-or-disaster-in-the-county-is-a-hardship-event,
+national-emergency-must-affect-ability-to-meet-the-requirement, state-notifies-cms-of-a-national-emergency-exception,
+cms-reviews-national-emergency-exceptions, stafford-act-exception-lasts-through-the-incident-period,
+stafford-act-exception-extended-where-barriers-persist, high-unemployment-county-is-a-hardship-event,
+travel-for-medical-care-is-a-hardship-event, individual-not-traveling-with-dependent-shows-leave-taken,
+no-request-needed-for-county-hardship-events, county-hardship-exception-applied-automatically in
+docs/domain/community-engagement-extract.md (2026-11-14).
 
 **(2) Emergency/disaster** — declared by the President under the National Emergencies Act
-(50 U.S.C. 1601 et seq.) or the Stafford Act (42 U.S.C. 5121 et seq.). For NEA declarations the
-emergency must affect the ability to demonstrate community engagement in the county, multiple
-counties, or statewide; the State must notify CMS of its plan, and CMS reviews use.
-**Duration** for Stafford Act events: first month the incident period begins through **at least** the
-end of the month it ends, extendable with CMS approval on State request showing persisting barriers.
-
-**(3) Unemployment** — requires a **State request to CMS** and a CMS determination, based on BLS data
-or another reliable source such as a State labor department. Threshold: **lesser of** 8% or 1.5× the
-national rate.
-
-**(4) Travel** — the individual **or their dependent** must travel outside their community of
-residence for an extended period (part or all of a month, or longer) for medical services to treat a
-serious or complex medical condition (as defined at § 435.554(c)(5)(i)(E)) not available locally.
-
-If the **dependent travels without the individual**, the individual must demonstrate having taken
-leave from employment or absented themselves from community engagement activities for reasons
-related to the dependent's condition or travel — for example taking the dependent to local
-appointments in preparation, handling travel logistics, or maintaining primary responsibility for
-communicating with the dependent's providers.
+(50 U.S.C. 1601 et seq.) or the Stafford Act (42 U.S.C. 5121 et seq.). The regulation gives both citations
+at 91 FR 33473. (Added 2026-11-14; read in docs/domain/cms-2454-ifc/2026-11094.xml:3750 and :3752.)
 
 ### Procedures — § 435.555(c)
 
-For request-based events (1) and (4), the State must provide: notice of the request method; notice of
-the request timeframe; a timely determination process; notice of the determination **including the
-anticipated end date**; and an appeal process for adverse determinations.
-
-§ 435.555(e): the State **must not** require a request for events (2) and (3).
-§ 435.555(f): the State **must not** apply hardship to specified excluded individuals.
+Now rows hardship-procedures-part-of-noncompliance-procedures, notice-of-how-to-request-a-hardship-exception,
+notice-of-the-timeframe-for-a-hardship-request, timely-process-to-decide-a-hardship-request,
+notice-of-the-hardship-determination-and-end-date, appeal-of-an-adverse-hardship-determination,
+no-request-needed-for-county-hardship-events, hardship-exception-not-applied-to-specified-excluded-individuals in
+docs/domain/community-engagement-extract.md (2026-11-14).
 
 ---
 
@@ -823,7 +803,7 @@ These are the axes for HourKeep's policy-profile module.
 | Renewal months required | § 435.556(a)(2) | ≥ 1, non-consecutive | **1** |
 | More frequent verification | § 435.557(d) | elect / decline; frequency | **decline** |
 | Months required per more-frequent verification | § 435.556(a)(2)(ii) | ≥ 1 | **1** |
-| Short-term hardship exception | § 435.555(a) | elect / decline (all four or none) | **decline** (conservative) |
+| Short-term hardship exception | § 435.555(a) | elect / decline; not one or only some events as the exclusive basis, though certain events include a State request in their criteria, and an electing State need not request the unemployment event (Corrected 2026-11-14: said "elect / decline (all four or none)"; read in docs/domain/cms-2454-ifc/2026-11094.xml:1346, :1348 and :1578.) | **decline** (conservative) |
 | Unemployment hardship effectuation | § 435.555(d)(3) | requires State request + CMS approval | **not effectuated** |
 | Income-to-hours proxy | § 435.552(e)(2)(i) | may / may not use | **may** (user-favorable) |
 | Reasonably predictable changes methodology | § 435.603(h)(3) | elect increases / decreases / both / none; window up to 12 months | **not elected** → 6-month preceding average |

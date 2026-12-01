@@ -303,10 +303,11 @@ class TopicFileTest(CorpusTestCase):
         self.assertFails(run_checker(corpus), REFERENCES + "other.md", 1, "the topic file's title {!r} is the title "
                          "of {} too; each topic has one topic file".format(TOPIC_HEADING, TOPIC))
 
-    def test_500_lines_pass_and_501_fail(self):
-        padding_500 = "\n" * (500 - TOPIC_TEXT.count("\n"))
-        self.assertPasses(self.check_topic(TOPIC_TEXT + padding_500))
-        self.assertFails(self.check_topic(TOPIC_TEXT + padding_500 + "\n"), TOPIC, 0, "500 lines")
+    def test_800_lines_pass_and_801_fail(self):
+        # Decision record 0016: a topic file may run to 800 lines, while SKILL.md keeps 500.
+        padding_800 = "\n" * (800 - TOPIC_TEXT.count("\n"))
+        self.assertPasses(self.check_topic(TOPIC_TEXT + padding_800))
+        self.assertFails(self.check_topic(TOPIC_TEXT + padding_800 + "\n"), TOPIC, 0, "more than 800 lines")
 
     def test_a_list_item_above_the_first_group_heading_fails(self):
         result = self.check_topic(topic_with("## Asking for a hearing\n\n" + RULE_ITEM,

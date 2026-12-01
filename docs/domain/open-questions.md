@@ -549,3 +549,140 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   gather proof for months the State must deem met under § 435.553(b), and a person told it counted may count on an
   exclusion or an exception that does not reach them and not meet the requirement. How many people have lived in
   such places is not known from any stored source.
+
+### While the personal exemption amount is zero, is a person someone's tax dependent under 42 CFR 435.4?
+
+- Why it is open: the sources are silent. 42 CFR 435.4 gives tax dependent two clauses: the same meaning as the term
+  "dependent" under section 152 of the Internal Revenue Code, whose subsection (a) defines a dependent as a
+  qualifying child or a qualifying relative, and "as an individual for whom another individual claims a deduction
+  for a personal exemption under section 151"; section 151(d)(5), as Pub. L. 119-21 amends it, makes the exemption
+  amount zero for every taxable year beginning after 2017, and its subparagraph (B) keeps the zero from being taken
+  into account in determining whether a deduction is allowed or allowable, or whether a taxpayer is entitled to a
+  deduction, but only for purposes of title 26. No stored source says whether, for § 435.4, the clause on claiming a
+  deduction adds a condition to section 152's meaning while the exemption amount is zero.
+- Who can answer: CMS
+- Raised: 2026-11-14, by rows tax-dependent-defined and hardship-dependent-tax-dependent
+- Source: docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml:107 "has the same meaning as the term “dependent” under section 152 of the Internal Revenue Code"
+- Source: docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml:107 "as an individual for whom another individual claims a deduction for a personal exemption under section 151 of the Internal Revenue Code for a taxable year."
+- Source: docs/domain/sources/govinfo/26-usc-152-2024-edition-2026-11-14.html:20 "For purposes of this subtitle, the term"
+- Source: docs/domain/sources/govinfo/26-usc-152-2024-edition-2026-11-14.html:21 "(1) a qualifying child, or"
+- Source: docs/domain/sources/govinfo/26-usc-152-2024-edition-2026-11-14.html:22 "(2) a qualifying relative."
+- Source: docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:45 "means zero."
+- Source: docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:47 "For purposes of any other provision of this title, the reduction of the exemption amount to zero under subparagraph (A) shall not be taken into account in determining whether a deduction is allowed or allowable, or whether a taxpayer is entitled to a deduction, under this section."
+- Source: docs/domain/hr1/119hr1enr.md:3631 "(1) by striking “2018 through 2025” in the heading and inserting “beginning after 2017”,"
+- Source: docs/domain/hr1/119hr1enr.md:3633 "(2) by striking “, and before January 1, 2026”, and"
+- Source: docs/domain/hr1/119hr1enr.md:3665 "The amendments made by this section shall apply to taxable years beginning after December 31, 2024."
+- Note: Section 70103 of Pub. L. 119-21 (docs/domain/hr1/119hr1enr.md:3628 to :3665) strikes ", and before January
+  1, 2026" from section 151(d)(5) for taxable years beginning after December 31, 2024; the 2024 edition stored
+  predates it. Getting it wrong could go either way: a parent who claims an adult child on their return, told the
+  child is not their tax dependent, may not ask for the travel exception of § 435.555(d)(4), and a person told
+  anyone they support is their tax dependent may count on an exception that does not reach them and not meet the
+  requirement.
+
+### Is a minor child away from home to receive medical care still living with the applicable individual under 42 CFR 435.555(b)(1)(i)?
+
+- Why it is open: the sources are silent. 42 CFR 435.555(b)(1)(i) makes a dependent, for the travel hardship of
+  § 435.555(d)(4), the minor child of an applicable individual who is living with the applicable individual, and
+  the preamble's discussion of (b)(1) and (d)(4) repeats those words without saying what living with means; no
+  stored source says whether a minor child who must travel outside their community of residence for an extended
+  period of time to receive medical services is still living with the applicable individual while away.
+- Who can answer: CMS
+- Raised: 2026-11-14, by rows hardship-dependent-minor-child-living-with-the-individual and
+  travel-for-medical-care-is-a-hardship-event
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3712 "(i) The minor (as defined under State law) child of an applicable individual who is living with the applicable individual;"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3771 "(4) The applicable individual, or the dependent of such individual, must travel outside of their community of residence for an extended period of time (which could be for part or all of a month or longer)"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1592 "a minor (as defined under State law) child of the applicable individual who is living with the applicable individual"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1603 "We note that the statute does not require that the applicable individual travel with the dependent for purposes of the exception."
+- Note: The preamble's discussion read was 91 FR 33387 to 33388 (docs/domain/cms-2454-ifc/2026-11094.xml:1585 to
+  :1650) and its passage on verifying the travel hardship (:2004 to :2010), which has the State verify the
+  relationship from information such as household composition data collected at application (:2008) and does not
+  say whether a stay away for care changes it. The tax dependent prong holds whether or not the tax dependent
+  resides with the applicable individual (:3713), so the question reaches a minor child who is not the individual's
+  tax dependent and for whom the individual is not a court-appointed guardian (an inference from the prongs being
+  joined by "or"). Getting it wrong could go either way: a parent whose minor child spends months at a distant
+  treatment center, told the child no longer lives with them, may not ask for the exception, and a parent whose
+  minor child has moved to another home, told any minor child counts, may count on an exception that does not
+  reach them and not meet the requirement.
+
+### Is the test of an emergency's effect in 42 CFR 435.555(d)(2)(i) within the statute's event?
+
+- Why it is open: the sources conflict. Section 1902(xx)(3)(B)(ii)(II)(aa) of the Act, added by Pub. L. 119-21,
+  makes it a short-term hardship event that an applicable individual resides in a county in which there exists an
+  emergency or disaster declared by the President pursuant to the National Emergencies Act, with no words on the
+  emergency's effect, while 42 CFR 435.555(d)(2)(i) says an exception based on such an emergency exists when the
+  emergency affects the ability of applicable individuals to demonstrate community engagement in the area. The
+  preamble, concerned that reading the event to except a whole State would in effect nullify the requirement there
+  for an indefinite period, reads section 1902(xx)(3)(B)(ii)(II) as describing circumstances that affect an
+  individual's ability to demonstrate community engagement, and sets the test of effect consistent with CMS's
+  authority to specify standards for the procedures States establish under section 1902(xx)(3)(B)(i). The question
+  is whether the test, as the preamble reads the statute, is within the statute's event.
+- Who can answer: CMS
+- Raised: 2026-11-14, by rows national-emergency-must-affect-ability-to-meet-the-requirement and
+  county-hardship-exception-applied-automatically
+- Source: docs/domain/hr1/119hr1enr-title7-part3.md:616 "such individual resides in a county (or equivalent unit of local government)"
+- Source: docs/domain/hr1/119hr1enr-title7-part3.md:618 "in which there exists an emergency or disaster declared by the President pursuant to the National Emergencies Act"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3759 "exists when the emergency affects the ability of applicable individuals to demonstrate community engagement in a particular county or other equivalent unit of local government, or multiple counties, or statewide."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1513 "We are concerned, however, that this interpretation would in effect nullify the community engagement requirement for an indefinite period of time in such States"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1515 "we believe it is reasonable to interpret section 1902(xx)(3)(B)(ii)(II) of the Act as describing circumstances that affect an individual's ability to demonstrate community engagement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1522 "Consistent with our authority to specify standards for the procedures established by States for short-term hardship under section 1902(xx)(3)(B)(i) of the Act"
+- Source: docs/domain/hr1/119hr1enr-title7-part3.md:610 "under procedures established by the State (in accordance with standards specified by the Secretary)"
+- Note: Section 1902(xx)(3)(B)(i) of the Act has the State deem the individual to have demonstrated community
+  engagement under procedures it establishes in accordance with standards the Secretary specifies (:610). The
+  preamble rests the test on that authority (2026-11094.xml:1522) and on its reading of section
+  1902(xx)(3)(B)(ii)(II) as describing circumstances that affect ability (:1515), after its concern that the other
+  reading would nullify the requirement (:1513), all at 91 FR 33385. The statute's event names no test
+  (119hr1enr-title7-part3.md:618). The rows' Rules give the regulation's words as printed. Getting it wrong could go
+  either way: a person in a county under a national emergency that has not touched their work or school, told the
+  declaration alone excepts the month, may not meet the requirement if the test governs, and a person told the test
+  governs may gather proof for a month the statute's words alone would except.
+
+### Must CMS approve a State's short-term hardship exception for a national emergency before the State applies it?
+
+- Why it is open: the sources conflict. 42 CFR 435.555(d)(2)(ii) has the State timely notify CMS of its plan to
+  effectuate an exception for an emergency under the National Emergencies Act, and (d)(2)(iii) has CMS review the
+  State's use of it; neither says CMS approves. The preamble speaks of areas in which, for a national emergency,
+  "CMS has approved the designation of a short-term hardship, as described previously", and the passage it points
+  back to describes a notice and a review.
+- Who can answer: CMS
+- Raised: 2026-11-14, by rows state-notifies-cms-of-a-national-emergency-exception and
+  county-hardship-exception-applied-automatically
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3761 "(ii) A State must timely notify CMS of its plan to effectuate a short-term hardship exception based on an emergency declared pursuant to the National Emergencies Act."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3762 "CMS will review States' use and implementation of a short-term hardship exception based on an emergency declared pursuant to the National Emergencies Act"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1580 "(and in which, in the latter circumstance, CMS has approved the designation of a short-term hardship, as described previously)"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1522 "we are also requiring at § 435.555(d)(2)(iii) that a State notify CMS timely of its plan"
+- Note: Getting it wrong could go either way: a person in a county a national emergency affects, told the exception
+  waits on CMS's approval, may gather proof for a month the State deems met, and a person told the State's plan
+  alone settles it may count on a month that CMS's review later finds the emergency did not reach. For high
+  unemployment, § 435.555(d)(3) does make CMS's determination part of the event, and § 435.557(g)(2)(ii) speaks of
+  an unemployment exception "for which the Secretary has approved" it; it says no such thing of an emergency.
+
+### What becomes of deemed months if CMS finds a national emergency exception did not meet 42 CFR 435.555(d)(2)(i)?
+
+- Why it is open: the sources are silent. 42 CFR 435.555(d)(2)(iii) has CMS review a State's use of an exception for
+  an emergency under the National Emergencies Act to ensure compliance with (d)(2)(i), and no stored source says
+  what follows a finding that the State's use did not comply, for the State or for the months it has deemed met.
+- Who can answer: CMS
+- Raised: 2026-11-14, by row cms-reviews-national-emergency-exceptions
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3762 "to ensure compliance with paragraph (d)(2)(i) of this section."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1577 "we will not require revision of short-term hardship exceptions that were applied based on our approval of the State's preliminary data"
+- Note: The preamble says, for the unemployment exception only, that CMS will not require revision of exceptions
+  applied on its approval of a State's preliminary data that later BLS data contradicts. Getting it wrong could go
+  either way: a person whose month a State deemed met, told it can never be revisited, may keep no record of their
+  hours, and a person told CMS's review can undo a deemed month may gather proof for a month nobody will ask about.
+
+### Until when may a State accept other information to verify a dependent's relationship for the travel hardship when documentation is reasonably available?
+
+- Why it is open: the sources conflict. 42 CFR 435.557(b)(2)(i), in the correction, lets the agency require
+  documentation or accept other information before January 1, 2028, and the preamble's section II.I.3 says States
+  may do so even if documentation is reasonably available through December 31, 2027. The preamble's passage on
+  verifying the relationship to a dependent for the travel hardship of 42 CFR 435.555(d)(4) describes that latitude
+  as running through January 31, 2027.
+- Who can answer: CMS
+- Raised: 2026-11-14, by row state-verifies-the-relationship-to-a-dependent
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:50 "(i) Before January 1, 2028, the agency may require documentation or accept other information as provided in"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1760 "States may require documentation or accept other information (even if documentation is reasonably available) to verify an individual's compliance or deemed compliance with the community engagement requirement or status as a specified excluded individual through December 31, 2027."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2008 "allowing States to accept other information even if documentation is reasonably available through January 31, 2027, does not apply to verifying guardianship status."
+- Note: The latitude does not reach a guardian at any date, since the same passage requires a court order or other
+  legal instrument. Getting it wrong could go either way: a parent asked in the spring of 2027 for their child's
+  birth certificate, told the State must take their word until 2028, may not send it and may lose the month, and a
+  parent told documents are required from February 2027 may spend weeks getting papers the State could do without.

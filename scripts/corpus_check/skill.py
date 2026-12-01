@@ -10,8 +10,8 @@ from typing import Dict, List, Optional, Tuple
 
 from .constants import (
     BRACKETED, CITATION_PARAGRAPH, EXTRACT, FENCE, FRONTMATTER_KEY, HEADING, LIST_ITEM, NUMBER, REFERENCES, SKILL,
-    SKILL_DESCRIPTION_MAX, SKILL_FOLDER, SKILL_HEADINGS, SKILL_ITEM_END, SKILL_MAX_LINES, TOPIC_LINK, TOPIC_NAME,
-    TOPIC_TITLE, TOPICS_HEADING,
+    SKILL_DESCRIPTION_MAX, SKILL_FOLDER, SKILL_HEADINGS, SKILL_ITEM_END, SKILL_MAX_LINES, TOPIC_LINK, TOPIC_MAX_LINES,
+    TOPIC_NAME, TOPIC_TITLE, TOPICS_HEADING,
 )
 from .files import read_listed, split_lines
 from .report import Counts, Problem
@@ -74,10 +74,9 @@ def decoded_lines(data: bytes) -> List[str]:
     return [line.decode("utf-8", errors="replace") for line in split_lines(data)]
 
 
-def check_length(path: str, lines: List[str], problems: List[Problem]) -> None:
-    if len(lines) > SKILL_MAX_LINES:
-        problems.append(Problem(path, 0, "the file has {} lines, more than {} lines".format(len(lines),
-                                                                                          SKILL_MAX_LINES)))
+def check_length(path: str, lines: List[str], most: int, problems: List[Problem]) -> None:
+    if len(lines) > most:
+        problems.append(Problem(path, 0, "the file has {} lines, more than {} lines".format(len(lines), most)))
 
 
 def check_bracketed(path: str, lines: List[str], by_identifier: Dict[str, Row], problems: List[Problem]) -> None:
@@ -203,7 +202,7 @@ def check_topic_file(path: str, data: bytes, by_identifier: Dict[str, Row], topi
     """One topic file. `topics` holds the text of the extract's ## topic headings, one of which is its title, and
     `titles` each title an earlier topic file has, with that file's path; no two topic files share one."""
     lines = decoded_lines(data)
-    check_length(path, lines, problems)
+    check_length(path, lines, TOPIC_MAX_LINES, problems)
     title = lines[0][2:].strip() if lines else ""
     topic: Optional[str] = None  # the title, once it is known to be a topic's heading, which each item's row is under
     if not lines or not TOPIC_TITLE.match(lines[0]):
@@ -235,7 +234,7 @@ def check_skill(root: Path, files: Optional[List[str]], rows: List[Row], topics:
         print("{}: the skill is absent, so it was not checked".format(SKILL))
         return
     lines = decoded_lines(data)
-    check_length(SKILL, lines, problems)
+    check_length(SKILL, lines, SKILL_MAX_LINES, problems)
     skill_frontmatter(lines, problems)
     by_identifier = {row.identifier: row for row in rows}
     check_bracketed(SKILL, lines, by_identifier, problems)

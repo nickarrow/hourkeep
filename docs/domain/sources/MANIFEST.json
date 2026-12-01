@@ -362,6 +362,32 @@
       "note": "Made at 2026-11-13T22:38:16Z; 4 pages, each opened by a line [[page N]], 146 lines and 11,100 bytes. Page 2 begins on line 44, page 3 on line 89 and page 4 on line 130. PDFKit puts each footnote's number at the start of its first line, as on lines 38 and 86, and footnote 3's marker in the text at the start of line 68, and it splits the case number No. 26-12692-RGS across lines 87 and 88, so read a cited footnote on the rendered page. Byte-identical by SHA-256 to the extraction made of the scratch copy that day."
     },
     {
+      "path": "docs/domain/sources/cms/smm-chapter-3-3257-to-3259.8.txt",
+      "sha256": "d76a19a19b5d30103524cd6b2e872ec992240aeea948431c344164b278de6014",
+      "kind": "derived",
+      "cited_url": "not recorded",
+      "retrievals": [],
+      "superseded": [],
+      "derived_from": "docs/domain/sources/cms/smm-chapter-3-p45_03.zip",
+      "derivation": "unzip -p docs/domain/sources/cms/smm-chapter-3-p45_03.zip 'sm 03 3 325 to 3259.8.doc' > \"$T/smm.doc\", with T=$(mktemp -d), then textutil -convert txt -output docs/domain/sources/cms/smm-chapter-3-3257-to-3259.8.txt \"$T/smm.doc\", run from the repository root; the extracted member's SHA-256 e4171b80ee9cac0d11333f034f1c0ff5b8696dbec29ed0bf51e2700d1e36bbb0; macOS 26.7.3 (25G342), whose textutil prints no version",
+      "note": "Made at 2026-11-14T03:22:15Z; 1,367 lines and 116,931 bytes, UTF-8. Sections 3257 to 3259.8 of the State Medicaid Manual, Chapter 3, as one Word document; textutil keeps the printed pages' running headers as lines of their own. Section 3258.10.C.5, Undue Hardship Defined, is line 793, and its sentence that undue hardship does not exist when the provisions merely cause the individual inconvenience is line 809, on a page whose running header, line 807, reads 3258.11. Section 3258.11 itself begins on line 821. Section 3259.8.A, Undue Hardship Defined for trusts, is line 1313, its inconvenience sentence line 1327. Byte-identical by SHA-256 to the conversion made of the scratch copy for the inventory."
+    },
+    {
+      "path": "docs/domain/sources/cms/smm-chapter-3-p45_03.zip",
+      "sha256": "147e1bfe3dbb2030f4b17159e8f3cf7d59c2f26354416dd944b5e233ae7f70e6",
+      "kind": "verbatim",
+      "cited_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/paper-based-manuals-items/cms021927",
+      "retrievals": [
+        {
+          "served_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/p45_03.zip",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/cms/smm-chapter-3-p45_03.zip -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/p45_03.zip'",
+          "retrieved": "2026-11-14T03:22:05Z"
+        }
+      ],
+      "superseded": [],
+      "note": "The State Medicaid Manual, Chapter 3, Eligibility, as CMS serves it: a zip archive of 24 Word documents, listed by unzip -l, among them 'sm 03 3 325 to 3259.8.doc', 199,168 bytes, dated 06-28-2000, which holds sections 3257 to 3259.8. The interim final rule's preamble cites the manual in footnotes 86, 87 and 99 (docs/domain/cms-2454-ifc/2026-11094.xml:1371 to :1384 and :1629 to :1636), footnote 86 giving the page https://www.cms.gov/regulations-and-guidance/guidance/manuals/paper-based-manuals-items/cms021927 (:1378), from which a scratch copy read at 2026-11-14T03:13:11Z links this archive. The address answered 200 application/zip, 476,548 bytes, with no redirect, and the file on disk is 476,548 bytes. The bytes match, by SHA-256, a scratch copy fetched from the same address at 2026-11-14T03:13:25Z for the inventory. Stored in increment 2.3b for the guidance row on undue hardship."
+    },
+    {
       "path": "docs/domain/sources/colorado/10-ccr-2505-10-8.000-effective-2026-07-10.pdf",
       "sha256": "83b10d0fff318737e3a68e97e86a3fe37586e986628614ffb7383357b095c0ad",
       "kind": "verbatim",
@@ -778,6 +804,38 @@
       "note": "eCFR's versioner list of the versions of 20 CFR 416.231 it holds, fetched when title 20's up_to_date_as_of in titles.json was 2026-11-12 (read at 2026-11-13T23:44:05Z); the list itself names no date. It answered 200, application/json; charset=utf-8, with no redirect, and is one line with no newline: content_versions is empty and result_count is \"0\". The same query for part 416 at 2026-11-13T23:43Z (not stored) gave 1171 versions, the earliest dated 2016-12-19, and none for a section numbered 416.23x, so the versioner holds no version of 416.231 at any date it covers. govinfo's annual editions of 20 CFR, volume 2, for 1997, 1998, 1999, 2000, 2003, 2008, 2012 and 2016 served section 416.201 and redirected the address for section 416.231 to https://www.govinfo.gov/error (probes at 2026-11-13T23:43Z, not stored). Stored for the open question on the cross-reference in 42 CFR 435.1010 to 20 CFR 416.231(b)(6)(i). The stored file is 84 bytes."
     },
     {
+      "path": "docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml",
+      "sha256": "33c0533760f803f0fe5244b1377d1e6647688cb6e52439ff06ffc07891640535",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=435&section=435.4",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=435&section=435.4'",
+          "retrieved": "2026-11-14T03:20:43Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-14T03:20:35Z, where latest_amended_on was 2026-11-09 and latest_issue_date 2026-11-10. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 6685, the compressed transfer. Section 435.4, Definitions and use of terms, opens 'As used in this part' on line 4. Tax dependent is line 107, which gives the term the meaning of 'dependent' under section 152 of the Internal Revenue Code. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 21476 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/42-cfr-440.10.xml",
+      "sha256": "e2e66b2c4140a9a1ead616c642807c1dd18bd4d7f576a163cb5d4558aaf01751",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=440&section=440.10",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/42-cfr-440.10.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=440&section=440.10'",
+          "retrieved": "2026-11-14T03:20:44Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-14T03:20:35Z, where latest_amended_on was 2026-11-09 and latest_issue_date 2026-11-10. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 800, the compressed transfer. Section 440.10, Inpatient hospital services, other than services in an institution for mental diseases: paragraph (a) is line 4, with (a)(1) to (3) on lines 5 to 7 and (a)(3)(i) to (iv) on lines 8 to 11; paragraph (b) is line 12. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 1454 bytes."
+    },
+    {
       "path": "docs/domain/sources/ecfr/2026-11-12/42-cfr-440.140.xml",
       "sha256": "ff91e558e38d79c8465300fe3d842fdcff66d067de0f0b216ead34a106fbaecb",
       "kind": "verbatim",
@@ -810,6 +868,214 @@
       "note": "eCFR date 2026-11-12 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-13T23:44:05Z, where latest_amended_on was 2026-11-09 and latest_issue_date 2026-11-10. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 950, the compressed transfer. Section 440.150, Intermediate care facility (ICF/IID) services: paragraph (a) is line 4, with (a)(1) to (5) on lines 5 to 9; paragraph (b) is line 10, with (b)(1) to (5) on lines 11 to 15; the source note on line 16 reads '59 FR 56234, Nov. 10, 1994'. Stored in increment 2.3a for public-institution-defined's Note; its rows, icf-iid-services-defined and icf-iid-services-in-a-distinct-part, are increment 2.3b's, from this copy. No HourKeep document cites an address for this file. The stored file is 1926 bytes."
     },
     {
+      "path": "docs/domain/sources/ecfr/2026-11-12/42-cfr-440.155.xml",
+      "sha256": "382b39462494b480bc8d37241fdd5e76822061a79aa43cf68411d060d4b034b3",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=440&section=440.155",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/42-cfr-440.155.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=440&section=440.155'",
+          "retrieved": "2026-11-14T03:20:49Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-14T03:20:35Z, where latest_amended_on was 2026-11-09 and latest_issue_date 2026-11-10. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 1239, the compressed transfer. Section 440.155, Nursing facility services, other than in institutions for mental diseases: paragraph (a) is line 4, (a)(1) line 5 and (a)(2) line 8, which ends '; and' with no (a)(3) after it; (b) is line 9, (c) line 14, which names a distinct part 'as defined in § 483.5(b)', (d) line 21 and (e) line 22. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 2876 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/42-cfr-440.160.xml",
+      "sha256": "f3695d9f7110d8d7741eadb2500603a01c85c454a32ffdc2cf3b6f0b3673f9b8",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=440&section=440.160",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/42-cfr-440.160.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=440&section=440.160'",
+          "retrieved": "2026-11-14T03:20:49Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-14T03:20:35Z, where latest_amended_on was 2026-11-09 and latest_issue_date 2026-11-10. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 776, the compressed transfer. Section 440.160, Inpatient psychiatric services for individuals under age 21: the opening words are line 4, (a) line 5, (b) line 6 with (b)(1) and (2) on lines 7 and 8, and (c) line 9, which names § 441.151. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 1697 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/42-cfr-440.170.xml",
+      "sha256": "4c18b7980a82249f6e4d3811ece99e67e49382a14800522985aa0c5649a99e37",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=440&section=440.170",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/42-cfr-440.170.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=440&section=440.170'",
+          "retrieved": "2026-11-14T03:20:54Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-14T03:20:35Z, where latest_amended_on was 2026-11-09 and latest_issue_date 2026-11-10. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 4356, the compressed transfer. Section 440.170, Any other medical care or remedial care recognized under State law and specified by the Secretary: paragraph (a), Transportation, is line 4; (b), religious nonmedical health care institution, line 30; (c), Affiliations, line 45; (d) line 49; (e), Emergency hospital services, line 50; (f) [Reserved] line 55; and (g), Critical access hospital, line 56. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 12428 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/42-cfr-440.2.xml",
+      "sha256": "1f86debb79c38862499c1adee6278558f856cf3e7be7a2be216623cbf6610dbb",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=440&section=440.2",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/42-cfr-440.2.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=440&section=440.2'",
+          "retrieved": "2026-11-14T03:20:44Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-14T03:20:35Z, where latest_amended_on was 2026-11-09 and latest_issue_date 2026-11-10. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 997, the compressed transfer. Section 440.2, Specific definitions; definitions of services for FFP purposes: paragraph (a) is line 4, Inpatient line 5 with (1) and (2) on lines 6 and 7, Patient line 9, and paragraph (b) line 10. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 1973 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/42-cfr-441.151.xml",
+      "sha256": "b532d0d3e58484c35cde1f0ef001092a40d38a786a07e7e2db20546658c0aee4",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=441&section=441.151",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/42-cfr-441.151.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=441&section=441.151'",
+          "retrieved": "2026-11-14T03:20:59Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-14T03:20:35Z, where latest_amended_on was 2026-11-09 and latest_issue_date 2026-11-10. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 1073, the compressed transfer. Section 441.151, General requirements, for inpatient psychiatric services for individuals under age 21: paragraph (a) is line 4, with (a)(1) to (4) on lines 5, 6, 9 and 12, and (a)(3)'s age 22 limit on line 11; paragraph (b) is line 13. The bytes match, by SHA-256, a scratch copy fetched from the same address at 2026-11-14T03:14:55Z for the inventory. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 2397 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/42-cfr-441.152.xml",
+      "sha256": "8361f233d1e580b74766394f4ffd154d044854e63cbf1f47925a7b9aabc18103",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=441&section=441.152",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/42-cfr-441.152.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=441&section=441.152'",
+          "retrieved": "2026-11-14T05:49:27Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-14T05:49:22Z, where latest_amended_on was 2026-11-09 and latest_issue_date 2026-11-10. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 659, the compressed transfer. Section 441.152, Certification of need for services: paragraph (a), that a team specified in § 441.154 must certify, is line 4, with (a)(1) to (3) on lines 5 to 7; paragraph (b) is line 8. Stored in increment 2.3b after its review (R1-S2), under decision record 0015, for the Notes of the rows on 42 CFR 435.555 that cite it. No HourKeep document cites an address for this file. The stored file is 1085 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/42-cfr-482.30.xml",
+      "sha256": "44e12ab1b9f5d1ac5978ab1e4243de20ae7b39adf99813f2b3a3cbd17e2156a1",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=482&section=482.30",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/42-cfr-482.30.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=482&section=482.30'",
+          "retrieved": "2026-11-14T05:49:27Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-14T05:49:22Z, where latest_amended_on was 2026-11-09 and latest_issue_date 2026-11-10. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 2091, the compressed transfer. Section 482.30, Condition of participation: Utilization review: the opening words, that the hospital must have in effect a utilization review (UR) plan, are line 4; (a), Applicability, line 5; (b) line 8; (c) line 18; (d) line 27; (e) line 32; and (f) line 37. Stored in increment 2.3b after its review (R1-S2), under decision record 0015, for the Notes of the rows on 42 CFR 435.555 that cite it. No HourKeep document cites an address for this file. The stored file is 5880 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/42-cfr-482.60.xml",
+      "sha256": "827479417522c1e207fce1143e3e9b86eb02839e93e5d3d03f51fddc0a20a72d",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=482&section=482.60",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/42-cfr-482.60.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=482&section=482.60'",
+          "retrieved": "2026-11-14T05:49:32Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-14T05:49:22Z, where latest_amended_on was 2026-11-09 and latest_issue_date 2026-11-10. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 614, the compressed transfer. Section 482.60, Special provisions applying to psychiatric hospitals: the opening words are line 4, with (a) to (d) on lines 5 to 8. Stored in increment 2.3b after its review (R1-S2), under decision record 0015, for the Notes of the rows on 42 CFR 435.555 that cite it. No HourKeep document cites an address for this file. The stored file is 983 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/42-cfr-483.352.xml",
+      "sha256": "a81c4beaac22878eec436e185640da9e18b61bc05b6641ff3e86838becf0d0ba",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=483&section=483.352",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/42-cfr-483.352.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=483&section=483.352'",
+          "retrieved": "2026-11-14T05:49:37Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-14T05:49:22Z, where latest_amended_on was 2026-11-09 and latest_issue_date 2026-11-10. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 1491, the compressed transfer. Section 483.352, Definitions, opens 'For purposes of this subpart, the following definitions apply:' on line 4 and letters no paragraphs; Psychiatric Residential Treatment Facility is line 14. Stored in increment 2.3b after its review (R1-S2), under decision record 0015, for the row psychiatric-residential-treatment-facility-defined, which the fix check's FC-O-F7 added, and the Note of under-21-psychiatric-services-meet-441-151. No HourKeep document cites an address for this file. The stored file is 3351 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/42-cfr-483.440.xml",
+      "sha256": "fe7885a0e2f97dd50c6daafbc3c7dddcc24bce0c76762f040940d567b07e1900",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=483&section=483.440",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/42-cfr-483.440.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=483&section=483.440'",
+          "retrieved": "2026-11-14T05:49:37Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-14T05:49:22Z, where latest_amended_on was 2026-11-09 and latest_issue_date 2026-11-10. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 3735, the compressed transfer. Section 483.440, Condition of participation: Active treatment services: paragraph (a), Active treatment, is line 4, with (a)(1)(i) and (ii) on lines 5 and 6 and (a)(2) on line 7; (b) line 8; (c) line 17; (d) line 48; (e) line 51; and (f) line 53. Stored in increment 2.3b after its review (R1-S2), under decision record 0015, for the Notes of the rows on 42 CFR 435.555 that cite it. No HourKeep document cites an address for this file. The stored file is 10820 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/42-cfr-483.5.xml",
+      "sha256": "5ed4a85b2b2ce731283434a4f04c3d54e83cea79a7040ee98d0fae51869f980a",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=483&section=483.5",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/42-cfr-483.5.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-42.xml?part=483&section=483.5'",
+          "retrieved": "2026-11-14T03:20:59Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-14T03:20:35Z, where latest_amended_on was 2026-11-09 and latest_issue_date 2026-11-10. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 4445, the compressed transfer. Section 483.5, Definitions, opens 'As used in this subpart, the following definitions apply:' on line 4 and letters no paragraphs: Composite distinct part is line 8 and Distinct part line 15, each with its own (1) and (2). Section 440.155(c) names '§ 483.5(b)'. The bytes match, by SHA-256, a scratch copy fetched from the same address at 2026-11-14T03:14:55Z for the inventory. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 12585 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/44-cfr-206.2.xml",
+      "sha256": "e0d6dc78d27cbf9a8af17acccb2cfc9e2d92ea337e7f667521bce860cca61982",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-44.xml?part=206&section=206.2",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/44-cfr-206.2.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-44.xml?part=206&section=206.2'",
+          "retrieved": "2026-11-14T05:49:42Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 44's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-14T05:49:22Z, where latest_amended_on was 2026-06-22 and latest_issue_date 2026-06-22. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 3064, the compressed transfer. 44 CFR 206.2, Definitions: paragraph (a), General, is line 4, with The Stafford Act at (a)(1) on line 5, Emergency at (a)(9) on line 13 and Major disaster at (a)(17) on line 24; paragraph (b) is line 37. Stored in increment 2.3b after its review (R1-S2), under decision record 0015, for the Notes of the rows on 42 CFR 435.555 that cite it. No HourKeep document cites an address for this file. The stored file is 7952 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-11-12/44-cfr-206.32.xml",
+      "sha256": "87ff7dc6904594cc7f005d0f5b9f3de87511c27b26c49c7f9ec4b81360703bb4",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-44.xml?part=206&section=206.32",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-12/44-cfr-206.32.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-12/title-44.xml?part=206&section=206.32'",
+          "retrieved": "2026-11-14T03:21:04Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-12",
+      "note": "eCFR date 2026-11-12 is title 44's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-11-14T03:20:35Z, where latest_amended_on was 2026-06-22 and latest_issue_date 2026-06-22. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 966, the compressed transfer. 44 CFR 206.32, Definitions: paragraph (d), FEMA-State Agreement, is line 8; (e), Incident, line 9; and (f), Incident period, line 10. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 2007 bytes."
+    },
+    {
       "path": "docs/domain/sources/federal-register/C1-2026-11094.xml",
       "sha256": "ecece41810ab13c3bd27fb38d2d175489456d37195ef7a7011626c57215e4347",
       "kind": "verbatim",
@@ -823,6 +1089,36 @@
       ],
       "superseded": [],
       "note": "Federal Register document C1-2026-11094, 91 FR 39028-39031, published 2026-06-29, which corrects 2026-11094. cited_url as docs/domain/research/2026-10-16-policy/L1-federal-rule-text.md:52 gives it. The address is the full_text_xml_url of the API record https://www.federalregister.gov/api/v1/documents/C1-2026-11094.json, read at 2026-10-17T05:15:09Z. Line 136 holds \"30 calendar days\", between PRTPAGE 39030 (line 100) and 39031 (line 147)."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html",
+      "sha256": "67f5c514483a2c3384081e407e474be2b7ba510c5f10d90b224bbc2f274f87a1",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapB-partV-sec151.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapB-partV-sec151.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapB-partV-sec151.htm'",
+          "retrieved": "2026-11-14T03:21:20Z"
+        }
+      ],
+      "superseded": [],
+      "note": "26 U.S.C. 151, Allowance of deductions for personal exemptions, in the United States Code, 2024 Edition (line 3), whose comment on line 11 gives currentthrough:20250106. Subsection (d), Exemption amount, is line 25; its paragraph (5), headed 'Special rules for taxable years 2018 through 2025', begins on line 42, and its (B), that the reduction to zero is not taken into account in determining whether a deduction is allowed, is line 47. The source credit, line 52, ends with Pub. L. 115-97. The page carries no References in Text note. This edition is not the text in force for (d)(5): Public Law 119-21, section 70103 (docs/domain/hr1/119hr1enr.md:3628 to :3665), strikes '2018 through 2025' from the heading for 'beginning after 2017', strikes ', and before January 1, 2026', and adds a subparagraph (C), for taxable years beginning after December 31, 2024. No consolidated text with that amendment was found: the 2025 edition redirected to an error page, and the Office of the Law Revision Counsel's address https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section151&num=0&edition=prelim answered 404 at 2026-11-14T03:21:48Z. A row citing (d)(5) reads it with section 70103. The address answered 200 text/html, 27960 bytes, with no redirect. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for 'Section 151' and '151(' found section 70103 at line 3629, which amends (d)(5), and line 3663, which names it, a search for strings and not a reading of the law. At 2026-11-14T03:21:20Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title26/html/USCODE-2025-title26-subtitleA-chap1-subchapB-partV-sec151.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 27960 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/26-usc-152-2024-edition-2026-11-14.html",
+      "sha256": "331bb028ae1c71f709ec0350b62b28fedac0172d48733f55a7eccd171155c35b",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapB-partV-sec152.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapB-partV-sec152.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/26-usc-152-2024-edition-2026-11-14.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title26/html/USCODE-2024-title26-subtitleA-chap1-subchapB-partV-sec152.htm'",
+          "retrieved": "2026-11-14T03:21:20Z"
+        }
+      ],
+      "superseded": [],
+      "note": "26 U.S.C. 152, Dependent defined, in the United States Code, 2024 Edition (line 3), whose comment on line 11 gives currentthrough:20250106. Subsection (a), In general, is line 19; (b), Exceptions, line 23; (c), Qualifying child, line 36; (d), Qualifying relative, line 67; (e) line 110; and (f) line 145. The source credit begins on line 195. The page carries no References in Text note. The address answered 200 text/html, 40900 bytes, with no redirect. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for 'Section 152 ' and 'section 152(' found no amendment to it, only provisions that use its definitions, a search for strings and not a reading of the law. At 2026-11-14T03:21:21Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title26/html/USCODE-2025-title26-subtitleA-chap1-subchapB-partV-sec152.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 40900 bytes."
     },
     {
       "path": "docs/domain/sources/govinfo/42-usc-1382-2024-edition-2026-11-14.html",
@@ -973,6 +1269,51 @@
       ],
       "superseded": [],
       "note": "42 U.S.C. 426, Entitlement to hospital insurance benefits, which is section 226 of the Social Security Act (source credit, line 68: \"title II, &sect;226\"), in the United States Code, 2024 Edition (line 3), whose comment on line 9 gives currentthrough:20250106. The address answered 200 text/html, 56,323 bytes, with no redirect. Subsection (a), Individuals over 65 years, opens on line 17, and (b), Individuals under 65 years, on line 25. The latest amendment the source credit gives is Pub. L. 114-74, of 2015-11-02. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for 'section 226' and 'U.S.C. 426' found no amendment to it, a search for strings and not a reading of the law. At 2026-11-13T22:42:48Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title42/html/USCODE-2025-title42-chap7-subchapII-sec426.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. The bytes match, by SHA-256, the sizing copy fetched from the same address at about 21:48 UTC that day (.agents/sizing-2026-11-13/fetched/2.3/, scratch). No HourKeep document cites an address for this file."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/42-usc-5122-2024-edition-2026-11-14.html",
+      "sha256": "c1dbe770af2951b79d647f01a9f03f8af0701c31183d5f715d720db10953f1a0",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap68-subchapI-sec5122.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap68-subchapI-sec5122.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/42-usc-5122-2024-edition-2026-11-14.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap68-subchapI-sec5122.htm'",
+          "retrieved": "2026-11-14T03:21:20Z"
+        }
+      ],
+      "superseded": [],
+      "note": "42 U.S.C. 5122, Definitions, section 102 of the Robert T. Stafford Disaster Relief and Emergency Assistance Act (source credit, line 44: \"Pub. L. 93&ndash;288, title I, &sect;102\"), in the United States Code, 2024 Edition (line 3), whose comment on line 9 gives currentthrough:20250106. Paragraph (1), Emergency, is line 18, and (2), Major disaster, line 19. References in Text begins on line 52: 'this chapter' is the Stafford Act, and the Federally Recognized Indian Tribe List Act was reclassified from 25 U.S.C. 479a to 5130; neither note names a repeal. The address answered 200 text/html, 21615 bytes, with no redirect. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for '5122' and 'Section 102 of the Robert T. Stafford' found no amendment to it; line 9072 names the Act in a new provision, a search for strings and not a reading of the law. At 2026-11-14T03:21:20Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title42/html/USCODE-2025-title42-chap68-subchapI-sec5122.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 21615 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/50-usc-1621-2024-edition-2026-11-14.html",
+      "sha256": "bfa4fc507779501ae8473dc7f36f8941181fd273dcfc9b8d975cdab46b337292",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap34-subchapII-sec1621.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap34-subchapII-sec1621.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/50-usc-1621-2024-edition-2026-11-14.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap34-subchapII-sec1621.htm'",
+          "retrieved": "2026-11-14T03:21:19Z"
+        }
+      ],
+      "superseded": [],
+      "note": "50 U.S.C. 1621, Declaration of national emergency by President; publication in Federal Register; effect on other laws; superseding legislation, section 201 of the National Emergencies Act (source credit, line 21: \"Pub. L. 94&ndash;412, title II, &sect;201\"), in the United States Code, 2024 Edition (line 3), whose comment on line 9 gives currentthrough:20250106. Subsection (a), which has the proclamation published in the Federal Register, is line 17, and (b) line 18. The page carries no References in Text note. The address answered 200 text/html, 40125 bytes, with no redirect. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for '1621' and 'National Emergencies Act' found no amendment to it; line 9072 names the Act in a new provision, a search for strings and not a reading of the law. At 2026-11-14T03:21:19Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title50/html/USCODE-2025-title50-chap34-subchapII-sec1621.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 40125 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/50-usc-1622-2024-edition-2026-11-14.html",
+      "sha256": "f856d35995666b82ac131edb02c496ed8d02ff08f219fc74a687b9d1aab4119f",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap34-subchapII-sec1622.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap34-subchapII-sec1622.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/50-usc-1622-2024-edition-2026-11-14.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap34-subchapII-sec1622.htm'",
+          "retrieved": "2026-11-14T03:21:19Z"
+        }
+      ],
+      "superseded": [],
+      "note": "50 U.S.C. 1622, National emergencies, section 202 of the National Emergencies Act (source credit, line 40: \"Pub. L. 94&ndash;412, title II, &sect;202\"), in the United States Code, 2024 Edition (line 3), whose comment on line 9 gives currentthrough:20250106. Subsection (a), termination methods, is lines 17 to 25; (d), automatic termination unless the President publishes in the Federal Register a notice that the emergency is to continue, is lines 36 and 37. The page carries no References in Text note. Stored under decision record 0015's second exception: whether a national emergency continues is a fact the Federal Register publishes. The address answered 200 text/html, 8112 bytes, with no redirect. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for '1622' and 'National Emergencies Act' found no amendment to it; line 9072 names the Act in a new provision, a search for strings and not a reading of the law. At 2026-11-14T03:21:20Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title50/html/USCODE-2025-title50-chap34-subchapII-sec1622.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 8112 bytes."
     },
     {
       "path": "docs/domain/sources/govinfo/massachusetts-v-oz-1-26-cv-12962-147.pdf",
