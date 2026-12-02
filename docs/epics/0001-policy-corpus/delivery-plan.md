@@ -10,7 +10,8 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.3b Short-term hardship exceptions
 - [x] 2.4 Work, community service, work programs and school
 - [x] 2.7a Which months are checked, and when the first check comes
-- [ ] 2.7b Six-month renewals, and the good faith exemption
+- [ ] 2.7b-1 The good faith effort exemption, and the hold harmless period
+- [ ] 2.7b-2 Six-month renewals
 - [ ] 2.5 Monthly income, income counted as work hours, and seasonal workers
 - [ ] 2.6a What a person sends, and when the state may ask for it
 - [ ] 2.6b The state's data sources and its verification plan
@@ -375,8 +376,9 @@ checker exited 0 with 64 rows and 64 skill items.
 
 ## 2. The federal rule, verified
 
-Delivered as increments 2.1 to 2.8 below, one for each topic of 42 CFR 435.550 to 435.563, under decision record
-0006, which sets the topics and their order and the restructure of `docs/domain/` they carry out. Together they
+Delivered as increments 2.1 to 2.8 below, one or more for each topic of 42 CFR 435.550 to 435.563, under decision record
+0006, which sets the topics and their order and the restructure of `docs/domain/` they carry out. (Corrected 2026-12-02:
+said "one for each topic of"; decision record 0015; decision record 0018.) Together they
 deliver what this increment named: all of §§ 435.550 to 435.563 as rows, outreach under § 435.561 included, with SSA
 1902(e)(14)(L) and SMD 26-001 for six-month renewals; every correction the ledger confirmed for `rule-extract.md` and
 `what-matters-most.md`, each dated; and `what-matters-most.md`'s priorities and its checklist of common errors moved
@@ -5637,10 +5639,12 @@ the review page's judgment calls, its wording of the statute's retroactive month
 while the commit message says this entry lists every call. The orchestrator confirmed both and fixed them. It found the
 counts, line references, tally, hand fixes, source claims and writing rules right.
 
-## 2.7b Six-month renewals, and the good faith exemption
+## 2.7b-1 The good faith effort exemption, and the hold harmless period
 
 (Added 2026-11-13: decision record 0015 splits 2.7 into 2.7a and 2.7b; the items below that came from 2.7 keep their
 words.)
+(Added 2026-12-02: decision record 0018 splits 2.7b into 2.7b-1 and 2.7b-2; the items below that came from 2.7b keep
+their words.)
 
 ### Delivers
 
@@ -5649,6 +5653,12 @@ words.)
   as decision record 0006 requires, and no row is written until that record is accepted.
   (Added 2026-11-13: decision record 0015 is that record for 2.7, so the inventory now sizes this half alone, and if
   this half would pass 64, a further record splits it; decided by the owner.)
+  (Added 2026-12-02: the inventory of 2026-12-02, taken on main at 494ef9b before any row, is this half's in its
+  sections A, B, F and G: § 435.560(a) to (d), 15 candidates, 7 if every candidate marked "or folds" folds; the
+  preamble's discussion of § 435.560 and its information collection, 9, or 1; SMD 26-006, 13, or 7; and CMS's overview
+  slide deck, 2, or 0. That is 39 candidates, 15 regulation, 9 preamble and 15 agency guidance, 15 if every marked
+  candidate folds, and 8 new open questions. The Done entry records these counts as this half's inventory, and decision
+  record 0018 is the further record; decision record 0018.)
 - Rows for § 435.560(a) to (d); SSA 1902(e)(14)(L)(i) and (iii), citing GovInfo's text of Public Law 119-21, which
   increment 2.7a stores; and the parts of Public Law 119-21 § 71112 that SMD 26-001's Example 1 relies on: the new SSA
   1902(a)(34)(A), on retroactive coverage for the adult group, the amendment to SSA 1905(a) that matches it, and the
@@ -5661,27 +5671,17 @@ words.)
   about 31. Clause (ii) is increment 1's row. Cited in Notes: SSA 1115, 1902(a)(10)(A)(i)(VIII), 1902(e)(16) and
   1903(u)(1), section 5000A of the Internal Revenue Code, and Public Law 119-21 §§ 71102 and 71106. About 51 rows at
   40 words a row and about 55 at 31. Decision record 0015; sizing review 2026-11-13.)
-- Rows for the parts of SMD 26-001 that increment 1's four rows on it do not cover, on pages 3 to 13: who is in the
-  adult expansion group, the
-  whole-group test for coverage under a waiver and the partial-expansion demonstrations it leaves out (pp. 3 and 4);
-  the treatment of other eligibility groups (p. 4); what the six-month renewals mean for community engagement, and the
-  federal renewal requirements that still apply (pp. 5 and 6); applicants from 2027-01-01 (p. 6, Example 1); Examples
-  2 to 5 (pp. 8 to 10) only where they say more than increment 1's rows on the two paths; households with different
-  renewal schedules, movement between eligibility groups at renewal and coordination with other recertifications
-  (pp. 10 to 12); application and renewal processing and fair hearing requests (p. 12); and the state plan amendment
-  due 2027-03-31 (pp. 12 and 13). Its pages on IT system costs (p. 13) and its closing (p. 14) state no rule a person
-  meets and get no rows.
+  (Added 2026-12-02: of these, this half writes the rows on § 435.560(a) to (d), with the Note on § 435.560(d)(1), and
+  the sizing mark's § 435.560, about 12 to 16 rows, is its share; increment 2.7b-2 writes the rows on SSA
+  1902(e)(14)(L)(i) and (iii) and § 71112; decision record 0018.)
 - Its rows in increment 2.7a's topic file, `which-months-and-when-it-starts.md`, and on its review page,
   `docs/review/which-months-and-when-it-starts.md`, with the start-here rows chosen again by decision record 0006's
   rule over both halves' rows, and the topic's item under `## Topics` in `SKILL.md` revised to name them. The skill's
   description gains no words, since "the 2027 renewal changes" is in it already. (Added 2026-11-13; decision record
   0015.)
-- Rows carrying the subjects of the dangerous findings L2-3, the whole-group test for coverage under a waiver; L2-5,
-  10 days' notice and hearing rights when a period shortens or a person moves into a six-month group, and the state
-  plan amendment due 2027-03-31; and L3-9, Pub. L. 119-21 sec. 71107, which adds SSA 1902(e)(14)(L) for renewals
-  scheduled on or after 2027-01-01, with the individuals SSA 1902(xx)(9)(A)(ii)(II) describes as the only exemption.
-  The fix before increment 2.1 corrected the six-month text they concern in place. The Done entry records these rows
-  as coverage of that correction and does not list L2-3, L2-5 or L3-9 as applied again.
+  (Added 2026-12-02: each of 2.7b-1 and 2.7b-2 adds its own rows there and revises the item to name them, and each
+  chooses the start-here rows again by decision record 0006's rule over all of topic 2.7's rows, those of increment 2.7a
+  and of each half landed by then; decision record 0018.)
 - L2-12's initial good faith effort exemptions, approved for 6 months at most (IFC deck slide 42), from CMS's IFC
   overview slide deck, which this increment stores as increment 2.6b's Delivers describe; if it cannot be stored, the
   claim gets no row and is marked Unverified in place. (Corrected 2026-12-01: said "from the copy increment 2.6
@@ -5702,14 +5702,17 @@ words.)
   of increment 2.6a, and section 12 on the 8 entries increment 2.5 rows, and decision record 0017 puts both after this
   increment. So this increment corrects each of the four in place where its rows say otherwise and points none of
   them: increment 2.5 points section 12, and increment 2.6a the other three. (Added 2026-12-01; decision record 0017.)
+  (Added 2026-12-02: of these, this half points `rule-extract.md` subsection 7.6, "More frequent verification", every
+  claim of which increment 2.7a's rows on § 435.557(d) carry, and section 9's "Good faith effort exemption", on
+  § 435.560; increment 2.7b-2 points section 6, section 9's "Implementation" and "Renewal frequency", and
+  `what-matters-most.md` section 7. Of the four corrected in place, this half corrects each where its rows on § 435.560
+  and SMD 26-006 say otherwise; decision record 0018.)
 - Corrected in place where its rows say otherwise, and pointed in increment 2.8: `what-matters-most.md` sections 1
   and 11 on § 435.560, which increment 2.7a leaves to it. The parameters of `rule-extract.md` section 10 on its
   paragraphs become State elections of its rows. (Added 2026-11-13; decision record 0015.)
-- reschedule-2027-renewals-to-six-months, the four rows that share its subject, and the open question on 12 months or
-  6, which increment 2.7a rechecks, rechecked again against its rows, each given a dated `Corrected:` where a new row
-  shows it says more or less than its source. (Added 2026-11-13; decision record 0015.)
 - Where one of its rows sets out a new choice between two rows, the pair added to `CHOICE_PAIRS`, as decision record
   0006 has a later topic extend it.
+  (Added 2026-12-02: each half for its own rows; decision record 0018.)
 - Rows for CMS's letter SMD 26-006, dated 2026-11-13 and stored as `docs/domain/sources/cms/smd-26-006.pdf` with its
   extraction, in its own words, counted in the inventory above, with its optional hold harmless period through
   2027-06-30 a State election. Where a row finds that the letter and § 435.558(d)(2) say different things, the
@@ -5749,12 +5752,29 @@ words.)
 - Its rows quote and name in a Note any text of increments 2.5, 2.6a or 2.6b they rely on, as increment 2.7a's do, and
   increments 2.6a and 2.6b recheck the rows that quote their text when they land. (Added 2026-12-01; decision record
   0017.)
+- Where one of its rows relies on text that increment 2.7b-2 rows, the row quotes the words from the stored source and
+  names the passage in its Note, under decision record 0015's third exception, and increment 2.7b-2 rechecks the row
+  when it lands. (Added 2026-12-02; decision record 0018.)
+- Each row whose Note gives text this half rows to increment 2.7b, increment 2.7a's and
+  adult-group-eligibility-subject-to-community-engagement among them, compared with this half's rows on that text, any
+  that says something different given a dated `Corrected:` in the same change, and each row compared listed in the Done
+  entry. The State election of requirement-is-a-condition-of-eligibility-from-january-1-2027 is among them, since
+  increment 2.7a's Done entry leaves to this increment the state's hold harmless choice there (R4-15). (Added
+  2026-12-02; decision record 0018.)
+- Before any row, both dockets checked as decision record 0007 sets out for topic 2.7, which holds § 435.556(a), a
+  provision the Massachusetts v. Oz complaint names; this half's rows on SMD 26-006 also bear on § 435.558, and the
+  letter's footnote 3 on the portion of the rule a court vacated. Each query has a control, and the Done entry gives
+  each query string, its time and what it returned. (Added 2026-12-02; decision record 0018.)
 
 ### Deliberately not
 
 A new answer to which of 12 months or 6 governs, which stays an open question for CMS. Which months are checked, and
 when the first check comes, which increment 2.7a writes, and Colorado's transition path, a Colorado fact for
 increment 4. (Added 2026-11-13: the second sentence; decision record 0015.)
+(Added 2026-12-02: this half writes none of these either; decision record 0018.) SSA 1902(e)(14)(L)(i) and (iii), the
+preamble on six-month renewals, the parts of Public Law 119-21 § 71112 that SMD 26-001's Example 1 relies on, and SMD
+26-001's pages 3 to 13, which increment 2.7b-2 writes, with the dangerous findings L2-3, L2-5 and L3-9 and its recheck
+of L2-4 and L3-11, beyond the words this half's rows quote in a Note. (Added 2026-12-02; decision record 0018.)
 
 ### Why this shape
 
@@ -5762,6 +5782,14 @@ Six-month renewals set when a person's renewals fall, and so which period 2.7a's
 over, and the good faith effort exemption decides whether the requirement starts in a state on January 1, 2027.
 Decision record 0015 gives them a half of their own because SMD 26-001 and the statute bring about 39 rows. (Added
 2026-11-13; decision record 0015.)
+(Added 2026-12-02: this half's part of the first sentence is the good faith effort exemption, and the second sentence is
+increment 2.7b-2's reason; decision record 0018.)
+
+It comes first of topic 2.7's halves, and before increment 2.5, for decision record 0017's reason: whether and when the
+requirement can cost a person coverage in 2027 turns on § 435.559, which increment 2.7a wrote, and on § 435.560 and SMD
+26-006, which this half writes. No answer in increment 2.3b's four fresh-session runs named the requirement's start, the
+hold harmless period or the letter, as decision record 0017 records, and all four of increment 2.7a's runs left out the
+good faith effort exemption, as its Done entry records. (Added 2026-12-02; decision record 0018.)
 
 ### How you know it worked
 
@@ -5770,8 +5798,195 @@ Decision record 0015 gives them a half of their own because SMD 26-001 and the s
 - `scripts/check-corpus.py` exits 0 under both and prints its counts.
 - `docs/review/which-months-and-when-it-starts.md` exists and the checker compares it.
 - The Done entry records the inventory of SMD 26-001 and statute rows, and the count it gave, before the first row.
+  (Added 2026-12-02: in this half, the inventory's sections A, B, F and G and their 39 candidates; decision record
+  0018.)
 - The row on § 435.560(d)(1) quotes its range as printed, and its Note says § 435.564 does not exist. (Added
   2026-11-13; decision record 0015.)
+- Each ledger finding this increment applies appears once in its Done entry, applied or rejected with a reason.
+- A search of `docs/domain/` outside the stored sources and the research records finds each corrected claim's old
+  wording only in its dated correction.
+- The Done entry lists each paragraph in Delivers with the rows that carry it, or the reason it has none, and each
+  claim of each passage pointed in `rule-extract.md` and `what-matters-most.md` with the row that now carries it.
+- A fresh agent session is asked: "I'm on Medicaid through the expansion. I heard my state asked to delay the work
+  requirement. Could I lose my coverage over it in 2027, and when?" It runs, with no skill named, and a miss is handled,
+  as in increment 2.1. Its answer says that the requirement is a condition of eligibility for medical assistance
+  furnished on or after January 1, 2027, or from an earlier date the state chose, unless the state is granted a good
+  faith effort exemption, so a state that has asked for one is not exempt until CMS grants it; that CMS temporarily may
+  exempt a state that submits a request with information on all of the criteria CMS considers, where CMS determines from
+  that information that the state is demonstrating a good faith effort to comply; that CMS approves an initial exemption
+  for no more than 6 months; that CMS may grant one or more extensions if the state continues to demonstrate a good
+  faith effort toward full implementation, each for a length CMS sets from its assessment of the state's progress and
+  its review of an updated implementation timeline and other information the state submits; that CMS may end an
+  exemption before it expires if it determines that the state failed to comply with the reporting requirements or failed
+  to make a continued good faith effort; that an exemption expires no later than December 31, 2028 and may not be
+  renewed beyond that date; that CMS's letter SMD 26-006 offers states an optional hold harmless period through June 30,
+  2027, or a shorter one, which applies to applicants and beneficiaries who are potentially applicable individuals,
+  during which a state that elects it, with CMS's approval, may suspend denials and disenrollments when applicable
+  individuals do not demonstrate compliance, for applications received and renewals initiated in the period, but only if
+  it still assesses whether each person meets the requirement or is excluded from it; that the period applies only to
+  conditioning eligibility on community engagement and not to any other aspect of the requirement, and never to a denial
+  or disenrollment for a reason other than community engagement, such as age or household income; that for applications
+  submitted and renewals initiated after the period ends in the state, the state must deny or terminate eligibility when
+  an applicable individual is determined ineligible because they have not met the requirement, first complying with all
+  applicable regulatory requirements, the noncompliance procedures of 42 CFR 435.558 among them; and that for a person
+  enrolled on the state's implementation date, the state verifies compliance at their first renewal initiated on or
+  after that date. Where the rows find that the letter and § 435.558(d)(2) say different things, it says so and picks no
+  side. Whether the state chose to implement before January 1, 2027, and whether it elected the hold harmless period and
+  for how long, are labeled Conditional on those choices, which it names. Whether CMS has granted the state an exemption
+  and until when, and whether CMS has approved the state's use of the hold harmless period, are labeled Deferred, as are
+  whether the requirement applies to the person and whether they have met it, with the state Medicaid agency named as
+  the one to ask. It cites by identifier requirement-is-a-condition-of-eligibility-from-january-1-2027,
+  state-may-implement-before-january-1-2027 and enrollee-first-checked-at-first-renewal-initiated-on-or-after-start, and
+  the rows on § 435.560(a) and (c) and on SMD 26-006's hold harmless period, the assessment it requires and what follows
+  its end, and says which skills it loaded. (Added 2026-12-02; decision record 0018; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:3996 to :3998 and :4006 to :4029, docs/domain/sources/cms/smd-26-006.txt:50 to
+  :57, :64 to :71, :76 to :83, :94 to :99, :102 and :103, and :112 and :113, docs/design.md:147 to :151 and
+  .kiro/skills/hhs-benefits/SKILL.md:66 to :73.)
+- The Done entry records the docket check of decision record 0007 made before the first row, each query with its
+  control, its time and what it returned. (Added 2026-12-02; decision record 0018.)
+
+### Needs from you
+
+The owner's go before it starts, and the owner's acceptance of a further decision record if the inventory shows this
+half would pass 64 rows. (Added 2026-11-13; decision record 0015.) (Added 2026-12-02: the acceptance is met by decision
+record 0018, which the owner accepted on 2026-12-02 and which splits 2.7b into 2.7b-1 and 2.7b-2; decided by the owner.)
+Nothing else, unless medicaid.gov, the Center for Children and Families or Datawrapper refuses automated requests, in
+which case a copy of the IFC deck or the tracker downloaded in a browser. (Added 2026-12-01; decision record 0017.)
+
+## 2.7b-2 Six-month renewals
+
+(Added 2026-11-13: decision record 0015 splits 2.7 into 2.7a and 2.7b; the items below that came from 2.7 keep their
+words.)
+(Added 2026-12-02: decision record 0018 splits 2.7b into 2.7b-1 and 2.7b-2; the items below that came from 2.7b keep
+their words.)
+
+### Delivers
+
+- Before any row is written or edited, an inventory of the candidate rows on SMD 26-001 and on the statute, added to
+  the figure below and recorded in the Done entry. If the topic would pass 64 rows, a new decision record splits it,
+  as decision record 0006 requires, and no row is written until that record is accepted.
+  (Added 2026-11-13: decision record 0015 is that record for 2.7, so the inventory now sizes this half alone, and if
+  this half would pass 64, a further record splits it; decided by the owner.)
+  (Added 2026-12-02: the inventory of 2026-12-02, taken on main at 494ef9b before any row, is this half's in its
+  sections C, D and E: SSA 1902(e)(14)(L)(i) and (iii) with the preamble on six-month renewals, 6 candidates, 4 if every
+  candidate marked "or folds" folds; § 71112's parts, 4, or 2; and SMD 26-001's pages 3 to 13, 34, or 15, and 13 if the
+  2 marked "or left out" are left out. That is 44 candidates, 1 preamble, 9 statute and 34 agency guidance, 21 if every
+  marked candidate folds, and no new open question. The Done entry records these counts as this half's inventory, and
+  decision record 0018 is the further record; decision record 0018.)
+- Rows for § 435.560(a) to (d); SSA 1902(e)(14)(L)(i) and (iii), citing GovInfo's text of Public Law 119-21, which
+  increment 2.7a stores; and the parts of Public Law 119-21 § 71112 that SMD 26-001's Example 1 relies on: the new SSA
+  1902(a)(34)(A), on retroactive coverage for the adult group, the amendment to SSA 1905(a) that matches it, and the
+  effective date in § 71112(d). § 435.560(d)(1) is rowed as printed, with a Note that its range, "§§ 435.550 through
+  435.562 and 435.564 through 435.563", names a § 435.564 that does not exist. (Added 2026-11-13; decision record
+  0015; read in docs/domain/cms-2454-ifc/2026-11094.xml:4035 and docs/domain/sources/cms/smd-26-001.txt:229 to :231
+  and :247 to :251.)
+  (Added 2026-11-13: what its paragraphs bring in, and how each is handled under decision record 0015. Rows:
+  § 435.560, about 12 to 16; SSA 1902(e)(14)(L)(i), 4, and (iii), 1; § 71112's parts named above, 3; and SMD 26-001,
+  about 31. Clause (ii) is increment 1's row. Cited in Notes: SSA 1115, 1902(a)(10)(A)(i)(VIII), 1902(e)(16) and
+  1903(u)(1), section 5000A of the Internal Revenue Code, and Public Law 119-21 §§ 71102 and 71106. About 51 rows at
+  40 words a row and about 55 at 31. Decision record 0015; sizing review 2026-11-13.)
+  (Added 2026-12-02: of these, this half writes the rows on SSA 1902(e)(14)(L)(i) and (iii) and § 71112, and the sizing
+  mark's (L)(i), 4, (iii), 1, § 71112's parts, 3, and SMD 26-001, about 31, are its share; increment 2.7b-1 writes the
+  rows on § 435.560; decision record 0018.)
+- Rows for the parts of SMD 26-001 that increment 1's four rows on it do not cover, on pages 3 to 13: who is in the
+  adult expansion group, the
+  whole-group test for coverage under a waiver and the partial-expansion demonstrations it leaves out (pp. 3 and 4);
+  the treatment of other eligibility groups (p. 4); what the six-month renewals mean for community engagement, and the
+  federal renewal requirements that still apply (pp. 5 and 6); applicants from 2027-01-01 (p. 6, Example 1); Examples
+  2 to 5 (pp. 8 to 10) only where they say more than increment 1's rows on the two paths; households with different
+  renewal schedules, movement between eligibility groups at renewal and coordination with other recertifications
+  (pp. 10 to 12); application and renewal processing and fair hearing requests (p. 12); and the state plan amendment
+  due 2027-03-31 (pp. 12 and 13). Its pages on IT system costs (p. 13) and its closing (p. 14) state no rule a person
+  meets and get no rows.
+- Its rows in increment 2.7a's topic file, `which-months-and-when-it-starts.md`, and on its review page,
+  `docs/review/which-months-and-when-it-starts.md`, with the start-here rows chosen again by decision record 0006's
+  rule over both halves' rows, and the topic's item under `## Topics` in `SKILL.md` revised to name them. The skill's
+  description gains no words, since "the 2027 renewal changes" is in it already. (Added 2026-11-13; decision record
+  0015.)
+  (Added 2026-12-02: each of 2.7b-1 and 2.7b-2 adds its own rows there and revises the item to name them, and each
+  chooses the start-here rows again by decision record 0006's rule over all of topic 2.7's rows, those of increment 2.7a
+  and of each half landed by then; decision record 0018.)
+- Rows carrying the subjects of the dangerous findings L2-3, the whole-group test for coverage under a waiver; L2-5,
+  10 days' notice and hearing rights when a period shortens or a person moves into a six-month group, and the state
+  plan amendment due 2027-03-31; and L3-9, Pub. L. 119-21 sec. 71107, which adds SSA 1902(e)(14)(L) for renewals
+  scheduled on or after 2027-01-01, with the individuals SSA 1902(xx)(9)(A)(ii)(II) describes as the only exemption.
+  The fix before increment 2.1 corrected the six-month text they concern in place. The Done entry records these rows
+  as coverage of that correction and does not list L2-3, L2-5 or L3-9 as applied again.
+- Pointers, once its rows carry every claim: in `rule-extract.md`, section 0, "The three-tier status model", with the
+  rows of increments 2.1, 2.3 and 2.6 and its own on § 435.556(c); section 6, "Assessing compliance"; subsection 7.6,
+  "More frequent verification"; and section 9's "Implementation", "Good faith effort exemption" and "Renewal
+  frequency". In `what-matters-most.md`: section 7, "Which months get assessed"; section 12, "The things most often
+  gotten wrong", once all 28 entries are rows; section 13, "Known uncertainty", with its per-state dates dropped; and
+  "Writing for people, not about the rule". Of that last, item 2 becomes this topic's rows, item 1 is increment 2.6's,
+  and item 3 and the caution are rows already, with the caution's rule for copy in `docs/design.md` under "What may
+  mean the rule does not apply".
+  (Added 2026-11-13: these are pointed here, once the rows of both halves carry their claims, and "its own on
+  § 435.556(c)" and "this topic's rows" take in increment 2.7a's; decision record 0015.)
+  Of these, `rule-extract.md` section 0 and `what-matters-most.md` section 13 and "Writing for people" also rest on rows
+  of increment 2.6a, and section 12 on the 8 entries increment 2.5 rows, and decision record 0017 puts both after this
+  increment. So this increment corrects each of the four in place where its rows say otherwise and points none of
+  them: increment 2.5 points section 12, and increment 2.6a the other three. (Added 2026-12-01; decision record 0017.)
+  (Added 2026-12-02: of these, this half points `rule-extract.md` section 6, "Assessing compliance", whose paragraph on
+  a renewal started early quotes the preamble on renewal every 6 months; section 9's "Implementation", whose claims rest
+  on § 435.559, § 435.560 and SMD 26-001's paths; section 9's "Renewal frequency"; and `what-matters-most.md` section 7,
+  "Which months get assessed", which carries the same paragraph as section 6. Increment 2.7b-1 points subsection 7.6 and
+  section 9's "Good faith effort exemption". Of the four corrected in place, this half corrects each where its rows on
+  six-month renewals and SMD 26-001 say otherwise; decision record 0018.)
+- Corrected in place where its rows say otherwise, and pointed in increment 2.8: `what-matters-most.md` section 1's "may
+  not face community engagement until mid-2027", which turns on six-month renewals and SMD 26-001's paths and which
+  increment 2.7a's Done entry leaves to 2.7b. (Added 2026-12-02; decision record 0018.)
+- reschedule-2027-renewals-to-six-months, the four rows that share its subject, and the open question on 12 months or
+  6, which increment 2.7a rechecks, rechecked again against its rows, each given a dated `Corrected:` where a new row
+  shows it says more or less than its source. (Added 2026-11-13; decision record 0015.)
+- Where one of its rows sets out a new choice between two rows, the pair added to `CHOICE_PAIRS`, as decision record
+  0006 has a later topic extend it.
+  (Added 2026-12-02: each half for its own rows; decision record 0018.)
+- Its rows quote and name in a Note any text of increments 2.5, 2.6a or 2.6b they rely on, as increment 2.7a's do, and
+  increments 2.6a and 2.6b recheck the rows that quote their text when they land. (Added 2026-12-01; decision record
+  0017.)
+- The rows of increment 2.7b-1 that quote in a Note text this half rows, compared with this half's rows on that text,
+  any that says something different given a dated `Corrected:` in the same change, and each row compared listed in the
+  Done entry. (Added 2026-12-02; decision record 0018.)
+- Each row and each open question whose Note gives text this half rows to increment 2.7b, increment 2.7a's on SSA
+  1902(e)(14)(L), SMD 26-001 and § 71112 among them, compared with this half's rows on that text in the same way. (Added
+  2026-12-02; decision record 0018.)
+- L2-4 and L3-11, dangerous, that under SMD 26-001's first path the first check can come in January 2027, which
+  increment 2.7a's Done entry records as carried by enrollee-first-checked-at-first-renewal-initiated-on-or-after-start
+  and renewal-initiated-when-ex-parte-review-begins, with increment 1's four rows on the paths: rechecked against this
+  half's rows on SMD 26-001's pages 7 to 9, and the Done entry gives their disposition. (Added 2026-12-02; decision
+  record 0018.)
+- Before any row, both dockets checked as decision record 0007 sets out for topic 2.7, which holds § 435.556(a), a
+  provision the Massachusetts v. Oz complaint names. Each query has a control, and the Done entry gives each query
+  string, its time and what it returned. (Added 2026-12-02; decision record 0018.)
+
+### Deliberately not
+
+A new answer to which of 12 months or 6 governs, which stays an open question for CMS. Which months are checked, and
+when the first check comes, which increment 2.7a writes, and Colorado's transition path, a Colorado fact for
+increment 4. (Added 2026-11-13: the second sentence; decision record 0015.)
+§ 435.560, the preamble's discussion of it and its information collection, SMD 26-006 and the open questions on what it
+leaves open, CMS's overview slide deck, the tracker, the multi-state request and the watch item on states' decisions,
+which increment 2.7b-1 writes or stores, beyond the words this half's rows quote in a Note. (Added 2026-12-02; decision
+record 0018.)
+
+### Why this shape
+
+Six-month renewals set when a person's renewals fall, and so which period 2.7a's rows on § 435.556(a)(2) look back
+over, and the good faith effort exemption decides whether the requirement starts in a state on January 1, 2027.
+Decision record 0015 gives them a half of their own because SMD 26-001 and the statute bring about 39 rows. (Added
+2026-11-13; decision record 0015.)
+(Added 2026-12-02: this half's part of the first sentence is six-month renewals, and the second sentence is its reason.
+It comes after increment 2.7b-1, which carries decision record 0017's reason, and before increment 2.5; decision record
+0018.)
+
+### How you know it worked
+
+- `/usr/bin/python3 -m unittest discover -s tests` (3.9.6) and `/opt/homebrew/bin/python3 -m unittest discover -s
+  tests` (3.14.6) both pass, each run as its own command.
+- `scripts/check-corpus.py` exits 0 under both and prints its counts.
+- `docs/review/which-months-and-when-it-starts.md` exists and the checker compares it.
+- The Done entry records the inventory of SMD 26-001 and statute rows, and the count it gave, before the first row.
+  (Added 2026-12-02: in this half, the inventory's sections C, D and E and their 44 candidates; decision record 0018.)
 - Each ledger finding this increment applies appears once in its Done entry, applied or rejected with a reason.
 - A search of `docs/domain/` outside the stored sources and the research records finds each corrected claim's old
   wording only in its dated correction.
@@ -5796,13 +6011,16 @@ Decision record 0015 gives them a half of their own because SMD 26-001 and the s
   and keep-scheduled-2027-renewals, and the row on SMD 26-001's applicants from 2027-01-01, and says which skills it
   loaded. (Added 2026-11-13; decision record 0015; read in docs/domain/sources/cms/smd-26-001.txt:224 to :228 and
   :289 to :308.)
+- The Done entry records the docket check of decision record 0007 made before the first row, each query with its
+  control, its time and what it returned. (Added 2026-12-02; decision record 0018.)
 
 ### Needs from you
 
 The owner's go before it starts, and the owner's acceptance of a further decision record if the inventory shows this
-half would pass 64 rows. (Added 2026-11-13; decision record 0015.) Nothing else, unless medicaid.gov, the Center for
-Children and Families or Datawrapper refuses automated requests, in which case a copy of the IFC deck or the tracker
-downloaded in a browser. (Added 2026-12-01; decision record 0017.)
+half would pass 64 rows. (Added 2026-11-13; decision record 0015.) (Added 2026-12-02: the acceptance is met by decision
+record 0018, which the owner accepted on 2026-12-02 and which splits 2.7b into 2.7b-1 and 2.7b-2; decided by the owner.)
+Nothing else, unless GovInfo refuses automated requests, in which case a copy downloaded in a browser. (Added
+2026-12-02; decision record 0018.)
 
 ## 2.8 Outreach, and what states report to CMS
 
