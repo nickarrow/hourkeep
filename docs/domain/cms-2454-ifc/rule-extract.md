@@ -421,6 +421,27 @@ If excluded, the State **must not** assess compliance for any prior month.
 | **Renewal, with more-frequent verification** — (a)(2)(ii) | Between the most recent demonstration and the next one due | ≥ 1 month, **not necessarily consecutive** |
 | **Became applicable mid-period** — (a)(2)(iii) | Most recent determination/redetermination → **end of the month prior** to the month they enroll in the CE-subject group | Lesser of State-elected months or months in the review period |
 
+The table's row for renewal with no more frequent verification runs the period to the renewal due date, as 42 CFR
+435.556(a)(2)(i) does with "the date the individual's renewal is due", and says nothing of a renewal started before
+that date; the statute, SSA 1902(xx)(1)(B)(i), runs it to "such individual's next regularly scheduled redetermination
+of eligibility (as verified by the State as part of such regularly scheduled redetermination of eligibility)". The
+preamble says "A renewal is considered initiated when the State begins reviewing reliable information available to the
+State", and that a person renewed every 6 months "may only have been enrolled in their current eligibility period for
+approximately 3 months when the State initiates the next renewal". Which months of the period a State assesses when it
+starts a renewal before the date it is due is the open question "When a State starts a renewal before the date it is
+due, which months of the review period does it assess?" in docs/domain/open-questions.md. (Added 2026-12-02; full
+review 2026-12-01, corpus R3-1; read in docs/domain/cms-2454-ifc/2026-11094.xml:3798, :2149 and :1680, and
+docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15450 to :15453.)
+
+The table's row for becoming applicable mid-period ends the period before the month the person enrolls in the
+CE-subject group, as the preamble does with "the end of the month prior to the month in which the individual enrolls
+in coverage in a group or an applicable section 1115 demonstration subject to community engagement". 42 CFR
+435.556(a)(2)(iii) ends it with "the end of the month prior to the month in which the individual becomes an applicable
+individual". Which ends it, where the two months differ, is the open question "Does the review period after a change
+in circumstances end before the month the person becomes an applicable individual or before the month they enroll in
+the new group?" in docs/domain/open-questions.md. (Added 2026-12-02; full review 2026-12-01, corpus R3-1; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:1699 and :3800.)
+
 **§ 435.556(b):** a State must not require demonstration for a period exceeding the review period —
 **but this caps only (a)(2)(i), (ii), and (iii)**, i.e. enrolled beneficiaries. It does **not** reach
 (a)(1) applications.
@@ -534,11 +555,20 @@ a parent of a dependent child, apply the American Indian exclusion, because it n
 - Must apply the **full** ex parte process, not an abbreviated one.
 - **(d)(2)** Must first check whether the individual **newly qualifies as excluded** before assessing compliance.
 - **(d)(3)** Must attempt to verify via all reliable information for all relevant months before
-  requesting information or starting noncompliance procedures — regardless of how the person
-  previously demonstrated compliance.
+  requesting information or starting noncompliance procedures. The preamble says the agency attempts this in the
+  same manner as at application or renewal, regardless of the basis on which the person was found in compliance
+  at enrollment or the last verification (91 FR 33397).
+  (Corrected 2026-12-01: said "requesting information or starting noncompliance procedures — regardless of how the
+  person" and "previously demonstrated compliance."; read in docs/domain/sources/federal-register/C1-2026-11094.xml:90
+  and docs/domain/cms-2454-ifc/2026-11094.xml:1788.)
 - **(d)(4)** **May not reverify** specified excluded status between regularly scheduled
-  redeterminations unless the State has information indicating the status changed (for example, an
-  anticipated change like turning 19).
+  redeterminations, for a person determined to be a specified excluded individual at their last determination or
+  redetermination or during a more frequent verification, unless the agency has information indicating the status
+  has changed. The preamble adds information that the person may be losing the status due to an anticipated change,
+  such as turning age 19 (91 FR 33397).
+  (Corrected 2026-12-01: said "redeterminations unless the State has information indicating the status changed (for
+  example, an" and "anticipated change like turning 19)."; read in
+  docs/domain/sources/federal-register/C1-2026-11094.xml:91 and docs/domain/cms-2454-ifc/2026-11094.xml:1788.)
 
 ### 7.7 Medical frailty verification and privacy — § 435.557(f)
 
@@ -635,7 +665,9 @@ advance-notice-at-least-10-days in docs/domain/community-engagement-extract.md (
 
 ### Implementation — § 435.559
 
-- **(a)** Required for medical assistance furnished **on or after January 1, 2027**.
+- **(a)** Unless the State is granted an exemption under § 435.560, required as a condition of eligibility for
+  medical assistance furnished **on or after January 1, 2027**. (Corrected 2026-12-01: said "Required for medical
+  assistance furnished"; read in docs/domain/cms-2454-ifc/2026-11094.xml:3996.)
 - **(b)** States **may** implement earlier via State plan or § 1115 demonstration. Nebraska went live
   **May 1, 2026** and has already disenrolled people; Montana and Arkansas July 1, 2026; Iowa December 1, 2026.
 - **(c)** For a beneficiary **enrolled as of the implementation date**, verify compliance at their
@@ -647,8 +679,12 @@ advance-notice-at-least-10-days in docs/domain/community-engagement-extract.md (
 > than it looks. Three provisions push most people later.**"; L2-4; read in
 > docs/domain/sources/cms/smd-26-001.txt:318 to :326 and docs/domain/cms-2454-ifc/2026-11094.xml:3998.)
 >
-> **1. Pending applications are grandfathered.** Applications filed **before** the implementation date are
-> adjudicated under the rules in effect on the filing date (§ 435.915). CMS's example: filed December 15,
+> **1. Pending applications are decided under the rules on the date they were submitted.** Applications submitted
+> **before** the implementation date, with no eligibility determination yet made, are adjudicated under the
+> policies in place on the date the application was submitted, the preamble says, consistent with § 435.915.
+> (Corrected 2026-12-01: said "**1. Pending applications are grandfathered.** Applications filed **before** the
+> implementation date are" and "adjudicated under the rules in effect on the filing date (§ 435.915). CMS's example:
+> filed December 15,"; read in docs/domain/cms-2454-ifc/2026-11094.xml:2138.) CMS's example: filed December 15,
 > 2026, decided January 15, 2027 → the State **must not** evaluate community engagement for November 2026.
 > Community engagement then applies at the next periodic renewal.
 >
@@ -783,9 +819,9 @@ These are the axes for HourKeep's policy-profile module.
 | Parameter | CFR | Range / options | Assumption pending State data |
 |---|---|---|---|
 | Application lookback months | § 435.556(a)(1) | 1–3 consecutive | **1** (statutory minimum) |
-| Renewal months required | § 435.556(a)(2) | ≥ 1, non-consecutive | **1** |
+| Renewal months required | § 435.556(a)(2) | ≥ 1, whether or not consecutive; the State may not require them to be consecutive or dictate which months (Corrected 2026-12-01: said "≥ 1, non-consecutive"; read in docs/domain/cms-2454-ifc/2026-11094.xml:3796 and :1670.) | **1** |
 | More frequent verification | § 435.557(d) | elect / decline; frequency | **decline** |
-| Months required per more-frequent verification | § 435.556(a)(2)(ii) | ≥ 1 | **1** |
+| Months required per more-frequent verification | § 435.556(a)(2)(ii) | ≥ 1. Whether the number of months at a check between renewals may differ from the number at renewal is the open question "Must the number of months a State requires at a check between renewals equal the number it requires at renewal?" in docs/domain/open-questions.md: 42 CFR 435.556(a)(2) has an enrollee show community engagement for 1 or more "months, as specified in the State plan and subject to paragraph (b) of this section, whether or not consecutive", during the period of (a)(2)(i) or, where the State checks between renewals, (a)(2)(ii), and the preamble has a State that checks between renewals evaluate community engagement "for the number of months specified under" § 435.556(a)(2). (Added 2026-12-02; full review 2026-12-01, red team R4-14; fix check 2026-12-02, FC-O-1; read in docs/domain/cms-2454-ifc/2026-11094.xml:3796 and :1685.) | **1** |
 | Short-term hardship exception | § 435.555(a) | elect / decline; not one or only some events as the exclusive basis, though certain events include a State request in their criteria, and an electing State need not request the unemployment event (Corrected 2026-11-14: said "elect / decline (all four or none)"; read in docs/domain/cms-2454-ifc/2026-11094.xml:1346, :1348 and :1578.) | **decline** (conservative) |
 | Unemployment hardship effectuation | § 435.555(d)(3) | requires State request + CMS approval | **not effectuated** |
 | Income-to-hours proxy | § 435.552(e)(2)(i) | may / may not use | **may** (user-favorable) |
@@ -810,7 +846,7 @@ These are the axes for HourKeep's policy-profile module.
 | **What non-documentary information is "sufficient"** | § 435.557(b)(2)(iii)(B) | State determines | |
 | **Reconsideration period for non-MAGI enrollees** | § 435.916 | State option | The 90-day figure is a MAGI floor, not universal |
 | **Presumptive eligibility for the adult group / HPE for § 1115** | §§ 435.1103(b), 435.1110(c)(2) | elect / decline | PE determinations **must** rest on attested information |
-| **Medical-frailty reverification frequency** | § 435.557(f) | ≥ every 12 months; State may go more often | e.g. at each renewal |
+| **Medical-frailty reverification frequency** | § 435.557(f) | ≥ every 12 months; State may go more often | e.g. at each renewal. Between regularly scheduled redeterminations, § 435.557(d)(4) bars reverifying the specified excluded status of a person found to be a specified excluded individual at their last determination or redetermination, or during a more frequent verification, unless the agency has information indicating the status has changed (Added 2026-12-01; L2-20; read in docs/domain/sources/federal-register/C1-2026-11094.xml:91.) |
 
 ---
 

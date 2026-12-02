@@ -48,7 +48,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   is SSA 1902(xx)(6)(A)(ii)(I). The preamble says the 30 days cannot be stretched to match a longer renewal-form
   period: docs/domain/cms-2454-ifc/2026-11094.xml:2032 "cannot be extended to align with a longer period"
   (91 FR 33411). Whether the date of receipt is the first of the 30 calendar days is not said, and that is an open
-  question. (Added 2026-10-19; full review 2026-10-19, cold reader b2.)
+  question. (Added 2026-10-19; full review 2026-10-19, cold reader b2.) what-matters-most.md section 12 lists the
+  error "You get 30 days from the notice"; the correction is that the 30 calendar days begin on the date the person
+  receives the notice, which paragraph (c)(4) presumes is 5 days after the date on the notice unless they show they
+  did not receive it within those 5 days. Section 12's correction puts the total at about 35 days, a count that turns
+  on the open question "Is the date a notice of noncompliance is received the first of the 30 calendar days to answer
+  it?"; the deadline printed on the letter is the one to meet. (Added 2026-12-01; read in
+  docs/domain/cms-2454-ifc/what-matters-most.md:773.)
 - Corrected: 2026-10-19: the Rule said "with receipt fixed by paragraph (c)(4)"; full review 2026-10-19, cold reader
   b1, and read in docs/domain/sources/federal-register/C1-2026-11094.xml:174: paragraph (c)(4) presumes receipt 5
   days after the date on the notice unless the person shows they did not receive it within the 5-day period, so
@@ -132,14 +138,21 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:146 "At application, the agency is unable to verify compliance"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:11 "At application, the agency is unable to verify compliance"
 - Tier: regulation
-- State election: yes; the state chooses the number of months required under its State plan; where it has not
-  chosen, this paragraph sets no number
+- State election: yes; the state chooses the number of months required under its State plan, one, two or three
+  consecutive months under § 435.556(a)(1); where it has not chosen, this paragraph sets no number, and
+  § 435.556(a)(1) sets none beyond at least one month and not more than 3
 - Verified: 2026-10-17, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; state plan amendment
 - Note: A person told no notice comes at application may not answer one that does. The paragraph starts on
   91 FR 39030 and ends on 39031, after the page marker at C1-2026-11094.xml:147. The range of months a State plan may
-  require is in § 435.556, which was not read for this row.
+  require at application, at least one but not more than 3 consecutive months immediately preceding the month of
+  application, is § 435.556(a)(1)'s, in applicant-shows-one-to-three-consecutive-months-before-application.
+- Corrected: 2026-12-01: the State election said "the state chooses the number of months required under its State
+  plan; where it has not chosen, this paragraph sets no number", and the Note said "The range of months a State plan
+  may require is in § 435.556, which was not read for this row."; the row on § 435.556(a)(1) written in increment
+  2.7a, applicant-shows-one-to-three-consecutive-months-before-application, gives the range of months a State plan
+  may require at application; read in docs/domain/cms-2454-ifc/2026-11094.xml:3792.
 
 ### accept-applicant-declaration-of-noncompliance
 
@@ -163,12 +176,18 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: an applicant who thinks a no on the application will be checked further
   may wait for a request that never comes, and one who thinks it settles everything may not answer a notice that
   does come. The preamble's limits stay in the Rule: a State option ("may"), at application only, for an applicable
-  individual, and only for the review period under § 435.556(a)(1), which was not read for this row. The line does
+  individual, and only for the review period under § 435.556(a)(1), the one to three consecutive months
+  immediately preceding the month of application that the State plan specifies, in
+  applicant-shows-one-to-three-consecutive-months-before-application. The line does
   not say whether a notice of noncompliance still follows, and it says nothing that removes the information on
   hearing rights the agency must give when it denies a claim for eligibility (hearing-rights-at-denial-or-action).
   The line sits on 91 FR 33411, between the page markers at 2026-11094.xml:2020 and :2036. The derived
   2026-11094.txt holds the same paragraph at :2131; the row cites the verbatim XML. Whether an applicant's answers
   show they did not meet the requirement is the agency's determination.
+- Corrected: 2026-12-01: the Note said "only for the review period under § 435.556(a)(1), which was not read for
+  this row."; the row on § 435.556(a)(1) written in increment 2.7a,
+  applicant-shows-one-to-three-consecutive-months-before-application, gives that review period; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:3792.
 
 ### renewal-notice-with-renewal-form
 
@@ -487,21 +506,27 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/hr1/119hr1enr-title7-part3.md:654 "how such individual may make a satisfactory showing of compliance with such requirement"
 - Tier: regulation
 - State election: yes; the state chooses whether it offers the short-term hardship exception under § 435.555, the
-  number of months required under its State plan, and what § 435.552 and the provisions it brings in leave to it,
-  such as which activities qualify as community service, as the State election fields of the rows on § 435.552
-  name; where it has not chosen, the statement covers deeming as specified at § 435.553, this paragraph sets no
-  number of months, and what applies under § 435.552 is what those rows say
+  number of months required under its State plan within the limits of § 435.556(a), whether to verify more often
+  than at renewal under § 435.557(d), which sets the period an enrollee's months are assessed in, and what § 435.552
+  and the provisions it brings in leave to it, such as which activities qualify as community service, as the State
+  election fields of the rows on § 435.552 and § 435.556(a) name; where it has not chosen, the statement covers
+  deeming as specified at § 435.553, this paragraph sets no number of months, an enrollee's months are assessed in
+  the period enrollee-review-period-at-renewal-without-more-frequent-checks gives, and what applies under § 435.552
+  is what those rows say
 - Verified: 2026-10-17, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; CMS guidance; state plan amendment
 - Note: A person not told which months are assessed may document the wrong months and fail. The statute's notice
   paragraph, SSA 1902(xx)(6)(B)(i), asks for information on how to make a satisfactory showing of compliance; the
-  assessed months and the routes in (A) to (C) are the regulation's. What § 435.556(a) says about the months was not
-  read for this row. That the hardship exception is a State's election rests on paragraph (c)(1)(vii), and what
-  applies where a State has not elected it is inferred from that paragraph and from "if applicable". § 435.555(a)
-  makes the exception a State's option in its own words, in state-may-elect-the-short-term-hardship-exception:
-  docs/domain/cms-2454-ifc/2026-11094.xml:3700 "At State option". (Added 2026-11-14; read in
-  docs/domain/cms-2454-ifc/2026-11094.xml:3700.) CMS guidance is
+  assessed months and the routes in (A) to (C) are the regulation's. What § 435.556(a) says about the months is in
+  its rows: applicant-shows-one-to-three-consecutive-months-before-application for an applicant, and
+  enrollee-shows-one-or-more-months-whether-or-not-consecutive for an enrollee, with the periods of
+  enrollee-review-period-at-renewal-without-more-frequent-checks, enrollee-review-period-with-more-frequent-checks and
+  review-period-on-becoming-applicable-after-change-in-circumstances. That the hardship exception is a State's
+  election rests on paragraph (c)(1)(vii), and what applies where a State has not elected it is inferred from that
+  paragraph and from "if applicable". § 435.555(a) makes the exception a State's option in its own words, in
+  state-may-elect-the-short-term-hardship-exception: docs/domain/cms-2454-ifc/2026-11094.xml:3700 "At State option".
+  (Added 2026-11-14; read in docs/domain/cms-2454-ifc/2026-11094.xml:3700.) CMS guidance is
   a trigger because the 2026-10-16 research found no CMS model notice of noncompliance (research L6, finding 1).
   Whether a person met the requirement or should be deemed to have met it is the agency's determination.
 - Corrected: 2026-12-01: the State election said "the state chooses whether it offers the short-term hardship
@@ -510,6 +535,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   § 435.552 written in increment 2.4 show that how to show community engagement under § 435.552, which (B) names,
   turns on choices § 435.552 leaves to the State; read in docs/domain/sources/federal-register/C1-2026-11094.xml:164
   and docs/domain/cms-2454-ifc/2026-11094.xml:3572 and :477.
+- Corrected: 2026-12-01: the State election said "the number of months required under its State plan, and what
+  § 435.552 and the provisions it brings in leave to it" and "as the State election fields of the rows on § 435.552
+  name; where it has not chosen, the statement covers deeming as specified at § 435.553, this paragraph sets no
+  number of months, and what applies", and the Note said "What § 435.556(a) says about the months was not read for
+  this row."; the rows on § 435.556(a) written in increment 2.7a show that which months are assessed in accordance
+  with § 435.556(a), which (A) names, turns on the number of months the State plan specifies within that paragraph's
+  limits and on whether the State verifies more often under § 435.557(d); read in
+  docs/domain/sources/federal-register/C1-2026-11094.xml:163 and docs/domain/cms-2454-ifc/2026-11094.xml:3792, :3796,
+  :3798 and :3799.
 
 ### notice-says-how-to-show-not-applicable
 
@@ -782,10 +816,13 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:40 "including failure to demonstrate the individual meets the criteria"
 - Tier: regulation
 - State election: yes; the state chooses whether it offers the short-term hardship exception under § 435.555, the
-  number of months required under its State plan, and what § 435.552 and the provisions it brings in leave to it,
-  such as which activities qualify as community service, as the State election fields of the rows on § 435.552
-  name; where it has not chosen, the statement names the exceptions under § 435.553, this paragraph sets no number
-  of months, and what applies under § 435.552 is what those rows say
+  number of months required under its State plan within the limits of § 435.556(a), whether to verify more often
+  than at renewal under § 435.557(d), which sets the period an enrollee's months are specified in, and what
+  § 435.552 and the provisions it brings in leave to it, such as which activities qualify as community service, as
+  the State election fields of the rows on § 435.552 and § 435.556(a) name; where it has not chosen, the statement
+  names the exceptions under § 435.553, this paragraph sets no number of months, an enrollee's months are specified
+  in the period enrollee-review-period-at-renewal-without-more-frequent-checks gives, and what applies under
+  § 435.552 is what those rows say
 - Verified: 2026-10-18, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling; state plan amendment
@@ -803,6 +840,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   written in increment 2.4 show that a satisfactory showing of compliance under § 435.552, which (A) names, turns on
   choices § 435.552 leaves to the State; read in docs/domain/sources/federal-register/C1-2026-11094.xml:185 and
   docs/domain/cms-2454-ifc/2026-11094.xml:3572 and :477.
+- Corrected: 2026-12-01: the State election said "the number of months required under its State plan, and what
+  § 435.552 and the provisions it brings in leave to it" and "as the State election fields of the rows on § 435.552
+  name; where it has not chosen, the statement names the exceptions under § 435.553, this paragraph sets no number
+  of months, and what applies"; the rows on § 435.556(a) written in increment 2.7a show that the month or months
+  specified in accordance with § 435.556(a), which (A) names, turn on the number of months the State plan specifies
+  within that paragraph's limits and on whether the State verifies more often under § 435.557(d); read in
+  docs/domain/sources/federal-register/C1-2026-11094.xml:185 and docs/domain/cms-2454-ifc/2026-11094.xml:3792,
+  :3796, :3798 and :3799.
 
 ### check-other-insurance-affordability-programs
 
@@ -1400,29 +1445,39 @@ that person met it, is the agency's decision, and nothing here decides it.
   section 809(a) of that Act; or who has otherwise been determined eligible as an Indian for the Indian Health
   Service under regulations promulgated by the Secretary.
 - Citation: SSA 1902(e)(14)(L)(ii); Pub. L. 119-21, sec. 71107
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:244 "The requirements described in clause (i) shall not apply to any individual described in subsection (xx)(9)(A)(ii)(II)."
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:704 "is an Indian or an Urban Indian (as such terms are defined in paragraphs (13) and (28) of section 4 of the Indian Health Care Improvement Act);"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:706 "is a California Indian described in section 809(a) of such Act; or"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:708 "has otherwise been determined eligible as an Indian for the Indian Health Service under regulations promulgated by the Secretary;"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:238 "a State shall make such a redetermination once every 6 months for the following individuals"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14734 "in clause (i) shall not apply to any individual"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15784 "(aa) is an Indian or an"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15789 "(bb) is a California"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15793 "determined eligible as an Indian"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14713 "every 6 months for the following individuals"
 - Tier: statute
 - State election: no
-- Verified: 2026-10-19, read in source
+- Verified: 2026-12-01, read in source
 - Error direction: dangerous
 - Recheck: CMS guidance; court ruling
-- Note: A person told they are in this group when they are not may not expect, or answer, a redetermination that
-  comes every 6 months. Subsection (xx) is SSA 1902(xx), added by Pub. L. 119-21, sec. 71119
-  (hr1/119hr1enr-title7-part3.md:559 to :562). Its paragraph (9)(A)(ii) defines a specified excluded individual as
-  an individual, as determined by the State (in accordance with standards specified by the Secretary), described in
-  one of its subclauses (:698), and subclause (II) is :702 to :708. SMD 26-001 restates the exemption on page 4 as
-  one for certain American Indians and Alaska Natives (docs/domain/sources/cms/smd-26-001.txt:133 to :143), and the
-  rows reschedule-2027-renewals-to-six-months, keep-scheduled-2027-renewals and
-  first-path-period-not-shorter-than-six-months cite the letter for their own wording. The statute copy in hr1/ is a
-  derived copy whose origin is not recorded; increment 3 stores GovInfo's text of Public Law 119-21. On 2026-10-19 the
-  words quoted in this row's five Sources were compared with GovInfo's text at
-  https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm, not stored, and each was found once,
-  in the section it cites, allowing only for differences in quote marks, dashes and whitespace. (Added 2026-10-19;
-  full review 2026-10-19, red team 3.) Whether a person is in this group is the agency's determination.
+- Note: A person told they are in this group when they are not may not expect, or answer, a redetermination that comes
+  every 6 months. Subsection (xx) is SSA 1902(xx), added by Pub. L. 119-21, sec. 71119
+  (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15411 to :15419). Its paragraph (9)(A)(ii) defines a
+  specified excluded individual as an individual, as determined by the State (in accordance with standards specified by
+  the Secretary), described in one of its subclauses (:15776 to :15780), and subclause (II) is :15783 to :15796. SMD
+  26-001 restates the exemption on page 4 as one for certain American Indians and Alaska Natives
+  (docs/domain/sources/cms/smd-26-001.txt:133 to :143), and the rows reschedule-2027-renewals-to-six-months,
+  keep-scheduled-2027-renewals and first-path-period-not-shorter-than-six-months cite the letter for their own wording.
+  On 2026-10-19 the words then quoted in this row's five Sources, from the derived copy in hr1/, were compared with
+  GovInfo's text at https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm, not stored, and each was
+  found once, in the section it cites, allowing only for differences in quote marks, dashes and whitespace. (Added
+  2026-10-19; full review 2026-10-19, red team 3.) GovInfo's text, stored in increment 2.7a, wraps its lines, so each
+  Source now quotes the part of its passage on one line: clause (i) of SSA 1902(e)(14)(L) is :14706 to :14713, clause
+  (ii) :14733 to :14735, and items (aa) to (cc) of subclause (II) are :15784 to :15788, :15789 to :15791 and :15792 to
+  :15796. (Added 2026-12-01; read in docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14699 and :15776.) Whether
+  a person is in this group is the agency's determination.
+- Corrected: 2026-12-01: the five Sources cited docs/domain/hr1/119hr1enr-title7-part3.md at lines 244, 704, 706, 708
+  and 238, each quoting its passage whole, and Verified said 2026-10-19, read in source. The Note said
+  "(hr1/119hr1enr-title7-part3.md:559 to :562)", "(:698)", ":702 to :708", "The statute copy in hr1/ is a derived copy
+  whose origin is not recorded; increment 3 stores GovInfo's text of Public Law 119-21." and "words quoted in this row's
+  five Sources were compared"; GovInfo's text of Public Law 119-21 is now stored, as the plan's 2.7a Delivers gives it,
+  and each quote was read at its line, within the passage its old quote gave whole; read in
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14713, :14734, :15784, :15789 and :15793.
 
 ### reschedule-2027-renewals-to-six-months
 
@@ -1623,9 +1678,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:4 "This section implements section 1902(a)(10)(A)(i)(VIII)
   of the Act". The State election rests on § 435.559(a) and (b), read for this row at
   docs/domain/cms-2454-ifc/2026-11094.xml:3996 "as a condition of eligibility for medical assistance furnished on or
-  after January 1, 2027" and :3997 "The agency may elect to implement". § 435.559 and the exemption under § 435.560
-  have no rows yet; increment 2.7 takes them. The eCFR copy is of 2026-10-21, and its source note ends with the rule,
+  after January 1, 2027" and :3997 "The agency may elect to implement". § 435.559 has its rows in
+  requirement-is-a-condition-of-eligibility-from-january-1-2027, state-may-implement-before-january-1-2027 and
+  enrollee-first-checked-at-first-renewal-initiated-on-or-after-start; the exemption under § 435.560 has no rows
+  yet, and increment 2.7b takes them. The eCFR copy is of 2026-10-21, and its source note ends with the rule,
   :14 "91 FR 33469, June 3, 2026". Whether a person is eligible under § 435.119 is the agency's determination.
+- Corrected: 2026-12-01: the Note said "§ 435.559 and the exemption under § 435.560 have no rows yet; increment 2.7
+  takes them."; increment 2.7a wrote the rows on § 435.559(a) to (c), and decision record 0015 gives § 435.560 to
+  increment 2.7b; read in docs/domain/cms-2454-ifc/2026-11094.xml:3996 to :3998.
 
 ### requirement-applies-in-the-50-states-and-dc
 
@@ -9160,3 +9220,1231 @@ that person met it, is the agency's decision, and nothing here decides it.
   the State does not accept some of those hours, where the hours they left out would have made up the total (an
   inference). The regulation's words are hours-added-together-for-the-total. Line 628 is on 91 FR 33360, after the
   page marker on line 606. Whether a person met the requirement for a month is the agency's determination.
+
+## Which months are checked, how often, and when the requirement starts
+
+### community-engagement-is-a-condition-of-eligibility
+
+- Rule: A State must require applicable individuals, as defined at § 435.551, to demonstrate community engagement under
+  § 435.552, or be deemed to demonstrate community engagement under § 435.553 or, if applicable, § 435.555, as a
+  condition of eligibility for medical assistance.
+- Citation: 42 CFR 435.556(a); 91 FR 33473
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3791 "A State must require applicable individuals, as defined at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3791 "to demonstrate community engagement under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3791 "as a condition of eligibility for medical assistance."
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15431 "a State shall provide, as a condition of eligibility for medical"
+- Tier: regulation
+- State election: yes; the state chooses whether it offers the short-term hardship exception under § 435.555, which "if
+  applicable" names; where it has not chosen, a person may be deemed to have demonstrated community engagement for a
+  month only under § 435.553, where they meet one of its conditions, and not under § 435.555
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment
+- Note: Could go either way, so dangerous: a person told community engagement is a matter for later, not a condition of
+  their Medicaid, may do nothing and lose coverage, and a person told every month needs 80 hours of an activity may look
+  for hours in a month an exception deems met. The statute says the same, from the State's start date, at SSA
+  1902(xx)(1), read in the stored Public Law. Applicable individual is applicable-individual-defined, in the topic on
+  who the requirement applies to. The activities of § 435.552(a)(1) to (a)(5) are rowed in the topic on work, community
+  service, work programs and school, from one-or-more-ways-meets-the-requirement-for-a-month on. Its income conditions
+  are increment 2.5's, under decision record 0017: a monthly income not less than the federal minimum wage multiplied by
+  80 hours (docs/domain/cms-2454-ifc/2026-11094.xml:3530 "The individual has a monthly income that is not less than the
+  applicable minimum wage requirement"), and, for a seasonal worker, an average monthly income of that amount over the
+  preceding 6 months (:3531 "had an average monthly income over the preceding 6 months"). Deeming under § 435.553 is
+  mandatory-exception-deemed-to-have-met-the-requirement-for-the-month, and § 435.555 is a State's option, in
+  state-may-elect-the-short-term-hardship-exception, both in the topic on exceptions for a month. The words "The State
+  must require" that end paragraph (a) lead into (a)(1) and (a)(2), carried by
+  applicant-shows-one-to-three-consecutive-months-before-application and
+  enrollee-shows-one-or-more-months-whether-or-not-consecutive. A specified excluded individual is not an applicable
+  individual, as specified-excluded-individual-not-subject-to-community-engagement says. Line 3791 is on 91 FR 33473,
+  after the page marker on line 3728, and lines 3530 and 3531 on 91 FR 33470. Whether a person is an applicable
+  individual, and whether they demonstrated or are deemed to have demonstrated community engagement, is the agency's
+  determination.
+
+### applicant-shows-one-to-three-consecutive-months-before-application
+
+- Rule: For an applicable individual who files an application for medical assistance under a State plan, or a waiver of
+  such plan, the State must require demonstration of community engagement for at least one, but not more than 3,
+  consecutive months, as specified in the State plan, immediately preceding the month of application.
+- Citation: 42 CFR 435.556(a), (a)(1); 91 FR 33473
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3791 "The State must require"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3792 "(1) For an applicable individual who files an application for medical assistance under a State plan, or a waiver of such plan"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3792 "demonstration of community engagement for at least one, but not more than 3 consecutive months, as specified in the State plan, immediately preceding the month of application."
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15438 "for 1 or more but not more than 3 (as specified by the"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15439 "State) consecutive months immediately preceding the"
+- Tier: regulation
+- State election: yes; the state chooses one, two or three consecutive months, and specifies the number in its State
+  plan; where it has not chosen, this paragraph sets no number beyond at least one month and not more than 3
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment; court ruling
+- Note: Could go either way, so dangerous: an applicant in a State that asks for 3 months, told one month is enough, may
+  apply after one month of work and be found not to meet it, and an applicant told they need the month they apply in, or
+  months further back than the State asks, may wait to apply or gather proof for months that are not assessed. The
+  months are those immediately preceding the month of application, so the month of application itself is not one of
+  them. The statute, SSA 1902(xx)(1)(A), says the same, in the stored Public Law at lines 15435 to 15441. No stored
+  source sets the State's start date as a floor on these months, so, read as the words stand, an application made on or
+  after the start date is assessed on the months immediately preceding the month of application, even where they fall
+  before the start date (a reading of the words). The preamble, on outreach under § 435.561(b)(1), increment 2.8's to
+  row under decision record 0015, interprets the statute "to require outreach notices to be provided 3 months prior to
+  the date the community engagement requirement becomes effective in the State plus the number of months specified by
+  the State for applicants to demonstrate compliance with the community engagement requirement under § 435.556(a)(1)",
+  so that for an effective date of January 1, 2027, States "will need to send initial outreach notices in July 2026,
+  August 2026, or September 2026" (docs/domain/cms-2454-ifc/2026-11094.xml:2276, 91 FR 33420). What happens
+  when the State cannot verify an applicant's months is unable-to-verify-at-application, under § 435.558(b)(1), in the
+  topic on notices of noncompliance. Decision record 0007 says the Massachusetts v. Oz complaint names § 435.556(a)(1)
+  and (2) and the States' motion does not press them; the research says the States dropped the applicant-month
+  hardship-timing claim, citing docket entry 103 (docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:18 and
+  :100), and ledger L3-3 records that as confirmed (docs/domain/research/2026-10-16-policy/ledger.md:135). (Unverified
+  2026-12-01: no stored source holds this; searched docs/domain/sources/courts/.) Lines 3791 and 3792 are on 91 FR
+  33473, after the page marker on line 3728. Whether the requirement is assessed for a month of retroactive eligibility
+  before the month of application, and on which months, is the open question "Is community engagement assessed for a
+  month of retroactive eligibility, and on which months?". Whether a person is an applicable individual, and whether
+  they demonstrated community engagement in a month, is the agency's determination.
+
+### enrollee-shows-one-or-more-months-whether-or-not-consecutive
+
+- Rule: For an applicable individual who is enrolled and receiving medical assistance under a State plan, or waiver of
+  such plan, the State must require demonstration of community engagement for 1 or more months, as specified in the
+  State plan and subject to § 435.556(b), whether or not consecutive, during the period § 435.556(a)(2)(i), (ii) or
+  (iii) sets.
+- Citation: 42 CFR 435.556(a), (a)(2); 91 FR 33473-33474
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3791 "The State must require"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3794 "(2) For an applicable individual who is enrolled and receiving medical assistance under a State plan, or waiver of such plan, demonstration of community engagement for 1 or more"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3796 "months, as specified in the State plan and subject to paragraph (b) of this section, whether or not consecutive"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15445 "for 1 or more (as specified by the State) months,"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15446 "whether or not consecutive"
+- Tier: regulation
+- State election: yes; the state chooses how many months, 1 or more, and specifies the number in its State plan; where
+  it has not chosen, this paragraph sets no number beyond 1 or more months
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment; court ruling
+- Note: Could go either way, so dangerous: an enrollee in a State that asks for 2 months, told one will do, may stop
+  after one month and be found not to meet it, and an enrollee told the months must run in a row may look for hours in
+  months they do not need. what-matters-most.md section 12 lists the error "Renewal months must be consecutive"; the
+  correction is that an enrollee's months need not be consecutive, the regulation's "whether or not consecutive", and
+  the preamble reads that clause as barring a State that requires more than 1 month from requiring them to be
+  consecutive, state-may-not-require-consecutive-or-specific-months. Which period applies turns on whether the State
+  checks more often than at renewal and on whether the person has just become an applicable individual: the rows
+  enrollee-review-period-at-renewal-without-more-frequent-checks, enrollee-review-period-with-more-frequent-checks and
+  review-period-on-becoming-applicable-after-change-in-circumstances. No State may ask for more months than the period
+  holds, no-more-months-than-the-review-period. Whether a State that checks between renewals must require at each check
+  the number of months it requires at renewal is the open question "Must the number of months a State requires at a
+  check between renewals equal the number it requires at renewal?". The preamble advises a State choosing its number to
+  consider how long its renewals take, since a person renewed every 6 months "may only have been enrolled in their
+  current eligibility period for approximately 3 months when the State initiates the next renewal"
+  (docs/domain/cms-2454-ifc/2026-11094.xml:1680, 91 FR 33390); that advice to the State is left out under decision
+  record 0015's first exception. Decision record 0007 says the Massachusetts v. Oz complaint names § 435.556(a)(1) and
+  (2) and the States' motion does not press them, as applicant-shows-one-to-three-consecutive-months-before-application
+  says. Line 3794 is on 91 FR 33473 and line 3796 on 91 FR 33474, after the page marker on line 3795. Whether a person
+  demonstrated community engagement in a month is the agency's determination.
+
+### enrollee-review-period-at-renewal-without-more-frequent-checks
+
+- Rule: Where the State has not opted to conduct more frequent verifications of community engagement compliance under §
+  435.557(d), an enrollee's months are those during the period between the effective date of their most recent
+  determination or redetermination at renewal, as applicable, and the date their renewal is due, consistent with section
+  1902(e)(14)(L) of the Act and § 435.916, as applicable.
+- Citation: 42 CFR 435.556(a)(2), (a)(2)(i); 91 FR 33473-33474
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3798 "(i) During the period between the effective date of such individual's most recent determination or redetermination at renewal, as applicable, and the date the individual's renewal is due"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3798 "consistent with section 1902(e)(14)(L) of the Act and"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3798 "if the State has not opted to conduct more frequent verifications of community engagement compliance under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3794 "(2) For an applicable individual who is enrolled and receiving medical assistance"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15451 "redetermination of eligibility (as verified by the"
+- Tier: regulation
+- State election: yes; the state chooses whether to verify more often than at renewal under § 435.557(d); where it has
+  not chosen, this period applies
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment; court ruling; CMS guidance
+- Note: Could go either way, so dangerous: an enrollee told only the last month before the renewal counts may miss
+  months earlier in the period that would have met it, and an enrollee told months before their last renewal's effective
+  date count may rely on a month the State does not assess. The statute, SSA 1902(xx)(1)(B)(i), runs the period from the
+  most recent determination to the "next regularly scheduled redetermination of eligibility (as verified by the State as
+  part of such regularly scheduled redetermination of eligibility)", in the stored Public Law at lines 15447 to 15453.
+  When a renewal is due is set by SSA 1902(e)(14)(L), whose 6-month renewal is increment 2.7b's: "a State shall make
+  such a redetermination once every 6 months for the following individuals"
+  (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14712 to :14713), and by § 435.916, increment 3's to row,
+  which the interim final rule reprints from line 4232. The open question "For the adult expansion group from 2027,
+  which governs how often eligibility is renewed: the regulation's 12 months or the statute's 6?" asks how long the
+  period is. The State starts a renewal before it is due, and the open question "When a State starts a renewal before
+  the date it is due, which months of the review period does it assess?" asks which months it may then count. Decision
+  record 0007 says the Massachusetts v. Oz complaint names § 435.556(a)(1) and (2), and the research lists the
+  renewal-timing claim on this paragraph among those dropped
+  (docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:18 and :101; ledger L3-3). (Unverified 2026-12-01: no
+  stored source holds this; searched docs/domain/sources/courts/.) The preamble calls the period between the effective
+  date of the last determination or redetermination and the date the renewal is due the individual's eligibility period,
+  and says that for beneficiaries it is the review period at renewal when the State does not verify more often
+  (docs/domain/cms-2454-ifc/2026-11094.xml:1676, 91 FR 33390). That the redetermination here is the periodic renewal,
+  not one on a change in circumstances, is redetermination-means-periodic-renewal-not-change-in-circumstances. No stored
+  source sets the State's start date as a floor on the period, so, read as the words stand, months before the start date
+  that fall after the effective date of the most recent determination or redetermination at renewal fall in it (a
+  reading of the words). CMS's letter SMD 26-001, increment 2.7b's to row under decision record 0015, says that "Any
+  months of coverage provided prior to that date under the retroactive eligibility period, per sections 1902(a)(34) and
+  1905(a) of the Act, would not be included in an individual’s eligibility period"
+  (docs/domain/sources/cms/smd-26-001.txt:229 to :231), that date being the individual's effective date of coverage
+  (lines 226 to 228), as the row eligibility-may-start-first-day-of-month quotes. Line 3798 is on 91 FR 33474, after the
+  page marker on line 3795. When a person's renewal is due, and whether they met the requirement, is the agency's
+  determination.
+
+### enrollee-review-period-with-more-frequent-checks
+
+- Rule: Where the State has opted to conduct more frequent verifications of community engagement compliance as provided
+  in § 435.557(d), an enrollee's months are those during the period between the most recent demonstration of community
+  engagement and the date the individual's next demonstration of community engagement is due, consistent with §
+  435.557(d).
+- Citation: 42 CFR 435.556(a)(2), (a)(2)(ii); 91 FR 33473-33474
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3799 "(ii) During the period between the most recent demonstration of community engagement and the date the individual's next demonstration of community engagement is due"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3799 "if the State has opted to conduct more frequent verifications of community engagement compliance as provided in"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3794 "(2) For an applicable individual who is enrolled and receiving medical assistance"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15458 "period between the most recent and next such"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15459 "verification with respect to such individual."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1685 "the State must require a beneficiary who is an applicable individual to demonstrate community engagement during the period between the most recent verification of community engagement and the date the next verification is due"
+- Tier: regulation
+- State election: yes; the state chooses whether to verify more often than at renewal under § 435.557(d), and how often;
+  where it has not chosen, this period does not apply and enrollee-review-period-at-renewal-without-more-frequent-checks
+  does
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment; court ruling; CMS guidance
+- Note: Could go either way, so dangerous: an enrollee in a State that checks every 3 months, told only the renewal
+  counts, may let the months before a check go by without the activity the check looks for, and an enrollee told months
+  already counted at the last check count again may rely on them at the next. The regulation runs the period to "the
+  date the individual's next demonstration of community engagement is due" (line 3799), which names an occasion, the
+  next check, so its most recent demonstration is read as the last check, a reading of the words. The statute, SSA
+  1902(xx)(1)(B)(ii), says "during the period between the most recent and next such verification with respect to such
+  individual" (the stored Public Law, lines 15455 to 15459), and the preamble "between the most recent verification of
+  community engagement and the date the next verification is due" (line 1685, 91 FR 33390). In the preamble's example,
+  a State checks in the third month of a 6-month eligibility period, a person could meet the requirement "in any one of
+  these 3 months", and at renewal the State verifies "between the fourth month of the eligibility period and the end of
+  the eligibility period" (line 1686), so the next period starts in the fourth month whichever of the first three
+  months the person used, as review-period-runs-between-verifications-including-renewal gives it. §
+  435.557(d), which this paragraph is consistent with, is state-may-check-more-often-than-each-renewal and the rows
+  after it. Decision record 0007 says the Massachusetts v. Oz complaint names § 435.556(a)(1) and (2) and the States'
+  motion does not press them, as applicant-shows-one-to-three-consecutive-months-before-application says. Line 3799 is
+  on 91 FR 33474, after the page marker on line 3795. Whether a person met the requirement for a month is the agency's
+  determination.
+
+### review-period-on-becoming-applicable-after-change-in-circumstances
+
+- Rule: For an enrollee who becomes an applicable individual as a result of a redetermination based on a change in
+  circumstances in accordance with § 435.916(d), the months are those during the period between the effective date of
+  the individual's most recent determination or redetermination at renewal, as applicable, and the end of the month
+  prior to the month in which the individual becomes an applicable individual.
+- Citation: 42 CFR 435.556(a)(2), (a)(2)(iii); 91 FR 33473-33474
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3800 "(iii) During the period between the effective date of such individual's most recent determination or redetermination at renewal, as applicable, and the end of the month prior to the month in which the individual becomes an applicable individual as a result of a redetermination based on a change in circumstances in accordance with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3794 "(2) For an applicable individual who is enrolled and receiving medical assistance"
+- Tier: regulation
+- State election: yes; the state chooses how many months, 1 or more, under § 435.556(a)(2); where it has not chosen,
+  this paragraph sets no number beyond 1 or more months
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment; court ruling
+- Note: Could go either way, so dangerous: a person who moves into a group subject to the requirement partway through
+  their eligibility period, told the month they move counts, may rely on a month this period ends before, and a person
+  told months before their last renewal's effective date count may gather proof for months the State does not assess.
+  The period ends with the month before the person becomes an applicable individual, so that month is not in it. The
+  redetermination on a change in circumstances is § 435.916(d), increment 3's to row, which the interim final rule
+  reprints from line 4232; the preamble describes it as the State's duty to "promptly act on any changes in
+  circumstances that may affect eligibility" (docs/domain/cms-2454-ifc/2026-11094.xml:1696, 91 FR 33391). The preamble
+  applies this period both to a person who moves into the adult group or a section 1115 demonstration subject to the
+  requirement (:1699, 91 FR 33391) and to a person who loses their status as a specified excluded individual (:1707, 91
+  FR 33392). Having been a specified excluded individual for all or part of a month deems that month met, under §
+  435.553(a)(4), specified-excluded-individual-is-a-mandatory-exception. Decision record 0007 says the Massachusetts v.
+  Oz complaint names § 435.556(a)(1) and (2) and the States' motion does not press them, as
+  applicant-shows-one-to-three-consecutive-months-before-application says. The preamble ends the period with the month
+  before the month in which the individual enrolls in coverage in a group subject to the requirement,
+  change-review-period-counts-the-lesser-number-of-months, and the open question "Does the review period after a change
+  in circumstances end before the month the person becomes an applicable individual or before the month they enroll in
+  the new group?" asks whether that is the same month. The steps before such a move are
+  steps-before-moving-into-a-group-subject-to-the-requirement, and the period for a person who loses their status as a
+  specified excluded individual is losing-excluded-status-uses-the-change-review-period. Line 3800 is on 91 FR 33474,
+  after the page marker on line 3795. Whether and when a person became an applicable individual is the agency's
+  determination.
+
+### no-more-months-than-the-review-period
+
+- Rule: A State must not require an applicable individual to demonstrate community engagement for a period that exceeds
+  the period specified in § 435.556(a)(2)(i), (ii) or (iii), as applicable.
+- Citation: 42 CFR 435.556(b); 91 FR 33474
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3801 "(b) A State must not require an applicable individual to demonstrate community engagement for a period that exceeds the period specified in paragraph (a)(2)(i), (ii), or (iii) of this section, as applicable."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1669 "we prohibit States from requiring an applicable individual to demonstrate community engagement for a number of months that exceeds the applicable review period"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person whose review period is 2 months long, in a State that asks for 3
+  months, told they still need 3, may look for hours they cannot be asked for, and a person told a month outside the
+  period counts toward it may rely on a month the State does not assess. The preamble says the statute does not specify
+  the maximum length of the review period and that this paragraph keeps a State from requiring a person to demonstrate
+  community engagement outside it (line 1669, 91 FR 33389). Line 3801 is on 91 FR 33474, after the page marker on line
+  3795. Whether a person met the requirement is the agency's determination.
+
+### assessment-not-applied-to-specified-excluded-individuals
+
+- Rule: A State may not apply the requirements in § 435.556(a), to demonstrate community engagement or be deemed to
+  demonstrate it for the months that paragraph sets, to a specified excluded individual defined at § 435.554.
+- Citation: 42 CFR 435.556(c); 91 FR 33474
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3802 "(c) A State may not apply the requirements in paragraph (a) of this section to a specified excluded individual defined at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1694 "States may not require such individuals to demonstrate or be deemed as demonstrating community engagement for the otherwise applicable number of months at application, renewal, or, if applicable, more frequent verification"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person who meets a category of § 435.554, told they must still show their
+  months, may gather proof nobody can ask of them, and a person told that having been excluded once keeps the months
+  from being assessed may not meet the requirement once the status has ended. The same rule, seen from the definition,
+  is specified-excluded-individual-not-subject-to-community-engagement, in the topic on who the requirement applies to.
+  The preamble says the State does not deem a specified excluded individual compliant,
+  specified-excluded-individuals-are-not-deemed-compliant, and that a specified excluded individual need not meet the
+  definition for the required number of months, the status being verified at application, renewal or on a change in
+  circumstances, which is section II.I.7 on verifying exclusions, increment 2.6a's under decision record 0017:
+  docs/domain/cms-2454-ifc/2026-11094.xml:1854 "there is no requirement that an individual who is a specified excluded
+  individual meet that definition for the required number of months during the review period" (91 FR 33402). The
+  preamble adds that if a State identifies that an applicable individual meets an exclusion, "the person becomes a
+  specified excluded individual and is no longer subject to the requirements at" § 435.556(a), which could be identified
+  during the renewal process, at a more frequent verification, through information that becomes available to the State,
+  or from the person reporting a change in their status (line 1694). Line 3802 is on 91 FR 33474, after the page marker
+  on line 3795, and line 1694 on 91 FR 33391. Whether a person is a specified excluded individual is the agency's
+  determination.
+
+### eligibility-notice-states-basis-or-intended-action-and-reasons
+
+- Rule: A State must inform applicants and beneficiaries of the State's eligibility determination consistent with §§
+  435.917 and 435.918 and part 431, subpart E, which includes a clear statement of the basis of eligibility consistent
+  with § 435.917(b)(1)(i), or a statement of the State's intended action and the specific reasons for the action
+  consistent with § 431.210(a) and (b), as applicable.
+- Citation: 42 CFR 435.556(d); 91 FR 33474
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3803 "(d) A State must inform applicants and beneficiaries of the State's eligibility determination consistent with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3803 "which includes a clear statement of the basis of eligibility consistent with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3803 "or a statement of the State's intended action and the specific reasons for the action consistent with"
+- Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-431.210.xml:5 "(a) A statement of what action the agency, skilled nursing facility, or nursing facility intends to take and the effective date of such action;"
+- Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-431.210.xml:6 "(b) A clear statement of the specific reasons supporting the intended action;"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person whose notice of denial or termination gives no reason, told that is
+  allowed, may not see what to dispute at a fair hearing, and a person told an approval must list the reasons for an
+  action may wait for a statement the rule does not ask of it. Which statement a notice carries turns on "as
+  applicable"; that the basis of eligibility goes with an approval, and the intended action and its reasons with a
+  denial or termination, is an inference from the preamble's list, at line 1710 (91 FR 33392), of the notices
+  § 435.917(a) asks for, "timely and adequate written notice of any decision affecting their eligibility", which
+  include eligibility approvals, denials, and terminations. The contents of a notice of action
+  under § 431.210(a) and (b) are increment 1's notice-of-action-states-action-and-effective-date and
+  notice-of-action-states-specific-reasons, and § 431.211's 10 days is advance-notice-at-least-10-days. §§ 435.917 and
+  435.918 and § 431.201 are increment 3's, not stored; the rest of part 431, subpart E is increment 1's or increment
+  3's, as the plan's increment 3 Delivers gives it. What the notice must specify is
+  eligibility-notice-says-whether-specified-excluded and
+  eligibility-notice-says-whether-applicable-and-whether-months-met. Line 3803 is on 91 FR 33474, after the page marker
+  on line 3795. Whether a person is eligible is the agency's determination.
+
+### eligibility-notice-says-whether-specified-excluded
+
+- Rule: The State's notice of its eligibility determination must specify whether the individual meets the criteria as a
+  specified excluded individual as defined in § 435.554.
+- Citation: 42 CFR 435.556(d), (d)(1); 91 FR 33474
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3803 "which must specify whether the individual:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3804 "(1) Meets the criteria as a specified excluded individual as defined in"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1711 "The notice must address whether the individual meets the criteria as a specified excluded individual as defined at"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person whose notice does not say whether they were found excluded may not
+  ask for a hearing on a category they meet, and a person told every notice lists each category of § 435.554 may look
+  for a list the rule does not ask for. The preamble says applicants and beneficiaries have the right to request a fair
+  hearing on the State's decision that an individual meets the criteria to be a specified excluded individual,
+  consistent with § 431.220(a)(1) (line 1711, 91 FR 33392), which is increment 1's hearing-required-on-request. Line
+  3804 is on 91 FR 33474, after the page marker on line 3795. Whether a person is a specified excluded individual is the
+  agency's determination.
+
+### eligibility-notice-says-whether-applicable-and-whether-months-met
+
+- Rule: The State's notice of its eligibility determination must specify whether the individual is determined to be an
+  applicable individual as defined at § 435.551, and whether the individual demonstrates community engagement under §
+  435.552 or is deemed to have demonstrated community engagement under § 435.553 or, if applicable, § 435.555, for the
+  month or months specified in accordance with § 435.556(a).
+- Citation: 42 CFR 435.556(d), (d)(2); 91 FR 33474
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3803 "which must specify whether the individual:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3805 "(2) Is determined to be an applicable individual as defined at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3805 "and whether the individual demonstrates community engagement under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3805 "for the month(s) specified in accordance with paragraph (a) of this section."
+- Tier: regulation
+- State election: yes; the state chooses the number of months under § 435.556(a) and whether it offers the short-term
+  hardship exception under § 435.555; where it has not chosen, § 435.556(a) sets no number of months beyond its limits,
+  and the notice speaks of deeming under § 435.553 alone
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment
+- Note: Could go either way, so dangerous: a person whose notice does not name the months may not know which months to
+  dispute or document, and a person told the notice must list every activity they did may wait for detail the rule does
+  not ask for. Paragraph (d)(1) and (d)(2) are joined by "or" (line 3804): the notice says one or the other, and the
+  preamble says it addresses the second where the individual does not meet the criteria for a specified excluded
+  individual and is an applicable individual (line 1711, 91 FR 33392). A notice of noncompliance, which comes before a
+  denial or termination, must also say which months will be assessed, under § 435.558(c)(1)(i)(A),
+  notice-says-how-to-show-compliance. The preamble adds that applicants and beneficiaries have the right to request a
+  fair hearing to appeal the State's decision on "their compliance with the community engagement requirement (including
+  meeting the criteria for an exception)", consistent with § 431.220(a)(1) (line 1711), which is increment 1's
+  hearing-required-on-request. Line 3805 is on 91 FR 33474, after the page marker on line 3795. Whether a person is an
+  applicable individual, and whether they met the requirement, is the agency's determination.
+
+### applicant-must-show-every-month-the-state-elects
+
+- Rule: The preamble interprets the requirement to mean that at a minimum, States must require applicable individuals to
+  demonstrate community engagement in the 1 month prior to the month of application, and that States may elect to extend
+  this review period to 2 or 3 consecutive months prior to the month of application. An applicable individual who files
+  an application is considered to have successfully met the requirement if they demonstrate community engagement for all
+  of the months elected by the State, and States must specify the number of consecutive months in the State plan.
+- Citation: Preamble to 42 CFR 435.556(a)(1); 91 FR 33389
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1665 "We interpret the requirement to mean that at a minimum, States must require applicable individuals to demonstrate community engagement in the 1 month prior to the month of application."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1665 "However, States may elect to extend this review period to 2 or 3 consecutive months prior to the month of application."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1665 "An applicable individual who files an application is considered to have successfully met the requirement if they demonstrate community engagement for all of the months elected by the State."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1665 "States must specify the number of consecutive months for which an applicable individual must demonstrate community engagement prior to the month of application in the State plan."
+- Tier: preamble
+- State election: yes; the state chooses 1, 2 or 3 consecutive months before the month of application, in its State
+  plan; where it has not chosen, the preamble sets no number, and gives 1 month as the minimum a State must require
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance; state plan amendment; court ruling
+- Note: Could go either way, so dangerous: an applicant in a State that elects 3 months, told one month before applying
+  is enough, may be found not to meet it, and an applicant in a State that elects 1 month, told they need 3, may wait to
+  apply or gather proof for months that are not assessed. The regulation's words are
+  applicant-shows-one-to-three-consecutive-months-before-application, whose months are consecutive; the words "whether
+  or not consecutive" are in § 435.556(a)(2), for an enrollee,
+  enrollee-shows-one-or-more-months-whether-or-not-consecutive. Decision record 0007's account of the Massachusetts v.
+  Oz complaint, which names § 435.556(a)(1) and (2), is in
+  applicant-shows-one-to-three-consecutive-months-before-application. Line 1665 is on 91 FR 33389, after the page marker
+  on line 1659. Whether an applicant demonstrated community engagement in a month is the agency's determination.
+
+### enrollee-meets-it-in-any-months-of-the-review-period
+
+- Rule: The preamble says the State must specify a minimum of 1 month and may elect to require that individuals
+  demonstrate more than 1 month during the review period. The State must consider a beneficiary who is an applicable
+  individual to have successfully met the requirement if, during any part of the review period under consideration
+  (either between renewals or between more frequent verifications, if elected by the State), the beneficiary
+  demonstrates or is deemed to demonstrate community engagement for the number of months specified by the State. The
+  statute does not specify the maximum length of the review period.
+- Citation: Preamble to 42 CFR 435.556(a)(2); 91 FR 33389
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1669 "The State must specify a minimum of 1 month and may elect to require that individuals demonstrate more than 1 month of compliance with the community engagement requirement during the review period."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1669 "The State must consider a beneficiary who is an applicable individual to have successfully met the requirement if during any part of the review period under consideration"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1669 "the beneficiary demonstrates or is deemed to demonstrate community engagement for the number of months specified by the State."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1669 "The statute does not specify the maximum length of the review period."
+- Tier: preamble
+- State election: yes; the state chooses how many months, a minimum of 1, and whether to verify more often than at
+  renewal; where it has not chosen, the preamble sets no number beyond the minimum of 1 month, and the review period is
+  the one between renewals
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance; state plan amendment; court ruling
+- Note: Could go either way, so dangerous: an enrollee in a State that asks for 1 month, told they must show every month
+  of the period, may gather proof they do not need, and an enrollee told any month at all counts may rely on a month
+  outside the review period. Which period applies is enrollee-review-period-at-renewal-without-more-frequent-checks,
+  enrollee-review-period-with-more-frequent-checks or
+  review-period-on-becoming-applicable-after-change-in-circumstances, and no State may ask for more months than the
+  period holds, no-more-months-than-the-review-period. That the State may not require consecutive months, or dictate
+  which months, is state-may-not-require-consecutive-or-specific-months. Decision record 0007's account of the
+  Massachusetts v. Oz complaint, which names § 435.556(a)(1) and (2), is in
+  applicant-shows-one-to-three-consecutive-months-before-application. Line 1669 is on 91 FR 33389, after the page marker
+  on line 1659. Whether an enrollee demonstrated or is deemed to have demonstrated community engagement in a month is
+  the agency's determination.
+
+### state-may-not-require-consecutive-or-specific-months
+
+- Rule: The preamble says the statute leaves to the State's discretion the number of months for which a beneficiary who
+  is an applicable individual must demonstrate community engagement, but the clause "whether or not consecutive" is not
+  modified by a grant of discretion to the State. CMS therefore interprets it not to permit the State to require a
+  beneficiary to demonstrate community engagement for consecutive months, if the State elects to require more than 1
+  month, or to dictate the specific month or months for which an applicable individual must demonstrate community
+  engagement during the review period between renewals or more frequent verifications, if elected by the State.
+- Citation: Preamble to 42 CFR 435.556(a)(2); 91 FR 33389, 33398
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1670 "is not modified by a grant of discretion to the State"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1670 "We therefore interpret it not to permit the State to require a beneficiary to demonstrate community engagement for consecutive months, if the State elects to require more than 1 month, or to dictate the specific month(s) for which an applicable individual must demonstrate community engagement during the review period between renewals or more frequent verifications"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1804 "a State that requires 2 months may not require that those 2 months be consecutive"
+- Tier: preamble
+- State election: yes; the state chooses how many months, 1 or more; where it chooses more than 1, it may not require
+  them to be consecutive, and whatever its number it may not dictate which months; where it has not chosen, the preamble
+  sets no number
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance; state plan amendment; court ruling
+- Note: Could go either way, so dangerous: an enrollee in a State that asks for 2 months, told they must run in a row,
+  may look for hours in months they do not need, and an enrollee told only the months the State names count may not
+  report a month outside them that would have met it. what-matters-most.md section 12 lists the error "Renewal months
+  must be consecutive"; this row is the correction: a State that requires more than 1 month may not require them to
+  be consecutive, and may not dictate which months count. The months are still those of the review period,
+  no-more-months-than-the-review-period. The regulation's words are "whether or not consecutive", at § 435.556(a)(2),
+  enrollee-shows-one-or-more-months-whether-or-not-consecutive; an applicant's months under § 435.556(a)(1) are
+  consecutive, applicant-shows-one-to-three-consecutive-months-before-application. The preamble restates the rule in
+  section II.I, with the example "a State that requires 2 months may not require that those 2 months be consecutive"
+  (line 1804, 91 FR 33398). The research records that CMS's IFC overview deck, slide 29, says a State may not dictate
+  the months, and that Indiana names the three months before the renewal month
+  (docs/domain/research/2026-10-16-policy/ledger.md:227, question 8); the deck is increment 2.7b's to store, and
+  Indiana's choice is another state's fact, left out. Decision record 0007's account of the Massachusetts v. Oz
+  complaint, which names § 435.556(a)(1) and (2), is in
+  applicant-shows-one-to-three-consecutive-months-before-application. Line 1670 is on 91 FR 33389, after the page marker
+  on line 1659. Whether a person demonstrated community engagement in a month is the agency's determination.
+
+### redetermination-means-periodic-renewal-not-change-in-circumstances
+
+- Rule: The preamble interprets "redetermination of eligibility", in the period an enrollee's months are counted from at
+  renewal, to mean the redetermination conducted during the individual's periodic renewal of eligibility under section
+  1902(e)(14)(L) of the Act and § 435.916(a), rather than one made as a result of a change in circumstances following
+  the redetermination procedures at § 435.916(d). CMS did not include redeterminations in which the State evaluates only
+  the eligibility factor for which the individual experienced a change, under § 435.916(d)(1)(i).
+- Citation: Preamble to 42 CFR 435.556(a)(2)(i); 91 FR 33390
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1678 "to mean the redetermination conducted during the individual's periodic renewal of eligibility under section 1902(e)(14)(L) of the Act and"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1678 "rather than as a result of a change in circumstances following the redetermination procedures at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1678 "to also include redeterminations based on instances when the State only evaluates the eligibility factor for which the individual experienced a change in accordance with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1678 "However, we did not choose to include such redeterminations because they are limited in nature and could shorten an individual's review period based on a change unrelated to community engagement."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance; court ruling
+- Note: Could go either way, so dangerous: an enrollee whose income changed partway through the period, told the State's
+  redetermination of only the factor that changed, under § 435.916(d)(1)(i), starts a new review period, may treat the
+  months before it as spent and fall short of the State's number in the months left, and an enrollee told the same may
+  look for hours after the change that a month before it already met. The words the preamble reads are the statute's,
+  SSA 1902(xx)(1)(B)(i), "most recent determination (or redetermination, as applicable) of eligibility"
+  (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15448 to :15450), which line 1676 gives as "most recent
+  determination or redetermination of eligibility"; 42 CFR 435.556(a)(2)(i) and (iii) say "most recent determination or
+  redetermination at renewal, as applicable", enrollee-review-period-at-renewal-without-more-frequent-checks. The
+  preamble's reason for leaving out a redetermination of one factor is that it could shorten the review period for a
+  change unrelated to community engagement. § 435.916(a) and (d) are increment 3's to row, and the interim final rule
+  reprints the section from line 4232. The 6-month renewal of SSA 1902(e)(14)(L) is increment 2.7b's. §
+  435.916(d)(1)(ii), as the interim final rule prints it at line 4272, says "If the agency has enough information
+  available to it to renew eligibility with respect to all eligibility criteria, the agency may begin a new 12-month
+  renewal period under paragraph (a) or (b) of this section.", and where the review period starts after such a
+  redetermination is the open question "Where does the review period start after a redetermination on a change in
+  circumstances that begins a new renewal period?". A person who becomes an applicable individual through a change in
+  circumstances has the period of review-period-on-becoming-applicable-after-change-in-circumstances. Decision record
+  0007's account of the Massachusetts v. Oz complaint, which names § 435.556(a)(1) and (2), is in
+  applicant-shows-one-to-three-consecutive-months-before-application. Line 1678 is on 91 FR 33390, after the page marker
+  on line 1675. When a person's last renewal took effect is the agency's determination.
+
+### review-period-runs-between-verifications-including-renewal
+
+- Rule: The preamble says that where a State elects to verify compliance more often than at renewal, it must evaluate
+  whether an applicable individual demonstrated or is deemed to have demonstrated community engagement for the number of
+  months specified under § 435.556(a)(2), during the period between the date of the beneficiary's last verification of
+  community engagement and the date the next scheduled verification is due. The next scheduled verification may be
+  either the next more frequent verification during the eligibility period or the verification during the individual's
+  next renewal, and the review period is the time between each verification, including the verification that occurs as
+  part of the regular renewal.
+- Citation: Preamble to 42 CFR 435.556(a)(2)(ii); 91 FR 33390
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1685 "States must evaluate whether an applicable individual demonstrated or is deemed to have demonstrated community engagement for the number of months specified under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1685 "during the period between the date of the beneficiary's last verification of community engagement and the date the next scheduled verification of community engagement is due"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1685 "The next scheduled verification of community engagement may be either the next more frequent verification of compliance with community engagement that occurs during the eligibility period or the verification that occurs during the individual's next renewal."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1685 "the review period is the time between each verification of community engagement, including the verification that occurs as part of the regular renewal"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1686 "In this specific scenario, the review period would consist of the first, second, and third months of the eligibility period"
+- Tier: preamble
+- State election: yes; the state chooses whether to verify more often than at renewal under § 435.557(d), how often, and
+  how many months; where it has not chosen, this period does not apply and
+  enrollee-review-period-at-renewal-without-more-frequent-checks does
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance; state plan amendment; court ruling
+- Note: Could go either way, so dangerous: an enrollee in a State that checks in the third month of a 6-month period,
+  told only the renewal counts, may let the first three months go by, and an enrollee told a month already counted at
+  the last check counts again may rely on it at the next. The preamble's example, at line 1686: a State that checks in
+  the third month of a 6-month eligibility period and requires 1 month at each check; the review period is the first,
+  second and third months, "any one of these 3 months" meeting it, and at renewal the State verifies 1 month "between
+  the fourth month of the eligibility period and the end of the eligibility period", so the next period starts in the
+  fourth month whichever of the first three months the person used. The preamble's words here are the last verification,
+  and line 1685 also says "between the most recent verification of community engagement and the date the next
+  verification is due". 42 CFR 435.556(a)(2)(ii), enrollee-review-period-with-more-frequent-checks, runs the period to
+  "the date the individual's next demonstration of community engagement is due" (line 3799), an occasion, the next
+  check, and the statute, SSA 1902(xx)(1)(B)(ii), says "between the most recent and next such verification" (the stored
+  Public Law, lines 15455 to 15459). The example's first step, that the State confirms the person is still an applicable
+  individual before it checks, is what § 435.557(d)(2) sets, in
+  check-for-a-new-exclusion-before-each-more-frequent-check. Decision record 0007's account of the Massachusetts v. Oz
+  complaint, which names § 435.556(a)(1) and (2), is in
+  applicant-shows-one-to-three-consecutive-months-before-application. Whether the number of months the State requires at
+  a check between renewals must equal the number it requires at renewal is the open question "Must the number of months
+  a State requires at a check between renewals equal the number it requires at renewal?". Lines 1685 and 1686 are on 91
+  FR 33390, after the page marker on line 1675. Whether a person met the requirement between checks is the agency's
+  determination.
+
+### steps-before-moving-into-a-group-subject-to-the-requirement
+
+- Rule: The preamble says that when a beneficiary enrolled in an eligibility group not subject to the requirement has a
+  change in circumstance and becomes potentially eligible for a group for which community engagement is a factor of
+  eligibility, the State, when redetermining eligibility based on the change and considering eligibility on other bases,
+  must evaluate whether the beneficiary is potentially eligible in the adult group or in an applicable section 1115
+  demonstration; if so, whether the beneficiary would be an applicable individual; and if the beneficiary is determined
+  to be an applicable individual, whether the beneficiary meets or is deemed to meet the community engagement
+  requirement. Only after these steps may the State complete its determination of eligibility and, if appropriate, move
+  the beneficiary into the new eligibility group or applicable section 1115 demonstration.
+- Citation: Preamble to 42 CFR 435.556(a)(2)(iii); 91 FR 33391
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1698 "a State must evaluate whether the beneficiary is potentially eligible in the adult group or in an applicable section 1115 demonstration"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1698 "If so, the State must evaluate whether the beneficiary would be an applicable individual."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1698 "If the beneficiary is determined to be an applicable individual, the State must then determine whether the beneficiary meets or is deemed to meet the community engagement requirement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1698 "Only after these steps may the State complete its determination of eligibility and, if appropriate, move the beneficiary into the new eligibility group or applicable section 1115 demonstration."
+- Tier: preamble
+- State election: yes; the state chooses whether it runs a section 1115 demonstration that covers applicable
+  individuals; where it has not chosen, the steps the preamble names reach the adult group
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance; state plan amendment; court ruling
+- Note: Could go either way, so dangerous: a person whose change in circumstances points to the adult group, told they
+  are moved first and checked at their next renewal, may not answer a request for their months now, and a person told
+  every change brings a check of their months may gather proof though the State finds they are not an applicable
+  individual. The months checked are those of review-period-on-becoming-applicable-after-change-in-circumstances, and
+  how many is change-review-period-counts-the-lesser-number-of-months. An applicable individual, and a section 1115
+  demonstration that covers one, are applicable-individual-defined, in the topic on who the requirement applies to.
+  Redetermining eligibility on a change is § 435.916(d), increment 3's to row, which the interim final rule reprints
+  from line 4232. Decision record 0007's account of the Massachusetts v. Oz complaint, which names § 435.556(a)(1) and
+  (2), is in applicant-shows-one-to-three-consecutive-months-before-application. Line 1698 is on 91 FR 33391, after the
+  page marker on line 1689. Whether a person is an applicable individual, and whether they met the requirement, is the
+  agency's determination.
+
+### change-review-period-counts-the-lesser-number-of-months
+
+- Rule: The preamble says that for a beneficiary who becomes an applicable individual during their eligibility period,
+  the review period is the period between the effective date of the individual's most recent determination or
+  redetermination at renewal, as applicable, and the end of the month prior to the month in which the individual enrolls
+  in coverage in a group or an applicable section 1115 demonstration subject to community engagement, so that compliance
+  is not assessed for any month for which the beneficiary did not have the entire month to demonstrate community
+  engagement. The State determines whether the beneficiary demonstrated or is deemed to have demonstrated community
+  engagement for the lesser of the number of months the State elects under § 435.556(a)(2) or, consistent with §
+  435.556(b), the number of months in the review period.
+- Citation: Preamble to 42 CFR 435.556(a)(2)(iii), (b); 91 FR 33391
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1699 "and the end of the month prior to the month in which the individual enrolls in coverage in a group or an applicable section 1115 demonstration subject to community engagement"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1699 "The end date of this review period ensures that the beneficiary's compliance is not assessed for any month for which the beneficiary did not have the entire month to demonstrate community engagement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1699 "the lesser of the number of months the State elects under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1699 "the number of months in the review period"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3800 "and the end of the month prior to the month in which the individual becomes an applicable individual"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3510 "(a) Eligible to enroll or is enrolled under the State plan under"
+- Tier: preamble
+- State election: yes; the state chooses how many months, 1 or more, under § 435.556(a)(2); where it has not chosen, the
+  preamble sets no number, and the number assessed is never more than the months in the review period
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance; state plan amendment; court ruling
+- Note: Could go either way, so dangerous: a person who moves into the adult group with 2 months in their review period,
+  in a State that asks for 3, told they need 3, may look for hours they cannot be asked for, and a person told the month
+  they move counts may rely on a month the period ends before. The regulation ends this period with the month before the
+  month "in which the individual becomes an applicable individual" (line 3800),
+  review-period-on-becoming-applicable-after-change-in-circumstances, and the preamble with the month before the month
+  in which the individual enrolls in coverage in a group subject to the requirement; § 435.551(a) makes an applicable
+  individual one "Eligible to enroll or is enrolled" under § 435.119 (line 3510). No stored source says whether the two
+  months are the same, and the open question "Does the review period after a change in circumstances end before the
+  month the person becomes an applicable individual or before the month they enroll in the new group?" asks. The passage
+  opens with SSA 1902(xx)(3)(A)'s deeming for a month in a mandatory group, which is
+  mandatory-coverage-group-is-a-mandatory-exception. The preamble expects that most such beneficiaries "will be deemed
+  to have demonstrated community engagement for all months in the relevant review period because they meet one or more
+  mandatory exceptions" (line 1700), a prediction that says nothing of any one person. Decision record 0007's account of
+  the Massachusetts v. Oz complaint, which names § 435.556(a)(1) and (2), is in
+  applicant-shows-one-to-three-consecutive-months-before-application. Line 1699 is on 91 FR 33391, after the page marker
+  on line 1689, and lines 3510 and 3800 on 91 FR 33470 and 33474. Whether and when a person became an applicable
+  individual, and whether they met the requirement, is the agency's determination.
+
+### losing-excluded-status-uses-the-change-review-period
+
+- Rule: The preamble says an individual previously determined to be a specified excluded individual may lose that status
+  during their eligibility period, through a beneficiary-reported change in status, a change identified by the State, or
+  an anticipated change, such as when a parent's dependent child turns age 14, causing the parent to no longer be a
+  specified excluded individual on the basis of being the parent of a dependent child. Unless the individual is a
+  specified excluded individual on another basis under § 435.554, the individual becomes an applicable individual, and
+  the State must ensure the individual demonstrates or is deemed to have demonstrated community engagement during the
+  period specified at § 435.556(a)(2)(iii), considering them compliant if they did so for the lesser of the number of
+  months the State elects under § 435.556(a)(2) or, consistent with § 435.556(b), the number of months in the review
+  period.
+- Citation: Preamble to 42 CFR 435.556(a)(2)(iii), (b); 91 FR 33391-33392
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1703 "an individual who was previously determined to be a specified excluded individual loses that status during their eligibility period"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1703 "could be a beneficiary-reported change in status, a change identified by the State, or an anticipated change, such as when a"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1705 "dependent child turns age 14, causing the parent to no longer be a specified excluded individual on the basis of being the parent of a dependent child"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1705 "Unless the individual is a specified excluded individual on another basis specified at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1707 "the State must ensure the individual demonstrates community engagement or is deemed to have demonstrated community engagement during the period specified at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1707 "a State must consider an applicable individual compliant with the community engagement requirement if they demonstrated or are deemed to have demonstrated community engagement for the lesser of the number of months the State elects under"
+- Tier: preamble
+- State election: yes; the state chooses how many months, 1 or more, under § 435.556(a)(2); where it has not chosen, the
+  preamble sets no number, and the number assessed is never more than the months in the review period
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance; state plan amendment; court ruling
+- Note: Could go either way, so dangerous: a parent whose youngest child turns 14, told the requirement waits for their
+  next renewal, may not answer a request for their months, and a parent told every month of the period must be shown may
+  gather proof for months the State must deem met. Having been a specified excluded individual for all or part of a
+  month is a mandatory exception under § 435.553(a)(4), specified-excluded-individual-is-a-mandatory-exception, and the
+  preamble says "the State must deem an applicable individual to have demonstrated community engagement in all month(s)
+  of the review period in which they were a specified excluded individual" (line 1708, 91 FR 33392). A dependent child
+  is a child 13 years of age or under, dependent-child-defined, and the parent's exclusion is
+  parent-guardian-caretaker-relative-or-family-caregiver-excluded, both in the topic on who the requirement applies to.
+  Here the preamble uses the regulation's period, review-period-on-becoming-applicable-after-change-in-circumstances.
+  Acting on an anticipated change is § 435.916(d), increment 3's to row, which the interim final rule reprints from
+  line 4232. The State's notice of the change is losing-excluded-status-is-an-action-with-advance-notice. Decision
+  record 0007's account of the Massachusetts v. Oz complaint, which names § 435.556(a)(1) and (2), is in
+  applicant-shows-one-to-three-consecutive-months-before-application. Line 1703 is on 91 FR 33391, and lines 1705 and
+  1707 on 91 FR 33392, after the page marker on line 1704. Whether a person is still a specified excluded individual is
+  the agency's determination.
+
+### losing-excluded-status-is-an-action-with-advance-notice
+
+- Rule: The preamble considers the loss of a beneficiary's status as a specified excluded individual, and becoming an
+  applicable individual, to be an action under § 431.201, because the change reduces eligibility by adding a new
+  eligibility requirement that the individual must meet to maintain their eligibility. So the State must provide a
+  beneficiary who is losing their specified excluded individual status with a minimum of 10 days advance notice and fair
+  hearing rights consistent with §§ 435.917 through 435.918 and part 431, subpart E.
+- Citation: Preamble to 42 CFR 435.556(d); 91 FR 33392
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1712 "We also consider the loss of a beneficiary's status as a specified excluded individual and becoming an applicable individual to be an"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1712 "This change reduces eligibility because it adds new eligibility requirement that the individual must meet to maintain their eligibility."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1712 "the State must provide a beneficiary who is losing their specified excluded individual status with a minimum of 10 days advance notice and fair hearing rights consistent with"
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a parent losing their exclusion, told the change takes effect with no notice,
+  may not ask for a hearing in time, and a parent told the notice gives them 10 days to meet the requirement may look in
+  a hurry for hours that months deemed met do not need. The 10 days are § 431.211, advance-notice-at-least-10-days, and
+  the right to a hearing is hearing-required-on-request, both in the topic on notices of noncompliance and fair
+  hearings; §§ 431.201, 435.917 and 435.918 are increment 3's, not stored. The preamble adds that "The advance notice
+  must include the outreach material at" § 435.561(c), consistent with § 435.561(b)(3)(iv)(C) (line 1712), which is
+  increment 2.8's. Which months are then assessed is losing-excluded-status-uses-the-change-review-period. Line 1712 is
+  on 91 FR 33392, after the page marker on line 1704. Whether and when a person lost the status is the agency's
+  determination.
+
+### state-may-check-more-often-than-each-renewal
+
+- Rule: States may verify that an applicable individual has met the requirement to demonstrate community engagement more
+  frequently than each regularly scheduled redetermination, consistent with § 435.556(a)(2)(ii).
+- Citation: 42 CFR 435.557(d); 91 FR 39029
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:86 "States may verify that an applicable individual has met the requirement to demonstrate community engagement more frequently than each regularly scheduled redetermination, consistent with"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:85 "State option to conduct more frequent verifications."
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15582 "the State shall verify"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15586 "regularly scheduled redetermination of eligibility,"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15587 "except that a State may provide for such verifications more"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1805 "States that elect this option have the option to determine the frequency with which to verify compliance."
+- Tier: regulation
+- State election: yes; the state chooses whether to verify more often than at each regularly scheduled redetermination,
+  and how often; where it has not chosen, it verifies at each individual's regularly scheduled redetermination of
+  eligibility, as SSA 1902(xx)(4) says
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: an enrollee in a State that checks every 3 months, told the State checks only
+  at renewal, may let the months before a check go by without the activity the check looks for, and an enrollee in a
+  State that checks only at renewal, told it checks every few months, may gather proof each quarter that nobody asks
+  for. The statute, SSA 1902(xx)(4), has the State verify during each individual's regularly scheduled redetermination,
+  "except that a State may provide for such verifications more frequently" (the stored Public Law, lines 15579 to
+  15588). That a State electing the option chooses how often is the preamble's (line 1805, 91 FR 33398), which the State
+  election carries. The preamble's next sentence, that the State verifies 1 or more months, at State option, whether or
+  not consecutive, "between the most recent verification of compliance and the current verification", is carried by
+  review-period-runs-between-verifications-including-renewal, and the months a more frequent check reaches are
+  enrollee-review-period-with-more-frequent-checks, the paragraph this one is consistent with. The preamble reminds
+  States that from January 1, 2027 "most of the population required to demonstrate community engagement is also subject
+  to a new 6-month renewal requirement for the adult group under section 1902(e)(14)(L) of the Act" (line 1806, 91 FR
+  33398), which increment 2.7b rows, and its advice on weighing that when choosing is left out, since it cannot change
+  what a person must do. What a check between renewals must do is more-frequent-checks-follow-the-whole-subpart and the
+  rows after it, to excluded-not-rechecked-unless-change-or-anticipated-change. The notice after a check the State
+  cannot verify is more-frequent-check-notice-after-data-check or more-frequent-check-notice-after-information-request,
+  in the topic on notices of noncompliance and fair hearings, and the open question "Which option applies to checks
+  between renewals where a state's plan records no choice?" asks which applies where the plan is silent. Paragraph (d)
+  is on 91 FR 39029, between the page markers on lines 66 and 100 of the June 29 correction, which governs. Whether a
+  person met the requirement at a check is the agency's determination.
+
+### more-frequent-checks-follow-the-whole-subpart
+
+- Rule: States electing to verify that an applicable individual has met the requirement to demonstrate community
+  engagement between regularly scheduled redeterminations must comply with the requirements of this subpart to verify,
+  consistent with § 435.557, that an applicable individual met the requirement to demonstrate community engagement in
+  accordance with §§ 435.552 and 435.556 or was deemed to have demonstrated community engagement under § 435.553 or, if
+  applicable, § 435.555.
+- Citation: 42 CFR 435.557(d)(1); 91 FR 39029
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:88 "States electing to verify that an applicable individual has met the requirement to demonstrate community engagement between regularly scheduled redeterminations"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:88 "must comply with the requirements of this subpart to verify, consistent with this section, that an applicable individual met the requirement to demonstrate community engagement in accordance with"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:88 "or was deemed to have demonstrated community engagement under"
+- Tier: regulation
+- State election: yes; the state chooses whether to verify more often than at each regularly scheduled redetermination
+  under § 435.557(d), and how often; where it has not chosen, this paragraph does not apply, and the State verifies at
+  each individual's regularly scheduled redetermination of eligibility, as SSA 1902(xx)(4) says
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a person told a check between renewals looks again only at the activity or
+  exception the State found last time may not tell it about a new one, and a person told the check is a full renewal of
+  their Medicaid may send papers on income and household that it does not ask for. The preamble says such States "may
+  not conduct a more limited verification between renewals but must instead comply with all the requirements described
+  in this section", and "In other words, the agency must attempt to verify compliance or deemed compliance in the same
+  manner that it would when verifying eligibility at application or renewal, regardless of the basis on which the
+  individual was determined to be in compliance with the community engagement requirement at enrollment or the last
+  verification" (line 1788, 91 FR 33397); it folds here, since it restates the paragraph through § 435.557(c)(1), whose
+  words "The State may not limit the reliable" and "information available to the State that is checked to specific
+  activities or other means of demonstrating community engagement" are on lines 65 and 67 of the June 29 correction. The
+  preamble also says these States "must comply with all" ex parte verification requirements under section 1902(xx)(5) of
+  the Act (lines 1786 to 1788), which the stored Public Law gives at lines 15589 to 15602. § 435.557(a) to (c) are
+  increment 2.6a's to row, under decision record 0017. The rows on § 435.552 are in the topic on work, community
+  service, work programs and school, those on §§ 435.553 and 435.555 in the topic on exceptions for a month, and those
+  on § 435.556 in this topic. Paragraph (d)(1) is on 91 FR 39029, between the page markers on lines 66 and 100. Whether
+  a person met the requirement, or is deemed to have met it, is the agency's determination.
+
+### check-for-a-new-exclusion-before-each-more-frequent-check
+
+- Rule: For beneficiaries who were determined to be applicable individuals at their last determination or
+  redetermination of eligibility, the agency must check all reliable information available to the State to determine if
+  the individual newly qualifies as a specified excluded individual prior to assessing compliance or deemed compliance
+  with the community engagement requirement each time the State conducts a more frequent verification.
+- Citation: 42 CFR 435.557(d)(2); 91 FR 39029
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:89 "For beneficiaries who were determined to be applicable individuals at their last determination or redetermination of eligibility"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:89 "the agency must check all reliable information available to the State to determine if the individual newly qualifies as a specified excluded individual"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:89 "prior to assessing compliance or deemed compliance with the community engagement requirement each time the state conducts a more frequent verification."
+- Tier: regulation
+- State election: yes; the state chooses whether to verify more often than at each regularly scheduled redetermination
+  under § 435.557(d), and how often; where it has not chosen, this paragraph does not apply, and the State verifies at
+  each individual's regularly scheduled redetermination of eligibility, as SSA 1902(xx)(4) says
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment; court ruling: an order in Massachusetts
+  v. Oz or Taylor v. Kennedy on § 435.557(a)(vii) or (a)(viii)
+- Note: Could go either way, so dangerous: a person who has become pregnant since their last renewal, told the State
+  will find a new exclusion in its own records, may not tell it, where the State holds no record of it, and a person
+  told the State looks for hours first may gather hours they would not need. The preamble says the same three times:
+  "the State must first check all reliable information available to the State to confirm the individual is not a
+  specified excluded individual" (line 1788, 91 FR 33397); before verifying compliance "the State must first confirm the
+  individual is an applicable individual subject to the community engagement requirement and not a specified excluded
+  individual" (line 1805, 91 FR 33398); and "when conducting more frequent verifications, the State must not conduct a
+  more frequent verification for a specified excluded individual but must begin the verification process by confirming
+  that beneficiaries who have been applicable individuals have not become specified excluded individuals" (line 1856, 91
+  FR 33402). Each folds here. Reliable information available to the State is defined at § 435.557(a), "information
+  necessary for determining eligibility to which the agency has access or should have access" (line 29 of the June 29
+  correction), which increment 2.6a rows under decision record 0017. Its (a)(vii) and (a)(viii), the 12-month limits on
+  claims and encounter data, are what decision record 0007 says the States' motion in Massachusetts v. Oz pressed and
+  Taylor v. Kennedy challenges, and the court in Massachusetts v. Oz upheld the twelve-month lookback, as
+  frailty-verification-uses-no-information-older-than-12-months says; the rows on them are 2.6a's. Who is a specified
+  excluded individual is § 435.554, in the topic on who the requirement applies to, and
+  specified-excluded-individual-not-subject-to-community-engagement says such a person is not subject to the
+  requirement. Paragraph (d)(2) is on 91 FR 39029. Whether a person newly qualifies as a specified excluded individual
+  is the agency's determination.
+
+### more-frequent-check-uses-all-reliable-information-before-asking
+
+- Rule: If the individual continues to be an applicable individual, the agency must attempt to verify that the
+  individual demonstrated community engagement in accordance with §§ 435.552 and 435.556, or was deemed to have
+  demonstrated community engagement, under § 435.553 or, if applicable, § 435.555, using all reliable information
+  available to the State for all relevant months, before requesting additional information and documentation from the
+  individual consistent with § 435.557 and initiating the noncompliance procedures under § 435.558.
+- Citation: 42 CFR 435.557(d)(3); 91 FR 39029
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:90 "If the individual continues to be an applicable individual, the agency must attempt to verify that the individual demonstrated community engagement in accordance with"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:90 "using all reliable information available to the State for all relevant months, before requesting additional information and documentation from the individual consistent with this section and initiating the noncompliance procedures under"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15597 "establish processes and use reliable information available to"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15601 "without requiring, where possible, the applicable"
+- Tier: regulation
+- State election: yes; the state chooses whether to verify more often than at each regularly scheduled redetermination
+  under § 435.557(d), and how often; where it has not chosen, this paragraph does not apply, and the State verifies at
+  each individual's regularly scheduled redetermination of eligibility, as SSA 1902(xx)(4) says
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment; court ruling: an order in Massachusetts
+  v. Oz or Taylor v. Kennedy on § 435.557(a)(vii) or (a)(viii)
+- Note: Could go either way, so dangerous: a person told the State must look in its own records first may not answer a
+  request it then sends, and a person told the State always asks first may send pay stubs for months its payroll data
+  already shows. The statute, SSA 1902(xx)(5), has the State use reliable information available to it "without
+  requiring, where possible, the applicable individual to submit additional information" (the stored Public Law, lines
+  15589 to 15602). The preamble restates the paragraph, "before requesting information from the individual or initiating
+  noncompliance procedures in accordance with" § 435.558 (line 1788, 91 FR 33397), and adds that when the State cannot
+  verify a required month from reliable information, it "must comply with the requirements at § 435.557(b)(2) and seek
+  additional information from the individual to verify their continued eligibility" (line 1790, 91 FR 33397). §
+  435.557(a) to (c), the definition of reliable information available to the State and the requests to the person
+  "consistent with this section" among them, are increment 2.6a's under decision record 0017; the account of the
+  lawsuits on § 435.557(a)(vii) and (a)(viii) is in check-for-a-new-exclusion-before-each-more-frequent-check. The
+  relevant months are those of enrollee-review-period-with-more-frequent-checks. The noncompliance procedures after a
+  check between renewals are more-frequent-check-notice-after-data-check and
+  more-frequent-check-notice-after-information-request, and the open question "Which option applies to checks between
+  renewals where a state's plan records no choice?" asks which applies where the plan is silent. Paragraph (d)(3) is on
+  91 FR 39029. Whether a person met the requirement for a month is the agency's determination.
+
+### excluded-status-not-rechecked-between-renewals-without-new-information
+
+- Rule: The agency may not reverify the specified excluded status of an individual between regularly scheduled
+  redeterminations if the individual was determined to be a specified excluded individual at their last determination or
+  redetermination of eligibility or during a more frequent verification of community engagement under § 435.557, unless
+  the agency has information indicating the individual's specified excluded individual status has changed.
+- Citation: 42 CFR 435.557(d)(4); 91 FR 39029
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:91 "The agency may not reverify the specified excluded status of an individual between regularly scheduled redeterminations if the individual was determined to be a specified excluded individual at their last determination or redetermination of eligibility"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:91 "or during a more frequent verification of community engagement under this section unless the agency has information indicating the individual's specified excluded individual status has changed."
+- Tier: regulation
+- State election: yes; the state chooses whether to verify more often than at each regularly scheduled redetermination
+  under § 435.557(d); where it has not chosen, it makes no more frequent verification for (d)(4) to limit, the preamble
+  reading the paragraph as a limit on that process (line 1856)
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance; state plan amendment
+- Note: Could go either way, so dangerous: a parent whose youngest child turns 14 before their renewal, told their
+  status is never looked at again before then, may not expect the requirement to reach them, and a parent told the State
+  rechecks their status at every check may send proof the State already holds. The research ledger calls the error
+  burdensome (L2-20, ledger line 95); this row writes both directions. The paragraph sits under (d), headed "State
+  option to conduct more frequent verifications" (C1-2026-11094.xml lines 84 to 91), after (d)(1) to (d)(3), which
+  govern the checks of a State that elects the option, and the preamble reads it as a limit on that process: "States
+  may not reverify a specified excluded individual's status as such between regular scheduled renewals as part of the
+  more frequent verification process (if elected by the State), unless the State has information indicating the
+  individual's status has changed", and the option "does not apply to specified excluded individuals" (line 1856,
+  91 FR 33402), which folds here. The preamble's reading that information of an anticipated change also
+  counts is excluded-not-rechecked-unless-change-or-anticipated-change. Which months are assessed when a person loses
+  the status is losing-excluded-status-uses-the-change-review-period, and the notice it takes is
+  losing-excluded-status-is-an-action-with-advance-notice. Paragraph (d)(4) is on 91 FR 39029. Whether a person's status
+  has changed is the agency's determination.
+
+### excluded-not-rechecked-unless-change-or-anticipated-change
+
+- Rule: The preamble says that more frequent verifications are specific to applicable individuals, so, consistent with §
+  435.557(d)(4), individuals identified as specified excluded individuals during their most recent verification are not
+  subject to more frequent verifications, unless the State has information indicating the individual is no longer a
+  specified excluded individual, or that the individual may be losing their status as a specified excluded individual
+  due to an anticipated change, such as turning age 19.
+- Citation: Preamble to 42 CFR 435.557(d)(4); 91 FR 33397
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1788 "more frequent verifications are specific to applicable individuals"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1788 "individuals identified as specified excluded individuals during their most recent verification are not subject to more frequent verifications, unless the State has information indicating the individual is no longer a specified excluded individual"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1788 "or that the individual may be losing their status as a specified excluded individual due to an anticipated change, such as turning age 19"
+- Tier: preamble
+- State election: yes; the state chooses whether to verify more often than at each regularly scheduled redetermination
+  under § 435.557(d); where it has not chosen, it makes no more frequent verification, for this row to reach
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance; state plan amendment
+- Note: Could go either way, so dangerous: a parent whose youngest child turns 14 next month, told a check between
+  renewals cannot look at their status until it has changed, may not expect the requirement to reach them, and a parent
+  told every check looks at their status may send proof the State already holds. The regulation's words, in
+  excluded-status-not-rechecked-between-renewals-without-new-information, are information indicating the status "has
+  changed"; the preamble adds information that the person may be losing it to an anticipated change. § 435.916(d)(2), in
+  the interim final rule's text of that section, has the agency, where it "has information about anticipated changes in
+  a beneficiary's circumstances that may affect his or her eligibility", redetermine eligibility "at the appropriate
+  time based on such changes" (line 4273); § 435.916 is increment 3's to row. The preamble's "section II.H.d.2." is the
+  passage headed Changes in an Individual's Status as a Specified Excluded Individual (lines 1701 to 1708), whose
+  example is a parent whose dependent child turns age 14 (lines 1703 and 1705), carried by
+  losing-excluded-status-uses-the-change-review-period. The passage does not say which status turning age 19 ends. Line
+  1788 is on 91 FR 33397, after the page marker on line 1781. Whether a person is losing the status is the agency's
+  determination.
+
+### requirement-is-a-condition-of-eligibility-from-january-1-2027
+
+- Rule: Unless granted an exemption under § 435.560, the agency must require applicable individuals, as defined at
+  § 435.551, to comply with the requirement to demonstrate community engagement under §§ 435.552 and 435.556, or be
+  deemed to have demonstrated community engagement under § 435.553 or, if applicable, § 435.555, as a condition of
+  eligibility for medical assistance furnished on or after January 1, 2027.
+- Citation: 42 CFR 435.559(a); 91 FR 33478
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3996 "(a) Unless granted an exemption under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3996 "the agency must require applicable individuals, as defined at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3996 "to comply with the requirement to demonstrate community engagement under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3996 "or be deemed to have demonstrated community engagement under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3996 "as a condition of eligibility for medical assistance furnished on or after January 1, 2027."
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15422 "in paragraph (11), beginning not later than the first day of the"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15423 "first quarter that begins after December 31, 2026"
+- Tier: regulation
+- State election: yes; the state chooses whether to implement before January 1, 2027 under § 435.559(b), whether to
+  request the exemption under § 435.560, which CMS temporarily may grant, and whether it offers the short-term hardship
+  exception under § 435.555, which "if applicable" names; where it has not chosen, the requirement is a condition of
+  eligibility for medical assistance furnished on or after January 1, 2027, and a person may be deemed to have
+  demonstrated community engagement for a month only under § 435.553, where they meet one of its conditions, and not
+  under § 435.555
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a person told the requirement does not start until later, or that their State
+  has an exemption it has not been granted, may do nothing in the months the State assesses and lose coverage, and a
+  person told it reaches medical assistance before January 1, 2027, in a State that has not chosen to start early, may
+  gather proof for an application made, or a renewal initiated, before that date, at which the State does not check
+  it, or put off applying. The statute, SSA 1902(xx)(1), sets the start, except as provided in its paragraph (11),
+  "beginning not later than the first day of the first quarter that begins after
+  December 31, 2026" (the stored Public Law, lines 15421 to 15423). The preamble says the requirement "applies to
+  applicable individuals already enrolled in the State's Medicaid program as of that date, as well as to those newly
+  applying on or after that date who enroll" (line 2144, 91 FR 33416). When an enrollee is first checked is
+  enrollee-first-checked-at-first-renewal-initiated-on-or-after-start, and an application pending on the date is
+  application-before-start-decided-under-rules-on-submission. The good faith effort exemption is increment 2.7b's to
+  row, under decision record 0015: under § 435.560(a), CMS "temporarily may exempt a State from the requirement to
+  implement" §§ 435.550 through 435.559 and 435.561 through 435.563 in accordance with § 435.559 where the State submits
+  a request and CMS determines it is demonstrating a good faith effort (docs/domain/cms-2454-ifc/2026-11094.xml:4006 to
+  :4009). CMS's letter SMD 26-006, also increment 2.7b's, offers all states an optional "hold harmless" period through
+  June 30, 2027, during which states that elect the option "may suspend denials of eligibility and disenrollments when
+  applicable individuals do not demonstrate compliance with community engagement"
+  (docs/domain/sources/cms/smd-26-006.txt:50 to :52), and says it "applies only to the requirement at section
+  1902(xx)(1) of the Act and 42 C.F.R. § 435.559 to condition initial or continued eligibility on demonstration of
+  community engagement" (lines 76 to 78); the skill's watch list follows which states elect it. Applicable individual is
+  applicable-individual-defined, in the topic on who the requirement applies to, and the words of paragraph (a) after it
+  read as community-engagement-is-a-condition-of-eligibility reads them for § 435.556(a).
+  adult-group-eligibility-subject-to-community-engagement, in the topic on who the requirement applies to, rests its
+  State election on this paragraph and § 435.559(b). Line 3996 is on 91 FR 33478, after the page marker on line 3976.
+  Whether a State is granted an exemption is CMS's determination; whether a person is an applicable individual, and
+  whether they demonstrated or are deemed to have demonstrated community engagement, is the agency's determination.
+
+### state-may-implement-before-january-1-2027
+
+- Rule: The agency may elect to implement §§ 435.550 through 435.563 before January 1, 2027, under the State plan or a
+  demonstration project under section 1115 of the Act.
+- Citation: 42 CFR 435.559(b); 91 FR 33478
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3997 "(b) The agency may elect to implement"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3997 "before January 1, 2027, under the State plan or a demonstration project under section 1115 of the Act."
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15424 "option of the State under a waiver or demonstration project"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15425 "under section 1115 or the State plan, such earlier date as the"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15426 "State may specify"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2132 "A State has the option to implement the community engagement requirement before January 1, 2027, either under the State plan or a section 1115 demonstration."
+- Tier: regulation
+- State election: yes; the state chooses whether to implement §§ 435.550 through 435.563 before January 1, 2027, and
+  whether under the State plan or a demonstration project under section 1115 of the Act; where it has not chosen,
+  § 435.559(a) makes the requirement a condition of eligibility for medical assistance furnished on or after January 1,
+  2027, unless the State is granted an exemption under § 435.560
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment
+- Note: Could go either way, so dangerous: a person in a State that has chosen an earlier date, told the requirement
+  starts on January 1, 2027, may let months go by that the State assesses, and a person in a State that has not, told it
+  has already started, may gather proof for an application made, or a renewal initiated, before the State's start
+  date, at which the State does not check it, or put off applying. The statute, SSA 1902(xx)(1), gives the State the
+  option, "under a waiver or demonstration project under section 1115 or the State plan", of "such
+  earlier date as the State may specify" (the stored Public Law, lines 15423 to 15426), and the preamble says the same
+  at line 2132 (91 FR 33415). Section 1115 of the Act is 42 U.S.C. 1315, Demonstration projects, stored under decision
+  record 0015's second exception, since whether a State runs a demonstration project, and what it covers, is a fact
+  about that State: docs/domain/sources/govinfo/42-usc-1315-2024-edition-2026-12-01.html:19 "In the case of any
+  experimental, pilot, or demonstration project which, in the judgment of the Secretary, is likely to assist in
+  promoting the objectives of", and its paragraph (1) lets the Secretary waive compliance with requirements of sections
+  it lists, section 1396a of the title among them, "to the extent and for the period he finds necessary" (line 20). The
+  stored edition is current through 2025-01-06 and so lacks the subsection (g) that Public Law 119-21 section 71118 adds
+  (the stored Public Law, lines 15366 to 15400), which this row does not rely on. Who is an applicable individual under
+  a demonstration is applicable-individual-under-a-demonstration, in the topic on who the requirement applies to. The
+  date a State chooses is its implementation date, implementation-date-defined, and what it changes for a person already
+  enrolled is enrollee-first-checked-at-first-renewal-initiated-on-or-after-start. Colorado's date is a Colorado fact
+  for increment 4. Line 3997 is on 91 FR 33478, after the page marker on line 3976. Whether a State has chosen an
+  earlier date is a fact about that State, in its State plan or demonstration.
+
+### enrollee-first-checked-at-first-renewal-initiated-on-or-after-start
+
+- Rule: For a beneficiary who is enrolled as of the State's implementation date, the agency must verify compliance with
+  the community engagement requirement at the applicable individual's first renewal initiated on or after the
+  implementation date.
+- Citation: 42 CFR 435.559(c); 91 FR 33478
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3998 "(c) For a beneficiary who is enrolled as of the State's implementation date, the agency must verify compliance with the community engagement requirement at the applicable individual's first renewal initiated on or after the implementation date."
+- Tier: regulation
+- State election: yes; the state chooses its implementation date, January 1, 2027 or an earlier date under § 435.559(b),
+  and when it initiates each renewal; where it has not chosen, its date is January 1, 2027, and the first check is at
+  the first renewal initiated on or after that date, unless the State is granted an exemption under § 435.560
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: an enrollee whose renewal is due on January 31, 2027 and was initiated in
+  November 2026, told that renewal checks community engagement, may gather proof the State does not ask for at it, and
+  an enrollee whose renewal the State initiates in the first week after its implementation date, told the check waits
+  for the renewal after, may let the months the State assesses go by. The preamble says the requirement "applies to
+  applicable individuals already enrolled in the State's Medicaid program as of that date, as well as to those newly
+  applying on or after that date who enroll" (line 2144, 91 FR 33416), and that the statute does not explicitly state
+  when States must first verify compliance for individuals already enrolled (line 2144). Its reading, with when a
+  renewal is initiated, is renewal-initiated-when-ex-parte-review-begins. A person enrolled after the date from an
+  application submitted before it is application-before-start-decided-under-rules-on-submission. The months the check
+  reaches are enrollee-review-period-at-renewal-without-more-frequent-checks. CMS's letter SMD 26-001, increment 2.7b's
+  to row under decision record 0015, beside increment 1's four rows from reschedule-2027-renewals-to-six-months to
+  shortened-renewal-period-needs-advance-notice, says states will need updates for "a determination of compliance with
+  community engagement, at each scheduled renewal on or after January 1, 2027"
+  (docs/domain/sources/cms/smd-26-001.txt:172 and :173), and, for the 6-month renewals of SSA 1902(e)(14)(L), that CMS
+  interprets "scheduled" "to refer to the date when the state initiates the" renewal process (line 268). Line 3998 is on
+  91 FR 33478, after the page marker on line 3976. Which renewal is a person's first on or after the date, and whether
+  they met the requirement at it, is the agency's determination.
+
+### eligibility-effective-up-to-third-month-before-application
+
+- Rule: The agency must make eligibility for Medicaid effective no later than the third month before the month of
+  application if the individual received Medicaid services, at any time during that period, of a type covered under the
+  plan, and would have been eligible for Medicaid at the time he received the services if he had applied (or someone had
+  applied for him), regardless of whether the individual is alive when application for Medicaid is made.
+- Citation: 42 CFR 435.915(a), (a)(1), (a)(2); eCFR 2026-11-30
+- Source: docs/domain/sources/ecfr/2026-11-30/42-cfr-435.915.xml:4 "(a) The agency must make eligibility for Medicaid effective no later than the third month before the month of application if the individual"
+- Source: docs/domain/sources/ecfr/2026-11-30/42-cfr-435.915.xml:5 "(1) Received Medicaid services, at any time during that period, of a type covered under the plan; and"
+- Source: docs/domain/sources/ecfr/2026-11-30/42-cfr-435.915.xml:6 "(2) Would have been eligible for Medicaid at the time he received the services if he had applied (or someone had applied for him), regardless of whether the individual is alive when application for Medicaid is made."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance
+- Note: Could go either way, so dangerous: a new applicant in the adult group told their Medicaid can reach back to the
+  third month before the month they apply may count on it to pay a bill from a month it does not reach, and one told it
+  cannot reach back at all may not ask the State about care in the month before. From 2027 the sources conflict on how
+  far back it reaches, for that group and for everyone else, and the open question "For an applicant from 2027, which
+  governs how far back eligibility reaches: the regulation's third month before the month of application, or the
+  statute's month before for the adult expansion group and second month before for everyone else?" sets out both.
+  Public Law 119-21 section 71112(a), increment 2.7b's to row under decision record 0015, amends SSA 1902(a)(34) so
+  that for an individual who "is enrolled under paragraph (10)(A)(i)(VIII)", assistance is made available for care and
+  services "furnished in or after the month before the month in which the individual made application" (the stored
+  Public Law, lines 14909 to 14921), and for an individual who "is not described in subparagraph (A)", for care and
+  services furnished "in or after the second month before the month in which the individual made application" (lines
+  14927 to 14931). Section 71112(b) amends SSA 1905(a) the same way, striking "the third month before the month in
+  which the recipient makes application for assistance" (lines 14938 to 14946). Section 71112(d) applies the
+  amendments to individuals whose eligibility is "based on an application made on or after the first day of the first
+  quarter that begins after December 31, 2026" (lines 14967 to 14973). CMS's letter SMD 26-001, also increment 2.7b's,
+  says that individuals enrolled in the adult group under section 1902(a)(10)(A)(i)(VIII) "will be limited to a maximum
+  of one month" of retroactive eligibility prior to the month of application (docs/domain/sources/cms/smd-26-001.txt:249
+  and :250, footnote 16, page 6). The preamble names § 435.915 once, for applications pending on the State's
+  implementation date (line 2138), application-before-start-decided-under-rules-on-submission. The paragraph's words,
+  "he" among them, are eCFR's as of 2026-11-30, and its lead-in ends with a dash that the first Source stops before.
+  Whether the requirement is assessed for a month of retroactive eligibility, and on which months, is the open question
+  "Is community engagement assessed for a month of retroactive eligibility, and on which months?". Whether a person
+  would have been eligible in an earlier month is the agency's determination.
+
+### eligibility-may-start-first-day-of-month
+
+- Rule: The agency may make eligibility for Medicaid effective on the first day of a month if an individual was eligible
+  at any time during that month.
+- Citation: 42 CFR 435.915(b); eCFR 2026-11-30
+- Source: docs/domain/sources/ecfr/2026-11-30/42-cfr-435.915.xml:7 "(b) The agency may make eligiblity for Medicaid effective on the first day of a month if an individual was eligible at any time during that month."
+- Tier: regulation
+- State election: yes; the state chooses whether to make eligibility effective on the first day of a month in which an
+  individual was eligible at any time, and specifies the date in its State plan under § 435.915(c); where it has not
+  chosen, this paragraph does not apply, and eligibility is effective on the date its State plan specifies
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment
+- Note: Could go either way, so dangerous: an applicant in a State that makes coverage effective on the date of
+  application, told it starts on the first of the month, may count on coverage for care earlier in that month that it
+  does not reach, and an applicant in a State that uses the first of the month, told it starts on the day they apply,
+  may pay for or put off care it covers. The date also starts the eligibility period whose renewal checks an enrollee's
+  months, enrollee-review-period-at-renewal-without-more-frequent-checks: CMS's letter SMD 26-001, increment 2.7b's to
+  row under decision record 0015, says an individual's effective date of coverage "(which marks the start of their
+  eligibility period) is determined in accordance with the state plan and may be either the date of application or the
+  first day of the month of application" (docs/domain/sources/cms/smd-26-001.txt:226 to :228, its footnote 15 citing
+  § 435.915(b) and (c)), and that months of coverage before that date under the retroactive eligibility period "would
+  not be included in an individual’s eligibility period" (lines 229 to 231). eCFR spells the paragraph's "eligiblity"
+  so, and the Source quotes it as served. Whether a person was eligible in a month is the agency's determination.
+
+### state-plan-specifies-effective-date
+
+- Rule: The State plan must specify the date on which eligibility will be made effective.
+- Citation: 42 CFR 435.915(c); eCFR 2026-11-30
+- Source: docs/domain/sources/ecfr/2026-11-30/42-cfr-435.915.xml:8 "(c) The State plan must specify the date on which eligibility will be made effective."
+- Tier: regulation
+- State election: yes; the state chooses the date on which eligibility will be made effective, within § 435.915(a) and
+  (b), and specifies it in its State plan; where it has not chosen, this paragraph sets no date
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment
+- Note: Could go either way, so dangerous: a person told every State makes Medicaid effective on the same date may count
+  on coverage for days of the month their State's plan does not reach, or give up on days it does. SMD 26-001, increment
+  2.7b's to row, gives the effective date as either the date of application or the first day of the month of
+  application, in accordance with the state plan (docs/domain/sources/cms/smd-26-001.txt:227 and :228); the
+  first-of-the-month option is in the regulation as eligibility-may-start-first-day-of-month. Colorado's date is a
+  Colorado fact for increment 4. The paragraph is line 8 of the eCFR copy as of 2026-11-30. The date a person's
+  eligibility took effect is the agency's determination.
+
+### implementation-date-defined
+
+- Rule: The preamble considers a State's implementation date to be the date on which fulfilling the community engagement
+  requirement becomes a condition of eligibility for applicable individuals. Applicable individuals who submit an
+  application for medical assistance on or after the implementation date must be required to demonstrate or be deemed to
+  demonstrate community engagement as a condition of eligibility, and beginning on the implementation date, enrolled
+  beneficiaries must demonstrate or be deemed to have demonstrated community engagement as part of periodic renewals of
+  eligibility, or more frequently, if elected by the State.
+- Citation: Preamble to 42 CFR 435.559(a), (c); 91 FR 33415
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2134 "to be the date on which fulfilling the community engagement requirement becomes a condition of eligibility for applicable individuals."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2134 "applicable individuals who submit an application for medical assistance on or after the implementation date must be required to demonstrate or be deemed to demonstrate community engagement as a condition of eligibility."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2134 "Beginning on the implementation date, enrolled beneficiaries must demonstrate or be deemed to have demonstrated community engagement as part of periodic renewals of eligibility, or more frequently, if elected by the State."
+- Tier: preamble
+- State election: yes; the state chooses its implementation date, January 1, 2027 or an earlier date under § 435.559(b),
+  and whether to verify more often than at each renewal under § 435.557(d); where it has not chosen, the requirement is
+  a condition of eligibility for medical assistance furnished on or after January 1, 2027, under § 435.559(a), unless
+  the State is granted an exemption under § 435.560, and enrollees are checked at periodic renewals
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance; state plan amendment
+- Note: Could go either way, so dangerous: a person who applies on or after the State's implementation date, told the
+  requirement reaches only people already enrolled, may apply without the months the State asks for, and an enrollee
+  told they must show community engagement from the date itself, rather than at a renewal, may gather proof before any
+  check asks for it. The regulation uses the term in § 435.559(c),
+  enrollee-first-checked-at-first-renewal-initiated-on-or-after-start, and § 435.559(a) and (b) set the date,
+  requirement-is-a-condition-of-eligibility-from-january-1-2027 and state-may-implement-before-january-1-2027. More
+  frequent checks are state-may-check-more-often-than-each-renewal. The notice before the date is increment 2.8's to
+  row, under decision record 0015: the preamble says that, "As required at" § 435.561(b)(1), "States must notify certain
+  individuals of the requirement to demonstrate community engagement before the State's implementation date" (line
+  2134), and § 435.561(b)(1) sets that notice "Three months plus the number of months specified by the State under"
+  § 435.556(a)(1) before January 1, 2027 or, if applicable, before "the State's earlier implementation date as elected
+  by the state under" § 435.559(b) (docs/domain/cms-2454-ifc/2026-11094.xml:4057 and :4058, 91 FR 33478). Line 2134 is
+  on 91 FR 33415, after the page marker on line 2124. Whether a person is an applicable individual is the agency's
+  determination.
+
+### application-before-start-decided-under-rules-on-submission
+
+- Rule: The preamble says that applications submitted before implementation of the community engagement requirement, for
+  which eligibility determinations have not yet been made, must be adjudicated according to the policies in place on the
+  date the application was submitted, consistent with § 435.915, which provides that the effective date of Medicaid
+  coverage is based on the date an application is submitted. If applicable individuals included on such an application
+  are determined eligible and enrolled, the State must then apply the new requirement to them in accordance with the
+  requirements for enrolled beneficiaries. In the preamble's example, of a State with an implementation date of January
+  1, 2027 that requires community engagement in the month before the month of application, an application submitted on
+  December 15, 2026 must be adjudicated based on the eligibility rules in place on December 15, 2026, even if the
+  determination is not made until January 15, 2027, so the State must not evaluate whether the individual is an
+  applicable individual and whether they demonstrated community engagement in November 2026; if the person is determined
+  eligible and enrolled, the applicability of the requirement and their compliance with it will be evaluated as part of
+  their next scheduled periodic renewal of eligibility.
+- Citation: Preamble to 42 CFR 435.559(a); 91 FR 33415-33416
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2138 "These pending applications must be adjudicated according to the policies in place on the date the application was submitted, consistent with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2138 "which provides that the effective date of Medicaid coverage is based on the date an application is submitted."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2138 "If applicable individuals included on such an application are determined eligible and enrolled, the State must then apply the new community engagement requirement to these individuals in accordance with requirements for"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2142 "An application for medical assistance that is submitted on December 15, 2026, must be adjudicated based on the eligibility rules in place on December 15, 2026, even if an eligibility determination is not made until January 15, 2027 (after the implementation date)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2142 "the State must not evaluate whether the individual is an applicable individual and whether the individual demonstrated community engagement in November 2026, the month before the month of application."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2142 "then the applicability of the community engagement requirement and the individual's compliance with the requirement will be evaluated as part of the person's next scheduled periodic renewal of eligibility."
+- Tier: preamble
+- State election: yes; the state chooses its implementation date, January 1, 2027 or an earlier date under § 435.559(b),
+  and the number of months before the month of application it requires; where it has not chosen, its date is January 1,
+  2027, and an application submitted before that date is adjudicated under the rules in place on the date it was
+  submitted
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance; state plan amendment
+- Note: Could go either way, so dangerous: a person who applied in December 2026, told their application will be judged
+  on the new requirement, may gather proof for a month the State must not evaluate, and the same person, told the
+  requirement will never reach them, may not prepare for the renewal at which it is first evaluated. § 435.559(a) makes
+  the requirement a condition of eligibility "for medical assistance furnished on or after January 1, 2027" (line 3996),
+  requirement-is-a-condition-of-eligibility-from-january-1-2027, and the preamble applies that to an application pending
+  on the date through § 435.915, eligibility-effective-up-to-third-month-before-application and the two rows after it.
+  The example's State also does not elect more frequent verifications (line 2142). The months the next renewal checks
+  are enrollee-review-period-at-renewal-without-more-frequent-checks. The notice on enrolling is increment 2.8's to row,
+  under decision record 0015: the preamble says "the individual must be notified of the community engagement requirement
+  when they enroll in coverage, in accordance with the outreach requirements in section II.L. of this IFC and" § 435.561
+  (line 2142), and § 435.561(b)(2) has that notice "Upon enrollment, during the period of time between the initial
+  outreach notice and implementation of the community engagement requirement"
+  (docs/domain/cms-2454-ifc/2026-11094.xml:4064, 91 FR 33479). Line 2138 is on 91 FR 33415, after the page marker on
+  line 2124, and the paragraph ends on 91 FR 33416, where line 2142 is, after the page marker on line 2139. When an
+  application was submitted, and whether a person is an applicable individual, is the agency's determination.
+
+### renewal-initiated-when-ex-parte-review-begins
+
+- Rule: The preamble interprets the statute, at the paragraph it cites as section 1902(xx)(a)(1)(B) of the Act, to allow
+  States to begin verifying an applicable individual's compliance with community engagement at the first renewal
+  initiated on or after the State's implementation date. A renewal is considered initiated when the State begins
+  reviewing reliable information available to the State in an effort to complete a beneficiary's renewal without
+  requiring a renewal form or other information from the beneficiary in accordance with § 435.916(a)(2) (ex parte
+  renewal).
+- Citation: Preamble to 42 CFR 435.559(c); 91 FR 33416
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2149 "we interpret section 1902(xx)(a)(1)(B) of the Act to allow States to begin verifying an applicable individual's compliance with community engagement at the first renewal initiated on or after the State's implementation date."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2149 "A renewal is considered initiated when the State begins reviewing reliable information available to the State in an effort to complete a beneficiary's renewal without requiring a renewal form or other information from the beneficiary in accordance with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2151 "We conclude it is a reasonable approach to base the first required verification of an enrolled beneficiary's compliance with the community engagement requirement on when a renewal is initiated in relation to the State's implementation date."
+- Tier: preamble
+- State election: yes; the state chooses its implementation date, January 1, 2027 or an earlier date under § 435.559(b),
+  and how far ahead of the end of an eligibility period it initiates a renewal; where it has not chosen, its date is
+  January 1, 2027, and the first check is at the first renewal initiated on or after that date, unless the State is
+  granted an exemption under § 435.560
+- Verified: 2026-12-01, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance; state plan amendment
+- Note: Could go either way, so dangerous: an enrollee whose renewal is due on January 31, 2027 and was initiated in
+  November 2026, told the State checks community engagement at it because it ends after the State's date, may gather
+  proof the State does not ask for, and an enrollee whose renewal the State initiates in the first week of January 2027,
+  told it is too soon after the date to count, may let the months it assesses go by. The preamble says the statute "does
+  not explicitly state when States must first verify compliance" for individuals already enrolled (line 2144), and that
+  its language "is ambiguous for eligibility periods that began prior to a State's implementation date and for which the
+  renewal process is under way" on that date (line 2146). It considered first assessing compliance based on the end date
+  of the eligibility period and did not take it, because "many States have a renewal process that takes between 60 to 90
+  days", so a renewal due on January 31, 2027 could be initiated as early as November 2026 and the State would have to
+  request information about community engagement before its implementation date (line 2151). The statute's paragraph is
+  SSA 1902(xx)(1)(B), in the stored Public Law at lines 15442 to 15459; the preamble writes it "1902(xx)(a)(1)(B)". Its
+  reading is "Consistent with other guidance provided to States when applying a change in policy that affects renewals"
+  (line 2146), and footnote 107 cites CMS's letter SMD 26-001 (line 2156), increment 2.7b's to row under decision record
+  0015, which says CMS interprets "scheduled" "to refer to the date when the state initiates the" renewal process,
+  "because the renewal process is not a single moment or day and can take several weeks or months"
+  (docs/domain/sources/cms/smd-26-001.txt:268 to :270). § 435.916(a)(2), the renewal on the basis of information
+  available to the agency, is increment 3's to row: "The agency must make a redetermination of eligibility without
+  requiring information from the individual if able to do so" (docs/domain/cms-2454-ifc/2026-11094.xml:4240, 91 FR
+  33480). Which months a State assesses when it initiates a renewal before the date it is due is the open question "When
+  a State starts a renewal before the date it is due, which months of the review period does it assess?". The rule this
+  reads is enrollee-first-checked-at-first-renewal-initiated-on-or-after-start. Lines 2144 to 2156 are on 91 FR 33416,
+  after the page marker on line 2139. When a person's renewal was initiated is the agency's determination.

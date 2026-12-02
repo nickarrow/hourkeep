@@ -61,9 +61,12 @@ docs/domain/sources/cms/smd-26-001.txt:318 to :326.)
 |---|---|---|
 | **July 31, 2026** | IFC effective. Already in force | 91 FR 33348 |
 | July–Sept 2026 | States send initial outreach notices, 4–6 months before implementation | § 435.561 |
-| **January 1, 2027** | **States must implement.** Some are earlier | § 435.559(a), (b) |
+| **January 1, 2027** | **A condition of eligibility**, unless the State is granted an exemption under § 435.560. Some are earlier | § 435.559(a), (b) |
 | **January 1, 2028** | **Documentation hardening.** States must require documentation whenever reasonably available | § 435.557(b)(2)(ii) |
 | **December 31, 2028** | Last possible expiry of a good-faith-effort exemption. **Cannot be renewed beyond it** | § 435.560(c) |
+
+(Corrected 2026-12-01: said "**States must implement.** Some are earlier"; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:3996 and :3997.)
 
 ### The three provisions that can push people later than January 2027
 
@@ -73,9 +76,15 @@ paragraph on who is exposed in early 2027 says below. (Corrected 2026-10-18: sai
 most people later than January 2027"; L2-4; read in docs/domain/sources/cms/smd-26-001.txt:318 to :326 and
 docs/domain/cms-2454-ifc/2026-11094.xml:3998.)
 
-**Pending applications are grandfathered.** § 435.915. An application filed before the implementation date
-is adjudicated under the rules in effect on the filing date. CMS's own worked example, quoted from the
-preamble at **91 FR 33415–33416**:
+Pending applications are decided under the rules on the date they were submitted, the preamble to § 435.559(a)
+says, consistent with § 435.915. An application submitted before the implementation date, with no
+eligibility determination yet made, is adjudicated under the policies in place on the date it was submitted.
+If applicable individuals on it are determined eligible and enrolled, the State then applies the requirement
+to them as it does to enrolled beneficiaries.
+(Corrected 2026-12-01: said "**Pending applications are grandfathered.** § 435.915. An application filed before
+the implementation date" and "is adjudicated under the rules in effect on the filing date."; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:2138.)
+CMS's own worked example, quoted from the preamble at **91 FR 33415–33416**:
 
 > An application … submitted on December 15, 2026, must be adjudicated based on the eligibility rules in
 > place on December 15, 2026, even if an eligibility determination is not made until January 15, 2027 …
@@ -84,8 +93,11 @@ preamble at **91 FR 33415–33416**:
 
 **Existing enrollees wait for their first *initiated* renewal.** § 435.559(c). For someone enrolled as of
 the implementation date, the State verifies compliance at their **first renewal initiated on or after** that
-date. "Initiated" is defined: the renewal is initiated when the State *begins reviewing reliable information
-available to it* to complete the renewal ex parte under § 435.916(a)(2).
+date. "Initiated" comes from the preamble (91 FR 33416), which says the renewal is considered initiated when
+the State *begins reviewing reliable information available to it* to complete the renewal ex parte under
+§ 435.916(a)(2).
+(Corrected 2026-12-01: said "is defined: the renewal is initiated"; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:2149 and :3998.)
 
 CMS **considered and rejected** an end-date trigger, and said why (91 FR 33416): many States take 60–90 days
 to run a renewal, so an end-date rule would have forced them to ask about community engagement **before**
@@ -546,6 +558,27 @@ prior month.**
 | **Renewal** | The eligibility period | ≥ 1, **not necessarily consecutive** |
 | **More frequent verification** (State option) | Between verifications | ≥ 1, **not necessarily consecutive** |
 | **Became applicable mid-period** | Last determination → **end of the month before** they enter the subject group | Lesser of elected months or months available |
+
+The table's row for renewal gives the eligibility period, which runs, as 42 CFR 435.556(a)(2)(i) says, to "the date
+the individual's renewal is due", and says nothing of a renewal started before that date; the statute, SSA
+1902(xx)(1)(B)(i), runs it to "such individual's next regularly scheduled redetermination of eligibility (as verified
+by the State as part of such regularly scheduled redetermination of eligibility)". The preamble says "A renewal is
+considered initiated when the State begins reviewing reliable information available to the State", and that a person
+renewed every 6 months "may only have been enrolled in their current eligibility period for approximately 3 months
+when the State initiates the next renewal". Which months of the period a State assesses when it starts a renewal
+before the date it is due is the open question "When a State starts a renewal before the date it is due, which months
+of the review period does it assess?" in docs/domain/open-questions.md. (Added 2026-12-02; full review 2026-12-01,
+corpus R3-1; read in docs/domain/cms-2454-ifc/2026-11094.xml:3798, :2149 and :1680, and
+docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15450 to :15453.)
+
+The table's row for becoming applicable mid-period ends the period before the month the person enters the subject
+group, as the preamble does with "the end of the month prior to the month in which the individual enrolls in coverage
+in a group or an applicable section 1115 demonstration subject to community engagement". 42 CFR 435.556(a)(2)(iii)
+ends it with "the end of the month prior to the month in which the individual becomes an applicable individual". Which
+ends it, where the two months differ, is the open question "Does the review period after a change in circumstances end
+before the month the person becomes an applicable individual or before the month they enroll in the new group?" in
+docs/domain/open-questions.md. (Added 2026-12-02; full review 2026-12-01, corpus R3-1; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:1699 and :3800.)
 
 > **"Whether or not consecutive" is not State discretion.** CMS interprets it to **forbid** States from
 > requiring consecutive months at renewal, or from dictating which specific months count. **Any qualifying

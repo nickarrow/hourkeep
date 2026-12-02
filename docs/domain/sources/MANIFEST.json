@@ -1108,6 +1108,22 @@
       "note": "eCFR date 2026-11-27 is title 34's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-01T17:28:24Z, where latest_amended_on was 2026-11-16 and latest_issue_date 2026-11-16. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 11074, the compressed transfer. Section 668.2, General definitions, of the Department of Education's Student Assistance General Provisions: Full-time student is line 141, and Half-time student line 161, whose paragraph (1) is a half-time academic workload 'as determined by the institution' and whose paragraph (2), line 162, is for a student enrolled solely in a program of study by correspondence. The source note on line 277 is '[59 FR 22418, Apr. 29, 1994]'. Stored for the preamble's reading of § 435.552(c) and (a)(4) on half-time study. Stored in increment 2.4, for the rows on 42 CFR 435.552. No HourKeep document cites an address for this file. The stored file is 41574 bytes."
     },
     {
+      "path": "docs/domain/sources/ecfr/2026-11-30/42-cfr-435.915.xml",
+      "sha256": "3b9016053e7ed024fe7d6f194cb0f1af6e06b0d330c87c57750047c5b8b48081",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-30/title-42.xml?part=435&section=435.915",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-11-30/42-cfr-435.915.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-11-30/title-42.xml?part=435&section=435.915'",
+          "retrieved": "2026-12-01T21:52:58Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-11-30",
+      "note": "eCFR date 2026-11-30 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-01T21:52:42Z, where latest_amended_on was 2026-11-30 and latest_issue_date 2026-11-30; the response's meta said import_in_progress true, with date 2026-11-30. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 634, the compressed transfer. Section 435.915, Effective date: paragraph (a), line 4, makes eligibility effective no later than the third month before the month of application if the individual meets (a)(1), line 5, and (a)(2), line 6; paragraph (b), line 7, lets the agency make eligibility effective on the first day of a month, and writes 'eligiblity' as printed; paragraph (c), line 8, has the State plan specify the date. The source note on line 9 is '[44 FR 17937, Mar. 23, 1979. Redesignated at 77 FR 17209, Mar. 23, 2012]'. Its words match the sizing copy of 2026-11-13, .agents/sizing-2026-11-13/fetched/2.7/42-cfr-435.915-current.html, scratch, compared at 2026-12-01T21:57Z with markup removed and whitespace collapsed, and the same but for the paragraph labels, which that copy's HTML writes as ( a ); it is eCFR's HTML, so the bytes differ. Stored in increment 2.7a, for the rows on 42 CFR 435.915 as the interim final rule's preamble applies it to applications pending on a State's implementation date. No HourKeep document cites an address for this file. The stored file is 1094 bytes."
+    },
+    {
       "path": "docs/domain/sources/federal-register/C1-2026-11094.xml",
       "sha256": "ecece41810ab13c3bd27fb38d2d175489456d37195ef7a7011626c57215e4347",
       "kind": "verbatim",
@@ -1346,6 +1362,21 @@
       ],
       "superseded": [],
       "note": "29 U.S.C. 3152, Identification of eligible providers of training services, in the United States Code, 2024 Edition (line 3), whose comment on line 11 gives currentthrough:20250106. Subsection (a), Eligibility, is line 19, and subsection (d), List and information to assist participants in choosing providers, line 80. The source credit is line 116 and the References in Text note line 124. Stored for a Note on the work programs under the Workforce Innovation and Opportunity Act's title I. The address answered 200, text/html, 21924 bytes, with no redirect. GovInfo's link service, https://www.govinfo.gov/link/uscode/29/3152?type=usc&year=2024&link-type=html, redirected once to this address at 2026-12-01T17:27:50Z, and the file was then fetched from it directly. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, found no amendment of this section (increment 2.4's inventory, 2026-11-14), a search for strings and not a reading of the law. At 2026-12-01T17:28:42Z the 2025 edition's address, the same address with 2025 for 2024, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.4, for the rows on 42 CFR 435.552. No HourKeep document cites an address for this file. The stored file is 21924 bytes."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/42-usc-1315-2024-edition-2026-12-01.html",
+      "sha256": "7b57e71712d2fb4f1267ab247eedfb1e2c78711ec4d1b711642696cd658a30b7",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXI-partA-sec1315.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXI-partA-sec1315.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/42-usc-1315-2024-edition-2026-12-01.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXI-partA-sec1315.htm'",
+          "retrieved": "2026-12-01T21:53:07Z"
+        }
+      ],
+      "superseded": [],
+      "note": "42 U.S.C. 1315, Demonstration projects, which is section 1115 of the Social Security Act (source credit, line 80: 'title XI, &sect;1115'), in the United States Code, 2024 Edition (line 3), whose comment on line 10 gives currentthrough:20250106. The section head is line 15; subsection (a), Waiver of State plan requirements, is line 18, its opening, on an experimental, pilot, or demonstration project which, in the judgment of the Secretary, is likely to assist in promoting the objectives of, among others, subchapter XIX, line 19, its paragraph (1) line 20 and paragraph (2) line 21. Its subsections run from (a) to (f), line 62 the last head. The latest amendment the source credit gives is Pub. L. 113-183, of 2014-09-29. The References in Text note is line 88 and the Amendments note line 92. This edition predates Public Law 119-21, whose section 71118 adds a subsection (g) on budget neutrality for Medicaid demonstration projects, beginning January 1 2027 (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, lines 15366 to 15400), so it does not hold that subsection. The address answered 200, text/html, 49725 bytes, with no redirect. GovInfo's link service, https://www.govinfo.gov/link/uscode/42/1315?type=usc&year=2024&link-type=html, redirected once to this address at 2026-12-01T21:52:58Z, with the same bytes by SHA-256, and the file was then fetched from it directly. At 2026-12-01T21:53:07Z the 2025 edition's address, the same address with 2025 for 2024, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. The bytes match, by SHA-256, the sizing copy of 2026-11-13 (.agents/sizing-2026-11-13/fetched/2.7/42-usc-1315.html, scratch). Stored in increment 2.7a under decision record 0015's second exception, because 42 CFR 435.559(b) lets a State implement earlier under a waiver or demonstration project under section 1115 of the Act, and whether a State runs one is a fact CMS publishes. No HourKeep document cites an address for this file. The stored file is 49725 bytes."
     },
     {
       "path": "docs/domain/sources/govinfo/42-usc-1382-2024-edition-2026-11-14.html",
@@ -1597,6 +1628,21 @@
       "derived_from": "docs/domain/sources/govinfo/massachusetts-v-oz-1-26-cv-12962-147.pdf",
       "derivation": "swift scripts/extract-pdf-text.swift docs/domain/sources/govinfo/massachusetts-v-oz-1-26-cv-12962-147.pdf > docs/domain/sources/govinfo/massachusetts-v-oz-1-26-cv-12962-147.txt, run from the repository root; script SHA-256 acc232701cc1f8e2858dcc4615960e1af322ebad22ed61c1d9848c423996d577; macOS 26.7.2 (25G332); Apple Swift version 6.2 (swiftlang-6.2.0.19.9 clang-1700.3.19.1)",
       "note": "Made at 2026-11-04T06:11:38Z; 16 pages, each opened by a line [[page N]]. Its bytes are those of the RECAP copy's extraction, docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt, by SHA-256. Each page's first line is the court's header, such as Case 1:26-cv-12962-RGS Document 147 Filed 10/29/26 Page 1 of 16."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html",
+      "sha256": "84000b07c382db50ead04ce65b70983e2dcd699a931d80cd3d2edac584e9004d",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm'",
+          "retrieved": "2026-12-01T21:52:58Z"
+        }
+      ],
+      "superseded": [],
+      "note": "Public Law 119-21, of July 4, 2025 (line 6, and line 10's note), as GovInfo serves it: the text of the Statutes at Large in one <pre> block, in lines of at most 99 characters, with page markers such as [[Page 139 STAT. 296]] on lines of their own, GPO's marginal notes as &lt;&lt;NOTE: ...&gt;&gt;, and quoted matter opened by two backticks and closed by two straight single quotes. A sentence often runs over several lines, so a Source quotes the part on one line. Section 71107, Eligibility redeterminations, is line 14699: its subsection (a) adds SSA 1902(e)(14)(L), whose clause (i) is lines 14706 to 14713, clause (ii) lines 14733 to 14735 and clause (iii) lines 14736 to 14738. Section 71112, Reducing State Medicaid costs, is line 14907. Section 71118, Requiring budget neutrality for Medicaid demonstration projects under section 1115, is line 15366. Section 71119, Requirement for States to establish Medicaid community engagement requirements for certain individuals, is line 15411, and adds SSA 1902(xx) from line 15419; its paragraph (9)(A)(ii), Specified excluded individual, is lines 15776 to 15780, and subclause (II) lines 15783 to 15796. The address answered 200, text/html, 1217741 bytes, with no redirect. The bytes match, by SHA-256, the sizing copy of 2026-11-13 (.agents/sizing-2026-11-13/fetched/2.7/PLAW-119publ21.html, scratch). The 15 files in docs/domain/hr1/ other than HR1-Impact-Summary.md are derived copies of the law or of parts of it, whose origin is not recorded; increment 3 points the Sources that still cite them at this file and retires them. Stored in increment 2.7a, as the epic design's Stored sources and the manifest and decision record 0006 give it to increment 2.7, and cited first by six-month-renewals-do-not-apply-to-exempt-american-indians-and-alaska-natives. The review pages link this address. The stored file is 1217741 bytes."
     },
     {
       "path": "docs/domain/supporting-regs/42cfr-supporting-sections.txt",

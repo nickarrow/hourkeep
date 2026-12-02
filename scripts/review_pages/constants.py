@@ -236,6 +236,67 @@ ORIENTATION = {
         "requirement for a month are the agency's determination, and a person's enrollment status is the school's "
         "or institution's."
     ),
+    "which-months-and-when-it-starts": (
+        "This page holds which months a State checks when a person applies and when they renew, under 42 CFR "
+        "435.556(a) to (d); checks between renewals, under 42 CFR 435.557(d); when the requirement starts, under 42 "
+        "CFR 435.559(a) to (c); and the date eligibility takes effect, under 42 CFR 435.915 as the preamble applies "
+        "it. The good faith effort exemption of 42 CFR 435.560, the statute's renewals every 6 months for the adult "
+        "expansion group and what CMS's letters SMD 26-001 and SMD 26-006 say about 2027 are not on this page yet.\n\n"
+        "An applicant shows community engagement for 1, 2 or 3 consecutive months immediately before the month they "
+        "apply, as the State specifies in its State plan, in "
+        "applicant-shows-one-to-three-consecutive-months-before-application. An enrollee shows it for 1 or more "
+        "months, as the State plan specifies, whether or not consecutive, during a review period, in "
+        "enrollee-shows-one-or-more-months-whether-or-not-consecutive. The preamble reads that clause as not "
+        "permitting a State that requires more than 1 month to require them to be consecutive, or to dictate the "
+        "specific month or months a person must show during the review period, in "
+        "state-may-not-require-consecutive-or-specific-months.\n\n"
+        "Which review period applies turns on a choice the State makes. Where it has not opted to check more often "
+        "than at renewal, the period runs from the effective date of the person's most recent determination or "
+        "redetermination at renewal to the date their renewal is due, in "
+        "enrollee-review-period-at-renewal-without-more-frequent-checks. Where it has opted to check more often, as "
+        "state-may-check-more-often-than-each-renewal allows, the period runs from the most recent demonstration of "
+        "community engagement to the date the next one is due, in enrollee-review-period-with-more-frequent-checks. "
+        "The preamble's example reads the most recent demonstration as the last check, in "
+        "review-period-runs-between-verifications-including-renewal. "
+        "How long the period at renewal runs turns on how often eligibility is renewed, and which source governs that "
+        "for the adult expansion group from 2027 is an open question. Which months a State assesses when it starts a "
+        "renewal before the date it is due is another open question. The preamble says a "
+        "renewal is initiated when the State begins reviewing the reliable information available to it to renew a "
+        "person without asking them for a renewal form or other information, in "
+        "renewal-initiated-when-ex-parte-review-begins. Where the period starts after a redetermination on a change in "
+        "circumstances that begins a new renewal period is another open question.\n\n"
+        "For a person determined to be an applicable individual at their last determination or redetermination, the "
+        "State must check all reliable information available to it, before each check between renewals, to see whether "
+        "they newly qualify as a specified excluded individual, in "
+        "check-for-a-new-exclusion-before-each-more-frequent-check. If they are still an applicable individual, it "
+        "must try that information for all relevant months before asking them for more, in "
+        "more-frequent-check-uses-all-reliable-information-before-asking. In a State that has chosen to check between "
+        "renewals, for a person determined to be a specified excluded individual at their last determination or "
+        "redetermination, or at a check between renewals, the agency may not reverify that status between regularly "
+        "scheduled redeterminations unless it has information indicating the status has changed, in "
+        "excluded-status-not-rechecked-between-renewals-without-new-information.\n\n"
+        "A person who becomes an applicable individual through a redetermination on a change in circumstances has a "
+        "review period that ends with the month before the month they become one, in "
+        "review-period-on-becoming-applicable-after-change-in-circumstances. The preamble ends it with the month "
+        "before the month they enroll in a group, or a section 1115 demonstration, subject to the requirement, and has "
+        "the State determine whether they met it for the lesser of the number of months it requires and the number of "
+        "months in that period, in change-review-period-counts-the-lesser-number-of-months. Whether those two months "
+        "can differ, and which ends the period where they do, is an open question.\n\n"
+        "Unless the State is granted an exemption under 42 CFR 435.560, the requirement is a condition of eligibility "
+        "for medical assistance furnished on or after January 1, 2027, in "
+        "requirement-is-a-condition-of-eligibility-from-january-1-2027, and a State may elect to implement the rules "
+        "before then, in state-may-implement-before-january-1-2027. For a person enrolled as of the State's "
+        "implementation date, the State must verify compliance at their first renewal initiated on or after that date, "
+        "in enrollee-first-checked-at-first-renewal-initiated-on-or-after-start. The rule has eligibility made "
+        "effective no later than the third month before the month of application where its conditions are met, in "
+        "eligibility-effective-up-to-third-month-before-application. The statute, for applications made from the first "
+        "quarter that begins after December 31, 2026, makes assistance available to a person enrolled in the adult "
+        "expansion group for care and services furnished in or after the month before the month of application, and to "
+        "everyone else in or after the second month before it. Which governs is an open question, since the two "
+        "conflict. Whether the requirement is assessed for a month of retroactive eligibility, and on which months, is "
+        "another open question. Which months count, whether the requirement applies to a person and whether they met "
+        "it are the agency's determination."
+    ),
 }
 # The open questions an orientation names, keyed by topic file, each by its title, in the order the words "open
 # question" stand in the orientation; each of those links to its question's heading on the open questions page. An
@@ -270,6 +331,19 @@ ORIENTATION_QUESTIONS = {
     "work-service-programs-and-school": (
         "Does community service required by a mandate other than a court order count?",
         "Does a work program for veterans need the approval of the Secretary of Agriculture?",
+    ),
+    "which-months-and-when-it-starts": (
+        "For the adult expansion group from 2027, which governs how often eligibility is renewed: the regulation's 12 "
+        "months or the statute's 6?",
+        "When a State starts a renewal before the date it is due, which months of the review period does it assess?",
+        "Where does the review period start after a redetermination on a change in circumstances that begins a new "
+        "renewal period?",
+        "Does the review period after a change in circumstances end before the month the person becomes an applicable "
+        "individual or before the month they enroll in the new group?",
+        "For an applicant from 2027, which governs how far back eligibility reaches: the regulation's third month "
+        "before the month of application, or the statute's month before for the adult expansion group and second "
+        "month before for everyone else?",
+        "Is community engagement assessed for a month of retroactive eligibility, and on which months?",
     ),
 }
 
@@ -373,5 +447,14 @@ START_HERE = {
         "combination-of-activities-defined",
         "school-hours-combined-only-when-less-than-half-time",
         "hours-added-together-for-the-total",
+    ),
+    "which-months-and-when-it-starts": (
+        "applicant-shows-one-to-three-consecutive-months-before-application",
+        "enrollee-shows-one-or-more-months-whether-or-not-consecutive",
+        "state-may-not-require-consecutive-or-specific-months",
+        "state-may-implement-before-january-1-2027",
+        "enrollee-first-checked-at-first-renewal-initiated-on-or-after-start",
+        "eligibility-effective-up-to-third-month-before-application",
+        "renewal-initiated-when-ex-parte-review-begins",
     ),
 }

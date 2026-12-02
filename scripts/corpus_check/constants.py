@@ -131,6 +131,8 @@ CHOICE_PAIRS = (
      ("more-frequent-check-notice-after-information-request", "asks for information before sending the notice")),
     (("reschedule-2027-renewals-to-six-months", "moves renewals already scheduled in 2027 earlier"),
      ("keep-scheduled-2027-renewals", "keeps renewals already scheduled in 2027 where they are")),
+    (("enrollee-review-period-at-renewal-without-more-frequent-checks", "verifies compliance only at renewal"),
+     ("enrollee-review-period-with-more-frequent-checks", "verifies compliance more often than at renewal")),
 )
 CHOICE_KEY = "choice"
 NOT_APPLICABLE = "not applicable"

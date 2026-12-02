@@ -22,6 +22,9 @@ SEARCH_NOTE = "Searched the stored Colorado sources for 'renewal' on 2026-10-23;
 CHOICE_PAIRS_FILE = "scripts/corpus_check/constants.py"
 # The third pair of CHOICE_PAIRS, which no fixture holds rows for, written out again rather than imported.
 RESCHEDULE_PAIR = ("reschedule-2027-renewals-to-six-months", "keep-scheduled-2027-renewals")
+# The fourth pair, which no fixture holds rows for either, written out again in the same way.
+REVIEW_PERIOD_PAIR = ("enrollee-review-period-at-renewal-without-more-frequent-checks",
+                      "enrollee-review-period-with-more-frequent-checks")
 
 
 def load_states():
@@ -170,7 +173,7 @@ class ChoicePairsTest(CorpusTestCase):
     def test_the_real_pairs_with_their_rows_in_order_or_with_none_pass(self):
         problems = load_states().choice_pair_problems
         constants = importlib.import_module("corpus_check.constants")
-        in_order = list(RENEWAL_PAIR + CHECK_PAIR + RESCHEDULE_PAIR)
+        in_order = list(RENEWAL_PAIR + CHECK_PAIR + RESCHEDULE_PAIR + REVIEW_PERIOD_PAIR)
         self.assertEqual(problems(constants.CHOICE_PAIRS, in_order), [])
         self.assertEqual(problems(constants.CHOICE_PAIRS, ["hearing-request-period", "notice-response-period"]), [])
         self.assertEqual(problems(constants.CHOICE_PAIRS, []), [])

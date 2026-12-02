@@ -35,7 +35,8 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
 - Who can answer: CMS
 - Raised: 2026-10-17, by rows more-frequent-check-notice-after-data-check and
   more-frequent-check-notice-after-information-request; 2026-10-19, by rows
-  no-separate-request-before-notice-after-data-check and notice-after-unanswered-information-request
+  no-separate-request-before-notice-after-data-check and notice-after-unanswered-information-request; 2026-12-01, by
+  rows state-may-check-more-often-than-each-renewal and more-frequent-check-uses-all-reliable-information-before-asking
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:154 "and information is not sufficient; or"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:155 "to request information from the individual, when the requested information is not returned"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:2068 "the State may select one of two options, similar to those provided at renewal"
@@ -236,7 +237,8 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   how the two are reconciled.
 - Who can answer: CMS
 - Raised: 2026-10-18, by rows reschedule-2027-renewals-to-six-months, keep-scheduled-2027-renewals and
-  first-path-period-not-shorter-than-six-months
+  first-path-period-not-shorter-than-six-months; 2026-12-01, by row
+  enrollee-review-period-at-renewal-without-more-frequent-checks
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4237 "must be renewed once every 12 months, and no more frequently than once every 12 months"
 - Source: docs/domain/hr1/119hr1enr-title7-part3.md:238 "a State shall make such a redetermination once every 6 months for the following individuals"
 - Source: docs/domain/sources/cms/smd-26-001.txt:180 "from once every 12 months to once every 6 months"
@@ -264,6 +266,13 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   (docs/domain/research/2026-10-16-policy/ledger.md:229). No stored source says how the regulation's text is
   reconciled with the statute, and § 435.916(d) was not read. The stored statute is a derived
   copy whose origin was never recorded. The epic design names this as the first conflict for this list.
+  Rechecked on 2026-12-01 against the rows of increment 2.7a: § 435.556(a)(2)(i) runs an enrollee's review period at
+  renewal to the date the renewal is due, docs/domain/cms-2454-ifc/2026-11094.xml:3798 "consistent with section
+  1902(e)(14)(L) of the Act" and with § 435.916, as applicable, in
+  enrollee-review-period-at-renewal-without-more-frequent-checks, and does not say which of the two sets how often
+  that date comes; enrollee-first-checked-at-first-renewal-initiated-on-or-after-start ties the first check to the
+  first renewal initiated on or after the State's implementation date and does not say how often renewals come.
+  Neither settles the question. (Added 2026-12-01; read in docs/domain/cms-2454-ifc/2026-11094.xml:3798 and :3998.)
 
 ### Which criteria must a family caregiver meet under 42 CFR 435.554(c)(3), which cites paragraphs that do not exist?
 
@@ -827,3 +836,206 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   summer does not count, may look for hours they do not need, and a student told it counts may rely on months after
   their status ended. Whether and when a student registered is a fact the school holds, and a person's status is the
   agency's determination.
+
+### When a State starts a renewal before the date it is due, which months of the review period does it assess?
+
+- Why it is open: the sources are silent. 42 CFR 435.556(a)(2)(i) runs the review period at renewal to "the date the
+  individual's renewal is due", and the statute, SSA 1902(xx)(1)(B)(i), to the next regularly scheduled redetermination,
+  "as verified by the State as part of" it. The preamble says a renewal is initiated when the State begins reviewing
+  reliable information for an ex parte renewal, and that a person renewed every 6 months may have been enrolled about 3
+  months when that happens. 42 CFR 435.558(b)(2)(i) has the State unable to verify when the reliable information
+  accessed at renewal is not sufficient for the months the State plan requires. No stored source says whether the months
+  between the start of the renewal and the date it is due are assessed, or whether the State may find it cannot verify a
+  person's months before those months have passed.
+- Who can answer: CMS
+- Raised: 2026-12-01, by rows enrollee-review-period-at-renewal-without-more-frequent-checks and
+  renewal-initiated-when-ex-parte-review-begins
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3798 "and the date the individual's renewal is due"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15451 "redetermination of eligibility (as verified by the"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15452 "State as part of such regularly scheduled"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2149 "A renewal is considered initiated when the State begins reviewing reliable information available to the State"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1680 "may only have been enrolled in their current eligibility period for approximately 3 months when the State initiates the next renewal"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:151 "Reliable information available to the State accessed at renewal"
+- Note: Line 3798 of the rule's XML is on 91 FR 33474, line 1680 on 91 FR 33390 and line 2149 on 91 FR 33416; line 151
+  of the correction is on 91 FR 39031. Under 42 CFR 435.558(c)(1)(i)(A), a notice of noncompliance must say "Which
+  month(s) will be assessed by the State in accordance with § 435.556(a)", notice-says-how-to-show-compliance (read in
+  docs/domain/sources/federal-register/C1-2026-11094.xml:163, on 91 FR 39031). The research records that Colorado's
+  draft rule ends its review window when ex parte review starts (docs/domain/research/2026-10-16-policy/ledger.md:222,
+  question 3); Colorado's part is a state fact for increment 4. Getting it wrong could go either way: a person told only
+  the months before the renewal starts count may not count a month that would have met it, and a person told the months
+  up to the due date count may wait for a month the State does not assess. Whether a person met the requirement is the
+  agency's determination.
+
+### Does the review period after a change in circumstances end before the month the person becomes an applicable individual or before the month they enroll in the new group?
+
+- Why it is open: the sources are silent. Their words differ, and no stored source says whether the two months are the
+  same. 42 CFR 435.556(a)(2)(iii) ends the review period for an enrollee who becomes an applicable individual through a
+  redetermination on a change in circumstances with "the end of the month prior to the month in which the individual
+  becomes an applicable individual". The preamble, applying that paragraph to a beneficiary who moves from another
+  eligibility group, ends it with the end of the month prior to the month in which the individual enrolls in coverage in
+  a group or an applicable section 1115 demonstration subject to community engagement, and says the State moves the
+  beneficiary into the new group only after it has determined whether they meet the requirement. 42 CFR 435.551(a) makes
+  an applicable individual one who is eligible to enroll or is enrolled under § 435.119. No stored source says whether
+  the month a person becomes an applicable individual and the month they enroll in the new group can differ, or which
+  ends the period where they do.
+- Who can answer: CMS
+- Raised: 2026-12-01, by rows change-review-period-counts-the-lesser-number-of-months and
+  review-period-on-becoming-applicable-after-change-in-circumstances
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3800 "and the end of the month prior to the month in which the individual becomes an applicable individual"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1699 "and the end of the month prior to the month in which the individual enrolls in coverage in a group or an applicable section 1115 demonstration subject to community engagement"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1698 "Only after these steps may the State complete its determination of eligibility and, if appropriate, move the beneficiary into the new eligibility group"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3510 "(a) Eligible to enroll or is enrolled under the State plan under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1707 "during the period specified at"
+- Note: Line 3800 of the rule's XML is on 91 FR 33474, line 3510 on 91 FR 33470, and lines 1698 and 1699 on 91 FR 33391,
+  line 1707 on 91 FR 33392. For a person who loses their status as a specified excluded individual and is already
+  enrolled in the group, the preamble uses the regulation's period, at line 1707, so the difference arises for a person
+  moving from another eligibility group. Getting it wrong could go either way: on one reading the month between the two
+  falls in the review period, and on the other it does not, so a person told it counts may rely on a month the State
+  does not assess, and a person told it does not may look for hours they do not need. Whether and when a person became
+  an applicable individual is the agency's determination.
+
+### Where does the review period start after a redetermination on a change in circumstances that begins a new renewal period?
+
+- Why it is open: the sources are silent. 42 CFR 435.916(d)(1), as the interim final rule reprints it, has the agency
+  promptly redetermine eligibility between regular renewals whenever it receives information about a change in a
+  beneficiary's circumstances that may affect eligibility, and its (d)(1)(ii) says that if the agency has enough
+  information available to it to renew eligibility with respect to all eligibility criteria, it may begin a new 12-month
+  renewal period. No stored source says whether, after a redetermination under § 435.916(d)(1)(ii) that begins a new
+  renewal period, the review period starts at that redetermination or at the last periodic renewal.
+- Who can answer: CMS
+- Raised: 2026-12-02, by row redetermination-means-periodic-renewal-not-change-in-circumstances
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4269 "the agency must promptly redetermine eligibility between regular renewals of eligibility described in paragraphs (b) and (c) of this section whenever it receives information about a change in a beneficiary's circumstances that may affect eligibility."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4272 "(ii) If the agency has enough information available to it to renew eligibility with respect to all eligibility criteria, the agency may begin a new 12-month renewal period under paragraph (a) or (b) of this section."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3798 "During the period between the effective date of such individual's most recent determination or redetermination at renewal, as applicable, and the date the individual's renewal is due"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1678 "rather than as a result of a change in circumstances following the redetermination procedures at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1678 "However, we did not choose to include such redeterminations because they are limited in nature and could shorten an individual's review period based on a change unrelated to community engagement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1676 "The period of time between the effective date of the individual's last determination or redetermination of eligibility and the date the renewal is due is also referred to as the individual's"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1676 "during the review period (which is the same period of time as the eligibility period)."
+- Note: 42 CFR 435.556(a)(2)(i) runs an enrollee's review period from the effective date of their most recent
+  determination or redetermination at renewal, as applicable, to the date their renewal is due. The preamble reads
+  "redetermination of eligibility" there as the redetermination conducted during the periodic renewal under §
+  435.916(a), rather than as a result of a change in circumstances following the redetermination procedures at §
+  435.916(d), and gives its reason for leaving out the redeterminations of § 435.916(d)(1)(i), in which the State
+  evaluates only the factor that changed: they are limited in nature and could shorten a review period. It also calls
+  the period between the effective date of the last determination or redetermination of eligibility and the date the
+  renewal is due the eligibility period, and says the review period at renewal is the same period of time. Lines 4269
+  and 4272 of the rule's XML are on 91 FR 33481, line 3798 on 91 FR 33474, and lines 1676 and 1678 on 91 FR 33390. §
+  435.916 is increment 3's to row; the interim final rule reprints it, from line 4232. The row is
+  redetermination-means-periodic-renewal-not-change-in-circumstances. Getting it wrong could go either way: an enrollee
+  whose State began a new renewal period after a change in their income, told the review period starts at that
+  redetermination, may look for hours after it that a month before it would have met, and one told it starts at their
+  last periodic renewal may rely on a month before the change that the State does not assess. Whether and when a
+  person's eligibility was redetermined is the agency's determination.
+
+### For an applicant from 2027, which governs how far back eligibility reaches: the regulation's third month before the month of application, or the statute's month before for the adult expansion group and second month before for everyone else?
+
+- Why it is open: the sources conflict. 42 CFR 435.915(a), in eCFR's text as of 2026-11-30, has the agency make
+  eligibility effective "no later than the third month before the month of application" where the individual received
+  covered Medicaid services in that period and would have been eligible then. SSA 1902(a)(34), as Public Law 119-21
+  section 71112(a) amends it, makes assistance available, in its subparagraph (A), to an individual who is enrolled
+  under paragraph (10)(A)(i)(VIII) for care and services furnished in or after the month before the month in which the
+  individual made application, and, in its subparagraph (B), to an individual not described in subparagraph (A) for care
+  and services furnished in or after the second month before the month in which the individual made application.
+- Who can answer: CMS
+- Raised: 2026-12-01, by row eligibility-effective-up-to-third-month-before-application
+- Source: docs/domain/sources/ecfr/2026-11-30/42-cfr-435.915.xml:4 "no later than the third month before the month of application"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14917 "is enrolled under paragraph (10)(A)(i)(VIII)"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14920 "furnished in or after the month before the month in"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14921 "which the individual made application"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14927 "is not described in subparagraph (A), such"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14930 "in or after the second month before the month in which"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14931 "the individual made application"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14940 "the third month before the month in which the recipient makes"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14945 "1902(a)(34)(B), in or after the second month before the month in which"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14972 "application made on or after the first day of the first quarter that"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14973 "begins after December 31, 2026."
+- Source: docs/domain/sources/cms/smd-26-001.txt:247 "Effective for applications made on or after January 1, 2027, section 71112 of the WFTC legislation amends sections"
+- Source: docs/domain/sources/cms/smd-26-001.txt:249 "will be limited to a maximum of one month"
+- Source: docs/domain/sources/cms/smd-26-001.txt:250 "of retroactive eligibility prior to the month of application. CMS expects to issue additional guidance regarding section"
+- Note: Section 71112(b) amends SSA 1905(a) the same way, striking its third month before the month of application, and
+  section 71112(d) applies the amendments where eligibility is based on an application made on or after the first day of
+  the first quarter that begins after December 31, 2026. CMS's letter SMD 26-001 reads the amendment as limiting
+  individuals enrolled in the adult group under section 1902(a)(10)(A)(i)(VIII) to a maximum of one month of retroactive
+  eligibility prior to the month of application, effective for applications made on or after January 1, 2027, and says
+  CMS expects to issue additional guidance on section 71112. No stored source amends § 435.915(a) or says how it and
+  either subparagraph apply together, and the interim final rule's preamble does not discuss section 71112. Line 4 of
+  the eCFR copy is § 435.915(a); lines 14907 to 14973 of the stored Public Law are (a) to (d) of section 71112, its
+  subparagraph (A) at lines 14917 to 14926, (B) at lines 14927 to 14936 and section 71112(b) at lines 14938 to 14946;
+  lines 247 to 251 of SMD 26-001 are its footnote 16, on page 6. The difference from § 435.915(a) reaches every
+  applicant from 2027, whichever subparagraph describes them, an applicable individual enrolled through a section 1115
+  demonstration among them. Section 71112 and SMD 26-001's page 6 are increment 2.7b's to row, under decision record
+  0015; the regulation's row is eligibility-effective-up-to-third-month-before-application. A search of the interim
+  final rule's XML for 71112 and 1902(a)(34) found no line. Getting it wrong could go either way: a person told their
+  coverage reaches the third month back may count on it to pay a bill from a month it does not reach, and a person told
+  it reaches only the month before may not ask the State about care in an earlier month that the regulation's text
+  reaches. Whether a person would have been eligible in an earlier month is the agency's determination.
+
+### Is community engagement assessed for a month of retroactive eligibility, and on which months?
+
+- Why it is open: the sources are silent. 42 CFR 435.915(a), in eCFR's text as of 2026-11-30, has the agency make
+  eligibility effective no later than the third month before the month of application where its conditions are met. No
+  stored source says whether the requirement is assessed for a month of retroactive eligibility before the month of
+  application, or, if it is, which months are assessed for it.
+- Who can answer: CMS
+- Raised: 2026-12-02, by rows eligibility-effective-up-to-third-month-before-application and
+  applicant-shows-one-to-three-consecutive-months-before-application
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3996 "as a condition of eligibility for medical assistance furnished on or after January 1, 2027."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3792 "immediately preceding the month of application."
+- Source: docs/domain/sources/ecfr/2026-11-30/42-cfr-435.915.xml:4 "no later than the third month before the month of application"
+- Source: docs/domain/sources/cms/smd-26-001.txt:229 "Any months of coverage provided prior to that date under the retroactive"
+- Source: docs/domain/sources/cms/smd-26-001.txt:230 "would not be included in an"
+- Source: docs/domain/sources/cms/smd-26-001.txt:231 "eligibility period."
+- Note: 42 CFR 435.559(a) has the agency require applicable individuals to comply with the requirement as a condition of
+  eligibility for medical assistance furnished on or after January 1, 2027, and 42 CFR 435.556(a)(1) has an applicant
+  show community engagement for the months the State plan specifies immediately preceding the month of application.
+  CMS's letter SMD 26-001 says that months of coverage provided before an individual's effective date of coverage under
+  the retroactive eligibility period would not be included in their eligibility period, and does not say whether the
+  requirement is assessed for those months. Line 3792 of the rule's XML is on 91 FR 33473 and line 3996 on 91 FR 33478.
+  Lines 229 to 231 of SMD 26-001 are on its page 6, where "that date" is an individual's effective date of coverage,
+  which marks the start of their eligibility period (lines 226 to 228); SMD 26-001's page 6 is increment 2.7b's to row,
+  under decision record 0015. A search of the interim final rule's XML for "retroactiv" found no line. The research
+  records, from an HCPF FAQ, that retroactive requests are reviewed for the month before the retroactive month, and
+  rates the point Dangerous (docs/domain/research/2026-10-16-policy/ledger.md:115, L5-9); Colorado's part is a state
+  fact for increment 4. The rows are eligibility-effective-up-to-third-month-before-application and
+  applicant-shows-one-to-three-consecutive-months-before-application. Getting it wrong could go either way: an applicant
+  from 2027 with a bill from a month before the month they apply, told a retroactive month needs no months of community
+  engagement, may count on coverage the agency does not give for it, and one told it needs months of its own may gather
+  proof for months the agency does not assess, or not ask about that month at all. Whether a person would have been
+  eligible in an earlier month, and whether they met the requirement, is the agency's determination.
+
+### Must the number of months a State requires at a check between renewals equal the number it requires at renewal?
+
+- Why it is open: the sources are silent. 42 CFR 435.556(a)(2) has an enrollee who is an applicable individual
+  demonstrate community engagement for 1 or more months, as specified in the State plan and subject to its paragraph
+  (b), whether or not consecutive, during the period its (a)(2)(i) gives where the State has not opted to conduct more
+  frequent verifications under § 435.557(d), or the period its (a)(2)(ii) gives where it has. No stored source says
+  whether a State that checks between renewals may specify, for those checks, a number of months other than the number
+  it specifies for renewal, or must specify one number for both.
+- Who can answer: CMS
+- Raised: 2026-12-02, by rows enrollee-shows-one-or-more-months-whether-or-not-consecutive and
+  review-period-runs-between-verifications-including-renewal
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3794 "demonstration of community engagement for 1 or more"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3796 "months, as specified in the State plan and subject to paragraph (b) of this section, whether or not consecutive"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3801 "(b) A State must not require an applicable individual to demonstrate community engagement for a period that exceeds the period specified in paragraph (a)(2)(i), (ii), or (iii) of this section, as applicable."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1685 "States must evaluate whether an applicable individual demonstrated or is deemed to have demonstrated community engagement for the number of months specified under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1680 "in electing the number of months during the review period for which a beneficiary must demonstrate community engagement at renewal"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1806 "and when determining the number of months for which an applicable individual must demonstrate compliance between verifications"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1686 "The State requires an applicable individual to demonstrate community engagement for 1 month at each verification of community engagement."
+- Note: Its paragraph (b) bars a State from requiring community engagement for a period that exceeds the period that
+  applies. The preamble says that a State that elects more frequent verifications must evaluate whether an applicable
+  individual demonstrated community engagement for the number of months specified under § 435.556(a)(2), between the
+  last verification and the next scheduled one, which may be the verification at renewal. It speaks of a State electing
+  the number of months during the review period for which a beneficiary must demonstrate community engagement at
+  renewal, and advises a State electing more frequent verification to consider the timing of its renewals when
+  determining the number of months for which an applicable individual must demonstrate compliance between verifications.
+  Its example requires 1 month at each verification, at the check between renewals and at renewal alike. Line 3794 of
+  the rule's XML is on 91 FR 33473, lines 3796 and 3801 on 91 FR 33474, lines 1680, 1685 and 1686 on 91 FR 33390 and
+  line 1806 on 91 FR 33398. The research records that CMS's MACPro implementation guide, which is not stored,
+  contradicts itself on the months at more frequent checks, and asks whether they must equal the months at renewal or
+  only not exceed them (docs/domain/research/2026-10-16-policy/ledger.md:87, L2-7, and :234, question 15). The rows are
+  enrollee-shows-one-or-more-months-whether-or-not-consecutive and
+  review-period-runs-between-verifications-including-renewal. Getting it wrong could go either way: an enrollee in a
+  State that requires 3 months at renewal and checks between renewals, told each check asks for the same 3, may gather
+  proof for months a check does not ask for, and one told a check may ask for fewer may show 1 month at a check that
+  asks for 3. The number of months a State requires is in its State plan, and whether a person met the requirement at a
+  check is the agency's determination.

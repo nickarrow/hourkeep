@@ -95,6 +95,14 @@ export interface PolicyProfile {
   /** § 435.556(a)(2)(ii). Months required between more-frequent verifications. */
   verificationMonthsRequired: number;
   moreFrequentVerification: false | { intervalMonths: number; monthsRequired: number };
+  // Whether the number of months at a check between renewals may differ from the number at renewal is the open question
+  // "Must the number of months a State requires at a check between renewals equal the number it requires at renewal?"
+  // in docs/domain/open-questions.md: 42 CFR 435.556(a)(2) has an enrollee show community engagement for 1 or more
+  // "months, as specified in the State plan and subject to paragraph (b) of this section, whether or not consecutive",
+  // during the period of (a)(2)(i) or, where the State checks between renewals, (a)(2)(ii), and the preamble has a
+  // State that checks between renewals evaluate community engagement "for the number of months specified under" §
+  // 435.556(a)(2). (Added 2026-12-02; full review 2026-12-01, red team R4-14; fix check 2026-12-02, FC-O-1; read in
+  // docs/domain/cms-2454-ifc/2026-11094.xml:3796 and :1685.)
 
   // --- Options affecting what counts (§ 435.552) ---
   incomeToHoursProxyAvailable: boolean;       // § 435.552(e)(2)
@@ -166,6 +174,16 @@ export interface PolicyProfile {
    * separately as `renewalPeriodMonths`; the two were the same quantity under two names
    * and were merged on the W2b dry run, 2026-09-02 (`[P6]`).
    *
+   * Which months of that span a State assesses when it starts a renewal before the date it is due is the open
+   * question "When a State starts a renewal before the date it is due, which months of the review period does it
+   * assess?" in docs/domain/open-questions.md: 42 CFR 435.556(a)(2)(i) runs the period to "the date the
+   * individual's renewal is due", the statute, SSA 1902(xx)(1)(B)(i), to "such individual's next regularly
+   * scheduled redetermination of eligibility (as verified by the State as part of such regularly scheduled
+   * redetermination of eligibility)", and the preamble says "A renewal is considered initiated when the State
+   * begins reviewing reliable information available to the State". (Added 2026-12-02; full review 2026-12-01,
+   * corpus R3-1; read in docs/domain/cms-2454-ifc/2026-11094.xml:3798 and :2149, and
+   * docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15450 to :15453.)
+   *
    * The weakest number in this profile. See `renewalIntervalMonthsSource`, which must
    * travel with it.
    */
@@ -201,7 +219,13 @@ export interface PolicyProfile {
   unableToVerifyAtVerification: "option-1-concurrent" | "option-2-sequential" | null;
   /** § 435.557(g)(1). CMS ENCOURAGES States not to use this. */
   skipFurtherInfoOnAttestedException: boolean;
-  /** § 435.557(f). At least every 12 months; a State may reverify more often. */
+  /**
+   * § 435.557(f). At least every 12 months; a State may reverify more often. Between regularly scheduled
+   * redeterminations, § 435.557(d)(4) bars the agency from reverifying the specified excluded status of a person
+   * determined to be a specified excluded individual at their last determination or redetermination, or during a
+   * more frequent verification, unless it has information indicating the status has changed. (Added 2026-12-01;
+   * L2-20; read in docs/domain/sources/federal-register/C1-2026-11094.xml:91.)
+   */
   frailtyReverificationMonths: number;
   /** § 435.554(c)(5)(ii). Two-tier in practice — see Georgia. */
   frailtyListStructure: "unknown" | "flat" | "automatic-plus-case-by-case";
@@ -260,7 +284,7 @@ The least-restrictive statutory floor. Safe to show any user, and honest as long
 | `applicationLookbackMonths` | 1 | § 435.556(a)(1) minimum |
 | `applicationLookbackBounds` | `{ min: 1, max: 3 }` | § 435.556(a)(1) statutory range. Not an election |
 | `renewalMonthsRequired` | 1 | § 435.556(a)(2)(i) minimum |
-| `verificationMonthsRequired` | 1 | § 435.556(a)(2)(ii) minimum. Only reachable if more-frequent verification is elected |
+| `verificationMonthsRequired` | 1 | § 435.556(a)(2)(ii) minimum. Only reachable if more-frequent verification is elected. Whether the number of months at a check between renewals may differ from the number at renewal is the open question "Must the number of months a State requires at a check between renewals equal the number it requires at renewal?" in docs/domain/open-questions.md: 42 CFR 435.556(a)(2) has an enrollee show community engagement for 1 or more "months, as specified in the State plan and subject to paragraph (b) of this section, whether or not consecutive", during the period of (a)(2)(i) or, where the State checks between renewals, (a)(2)(ii), and the preamble has a State that checks between renewals evaluate community engagement "for the number of months specified under" § 435.556(a)(2). (Added 2026-12-02; full review 2026-12-01, red team R4-14; fix check 2026-12-02, FC-O-1; read in docs/domain/cms-2454-ifc/2026-11094.xml:3796 and :1685.) |
 | `moreFrequentVerification` | false | State option, default decline |
 | `incomeToHoursProxyAvailable` | true | § 435.552(e)(2), user-favorable |
 | `seasonalMethod` | preceding-average, 6 months | § 435.552(g) statutory fallback |

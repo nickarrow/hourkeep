@@ -268,6 +268,16 @@ New Section 1932(j) requires managed care contracts to "promptly transmit to the
 - **Major Change**: Reduces retroactive coverage period
 - **Expansion Adults**: From 3 months to 1 month prior to application
 - **Other Beneficiaries**: From 3 months to 2 months prior to application
+- Section 71112(a) amends SSA 1902(a)(34) to "furnished in or after the month before the month in which the individual
+  made application" for an individual enrolled under paragraph (10)(A)(i)(VIII), and "in or after the second month
+  before the month in which the individual made application" for anyone else, while 42 CFR 435.915(a), in eCFR's text
+  as of 2026-11-30, still has the agency make eligibility effective "no later than the third month before the month of
+  application"; no stored source amends it or says how it and section 71112 apply together. Which governs is the open
+  question "For an applicant from 2027, which governs how far back eligibility reaches: the regulation's third month
+  before the month of application, or the statute's month before for the adult expansion group and second month before
+  for everyone else?" in docs/domain/open-questions.md. (Added 2026-12-02; full review 2026-12-01, corpus R3-1; read
+  in docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14917, :14920 to :14921 and :14930 to :14931, and
+  docs/domain/sources/ecfr/2026-11-30/42-cfr-435.915.xml:4.)
 - **Effective Date**: After December 31, 2026
 - **Implementation Funding**: $10M for FY 2026
 

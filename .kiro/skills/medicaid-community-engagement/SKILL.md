@@ -1,6 +1,6 @@
 ---
 name: medicaid-community-engagement
-description: Use for anything about Medicaid work requirements, also called community engagement, and the letters about them. Covers who must meet them and who is exempt or excluded, such as parents and caregivers, pregnant or postpartum people, veterans, American Indians and Alaska Natives, former foster youth, people on SNAP or TANF, in treatment or in jail, and people who are medically frail or have special medical needs, such as a serious illness, disability, mental illness or substance use disorder; what counts, such as 80 hours of work, volunteering, training or school; exceptions for a month, such as a hospital stay, a disaster or high unemployment; letters saying the state cannot confirm someone met them, deadlines and when a letter counts as received; losing coverage, appeals and fair hearings; the 2027 renewal changes; and Colorado's deadlines. Restates cited rows from docs/domain/community-engagement-extract.md.
+description: Use for anything about Medicaid work requirements, also called community engagement, and the letters about them. Covers who must meet them and who is exempt or excluded, such as parents and caregivers, pregnant or postpartum people, veterans, American Indians and Alaska Natives, former foster youth, people on SNAP or TANF, in treatment or in jail, and people who are medically frail or have special medical needs, such as a serious illness, disability, mental illness or substance use disorder; what counts, such as 80 hours of work, volunteering, training or school; exceptions for a month, such as a hospital stay, a disaster or high unemployment; which months the state checks; letters saying the state cannot confirm someone met them, deadlines and when a letter counts as received; losing coverage, appeals and fair hearings; the 2027 renewal changes; and Colorado's deadlines. Restates cited rows from docs/domain/community-engagement-extract.md.
 ---
 
 # Medicaid community engagement
@@ -49,6 +49,9 @@ cross-check.
 - [Work, community service, work programs and school](references/work-service-programs-and-school.md): 80 hours a
   month of work, community service or a work program, school at least half-time, school hours below half-time, and
   combining activities. Read it before answering those.
+- [Which months are checked, how often, and when the requirement starts](references/which-months-and-when-it-starts.md):
+  which months a state checks at application and at renewal, checks between renewals, when the requirement starts and
+  the date coverage takes effect. Read it before answering those.
 
 ## Precedence
 
@@ -109,7 +112,26 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   appeal or remand, could still reach `national-emergency-must-affect-ability-to-meet-the-requirement`,
   `stafford-act-exception-lasts-through-the-incident-period`, `stafford-act-exception-extended-where-barriers-persist`
   and `county-hardship-exception-applied-automatically`, which cites (d)(2)(i) (an inference). (Added 2026-11-14;
-  decision record 0007.)
+  decision record 0007.) A second check on 2026-12-01, at 21:43 UTC, before increment 2.7a's rows on § 435.556(a),
+  which the complaint names, found no entry after 151, no notice of appeal, motion, request to stay or order, and no
+  First Circuit docket. (Added 2026-12-01; RECAP docket check of 2026-12-01, not stored; decision record 0007.)
+  Rows also: the 13 rows on § 435.556(a), and the preamble's reading of it, that increment 2.7a adds, whose Recheck
+  names a court ruling, `applicant-shows-one-to-three-consecutive-months-before-application`,
+  `enrollee-shows-one-or-more-months-whether-or-not-consecutive`,
+  `enrollee-review-period-at-renewal-without-more-frequent-checks`,
+  `enrollee-review-period-with-more-frequent-checks`,
+  `review-period-on-becoming-applicable-after-change-in-circumstances`,
+  `applicant-must-show-every-month-the-state-elects`, `enrollee-meets-it-in-any-months-of-the-review-period`,
+  `state-may-not-require-consecutive-or-specific-months`,
+  `redetermination-means-periodic-renewal-not-change-in-circumstances`,
+  `review-period-runs-between-verifications-including-renewal`,
+  `steps-before-moving-into-a-group-subject-to-the-requirement`,
+  `change-review-period-counts-the-lesser-number-of-months` and
+  `losing-excluded-status-uses-the-change-review-period`; and
+  `check-for-a-new-exclusion-before-each-more-frequent-check` and
+  `more-frequent-check-uses-all-reliable-information-before-asking`, on § 435.557(d)(2) and (d)(3), whose Recheck
+  names an order in this case or in Taylor v. Kennedy on § 435.557(a)(vii) or (a)(viii). (Added 2026-12-02; full
+  review 2026-12-01, corpus R3-2.)
 - Taylor v. Kennedy, Jr., D. Md. 1:26-cv-03705 (ledger L1-12), which challenges the words Massachusetts v. Oz vacated,
   stable recovery in § 435.554(c)(5)(i)(B), and the 12-month limit and the one sworn statement of § 435.557(f)(1). Under
   its order of 2026-10-14, entry 28, the government's cross-motion is due 2026-11-03 and the last brief 2026-12-02, with
@@ -126,7 +148,14 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `medically-frail-substance-use-disorder`, `stable-recovery-read-as-five-consecutive-years` and every row whose Note
   says Taylor v. Kennedy still challenges its provision. (Corrected 2026-10-29: said "with no ruling promised before
   2027-01-01 (ledger L1-12). Same reach as Massachusetts v. Oz, by the same inference."; ledger L1-12; decision record
-  0007.)
+  0007.) A second check on 2026-12-01, at 21:44 UTC, found no entry after 83 and none filed from 2026-11-18. The only
+  Fourth Circuit docket under the names Taylor and Kennedy was filed on 2023-12-20, before the interim final
+  rule, so it is taken to be another case (an inference from its date; its docket was not opened). (Added 2026-12-01;
+  RECAP docket check of 2026-12-01, not stored.)
+  Rows also: `check-for-a-new-exclusion-before-each-more-frequent-check` and
+  `more-frequent-check-uses-all-reliable-information-before-asking`, on § 435.557(d)(2) and (d)(3), whose Recheck
+  names an order in this case or in Massachusetts v. Oz on § 435.557(a)(vii) or (a)(viii). (Added 2026-12-02; full
+  review 2026-12-01, corpus R3-2.)
 - 2026-12-28: the time to appeal Massachusetts v. Oz ends for any party, 60 days after the judgment under Federal
   Rule of Appellate Procedure 4(a)(1)(B), unless another party's notice of appeal, a motion, an extension or a
   reopening gives more, so a check on or after that day records what the docket held and does not say the ruling
@@ -180,7 +209,13 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `shortened-renewal-period-needs-advance-notice`; and the rows the item on CMS's response to the ruling names, since
   the letter's footnote 3 speaks of the portion of the regulations a court vacated (lines 86 to 88). The letter's own
   rows come in increment 2.7b. (Added 2026-11-13; read in docs/domain/sources/cms/smd-26-006.txt:50, :64, :76, :94,
-  :100 and :106.)
+  :100 and :106.) The rows on § 435.559 that increment 2.7a adds are
+  `requirement-is-a-condition-of-eligibility-from-january-1-2027`, `state-may-implement-before-january-1-2027` and
+  `enrollee-first-checked-at-first-renewal-initiated-on-or-after-start`, with the preamble's
+  `implementation-date-defined`, `application-before-start-decided-under-rules-on-submission` and
+  `renewal-initiated-when-ex-parte-review-begins`, in the topic on which months are checked. On 2026-12-01
+  medicaid.gov's page on the requirement had nothing posted after 11/13/2026. (Added 2026-12-01; the page, read
+  2026-12-01, not stored.)
 - CMS's anticipated five-year lookback, to verify that a person is not in recovery from a substance use disorder for
   5 years or more, notwithstanding the 12-month limit; no row carries it
   (`docs/domain/sources/cms/implementing-medical-frailty-deck-2026-09-08.txt`, lines 755 to 758). Event: guidance or
@@ -210,7 +245,13 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   lines 241 and 248). Event: the emergency rule lapses or a permanent rule is filed, eDocket 2026-00296 and
   2026-00357 (lines 267 and 271). No lapse date is stored. State facts in `co.json` for
   `hearing-request-window-at-most-90-days`, `agency-may-reinstate-within-10-days-after-action` and
-  `services-maintained-when-hearing-requested-before-action`.
+  `services-maintained-when-hearing-requested-before-action`. The event has happened: on 2026-12-01 the Secretary of
+  State's rule-information page gave as the current version a Permanent Rule, version 12734, effective 11/14/2026,
+  adopted 09/11/2026, under eDocket 2026-00328 and 2026-00543, with version 12612 archived. Section 8.057 of version
+  12734's text is the same as the stored version's word for word, but for one word broken across a line, and the five
+  quotes `co.json` cites from it each appear once, so the three state facts' words stand. What their notes say of the
+  version, "Emergency Rule, effective 07/10/2026" and "the current version", is out of date, and increment 4 rechecks
+  them. (Added 2026-12-01; the rule-information page and version 12734's PDF, read 2026-12-01, not stored.)
 - 2034-10-01: 42 CFR 431.231(d) sunsets, and the paragraph says CMS will follow rulemaking procedures so that
   replacement policies take effect that day.
   Row: `reinstate-when-whereabouts-become-known`.
@@ -221,7 +262,10 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `snap-exclusion-covers-general-and-time-limit-work-requirements`, in the topic on who the requirement applies to.
   (Corrected 2026-11-13: said "SNAP's pending rule, RIN 0584-AF10, under OIRA review since 2025-10-24 (ledger L7-10).
   No row in this topic."; Federal Register documents 2026-22936 and 2026-22944, read through its API on 2026-11-13,
-  not stored.)
+  not stored.) The Federal Register's API files the Food and Nutrition Service's documents after 2026-06-01 under the
+  agency `food-and-nutrition-administration`, not `food-and-nutrition-service`, which returned none of them on
+  2026-12-01, so each check uses the first. On 2026-12-01 there was no final rule on either. (Added 2026-12-01; the
+  API's agency list and documents, read 2026-12-01, not stored.)
 - The start of a new matching program between CMS and the Department of Education's Federal Student Aid, whose notice
   CMS published on 2026-11-16, Federal Register document 2026-23237 at 91 FR 73601, "Privacy Act of 1974; Matching
   Program", so that CMS and state agencies can verify educational enrollment for community engagement under section

@@ -9,7 +9,7 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.3a Mandatory exceptions
 - [x] 2.3b Short-term hardship exceptions
 - [x] 2.4 Work, community service, work programs and school
-- [ ] 2.7a Which months are checked, and when the first check comes
+- [x] 2.7a Which months are checked, and when the first check comes
 - [ ] 2.7b Six-month renewals, and the good faith exemption
 - [ ] 2.5 Monthly income, income counted as work hours, and seasonal workers
 - [ ] 2.6a What a person sends, and when the state may ask for it
@@ -3059,9 +3059,15 @@ count 0; controls, 16:48:05, `dockets 'court_id:ca1 AND dateFiled:[2026-11-14 TO
 `dockets 'court_id:mad AND caseName:(Massachusetts AND Oz)'`, the district court's docket, terminated 2026-10-29. The
 Federal Register's API, 16:51:13 to 16:57:49: 12 CMS documents from 2026-11-14, none naming community engagement;
 `conditions[term]="community engagement" medicaid` from 2026-11-14, 1, the matching program's notice 2026-23237,
-published 2026-11-16 at 91 FR 73601, and 4 from 2026-11-01 as the control; no Food and Nutrition Service document; no
-IRS document on the premium tax credit; public inspection, 70 documents, none from CMS, the IRS or the Food and
-Nutrition Service. CMS's proposed rule 2026-23461, published 2026-11-19, amends part 431's improper payment sections
+published 2026-11-16 at 91 FR 73601, and 4 from 2026-11-01 as the control; 7 documents of the Food and Nutrition
+Service, which the API files as the Food and Nutrition Administration, none a rule (Corrected 2026-12-01: said "no Food
+and Nutrition Service document"; the query used the slug `food-and-nutrition-service`, under which the API files none of
+the agency's documents after 2026-06-01, and `food-and-nutrition-administration` gives, from 2026-11-14, five SNAP
+demonstration project notices of 2026-11-30, for Nebraska, West Virginia, Arkansas, Iowa and Tennessee, and two
+information collection notices, of 2026-11-23 and 2026-11-25, none read beyond its abstract; increment 2.7a's watch
+check, read 2026-12-01, not stored); no IRS document on the premium tax credit; public inspection, 70 documents, none
+from CMS, the IRS or the Food and Nutrition Service. CMS's proposed rule 2026-23461, published 2026-11-19, amends part
+431's improper payment sections
 (§§ 431.800 to 431.820 and 431.992), none a row cites, and names neither community engagement nor §§ 435.550 to
 435.563. medicaid.gov's community engagement page, 16:53:24: 200, 18,295 bytes, the latest item still SMD 26-006 of
 11/13/2026. HCPF, 16:53:25 and 16:53:26: the work requirements page "Published November 18, 2026" and the FAQ "Updated
@@ -4853,6 +4859,783 @@ The owner's go before it starts, and the owner's decision on how to go on if eit
 64 rows. (Added 2026-11-13: the acceptance is met by decision record 0015, which the owner accepted on 2026-11-13 and
 which splits the topic into 2.7a and 2.7b; decided by the owner.) Nothing else, unless GovInfo refuses automated
 requests, in which case a copy downloaded in a browser.
+
+### Done, 2026-12-02
+
+For the owner, a reading route. The rows where a wrong answer costs a person most are all in
+`docs/domain/community-engagement-extract.md`, under the topic's heading at line 9224, the file's last topic. Lines
+are the tree's after the hand fixes, by `grep -n` on 2026-12-02.
+
+- When the first check comes: requirement-is-a-condition-of-eligibility-from-january-1-2027 (line 10124),
+  state-may-implement-before-january-1-2027 (10175) and
+  enrollee-first-checked-at-first-renewal-initiated-on-or-after-start (10214), the rows on § 435.559(a) to (c), with
+  renewal-initiated-when-ex-parte-review-begins (10409),
+  implementation-date-defined (10329) and application-before-start-decided-under-rules-on-submission (10364). R4-1
+  rewrote the first two rows' error examples to speak of an application made, or a renewal initiated, before the start
+  date, where they had spoken of months nobody assesses.
+- Which months: applicant-shows-one-to-three-consecutive-months-before-application (9263) on § 435.556(a)(1), and
+  enrollee-shows-one-or-more-months-whether-or-not-consecutive (9304) on (a)(2), with their review periods,
+  enrollee-review-period-at-renewal-without-more-frequent-checks (9342),
+  enrollee-review-period-with-more-frequent-checks (9390),
+  review-period-on-becoming-applicable-after-change-in-circumstances (9428) and
+  review-period-runs-between-verifications-including-renewal (9730). Under R4-9, the period between more frequent
+  checks runs from the last check: § 435.556(a)(2)(ii)'s "most recent demonstration" is read as the last check, a
+  reading of the words that the preamble's example of a check in the third month bears out (2026-11094.xml:1686), and
+  the open question that held it open is deleted. The applicant row and the renewal-period row also say, as a reading
+  of the words, that no stored source makes the State's start date a floor on the period (R4-1).
+- Excluded status between renewals and losing an exclusion:
+  excluded-status-not-rechecked-between-renewals-without-new-information (10062), whose State election R1-1 limited to
+  a State that has chosen checks between renewals, as the preamble reads § 435.557(d)(4) (2026-11094.xml:1856); and
+  losing-excluded-status-uses-the-change-review-period (9847), whose rule item now says, as R4-5 fixed it, that the
+  months a person was a specified excluded individual are deemed met, naming
+  specified-excluded-individual-is-a-mandatory-exception.
+- The two State elections R5-1 fixed: community-engagement-is-a-condition-of-eligibility (9226) and
+  requirement-is-a-condition-of-eligibility-from-january-1-2027. Each had read as if everyone is deemed where the
+  State has not chosen the hardship exception. Each now says a person may be deemed for a month only under § 435.553,
+  where they meet one of its conditions.
+- The § 435.915 rows: eligibility-effective-up-to-third-month-before-application (10246), whose Note now covers the
+  statute's month before for the adult group and second month before for everyone else (R4-3);
+  eligibility-may-start-first-day-of-month (10285); and state-plan-specifies-effective-date (10310).
+- The other rows the review changed in substance: state-may-check-more-often-than-each-renewal (9913), its clause on
+  the deleted question removed (R4-9); redetermination-means-periodic-renewal-not-change-in-circumstances (9692), whose
+  Note quotes § 435.916(d)(1)(ii) and limits its error example to a redetermination of only the changed factor (R4-8,
+  FC-O-3); steps-before-moving-into-a-group-subject-to-the-requirement (9773), one of five Notes that had called
+  § 435.916 not stored and now say the interim final rule reprints it from line 4232 (R4-7); and the renewal-period
+  row's Note, which quotes SMD 26-001 on retroactive months as 2.7b's text (R4-11).
+
+The open questions, in `docs/domain/open-questions.md`, each for CMS with no side picked. Six are new against main,
+by a script comparing its `### ` headings with `git show main:`:
+
+- "When a State starts a renewal before the date it is due, which months of the review period does it assess?" (line
+  840), the sources silent; its Note now names notice-says-how-to-show-compliance and § 435.558(c)(1)(i)(A) (R4-12).
+- "Does the review period after a change in circumstances end before the month the person becomes an applicable
+  individual or before the month they enroll in the new group?" (869), the sources silent, their words differing.
+- "Where does the review period start after a redetermination on a change in circumstances that begins a new renewal
+  period?" (897), from R4-8, the sources silent.
+- "For an applicant from 2027, which governs how far back eligibility reaches: the regulation's third month before the
+  month of application, or the statute's month before for the adult expansion group and second month before for
+  everyone else?" (930), the sources in conflict, widened by R4-3 from the adult group alone.
+- "Is community engagement assessed for a month of retroactive eligibility, and on which months?" (973), from R4-2, the
+  sources silent.
+- "Must the number of months a State requires at a check between renewals equal the number it requires at renewal?"
+  (1006), from ledger question 15 under R4-14, the sources silent.
+
+Deleted, under R4-9, being this increment's and never published: "Does the review period between more frequent checks
+run from the State's last check or from the last month the person showed community engagement?" Two questions main
+holds gained dated Raised entries and stay open: "Which option applies to checks between renewals where a state's plan
+records no choice?" (30) and "For the adult expansion group from 2027, which governs how often eligibility is renewed:
+the regulation's 12 months or the statute's 6?" (232), the second with a dated addition to its Note.
+
+The start-here rows, 7, chosen under decision record 0006 from the rows that carry section 12's entry and each row
+that carries a dangerous ledger finding the topic covers (R4-13):
+applicant-shows-one-to-three-consecutive-months-before-application,
+enrollee-shows-one-or-more-months-whether-or-not-consecutive,
+state-may-not-require-consecutive-or-specific-months, state-may-implement-before-january-1-2027,
+enrollee-first-checked-at-first-renewal-initiated-on-or-after-start,
+eligibility-effective-up-to-third-month-before-application and renewal-initiated-when-ex-parte-review-begins. Each is
+named with its finding under the ledger findings below.
+
+Deviations from the plan, what is still unverified and the judgment calls follow the inherited rows, in that order, and
+the review closes the entry.
+
+Built on the branch `corpus-2.7a-which-months-and-when-it-starts`, cut from main at 263a721, after increment 2.4
+(8163cd1) and the plan revision for decision record 0017 (263a721). The inventory ran on 2.4's branch before the cut,
+as the brief allowed, and changed no tracked file. The build ran as 13 checklist steps on 2026-12-01 from 20:46 to
+about 23:21 UTC, each after `git branch --show-current` printed the branch. Then the fresh-session test (23:23 to
+23:24), six reviewers (23:28 to 23:57), a fix loop of 8 items (23:59 to about 00:48 on 2026-12-02), two fix checks
+(00:50 to 01:02), hand fixes (01:04 to about 01:14) and the fresh-session test again (01:15 to 01:16), all UTC. Every
+build, review, fix-loop, fix-check and hand-fix step loaded the skills medicaid-community-engagement and project-docs,
+and none committed. The four fresh-session runs, asked with no skill named, each loaded
+medicaid-community-engagement and hhs-benefits, and Sol's run after the fixes loaded writing-code as well.
+
+Against "How you know it worked", as observed:
+
+- Tests. After the hand fixes, `/usr/bin/python3 -m unittest discover -s tests` (3.9.6) ran 385 tests, OK, in 166.1 s,
+  and `/opt/homebrew/bin/python3 -m unittest discover -s tests` (3.14.6) ran 385, OK, in 202.1 s, both between about
+  01:05 and 01:14 UTC; main has 385. Earlier runs, each 385 and OK: the build's, from 23:14:14 to 23:19:52 UTC (161 s
+  and 177 s); reviewer 6's in a clone, 23:46:56 to 23:52:52 (165.7 s and 189.5 s); the fix loop's, before about 00:48
+  (148 s and 184 s). The one test change, R2-2's, adds the new pair to `in_order` in `tests/test_choice_facts.py`, as
+  `REVIEW_PERIOD_PAIR`, so test_the_real_pairs_with_their_rows_in_order_or_with_none_pass reads all four real pairs;
+  with the pair swapped it failed at line 177, and passed under both once restored. The tests do not read the extract.
+- The checker. After the hand fixes, `scripts/check-corpus.py` under `/usr/bin/python3` (3.9.6) and
+  `/opt/homebrew/bin/python3` (3.14.6) each printed "Checked 353 rows (1 say Verified: no, 0 verified by a person), 115
+  sources, 10 state facts (2 marked not published), 0 warnings, 353 skill items." and exited 0. Main gives 318 rows,
+  112 sources and 318 skill items. The build and the fix loop gave the same output.
+- The review page. `docs/review/which-months-and-when-it-starts.md` is 423 lines by `wc -l`, written by
+  `scripts/build-review-pages.py`, which wrote 9 pages; the landing page, `docs/review/README.md`, lists it at lines 23
+  and 86. The checker compares it: reviewer 6 appended a line in a clone and the checker printed "the page differs
+  from what scripts/build-review-pages.py makes; run it" and exited 1.
+- GovInfo's text of Public Law 119-21 is in the manifest, at `docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html`.
+  The one row whose Citation names SSA 1902(e)(14)(L),
+  six-month-renewals-do-not-apply-to-exempt-american-indians-and-alaska-natives (line 1439), has no Source in `hr1/`
+  (a Python regex over the extract, the build's and reviewer 6's). 66 Source lines elsewhere still cite
+  `docs/domain/hr1/` (`grep -c` on 2026-12-02), increment 3's to repoint.
+- notice-response-period's Note quotes "You get 30 days from the notice", marked "(Added 2026-12-01; read in
+  docs/domain/cms-2454-ifc/what-matters-most.md:773.)"; line 773 is that entry, moved from 752 by R3-1's marks.
+- Each ledger finding the search reaches appears once below, with where it goes.
+- The old-wording search, rerun at 01:20:18 UTC on 2026-12-02 while this entry was written, finds each corrected
+  claim's old wording only in its dated correction, but "States must implement", also in the stored rule's own text,
+  and "Required for medical assistance furnished", whose correction wraps; its strings and command are below.
+- Below, too: each paragraph in Delivers with the rows that carry it, each corrected claim with its row, both
+  fresh-session runs, and both docket results, which are also in the skill's watch list with their dates and times.
+
+The fresh-session test. The plan's question, with no skill named: "I'm already on Medicaid. When will the state first
+check whether I've met the work requirement, and which months will it look at?" Each run was an `agent://wf-coder`
+session at effort high, the two models launched together; the orchestrator read each session's log. No build step
+ran it, since no checklist item named it. Under the owner's call in the plan's Standing constraints, a miss is
+recorded, not tuned for.
+
+- Before the review, 2026-12-01, tree 5596cf29e5d91cca. GPT-5.6 Sol, 23:23:09 to 23:23:27 UTC, read the topic file
+  and no row. It gave the first renewal initiated on or after the State's start date, the ex parte start, January 1,
+  2027 with an earlier start allowed, 1 or more months not required to be consecutive or specific, from the period
+  since the most recent determination or renewal, Conditional and Deferred labels, 7 rows and its skills. It missed
+  the condition of eligibility, the good faith effort exemption, the period for a State that checks between renewals
+  ("Different review-period rules apply") and any row on § 435.559(a). Claude Opus 5.5, 23:23:09 to 23:24:18, met each
+  element but the good faith effort exemption and the period between checks, for which it gave the open question R4-9
+  later deleted. It cited 15 rows, each a row in the extract by script, and added SMD 26-001's paths, Colorado unasked
+  and SMD 26-006's hold harmless period.
+- The question one answer raised. Opus said: "No row says whether months before your state's start date can count at
+  the first check. It isn't in the open questions list either." Reviewers 1, 3 and 5 judged no open question needed,
+  since § 435.556(a)(2)(i) starts the period at the effective date of the most recent determination or renewal with no
+  floor, and the preamble applies the requirement to people "already enrolled ... as of that date" (IFC :2144). R4-1
+  settled it that way: no open question, and the Notes of
+  applicant-shows-one-to-three-consecutive-months-before-application and
+  enrollee-review-period-at-renewal-without-more-frequent-checks say, as a reading of the words, that no stored source
+  sets the State's start date as a floor, so months before it fall in the period.
+- After the hand fixes, 2026-12-02, tree d60bcbdbb2d2c6ee. Sol, 01:15:19 to 01:15:37, met the first renewal, the ex
+  parte start, the months, the period at renewal, a period between checks, the Conditional label, the agency and its
+  skills, with 6 rows. It missed more than before: no date at all, so neither January 1, 2027, an earlier start nor
+  the good faith effort exemption; no row on § 435.559(a) or (b); and no Deferred label. Opus, 01:15:19 to 01:16:25,
+  met each element but the good faith effort exemption, now gave the period from the last check to the next, as R4-9
+  reads it, followed the topic file's new pointer to the rows on renewals scheduled in 2027, and cited 15 rows. It still
+  found no row on months before a State's start date, since R4-1's reading is in two Notes and not in their items.
+- Handling. The good faith effort exemption, missing from all four runs, is 2.7b's to row, and the topic file's
+  opening sentence names it. Sol's dateless answer and the earlier weak answers are held for increment 5. Whether
+  R4-1's reading belongs in the items is for the owner.
+
+The docket check, before any source or row, under decision record 0007, on 2026-12-01 from 21:43 to 21:46 UTC. Each
+query ran through the orchestrator's helper, which calls CourtListener's search API,
+`https://www.courtlistener.com/api/rest/v4/search/`, with result type `rd` (RECAP documents, newest filed first) for
+the `entries` queries and `r` (RECAP dockets) for the `dockets` queries, and sends its token in the request header.
+A session without a token can repeat the entry queries through CourtListener's public feed,
+`https://www.courtlistener.com/feed/search/?type=r&q=<query>`, as reviewer 6 did, but not the `dockets` counts: the
+feed returns at most 20 documents. PACER was not read. Each query, its UTC time and its result:
+
+- Massachusetts v. Oz, D. Mass. 1:26-cv-12962, docket_id 73546826. `docket_id:73546826 AND entry_number:[152 TO 999]`,
+  21:43:06, none. `docket_id:73546826 AND entry_date_filed:[2026-11-07 TO *]`, 21:43:23, none. Control
+  `entry_number:[149 TO 151]`, 21:43:45: 149 (the judgment of 2026-10-29), 150 (the transcript of the hearing of
+  2026-10-22) and 151 (its notice of filing), both 2026-11-06. Control `entry_date_filed:[2026-11-06 TO *]`, 21:44:07:
+  150, 151 and a minute entry with no number for the same notice of filing.
+- Taylor v. Kennedy, Jr., D. Md. 1:26-cv-03705, docket_id 74813673. `docket_id:74813673 AND entry_number:[84 TO 999]`,
+  21:44:29, none. `docket_id:74813673 AND entry_date_filed:[2026-11-18 TO *]`, 21:44:49, none. Control
+  `entry_number:[82 TO 83]`, 21:44:59: 82 (a paperless order of 2026-11-12) and 83 (the plaintiffs' reply of
+  2026-11-17). Control `entry_date_filed:[2026-11-17 TO *]`, 21:45:08: 83.
+- Appeals, `dockets` queries. `court_id:ca1 AND caseName:(Massachusetts AND Oz)`, 21:45:22, count 0.
+  `court_id:ca1 AND caseName:(Taylor AND Kennedy)`, 21:45:29, count 0. `court_id:ca4 AND caseName:(Taylor AND
+  Kennedy)`, 21:45:41, count 1: No. 23-2298, filed 2023-12-20, docket 68144028, taken to be another case by its date
+  (an inference; its docket was not opened). Control `court_id:mad AND caseName:(Massachusetts AND Oz)`, 21:46:30,
+  count 1, the district docket. Control `court_id:ca1 AND caseName:(Massachusetts)`, 21:46:40, count 53.
+- Reviewer 6's repeat through the public feed, 23:48:52 to 23:51:18 UTC: the same entry results, the minute entry
+  included, and no appellate docket; the ca4 query gave 20 documents, all of docket 68144028, and the two controls 20
+  each, the feed's cap.
+
+The outcome under increment 2.1's rule: no notice of appeal, Rule 59(e) or other motion, request to stay or order in
+either case, and no appellate docket for either, so nothing on § 435.556(a) and no stop. RECAP can lag the court's own
+docket. Taylor v. Kennedy's last brief was due 2026-12-02, after the check.
+
+Before the commit the orchestrator ran the checks again, on 2026-12-02 from 01:17:34 to 01:21:37 UTC, with the same
+helper and endpoints: Massachusetts v. Oz, entries 152 on and filed 2026-11-07 on, none, control 149 to 151, 3 entries;
+Taylor v. Kennedy, entries 84 on and filed 2026-11-18 on, none, control 82 and 83, 2 entries, its last brief, due that
+day, not yet in RECAP; the First Circuit by `caseName:(Massachusetts AND Oz)`, count 0, with controls since 2026-11-14,
+count 11, and the district docket, count 1. The Federal Register's API from 2026-12-01 for CMS,
+`food-and-nutrition-administration` and the IRS, count 0 each, and the term from 2026-11-25, count 0, with controls CMS
+from 2026-11-24, count 4, `food-and-nutrition-administration` from 2026-11-14, count 7, and the term from 2026-11-01,
+count 4; public inspection, 71 documents, none from those agencies. medicaid.gov's page, 200, 18,295 bytes, latest
+posting 11/13/2026; HCPF's two pages, each dated November 18, 2026. Nothing new, so no stop under decision record 0007,
+and the watch list needed no change.
+
+The watch list, all 19 items gone through on 2026-12-01 from 21:47 to 21:50 UTC, nothing stored:
+
+- medicaid.gov's community engagement page, 21:47:49, 200, 18,295 bytes, with the header set of the manifest's SMD
+  26-006 entry: the latest "Posted" date 11/13/2026, SMD 26-006.
+- The Federal Register API, `https://www.federalregister.gov/api/v1/documents.json?per_page=100&order=newest` with
+  `conditions[publication_date][gte]=2026-12-01`, 21:47:59 to 21:48:25: 0 for each of the agencies
+  `centers-for-medicare-medicaid-services`, `internal-revenue-service` and `food-and-nutrition-administration` (as
+  `conditions[agencies][]=<slug>`) and for `conditions[term]=%22community%20engagement%22%20medicaid`, with controls
+  from earlier dates of 4, 4, 7 and 4; no final rule on SNAP's 2026-22936 or 2026-22944. Public inspection,
+  `public-inspection-documents/current.json`, 21:48:25: 71 documents, none from CMS, the IRS or the Food and
+  Nutrition Service or Administration. Reviewer 6 repeated each, 23:51:40 to 23:51:49, with the same results.
+- The Food and Nutrition Service's slug: `food-and-nutrition-service` returned 0 at 21:48:00, even for its control from
+  2026-11-01, and the API's agency list files the SNAP documents under `food-and-nutrition-administration`. Reviewer
+  6 found the old slug gives 1 document from 2026-06-01 and the new one none before it, so the change came after
+  2026-06-01. The skill's SNAP watch item now says so, dated, and the orchestrator decided that every later check uses
+  the new slug. The orchestrator also corrected increment 2.3b's Done entry in place, which had said its check found
+  "no Food and Nutrition Service document": it now gives the 7 documents from 2026-11-14, with a dated Corrected.
+- eCFR, 21:48:43, `https://www.ecfr.gov/api/versioner/v1/titles.json`: title 42 up to date as of 2026-11-30; parts 431
+  and 435 last amended 2026-07-31. HCPF's two pages, 21:47:49, dated November 18, 2026, name neither the Medical
+  Services Board, 8.100, hardship nor hold harmless.
+- Colorado's 10 CCR 2505-10 8.000, 21:49:17: the watch item's event has happened. The current version is a Permanent
+  Rule, version 12734, effective 11/14/2026, adopted 09/11/2026, eDocket 2026-00328 and 2026-00543; version 12612,
+  the Emergency Rule `co.json` cites, is archived. Section 8.057 of version 12734's PDF (989,594 bytes, read to
+  scratch) has 5,971 words against the stored version's 5,972, the one difference "forty-five" broken across a line,
+  and the five quotes `co.json` cites each appear once. The orchestrator decided: a dated update to the skill's watch
+  item; the three state facts, `hearing-request-window-at-most-90-days`,
+  `agency-may-reinstate-within-10-days-after-action` and `services-maintained-when-hearing-requested-before-action`,
+  keep their words; increment 4 rechecks their notes, whose "Emergency Rule, effective 07/10/2026" and "the current
+  version" are out of date; nothing for 8.000 is stored.
+- The other items were not yet due or had nothing new.
+
+The sources stored, 3 new entries in `docs/domain/sources/MANIFEST.json`, 115 by Python's `len` of its `sources` list
+against 112 on main. The manifest records each one's address, command, size and SHA-256, so they are not repeated
+here. No `.gitattributes` line was added, since `docs/domain/sources/** -text` covers them (`git check-attr` gives text
+unset for all three). Reviewer 6 re-fetched each with its manifest command at 23:48:36 UTC and got the same bytes.
+
+- `docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html`, GovInfo's text of Public Law 119-21, fetched
+  2026-12-01T21:52:58Z, the same SHA-256 as the sizing copy of 2026-11-13.
+- `docs/domain/sources/ecfr/2026-11-30/42-cfr-435.915.xml`, 42 CFR 435.915 as eCFR gave it for 2026-11-30, fetched
+  2026-12-01T21:52:58Z. `titles.json`, read at 21:52:42Z, gave that date and also said `import_in_progress` true, which
+  the entry's note records. At about 23:48 UTC reviewer 6 read `titles.json` again: title 42 up to date as of
+  2026-11-30 with `import_in_progress` false, and the manifest's command fetched the same bytes (R6-8).
+- `docs/domain/sources/govinfo/42-usc-1315-2024-edition-2026-12-01.html`, 42 U.S.C. 1315, section 1115 of the Social
+  Security Act, in the 2024 edition, fetched 2026-12-01T21:53:07Z; the 2025 edition's address redirected to an error
+  page. It is current through 2025-01-06, so it lacks the subsection (g) that Pub. L. 119-21 sec. 71118 adds, as its
+  note says. It is cited in the Note of state-may-implement-before-january-1-2027, under decision record 0015's second
+  exception.
+
+The five Sources of six-month-renewals-do-not-apply-to-exempt-american-indians-and-alaska-natives were repointed from
+`docs/domain/hr1/` to the stored Public Law, at its lines 14713, 14734, 15784, 15789 and 15793, each quote found by
+`grep -n -F`. The stored law wraps its lines, so each Source quotes one line's part of the passage it quoted whole
+before, and the Note gives each passage's line span. The row's Verified became 2026-12-01, and its Corrected field
+quotes every old string. No link change was needed: every new Citation is 42 CFR or a preamble page, which the review
+pages already link.
+
+The ledger findings. The search, repeatable as one command: `grep -n -i -F -e 435.556 -e '435.557(d)' -e 435.559 -e
+435.915 -e consecutive -e look-back -e 'more frequent' -e 'between renewals' -e retro -e more-frequent -e 2026 -e 'first
+CE review' -e 'month before' -e lookback docs/domain/research/2026-10-16-policy/ledger.md`. The build's eight terms,
+the first eight, found 7 lines; R4-14 added "retro", "more-frequent", "2026", "first CE review" and "month before", and
+R6-1 "lookback", which the build's "look-back" missed. Together they find 73 distinct lines of the ledger's 253,
+counted again on 2026-12-02 by that command and `wc -l`. Each line below gives the finding, the rating in
+the ledger's Direction column where it has one, and where it goes. "Applied 2026-10-23" means an older analysis file
+already carries a dated correction naming the finding.
+
+- :1, :3, :10, :11 and :18, the ledger's title, date and method: nothing.
+- :40, L1-4, neither: the June 29 correction governs §§ 435.557 and 435.558. Carried by the five rows on § 435.557(d),
+  each citing `C1-2026-11094.xml`: state-may-check-more-often-than-each-renewal,
+  more-frequent-checks-follow-the-whole-subpart, check-for-a-new-exclusion-before-each-more-frequent-check,
+  more-frequent-check-uses-all-reliable-information-before-asking and
+  excluded-status-not-rechecked-between-renewals-without-new-information.
+- :48, L3-2, neither: the complaint's counts, carried as decision record 0007's account in the Note of
+  applicant-shows-one-to-three-consecutive-months-before-application, that the complaint names § 435.556(a)(1) and (2)
+  and the States' motion does not press them.
+- Other states' months, each applied 2026-10-23 in `state-options.md` and each rejected here as another state's fact,
+  their federal side carried by applicant-shows-one-to-three-consecutive-months-before-application and
+  enrollee-shows-one-or-more-months-whether-or-not-consecutive, whose State elections set no number beyond the
+  paragraph's range, so no row makes 1 month a default: :52, L4-8, burdensome, Arkansas's renewal months; :67, L8-7,
+  "burdensome for AR", read against the rows on 2026-12-02 and left, since Idaho's and Indiana's 3 and Arkansas's 1
+  sit inside both ranges; :99, L3-17, "dangerous: federal default shows 1 month", Kentucky's 1 and 3 (at
+  `state-options.md` :357); :103, L4-14, "dangerous for ID and IN"; :104, L4-15, dangerous, more than 1 month at
+  renewal in six states, the choices dropped at retirement; and :112, L5-2, "neither; matches federal default",
+  Colorado's months, increment 4's. The dangerous three make both rows start-here rows. Indiana's months before each
+  renewal also bear on state-may-not-require-consecutive-or-specific-months, whose Note carries question 8.
+- :58, L4-16, "neither, deadline past": increment 2.8. North Carolina's 3-month lookback set a July 1, 2026 outreach
+  deadline under § 435.561(b); the claim at `rule-extract.md` :934, "Only Idaho and Indiana were on the July schedule",
+  has no correction and is left for 2.8. The months are
+  applicant-shows-one-to-three-consecutive-months-before-application's.
+- :76, L8-16's rest, "dangerous for Montanans, who face enforcement now", and :125, L6-12, dangerous, Montana's hold
+  harmless period and its 3 months: carried by state-may-implement-before-january-1-2027, a State that implements early
+  enforcing before 2027, and for L6-12 by enrollee-shows-one-or-more-months-whether-or-not-consecutive. Applied
+  2026-10-23 at `rule-extract.md` :952; Montana's, Iowa's and Georgia's facts are other states'; the build rejected
+  L6-12 as Montana's; SMD 26-006 is 2.7b's. Start-here rows.
+- :85, L2-4 and L3-11, dangerous, "under Option 1 first CE review can come in January 2027": carried by
+  enrollee-first-checked-at-first-renewal-initiated-on-or-after-start and
+  renewal-initiated-when-ex-parte-review-begins, so a renewal SMD 26-001's first option pulls into January 2027 is the
+  first check. The options are SMD 26-001's, increment 1's four rows from reschedule-2027-renewals-to-six-months to
+  shortened-renewal-period-needs-advance-notice and 2.7b's to row; applied 2026-10-17 to 2026-10-19 in the analysis
+  files. Both rows start-here.
+- :83, L1-12 and L3-5, "neither now": Taylor v. Kennedy, through the watch list; the Recheck of
+  check-for-a-new-exclusion-before-each-more-frequent-check and
+  more-frequent-check-uses-all-reliable-information-before-asking names an order in it on § 435.557(a)(vii) or
+  (a)(viii). No row of this topic is on a provision the case challenges.
+- :87, L2-7, neither: the caretaker page is another topic's; the guide's self-contradiction on months at more frequent
+  checks went to question 15's open question (:234).
+- :95, L2-20, burdensome, and its add lists :169 and :181: applied, in
+  excluded-status-not-rechecked-between-renewals-without-new-information, in `state-options.md`'s "a State may
+  reverify more often" (now :223 by `grep -n`; the ledger's :159 is an older numbering) and in `rule-extract.md`
+  section 10's frailty reverification row (:849). :169's other items are other topics'.
+- :101, L4-5, "dangerous: corpus default promises a second window": the danger is the default of § 435.558(b)(2) that
+  `state-options.md` gave (`unableToVerifyAtRenewal`, now "no default"), the notices topic's
+  renewal-notice-with-renewal-form and renewal-notice-after-renewal-form-period. Nebraska's values are rejected as
+  another state's; the federal rules are applicant-shows-one-to-three-consecutive-months-before-application,
+  enrollee-shows-one-or-more-months-whether-or-not-consecutive and state-may-check-more-often-than-each-renewal. No
+  start-here row here.
+- :115, L5-9, dangerous, whether the requirement is assessed for a retroactive month: carried by the open question "Is
+  community engagement assessed for a month of retroactive eligibility, and on which months?", raised by
+  eligibility-effective-up-to-third-month-before-application and
+  applicant-shows-one-to-three-consecutive-months-before-application. Colorado's practice is increment 4's. Start-here
+  row: eligibility-effective-up-to-third-month-before-application.
+- To other increments: :46, L2-18 and L8-17, neither, CMS's Emmy system (2.6b); :50, L3-10, neither, the 6-month
+  renewals (2.7b); :98, L3-16, neither, the good faith effort exemption (2.7b); :100, L3-18, neither, Colorado's
+  HB26-1235, :111, L5-1, neither, the draft 8.100, and :210, Colorado's sources (increment 4).
+- Nothing here, each another topic's or no finding: :43, L1-11, L3-1, L5-15 and L8-16's date, neither, the hearing
+  date corrected 2026-10-23; :45, L2-6, L4-6 and L6-2, neither, the MACPro guide, not stored, on which no row rests;
+  :49, L3-4, neither, the medically frail topic's history; :56, L4-12, burdensome, Nebraska's frailty documents; :60,
+  L5-20, "if copied: frailty dangerous, evidence rules burdensome", Coverage Compass; :61, L5-21, "TDIU omission
+  burdensome; SSR line dangerous", Colorado's veterans pages; :62, L7-4, and :63, L7-5, neither, SNAP; :71, L8-11,
+  "six pathways burdensome; rest neither"; :73, L8-13, neither, the files' ages; :75, L8-15, "dangerous for those
+  rows", hardship plans, the hardship topic's; :82, L1-9, dangerous, the premium tax credit bar, the notices topic's
+  notice-says-consequences-including-premium-tax-credit; :88, L2-8, burdensome, the frailty tiers and five-year
+  lookback; :102, L4-7, "neither until resolved", Georgia Pathways; :117, L5-16 and L6-11, :120, L6-3, and :126,
+  L7-7, "state copy burdensome", letter templates and SNAP wording; :140, L7-2, and :141, L7-9, Ledger C with no
+  rating, SNAP and TANF; :187, `supporting-regs/`; :205, the IRS proposed rule; :209, Georgia's letter; :214, other
+  states' pages; :230, :231 and :233, questions 11, 12 and 14; :242, what the ledger did not verify; :251, its scratch.
+- Sources and proposed changes, no rating: :160, :195 and :199, the correction's file, stored by increment 1, as :40;
+  :165 and :167, as :43, :58, :76 and :125; :184, the lookback gap (L4-14, L4-18), applied 2026-10-23; :200, eCFR's
+  §§ 435.550 to 435.563, 435.907 and 435.916: this topic stores § 435.915, and § 435.916 is increment 3's, reprinted
+  in the interim final rule from line 4232; :201, SMD 26-001, stored and 2.7b's; :202, the MACPro guide, as :45; :203
+  and :204, the IFC deck (2.7b's) and the frailty deck (the medically frail topic's).
+- :222, question 3, whether Colorado's review window ends when ex parte review starts: the federal text is in
+  enrollee-review-period-at-renewal-without-more-frequent-checks, renewal-initiated-when-ex-parte-review-begins and
+  the early-renewal open question; Colorado's part is increment 4's.
+- :227, question 8, Indiana's three named months: enrollee-shows-one-or-more-months-whether-or-not-consecutive and
+  state-may-not-require-consecutive-or-specific-months; Indiana's part rejected; slide 29 is checked when 2.7b stores
+  it.
+- :234, question 15, the months at more frequent checks, read against the preamble's "the number of months specified
+  under § 435.556(a)(2)" (IFC :1685). The sources leave it open: (a)(2) gives one "1 or more months, as specified in
+  the State plan" before its periods (:3794, :3796), (b) bars a longer period (:3801), the preamble speaks of the
+  number at renewal (:1680) and "between verifications" (:1806), and its example uses 1 month at both (:1686). New
+  open question, "Must the number of months a State requires at a check between renewals equal the number it requires
+  at renewal?", raised by enrollee-shows-one-or-more-months-whether-or-not-consecutive and
+  review-period-runs-between-verifications-including-renewal, whose Notes and items name it.
+- :235, question 16, months lived in 2026: carried, under R4-1, by the Notes of
+  applicant-shows-one-to-three-consecutive-months-before-application and
+  enrollee-review-period-at-renewal-without-more-frequent-checks, a reading of the words; no open question.
+
+Dangerous findings in the hits that this topic does not cover, so no start-here row here: L8-15 (:75), L1-9 (:82),
+L4-5 (:101), and L5-20 and L5-21 (:60, :61).
+
+Section 12 of `what-matters-most.md`. Its 1 entry for this topic, "Renewal months must be consecutive" (now line 772),
+applied: quoted exactly in the Notes of state-may-not-require-consecutive-or-specific-months, which is the
+correction, and enrollee-shows-one-or-more-months-whether-or-not-consecutive, which carries the regulation's "whether
+or not consecutive" and names it. Its entry "You get 30 days from the notice" (now 773), applied as Delivers says: a
+dated addition to notice-response-period's Note (line 32), saying the 30 calendar days begin on the date the person
+receives the notice, which (c)(4) presumes is 5 days after the date on it unless they show otherwise. Section 12's
+"about 35" is reported with the open question "Is the date a notice of noncompliance is received the first of the 30
+calendar days to answer it?", and the deadline printed on the letter is named as the one to meet.
+
+Delivered, by paragraph, with the rows that carry it. The topic adds 35 rows, by the 35 `+### ` lines and 0 `-### `
+lines of `git diff main` on the extract: 22 regulation and 13 preamble by Tier, 28 with State election yes and 7 no,
+every Error direction dangerous. The inventory had 44 candidates; the 9 that folded are named after their paragraphs.
+The IFC is `docs/domain/cms-2454-ifc/2026-11094.xml` and C1 the June 29 correction,
+`docs/domain/sources/federal-register/C1-2026-11094.xml`.
+
+- § 435.556(a), the words before (a)(1): community-engagement-is-a-condition-of-eligibility.
+- § 435.556(a)(1), with (a)'s "The State must require":
+  applicant-shows-one-to-three-consecutive-months-before-application; preamble
+  applicant-must-show-every-month-the-state-elects (IFC :1665).
+- § 435.556(a)(2), its opening words: enrollee-shows-one-or-more-months-whether-or-not-consecutive; preamble
+  enrollee-meets-it-in-any-months-of-the-review-period (:1669), state-may-not-require-consecutive-or-specific-months
+  (:1670, :1804) and redetermination-means-periodic-renewal-not-change-in-circumstances (:1678; the inventory said
+  :1677, a closing tag).
+- § 435.556(a)(2)(i): enrollee-review-period-at-renewal-without-more-frequent-checks, with B4, the eligibility period
+  as the review period at renewal (:1676), folded into its Note.
+- § 435.556(a)(2)(ii): enrollee-review-period-with-more-frequent-checks; preamble
+  review-period-runs-between-verifications-including-renewal (:1685), with B7, the month-3 example (:1686), folded in
+  as a Source and a sentence.
+- § 435.556(a)(2)(iii): review-period-on-becoming-applicable-after-change-in-circumstances; preamble
+  steps-before-moving-into-a-group-subject-to-the-requirement (:1698),
+  change-review-period-counts-the-lesser-number-of-months (:1699) and
+  losing-excluded-status-uses-the-change-review-period (:1703 to :1707).
+- § 435.556(b): no-more-months-than-the-review-period. § 435.556(c):
+  assessment-not-applied-to-specified-excluded-individuals, with B8 (:1694) folded into its Note.
+- § 435.556(d), its opening words: eligibility-notice-states-basis-or-intended-action-and-reasons; preamble
+  losing-excluded-status-is-an-action-with-advance-notice (:1712). (d)(1) and (d)(2):
+  eligibility-notice-says-whether-specified-excluded and
+  eligibility-notice-says-whether-applicable-and-whether-months-met, with B12 (:1711) folded into both Notes.
+- § 435.557(d), from the June 29 correction, which governs: its opening sentence,
+  state-may-check-more-often-than-each-renewal (C1 :85, :86), with C8 (:1805) folded in as a Source, since the State
+  election rests on it; (d)(1), more-frequent-checks-follow-the-whole-subpart (C1 :88), with C6 (:1786 to :1788) in
+  its Note; (d)(2), check-for-a-new-exclusion-before-each-more-frequent-check (C1 :89); (d)(3),
+  more-frequent-check-uses-all-reliable-information-before-asking (C1 :90), renamed from the inventory's
+  use-all-reliable-information-before-asking-the-person; (d)(4),
+  excluded-status-not-rechecked-between-renewals-without-new-information (C1 :91), ledger L2-20, and preamble
+  excluded-not-rechecked-unless-change-or-anticipated-change (:1788), with C9 (:1856) in the (d)(2) and (d)(4) Notes.
+- § 435.559(a): requirement-is-a-condition-of-eligibility-from-january-1-2027; preamble implementation-date-defined
+  (:2134) and application-before-start-decided-under-rules-on-submission (:2138, :2142), with D9, the December 15,
+  2026 example, folded in as Sources and a sentence, and D10 (:2144) in the Notes of the (a) and (c) rows.
+  § 435.559(b): state-may-implement-before-january-1-2027. § 435.559(c):
+  enrollee-first-checked-at-first-renewal-initiated-on-or-after-start; preamble
+  renewal-initiated-when-ex-parte-review-begins (:2149, :2151).
+- § 435.915, as the preamble applies it (:2138), from the eCFR copy of 2026-11-30:
+  eligibility-effective-up-to-third-month-before-application ((a), (a)(1), (a)(2)),
+  eligibility-may-start-first-day-of-month ((b)) and state-plan-specifies-effective-date ((c)).
+
+Whether the requirement is assessed for a retroactive month has no row: no stored source says. The build wrote
+nothing on it; R4-2 made it the open question named above, and Colorado's practice, from an HCPF FAQ that is not stored
+(ledger L5-9), is increment 4's.
+
+What each paragraph brings in, and how decision record 0015 handled it. Rows here: § 435.915, 3, as the plan's mark
+gave it. Rowed in their own topics and named by their rows: § 435.551 (applicable-individual-defined and its two
+rows, 2.1), § 435.552 (2.4), § 435.553 (2.3a), § 435.554 (2.1 and 2.2), § 435.555 (2.3b), § 435.558 (increment 1),
+and § 431.210(a) and (b), § 431.211 and § 431.220(a)(1) (increment 1). Stored and cited in a Note, the second
+exception: SSA 1115, named in § 435.559(b), as 42 U.S.C. 1315 in state-may-implement-before-january-1-2027. Quoted in
+a Note as increment 3's, the third exception: § 435.916 and its (a)(2), (c), (d) and (d)(1)(ii), in
+enrollee-review-period-at-renewal-without-more-frequent-checks,
+review-period-on-becoming-applicable-after-change-in-circumstances,
+redetermination-means-periodic-renewal-not-change-in-circumstances (:4272, from R4-8),
+excluded-not-rechecked-unless-change-or-anticipated-change (§ 435.916(d)(2), :4273) and
+renewal-initiated-when-ex-parte-review-begins (:4240); and §§ 435.917, 435.918, 431.201 and 435.905(b), in
+eligibility-notice-states-basis-or-intended-action-and-reasons. Part 431 subpart E, which § 435.556(d) names, has 26
+sections by the sizing copy's headings, 7 rowed by increment 1 and the rest given to increment 3 or left out by its
+plan item of 2026-11-13, so no part 431 row here.
+
+Left out under the first exception, each a passage that cannot change whether the requirement applies to a person,
+whether they meet it or what they must do: the preamble's advice to States at :1666, :1680 (quoted in
+enrollee-shows-one-or-more-months-whether-or-not-consecutive's Note), :1688, :1696's "States should ensure" and
+:1806's "States are advised to consider". Not rowed because existing rows carry them: :1663
+(specified-excluded-individuals-are-not-deemed-compliant, 2.3a) and :1708
+(specified-excluded-individual-is-a-mandatory-exception, 2.3a, quoted in
+losing-excluded-status-uses-the-change-review-period). The definitions the brought-in definitions use were handled
+in 2.1, 2.2, 2.3a and 2.4, and § 435.557(a)'s are 2.6a's.
+
+Text of later increments quoted in Notes, each paragraph to be rowed in its own increment, which rechecks these rows.
+Text that increments 2.5, 2.6a and 2.6b own is quoted under decision record 0017; text that 2.7b and 2.8 own, under
+decision record 0015's third exception, since 0017 covers only 2.5's and 2.6's (0017 :41), as the fix loop found and
+the topic's Notes now say.
+
+- 2.5, under 0017: § 435.552(a)(6) and (a)(7), from IFC :3530 and :3531, in
+  community-engagement-is-a-condition-of-eligibility.
+- 2.6a, under 0017: § 435.557(a)'s reliable information available to the State, from C1 :29, in
+  check-for-a-new-exclusion-before-each-more-frequent-check; § 435.557(c)(1), from C1 :65 and :67, in
+  more-frequent-checks-follow-the-whole-subpart; § 435.557(b)(2), through the preamble at :1790, and § 435.557(a) to
+  (c) by name, in more-frequent-check-uses-all-reliable-information-before-asking; section II.I.7 at :1854, in
+  assessment-not-applied-to-specified-excluded-individuals.
+- 2.6b: none.
+- 2.7b, under 0015: SSA 1902(e)(14)(L), in enrollee-review-period-at-renewal-without-more-frequent-checks (the stored
+  Public Law :14712 and :14713), redetermination-means-periodic-renewal-not-change-in-circumstances and
+  state-may-check-more-often-than-each-renewal (from :1806); § 435.560(a) (:4006 to :4009) and SMD 26-006 (:50 to
+  :52, :76 to :78), in requirement-is-a-condition-of-eligibility-from-january-1-2027; SMD 26-001, in
+  enrollee-review-period-at-renewal-without-more-frequent-checks (:229 to :231, on retroactive months, from R4-11),
+  enrollee-first-checked-at-first-renewal-initiated-on-or-after-start (:172, :173, :268),
+  eligibility-effective-up-to-third-month-before-application (:249, :250, footnote 16),
+  eligibility-may-start-first-day-of-month (:226 to :231), state-plan-specifies-effective-date (:227, :228) and
+  renewal-initiated-when-ex-parte-review-begins (:268 to :270, footnote 107 at IFC :2156); and Pub. L. 119-21 § 71112
+  (:14907 to :14973), in eligibility-effective-up-to-third-month-before-application. The IFC deck's slide 29 is named,
+  not quoted, in state-may-not-require-consecutive-or-specific-months; 2.7b stores it.
+- 2.8, under 0015: § 435.561(b)(1), (b)(2), (b)(3)(iv)(C) and (c), in implementation-date-defined,
+  application-before-start-decided-under-rules-on-submission and
+  losing-excluded-status-is-an-action-with-advance-notice; and the preamble's outreach timing at :2276, in
+  applicant-shows-one-to-three-consecutive-months-before-application (from R4-1).
+
+The open questions, by the rows their Raised entries name and the sources they set side by side; O is
+`docs/domain/open-questions.md`, its titles in the reading route above:
+
+- O :840, early renewal: enrollee-review-period-at-renewal-without-more-frequent-checks and
+  renewal-initiated-when-ex-parte-review-begins; (a)(2)(i)'s "renewal is due" (IFC :3798) against the preamble's
+  renewal initiated when ex parte review begins (:2149) and its about 3 months (:1680). Its Note quotes C1 :163 and
+  names notice-says-how-to-show-compliance (R4-12).
+- O :869, the change in circumstances: change-review-period-counts-the-lesser-number-of-months and
+  review-period-on-becoming-applicable-after-change-in-circumstances; (a)(2)(iii)'s "becomes an applicable individual"
+  (:3800) against the preamble's "enrolls in coverage in a group" (:1699).
+- O :897, the redetermination, Raised 2026-12-02: redetermination-means-periodic-renewal-not-change-in-circumstances;
+  § 435.916(d)(1)(ii)'s new 12-month renewal period (:4272), the preamble's reading of "redetermination" (:1678) and
+  its eligibility period as the review period (:1676).
+- O :930, how far back: eligibility-effective-up-to-third-month-before-application; § 435.915(a)
+  (`ecfr/2026-11-30/42-cfr-435.915.xml:4`) against SSA 1902(a)(34)(A) and (B) and 1905(a) as Pub. L. 119-21 § 71112(a),
+  (b) and (d) amend them, and SMD 26-001's footnote 16. The interim final rule has no line naming § 71112 or SSA
+  1902(a)(34) (`grep -c` 0), so the preamble gives no reading.
+- O :973, the retroactive month, Raised 2026-12-02: eligibility-effective-up-to-third-month-before-application and
+  applicant-shows-one-to-three-consecutive-months-before-application; § 435.556(a)(1) (:3792), § 435.559(a) (:3996)
+  and § 435.915(a), with SMD 26-001 :229 to :231 quoted as 2.7b's.
+- O :1006, the months at a check, Raised 2026-12-02: enrollee-shows-one-or-more-months-whether-or-not-consecutive and
+  review-period-runs-between-verifications-including-renewal; the lines given with ledger question 15 above.
+- O :30, main's: state-may-check-more-often-than-each-renewal and
+  more-frequent-check-uses-all-reliable-information-before-asking.
+- O :232, main's 12-or-6 question, rechecked: § 435.556(a)(2)(i) runs the period to the date the renewal is due,
+  "consistent with section 1902(e)(14)(L) of the Act" and with § 435.916 (IFC :3798), without saying which sets how
+  often that date comes, and the (c) row says nothing on frequency. It stays open, with a dated addition to its Note
+  and a Raised entry by enrollee-review-period-at-renewal-without-more-frequent-checks. The fix loop gave it conflict
+  prose at the start of the topic file's `## The months an enrollee shows, and the review period at renewal`, and
+  FC-O-10 named the American Indians and Alaska Natives that clause (ii) exempts.
+
+Under FC-O-4, the four questions new or widened in the review (O :897, :930, :973 and :1006) keep in Why it is open
+their tag and two sentences naming the sources and how; the rest moved word for word to the start of the Note. Main's
+19 questions whose Why it is open runs past the Formats' "one or two plain sentences" were left; the owner may want
+them shortened the same way.
+
+The corrected claims, each in place with a dated `(Corrected 2026-12-01: said "...")` after it, and the row that now
+carries it, at the lines after the hand fixes. None was pointed: pointing `what-matters-most.md` section 1 is
+increment 2.8's, and its claims on § 435.560 are 2.7b's.
+
+- `what-matters-most.md` section 1, the table's January 1, 2027 row, "**States must implement.** Some are earlier"
+  (mark at :68), now a condition of eligibility unless the State is granted an exemption under § 435.560:
+  requirement-is-a-condition-of-eligibility-from-january-1-2027, with state-may-implement-before-january-1-2027 for
+  "Some are earlier".
+- Section 1's "**Pending applications are grandfathered.**" and "is adjudicated under the rules in effect on the
+  filing date" (mark at :84), now decided under the rules on the date they were submitted, with no eligibility
+  determination yet made: application-before-start-decided-under-rules-on-submission. R5-3 made its opening, which
+  this increment had left bold, a plain sentence (:79).
+- Section 1's '"Initiated" is defined: the renewal is initiated when' (mark at :99), now the preamble's word,
+  considered initiated when ex parte review begins: renewal-initiated-when-ex-parte-review-begins.
+- `rule-extract.md` subsection 7.6, (d)(3)'s "regardless of how the person previously demonstrated compliance" (mark at
+  :561), now the preamble's words with their page: more-frequent-checks-follow-the-whole-subpart; and (d)(4) (mark at
+  :569), now with the regulation's condition and "has changed", the anticipated change being the preamble's:
+  excluded-status-not-rechecked-between-renewals-without-new-information and
+  excluded-not-rechecked-unless-change-or-anticipated-change.
+- `rule-extract.md` section 9, "Required for medical assistance furnished" (mark wrapping :669 to :670), now with the
+  § 435.560 exemption and "as a condition of eligibility":
+  requirement-is-a-condition-of-eligibility-from-january-1-2027; and its box item "**1. Pending applications are
+  grandfathered.**" (mark at :685), as in section 1.
+- `rule-extract.md` section 10, "Renewal months required" (:822), "≥ 1, non-consecutive" now "≥ 1, whether or not
+  consecutive; the State may not require them to be consecutive or dictate which months":
+  enrollee-shows-one-or-more-months-whether-or-not-consecutive and state-may-not-require-consecutive-or-specific-months.
+  Its other parameters on these paragraphs were checked as State elections of their rows and left: application
+  lookback months (applicant-shows-one-to-three-consecutive-months-before-application), more frequent verification
+  (state-may-check-more-often-than-each-renewal), months per more frequent verification
+  (enrollee-review-period-with-more-frequent-checks with review-period-runs-between-verifications-including-renewal)
+  and the implementation date (state-may-implement-before-january-1-2027).
+- L2-20, each marked (Added 2026-12-01; L2-20; read in C1-2026-11094.xml:91.): `state-options.md`'s schema at
+  frailtyReverificationMonths' "a State may reverify more often" (:223, the mark at :226), and `rule-extract.md`
+  section 10's "Medical-frailty reverification frequency" Note cell (:849).
+
+Checked against the rows and left: section 1's "Existing enrollees wait for their first *initiated* renewal", its
+paragraph on the rejected end-date trigger and "Who can be checked in early 2027"; 7.6's first bullet and (d)(2);
+section 1's and section 9's "may not face community engagement until mid-2027", which turns on 6-month renewals and
+SMD 26-001's paths, 2.7b's; `what-matters-most.md` section 7's "not necessarily consecutive", which matches the rows.
+
+The Added marks for claims that take one side of an open question, each keeping main's words and naming the question
+by its title with both sources' words. R3-1's, "(Added 2026-12-02; full review 2026-12-01, corpus R3-1; ...)", placed
+as paragraphs after the tables: `rule-extract.md` after section 6's table, on its renewal row (the early-renewal
+question, mark at :432) and its mid-period row (the change-in-circumstances question, :442);
+`what-matters-most.md` after section 7's table, the same two (:570 and :580); `state-options.md`, the JSDoc of
+`renewalIntervalMonths` (the early-renewal question, :183); and `hr1/HR1-Impact-Summary.md` section 10 on § 71112 (the
+how-far-back question, :278). FC-O-1's, for the months-at-a-check question, quoting IFC :3796 and :1685:
+`rule-extract.md` :824, the row "Months required per more-frequent verification"; `state-options.md` :98 to :105,
+comment lines after `moreFrequentVerification`; and `state-options.md` :287, the `verificationMonthsRequired` row.
+The cells on the period between more frequent checks (`rule-extract.md` :421, `what-matters-most.md` :559) needed no
+mark once R4-9 deleted that question.
+
+The old-wording search. Command: `git grep -n -i -F --untracked "<string>" -- docs/domain ':!docs/domain/sources'
+':!docs/domain/research' .kiro/skills docs/review scripts`, once for each of nine strings: "applications are
+grandfathered", "rules in effect on the filing date", "States must implement", "is defined: the renewal",
+"non-consecutive", "change like turning 19", "Required for medical assistance furnished", "regardless of how" and
+"indicating the status changed". The build ran it at 23:07:42 UTC on 2026-12-01, and it ran again at 01:20:18 UTC on
+2026-12-02 while this entry was written. Each hit is inside its dated correction, but two. "States must implement" is
+also in the stored rule's own text, the corpus's copy and not a claim, on four lines of each copy: `2026-11094.txt`
+:1765, :2366, :2577 and :2716, and `2026-11094.xml` :1756, :2227, :2400 and :2503. "Required for medical assistance
+furnished" finds nothing, its correction included, because the correction wraps across `rule-extract.md` :669 and
+:670; that the old line is gone was checked by reading `git diff` (R6-3, R6-4). An earlier search in other words
+("grandfather", "filing date", "435.915", "turning 19", "status changed", "reverify more often", "abbreviated", "is
+initiated when", "first initiated", "Some are earlier", "must implement") found no other copy to fix.
+
+The corrections moved `what-matters-most.md`'s lines after 64 down by 12 and R3-1's marks by 21 more, so section 12's
+entries are now :772 to :774, and notice-response-period's Added mark names :773. A `git grep` for line references
+into the three files found only that one; the plan's older Done entries cite lines of their own dates.
+
+The inherited rows, rechecked against the new rows, each given a dated Corrected where a new row shows it says more or
+less than its source:
+
+- unable-to-verify-at-application (line 131): its State election named the months under the State plan with no range,
+  and its Note said the range "is in § 435.556, which was not read for this row". Now the election names one, two or
+  three consecutive months under § 435.556(a)(1) (IFC :3792), and the Note names
+  applicant-shows-one-to-three-consecutive-months-before-application.
+- accept-applicant-declaration-of-noncompliance (157): its Note said the period under § 435.556(a)(1) "was not read
+  for this row"; now it says what the period is and names the same row.
+- notice-says-how-to-show-compliance (491) and adverse-notice-names-both-failures (797): the months "in accordance with
+  § 435.556(a)" (C1 :163, :185) turn on the number the State plan specifies and on whether the State verifies more
+  often under § 435.557(d) (IFC :3792, :3796, :3798, :3799). Each got a second Corrected, after 2.4's: the State
+  election names both choices and says that where the State has not chosen, an enrollee's months fall in the period
+  enrollee-review-period-at-renewal-without-more-frequent-checks gives. Neither rule item names a State choice, so
+  neither changed; the notices review page was rebuilt.
+- adult-group-eligibility-subject-to-community-engagement (1659): its Note said § 435.559 and § 435.560 "have no rows
+  yet; increment 2.7 takes them". Now it names the three rows on § 435.559(a) to (c) and gives § 435.560 to 2.7b.
+- notice-response-period (32): the dated addition from section 12, above.
+- No correction. more-frequent-check-notice-after-data-check (373), more-frequent-check-notice-after-information-request
+  (431), no-separate-request-before-notice-after-data-check (404) and notice-after-unanswered-information-request
+  (462): § 435.558(b)(3)'s "in accordance with § 435.557(d)" is what the (d)(3) row restates, and their elections
+  agree. reschedule-2027-renewals-to-six-months (1482), keep-scheduled-2027-renewals (1538),
+  first-path-period-not-shorter-than-six-months (1585), shortened-renewal-period-needs-advance-notice (1628) and
+  six-month-renewals-do-not-apply-to-exempt-american-indians-and-alaska-natives (1439): their Rules are SMD 26-001's
+  and the statute's words, and the first one's inference, that the start date and the path decide when the first
+  renewal is initiated, agrees with the rows on § 435.559(b) and (c); 2.7b rechecks all five.
+  specified-excluded-individual-not-subject-to-community-engagement (2509),
+  specified-excluded-individuals-are-not-deemed-compliant (5569), specified-excluded-individual-is-a-mandatory-exception
+  (4565), hearing-required-on-request (1148) and advance-notice-at-least-10-days (1127): none says more or less than its
+  source.
+
+The build also gave six row headings of the § 435.557(d) step their missing blank lines, which the checker does not
+catch. After the fix loop, every one of the extract's 360 and the open questions' 44 heading lines has a blank line on
+each side (a script), and the hand fixes found the same.
+
+Deviations from the plan:
+
+- 35 rows against the plan mark's about 27 at 40 words a row and about 34 at 31: the 13 preamble rows are the excess,
+  as 2.4's count showed preamble additions run high.
+- 6 new open questions where the plan names none, and one deleted.
+- No `.gitattributes` line, where Delivers asks for one: `docs/domain/sources/** -text` covers every stored source.
+- The fresh-session test ran after the build, not in it, since no checklist item named it.
+- `SKILL.md` runs to 3,984 words by `wc -w`, 3,500 on main; the standing constraints let it pass the target of about
+  1,500 words until increment 5. Its Topics item is 28 words after the colon, against about 25. The topic file is 275
+  lines by `wc -l`, under the 800 of decision record 0016, with 35 items, one per row. The description is 954
+  characters by Python's `len`, under 1,024.
+
+Still unverified:
+
+- A Source on a § 435.557 row pointed at the June 3 printing's line with the same words passes the checker: the
+  manifest marks `2026-11094.xml` superseded for "42 CFR 435.557 and 435.558", and the checker reads `superseded` only
+  for its shape (`scripts/corpus_check/manifest.py:64` to `:68`). No row, Note or open question cites June 3 lines
+  3808 to 3993 now. This matters for increment 2.6a, which writes § 435.557(a) to (c) next (R2-1). A checker change
+  joins those offered to the owner (2.3a R2-3, 2.3b R2-F8, 2.4 R2-8).
+- § 435.915 beyond eCFR's text for 2026-11-30, though reviewer 6 saw the import finished and the same bytes served;
+  whether eCFR's current § 435.556 and § 435.557(d) match the June 3 printing and the June 29 correction.
+- §§ 435.916, 435.917, 435.918, 431.201 and 435.561 beyond the interim final rule's text and reprints, and
+  § 435.557(a) to (c) beyond the lines quoted. The IFC deck's slide 29 (2.7b's) and the MACPro guide, not stored.
+- The Massachusetts v. Oz complaint and docket entry 103, on which the sentence on § 435.556(a)(1) and (2) in
+  applicant-shows-one-to-three-consecutive-months-before-application rests through the research; marked Unverified.
+- SMD 26-001 and SMD 26-006 beyond the lines quoted; whether CMS has issued the guidance on § 71112 that SMD 26-001
+  expects. The four SMD 26-001 rows were rechecked against the new rows and their Notes' lines, not the letter.
+- The dockets beyond RECAP, which can lag the courts' own; No. 23-2298, not opened; RECAP's `dockets` counts, which
+  reviewer 6 could not repeat without a token. What else changed in Colorado's 8.000 version 12734; what the five SNAP
+  demonstrations do; the Medical Services Board's pages and Colorado's eDocket for 8.100.
+- The rule items, each read against its row once; the checker matches identifiers, citations, topics and numbers, so
+  a dropped condition would pass it. The orientation was read against the rows, not the sources; GitHub's rendering
+  and the page's reading level were not checked.
+- The analysis-file passages left unchanged, checked for contradiction, not completeness; that R3-1's sweep terms
+  caught every restatement; that no tracked file cites an extract line the fixes moved (each fix item searched its own
+  files with `git grep`).
+- Whether the Note on coverage-continues-during-noncompliance, "A person told coverage stops when the notice arrives",
+  counts as quoting section 12's "Coverage stops when the notice arrives" (:774); it is not in quotation marks, and it
+  is not this increment's. Whether the month a person becomes an applicable individual and the month they enroll can
+  differ in practice. Whether the Why sentences the hand fixes kept are the best two.
+- The stored Public Law against `hr1/` beyond the five repointed quotes, and whether the `hr1/` derived entries'
+  `derived_from` should name it (increment 3's).
+
+Judgment calls made without asking (decision record 0009), by step, for the owner to overrule:
+
+- The inventory: SSA 1115 under 0015's second exception, stored and cited in a Note; § 435.556(c) a row; "or folds"
+  only for preamble lines that restate or illustrate the regulation; § 435.915 as 3 rows, § 71112's change quoted as
+  2.7b's; footnote 107's SMD 26-001 under the third exception; the lines of II.H, II.I.4.b and II.K that only advise
+  States left out; :1663 and :1708 not rowed.
+- The dockets and watch list: a Fourth Circuit query added; Colorado's 8.000 PDF fetched to scratch, not stored; the
+  Colorado event not treated as a stop, the brief stopping only on a docket event.
+- The sources and links: file names after the govinfo folder's pattern; each repointed Source quoting one line's part
+  of its passage; the repointed row's Verified changed, the old value in Corrected, its Note's `hr1/` references
+  corrected; eCFR's 2026-11-30 used though an import was in progress; the inventory's Citations read as final; SSA
+  1115 a Note quote, not a Citation.
+- The rows on § 435.556: Citations naming the lead-in with the subparagraph, as "42 CFR 435.556(a), (a)(1)"; the
+  statute a second Source of the (a) rows; § 435.556(c) a row, since decision record 0006 has a named paragraph take
+  its own text; the early-renewal and change-period questions called silence, the second with its words differing,
+  since § 435.551(a)'s "eligible to enroll" may make the two months the same; "court ruling" a Recheck only on rows
+  touching (a)(1) or (a)(2), and "CMS guidance" on the (a)(2)(i) and (ii) rows; every Error direction dangerous;
+  defaults saying what the paragraph sets rather than a number; the basis of eligibility going with an approval and
+  the reasons with a denial, marked an inference; a fold quoting its passage in a Note with no Source, but :1686;
+  State elections no on redetermination-means-periodic-renewal-not-change-in-circumstances and
+  losing-excluded-status-is-an-action-with-advance-notice, yes on
+  steps-before-moving-into-a-group-subject-to-the-requirement; slide 29 named, not quoted, and Indiana left out;
+  :3510 a Source of change-review-period-counts-the-lesser-number-of-months to show the difference;
+  losing-excluded-status-is-an-action-with-advance-notice cited to § 435.556(d) though it rests on § 431.201; the two
+  change rows citing "(a)(2)(iii), (b)".
+- The rows on § 435.557(d): the (d)(3) row renamed, the inventory's name reading as § 435.557(c)(1)(i)'s rule; the
+  preamble's "regardless of the basis" folded into the (d)(1) row;
+  excluded-not-rechecked-unless-change-or-anticipated-change a row, with no open question against (d)(4), since
+  § 435.916(d)(2) has the agency act on anticipated changes; the (d) row's default from SSA 1902(xx)(4); L2-20's
+  burdensome rating in the (d)(4) Note; a "court ruling" Recheck on (a)(vii) or (a)(viii) only on the (d)(2) and
+  (d)(3) rows; the statute as Sources; no inference on which status turning 19 ends.
+- The rows on § 435.559 and § 435.915: quotes stopping before each § sign, which the XML follows with a thin space; the
+  (a) row's election naming an earlier date, the § 435.560 request and the § 435.555 option, SMD 26-006 in its Note
+  only; the § 435.915(a) election no, (b) and (c) yes; the § 435.915 rows kept, since the effective date starts the
+  eligibility period; § 71112 a Source of the open question, not the row; no open question on
+  application-before-start-decided-under-rules-on-submission against (a)'s "furnished on or after January 1, 2027";
+  the preamble's "1902(xx)(a)(1)(B)" kept as printed; no "court ruling" Recheck; the (b) Note not naming who publishes
+  a State's demonstrations.
+- Section 12, the skill and the page: the consecutive-months entry quoted in the regulation and preamble rows; the
+  corrections saying what each row says, not "forbids"; "about 35" reported with the open question; the Added mark
+  citing `what-matters-most.md`; the group names and item order following the paragraphs; group prose only for
+  conflicts; "they" for eCFR's "he"; "the subpart that holds these rules"; the Topics item at 28 words; one
+  `CHOICE_PAIRS` pair and its words; the 12-or-6 question in the orientation, and the orientation's order; the
+  orientation giving the statute's retroactive month as for applications made "from the first quarter that begins
+  after December 31, 2026", the open question's words, rather than SMD 26-001's January 1, 2027; and "implement the
+  rules before then" for § 435.559(b)'s "implement §§ 435.550 through 435.563".
+- Pointers, corrections and inherited rows: "States must implement" corrected though the preamble says it, since
+  § 435.559(a) opens with the § 435.560 exemption; "mid-2027" left for 2.7b; 7.6's "regardless of how" corrected as
+  the preamble's; the regulation's condition added to 7.6's (d)(4); L2-20 applied to section 10's frailty row;
+  `state-options.md`'s (a)(2)(i) and (ii) citations and section 7 left; a Corrected where a Note said § 435.556 "was
+  not read"; the two notice rows' elections widened to the § 435.557(d) choice; the six headings given blank lines.
+- The fix loop: `## Checks between renewals`' group prose deleted whole; "a reading of the words" only in the (a)(2)(ii)
+  Note, no Source added for :1686; Raised dated 2026-12-02; the R4-8 question after the change question and R4-2's
+  last; decision record 0015, not the log's 0017, for 2.8's and 2.7b's text; R4-1's examples worded as an application
+  made or a renewal initiated before the date, the no-floor sentence limited to (a)(2)(i)'s months; R4-4's sentence as
+  group prose, the checker forbidding its numbers in an item; conflict prose for the 12-or-6 question; R3-1's marks
+  after the tables, dated 2026-12-02, the renewal cells for the early-renewal question only, the CfA blueprint copy
+  unmarked; R5-3's fragment folded in; question 15 judged open and left out of the orientation;
+  renewal-initiated-when-ex-parte-review-begins carrying L2-4; L3-17 and L4-14 covered through their federal side,
+  L6-12 and L8-16 through state-may-implement-before-january-1-2027, L4-5 not covered; L4-16's :934 left for 2.8;
+  `REVIEW_PERIOD_PAIR` a named constant.
+- The hand fixes: which two sentences stay in each Why (FC-O-4); FC-O-1's mark naming R4-14 and the fix check, and in
+  `state-options.md` as comment lines after :97; FC-O-7 a sentence of its own; FC-O-5 naming the notices topic by its
+  title; FC-O-8 keeping a line from opening with a bare number.
+- The orchestrator: R1-1's reading of (d)(4) as limited to the electing State's checks, with no open question; R4-1
+  in part; R4-9 taken over reviewers 1 and 3, and R4-13 over reviewer 5; R3-1 and R3-3 in part; R4-6 and R2-6
+  rejected; FC-O-4 in part; Colorado's 8.000 with nothing stored; the slug `food-and-nutrition-administration` for
+  every later check; 2.3b's Done entry corrected in place.
+- This step: the reading route's rows; the ledger hits grouped where their disposition is the same; the old-wording
+  search rerun.
+
+The review. Six reviewers ran on 2026-12-01 against the tree after the build (snapshot 5596cf29e5d91cca, unchanged
+after each), each anchored to a different source, each read-only, the two that ran code doing so in a clone:
+
+- Reviewer 1, the rows against their stored sources, GPT-5.6 Sol, 23:28 to 23:33 UTC: 1 blocking.
+- Reviewer 2, the mechanism, broken in a clone, Claude Opus 5.5, 23:28 to 23:38: 1 should fix, 5 notes.
+- Reviewer 3, the rest of the corpus against its sources, GPT-5.6 Sol, 23:34 to 23:39: 3 should fix.
+- Reviewer 4, the red team, three hostile readers, Claude Opus 5.5, 23:39 to 23:48: 1 blocking, 9 should fix, 5 notes.
+- Reviewer 5, the cold reader, three readers never in the room, GPT-5.6 Sol, 23:41 to 23:45: 1 blocking, 2 should fix.
+- Reviewer 6, doing what the plan and the draft say, in a clone, Claude Opus 5.5, 23:46 to 23:57: 3 should fix, 5
+  notes.
+
+The orchestrator opened every finding against the files before deciding it. The tally: 36 findings, 30 confirmed (2
+with no fix here), 3 taken in part, 1 merged and 2 rejected; every report's header matched its numbered findings.
+Rejected: R2-6, that the new Citations link to eCFR's and the Federal Register's live pages, since the generator does
+so for every CFR and FR citation by design and the caveat is already unverified above; R4-6, what the next renewal's
+period holds after an exclusion ends partway, since § 435.553(a)(4) deems a month met for part or all of which the
+person was excluded, at any assessment. Merged: R4-10 into R1-1, the (d)(4) row's State election. Taken in part, with
+the part not taken: R3-1, Added marks and not pointers, which the plan gives 2.7b; R3-3, the GovInfo `cited_url`
+convention kept rather than changing one entry, the cleanup offered to the owner now counting 10 entries new in 2.4
+and 2.7a whose `cited_url` is a content address while their note says "No HourKeep document cites an address for
+this file" (19 U.S.C. 2271, 2296 and the part page, 20 U.S.C. 1091, 26 U.S.C. 501 and 508, 29 U.S.C. 3111 and 3152,
+the 2024 edition of 7 U.S.C. 2015, and 42 U.S.C. 1315), by a script over the manifest; R4-1, Notes fixed and no open
+question. No fix here: R2-3, that nothing checks a pair's words or that its rows carry a State election, for
+increment 4, when Colorado's choice is written; R4-15, the State's hold harmless choice for the § 435.559(a) row's
+State election, for 2.7b when it rows SMD 26-006. The findings for this entry alone, applied above: R2-1, R2-5, R3-3's
+count, R5-2, R6-2 to R6-8 and the ledger mapping R4-14 and R6-1 asked for.
+
+The fix loop, eight checklist items from 23:59 to about 00:48 UTC (the period between checks, open questions, rows,
+topic file, analysis files and skill, ledger and start-here, the choice-pair test, checks), applied each decided fix,
+no more. Two fix checks followed, launched at 00:50 UTC, read-only, each anchored to the verification log's decided
+fixes read against the stored sources (tree bf4e6da3837752cc before and after both):
+
+- GPT-5.6 Sol, report at 00:54:09 UTC: 1 should fix. FC-S-1, confirmed: the review page's orientation still stated
+  R1-1's (d)(4) bar with no limit to a State that checks between renewals. It checked the six open questions' 45 Source
+  quotes byte for byte and found R4-9's reading supported.
+- Claude Opus 5.5, report at 01:02:17 UTC: 4 should fix and 6 notes, 9 confirmed and 1 taken in part at about 01:03.
+  FC-O-1, Added marks on the months-at-a-check claims, placed above; FC-O-2, that question named in its two rows'
+  items; FC-O-3, the redetermination row's error example limited to § 435.916(d)(1)(i); FC-O-4, in part, Why it is
+  open shortened in the four new or widened questions only; FC-O-5, R4-4's group prose cut to a pointer with no rule,
+  as the Formats keep rules out of group prose; FC-O-6 and FC-O-7, the "last check" reading marked as a reading in the
+  item and the orientation; FC-O-8, 7 Notes rewrapped whole, words unchanged by script; FC-O-9, lines 14907 to 14973
+  given as (a) to (d) of § 71112; FC-O-10, the 12-or-6 prose naming clause (ii)'s exemption.
+
+The hand fixes, Claude Opus 5.5, 01:04 to about 01:14 UTC, applied FC-S-1 and FC-O-1 to FC-O-10 as decided and found
+no stored source that differs from the log's wording. The orchestrator read FC-S-1, FC-O-3 and FC-O-5 against the
+log at about 01:15 UTC and found them as decided. Two table rows over 120 characters, `rule-extract.md` :824 and
+`state-options.md` :287, were reported and left, as their neighbors run long. Their checks: the pages rebuilt; the
+checker exit 0 under both Pythons; 385 tests OK under both. Tree snapshot after: d60bcbdbb2d2c6ee.
+
+A narrow check followed, GPT-5.6 Sol, read-only, its report written at 01:37:50 UTC on 2026-12-02, of the text written
+after the fix checks: the hand fixes, this entry and the commit message, against the tree, the stored sources, the hand
+fixes' before copies and the review record (tree d60bcbdbb2d2c6ee before and after). It found 2 blocking, both in this
+entry: it said every step loaded project-docs, the fresh-session runs among them, which did not; and it left out two of
+the review page's judgment calls, its wording of the statute's retroactive month and of § 435.559(b)'s list of sections,
+while the commit message says this entry lists every call. The orchestrator confirmed both and fixed them. It found the
+counts, line references, tally, hand fixes, source claims and writing rules right.
 
 ## 2.7b Six-month renewals, and the good faith exemption
 
