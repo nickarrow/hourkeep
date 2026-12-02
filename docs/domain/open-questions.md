@@ -151,6 +151,33 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   2026-10-17 the extraction was searched, ignoring case, for publish, public, announce, post, notify CMS and inform
   CMS, and no hit was about the path.
 
+### Does CMS publish which states elected the hold harmless period, and where does a person learn their state's choice?
+
+- Why it is open: the sources are silent. SMD 26-006 has a state request the hold harmless period in its mitigation
+  plan, CMS approve its use as part of that plan, and a state that intends to use it from January 1, 2027 notify CMS by
+  December 11, 2026; it does not say that CMS or the state publishes the request, the notice, the approval or the
+  length approved.
+- Who can answer: CMS, or Colorado's HCPF for Colorado's choice
+- Raised: 2026-12-02, by row hold-harmless-requested-in-mitigation-plan-and-approved-by-cms
+- Source: docs/domain/sources/cms/smd-26-006.txt:100 "States that wish to use the hold harmless period should request it as an optional strategy in their"
+- Source: docs/domain/sources/cms/smd-26-006.txt:102 "CMS will approve use of the hold harmless"
+- Source: docs/domain/sources/cms/smd-26-006.txt:105 "States that intend to use the hold harmless period beginning"
+- Source: docs/domain/sources/cms/smd-26-006.txt:106 "January 1, 2027, are asked to notify CMS by December 11, 2026."
+- Source: docs/domain/sources/cms/smd-26-006.txt:112 "must obtain CMS approval prior to implementing the hold"
+- Source: docs/domain/sources/cms/smd-26-006.txt:118 "States may need to work with CMS to"
+- Source: docs/domain/sources/cms/smd-26-006.txt:119 "update their mitigation plans as their implementation evolves."
+- Note: The letter tells apart a state's request (line 100), its notice of intent (lines 105 and 106), CMS's approval
+  (lines 102, 103, 112 and 113) and updates to an approved plan (lines 118 and 119), and says CMS will monitor use of
+  the period (lines 113 to 115). It does not say any of them is made public. On 2026-12-02 the extraction was searched,
+  ignoring case, for publish, public, post, website, announce, notify and inform, and no hit was about making a state's
+  choice public. The tracker of Georgetown University's Center for Children and Families, a secondary source stored as
+  docs/domain/sources/ccf/datawrapper-iaZrT-v3-dataset-2026-12-02.csv, lists the states it reports as "States Seeking
+  Hold Harmless Option Offered by CMS" (line 1), each resting on a source of its own that is not stored. It is no
+  publication of CMS's, and a state seeking the period is not one whose use of it CMS has approved. Getting it wrong
+  could go either way: a person told their state uses the period because a list says it is seeking it may not answer a
+  notice of noncompliance, and a person told nobody can learn their state's choice may not ask the agency. Whether CMS
+  has approved a State's use of the period is CMS's determination.
+
 ### In Colorado, do the 10 days for keeping coverage on appeal run to the member's request or to the Office of Administrative Courts' receipt of it?
 
 - Why it is open: the sources conflict. 10 CCR 2505-10 § 8.057.5.D, like 42 CFR 431.231(a), counts the 10 days to
@@ -353,7 +380,8 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
 - Raised: 2026-10-29, by rows medically-frail-defined, medically-frail-impairment-phrase-vacated,
   medically-frail-blind-or-disabled, medically-frail-substance-use-disorder, medically-frail-disabling-mental-disorder,
   medically-frail-disability-impairing-daily-living, medically-frail-serious-or-complex-condition and
-  disabling-mental-disorder-examples
+  disabling-mental-disorder-examples; 2026-12-02, by row
+  hold-harmless-state-works-toward-full-compliance-not-vacated-portion
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:22 "is DECLARED unlawful, and"
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 "VACATED and SET ASIDE pursuant to 5 U.S.C."
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:29 "enforcing, or otherwise applying this provision to Plaintiff States."
@@ -380,7 +408,10 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   the hold harmless period works toward full compliance. The letter does not say whether a state that does not use
   the period must implement the vacated words, and it does not quote the words it means; it cites the opinion
   "at *5–6". It gives the case's number as 26-12692, where the docket is 1:26-cv-12962. (Added 2026-11-13; read in
-  docs/domain/sources/cms/smd-26-006.txt:38, :66 to :68 and :86 to :88.)
+  docs/domain/sources/cms/smd-26-006.txt:38, :66 to :68 and :86 to :88.) Rechecked on 2026-12-02 against
+  hold-harmless-state-works-toward-full-compliance-not-vacated-portion, the row on footnote 3, which says no more than
+  the footnote and answers none of the question. (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:66
+  to :68 and :86 to :88.)
 
 ### Which describes the six months in Massachusetts v. Oz: the order's bar on penalties for errors or delays in implementing the rule, or the memorandum's stay of enforcement for decisions on medical frailty?
 
@@ -1039,3 +1070,344 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   proof for months a check does not ask for, and one told a check may ask for fewer may show 1 month at a check that
   asks for 3. The number of months a State requires is in its State plan, and whether a person met the requirement at a
   check is the agency's determination.
+
+### During a state's hold harmless period, which governs a person who has not shown compliance: the denial and disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's suspension?
+
+- Why it is open: the sources conflict. 42 CFR 435.558(d)(2), as the June 29, 2026 correction prints it, has the State
+  deny the application of, or disenroll, a person determined ineligible after making no satisfactory showing, and
+  § 435.559(a) makes community engagement a condition of eligibility from January 1, 2027 unless the State is granted
+  an exemption under § 435.560, while CMS's letter SMD 26-006 says a state that elects its hold harmless period may
+  suspend those denials and disenrollments. No stored source says how the two are reconciled.
+- Who can answer: CMS
+- Raised: 2026-12-02, by rows cms-offers-optional-hold-harmless-period-through-june-30-2027,
+  hold-harmless-covers-failure-to-show-compliance-or-exclusion,
+  hold-harmless-applies-to-applications-received-and-renewals-initiated-in-it,
+  after-hold-harmless-ends-state-must-deny-or-terminate, coverage-continues-during-noncompliance,
+  deny-application-with-notice-and-hearing-rights, disenroll-with-advance-notice-and-hearing-rights and
+  requirement-is-a-condition-of-eligibility-from-january-1-2027
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:178 "If no satisfactory showing is made after the 30-calendar day period"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:181 "For individuals determined ineligible under the State plan (or waiver of such plan) after considering all bases of eligibility, as applicable:"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:182 "Deny such individual's application and provide written notice and fair hearing rights"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:183 "Disenroll such beneficiary not later than the end of the month following the month in which the 30-calendar day period"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3996 "Unless granted an exemption under § 435.560, the agency must require applicable individuals"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3996 "as a condition of eligibility for medical assistance furnished on or after January 1, 2027."
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15431 "a State shall provide, as a condition of eligibility for medical"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2095 "we specify that States must deny eligibility or disenroll an applicable individual from coverage when the individual does not make a satisfactory showing"
+- Source: docs/domain/sources/cms/smd-26-006.txt:50 "CMS is offering all states an optional"
+- Source: docs/domain/sources/cms/smd-26-006.txt:51 "during which states that elect the option may suspend denials of eligibility and disenrollments"
+- Source: docs/domain/sources/cms/smd-26-006.txt:52 "when applicable individuals do not demonstrate compliance with community engagement."
+- Source: docs/domain/sources/cms/smd-26-006.txt:59 "If a state chooses to use the hold harmless period, CMS will not take enforcement action against"
+- Source: docs/domain/sources/cms/smd-26-006.txt:60 "it for failing to condition eligibility on community engagement during that period."
+- Note: As printed, § 435.558(d) says that if no satisfactory showing is made after the 30-calendar day period, the
+  State must, for individuals determined ineligible after considering all bases of eligibility, as applicable, deny the
+  application and provide written notice and fair hearing rights, or disenroll the beneficiary not later than the end of
+  the month following the month in which the 30-calendar day period ends, after advance written notice and fair hearing
+  rights (C1-2026-11094.xml:178 to :183, 91 FR 39031). § 435.559(a) makes compliance a condition of eligibility for
+  medical assistance furnished on or after January 1, 2027, "Unless granted an exemption under" § 435.560
+  (2026-11094.xml:3996, 91 FR 33478), and SSA 1902(xx)(1) says a State "shall provide" it as a condition of eligibility,
+  "Except as provided in paragraph (11)", the good faith effort exemption (the stored Public Law, lines 15421 to 15433).
+  The preamble reads § 435.558(d)(2) as "States must deny eligibility or disenroll" a person who makes no satisfactory
+  showing (2026-11094.xml:2095, 91 FR 33413). SMD 26-006, dated November 13, 2026, says CMS "is offering" an optional
+  period through June 30, 2027 during which states that elect it "may suspend" denials of eligibility and disenrollments
+  (smd-26-006.txt:50 to :52), and that CMS "will not take enforcement action" against a state that uses it "for failing
+  to condition eligibility on community engagement during that period" (lines 59 and 60). The letter does not say it
+  amends, waives or reads § 435.558(d)(2) or § 435.559(a), and it cites neither § 435.560 nor paragraph (11); it says
+  states that have requested a good faith effort exemption "may update their requests to take into account the hold
+  harmless period option" (lines 104 and 105). The preamble predates the letter, speaks of no suspension, and so gives
+  no reading of it. What it says CMS will not do for the duration of a good faith effort exemption, deem the State
+  noncompliant with section 1902(xx) or subject it to corrective actions under section 1904 (2026-11094.xml:2262, 91 FR
+  33419), is said of the exemption, not of a period of the letter's kind. Two readings of the period's effect are in the
+  stored sources. The multi-state request of November 19, 2026 gives the requesting States' account of its effect on
+  members: the period "will allow states to suspend denials and disenrollments based on a failure to demonstrate
+  community engagement compliance until July 1, 2027" and "will help protect members’ coverage in states that elect this
+  option", and "members will be evaluated for, but not have their eligibility impacted by, work requirements between
+  January 1 and July 1, 2027" (good-faith-effort-exemption-request-2026-11-19.txt:31 to :35, :42 and :43). In its
+  passages on enforcement and audits, the letter speaks of what CMS does about a State: CMS will not take enforcement
+  action against it "for failing to condition eligibility on community engagement during that period" (smd-26-006.txt:59
+  and :60), states using the period "will be expected to work towards full compliance with the statute and applicable
+  regulations" (lines 66 and 67), and "Eligibility determinations for applicable individuals who did not demonstrate
+  community engagement and whose applications are filed or renewals are initiated during the hold harmless period that
+  is documented in a state’s approved mitigation plan will not be considered an error for purposes of the Payment Error
+  Rate Measurement (PERM) reviews, Medicaid Eligibility Quality Control (MEQC) reviews, or other CMS Medicaid
+  beneficiary eligibility audits" (lines 120 to 124), while states that implement other mitigations "that are documented
+  in an approved mitigation plan related to community engagement implementation" (lines 125 and 126) and "that are
+  compliant with the parameters of that plan (including updates to the plan as implementation evolves)" (lines 126
+  and 127) "will not be considered in violation of the Medicaid statute and regulations for purposes of PERM reviews,
+  MEQC reviews, or other CMS Medicaid beneficiary eligibility audits" (lines 127 to 129). The passage of lines 120 to
+  124 speaks of CMS's audits of eligibility determinations and decides nothing for a person. In its words that speak of
+  persons, states that elect the option "may suspend denials of eligibility and disenrollments when applicable
+  individuals do not demonstrate compliance with community engagement" (lines 51 and 52), and the period "applies to
+  applicants and beneficiaries who are potentially applicable individuals" (lines 53 and 54). Neither reading is
+  adopted. Which governs is not picked. The two do not differ for applications submitted and renewals initiated after a
+  state's period ends (smd-26-006.txt:94 to :99). Getting it wrong could go either way: a person in a state that
+  suspends denials and disenrollments, told the rule governs, may give up coverage the state may keep, and a person told
+  the letter's suspension governs may not answer a notice of noncompliance in a state that has not elected the period,
+  or whose period has ended, and be denied or disenrolled. Whether a State uses the period turns on its choice and on
+  CMS's approval; whether a person has shown compliance is the agency's determination.
+
+### Does a state using the hold harmless period send the notice of noncompliance of 42 CFR 435.558 and give its 30 days?
+
+- Why it is open: the sources are silent. SMD 26-006 has a state using the hold harmless period assess whether
+  individuals meet the requirement or are excluded from it, for all relevant applications received or renewals
+  initiated in the period, and names the noncompliance procedures of 42 CFR 435.558 only for applications submitted and
+  renewals initiated after the period ends. No stored source says whether a state using the period sends the notice of
+  noncompliance of § 435.558(a)(1) and gives the 30 calendar days of § 435.558(a)(2).
+- Who can answer: CMS
+- Raised: 2026-12-02, by rows hold-harmless-state-must-still-assess-every-application-and-renewal and
+  hold-harmless-applies-only-to-conditioning-eligibility
+- Source: docs/domain/sources/cms/smd-26-006.txt:68 "States will not be permitted to use the"
+- Source: docs/domain/sources/cms/smd-26-006.txt:69 "hold harmless period unless they assess whether individuals meet the requirement (including"
+- Source: docs/domain/sources/cms/smd-26-006.txt:70 "through deemed compliance) or are excluded from it, for all relevant applications received or"
+- Source: docs/domain/sources/cms/smd-26-006.txt:94 "For applications submitted and renewals initiated after the hold harmless period ends in the state,"
+- Source: docs/domain/sources/cms/smd-26-006.txt:98 "all applicable regulatory requirements, including (but not limited to) noncompliance procedures"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:133 "If a State is unable to verify that an applicable individual has met the requirement to demonstrate community engagement"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:135 "(1) Provide such individual with the notice of noncompliance described in paragraph (c) of this section;"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:136 "(2) Provide such individual with a period of 30 calendar days beginning on the date on which such notice of noncompliance is received by the individual"
+- Note: The letter's word for the step it requires is "assess" (smd-26-006.txt:69), and it says doing so "will let
+  states test and refine their systems and processes before enforcement begins" (lines 71 and 72). The letter answers
+  whether a state using the period assesses; it does not say whether the notice of noncompliance goes out and the 30
+  days to answer it run, or what the state asks on an application or a renewal form. As printed, § 435.558(a) says
+  that if a State is unable to verify that an applicable individual has met the requirement, or is deemed compliant,
+  the State must provide the notice of noncompliance described in its paragraph (c) and a period of 30 calendar days,
+  beginning on the date the notice is received, to make a satisfactory showing (C1-2026-11094.xml:133 to :136, 91 FR
+  39030); those are send-notice-of-noncompliance and notice-response-period, in the topic on notices of noncompliance
+  and fair hearings. The letter names no notice to a person. It speaks of states "updating eligibility determination
+  logics and system-generated notices" (lines 33 and 34) as work under way, and not of which notices go out in the
+  period. What a notice says to a person whose denial or disenrollment is suspended is the open question "What does a
+  notice say to a person whose denial or disenrollment is suspended in the hold harmless period?". Getting it wrong
+  could go either way: a person told no notice comes in the period may set aside one that does and miss the deadline
+  printed on it, and a person told a notice and its 30 days always come may wait for one before answering a request
+  for information. Whether the State was unable to verify a person's compliance is the agency's determination.
+
+### How long does a person whose denial or disenrollment was suspended in the hold harmless period stay enrolled?
+
+- Why it is open: the sources are silent. SMD 26-006 says a state that elects the hold harmless period may suspend
+  denials of eligibility and disenrollments, and that for applications submitted and renewals initiated after the
+  period ends the state must deny or terminate eligibility. No stored source says when a denial or disenrollment
+  suspended in the period is taken up again: when the period ends, at the person's next renewal, or otherwise.
+- Who can answer: CMS
+- Raised: 2026-12-02, by rows cms-offers-optional-hold-harmless-period-through-june-30-2027 and
+  after-hold-harmless-ends-state-must-deny-or-terminate
+- Source: docs/domain/sources/cms/smd-26-006.txt:51 "during which states that elect the option may suspend denials of eligibility and disenrollments"
+- Source: docs/domain/sources/cms/smd-26-006.txt:94 "For applications submitted and renewals initiated after the hold harmless period ends in the state,"
+- Source: docs/domain/sources/cms/smd-26-006.txt:95 "the state must deny or terminate eligibility (as applicable) when an applicable individual is"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:139 "(3) Continue to furnish Medicaid for an enrolled beneficiary until the individual is determined ineligible consistent with"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:183 "Disenroll such beneficiary not later than the end of the month following the month in which the 30-calendar day period"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2097 "the time frame to complete the disenrollment should not be used as a waiting period to provide coverage beyond the end of an individual's eligibility period"
+- Source: docs/domain/sources/cms/smd-26-001.txt:215 "CMS reminds states that they generally must complete"
+- Source: docs/domain/sources/cms/smd-26-001.txt:216 "the renewal process by the end of the beneficiary’s eligibility period to comply with the requirement"
+- Note: The letter ties the period to applications received and renewals initiated in it (smd-26-006.txt:64 to :66)
+  and the denial or termination to applications submitted and renewals initiated after it (lines 94 to 96). It speaks
+  of no person whose suspended denial or disenrollment comes up again. For an enrolled beneficiary, § 435.558(a)(3) has
+  the State continue to furnish Medicaid until the individual is determined ineligible consistent with § 435.930(b)
+  (C1-2026-11094.xml:139, 91 FR 39030), and § 435.558(d)(2)(ii) has the State disenroll a beneficiary determined
+  ineligible not later than the end of the month following the month in which the 30-calendar day period ends (:183,
+  91 FR 39031). The preamble says that time frame "should not be used as a waiting period to provide coverage beyond
+  the end of an individual's eligibility period" (2026-11094.xml:2097, 91 FR 33414). CMS's letter SMD 26-001, on
+  six-month renewals, says on its page 6 that "CMS reminds states that they generally must complete the renewal
+  process by the end of the beneficiary’s eligibility period to comply with the requirement at section 1902(e)(14)(L)
+  of the Act" to redetermine eligibility once every 6 months for beneficiaries subject to 6-month renewals
+  (smd-26-001.txt:215 to :218). None of them says whether a person whose disenrollment was suspended keeps coverage to
+  the end of the eligibility period the renewal began, to the next renewal, or to some other date. Getting it wrong
+  could go either way: a person told a suspension keeps them enrolled until their next renewal may not answer a later
+  notice and lose coverage sooner, and a person told the suspension ends with the period may give up coverage the
+  state keeps. Whether a person stays enrolled is the agency's determination.
+
+### Which date places an application in or after the hold harmless period: the date it is received, submitted or filed?
+
+- Why it is open: the sources are silent. SMD 26-006 says the hold harmless period applies to applications received
+  through the last day of a state's period, and has the state deny eligibility for applications submitted after the
+  period ends; in its passage on CMS's audits it speaks of applications filed during the period. No stored source says
+  which date governs an application submitted on or before the last day of the period and received after it.
+- Who can answer: CMS
+- Raised: 2026-12-02, by rows hold-harmless-applies-to-applications-received-and-renewals-initiated-in-it and
+  after-hold-harmless-ends-state-must-deny-or-terminate
+- Source: docs/domain/sources/cms/smd-26-006.txt:64 "This applies to applications received and renewals"
+- Source: docs/domain/sources/cms/smd-26-006.txt:65 "initiated through and including June 30, 2027 (or shorter hold harmless period implemented by"
+- Source: docs/domain/sources/cms/smd-26-006.txt:94 "For applications submitted and renewals initiated after the hold harmless period ends in the state,"
+- Source: docs/domain/sources/cms/smd-26-006.txt:121 "engagement and whose applications are filed or renewals are initiated during the hold harmless"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2134 "applicable individuals who submit an application for medical assistance on or after the implementation date must be required to demonstrate or be deemed to demonstrate community engagement"
+- Note: An application submitted on or before the last day of a state's period and received after it is not
+  "received" in the period by the words of line 64, and not "submitted" after the period by the words of line 94, so
+  neither line alone places it. Line 121's "filed" is in the letter's passage on how CMS reviews the State's
+  eligibility determinations, which has no row. For the start of the requirement, the preamble uses the date an
+  applicant submits an application (2026-11094.xml:2134, 91 FR 33415),
+  application-before-start-decided-under-rules-on-submission; the letter does not say it uses that test for its period.
+  Getting it wrong could go either way: an applicant who submitted on the last day of the period, told the application
+  falls after it, may give up coverage the state may give, and one told it falls in the period may not answer a notice
+  of noncompliance and be denied. Whether an application falls in a state's period is the agency's determination.
+
+### When may a state using the hold harmless period enroll an applicant who has not shown compliance while the notice of noncompliance runs?
+
+- Why it is open: the sources are silent. 42 CFR 435.558(a)(3) has the State continue to furnish Medicaid for an
+  enrolled beneficiary until the individual is determined ineligible and names no applicant, and § 435.558(d)(2)(i)
+  has the State deny the application of an applicant who makes no satisfactory showing; SMD 26-006 says a state that
+  elects the hold harmless period may suspend denials of eligibility for applications received in it. No stored source
+  says whether, or from when, a state using the period enrolls an applicant whose showing is still due.
+- Who can answer: CMS
+- Raised: 2026-12-02, by row cms-offers-optional-hold-harmless-period-through-june-30-2027
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:139 "(3) Continue to furnish Medicaid for an enrolled beneficiary until the individual is determined ineligible consistent with"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:146 "At application, the agency is unable to verify compliance with community engagement when it does not have sufficient information"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:182 "Deny such individual's application and provide written notice and fair hearing rights"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2013 "requires the State to continue to provide coverage to beneficiaries during the 30-calendar day period"
+- Source: docs/domain/sources/cms/smd-26-006.txt:51 "during which states that elect the option may suspend denials of eligibility and disenrollments"
+- Source: docs/domain/sources/cms/smd-26-006.txt:64 "This applies to applications received and renewals"
+- Note: The preamble says that when a State is unable to verify compliance, the statute requires it to provide "the
+  applicant or beneficiary" a notice of noncompliance and 30 calendar days to answer, and to continue to provide
+  coverage to beneficiaries during the 30-calendar day period (2026-11094.xml:2013, 91 FR 33410); it speaks of coverage
+  for beneficiaries only. Those are unable-to-verify-at-application and coverage-continues-during-noncompliance, in the
+  topic on notices of noncompliance and fair hearings. The letter suspends denials and does not say that an
+  application whose denial is suspended is approved, or when. It says that "Eligibility determinations for applicable
+  individuals who did not demonstrate community engagement and whose applications are filed or renewals are initiated
+  during the hold harmless period that is documented in a state’s approved mitigation plan will not be considered an
+  error for purposes of the Payment Error Rate Measurement (PERM) reviews, Medicaid Eligibility Quality Control (MEQC)
+  reviews, or other CMS Medicaid beneficiary eligibility audits" (smd-26-006.txt:120 to :124); that passage speaks of
+  CMS's audits of eligibility determinations and decides nothing for a person. Getting it wrong could go either way:
+  an applicant told they are enrolled while their showing is due may use care they are not covered for, and one told
+  they cannot be enrolled until they show compliance may give up an application the state may approve. Whether an
+  applicant is eligible is the agency's determination.
+
+### Does a check between renewals under 42 CFR 435.557(d) that a state starts during the hold harmless period fall under it?
+
+- Why it is open: the sources are silent. SMD 26-006 says the hold harmless period applies to applications received
+  and renewals initiated in it, and names no check between renewals, while 42 CFR 435.558(b)(3) has the State unable to
+  verify compliance, and so give the notice of noncompliance, as part of the more frequent verification it elects
+  under § 435.557(d). No stored source says whether a disenrollment that follows such a check, started in a state's
+  period, may be suspended.
+- Who can answer: CMS
+- Raised: 2026-12-02, by row hold-harmless-applies-to-applications-received-and-renewals-initiated-in-it
+- Source: docs/domain/sources/cms/smd-26-006.txt:64 "This applies to applications received and renewals"
+- Source: docs/domain/sources/cms/smd-26-006.txt:65 "initiated through and including June 30, 2027 (or shorter hold harmless period implemented by"
+- Source: docs/domain/sources/cms/smd-26-006.txt:70 "for all relevant applications received or"
+- Source: docs/domain/sources/cms/smd-26-006.txt:71 "renewals initiated during the hold harmless period."
+- Source: docs/domain/sources/cms/smd-26-006.txt:51 "during which states that elect the option may suspend denials of eligibility and disenrollments"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:153 "(3) If applicable, as part of the more frequent verification of compliance under § 435.557(d), the agency is unable to verify compliance"
+- Note: Line 51's suspension names no event, while lines 64 and 65 tie the period to applications and renewals, and
+  lines 70 and 71 tie the assessment the letter requires to the same two. The letter says the period applies to the
+  requirement of § 435.559 "to condition initial or continued eligibility" (lines 76 and 77) and does not say whether
+  continued eligibility checked between renewals is within it. The checks between renewals are 2.7a's rows on
+  § 435.557(d), check-for-a-new-exclusion-before-each-more-frequent-check and
+  more-frequent-check-uses-all-reliable-information-before-asking among them. Getting it wrong could go either way: a
+  person told a check between renewals in the period cannot cost them coverage may not answer its notice of
+  noncompliance, and a person told the period does not reach it may give up coverage the state may keep. Whether a
+  State checks between renewals is its choice, and whether a person has shown compliance is the agency's
+  determination.
+
+### What does a notice say to a person whose denial or disenrollment is suspended in the hold harmless period?
+
+- Why it is open: the sources are silent. 42 CFR 435.558(c)(1)(v) has a notice of noncompliance describe the
+  consequences of noncompliance and of failure to respond to it, for Medicaid eligibility and for the premium tax
+  credit, and SMD 26-006 says a state that elects the hold harmless period may suspend denials and disenrollments. No
+  stored source says what a notice tells a person whose denial or disenrollment the state suspends.
+- Who can answer: CMS, or Colorado's HCPF for Colorado's notices
+- Raised: 2026-12-02, by row hold-harmless-state-must-still-assess-every-application-and-renewal
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:169 "(v) A description of the consequences of noncompliance with the community engagement requirement and failure to respond to the notice of noncompliance for Medicaid eligibility"
+- Source: docs/domain/sources/cms/smd-26-006.txt:51 "during which states that elect the option may suspend denials of eligibility and disenrollments"
+- Source: docs/domain/sources/cms/smd-26-006.txt:34 "system-generated notices"
+- Note: Whether the notice of noncompliance is sent in the period at all is the open question "Does a state using the
+  hold harmless period send the notice of noncompliance of 42 CFR 435.558 and give its 30 days?". What the notice must
+  say as printed is the rows of the topic on notices of noncompliance and fair hearings,
+  notice-says-consequences-including-premium-tax-credit among them. The letter names no notice to a person and gives
+  no model; it speaks of states "updating eligibility determination logics and system-generated notices" (lines 33 and
+  34) among the deficiencies they are addressing. Getting it wrong could go either way: a person who reads a notice's
+  consequences as certain, in a state that suspends denials and disenrollments, may give up coverage the state keeps,
+  and a person told notices in the period carry no consequence may not answer one in a state that has not elected the
+  period, or whose period has ended. Whether a State suspends a person's denial or disenrollment is the agency's
+  determination.
+
+### When a State's good faith effort exemption expires or CMS ends it early, from what date is the requirement a condition of eligibility, and at which renewal is an enrollee first checked?
+
+- Why it is open: the sources are silent. 42 CFR 435.559(a) makes community engagement a condition of eligibility from
+  January 1, 2027 unless the State is granted an exemption under § 435.560, § 435.559(c) has an enrolled beneficiary
+  first checked at their first renewal initiated on or after the State's implementation date, and § 435.560(c) and
+  (c)(4) have an exemption expire no later than December 31, 2028 or end early when CMS terminates it. No stored source
+  says from what date the requirement is a condition of eligibility, or at which renewal an enrollee is first checked,
+  once a State's exemption expires or is ended.
+- Who can answer: CMS
+- Raised: 2026-12-02, by rows good-faith-effort-exemption-expires-by-december-31-2028,
+  cms-may-end-exemption-early-for-missed-reports, cms-may-end-exemption-early-for-no-continued-good-faith-effort,
+  requirement-is-a-condition-of-eligibility-from-january-1-2027 and
+  enrollee-first-checked-at-first-renewal-initiated-on-or-after-start
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3996 "Unless granted an exemption under § 435.560, the agency must require applicable individuals"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3996 "as a condition of eligibility for medical assistance furnished on or after January 1, 2027."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3998 "the agency must verify compliance with the community engagement requirement at the applicable individual's first renewal initiated on or after the implementation date."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4022 "An exemption granted under paragraph (a) of this section shall expire no later than December 31, 2028, and may not be renewed beyond such date."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4027 "(4) CMS may terminate an exemption granted under paragraph (a) of this section prior to the expiration date of such exemption, if CMS determines that the State has"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15902 "(A) shall expire not later than December 31, 2028,"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15905 "terminate an exemption granted under subparagraph"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15906 "(A) prior to the expiration date of such exemption"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2134 "the date on which fulfilling the community engagement requirement becomes a condition of eligibility for applicable individuals"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2138 "These pending applications must be adjudicated according to the policies in place on the date the application was submitted"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2146 "for which the renewal process is under way on the State's community engagement implementation date"
+- Source: docs/domain/sources/multistate/good-faith-effort-exemption-request-2026-11-19.txt:103 "Proposed implementation date: July 1, 2027"
+- Note: § 435.560(c) says an exemption "shall expire no later than December 31, 2028, and may not be renewed beyond such
+  date", and § 435.560(c)(4) that CMS "may terminate an exemption" before then for failing the reporting requirements
+  of paragraph (d) or failing to make a continued good faith effort (2026-11094.xml:4022 and :4027 to :4029, 91 FR
+  33478). Section 1902(xx)(11)(C) of the Act says the same of the Secretary (the stored Public Law, lines 15899 to
+  15918). Neither says what follows an exemption's end, and § 435.559(a) names January 1, 2027 and no later date
+  (2026-11094.xml:3996, 91 FR 33478). The preamble calls a State's implementation date "the date on which fulfilling
+  the community engagement requirement becomes a condition of eligibility for applicable individuals" (:2134, 91 FR
+  33415), has applications pending on that date adjudicated under the policies in place on the date the application
+  was submitted (:2138), and speaks of eligibility periods "for which the renewal process is under way on the State's
+  community engagement implementation date" (:2146, 91 FR 33416); those are implementation-date-defined,
+  application-before-start-decided-under-rules-on-submission and renewal-initiated-when-ex-parte-review-begins, in the
+  topic on which months are checked. No stored source says whether the end of an exemption is a State's
+  implementation date, so whether those rows reach an application or a renewal under way when an exemption ends turns
+  on this question. The request signed for 19 States and the District of Columbia gives a "Proposed implementation
+  date: July 1, 2027" (good-faith-effort-exemption-request-2026-11-19.txt:103), the requesting States' reading; no
+  stored source says whether CMS reads an exemption's end the same way, or has granted the request. Getting it wrong
+  could go either way: a person told the requirement applies from the day an exemption ends may give up coverage
+  believing a check is due that is not, and a person told it applies only from a later renewal may not answer a notice
+  of noncompliance that comes sooner and be denied or disenrolled. Whether and when a State's exemption ends is CMS's
+  determination, and whether a person has shown compliance is the agency's.
+
+### When does a state's hold harmless period begin, if CMS approves it after January 1, 2027?
+
+- Why it is open: the sources are silent. SMD 26-006 offers the hold harmless period through June 30, 2027, lets a
+  state use it for less than the whole of that period, asks states that intend to use it beginning January 1, 2027 to
+  notify CMS by December 11, 2026, and has a state obtain CMS approval before implementing it. No stored source says
+  when a state's period begins if CMS approves it after January 1, 2027.
+- Who can answer: CMS
+- Raised: 2026-12-02, by rows cms-offers-optional-hold-harmless-period-through-june-30-2027 and
+  hold-harmless-requested-in-mitigation-plan-and-approved-by-cms
+- Source: docs/domain/sources/cms/smd-26-006.txt:56 "harmless period is optional, and states that choose to implement the hold harmless period are not"
+- Source: docs/domain/sources/cms/smd-26-006.txt:57 "required to use the option for the entire period through June 30, 2027."
+- Source: docs/domain/sources/cms/smd-26-006.txt:85 "implement the option for a shorter duration"
+- Source: docs/domain/sources/cms/smd-26-006.txt:105 "States that intend to use the hold harmless period beginning"
+- Source: docs/domain/sources/cms/smd-26-006.txt:106 "January 1, 2027, are asked to notify CMS by December 11, 2026."
+- Source: docs/domain/sources/cms/smd-26-006.txt:112 "must obtain CMS approval prior to implementing the hold"
+- Source: docs/domain/sources/cms/smd-26-006.txt:113 "harmless period or other mitigations to address compliance deficiencies."
+- Note: The letter says states that choose the period "are not required to use the option for the entire period
+  through June 30, 2027" (smd-26-006.txt:56 and :57) and may "implement the option for a shorter duration" (line 85).
+  It names January 1, 2027 as a start only in asking states that intend to use the period from then to notify CMS by
+  December 11, 2026 (lines 105 and 106), and it says states "must obtain CMS approval prior to implementing the hold
+  harmless period" (lines 112 and 113). It gives no date by which CMS approves, and does not say whether a period CMS
+  approves later begins on January 1, 2027, on the day of approval or on another day. Its words "through and including
+  June 30, 2027 (or shorter hold harmless period implemented by the state)" (lines 65 and 66) give the period's end and
+  not its start. Getting it wrong could go either way: a person told their state's period reaches a renewal initiated
+  before CMS approved it may not answer a notice of noncompliance and be disenrolled, and a person told it does not may
+  give up coverage the state may keep. Whether a State uses the period, and from when, turns on its choice and on CMS's
+  approval; whether a person has shown compliance is the agency's determination.
+
+### Must a state that elects the hold harmless period suspend every denial and disenrollment the period covers?
+
+- Why it is open: the sources are silent. SMD 26-006 says states that elect the hold harmless period may suspend
+  denials of eligibility and disenrollments when applicable individuals do not demonstrate compliance, and that CMS
+  will not take enforcement action if a state suspends them. No stored source says whether a state that elects the
+  period must suspend every denial and disenrollment it covers, or may suspend some and not others.
+- Who can answer: CMS
+- Raised: 2026-12-02, by row cms-offers-optional-hold-harmless-period-through-june-30-2027
+- Source: docs/domain/sources/cms/smd-26-006.txt:51 "during which states that elect the option may suspend denials of eligibility and disenrollments"
+- Source: docs/domain/sources/cms/smd-26-006.txt:54 "States may also seek CMS approval to adopt other mitigations and strategies to"
+- Source: docs/domain/sources/cms/smd-26-006.txt:55 "support successful implementation and address or prevent compliance deficiencies."
+- Source: docs/domain/sources/cms/smd-26-006.txt:61 "CMS will not take enforcement action if a state suspends eligibility denials and disenrollments"
+- Note: The letter's word for a state that elects the option is "may suspend" (smd-26-006.txt:51), and it says CMS
+  "will not take enforcement action if a state suspends eligibility denials and disenrollments" based on an
+  individual's failure to show compliance or an exclusion (lines 61 to 64). It does not say whether a state that
+  elects the period may suspend some of those denials and disenrollments and not others. It says states "may also
+  seek CMS approval to adopt other mitigations and strategies" (lines 54 and 55) and does not describe them. Getting it
+  wrong could go either way: a person told their state suspends every denial and disenrollment may not answer a notice
+  of noncompliance and be denied or disenrolled where the state suspends only some, and a person told the state may
+  still deny or disenroll them may give up coverage the state keeps. Whether a State uses the period, and how, turns on
+  its choice and on CMS's approval; whether a person's denial or disenrollment is suspended is the agency's
+  determination.

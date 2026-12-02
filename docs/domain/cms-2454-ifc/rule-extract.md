@@ -89,8 +89,11 @@ in docs/domain/community-engagement-extract.md (2026-10-23).
   "Hawaii", "Utah", "Alabama" and "Wyoming"; the hits are on States' earlier demonstrations (2026-11094.xml:307,
   :314), on a footnote citing Georgia's request to extend its demonstration (:335) and on Colorado's border towns,
   and none names a State's population as subject or a State as out of scope.
-  Row cms-identified-13-demonstration-populations-in-8-states carries the count from CMS's deck of 2026-07-27, which
-  is not stored, and does not name the States.)
+  Row cms-identified-13-demonstration-populations-in-8-states carries the count from CMS's deck of 2026-07-27, slide
+  9, and does not name the States.) (Corrected 2026-12-02: said "which is not stored,"; increment 2.7b-1 stored the
+  deck. Its slide 9 lists, by postal code, the eight States this paragraph names as having a population subject to
+  the requirement, and says nothing of which States are out of scope; read in
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:104 to :124.)
 - Age under 19 and Medicare also appear as mandatory exceptions in § 435.553, so there is deliberate belt-and-braces
   overlap, at § 435.553(a)(1) and (a)(2) (91 FR 33471). (Added 2026-10-23; read in
   docs/domain/cms-2454-ifc/2026-11094.xml:3625 and :3626.)
@@ -552,23 +555,11 @@ a parent of a dependent child, apply the American Indian exclusion, because it n
 
 ### 7.6 More frequent verification — § 435.557(d) · State option
 
-- Must apply the **full** ex parte process, not an abbreviated one.
-- **(d)(2)** Must first check whether the individual **newly qualifies as excluded** before assessing compliance.
-- **(d)(3)** Must attempt to verify via all reliable information for all relevant months before
-  requesting information or starting noncompliance procedures. The preamble says the agency attempts this in the
-  same manner as at application or renewal, regardless of the basis on which the person was found in compliance
-  at enrollment or the last verification (91 FR 33397).
-  (Corrected 2026-12-01: said "requesting information or starting noncompliance procedures — regardless of how the
-  person" and "previously demonstrated compliance."; read in docs/domain/sources/federal-register/C1-2026-11094.xml:90
-  and docs/domain/cms-2454-ifc/2026-11094.xml:1788.)
-- **(d)(4)** **May not reverify** specified excluded status between regularly scheduled
-  redeterminations, for a person determined to be a specified excluded individual at their last determination or
-  redetermination or during a more frequent verification, unless the agency has information indicating the status
-  has changed. The preamble adds information that the person may be losing the status due to an anticipated change,
-  such as turning age 19 (91 FR 33397).
-  (Corrected 2026-12-01: said "redeterminations unless the State has information indicating the status changed (for
-  example, an" and "anticipated change like turning 19)."; read in
-  docs/domain/sources/federal-register/C1-2026-11094.xml:91 and docs/domain/cms-2454-ifc/2026-11094.xml:1788.)
+Now rows state-may-check-more-often-than-each-renewal, more-frequent-checks-follow-the-whole-subpart,
+check-for-a-new-exclusion-before-each-more-frequent-check,
+more-frequent-check-uses-all-reliable-information-before-asking,
+excluded-status-not-rechecked-between-renewals-without-new-information,
+excluded-not-rechecked-unless-change-or-anticipated-change in docs/domain/community-engagement-extract.md (2026-12-02).
 
 ### 7.7 Medical frailty verification and privacy — § 435.557(f)
 
@@ -668,6 +659,13 @@ advance-notice-at-least-10-days in docs/domain/community-engagement-extract.md (
 - **(a)** Unless the State is granted an exemption under § 435.560, required as a condition of eligibility for
   medical assistance furnished **on or after January 1, 2027**. (Corrected 2026-12-01: said "Required for medical
   assistance furnished"; read in docs/domain/cms-2454-ifc/2026-11094.xml:3996.)
+  Whether the condition governs a person who has not shown compliance during a hold harmless period, which CMS's
+  letter SMD 26-006 offers States through June 30, 2027 and in which a State that elects it "may suspend denials of
+  eligibility and disenrollments when applicable individuals do not demonstrate compliance with community
+  engagement", is the open question "During a state's hold harmless period, which governs a person who has not shown
+  compliance: the denial and disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a),
+  or SMD 26-006's suspension?" in docs/domain/open-questions.md. (Added 2026-12-02; read in
+  docs/domain/sources/cms/smd-26-006.txt:50 to :52.)
 - **(b)** States **may** implement earlier via State plan or § 1115 demonstration. Nebraska went live
   **May 1, 2026** and has already disenrolled people; Montana and Arkansas July 1, 2026; Iowa December 1, 2026.
 - **(c)** For a beneficiary **enrolled as of the implementation date**, verify compliance at their
@@ -721,14 +719,17 @@ advance-notice-at-least-10-days in docs/domain/community-engagement-extract.md (
 
 ### Good faith effort exemption — § 435.560
 
-CMS may temporarily exempt a State on request. Criteria: actions taken toward implementation;
-significant barriers (funding, design, development, procurement, installation); a detailed plan with
-timeline and milestones; and exigent circumstances.
-
-- **Expires no later than December 31, 2028** and **may not be renewed** beyond that date.
-- Initial grants **≤ 6 months**; extensions possible.
-- Requires **quarterly** milestone reporting; CMS may terminate early for reporting failure or lack of
-  continued good faith effort.
+Now rows cms-may-temporarily-exempt-a-state-showing-good-faith-effort, good-faith-effort-request-covers-every-criterion,
+cms-determines-good-faith-effort-from-information-submitted, good-faith-effort-criteria-include-actions-taken,
+good-faith-effort-criteria-include-significant-barriers,
+good-faith-effort-criteria-include-detailed-plan-and-milestones,
+good-faith-effort-criteria-include-exigent-circumstances, good-faith-effort-exemption-expires-by-december-31-2028,
+initial-good-faith-effort-exemption-at-most-6-months, cms-may-extend-a-good-faith-effort-exemption,
+cms-sets-the-length-of-each-extension, cms-may-end-exemption-early-for-missed-reports,
+cms-may-end-exemption-early-for-no-continued-good-faith-effort, exempt-state-reports-quarterly-on-milestones,
+exempt-state-reports-risks-and-new-barriers, good-faith-effort-exemptions-approved-case-by-case,
+state-needing-more-time-must-request-good-faith-effort-exemption in docs/domain/community-engagement-extract.md
+(2026-12-02).
 
 ### Outreach — § 435.561
 

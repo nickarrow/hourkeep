@@ -1,12 +1,15 @@
 # Which months are checked, how often, and when the requirement starts
-This file holds the skill's rule items for one topic of the corpus, except the good faith effort exemption, § 435.560,
-whose rows increment 2.7b writes: which months a State assesses for community engagement at application, at renewal and
-after a change in circumstances, under 42 CFR 435.556(a) and (b); that the assessment is not applied to a specified
-excluded individual, under (c); what the notice of the State's eligibility determination must say, under (d); checks
-between renewals, under § 435.557(d); when the requirement starts, under § 435.559(a) to (c); the date eligibility takes
-effect, under § 435.915; and how the preamble reads them. Increment 2.7b also writes the rows on renewals every 6 months
-under SSA 1902(e)(14)(L), on CMS's letter SMD 26-001 and on the hold harmless period of CMS's letter SMD 26-006, so they
-have no rule items here. Each item restates one row of `docs/domain/community-engagement-extract.md` in short form, and
+This file holds the skill's rule items for one topic of the corpus: which months a State assesses for community
+engagement at application, at renewal and after a change in circumstances, under 42 CFR 435.556(a) and (b); that the
+assessment is not applied to a specified excluded individual, under (c); what the notice of the State's eligibility
+determination must say, under (d); checks between renewals, under § 435.557(d); when the requirement starts, under
+§ 435.559(a) to (c); the date eligibility takes effect, under § 435.915; the good faith effort exemption, under
+§ 435.560; the hold harmless period of CMS's letter SMD 26-006; and how the preamble reads them. Increment 2.7b-2 writes
+the rows on renewals every 6 months under SSA 1902(e)(14)(L) and on CMS's letter SMD 26-001, so they have no rule items
+here. (Corrected 2026-12-02: said "except the good faith effort exemption, § 435.560, whose rows increment 2.7b writes"
+and "Increment 2.7b also writes the rows on renewals every 6 months under SSA 1902(e)(14)(L), on CMS's letter SMD 26-001
+and on the hold harmless period of CMS's letter SMD 26-006, so they have no rule items here."; decision record 0018.)
+Each item restates one row of `docs/domain/community-engagement-extract.md` in short form, and
 where an item and its row differ, the row wins. Paths that begin with docs/ are from the repository root, not from this
 skill's folder. Each item ends with its row's identifier in square brackets and the row's citation. In these items, the
 requirement is the community engagement requirement, a person it applies to is what the rule calls an applicable
@@ -208,11 +211,28 @@ The rows on renewals already scheduled in 2027, from reschedule-2027-renewals-to
 shortened-renewal-period-needs-advance-notice, are in the topic on notices of noncompliance and fair hearings. The Note
 of enrollee-first-checked-at-first-renewal-initiated-on-or-after-start names them beside the first check at the first
 renewal initiated on or after the implementation date.
+Two sources conflict here. For requirement-is-a-condition-of-eligibility-from-january-1-2027, § 435.559(a) makes
+community engagement a condition of eligibility from January 1, 2027 unless the State is granted an exemption under
+§ 435.560, while CMS's letter SMD 26-006 says a state that elects its hold harmless period, through June 30, 2027 or a
+shorter period, may suspend denials of eligibility and disenrollments when applicable individuals do not demonstrate
+compliance. The row's Note names both, and which governs is the open question "During a state's hold harmless period,
+which governs a person who has not shown compliance: the denial and disenrollment of 42 CFR 435.558(d)(2) and the
+condition of eligibility of § 435.559(a), or SMD 26-006's suspension?". Which governs is not picked. The rows on the
+period are under The hold harmless period, below. From what date the requirement is a condition of eligibility once a
+State's good faith effort exemption under § 435.560 expires or CMS terminates it, and at which renewal an enrollee is
+then first checked, no stored source says: that is the open question "When a State's good faith effort exemption
+expires or CMS ends it early, from what date is the requirement a condition of eligibility, and at which renewal is an
+enrollee first checked?", which the rule items of requirement-is-a-condition-of-eligibility-from-january-1-2027 and
+enrollee-first-checked-at-first-renewal-initiated-on-or-after-start name too. (Added 2026-12-02; read in
+docs/domain/sources/cms/smd-26-006.txt:50 to :52; full review 2026-12-02, rows R1-2, red team R4-5 and cold reader
+R5-1.)
 - Unless granted an exemption under § 435.560, the agency must require applicable individuals, as defined at § 435.551,
   to comply with the requirement to demonstrate community engagement under §§ 435.552 and 435.556, or be deemed to have
   demonstrated community engagement under § 435.553 or, if applicable, § 435.555, as a condition of eligibility for
-  medical assistance furnished on or after January 1, 2027.
-  [requirement-is-a-condition-of-eligibility-from-january-1-2027] 42 CFR 435.559(a); 91 FR 33478
+  medical assistance furnished on or after January 1, 2027. From what date the requirement is a condition of
+  eligibility once an exemption ends is the open question "When a State's good faith effort exemption expires or CMS
+  ends it early, from what date is the requirement a condition of eligibility, and at which renewal is an enrollee
+  first checked?". [requirement-is-a-condition-of-eligibility-from-january-1-2027] 42 CFR 435.559(a); 91 FR 33478
 - The agency may elect to implement §§ 435.550 through 435.563 before January 1, 2027, under the State plan or a
   demonstration project under section 1115 of the Act. [state-may-implement-before-january-1-2027] 42 CFR 435.559(b); 91
   FR 33478
@@ -225,7 +245,10 @@ renewal initiated on or after the implementation date.
   (c); 91 FR 33415
 - For a beneficiary who is enrolled as of the State's implementation date, the agency must verify compliance with the
   community engagement requirement at the applicable individual's first renewal initiated on or after the implementation
-  date. [enrollee-first-checked-at-first-renewal-initiated-on-or-after-start] 42 CFR 435.559(c); 91 FR 33478
+  date. At which renewal an enrollee is first checked once a State's good faith effort exemption ends is the open
+  question "When a State's good faith effort exemption expires or CMS ends it early, from what date is the requirement
+  a condition of eligibility, and at which renewal is an enrollee first checked?".
+  [enrollee-first-checked-at-first-renewal-initiated-on-or-after-start] 42 CFR 435.559(c); 91 FR 33478
 - The preamble interprets the statute, at the paragraph it cites as section 1902(xx)(a)(1)(B) of the Act, to allow
   States to begin verifying an applicable individual's compliance with community engagement at the first renewal
   initiated on or after the State's implementation date. A renewal is considered initiated when the State begins
@@ -273,3 +296,197 @@ before for everyone else?". Which governs is not picked.
   any time during that month. [eligibility-may-start-first-day-of-month] 42 CFR 435.915(b); eCFR 2026-11-30
 - The State plan must specify the date on which eligibility will be made effective.
   [state-plan-specifies-effective-date] 42 CFR 435.915(c); eCFR 2026-11-30
+## The good faith effort exemption, and how a State asks for it
+The good faith effort exemption is CMS's grant to a State under § 435.560, not a status of a person. It is a separate
+mechanism from the hold harmless period of CMS's letter SMD 26-006, which a State requests in its mitigation plan and
+CMS approves as part of it, and from the letter's other mitigations and strategies; the period's items follow in this
+file. A State's request for an exemption decides nothing, and whether a State is granted one is CMS's determination.
+- CMS temporarily may exempt a State from the requirement to implement §§ 435.550 through 435.559 and 435.561 through
+  435.563 in accordance with § 435.559 if both of the following hold: the State submits a request that includes
+  information on all of the criteria specified in § 435.560(b), and CMS determines that, based on the information
+  submitted, the State is demonstrating a good faith effort, as § 435.560(a)(2) sets out. The exemption is CMS's grant
+  to a State, not a status of a person. [cms-may-temporarily-exempt-a-state-showing-good-faith-effort] 42 CFR
+  435.560(a), (a)(1) and (a)(2); 91 FR 33478
+- For an exemption under § 435.560(a), the State submits a request that includes information on all of the criteria
+  specified in § 435.560(b). Whether a State's request is complete, and whether to grant it, is CMS's determination.
+  [good-faith-effort-request-covers-every-criterion] 42 CFR 435.560(a) and (a)(1); 91 FR 33478
+- For an exemption under § 435.560(a), CMS determines that, based on the information submitted, the State is
+  demonstrating a good faith effort to comply with the implementing the requirements of §§ 435.550 through 435.559 and
+  435.561 through 435.563, quoted as printed. [cms-determines-good-faith-effort-from-information-submitted] 42 CFR
+  435.560(a) and (a)(2); 91 FR 33478
+- The preamble says States that cannot meet the statutory effective date and seek additional time will be required to
+  submit a good faith effort exemption request, and, if granted an exemption, submit quarterly progress reports.
+  [state-needing-more-time-must-request-good-faith-effort-exemption] Preamble to 42 CFR 435.560(a), (d); 91 FR 33429
+## What CMS weighs in a request for a good faith effort exemption
+How CMS weighs each criterion is CMS's determination.
+- CMS will consider the following criteria when determining whether a State is demonstrating a good faith effort, the
+  first being any actions taken by the State toward implementing the community engagement requirement.
+  [good-faith-effort-criteria-include-actions-taken] 42 CFR 435.560(b) and (b)(1); 91 FR 33478
+- Among the criteria CMS will consider when determining whether a State is demonstrating a good faith effort are any
+  significant barriers to or challenges in meeting such requirements, including those related to funding, design,
+  development, procurement, or installation of necessary systems or resources.
+  [good-faith-effort-criteria-include-significant-barriers] 42 CFR 435.560(b) and (b)(2); 91 FR 33478
+- Among the criteria CMS will consider when determining whether a State is demonstrating a good faith effort is the
+  State's detailed plan and timeline and milestones for fully implementing the community engagements requirement,
+  quoted as printed. [good-faith-effort-criteria-include-detailed-plan-and-milestones] 42 CFR 435.560(b) and (b)(3);
+  91 FR 33478
+- Among the criteria CMS will consider when determining whether a State is demonstrating a good faith effort are any
+  exigent circumstances, such as an administrative or other emergency beyond the agency's control, impacting the State's
+  ability to implement the community engagement requirement consistent with § 435.559.
+  [good-faith-effort-criteria-include-exigent-circumstances] 42 CFR 435.560(b) and (b)(4); 91 FR 33478
+- The preamble says good faith effort exemptions will be considered on a case-by-case basis and will be approved for
+  States that demonstrate they have a detailed work plan and have been diligently making demonstrable progress on that
+  work plan throughout 2026, and that CMS expects approvals to be limited to States that demonstrate meaningful effort
+  towards implementation and experience extraordinary, severe, or unexpected issues that hinder their progress. Its
+  information collection says they will be approved only for States that demonstrate they have a work plan, have been
+  diligently making progress on the work plan every month in 2026, and were only limited by circumstances beyond the
+  control of the State. [good-faith-effort-exemptions-approved-case-by-case] Preamble to 42 CFR 435.560(a)(2), (b); 91
+  FR 33418, 33429
+## How long a good faith effort exemption lasts, and what an exempt State reports
+When a State's exemption ends, and whether CMS extends it or terminates it early, are CMS's determinations. From
+what date the requirement is a condition of eligibility once a State's exemption expires or CMS terminates it, and at
+which renewal an enrollee is then first checked, no stored source says: that is the open question "When a State's good
+faith effort exemption expires or CMS ends it early, from what date is the requirement a condition of eligibility, and
+at which renewal is an enrollee first checked?".
+- An exemption granted under § 435.560(a) shall expire no later than December 31, 2028, and may not be renewed beyond
+  such date. From what date the requirement is a condition of eligibility once an exemption expires is the open
+  question "When a State's good faith effort exemption expires or CMS ends it early, from what date is the requirement
+  a condition of eligibility, and at which renewal is an enrollee first checked?".
+  [good-faith-effort-exemption-expires-by-december-31-2028] 42 CFR 435.560(c); 91 FR 33478
+- CMS will approve initial good faith effort exemptions for a period not to exceed 6 months.
+  [initial-good-faith-effort-exemption-at-most-6-months] 42 CFR 435.560(c) and (c)(1); 91 FR 33478
+- CMS may grant one or more extensions of an exemption if the State continues to demonstrate a good faith effort toward
+  full implementation of §§ 435.550 through 435.559 and 435.561 through 435.563.
+  [cms-may-extend-a-good-faith-effort-exemption] 42 CFR 435.560(c) and (c)(2); 91 FR 33478
+- The length of any extension granted under § 435.560(c)(2) shall be determined by CMS based on its assessment of the
+  State's progress and review of an updated implementation timeline and additional information submitted by the State in
+  accordance with § 435.560(d). [cms-sets-the-length-of-each-extension] 42 CFR 435.560(c) and (c)(3); 91 FR 33478
+- CMS may terminate an exemption granted under § 435.560(a) prior to the expiration date of such exemption, if CMS
+  determines that the State has failed to comply with the reporting requirements described in § 435.560(d). What
+  follows an early end is the open question "When a State's good faith effort exemption expires or CMS ends it early,
+  from what date is the requirement a condition of eligibility, and at which renewal is an enrollee first checked?".
+  [cms-may-end-exemption-early-for-missed-reports] 42 CFR 435.560(c)(4) and (c)(4)(i); 91 FR 33478
+- CMS may terminate an exemption granted under § 435.560(a) prior to the expiration date of such exemption, if CMS
+  determines that the State has, based on the information provided pursuant to § 435.560(d), failed to make a continued
+  good faith effort toward implementing §§ 435.550 through 435.559 and 435.561 through 435.563. What follows an early
+  end is the open question "When a State's good faith effort exemption expires or CMS ends it early, from what date is
+  the requirement a condition of eligibility, and at which renewal is an enrollee first checked?".
+  [cms-may-end-exemption-early-for-no-continued-good-faith-effort] 42 CFR 435.560(c)(4) and (c)(4)(ii); 91 FR 33478
+- A State granted an exemption under § 435.560(a) must submit to CMS a quarterly report on the State's status in
+  achieving the milestones toward fully implementing §§ 435.550 through 435.562 and 435.564 through 435.563, the range
+  as printed; no § 435.564 exists. [exempt-state-reports-quarterly-on-milestones] 42 CFR 435.560(d) and (d)(1); 91 FR
+  33478
+- A State granted an exemption under § 435.560(a) must submit to CMS information on specific risks or newly identified
+  barriers or challenges to fully implementing the community engagement requirement, including the State's plan to
+  mitigate such risks, barriers, or challenges and any additional details as requested in a form and cadence as
+  specified by CMS. [exempt-state-reports-risks-and-new-barriers] 42 CFR 435.560(d) and (d)(2); 91 FR 33478
+## The hold harmless period
+Two sources conflict here. For cms-offers-optional-hold-harmless-period-through-june-30-2027,
+hold-harmless-covers-failure-to-show-compliance-or-exclusion,
+hold-harmless-applies-to-applications-received-and-renewals-initiated-in-it and
+after-hold-harmless-ends-state-must-deny-or-terminate, 42 CFR 435.558(d)(2), as the June 29, 2026 correction prints it,
+has the State deny the application of, or disenroll, a person determined ineligible after making no satisfactory
+showing, and § 435.559(a) makes community engagement a condition of eligibility from January 1, 2027 unless the State is
+granted an exemption under § 435.560, while CMS's letter SMD 26-006 says a state that elects its hold harmless period
+may suspend those denials and disenrollments. Each row's Note names both, and which governs is the open question "During
+a state's hold harmless period, which governs a person who has not shown compliance: the denial and disenrollment of 42
+CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's suspension?". Which governs is not
+picked. The two do not differ in a state that has not chosen the period, or whose use of it CMS has not approved, since
+such a state uses no hold harmless period under the letter, and 42 CFR 435.558(d)(2) and § 435.559(a) then stand as
+printed; nor do they differ for applications submitted and renewals initiated after a state's period ends. The letter
+speaks of applications received or submitted and renewals initiated, and says nothing of the months a later application
+or renewal assesses, which the rows on the review period set,
+applicant-shows-one-to-three-consecutive-months-before-application and
+review-period-runs-between-verifications-including-renewal among them. When a state's period begins, if CMS approves its
+use after January 1, 2027, is the open question "When does a state's hold harmless period begin, if CMS approves it
+after January 1, 2027?", and whether a state that elects the period must suspend every denial and disenrollment it
+covers is the open question "Must a state that elects the hold harmless period suspend every denial and disenrollment
+the period covers?". Whether a state using the period sends the notice of noncompliance is the open question "Does a
+state using the hold harmless period send the notice of noncompliance of 42 CFR 435.558 and give its 30 days?", and
+whether a check between renewals that a state starts during the period falls under it is the open question "Does a check
+between renewals under 42 CFR 435.557(d) that a state starts during the hold harmless period fall under it?". The hold
+harmless period is a State option, not a status of a person: whether a State uses it, and for how long, turns on its
+choice and on CMS's approval, and whether the requirement applies to a person, and whether they have shown compliance or
+an exclusion, is the agency's determination.
+- CMS's letter SMD 26-006 says CMS is offering all states an optional hold harmless period through June 30, 2027, during
+  which states that elect the option may suspend denials of eligibility and disenrollments when applicable individuals
+  do not demonstrate compliance with community engagement. The period applies to applicants and beneficiaries who are
+  potentially applicable individuals. It is optional, and states that choose to implement it are not required to use the
+  option for the entire period through June 30, 2027; a state may implement it for a shorter duration. When a state
+  using the period may enroll an applicant who has not shown compliance while the notice of noncompliance runs is the
+  open question "When may a state using the hold harmless period enroll an applicant who has not shown compliance while
+  the notice of noncompliance runs?", and how long a suspension lasts is the open question "How long does a person whose
+  denial or disenrollment was suspended in the hold harmless period stay enrolled?". Whether a state that elects the
+  period must suspend every denial and disenrollment it covers is the open question "Must a state that elects the hold
+  harmless period suspend every denial and disenrollment the period covers?", and when a state's period begins, if CMS
+  approves its use late, is an open question this group's opening names. Where a state has not chosen the period, or CMS
+  has not approved its use, the state uses no hold harmless period under the letter, and the denial and disenrollment of
+  the rule's noncompliance procedures and the rule's condition of eligibility then stand as printed.
+  [cms-offers-optional-hold-harmless-period-through-june-30-2027] CMS SMD 26-006, p. 2
+- SMD 26-006 says that if a state chooses to use the hold harmless period, CMS will not take enforcement action against
+  it for failing to condition eligibility on community engagement during that period. Specifically, CMS will not take
+  enforcement action if a state suspends eligibility denials and disenrollments based on an individual's failure to show
+  either that they meet the community engagement requirement through qualifying activities or an exception (deemed
+  compliance), or that they qualify for an exclusion from the requirement. Where a state has not chosen the period, or
+  CMS has not approved its use, the state uses no hold harmless period under the letter, and the denial and
+  disenrollment of the rule's noncompliance procedures and the rule's condition of eligibility then stand as printed.
+  [hold-harmless-covers-failure-to-show-compliance-or-exclusion] CMS SMD 26-006, p. 2
+- SMD 26-006 says the hold harmless period applies to applications received and renewals initiated through and including
+  June 30, 2027, or through the end of a shorter hold harmless period implemented by the state. Which date places an
+  application in or after the period is the open question "Which date places an application in or after the hold
+  harmless period: the date it is received, submitted or filed?". Where a state has not chosen the period, or CMS has
+  not approved its use, the state uses no hold harmless period under the letter, and the denial and disenrollment of the
+  rule's noncompliance procedures and the rule's condition of eligibility then stand as printed.
+  [hold-harmless-applies-to-applications-received-and-renewals-initiated-in-it] CMS SMD 26-006, p. 2
+- SMD 26-006 says states choosing to use the hold harmless period will be expected to work towards full compliance with
+  the statute and applicable regulations. Its footnote 3 says the obligation to work towards full compliance with the
+  statute and applicable regulations does not include an obligation to implement the portion of the regulations recently
+  vacated by a court, and cites, as printed, Massachusetts v. Oz, No. 26-12692-RGS, 2026 WL 3257397 (D. Mass. Oct. 29,
+  2026). Whether the vacatur reaches the states that did not sue is the open question "Does the vacatur of the
+  impairment words in the definition of medically frail reach the states that did not sue, in CMS's practice?". Where a
+  state has not chosen the period, or CMS has not approved its use, the state uses no hold harmless period under the
+  letter. [hold-harmless-state-works-toward-full-compliance-not-vacated-portion] CMS SMD 26-006, p. 2, n. 3
+- SMD 26-006 says states will not be permitted to use the hold harmless period unless they assess whether individuals
+  meet the requirement (including through deemed compliance) or are excluded from it, for all relevant applications
+  received or renewals initiated during the period. What a notice says to a person whose denial or disenrollment is
+  suspended is the open question "What does a notice say to a person whose denial or disenrollment is suspended in the
+  hold harmless period?". Where a state has not chosen the period, or CMS has not approved its use, the state uses no
+  hold harmless period under the letter. [hold-harmless-state-must-still-assess-every-application-and-renewal] CMS SMD
+  26-006, p. 2
+- SMD 26-006 says the hold harmless period applies only to the requirement at section 1902(xx)(1) of the Act and 42 CFR
+  435.559 to condition initial or continued eligibility on demonstration of community engagement, and does not apply to
+  any other aspects of the requirement to implement community engagement by January 1, 2027. Where a state has not
+  chosen the period, or CMS has not approved its use, the state uses no hold harmless period under the letter.
+  [hold-harmless-applies-only-to-conditioning-eligibility] CMS SMD 26-006, p. 2
+- SMD 26-006 says the hold harmless period also does not apply to denials and disenrollments based on eligibility
+  criteria other than community engagement. States may not suspend denials or disenrollments if an applicable individual
+  fails to meet factors of eligibility other than community engagement during the period, such as ineligibility based on
+  age or household income. Age and household income are the letter's examples, not a list. Where a state has not chosen
+  the period, or CMS has not approved its use, the state uses no hold harmless period under the letter.
+  [hold-harmless-never-covers-other-eligibility-denials] CMS SMD 26-006, p. 2
+- SMD 26-006 says that for applications submitted and renewals initiated after the hold harmless period ends in the
+  state, the state must deny or terminate eligibility (as applicable) when an applicable individual is determined
+  ineligible for Medicaid because the individual has not met the community engagement requirement. Before denying or
+  terminating eligibility, the state must comply with all applicable regulatory requirements, including (but not limited
+  to) the noncompliance procedures described at 42 CFR 435.558. Which date places an application in or after the period
+  is the open question "Which date places an application in or after the hold harmless period: the date it is received,
+  submitted or filed?", and how long a person whose denial or disenrollment was suspended stays enrolled is the open
+  question "How long does a person whose denial or disenrollment was suspended in the hold harmless period stay
+  enrolled?". Where a state has not chosen the period, or CMS has not approved its use, the state uses no hold harmless
+  period under the letter, and the denial and disenrollment of the rule's noncompliance procedures and the rule's
+  condition of eligibility then stand as printed. [after-hold-harmless-ends-state-must-deny-or-terminate] CMS SMD
+  26-006, p. 3
+## How a State asks for the hold harmless period
+- SMD 26-006 says states that wish to use the hold harmless period should request it as an optional strategy in their
+  mitigation plans, which are submitted to Medicaidworks@cms.hhs.gov and their state lead, and CMS will approve use of
+  the period as part of the state's mitigation plan. States must obtain CMS approval prior to implementing the period or
+  other mitigations to address compliance deficiencies. States that have already submitted a mitigation plan or have
+  requested a good faith effort exemption may update their requests to take into account the hold harmless period
+  option. States that intend to use the period beginning January 1, 2027 are asked to notify CMS by December 11, 2026.
+  Whether CMS publishes which states elected the period, and where a person learns their state's choice, is the open
+  question "Does CMS publish which states elected the hold harmless period, and where does a person learn their state's
+  choice?". Whether CMS has approved a State's use of the period, and for how long, is CMS's determination. When a
+  state's period begins, if CMS approves its use after January 1, 2027, is the open question "When does a state's hold
+  harmless period begin, if CMS approves it after January 1, 2027?". Where a state has not chosen the period, or CMS has
+  not approved its use, the state uses no hold harmless period under the letter.
+  [hold-harmless-requested-in-mitigation-plan-and-approved-by-cms] CMS SMD 26-006, p. 3

@@ -71,8 +71,13 @@ CFR_SECTION_SIGN = re.compile(r"§ " + CFR_SECTION)
 CFR_TITLE = re.compile(r"\b(\d+) CFR\b")  # a section sign links only where the text names title 42 and no other
 FR_PART = re.compile(r"(\d+) FR (\d+)(?:-\d+)?")
 FR_URL = "https://www.federalregister.gov/citation/{}-FR-{}"  # the first page of a range
-SMD_PART = re.compile(r"CMS SMD 26-001")
-SMD_SOURCE = "docs/domain/sources/cms/smd-26-001.pdf"
+# A CMS letter to state Medicaid directors links to the address the manifest cites for its stored PDF, keyed by the
+# letter's number, and a letter not keyed, or not in the manifest, stays text.
+SMD_SOURCE = {
+    "26-001": "docs/domain/sources/cms/smd-26-001.pdf",
+    "26-006": "docs/domain/sources/cms/smd-26-006.pdf",
+}
+SMD_PART = re.compile(r"CMS SMD (" + "|".join(re.escape(letter) for letter in SMD_SOURCE) + r")(?!\d)")
 # Colorado's 10 CCR 2505-10 8.000 holds the sections numbered 8.000 to 8.099, so a section such as 8.100.4 is in
 # another rule of the same volume and is left as text.
 CCR_PART = re.compile(r"10 CCR 2505-10 8\.0\d\d[^\s;,]*")
@@ -240,8 +245,9 @@ ORIENTATION = {
         "This page holds which months a State checks when a person applies and when they renew, under 42 CFR "
         "435.556(a) to (d); checks between renewals, under 42 CFR 435.557(d); when the requirement starts, under 42 "
         "CFR 435.559(a) to (c); and the date eligibility takes effect, under 42 CFR 435.915 as the preamble applies "
-        "it. The good faith effort exemption of 42 CFR 435.560, the statute's renewals every 6 months for the adult "
-        "expansion group and what CMS's letters SMD 26-001 and SMD 26-006 say about 2027 are not on this page yet.\n\n"
+        "it. It also holds the good faith effort exemption of 42 CFR 435.560, which CMS may grant to a State, and the "
+        "optional hold harmless period of CMS's letter SMD 26-006. The statute's renewals every 6 months for the adult "
+        "expansion group and what CMS's letter SMD 26-001 says about renewals in 2027 are not on this page yet.\n\n"
         "An applicant shows community engagement for 1, 2 or 3 consecutive months immediately before the month they "
         "apply, as the State specifies in its State plan, in "
         "applicant-shows-one-to-three-consecutive-months-before-application. An enrollee shows it for 1 or more "
@@ -294,8 +300,57 @@ ORIENTATION = {
         "expansion group for care and services furnished in or after the month before the month of application, and to "
         "everyone else in or after the second month before it. Which governs is an open question, since the two "
         "conflict. Whether the requirement is assessed for a month of retroactive eligibility, and on which months, is "
-        "another open question. Which months count, whether the requirement applies to a person and whether they met "
-        "it are the agency's determination."
+        "another open question.\n\n"
+        "The good faith effort exemption is a grant by CMS to a State, not a status of a person. CMS temporarily may "
+        "exempt a State from the requirement to implement §§ 435.550 through 435.559 and 435.561 through 435.563 if "
+        "both of the following hold: the State submits a request that includes information on all of the criteria in § "
+        "435.560(b), and CMS determines, based on the information submitted, that the State is demonstrating a good "
+        "faith effort, in cms-may-temporarily-exempt-a-state-showing-good-faith-effort. The criteria CMS will consider "
+        "are the State's actions toward implementing the requirement, significant barriers or challenges, its detailed "
+        "plan and timeline and milestones, and exigent circumstances beyond the agency's control. CMS will approve an "
+        "initial exemption for a period not to exceed 6 months, in "
+        "initial-good-faith-effort-exemption-at-most-6-months. It may grant one or more extensions if the State "
+        "continues to demonstrate a good faith effort, and may terminate an exemption early if it determines the State "
+        "has failed to comply with the reporting requirements or to make a continued good faith effort. An exemption "
+        "shall expire no later than December 31, 2028, and may not be renewed beyond that date, in "
+        "good-faith-effort-exemption-expires-by-december-31-2028. From what date the requirement is a condition of "
+        "eligibility when a State's exemption expires or CMS ends it early, and at which renewal an enrollee is then "
+        "first checked, is an open question. A State's request decides nothing.\n\n"
+        "CMS's letter SMD 26-006 offers all states an optional hold harmless period through June 30, 2027, during "
+        "which states that elect the option may suspend denials of eligibility and disenrollments when applicable "
+        "individuals do not demonstrate compliance with community engagement, in "
+        "cms-offers-optional-hold-harmless-period-through-june-30-2027. A state may implement it for a shorter "
+        "duration. It is a separate mechanism from the good faith effort exemption: a state requests the period in its "
+        "mitigation plan, and CMS approves its use as part of that plan, in "
+        "hold-harmless-requested-in-mitigation-plan-and-approved-by-cms. A state that has not chosen the period, or "
+        "whose use of it CMS has not approved, uses no hold harmless period under the letter, and there 42 CFR "
+        "435.558(d)(2) and § 435.559(a) stand as printed. A state may not use the period unless it assesses whether "
+        "individuals meet the requirement, including through deemed compliance, or are excluded from it, for "
+        "all relevant applications received or renewals initiated during the period, in "
+        "hold-harmless-state-must-still-assess-every-application-and-renewal. The period does not apply to denials and "
+        "disenrollments based on eligibility criteria other than community engagement, such as age or household "
+        "income, in hold-harmless-never-covers-other-eligibility-denials. For applications submitted and renewals "
+        "initiated after the period ends in the state, the state must deny or terminate eligibility when an applicable "
+        "individual is determined ineligible because they have not met the requirement, and must first comply with all "
+        "applicable regulatory requirements, the noncompliance procedures of 42 CFR 435.558 among them, in "
+        "after-hold-harmless-ends-state-must-deny-or-terminate.\n\n"
+        "Two sources conflict on the period. The rule, at 42 CFR 435.558(d)(2), has the State deny the application of, "
+        "or disenroll, a person determined ineligible after making no satisfactory showing, and § 435.559(a) makes "
+        "community engagement a condition of eligibility from January 1, 2027 unless the State is granted an exemption "
+        "under § 435.560. The letter says a state that elects the period may suspend those denials and disenrollments. "
+        "Which governs during a state's period is an open question, since the two conflict. Whether a state using the "
+        "period sends the notice of noncompliance and gives its 30 days is another open question. How long a person "
+        "whose denial or disenrollment was suspended stays enrolled is another open question. Which date places an "
+        "application in or after the period, the date it is received, submitted or filed, is an open question too. "
+        "When a state using the period may enroll an applicant who has not shown compliance while the notice of "
+        "noncompliance runs is another open question. Whether a check between renewals that a state starts during the "
+        "period falls under it is another open question. What a notice says to a person whose denial or disenrollment "
+        "is suspended is another open question. When a state's period begins, if CMS approves it after January 1, "
+        "2027, is another open question. Whether a state that elects the period must suspend every denial and "
+        "disenrollment it covers is another open question. Whether CMS publishes which states elected the period, and "
+        "where a person learns their state's choice, is a last open question here. Whether a State is granted an "
+        "exemption, or approved to use the period, and for how long, is CMS's determination. Which months count, "
+        "whether the requirement applies to a person and whether they met it are the agency's determination."
     ),
 }
 # The open questions an orientation names, keyed by topic file, each by its title, in the order the words "open
@@ -344,6 +399,25 @@ ORIENTATION_QUESTIONS = {
         "before the month of application, or the statute's month before for the adult expansion group and second "
         "month before for everyone else?",
         "Is community engagement assessed for a month of retroactive eligibility, and on which months?",
+        "When a State's good faith effort exemption expires or CMS ends it early, from what date is the requirement a "
+        "condition of eligibility, and at which renewal is an enrollee first checked?",
+        "During a state's hold harmless period, which governs a person who has not shown compliance: the denial and "
+        "disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's "
+        "suspension?",
+        "Does a state using the hold harmless period send the notice of noncompliance of 42 CFR 435.558 and give its "
+        "30 days?",
+        "How long does a person whose denial or disenrollment was suspended in the hold harmless period stay enrolled?",
+        "Which date places an application in or after the hold harmless period: the date it is received, submitted or "
+        "filed?",
+        "When may a state using the hold harmless period enroll an applicant who has not shown compliance while the "
+        "notice of noncompliance runs?",
+        "Does a check between renewals under 42 CFR 435.557(d) that a state starts during the hold harmless period "
+        "fall under it?",
+        "What does a notice say to a person whose denial or disenrollment is suspended in the hold harmless period?",
+        "When does a state's hold harmless period begin, if CMS approves it after January 1, 2027?",
+        "Must a state that elects the hold harmless period suspend every denial and disenrollment the period covers?",
+        "Does CMS publish which states elected the hold harmless period, and where does a person learn their state's "
+        "choice?",
     ),
 }
 

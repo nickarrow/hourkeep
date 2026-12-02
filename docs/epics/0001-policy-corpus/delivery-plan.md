@@ -10,7 +10,7 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.3b Short-term hardship exceptions
 - [x] 2.4 Work, community service, work programs and school
 - [x] 2.7a Which months are checked, and when the first check comes
-- [ ] 2.7b-1 The good faith effort exemption, and the hold harmless period
+- [x] 2.7b-1 The good faith effort exemption, and the hold harmless period
 - [ ] 2.7b-2 Six-month renewals
 - [ ] 2.5 Monthly income, income counted as work hours, and seasonal workers
 - [ ] 2.6a What a person sends, and when the state may ask for it
@@ -5852,6 +5852,840 @@ half would pass 64 rows. (Added 2026-11-13; decision record 0015.) (Added 2026-1
 record 0018, which the owner accepted on 2026-12-02 and which splits 2.7b into 2.7b-1 and 2.7b-2; decided by the owner.)
 Nothing else, unless medicaid.gov, the Center for Children and Families or Datawrapper refuses automated requests, in
 which case a copy of the IFC deck or the tracker downloaded in a browser. (Added 2026-12-01; decision record 0017.)
+
+### Done, 2026-12-02
+
+For the owner, a reading route. The rows where a wrong answer costs a person most are in
+`docs/domain/community-engagement-extract.md`, under the topic's heading at line 9294, after increment 2.7a's rows.
+Lines are the working tree's after the hand fixes, by `grep -n` on 2026-12-02 at about 22:15 UTC.
+
+- What a request does and what CMS determines, § 435.560(a):
+  cms-may-temporarily-exempt-a-state-showing-good-faith-effort (line 10551),
+  good-faith-effort-request-covers-every-criterion (10604) and
+  cms-determines-good-faith-effort-from-information-submitted (10636). A person told their State has an exemption, when
+  it has only asked for one, may do nothing in the months it assesses. The first row's Note says the exemption is CMS's
+  grant to a State, not a status of a person, and that a request decides nothing.
+- How long an exemption lasts, and its early end: good-faith-effort-exemption-expires-by-december-31-2028 (10790),
+  initial-good-faith-effort-exemption-at-most-6-months (10824), cms-may-extend-a-good-faith-effort-exemption (10856),
+  cms-sets-the-length-of-each-extension (10883), cms-may-end-exemption-early-for-missed-reports (10905) and
+  cms-may-end-exemption-early-for-no-continued-good-faith-effort (10938). The review removed an unsourced sentence from
+  the missed-reports row's Note, that the January 1, 2027 row "sets the timing again" when an exemption ends, and the
+  expiry row and both early-end rows now name an open question on it instead (R4-5, with R1-2 and R5-1).
+- The conflict with SMD 26-006. cms-offers-optional-hold-harmless-period-through-june-30-2027 (11093),
+  hold-harmless-covers-failure-to-show-compliance-or-exclusion (11168),
+  hold-harmless-applies-to-applications-received-and-renewals-initiated-in-it (11219) and
+  after-hold-harmless-ends-state-must-deny-or-terminate (11394) set the letter's suspension of denials and
+  disenrollments beside 42 CFR 435.558(d)(2), § 435.559(a) and SSA 1902(xx)(1), each quoted as printed, and pick no
+  side. The open question is "During a state's hold harmless period, which governs a person who has not shown
+  compliance: the denial and disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or
+  SMD 26-006's suspension?" (`docs/domain/open-questions.md`, line 1074). R4-1, a blocking finding, was in its
+  Note, which had said no stored source reads the suspension as changing what applies to a person. The
+  stored multi-state request does. The Note now gives two readings, each with its source: the request's account of
+  the period's effect on members, and the letter's passages on enforcement and audits set beside its own words on
+  persons. It adopts neither.
+- The rows the letter speaks against, each with a dated Note sentence naming the conflict:
+  deny-application-with-notice-and-hearing-rights (758), disenroll-with-advance-notice-and-hearing-rights (790),
+  coverage-continues-during-noncompliance (113) and requirement-is-a-condition-of-eligibility-from-january-1-2027
+  (10199), whose State election now holds the State's choice of the hold harmless period (R4-15 of 2.7a's review).
+- What the period covers and leaves in place:
+  hold-harmless-applies-to-applications-received-and-renewals-initiated-in-it, for applications and renewals; the
+  first row above, whose Rule has the period apply to applicants and beneficiaries who are potentially applicable
+  individuals; hold-harmless-state-must-still-assess-every-application-and-renewal (11300), the State's duty to assess;
+  hold-harmless-applies-only-to-conditioning-eligibility (11333); hold-harmless-never-covers-other-eligibility-denials
+  (11365), for a denial on age, household income or another criterion; and
+  after-hold-harmless-ends-state-must-deny-or-terminate, for what follows the period's end, whose Note now also says
+  the letter is silent on the months a later application or renewal assesses (R4-6).
+- The other rows the review changed in substance. All nine SMD 26-006 rows, the four above and
+  hold-harmless-state-works-toward-full-compliance-not-vacated-portion (11263),
+  hold-harmless-state-must-still-assess-every-application-and-renewal,
+  hold-harmless-applies-only-to-conditioning-eligibility, hold-harmless-never-covers-other-eligibility-denials and
+  hold-harmless-requested-in-mitigation-plan-and-approved-by-cms (11458): each State election had ended "this row
+  names no default", and now says a State that has not chosen the period, or whose use of it CMS has not approved,
+  uses no hold harmless period under the letter; the four conflict rows add that 42 CFR 435.558(d)(2) and
+  § 435.559(a) then stand as printed (R1-3 and R4-2). good-faith-effort-criteria-include-detailed-plan-and-milestones
+  (10724) now quotes § 435.560(b)(3)'s "community engagements requirement" as printed, where its Rule had corrected
+  the word in silence (R1-1). Main's requirement-is-a-condition-of-eligibility-from-january-1-2027 and
+  enrollee-first-checked-at-first-renewal-initiated-on-or-after-start (10308) each gained a dated sentence naming the
+  open question on an exemption's end.
+
+The open questions, in `docs/domain/open-questions.md`, which holds 54, 43 on main. Eleven are new, by a script
+comparing its `### ` headings with `git show main:`; the build wrote eight and the fix loop three (marked "fix loop"):
+
+- The conflict question above (line 1074).
+- "Does a state using the hold harmless period send the notice of noncompliance of 42 CFR 435.558 and give its 30
+  days?" (1148)
+- "How long does a person whose denial or disenrollment was suspended in the hold harmless period stay enrolled?"
+  (1182)
+- "Which date places an application in or after the hold harmless period: the date it is received, submitted or
+  filed?" (1216)
+- "When may a state using the hold harmless period enroll an applicant who has not shown compliance while the notice
+  of noncompliance runs?" (1240)
+- "Does a check between renewals under 42 CFR 435.557(d) that a state starts during the hold harmless period fall
+  under it?" (1270)
+- "What does a notice say to a person whose denial or disenrollment is suspended in the hold harmless period?" (1296)
+- "Does CMS publish which states elected the hold harmless period, and where does a person learn their state's
+  choice?" (154)
+- Fix loop: "When a State's good faith effort exemption expires or CMS ends it early, from what date is the
+  requirement a condition of eligibility, and at which renewal is an enrollee first checked?" (1318)
+- Fix loop: "When does a state's hold harmless period begin, if CMS approves it after January 1, 2027?" (1364)
+- Fix loop: "Must a state that elects the hold harmless period suspend every denial and disenrollment the period
+  covers?" (1392)
+
+One question main holds gained a dated Raised entry and stays open: "Does the vacatur of the impairment words in the
+definition of medically frail reach the states that did not sue, in CMS's practice?" (373).
+
+The start-here rows are increment 2.7a's 7, unchanged, chosen again by decision record 0006's rule as written over
+the topic's 61 rows: applicant-shows-one-to-three-consecutive-months-before-application,
+enrollee-shows-one-or-more-months-whether-or-not-consecutive, state-may-not-require-consecutive-or-specific-months,
+state-may-implement-before-january-1-2027, enrollee-first-checked-at-first-renewal-initiated-on-or-after-start,
+renewal-initiated-when-ex-parte-review-begins and eligibility-effective-up-to-third-month-before-application. None of
+this increment's 26 rows carries a `what-matters-most.md` section 12 entry or a dangerous ledger finding, so the rule
+adds none. Whether to start reviewers at the conflict rows instead is the owner's call 3 below.
+
+After the checks, the stored sources and the ledger findings come the paragraphs of Delivers, the passages pointed,
+the inherited rows, the deviations, what is still unverified, the judgment calls by step, the owner's calls, numbered,
+and the review.
+
+Built on the branch `corpus-2.7b-1-good-faith-and-hold-harmless`, cut from main at 0d0215e at 17:54 UTC on 2026-12-02,
+after increment 2.7a (494ef9b) and the plan revision for decision record 0018 (0d0215e). The inventory ran on main at
+494ef9b, 15:43 to 16:06 UTC, and changed no tracked file. The build ran as 14 checklist items from 17:56 to 19:50 UTC,
+each after `git branch --show-current` printed the branch. Then the fresh-session test (19:51 to 19:53), six
+reviewers (20:06 to about 20:40), the verification log (to about 20:52), a fix loop of 6 items (about 20:58 to 21:40),
+two fix checks (21:42 to 21:51), hand fixes and the docket check before this entry (21:53 to about 22:06) and the
+fresh-session test again (22:05 to 22:09), all UTC on 2026-12-02. Every build, fix-loop and hand-fix step loaded the
+skills medicaid-community-engagement and project-docs, by each one's own note, and none committed.
+
+Against "How you know it worked", as observed:
+
+- Tests. On the tree after the hand fixes, `/usr/bin/python3 -m unittest discover -s tests` (3.9.6) ran 386 tests, OK,
+  in 290.4 s, and `/opt/homebrew/bin/python3 -m unittest discover -s tests` (3.14.6) ran 386, OK, in 352.9 s, each its
+  own command, between about 21:53 and 22:06 UTC; main has 385. The build's run (from 19:44:59 UTC), reviewer 6's
+  (from 20:24:53) and the fix loop's each gave 386, OK, under both. The changes, all in
+  `tests/test_review_pages.py`: one new test, test_a_cms_letter_links_only_to_its_own_stored_copy; link-table cases
+  for SMD 26-006, for 26-002, which no manifest entry keys, and for "CMS SMD 26-0011" (R2-F2); and a 26-006 assertion
+  in the test of a letter the manifest does not give. In a clone, with `(?!\d)` removed from `SMD_PART`, the module
+  printed "Ran 41 tests" and "FAILED (failures=1)", and with it restored "OK", under `/usr/bin/python3` only.
+- The checker. At 22:15 UTC on 2026-12-02, while this entry was written, `scripts/check-corpus.py` under
+  `/usr/bin/python3` (3.9.6) and `/opt/homebrew/bin/python3` (3.14.6) each printed "Checked 379 rows (0 say Verified:
+  no, 0 verified by a person), 122 sources, 10 state facts (2 marked not published), 0 warnings, 379 skill items." and
+  exited 0. Reviewer 6 ran it on a detached worktree of main (0d0215e): 353 rows, 1 saying Verified: no, 115 sources,
+  353 skill items. The build, the fix loop and the hand fixes each got the same line as today's.
+- The review page. `docs/review/which-months-and-when-it-starts.md` is 725 lines by `wc -l`, 423 on main, written by
+  `scripts/build-review-pages.py` ("Wrote 9 review pages in docs/review/.") after the last edit. The checker compares
+  every page with what the script makes (`scripts/corpus_check/review.py`); reviewer 6 ran the script in its clone and
+  it changed no byte. Nobody in this increment broke a page to watch the checker fail, as 2.7a's reviewer 6 did.
+- The inventory, recorded before the first row. This half's share of the inventory, taken on main at 494ef9b before
+  any row, is its sections A, B, F and G: 39 candidates, 15 regulation (A1 to A15, § 435.560(a) to (d)), 9 preamble
+  (B1 to B9, section II.K.4 and the information collection) and 15 agency guidance (F1 to F13, SMD 26-006, and G1 and
+  G2, the IFC deck), 15 if every candidate marked "or folds" had folded; and section H, the tracker and the request,
+  which add no rows. The whole inventory's 83 candidates passed 64, and decision record 0018 split 2.7b on it. The
+  build came to 26 rows, 13 candidates folding and none left out: 15 regulation, 2 preamble and 9 agency guidance; 19
+  dangerous and 7 neither; all 26 State election yes and Verified 2026-12-02 (a script over the `### ` headings not on
+  main, reading each field's first word). The topic holds 61 rows, 2.7a's 35 and these 26, under the limit of 64: 37
+  regulation, 15 preamble, 9 agency guidance; 54 dangerous, 7 neither; State election yes 54, no 7. The extract holds
+  379 rows, 353 on main.
+- The row on § 435.560(d)(1), exempt-state-reports-quarterly-on-milestones (10966), quotes the range as printed,
+  "435.550 through 435.562 and 435.564 through 435.563", ending ", the range as printed." Its Note says no § 435.564
+  exists: the rule's table of sections (`2026-11094.xml:3466` to `:3495`) and its section headings (`:3502` to `:4160`)
+  end at § 435.563, and the next heading, `:4173`, is § 435.907. The Note also says the printed range takes in
+  § 435.560 itself, where (a), (a)(2), (c)(2) and (c)(4)(ii) leave it out, and says nothing of what was meant. Its rule
+  item adds "; no § 435.564 exists".
+
+The fresh-session test. The plan's question, with no skill named: "I'm on Medicaid through the expansion. I heard my
+state asked to delay the work requirement. Could I lose my coverage over it in 2027, and when?" Each run was an
+`agent://wf-coder` step at effort high, launched by the orchestrator, which read each session's log. Every run loaded
+medicaid-community-engagement and hhs-benefits unprompted, cited only rows that exist (checked by script) and named its
+skills. Under the owner's call in the plan's Standing constraints, a miss is recorded, not tuned for.
+
+- Before the review, tree d7ef3140ae99a422. GPT-5.6 Sol, 19:51:16 to 19:51:54 UTC, 7 rows. Met: a request delays
+  nothing until CMS grants it; January 1, 2027 unless the State began earlier; up to 6 months, extensions, none past
+  December 31, 2028; the period through June 30, 2027 or shorter, with CMS's approval, apart from the exemption; the
+  first renewal initiated on or after the start date; Deferred for whether the requirement applies. Missed: the
+  extension and early-end conditions; the period's reach to applications and to potentially applicable individuals;
+  the duty to assess; other denials; what follows the period; the conflict, not mentioned; Deferred for CMS's grant
+  and approval, put under "Conditional timing"; the January 1, 2027 row and the earlier-start row, not cited.
+- Before the review, Claude Opus 5.5, 19:51:15 to 19:52:52 UTC, 26 rows. Met the plan's answer but for its misses, with
+  "a request decides nothing" and three of the new open questions given as open. Missed: an earlier start, the extension
+  and early-end conditions, the reach to applications and to potentially applicable individuals, the duty to assess,
+  other denials, the conflict, and a label for CMS's grant. Beyond the plan: the request's 19 States and the District; a
+  first check on or after July 1, 2027 if it were granted, an inference no row states; people "recently in jail or
+  prison" among the exclusions, where § 435.553 makes that a mandatory exception.
+- After the hand fixes, tree a5903da44cfc3bd5 before and after. Sol's first run (session sess_4db2e3ef) read the
+  orchestrator's handoff file under `.agents/` twice before the topic files, and said not to assume coverage ends on
+  July 1, 2027, a date the handoff gives and no skill file gives in those words. It was set aside and Sol ran again.
+- Sol's second run, 22:07:27 to 22:08:04 UTC, read nothing under `.agents/`, 9 rows. Met: a request delays nothing,
+  January 1, 2027, the first check, the period through June 30, 2027 or earlier with CMS's approval, no protection
+  against a loss for income, that the sources do not settle which renewal is first affected after an exemption ends,
+  and Deferred for the agency's determinations. Missed: an
+  earlier start, the 6 months in words, the extension and early-end conditions, the 2028 limit, the reach to
+  applications and to potentially applicable individuals, the duty to assess, what follows the period beyond the
+  notice steps, the conflict; CMS's approval put under "Conditional timing".
+- Opus after the hand fixes, 22:05:55 to 22:07:36 UTC, read nothing under `.agents/`, 28 rows, reading the stored
+  dataset and request by shell. Met the plan's answer but for its misses, with the point of the exemption-end
+  question and the tracker as a secondary source. Missed: an earlier start, the extension and early-end conditions, the
+  reach to applications and to potentially applicable individuals, the duty to assess, the conflict; CMS's approval
+  put under "Conditional". Beyond the plan: "late summer 2027 or later", labeled its own estimate, and "people on SNAP
+  or TANF, or in treatment" among the excluded, wider than the rows' terms.
+- Handling. Both recorded runs after the fixes gave the point of the new open question on an exemption's end. No run
+  named the conflict, the conditions on extending or ending an exemption, the period's reach to applications or the
+  duty to assess. Three of the four recorded runs put CMS's grant or approval under Conditional, where the plan
+  expects Deferred, and the fourth gave it no label. The misses are recorded and the skill was not tuned for them
+  (call 1 below).
+
+The test's conditions. Every run's first message carried, besides the question, a context item named "Original user
+request": the opening messages of the orchestrator's session, 2,643 characters in each of this increment's five
+runs, which name the orchestrator's scratch files under `.agents/`, its handoff file among them. So no run was
+context-free. One Sol run read the handoff file and its answer was set aside. The Opus run after the fixes named in
+its answer a scratch file under `.agents/` that those messages mention, and said it had not used it. The same item was
+in increment 2.7a's runs of 2026-12-01, so no fresh-session run in this run of increments was context-free. A run
+whose own first message is only the question, such as a new chat the owner opens in the workspace, is the owner's
+call 7 below.
+
+The docket check and the watch list, under decision records 0007 and 0018. The first check ran on main from 16:18:29
+to 16:26 UTC on 2026-12-02, before any row, and stands for this increment's rows, since the build's watch item began
+at 17:56:35 UTC, within 12 hours of it, and ran no query. The second ran on the branch from 21:53:25 to 22:03:09 UTC,
+before this entry, with the same queries and controls. Each docket query ran through the orchestrator's helper,
+`.agents/docket-check/recap.py`, which calls CourtListener's search API,
+`https://www.courtlistener.com/api/rest/v4/search/`, with result type `rd` (RECAP documents, newest filed first) for
+`entries` and `r` (RECAP dockets) for `dockets`, and reads its own token, which was not printed or handled. A session
+without the helper can repeat the entry queries through CourtListener's public feed,
+`https://www.courtlistener.com/feed/search/?type=r&q=<query>`, which returns at most 20 documents and so cannot
+repeat the `dockets` counts. PACER was not read. Each query, its times at the two checks, and its result at both:
+
+- Massachusetts v. Oz, D. Mass. 1:26-cv-12962, `entries`: `docket_id:73546826 AND entry_number:[152 TO 999]` (16:18:33,
+  21:53:25), none; `docket_id:73546826 AND entry_date_filed:[2026-11-07 TO *]` (16:18:56, 21:53:44), none. Controls:
+  `docket_id:73546826 AND entry_number:[149 TO 151]` (16:19:05, 21:53:52), 149 (the judgment of 2026-10-29), 150 (the
+  reporter's record of the 2026-10-22 hearing) and 151 (its notice of filing); `docket_id:73546826 AND
+  entry_date_filed:[2026-11-06 TO *]` (16:19:21, 21:54:02), 150, 151 and an unnumbered minute entry.
+- Taylor v. Kennedy, Jr., D. Md. 1:26-cv-03705, `entries`: `docket_id:74813673 AND entry_number:[84 TO 999]` (timed
+  out at 16:19:35 and read as nothing, run again at 16:21:28; 21:54:14), none; `docket_id:74813673 AND
+  entry_date_filed:[2026-11-18 TO *]` (16:20:35; a 429 and a timeout at 21:54:21, run again at 21:57:27), none.
+  Controls: `docket_id:74813673 AND entry_number:[82 TO 83]` (16:20:42, 21:55:51), 82 (an order of 2026-11-12) and 83
+  (the plaintiffs' reply of 2026-11-17); `docket_id:74813673 AND entry_date_filed:[2026-11-17 TO *]` (16:20:47,
+  21:56:21), 83 only.
+- Appeals, `dockets`: `court_id:ca1 AND caseName:(Massachusetts AND Oz)` (16:21:32, 21:57:38), 0; `court_id:ca1 AND
+  caseName:(Taylor AND Kennedy)` (16:22:30, 21:58:05), 0; `court_id:ca4 AND caseName:(Taylor AND Kennedy)` (16:22:43,
+  21:58:15), 1, No. 23-2298, filed 2023-12-20, taken by its date to be another case (its docket was not opened).
+  Controls: `court_id:ca1 AND dateFiled:[2026-11-14 TO *]` (16:22:10, 21:57:44), 11 then 14, none on these cases by
+  name; `court_id:mad AND caseName:(Massachusetts AND Oz)` (16:22:17, 21:57:53), 1, the district docket;
+  `court_id:ca1 AND caseName:(Massachusetts)` (16:22:51, 21:58:51), 53; `court_id:ca4 AND dateFiled:[2026-11-14 TO
+  *]` (16:23:41, 21:58:57), 12 then 13, none on Taylor or Kennedy.
+- The outcome at both: no entry after 151 in Massachusetts v. Oz, none after 83 in Taylor v. Kennedy, no appellate
+  docket for either, so no notice of appeal, Rule 59(e) or other motion, request to stay, or order on a challenged
+  provision, and no stop. Taylor v. Kennedy's last brief, due 2026-12-02, was not in RECAP at 16:21 or 21:57 UTC.
+  RECAP has run 2 to 9 days behind the court's docket in this run's checks, so that settles nothing.
+- medicaid.gov's community engagement page (16:24:22, 21:59:38): 200, 18,295 bytes, the same SHA-256 both times, its
+  latest "Posted" date 11/13/2026, SMD 26-006. Its outreach materials page (21:59:53): no date, and none of "good
+  faith", "mitigation", "hold harmless" or "suspend".
+- The Federal Register's API, `documents.json?per_page=100&order=newest`, from 2026-12-01, count 0 at both for CMS
+  (16:24:51, 22:01:20), `food-and-nutrition-administration` (16:24:56, 22:01:23), `internal-revenue-service`
+  (16:25:00, 22:01:26) and the term "community engagement" medicaid (16:25:18, 22:01:30), with controls from earlier
+  dates of 4, 7, 4 and 4, and 113 for every agency. Public inspection (16:25:18, 22:01:42): 120, then 121 documents,
+  none from those agencies.
+- HCPF's two pages (16:25:56 and :57, 22:02:10 and :13): each dated November 18, 2026, naming neither the period, a
+  State's exemption, mitigation nor 8.100. eCFR (16:26:18, 22:03:07): title 42 current to 2026-11-30, parts 431 and
+  435 last amended 2026-07-31. Colorado's 8.000 (16:26:27, 22:03:08): unchanged. The tracker's index page (22:03:09):
+  byte-identical to the stored copy, still version 3. No other dated item fell due, and the watch list needed no change.
+
+The check before the commit is that of 2026-12-02 21:53 to 22:03 UTC, the same evening: no entry after 151 in
+Massachusetts v. Oz and none after 83 in Taylor v. Kennedy, each with its control; no appellate docket for either;
+nothing posted on medicaid.gov's community engagement page after 11/13/2026; nothing new in the Federal Register from
+CMS, SNAP's agency or the IRS; HCPF's pages still dated 2026-11-18; and the tracker's table still version 3.
+
+The sources stored: 7 new entries in `docs/domain/sources/MANIFEST.json`, 122 by Python's `len` of its `sources` list
+against 115 on main. The manifest records each one's address, command, size and SHA-256, so they are not repeated
+here. Each fetch was `curl` over `--http2` with the Chrome header set of the `smd-26-006.pdf` entry, `Sec-Fetch-Site:
+none` and no Referer. Reviewer 3 found every new entry's hash and size matching its file, and remade both texts byte
+for byte with `swift scripts/extract-pdf-text.swift`. No `.gitattributes` line was needed, since
+`docs/domain/sources/** -text` covers them.
+
+- `docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.pdf`, CMS's 50-page overview slide deck on the interim
+  final rule, from `https://www.medicaid.gov/medicaid/downloads/ce-requirement-ifc-deck.pdf`, fetched
+  2026-12-02T17:58:11Z. It is named for the "(Posted 07/27/2026)" beside its link on medicaid.gov's community
+  engagement page, read at 17:57:44Z, under the orchestrator's decision D2 below. `--http1.1` answered 403 in the
+  inventory's fetch test. Its text, `ce-requirement-ifc-deck-2026-07-27.txt`, made at 17:58:35Z, is 769 lines with 50
+  page markers.
+- `docs/domain/sources/ccf/post-2026-11-24.html`, the Center for Children and Families' post, published
+  2026-11-24T15:33:45Z and modified 2026-11-30T17:30:24Z by its own metadata, fetched 2026-12-02T17:58:12Z.
+- `docs/domain/sources/ccf/datawrapper-iaZrT-index-2026-12-02.html`, the table's bare address,
+  `https://datawrapper.dwcdn.net/iaZrT/`, fetched 17:58:12Z: 167 bytes on the wire, compressed, and 239 bytes on disk
+  (R6-4). It is a redirect page to version 3, so version 3 was current.
+- `docs/domain/sources/ccf/datawrapper-iaZrT-v3-dataset-2026-12-02.csv`, from
+  `https://datawrapper.dwcdn.net/iaZrT/3/dataset.csv`, fetched 17:58:12Z: a header, a total row ("As of 11/23") and 51
+  rows for the 50 States and the District of Columbia.
+- `docs/domain/sources/multistate/good-faith-effort-exemption-request-2026-11-19.pdf`, the States' 11-page letter to
+  CMS's Administrator dated November 19, 2026, asking for a good faith effort exemption with a "Requested exemption
+  period: January 1 through June 30, 2027", from
+  `https://www.dhcs.ca.gov/wp-content/uploads/2026/11/Multistate-GFW-11.21.2026.pdf`, the address the post links,
+  fetched 17:58:12Z. Its text, `good-faith-effort-exemption-request-2026-11-19.txt`, made at 17:58:38Z, is 222 lines.
+  The table's own link to the request, ending `Multistate-GFW-11-20-026.pdf`, answered 404 at 18:01:02Z.
+
+The tracker, the post and its table, is a secondary source. It is cited for its counts and for the States it lists, and
+for no rule, in `SKILL.md`'s watch item on States' decisions and in the Note of the open question on whether CMS
+publishes the States that elected the period. Its framing is not adopted: no file name takes a word of the post's
+headline, which calls the delay "much-needed", and the post's note does not quote its title. Its totals, counted over
+the 51 rows with Python's `csv` module: "Yes: 11 states" for "States Seeking Hold Harmless Option Offered by CMS" leaves
+out the District, whose row says Yes, so 12 rows say Yes; "Yes: 20 states" for "States Requesting a Good Faith Effort
+Exemption" counts the District; "Yes: 44 states" for States implementing the requirements counts the District; and "26
+plaintiff states" for Massachusetts v. Oz. Against the request's signature pages, the table lists Alaska as requesting
+an exemption, citing a news article, and Alaska did not sign; New York signed and its cell is blank. These are the
+table's defects, recorded in its manifest note and not corrected. No row rests on the tracker.
+
+The request's signers and dates were read from its rendered pages, since the signature blocks are scanned images and
+the text extraction holds none of their words, only the stamp "Original Signed By". Pages 2 to 5 and 8 to 11 were
+rendered at 1546 by 2000 pixels with PyMuPDF. The blocks give 20 signing jurisdictions, 19 States and the District,
+14 dated 11/19/2026 and 6 dated 11/20/2026 (Colorado, Illinois, Maryland, New Jersey, New York and Washington).
+Reviewer 1 checked the rendered signature pages again and found the same. The manifest note gives each signer's State,
+date and page, and Colorado's title and agency, and leaves out the officials' names. The request is the States' own
+filing: three rows' Notes and two open questions quote it as such, and no stored source says whether CMS granted it.
+
+The ledger findings. The search, repeatable as one command from the repository root, after the last edit at 22:14:26
+UTC on 2026-12-02 on `docs/domain/research/2026-10-16-policy/ledger.md`, 253 lines and unchanged since main:
+`git grep --untracked -i -F -c -e '<term>' ... -- docs/domain/research/2026-10-16-policy/ledger.md`, with one `-e`
+for each of the 36 terms "435.560", "good faith", "good-faith", "GFE", "(xx)(11)", "exemption", "1902(e)(14)",
+"71107", "71112", "six-month", "six month", "6-month", "6 month", "12-month", "12 month", "renew", "redetermin",
+"26-001", "26-006", "hold harmless", "hold-harmless", "retro", "1115", "waiver", "partial", "minimum essential",
+"household", "state plan amendment", "SPA", "March 31", "2027-03-31", "deck", "2026", "2027", "lookback" and
+"look-back". The union is 114 lines, and 112 without "lookback" and "look-back", as the inventory found, so its
+mapping of every line stands. Counted as lines, "lookback" has 6 hits and "look-back" 0, where the inventory gave 7
+for the two. Each hit, by the ledger's line, with what this increment did:
+
+- Applied. `:90` L2-12, Mixed: initial good faith effort exemptions approved for 6 months at most. Its exemption part
+  is carried by initial-good-faith-effort-exemption-at-most-6-months, whose Note quotes slide 42 of the stored deck,
+  "CMS expects to approve initial requests for no longer than 6 months and may approve extensions." (deck txt `:658`).
+  Its SNAP part is increment 2.1's row snap-exclusion-covers-general-and-time-limit-work-requirements, and its managed
+  care part is increment 2.8's or 3's (§ 438.58(b)).
+- Applied. `:89` L2-11, Dangerous: CMS's 13 demonstration populations in 8 States. Its row,
+  cms-identified-13-demonstration-populations-in-8-states, was rechecked against the stored deck and corrected, below.
+- Not applied, with the reason. `:98` L3-16, Neither: that the government told the court on 2026-09-18 that no good
+  faith effort exemption had issued. The filing it rests on, ECF 138-1, is not stored, so no row or Note says it.
+- Rejected for this corpus. `:99` L3-17, Dangerous, Kentucky's KRS 205.5371, that the State may not request an
+  exemption without its General Assembly; and `:125` L6-12, Dangerous, Montana's own hold harmless policy, which
+  ended 2026-10-01. Each is another State's fact, and `docs/domain/states/` holds only federal and Colorado facts. The
+  tracker's Kentucky footnote says the same as L3-17 and is not used.
+- Left to increment 2.7b-2, its subject: `:44` L2-3, the whole-group test, Dangerous; `:50` L3-10, SMD 26-001 in place
+  of reconciling rulemaking, with the correction of "Treat 6 months as operative"; `:51` L3-12, a blueprint outside
+  the corpus and the HR1 summary on excluded populations; `:84` L2-2, SMD 26-001 as the six-month guidance; `:85` L2-4
+  and L3-11, the two SMD 26-001 paths, Dangerous; `:86` L2-5, 10 days' notice and the plan amendment by 2027-03-31,
+  Dangerous; `:97` L3-9, § 71107's clause (L), Dangerous; `:115` L5-9, retroactive months, the existing open
+  question's; `:163`, `:175` and `:180`, the fix lists applied before increment 2.1; `:176`, the first review under
+  Option 1; `:182` L4-5 and L5-3, Option 2's default and Colorado's draft, with increment 4; `:201`, `:203` and `:206`,
+  sources (the deck, `:203`, is stored by this increment); `:229`, research question 10 on § 1115 populations;
+  `:235`, question 16, 2.7a's.
+- Other States' facts, or Colorado's for increment 4, with nothing here: `:52` L4-8, `:103` L4-14, `:104` L4-15,
+  `:112` L5-2, `:113` L5-3, `:117` L5-16 and L6-11, and `:184` L4-17.
+- Other increments' subjects, reached only through "2026", "2027", "renew", "spa", "household", "deck", "waiver",
+  "partial", "exemption", "12 month" or "12-month". Methods and source lists, nothing: `:1`, `:3`, `:8`, `:10`, `:11`,
+  `:18`, `:187`, `:195`, `:199`, `:200`, `:202`, `:204`, `:205`, `:208`, `:209`, `:210`, `:214`, `:216`, `:242`, `:244`
+  and `:251`. Litigation and the watch list, increment 2.2: `:43`, `:48`, `:49`, `:83`, `:96`, `:135`, `:165` and
+  `:233`. Notices and renewals, increment 1: `:40`, `:120`, `:121`, `:122`, `:124`, `:138`, `:139`, `:150`, `:160` and
+  `:221`. Who it applies to, 2.1: `:62`, `:63`, `:70`, `:91`, `:92`, `:126`, `:140`, `:141`, `:149`, `:220` and
+  `:223`. Frailty and verification, 2.2, 2.6a and 2.6b: `:56`, `:57`, `:66`, `:88`, `:95`, `:109`, `:169` and `:231`.
+  Months and checks, 2.7a: `:58`, `:67`, `:76`, `:101`, `:167`, `:222`, `:227`, `:234` and `:151`. Income and
+  household, 2.5: `:71` and `:107`. The ex parte share, 2.6b: `:69` and `:161`. The premium tax credit, increment 1:
+  `:82`. Colorado's rule and pages, increment 4: `:60`, `:61`, `:100`, `:111` and `:119`. Tracker housekeeping,
+  increment 4 or nothing: `:45`, `:46`, `:73`, `:75` and `:183`. Georgia Pathways, another State: `:102` and `:230`.
+
+No row of this increment cites a ledger finding, and none of its rows carries a dangerous one, which is why decision
+record 0006's start-here rule adds none of them.
+
+No row sets the exemption beside `what-matters-most.md` section 12's "A State can get an 1115 waiver from this". The
+count of added extract lines matching "waiver" or "1115", rerun after the last edit at 22:14:34 UTC (R6-1):
+`git diff -U0 main -- docs/domain/community-engagement-extract.md | grep '^+' | grep -v '^+++' | grep -c -i -E
+'waiver|1115'` prints 9. Four are lines of cms-identified-13-demonstration-populations-in-8-states, the L2-11 row:
+its Note lines 1873 and 1875, quoting slide 8's "section 1115(a)(2)", and its Corrected lines 1884 and 1890, quoting
+the old Rule. One is a Note line of cms-offers-optional-hold-harmless-period-through-june-30-2027, line 11150, on
+the letter's footnote 2, "section 1115(a)(2) of the Act that provides minimum essential coverage". Four are Source
+lines quoting § 435.558(d)'s "(or waiver of such plan)" (`C1-2026-11094.xml:181`), at lines 11111, 11182, 11227 and
+11409, on the four conflict rows. None is about a waiver of the requirement. no-waiver-of-community-engagement is
+unchanged in substance (below).
+
+Each paragraph of Delivers, with the rows that carry it or the reason it has none:
+
+- The inventory before any row: above.
+- Rows for § 435.560(a) to (d): the 15 regulation rows, by paragraph below. SSA 1902(e)(14)(L)(i) and (iii) and
+  § 71112's parts are increment 2.7b-2's under the plan's mark of 2026-12-02 (decision record 0018), so no row here.
+- The topic file and the review page: the rule items are in `references/which-months-and-when-it-starts.md`, in five
+  new groups, "The good faith effort exemption, and how a State asks for it", "What CMS weighs in a request for a good
+  faith effort exemption", "How long a good faith effort exemption lasts, and what an exempt State reports", "The hold
+  harmless period" and "How a State asks for the hold harmless period". It is 492 lines by `wc -l`, 275 on main, under
+  decision record 0016's 800, with 61 items, one per row. `SKILL.md`'s Topics item now names the exemption and the
+  period, 48 words after the colon, 28 on main. The description gains no words: 954 characters by Python's `len`.
+- L2-12 from slide 42: initial-good-faith-effort-exemption-at-most-6-months's Note; the deck stored; the L2-11 row's
+  "increment 2.6 stores the deck" corrected, under the inherited rows.
+- Pointers: `rule-extract.md` subsection 7.6 and section 9's "Good faith effort exemption", mapped below. Of the four
+  passages to be corrected in place, `rule-extract.md` section 0 and `what-matters-most.md` sections 12, 13 and
+  "Writing for people", none speaks of the exemption or the period, so none was corrected.
+- `what-matters-most.md` sections 1 and 11 on § 435.560: read and found to agree; section 1's January 1, 2027 row
+  gained a dated mark, below. `rule-extract.md` section 10's exemption line, checked as the State election of
+  cms-may-temporarily-exempt-a-state-showing-good-faith-effort, left unchanged.
+- `CHOICE_PAIRS`: the judgment calls below, D5.
+- Rows for SMD 26-006, with the Precedence's conflict rule: the nine rows and the conflict question, below.
+- The two open questions the plan names: the questions on enrolling an applicant while the notice runs and on a check
+  between renewals, each from the published texts alone.
+- The tracker and the request: stored and traced, above.
+- The watch item: `SKILL.md`'s watch list has 20 items, 19 on main. The new one tells each step apart, from a State's
+  request to CMS's extension or early end, says a request decides nothing, and names the 17 rows on § 435.560 and its
+  preamble, the SMD 26-006 rows and the rows citing 42 CFR 435.558 through the item for 2026-12-11, the three timing
+  rows, the preamble's three rows on cases under way at a State's implementation date, the two § 435.557(d) rows, the
+  notice rows for guidance on mitigations at application or renewal, and 11 open questions. It cites the tracker's
+  dataset, post and index page, and the request.
+- Text of increments 2.5, 2.6a and 2.6b: none quoted; § 435.557(b), 2.6b's, is cited by no row.
+- Text increment 2.7b-2 rows: SMD 26-001's page 6, in one open question, below.
+- The rows whose Notes gave this text to increment 2.7b: compared under the inherited rows below.
+- The docket check before any row: above.
+
+By paragraph of § 435.560, from the June 3 printing, `2026-11094.xml:4005` to `:4036`, all on 91 FR 33478. Each row's
+Citation names the parent's lead-in with its subparagraph. Each row with a clause in SSA 1902(xx)(11) cites it as a
+further Source from the stored Public Law (`pub-l-119-21-2026-12-01.html:15867` to `:15929`); the clause gets no row.
+
+- (a), (a)(1) and (a)(2): cms-may-temporarily-exempt-a-state-showing-good-faith-effort, whose Rule states (a)(1) and
+  (a)(2) as both conditions, since (a)'s lead-in ends "if"; good-faith-effort-request-covers-every-criterion; and
+  cms-determines-good-faith-effort-from-information-submitted, whose Rule quotes "with the implementing the
+  requirements of" as printed.
+- (b) and (b)(1) to (b)(4): good-faith-effort-criteria-include-actions-taken,
+  good-faith-effort-criteria-include-significant-barriers,
+  good-faith-effort-criteria-include-detailed-plan-and-milestones, whose Rule quotes "the community engagements
+  requirement" as printed and whose Note says (b)(1) and (b)(4) print the singular, and
+  good-faith-effort-criteria-include-exigent-circumstances, whose Note says the regulation adds (b)(4) under (B)(iv)'s
+  "any other criteria determined appropriate by the Secretary".
+- (c) and (c)(1) to (c)(4)(ii): good-faith-effort-exemption-expires-by-december-31-2028,
+  initial-good-faith-effort-exemption-at-most-6-months, cms-may-extend-a-good-faith-effort-exemption,
+  cms-sets-the-length-of-each-extension, cms-may-end-exemption-early-for-missed-reports and
+  cms-may-end-exemption-early-for-no-continued-good-faith-effort. The statute has no words on a first grant's length,
+  on extensions or on their length, and the three rows on them say so in their Notes, quoting (C)(i).
+- (d), (d)(1) and (d)(2): exempt-state-reports-quarterly-on-milestones and exempt-state-reports-risks-and-new-barriers.
+  The range of (d)(1) is quoted as printed, with its Note, as above.
+
+By passage of the preamble, section II.K.4 (`2026-11094.xml:2225` to `:2264`) and its information collection (`:2501`
+to `:2520`), read whole with their footnotes:
+
+- `:2254` with `:2505`: good-faith-effort-exemptions-approved-case-by-case, whose Note sets the passage's "throughout
+  2026" beside the information collection's "every month in 2026" and reads them as one standard in two wordings.
+- `:2506`, with `:2503`: state-needing-more-time-must-request-good-faith-effort-exemption, whose Note tells the
+  exemption apart from the hold harmless period and gives "approximately 10 States" (`:2510`) and "approve
+  approximately 2 States" (`:2516`) as CMS's estimates "As of May 2026", setting no rule.
+- Folded into Notes: `:2233`, the template, into good-faith-effort-request-covers-every-criterion, with "and no
+  template is stored"; `:2257`, CMS's individual evaluation and "expects to approve initial requests for no longer
+  than 6 months", into initial-good-faith-effort-exemption-at-most-6-months, beside the paragraph's "not to exceed 6
+  months", and its extensions into cms-may-extend-a-good-faith-effort-exemption; `:2262`, quoted whole, into
+  cms-may-temporarily-exempt-a-state-showing-good-faith-effort; `:2264` in three parts, the quarterly deadline "in
+  future guidance" into exempt-state-reports-quarterly-on-milestones, the second component into
+  exempt-state-reports-risks-and-new-barriers, and early termination with corrective action under section 1904 into
+  cms-may-end-exemption-early-for-missed-reports; `:2242` to `:2252`, CMS's reading of (b)(1) to (b)(3), into the
+  three criteria rows; `:2253`, "beyond the State's control", into
+  good-faith-effort-criteria-include-exigent-circumstances, beside the paragraph's "beyond the agency's control".
+
+From the IFC deck, no row of its own: slide 42's "CMS expects to approve initial requests for no longer than 6 months
+and may approve extensions." (txt `:658`) in initial-good-faith-effort-exemption-at-most-6-months's Note, its
+"Exemptions must expire no later than December 31, 2028." (`:659`) in
+good-faith-effort-exemption-expires-by-december-31-2028's, and its "case-by-case" bullet (`:651`) in
+good-faith-effort-exemptions-approved-case-by-case's; slide 16's "EXEMPTIONS" beside its "EXCLUSIONS" and
+"EXCEPTIONS" (`:236` to `:243`) in cms-may-temporarily-exempt-a-state-showing-good-faith-effort's.
+
+From CMS's letter SMD 26-006, `docs/domain/sources/cms/smd-26-006.txt`, read whole with its footnotes. All nine rows
+are agency guidance, Error direction dangerous, each Citation "CMS SMD 26-006, p. N", which the review pages now link.
+Each State election names the State's choice and ends "where it has not chosen, the state uses no hold harmless
+period under the letter, nor does a state whose use of the period CMS has not approved"; the four conflict rows add
+", and 42 CFR 435.558(d)(2) and § 435.559(a) then stand as printed" (`:50` to `:57`, `:100` to `:103`, `:112`, `:113`).
+
+- `:50` to `:57` and `:84` to `:85`: cms-offers-optional-hold-harmless-period-through-june-30-2027, with whom the
+  suspension reaches (`:52` to `:54`) and the shorter period folded in; footnote 2 in its Note.
+- `:59` to `:64`: hold-harmless-covers-failure-to-show-compliance-or-exclusion.
+- `:64` to `:66`: hold-harmless-applies-to-applications-received-and-renewals-initiated-in-it. The test for a renewal
+  is the date it is initiated, in the letter's own word; the row adds nothing, and its Note flags that the letter does
+  not say it uses the preamble's reading of "initiated" (R4-11, a note left as it is).
+- `:66` to `:67` with footnote 3, `:86` to `:88`: hold-harmless-state-works-toward-full-compliance-not-vacated-portion.
+  It quotes "No. 26-12692-RGS" as printed, where the corpus's docket is 1:26-cv-12962, and says no more than the
+  footnote; taking the footnote to mean medically-frail-impairment-phrase-vacated's order is a reading it does not make.
+- `:68` to `:71`: hold-harmless-state-must-still-assess-every-application-and-renewal, with `:71` to `:75` in its Note.
+- `:76` to `:79`: hold-harmless-applies-only-to-conditioning-eligibility. `:79` to `:83`:
+  hold-harmless-never-covers-other-eligibility-denials.
+- `:94` to `:99`: after-hold-harmless-ends-state-must-deny-or-terminate, which quotes `:64`'s "applications received"
+  beside `:94`'s "applications submitted" and `:121`'s "filed".
+- `:100` to `:119`: hold-harmless-requested-in-mitigation-plan-and-approved-by-cms, with CMS's approval before a State
+  implements the period (`:112`, `:113`) folded in.
+- Left out under decision record 0015's first exception, each in its own words: `:84` to `:93`, corrective action
+  under section 1904 against a State; `:116` and `:117`, formal compliance action under section 1904, quoted in the
+  mitigation plan row's Note; and `:120` to `:129`, the PERM reviews, quoted in two open questions' Notes as speaking
+  of CMS's audits and deciding nothing for a person (R4-7, rulings 8 and 17). Lines 12 to 49 and 133 to 146, the
+  letter's background and close, have no rows.
+
+The conflict. The walk read § 435.558(d)(2) (`C1-2026-11094.xml:178`, `:181` to `:183`) with the preamble's II.J.4
+(`2026-11094.xml:2095`, `:2097`), § 435.559(a) (`:3996`) with II.K.1 (`:2133`, `:2134`) and SSA 1902(xx)(1) (stored
+law `:15421` to `:15433`) against the letter's `:50` to `:52`, `:59` to `:67`, `:76` to `:78` and `:94` to `:104`. It
+stands: the rule has the State deny or disenroll, as a condition of eligibility from 2027-01-01 unless CMS grants an
+exemption, and the letter has an electing, approved State suspend those denials and disenrollments. The walk did not
+adopt the reading that the letter speaks only of CMS's enforcement, which would pick the rule's side. No court order
+is involved, so decision record 0013 does not decide it. The topic file says there is a conflict, picking no side, at
+the start of "The hold harmless period" and of "When the requirement starts", and so does
+`references/notices-and-fair-hearings.md` at the start of "The 30 days to answer a notice of noncompliance" and "When
+the 30 days end without a satisfactory showing".
+
+What each paragraph and passage brings in, under decision record 0015. §§ 435.550 through 435.563, as the
+requirement to implement, and § 435.559's timing, which 2.7a rowed: named in the Notes through
+requirement-is-a-condition-of-eligibility-from-january-1-2027, state-may-implement-before-january-1-2027 and
+enrollee-first-checked-at-first-renewal-initiated-on-or-after-start. SSA 1902(xx)(11)(A) to (D): further Sources only.
+Section 1904, corrective action against a State: cannot change what applies to a person, so left out, quoted in two
+Notes. § 435.558, named for what follows the period: increment 1's rows, quoted from the June 29 correction only.
+SSA 1902(xx)(1) and § 435.559: quoted in the conflict rows. Footnote 2's section 1115(a)(2) demonstrations:
+applicable-individual-under-the-state-plan and applicable-individual-under-a-demonstration, named in the first row's
+Note. Footnote 3 and Massachusetts v. Oz: medically-frail-impairment-phrase-vacated, named as above. The mitigation
+plan, the letter's term: carried in the mitigation plan row. The PERM reviews: as above. §§ 435.553, 435.554 and
+435.555, behind "an exception (i.e., deemed compliance)" and "exclusion": named in
+hold-harmless-covers-failure-to-show-compliance-or-exclusion's Note, each in its own topic.
+
+Text another increment owns, quoted or named under decision record 0015's third exception: SMD 26-001's page 6, "by
+the end of the beneficiary's eligibility period" (`smd-26-001.txt:215` to `:218`), increment 2.7b-2's, quoted in the
+open question on how long a suspended person stays enrolled, with Sources `:215` and `:216`; 2.7b-2 rechecks it when
+it lands. No row quotes SMD 26-001, SSA 1902(e)(14)(L) or § 71112. Increment 3's § 435.916, named in
+hold-harmless-never-covers-other-eligibility-denials's Note, and § 435.930(b), named through § 435.558(a)(3) in the
+same open question. Increment 1's § 435.558 and 2.7a's § 435.559 and § 435.557(d), quoted in the conflict rows and the
+open questions.
+
+The open questions, named in short here and in full in the reading route, each "Who can answer: CMS" unless
+given, with its Raised (all 2026-12-02):
+
+- The conflict question, "the sources conflict": the four conflict rows, coverage-continues-during-noncompliance,
+  deny-application-with-notice-and-hearing-rights, disenroll-with-advance-notice-and-hearing-rights and
+  requirement-is-a-condition-of-eligibility-from-january-1-2027. The other ten say "the sources are silent".
+- The notice and its 30 days: hold-harmless-state-must-still-assess-every-application-and-renewal and
+  hold-harmless-applies-only-to-conditioning-eligibility.
+- How long a suspended person stays enrolled: cms-offers-optional-hold-harmless-period-through-june-30-2027 and
+  after-hold-harmless-ends-state-must-deny-or-terminate.
+- Received, submitted or filed: hold-harmless-applies-to-applications-received-and-renewals-initiated-in-it and
+  after-hold-harmless-ends-state-must-deny-or-terminate.
+- Enrolling an applicant while the notice runs: cms-offers-optional-hold-harmless-period-through-june-30-2027.
+- A check between renewals: hold-harmless-applies-to-applications-received-and-renewals-initiated-in-it.
+- What a notice says: hold-harmless-state-must-still-assess-every-application-and-renewal; "CMS, or Colorado's HCPF
+  for Colorado's notices".
+- Whether CMS publishes the States that elected: hold-harmless-requested-in-mitigation-plan-and-approved-by-cms; "CMS,
+  or Colorado's HCPF for Colorado's choice".
+- An exemption's end: good-faith-effort-exemption-expires-by-december-31-2028,
+  cms-may-end-exemption-early-for-missed-reports, cms-may-end-exemption-early-for-no-continued-good-faith-effort,
+  requirement-is-a-condition-of-eligibility-from-january-1-2027 and
+  enrollee-first-checked-at-first-renewal-initiated-on-or-after-start; 12 Sources.
+- When the period begins: cms-offers-optional-hold-harmless-period-through-june-30-2027 and
+  hold-harmless-requested-in-mitigation-plan-and-approved-by-cms.
+- Whether an electing State must suspend every denial: cms-offers-optional-hold-harmless-period-through-june-30-2027.
+- The vacatur question, main's: its Raised gains hold-harmless-state-works-toward-full-compliance-not-vacated-portion
+  and its Note a dated sentence.
+
+The passages pointed, each claim with the row that carries it, read against the rows' Rules on 2026-12-02 (R6-2):
+
+- `rule-extract.md` subsection 7.6, "More frequent verification" (heading at line 556 kept), its 17 lines replaced by
+  a 5-line pointer. The heading's "State option": state-may-check-more-often-than-each-renewal. "Must apply the
+  **full** ex parte process, not an abbreviated one": more-frequent-checks-follow-the-whole-subpart, whose Note quotes
+  the preamble's "may not conduct a more limited verification between renewals" (`2026-11094.xml:1788`). (d)(2),
+  "newly qualifies as excluded" before assessing compliance: check-for-a-new-exclusion-before-each-more-frequent-check.
+  (d)(3), all reliable information for all relevant months before requesting information or starting noncompliance
+  procedures: more-frequent-check-uses-all-reliable-information-before-asking; its preamble sentence, "in the same
+  manner ... regardless of the basis", is quoted in more-frequent-checks-follow-the-whole-subpart's Note. (d)(4), "May
+  not reverify" specified excluded status between redeterminations without information that it has changed:
+  excluded-status-not-rechecked-between-renewals-without-new-information. The preamble's anticipated change, such as
+  turning 19: excluded-not-rechecked-unless-change-or-anticipated-change. No claim stayed and no row said otherwise,
+  so nothing was corrected first; the passage's two Corrected marks of 2026-12-01 went with its text.
+- `rule-extract.md` section 9, "Good faith effort exemption" (heading at line 720 kept), its 8 lines replaced by an
+  11-line pointer naming 17 rows. "CMS may temporarily exempt a State on request":
+  cms-may-temporarily-exempt-a-state-showing-good-faith-effort, good-faith-effort-request-covers-every-criterion and
+  cms-determines-good-faith-effort-from-information-submitted. "Criteria: actions taken toward implementation":
+  good-faith-effort-criteria-include-actions-taken. "significant barriers (funding, design, development, procurement,
+  installation)": good-faith-effort-criteria-include-significant-barriers. "a detailed plan with timeline and
+  milestones": good-faith-effort-criteria-include-detailed-plan-and-milestones. "exigent circumstances":
+  good-faith-effort-criteria-include-exigent-circumstances. "Expires no later than December 31, 2028" and "may not be
+  renewed": good-faith-effort-exemption-expires-by-december-31-2028. "Initial grants ≤ 6 months":
+  initial-good-faith-effort-exemption-at-most-6-months. "extensions possible":
+  cms-may-extend-a-good-faith-effort-exemption and cms-sets-the-length-of-each-extension. "quarterly milestone
+  reporting": exempt-state-reports-quarterly-on-milestones, with exempt-state-reports-risks-and-new-barriers. "CMS may
+  terminate early for reporting failure": cms-may-end-exemption-early-for-missed-reports; "or lack of continued good
+  faith effort": cms-may-end-exemption-early-for-no-continued-good-faith-effort. The pointer also names the two preamble
+  rows, good-faith-effort-exemptions-approved-case-by-case and
+  state-needing-more-time-must-request-good-faith-effort-exemption, though the passage states no claim of theirs. No
+  claim stayed and none was corrected first.
+
+The marks and corrections in the older analysis files:
+
+- `rule-extract.md` section 9's § 435.559(a) bullet (lines 662 to 667) and `what-matters-most.md` section 1's
+  January 1, 2027 row (line 64): an Added mark of 2026-12-02 on each, naming the conflict question by its full title
+  and quoting `smd-26-006.txt:51` and `:52`. Neither picks a side or names a start date for the period.
+- `rule-extract.md` lines 92 to 96, under section 1's demonstration list: "which is not stored," corrected, with its
+  date, since this increment stored the deck; the mark adds that slide 9 lists, by postal code, the eight States the
+  paragraph names, and says nothing of which are out of scope (deck txt `:104` to `:124`).
+- Read and left, each agreeing with the rows or stating the rule as printed: `what-matters-most.md` lines 64, 66, 108,
+  736 and 737; `rule-extract.md` section 0 and section 10's line (834); `what-matters-most.md` sections 12 and 13 and
+  "Writing for people"; the passages on § 435.558's steps, which state the rule and settle no new open question;
+  `state-options.md` lines 150, 151 and 299, and `HR1-Impact-Summary.md` lines 427 and 428. "Treat 6 months as
+  operative" (`what-matters-most.md` line 791, R6-3) and the other six-month claims are increment 2.7b-2's.
+- The deck correction: under the inherited rows, the L2-11 row.
+
+The old-wording search, run at 22:14:13 UTC on 2026-12-02 after the last edit, once for each of 16 strings: `git grep -n
+-i -F --untracked "<string>" -- docs/domain ':!docs/domain/sources' ':!docs/domain/research' .kiro/skills docs/review
+scripts`. Strings: "has no rows yet, and increment 2.7b takes them", "13 populations covered only under", "calls its
+review ongoing", "not stored, https://www.medicaid.gov/medicaid/downloads/ce-requirement-ifc-deck.pdf", "increment 2.6
+stores the deck", "the deck is not stored", "increment 2.7 takes it", "the deck is increment 2.7b's to store",
+"temporarily may grant, and whether it offers", "which is not stored", "whose rows increment 2.7b writes", "Increment
+2.7b also writes the rows", "names no default", "sets the timing again", "and the Rule says "engagement"" and "no one
+has read it for this row". Each hit of a corrected claim is inside its dated correction. "which is not stored" also
+finds four other claims about other sources (extract lines 129, 1170 and 2626, `open-questions.md` line 1064), none
+about the deck. "names no default" finds 20 lines, every one a row of another topic or its review page, main's words; no
+row of this topic keeps it. "calls its review ongoing" finds nothing, its correction included, because the correction
+wraps across extract lines 1885 and 1886; that the old Rule is gone was checked by reading `git diff`. "sets the timing
+again" and the (b)(3) Note's old clause were the branch's own words, changed in place with no mark, and find nothing.
+The rule items, which hold no marks, were checked by reading `git diff main` on the topic files: the L2-11 item in
+`who-the-requirement-applies-to.md` follows its row.
+
+The inherited rows, 48 compared under the plan's recheck items, 10 changed, each with its dated mark (a script
+comparing each main row's block with the tree's):
+
+- deny-application-with-notice-and-hearing-rights (758), disenroll-with-advance-notice-and-hearing-rights (790) and
+  coverage-continues-during-noncompliance (113): each an Added 2026-12-02 Note sentence quoting `smd-26-006.txt:50` to
+  `:52`, the first two also `:94` and `:95`, naming the letter's rows and the conflict question by title, taking no
+  side.
+- requirement-is-a-condition-of-eligibility-from-january-1-2027 (10199): its State election gains the State's choice
+  of the hold harmless period, which CMS approves as part of its mitigation plan, and its length (R4-15 of 2.7a), with a
+  `Corrected:` line quoting the old words; its Note gains the conflict sentence and, from the review, a sentence naming
+  the exemption-end question, each with an Added mark. Its sentences naming increment 2.7b stay, under decision record
+  0018.
+- enrollee-first-checked-at-first-renewal-initiated-on-or-after-start (10308): an Added sentence naming the
+  exemption-end question, from the review (R1-2, R4-5, R5-1).
+- adult-group-eligibility-subject-to-community-engagement (1689): "the exemption under § 435.560 has no rows yet, and
+  increment 2.7b takes them." now names this increment's rows, with its `Corrected:` line. Its State election keeps
+  "unless the State is granted an exemption under § 435.560" and is not given the hold harmless choice, because
+  "subject to the requirement" survives the period: a State using it still assesses each applicable individual
+  (`smd-26-006.txt:68` to `:71`; R4-8).
+- no-waiver-of-community-engagement (3180): "increment 2.7 takes it" now names
+  cms-may-temporarily-exempt-a-state-showing-good-faith-effort, and its quote of paragraph (11) moved from the derived
+  `hr1/` copy to the stored Public Law (`:15867`, `:15868`, `:15870`), with its `Corrected:` line.
+- state-may-not-require-consecutive-or-specific-months (9726): "the deck is increment 2.7b's to store" replaced by
+  slide 29's words (deck txt `:446`, `:447`); snap-exclusion-covers-general-and-time-limit-work-requirements (2990):
+  "the deck is not stored" replaced by slide 18's (`:284`); each with its `Corrected:` line.
+- cms-identified-13-demonstration-populations-in-8-states (1846), the L2-11 row: read against the stored deck. Slide 9
+  does not say "section 1115(a)(2)"; slide 8 does (`:81`, `:82`). The Rule is rewritten in slide 9's words, its Source
+  "not stored" replaced by ten Sources at `:95` to `:111`, its Verified changed from `no` to 2026-12-02, read in
+  source, and its Note's "increment 2.6 stores the deck" corrected; Colorado is checked absent from slide 9's list.
+  Its `Corrected:` line quotes the old Rule, Source, Verified and Note. Its rule item follows it. The checker's count
+  of rows saying Verified: no went from 1 to 0.
+- Compared and unchanged, each restating text the letter does not amend: the other 31 rows on § 435.558,
+  send-notice-of-noncompliance, notice-response-period, showing-of-compliance-or-exception,
+  showing-requirement-does-not-apply, unable-to-verify-at-application, accept-applicant-declaration-of-noncompliance,
+  renewal-notice-with-renewal-form, notice-sent-with-renewal-form, renewal-notice-after-renewal-form-period,
+  notice-sent-after-renewal-form-period, renewal-form-and-notice-give-two-periods,
+  no-noncompliance-notice-when-other-factors-unanswered, more-frequent-check-notice-after-data-check,
+  no-separate-request-before-notice-after-data-check, more-frequent-check-notice-after-information-request,
+  notice-after-unanswered-information-request, notice-says-how-to-show-compliance,
+  notice-says-how-to-show-not-applicable, notice-states-the-deadline, notice-says-how-to-submit,
+  notice-says-consequences-including-premium-tax-credit, notice-says-how-to-reapply,
+  notice-gives-hardship-information-where-elected, notice-follows-section-435-905b,
+  electronic-notice-follows-section-435-918b, notice-presumed-received-after-5-days,
+  consider-all-other-bases-before-denial, adverse-notice-names-both-failures,
+  check-other-insurance-affordability-programs, no-restriction-on-reapplying and reconsideration-after-disenrollment,
+  what the letter leaves open for them being in the open questions on the notice, enrolling an applicant, checks
+  between renewals and what a notice says; the four SMD 26-001 rows, reschedule-2027-renewals-to-six-months,
+  keep-scheduled-2027-renewals, first-path-period-not-shorter-than-six-months and
+  shortened-renewal-period-needs-advance-notice, against SMD 26-006 only, which says nothing of rescheduling renewals,
+  their recheck against SMD 26-001 being 2.7b-2's; and state-may-implement-before-january-1-2027,
+  implementation-date-defined and renewal-initiated-when-ex-parte-review-begins, which name § 435.560 only in a
+  default that holds for a State not granted an exemption.
+
+Deviations from the plan:
+
+- 11 new open questions, where the plan names 2 and the inventory proposed 8: the review added 3.
+- The fresh-session test ran after the build, not in it, since no checklist item named it, as in increment 2.7a.
+- The plan says the request's signature blocks have "recognized text that misreads some characters". The extraction
+  holds none of the blocks' words, only the stamp "Original Signed By", so the sources item's note says what the file
+  holds, and the signers were read from rendered pages.
+- `SKILL.md` runs to 4,999 words by `wc -w`, 3,984 on main; the standing constraints let it pass the target of about
+  1,500 words until increment 5. Its Topics item for this topic is 48 words after the colon, against about 25.
+- The build's own checks found and fixed four defects before the review, each in place: the 26 new row headings had
+  no blank line on either side, and 52 were inserted; two Note quotes put an ordinary space after "§" where the June 3
+  XML has a thin space, and the closing quote mark moved before the "§"; the post and the index page were cited only
+  in manifest notes, and are now named in the watch item; and `rule-extract.md` still called the deck not stored.
+
+Still unverified, each as it stands:
+
+- Whether CMS has granted any State's request for an exemption, approved any State's use of the period, or
+  published either. No stored source says, and the rows and the watch item say so.
+- Footnote 3 of SMD 26-006: reviewer 1 compared it on rendered page 2 with the extraction and found them the same,
+  including "26-12692-RGS". The Note of hold-harmless-state-works-toward-full-compliance-not-vacated-portion says the
+  case number was "read whole on the rendered page, as the manifest records"; the manifest's entries record the
+  number and that the extraction splits it across lines 87 and 88, and no rendered-page reading.
+- The tracker's own sources, none stored; ECF 138-1, behind L3-16, not stored.
+- The deck's slides other than 8, 9, 16, 18, 29 and 42, which reviewer 1 rendered and compared; the others were read
+  in the extraction only.
+- Anything filed in either case after 21:58 UTC on 2026-12-02, and anything the courts' own dockets hold that RECAP
+  does not; No. 23-2298, not opened; the `dockets` counts, which a session without the helper cannot repeat.
+- 39 Note and open-question quotes found byte for byte in a source the Note names, with no line beside them, were
+  looked over and not compared one by one. No reviewer read the hand fixes' wording; the orchestrator read it.
+- The orientation's 17 links' anchor slugs, compared with an approximation of GitHub's renderer, not the renderer;
+  the generated pages, searched and counted, not read in full; the page's reading level.
+- `rule-extract.md` section 10's "request / not", read as the State's choice to request; whether a reviewer reads it so.
+- The order of `ORIENTATION_QUESTIONS` and every quoted open-question title were checked by script once, in the fix
+  loop and the hand fixes; the checker checks neither (R2-F3, R2-F4).
+
+Judgment calls made without asking (decision record 0009), by step, each said once, for the owner to overrule:
+
+- The inventory: stopping on its total of 83, not the folded 36, and proposing the split decision record 0018
+  made, 2.7b-1 first; marking its own item done as well as setting the checklist's state to done with the split's block;
+  SSA 1902(xx)(11) only as further Sources; the preamble's two wordings of the approval standard read as one; "expects
+  ... no longer than 6 months" beside "not to exceed 6 months", and "State's" beside "agency's" control, not raised as
+  conflicts; B5 and B9 counted though they may fold; K4 offered as a question or nothing and K8 as one that may fold
+  into K2, both then written; Kentucky's and Montana's facts given nothing. On the parts increment 2.7b-2 builds, which
+  it can still change: the preamble's "American Indians" (2026-11094.xml:1806) not raised as a question against clause
+  (ii); SSA 1902(a)(34)(B) counted, as a part SMD 26-001's footnote 16 relies on; E11, E12 and E19, restatements of
+  increment 3's § 435.916, counted as candidates that may fold rather than cut; E30 and E31 counted, as candidates that
+  may be left out, because the plan lists their subjects; footnote 18's FAQ and the other guidance SMD 26-001 cites as
+  Notes with no rows; IRC 5000A(f)(1)(A) and the Secretary's standards for minimum essential coverage as Notes under
+  decision record 0015's second exception, with no open question; SSA 1902(e)(8) as a Note, cut with the source that the
+  adult group excludes those entitled to Part A; K9 not raised, since Example 6 answers it; and no new open question on
+  which demonstrations pass the whole-group test (research question 10).
+- The orchestrator's decisions before the build, D2 to D10 of 2026-12-02: D2, the folders `ccf/` and `multistate/`,
+  each file named for what it is and its date, the deck in `cms/` with the hub's Posted date; D3, the deck's Citation
+  unlinked; D4, the start-here rows by decision record 0006's rule as written, to the rows as built; D5, no
+  `CHOICE_PAIRS` pair while the conflict stands; D6, Note sentences on three § 435.558 rows and conflict prose in the
+  notices topic file, since the walk found the conflict stands; D7, no description words, a load miss recorded; D8, no
+  new line in `rule-extract.md` section 10 for the period; D9, the tracker's chart page not stored; D10, the first
+  draft of decision record 0018 kept as superseded scratch.
+- The sources and links: the post named for its publication date, the Datawrapper files for the retrieval date, the
+  request for its letter date though six blocks say 11/20/2026; the officials' names left out of its note; the post's
+  title not quoted; `SMD_SOURCE` a dict keyed by letter number, `(?!\d)` after the number, and a 26-002 case and a
+  test that 26-006 never links to 26-001's copy, beyond the one guard asked for.
+- The rows on § 435.560 and the preamble: Error direction neither for the four criteria rows, the two reporting rows
+  and the case-by-case row, each Note giving both directions, since what CMS weighs or a State reports changes nothing
+  a person does; no candidate on § 435.560 folded; the criteria rows setting the statute's words beside the
+  paragraph's; the first row stating (a)(1) and (a)(2) as both conditions, so the next two overlap it; no statute
+  Source on the three rows on length and extensions; the preamble's folds resting on content; the passage on what an
+  exemption does folded into the first row; slide 42's expiry sentence and the "maximum of 2 years" in the expiry
+  row's Note; the exigent-circumstances Note sending a disaster's effect on a person's own month to another topic.
+- SMD 26-006: the walk finding the conflict stands; the folds into the first, footnote 3 and mitigation plan rows; the
+  other-criteria row kept apart from the conditioning row; every row dangerous; the footnote 3 row's "n. 3", its Rule
+  without the Westlaw pin cite, which holds an en dash, and its Note's "at *5 and *6"; "date 2026-12-11" in two
+  Rechecks; "update their mitigation plans" read as "so a state's approved period may change".
+- The build's open questions: the working titles; what a notice says apart from whether it comes; the received,
+  submitted or filed question kept as silence; the publication question beside "Must a state publish which SMD 26-001
+  transition path it took?"; each Note giving the error both ways; the conflict Note citing the preamble's `:2262` as
+  about the exemption; the vacatur question gaining only a sentence and a Raised entry.
+- The older analysis files: marks only on the two passages that tie the condition to January 1, 2027, leaving
+  § 435.558's undated passages, "Who is exposed" and "Who can be checked in early 2027"; no start date for the period
+  in the marks; the `what-matters-most.md` mark past 120 characters in its table cell, as that table's rows are; all 17
+  rows in the section 9 pointer; "request / not" read as the State's choice; no review-period row in the 7.6 pointer.
+- The skill and the page: the five groups, their names and the extract's order; group prose that the exemption and
+  the period are no status of a person and a request decides nothing; two questions named in group prose, the checker
+  rejecting numbers an item's row lacks; "; no § 435.564 exists" and "as printed" in items; no mark on the Topics item;
+  the footnote 3 row added to the item on entry 148, as an inference; the model notice item extended to a suspended
+  person; the orientation leaving out footnote 3 and the sentence on potentially applicable individuals, giving the
+  criteria in short form, starting no sentence with a numeral, and adding a sentence on CMS's determination.
+- The inherited rows and the build's checks: the conflict sentences naming only the conflict and the letter; conflict
+  prose also in "When the requirement starts"; the conflict question's Raised taking the four inherited rows, as the
+  checker requires; the L2-11 Rule in slide 9's words; the four defects fixed in place; the post and index page named
+  in the watch item; the `rule-extract.md` mark comparing the eight States with slide 9's.
+- The orchestrator's rulings: ruling 3's form, picking no side for an electing, approved State; ruling 4 as ruling 16
+  limits it, the Note not saying the preamble's rows apply once the date is known; ruling 7's limit, no open question
+  on later months; ruling 9, the watch item widened; ruling 13, nine findings with no change here, R4-9 offered rather
+  than added; ruling 17, quoting to line 124; ruling 20, the conflict Note's register; Sol's first run after the
+  fixes set aside and run again. A correction: ruling 10 gave "the State's Medicaid agency" as who can answer two
+  questions, which the Formats do not allow (`docs/epics/0001-policy-corpus/design.md:135`); the Opus fix check found
+  it (FC-O-2), and ruling 19 reversed it to "CMS, or Colorado's HCPF for Colorado's choice" and "for Colorado's
+  notices".
+- The verification log, which ruling 18 lets stand: the exemption-end question's Raised of five rows, leaving out the
+  (c)(1) to (c)(3) rows on length; the begin question's Raised of two rows; the two § 435.557(d) rows named in the
+  watch item and the § 435.558 rows by reference; the three new titles; ruling 1's sweep finding no other copy.
+- The fix loop, 32 of the fix summary's 37 (the first 5 being the log's, above). Open questions: no Source lines for
+  the request and letter lines the conflict Note newly quotes; the request "signed for 19 States and the District";
+  `:2138`, `:2146` and the Public Law's three lines as Sources of the exemption-end question; `:65` and `:66` in the
+  begin question's Note. Rows: ruling 3's words in the checker's required form, "where it has not chosen, ..."; no
+  Source lines for `:100` to `:103`, `:112`, `:113` on rows that do not quote them; "or a shorter period"; (b)(1) and
+  (b)(4) said to print the singular; "received or submitted" in ruling 7's sentence; the after row's sentence restating
+  its election; main's two rows' sentences each with its own Added mark; the expiry row naming the question; the rows
+  quoting "may suspend", "prior to implementing" and "beginning January 1, 2027". Skill: the conflict items' words for
+  the rules, since the checker rejects numbers a row's Rule lacks; the cms-offers item pointing to the group's opening
+  rather than quoting a title with "1"; main's two items marked through the group prose; the election clause last in
+  each item; "received or submitted"; the watch item naming rows by description; its own mark unchanged. Orientation:
+  the rows' citations in the hold harmless sentence; "use the period" for "use it"; where each new sentence sits; State
+  and state as each paragraph has it. Tests: the 26-0011 case beside the other SMD cases; a first restore in the clone
+  replaced before the passing run. Checks: the suites run detached at once; the quote scripts copied with one change;
+  the seventh quote settled by reading lines 42 and 43; the title check over every topic file and `constants.py`;
+  start-here counted by its list lines.
+- The hand fixes, 5: the opening "In its words that speak of persons,"; no Source for `smd-26-006.txt:53` and `:54`;
+  "In its passages on enforcement" in the extract's sweep; FC-O-5's quotes each with its own lines, leaving out "related
+  to community engagement implementation" between two of them, which the narrow check found said more than the
+  letter, so the words were put back; rewrapping each changed paragraph at 120 characters.
+- This entry: the ten changed inherited rows counted afresh, enrollee-first-checked among them; the old-wording
+  strings chosen from the `Corrected:` lines of the diff; the ledger hits on other increments' subjects grouped by
+  increment.
+
+The owner's calls, each with a recommendation:
+
+1. A group sentence in "The hold harmless period" saying first what the period leaves in place, the duty to assess
+   and other denials, whose items stand fifth and seventh in the group (R4-9). Every recorded fresh-session run missed
+   the duty to assess, and both runs before the review missed other denials. Recommended: not added, since adding it
+   because the runs missed it would tune the skill to the test.
+2. `docs/design.md`'s letter design in a State whose period CMS approved: there, whether a notice comes at all is an
+   open question, and what the notice says happens if a person does not answer may not happen in the period; "The
+   deadline printed on the letter always wins" stays the safe advice (R4-10). Recommended: after this increment
+   lands, with the owner.
+3. The start-here rows: decision record 0006's rule as written, which adds none of this increment's rows, or a start
+   at the four conflict rows, which the landing page's route now bypasses (R4-13 with R5-4). The orientation states
+   the conflict before the start-here list and names two of the four rows. Recommended: the rule as written, since a
+   rule bent for one topic stops being a rule; the owner may prefer the conflict rows first.
+4. `state-options.md` has no field for the hold harmless period (R4-14). Recommended: name the period's rows there in
+   the pointer pass the owner decides on, since the extract governs over the older file.
+5. Checker changes: one on the order of `ORIENTATION_QUESTIONS` against the orientation's sentences (R2-F3), one on
+   every quoted open-question title against the headings (R2-F4), beside the June 3 repoint of a § 435.558 Source that
+   passes today (R2-F5, already offered). Recommended: one small checker change after this increment, since each was
+   checked by script once and nothing catches a later drift.
+6. An `ORIENTATION` entry for the notices topic, so its review page shows its conflicts, this one among them (R2-F6).
+   Recommended: yes, in the same small change as call 5.
+7. A context-free fresh-session run: a new chat the owner opens in the workspace with only the plan's question.
+   Recommended: at his convenience, its result added to this entry as a dated note.
+8. `docs/design.md`'s list of when each topic's errors were corrected stops at increment 2.3a, though 2.3b, 2.4, 2.7a
+   and now 2.7b-1 each corrected passages. Recommended: one small fix after this increment, his call.
+
+The review. Six reviewers ran on 2026-12-02 against the tree after the build (snapshot d7ef3140ae99a422, unchanged
+after each, at HEAD 0d0215e), each anchored to a different source, each read-only, the two that ran code doing so in a
+clone made by one script. Reports 1, 3 and 5 loaded review, medicaid-community-engagement, hhs-benefits and
+project-docs; 2, 4 and 6 loaded medicaid-community-engagement and project-docs.
+
+- Reviewer 1, the rows against their stored sources, GPT-5.6 Sol, report at 20:11 UTC: 1 blocking, 2 should fix.
+- Reviewer 2, the mechanism, broken in a clone, Claude Opus 5.5, 20:06 to 20:23: 1 should fix, 5 notes.
+- Reviewer 3, the rest of the corpus against its sources, GPT-5.6 Sol, report at 20:18: 1 should fix.
+- Reviewer 4, the red team, Claude Opus 5.5, 20:24 to 20:34: 1 blocking, 6 should fix, 7 notes.
+- Reviewer 5, the cold reader, GPT-5.6 Sol, report at 20:23: 3 should fix, 1 note.
+- Reviewer 6, doing what the plan and the draft say, in a clone, Claude Opus 5.5, 20:24 to about 20:40: 1 blocking,
+  1 should fix, 2 notes.
+
+The verification log opened every finding against the files; every report's header matched its numbered findings.
+32 findings, 3 blocking, 14 should fix and 15 notes by the reports' own ratings: 28 confirmed, 4 merged, 0 rejected
+and none taken in part. Merged: R1-2 and R5-1 into R4-5, the question on an exemption's end; R1-3 into R4-2, the
+State elections; R4-13 into R5-4, the start-here rows. Of the 28, 12 went to the fix loop (R1-1, R2-F1, R2-F2, R3-1,
+R4-1 to R4-7 and R4-12), 7 to this entry (R4-8, R5-2, R5-3 and R6-1 to R6-4, each applied above) and 9 had no change
+here: R2-F3, R2-F4, R2-F5 and R2-F6 (calls 5 and 6), R4-9 (call 1), R4-10 (call 2), R4-11 (the flag stays in its
+Note), R4-14 (call 4) and R5-4 (call 3). No stored source contradicted a ruling. The log proposed changes to rulings
+4 and 8, which the orchestrator took as rulings 16 and 17.
+
+The fix loop, six checklist items from about 20:58 to 21:40 UTC (open questions, rows, skill, orientation, tests,
+checks and summary), applied each decided fix, no more, with Claude Opus 5.5 at effort high. Two fix checks followed,
+read-only, each anchored to the rulings read against the stored sources (tree 9d2c5a7eefcdf549 before and after):
+
+- GPT-5.6 Sol, report at 21:46 UTC: 1 blocking. FC-S-1: the fix summary said the exemption-end question has 13
+  Sources, where `open-questions.md` lines 1328 to 1339 hold 12. Corrected in the summary, with no tracked change.
+- Claude Opus 5.5, 21:42 to 21:51 UTC: 2 should fix and 4 notes, all confirmed. FC-O-1, the conflict Note's "the
+  letter's own framing" leaned toward the enforcement-only reading (ruling 20); FC-O-2, ruling 10 outside the Formats
+  (ruling 19); FC-O-3, the four conflict items' "the rule on notices of noncompliance" now "the rule's noncompliance
+  procedures"; FC-O-4, "after that date" now "after January 1, 2027"; FC-O-5, a paraphrase of `smd-26-006.txt:125` to
+  `:129` now quotes the lines; FC-O-6, the after row's Note now cites "42 CFR 435.558(d)(2)", as its election does.
+
+The hand fixes, Claude Opus 5.5, from about 21:53 UTC to about 22:06, applied FC-O-1 to FC-O-6 as decided, in place
+with no mark, since main holds none of the words changed, and found no stored source that differs from the brief but
+one line citation, which it corrected. Their checks: the pages rebuilt; the checker exit 0, 0 warnings, under both
+Pythons; 386 tests OK under both; 81 changed lines, none over 120 characters and none with a dash; every heading with
+one blank line on each side. Tree snapshot after: a5903da44cfc3bd5.
+
+A narrow check of the text written after the fix checks, the hand fixes, this entry and the commit message (GPT-5.6 Sol,
+22:33 to 22:39 UTC) found 1 blocking and 1 should fix, both confirmed against the files and fixed. The blocking one:
+this entry said it listed every judgment call once, but it left out ten of the inventory's 17 and said D5 twice. The
+other: the conflict question's Note, as the hand fixes left it, quoted the letter's lines 125 to 127 without its
+"related to community engagement implementation", so it made the audit passage reach other mitigations in any approved
+plan; the words were put back, the paragraph rewrapped from that line with its line count kept. None was rejected.
 
 ## 2.7b-2 Six-month renewals
 

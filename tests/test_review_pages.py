@@ -407,6 +407,8 @@ class StateFactsPageTest(GeneratorTestCase):
 MANIFEST = {"sources": [
     {"path": "docs/domain/sources/cms/smd-26-001.pdf", "cited_url": "https://example.gov/smd26001.pdf",
      "retrievals": [{"served_url": "https://example.gov/served-smd.pdf"}]},
+    {"path": "docs/domain/sources/cms/smd-26-006.pdf", "cited_url": "https://example.gov/smd26006.pdf",
+     "retrievals": [{"served_url": "https://example.gov/served-smd26006.pdf"}]},
     {"path": "docs/domain/sources/colorado/10-ccr-2505-10-8.000-effective-2026-07-10.pdf",
      "cited_url": "not recorded", "retrievals": [{"served_url": "https://example.gov/8.000.pdf"}]},
     {"path": "docs/domain/sources/colorado/10-ccr-2505-10-8.100-draft-2026-09-28.pdf",
@@ -454,6 +456,9 @@ class CitationLinkTest(unittest.TestCase):
             ("144 CFR 206.32(f)", "144 CFR 206.32(f)"),
             ("91 FR 39030-39031", "[91 FR 39030-39031](https://www.federalregister.gov/citation/91-FR-39030)"),
             ("CMS SMD 26-001, pp. 4, 8", "[CMS SMD 26-001](https://example.gov/smd26001.pdf), pp. 4, 8"),
+            ("CMS SMD 26-006, p. 2", "[CMS SMD 26-006](https://example.gov/smd26006.pdf), p. 2"),
+            ("CMS SMD 26-002, p. 2", "CMS SMD 26-002, p. 2"),
+            ("CMS SMD 26-0011, p. 2", "CMS SMD 26-0011, p. 2"),
             ("10 CCR 2505-10 8.057.4.B.1", "[10 CCR 2505-10 8.057.4.B.1](https://example.gov/8.000.pdf)"),
             ("SSA 1902(e)(14)(L)(ii)",
              "[SSA 1902(e)(14)(L)(ii)](https://www.ssa.gov/OP_Home/ssact/title19/1902.htm)"),
@@ -537,7 +542,14 @@ class CitationLinkTest(unittest.TestCase):
 
     def test_a_part_whose_source_the_manifest_does_not_give_is_left_as_text(self):
         self.assertLinks("CMS SMD 26-001, p. 9", "CMS SMD 26-001, p. 9", manifest={"sources": []})
+        self.assertLinks("CMS SMD 26-006, p. 2", "CMS SMD 26-006, p. 2", manifest={"sources": []})
         self.assertLinks("10 CCR 2505-10 8.057.5.A", "10 CCR 2505-10 8.057.5.A", manifest={"sources": []})
+
+    def test_a_cms_letter_links_only_to_its_own_stored_copy(self):
+        manifest = {"sources": [MANIFEST["sources"][0]]}
+        self.assertLinks("CMS SMD 26-006, p. 2", "CMS SMD 26-006, p. 2", manifest=manifest)
+        self.assertLinks("CMS SMD 26-001, p. 9", "[CMS SMD 26-001](https://example.gov/smd26001.pdf), p. 9",
+                         manifest=manifest)
 
 
 class RowWordsTest(unittest.TestCase):

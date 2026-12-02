@@ -61,7 +61,7 @@ docs/domain/sources/cms/smd-26-001.txt:318 to :326.)
 |---|---|---|
 | **July 31, 2026** | IFC effective. Already in force | 91 FR 33348 |
 | July–Sept 2026 | States send initial outreach notices, 4–6 months before implementation | § 435.561 |
-| **January 1, 2027** | **A condition of eligibility**, unless the State is granted an exemption under § 435.560. Some are earlier | § 435.559(a), (b) |
+| **January 1, 2027** | **A condition of eligibility**, unless the State is granted an exemption under § 435.560. Some are earlier. Whether the condition governs a person who has not shown compliance during a hold harmless period, which CMS's letter SMD 26-006 offers States through June 30, 2027 and in which a State that elects it "may suspend denials of eligibility and disenrollments when applicable individuals do not demonstrate compliance with community engagement", is the open question "During a state's hold harmless period, which governs a person who has not shown compliance: the denial and disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's suspension?" in docs/domain/open-questions.md. (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:50 to :52.) | § 435.559(a), (b) |
 | **January 1, 2028** | **Documentation hardening.** States must require documentation whenever reasonably available | § 435.557(b)(2)(ii) |
 | **December 31, 2028** | Last possible expiry of a good-faith-effort exemption. **Cannot be renewed beyond it** | § 435.560(c) |
 

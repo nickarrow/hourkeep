@@ -104,12 +104,11 @@ Two terms run through this page. A person the requirement applies to is what the
 
 ### cms-identified-13-demonstration-populations-in-8-states
 
-- The rule: CMS's overview slide deck of 2026-07-27 on the interim final rule says that, to date, 13 populations covered only under section 1115(a)(2) demonstration authority, in 8 States, are subject to the community engagement requirement, and calls its review ongoing.
+- The rule: CMS's overview slide deck of 2026-07-27 on the interim final rule says that CMS is engaged in a systematic review and analysis of approved demonstration-only populations to determine whether they include individuals who would be subject to the community engagement requirement due to both receiving minimum essential coverage (MEC) through the demonstration and meeting all other applicability criteria, and that, to date, CMS has identified 13 such populations in eight States, which it lists under the heading Demonstrations with Applicable Individual Populations Subject to Community Engagement.
 - From: CMS IFC overview slide deck of 2026-07-27, slide 9
-- Source, not stored yet: [https://www.medicaid.gov/medicaid/downloads/ce-requirement-ifc-deck.pdf](https://www.medicaid.gov/medicaid/downloads/ce-requirement-ifc-deck.pdf)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: not yet.
+- Checked: 2026-12-02 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=cms-identified-13-demonstration-populations-in-8-states&title=Review:%20cms-identified-13-demonstration-populations-in-8-states), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=cms-identified-13-demonstration-populations-in-8-states), [by email](mailto:policy@hourkeep.app?subject=Review:%20cms-identified-13-demonstration-populations-in-8-states)
 - Full row, with its sources and notes: [cms-identified-13-demonstration-populations-in-8-states in the rule extract](../domain/community-engagement-extract.md#cms-identified-13-demonstration-populations-in-8-states)
 

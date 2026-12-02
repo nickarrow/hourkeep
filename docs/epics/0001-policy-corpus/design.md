@@ -584,7 +584,9 @@ section of title 42's parts 400 to 499 listed bare straight after a 42 CFR refer
 431.221 and 431.231 are in "42 CFR 431.211, 431.221 and 431.231", and a section-sign reference to such a section, such
 as `§ 431.206(c)(2)`, where the question's text names 42 CFR and no other title. A paragraph alone, such as the (c)(3)
 in "§ 431.206(c)(2), (c)(3) or (c)(4)", stays text, and so does any Colorado section. Colorado's draft 10 CCR 2505-10
-8.100 links to the address the manifest records for the stored draft. A citation of the Social Security Act links to the
+8.100 links to the address the manifest records for the stored draft. A citation of CMS's letter SMD 26-001 or
+SMD 26-006 links to the address the manifest records for the stored letter, and a letter not stored stays text.
+(Added 2026-12-02.) A citation of the Social Security Act links to the
 section's page in SSA's Compilation, whatever paragraph it names: `SSA 1614` to
 https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm and `SSA 1902` to
 https://www.ssa.gov/OP_Home/ssact/title19/1902.htm; a citation of any other section of the Act stays text. A citation of

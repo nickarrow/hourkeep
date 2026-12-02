@@ -133,6 +133,17 @@ stored source says which choice for checks between renewals applies, which is an
 
 ## The 30 days to answer a notice of noncompliance
 
+Two sources conflict here. For coverage-continues-during-noncompliance, 42 CFR 435.558(a)(3) has the State continue
+Medicaid for an enrolled beneficiary until they are determined ineligible, and § 435.558(d)(2), as the June 29, 2026
+correction prints it, has the State disenroll a beneficiary determined ineligible after making no satisfactory showing,
+while CMS's letter SMD 26-006 says a state that elects its hold harmless period, through June 30, 2027 or a shorter
+period, may suspend denials of eligibility and disenrollments. The row's Note names both, and which governs is the open
+question "During a state's hold harmless period, which governs a person who has not shown compliance: the denial and
+disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's suspension?".
+Which governs is not picked. Whether a State uses the period turns on its choice and on CMS's approval; whether a
+person has shown compliance is the agency's determination. (Added 2026-12-02; read in
+docs/domain/sources/cms/smd-26-006.txt:50 to :52.)
+
 - The state must give the person 30 calendar days to make a satisfactory showing, beginning on the date they receive
   the notice of noncompliance. The notice counts as received 5 days after the date on it, unless the person shows
   they did not receive it within those 5 days. [notice-response-period] 42 CFR 435.558(a)(2); 91 FR 39030
@@ -149,6 +160,19 @@ stored source says which choice for checks between renewals applies, which is an
   requires. [coverage-continues-during-noncompliance] 42 CFR 435.558(a)(3); 91 FR 39030
 
 ## When the 30 days end without a satisfactory showing
+
+Two sources conflict here. For deny-application-with-notice-and-hearing-rights and
+disenroll-with-advance-notice-and-hearing-rights, 42 CFR 435.558(d)(2), as the June 29, 2026 correction prints it, has
+the State deny the application of, or disenroll, a person determined ineligible after making no satisfactory showing,
+while CMS's letter SMD 26-006 says a state that elects its hold harmless period, through June 30, 2027 or a shorter
+period, may suspend those denials and disenrollments. Each row's Note names both, and which governs is the open question
+"During a state's hold harmless period, which governs a person who has not shown compliance: the denial and
+disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's suspension?".
+Which governs is not picked. The two do not differ in a state that has not elected the period or whose use of it CMS has
+not approved, or for applications submitted and renewals initiated after a state's period ends. The rows on the hold
+harmless period are in the topic on which months are checked. Whether a State uses the period turns on its choice and on
+CMS's approval; whether a person has shown compliance is the agency's determination. (Added 2026-12-02; read in
+docs/domain/sources/cms/smd-26-006.txt:50 to :52 and :94 and :95.)
 
 - If the person makes no satisfactory showing within the 30 calendar days a notice of noncompliance gives them, the
   state must consider every other basis of eligibility before denying coverage at application or finding the person

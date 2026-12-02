@@ -34,8 +34,10 @@ both a caretaker relative and a family caregiver, and an answer names each.
 - The preamble says many section 1115(a)(2) demonstration populations, such as family planning only groups, do not
   meet the definition, some are always excluded, and several could be subject to the requirement; CMS's review
   continues. [demonstration-populations-reviewed-for-community-engagement] Preamble to 42 CFR 435.551(b); 91 FR 33354
-- CMS's overview deck of 2026-07-27 says that, to date, 13 populations covered only under section 1115(a)(2)
-  demonstrations, in 8 States, are subject to the requirement. Not verified: the deck is not stored.
+- CMS's overview deck of 2026-07-27 says CMS is reviewing approved demonstration-only populations to find whether they
+  include individuals who would be subject to the requirement because they both receive minimum essential coverage
+  through the demonstration and meet all other applicability criteria, and that, to date, it has identified 13 such
+  populations in eight States, which it lists as subject to the requirement.
   [cms-identified-13-demonstration-populations-in-8-states] CMS IFC overview slide deck of 2026-07-27, slide 9
 
 ## Who is a specified excluded individual

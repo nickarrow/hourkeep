@@ -50,8 +50,9 @@ cross-check.
   month of work, community service or a work program, school at least half-time, school hours below half-time, and
   combining activities. Read it before answering those.
 - [Which months are checked, how often, and when the requirement starts](references/which-months-and-when-it-starts.md):
-  which months a state checks at application and at renewal, checks between renewals, when the requirement starts and
-  the date coverage takes effect. Read it before answering those.
+  which months a state checks at application and at renewal, checks between renewals, when the requirement starts, the
+  date coverage takes effect, the good faith effort exemption CMS may grant a state, and the optional hold harmless
+  period of CMS's letter SMD 26-006. Read it before answering those.
 
 ## Precedence
 
@@ -178,7 +179,10 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
 - A request to stay entry 148, and any stay or reversal of it, each an event of its own whenever it comes. A stay or
   a reversal would bring a dated correction to every place the order touches (decision record 0013). Rows: every
   row whose Citation names docket entry 148 or 147. Places: the topic file's opening paragraph, the review page's
-  orientation, and the passages of the older analysis files corrected on 2026-10-29 under decision record 0013.
+  orientation, and the passages of the older analysis files corrected on 2026-10-29 under decision record 0013. Rows
+  also: `hold-harmless-state-works-toward-full-compliance-not-vacated-portion`, since a stay or a reversal would change
+  what its footnote 3 calls the portion of the regulations recently vacated by a court (an inference). (Added
+  2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:86 and :87.)
 - A supplemental interim final rule, which the government told the court CMS was likely to issue to reimpose the
   provisions if the court vacated them (docket entry 142, ECF page 19, not stored; decision record 0013). Rows and
   places: `medically-frail-defined`, `medically-frail-impairment-phrase-vacated`, the five group rows, from
@@ -189,7 +193,12 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
 - CMS's response to the ruling, such as a revised frailty deck or a statement on the states that did not sue
   (decision record 0013). Rows: `state-may-check-exclusions-in-own-records-first`,
   `documents-state-may-seek-for-frailty`, `stable-recovery-read-as-five-consecutive-years` and those the open
-  question on the vacatur's reach names.
+  question on the vacatur's reach names. Rows also:
+  `hold-harmless-state-works-toward-full-compliance-not-vacated-portion`, whose footnote 3 says the obligation to work
+  towards full compliance with the statute and applicable regulations does not include an obligation to implement the
+  portion of the regulations recently vacated by a court. A public CMS statement on whether a State that did not sue
+  applies the definition of medically frail without the vacated words is such a response, with the open question on the
+  vacatur's reach. (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:86 and :87.)
 - 2026-12-11: CMS's letter SMD 26-006, dated 2026-11-13, asks the states that intend to use its optional "hold
   harmless" period beginning 2027-01-01 to notify CMS by this date (`docs/domain/sources/cms/smd-26-006.txt`, lines
   105 and 106). The period runs through 2027-06-30, and during it a state that elects it "may suspend denials of
@@ -208,14 +217,84 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   noncompliance and fair hearings; the four SMD 26-001 rows, from `reschedule-2027-renewals-to-six-months` to
   `shortened-renewal-period-needs-advance-notice`; and the rows the item on CMS's response to the ruling names, since
   the letter's footnote 3 speaks of the portion of the regulations a court vacated (lines 86 to 88). The letter's own
-  rows come in increment 2.7b. (Added 2026-11-13; read in docs/domain/sources/cms/smd-26-006.txt:50, :64, :76, :94,
-  :100 and :106.) The rows on § 435.559 that increment 2.7a adds are
-  `requirement-is-a-condition-of-eligibility-from-january-1-2027`, `state-may-implement-before-january-1-2027` and
-  `enrollee-first-checked-at-first-renewal-initiated-on-or-after-start`, with the preamble's
+  rows are `cms-offers-optional-hold-harmless-period-through-june-30-2027`,
+  `hold-harmless-covers-failure-to-show-compliance-or-exclusion`,
+  `hold-harmless-applies-to-applications-received-and-renewals-initiated-in-it`,
+  `hold-harmless-state-works-toward-full-compliance-not-vacated-portion`,
+  `hold-harmless-state-must-still-assess-every-application-and-renewal`,
+  `hold-harmless-applies-only-to-conditioning-eligibility`, `hold-harmless-never-covers-other-eligibility-denials`,
+  `after-hold-harmless-ends-state-must-deny-or-terminate` and
+  `hold-harmless-requested-in-mitigation-plan-and-approved-by-cms`, in the topic on which months are checked. (Corrected
+  2026-12-02: said "The letter's own rows come in increment 2.7b."; decision record 0018.) (Added 2026-11-13; read in
+  docs/domain/sources/cms/smd-26-006.txt:50, :64, :76, :94, :100 and :106.) The rows on § 435.559 that increment 2.7a
+  adds are `requirement-is-a-condition-of-eligibility-from-january-1-2027`, `state-may-implement-before-january-1-2027`
+  and `enrollee-first-checked-at-first-renewal-initiated-on-or-after-start`, with the preamble's
   `implementation-date-defined`, `application-before-start-decided-under-rules-on-submission` and
   `renewal-initiated-when-ex-parte-review-begins`, in the topic on which months are checked. On 2026-12-01
   medicaid.gov's page on the requirement had nothing posted after 11/13/2026. (Added 2026-12-01; the page, read
   2026-12-01, not stored.)
+- States' decisions on the hold harmless period of CMS's letter SMD 26-006 and on good faith effort exemptions under 42
+  CFR 435.560, and CMS's approvals of them, each an event of its own whenever it comes. Each step is told apart from the
+  others: a State's request; its election; CMS's approval, of the period as part of the State's mitigation plan and of
+  an exemption on CMS's determination; the length CMS approves; an updated mitigation plan or request; and, for an
+  exemption, CMS's extension or early termination. A request decides nothing. A State that wishes to use the period
+  "should request it as an optional strategy in their" mitigation plans, "CMS will approve use of the hold harmless"
+  period as part of the state's mitigation plan, and states "must obtain CMS approval prior to implementing the hold"
+  harmless period or other mitigations, and "may need to work with CMS to" update their mitigation plans as their
+  implementation evolves (`docs/domain/sources/cms/smd-26-006.txt`, lines 100 to 103, 112 and 113, 118 and 119). Further
+  CMS guidance on mitigations under the letter, or a public approval of one, that could change what a State does at
+  application or at renewal is an event too. A request signed for 19 States and the District of Columbia, Colorado among
+  them, dated November 19, 2026, asks CMS for a good faith effort exemption, with a "Requested exemption period: January
+  1 through June 30, 2027" (`docs/domain/sources/multistate/good-faith-effort-exemption-request-2026-11-19.txt`, lines
+  2, 12 to 15 and 102); its signers and their dates are in its manifest entry, and no stored source says whether CMS has
+  granted it. Georgetown University's Center for Children and Families keeps a table of States' decisions, a secondary
+  source, stored as its version 3 dataset of 2026-12-02
+  (`docs/domain/sources/ccf/datawrapper-iaZrT-v3-dataset-2026-12-02.csv`, lines 2 to 4) beside the post that embeds it,
+  `docs/domain/sources/ccf/post-2026-11-24.html`, and the table's index page, which on 2026-12-02 redirected to version
+  3 (`docs/domain/sources/ccf/datawrapper-iaZrT-index-2026-12-02.html`, line 3).
+  Its totals, "As of 11/23", give "Yes: 11 states" for "States Seeking Hold Harmless Option Offered by CMS", a total
+  that leaves out the District of Columbia, whose row says Yes, so that 12 rows say Yes; and "Yes: 20 states" for
+  "States Requesting a Good Faith Effort Exemption to Delay Implementation of Work Reporting Requirements", a total that
+  counts the District. A State the table lists as seeking the period or requesting an exemption has not, by that,
+  elected the period or been granted an exemption. Rows: the rows on § 435.560 and its preamble,
+  `cms-may-temporarily-exempt-a-state-showing-good-faith-effort`, `good-faith-effort-request-covers-every-criterion`,
+  `cms-determines-good-faith-effort-from-information-submitted`, `good-faith-effort-criteria-include-actions-taken`,
+  `good-faith-effort-criteria-include-significant-barriers`,
+  `good-faith-effort-criteria-include-detailed-plan-and-milestones`,
+  `good-faith-effort-criteria-include-exigent-circumstances`, `good-faith-effort-exemption-expires-by-december-31-2028`,
+  `initial-good-faith-effort-exemption-at-most-6-months`, `cms-may-extend-a-good-faith-effort-exemption`,
+  `cms-sets-the-length-of-each-extension`, `cms-may-end-exemption-early-for-missed-reports`,
+  `cms-may-end-exemption-early-for-no-continued-good-faith-effort`, `exempt-state-reports-quarterly-on-milestones`,
+  `exempt-state-reports-risks-and-new-barriers`, `good-faith-effort-exemptions-approved-case-by-case` and
+  `state-needing-more-time-must-request-good-faith-effort-exemption`; the rows on SMD 26-006 the item for 2026-12-11
+  names; `requirement-is-a-condition-of-eligibility-from-january-1-2027`, `state-may-implement-before-january-1-2027`
+  and `enrollee-first-checked-at-first-renewal-initiated-on-or-after-start`, whose timing an exemption sets aside, with
+  the preamble's `implementation-date-defined`, `application-before-start-decided-under-rules-on-submission` and
+  `renewal-initiated-when-ex-parte-review-begins`, on an application pending and a renewal under way on a State's
+  implementation date; for a check between renewals that a State starts during the period,
+  `check-for-a-new-exclusion-before-each-more-frequent-check` and
+  `more-frequent-check-uses-all-reliable-information-before-asking`; the rows citing 42 CFR 435.558, which the item for
+  2026-12-11 names; and, for guidance on mitigations at application or at renewal, `unable-to-verify-at-application`,
+  `coverage-continues-during-noncompliance` and the rows on the notice of noncompliance with or after the renewal form,
+  `renewal-notice-with-renewal-form`, `notice-sent-with-renewal-form`, `renewal-notice-after-renewal-form-period`,
+  `notice-sent-after-renewal-form-period`, `renewal-form-and-notice-give-two-periods` and
+  `no-noncompliance-notice-when-other-factors-unanswered`. Open questions: "Does a state using the hold harmless period
+  send the notice of noncompliance of 42 CFR 435.558 and give its 30 days?", "How long does a person whose denial or
+  disenrollment was suspended in the hold harmless period stay enrolled?", "Does CMS publish which states elected the
+  hold harmless period, and where does a person learn their state's choice?", "When may a state using the hold harmless
+  period enroll an applicant who has not shown compliance while the notice of noncompliance runs?", "What does a notice
+  say to a person whose denial or disenrollment is suspended in the hold harmless period?", "During a state's hold
+  harmless period, which governs a person who has not shown compliance: the denial and disenrollment of 42 CFR
+  435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's suspension?", "Which date places an
+  application in or after the hold harmless period: the date it is received, submitted or filed?", "Does a check between
+  renewals under 42 CFR 435.557(d) that a state starts during the hold harmless period fall under it?", "When a State's
+  good faith effort exemption expires or CMS ends it early, from what date is the requirement a condition of
+  eligibility, and at which renewal is an enrollee first checked?", "When does a state's hold harmless period begin, if
+  CMS approves it after January 1, 2027?" and "Must a state that elects the hold harmless period suspend every denial
+  and disenrollment the period covers?". (Added 2026-12-02; decision record 0017; read in
+  docs/domain/sources/cms/smd-26-006.txt:100, :112 and :118,
+  docs/domain/sources/multistate/good-faith-effort-exemption-request-2026-11-19.txt:102 and
+  docs/domain/sources/ccf/datawrapper-iaZrT-v3-dataset-2026-12-02.csv:1 to :4.)
 - CMS's anticipated five-year lookback, to verify that a person is not in recovery from a substance use disorder for
   5 years or more, notwithstanding the 12-month limit; no row carries it
   (`docs/domain/sources/cms/implementing-medical-frailty-deck-2026-09-08.txt`, lines 755 to 758). Event: guidance or
@@ -287,4 +366,8 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
 - A CMS model notice of noncompliance, which the research found none of (ledger L2-17, research L6 finding 1), or
   further CMS guidance. The seven rows
   for what the notice must say, from `notice-says-how-to-show-compliance` to
-  `notice-gives-hardship-information-where-elected`, and the four SMD 26-001 rows.
+  `notice-gives-hardship-information-where-elected`, and the four SMD 26-001 rows. Such guidance includes a notice for a
+  person whose denial or disenrollment is suspended in the hold harmless period of CMS's letter SMD 26-006: the open
+  question "What does a notice say to a person whose denial or disenrollment is suspended in the hold harmless period?"
+  and the row `hold-harmless-state-must-still-assess-every-application-and-renewal`, which raised it. (Added 2026-12-02;
+  read in docs/domain/open-questions.md, the question's Raised.)

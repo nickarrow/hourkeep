@@ -82,7 +82,7 @@ def cite_part(part: str, manifest: dict, entries: Optional[str] = None) -> str:
     linkers = (
         (CFR_PART, cfr_address),
         (FR_PART, lambda match: FR_URL.format(match.group(1), match.group(2))),
-        (SMD_PART, lambda match: source_address(manifest, lambda path: path == SMD_SOURCE)),
+        (SMD_PART, lambda match: source_address(manifest, lambda path: path == SMD_SOURCE[match.group(1)])),
         (CCR_PART, lambda match: source_address(manifest, lambda path: CCR_SOURCE.match(path) is not None)),
         (CCR_DRAFT_PART,
          lambda match: source_address(manifest, lambda path: CCR_DRAFT_SOURCE.match(path) is not None)),
