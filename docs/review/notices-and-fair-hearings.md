@@ -687,7 +687,7 @@ Never post or send anything about a real person's case.
 - Can a state choose differently? Yes. The state chooses between this path and [keep-scheduled-2027-renewals](notices-and-fair-hearings.md#keep-scheduled-2027-renewals).
 - If the state has not chosen: the letter sets no default.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-19 by an AI agent reading the stored text.
+- Checked: 2026-12-03 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=reschedule-2027-renewals-to-six-months&title=Review:%20reschedule-2027-renewals-to-six-months), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=reschedule-2027-renewals-to-six-months), [by email](mailto:policy@hourkeep.app?subject=Review:%20reschedule-2027-renewals-to-six-months)
 - Full row, with its sources and notes: [reschedule-2027-renewals-to-six-months in the rule extract](../domain/community-engagement-extract.md#reschedule-2027-renewals-to-six-months)
 
@@ -698,7 +698,7 @@ Never post or send anything about a real person's case.
 - Can a state choose differently? Yes. The state chooses between this path and [reschedule-2027-renewals-to-six-months](notices-and-fair-hearings.md#reschedule-2027-renewals-to-six-months).
 - If the state has not chosen: the letter sets no default.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-19 by an AI agent reading the stored text.
+- Checked: 2026-12-03 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=keep-scheduled-2027-renewals&title=Review:%20keep-scheduled-2027-renewals), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=keep-scheduled-2027-renewals), [by email](mailto:policy@hourkeep.app?subject=Review:%20keep-scheduled-2027-renewals)
 - Full row, with its sources and notes: [keep-scheduled-2027-renewals in the rule extract](../domain/community-engagement-extract.md#keep-scheduled-2027-renewals)
 
@@ -709,7 +709,7 @@ Never post or send anything about a real person's case.
 - Can a state choose differently? Yes. The state chooses between [reschedule-2027-renewals-to-six-months](notices-and-fair-hearings.md#reschedule-2027-renewals-to-six-months) and [keep-scheduled-2027-renewals](notices-and-fair-hearings.md#keep-scheduled-2027-renewals).
 - If the state has not chosen: the letter sets no default, and this limit applies only to a state that takes [reschedule-2027-renewals-to-six-months](notices-and-fair-hearings.md#reschedule-2027-renewals-to-six-months).
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-19 by an AI agent reading the stored text.
+- Checked: 2026-12-03 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=first-path-period-not-shorter-than-six-months&title=Review:%20first-path-period-not-shorter-than-six-months), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=first-path-period-not-shorter-than-six-months), [by email](mailto:policy@hourkeep.app?subject=Review:%20first-path-period-not-shorter-than-six-months)
 - Full row, with its sources and notes: [first-path-period-not-shorter-than-six-months in the rule extract](../domain/community-engagement-extract.md#first-path-period-not-shorter-than-six-months)
 

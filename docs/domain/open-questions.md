@@ -150,6 +150,16 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   conduct eligibility redeterminations once every 6 months, and the letter does not say it records the path. On
   2026-10-17 the extraction was searched, ignoring case, for publish, public, announce, post, notify CMS and inform
   CMS, and no hit was about the path.
+  Rechecked on 2026-12-03 against the rows of increment 2.7b-2: scheduled-means-when-the-state-initiates-the-renewal
+  gives the letter's reading of "scheduled" under each path,
+  first-path-6-month-period-granted-from-date-eligibility-is-renewed and
+  second-path-next-renewal-scheduled-6-months-after-new-period-begins give its examples of each, and
+  state-plan-amendment-for-six-month-renewals-by-march-31-2027 carries the state plan amendment of page 12, attesting
+  that the state will conduct eligibility redeterminations once every 6 months for the relevant population. None says
+  that a state publishes its path or that the amendment records it, so none settles the question. On 2026-12-03 the
+  extraction was searched again, ignoring case, for publish, public, announce, post, notify CMS, inform CMS and website,
+  and no hit was about the path. (Added 2026-12-03; read in docs/domain/sources/cms/smd-26-001.txt:268, :289, :305 and
+  :492 to :497.)
 
 ### Does CMS publish which states elected the hold harmless period, and where does a person learn their state's choice?
 
@@ -265,9 +275,19 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
 - Who can answer: CMS
 - Raised: 2026-10-18, by rows reschedule-2027-renewals-to-six-months, keep-scheduled-2027-renewals and
   first-path-period-not-shorter-than-six-months; 2026-12-01, by row
-  enrollee-review-period-at-renewal-without-more-frequent-checks
+  enrollee-review-period-at-renewal-without-more-frequent-checks; 2026-12-02, by rows
+  six-month-redeterminations-scheduled-from-first-quarter-after-2026,
+  most-subject-to-community-engagement-also-renewed-every-6-months, other-groups-keep-renewals-every-12-months,
+  applicants-from-2027-get-6-month-eligibility-period-from-effective-date,
+  first-path-6-month-period-granted-from-date-eligibility-is-renewed,
+  second-path-next-renewal-scheduled-6-months-after-new-period-begins,
+  all-bases-considered-at-renewal-and-new-group-period-applies,
+  move-from-12-month-to-6-month-group-needs-advance-notice,
+  postpartum-move-to-adult-group-notice-before-effective-date-then-6-months and
+  household-members-keep-individual-eligibility-periods-at-renewal
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4237 "must be renewed once every 12 months, and no more frequently than once every 12 months"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:238 "a State shall make such a redetermination once every 6 months for the following individuals"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14712 "a State shall make such a redetermination once"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14713 "every 6 months for the following individuals:"
 - Source: docs/domain/sources/cms/smd-26-001.txt:180 "from once every 12 months to once every 6 months"
 - Note: The two conflict. 42 CFR 435.916(a)(1), as the interim final rule reprints it (91 FR 33480), says the
   eligibility of beneficiaries whose financial eligibility is determined using MAGI-based income must be renewed
@@ -276,23 +296,38 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   months, for redeterminations scheduled on or after the first day of the first quarter that begins after December
   31, 2026, for two groups: individuals enrolled under subsection (a)(10)(A)(i)(VIII), and individuals described in
   that subsection who are otherwise enrolled under a waiver that provides coverage equivalent to minimum essential
-  coverage to all individuals described in it (hr1/119hr1enr-title7-part3.md:240 and :242). Clause (ii) exempts any
-  individual described in subsection (xx)(9)(A)(ii)(II) (:244), whom SMD 26-001 describes as certain American
-  Indians and Alaska Natives (smd-26-001.txt:133 to :143, page 4). The heading uses SMD 26-001's term: the letter
-  refers to the individuals subject to 6-month renewals under either the state plan or a demonstration collectively
-  as the adult expansion group (smd-26-001.txt:156 to :157). SMD 26-001 says the statute changes the frequency
-  from once every 12 months to once every 6 months and did not amend the steps states must take to complete
-  renewals under CMS regulations, and that states must continue to complete renewals as § 435.916 describes. The
-  preamble says most of the population required to demonstrate community engagement is also subject to a new
+  coverage to all individuals described in it (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14717 to
+  :14732). Clause (ii) exempts any individual described in subsection (xx)(9)(A)(ii)(II) (:14733 to :14735), whom SMD
+  26-001 describes as certain American Indians and Alaska Natives (smd-26-001.txt:133 to :143, page 4). The heading uses
+  SMD 26-001's term: the letter refers to the individuals subject to 6-month renewals under either the state plan or a
+  demonstration collectively as the adult expansion group (smd-26-001.txt:156 to :157). SMD 26-001 says the statute
+  changes the frequency from once every 12 months to once every 6 months and did not amend the steps states must take to
+  complete renewals under CMS regulations, and that states must continue to complete renewals as § 435.916 describes.
+  The preamble says most of the population required to demonstrate community engagement is also subject to a new
   6-month renewal requirement (docs/domain/cms-2454-ifc/2026-11094.xml:1806, 91 FR 33398), and in its next sentence
   that the 6-month renewal requirement does not apply to American Indians or to individuals enrolled in section
-  1115 demonstrations, except for those that cover certain adults eligible under a section 1115 demonstration that
-  provides MEC to all individuals who would be eligible if the State provided coverage to the adult group under the
-  State plan, and that for these individuals eligibility must be renewed every 12 months (same line). Which
-  demonstrations pass that whole-group test is research open question 10
-  (docs/domain/research/2026-10-16-policy/ledger.md:229). No stored source says how the regulation's text is
-  reconciled with the statute, and § 435.916(d) was not read. The stored statute is a derived
-  copy whose origin was never recorded. The epic design names this as the first conflict for this list.
+  1115 demonstrations, other than demonstrations that cover certain adults eligible under a section 1115 demonstration
+  that provides MEC to all individuals who would be eligible if the State provided coverage to the adult group under
+  the State plan, and that for American Indians and the individuals enrolled in those other demonstrations,
+  eligibility must be renewed every 12 months (same line). (Corrected 2026-12-04: said "except for those that cover
+  certain adults eligible under a section 1115 demonstration that provides MEC to all individuals who would be
+  eligible if the State provided coverage to the adult group under the State plan, and that for these individuals
+  eligibility must be renewed every 12 months"; full review 2026-12-03, rows R1-1.) Which demonstrations pass that
+  whole-group test is research open question 10 (docs/domain/research/2026-10-16-policy/ledger.md:229). No stored
+  source says how the regulation's text is reconciled with the statute. Section 435.916(d), as the interim final rule
+  prints it, has the agency promptly redetermine eligibility between regular renewals whenever it receives information
+  about a change in a beneficiary's circumstances that may affect eligibility, and its (d)(1)(ii) says that, if the
+  agency has enough information available to it to renew eligibility with respect to all eligibility criteria, "the
+  agency may begin a new 12-month renewal period under paragraph (a) or (b) of this section"
+  (docs/domain/cms-2454-ifc/2026-11094.xml:4267 to :4273); that is the 12 months again, and reconciles nothing. The
+  interim final rule's amendment opens "Section 435.916 is revised to read as follows"
+  (docs/domain/cms-2454-ifc/2026-11094.xml:4230), so the 12 months of § 435.916(a)(1) are in a section the interim
+  final rule revised. (Corrected 2026-12-04: said "and § 435.916(d) was not read"; full review 2026-12-03, rows R1-N1,
+  corpus R3-3 and red team R4-8.) The stored statute is GovInfo's text of Public Law 119-21.
+  (Corrected 2026-12-03: a Source cited "docs/domain/hr1/119hr1enr-title7-part3.md:238", and the Note said
+  "(hr1/119hr1enr-title7-part3.md:240 and :242)", "(:244)" and "The stored statute is a derived copy whose origin was
+  never recorded."; read in docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14712, :14713, :14717, :14721 and
+  :14733.) The epic design names this as the first conflict for this list.
   Rechecked on 2026-12-01 against the rows of increment 2.7a: § 435.556(a)(2)(i) runs an enrollee's review period at
   renewal to the date the renewal is due, docs/domain/cms-2454-ifc/2026-11094.xml:3798 "consistent with section
   1902(e)(14)(L) of the Act" and with § 435.916, as applicable, in
@@ -300,6 +335,21 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   that date comes; enrollee-first-checked-at-first-renewal-initiated-on-or-after-start ties the first check to the
   first renewal initiated on or after the State's implementation date and does not say how often renewals come.
   Neither settles the question. (Added 2026-12-01; read in docs/domain/cms-2454-ifc/2026-11094.xml:3798 and :3998.)
+  Rechecked on 2026-12-03 against the rows of increment 2.7b-2: clause (i) of SSA 1902(e)(14)(L) is
+  six-month-redeterminations-scheduled-from-first-quarter-after-2026, its two groups are
+  six-month-redeterminations-for-adult-group-enrollees and
+  six-month-redeterminations-for-adult-group-under-whole-group-waiver, clause (ii) is
+  six-month-renewals-do-not-apply-to-exempt-american-indians-and-alaska-natives and clause (iii) is
+  six-month-redeterminations-apply-in-the-50-states-and-dc; the preamble's passage on line 1806 is
+  most-subject-to-community-engagement-also-renewed-every-6-months; SMD 26-001's two groups are
+  six-month-renewals-for-almost-all-in-state-plan-adult-group and
+  six-month-renewals-under-demonstration-covering-whole-adult-group, its account of the 12 months that stay for other
+  groups, under 42 CFR 435.916 (2023), is other-groups-keep-renewals-every-12-months, its line 180 is
+  renewal-steps-unchanged-by-six-month-renewals, and its state plan amendment attesting to redeterminations once every 6
+  months is state-plan-amendment-for-six-month-renewals-by-march-31-2027. None says how the 6 months and the 12 months
+  of § 435.916(a)(1), as the interim final rule reprints it, are reconciled, so none settles the question. (Added
+  2026-12-03; read in docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14712 and
+  docs/domain/sources/cms/smd-26-001.txt:148, :180 and :492.)
 
 ### Which criteria must a family caregiver meet under 42 CFR 435.554(c)(3), which cites paragraphs that do not exist?
 
@@ -968,7 +1018,12 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   individual made application, and, in its subparagraph (B), to an individual not described in subparagraph (A) for care
   and services furnished in or after the second month before the month in which the individual made application.
 - Who can answer: CMS
-- Raised: 2026-12-01, by row eligibility-effective-up-to-third-month-before-application
+- Raised: 2026-12-01, by row eligibility-effective-up-to-third-month-before-application; 2026-12-02, by rows
+  adult-group-retroactive-coverage-from-month-before-application,
+  others-retroactive-coverage-from-second-month-before-application,
+  medical-assistance-defined-with-shortened-retroactive-months,
+  section-71112-applies-to-applications-from-first-quarter-after-2026 and
+  applicants-from-2027-get-6-month-eligibility-period-from-effective-date
 - Source: docs/domain/sources/ecfr/2026-11-30/42-cfr-435.915.xml:4 "no later than the third month before the month of application"
 - Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14917 "is enrolled under paragraph (10)(A)(i)(VIII)"
 - Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14920 "furnished in or after the month before the month in"
@@ -999,7 +1054,20 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   final rule's XML for 71112 and 1902(a)(34) found no line. Getting it wrong could go either way: a person told their
   coverage reaches the third month back may count on it to pay a bill from a month it does not reach, and a person told
   it reaches only the month before may not ask the State about care in an earlier month that the regulation's text
-  reaches. Whether a person would have been eligible in an earlier month is the agency's determination.
+  reaches. Rechecked on 2026-12-03 against the rows of increment 2.7b-2: subparagraph (A) is
+  adult-group-retroactive-coverage-from-month-before-application, subparagraph (B) is
+  others-retroactive-coverage-from-second-month-before-application, section 71112(b) is
+  medical-assistance-defined-with-shortened-retroactive-months, section 71112(d) is
+  section-71112-applies-to-applications-from-first-quarter-after-2026, and SMD 26-001's page 6 is
+  applicants-from-2027-get-6-month-eligibility-period-from-effective-date, which says of months of retroactive coverage
+  only that they are not in the eligibility period. None says how § 435.915(a) and either subparagraph apply together,
+  so none settles the question. Where a person described in SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section
+  1115 demonstration falls between the two subparagraphs is the open question "From 2027, how far back does Medicaid
+  reach for a person described in SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section 1115 demonstration: the
+  month before the month of application, or the second month before?". (Added 2026-12-03; read in
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14917, :14927, :14938 and :14967, and
+  docs/domain/sources/cms/smd-26-001.txt:229.) Whether a person would have been eligible in an earlier month is the
+  agency's determination.
 
 ### Is community engagement assessed for a month of retroactive eligibility, and on which months?
 
@@ -1008,8 +1076,13 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   stored source says whether the requirement is assessed for a month of retroactive eligibility before the month of
   application, or, if it is, which months are assessed for it.
 - Who can answer: CMS
-- Raised: 2026-12-02, by rows eligibility-effective-up-to-third-month-before-application and
-  applicant-shows-one-to-three-consecutive-months-before-application
+- Raised: 2026-12-02, by rows eligibility-effective-up-to-third-month-before-application,
+  applicant-shows-one-to-three-consecutive-months-before-application,
+  adult-group-retroactive-coverage-from-month-before-application,
+  others-retroactive-coverage-from-second-month-before-application,
+  medical-assistance-defined-with-shortened-retroactive-months,
+  section-71112-applies-to-applications-from-first-quarter-after-2026 and
+  applicants-from-2027-get-6-month-eligibility-period-from-effective-date
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3996 "as a condition of eligibility for medical assistance furnished on or after January 1, 2027."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3792 "immediately preceding the month of application."
 - Source: docs/domain/sources/ecfr/2026-11-30/42-cfr-435.915.xml:4 "no later than the third month before the month of application"
@@ -1031,8 +1104,17 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   applicant-shows-one-to-three-consecutive-months-before-application. Getting it wrong could go either way: an applicant
   from 2027 with a bill from a month before the month they apply, told a retroactive month needs no months of community
   engagement, may count on coverage the agency does not give for it, and one told it needs months of its own may gather
-  proof for months the agency does not assess, or not ask about that month at all. Whether a person would have been
-  eligible in an earlier month, and whether they met the requirement, is the agency's determination.
+  proof for months the agency does not assess, or not ask about that month at all. Rechecked on 2026-12-03 against the
+  rows of increment 2.7b-2: SMD 26-001's lines 229 to 231 are
+  applicants-from-2027-get-6-month-eligibility-period-from-effective-date, and how far back eligibility reaches from
+  2027 is adult-group-retroactive-coverage-from-month-before-application,
+  others-retroactive-coverage-from-second-month-before-application,
+  medical-assistance-defined-with-shortened-retroactive-months and
+  section-71112-applies-to-applications-from-first-quarter-after-2026. None says whether the requirement is assessed for
+  a month of retroactive eligibility, so none settles the question. (Added 2026-12-03; read in
+  docs/domain/sources/cms/smd-26-001.txt:229 and docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14917 and
+  :14927.) Whether a person would have been eligible in an earlier month, and whether they met the requirement, is the
+  agency's determination.
 
 ### Must the number of months a State requires at a check between renewals equal the number it requires at renewal?
 
@@ -1186,8 +1268,8 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   period ends the state must deny or terminate eligibility. No stored source says when a denial or disenrollment
   suspended in the period is taken up again: when the period ends, at the person's next renewal, or otherwise.
 - Who can answer: CMS
-- Raised: 2026-12-02, by rows cms-offers-optional-hold-harmless-period-through-june-30-2027 and
-  after-hold-harmless-ends-state-must-deny-or-terminate
+- Raised: 2026-12-02, by rows cms-offers-optional-hold-harmless-period-through-june-30-2027,
+  after-hold-harmless-ends-state-must-deny-or-terminate and renewal-completed-by-end-of-eligibility-period
 - Source: docs/domain/sources/cms/smd-26-006.txt:51 "during which states that elect the option may suspend denials of eligibility and disenrollments"
 - Source: docs/domain/sources/cms/smd-26-006.txt:94 "For applications submitted and renewals initiated after the hold harmless period ends in the state,"
 - Source: docs/domain/sources/cms/smd-26-006.txt:95 "the state must deny or terminate eligibility (as applicable) when an applicable individual is"
@@ -1411,3 +1493,141 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   still deny or disenroll them may give up coverage the state keeps. Whether a State uses the period, and how, turns on
   its choice and on CMS's approval; whether a person's denial or disenrollment is suspended is the agency's
   determination.
+
+### Under SMD 26-001's first transition path, on what date does the new 6-month eligibility period begin for a person whose 12-month period began more than 6 months before January 1, 2027?
+
+- Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. CMS's letter
+  SMD 26-001, in its Example 2, has a State on its first transition path grant such a person a 6-month eligibility
+  period based on the date on which their eligibility is renewed, and neither the letter nor any other stored source
+  gives that date or the new period's first day; the letter applies 42 CFR 435.916 as in effect in 2023, which is not
+  stored.
+- Who can answer: CMS
+- Raised: 2026-12-02, by row first-path-6-month-period-granted-from-date-eligibility-is-renewed
+- Source: docs/domain/sources/cms/smd-26-001.txt:291 "individual as close to a 6-month eligibility period as possible from the effective date of their last"
+- Source: docs/domain/sources/cms/smd-26-001.txt:296 "eligibility determination. The state would provide a 6-month eligibility period at that renewal, if"
+- Source: docs/domain/sources/cms/smd-26-001.txt:337 "renewal cycle. Because Jill’s eligibility period began more than 6 months before January 1, 2027,"
+- Source: docs/domain/sources/cms/smd-26-001.txt:340 "factors of eligibility, the state would grant Jill a 6-month eligibility period based on the date on"
+- Source: docs/domain/sources/cms/smd-26-001.txt:341 "which Jill’s eligibility is renewed."
+- Source: docs/domain/sources/cms/smd-26-001.txt:282 "which results in setting a new start and end date for the subsequent eligibility period for individuals"
+- Source: docs/domain/sources/cms/smd-26-001.txt:287 "renewal completion date, which is not known in advance and can be different for different"
+- Source: docs/domain/sources/cms/smd-26-001.txt:350 "grant Max a 6-month eligibility period, May 1, 2027, through October 31, 2027."
+- Source: docs/domain/sources/cms/smd-26-001.txt:107 "CMS refers to the renewal requirements at 42 C.F.R. § 435.916 in"
+- Note: On the first path the State shortens the eligibility period of a person enrolled in the adult expansion group
+  whose renewal is set to be initiated on or after January 1, 2027, to give as close to a 6-month eligibility period as
+  possible from the effective date of their last eligibility determination, and provides a 6-month eligibility period
+  at that renewal (lines 289 to 296, pages 7 and 8). Example 2's person, whose period is May 1, 2026, to April 30,
+  2027, has their renewal initiated on January 4, 2027 and is granted a 6-month period based on the date on which
+  their eligibility is renewed (lines 332 to 341, pages 8 and 9); the example gives no shortened end date for the old
+  period and no first or last day for the new one. Examples 3 and 4, whose periods began less than 6 months before
+  January 1, 2027 and are shortened to end 6 months from their start, give the new period as beginning the day after
+  the shortened period ends: May 1, 2027, through October 31, 2027 (line 350), and March 1, 2027, through August 31,
+  2027 (lines 362 and 363). The letter also says that many individuals will have been enrolled for an extended time as
+  of January 1, 2027, such that it is impossible to initiate and complete their renewals to give them a 6-month
+  eligibility period, and that States taking option 1 would need to reschedule renewal initiation dates for these
+  individuals promptly and shorten their eligibility periods "to be as close to 6 months as is practically feasible"
+  (lines 318 to 321); it gives them no end date, and this question reaches no further into it. The letter says that
+  the timing of when states initiate the renewal process results in setting a new start and end date for the
+  subsequent eligibility period (lines 280 to 283), and that the renewal
+  completion date is individual-specific and not known in advance (lines 286 to 288). None of these says whether the
+  date on which eligibility is renewed is the day the renewal is completed, the first day of a month after it, or
+  another day. A search of the stored sources and the rule's XML for new eligibility period, eligibility is renewed,
+  date of renewal, renewal date, subsequent eligibility period and period begins, on 2026-12-02, found no other line
+  on it. The letter refers to the renewal requirements of 42 CFR 435.916 in effect as of 2023 (lines 107 and 108,
+  footnote 4), which the corpus has not stored. The State's path is reschedule-2027-renewals-to-six-months. The
+  6-month period sits beside the 12 months of the question "For the adult expansion group from 2027, which governs how
+  often eligibility is renewed: the regulation's 12 months or the statute's 6?", and this question takes no side on
+  it. Getting it wrong could go either way: a person told their new 6 months run from a later day may expect their
+  next renewal after it comes and not answer it, and lose coverage; and one told they run from an earlier day may
+  gather proof for a renewal before anyone asks for it. Which path a State took, when a person's eligibility is
+  renewed and when their new period begins and ends are the agency's determination.
+
+### From 2027, how far back does Medicaid reach for a person described in SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section 1115 demonstration: the month before the month of application, or the second month before?
+
+- Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. SSA 1902(a)(34),
+  as Public Law 119-21 section 71112(a) amends it, reaches the month before the month of application for an individual
+  who is enrolled under paragraph (10)(A)(i)(VIII), and the second month before for an individual not described in
+  subparagraph (A), and does not say in words which subparagraph reaches a person described in paragraph
+  (10)(A)(i)(VIII) who is enrolled under a waiver. Section 71107(a) of the same law sets such a person apart from
+  individuals enrolled under the subsection, and reading that contrast into paragraph (34) would put them under
+  subparagraph (B), an inference this question does not draw; the demonstrations' own terms are not stored.
+- Who can answer: CMS
+- Raised: 2026-12-02, by rows adult-group-retroactive-coverage-from-month-before-application,
+  others-retroactive-coverage-from-second-month-before-application and
+  medical-assistance-defined-with-shortened-retroactive-months
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14911 "provide that in the case of any individual who has"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14912 "been determined to be eligible for medical assistance under the"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14917 "is enrolled under paragraph (10)(A)(i)(VIII)"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14927 "is not described in subparagraph (A), such"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14717 "Individuals enrolled under"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14721 "Individuals described in"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14722 "such subsection who are otherwise"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14723 "enrolled under a waiver of such plan"
+- Source: docs/domain/sources/cms/smd-26-001.txt:249 "in the Medicaid adult group under section 1902(a)(10)(A)(i)(VIII) of the Act will be limited to a maximum of one month"
+- Note: Lines 14911 to 14936 of the stored Public Law are paragraph (34) as section 71112(a) amends it: it opens with
+  any individual who has been determined to be eligible for medical assistance under the plan, its subparagraph (A)
+  reaches care and services furnished in or after the month before the month of application for one who is enrolled
+  under paragraph (10)(A)(i)(VIII), and its subparagraph (B) reaches the second month before for one who is not
+  described in subparagraph (A). Section 71107(a) of the same law, adding SSA 1902(e)(14)(L)(i), names individuals
+  enrolled under subsection (a)(10)(A)(i)(VIII) in its subclause (I) and, apart from them, individuals described in
+  that subsection who are otherwise enrolled under a waiver of such plan in its subclause (II) (lines 14717 to
+  14732). Paragraph (34) does not use the second words. That the contrast places such a person under subparagraph (B)
+  would be an inference, and this question draws none. CMS's letter SMD 26-001, in its footnote 16, says individuals
+  enrolled in the Medicaid adult group under section 1902(a)(10)(A)(i)(VIII) will be limited to a maximum of one
+  month of retroactive eligibility prior to the month of application (lines 248 to 250, page 6), and does not speak
+  of a person enrolled under a waiver. Whether a demonstration's own terms change retroactive coverage for its
+  enrollees is in those terms, which the corpus has not stored. The question "For an applicant from 2027, which
+  governs how far back eligibility reaches: the regulation's third month before the month of application, or the
+  statute's month before for the adult expansion group and second month before for everyone else?" is on the
+  regulation against the statute, and this one on which of the statute's two subparagraphs reaches the person.
+  Getting it wrong could go either way: a person told Medicaid reaches the second month back may count on it to pay a
+  bill from a month it does not reach, and one told it reaches only the month before may not ask the State about care
+  in the second month back. Whether a person is enrolled under the group or a demonstration, and whether they were
+  eligible when the care was furnished, is the agency's determination.
+
+### For a person in the adult expansion group whose renewal is initiated before January 1, 2027 and completed on or after it, is the new eligibility period 6 months or 12?
+
+- Why it is open: the sources conflict. CMS's letter SMD 26-001 says that persons determined or redetermined eligible
+  in either of the two groups it calls the adult expansion group on or after January 1, 2027 will have their
+  eligibility renewed every 6 months, and also reads "scheduled" in SSA 1902(e)(14)(L)(i) as the date the State
+  initiates the renewal, so that a renewal initiated before that date is not one scheduled on or after it; for a
+  renewal initiated before January 1, 2027 and completed on or after it, the first passage reaches the person, the
+  second leaves them out, and no stored source reconciles the two.
+- Who can answer: CMS
+- Raised: 2026-12-03, by rows six-month-renewals-begin-with-renewals-scheduled-from-january-1-2027 and
+  scheduled-means-when-the-state-initiates-the-renewal
+- Source: docs/domain/sources/cms/smd-26-001.txt:128 "otherwise exempt from this requirement, persons who are determined or redetermined eligible in"
+- Source: docs/domain/sources/cms/smd-26-001.txt:129 "either of these two groups on or after January 1, 2027, will have their eligibility renewed every 6"
+- Source: docs/domain/sources/cms/smd-26-001.txt:283 "We consider the key date to be the date on which renewals for the cohort are"
+- Source: docs/domain/sources/cms/smd-26-001.txt:284 "initiated, rather than the date on which a particular individual’s renewal is completed, because the"
+- Source: docs/domain/sources/cms/smd-26-001.txt:300 "initiated before January 1, 2027, it would no longer be a renewal"
+- Source: docs/domain/sources/cms/smd-26-001.txt:301 "2027, and therefore section 1902(e)(14)(L)(i) would not apply."
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14710 "plan) scheduled on or after the first day of the"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14711 "first quarter that begins after December 31, 2026,"
+- Note: Each passage of the letter is used for something else. Lines 125 to 131, on page 4, state the rule, that a
+  state that covers the two groups must redetermine eligibility for individuals in them once every 6 months,
+  beginning with renewals scheduled on or after January 1, 2027, and then gloss it: "This means that, unless
+  otherwise exempt from this requirement, persons who are determined or redetermined eligible in either of these two
+  groups on or after January 1, 2027, will have their eligibility renewed every 6 months." The gloss turns on the date
+  a person is determined or redetermined eligible. Lines 268 to 288, on page 7, explain the two paths for renewals
+  already scheduled in 2027: CMS interprets "scheduled" to refer to the date when the state initiates the renewal
+  process, and considers the key date to be "the date on which renewals for the cohort are initiated, rather than the
+  date on which a particular individual’s renewal is completed" (lines 283 and 284). On the first path, lines 299 to
+  301, on page 8, say that a renewal rescheduled to be initiated before January 1, 2027 would no longer be a renewal
+  scheduled on or after that date, "and therefore section 1902(e)(14)(L)(i) would not apply"; on the second path,
+  lines 305 to 308 give a 6-month eligibility period "During the first renewal that is initiated in 2027". The
+  statute's words are redeterminations "scheduled on or after the first day of the first quarter that begins after
+  December 31, 2026" (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14710 and :14711). For a person whose
+  renewal is initiated before January 1, 2027 and completed on or after it, the gloss's words reach them, since they
+  are redetermined eligible on or after that date, and the reading of "scheduled" leaves them out, since their renewal
+  was initiated before it. Neither path names such a person: the first reaches a renewal "set to be initiated on or
+  after January 1, 2027" (line 290), and the second "already-set 2027 renewal initiation dates" (line 305). No stored
+  source reconciles the two passages, and this question takes no side. The gloss is the row
+  six-month-renewals-begin-with-renewals-scheduled-from-january-1-2027 and the reading of "scheduled" is
+  scheduled-means-when-the-state-initiates-the-renewal. Whether the 6 months govern at all is the question "For the
+  adult expansion group from 2027, which governs how often eligibility is renewed: the regulation's 12 months or the
+  statute's 6?", and this one is on which renewal they start from. Getting it wrong could go either way: a person told
+  their new period is 12 months, where 6 apply, may not answer a renewal 6 months on and lose coverage; and a person
+  told it is 6 months, where 12 apply, may gather proof for a renewal nobody asks for. Whether a person is in either
+  group or exempt, when their renewal was initiated and completed, and how long their new eligibility period is, are
+  the agency's determination. The date a person must answer by is the one printed on the notice they receive, as
+  docs/design.md decides under "The letter".

@@ -411,57 +411,36 @@ docs/domain/community-engagement-extract.md (2026-11-14).
 
 ## 6. Assessing compliance — § 435.556
 
-**Threshold question first:** is the person a specified excluded individual or an applicable
-individual? Determined as of the **month of application**, or when the State **processes the renewal**.
-If excluded, the State **must not** assess compliance for any prior month.
+Now rows specified-excluded-individuals-are-not-deemed-compliant,
+assessment-not-applied-to-specified-excluded-individuals,
+applicant-shows-one-to-three-consecutive-months-before-application, applicant-must-show-every-month-the-state-elects,
+enrollee-shows-one-or-more-months-whether-or-not-consecutive,
+enrollee-review-period-at-renewal-without-more-frequent-checks,
+enrollee-review-period-with-more-frequent-checks, review-period-runs-between-verifications-including-renewal,
+review-period-on-becoming-applicable-after-change-in-circumstances,
+change-review-period-counts-the-lesser-number-of-months, no-more-months-than-the-review-period,
+renewal-initiated-when-ex-parte-review-begins, enrollee-meets-it-in-any-months-of-the-review-period,
+state-may-not-require-consecutive-or-specific-months, eligibility-notice-states-basis-or-intended-action-and-reasons,
+eligibility-notice-says-whether-specified-excluded,
+eligibility-notice-says-whether-applicable-and-whether-months-met in
+docs/domain/community-engagement-extract.md (2026-12-03).
 
-### Review periods
-
-| Context | Review period | Months required |
-|---|---|---|
-| **Application** — § 435.556(a)(1) | The **1–3 consecutive months immediately preceding the month of application**, as specified in the State plan | All of the State-elected months |
-| **Renewal, no more-frequent verification** — (a)(2)(i) | The **eligibility period**: effective date of most recent determination/redetermination at renewal → renewal due date | ≥ 1 month, State-specified, **not necessarily consecutive** |
-| **Renewal, with more-frequent verification** — (a)(2)(ii) | Between the most recent demonstration and the next one due | ≥ 1 month, **not necessarily consecutive** |
-| **Became applicable mid-period** — (a)(2)(iii) | Most recent determination/redetermination → **end of the month prior** to the month they enroll in the CE-subject group | Lesser of State-elected months or months in the review period |
-
-The table's row for renewal with no more frequent verification runs the period to the renewal due date, as 42 CFR
-435.556(a)(2)(i) does with "the date the individual's renewal is due", and says nothing of a renewal started before
-that date; the statute, SSA 1902(xx)(1)(B)(i), runs it to "such individual's next regularly scheduled redetermination
-of eligibility (as verified by the State as part of such regularly scheduled redetermination of eligibility)". The
-preamble says "A renewal is considered initiated when the State begins reviewing reliable information available to the
-State", and that a person renewed every 6 months "may only have been enrolled in their current eligibility period for
-approximately 3 months when the State initiates the next renewal". Which months of the period a State assesses when it
-starts a renewal before the date it is due is the open question "When a State starts a renewal before the date it is
-due, which months of the review period does it assess?" in docs/domain/open-questions.md. (Added 2026-12-02; full
-review 2026-12-01, corpus R3-1; read in docs/domain/cms-2454-ifc/2026-11094.xml:3798, :2149 and :1680, and
+Which months of the review period a State assesses when it starts a renewal before the date it is due is the open
+question "When a State starts a renewal before the date it is due, which months of the review period does it
+assess?" in docs/domain/open-questions.md. (Added 2026-12-02; full review 2026-12-01, corpus R3-1; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:3798, :2149 and :1680, and
 docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15450 to :15453.)
 
-The table's row for becoming applicable mid-period ends the period before the month the person enrolls in the
-CE-subject group, as the preamble does with "the end of the month prior to the month in which the individual enrolls
-in coverage in a group or an applicable section 1115 demonstration subject to community engagement". 42 CFR
-435.556(a)(2)(iii) ends it with "the end of the month prior to the month in which the individual becomes an applicable
-individual". Which ends it, where the two months differ, is the open question "Does the review period after a change
-in circumstances end before the month the person becomes an applicable individual or before the month they enroll in
-the new group?" in docs/domain/open-questions.md. (Added 2026-12-02; full review 2026-12-01, corpus R3-1; read in
-docs/domain/cms-2454-ifc/2026-11094.xml:1699 and :3800.)
-
-**§ 435.556(b):** a State must not require demonstration for a period exceeding the review period —
-**but this caps only (a)(2)(i), (ii), and (iii)**, i.e. enrolled beneficiaries. It does **not** reach
-(a)(1) applications.
+Whether the review period after a change in circumstances ends before the month the person becomes an applicable
+individual, as 42 CFR 435.556(a)(2)(iii) has it, or before the month they enroll in the new group, as the preamble
+has it, is the open question "Does the review period after a change in circumstances end before the month the person
+becomes an applicable individual or before the month they enroll in the new group?" in docs/domain/open-questions.md.
+(Added 2026-12-02; full review 2026-12-01, corpus R3-1; read in docs/domain/cms-2454-ifc/2026-11094.xml:1699 and
+:3800.)
 
 **The exclusion has no monthly-duration requirement.** "There is no requirement that an individual who is
 a specified excluded individual meet that definition for the required number of months during the review
 period." This is the cleanest statement of why Tier 1 differs categorically from Tier 2.
-
-**"Whether or not consecutive" is not a grant of State discretion.** CMS interprets it to mean States
-may **not** require consecutive months at renewal, and may **not** dictate *which* specific months.
-Any qualifying month(s) in the review period count.
-
-**§ 435.556(c):** a State **may not** apply these requirements to specified excluded individuals.
-
-**§ 435.556(d):** the determination notice must specify whether the individual (1) meets specified
-excluded individual criteria, or (2) is an applicable individual and whether they demonstrated or
-were deemed to have demonstrated community engagement for the specified month(s).
 
 ---
 
@@ -656,66 +635,36 @@ advance-notice-at-least-10-days in docs/domain/community-engagement-extract.md (
 
 ### Implementation — § 435.559
 
-- **(a)** Unless the State is granted an exemption under § 435.560, required as a condition of eligibility for
-  medical assistance furnished **on or after January 1, 2027**. (Corrected 2026-12-01: said "Required for medical
-  assistance furnished"; read in docs/domain/cms-2454-ifc/2026-11094.xml:3996.)
-  Whether the condition governs a person who has not shown compliance during a hold harmless period, which CMS's
-  letter SMD 26-006 offers States through June 30, 2027 and in which a State that elects it "may suspend denials of
-  eligibility and disenrollments when applicable individuals do not demonstrate compliance with community
-  engagement", is the open question "During a state's hold harmless period, which governs a person who has not shown
-  compliance: the denial and disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a),
-  or SMD 26-006's suspension?" in docs/domain/open-questions.md. (Added 2026-12-02; read in
-  docs/domain/sources/cms/smd-26-006.txt:50 to :52.)
-- **(b)** States **may** implement earlier via State plan or § 1115 demonstration. Nebraska went live
-  **May 1, 2026** and has already disenrolled people; Montana and Arkansas July 1, 2026; Iowa December 1, 2026.
-- **(c)** For a beneficiary **enrolled as of the implementation date**, verify compliance at their
-  **first renewal initiated on or after** that date — not immediately.
+Now rows requirement-is-a-condition-of-eligibility-from-january-1-2027, state-may-implement-before-january-1-2027,
+enrollee-first-checked-at-first-renewal-initiated-on-or-after-start, implementation-date-defined,
+application-before-start-decided-under-rules-on-submission, renewal-initiated-when-ex-parte-review-begins,
+cms-may-temporarily-exempt-a-state-showing-good-faith-effort,
+applicant-shows-one-to-three-consecutive-months-before-application,
+six-month-renewals-for-almost-all-in-state-plan-adult-group, reschedule-2027-renewals-to-six-months,
+keep-scheduled-2027-renewals, scheduled-means-when-the-state-initiates-the-renewal,
+first-path-6-month-period-granted-from-date-eligibility-is-renewed,
+second-path-next-renewal-scheduled-6-months-after-new-period-begins in
+docs/domain/community-engagement-extract.md (2026-12-03).
 
-> **Three provisions can push people later than January 1, 2027.** In a State that implements on January 1, 2027
-> and takes SMD 26-001's first path, many existing enrollees' renewals are rescheduled promptly and initiated from
-> January 1, 2027, in practice January 4, 2027. (Corrected 2026-10-18: said "**The January 1 cliff is much softer
-> than it looks. Three provisions push most people later.**"; L2-4; read in
-> docs/domain/sources/cms/smd-26-001.txt:318 to :326 and docs/domain/cms-2454-ifc/2026-11094.xml:3998.)
->
-> **1. Pending applications are decided under the rules on the date they were submitted.** Applications submitted
-> **before** the implementation date, with no eligibility determination yet made, are adjudicated under the
-> policies in place on the date the application was submitted, the preamble says, consistent with § 435.915.
-> (Corrected 2026-12-01: said "**1. Pending applications are grandfathered.** Applications filed **before** the
-> implementation date are" and "adjudicated under the rules in effect on the filing date (§ 435.915). CMS's example:
-> filed December 15,"; read in docs/domain/cms-2454-ifc/2026-11094.xml:2138.) CMS's example: filed December 15,
-> 2026, decided January 15, 2027 → the State **must not** evaluate community engagement for November 2026.
-> Community engagement then applies at the next periodic renewal.
->
-> **2. "Renewal initiated" means when ex parte review begins**, not when the eligibility period ends. CMS
-> explicitly rejected an end-date trigger, noting that a January 31, 2027 renewal due date would otherwise
-> force verification at renewals initiated as early as **November 2026**. With 60–90 day renewal cycles, a
-> beneficiary whose renewal is due January or February 2027 **may not face community engagement until
-> mid-2027**.
->
-> **3. Existing enrollees are assessed at their first renewal initiated on or after the implementation date**
-> (§ 435.559(c)), which can be the implementation date itself. (Corrected 2026-10-18: said "**3. Existing enrollees
-> are not assessed on day one at all** — only at that first initiated renewal."; L2-4; read in
-> docs/domain/sources/cms/smd-26-001.txt:318 to :326 and docs/domain/cms-2454-ifc/2026-11094.xml:3998.)
->
-> **Who *is* exposed in early 2027:** the requirement is for applicable individuals (§ 435.559(a)) in a State
-> where it is in effect, that is, a State not granted an exemption under § 435.560. Among
-> them: new applicants in January 2027 and later (assessed on the 1–3 months **immediately preceding**
-> application, so December 2026 activity); in an early-implementing State, applicants who apply on or after
-> its implementation date, and enrollees at their first renewal initiated on or after that date
-> (§ 435.559(b) and (c)); and, in a State that implements on January 1, 2027, enrollees whose renewal is
-> initiated in early 2027, under either of SMD 26-001's paths. Under the second path that is the renewal
-> already scheduled. Under the first path it also takes in adults already in a 12-month eligibility period in
-> the adult expansion group, SMD 26-001's name for the people subject to 6-month renewals under the state plan
-> or a demonstration, whose already-set 2027 renewals the State moves earlier. The earliest of those can begin
-> on January 1, 2027, in practice January 4, 2027, and SMD 26-001 expects a State on that path to initiate a
-> large volume of renewals as early as January 1, 2027. That is the population to design for first.
-> (Corrected 2026-10-17: said "and anyone in an early-implementing State.";
-> L2-4; read in docs/domain/sources/cms/smd-26-001.txt:258 and :303.)
-> (Corrected 2026-10-19: said "anyone in an early-implementing State,"; L2-4; read in
-> docs/domain/sources/cms/smd-26-001.txt:318 to :326 and docs/domain/cms-2454-ifc/2026-11094.xml:3996 and
-> :3998.)
-> (Corrected 2026-10-19: said "the requirement is for applicable individuals (§ 435.559(a))."; read in
-> docs/domain/cms-2454-ifc/2026-11094.xml:3996, :3997 and :3998.)
+Whether the condition of eligibility of § 435.559(a) governs a person who has not shown compliance during a hold
+harmless period, which CMS's letter SMD 26-006 offers States through June 30, 2027 and in which a State that elects it
+"may suspend denials of eligibility and disenrollments when applicable individuals do not demonstrate compliance with
+community engagement", is the open question "During a state's hold harmless period, which governs a person who has
+not shown compliance: the denial and disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of
+§ 435.559(a), or SMD 26-006's suspension?" in docs/domain/open-questions.md, raised by rows
+cms-offers-optional-hold-harmless-period-through-june-30-2027,
+hold-harmless-covers-failure-to-show-compliance-or-exclusion,
+hold-harmless-applies-to-applications-received-and-renewals-initiated-in-it,
+after-hold-harmless-ends-state-must-deny-or-terminate, coverage-continues-during-noncompliance,
+deny-application-with-notice-and-hearing-rights, disenroll-with-advance-notice-and-hearing-rights and
+requirement-is-a-condition-of-eligibility-from-january-1-2027. (Added 2026-12-02; read in
+docs/domain/sources/cms/smd-26-006.txt:50 to :52.)
+
+Nebraska went live **May 1, 2026** and has already disenrolled people; Montana and Arkansas July 1, 2026; Iowa
+December 1, 2026.
+
+SMD 26-001 expects a State on its first path to initiate a large volume of renewals as early as January 1, 2027.
+That is the population to design for first.
 
 ### Good faith effort exemption — § 435.560
 
@@ -769,38 +718,34 @@ responsible for providing or arranging covered services for its enrollees.
 
 ### Renewal frequency — a cross-cutting caution
 
-The IFC revises § 435.916(a)(1) to say MAGI eligibility is renewed **once every 12 months and no more
-frequently**. But the preamble (§ II.I.6) states:
+Now rows most-subject-to-community-engagement-also-renewed-every-6-months,
+six-month-redeterminations-scheduled-from-first-quarter-after-2026,
+six-month-redeterminations-for-adult-group-enrollees,
+six-month-redeterminations-for-adult-group-under-whole-group-waiver,
+six-month-renewals-do-not-apply-to-exempt-american-indians-and-alaska-natives,
+six-month-renewals-for-almost-all-in-state-plan-adult-group,
+six-month-renewals-under-demonstration-covering-whole-adult-group,
+no-six-month-renewals-where-adult-group-not-wholly-covered, other-groups-keep-renewals-every-12-months,
+reschedule-2027-renewals-to-six-months, keep-scheduled-2027-renewals, shortened-renewal-period-needs-advance-notice,
+move-from-12-month-to-6-month-group-needs-advance-notice,
+state-plan-amendment-for-six-month-renewals-by-march-31-2027, renewal-initiated-when-ex-parte-review-begins,
+enrollee-shows-one-or-more-months-whether-or-not-consecutive in docs/domain/community-engagement-extract.md
+(2026-12-03).
 
-> effective January 1, 2027, most of the population required to demonstrate community engagement is
-> also subject to a new **6-month renewal** requirement for the adult group under § 1902(e)(14)(L).
+The interim final rule reprints 42 CFR 435.916(a)(1) with eligibility on MAGI-based income renewed once every 12
+months, and no more frequently than once every 12 months, while SSA 1902(e)(14)(L)(i), which § 71107 of PL 119-21
+adds, has a State make such a redetermination once every 6 months for the individuals its clause (i) lists, whom
+SMD 26-001 calls the adult expansion group. Which governs is the open question "For the adult expansion group from
+2027, which governs how often eligibility is renewed: the regulation's 12 months or the statute's 6?" in
+docs/domain/open-questions.md. (Added 2026-12-03; decision record 0018; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:4237 and docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14712 and
+:14713.)
 
-That 6-month requirement comes from § 71107 of PL 119-21, which adds SSA 1902(e)(14)(L), and is **not implemented by
-this rule**. (Corrected 2026-10-23: said "comes from a **different** section of PL 119-21"; L3-9; read in
-docs/domain/hr1/119hr1enr-title7-part3.md:233 to :244.) It **does not apply** to the American Indians and Alaska
-Natives described in SSA 1902(xx)(9)(A)(ii)(II), or to people described in the adult group in a State that covers
-them only through a partial expansion under a § 1115 demonstration; they remain on 12-month renewals. People described
-in the adult group who are covered under a waiver, a § 1115 demonstration included, that gives coverage equivalent to
-minimum essential coverage to everyone in the group do get 6-month renewals. (Corrected 2026-10-23: said "It **does
-not apply** to American Indians or to most § 1115 demonstration enrollees, who remain on 12-month renewals."; L2-3;
-read in docs/domain/sources/cms/smd-26-001.txt:23 to :26, :118 to :122 and :133 to :146.) Treat the 6-month figure
-as operative. CMS's guidance on it is SMD 26-001, sent to State Medicaid Directors on March 6, 2026. As of
+CMS's guidance on the 6 months is SMD 26-001, sent to State Medicaid Directors on March 6, 2026. As of
 2026-10-16 the Federal Register's only CMS documents matching § 435.916 or § 1902(e)(14)(L) since July 4, 2025 were
 the interim final rule and its correction, so no rulemaking reconciling § 435.916 has issued. (Corrected 2026-10-23:
 said "Treat the 6-month figure as operative but sourced elsewhere, and watch for the separate rulemaking that
 reconciles § 435.916."; L2-2, L3-10; read in docs/domain/sources/cms/smd-26-001.txt:6 to :11.)
-SMD 26-001 gives a State two paths for adults already enrolled on January 1, 2027. On the first, the State moves
-already-set 2027 renewal initiation dates earlier, to no earlier than January 1, 2027, in practice January 4, 2027,
-and grants 6 months at that renewal. On the second, it keeps the already-set dates and grants 6 months at the first
-renewal initiated in 2027. A person's next renewal date turns on the State's path. CMS treats shortening an
-eligibility period, and moving someone at renewal from a group with a 12-month period to one with 6 months, as an
-action under 42 CFR 431.201 that needs at least 10 days' advance notice with fair hearing rights. A State that covers
-the adult group in its State plan must submit a SPA through MACPro no later than March 31, 2027. (Added 2026-10-23;
-L3-11, L2-5; read in docs/domain/sources/cms/smd-26-001.txt:289 to :308, :364 to :369, :443 to :446 and :492 to
-:496.)
-
-Practical note from the preamble: most States take 60–90 days to process a renewal cohort, so someone
-on 6-month renewals may be only ~3 months into an eligibility period when the next renewal starts.
 
 ---
 

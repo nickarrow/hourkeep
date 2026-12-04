@@ -3,7 +3,7 @@
 Date: 2026-10-22
 
 Status: Accepted on 2026-10-23, decided by the owner; superseded in part by 0007, for the litigation check; and by 0017,
-for the order of topics 2.5 to 2.7
+for the order of topics 2.5 to 2.7; and by 0019, for its list of topics
 
 ## Context
 

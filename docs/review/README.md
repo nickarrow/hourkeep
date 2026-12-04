@@ -21,6 +21,7 @@ One row helps. If you have a few minutes, start with these rows:
 - [Exceptions for a month: mandatory exceptions, and optional short-term hardship exceptions: start here](mandatory-exceptions-and-short-term-hardship.md#start-here)
 - [Work, community service, work programs and school: start here](work-service-programs-and-school.md#start-here)
 - [Which months are checked, how often, and when the requirement starts: start here](which-months-and-when-it-starts.md#start-here)
+- [Renewals every 6 months, from 2027: start here](renewals-every-6-months.md#start-here)
 
 For each row, check three things:
 
@@ -84,5 +85,6 @@ HourKeep is not part of any government. It cannot see or change anyone's Medicai
 - [Exceptions for a month: mandatory exceptions, and optional short-term hardship exceptions](mandatory-exceptions-and-short-term-hardship.md)
 - [Work, community service, work programs and school](work-service-programs-and-school.md)
 - [Which months are checked, how often, and when the requirement starts](which-months-and-when-it-starts.md)
+- [Renewals every 6 months, from 2027](renewals-every-6-months.md)
 - [Open questions](open-questions.md)
 - [State facts](state-facts.md)

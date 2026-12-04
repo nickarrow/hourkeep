@@ -268,6 +268,15 @@ New Section 1932(j) requires managed care contracts to "promptly transmit to the
 - **Major Change**: Reduces retroactive coverage period
 - **Expansion Adults**: From 3 months to 1 month prior to application
 - **Other Beneficiaries**: From 3 months to 2 months prior to application
+
+Which of these two reaches a person described in SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section 1115
+demonstration, where the amended paragraph's first subparagraph names one who "is enrolled under paragraph
+(10)(A)(i)(VIII)" and its second one who "is not described in subparagraph (A)", is the open question "From 2027, how
+far back does Medicaid reach for a person described in SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section
+1115 demonstration: the month before the month of application, or the second month before?" in
+docs/domain/open-questions.md. (Added 2026-12-03; read in
+docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14917 and :14927.)
+
 - Section 71112(a) amends SSA 1902(a)(34) to "furnished in or after the month before the month in which the individual
   made application" for an individual enrolled under paragraph (10)(A)(i)(VIII), and "in or after the second month
   before the month in which the individual made application" for anyone else, while 42 CFR 435.915(a), in eCFR's text

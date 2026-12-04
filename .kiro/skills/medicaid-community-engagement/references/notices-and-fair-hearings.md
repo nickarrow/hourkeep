@@ -317,7 +317,9 @@ MAGI-based eligibility is renewed once every 12 months and no more often, where 
 redetermine, once every 6 months for redeterminations scheduled from 2027, individuals enrolled under SSA
 1902(a)(10)(A)(i)(VIII), and individuals it describes who are enrolled under a waiver giving all of them coverage
 equivalent to minimum essential coverage, except the American Indians and Alaska Natives the statute exempts. Those rows
-cite both, and which governs is an open question.
+cite both, and which governs is an open question. (Corrected 2026-12-04: the item for
+reschedule-2027-renewals-to-six-months said "but no earlier than January 1, 2027, which CMS says is practically January
+4, 2027"; full review 2026-12-03, cold reader R5-1.)
 
 - The statute's requirement that a state redetermine eligibility once every 6 months does not apply to an individual
   who is an Indian or an Urban Indian as the Indian Health Care Improvement Act defines those terms, a California
@@ -326,11 +328,11 @@ cite both, and which governs is an open question.
   SSA 1902(e)(14)(L)(ii); Pub. L. 119-21, sec. 71107
 - For people already enrolled in a 12-month eligibility period in the adult expansion group on January 1, 2027, whose
   renewals are already scheduled in 2027, CMS says a state may move the renewal earlier to give as close to a 6-month
-  eligibility period as possible from the effective date of their last eligibility determination, but no earlier
-  than January 1, 2027, which CMS says is practically January 4, 2027, and give a 6-month period at that renewal if
-  the person is still eligible in the adult expansion group. By the
-  adult expansion group CMS means the people subject to 6-month renewals under the state plan or a demonstration,
-  which leaves out certain American Indians and Alaska Natives.
+  eligibility period as possible from the effective date of their last eligibility determination, and give a 6-month
+  period at that renewal if the person is still eligible in the adult expansion group. The newly scheduled date could
+  not be earlier than January 1, 2027. CMS says that in practice the earliest is January 4, 2027, the first business
+  day of the year. By the adult expansion group CMS means the people subject to 6-month renewals under the state plan
+  or a demonstration, which leaves out certain American Indians and Alaska Natives.
   [reschedule-2027-renewals-to-six-months] CMS SMD 26-001, pp. 4, 7-8
 - For people already enrolled in a 12-month eligibility period in the adult expansion group on January 1, 2027, whose
   renewals are already scheduled in 2027, CMS says a state may keep the 12-month period and the renewal already

@@ -4,11 +4,16 @@ engagement at application, at renewal and after a change in circumstances, under
 assessment is not applied to a specified excluded individual, under (c); what the notice of the State's eligibility
 determination must say, under (d); checks between renewals, under § 435.557(d); when the requirement starts, under
 § 435.559(a) to (c); the date eligibility takes effect, under § 435.915; the good faith effort exemption, under
-§ 435.560; the hold harmless period of CMS's letter SMD 26-006; and how the preamble reads them. Increment 2.7b-2 writes
-the rows on renewals every 6 months under SSA 1902(e)(14)(L) and on CMS's letter SMD 26-001, so they have no rule items
-here. (Corrected 2026-12-02: said "except the good faith effort exemption, § 435.560, whose rows increment 2.7b writes"
-and "Increment 2.7b also writes the rows on renewals every 6 months under SSA 1902(e)(14)(L), on CMS's letter SMD 26-001
-and on the hold harmless period of CMS's letter SMD 26-006, so they have no rule items here."; decision record 0018.)
+§ 435.560; the hold harmless period of CMS's letter SMD 26-006; and how the preamble reads them. Renewals every 6
+months under SSA 1902(e)(14)(L), how far back coverage reaches for applications from 2027, under Public Law 119-21
+section 71112, and what CMS's letter SMD 26-001 says of renewals in 2027 are in the topic on renewals every 6 months,
+from 2027, `renewals-every-6-months.md`, beyond SMD 26-001's two paths for renewals already scheduled in 2027, which
+are rows of the topic on notices of noncompliance and fair hearings. (Corrected 2026-12-03: said "Increment 2.7b-2
+writes the rows on renewals every 6 months under SSA 1902(e)(14)(L) and on CMS's letter SMD 26-001, so they have no rule
+items here."; decision record 0018; decision record 0019.) (Corrected 2026-12-02: said "except the good faith
+effort exemption, § 435.560, whose rows increment 2.7b writes" and "Increment 2.7b also writes the rows on renewals
+every 6 months under SSA 1902(e)(14)(L), on CMS's letter SMD 26-001 and on the hold harmless period of CMS's letter SMD
+26-006, so they have no rule items here."; decision record 0018.)
 Each item restates one row of `docs/domain/community-engagement-extract.md` in short form, and
 where an item and its row differ, the row wins. Paths that begin with docs/ are from the repository root, not from this
 skill's folder. Each item ends with its row's identifier in square brackets and the row's citation. In these items, the

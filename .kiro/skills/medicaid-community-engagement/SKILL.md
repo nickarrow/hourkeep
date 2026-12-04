@@ -53,6 +53,10 @@ cross-check.
   which months a state checks at application and at renewal, checks between renewals, when the requirement starts, the
   date coverage takes effect, the good faith effort exemption CMS may grant a state, and the optional hold harmless
   period of CMS's letter SMD 26-006. Read it before answering those.
+- [Renewals every 6 months, from 2027](references/renewals-every-6-months.md): renewals every 6 months for the adult
+  expansion group, how far back coverage reaches for applications from 2027, and what CMS's letter SMD 26-001 says of
+  renewals in 2027, such as for people who apply, for households and on moving between groups. Read it before
+  answering those.
 
 ## Precedence
 
@@ -157,6 +161,9 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `more-frequent-check-uses-all-reliable-information-before-asking`, on § 435.557(d)(2) and (d)(3), whose Recheck
   names an order in this case or in Massachusetts v. Oz on § 435.557(a)(vii) or (a)(viii). (Added 2026-12-02; full
   review 2026-12-01, corpus R3-2.)
+  On 2026-12-04 RECAP held entry 84, filed 2026-12-02, "Reply to Response to Motion", on the day the last brief was
+  due; that it is that brief is an inference from its date and entry 28's order, since RECAP gives no filer. No order
+  on a challenged provision. (Added 2026-12-04; RECAP docket check of 2026-12-04, not stored.)
 - 2026-12-28: the time to appeal Massachusetts v. Oz ends for any party, 60 days after the judgment under Federal
   Rule of Appellate Procedure 4(a)(1)(B), unless another party's notice of appeal, a motion, an extension or a
   reopening gives more, so a check on or after that day records what the docket held and does not say the ruling
@@ -190,6 +197,16 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `disabling-mental-disorder-examples` and the review page's orientation.
 - 2027-04-29: six months from the order of 2026-10-29, by HourKeep's count, since neither entry 148 nor entry 147
   gives an end date. Row: `six-months-without-penalty-for-plaintiff-states`.
+- 2027-03-31: the date by which CMS's letter SMD 26-001 says states that cover the adult group under SSA
+  1902(a)(10)(A)(i)(VIII) in their Medicaid state plan may submit a state plan amendment through MACPro attesting that
+  the state will conduct eligibility redeterminations once every 6 months, to ensure compliance by January 1, 2027
+  (`docs/domain/sources/cms/smd-26-001.txt`, lines 492 to 497). Event: a State submits the amendment or CMS approves it,
+  Colorado above all; CMS releases the MACPro reviewable unit or says more about the amendment; or the date passes.
+  Rows: `state-plan-amendment-for-six-month-renewals-by-march-31-2027`, in the topic on renewals every 6 months, and
+  increment 1's rows on the two paths for renewals already scheduled in 2027, `reschedule-2027-renewals-to-six-months`,
+  `keep-scheduled-2027-renewals`, `first-path-period-not-shorter-than-six-months` and
+  `shortened-renewal-period-needs-advance-notice`, in the topic on notices of noncompliance and fair hearings. (Added
+  2026-12-03; decision record 0018; read in docs/domain/sources/cms/smd-26-001.txt:492 to :497.)
 - CMS's response to the ruling, such as a revised frailty deck or a statement on the states that did not sue
   (decision record 0013). Rows: `state-may-check-exclusions-in-own-records-first`,
   `documents-state-may-seek-for-frailty`, `stable-recovery-read-as-five-consecutive-years` and those the open
@@ -233,6 +250,13 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `renewal-initiated-when-ex-parte-review-begins`, in the topic on which months are checked. On 2026-12-01
   medicaid.gov's page on the requirement had nothing posted after 11/13/2026. (Added 2026-12-01; the page, read
   2026-12-01, not stored.)
+  Rows also: `six-month-renewals-begin-with-renewals-scheduled-from-january-1-2027`, whose Note says SMD 26-006 names
+  neither SSA 1902(e)(14)(L), section 71107, nor renewals every 6 months, and does not say what the period does to them;
+  `applicants-from-2027-get-6-month-eligibility-period-from-effective-date`, whose Note does not say what the period
+  does to an eligibility period; and `renewal-completed-by-end-of-eligibility-period`, whose Note reads the lines the
+  open question "How long does a person whose denial or disenrollment was suspended in the hold harmless period stay
+  enrolled?" quotes. CMS saying more about the period could reach each of them (an inference). (Added 2026-12-03; read
+  in docs/domain/sources/cms/smd-26-006.txt:76 to :78.)
 - States' decisions on the hold harmless period of CMS's letter SMD 26-006 and on good faith effort exemptions under 42
   CFR 435.560, and CMS's approvals of them, each an event of its own whenever it comes. Each step is told apart from the
   others: a State's request; its election; CMS's approval, of the period as part of the State's mitigation plan and of
@@ -362,6 +386,12 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   preamble, all of which rest on the interim final rule's preamble. (Corrected 2026-11-14: said "Every row citing
   42 CFR 435.558, and the seven preamble rows."; full review 2026-11-14, rows R1-S4, corpus R3-S4, red team R4-10
   and cold reader R5-B2; read in docs/domain/cms-2454-ifc/2026-11094.xml:3408, :3418 and :3460.)
+  Rows also: `most-subject-to-community-engagement-also-renewed-every-6-months`, the preamble row increment 2.7b-2 adds;
+  every row whose Note names the open question "For the adult expansion group from 2027, which governs how often
+  eligibility is renewed: the regulation's 12 months or the statute's 6?", since a final rule or a correction could
+  change the 12 months of 42 CFR 435.916(a)(1) as the interim final rule reprints it; and
+  `renewal-completed-by-end-of-eligibility-period`, whose Note reads the preamble on the outer bound of 42 CFR
+  435.558(d)(2)(ii). (Added 2026-12-03; read in docs/domain/cms-2454-ifc/2026-11094.xml:4237 and :2097.)
 - The next eCFR check of the part 431 sections, read as of 2026-10-15. Every row citing 42 CFR part 431.
 - A CMS model notice of noncompliance, which the research found none of (ledger L2-17, research L6 finding 1), or
   further CMS guidance. The seven rows
@@ -371,3 +401,21 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   question "What does a notice say to a person whose denial or disenrollment is suspended in the hold harmless period?"
   and the row `hold-harmless-state-must-still-assess-every-application-and-renewal`, which raised it. (Added 2026-12-02;
   read in docs/domain/open-questions.md, the question's Raised.)
+  Such guidance includes guidance or rulemaking that reconciles 42 CFR 435.916(a)(1) with SSA 1902(e)(14)(L), or that
+  revises SMD 26-001; the additional guidance on section 71112 that SMD 26-001's footnote 16 says CMS expects to issue
+  (`docs/domain/sources/cms/smd-26-001.txt`, lines 250 and 251); and the future guidance on how to implement the
+  community engagement requirements and their implications for renewals that the letter says CMS plans (lines 176 and
+  177). Rows: the 30 rows increment 2.7b-2 adds, in the topic on renewals every 6 months, from
+  `six-month-redeterminations-scheduled-from-first-quarter-after-2026` to
+  `state-plan-amendment-for-six-month-renewals-by-march-31-2027`, each of whose Recheck names such guidance. Open
+  questions: "For the adult expansion group from 2027, which governs how often eligibility is renewed: the regulation's
+  12 months or the statute's 6?", "For an applicant from 2027, which governs how far back eligibility reaches: the
+  regulation's third month before the month of application, or the statute's month before for the adult expansion group
+  and second month before for everyone else?", "From 2027, how far back does Medicaid reach for a person described in
+  SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section 1115 demonstration: the month before the month of
+  application, or the second month before?", "Is community engagement assessed for a month of retroactive eligibility,
+  and on which months?", "Under SMD 26-001's first transition path, on what date does the new 6-month eligibility
+  period begin for a person whose 12-month period began more than 6 months before January 1, 2027?" and "For a person
+  in the adult expansion group whose renewal is initiated before January 1, 2027 and completed on or after it, is the
+  new eligibility period 6 months or 12?". (Added 2026-12-03; decision record 0018; full review 2026-12-03, red team
+  R4-1; read in docs/domain/sources/cms/smd-26-001.txt:176 and :250.)
