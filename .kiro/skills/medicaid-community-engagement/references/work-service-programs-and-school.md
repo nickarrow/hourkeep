@@ -7,7 +7,9 @@ Perkins Act, the Workforce Innovation and Opportunity Act, the Elementary and Se
 Nutrition Act that they bring in, and the Department of Education's definition of a half-time student; when enrollment
 status begins, continues and ends, under § 435.552(c); how school hours count when enrollment is less than half-time,
 under (d); how activities are added together, under (e); and how the preamble reads them. Section 435.552(a)(6), (a)(7)
-and (e)(2), on income and on how hours are determined, have no rule items here, and neither does how a State verifies
+and (e)(2), on income and on how hours are determined, have no rule items here (Added 2026-12-08: they are in the topic
+on monthly income, income counted as work hours, and seasonal workers, `income-and-seasonal-work.md`; full review
+2026-12-08, red team R4-12.), and neither does how a State verifies
 hours. Each item restates one row of `docs/domain/community-engagement-extract.md` in short form, and where an item and
 its row differ, the row wins. Paths that begin with docs/ are from the repository root, not from this skill's folder.
 Each item ends with its row's identifier in square brackets and the row's citation. In these items, the requirement is

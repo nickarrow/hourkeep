@@ -104,19 +104,11 @@ in docs/domain/community-engagement-extract.md (2026-10-23).
 
 ### 2.1 The seven pathways — § 435.552(a)
 
-An applicable individual demonstrates community engagement **for a month** by meeting one or more of:
-
-| # | Pathway | Threshold |
-|---|---|---|
-| 1 | Work | ≥ 80 hours |
-| 2 | Community service | ≥ 80 hours |
-| 3 | Work program participation | ≥ 80 hours |
-| 4 | Enrolled in an educational program **at least half-time** | no hours required |
-| 5 | Any combination of (1)–(4) | ≥ 80 hours total |
-| 6 | Monthly income | ≥ federal minimum wage × 80 |
-| 7 | Seasonal worker average monthly income over the **preceding 6 months** | ≥ federal minimum wage × 80 |
-
-**States must make all seven available.** They may not offer only a subset.
+Now rows one-or-more-ways-meets-the-requirement-for-a-month, work-at-least-80-hours,
+community-service-at-least-80-hours, work-program-at-least-80-hours, educational-program-at-least-half-time,
+combination-of-activities-at-least-80-hours, monthly-income-at-least-minimum-wage-times-80-hours,
+seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours,
+state-must-offer-every-way-to-meet-the-requirement in docs/domain/community-engagement-extract.md (2026-12-08).
 
 ### 2.2 Definitions — § 435.552(b)
 
@@ -189,21 +181,13 @@ docs/domain/cms-2454-ifc/2026-11094.xml:533, :576 and :628.)
 
 ### 2.5 Combination of activities — § 435.552(e)
 
-- Work, community service, and work program hours are **determined separately** based on time spent
-  on the specific activity in that month, then **added together**.
-- Education hours are combined **only if enrolled less than half-time**. If enrolled at least
-  half-time, the individual has already demonstrated compliance under (a)(4) and combination is
-  **not permitted**.
-- **Income-to-hours proxy** — § 435.552(e)(2)(i)–(ii): if monthly income is **below** the threshold
-  **and** the agency lacks hours documentation, the agency **may** credit work hours as:
-
-  ```
-  workHours = monthlyIncome ÷ federalMinimumWage
-  ```
-
-  CMS worked example: $380 ÷ $7.25 = 52 hours → individual needs 28 more hours from other
-  activities. The agency must use a reasonable method to allocate hours **between household members**.
-  This option may be used **only** when income is below the threshold and hours are unknown.
+Now rows work-service-and-program-hours-determined-separately, hours-added-together-for-the-total,
+combination-of-activities-defined, school-hours-combined-only-when-less-than-half-time,
+no-combining-school-hours-when-at-least-half-time, income-below-threshold-may-be-counted-as-work-hours,
+income-as-work-hours-is-income-divided-by-federal-minimum-wage,
+income-credited-as-work-hours-combined-with-other-activities,
+income-as-hours-only-below-threshold-without-information-on-hours in docs/domain/community-engagement-extract.md
+(2026-12-08).
 
 ### 2.6 Monthly income — § 435.552(f) · **the largest divergence from HourKeep**
 
@@ -247,32 +231,23 @@ The threshold is `applicable federal minimum wage × 80`. In 2026 that is **$7.2
 
 ### 2.7 Seasonal workers — § 435.552(g)
 
-**Seasonal worker** is defined by 26 U.S.C. 45R(d)(5)(B): a worker performing labor or services on a
-seasonal basis **as defined by the Secretary of Labor**, *including* workers whose employment "pertains to
-or is of the kind exclusively performed at certain seasons or periods of the year and which, from its
-nature, may not be continuous or carried on throughout the year" (29 CFR 500.20(s)(1)), **and** retail
-workers employed exclusively during holiday seasons.
+Now rows seasonal-worker-defined, seasonal-basis-defined,
+seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours,
+budget-period-may-include-reasonably-predictable-future-income,
+reasonably-predictable-changes-option-for-monthly-income,
+predictable-changes-method-must-be-used-for-monthly-income-where-elected,
+predictable-changes-method-used-the-same-way-for-eligibility-and-compliance,
+seasonal-average-is-the-6-months-before-the-month-assessed, seasonal-average-at-renewal-taken-for-each-month-assessed in
+docs/domain/community-engagement-extract.md (2026-12-08).
 
-> **Those two categories are inclusive examples, not a closed test**, and the IFC provides **no
-> verification rule for seasonal-worker status anywhere.** An earlier draft of this extract called it "an
-> objective legal test, not self-declaration" — that was unsupported. The category is broader and softer
-> than that, which is user-favorable.
+Those two categories are inclusive examples, not a closed test. (Added 2026-12-08: whether a worker outside agriculture
+and holiday retail whose work comes only at certain seasons is a seasonal worker is the open question "Is a worker
+outside agriculture and holiday retail whose work comes only at certain seasons a seasonal worker under 26 U.S.C.
+45R(d)(5)(B)?" in docs/domain/open-questions.md; read in
+docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:68.)
 
-**Two computation paths, depending on State election:**
-
-1. **State elects a "reasonably predictable changes" methodology** (§ 435.603(h)(3)) — most states do.
-   Income is prorated across up to 12 months. CMS example: $500 steady + $1,200 expected Oct–Dec
-   → $1,200/12 = $100/month prorated → $600/month in every month of the year.
-
-2. **State does not elect it** — use the **average over the 6 months preceding the month being
-   assessed**. The assessed month is **not** included.
-
-   CMS worked example: applicant files in **July**, State has a 1-month review period → review month
-   is **June** → average income from **December through May**. With 2 months at $1,500:
-   `$3,000 ÷ 6 = $500`, which is below $580 → **not** compliant for June.
-
-   At renewal the window slides per month: assess July → average Jan–Jun; assess August → average
-   Feb–Jul; assess September → average Mar–Aug.
+The IFC provides no verification rule for seasonal-worker status anywhere. (Added 2026-12-08: no row covers this yet;
+the rows on verification are increments 2.6a's and 2.6b's.)
 
 ---
 
@@ -770,8 +745,8 @@ These are the axes for HourKeep's policy-profile module.
 | Months required per more-frequent verification | § 435.556(a)(2)(ii) | ≥ 1. Whether the number of months at a check between renewals may differ from the number at renewal is the open question "Must the number of months a State requires at a check between renewals equal the number it requires at renewal?" in docs/domain/open-questions.md: 42 CFR 435.556(a)(2) has an enrollee show community engagement for 1 or more "months, as specified in the State plan and subject to paragraph (b) of this section, whether or not consecutive", during the period of (a)(2)(i) or, where the State checks between renewals, (a)(2)(ii), and the preamble has a State that checks between renewals evaluate community engagement "for the number of months specified under" § 435.556(a)(2). (Added 2026-12-02; full review 2026-12-01, red team R4-14; fix check 2026-12-02, FC-O-1; read in docs/domain/cms-2454-ifc/2026-11094.xml:3796 and :1685.) | **1** |
 | Short-term hardship exception | § 435.555(a) | elect / decline; not one or only some events as the exclusive basis, though certain events include a State request in their criteria, and an electing State need not request the unemployment event (Corrected 2026-11-14: said "elect / decline (all four or none)"; read in docs/domain/cms-2454-ifc/2026-11094.xml:1346, :1348 and :1578.) | **decline** (conservative) |
 | Unemployment hardship effectuation | § 435.555(d)(3) | requires State request + CMS approval | **not effectuated** |
-| Income-to-hours proxy | § 435.552(e)(2)(i) | may / may not use | **may** (user-favorable) |
-| Reasonably predictable changes methodology | § 435.603(h)(3) | elect increases / decreases / both / none; window up to 12 months | **not elected** → 6-month preceding average |
+| Income-to-hours proxy | § 435.552(e)(2)(i) | may / may not use | **not used**: where the State has not chosen, no hours are calculated from income, in income-below-threshold-may-be-counted-as-work-hours (Corrected 2026-12-08: said "**may** (user-favorable)"; full review 2026-12-08, red team R4-13.) |
+| Reasonably predictable changes methodology | § 435.603(h)(3) | elect increases / decreases / both / none; window up to 12 months | **not elected** → 6-month preceding average (Added 2026-12-08: the State election of reasonably-predictable-changes-option-for-monthly-income; full review 2026-12-08, red team R4-13.) |
 | Caretaker relative optional relationships | § 435.554(a), caretaker relative (iv) (Corrected 2026-10-23: said "§ 435.554(a)(iv)"; read in docs/domain/cms-2454-ifc/2026-11094.xml:3634 and :3642.) | State elections carry from § 435.110 | **base list only** |
 | Medically frail condition list | § 435.554(c)(5)(ii) | State-developed, auditable | **unknown — must be requested from the State** |
 | Rehab program minimum time commitment | § 435.554(c)(8) | may establish | **none** |
@@ -779,7 +754,7 @@ These are the axes for HourKeep's policy-profile module.
 | Good faith effort exemption | § 435.560 | request / not; ≤ Dec 31 2028 | **not exempt** |
 | Documentation posture | § 435.557(b)(2)(i) | through 2027: may require docs or accept other info | **accept other info**, but prepare for the 2028 hardening |
 | Reconsideration period | § 435.916(a)(3)(iii) | ≥ 90 days | **90 days** |
-| Federal minimum wage *(statutory, not an election)* | § 435.552(f) | currently $7.25 | **$7.25 → threshold $580** |
+| Federal minimum wage *(statutory, not an election)* | § 435.552(f) | currently $7.25 | **$7.25 → threshold $580** (Added 2026-12-08: federal-minimum-wage-7-25-an-hour; full review 2026-12-08, red team R4-13.) |
 
 ### Additional State options (added on validation)
 

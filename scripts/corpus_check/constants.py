@@ -133,6 +133,10 @@ CHOICE_PAIRS = (
      ("keep-scheduled-2027-renewals", "keeps renewals already scheduled in 2027 where they are")),
     (("enrollee-review-period-at-renewal-without-more-frequent-checks", "verifies compliance only at renewal"),
      ("enrollee-review-period-with-more-frequent-checks", "verifies compliance more often than at renewal")),
+    (("prorated-income-is-the-monthly-income-for-seasonal-workers-where-elected",
+      "uses a reasonably predictable changes methodology for seasonal workers"),
+     ("seasonal-average-is-the-6-months-before-the-month-assessed",
+      "uses no reasonably predictable changes methodology, and averages the 6 months before each month assessed")),
 )
 CHOICE_KEY = "choice"
 NOT_APPLICABLE = "not applicable"

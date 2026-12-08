@@ -52,11 +52,12 @@ EMAIL = "policy@hourkeep.app"
 CONDUCT_EMAIL = "conduct@hourkeep.app"  # where a breach of the code of conduct is reported (decision record 0011)
 
 # The parts of a citation the pages link to the official text. Each pattern's whole match becomes the link's words.
-# A CFR part's groups are its title, 42, 28 or 44, its section, and the paragraph it names, if any, such as (a)(1),
-# the first of a range. Title 28 holds 28 CFR 35.108, which 42 CFR 435.554(a) incorporates, and title 44 holds
-# 44 CFR 206.32(f), which 42 CFR 435.555 brings in; another title is text, and a number before the title, as in
+# A CFR part's groups are its title, 42, 28, 44 or 29, its section, and the paragraph it names, if any, such as
+# (a)(1), the first of a range. Title 28 holds 28 CFR 35.108, which 42 CFR 435.554(a) incorporates, title 44 holds
+# 44 CFR 206.32(f), which 42 CFR 435.555 brings in, and title 29 holds 29 CFR 500.20(s)(1), which the preamble to
+# 42 CFR 435.552(g) quotes for 26 U.S.C. 45R(d)(5)(B); another title is text, and a number before the title, as in
 # 144 CFR, is not read as 44.
-CFR_PART = re.compile(r"\b(42|28|44) CFR (\d+\.\d+)((?:\([A-Za-z0-9]+\))*)[^\s;,]*")
+CFR_PART = re.compile(r"\b(42|28|44|29) CFR (\d+\.\d+)((?:\([A-Za-z0-9]+\))*)[^\s;,]*")
 CFR_TITLE_42 = "42"
 CFR_URL = "https://www.ecfr.gov/current/title-{}/section-{}"
 CFR_PARAGRAPH = "#p-{}"  # eCFR's id for a paragraph, the section and paragraph percent-encoded
@@ -96,9 +97,10 @@ PUBLIC_LAW_PART = re.compile(r"Pub\. L\. 119-21")
 PUBLIC_LAW_URL = "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
 # A section of the United States Code links to the address the manifest records for its stored copy in govinfo/,
 # whatever paragraph it names. A U.S.C. part's groups are its title, 42, 50, 26, 7, 20 or 29 so far, and its section,
-# such as 1396a, 1396a-1 or 1320a-7b, and the copy is found by both: USC_SOURCE takes them, escaped. A section not
-# stored, or another title, stays text, and a number before the title, as in 142 U.S.C., is not read as 42.
-USC_PART = re.compile(r"\b(42|50|26|7|20|29) U\.S\.C\. (\d+[a-z]*(?:-\d+[a-z]*)?)[^\s;,]*")
+# such as 1396a, 1396a-1, 1320a-7b, 45R or 5000A, and the copy is found by both: USC_SOURCE takes them, escaped, the
+# section in lower case, as the stored copies' names give it. A section not stored, or another title, stays text, and
+# a number before the title, as in 142 U.S.C., is not read as 42.
+USC_PART = re.compile(r"\b(42|50|26|7|20|29) U\.S\.C\. (\d+[A-Za-z]*(?:-\d+[A-Za-z]*)?)[^\s;,]*")
 USC_SOURCE = r"^docs/domain/sources/govinfo/{}-usc-{}-\d{{4}}-edition-[^/]*\.html$"
 # A docket entry, "docket entry <n>", in a citation that names the number of a case whose entries are stored, links to
 # the address its RECAP copy in courts/, the copy the rows cite, was fetched from: that copy's manifest served_url,
@@ -500,6 +502,85 @@ ORIENTATION = {
         "renewals every 6 months, when their "
         "renewal is scheduled and how long their eligibility period runs are the agency's determination."
     ),
+    "income-and-seasonal-work": (
+        "This page holds the ways of meeting the Medicaid work requirements, also called community engagement, for a "
+        "month by income, in 42 CFR 435.552. One is a monthly income of at least the applicable Federal minimum wage "
+        "times 80 hours, under § 435.552(a)(6) and (f)(1), in monthly-income-at-least-minimum-wage-times-80-hours and "
+        "monthly-income-at-least-federal-minimum-wage-times-80-hours. The other is for a seasonal worker: an average "
+        "monthly income over the preceding 6 months of at least the same amount, under (a)(7) and (g)(1), in "
+        "seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours and "
+        "seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours. The page also holds how the "
+        "agency determines the monthly income and the average, under (f)(2) and (g)(2), with the budget periods and "
+        "the reasonably predictable changes of 42 CFR 435.603(h)(1) to (h)(3); counting a monthly income below the "
+        "threshold as hours of work, under § 435.552(e)(2); and how the preamble reads them. The other ways of "
+        "meeting the requirement for a month, and how activities are added together, are on the page on work, "
+        "community service, work programs and school.\n\n"
+        "The rate is $7.25 an hour, in federal-minimum-wage-7-25-an-hour. The preamble reads the applicable minimum "
+        "wage as the Federal minimum wage in effect when a State applies the threshold, in "
+        "applicable-minimum-wage-is-federal-rate-in-effect-when-applied. It says States may not use a tipped wage or "
+        "a State minimum wage in its place, and that the lower wage for workers under 20 in their first 90 days of "
+        "employment is not used, in no-tipped-wage-for-the-income-threshold, "
+        "no-state-minimum-wage-for-the-income-threshold and no-youth-introductory-wage-for-the-income-threshold. The "
+        "preamble gives the threshold in 2026 as $7.25 times 80 hours, $580, its own arithmetic from the rate, which "
+        "changes when the rate does.\n\n"
+        "A seasonal worker is a worker who performs labor or services on a seasonal basis as defined by the Secretary "
+        "of Labor, including workers covered by 29 CFR 500.20(s)(1) and retail workers employed exclusively during "
+        "holiday seasons, in seasonal-worker-defined. What § 500.20(s)(1) says of labor performed on a seasonal basis "
+        "is in seasonal-basis-defined. Neither sets a number of months. Whether a worker outside agriculture and "
+        "holiday retail whose work comes only at certain seasons is a seasonal worker is an open question.\n\n"
+        "The agency determines the monthly income, and a seasonal worker's average monthly income, from the "
+        "individual's MAGI-based income, for their MAGI-based household, as defined at 42 CFR 435.603, applied to a "
+        "month in the review period, in monthly-income-determined-from-magi-based-household-income and "
+        "seasonal-average-income-determined-from-magi-based-household-income. The review period is the period the "
+        "months a State requires must fall in. The preamble says monthly income is the same as the household income "
+        "used for financial eligibility for Medicaid, in "
+        "monthly-income-means-household-income-used-for-medicaid-eligibility, and that CMS considered counting only "
+        "earned income and did not, in monthly-income-not-only-earned-income. Household income under MAGI, meaning "
+        "what § 435.603(b), (d), (e) and (f) and the sections of the Internal Revenue Code they bring in say of whose "
+        "income counts and what counts as income, has no rows yet; later rows will give it. The rows here that name "
+        "MAGI-based income or the MAGI-based household take those words from § 435.603 and do not say what they "
+        "hold. The rows here on the preamble's reading of household income give the general rule, and § 435.603(d)(1) "
+        "itself begins \"Except as provided in paragraphs (d)(2) through (d)(4) of this section\", so some household "
+        "members' income is left out, and some income may be added or an amount subtracted, which these rows do not "
+        "say and later rows will.\n\n"
+        "Which income is used for a month turns on choices the State makes under § 435.603(h). Financial eligibility "
+        "for an applicant, and for others not receiving Medicaid benefits when eligibility is determined, must be "
+        "based on current monthly household income and family size, in "
+        "applicants-budget-period-current-monthly-household-income. For a current beneficiary, a State may elect in "
+        "its State plan current monthly household income or projected annual household income for the remainder of "
+        "the current calendar year, in "
+        "current-beneficiaries-budget-period-current-monthly-or-projected-annual. The preamble applies current "
+        "monthly household income to each month of the review period the State evaluates, in "
+        "monthly-income-taken-for-each-month-of-the-review-period. Which income is used for a month assessed, in a "
+        "State that bases a current beneficiary's eligibility on projected annual household income, is an open "
+        "question. A State may adopt a reasonable method to include a prorated portion of reasonably predictable "
+        "future income, in budget-period-may-include-reasonably-predictable-future-income. In a State with such a "
+        "methodology for seasonal workers, the preamble says the prorated total will effectively be the monthly "
+        "income used, in prorated-income-is-the-monthly-income-for-seasonal-workers-where-elected. In a State "
+        "without one, it says the State uses the average income over the 6 months preceding the month of the review "
+        "period it is assessing, in seasonal-average-is-the-6-months-before-the-month-assessed, and at renewal takes "
+        "that average for each month assessed, in seasonal-average-at-renewal-taken-for-each-month-assessed. Which "
+        "income is a seasonal worker's for a month assessed in a State with such a methodology, where the prorated "
+        "income of that month and the average of the prorated incomes of the 6 months before it differ, or where the "
+        "methodology does not reach their income, is an open question.\n\n"
+        "Under § 435.552(e)(2), the hours for work, community service and a work program are determined separately, "
+        "from the time spent on each activity in the month, in work-service-and-program-hours-determined-separately. "
+        "Where the monthly income is below the minimum wage times 80 hours and the agency does not have "
+        "documentation of the number of hours worked, the agency may calculate the hours for work from the monthly "
+        "income, using a reasonable method to allocate work hours between members of the household, in "
+        "income-below-threshold-may-be-counted-as-work-hours. If it does, it divides the monthly income by the "
+        "Federal minimum wage, in income-as-work-hours-is-income-divided-by-federal-minimum-wage. In the preamble's "
+        "example, $380 a month is credited as 52 hours of work, and the person would need 28 more hours of community "
+        "engagement activities, in income-credited-as-work-hours-combined-with-other-activities. Whether those hours "
+        "are rounded, and how, is an open question. The preamble says the option must only be used when the monthly "
+        "income is below that amount and the State does not have information regarding the number of hours worked, "
+        "in income-as-hours-only-below-threshold-without-information-on-hours. § 435.552(e)(2) says documentation "
+        "where the preamble says information, and whether a State may calculate hours from income when it has "
+        "information on the hours worked but no documentation of them is another open question. Whether a person's "
+        "monthly income or average monthly income meets the threshold, whether a person is a seasonal worker, "
+        "and how many hours of work a person is credited from income are the agency's "
+        "determination."
+    ),
 }
 # The open questions an orientation names, keyed by topic file, each by its title, in the order the words "open
 # question" stand in the orientation; each of those links to its question's heading on the open questions page. An
@@ -581,6 +662,18 @@ ORIENTATION_QUESTIONS = {
         "or after it, is the new eligibility period 6 months or 12?",
         "Under SMD 26-001's first transition path, on what date does the new 6-month eligibility period begin for a "
         "person whose 12-month period began more than 6 months before January 1, 2027?",
+    ),
+    "income-and-seasonal-work": (
+        "Is a worker outside agriculture and holiday retail whose work comes only at certain seasons a seasonal "
+        "worker under 26 U.S.C. 45R(d)(5)(B)?",
+        "In a State that bases a current beneficiary's eligibility on projected annual household income, which "
+        "income is used for a month assessed for community engagement?",
+        "In a State with a reasonably predictable changes methodology, which income is a seasonal worker's for a "
+        "month assessed, where the prorated income of that month and the average of the prorated incomes of the 6 "
+        "months before it differ, or where the methodology does not reach their income?",
+        "Are the hours for work calculated from income under 42 CFR 435.552(e)(2)(ii) rounded, and how?",
+        "May a State calculate work hours from income when it has information on the hours a person worked but no "
+        "documentation of them?",
     ),
 }
 
@@ -707,5 +800,16 @@ START_HERE = {
         "move-from-12-month-to-6-month-group-needs-advance-notice",
         "postpartum-move-to-adult-group-notice-before-effective-date-then-6-months",
         "state-plan-amendment-for-six-month-renewals-by-march-31-2027",
+    ),
+    "income-and-seasonal-work": (
+        "seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours",
+        "seasonal-worker-defined",
+        "seasonal-basis-defined",
+        "monthly-income-not-only-earned-income",
+        "income-below-threshold-may-be-counted-as-work-hours",
+        "income-as-work-hours-is-income-divided-by-federal-minimum-wage",
+        "seasonal-average-is-the-6-months-before-the-month-assessed",
+        "seasonal-average-at-renewal-taken-for-each-month-assessed",
+        "income-credited-as-work-hours-combined-with-other-activities",
     ),
 }

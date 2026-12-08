@@ -1,6 +1,6 @@
 ---
 name: medicaid-community-engagement
-description: Use for anything about Medicaid work requirements, also called community engagement, and the letters about them. Covers who must meet them and who is exempt or excluded, such as parents and caregivers, pregnant or postpartum people, veterans, American Indians and Alaska Natives, former foster youth, people on SNAP or TANF, in treatment or in jail, and people who are medically frail or have special medical needs, such as a serious illness, disability, mental illness or substance use disorder; what counts, such as 80 hours of work, volunteering, training or school; exceptions for a month, such as a hospital stay, a disaster or high unemployment; which months the state checks; letters saying the state cannot confirm someone met them, deadlines and when a letter counts as received; losing coverage, appeals and fair hearings; the 2027 renewal changes; and Colorado's deadlines. Restates cited rows from docs/domain/community-engagement-extract.md.
+description: Use for anything about Medicaid work requirements, also called community engagement, and the letters about them. Covers who must meet them and who is exempt or excluded, such as parents and caregivers, pregnant or postpartum people, veterans, American Indians and Alaska Natives, former foster youth, people on SNAP or TANF, in treatment or in jail, and people who are medically frail or have special medical needs, such as a serious illness, disability, mental illness or substance use disorder; what counts, such as 80 hours of work, volunteering, training or school, or enough income; exceptions for a month, such as a hospital stay, a disaster or high unemployment; which months the state checks; letters saying the state cannot confirm someone met them, deadlines and when a letter counts as received; losing coverage, appeals and fair hearings; the 2027 renewal changes; and Colorado's deadlines. Restates cited rows from docs/domain/community-engagement-extract.md.
 ---
 
 # Medicaid community engagement
@@ -57,6 +57,9 @@ cross-check.
   expansion group, how far back coverage reaches for applications from 2027, and what CMS's letter SMD 26-001 says of
   renewals in 2027, such as for people who apply, for households and on moving between groups. Read it before
   answering those.
+- [Monthly income, income counted as work hours, and seasonal workers](references/income-and-seasonal-work.md): a
+  monthly income of at least the federal minimum wage times 80 hours, the 6-month average for seasonal workers and who
+  they are, how monthly income is determined, and income counted as hours of work. Read it before answering those.
 
 ## Precedence
 
@@ -137,6 +140,16 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `more-frequent-check-uses-all-reliable-information-before-asking`, on § 435.557(d)(2) and (d)(3), whose Recheck
   names an order in this case or in Taylor v. Kennedy on § 435.557(a)(vii) or (a)(viii). (Added 2026-12-02; full
   review 2026-12-01, corpus R3-2.)
+  Rows also: the rows increment 2.5a adds, in the topic on monthly income, income counted as work hours, and seasonal
+  workers, that apply the review period of § 435.556(a) and whose Recheck names a court ruling,
+  `monthly-income-determined-from-magi-based-household-income`,
+  `seasonal-average-income-determined-from-magi-based-household-income`,
+  `monthly-income-taken-for-each-month-of-the-review-period`,
+  `predictable-changes-method-must-be-used-for-monthly-income-where-elected`,
+  `prorated-income-is-the-monthly-income-for-seasonal-workers-where-elected`,
+  `seasonal-average-is-the-6-months-before-the-month-assessed` and
+  `seasonal-average-at-renewal-taken-for-each-month-assessed`. A new order on § 435.556(a) could reach them (an
+  inference). (Added 2026-12-08; read in the rows' Recheck and Notes in docs/domain/community-engagement-extract.md.)
 - Taylor v. Kennedy, Jr., D. Md. 1:26-cv-03705 (ledger L1-12), which challenges the words Massachusetts v. Oz vacated,
   stable recovery in § 435.554(c)(5)(i)(B), and the 12-month limit and the one sworn statement of § 435.557(f)(1). Under
   its order of 2026-10-14, entry 28, the government's cross-motion is due 2026-11-03 and the last brief 2026-12-02, with
@@ -392,7 +405,53 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   change the 12 months of 42 CFR 435.916(a)(1) as the interim final rule reprints it; and
   `renewal-completed-by-end-of-eligibility-period`, whose Note reads the preamble on the outer bound of 42 CFR
   435.558(d)(2)(ii). (Added 2026-12-03; read in docs/domain/cms-2454-ifc/2026-11094.xml:4237 and :2097.)
+  Rows also: the 31 rows increment 2.5a adds, in the topic on monthly income, income counted as work hours, and seasonal
+  workers, from `monthly-income-at-least-minimum-wage-times-80-hours` to
+  `income-as-hours-only-below-threshold-without-information-on-hours`, all but the three on 42 CFR 435.603(h),
+  `applicants-budget-period-current-monthly-household-income`,
+  `current-beneficiaries-budget-period-current-monthly-or-projected-annual` and
+  `budget-period-may-include-reasonably-predictable-future-income`; each of the 31 names a final rule in its Recheck.
+  Three of them rest on texts outside the interim final rule, `federal-minimum-wage-7-25-an-hour`,
+  `seasonal-worker-defined` and `seasonal-basis-defined`, and a final rule could change how § 435.552 uses them (an
+  inference). (Added 2026-12-08; read in the rows' Recheck in docs/domain/community-engagement-extract.md.)
 - The next eCFR check of the part 431 sections, read as of 2026-10-15. Every row citing 42 CFR part 431.
+- The next eCFR check of 29 CFR 500.20 and 42 CFR 435.603, stored as of 2026-12-04. The stored text of § 500.20 links to
+  an amendment published at 91 FR 75737, Nov. 23, 2026, Federal Register document 2026-23777, effective 2027-01-22,
+  which amends § 500.20(h)(4) only and leaves (s)(1) as stored. Event: eCFR shows an amendment of either section. Rows:
+  every row whose Recheck names this check, `seasonal-worker-defined`, `seasonal-basis-defined`,
+  `monthly-income-determined-from-magi-based-household-income`,
+  `seasonal-average-income-determined-from-magi-based-household-income`,
+  `applicants-budget-period-current-monthly-household-income`,
+  `current-beneficiaries-budget-period-current-monthly-or-projected-annual` and
+  `budget-period-may-include-reasonably-predictable-future-income`. (Added 2026-12-08; read in
+  docs/domain/sources/ecfr/2026-12-04/29-cfr-500.20.xml:4 and its manifest entry.) The check reads 26 CFR 1.45R-1 too,
+  Treasury's definitions for the credit of 26 U.S.C. 45R, stored as of 2026-12-04, which the Notes of
+  `seasonal-worker-defined` and `seasonal-basis-defined` quote. (Added 2026-12-08; full review 2026-12-08, corpus R3-1;
+  read in docs/domain/sources/ecfr/2026-12-04/26-cfr-1.45R-1.xml:4 and :34.)
+- An amendment of the federal minimum wage rate in 29 U.S.C. 206(a)(1), whose (C) sets $7.25 an hour, the rate 42 CFR
+  435.552(a)(6), (a)(7), (e)(2), (f) and (g) use; the $580 the preamble gives for 2026 is $7.25 times 80 hours, and it
+  changes when the rate does. Event: an Act amending the rate, or a later edition of the United States Code that shows
+  one. Rows: every row that uses $7.25 or $580, or whose Recheck names the amendment,
+  `monthly-income-at-least-minimum-wage-times-80-hours`, `monthly-income-at-least-federal-minimum-wage-times-80-hours`,
+  `federal-minimum-wage-7-25-an-hour`, `applicable-minimum-wage-is-federal-rate-in-effect-when-applied`,
+  `no-tipped-wage-for-the-income-threshold`, `no-youth-introductory-wage-for-the-income-threshold`,
+  `no-state-minimum-wage-for-the-income-threshold`,
+  `seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours`,
+  `seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours`,
+  `monthly-income-determined-from-magi-based-household-income`,
+  `monthly-income-counts-earned-and-countable-unearned-income`,
+  `monthly-income-counts-income-of-everyone-in-the-household`,
+  `monthly-income-taken-for-each-month-of-the-review-period`,
+  `current-beneficiaries-budget-period-current-monthly-or-projected-annual`,
+  `budget-period-may-include-reasonably-predictable-future-income`,
+  `income-below-threshold-may-be-counted-as-work-hours`,
+  `income-as-work-hours-is-income-divided-by-federal-minimum-wage`,
+  `predictable-changes-method-used-the-same-way-for-eligibility-and-compliance`,
+  `seasonal-average-is-the-6-months-before-the-month-assessed`,
+  `income-credited-as-work-hours-combined-with-other-activities` and
+  `income-as-hours-only-below-threshold-without-information-on-hours`. (Added 2026-12-08; read in
+  docs/domain/sources/govinfo/29-usc-206-2024-edition-2026-12-08.html:21 and
+  docs/domain/cms-2454-ifc/2026-11094.xml:634.)
 - A CMS model notice of noncompliance, which the research found none of (ledger L2-17, research L6 finding 1), or
   further CMS guidance. The seven rows
   for what the notice must say, from `notice-says-how-to-show-compliance` to

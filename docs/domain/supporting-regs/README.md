@@ -123,17 +123,22 @@ compatible with other electronic data** obtained by the agency."
 
 > ### This is the most actionable finding in this extract
 >
-> **"A clear history of predictable fluctuations in income" is exactly what a HourKeep income record is.**
+> **A HourKeep income record may show "a clear history of predictable fluctuations in income".** Whether it does is
+> the agency's determination. (Corrected 2026-12-08: said ""A clear history of predictable fluctuations in income" is
+> exactly what a HourKeep income record is."; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:55.)
 >
 > Per CMS's own worked example in the IFC, the same seasonal worker — employed April through September at
 > $1,500/month — comes out at **$750/month (clears $580, compliant)** under a reasonably-predictable-changes
 > methodology, and **$500/month (fails)** under the plain six-month preceding average. Same facts, opposite
 > answer, turning purely on the State's election **and on whether the fluctuation history can be evidenced.**
 >
-> A user who has recorded six or more months of variable income in HourKeep is holding one of the three named
-> evidence bases. That reframes seasonal-worker support from "we compute an average for you" to **"you have
-> built the record that may qualify you for a more favorable method — here it is, ask your agency about
-> reasonably predictable changes."** Consistent with ADR-0003: we present evidence, they decide.
+> A user who has recorded six or more months of variable income in HourKeep holds a record that may show one of the
+> three named evidence bases; whether it does is the agency's determination. That reframes seasonal-worker support
+> from "we compute an average for you" to **"you have built a record that may matter under another method. Here it
+> is; ask your agency about reasonably predictable changes."** Consistent with ADR-0003: we present evidence, they
+> decide. (Corrected 2026-12-08: said "is holding one of the three named evidence bases" and "built the record that
+> may qualify you for a more favorable method — here it is, ask your agency about"; read in
+> docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:55 and docs/domain/cms-2454-ifc/2026-11094.xml:693.)
 >
 > Fold into W7a (seasonal corrections) and W8a (the export should be able to present a fluctuation history
 > explicitly).
@@ -198,7 +203,7 @@ Found in § 435.603 and not previously in `state-options.md`:
 | Cash support from a claiming taxpayer counted in household income | § 435.603(d)(3) | include / not |
 | Household age threshold | § 435.603(f)(3)(iv) | 19, or 19 with full-time students to 21 |
 | Budget period for current beneficiaries | § 435.603(h)(2) | current monthly / projected annual |
-| Reasonably predictable changes methodology | § 435.603(h)(3) | increases / decreases / both / none, and the window |
+| Reasonably predictable changes methodology | § 435.603(h)(3) | increases / decreases / both / none, and the window (Added 2026-12-08: § 435.603(h)(3) names no window; the preamble calls the option particularly useful for averaging seasonal worker income "over a period of up to 12 months", at 91 FR 33362, reasonably-predictable-changes-option-for-monthly-income; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:55 and docs/domain/cms-2454-ifc/2026-11094.xml:683.) |
 | Pregnant-woman counting in others' family size | § 435.603(b) | 1 / 2 / herself + expected children |
 
 That brings the tracked State-configurable parameter count to **29**.
@@ -212,8 +217,10 @@ That brings the tracked State-configurable parameter count to **29**.
    filing requirement, not age.
 3. **Never ask about assets** (§ 435.603(g)).
 4. **The reasonably-predictable-changes opportunity** is the most valuable single finding: HourKeep's income
-   record may itself be the evidence that unlocks a more favorable methodology for seasonal and variable-income
-   workers. W7a and W8a.
+   record may itself be evidence for a reasonably predictable changes methodology for seasonal and variable-income
+   workers, whose use and result are the agency's determination. W7a and W8a. (Corrected 2026-12-08: said "record
+   may itself be the evidence that unlocks a more favorable methodology"; read in
+   docs/domain/cms-2454-ifc/2026-11094.xml:693 and docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:55.)
 5. **The `disabled individual` question needs widening to the ADA's three prongs** with its
    construe-broadly instruction. W4.
 6. **The `non-MAGI Medicaid` question can be replaced** with concrete circumstances from § 435.603(j).  W4.

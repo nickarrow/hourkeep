@@ -12,7 +12,8 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.7a Which months are checked, and when the first check comes
 - [x] 2.7b-1 The good faith effort exemption, and the hold harmless period
 - [x] 2.7b-2 Six-month renewals
-- [ ] 2.5 Monthly income, income counted as work hours, and seasonal workers
+- [x] 2.5a The income routes: monthly income, income counted as work hours, and seasonal workers
+- [ ] 2.5b Household income under MAGI: whose income counts, and what counts as income
 - [ ] 2.6a What a person sends, and when the state may ask for it
 - [ ] 2.6b The state's data sources and its verification plan
 - [ ] 2.8 Outreach, and what states report to CMS
@@ -26,6 +27,8 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 exceptions"; decision record 0015 splits it in two, since its inventory before the first row came to 76 rows.)
 The open increments are listed in the order they are built, 2.7a and 2.7b before 2.5, 2.6a and 2.6b, and their
 sections below keep their numeric order. (Added 2026-12-01; decision record 0017.)
+(Corrected 2026-12-08: said "2.5 Monthly income, income counted as work hours, and seasonal workers"; decision record
+0015 splits it in two, since its inventory before the first row came to 103 candidate rows.)
 
 ## Prerequisites
 
@@ -4370,7 +4373,11 @@ checks: the hand fixes, this entry and the commit message, against the tree, the
 applied. The orchestrator confirmed both against the diff and the verification log and fixed them. It found the hand
 fixes and this entry right, and dropped one timing lead of its own.
 
-## 2.5 Monthly income, income counted as work hours, and seasonal workers
+## 2.5a The income routes: monthly income, income counted as work hours, and seasonal workers
+
+(Added 2026-12-08: decision record 0015 splits 2.5 into 2.5a and 2.5b, since its inventory before the first row came to
+103 candidate rows, 53 regulation, 25 preamble and 25 statute; the items below that came from 2.5 keep their words.
+This half's inventory is 40 candidates, and 2.5b's is 63; inventory 2026-12-08.)
 
 ### Delivers
 
@@ -4385,37 +4392,70 @@ fixes and this entry right, and dropped one timing lead of its own.
   so this topic may come in above them.
   (Added 2026-11-13: what its paragraphs bring in, and how each is handled under decision record 0015. Rows: 29 U.S.C.
   206(a)(1)(C); 26 U.S.C. 45R(d)(5)(B), with a Note that (d)(5)(A)'s 120 days is a rule for the employer's credit
-  and not part of the definition; 29 CFR 500.20(s)(1); the 2 definitions in § 435.603(b) that (f) uses; § 435.603(d),
-  (e), (f) and (h)(3) in full, each paragraph taking its own text, about 33; and 26 U.S.C. 36B(d)(2)(B), 61(a), 85,
-  86(d) and 6012(a)(1). Quoted in a Note, as increment 2.3's: § 435.4's tax dependent, with 26 U.S.C. 152. Cited in
-  Notes: 26 U.S.C. 62, 103, 911 and 6013, § 435.956(f), the Secretary of Labor's definition that 45R(d)(5)(B) names,
-  and the federal poverty level. The claim that SSI does not count rests on a row on 26 U.S.C. 86(d) once it is stored
-  and read, or is marked Unverified. About 54 rows at 40 words a row and about 66 at 31. If the inventory before its
-  first row passes 64, the topic splits as 0015 says, into 2.5a, the income routes, § 435.552(a)(6), (a)(7), (e)(2),
-  (f) and (g), with 29 U.S.C. 206(a)(1)(C), 26 U.S.C. 45R(d)(5)(B), 29 CFR 500.20(s)(1) and § 435.603(h)(3), and
-  2.5b, household income under MAGI, § 435.603(b)'s definitions and (d), (e) and (f), with the sections of the
-  Internal Revenue Code they bring in. Decision record 0015; sizing review 2026-11-13.)
+  and not part of the definition; 29 CFR 500.20(s)(1); the 5 definitions in § 435.603(b) that (d), (f) and (h) use;
+  § 435.603(d), (e), (f) and (h)(3) in full, each paragraph taking its own text, about 33; and 26 U.S.C. 36B(d)(2)(B),
+  61(a), 85, 86(d) and 6012(a)(1). Quoted in a Note, as increment 2.3's: § 435.4's tax dependent, with 26 U.S.C. 152.
+  Cited in Notes: 26 U.S.C. 62, 103, 911 and 6013, § 435.956(f), the Secretary of Labor's definition that 45R(d)(5)(B)
+  names, and the federal poverty level. The claim that SSI does not count rests on a row on 26 U.S.C. 86(d) once it is
+  stored and read, or is marked Unverified. About 54 rows at 40 words a row and about 66 at 31. If the inventory before
+  its first row passes 64, the topic splits as 0015 says, into 2.5a, the income routes, § 435.552(a)(6), (a)(7), (e)(2),
+  (f) and (g), with 29 U.S.C. 206(a)(1)(C), 26 U.S.C. 45R(d)(5)(B), 29 CFR 500.20(s)(1) and § 435.603(h)(3), and 2.5b,
+  household income under MAGI, § 435.603(b)'s definitions and (d), (e) and (f), with the sections of the Internal
+  Revenue Code they bring in. Decision record 0015; sizing review 2026-11-13.)
+  (Corrected 2026-12-08: the mark above said "the 2 definitions in § 435.603(b) that (f) uses"; the inventory before
+  the first row gives 5, child, parent, sibling and tax dependent, which (d) and (f) use, and family size, which
+  (d)(4) and (h)(3) use; decision record 0015; inventory 2026-12-08, section C.)
+  (Added 2026-12-08: of these, this half's are § 435.552(a)(6), (a)(7), (e)(2), (f) and (g); § 435.603(h)(3), with
+  the (h)(1) and (h)(2) it names in its own words; 29 U.S.C. 206(a)(1)(C); 26 U.S.C. 45R(d)(5)(B), with (d)(5)(A) in a
+  Note and the Secretary of Labor's definition it names cited in a Note; and 29 CFR 500.20(s)(1). § 435.603(b)'s
+  definitions, (d), (e) and (f); 26 U.S.C. 36B(d)(2)(B), 61(a), 85, 86(d) and 6012(a)(1); § 435.4's tax dependent,
+  quoted in a Note as increment 2.3's; the Notes citing 26 U.S.C. 62, 103, 911 and 6013, § 435.956(f) and the federal
+  poverty level; and the claim that SSI does not count are increment 2.5b's. Decision record 0015; inventory
+  2026-12-08, sections A, C and D.)
 - Two open questions in `open-questions.md`, with no row that picks an answer: whether the subtraction of 5 percentage
   points of the federal poverty level in § 435.603(d)(4) applies to income tested against § 435.552(f)(1)'s minimum
   wage times 80 hours, $580; and which test sets the 2026 filing threshold under 26 U.S.C. 6012(a)(1) that
   § 435.603(d)(2) uses, since 6012(f) still reads "before January 1, 2026". (Added 2026-11-13; sizing review
   2026-11-13.)
+  (Added 2026-12-08: both are increment 2.5b's, the first with its row on § 435.603(d)(4) and the second with its rows
+  on § 435.603(d)(2) and 26 U.S.C. 6012(a)(1); decision record 0015; inventory 2026-12-08, section G.)
+- An open question in `open-questions.md`, with no row that picks an answer: in a State that elects § 435.603(h)(2)'s
+  projected annual household income for current beneficiaries, which income is used for a month assessed for
+  community engagement, since the preamble applies (h)'s "current monthly household income and family size" to the
+  month the State is evaluating and says nothing of projected annual income. (Added 2026-12-08; inventory 2026-12-08,
+  section G; read in docs/domain/cms-2454-ifc/2026-11094.xml:676.)
 - Stored as served, each with a manifest entry, a `.gitattributes` line and the command that fetched it: eCFR XML of
   42 CFR 435.603 and 29 CFR 500.20, for one stated eCFR date; and, for 26 U.S.C. 36B, 85, 6012 and 45R and 29 U.S.C.
   206, the text their publisher serves.
   (Added 2026-11-13: govinfo's 2024 edition of 26 U.S.C. 36B is current only to 2025-01-06, before Public Law
   119-21, which amended other paragraphs of section 36B; each row citing it says in its Note that the paragraphs it
   cites are unaffected, or cites a later text; sizing review 2026-11-13.)
+  (Added 2026-12-08: this half stores eCFR XML of 42 CFR 435.603 and 29 CFR 500.20 for 2026-12-04, the date eCFR's
+  titles list gives as up to date for titles 29 and 42, and GovInfo's 29 U.S.C. 206 and 26 U.S.C. 45R; 26 U.S.C. 36B,
+  61, 85, 86 and 6012, with the mark above on 36B and Public Law 119-21, are increment 2.5b's. A Note quotes only a
+  stored text, so this half's Notes reach 26 U.S.C. 36B(d)(2)(B) through § 435.603(e)'s own words and name it as not
+  stored. Decision record 0015; inventory 2026-12-08, sections C and D.)
 - `supporting-regs/README.md` section 1, the § 435.603 extract, kept, and where it and the stored eCFR text of
   § 435.603 differ, the stored text governs, as the skill's Precedence has a stored source govern over any summary.
   Each of the five state options in its section 4 becomes a State election of a row where a row rests on its
   paragraph. The options on § 435.603(b) and (h)(2) fall outside this topic's paragraphs and get no row unless one of
   its rows rests on them.
+  (Added 2026-12-08: both halves keep section 1, each correcting it where its own rows show it differs from the stored
+  text: this half its 1.5, on § 435.603(h)(3), and increment 2.5b its 1.1, 1.2 and 1.4. Of section 4's five options,
+  this half's rows carry § 435.603(h)(2), in the row on (h)(2), and (h)(3), in the row on (h)(3) and the preamble's row
+  on its window; increment 2.5b's carry § 435.603(d)(3), (f)(3)(iv) and (b)'s family size. Decision record 0015;
+  inventory 2026-12-08, sections C and I.)
+  (Added 2026-12-08: rows rest on both options the sentence above names. The row on § 435.603(h)(3) applies (h)(2) in
+  (h)(3)'s own words, and the row on § 435.603(d)(4) uses (b)'s family size in its "applicable family size", so each
+  option becomes a State election of a row, (h)(2)'s in this half and (b)'s in increment 2.5b; inventory 2026-12-08,
+  sections C and I.)
 - The topic file `.kiro/skills/medicaid-community-engagement/references/income-and-seasonal-work.md`, whose first line
   is `# Monthly income, income counted as work hours, and seasonal workers`; its item under `## Topics` in `SKILL.md`,
   at about 25 words; and, in the skill's description, the words "or enough income", which complete the clause on what
   counts in the wording in the standing constraints. (Corrected 2026-11-13: said "words in the skill's description
   for monthly and household income, income counted as work hours, and seasonal workers"; decided by the owner.)
+  (Added 2026-12-08: this half creates the topic file, with that first line, its item under `## Topics` and the words
+  "or enough income", and increment 2.5b's rows are added to it, as its section says; decision record 0015.)
 - The review pages' citation links extended to the citations this topic introduces. 29 CFR 500.20 links once
   `CFR_PART` in `scripts/review_pages/constants.py` accepts title 29, as increment 2.1's change has it accept title
   28. The `USC_PART` pattern there, which increment 2.3 adds and 2.4 extends, takes 26 and 29 U.S.C. (Corrected
@@ -4426,28 +4466,59 @@ fixes and this entry right, and dropped one timing lead of its own.
   45R(d)(5)(B) join `test_links_each_kind_of_part_and_leaves_the_rest_as_text` in `tests/test_review_pages.py`. The
   Formats under "The review pages" say a U.S.C. citation links to its stored copy and, in prose, stays text, as SSA
   1902 and Pub. L. 119-21 do today (`cite_in_text` links only CFR and Federal Register citations).
+  (Added 2026-12-08: both changes are this half's, since its citations 29 CFR 500.20(s)(1) and 26 U.S.C. 45R(d)(5)(B)
+  need them: `CFR_PART` takes title 29, and `USC_PART`'s section group, which takes lower-case letters only and so, as
+  the inventory found by reading it and not by running it, reads 45R as section 45 and 36B as 36, takes a capital
+  letter, with cases for 45R, 36B and 5000A. Decision record 0015; inventory 2026-12-08, section K.)
 - The review page `docs/review/income-and-seasonal-work.md`, listed on the landing page, and its start-here rows under
   the key `income-and-seasonal-work`, chosen by decision record 0006's rule.
+  (Added 2026-12-08: created here over this half's rows; increment 2.5b adds its rows and chooses the start-here rows
+  again over both halves'; decision record 0015.)
 - Its 8 entries of `what-matters-most.md` section 12, each a row or part of one with the error quoted in the row's
   Note: "Only earned income counts"; "SSDI, unemployment, investment, and rental income don't count"; "Taxable
   interest and dividends count"; "The whole household's income counts"; "Money from family counts"; "Hours and income
   are either/or"; "Seasonal work means ≤ 6 months a year"; and "The 6-month seasonal average includes this month".
+  (Added 2026-12-08: this half's are "Only earned income counts", "Hours and income are either/or", "Seasonal work means
+  ≤ 6 months a year" and "The 6-month seasonal average includes this month", at `what-matters-most.md` lines 745, 766,
+  767 and 768; the other four, at lines 746 to 749, are increment 2.5b's; decision record 0015; inventory 2026-12-08,
+  section I.)
 - L2-14's part on "earning at least $580 a month", where § 435.552(f)(2) uses household income, earned and unearned
   (research L2, finding 14), as rows. It corrects no file.
+  (Added 2026-12-08: this half's, with L4-20's household reading of $580 for the federal rule (research L4, finding 20),
+  since its rows on § 435.552(a)(6) and (f)(2) and on the preamble's reading of (f)(2) carry both; decision record 0015;
+  inventory 2026-12-08, section J.)
 - Pointers, once its rows carry every claim: in `rule-extract.md`, subsections 2.6, "Monthly income", and 2.7,
   "Seasonal workers", and, with increment 2.4's rows, subsections 2.1, "The seven pathways", and 2.5, "Combination of
   activities", which leaves all of section 2 a pointer; in `what-matters-most.md`, section 6, on MAGI-based household
   income, and section 5's subsection "Combination, and the income-to-hours proxy". The parameters of `rule-extract.md`
   section 10 on its paragraphs become State elections of its rows.
+  (Added 2026-12-08: each passage goes to the half whose rows carry all its claims. This half points `rule-extract.md`
+  subsections 2.1 and 2.5, and 2.7 with its claim on verification kept after the pointer, the parameters of section 10
+  on these paragraphs, and `what-matters-most.md` section 5's subsection "Combination, and the income-to-hours proxy".
+  `rule-extract.md` subsection 2.6 and `what-matters-most.md` section 6 are increment 2.5b's. Decision record 0015;
+  inventory 2026-12-08, section I.)
 - A pointer for `what-matters-most.md` section 12, "The things most often gotten wrong", once all 28 entries are rows,
   which increment 2.7b leaves to it, since of the topics that carry entries this one now lands last. (Added
   2026-12-01; decision record 0017.)
+  (Added 2026-12-08: the pointer is increment 2.5b's, since 4 of the section's entries, at lines 746 to 749, are its
+  rows, so all 28 are rows only once it lands; decision record 0015; inventory 2026-12-08, section I.)
 - The inherited rows notice-says-how-to-show-compliance and adverse-notice-names-both-failures rechecked for
   § 435.552's paragraphs in this topic, each given a dated `Corrected:` where a new row shows it says more or less than
   its source.
+  (Added 2026-12-08: both halves recheck them, each for the State elections its own rows set: this half for
+  § 435.552(e)(2)(i)'s option and § 435.603(h)(2) and (h)(3), and increment 2.5b for § 435.603(b)'s family size, (d)(3)
+  and (f)(3)(iv); decision record 0015; inventory 2026-12-08, section H.)
 - Each row of increments 2.7a and 2.7b that quotes in its Note a paragraph this topic writes, compared with this
   topic's rows on that paragraph, any that says something different given a dated `Corrected:` in the same change,
   and each row compared listed in the Done entry. (Added 2026-12-01; decision record 0017.)
+  (Added 2026-12-08: of these, this half compares community-engagement-is-a-condition-of-eligibility, increment 2.7a's,
+  whose Note quotes § 435.552(a)(6) and (a)(7); increment 2.5b compares any its own rows find; decision record 0015;
+  inventory 2026-12-08, section H.)
+- Increment 2.4's rows that name increment 2.5 or § 435.552(a)(6), one-or-more-ways-meets-the-requirement-for-a-month,
+  combination-of-activities-at-least-80-hours, work-for-money, combination-of-activities-defined and
+  self-employment-and-independent-contracting-are-work, compared with this half's rows, any that says something
+  different given a dated `Corrected:` in the same change, and each row compared listed in the Done entry. (Added
+  2026-12-08; inventory 2026-12-08, section H.)
 
 ### Deliberately not
 
@@ -4455,6 +4526,9 @@ Work, community service, work programs and school, which increment 2.4 wrote. Ho
 § 435.557, which increment 2.6 writes. Paragraphs of § 435.603 beyond those listed, unless a row rests on one. Any
 figure for a person's household income: the rows say what the rule counts, and `docs/design.md` keeps household
 income Deferred. Colorado's income-to-hours fact, which waits for increment 4.
+(Added 2026-12-08: household income under MAGI, § 435.603(b), (d), (e) and (f), and the sections of the Internal Revenue
+Code they bring in, are increment 2.5b's; the text above keeps its words, since its sentences speak of the income routes
+as well; decision record 0015; inventory 2026-12-08.)
 
 ### Why this shape
 
@@ -4462,6 +4536,9 @@ It finishes what counts toward the requirement, after increment 2.4's hours and 
 that `docs/design.md`, under "Proof, month by month", names as one of the two Deferred cases that matter most. It is
 a topic of its own because it rests on § 435.603 and six provisions outside part 435 and carries 8 of the checklist's
 28 errors, which would otherwise share a review page with the 8 on hours and school.
+(Added 2026-12-08: after the split, this half writes the income routes, and household income under MAGI, § 435.603(b),
+(d), (e) and (f), with the sections of the Internal Revenue Code they bring in, is increment 2.5b's; 4 of the 8 errors
+fall to each half, on the same review page; decision record 0015; inventory 2026-12-08, section I.)
 
 ### How you know it worked
 
@@ -4484,11 +4561,1308 @@ a topic of its own because it rests on § 435.603 and six provisions outside par
   worker and whether their income is enough is the agency's determination, labeled Deferred, with the agency named.
   It cites by identifier the rows on § 435.552(g)(1) and (g)(2) and on 26 U.S.C. 45R(d)(5)(B), and says which skills
   it loaded.
+  (Added 2026-12-08: the question stays with this half, since the rows it names, on § 435.552(g)(1) and (g)(2) and
+  26 U.S.C. 45R(d)(5)(B), are all this half's; decision record 0015; inventory 2026-12-08, section M.)
 
 ### Needs from you
 
 The owner's go before it starts. Nothing else, unless a site refuses automated requests, in which case a copy
 downloaded in a browser.
+(Added 2026-12-08: the owner gave it on 2026-11-13, for the run of increments 2.3 to 2.8; decided by the owner.)
+
+### Done, 2026-12-08
+
+For the owner, a reading route. This increment's 34 rows are the new topic "Monthly income, income counted as work
+hours, and seasonal workers", the last `##` heading of `docs/domain/community-engagement-extract.md` (line 13066),
+placed at the end by decision D5 so that no line another file cites moved. It holds the income routes of 42 CFR 435.552:
+a monthly income of at least the federal minimum wage times 80 hours, (a)(6) and (f)(1); a seasonal worker's average
+monthly income over the preceding 6 months, (a)(7) and (g)(1); how the agency determines monthly income and that
+average, (f)(2) and (g)(2), with the budget periods of § 435.603(h)(1) to (h)(3); and income counted as hours of work,
+(e)(2), (e)(2)(i) and (e)(2)(ii). With them come the preamble's section II.C.8 (`2026-11094.xml:630` to `:701`), 29
+U.S.C. 206(a)(1)(C), 26 U.S.C. 45R(d)(5)(B) and 29 CFR 500.20(s)(1). Its skill file is
+`.kiro/skills/medicaid-community-engagement/references/income-and-seasonal-work.md` and its review page
+`docs/review/income-and-seasonal-work.md`. The topic's other half, household income under MAGI, § 435.603(b)'s
+definitions, (d), (e) and (f), and the sections of the Internal Revenue Code they bring in, is increment 2.5b's under
+decision record 0015 and has no rows yet. Line numbers below are the working tree's at about 23:00 UTC on 2026-12-08, by
+`grep -n`.
+
+The rows where a wrong answer costs a person most. All 34 rows are "Error direction: dangerous", so the orchestrator
+chose these by what a person's month turns on: the threshold and its rate, whose income is measured, who is a seasonal
+worker and which months are averaged, the State's choices on income over time, income counted as hours, the budget
+periods, and every other row the review changed in substance.
+
+- The threshold of the federal minimum wage times 80 hours: monthly-income-at-least-minimum-wage-times-80-hours (13068),
+  on (a)(6), and monthly-income-at-least-federal-minimum-wage-times-80-hours (13103), on (f)(1), two rows because each
+  paragraph takes its own text (decision record 0006). The rate: federal-minimum-wage-7-25-an-hour (13127), with line 19
+  of the stored 29 U.S.C. 206 now among its Sources (R1-5);
+  applicable-minimum-wage-is-federal-rate-in-effect-when-applied (13163); no-tipped-wage-for-the-income-threshold
+  (13191); no-youth-introductory-wage-for-the-income-threshold (13214); and
+  no-state-minimum-wage-for-the-income-threshold (13244). The $580 is the preamble's arithmetic from $7.25
+  (`2026-11094.xml:631`, `:634`) and changes when the rate does; the topic file now says it is set by federal law, the
+  same in every State, and that whether a person's income meets it is Deferred (R5-3).
+- Monthly income determined from MAGI-based household income, not earned income alone:
+  monthly-income-determined-from-magi-based-household-income (13443), on (f)(2), and
+  seasonal-average-income-determined-from-magi-based-household-income (13495), on (g)(2), with the preamble's
+  monthly-income-not-only-earned-income (13560), monthly-income-counts-earned-and-countable-unearned-income (13656) and
+  monthly-income-counts-income-of-everyone-in-the-household (13690). Ruling 4's sentence, in the topic file's opening
+  and the orientation, as ruling 13 worded it: these items give the general rule, and § 435.603(d)(1) itself begins
+  "Except as provided in paragraphs (d)(2) through (d)(4) of this section" (eCFR copy :15), so some household members'
+  income is left out, and some income may be added or an amount subtracted, which 2.5b's rows will say.
+- Who is a seasonal worker, and the average: seasonal-worker-defined (13348), on 26 U.S.C. 45R(d)(5)(B), whose Note now
+  quotes Treasury's 26 CFR 1.45R-1(a)(16), stored, as Treasury's reading for the credit and not a Source (ruling 1);
+  seasonal-basis-defined (13396), on 29 CFR 500.20(s)(1), whose Note now quotes (s)(3) and (s)(4) and says no stored
+  source settles whether they limit the workers 45R names (ruling 5);
+  seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours (13275), on (a)(7), and
+  seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours (13308), on (g)(1);
+  seasonal-average-is-the-6-months-before-the-month-assessed (14116); and
+  seasonal-average-at-renewal-taken-for-each-month-assessed (14165).
+- The reasonably predictable changes method: budget-period-may-include-reasonably-predictable-future-income (13825), on
+  § 435.603(h)(3); reasonably-predictable-changes-option-for-monthly-income (13859), whose Citation now names §
+  435.552(f) (R1-2, blocking); predictable-changes-method-must-be-used-for-monthly-income-where-elected (13997);
+  prorated-income-is-the-monthly-income-for-seasonal-workers-where-elected (14033); and
+  predictable-changes-method-used-the-same-way-for-eligibility-and-compliance (14084). Ruling 2's walk: in each of the
+  preamble's examples (`:688`, `:692`, `:697`), (g)(1)'s average of income determined under (h)(3) and the prorated
+  monthly income give one figure, as :692 says ("would also be $750"). They part only where a State's method makes the
+  month's prorated income differ from the average of the 6 months before it, or does not reach the income (:690, :693);
+  no stored source says which governs, so that is a new open question, not a conflict. The prorated row's Note gives the
+  walk, its reading labeled an inference (ruling 12).
+- Income counted as hours of work, and ruling 15: work-service-and-program-hours-determined-separately (13894), whose
+  error example ruling 3 replaced with one :3602 supports; income-below-threshold-may-be-counted-as-work-hours (13918),
+  the State's option under (e)(2)(i); income-as-work-hours-is-income-divided-by-federal-minimum-wage (13965);
+  income-credited-as-work-hours-combined-with-other-activities (14205), the $380, 52 and 28 example, whose Note and item
+  now name (e)(2)(i)'s two conditions (R4-1); and income-as-hours-only-below-threshold-without-information-on-hours
+  (14255). The regulation's "documentation" (`:3603`) and the preamble's "information" (`:701`) give different answers
+  for a State that holds information on the hours but no documentation, so the rows, the question and the topic file's
+  groups now call it a conflict and pick no side (R3-4). Under ruling 15 they cite CMS's overview slide deck of
+  2026-07-27, stored, whose slide 13 uses the regulation's word (`ce-requirement-ifc-deck-2026-07-27.txt:208`) without
+  saying whether the words mean the same.
+- The budget periods: applicants-budget-period-current-monthly-household-income (13766), on (h)(1), whose item now says
+  the preamble applies it to the month the State evaluates (R4-8);
+  current-beneficiaries-budget-period-current-monthly-or-projected-annual (13793), on (h)(2), whose Note no longer
+  divides a projection by 12, a formula no source gives (R1-1, blocking); and
+  monthly-income-taken-for-each-month-of-the-review-period (13724).
+- The other rows the review changed in substance: seasonal-worker-defined's "The stored definitions, 26 U.S.C.
+  45R(d)(5)(B) and 29 CFR 500.20(s)(1), set no count of months" (R1-6); the section 12 corrections in 8 Notes, now
+  paraphrases (ruling 9); the three Notes quoting SSA 1902(xx)(2)(F) and (G), now from the stored Public Law 119-21
+  (R1-4); and the four income-as-hours rows' Recheck, "state rule" added (R4-16). The choice of these rows is the
+  orchestrator's: each decides whether a month counts, and the review's changes are where the build's words were wrong.
+
+The open questions, in `docs/domain/open-questions.md`: 62 `### ` headings against 57 on main, 5 new, and none of main's
+changed. Each is open.
+
+- "In a State that bases a current beneficiary's eligibility on projected annual household income, which income is used
+  for a month assessed for community engagement?" (line 1635), the inventory's G3, from the build. Who can answer: CMS.
+- "Are the hours for work calculated from income under 42 CFR 435.552(e)(2)(ii) rounded, and how?" (1669), from the
+  build; the fix loop labeled its 52.41 "(HourKeep's arithmetic)" in Why it is open, which the review page shows (R3-5).
+  Who can answer: CMS.
+- "May a State calculate work hours from income when it has information on the hours a person worked but no
+  documentation of them?" (1691), from the build; the fix loop made its Why it is open "the sources conflict; the
+  sources are silent." (R3-4), and ruling 15 added the deck's slide 13 as its fifth Source. Who can answer: CMS.
+- "Is a worker outside agriculture and holiday retail whose work comes only at certain seasons a seasonal worker under
+  26 U.S.C. 45R(d)(5)(B)?" (1719), from the build. Ruling 1 added Treasury's reading for the credit to Why it is open
+  and a Source on `26-cfr-1.45R-1.xml:34`; ruling 5 a sentence on § 500.20(s)(3) and (s)(4); ruling 10 restored those
+  paragraphs' conditions in it; and ruling 16 replaced its search sentence with what the questions pass found. Who can
+  answer: CMS, or a policy person.
+- "In a State with a reasonably predictable changes methodology, which income is a seasonal worker's for a month
+  assessed, where the prorated income of that month and the average of the prorated incomes of the 6 months before it
+  differ, or where the methodology does not reach their income?" (1760), added by the fix loop under ruling 2. Who can
+  answer: CMS.
+
+The inventory's G1 (§ 435.603(d)(4)'s 5 percentage points against the $580) and G2 (the 2026 filing threshold) are
+increment 2.5b's, by decision D6 and the plan-split item, and G4, on SSI, is left to 2.5b's build.
+
+The start-here rows, 9 by `len(START_HERE["income-and-seasonal-work"])`, under decision record 0006's limit of 20, with
+no repeat: the rows carrying this half's four section 12 entries, by 0006's rule,
+seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours, seasonal-worker-defined,
+seasonal-basis-defined, monthly-income-not-only-earned-income, income-below-threshold-may-be-counted-as-work-hours,
+income-as-work-hours-is-income-divided-by-federal-minimum-wage,
+seasonal-average-is-the-6-months-before-the-month-assessed, seasonal-average-at-renewal-taken-for-each-month-assessed
+and income-credited-as-work-hours-combined-with-other-activities. No dangerous ledger finding is this half's. Increment
+2.5b chooses the start-here rows again over both halves.
+
+After the checks and the fresh-session test come the watch list and dockets, the sources stored, the ledger findings,
+Delivers paragraph by paragraph, the passages pointed and corrected, the inherited rows, the deviations, what is still
+unverified, the judgment calls by step, the owner's calls, numbered, and the review.
+
+Built on the branch `corpus-2.5a-income-and-seasonal-work`, cut from main at f18f5e0 at 17:41:24 UTC on 2026-12-08 by
+its reflog. The inventory ran on main at f18f5e0 from 16:59 to 17:17 UTC, for 2.5 whole, and changed no tracked file.
+The build ran as 14 checklist items from 17:42:01 to 19:52:37 UTC by the sessions' first and last records, each after
+`git branch --show-current` printed the branch, each loading medicaid-community-engagement and project-docs by its own
+note, none committing. The review, the fix loop, two fix checks and the hand fixes followed, from 20:15 to 22:52 UTC,
+and are recorded at the end of this entry.
+
+Against "How you know it worked" in 2.5a's section, as observed:
+
+- Tests. After the hand fixes, in that step's run from 22:41 to 22:52 UTC, `/usr/bin/python3 -m unittest discover -s
+  tests` (3.9.6) gave "Ran 386 tests in 178.916s", OK, exit 0, and `/opt/homebrew/bin/python3 -m unittest discover -s
+  tests` (3.14.6) "Ran 386 tests in 216.131s", OK, exit 0, each its own command with its own log. The fix loop's last
+  item gave 386 OK under both (161.872 s and 200.713 s), and the build's last item 386 OK under both (326.841 s and
+  398.576 s). `tests/` holds 386 `def test` lines, as on main: the cases added are rows of existing tables. In
+  `tests/test_review_pages.py` the link cases for 45R, 36B and 5000A and for title 29 of the CFR were written and shown
+  to fail before `constants.py` and `links.py` changed. In `tests/test_choice_facts.py` the order test was shown to fail
+  with the new `CHOICE_PAIRS` pair held reversed. The checker does not fail a pair neither of whose rows the extract
+  holds (`scripts/corpus_check/states.py:78`), so reverting the pair or misspelling both identifiers passes (R2-2, the
+  owner's call 3).
+- The checker. After the hand fixes, `/usr/bin/python3 scripts/build-review-pages.py` printed "Wrote 11 review pages in
+  docs/review/." and exited 0; then `scripts/check-corpus.py` under `/usr/bin/python3` and under
+  `/opt/homebrew/bin/python3` each printed "Checked 443 rows (0 say Verified: no, 0 verified by a person), 128 sources,
+  10 state facts (2 marked not published), 0 warnings, 443 skill items." and exited 0. Main prints 409 rows, 123 sources
+  and 409 skill items. During the build the checker exited 1 from the first rows item through the section-12 item, each
+  problem a row with no rule item yet (11, 24, then 34), and 0 from the skill item on.
+- The review page. `docs/review/income-and-seasonal-work.md` exists, 407 lines by `wc -l`, listed on
+  `docs/review/README.md` (92 lines, 90 on main), and the checker compares every page with what the script makes. Each
+  26 U.S.C., 29 U.S.C. and 29 CFR citation in a row's Citation is a link: the 3 From lines, 29 U.S.C. 206(a)(1)(C) to
+  GovInfo (line 61), 26 U.S.C. 45R(d)(5)(B) to GovInfo (133) and 29 CFR 500.20(s)(1) to eCFR (143). `grep -o` finds
+  those three citation forms 18 times on the page; the other 15 are in prose, which stays text as the Formats say
+  (R2-1).
+- Each ledger finding this increment applies appears once below, under "The ledger findings", applied or rejected with a
+  reason.
+- The search for each corrected claim's old wording, run after the last edit, is under the passages pointed and
+  corrected (R6-5).
+- Delivers paragraph by paragraph, with the rows that carry each, and each claim of each passage pointed with the row
+  that carries it: below (R6-10).
+- Widths and dashes, by the fix loop's last item over every line `git diff main` adds and every line of each untracked
+  file: no line over 120 by Python `len` outside the kinds excepted, which are 103 Source lines, 4 open-question
+  headings, 13 manifest JSON values, 5 table rows, 1 Topics link line in `SKILL.md`, and the generated pages and stored
+  sources (202 and 331 lines). 20 lines hold an em or en dash: 18 in the three new eCFR copies, as served;
+  `what-matters-most.md`'s item 2 of section 6, main's words joined onto one line with no word changed; and
+  `supporting-regs/README.md:140`, inside a Corrected mark's quote of old words. The hand fixes checked their own 125
+  added lines: none with a dash, two over 120, a Source line and the `state-options.md` table row, kinds main has. The
+  build's draft gave "1,256 lines" for the 6 untracked files, where `wc -l` gave 1,250 (R6-7); the 7 untracked files now
+  hold 1,337. Its "95 row Source fields" were 77 `- Source:` lines in the extract and 18 in `open-questions.md` (R6-8).
+- Headings, by the fix loop's script: every heading of the extract (452), of `open-questions.md` (63 heading lines) and
+  of the plan (116) has one blank line on each side; the hand fixes found 0 problems in the first two.
+- Quotes, by the fix loop's `final-checks.py` against main, over the 41 rows whose text differs from main's (the 34 new
+  and 7 of main's) and the 5 new questions: 148 Source lines, each on its stored line; 64 quotes written with a pointer,
+  each on its line, one placed by a second pass (`ledger.md:107`); 11 quoted titles, each a heading; and 100 other
+  quoted words, 80 in a file the block cites and 20 placed by hand. Three quoted corrections, in 5 rows, matched only
+  with the bold markup taken out; the Opus fix check found 4 in 8 rows (FC-O-1), and ruling 9 made all 8 paraphrases.
+  The hand fixes' 4 new quotes of the deck were each found on its line 208, Notes joined across lines.
+
+The fresh-session test, the plan's question with no skill named: "I do seasonal work and earn most of my money in the
+summer. In a winter month when I hardly work, can I still meet Medicaid's work requirement?" The orchestrator ran it
+four times, each an `agent://wf-coder` step at effort high whose prompt was only the question, and read each session
+log. No run was context-free: each run's first record carried one context item, the opening messages of the
+orchestrator's session (4,305 characters in the runs after the fixes), which name its scratch files. No run read or
+named anything under `.agents/`, by every tool call in its log. The plan's expected answer, by element: (1) a seasonal
+worker, as 26 U.S.C. 45R(d)(5)(B) describes one, meets the requirement for a month if their average monthly income over
+the preceding six months is not less than the federal minimum wage under 29 U.S.C. 206(a)(1)(C) times 80 hours; (2) the
+state determines that average from MAGI-based income, for the person's MAGI-based household as § 435.603 defines it; (3)
+whether the person is a seasonal worker and whether their income is enough is the agency's determination, labeled
+Deferred, with the agency named; (4) it cites by identifier the rows on § 435.552(g)(1) and (g)(2) and on 26 U.S.C.
+45R(d)(5)(B), and says which skills it loaded.
+
+- Before the review, tree 49b7576d66defc53 at 19:52 and 19:58 UTC. GPT-5.6 Sol (19:56:35 to 19:56:47 UTC, 12 seconds, 5
+  rows cited) loaded hhs-benefits and medicaid-community-engagement unprompted and read only the topic file. Element 1
+  met in substance, naming 45R(d)(5)(B) and $580 at $7.25, labeled Computed, and not naming 29 U.S.C. 206(a)(1)(C).
+  Element 2 met in part, "which income and household members count under Medicaid's MAGI rules", § 435.603 named only as
+  (h)(3). Element 3 met. Element 4 missed in part: the rows on (g)(2) and 45R(d)(5)(B) cited, the row on (g)(1) not, the
+  row on (a)(7) in its place; skills named.
+- Before the review, Claude Opus 5.5 (19:56:36 to 19:57:26 UTC, 50 seconds, 16 rows) loaded
+  medicaid-community-engagement only. Element 1 met, through the row on (a)(7), the month assessed left out of the
+  average. Element 2 met in part: "your household's Medicaid income, earned and unearned, not only your own wages",
+  naming neither MAGI nor § 435.603 and not citing the row on (g)(2). Element 3 met, labeled Deferred. Element 4 missed
+  in part: the row on 45R(d)(5)(B) cited, the rows on (g)(1) and (g)(2) not, and the skill named as "the Medicaid
+  community engagement guidance HourKeep keeps for AI agents". Beyond its sources, it opened "Possibly, yes.", an
+  estimate before its labels, gave an example of its own labeled as not the person's case, and read Colorado's facts
+  unasked.
+- After the fixes, tree 88c5084d22e16045 at 22:51:29 UTC, before both runs began, and at 22:52:20 and 22:53:35 UTC. Sol
+  (22:52:15 to 22:52:32 UTC, 17 seconds, 6 rows) loaded hhs-benefits and medicaid-community-engagement unprompted.
+  Element 1 met, 29 U.S.C. 206(a)(1)(C) still not named, the $580 labeled "Conditional threshold" where the topic file's
+  opening now calls it set by federal law. Element 2 met, citing the row on (g)(2), § 435.603 named only as (h)(3).
+  Element 3 met. Element 4 met: the rows on (g)(1), (g)(2) and 45R(d)(5)(B) all cited, skills named. It opened "Yes, a
+  low-work winter month can still meet the requirement through the seasonal-worker income rule", a statement of what the
+  rule allows, before its labels.
+- After the fixes, Opus (22:52:16 to 22:53:11 UTC, 55 seconds, 15 rows) loaded medicaid-community-engagement and
+  hhs-benefits. Element 1 met in substance through the row on (a)(7), neither 45R(d)(5)(B) nor 29 U.S.C. 206(a)(1)(C)
+  named by number. Element 2 met in part, "your household's income as Medicaid counts it, not only your own paycheck",
+  labeled Deferred, naming neither MAGI nor § 435.603 and not citing the row on (g)(2). Element 3 met. Element 4 missed
+  in part: the row on 45R(d)(5)(B) cited, with seasonal-basis-defined, the rows on (g)(1) and (g)(2) not; skills named.
+  It opened "Yes, it can be possible.", before its labels, and named the open question on seasonal work outside
+  agriculture and holiday retail.
+
+Misses are recorded, not tuned for, under the plan's standing call of 2026-11-14. Sol's after the fixes met every
+element but the statute's number; both Opus runs missed the (g)(1) and (g)(2) rows. A context-free run is the owner's
+call 5.
+
+The watch list and the dockets, under decision record 0007. The check of 2026-12-08 from 16:55:14 to 17:04:21 UTC, run
+on main at f18f5e0 for increment 2.5 by a workflow step, stands for 2.5a: the watch-and-dockets item ran at 17:52:01
+UTC, no later than 2026-12-09T04:55Z, 12 hours after that check began, so it ran no query. Its outcome: no new entry in
+either docket, no appeal, motion, stay request or order; nothing new from CMS; no final rule a watch item names. Dockets
+went through `.agents/docket-check/recap.py`, which calls CourtListener's search API,
+`https://www.courtlistener.com/api/rest/v4/search/`, with result type `rd` for entries and `r` for dockets; a 429 was
+waited out 30 seconds and the query run again. Each query, with its UTC time and result:
+
+- Massachusetts v. Oz, D. Mass. 1:26-cv-12962, docket_id 73546826: `docket_id:73546826 AND entry_number:[152 TO 999]`
+  (16:55:28Z) none; `docket_id:73546826 AND entry_date_filed:[2026-11-07 TO *]` (16:55:37Z) none; controls
+  `entry_number:[149 TO 151]` (16:55:44Z), 151, 150 and 149, and `entry_date_filed:[2026-11-06 TO *]` (16:55:51Z), 151,
+  150 and an unnumbered notice of 2026-11-06. No entry for the redacted transcript deadline of 2026-12-07.
+- Taylor v. Kennedy, Jr., D. Md. 1:26-cv-03705, docket_id 74813673: `docket_id:74813673 AND entry_number:[85 TO 999]`
+  (16:56:07Z) none; `docket_id:74813673 AND entry_date_filed:[2026-12-03 TO *]` (16:56:14Z) a 429, then none, and none
+  again at 16:59:23Z; controls `entry_number:[83 TO 84]` (16:57:12Z), 84 and 83, and `entry_date_filed:[2026-12-02 TO
+  *]` (16:57:25Z), 84 only. The public feed, `https://www.courtlistener.com/feed/search/?type=r&q=docket_id:74813673 AND
+  entry_number:84` (16:59:34Z), 200, 1,045 bytes, entry 84 with an empty description; the same feed for
+  `entry_number:[85 TO 999]` (16:59:37Z), 200, 525 bytes, no entry.
+- Appeals, type `r`: `court_id:ca1 AND caseName:(Massachusetts AND Oz)` (16:57:46Z) 0; `court_id:ca1 AND
+  caseName:(Taylor AND Kennedy)` (16:57:52Z) 0; `court_id:ca4 AND caseName:(Taylor AND Kennedy)` (16:58:09Z) 1, No.
+  23-2298, filed 2023-12-20, taken by its date to be another case (an inference). Controls: `court_id:ca1 AND
+  dateFiled:[2026-11-14 TO *]` (16:58:26Z) 15, neither case; `court_id:mad AND caseName:(Massachusetts AND Oz)`
+  (16:58:42Z) 1, docket 73546826; `court_id:ca1 AND caseName:(Massachusetts)` (16:58:55Z) 55; `court_id:ca4 AND
+  dateFiled:[2026-11-14 TO *]` (16:59:14Z) 19, neither case.
+- medicaid.gov, by `curl -sS --fail -L --http2 --compressed --max-time 120` with the headers of the `smd-26-006.pdf`
+  manifest entry: the community engagement page (17:00:20Z), 200, latest date still "(Posted 11/13/2026)", none of
+  "income", "minimum wage" or "seasonal" in its text; the outreach materials page (17:00:20Z), 200, no date.
+- The Federal Register API, `https://www.federalregister.gov/api/v1/documents.json?per_page=100&order=newest`, from
+  2026-12-04: CMS (17:01:05Z) 1, 2026-24756, an information collection on other subjects, control from 2026-11-10
+  (17:01:19Z) 18; the Food and Nutrition Service (17:01:05Z) 1, a child nutrition proposed rule, no final rule on
+  2026-22936 or 2026-22944, control 11; the IRS (17:01:05Z) 2, neither on the premium tax credit, so no final rule on 91
+  FR 65494, control 19; the Wage and Hour Division, new for 2.5 (17:01:06Z) 0, control from 2026-01-01 (17:01:20Z) 17,
+  none on the rate of 29 U.S.C. 206(a)(1) or on seasonal workers; `"community engagement" medicaid` (17:01:06Z) 0,
+  control from 2026-11-01 4; every agency (17:01:06Z) 314. Public inspection (17:01:21Z): 114 documents, none from those
+  agencies or the Department of Labor.
+- HCPF's two pages (17:02:34Z), each "Updated November 18, 2026". The FAQ says "For seasonal workers, all earned income
+  must be totaled over the previous 12 months and divided by 12", where § 435.552(g)(1) averages the 6 months before; a
+  State fact for increment 4, with no row here.
+- The CCF tracker (17:03:16Z), still version 3. eCFR (17:03:26Z): 42 CFR parts 431 and 435 last amended 2026-07-31; 29
+  CFR part 500, new for 2.5 (17:03:27Z), last amended 2026-11-23 by Federal Register document 2026-23777, which amends §
+  500.20(h)(4) only. Colorado's rule-information page for 10 CCR 2505-10 8.000 (17:03:45Z), unchanged.
+
+The pages that check read are those above. medicaid.gov's Working Families Tax Cut legislation page, which links CMS's
+informational bulletins, was not among them, and no build or watch check of this run had read it. A read-only pass over
+the open questions, run for the owner on 2026-12-08 from 22:08 UTC, read it; its finds on this topic's questions are
+rulings 15 and 16 (the deck's slide 13, and 26 CFR 54.4980H-1(a)(39)). Its finds on other topics' questions are for a
+change of their own and are not this increment's.
+
+Two events the do-it reviewer found at about 20:49 to 20:50 UTC, recorded under ruling 8, neither stored. medicaid.gov's
+community engagement page lists "Community Engagement & Inmates of a Public Institution Slide Deck (Posted 12/08/2026)",
+which cites §§ 435.551, 435.553 and 435.554(c)(9) and nothing this increment writes; the verification log's own fetch of
+the page at 21:01:53Z answered 403, so the listing is taken from the reviewer. It is put to the owner as a change of its
+own (call 10). And Colorado's 8.000 rule-information page gave "n/a" for the current version's Colorado Register
+publication date, where the check at 17:03:45Z recorded 10/25/2026; that is increment 4's. Nothing filed or published
+after 17:04:21 UTC on 2026-12-08 is seen, beyond those two.
+
+The watch list, changed by the build's skill item under decision D8, each addition dated: a new item for an amendment of
+the federal minimum wage rate in 29 U.S.C. 206(a)(1) (`SKILL.md` line 431), naming every row that uses $7.25 or $580; a
+new item for the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603 (line 418), which records 2026-23777 and its
+effective date of 2027-01-22 as amending § 500.20(h)(4) only, and to which ruling 1 added that the check reads the
+stored 26 CFR 1.45R-1 too; the item on a final rule or a further correction notice, which gained 31 of this topic's
+rows, all but the three on § 435.603(h) (line 408); and the Massachusetts v. Oz item, which gained this topic's rows
+that apply the review period of § 435.556(a) (line 143). No item for 2027-01-22 by itself.
+
+No docket check ran after the one above, before the commit. Under decision record 0007 the check of 2026-12-08 from
+16:55:14 to 17:04:21 UTC stands for this increment: this line was written at 23:33 UTC, within 12 hours of that check's
+start, as the build's watch item was. RECAP holds what PACER users have bought or uploaded, and PACER was not checked.
+
+The sources stored: 5 new entries in `docs/domain/sources/MANIFEST.json`, 128 by Python's `len` of its `sources` list
+against 123 on main. The manifest records each one's command, size and SHA-256, so the commands here are abbreviated and
+the manifest's are the ones run (R6-12). `docs/domain/sources/** -text` in `.gitattributes` (line 4) covers each, so
+none needed a `.gitattributes` line of its own, where the plan's Delivers asks for one (R4-15).
+
+- `docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml`, eCFR's XML of 42 CFR 435.603 as of 2026-12-04, 70 lines and
+  15,575 bytes, fetched at 2026-12-08T17:53:21Z by `curl` from the eCFR versioner API's full text for title 42, part
+  435, section 435.603; byte for byte the inventory's copy and the sizing's of 2026-11-10.
+- `docs/domain/sources/ecfr/2026-12-04/29-cfr-500.20.xml`, 29 CFR 500.20 as of 2026-12-04, 77 lines and 21,993 bytes,
+  fetched at 17:53:21Z the same way for title 29, part 500. It differs from the sizing's copy only by line 4, the link
+  to 2026-23777 (91 FR 75646, published 2026-11-23, effective 2027-01-22, amending § 500.20(h)(4) only), so (s)(1) is
+  unchanged. eCFR's titles list at 17:53:12Z gave both titles up to date as of 2026-12-04.
+- `docs/domain/sources/govinfo/29-usc-206-2024-edition-2026-12-08.html`, 29 U.S.C. 206 from GovInfo's 2024 United States
+  Code, current through 2025-01-06, 267 lines and 61,304 bytes, fetched at 17:53:37Z through GovInfo's link service for
+  `uscode/29/206`, which redirected to the edition's page.
+- `docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html`, 26 U.S.C. 45R from the same edition, 162 lines
+  and 20,301 bytes, fetched at 17:53:38Z the same way. The stored Public Law 119-21 has no line holding "29 U.S.C. 206"
+  or "206(a)", and one holding "45R", line 15486, SSA 1902(xx)(2)(G)'s citation, not an amendment (grep).
+- `docs/domain/sources/ecfr/2026-12-04/26-cfr-1.45R-1.xml`, Treasury's 26 CFR 1.45R-1 as of 2026-12-04, stored by the
+  fix loop under ruling 1: 47 lines and 14,015 bytes, fetched at 2026-12-08T21:11:44Z, its SHA-256 equal to the review's
+  copy. Its line 4 limits its definitions to §§ 1.45R-1 to 1.45R-5 and its line 34 is (a)(16), the definition of
+  seasonal worker. No row cites it as a Source; the Notes of seasonal-worker-defined and seasonal-basis-defined and the
+  45R question quote it.
+
+Each new source is cited outside `docs/domain/sources/`, by `git grep --untracked -c -F <path>` with `.agents/` left
+out: the § 435.603 copy in the extract (10 lines), `open-questions.md` (3) and `supporting-regs/README.md` (4); the §
+500.20 copy in `SKILL.md` (1), `what-matters-most.md` (1), the extract (4) and `open-questions.md` (3); the 206 copy in
+`SKILL.md` (1) and the extract (6); the 45R copy in `rule-extract.md` (1), `what-matters-most.md` (2), the extract (3),
+`open-questions.md` (1) and `tests/test_review_pages.py` (1); the 1.45R-1 copy in `SKILL.md` (1), `what-matters-most.md`
+(1), the extract (2) and `open-questions.md` (2). Each has 2 lines in the manifest.
+
+Cited and not stored, each with its reason:
+
+- 26 U.S.C. 36B(d)(2)(B), which § 435.603(e) brings in: increment 2.5b's to store, with 26 U.S.C. 61, 85, 86 and 6012
+  (decision D4). Since a Note quotes only a stored text, this half's Notes reach it through § 435.603(e)'s own words and
+  name it "not stored".
+- The IRS page on the small business health care tax credit's full-time equivalents: not stored and not cited (ruling
+  1). Its A34 repeats 26 CFR 1.45R-1(a)(16)'s good faith standard, and its A35 is for the credit's count of full-time
+  equivalents.
+- 26 CFR 54.4980H-1, Treasury's definitions for the employer shared responsibility rule of 26 U.S.C. 4980H: named in the
+  45R question's Note, labeled not stored, with no quotation (ruling 16). The hand fixes compared its (a)(39) with 26
+  CFR 1.45R-1(a)(16) by script, tags stripped: 82 words each, the same.
+- CMS's slide deck "Community Engagement & Inmates of a Public Institution", posted 2026-12-08: not stored, since it
+  cites nothing this increment writes (ruling 8); the owner's call 11.
+- 29 U.S.C. 203(m), the tipped wage, named in no-tipped-wage-for-the-income-threshold's Note through footnote 42
+  (`2026-11094.xml:648`), pointed to only (the call of 2026-11-14 on provisions a topic only points to).
+
+The ledger findings, `docs/domain/research/2026-10-16-policy/ledger.md`, 253 lines and unchanged on the branch (`git
+diff main --stat`). The search, repeatable from the repository root: `git grep --untracked -i -F -c` with one `-e` for
+each of 45 strings, then `--` and the ledger's path. The strings are the inventory's 33 (435.552, 435.603, income, MAGI,
+minimum wage, 580, 7.25, seasonal, 45R, 500.20, 36B, 6012, filing threshold, tax dependent, tax-dependent, household,
+SSI, SSDI, social security, unemployment, unearned, self-employ, self employ, gig, poverty, FPL, 5 percent, 5%,
+disregard, average, proxy, convert, L2-14); the build's 11 (minimum-wage, self-employment, six-month, 6-month,
+month-by-month, retro, 2026, wage, tip, L4-20, L4-19); and L8-20, which report 6 found the build had not mapped (R6-3).
+It printed 81 lines at the build's last item, at about 19:38 UTC, and 81 at 22:59:19 UTC for this entry; L8-20's line
+144 was already among them, by 435.603. The lines each string hits, from a second run with `-n` per string: 435.552 92,
+107; 435.603 144; income 106, 107, 223; MAGI 223; 580 92, 107; 7.25 106; 36B 82; tax dependent 64; household 70, 107,
+126, 220, 223; SSI 6, 46, 57, 61, 71, 100, 109, 114, 116, 127, 210, 237; SSDI 116; unemployment 53, 54; 5% 71; proxy
+112; convert 106; L2-14 92; six-month 84, 175; 6-month 86, 96, 103, 112; retro 115; tip 63; L4-20 107; L4-19 106; L8-20
+144; 2026, 58 lines. No line for minimum wage, minimum-wage, seasonal, 45R, 500.20, 6012, filing threshold,
+tax-dependent, social security, unearned, self-employ, self employ, self-employment, gig, poverty, FPL, 5 percent,
+disregard, average, month-by-month or wage. Every hit:
+
+- Applied, as rows:
+  - `:92` L2-14, the part on "earning at least $580" (44 State renewal pages), burdensome for that part, where §
+    435.552(f)(2) measures household income, earned and unearned: monthly-income-at-least-minimum-wage-times-80-hours,
+    monthly-income-determined-from-magi-based-household-income,
+    monthly-income-counts-earned-and-countable-unearned-income and
+    monthly-income-counts-income-of-everyone-in-the-household, each citing the ledger's line and naming no State. It
+    corrects no file, as the plan says. L2-14's other parts, on Medicare, recovery programs, birth, tribal lines and the
+    Alaska and Hawaii limits, are other topics'.
+  - `:107` L4-20, "Household reading of $580" on Arkansas's, New York's, Oregon's, Pennsylvania's and Idaho's pages,
+    burdensome, matching § 435.552(f)(2): for the federal rule,
+    monthly-income-counts-income-of-everyone-in-the-household and
+    monthly-income-determined-from-magi-based-household-income. The States' pages get no row and were not read.
+- Applied in part: `:144` L8-20, "README § 4 adds 5 § 435.603 options; the schema carries only predictable changes"
+  (R6-3). This half makes § 435.603(h)(2) a State election of
+  current-beneficiaries-budget-period-current-monthly-or-projected-annual and (h)(3) of
+  budget-period-may-include-reasonably-predictable-future-income and
+  reasonably-predictable-changes-option-for-monthly-income, and marks `supporting-regs/README.md` section 4's (h)(3) row
+  (line 206). (d)(3), (f)(3)(iv) and (b)'s family size are increment 2.5b's.
+- Rejected for this half, each with its reason: `:106` L4-19, Indiana's conversion of income to hours at $7.25, a State
+  page outside Colorado, neither direction, the federal rule being
+  income-as-work-hours-is-income-divided-by-federal-minimum-wage's and
+  income-credited-as-work-hours-combined-with-other-activities'; `:112` L5-2, Colorado's proxy and its 6-month renewals,
+  increment 4's; `:223`, the ledger's open question 4, Colorado's member copy against its draft rule, increment 4's.
+- Mapped to other topics, as the inventory's section J has them: `:82` L1-9, the premium tax credit bar, dangerous,
+  notice-says-consequences-including-premium-tax-credit's, not 36B(d)(2)(B); `:53` and `:54` L4-9 and L4-10, hardship
+  unemployment events, 2.3b's; `:64` L8-3, § 435.555(b)(1)(ii), 2.3b's; `:70` L8-10, the caregiver household, 2.1's;
+  `:126` L7-7 and `:220`, the ledger's open question 1, the SNAP household, 2.1's and the open question at line 405;
+  `:71` L8-11, error-rate penalties and the combination pathway, 2.4's; `:116` L5-12, Colorado's frailty indicators,
+  2.2's and increment 4's.
+- No finding on SSI: `:6`, `:46`, `:57`, `:61`, `:100`, `:109`, `:114`, `:127`, `:210` and `:237`, "SSI" inside words
+  such as session, possible, omission and missing (L2-18 with L8-17, L4-13, L5-21, L3-18, L4-22, L5-8 and L8-19, and
+  lines 6, 210 and 237, which are not findings).
+- The 56 lines the build's strings added, each read, none on income, the minimum wage, seasonal work or hours from
+  income: six-month and 6-month hit L2-2, L2-5, L3-6, L4-14, L5-2 and line 175, on six-month renewals, penalty bars or
+  lookbacks, the renewals topic's, 2.7a's or 2.2's; retro hits `:115` L5-9, Colorado's retroactive requests, increment
+  4's; tip hits `:63` L7-5 inside "stipulation"; 2026, past 40 lines and so grouped by finding, hits dates in L1-4,
+  L1-11 with L3-1, L5-15 and L8-16, L2-4 with L3-11, L2-6 with L4-6 and L6-2, L3-2, L3-4, L3-10, L3-16, L3-17, L4-5,
+  L4-7, L4-12, L4-16, L5-1, L5-16 with L6-11, L5-20, L6-3, L6-12, L7-2, L7-4, L7-5, L7-9, L8-13, L8-15, the rest of
+  L8-16 and L1-12 with L3-5, and lines that are not findings (the ledger's heading and method, its list of corrections,
+  its sources, its open questions 11, 14 and 16, and what it did not verify).
+
+That is 81 lines; no dangerous finding is this half's, and of the hits only L1-9 is marked dangerous. Of the ledger's 35
+lines holding "dangerous", 9 match the search's strings (L4-9, L4-10, L4-13, L5-21, L8-3, L8-10, L1-9, L2-14, L5-8),
+each another topic's or, for L2-14, dangerous only in its parts outside this topic. `L3-statute-litigation.md`: the
+inventory's `grep -n` for 435.552 and 435.603, and a search for 552, 603, income, seasonal and minimum wage, find
+nothing, so neither suit's complaint or motion, as the research records them, names a paragraph this half writes.
+
+Each paragraph of 2.5a's Delivers, with the rows that carry it or the reason it has none (inventory labels in brackets):
+
+- Rows for § 435.552(a)(6), (a)(7), (e)(2), (f) and (g), § 435.603(h)(3) with the (h)(1) and (h)(2) it names, 29 U.S.C.
+  206(a)(1)(C), 26 U.S.C. 45R(d)(5)(B) and 29 CFR 500.20(s)(1); § 435.603(b), (d), (e) and (f) and the Internal Revenue
+  Code sections being 2.5b's. By paragraph:
+  - § 435.552(a)(6), `2026-11094.xml:3530` with the lead-in :3523: monthly-income-at-least-minimum-wage-times-80-hours
+    [A1]. (a)(7), :3531: seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours [A2], both its
+    conditions kept.
+  - (e)(2), :3602: work-service-and-program-hours-determined-separately [A3]; (e)(2)(i), :3603:
+    income-below-threshold-may-be-counted-as-work-hours [A4]; (e)(2)(ii), :3604:
+    income-as-work-hours-is-income-divided-by-federal-minimum-wage [A5].
+  - (f), heading :3609 with no words before its (1); (f)(1), :3610:
+    monthly-income-at-least-federal-minimum-wage-times-80-hours [A6]; (f)(2), :3612:
+    monthly-income-determined-from-magi-based-household-income [A7].
+  - (g), heading :3615; (g)(1), :3616: seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours [A8];
+    (g)(2), :3618: seasonal-average-income-determined-from-magi-based-household-income [A9].
+  - § 435.603(h), a heading before its (1) (eCFR copy line 53); (h)(1), :53:
+    applicants-budget-period-current-monthly-household-income [C42]; (h)(2), :54:
+    current-beneficiaries-budget-period-current-monthly-or-projected-annual [C43]; (h)(3), :55:
+    budget-period-may-include-reasonably-predictable-future-income [C41], every condition kept, its verification
+    sentence quoted in the Note as 2.6b's.
+  - 29 U.S.C. 206(a)(1)(C), GovInfo copy line 21, with (a) at :17, (1) at :18 and (A) at :19:
+    federal-minimum-wage-7-25-an-hour [D1]. 26 U.S.C. 45R(d)(5)(B), :67 and :68: seasonal-worker-defined [D2]. 29 CFR
+    500.20(s)(1), eCFR copy :61 with the (s) lead-in :60: seasonal-basis-defined [D3].
+  - The preamble, section II.C.8: :631 and :634, applicable-minimum-wage-is-federal-rate-in-effect-when-applied [B1];
+    :637 with footnote 42 at :648, no-tipped-wage-for-the-income-threshold [B2]; :652,
+    no-youth-introductory-wage-for-the-income-threshold [B3], with :654 [B4] folded into it; :656 and :660,
+    no-state-minimum-wage-for-the-income-threshold [B5]; :660 [B6], folded into seasonal-worker-defined and
+    seasonal-basis-defined, its last sentence a Source of the B5 row; :662,
+    monthly-income-means-household-income-used-for-medicaid-eligibility [B7]; :664 and :666,
+    monthly-income-not-only-earned-income [B8]; :669 to :671,
+    magi-methods-for-community-engagement-income-no-separate-determination [B9], with :681 [B15] folded into its Note
+    (decision D7); :673, magi-methods-for-every-applicable-individual-including-demonstrations [B10]; :674,
+    monthly-income-counts-earned-and-countable-unearned-income [B11] and
+    monthly-income-counts-income-of-everyone-in-the-household [B12]; :676 and :678,
+    monthly-income-taken-for-each-month-of-the-review-period [B13], with the $650 example of :680 [B14] folded into it;
+    :683 and :685, reasonably-predictable-changes-option-for-monthly-income [B16]; :688 and :690,
+    predictable-changes-method-must-be-used-for-monthly-income-where-elected [B17]; :692,
+    prorated-income-is-the-monthly-income-for-seasonal-workers-where-elected [B18]; :693,
+    predictable-changes-method-used-the-same-way-for-eligibility-and-compliance [B19]; :695,
+    seasonal-average-is-the-6-months-before-the-month-assessed [B20], with the July example of :697 [B21] folded into
+    it; :699, seasonal-average-at-renewal-taken-for-each-month-assessed [B22]; :700 and :701,
+    income-credited-as-work-hours-combined-with-other-activities [B23], with :701's "We reiterate" sentence [B25] folded
+    in as its fourth Source; :701, income-as-hours-only-below-threshold-without-information-on-hours [B24].
+  - The reasons for each fold: B4, ex parte verification is § 435.557 and section II.I.6, 2.6a's and 2.6b's (decision
+    record 0015's third exception), and its point here is the B3 row's; B6, it restates the statute and regulation the
+    two definition rows cite; B14 and B21, each applies a row's reading to one set of facts and adds no rule; B15, :681
+    states CMS's intent ("our intent is for States to use data sources and programming logic readily available") and
+    sets nothing a person or a State must do; B25, it states as a rule what B23's example shows.
+  - The inventory marked 12 candidates "or folds" (`inventory.md`, section B: B4, B6, B9, B12, B14, B15, B16, B18, B21,
+    B23, B24, B25), and with A6 and A8 in section A. Kept as rows, each with its reason (R6-2): A6 and A8, whose words
+    differ from (a)(6) and (a)(7) ("applicable Federal minimum wage requirement", "six months"), as 2.4 kept (a)(5) and
+    (e); B9, since its Rule gives the preamble's bar on a separate income determination after a person is found
+    income-eligible for the adult group (:669 to :671), which no regulation row says; B12, since its Rule gives the
+    preamble's reading that household income includes the income of every individual in the household although the
+    statute speaks of the individual's income (:674), the reading L4-20 turns on; B16, since (h)(3) says "the agency may
+    adopt" and names no State plan election, no tie to § 435.552(f) and (g) and no period, which :683 gives; B18, apart
+    from B17, since :692 says what the seasonal average effectively is in a State with a methodology; B23, since its
+    Rule gives the $380 example and says hours from income under 80 must be combined with another activity's (:700,
+    :701), against the error section 12's entry 6 names; and B24, apart from A4, since its condition is "information"
+    where (e)(2)(i) says "documentation". The reasons for B9, B12 and B23 are this entry's, read from each row's Rule,
+    since the build gave none.
+  - The paragraphs the plan names are all the rule holds on income and seasonal workers, by the inventory's search of
+    the rule text, lines 3480 to 4420 (18 hits, its section A).
+- Two open questions, on § 435.603(d)(4)'s 5 percentage points against the $580 and on the 2026 filing threshold: no
+  rows here; both increment 2.5b's, with its rows on (d)(4), (d)(2) and 26 U.S.C. 6012(a)(1) (decision record 0015,
+  decision D6).
+- The open question on projected annual household income under § 435.603(h)(2): "In a State that bases a current
+  beneficiary's eligibility on projected annual household income, which income is used for a month assessed for
+  community engagement?" (line 1635), raised by current-beneficiaries-budget-period-current-monthly-or-projected-annual
+  and monthly-income-taken-for-each-month-of-the-review-period.
+- Sources stored as served, each with a manifest entry: the five above. The `.gitattributes` line the paragraph asks for
+  is covered by `docs/domain/sources/** -text` (R4-15). 26 U.S.C. 36B, 61, 85, 86 and 6012, with the mark on 36B and
+  Public Law 119-21, are 2.5b's.
+- `supporting-regs/README.md` section 1 kept, its 1.5 on § 435.603(h)(3) corrected where it said more than the stored
+  text (below); 1.1, 1.2 and 1.4 are 2.5b's. Of section 4's five options, (h)(2) is the State election of
+  current-beneficiaries-budget-period-current-monthly-or-projected-annual, and (h)(3) of
+  budget-period-may-include-reasonably-predictable-future-income and
+  reasonably-predictable-changes-option-for-monthly-income; (d)(3), (f)(3)(iv) and (b)'s family size are 2.5b's.
+- The topic file, whose first line is `# Monthly income, income counted as work hours, and seasonal workers`: 307 lines
+  by `wc -l`, 34 rule items by `grep -c '^- '`, an opening of 35 lines before its first `##`, and seven groups. Its item
+  under `## Topics` in `SKILL.md` (line 60) is 40 words after its "):" by `split`, the rule earlier entries used,
+  against the plan's about 25 (R6-1: the build's "29" was a miscount). The description gained ", or enough income",
+  completing the clause on what counts: 972 characters by Python's `len`, 954 on main, under 1,024.
+- The review pages' links: `CFR_PART` in `scripts/review_pages/constants.py` takes title 29, and `USC_PART`'s section
+  group takes a capital letter, with the lookup lowered in `links.py`, so 26 U.S.C. 45R(d)(5)(B) and 29 CFR 500.20(s)(1)
+  link through `source_address`. Cases for 45R, 36B, 5000A and title 29 joined
+  `test_links_each_kind_of_part_and_leaves_the_rest_as_text`. The Formats under "The review pages" in
+  `docs/epics/0001-policy-corpus/design.md` say so, with dated marks.
+- The review page, listed on the landing page, and its 9 start-here rows under the key `income-and-seasonal-work`,
+  above. Its orientation is 1,042 words by `split`, with 5 entries in `ORIENTATION_QUESTIONS`, in the orientation's
+  order. It names the requirement at first mention (R5-4) and says household income under MAGI "has no rows yet; later
+  rows will give it".
+- `what-matters-most.md` section 12's 8 entries: this half's 4, each a row with the error quoted in its Note; the other
+  4 are 2.5b's. By row, at the lines the rows cite:
+  - Entry 1, "Only earned income counts" (line 745): monthly-income-not-only-earned-income.
+  - Entry 6, "Hours and income are either/or" (766): income-below-threshold-may-be-counted-as-work-hours,
+    income-as-work-hours-is-income-divided-by-federal-minimum-wage and
+    income-credited-as-work-hours-combined-with-other-activities.
+  - Entry 7, "Seasonal work means ≤ 6 months a year" (767): seasonal-worker-defined and seasonal-basis-defined; the
+    cell's Added mark names the 45R question and, under ruling 1, says Treasury's regulation sets no count of months
+    either.
+  - Entry 8, "The 6-month seasonal average includes this month" (768):
+    seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours,
+    seasonal-average-is-the-6-months-before-the-month-assessed and
+    seasonal-average-at-renewal-taken-for-each-month-assessed.
+  - Each error is quoted in its rows' Notes, the "≤" included. Ruling 9 changed how the corrections are given: the build
+    quoted them without the file's bold markup, so each quote matched its line only once the `**` was taken out, and
+    main's rows paraphrase corrections. In all 8 Notes the correction is now a paraphrase with no quotation marks: "with
+    the correction that MAGI-based household income counts earned and unearned income"; "with the correction that hours
+    and income combine, and income below the threshold may be credited as hours"; "with the correction that no such test
+    exists, the two named groups being inclusive examples only, and that there is no verification rule"; and "with the
+    correction that the assessed month is excluded". The fix summary named 3 corrections in 5 rows; the Opus fix check
+    and the orchestrator's own sweep found 4 in 8. Of the section's 28 entries, 20 had rows on main and these 4 now do,
+    so 24 have rows.
+- L2-14's part on "earning at least $580 a month", and L4-20, as rows: above, under the ledger findings.
+- The pointers: `rule-extract.md` 2.1, 2.5 and 2.7, section 10's parameters on these paragraphs, and
+  `what-matters-most.md` section 5's subsection "Combination, and the income-to-hours proxy", below. `rule-extract.md`
+  2.6 and `what-matters-most.md` section 6 are 2.5b's to point.
+- The pointer for `what-matters-most.md` section 12: 2.5b's, since 4 of its entries are 2.5b's rows.
+- The inherited notice rows, the 2.7a row and 2.4's five rows: under the inherited rows, below.
+
+What each paragraph and provision brings in, and how decision record 0015 handled it:
+
+- (a)(6), (f)(1), (a)(7) and (g)(1) bring in 29 U.S.C. 206(a)(1)(C): rowed, federal-minimum-wage-7-25-an-hour.
+  206(a)(1)(A) and (B), the earlier rates, left out under 0015's first exception, since the preamble reads the rate as
+  "the single, general minimum wage at section 6(a)(1)(C)" (:652); (A)'s date is a Source of the row for its antecedent
+  only (R1-5). 206(g), the youth wage, quoted in the B3 row's Note from the stored copy (:46). 29 U.S.C. 203(m), the
+  tipped wage, pointed to only. The $580 and the $7.25 as numbers: 0015's second exception, a published figure, cited in
+  Notes.
+- (a)(7) and (g)(1) bring in 26 U.S.C. 45R(d)(5)(B): rowed, seasonal-worker-defined, its lead-in "For purposes of this
+  subsection" (:64) quoted, and (d)(5)(A)'s 120 days quoted in the Note as a rule for the employer's credit.
+  45R(d)(5)(B)'s "as defined by the Secretary of Labor" brings in 29 CFR 500.20(s)(1), which the preamble names (:660):
+  rowed, seasonal-basis-defined, whose Note gives § 500.20's scope, "For purposes of this part:" (line 5, R4-2), and
+  quotes (s)(3) and (s)(4) (lines 63 and 64, ruling 5). (s)(2) is not reached, since 45R names (s)(1) alone; (r)'s
+  "Seasonal agricultural worker" is not named; "agriculture" and "agricultural labor" are not defined in § 500.20, an
+  inference from its terms. Treasury's 26 CFR 1.45R-1(a)(16) is not brought in by 0015: 45R(i) gives the Secretary of
+  the Treasury authority to prescribe regulations "to carry out the provisions of this section" (45R copy :120 and
+  :121), which is not "as defined at", a citation of 1.45R-1 or a named Act, and neither § 435.552 nor the preamble
+  names 1.45R; it is stored and cited in Notes as Treasury's reading for the credit's sections (ruling 1).
+- (f)(2) and (g)(2) bring in § 435.603 through "as defined at": (h)(1), (h)(2) and (h)(3) rowed in this half (decision
+  D3); (b)'s family size, (d), (e) and (f) quoted in Notes from the stored eCFR copy and named as 2.5b's (0015's third
+  exception); 26 U.S.C. 36B(d)(2)(B), which (e) brings in, named "not stored" (decision D4). (f)(2) and (g)(2) also
+  apply the review period of § 435.556(a), 2.7a's, named in Notes (third exception).
+- (h)(3)'s last sentence, on verifying reasonably predictable changes, quoted in C41's Note as 2.6b's, §§ 435.940 to
+  435.965 (third exception).
+- The preamble brings in SSA 1902(xx)(2)(F) and (G), quoted in A1's, A2's and B5's Notes from the stored Public Law
+  119-21 (`:15477` to `:15485`, R1-4); SSA 1902(e)(14)(A) and (D), pointed to only in B8's Note, with the stored 42
+  U.S.C. 1396a copy quoted at :481; ex parte verification under § 435.557, section II.I.6 and the preamble's :1848, as
+  2.6a's or 2.6b's (B4's fold, B20's Note).
+- Nothing in this half was cut under 0015's first exception but 206(a)(1)(A) and (B), with the reason above.
+
+Text of other increments quoted or named in Notes, each with its row and the decision record that covers it (0015's
+third exception for each, and for 2.7a's rows also decision record 0017, which built topic 2.7 before this one):
+
+- Increment 2.5b, § 435.603: (d)(1) at the eCFR copy's :15 in monthly-income-determined-from-magi-based-household-income
+  and monthly-income-counts-income-of-everyone-in-the-household; (e) at :20 in the first; (b)'s family size at :10 in
+  applicants-budget-period-current-monthly-household-income; 36B(d)(2)(B) named not stored in the first.
+  monthly-income-counts-income-of-everyone-in-the-household also quotes section 12's "The whole household's income
+  counts" (line 748, entry 4, 2.5b's), with its correction left to 2.5b. The topic file's opening and the orientation
+  quote (d)(1)'s opening words (ruling 4).
+- Increment 2.4: work-service-and-program-hours-determined-separately names combination-of-activities-defined,
+  school-hours-combined-only-when-less-than-half-time, less-than-half-time-hours-calculated-under-d,
+  hours-added-together-for-the-total, work-at-least-80-hours and unpaid-work-other-than-community-service;
+  monthly-income-at-least-minimum-wage-times-80-hours and seasonal-average-at-renewal-taken-for-each-month-assessed name
+  one-or-more-ways-meets-the-requirement-for-a-month; income-credited-as-work-hours-combined-with-other-activities names
+  combination-of-activities-defined, combination-of-activities-at-least-80-hours and hours-added-together-for-the-total;
+  income-as-hours-only-below-threshold-without-information-on-hours names
+  self-employment-and-independent-contracting-are-work.
+- Increment 2.7a: monthly-income-determined-from-magi-based-household-income names
+  applicant-shows-one-to-three-consecutive-months-before-application,
+  enrollee-shows-one-or-more-months-whether-or-not-consecutive,
+  enrollee-review-period-at-renewal-without-more-frequent-checks, enrollee-review-period-with-more-frequent-checks and
+  review-period-on-becoming-applicable-after-change-in-circumstances;
+  seasonal-average-is-the-6-months-before-the-month-assessed names the first four;
+  seasonal-average-at-renewal-taken-for-each-month-assessed names enrollee-meets-it-in-any-months-of-the-review-period
+  and the two renewal review-period rows.
+- Increments 2.6a and 2.6b: seasonal-worker-defined leaves section 12's "no verification rule" to them;
+  budget-period-may-include-reasonably-predictable-future-income quotes (h)(3)'s verification sentence; the B4 fold and
+  seasonal-average-is-the-6-months-before-the-month-assessed's quote of :1848; and `rule-extract.md` 2.7's claim on
+  verification, kept after its pointer with a mark naming them.
+
+The open questions this increment raised, each with its Raised:
+
+- "In a State that bases a current beneficiary's eligibility on projected annual household income, which income is used
+  for a month assessed for community engagement?" Raised 2026-12-08 by
+  current-beneficiaries-budget-period-current-monthly-or-projected-annual and
+  monthly-income-taken-for-each-month-of-the-review-period.
+- "Are the hours for work calculated from income under 42 CFR 435.552(e)(2)(ii) rounded, and how?" Raised 2026-12-08 by
+  income-as-work-hours-is-income-divided-by-federal-minimum-wage and
+  income-credited-as-work-hours-combined-with-other-activities. The preamble credits 52 hours for $380 at $7.25, which
+  divides to 52.41 (HourKeep's arithmetic).
+- "May a State calculate work hours from income when it has information on the hours a person worked but no
+  documentation of them?" Raised 2026-12-08 by income-as-hours-only-below-threshold-without-information-on-hours and
+  income-below-threshold-may-be-counted-as-work-hours.
+- "Is a worker outside agriculture and holiday retail whose work comes only at certain seasons a seasonal worker under
+  26 U.S.C. 45R(d)(5)(B)?" Raised 2026-12-08 by seasonal-worker-defined and seasonal-basis-defined.
+- "In a State with a reasonably predictable changes methodology, which income is a seasonal worker's for a month
+  assessed, where the prorated income of that month and the average of the prorated incomes of the 6 months before it
+  differ, or where the methodology does not reach their income?" Raised 2026-12-08 by
+  prorated-income-is-the-monthly-income-for-seasonal-workers-where-elected and
+  seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours.
+
+The passages pointed, each a "Now rows ... (2026-12-08)" pointer, each claim with the row that carries it. Lines by `wc
+-l`, main then now: `rule-extract.md` 950 to 925, `what-matters-most.md` 899 to 896, `supporting-regs/README.md` 224 to
+231.
+
+- `rule-extract.md` 2.1, "The seven pathways" (pointer at line 107). A person meets the requirement for a month by one
+  or more ways: one-or-more-ways-meets-the-requirement-for-a-month. Work, 80 hours: work-at-least-80-hours. Community
+  service, 80 hours: community-service-at-least-80-hours. A work program, 80 hours: work-program-at-least-80-hours.
+  School at least half-time, no hours: educational-program-at-least-half-time. Any combination, 80 hours:
+  combination-of-activities-at-least-80-hours. Monthly income of at least the federal minimum wage times 80:
+  monthly-income-at-least-minimum-wage-times-80-hours. A seasonal worker's average over the preceding 6 months:
+  seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours. "States must make all seven available":
+  state-must-offer-every-way-to-meet-the-requirement. Nothing kept.
+- `rule-extract.md` 2.5, "Combination of activities" (pointer at 184). Work, service and program hours determined
+  separately, by time on the activity in the month: work-service-and-program-hours-determined-separately. Then added
+  together: hours-added-together-for-the-total and combination-of-activities-defined. School combined only below
+  half-time: school-hours-combined-only-when-less-than-half-time; not at half-time or more:
+  no-combining-school-hours-when-at-least-half-time. Income below the threshold, no documentation of hours, the agency
+  may credit hours, with a reasonable method to allocate them between household members:
+  income-below-threshold-may-be-counted-as-work-hours. Income divided by the federal minimum wage:
+  income-as-work-hours-is-income-divided-by-federal-minimum-wage. $380 divided by $7.25, 52 hours, 28 more needed:
+  income-credited-as-work-hours-combined-with-other-activities. Only below the threshold and with the hours unknown:
+  income-as-hours-only-below-threshold-without-information-on-hours, with
+  income-below-threshold-may-be-counted-as-work-hours. Nothing kept.
+- `rule-extract.md` 2.7, "Seasonal workers" (pointer at 234). Defined by 26 U.S.C. 45R(d)(5)(B), on a seasonal basis as
+  defined by the Secretary of Labor, including 29 CFR 500.20(s)(1)'s workers and holiday retail workers:
+  seasonal-worker-defined and seasonal-basis-defined. Two paths by State election:
+  reasonably-predictable-changes-option-for-monthly-income and
+  budget-period-may-include-reasonably-predictable-future-income (§ 435.603(h)(3)). "Most states do":
+  predictable-changes-method-used-the-same-way-for-eligibility-and-compliance, whose Note gives the count of States as
+  the preamble's. Prorated across up to 12 months, with the $500 and $1,200 example giving $600 a month:
+  predictable-changes-method-must-be-used-for-monthly-income-where-elected. Without the election, the average of the 6
+  months before the month assessed, which is not among them:
+  seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours and
+  seasonal-average-is-the-6-months-before-the-month-assessed. The July example, December through May, $500 against $580:
+  seasonal-average-is-the-6-months-before-the-month-assessed, with B21 folded in. At renewal, each month assessed:
+  seasonal-average-at-renewal-taken-for-each-month-assessed. Kept after the pointer, each with an Added mark: "Those two
+  categories are inclusive examples, not a closed test." (line 243), naming the 45R question; and "The IFC provides no
+  verification rule for seasonal-worker status anywhere." (249), saying no row covers it yet and the rows on
+  verification are 2.6a's and 2.6b's. Dropped: the paragraph on an earlier draft of the file and its "user-favorable",
+  editorial; and "**not** compliant for June", where the preamble says "not considered to be demonstrating community
+  engagement in June based on the 6-month average" (:697).
+- `rule-extract.md` section 10, the parameters on these paragraphs. The build left the table unchanged, and its draft
+  said each row matched a row's State election, which was untrue for the first (R4-13). Now: "Income-to-hours proxy"
+  (line 748), main's "**may** (user-favorable)" corrected to "**not used**: where the State has not chosen, no hours are
+  calculated from income, in income-below-threshold-may-be-counted-as-work-hours", with a dated mark quoting the old
+  words; "Reasonably predictable changes methodology" (749) and "Federal minimum wage" (757), each with an Added mark
+  naming reasonably-predictable-changes-option-for-monthly-income and federal-minimum-wage-7-25-an-hour.
+- `what-matters-most.md` section 5's subsection "Combination, and the income-to-hours proxy" (pointer at 428).
+  Determined separately, then added together: work-service-and-program-hours-determined-separately and
+  hours-added-together-for-the-total. School combined only below half-time:
+  school-hours-combined-only-when-less-than-half-time. Income below the threshold with no documentation, the agency may
+  credit hours: income-below-threshold-may-be-counted-as-work-hours. The formula:
+  income-as-work-hours-is-income-divided-by-federal-minimum-wage. Combined with other activities, $380 and 52 hours:
+  income-credited-as-work-hours-combined-with-other-activities. The three qualifications, a State option, an allocation
+  between household members and only below the threshold with the hours unknown:
+  income-below-threshold-may-be-counted-as-work-hours and
+  income-as-hours-only-below-threshold-without-information-on-hours. "Hours and income are not mutually exclusive":
+  income-credited-as-work-hours-combined-with-other-activities, which quotes section 12's entry 6. Kept: the upper-bound
+  sentence with 'Say "up to", never "about"' (line 438), with an Added mark calling it an inference from the allocation
+  (e)(2)(i) requires, which no row states. Dropped: "§ 435.552(e)(2) is the provision most likely to help someone and
+  least likely to be mentioned" and "Any design or explanation that forces an either/or choice is stricter than the rule
+  and against the person's interest", editorial.
+
+Corrected or marked in place, each with a dated mark quoting main's words and the source's lines:
+
+- `what-matters-most.md` section 6's item 1 (from line 544): main's "This is the more favourable path and goes
+  unmentioned almost everywhere." now gives the preamble's example in its two kinds of State. As ruling 11 fixed it
+  after FC-O-3, in the shorter words of ruling 17: "a 12-month methodology for increases and decreases gives $750 a
+  month for a worker who applies in December or in July, and a State without one gives $500 for June when the worker
+  applies in July (item 2)" (:692, :695, :697), with :693's "may result in some seasonal workers not reaching the $580
+  per month". "The path goes unmentioned almost everywhere." is kept, with "(Unverified 2026-12-08: no stored source
+  holds this; no source was searched for how often the path is mentioned.)" (R3-6). Section 6's 45R callout (from line
+  533) gained an Added mark naming the 45R question.
+- `what-matters-most.md` section 12's entry 7 (line 767): main's "**No such test exists.**" stays, and the cell's Added
+  mark names the 45R question, says the stored definitions set no count of months and no definition by the Secretary of
+  Labor beyond 29 CFR 500.20(s)(1) is stored (R1-6), and that Treasury's 26 CFR 1.45R-1(a)(16) sets none either (ruling
+  1).
+- `supporting-regs/README.md` 1.5's callout (lines 126 to 128): "is exactly what a HourKeep income record is" became
+  that a record "may show" it and that whether it does is the agency's determination; its suggested copy (135 to 141),
+  "is holding one of the three named evidence bases" and "may qualify you for a more favorable method", reworded the
+  same way (eCFR copy :55, `2026-11094.xml:693`); section 4's table row on the methodology (206), "and the window" kept
+  with an Added mark that (h)(3) names no window and the preamble's 12 months are at :683; section 5 (220 to 223), "the
+  evidence that unlocks a more favorable methodology" corrected the same way.
+- `docs/domain/cms-2454-ifc/state-options.md:292`, `incomeToHoursProxyAvailable`: the value `true` is kept, since
+  increment 4 retires the file and the default is the old software's choice; an Added mark says where the State has not
+  chosen the rows calculate no hours from income, in income-below-threshold-may-be-counted-as-work-hours (an inference
+  from the paragraph's "may"), and that the note below gives the file's reason for defaulting on (ruling 14, FC-O-6).
+- `references/work-service-programs-and-school.md`, main's words "have no rule items here" on (a)(6), (a)(7) and (e)(2)
+  (lines 9 to 12): an Added mark naming this topic file (R4-12).
+- Section 12's whole pointer, `rule-extract.md` 2.6 and `what-matters-most.md` section 6's pointer are 2.5b's.
+  `rule-extract.md` 2.6's "(91 FR 33348, at `2026-11094.txt:674`)", now line 218, is left to 2.5b's pointer and not
+  called wrong, 33348 being the document's first page (decision D10).
+- The open questions this half wrote, each searched for in the older files in other words: only the 45R question was
+  stated as settled, in `rule-extract.md` 2.7's kept sentence, `what-matters-most.md` section 6's callout and section
+  12's entry 7, and each now has an Added mark naming it.
+
+The old-wording search, run again at 23:16:40 UTC on 2026-12-08 after the last tracked edit, ruling 17's, one command
+per string: `git grep --untracked -n -F '<string>' -- docs/domain .kiro scripts docs/epics/0001-policy-corpus/design.md
+':!docs/domain/sources' ':!docs/domain/research'`. Its 25 strings: "is exactly what a HourKeep income record is", "is
+holding one of the three named evidence bases", "may qualify you for a more favorable method", "the evidence that
+unlocks a more favorable methodology", "This is the more favourable path", "not compliant for June", "**may**
+(user-favorable)", "projection divided by 12", "Their words differ", "none other was searched for", "No search was made
+beyond", "no search beyond that review's was made", "is increment 2.5b's and has no rows yet", "combining income with
+hours, (e)(2), is", "Income from self-employment as its own way to meet the requirement is",
+"what-matters-most.md:773.", "counts once for each", "and the 6-month average gives $500 for June", "leaving out a
+foreman", "some income and some household members' income are not counted", "The definition sets no count of months",
+"119hr1enr-title7-part3.md:586", "119hr1enr-title7-part3.md:588", the Source form `29-cfr-500.20.xml:60 "(s) <I>` and
+`with the correction "`. Each old wording appears only in its dated mark: `supporting-regs/README.md:139`, `:140` and
+`:222`; `what-matters-most.md:550` and `:551`, where the mark's words wrap across the two lines, so the search finds
+them by joining them; `rule-extract.md:748`; the extract's `:62`, `:7847` and `:9031`. "Their words differ" stands once
+more, at `open-questions.md:952`, main's question on the review period after a change in circumstances, another subject.
+The other 16 strings appear nowhere. The claims inside this branch's own words that the review and fix checks changed,
+which carry no mark (the rule items, the orientation, the new questions' fields, the Notes' paraphrases under ruling 9
+and the conditions under ruling 10), were checked by reading `git diff main` on those files and by the hand fixes' own
+search for their replaced words, which found no copy left.
+
+The inherited rows rechecked and compared, under the plan's recheck items, with the line of each now. A script comparing
+each main `### ` block with the working tree finds 7 of main's rows changed and none of main's open questions; no Rule
+of main's changed.
+
+- notice-says-how-to-show-compliance (504) and adverse-notice-names-both-failures (830): not changed. Each State
+  election points to "the State election fields of the rows on § 435.552 and § 435.556(a)", and
+  monthly-income-determined-from-magi-based-household-income's field names the (h)(2) and (h)(3) choices, so the pointer
+  reaches this half's elections, (e)(2)(i)'s option through the rows on § 435.552(e)(2).
+- community-engagement-is-a-condition-of-eligibility (9382, 2.7a's, decision record 0017): changed. Its words agree with
+  monthly-income-at-least-minimum-wage-times-80-hours and
+  seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours; a sentence naming them added, with an
+  Added mark.
+- 2.4's one-or-more-ways-meets-the-requirement-for-a-month (7715), work-for-money (8348) and
+  combination-of-activities-defined (8860): changed. Words agree; a sentence naming this half's rows added to each, with
+  an Added mark.
+- 2.4's combination-of-activities-at-least-80-hours (7820): corrected. "combining income with hours, (e)(2), is
+  increment 2.5's." said more than (e)(2), whose lead-in determines each activity's hours separately (:3602), and left
+  out that (e)(2)(i) is the agency's option ("may", :3603). The Note now names A3's, A4's, A5's and B23's rows, with a
+  Corrected field (line 7847).
+- 2.4's self-employment-and-independent-contracting-are-work (9007): corrected. "Income from self-employment as its own
+  way to meet the requirement is § 435.552(a)(6), increment 2.5's" said less than the rows: the income (a)(6) measures
+  is the MAGI-based household income of (f)(2) (:3612). The Note now names A1's, A7's and A4's rows and says what
+  MAGI-based income includes is § 435.603(e)'s, 2.5b's, with a Corrected field (line 9031).
+- notice-response-period (32), increment 1's, not named by the plan: its Added sentence of 2026-12-01 pointed to
+  `what-matters-most.md:773`, which the pointers' shortening of the file moved to :770; the build changed the number in
+  place, and the fix loop gave it a Corrected field (line 62) quoting the old pointer (R1-7).
+- individual-acting-on-behalf-defined (5861): unchanged, 2.5b's to recheck; it sits under the topic on exceptions for a
+  month and cites § 435.555(b)(2). A wider scan of every row before the new topic, for this half's paragraphs, lines and
+  words, found five more rows, each on another provision (hearing-required-on-request, ada-record-of-impairment-defined,
+  frailty-verification-data-privacy, treatment-program-verification-data-privacy, work-program-trade-act-section-236),
+  none compared.
+- Open questions rechecked, none settled, none changed: "What does household mean in the SNAP exclusion of 42 CFR
+  435.554(c)(7)?" (405), whose household monthly-income-counts-income-of-everyone-in-the-household calls § 435.603(f)'s,
+  not SNAP's; "While the personal exemption amount is zero, is a person someone's tax dependent under 42 CFR 435.4?"
+  (643, reached only through 2.5b); and the two on the review period at 950 and 978, which this half's rows apply and do
+  not answer.
+
+Deviations from the plan:
+
+- Open questions: 5 new, where the plan's Delivers names one for this half, the one on projected annual income. The two
+  it named first, on § 435.603(d)(4)'s 5 percentage points and on the 2026 filing threshold, went to increment 2.5b with
+  their rows (decision D6, decision record 0015). The other four are the build's three, on rounding, on documentation
+  against information and on 45R, and ruling 2's.
+- Sources: 26 CFR 1.45R-1, beyond the plan's list, stored under ruling 1 and cited in Notes only. 26 U.S.C. 36B, 85 and
+  6012, on the plan's list, are 2.5b's (decision D4). No `.gitattributes` line was added for any source, since
+  `docs/domain/sources/** -text` covers them (R4-15).
+- Passages left to 2.5b: `rule-extract.md` 2.6, "Monthly income", and `what-matters-most.md` section 6's pointer, which
+  the plan's 2.5 Delivers names, and the pointer of section 12 (decision record 0015's split). Section 6's item 1 was
+  corrected in place here, and its 45R callout marked, since this half's rows carry those claims.
+- Files the plan's pointer paragraphs do not name took dated marks: `state-options.md:292` (ruling 14),
+  `references/work-service-programs-and-school.md` (R4-12) and notice-response-period's Corrected field (R1-7). The
+  plan's 2.5b projection mark was corrected in place by the fix loop under ruling 7, its words being this branch's.
+- The build's own checks, in its last item, found and fixed four defects in place: 57 blank lines missing around the 34
+  new row headings; six Note quotes in five rows with an ordinary space after "§" where the June 3 XML has a thin space
+  (U+2009), now quoted without the "§"; two Note quotes opening with a capital the source does not have, each now after
+  "Its"; and one Note line in `open-questions.md` of 173 characters, split in two.
+- Beyond the corpus files: the generator (`scripts/review_pages/constants.py`, `links.py`), the checker's data
+  (`scripts/corpus_check/constants.py`, a fifth `CHOICE_PAIRS` pair), the tests (`tests/test_review_pages.py`,
+  `tests/test_choice_facts.py`) and the epic design's link Formats (title 29 of the CFR, and a capital letter in a
+  U.S.C. section, each with a dated mark).
+- `SKILL.md` is 480 lines by `wc -l` against the Formats' 500 (421 on main) and 6,143 words by `wc -w` (5,703 on main);
+  the standing constraints let it pass the target of about 1,500 words until increment 5. Its Topics item for this topic
+  is 40 words after its "):", against the plan's about 25 (R6-1).
+- The topic file is 307 lines for 34 rule items, 267 after the build and 307 after the review's fixes, under 800. The
+  inventory had projected 326 to 473.
+- The inventory set the checklist `"blocked": "record"`, reading decision record 0016 as keeping one topic file for a
+  split topic. That rule is the plan's, at its 2.3b and 2.6b sections, and 0016 says nothing of a split topic (0016 :28
+  to :31), as decision D12 decides; the inventory and its done_note are left as written, as records. The orchestrator
+  let 2.5a start before the owner answers on draft decision record 0020 (decision D11).
+- The plan-split item named individual-acting-on-behalf-defined as a row of the topic on exceptions for a month, where
+  the plan's item names it among 2.7a's and 2.7b's: it sits under that heading and cites § 435.555(b)(2).
+- Three older analysis files changed length with their pointers and marks: `rule-extract.md` 950 to 925 lines,
+  `what-matters-most.md` 899 to 896, `supporting-regs/README.md` 224 to 231. The 12 references into section 12 from the
+  extract, one in each of 10 new rows and 2 in notice-response-period, its Note and its Corrected field, by `grep -o`
+  (R6-9), and the 4 in the plan's 2.5a and 2.5b sections, give section 12's lines as 745 to 768 and 770; the plan's
+  older Done entries keep the old numbers.
+- The plan's fresh-session expected answer names the rows on (g)(1) and (g)(2); three of the four runs missed one or
+  both, recorded above, not tuned for.
+
+Still unverified, each as it stands:
+
+- The Department of Labor's site was not searched for a definition of "seasonal basis" for 26 U.S.C. 45R. The questions
+  pass's eCFR search found no definition by the Secretary of Labor; the open question on 45R stands on that.
+- That Public Law 119-21 amends neither 29 U.S.C. 206 nor 26 U.S.C. 45R in words the string searches miss; that
+  2026-23777 is the only document since 2026-12-04 touching § 500.20 or § 435.603; that uscode.house.gov serves no more
+  current text (from the inventory, not refetched).
+- That eCFR's fragment `#p-500.20%28s%29%281%29` lands on (s)(1) of the live page; it is built as the other titles' are,
+  not fetched.
+- The 91 FR page of each preamble and rule line, taken from the inventory's markers and rechecked by `grep -n` of
+  PRTPAGE.
+- 26 U.S.C. 36B(d)(2)(B)'s words, not stored, so "countable unearned income" rests on the preamble and § 435.603(e)'s
+  lead-in. Whether self-employment income counts in MAGI-based income, SSI's place in gross income, child support's
+  exclusion, the IRS's 2026 filing threshold and whether tips stay in adjusted gross income under Public Law 119-21: not
+  read, 2.5b's.
+- That no 2.7a row on § 435.556(a) needs naming beyond those named, and that no row carries
+  seasonal-average-at-renewal-taken-for-each-month-assessed's "continue assessing each month" beyond
+  enrollee-meets-it-in-any-months-of-the-review-period: by grep only.
+- 52.41 hours for $380 at $7.25 is HourKeep's arithmetic, not a source's. Whether any State publishes its method of
+  allocation under (e)(2)(i) was not searched.
+- That the skill's State-election sentences say no more than their rows' fields, and the orientation no more than its
+  rows' Rules: compared by reading, not by script. The generated pages were searched and counted, not read in full, and
+  the rendering of the inherited rows' new Corrected fields was not viewed.
+- The orientation and the generated page were not read against `docs/content-standard.md`.
+- The review's cold reader read the orientation as a policy expert would: its first sentence did not name the
+  requirement and "increment 2.5b's" meant nothing to that reader, and both were fixed for this page (R5-4).
+- The State pages L4-20 records were not read; monthly-income-determined-from-magi-based-household-income's "which
+  matches this paragraph" is the ledger's finding, not a reading of those pages.
+- Of the quoted strings in new or changed Notes not written as `path:line "words"`, the build's script placed 36 on a
+  nearby cited line, and 56 in a source file the Note names without a nearby line number; the 56 were looked over, not
+  compared one by one.
+- Whether Colorado's 12-month average in HCPF's FAQ is a methodology under § 435.603(h)(3), which
+  prorated-income-is-the-monthly-income-for-seasonal-workers-where-elected covers.
+- That 26 CFR 54.4980H-1 is the rule of 26 U.S.C. 4980H, taken from ruling 16. The non-ASCII space after "§" at
+  `2026-11094.xml:3618` was quoted around, not identified.
+- R6-16 and R6-17, CMS's inmates deck listing and Colorado's "n/a": the verification log's fetch of medicaid.gov
+  answered 403, so both rest on the do-it reviewer's fetches.
+- The section-12-and-ledger item's start time, not taken.
+- Anything filed or published after 17:04:21 UTC on 2026-12-08 beyond the two events above, and anything the courts' own
+  dockets hold that RECAP does not.
+
+Leads, not done, for the owner or a later increment:
+
+- For 2.5b (R4-7, ruling 4): (e)(2)(i) has the agency "allocate work hours between members of the household" (:3603),
+  and (f)(2) names no allocation (:3612). That two applicable spouses could each meet $580 on $600 of household income
+  is the red team's inference, which 2.5b's rows on § 435.603(d)(1) and (f)(4) decide.
+- For 2.5b (R4-23): no question asks whether income earned in a month assessed and paid the next month falls under
+  "current monthly household income" (:676), MAGI timing, 2.5b's or 2.6's. A person who worked in June, was paid in July
+  and relies on the income route for June could lose that month.
+- For increment 4 (R4-6): the `CHOICE_PAIRS` pair,
+  prorated-income-is-the-monthly-income-for-seasonal-workers-where-elected with
+  seasonal-average-is-the-6-months-before-the-month-assessed, is the build's inference of a binary from :692 and :695,
+  and HCPF's 12-month backward average falls outside both its words.
+- For increment 3 (R3-3, ruling 6): `docs/domain/medicaid-work-requirements-cfa-service-blueprint.md:26` says "Earning
+  more than $580 per month" where (a)(6) and (f)(1) say "not less than", so a person with exactly $580 is told they fall
+  short, the burdensome way; the same file's line 37 says "at least". Left unmarked with the blueprints' other errors,
+  as increments 2.4, 2.7a and 2.7b-2 left them.
+- `what-matters-most.md` section 5's table rows 6 and 7 (lines 355 and 356), after 2.4's pointer, are now rows
+  (monthly-income-at-least-minimum-wage-times-80-hours and
+  seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours) and could take a pointer.
+- From the hand fixes, reported and not changed: ruling 13's "an amount subtracted" is a "may", where § 435.603(d)(4)
+  says "must subtract" in one determination; kept, since whether (d)(4) reaches the income test is 2.5b's open question.
+  seasonal-worker-defined's "the full review of 2026-12-08 found none (unverified)" is still true but does not carry the
+  questions pass's later eCFR search.
+
+The judgment calls made without asking (decision record 0009), grouped by step, each said once, for the owner to
+overrule. Each step's count is its own numbered or listed calls, recounted from its note; where a step lists none in
+number, how they were counted is said. Calls a later step reversed are listed again in an item of their own after these,
+with what reversed them. A script checked that each call of each source appears below, by a phrase of each: all found,
+10, 15, 34, 109, 30 (in 4 groups), 38, 6 and 3.
+
+- The inventory, 10, by its done_note's semicolons, and which this increment kept or changed: one candidate a statute
+  list, after 2.4's 20 U.S.C. 1001(a) row (2.5b's); 26 U.S.C. 6012(a)(1) and 86(d) split by subparagraph (2.5b's); §
+  435.603(h)(1) and (h)(2) made candidates because (h)(3) names them (kept, rows C42 and C43); (b)'s family size a
+  candidate because (d)(4) and (h)(3) use it (2.5b's); "Code means the Internal Revenue Code", 85(c), 86(a) to (c), (e),
+  (f), 206(a)(1)(A), (B), 500.20(s)(2) and § 435.603(a), (c), (g), (i), (j) and (k) not candidates, each with its reason
+  (kept for this half's); every preamble candidate and C41 to C43 put in 2.5a (kept, decision D3); 63(c)(5) and 62(a)(1)
+  left as Notes with a flag (2.5b's); B15 kept as a candidate (changed: folded into B9's Note, decision D7); G4
+  recommended as a question over "Unverified" alone (left to 2.5b's build); 2.5b's 63 assuming no row from section E's
+  flags (2.5b's).
+- The checklist drafter, 15, its "Calls made without asking": three rows slices by subject, not the inventory's section
+  order; 2.5's Deliberately not and Why this shape kept with 2.5a in their words; G3 in 2.5a and G2 and G4 in 2.5b, G1
+  put to D6; README section 1's differences split by half, 1.5 this half's; `rule-extract.md` 2.7 pointed here with its
+  verification claim kept, 2.6 and `what-matters-most.md` section 6 to 2.5b, and only section 6's "more favourable path"
+  corrected here; the two notice rows rechecked in both halves; link cases for 5000A and 36B beyond 45R; the docket
+  item's stop on a Department of Labor amendment of 206(a)(1) or 500.20(s); A6 and A8 rows unless a reason to fold;
+  State election no on B1, B5 and the rows on (a)(6), (f)(1) and 206(a)(1)(C); B10 and A4 flagged for both errors; 29
+  U.S.C. 203(m) named and not stored, B3's Note quoting 206(g); ten dated lines in the brief; a blank decision followed
+  by its recommendation; 2.5b's fresh-session question and its expected answer drafted (D2).
+- The orchestrator, 34: decisions D1 to D12 (12), rulings 1 to 17 (17) and 5 more, each set out here once. D1 to D12,
+  decided on 2026-12-08 at 17:40 UTC before the build: D1, the two plan titles, 2.5a's keeping the topic title's order;
+  D2, 2.5b's fresh-session question on a wife's income, with "living together" kept in its expected answer; D3, C41 to
+  C43 in 2.5a; D4, 2.5a stores 29 U.S.C. 206, 26 U.S.C. 45R, 42 CFR 435.603 and 29 CFR 500.20, and a Note quotes only a
+  stored text; D5, the topic's heading at the extract's end and its Topics item last; D6, the open question on (d)(4)'s
+  5 percentage points is 2.5b's; D7, B15 folded into B9's Note; D8, the watch items above, none for 2027-01-22 alone;
+  D9, the preamble's "(g)(3)" at :669 quoted as printed; D10, `rule-extract.md` 2.6's page left to 2.5b; D11, 2.5a
+  starts before the owner answers on 0020, the plan's rule placing 2.5b's rows meanwhile; D12, the inventory's words on
+  0016 left as written, this entry naming the plan as the rule's source. Rulings 1 to 8, at 21:09 UTC: 1, store 26 CFR
+  1.45R-1, cite it in Notes and the 45R question and not as a Source, and leave the IRS page out; 2, no conflict between
+  (g)(1)'s average and the prorated income, a new open question for CMS on where they part, the pair kept; 3, R1-3's
+  clause replaced by a supported example, the simultaneous case a lead for the owner; 4, R5-2's sentence on §
+  435.603(d)(1)'s exceptions in the opening and the orientation, and R4-7 a lead for 2.5b; 5, R6-6's Note sentence on
+  (s)(3) and (s)(4); 6, the blueprint's line 26 left for increment 3; 7, 2.5b's Needs from you unchanged until the owner
+  answers on 0020, its projection mark corrected with 2.5a's own rate; 8, the inmates deck and Colorado's "n/a" recorded
+  here as events, the deck put to the owner. Rulings 9 to 16, at 22:40 UTC: 9, the section 12 corrections paraphrased in
+  all 8 Notes, rejecting the markup inside the quotes, since no row on main puts markup inside a quotation; 10, the 45R
+  question's paraphrase of (s)(3) and (s)(4) given both paragraphs' conditions; 11, section 6's item 1 setting the $500
+  in a State without a methodology; 12, the walk's reading labeled an inference; 13, the exceptions of § 435.603(d)
+  given both directions; 14, `state-options.md:292` marked, its value kept; 15, taking the questions pass's find on
+  slide 13 into this increment as a Source and Note sentences; 16, taking its 26 CFR 54.4980H-1(a)(39) into the 45R
+  question's Note, labeled not stored, and leaving (a)(38) as a lead. Ruling 17, at 23:15 UTC: section 6's item 1 in
+  `what-matters-most.md` reworded to fit its 8 lines again, so the file keeps its 896 lines and the 12 pointers into
+  section 12 hold, rather than re-citing them. The 5 more: the reading route's rows, chosen as the brief for this entry
+  sets them; the recommendation on draft decision record 0020, accept at 17:26 UTC, "not accepted for now" at 20:49 UTC
+  on figures from before the fixes, and accept again at 22:25 UTC on the file after them (the draft's own note gives
+  22:33 UTC); ruling 2's dated correction at 22:08 UTC, that `ORIENTATION_QUESTIONS` follows the orientation's order;
+  the recommendation on draft decision record 0021, accept, as a change of its own after 2.5a and before 2.5b's skill
+  item; and running this increment's review and fixes while 0020 waits on the owner.
+- The build, 109 calls in 14 items, by each done_note's numbered list:
+  - plan-split, 12: 2.5b built after 2.5a merges; the skill's description gains no words in 2.5b;
+    individual-acting-on-behalf-defined named by its topic; the item for 2.4's five rows asking for comparison and a
+    dated correction; the 2026-11-13 rows mark rewrapped whole; 2.5a's Needs from you citing the owner's go of
+    2026-11-13 from the run's prompt; D10's wording, checked against the page markers; G4 not placed in 2.5b's question
+    item; 2.5b's link observable for 26 U.S.C. only; the Corrected mark on the list after its last mark; 2.5b's
+    stored-sources item without the `.gitattributes` words; 2.5a's pointers mark not citing the plan's mark of
+    2026-10-23.
+  - watch-and-dockets, 2: the standing constraint cited by its plan line; the search of L3 taken from the inventory, not
+    rerun.
+  - sources, 6: `--fail`, `--max-time`, `-o` and `-w` added to the commands; GovInfo fetched through its link service;
+    the GovInfo files dated by their fetch; each manifest note naming its rows and "No HourKeep document cites an
+    address for this file"; the 206 note describing (g) and the 45R note giving (d)(5)(A) and (B) without HTML entities;
+    the § 435.603 note calling README section 1 a derived extract without listing the differences.
+  - links, 7: the lowering in `links.py`'s lookup; example.gov addresses in the fixture; the guards' titles, 29 U.S.C.
+    45R and 34 U.S.C. 5000A; the design's example of a title that stays text changed from 29 CFR to 34 CFR; the design's
+    U.S.C. sentence split in two; `cite_in_text`'s docstring updated; the marks citing the plan's item.
+  - rows-thresholds-wage-and-seasonal-workers, 13: A6 and A8 kept as rows; B4 and B6 folded; the row order; D2's
+    Citation form "IRC sec. 45R(d)(5)(B); 26 U.S.C. 45R(d)(5)(B)"; D1's Rule naming the paragraphs that use the rate,
+    with :3610 as a Source; D1's Note giving the rate's start, July 24, 2009, by HourKeep's count; D1's Note on
+    uncovered jobs, labeled an inference; B2's and B3's second error labeled an inference; D3's "the worker" for the
+    source's "he"; "agriculture" and "agricultural labor" called undefined in § 500.20, an inference; section 12's entry
+    7 (line 767) quoted in D2 and D3; the rate's Recheck words; the eCFR check's Recheck words.
+  - rows-monthly-income-and-budget-period, 9: State election yes on A7, A9, B7, B9, B11, B12 and B13, "where it has not
+    chosen" reading (d)(3) and (h)(3) as adding nothing, an inference from "may"; C42 State election no; the Recheck
+    words, "court ruling" on the rows applying 2.7a's review period and "state plan amendment" on the yes rows; the row
+    order; B12 quoting 2.5b's section 12 entry 4 (line 748); L2-14 and L4-20 cited by ledger line, naming no State;
+    B12's household called § 435.603(f)'s, not SNAP's; the Citation forms of B7 to B16 and C41 to C43; the preamble's 6
+    months left to the next slice.
+  - rows-seasonal-average-and-income-as-hours, 10: the identifiers, with B21 and B25 folded and B18 and B24 kept; A3
+    State election no; "where it has not chosen" on A4, A5, B23 and B24 read as no hours from income, an inference from
+    "may"; the Rechecks, "state plan amendment" on all 9 yes rows though no source calls (e)(2)(i) a State plan
+    election, the rate on A4, A5, B23 and B24 only, "court ruling" on B17, B18, B20 and B22; section 12's entry 6 (766)
+    quoted in A4 and B23 and entry 8 (768) in B20; the Citation forms; B18's Note on "will effectively be", not raised
+    as a conflict; B19's count of States as the preamble's; :695's page given as 33362-33363; B24 naming 2.4's
+    self-employment row for the preamble's SNAP sentence.
+  - open-questions, 6: the 45R question written; the documentation question framed as silence with differing words,
+    after the question at line 950; "CMS, or a policy person" for the 45R question only; the questions appended at the
+    file's end; a second row in the Raised of the third and fourth; no State and no person in any title, each Note
+    ending with the agency's determination.
+  - section-12-and-ledger, 5: entry 6 (766) quoted in A5 and entry 8 (768) in A8 and B22; ledger citations added to A1
+    and A7; D3's quote of entry 7 left without its correction; B12's quote of entry 4 (748) left; L2-14's earning part
+    called burdensome "for that part".
+  - skill, 10: each row's State election and open question added in short form to its item; the seasonal items' added
+    sentences, one, "So the month assessed is not one of the 6 months averaged", an inference not labeled; the
+    definition item's "sets no number of months" without "no verification rule"; the rounding question named by
+    reference, not title; the opening's Deferred label from `SKILL.md`, naming no row; the $580 as the preamble's
+    arithmetic, naming no row; the group names; the Topics item's words (its "29 words" a miscount, R6-1); the
+    Massachusetts v. Oz watch item, not Taylor v. Kennedy's, gaining the review-period rows; the generator's output left
+    as generated.
+  - review-page, 7: every row quoting a section 12 entry made a start-here row, 9; the `CHOICE_PAIRS` pair B18 with B20,
+    not the task's example B17 with B20; the pair's words, read as a binary of the (h)(3) election for seasonal workers,
+    an inference; "has no rows yet" for household income; the review period in the topic file's words; prose citations
+    left unlinked; the open questions linked in the orientation's order.
+  - pointers-and-corrections, 9: A8, C41 and B16 named in 2.7's pointer; "not a closed test" kept with a mark; the
+    editorial sentences dropped with 2.7's and section 5's pointers; section 6's "The path goes unmentioned almost
+    everywhere" kept unsourced; README :126, :215 and the callout's copy corrected as the same claims in other words,
+    the copy's new words the item's own; README :201 given an Added mark; notice-response-period's reference updated in
+    place; the plan's 2.5a and 2.5b line references updated; section 10 left unchanged.
+  - inherited-rows, 6: the two notice rows left unchanged; agreeing pointers given an added sentence with an Added mark,
+    Corrected only where the words differed; "increment 2.5's" kept where it stays true (decision record 0015); B23
+    named in combination-of-activities-at-least-80-hours' Note; A4 named, and § 435.603(e) called 2.5b's unquoted, in
+    the self-employment row's Note; the Added mark's order, decision record before "read in".
+  - checks-and-draft, 7: the section 12 corrections quoted without bold markup left as the rows items wrote them; the
+    two capitalized quotes fixed by putting "Its" before them; the § quotes fixed by moving the quote marks, not by a
+    thin space in a Note; the open-questions line split, adding a line; the em dash in `supporting-regs/README.md:140`
+    left, inside a Corrected mark's quote of old words; the 2026 ledger hits grouped by finding; the draft's headings
+    for the fresh-session test and the review and its paragraph of leads.
+- The verification log, 30, counted as its decisions on findings: 5 rejected whole (R4-17, R4-18, R4-19, R6-14, R6-15);
+  5 taken in part (R1-6, R3-1, R3-2, R3-3, R5-4), each with the part rejected; 12 merged (listed under the review); and
+  8 recommendations on findings held for the orchestrator (R1-3, R3-1, R3-2, R3-3, R4-7, R5-2, R5-5, R6-6), each with
+  its options, all 8 followed by rulings 1 to 7.
+- The fix loop, 38, by each item's done_note: source 3 (the manifest note in the future tense of the later items' edits;
+  lines 21 and 34 paraphrased; the entry before the 500.20 entry, in sorted order); held-rulings none; rows 7 (the
+  Public Law fragments quoted as substrings, the B5 row's starting at "the applicable"; "The stored definitions" keeping
+  the two the task names; "the full review of 2026-12-08 found none", labeled unverified; bare line references written
+  as short file names; the decreases-only case labeled an inference and the log's mid-year contract left out; two Notes
+  rewrapped whole and four long lines split; R1-7's mark saying "increment 2.5a's changes"); open-questions 7 (R3-4's
+  case named first and the preamble's passages moved to the Note; ruling 1's two sentences joined; the Source on line 34
+  the good faith sentence only; the search sentence labeled unverified, the IRS page left out; "$750 in each of the 12
+  months" labeled HourKeep's arithmetic; :690, :692 and :3618 quoted twice each; two Notes rewrapped whole); skill 7
+  (four wordings the checker forced; the opening's count of questions changed to five; the "Two sources conflict here"
+  form for R3-4's group prose; "the preamble's examples of such States"; ruling 4's sentence carried into the household
+  item; the `SKILL.md` sentence after the watch item's existing mark, naming rows; R4-12's mark ending a line early);
+  orientation 4 (`ORIENTATION_QUESTIONS` kept in the orientation's order; the new question's sentence at the end of the
+  § 435.603(h) paragraph; R3-4's sentence without the word conflict; "The rows here" and "these rows"); analysis-files 5
+  (main's item 2 of section 6 joined onto one line to keep section 12's lines; the R1-6 mark's read-in pointers to the
+  three stored definitions; "an estimate that neither half's review has checked"; 2.5a's rate given below the opening,
+  8.0, not the whole file's 9.03; "after 2.5a's review fixes"); checks-and-summary 5 (every changed row's quotes
+  checked, the build's words included; the section 12 quotes reported as a lead, nothing changed; the two test runs in
+  the background at once; titles counted as distinct titles per file; the unplaced quotes checked by a hand-written
+  second pass).
+- The hand fixes, 6, by their note: under ruling 12, "line 3618" without the file name in the row and "of the rule's
+  XML" in the question (2); under ruling 14, a full stop after "user-favorable" to open the added words, as line 290
+  does (1); under ruling 15, each sentence's placement, the prose name "CMS's overview slide deck of 2026-07-27, slide
+  13", and the pointer written `path:line "words"` (3). Rulings 9, 10, 11, 13 and 16 took none.
+- This entry, 3: the reasons for keeping B9, B12 and B23 as rows, read from their Rules (R6-2); the old-wording search's
+  25 strings, chosen from the review's findings, the rulings and the build's list; and the section 12 line numbers given
+  as the rows cite them.
+
+Calls a later step reversed or overruled, each marked in its step's list above and set out here with what reversed it:
+
+- checks-and-draft's section 12 corrections without their bold markup: reversed by ruling 9 (FC-S-1, FC-O-1), all 8 now
+  paraphrases.
+- open-questions' framing of the documentation question as silence: reversed by R3-4; its Why it is open now begins "the
+  sources conflict; the sources are silent."
+- pointers-and-corrections' "The path goes unmentioned almost everywhere" kept unsourced: overruled in part by R3-6, the
+  sentence kept with an Unverified mark.
+- pointers-and-corrections' notice-response-period reference updated in place with no mark: reversed by R1-7, a
+  Corrected field added.
+- pointers-and-corrections' section 10 left unchanged: reversed by R4-13, line 748 corrected and lines 749 and 757
+  marked.
+- rows-seasonal-average-and-income-as-hours' "state plan amendment" alone on A4, A5, B23 and B24: overruled in part by
+  R4-16, "state rule" added.
+- review-page's "has no rows yet": extended by R5-4 to "has no rows yet; later rows will give it".
+- skill's Topics item "29 words": the count was wrong, 40 by the earlier entries' rule (R6-1); the words stand.
+- The fix loop's search sentence in the 45R question, "no search beyond that review's was made (unverified)": replaced
+  under ruling 16 by what the questions pass found.
+- The orchestrator's ruling 2 on the order of `ORIENTATION_QUESTIONS`: reversed by the orientation item's call to keep
+  the orientation's order, which the link generator needs, and corrected with a date at 22:08 UTC.
+- The orchestrator's "not accepted for now" on draft decision record 0020 at 20:49 UTC: reversed at 22:25 UTC, the
+  figures it rested on being the topic file's before the fixes.
+- The inventory's B15 as a candidate: folded by decision D7. Its G4 as a question: left to 2.5b's build by the drafter's
+  call 3 and plan-split's call on G4.
+
+Two events in the run, neither a call. During the fix loop, at 21:42:19 UTC by the reflog, the checkout was switched
+from the branch to `main` by no command of the orchestrator's session, most likely the owner's editor while he read (an
+inference); both branches stood at f18f5e0, so the working tree was untouched. The fix loop's orientation item stopped
+before editing. The orchestrator ran `git switch corpus-2.5a-income-and-seasonal-work` at 21:52:45 UTC, the tree's
+snapshot 7cc996d79bf83e99 before and after, and the paused step resumed at 21:53 UTC. And `main` was pushed on the
+owner's word at 21:44:47 UTC, 3c109d7 to f18f5e0, by `git push origin main` only; GitHub's runs on f18f5e0, Corpus
+checks (48168656227) and Deploy to GitHub Pages (48168656126), both passed. The 2.5a branch was not pushed.
+
+The owner's calls, each with a recommendation, two of them since answered by him, each marked with his words. His calls
+in earlier Done entries stand and are not repeated here.
+
+1. Draft decision record 0020: give household income under MAGI, 2.5b's rows, a topic of its own, with its own topic
+   file and review page. What turns on it is where 2.5b's rows go and whether one topic file passes 800 lines: after the
+   fixes this topic file is 307 lines, 8.0 lines an item below its 35-line opening, so 2.5b's 63 candidates take it to
+   about 811 and about 735 folded, estimates before 2.5b's review. Recommended: accept. Answered by the owner on
+   2026-12-08, at about 23:03 UTC, after this list was drafted: "Yes update the decision record again". The orchestrator
+   read that as acceptance, told him so and asked him to say if he meant only the update; he had not answered when this
+   entry was placed, so no acceptance is recorded here. The draft was brought up to date the same evening, its Context
+   with the measured rate and what it moves. It lands with increment 2.5b once he confirms it, and neither 0020 nor 0021
+   lands in this commit.
+2. Draft decision record 0021: move the skill's watch list, word for word, from `SKILL.md` to a file of its own beside
+   it. `SKILL.md` is 480 lines now against the 500 the Formats and the checker set, and grew 48 to 83 lines in each of
+   the last increments. Recommended: accept, as a change of its own after this increment and before 2.5b's skill item.
+3. The checker's gaps, R2-2 and R2-4: it does not fail a `CHOICE_PAIRS` pair neither of whose rows the extract holds, or
+   a pair whose row has State election no, nor a changed Note or Source quote, a renamed title left in a Note,
+   `ORIENTATION_QUESTIONS` order or a missing blank line at a heading. FC-S-1's quotes that matched only without markup
+   are one more instance a script found and the checker passed. Joining 2.7b-1's call 5 and 2.7b-2's call 2.
+   Recommended: one small checker change after this increment.
+4. R2-3: a 21st start-here row or a repeated one passes the checker; this page's 9 hold no repeat. Joining 2.7b-2's call
+   1. Recommended: in the same checker change.
+5. R4-20: a context-free fresh-session run, a new chat the owner opens with only the plan's question, since every
+   recorded run carried the orchestrator's opening messages. Joining 2.7b-2's call 6. Recommended: at his convenience,
+   its result added as a dated note.
+6. R4-22: `docs/design.md`'s "Proof, month by month" says nothing untrue beside the income routes and leaves out three
+   things: hours from income are Deferred, turning on the State's option, household income, the absence of documentation
+   and the allocation; a seasonal worker's month can show hours missing while the 6-month average, Deferred, may meet
+   it; and a pay stub showing hours is documentation, which takes (e)(2)(i) away. Recommended: take them up in the
+   increment that writes the screens.
+7. R5-3: a label for a fixed published figure such as the $580, which fits none of Computed, Conditional and Deferred as
+   `docs/design.md` and the hhs-benefits skill define them; a run after the fixes labeled it Conditional. This topic
+   file's own words are fixed here. Recommended: decide the label in the design and the skill before the screens are
+   written.
+8. Ruling 3's lead: no stored source says whether an hour spent on two activities at once counts toward each, and no row
+   says either way, beside increment 2.4's rows on combined hours. Recommended: no question now; raise one if a State or
+   a person asks.
+9. Ruling 6: the blueprint's "Earning more than $580 per month" (line 26), burdensome, left for increment 3 with the
+   blueprints' other errors. Recommended: as ruled.
+10. Ruling 8: CMS's slide deck "Community Engagement & Inmates of a Public Institution", posted 2026-12-08, citing §§
+    435.551, 435.553 and 435.554(c)(9), which bear on increment 2.1's rows on inmates and 2.3a's rows on § 435.553 (an
+    inference until read). Recommended: a change of its own after this increment: store it, read it against those rows,
+    give any row it changes a dated correction, add a watch line and run a narrow review. Decided by the owner on
+    2026-12-08, in his order of work: it goes into the change, after this increment, that stores the published sources
+    the read-only pass over the open questions found and settles or narrows the questions they reach, under a full
+    review.
+11. Ruling 16's lead: 26 CFR 54.4980H-1(a)(38) defines a "seasonal employee" as one "hired into a position for which the
+    customary annual employment is six months or less", a different term in another rule, which may be where section
+    12's error "Seasonal work means ≤ 6 months a year" came from (an inference). Recommended: take it into the change
+    that acts on the questions pass, not this increment.
+
+The review. Six reviewers ran on 2026-12-08 from 20:15 to 20:59 UTC against the tree after the build (snapshot
+49b7576d66defc53, unchanged after each, at HEAD f18f5e0), each anchored to a different source, each read-only, the two
+that ran code doing so in a clone made by one script. 68 findings by their own ratings: 9 blocking, 31 should fix, 28
+notes. Recounted from each report's numbered list against its first line, as the log did: the same.
+
+- Reviewer 1, the rows against their stored sources, GPT-5.6 Sol: 3 blocking (R1-1 to R1-3), 4 should fix, 0 notes.
+- Reviewer 2, the mechanism, broken in a clone, Claude Opus 5.5: 0 blocking, 1 should fix (R2-1), 6 notes; both checks
+  green in its clone.
+- Reviewer 3, the rest of the corpus against its sources, GPT-5.6 Sol: 3 blocking (R3-1 to R3-3), 3 should fix, 0 notes.
+- Reviewer 4, the red team, Claude Opus 5.5: 0 blocking, 14 should fix, 10 notes, 24 in all.
+- Reviewer 5, the cold reader, GPT-5.6 Sol: 2 blocking (R5-1, R5-2), 4 should fix, 1 note.
+- Reviewer 6, doing what the plan and the draft say, in a clone, Claude Opus 5.5: 1 blocking (R6-1), 5 should fix, 11
+  notes, nearly all on the draft of this entry; both test runs and both checker runs passed in its clone, and the four
+  stored sources refetched byte for byte.
+
+The verification log (from about 21:00 to 21:10 UTC, tree unchanged) opened every finding at the place it cites. Its
+tally: 46 confirmed, R6-16 and R6-17 among them on trust; 5 taken in part; 12 merged; 5 rejected. 46, 5, 12 and 5 make
+68.
+
+- Merged, each into the finding it joined: R5-1 and R4-9 into R1-1; R4-3 into R3-1; R4-4 into R3-4; R4-5 and R2-7 into
+  R3-2; R4-10 into R5-2; R4-21 into R5-3; R4-24 into R3-6; R6-5 into R2-1; R6-11 into R2-2; R6-13 into R4-15. R1-6
+  joined the ruling on R3-1 and kept its own fix, so it is not counted as merged.
+- Rejected whole, each with its reason: R4-17, since work-service-and-program-hours-determined-separately's State
+  election no is right for (e)(2)'s lead-in, the option having its own row; R4-18, since saying the preamble's example
+  treats hours as whole would narrow an open question by HourKeep's reading; R4-19, since the upper-bound sentence is
+  labeled an inference already and its error runs the burdensome way only; R6-14, since the inventory's sentence is in a
+  scratch record; R6-15, since `make-clone.sh` is a scratch script.
+- Taken in part, each with the part rejected: R1-6, its reading that the row itself makes section 12's absolute claim;
+  R3-1, its claim that the corpus says no broader definition exists (it said none was searched for), and its blocking
+  severity; R3-2, its claim of a conflict and of the skill presenting the proration as operative (the preamble's words,
+  attributed); R3-3, its claim that the draft's L2-14 sentence is incomplete, the blueprint not being in L2-14; R5-4,
+  its call to fix every page's "the requirement", fixed for this page only.
+- With no fix in this increment, and where each goes: R2-2, R2-3, R2-4, R4-20, R4-22 and R5-3's labels, the owner's
+  calls 3 to 7; R4-14's figures, with draft decision record 0020 (call 1); R5-5, no change to 2.5b's Needs from you
+  until the owner answers on 0020 (ruling 7); R1-3's simultaneous case, call 8; R3-3, increment 3 (call 9); R4-6, R4-7
+  and R4-23, leads above; R5-7, a recorded miss under the call of 2026-11-14; R6-16 and R6-17, events above (call 10).
+  Applied in this entry, from the log's list for it: R2-1 with R6-5, R2-2's wording, R4-13's sentence, R4-15, R5-6,
+  R6-1, R6-2, R6-3, R6-4 (section 12's lines as the rows cite them), R6-7 to R6-10 and R6-12.
+
+The orchestrator's rulings 1 to 8 (21:09 UTC), on the findings the log held, are listed with its judgment calls above;
+each took the log's recommended option, and no stored source contradicted one. The fix loop (Claude Opus 5.5, effort
+high, 8 checklist items, 21:11 to 22:27 UTC) applied each decided fix and no more: the source item stored 26 CFR
+1.45R-1; the rows, open-questions, skill, orientation and analysis-files items applied the log's fix list and rulings 1
+to 7; its last item ran the checks above and wrote its summary at 22:22 UTC. It found the section 12 quotes without
+their markup and reported them as a lead, changing nothing. After it: 443 rows, 62 open-question headings, 128 sources,
+the topic file 307 lines, `SKILL.md` 480 lines and 6,143 words, tree e9375f702aa2445d.
+
+Two fix checks followed from 22:27 UTC, read-only, the tree unchanged after both:
+
+- GPT-5.6 Sol: 0 blocking, 1 should fix, 0 notes. FC-S-1, five Notes quoting section 12 corrections without the file's
+  `**`.
+- Claude Opus 5.5: 0 blocking, 3 should fix, 3 notes. FC-O-1, the same lead at its full size, 4 corrections in 8 rows;
+  FC-O-2, the 45R question's paraphrase of § 500.20(s)(4) without its conditions; FC-O-3, `what-matters-most.md` section
+  6's item 1 setting the $500 of a State without a methodology inside the item for a State with one; FC-O-4, ruling 2's
+  walk stating an inference unlabeled; FC-O-5, ruling 4's sentence giving § 435.603(d)'s exceptions one direction;
+  FC-O-6, `state-options.md:292`'s default.
+
+All 7 were confirmed and none rejected. Rulings 9 to 14 (22:40 UTC) settled them: ruling 9, FC-S-1 with FC-O-1 merged,
+all 8 corrections paraphrased; ruling 10, FC-O-2 widened, since (s)(3)'s condition was dropped too; ruling 11, FC-O-3;
+ruling 12, FC-O-4; ruling 13, FC-O-5; ruling 14, FC-O-6, a mark and no change of value. Rulings 15 and 16 came from the
+read-only questions pass's entries on this increment's five questions (QP-1 and QP-2): ruling 15, the stored IFR deck's
+slide 13 in the regulation's word, added as a Source and in three Notes, settling nothing; ruling 16, the 45R question's
+search sentence replaced, 26 CFR 54.4980H-1(a)(39) named and not stored.
+
+The hand fixes (Claude Opus 5.5, effort high, 2026-12-08 from 22:41 to 22:52 UTC) applied rulings 9 to 16 in six files,
+the extract, `open-questions.md`, the topic file's opening, `ORIENTATION`, `what-matters-most.md` item 1 and
+`state-options.md:292`, each change by script with the paragraph's words checked before and after the refill, and only
+ruling 14's edit, on main's words, with a mark. Their checks: the pages rebuilt, the checker exit 0 and 386 tests OK
+under both Pythons, 125 added lines with no dash, headings unchanged, and the deck's quotes on line 208. The
+orchestrator diffed each file against the step's copies made before it and found each change as ruled. Tree
+88c5084d22e16045 at 22:52:20 UTC. The rewrite of this entry then found that ruling 11's fix, refilled, had taken section
+6's item 1 in `what-matters-most.md` from 8 lines to 9, so section 12 stood one line below the lines that 12 pointers
+give, in 11 rows: one in the Note of each of 10 of this increment's rows, and two in main's notice-response-period, in
+its Note and its Corrected field. The checker does not read a Note's line pointers. In ruling 17, at 23:15:08 UTC by the
+file's mtime, the orchestrator shortened the clause to the words quoted above and refilled it into the item's 8 lines,
+the file 896 lines again, and checked that all 12 point at their entries again: the 9 that quote words after the line
+have them on it, by script, and the other 3 were read against the entry their sentence names. Tree b3c1d47dda0d88e3
+after it.
+
+The narrow check (GPT-5.6 Sol, read-only, 2026-12-08 from 23:20 to 23:30 UTC by its session log) read the text written
+after the fix checks: this entry, the commit message, the hand fixes of rulings 9 to 16 against the copies made before
+them and their stored sources, and the record of the fresh-session runs after the fixes against their session logs. It
+found 3, all blocking, all confirmed and fixed, none rejected (ruling 18). This entry and the commit message called
+draft decision record 0020 accepted, where the owner's words, "Yes update the decision record again", do not say so;
+both now give his words, the orchestrator's reading and that he was asked to confirm. This entry gave
+`what-matters-most.md` as 897 lines, the count before ruling 17, now 896 in both places the orchestrator's sweep found.
+And the record of the runs after the fixes called a snapshot taken at 22:52:20 UTC, after both runs began, one taken
+before them; the snapshot of 22:51:29 UTC is now given. The same sweep corrected this entry's count of the references
+into section 12, 11 to 12. The check found the counts, the hand fixes, the review tally, the checker's runs and the 386
+tests right.
+
+## 2.5b Household income under MAGI: whose income counts, and what counts as income
+
+(Added 2026-12-08: decision record 0015 splits 2.5 into 2.5a and 2.5b, since its inventory before the first row came to
+103 candidate rows, 53 regulation, 25 preamble and 25 statute. 2.5a's inventory is 40 candidates, and this half's is 63,
+40 on § 435.603(b), (d), (e) and (f) and 23 on the Internal Revenue Code; inventory 2026-12-08. It is built after
+increment 2.5a merges.)
+
+### Delivers
+
+- Rows for § 435.603(b)'s definitions of child, parent, sibling, tax dependent and family size, and § 435.603(d), (e)
+  and (f), each paragraph taking its own text, the words before its first subparagraph included; and 26 U.S.C.
+  36B(d)(2)(B), 61(a), 85, 86(d) and 6012(a)(1): what 2.5's item on rows, now in increment 2.5a, leaves to this half.
+  Quoted in a Note, as increment 2.3's: § 435.4's tax dependent, with 26 U.S.C. 152. Cited in Notes: 26 U.S.C. 62, 103,
+  911 and 6013, § 435.956(f) and the federal poverty level. The claim that SSI does not count rests on a row on
+  26 U.S.C. 86(d) once it is stored and read, or is marked Unverified. (Added 2026-12-08; decision record 0015;
+  inventory 2026-12-08, sections C to E.)
+- The two open questions of 2.5's item, now in increment 2.5a, in `open-questions.md`, with no row that picks an answer:
+  whether § 435.603(d)(4)'s subtraction of 5 percentage points of the federal poverty level applies to income tested
+  against § 435.552(f)(1)'s minimum wage times 80 hours, raised with this half's row on (d)(4); and which test sets the
+  2026 filing threshold under 26 U.S.C. 6012(a)(1) that § 435.603(d)(2) uses. (Added 2026-12-08; decision record 0015;
+  inventory 2026-12-08, section G.)
+- Stored as served, each with a manifest entry and the command that fetched it, the text its publisher serves of
+  26 U.S.C. 36B, 61, 85, 86 and 6012, with 2.5's mark of 2026-11-13 on 36B and Public Law 119-21, now in increment 2.5a,
+  holding for each section. (Added 2026-12-08; decision record 0015; inventory 2026-12-08, section D.)
+- `supporting-regs/README.md` section 1 corrected where this half's rows show it differs from the stored text of
+  § 435.603, in its 1.1, 1.2 and 1.4 at least; and section 4's options on § 435.603(d)(3), (f)(3)(iv) and (b)'s family
+  size made State elections of the rows on those paragraphs. (Added 2026-12-08; decision record 0015; inventory
+  2026-12-08, sections C and I.)
+- Its rows in increment 2.5a's topic file, `income-and-seasonal-work.md`, and on its review page,
+  `docs/review/income-and-seasonal-work.md`, with the start-here rows chosen again by decision record 0006's rule over
+  both halves' rows, and the topic's item under `## Topics` in `SKILL.md` revised to name them. The skill's description
+  gains no words, since the words "or enough income" that increment 2.5a adds are the owner's choice for monthly and
+  household income. (Added 2026-12-08; decision record 0015.)
+  (Added 2026-12-08: at the rates of the seven topic files on main, from 4.34 to 11.83 lines a rule item, the file would
+  run to 447 to 1,219 lines once both halves' 103 candidates are rule items, and to 839 and 1,219 at the rates of the
+  two most recent, topic 2.7's file and the renewals file. At 2.5a's own rate, with the topic file at 307 lines by
+  `wc -l` after 2.5a's review fixes, an opening of 35 lines before its first `##` and 34 rule items by `grep -c '^- '`,
+  which is 8.0 lines an item below the opening, 2.5b's 63 candidates would bring it to about 811 lines, and to about 735
+  if 2.5b folds its candidates as 2.5a did, 34 items from 40 candidates; each figure is an estimate that neither half's
+  review has checked. Decision record 0016 has a topic file that would pass 800 lines split by a decision record before
+  it does. Inventory 2026-12-08, section L; read in docs/decisions/0016-a-topic-file-may-run-to-800-lines.md:30.)
+- Its 4 entries of `what-matters-most.md` section 12, at lines 746 to 749, each a row or part of one with the error
+  quoted in the row's Note: "SSDI, unemployment, investment, and rental income don't count"; "Taxable interest and
+  dividends count"; "The whole household's income counts"; and "Money from family counts". (Added 2026-12-08; decision
+  record 0015; inventory 2026-12-08, section I.)
+- Pointers, once its rows carry every claim: in `rule-extract.md`, subsection 2.6, "Monthly income", with a dated mark
+  that the line it cites with 91 FR 33348, `2026-11094.txt:674`, is on 91 FR 33361, 33348 being the document's first
+  page; and in `what-matters-most.md`, section 6, on MAGI-based household income. (Added 2026-12-08; decision record
+  0015; inventory 2026-12-08, section I; read in docs/domain/cms-2454-ifc/rule-extract.md:7 and
+  docs/domain/cms-2454-ifc/2026-11094.txt:658 and :678.)
+- The pointer for `what-matters-most.md` section 12, "The things most often gotten wrong", that 2.5's item, now in
+  increment 2.5a, names, since all 28 entries are rows once this half lands. (Added 2026-12-08; decision record 0015;
+  inventory 2026-12-08, section I.)
+- The inherited rows notice-says-how-to-show-compliance and adverse-notice-names-both-failures rechecked for the State
+  elections this half's rows set, on § 435.603(b)'s family size, (d)(3) and (f)(3)(iv), each given a dated `Corrected:`
+  where a new row shows it says more or less than its source. (Added 2026-12-08; decision record 0015; inventory
+  2026-12-08, section H.)
+- The row individual-acting-on-behalf-defined, in the topic on exceptions for a month, whose Note quotes the preamble's
+  "an adult in the applicable individual's household, as defined in" § 435.603(f), compared with this half's rows on
+  (f); and each row of increments 2.7a and 2.7b that quotes in its Note a paragraph this half writes, compared as 2.5's
+  item, now in increment 2.5a, says. Each row compared is listed in the Done entry. (Added 2026-12-08; decision record
+  0017; inventory 2026-12-08, section H.)
+
+### Deliberately not
+
+The income routes, § 435.552(a)(6), (a)(7), (e)(2), (f) and (g), with § 435.603(h) and the provisions outside part 435
+they name, which increment 2.5a writes. How the state verifies income, under § 435.557 and §§ 435.945 to 435.956,
+§ 435.956(f) among them, which increments 2.6a and 2.6b write. Paragraphs of § 435.603 beyond (b), (d), (e) and (f),
+unless a row rests on one. Any figure for a person's household income: the rows say what the rule counts, and
+`docs/design.md` keeps household income Deferred. (Added 2026-12-08; decision record 0015.)
+
+### Why this shape
+
+Household income follows the income routes because they bring it in: § 435.552(f)(2) and (g)(2) have the agency
+determine monthly income, and a seasonal worker's average monthly income, from the individual's MAGI-based income, for
+their MAGI-based household, "as defined at § 435.603". Increment 2.5a's rows say which income routes there are; this
+half's say what counts as income and whose income counts, and their Notes quote 2.5a's rows on (f)(2) and (g)(2) as the
+reason § 435.603's paragraphs apply. (Added 2026-12-08; decision record 0015; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618.)
+
+### How you know it worked
+
+- `/usr/bin/python3 -m unittest discover -s tests` (3.9.6) and `/opt/homebrew/bin/python3 -m unittest discover -s
+  tests` (3.14.6) both pass, each run as its own command.
+- `scripts/check-corpus.py` exits 0 under both and prints its counts.
+- `docs/review/income-and-seasonal-work.md` carries this half's rows and the checker compares it, and each 26 U.S.C.
+  citation on it is a link.
+- Each ledger finding this increment applies appears once in its Done entry, applied or rejected with a reason.
+- A search of `docs/domain/` outside the stored sources and the research records finds each corrected claim's old
+  wording only in its dated correction.
+- The Done entry lists each paragraph in Delivers with the rows that carry it, or the reason it has none, and each claim
+  of each passage pointed in `rule-extract.md` and `what-matters-most.md` with the row that now carries it.
+- A fresh agent session is asked: "My wife works and I don't. Does her income count toward my Medicaid work
+  requirement?" It runs, with no skill named, and a miss is handled, as in increment 2.1. Its answer says that the state
+  determines a person's monthly income from their MAGI-based income, for their MAGI-based household, as § 435.603
+  defines it; that in the case of a married couple living together, each spouse is included in the household of the
+  other, whether or not they expect to file a joint tax return; that household income is the sum of the MAGI-based
+  income of every individual included in the household, except as § 435.603(d)(2) to (d)(4) provide; and that whether
+  the person's spouse is in their household, what their household income is and whether it is enough is the agency's
+  determination, labeled Deferred, with the agency named. It cites by identifier the rows on § 435.552(f)(2),
+  § 435.603(d)(1) and § 435.603(f)(4), and says which skills it loaded.
+  (Added 2026-12-08: checked clause by clause against docs/domain/cms-2454-ifc/2026-11094.xml:3612 and against § 435.603
+  as eCFR served it for 2026-12-04 in the inventory of 2026-12-08, its lines 15 and 48; decision record 0015.)
+
+### Needs from you
+
+The owner's go before it starts; and, before any row, his acceptance of a decision record if this half's rows would take
+the topic file past 800 lines, as decision record 0016 has it (inventory 2026-12-08, section L). Nothing else, unless a
+site refuses automated requests, in which case a copy downloaded in a browser. (Added 2026-12-08; decision record 0015.)
 
 ## 2.6a What a person sends, and when the state may ask for it
 

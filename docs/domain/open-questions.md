@@ -1631,3 +1631,169 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   group or exempt, when their renewal was initiated and completed, and how long their new eligibility period is, are
   the agency's determination. The date a person must answer by is the one printed on the notice they receive, as
   docs/design.md decides under "The letter".
+
+### In a State that bases a current beneficiary's eligibility on projected annual household income, which income is used for a month assessed for community engagement?
+
+- Why it is open: the sources are silent. 42 CFR 435.603(h)(2) lets a State elect in its State plan to base the
+  financial eligibility of current beneficiaries on projected annual household income for the remainder of the
+  calendar year, and 42 CFR 435.552(f)(2) and (g)(2) have the agency determine monthly income from MAGI-based income as
+  defined at § 435.603, applied to a month in the review period; the preamble applies only the "current monthly
+  household income and family size" of § 435.603(h) to the month the State evaluates, and no stored source says what a
+  State that made the (h)(2) election uses for that month.
+- Who can answer: CMS
+- Raised: 2026-12-08, by rows current-beneficiaries-budget-period-current-monthly-or-projected-annual and
+  monthly-income-taken-for-each-month-of-the-review-period
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:54 "a State may elect in its State plan to base financial eligibility either on current monthly household income and family size or income based on projected annual household income and family size for the remainder of the current calendar year."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:55 "In determining current monthly or projected annual household income and family size under paragraphs (h)(1) or (h)(2) of this section"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3612 "(2) The agency must determine the monthly income based on the individual's MAGI-based income, for their MAGI-based household, as defined at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3612 "and applied to a month in the period under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:676 "we decided to apply the requirement to use “current monthly household income and family size” in"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:676 "to the month that the State is evaluating for the purpose of community engagement, rather than to the month of application or renewal."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:678 "must evaluate the monthly income for the month or months of the review period"
+- Note: Each of the preamble's examples gives a figure for a month and none is a current beneficiary in a State that
+  elected projected annual household income: $650 for an applicant (line 680); a 12-month reasonably predictable
+  changes methodology under § 435.603(h)(3) that gives $600 for August and the same in any month of the year (lines 688
+  and 690); $750 for a seasonal worker who applies in December or in July (line 692); and, at renewal, the 6-month
+  average of a State without such a methodology (line 699). A case-insensitive search of the preamble, lines 1 to 3479
+  of the rule's XML, for "projected annual" finds nothing. § 435.603(h)(3) applies to projected annual income as well
+  as to current monthly income (line 55 of the eCFR copy), and its rows are
+  budget-period-may-include-reasonably-predictable-future-income and
+  reasonably-predictable-changes-option-for-monthly-income. Line 3612 of the rule's XML is on 91 FR 33471, line 676 on
+  91 FR 33361, and lines 678 to 692 on 91 FR 33362, line
+  699 on 91 FR 33363. Getting it wrong could go either way: a current beneficiary whose household income in a month
+  assessed falls below $580 while their projected annual household income does not, told the month's own income
+  decides, may look for hours the State would not ask for, and one told the projection decides may rest on it for a
+  month the State assesses on that month's income. Which budget period a State elected, and a person's household
+  income under it, are the agency's determination.
+
+### Are the hours for work calculated from income under 42 CFR 435.552(e)(2)(ii) rounded, and how?
+
+- Why it is open: the sources are silent. 42 CFR 435.552(e)(2)(ii) has the agency calculate the hours for work by
+  dividing the monthly income by the applicable Federal minimum wage and says nothing of a part of an hour; the
+  preamble's example divides $380 by $7.25, credits 52 hours and asks for 28 more, where the division gives 52.41
+  (HourKeep's arithmetic), and no stored source says whether hours so calculated are rounded down, rounded to the
+  nearest hour or kept with their fraction.
+- Who can answer: CMS
+- Raised: 2026-12-08, by rows income-as-work-hours-is-income-divided-by-federal-minimum-wage and
+  income-credited-as-work-hours-combined-with-other-activities
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3604 "the agency must calculate the hours for work by dividing the monthly income as determined under paragraph (f)(2) of this section by the applicable Federal minimum wage requirement under 29 U.S.C. 206(a)(1)(C)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:700 "the individual can be credited with having worked 52 hours for the month ($380 divided by $7.25)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:700 "The individual would then need to participate in an additional 28 hours"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3606 "After the agency determines an applicable individual's hours for work, completing community service, participating in a work program, and less than half-time enrollment in an educational program, the hours must be added together."
+- Note: $380 divided by $7.25 is 52.41 to two places, which is HourKeep's arithmetic; 52 is the preamble's. Rounding
+  52.41 down and rounding it to the nearest hour both give 52, so the example does not tell the two apart. Lines 3604
+  and 3606 of the rule's XML are on 91 FR 33471 and line 700 on 91 FR 33363. Adding the hours is
+  hours-added-together-for-the-total. Getting it wrong could go either way: a person credited with 52.41 hours from
+  income who has 27.75 hours of community service, told the fraction counts, may stop at a total of 80.16 where a State
+  that rounds down counts 79.75, and one told the hours are rounded down may look for hours they do not need. How many
+  hours a person is credited with is the agency's determination.
+
+### May a State calculate work hours from income when it has information on the hours a person worked but no documentation of them?
+
+- Why it is open: the sources conflict; the sources are silent. For a State that holds information on a person's
+  hours, such as their own statement, but no documentation of them, 42 CFR 435.552(e)(2)(i) lets the agency calculate
+  the hours for work from monthly income, since it "does not have documentation regarding the number of hours worked",
+  and the preamble does not, since it says the option "must only be used" when the State "does not have information
+  regarding the number of hours worked". The preamble's same paragraph also says the State "has no documentation
+  regarding number of hours worked", and no stored source says whether the two words mean the same.
+- Who can answer: CMS
+- Raised: 2026-12-08, by rows income-as-hours-only-below-threshold-without-information-on-hours and
+  income-below-threshold-may-be-counted-as-work-hours
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3603 "and the agency does not have documentation regarding the number of hours worked"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:700 "and if the State does not have information regarding the number of hours worked"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:701 "this option must only be used when the monthly income is less than the applicable Federal minimum wage multiplied by 80 hours and the State does not have information regarding the number of hours worked."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:701 "the State has no documentation regarding number of hours worked and uses a reasonable methodology to allocate hours, as necessary."
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:208 "the State does not have documentation regarding the number of hours worked"
+- Note: The preamble gives the condition as the State not having information regarding the number of hours worked at
+  line 700 and again at line 701, and line 701's paragraph later speaks of documentation. This question picks no side
+  between the regulation and the preamble. CMS's overview slide deck of 2026-07-27, slide 13, gives the condition in the
+  regulation's word, docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:208 "the State does not have
+  documentation regarding the number of hours worked", without saying whether the two words mean the same, and this
+  question still picks no side. Line 3603 of the rule's XML is on 91 FR 33471 and lines 700 and 701 on 91 FR 33363. How
+  a State verifies a person's statement of their hours is the verification of §§ 435.940 to 435.965 and § 435.557,
+  increments 2.6a's and 2.6b's. Getting it wrong could go either way: a person who has told the State their hours but
+  has no pay records, told the State may not calculate hours from their income, may look for hours of other activities
+  their State would credit from income, and one told it may count hours from income their State does not credit. Whether
+  the State has information or documentation of a person's hours is the agency's determination.
+
+### Is a worker outside agriculture and holiday retail whose work comes only at certain seasons a seasonal worker under 26 U.S.C. 45R(d)(5)(B)?
+
+- Why it is open: the answer may be in a provision the corpus has not stored; the sources are silent. 26 U.S.C.
+  45R(d)(5)(B), which 42 CFR 435.552(a)(7) and (g)(1) name, defines a seasonal worker as one who performs labor or
+  services on a seasonal basis "as defined by the Secretary of Labor", including workers covered by 29 CFR
+  500.20(s)(1) and retail workers employed exclusively during holiday seasons, and the stored texts hold no definition
+  by the Secretary of Labor beyond 29 CFR 500.20(s)(1), whose second sentence speaks of a worker employed in
+  agriculture. Treasury's regulation for the credit, 26 CFR 1.45R-1(a)(16), lets employers apply a reasonable, good
+  faith interpretation of the term and of 29 CFR 500.20(s)(1), including by analogy to workers it does not otherwise
+  cover, and no stored source says whether a Medicaid agency reads 26 U.S.C. 45R(d)(5)(B) that way, or whether a
+  worker outside agriculture and holiday retail is covered by it or by another definition the Secretary has made.
+- Who can answer: CMS, or a policy person
+- Raised: 2026-12-08, by rows seasonal-worker-defined and seasonal-basis-defined
+- Source: docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:68 "means a worker who performs labor or services on a seasonal basis as defined by the Secretary of Labor, including workers covered by section 500.20(s)(1) of title 29, Code of Federal Regulations and retail workers employed exclusively during holiday seasons."
+- Source: docs/domain/sources/ecfr/2026-12-04/29-cfr-500.20.xml:61 "Labor is performed on a seasonal basis where, ordinarily, the employment pertains to or is of the kind exclusively performed at certain seasons or periods of the year and which, from its nature, may not be continuous or carried on throughout the year."
+- Source: docs/domain/sources/ecfr/2026-12-04/29-cfr-500.20.xml:61 "A worker who moves from one seasonal activity to another, while employed in agriculture or performing agricultural labor, is employed on a seasonal basis even though he may continue to be employed during a major portion of the year."
+- Source: docs/domain/sources/ecfr/2026-12-04/29-cfr-500.20.xml:5 "For purposes of this part:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:660 "defines a seasonal worker as a worker who performs labor or services on a seasonal basis as defined by the Secretary of Labor, including workers whose"
+- Source: docs/domain/sources/ecfr/2026-12-04/26-cfr-1.45R-1.xml:34 "Employers may apply a reasonable, good faith interpretation of the term seasonal worker and a reasonable good faith interpretation of 29 CFR 500.20(s)(1) (including as applied by analogy to workers and employment positions not otherwise covered under 29 CFR 500.20(s)(1))."
+- Note: The preamble restates the statute and quotes the first sentence of 29 CFR 500.20(s)(1) as the workers it
+  includes (line 660 of the rule's XML, on 91 FR 33361), and names no other definition by the Secretary of Labor. The
+  first sentence of (s)(1) speaks of employment of the kind exclusively performed at certain seasons, and the
+  definitions of § 500.20 are made "For purposes of this part" (line 5 of the eCFR copy). Paragraphs (s)(3) and (s)(4)
+  of § 500.20 limit the phrase paragraph (s) defines, within which (s)(1) sits, leaving out, where the employment is by
+  a specific agricultural employer or agricultural association essentially on a year round basis, a foreman or other
+  supervisory employee, and a worker living at their permanent place of residence employed to perform a variety of tasks
+  for the employer and not primarily employed to do field work (lines 63 and 64 of the eCFR copy, quoted in
+  seasonal-basis-defined); 26 U.S.C. 45R(d)(5)(B) names (s)(1), and no stored source says whether (s)(3) and (s)(4)
+  limit the workers it names that way. Treasury's definitions in 26 CFR 1.45R-1 are made for the credit's own sections,
+  docs/domain/sources/ecfr/2026-12-04/26-cfr-1.45R-1.xml:4 "The definitions in this section apply to this section and §§
+  1.45R-2, 1.45R-3, 1.45R-4, and 1.45R-5.", and its (a)(16) repeats the statute with "(but not limited to)" after
+  "including" (line 34); seasonal-worker-defined quotes it. No other definition by the Secretary of Labor is stored. The
+  full review of 2026-12-08 found 26 CFR 1.45R-1 and no definition by the Secretary of Labor for 26 U.S.C. 45R. A search
+  of the eCFR later that day found one other Treasury definition of the term, 26 CFR 54.4980H-1(a)(39), made for the
+  employer shared responsibility rule of 26 U.S.C. 4980H in the same words as 26 CFR 1.45R-1(a)(16), not stored, and
+  again no definition by the Secretary of Labor; the Department of Labor's site was not searched, so that none exists is
+  unverified. Getting it wrong could go either way: a worker in seasonal work outside agriculture and holiday retail,
+  told they are not a seasonal worker, may look for hours each month where the seasonal average would show they meet the
+  requirement, and one told they are may rest on an average the rule does not give them. Whether a person is a seasonal
+  worker is the agency's determination.
+
+### In a State with a reasonably predictable changes methodology, which income is a seasonal worker's for a month assessed, where the prorated income of that month and the average of the prorated incomes of the 6 months before it differ, or where the methodology does not reach their income?
+
+- Why it is open: the sources are silent. 42 CFR 435.552(g) has a seasonal worker demonstrate community engagement for
+  a month by an average monthly income over the preceding six months, determined from MAGI-based income as defined at
+  § 435.603, whose (h)(3) lets a State include a prorated portion of reasonably predictable future income, and the
+  preamble says that in a State with such a methodology the prorated income will effectively be the monthly income
+  used to assess a seasonal worker's community engagement. In the preamble's examples the two give one figure, and no
+  stored source says which governs where a State's method makes the prorated income of the month assessed differ from
+  the average of the 6 months before it, or where the method does not reach a seasonal worker's income.
+- Who can answer: CMS
+- Raised: 2026-12-08, by rows prorated-income-is-the-monthly-income-for-seasonal-workers-where-elected and
+  seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3616 "(1) An applicable individual demonstrates community engagement for a month if the individual is a seasonal worker as described in 26 U.S.C. 45R(d)(5)(B) and had an average monthly income over the preceding six months that is not less than the applicable Federal minimum wage requirement under 29 U.S.C. 206(a)(1)(C) multiplied by 80 hours."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3618 "(2) The agency must determine the average monthly income based on the individual's MAGI-based income, for their MAGI-based household, as defined at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3618 "and applied to a month in the period under"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:55 "the agency may adopt a reasonable method to include a prorated portion of reasonably predictable future income, to account for a reasonably predictable increase or decrease in future income, or both"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:690 "the methodology is used to determine the monthly income for each month in that 12-month period, including the month(s) of the review period"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:690 "States must use their reasonably predictable changes methodology to determine monthly income when an individual has fluctuating income that is subject to the State's methodology."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:692 "this total average monthly income will effectively be the monthly income used to assess community engagement under section 1902(xx)(2)(G) of the Act."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:692 "The average monthly income over the previous 6 months would also be $750."
+- Note: Under § 435.552(g)(2) the average is of the MAGI-based income § 435.603 gives, so in a State that prorates
+  under § 435.603(h)(3) the months averaged are prorated too (an inference from lines 3618, 690 and 692 of the rule's
+  XML). In each of the preamble's examples of such a State the average of the 6 months before the month assessed and the
+  month's own prorated income are one figure: a 12-month methodology gives $600 for August and the same in any month of
+  the year (line 688 of the rule's XML), and a person employed from April through September at $1,500 a month, in a
+  State that elects increases and decreases over 12 months, has a prorated $750 in each of the 12 months (HourKeep's
+  arithmetic), so the average of the 6 months before November, or before June, is $750 too, as line 692 says. The
+  example at line 697, of a State without such a methodology, contrasts two kinds of State, and not two texts for one
+  person. The two could part where the State's method makes the prorated income of the month assessed differ from that
+  of the months before it, such as a method that counts decreases only (line 693, an inference), or where the method
+  does not reach a seasonal worker's income, since it applies to fluctuating income subject to the State's methodology
+  (line 690). The rows are prorated-income-is-the-monthly-income-for-seasonal-workers-where-elected and
+  seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours, and a State without such a methodology
+  is in seasonal-average-is-the-6-months-before-the-month-assessed. Lines 3616 and 3618 of the rule's XML
+  are on 91 FR 33471, lines 688 to 693 on 91 FR 33362 and line 697 on 91 FR 33363. Getting it wrong could go either
+  way: a seasonal worker whose prorated income for the month assessed meets $580 while the average of the 6 months
+  before it does not, told the average decides, may look for hours their State would not ask for, and one told the
+  month's prorated income decides, where the State takes the average, may rest on income the State does not count for
+  that month. Whether a person is a seasonal worker, which methodology a State elected, and a household's prorated and
+  average income are the agency's determination.

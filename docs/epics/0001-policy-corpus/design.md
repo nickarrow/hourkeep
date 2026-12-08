@@ -577,9 +577,11 @@ them." for `burdensome`, and "only a citation, a date or context would be off." 
 Verified value in words, such as "2026-10-19 by an AI agent reading the stored text.", and a state fact's `checked`
 value in the same words.
 
-A CFR citation of title 42, 28 or 44 links to its section on eCFR's current section page for that title, so
-`28 CFR 35.108`, which 42 CFR 435.554(a) incorporates, links as a 42 CFR citation does; a citation of any other title,
-such as 29 CFR, stays text. One that names a paragraph, such as `42 CFR 435.558(a)(1)`, links to that paragraph, at the
+A CFR citation of title 42, 28, 44 or 29 links to its section on eCFR's current section page for that title, so
+`28 CFR 35.108`, which 42 CFR 435.554(a) incorporates, links as a 42 CFR citation does, and so does
+`29 CFR 500.20(s)(1)`; a citation of any other title, such as 34 CFR, stays text. (Corrected 2026-12-08: said "title
+42, 28 or 44" and "such as 29 CFR, stays text"; delivery plan, 2.5a's item on the citation links.) One that names a
+paragraph, such as `42 CFR 435.558(a)(1)`, links to that paragraph, at the
 fragment `#p-` followed by the section and paragraph percent-encoded: `#p-435.558%28a%29%281%29`. A range links to its
 first paragraph. Every CFR and Federal Register citation in an open question's text is linked the same way. So is a
 section of title 42's parts 400 to 499 listed bare straight after a 42 CFR reference, and not after a 28 CFR one, as
@@ -594,7 +596,10 @@ https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm and `SSA 1902` to
 https://www.ssa.gov/OP_Home/ssact/title19/1902.htm; a citation of any other section of the Act stays text. A citation of
 42, 50, 26, 7, 20 or 29 U.S.C. links to the address the manifest records for the stored copy of its section in
 `docs/domain/sources/govinfo/`, whatever paragraph it names, so `42 U.S.C. 1396a(a)(10)(A)(i)(I)` links to the stored
-copy of section 1396a; a section not stored, or a citation of another title, stays text, and so does a U.S.C. citation
+copy of section 1396a. A section's number may carry a letter, lower case or capital, and its copy is found by the
+number in lower case, as the stored copies' names give it, so `26 U.S.C. 45R(d)(5)(B)` links to the stored copy of
+section 45R. (Added 2026-12-08; delivery plan, 2.5a's item on the citation links.) A section not stored, or a citation
+of another title, stays text, and so does a U.S.C. citation
 in an open question's text, as a Social Security Act citation does. Where the manifest holds more than one edition of
 a section, the one last in the manifest's path order, the latest, is linked. (Added 2026-12-01; full review 2026-12-01,
 mechanism R2-6.) In a citation

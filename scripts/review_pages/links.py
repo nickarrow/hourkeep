@@ -89,7 +89,7 @@ def cite_part(part: str, manifest: dict, entries: Optional[str] = None) -> str:
         (SSA_PART, lambda match: SSA_URL[match.group(1)]),
         (PUBLIC_LAW_PART, lambda match: PUBLIC_LAW_URL),
         (USC_PART, lambda match: source_address(manifest, re.compile(
-            USC_SOURCE.format(*(re.escape(group) for group in match.group(1, 2)))).match)),
+            USC_SOURCE.format(re.escape(match.group(1)), re.escape(match.group(2).lower()))).match)),
         (DOCKET_ENTRY_PART,
          lambda match: entry_address(manifest, entries.format(match.group(1))) if entries is not None else None),
     )
@@ -112,7 +112,7 @@ def cite(citation: str, manifest: dict) -> str:
 
 
 def cite_in_text(text: str) -> str:
-    """Prose with every 42, 28 or 44 CFR and Federal Register citation in it linked to the official text, as a
+    """Prose with every 42, 28, 44 or 29 CFR and Federal Register citation in it linked to the official text, as a
     Citation's are. The bare sections listed straight after a 42 CFR reference link to title 42 too, and so does a
     section-sign reference where the text names 42 CFR and no other title. A full stop that ends the sentence stays
     outside the link."""

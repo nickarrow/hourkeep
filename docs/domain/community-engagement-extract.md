@@ -54,11 +54,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   did not receive it within those 5 days. Section 12's correction puts the total at about 35 days, a count that turns
   on the open question "Is the date a notice of noncompliance is received the first of the 30 calendar days to answer
   it?"; the deadline printed on the letter is the one to meet. (Added 2026-12-01; read in
-  docs/domain/cms-2454-ifc/what-matters-most.md:773.)
+  docs/domain/cms-2454-ifc/what-matters-most.md:770.)
 - Corrected: 2026-10-19: the Rule said "with receipt fixed by paragraph (c)(4)"; full review 2026-10-19, cold reader
   b1, and read in docs/domain/sources/federal-register/C1-2026-11094.xml:174: paragraph (c)(4) presumes receipt 5
   days after the date on the notice unless the person shows they did not receive it within the 5-day period, so
   receipt is presumed and can be rebutted.
+- Corrected: 2026-12-08: the Note said "docs/domain/cms-2454-ifc/what-matters-most.md:773."; full review 2026-12-08,
+  rows R1-7, and read in docs/domain/cms-2454-ifc/what-matters-most.md:770, where the entry stands after increment
+  2.5a's changes above it took 3 lines out of the file.
 
 ### showing-of-compliance-or-exception
 
@@ -7728,7 +7731,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   such month, as determined in accordance with criteria established by the Secretary through regulation". The
   conditions on income, (a)(6) and (a)(7), are increment 2.5's, and which months are reviewed, § 435.556, is
   increment 2.7a's. Applicable individual is applicable-individual-defined. Line 3523 is on 91 FR 33470, after the
-  page marker on line 3493. Whether a person meets a condition for a month is the agency's determination.
+  page marker on line 3493. Whether a person meets a condition for a month is the agency's determination. The
+  conditions on income are monthly-income-at-least-minimum-wage-times-80-hours and
+  seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours, in the topic on monthly income, income
+  counted as work hours, and seasonal workers. (Added 2026-12-08; read in docs/domain/cms-2454-ifc/2026-11094.xml:3530
+  and :3531.)
 
 ### work-at-least-80-hours
 
@@ -7830,8 +7837,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   half-time, no-combining-school-hours-when-at-least-half-time. The statute says the
   same: docs/domain/hr1/119hr1enr-title7-part3.md:584 "(E) The individual engages in any combination of the
   activities described in subparagraphs (A) through (D), for a total of not less than 80 hours." How the hours are
-  added up is § 435.552(e), in this topic; combining income with hours, (e)(2), is increment 2.5's. Whether a
-  person's combined hours reach 80 in a month is the agency's determination.
+  added up is § 435.552(e), in this topic. (e)(2)'s hours for work, community service and a work program, determined
+  separately, are work-service-and-program-hours-determined-separately; where the State takes the option of (e)(2)(i),
+  hours for work calculated from monthly income are income-below-threshold-may-be-counted-as-work-hours and
+  income-as-work-hours-is-income-divided-by-federal-minimum-wage, and the preamble's reading that hours so calculated
+  combine with hours of other activities is income-credited-as-work-hours-combined-with-other-activities, all in the
+  topic on monthly income, income counted as work hours, and seasonal workers. Whether a person's combined hours reach
+  80 in a month is the agency's determination.
+- Corrected: 2026-12-08: the Note said "combining income with hours, (e)(2), is increment 2.5's."; the rows on
+  § 435.552(e)(2) written in increment 2.5a show that (e)(2) determines the hours of each activity separately, and
+  that its (i) lets the agency, at the State's option, calculate hours for work from monthly income; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:3602 and :3603.
 
 ### no-combining-school-hours-when-at-least-half-time
 
@@ -8355,7 +8371,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   SNAP's definition of working at 7 CFR 273.24, not stored, https://www.ecfr.gov/current/title-7/section-273.24
   (:445, 91 FR 33355). The statute does not define work (docs/domain/hr1/119hr1enr-title7-part3.md:576 names it
   only). Line 3559 is on 91 FR 33470, after the page marker on line 3493. Whether a person's hours are work is the
-  agency's determination.
+  agency's determination. Income as its own way to meet the requirement is
+  monthly-income-at-least-minimum-wage-times-80-hours and
+  seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours, in the topic on monthly income, income
+  counted as work hours, and seasonal workers. (Added 2026-12-08; read in docs/domain/cms-2454-ifc/2026-11094.xml:3530
+  and :3531.)
 
 ### work-for-goods-or-services
 
@@ -8858,7 +8878,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   takes its own text (decision record 0006). (e)(1) to (e)(4) say how the hours are combined; (e)(2), the hours
   for work, community service and a work program determined separately, with its (i) and (ii), is increment 2.5's.
   The statute: docs/domain/hr1/119hr1enr-title7-part3.md:584. Line 3599 is on 91 FR 33471, after the page marker
-  on line 3593. A person's total is the agency's determination.
+  on line 3593. A person's total is the agency's determination. (e)(2) and its (i) and (ii) are
+  work-service-and-program-hours-determined-separately, income-below-threshold-may-be-counted-as-work-hours and
+  income-as-work-hours-is-income-divided-by-federal-minimum-wage, in the topic on monthly income, income counted as
+  work hours, and seasonal workers. (Added 2026-12-08; read in docs/domain/cms-2454-ifc/2026-11094.xml:3602 to :3604.)
 
 ### school-hours-combined-only-when-less-than-half-time
 
@@ -8997,10 +9020,19 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a self-employed person told only a job with an employer counts may look
   for hours they do not need, and a person told that owning a business counts on its own, without hours worked,
   may count hours that are not there, since the definition is of work and (a)(1) counts hours. The regulation's
-  words are work-for-money and the two rows after it. Income from self-employment as its own way to meet the
-  requirement is § 435.552(a)(6), increment 2.5's, and how the State verifies the hours is increment 2.6a's. Line
-  436 is on 91 FR 33354, between the page markers on lines 418 and 439. Whether a person's hours are work is the
-  agency's determination.
+  words are work-for-money and the two rows after it. Income as its own way to meet the requirement is
+  § 435.552(a)(6), monthly-income-at-least-minimum-wage-times-80-hours, and the income it measures is the MAGI-based
+  income of the MAGI-based household, monthly-income-determined-from-magi-based-household-income; where the State
+  takes the option of § 435.552(e)(2)(i), hours for work may be calculated from monthly income,
+  income-below-threshold-may-be-counted-as-work-hours, all in the topic on monthly income, income counted as work
+  hours, and seasonal workers. What MAGI-based income includes is § 435.603(e)'s, increment 2.5b's, and how the State
+  verifies the hours is increment 2.6a's. Line 436 is on 91 FR 33354, between the page markers on lines 418 and 439.
+  Whether a person's hours are work is the agency's determination.
+- Corrected: 2026-12-08: the Note said "Income from self-employment as its own way to meet the requirement is
+  § 435.552(a)(6), increment 2.5's, and how the State verifies the hours is increment 2.6a's."; the rows on
+  § 435.552(a)(6) and (f)(2) written in increment 2.5a show that the income (a)(6) measures is the MAGI-based income of
+  the MAGI-based household, not income from self-employment alone; read in docs/domain/cms-2454-ifc/2026-11094.xml:3530
+  and :3612.
 
 ### unpaid-internships-and-job-trial-periods-are-work
 
@@ -9382,7 +9414,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   individual, as specified-excluded-individual-not-subject-to-community-engagement says. Line 3791 is on 91 FR 33473,
   after the page marker on line 3728, and lines 3530 and 3531 on 91 FR 33470. Whether a person is an applicable
   individual, and whether they demonstrated or are deemed to have demonstrated community engagement, is the agency's
-  determination.
+  determination. Its income conditions are monthly-income-at-least-minimum-wage-times-80-hours and
+  seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours, in the topic on monthly income, income
+  counted as work hours, and seasonal workers. (Added 2026-12-08; decision record 0017; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:3530 and :3531.)
 
 ### applicant-shows-one-to-three-consecutive-months-before-application
 
@@ -13027,3 +13062,1236 @@ that person met it, is the agency's decision, and nothing here decides it.
   (decision record 0015's first exception); six-month renewals under such a waiver are
   six-month-renewals-under-demonstration-covering-whole-adult-group. Whether a State's plan covers the adult group,
   whether it submitted the SPA, and when a person's renewal is are the agency's determination.
+
+## Monthly income, income counted as work hours, and seasonal workers
+
+### monthly-income-at-least-minimum-wage-times-80-hours
+
+- Rule: An applicable individual demonstrates community engagement for a month if the individual has a monthly income
+  that is not less than the applicable minimum wage requirement under section 6 of the Fair Labor Standards Act of
+  1938, 29 U.S.C. 206(a)(1)(C), multiplied by 80 hours.
+- Citation: 42 CFR 435.552(a)(6); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3530 "(6) The individual has a monthly income that is not less than the applicable minimum wage requirement under section 6 of the Fair Labor Standards Act of 1938 (29 U.S.C. 206(a)(1)(C)), multiplied by 80 hours."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3523 "demonstrates community engagement for a month if the individual meets one or more of the following conditions"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; federal minimum wage: an amendment of 29 U.S.C.
+  206(a)(1)'s rate
+- Note: Could go either way, so dangerous: a person told they must also work 80 hours, or that their income must be
+  well above the threshold, may do more than the rule asks, and a person told that a monthly income a little below the
+  minimum wage times 80 hours will do may do less. Its "not less than" means an income equal to the threshold meets it.
+  The research ledger records State pages that say "earning at least $580"
+  (docs/domain/research/2026-10-16-policy/ledger.md:92, finding L2-14, burdensome for that part); the income this
+  paragraph measures is the monthly income of § 435.552(f)(2), the MAGI-based income, earned and unearned, of the
+  MAGI-based household, monthly-income-determined-from-magi-based-household-income.
+  The statute says the same but names section 6 alone, without 29 U.S.C. 206(a)(1)(C):
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15477 "(F) The individual has a monthly income that is",
+  :15478 "not less than the applicable minimum wage requirement", :15479 "under section 6 of the Fair Labor Standards
+  Act of 1938," and :15480 "multiplied by 80 hours." The rate is federal-minimum-wage-7-25-an-hour, and the preamble's
+  reading of "applicable" is
+  applicable-minimum-wage-is-federal-rate-in-effect-when-applied. The preamble gives the threshold in 2026 as $7.25
+  times 80, $580 (2026-11094.xml:631 and :634), its own arithmetic from the rate, which changes when the rate does.
+  § 435.552(f)(1) says nearly the same in its own words, "applicable Federal minimum wage requirement", and is
+  monthly-income-at-least-federal-minimum-wage-times-80-hours, kept as its own row because each paragraph takes its
+  own text (decision record 0006), as increment 2.4 kept (a)(5) and (e). How the agency determines the monthly income
+  is § 435.552(f)(2), in this topic. That meeting any one condition is enough is
+  one-or-more-ways-meets-the-requirement-for-a-month. Line 3530 is on 91 FR 33470, after the page marker on line
+  3493. Whether a person's monthly income meets the threshold is the agency's determination.
+
+### monthly-income-at-least-federal-minimum-wage-times-80-hours
+
+- Rule: Under § 435.552(f), on monthly income, an applicable individual demonstrates community engagement for a month
+  if the individual has a monthly income that is not less than the applicable Federal minimum wage requirement under
+  29 U.S.C. 206(a)(1)(C) multiplied by 80 hours.
+- Citation: 42 CFR 435.552(f)(1); 91 FR 33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3610 "(1) An applicable individual demonstrates community engagement for a month if the individual has a monthly income that is not less than the applicable Federal minimum wage requirement under 29 U.S.C. 206(a)(1)(C) multiplied by 80 hours."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3609 "Monthly income."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; federal minimum wage: an amendment of 29 U.S.C.
+  206(a)(1)'s rate
+- Note: Could go either way, so dangerous: a person told the threshold is set by their State's higher minimum wage
+  may count more income than the rule asks for, and a person told a lower wage sets it may count less. Paragraph (f)
+  has no words before its (1) but its heading, "Monthly income." (line 3609). Where § 435.552(a)(6),
+  monthly-income-at-least-minimum-wage-times-80-hours, says "applicable minimum wage requirement under section 6 of
+  the Fair Labor Standards Act of 1938", this paragraph says "applicable Federal minimum wage requirement"; the two do
+  not conflict, and the preamble reads both as the Federal minimum wage (2026-11094.xml:656), in
+  no-state-minimum-wage-for-the-income-threshold. The rate is federal-minimum-wage-7-25-an-hour. How the agency
+  determines the monthly income is § 435.552(f)(2), in this topic. Line 3610 is on 91 FR 33471, after the page
+  marker on line 3593. Whether a person's monthly income meets the threshold is the agency's determination.
+
+### federal-minimum-wage-7-25-an-hour
+
+- Rule: Under section 6(a)(1)(C) of the Fair Labor Standards Act of 1938, 29 U.S.C. 206(a)(1)(C), every employer
+  shall pay each employee the subsection covers wages, except as otherwise provided in section 6, at not less than
+  $7.25 an hour, beginning 24 months after the 60th day after May 25, 2007. This is the rate that § 435.552(a)(6),
+  (a)(7), (f)(1) and (g)(1) multiply by 80 hours.
+- Citation: FLSA sec. 6(a)(1)(C); 29 U.S.C. 206(a)(1)(C)
+- Source: docs/domain/sources/govinfo/29-usc-206-2024-edition-2026-12-08.html:17 "Every employer shall pay to each of his employees who in any workweek is engaged in commerce"
+- Source: docs/domain/sources/govinfo/29-usc-206-2024-edition-2026-12-08.html:17 "wages at the following rates:"
+- Source: docs/domain/sources/govinfo/29-usc-206-2024-edition-2026-12-08.html:18 "(1) except as otherwise provided in this section, not less than"
+- Source: docs/domain/sources/govinfo/29-usc-206-2024-edition-2026-12-08.html:19 "beginning on the 60th day after May 25, 2007;"
+- Source: docs/domain/sources/govinfo/29-usc-206-2024-edition-2026-12-08.html:21 "(C) $7.25 an hour, beginning 24 months after that 60th day;"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3610 "applicable Federal minimum wage requirement under 29 U.S.C. 206(a)(1)(C) multiplied by 80 hours"
+- Tier: statute
+- State election: no
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: federal minimum wage: an amendment of 29 U.S.C. 206(a)(1)'s rate; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person told a State's higher minimum wage sets the threshold may count
+  more income than the rule asks for, and a person told a lower rate does, such as a tipped wage or the $4.25 youth
+  wage, may count less. $7.25 times 80 hours is $580, the preamble's arithmetic (2026-11094.xml:631 and :634), not a
+  figure the statute or the rule states. The 60th day after May 25, 2007 is July 24, 2007, so the rate has applied
+  since July 24, 2009 (HourKeep's count). Subparagraphs (A) and (B), $5.85 an hour from the 60th day and $6.55 from
+  12 months after it (lines 19 and 20), are left out under decision record 0015's first exception: § 435.552 names
+  (a)(1)(C) alone, and the preamble interprets the Federal minimum wage to be "the single, general minimum wage at
+  section 6(a)(1)(C) of the FLSA for all applicable individuals" (2026-11094.xml:652), so neither can change the
+  threshold. That reading also means the rate
+  sets the threshold whether or not a person's own job is one the subsection covers (an inference from :652 and
+  from § 435.552(f)(1), which multiplies the rate by 80 hours). Subsection (g)'s youth wage is pointed to in
+  no-youth-introductory-wage-for-the-income-threshold. GovInfo's 2024 edition is current through 2025-01-06 (line 8,
+  "currentthrough:20250106"); the stored Public Law 119-21,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, has no line holding "29 U.S.C. 206" or "206(a)" (grep),
+  so it does not amend this paragraph, and no more current text was found served (uscode.house.gov answered 404 to
+  three query forms on 2026-12-08). The preamble's reading of "applicable" is
+  applicable-minimum-wage-is-federal-rate-in-effect-when-applied.
+
+### applicable-minimum-wage-is-federal-rate-in-effect-when-applied
+
+- Rule: The preamble reads the applicable minimum wage in the monthly income threshold as the Federal minimum wage
+  under section 6 of the Fair Labor Standards Act, 29 U.S.C. 206(a)(1)(C), that is in effect at the time a State
+  applies the monthly income threshold to assess compliance with the community engagement requirement, in case of
+  future amendments to section 6, and says CMS does not use alternative minimum wage amounts in the Act to identify
+  the threshold.
+- Citation: Preamble to 42 CFR 435.552(f)(1); 91 FR 33360
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:634 "minimum wage to mean the Federal minimum wage under section 6 of the FLSA (29 U.S.C. 206(a)(1)(C)) that is in effect at the time a State applies the monthly income threshold to assess compliance with the community engagement requirement in case of future amendments to section 6 of the FLSA."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:634 "we do not use alternative minimum wage amounts in the FLSA for the purpose of identifying the monthly income threshold for demonstrating compliance with the community engagement requirement."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: federal minimum wage: an amendment of 29 U.S.C. 206(a)(1)'s rate; final rule; correction notice; CMS
+  guidance
+- Note: Could go either way, so dangerous: once an amendment raises the rate, a person told $580 still applies may
+  count less income than the rule then asks for, and a person told a higher rate applies before it takes effect may
+  count more. The preamble gives the figures for 2026: docs/domain/cms-2454-ifc/2026-11094.xml:631 "In 2026, the
+  Federal minimum wage is $7.25 per hour," and :634 "which multiplied by 80 equals $580." Footnote 41 (line 642)
+  cites 29 U.S.C. 206(a)(1)(C), which is federal-minimum-wage-7-25-an-hour. The $580 is the preamble's product of a
+  rate the statute sets, a published figure under decision record 0015's second exception, and it changes when the
+  rate does. The alternative amounts the preamble turns down are no-tipped-wage-for-the-income-threshold and
+  no-youth-introductory-wage-for-the-income-threshold, and a State's own minimum wage is
+  no-state-minimum-wage-for-the-income-threshold, which is why State election is no. The rows on the regulation are
+  monthly-income-at-least-minimum-wage-times-80-hours and monthly-income-at-least-federal-minimum-wage-times-80-hours.
+  Lines 631 and 634 are on 91 FR 33360, after the page marker on line 606 and before the one on line 659.
+
+### no-tipped-wage-for-the-income-threshold
+
+- Rule: The preamble says that the lower wage employers may pay certain tipped employees under section 3(m) of the
+  Fair Labor Standards Act, provided the wage plus earned tips is at least equal to the minimum wage under section 6,
+  is outside section 6, so States may not use a tipped wage, regardless of the industry or type of work, to identify
+  the income threshold for demonstrating community engagement based on monthly income.
+- Citation: Preamble to 42 CFR 435.552(f)(1); 91 FR 33360
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:637 "a lower wage, provided the wage plus earned tips is at least equal to the minimum wage under section 6 of such Act."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:637 "This provision is outside of section 6 of the FLSA, and thus States may not use a tipped wage (regardless of the industry or type of work) to identify the income threshold for demonstrating community engagement based on monthly income."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: federal minimum wage: an amendment of 29 U.S.C. 206(a)(1)'s rate; final rule; correction notice; CMS
+  guidance
+- Note: Could go either way, so dangerous: a tipped worker told the threshold is a tipped wage times 80 hours may
+  count less income than the rule asks for, and a tipped worker told the income route is not open to them may look
+  for hours they do not need (an inference: the preamble turns down the tipped wage only as the threshold's rate).
+  Footnote 42 (line 648) cites 29 U.S.C. 203(m), which is pointed to only and not stored (the call of 2026-11-14 in
+  the plan's standing constraints). Whether tips count in a person's income is household income under MAGI, which
+  increment 2.5b rows. The rate that is used is applicable-minimum-wage-is-federal-rate-in-effect-when-applied. Line
+  637 is on 91 FR 33360, after the page marker on line 606.
+
+### no-youth-introductory-wage-for-the-income-threshold
+
+- Rule: The preamble says the lower wage in section 6(g) of the Fair Labor Standards Act, $4.25 an hour for
+  individuals under age 20 who are in their first 90 consecutive calendar days of employment, is not used: for
+  simplicity of administration, CMS interprets the Federal minimum wage to be the single, general minimum wage at
+  section 6(a)(1)(C) of the Act for all applicable individuals.
+- Citation: Preamble to 42 CFR 435.552(f)(1); 91 FR 33360
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:652 "Another lower wage that is in section 6(g) of the FLSA is a minimum wage of $4.25 per hour for individuals under age 20 who are in their first 90 consecutive calendar days of employment, which could be relevant to a 19-year-old applicable individual."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:652 "Therefore, for simplicity of administration of this provision, we interpret the Federal minimum wage to be the single, general minimum wage at section 6(a)(1)(C) of the FLSA for all applicable individuals."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: federal minimum wage: an amendment of 29 U.S.C. 206(a)(1)'s rate; final rule; correction notice; CMS
+  guidance
+- Note: Could go either way, so dangerous: a 19-year-old in their first 90 days of a job told the threshold is
+  $4.25 times 80 hours may count less income than the rule asks for, and one told the income route is not open to
+  them while they are paid the youth wage may look for hours they do not need (an inference: the preamble turns the
+  youth wage down only as the threshold's rate). The statute's words:
+  docs/domain/sources/govinfo/29-usc-206-2024-edition-2026-12-08.html:46 "during the first 90 consecutive calendar
+  days after such employee is initially employed by such employer, a wage which is not less than $4.25 an hour." The
+  preamble's reasons are that a State could hardly tell to whom the lower wage applies and that it lasts only 90 days
+  (line 652). Its next sentence is folded here and gets no row: docs/domain/cms-2454-ifc/2026-11094.xml:654 "basis,
+  including hours worked, regardless of the existence of a lower introductory wage in a State.", which ends the
+  sentence that States must first attempt to verify community engagement on an ex parte basis (lines 652 to 654).
+  Ex parte verification is § 435.557 and the preamble's section II.I.6, increments 2.6a's and 2.6b's (decision record
+  0015's third exception), and the sentence's own point here, that the lower wage changes nothing, is this row's. The
+  rate that is used is federal-minimum-wage-7-25-an-hour. Lines 652 and 654 are on 91 FR 33360, after the page marker
+  on line 606.
+
+### no-state-minimum-wage-for-the-income-threshold
+
+- Rule: The preamble says that because section 1902(xx)(2)(F) of the Act references only section 6 of the Fair
+  Labor Standards Act, the Federal minimum wage, and does not provide for alternative State minimum wages, States may
+  not use a State minimum wage, whether higher than the Federal minimum wage or, in limited circumstances, lower or
+  none, in place of the applicable Federal minimum wage to calculate the monthly income threshold under
+  § 435.552(f)(1); and that, as with monthly income under § 435.552(f), States must use the Federal minimum wage in
+  calculating the average monthly income of seasonal workers under § 435.552(g).
+- Citation: Preamble to 42 CFR 435.552(f)(1) and (g); 91 FR 33360-33361
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:656 "We further recognize that individual States may have a generally applicable State minimum wage that is higher than the Federal minimum wage (or in limited circumstances lower or no minimum wage)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:656 "States may not use such State-specific minimum wages in place of the applicable Federal minimum wage to calculate the monthly income threshold for individuals to demonstrate compliance with community engagement under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:660 "As with monthly income under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:660 "States must use the Federal minimum wage in making this calculation."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: federal minimum wage: an amendment of 29 U.S.C. 206(a)(1)'s rate; final rule; correction notice; CMS
+  guidance
+- Note: Could go either way, so dangerous: a person in a State with a higher minimum wage told that wage sets the
+  threshold may count more income than the rule asks for, and a person in a State with a lower minimum wage, or none,
+  told the State's wage sets it may count less. The statute names section 6 alone:
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15478 "the applicable minimum wage requirement", :15479
+  "under section 6 of the Fair Labor Standards Act of 1938," and :15480 "multiplied by 80 hours." This is why every row
+  on the threshold says State election
+  no. The preamble's last sentence on seasonal workers (line 660) is folded here, since it applies this row's rule to
+  § 435.552(g), whose rows are seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours and
+  seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours; the rest of its paragraph restates the
+  statute's definition of a seasonal worker, in seasonal-worker-defined and seasonal-basis-defined. Line 656 is on 91
+  FR 33360 and line 660 on 33361, after the page marker on line 659.
+
+### seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours
+
+- Rule: An applicable individual demonstrates community engagement for a month if both of these hold: the individual
+  had an average monthly income over the preceding 6 months that is not less than the applicable minimum wage
+  requirement under 29 U.S.C. 206(a)(1)(C) multiplied by 80 hours, and the individual is a seasonal worker, as
+  described in section 45R(d)(5)(B) of the Internal Revenue Code of 1986, 26 U.S.C. 45R(d)(5)(B).
+- Citation: 42 CFR 435.552(a)(7); 91 FR 33470
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3531 "(7) The individual had an average monthly income over the preceding 6 months that is not less than the applicable minimum wage requirement under 29 U.S.C. 206(a)(1)(C) multiplied by 80 hours, and is a seasonal worker, as described in section 45R(d)(5)(B) of the Internal Revenue Code of 1986 (26 U.S.C. 45R(d)(5)(B))."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3523 "demonstrates community engagement for a month if the individual meets one or more of the following conditions"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; federal minimum wage: an amendment of 29 U.S.C.
+  206(a)(1)'s rate
+- Note: Could go either way, so dangerous: a person who is not a seasonal worker told a 6-month average will do may
+  rest on it in a month whose own income is short, doing less than the rule asks, and a seasonal worker told only the
+  month's own income counts may look for hours they do not need. The "and" binds: the average and being a seasonal
+  worker are both needed. The statute says the same:
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15481 "(G) The individual had an average monthly income",
+  :15482 "over the preceding 6 months that is not less than the", :15483 "applicable minimum wage requirement under
+  section 6 of", :15484 "the Fair Labor Standards Act of 1938 multiplied by 80" and :15485 "hours, and is a seasonal
+  worker". Who is a seasonal worker is seasonal-worker-defined, with seasonal-basis-defined; the rate is
+  federal-minimum-wage-7-25-an-hour. § 435.552(g)(1) says nearly the same in its own words, "six months" and
+  "applicable Federal minimum wage requirement", and is
+  seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours, kept as its own row because each
+  paragraph takes its own text (decision record 0006). Which months are the preceding 6, and how the average is
+  taken, are the preamble's reading in this topic (2026-11094.xml:695 to :699), and how the agency determines the
+  income is § 435.552(g)(2), in this topic. That meeting any one condition is enough is
+  one-or-more-ways-meets-the-requirement-for-a-month. Line 3531 is on 91 FR 33470, after the page marker on line
+  3493. Whether a person is a seasonal worker and whether their average income meets the threshold are the agency's
+  determination.
+
+### seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours
+
+- Rule: Under § 435.552(g), on average monthly income for seasonal workers, an applicable individual demonstrates
+  community engagement for a month if both of these hold: the individual is a seasonal worker as described in 26
+  U.S.C. 45R(d)(5)(B), and the individual had an average monthly income over the preceding six months that is not
+  less than the applicable Federal minimum wage requirement under 29 U.S.C. 206(a)(1)(C) multiplied by 80 hours.
+- Citation: 42 CFR 435.552(g)(1); 91 FR 33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3616 "(1) An applicable individual demonstrates community engagement for a month if the individual is a seasonal worker as described in 26 U.S.C. 45R(d)(5)(B) and had an average monthly income over the preceding six months that is not less than the applicable Federal minimum wage requirement under 29 U.S.C. 206(a)(1)(C) multiplied by 80 hours."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3615 "Average monthly income for seasonal workers."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; federal minimum wage: an amendment of 29 U.S.C.
+  206(a)(1)'s rate
+- Note: Could go either way, so dangerous: a person who is not a seasonal worker told a six-month average will do
+  may rest on it in a month whose own income is short, and a seasonal worker told a State's higher minimum wage sets
+  the threshold may count more income than the rule asks for. The "and" binds: being a seasonal worker and the
+  average are both needed. Paragraph (g) has no words before its (1) but its heading (line 3615). Where
+  § 435.552(a)(7), seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours, says "6 months" and
+  "applicable minimum wage requirement", this paragraph says "six months" and "applicable Federal minimum wage
+  requirement"; the two do not conflict, and the preamble says States must use the Federal minimum wage here too
+  (2026-11094.xml:660), in no-state-minimum-wage-for-the-income-threshold. Who is a seasonal worker is
+  seasonal-worker-defined, with seasonal-basis-defined. Which months are the preceding six, and how the average is
+  taken, are the preamble's reading in this topic (lines 695 to 699), and how the agency determines the average is
+  § 435.552(g)(2), in this topic. `what-matters-most.md` section 12 lists this error:
+  docs/domain/cms-2454-ifc/what-matters-most.md:768 "The 6-month seasonal average includes this month", with the
+  correction that the assessed month is excluded, citing § 435.552(g). This paragraph says "over the preceding six
+  months" and names no month they precede; the correction holds by the preamble for a State without a reasonably
+  predictable changes methodology (lines 695 and 699), seasonal-average-is-the-6-months-before-the-month-assessed and
+  seasonal-average-at-renewal-taken-for-each-month-assessed, and in a State with one the prorated income is effectively
+  each month's income (lines 688 to 692), predictable-changes-method-must-be-used-for-monthly-income-where-elected and
+  prorated-income-is-the-monthly-income-for-seasonal-workers-where-elected. Which income counts where the two differ
+  is the open question "In a State with a reasonably predictable changes methodology, which income is a seasonal
+  worker's for a month assessed, where the prorated income of that month and the average of the prorated incomes of
+  the 6 months before it differ, or where the methodology does not reach their income?". Line 3616 is on 91 FR 33471,
+  after the
+  page marker on line 3593. Whether a person is a seasonal worker and whether their average income meets the
+  threshold are the agency's determination.
+
+### seasonal-worker-defined
+
+- Rule: Under section 45R(d)(5)(B) of the Internal Revenue Code of 1986, 26 U.S.C. 45R(d)(5)(B), which
+  § 435.552(a)(7) and (g)(1) name, a seasonal worker is a worker who performs labor or services on a seasonal basis
+  as defined by the Secretary of Labor, including workers covered by 29 CFR 500.20(s)(1) and retail workers employed
+  exclusively during holiday seasons.
+- Citation: IRC sec. 45R(d)(5)(B); 26 U.S.C. 45R(d)(5)(B)
+- Source: docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:68 "means a worker who performs labor or services on a seasonal basis as defined by the Secretary of Labor, including workers covered by section 500.20(s)(1) of title 29, Code of Federal Regulations and retail workers employed exclusively during holiday seasons."
+- Source: docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:67 "(B) Definition of seasonal worker"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3616 "is a seasonal worker as described in 26 U.S.C. 45R(d)(5)(B)"
+- Tier: statute
+- State election: no
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance; final rule; eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603
+- Note: Could go either way, so dangerous: a worker whose work comes at certain seasons of the year told a seasonal
+  worker is one who works 6 months a year or less may not use the seasonal average and look for hours they do not need,
+  and a worker in steady part-time or short-term work told any such work is seasonal may rest on an average the rule
+  does not give them. `what-matters-most.md` section 12 lists this error:
+  docs/domain/cms-2454-ifc/what-matters-most.md:767 "Seasonal work means ≤ 6 months a year", with the correction that no
+  such test exists, the two named groups being inclusive examples only, and that there is no verification rule. The
+  stored definitions, 26 U.S.C. 45R(d)(5)(B) and 29 CFR 500.20(s)(1), set no count of months, and "including" makes the
+  two named groups examples within it, not the whole of it; whether there is a verification rule for seasonal status is
+  for increments 2.6a and 2.6b to check, and this row picks no side. The definition opens "For purposes of this
+  subsection" (26-usc-45r-2024-edition-2026-12-08.html:64), and § 435.552 takes it by naming it. Subparagraph (A),
+  docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:66 "unless the worker works for the employer on
+  more than 120 days during the taxable year.", is a rule for the employer's credit and not part of the definition. Its
+  "as defined by the Secretary of Labor" names a definition the stored texts do not hold beyond 29 CFR 500.20(s)(1),
+  which the statute names; no other definition by the Secretary of Labor is stored, and the full review of 2026-12-08
+  found none (unverified). Treasury's regulation for the credit, 26 CFR 1.45R-1, defines its terms for its own sections:
+  docs/domain/sources/ecfr/2026-12-04/26-cfr-1.45R-1.xml:4 "The definitions in this section apply to this section and
+  §§ 1.45R-2, 1.45R-3, 1.45R-4, and 1.45R-5." Its (a)(16) repeats the statute with "(but not limited to)" after
+  "including", which reads the two named groups as examples, as this row does, and sets no count of months either: :34
+  "means a worker who performs labor or services on a seasonal basis as defined by the Secretary of Labor, including
+  (but not limited to) workers covered by 29 CFR 500.20(s)(1), and retail workers employed exclusively during holiday
+  seasons." It is cited here and not as a Source, since § 435.552 and the preamble name only 26 U.S.C. 45R(d)(5)(B),
+  which names a definition by the Secretary of Labor and no Treasury regulation. Whether a Medicaid agency reads
+  45R(d)(5)(B) as Treasury's regulation reads it for the credit, and whether a worker outside agriculture and holiday
+  retail is a seasonal worker, is the open question "Is a worker outside agriculture and holiday retail whose work comes
+  only at certain seasons a seasonal worker under 26 U.S.C. 45R(d)(5)(B)?". 29 CFR 500.20(s)(1) is
+  seasonal-basis-defined. The preamble restates the definition, docs/domain/cms-2454-ifc/2026-11094.xml:660 "defines a
+  seasonal worker as a worker who performs labor or services on a seasonal basis as defined by the Secretary of Labor,
+  including workers whose", which is folded here and gets no row, since it adds nothing to the statute, a higher source.
+  GovInfo's 2024 edition is current through 2025-01-06 (line 12, "currentthrough:20250106"); the stored Public Law
+  119-21 has one line holding "45R", docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15486, in SSA
+  1902(xx)(2)(G)'s citation of this subparagraph, not an amendment of it (grep). Whether a person is a seasonal worker
+  is the agency's determination.
+
+### seasonal-basis-defined
+
+- Rule: Under 29 CFR 500.20(s)(1), which 26 U.S.C. 45R(d)(5)(B) names, labor is performed on a seasonal basis where,
+  ordinarily, the employment pertains to or is of the kind exclusively performed at certain seasons or periods of
+  the year and which, from its nature, may not be continuous or carried on throughout the year. A worker who moves
+  from one seasonal activity to another, while employed in agriculture or performing agricultural labor, is employed
+  on a seasonal basis even though the worker may continue to be employed during a major portion of the year.
+- Citation: 29 CFR 500.20(s)(1); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/29-cfr-500.20.xml:60 "On a seasonal or other temporary basis"
+- Source: docs/domain/sources/ecfr/2026-12-04/29-cfr-500.20.xml:61 "(1) Labor is performed on a seasonal basis where, ordinarily, the employment pertains to or is of the kind exclusively performed at certain seasons or periods of the year and which, from its nature, may not be continuous or carried on throughout the year."
+- Source: docs/domain/sources/ecfr/2026-12-04/29-cfr-500.20.xml:61 "A worker who moves from one seasonal activity to another, while employed in agriculture or performing agricultural labor, is employed on a seasonal basis even though he may continue to be employed during a major portion of the year."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a farmworker who moves from one seasonal job to another for most of the year
+  told that work for most of the year is not seasonal may look for hours they do not need, and a worker in work that
+  ordinarily goes on all year told it is seasonal may rest on an average the rule does not give them. It carries, with
+  seasonal-worker-defined, `what-matters-most.md` section 12's entry "Seasonal work means ≤ 6 months a year"
+  (docs/domain/cms-2454-ifc/what-matters-most.md:767): the paragraph speaks of what ordinarily is performed at certain
+  seasons and sets no count of months. The preamble's quotation of it (2026-11094.xml:660) leaves out "ordinarily," and
+  the second sentence; this text governs. Section 500.20 defines its terms
+  docs/domain/sources/ecfr/2026-12-04/29-cfr-500.20.xml:5 "For purposes of this part:", part 500 being the Department of
+  Labor's rules under the Migrant and Seasonal Agricultural Worker Protection Act (its manifest entry's note). Paragraph
+  (s)(2), on other temporary basis, is not reached, since 26 U.S.C. 45R(d)(5)(B) names (s)(1) alone, and § 500.20(r)'s
+  "Seasonal agricultural worker" (29-cfr-500.20.xml:52) is not named either. Paragraphs (s)(3) and (s)(4) limit the
+  phrase paragraph (s) defines, within which (s)(1) sits: :63 "does not include the employment of any foreman or other
+  supervisory employee who is employed by a specific agricultural employer or agricultural association essentially on a
+  year round basis." and :64 "does not include the employment of any worker who is living at his permanent place of
+  residence, when that worker is employed by a specific agricultural employer or agricultural association on essentially
+  a year round basis to perform a variety of tasks for his employer and is not primarily employed to do field work." 26
+  U.S.C. 45R(d)(5)(B) names (s)(1), and no stored source says whether (s)(3) and (s)(4) limit the workers it names that
+  way. "Agriculture" and "agricultural labor" are not terms § 500.20 defines; its (e) defines agricultural employment
+  (line 10), which this paragraph does not use (an inference from the section's terms, so neither is rowed). Federal
+  Register document 2026-23777, 91 FR 75646, published 2026-11-23 and effective 2027-01-22, amends § 500.20(h)(4) only
+  (the stored copy's line 4 links to it), so (s)(1) is the same before and after that date. The paragraph's second
+  sentence speaks of a worker employed in agriculture; whether a worker outside agriculture and holiday retail is
+  covered by it, or by another definition the Secretary of Labor has made, is the open question "Is a worker outside
+  agriculture and holiday retail whose work comes only at certain seasons a seasonal worker under 26 U.S.C.
+  45R(d)(5)(B)?". Treasury's regulation for the credit, 26 CFR 1.45R-1, lets employers apply a reasonable good faith
+  interpretation of (s)(1), docs/domain/sources/ecfr/2026-12-04/26-cfr-1.45R-1.xml:34 "(including as applied by analogy
+  to workers and employment positions not otherwise covered under 29 CFR 500.20(s)(1))", for §§ 1.45R-1 to 1.45R-5 only,
+  to which its definitions apply (line 4), and whether a Medicaid agency reads (s)(1) that way is part of that open
+  question; seasonal-worker-defined quotes the regulation's definition. Whether a person's work is on a seasonal basis
+  is the agency's determination.
+
+### monthly-income-determined-from-magi-based-household-income
+
+- Rule: Under § 435.552(f), on monthly income, the agency must determine the monthly income based on the individual's
+  MAGI-based income, for their MAGI-based household, as defined at § 435.603, and applied to a month in the period under
+  § 435.556(a), as applicable for demonstrating community engagement.
+- Citation: 42 CFR 435.552(f)(2); 91 FR 33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3612 "(2) The agency must determine the monthly income based on the individual's MAGI-based income, for their MAGI-based household, as defined at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3612 "435.603, and applied to a month in the period under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3612 "435.556(a), as applicable for demonstrating community engagement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3609 "Monthly income."
+- Tier: regulation
+- State election: yes; the state chooses the options of § 435.603 that change the MAGI-based income or household this
+  paragraph uses: whether household income also includes cash support from the taxpayer claiming a tax dependent under
+  § 435.603(d)(3), the age (f)(3)(iv) specifies for the household rules, the budget period for current beneficiaries
+  under (h)(2) and a reasonable method for reasonably predictable changes in income under (h)(3); where it has not
+  chosen, this paragraph names no default; (d)(3) and (h)(3) are permissive, so without the State's choice neither adds
+  income (an inference from their "may"), and (f)(3)(iv) and (h)(2) are elections the State makes in its State plan
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state
+  plan amendment; court ruling
+- Note: Could go either way, so dangerous: a person told only their own earnings count may look for hours they do not
+  need when their household's MAGI-based income meets the threshold, and a person told everything anyone in their home
+  receives counts may rest on income § 435.603 does not count, or on a person it does not place in their household.
+  The research ledger records State pages that say "earning at least $580"
+  (docs/domain/research/2026-10-16-policy/ledger.md:92, finding L2-14) and pages that read the $580 as household
+  income, :107 "Household reading of $580" (finding L4-20), which matches this paragraph; the ledger calls both
+  burdensome, and the preamble's reading is monthly-income-counts-earned-and-countable-unearned-income and
+  monthly-income-counts-income-of-everyone-in-the-household.
+  Paragraph (f) has no words before its (1) but its heading, "Monthly income." (2026-11094.xml:3609). What "MAGI-based
+  income" and
+  "MAGI-based household" mean is § 435.603's, which increment 2.5b rows:
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "MAGI-based income means income calculated using the same
+  financial methodologies used to determine modified adjusted gross income as defined in section 36B(d)(2)(B) of the
+  Code" (26 U.S.C. 36B(d)(2)(B) not stored; increment 2.5b stores it), :15 "household income is the sum of the
+  MAGI-based income, as defined in paragraph (e) of this section, of every individual included in the individual's
+  household", subject to the exceptions in (d)(2) to (d)(4) that line names, and paragraph (f), on who is in the
+  household, from line 34. The budget period of § 435.603(h) is in this topic:
+  applicants-budget-period-current-monthly-household-income,
+  current-beneficiaries-budget-period-current-monthly-or-projected-annual and
+  budget-period-may-include-reasonably-predictable-future-income. The period under § 435.556(a) is increment 2.7a's, in
+  the topic on which months are checked: applicant-shows-one-to-three-consecutive-months-before-application,
+  enrollee-shows-one-or-more-months-whether-or-not-consecutive,
+  enrollee-review-period-at-renewal-without-more-frequent-checks, enrollee-review-period-with-more-frequent-checks and
+  review-period-on-becoming-applicable-after-change-in-circumstances, whose Recheck names a court ruling, so this row's
+  does too. The threshold the income is measured against is monthly-income-at-least-federal-minimum-wage-times-80-hours,
+  and the preamble's reading of this paragraph follows in this topic, from
+  monthly-income-means-household-income-used-for-medicaid-eligibility on. The same determination for a seasonal worker's
+  average is seasonal-average-income-determined-from-magi-based-household-income. Line 3612 is on 91 FR 33471, after the
+  page marker on line 3593. What a person's household income is, who is in their household and whether the income meets
+  the threshold are the agency's determination.
+
+### seasonal-average-income-determined-from-magi-based-household-income
+
+- Rule: Under § 435.552(g), on average monthly income for seasonal workers, the agency must determine the average
+  monthly income based on the individual's MAGI-based income, for their MAGI-based household, as defined at § 435.603,
+  and applied to a month in the period under § 435.556(a), as applicable for demonstrating community engagement.
+- Citation: 42 CFR 435.552(g)(2); 91 FR 33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3618 "(2) The agency must determine the average monthly income based on the individual's MAGI-based income, for their MAGI-based household, as defined at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3618 "435.603, and applied to a month in the period under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3618 "435.556(a), as applicable for demonstrating community engagement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3615 "Average monthly income for seasonal workers."
+- Tier: regulation
+- State election: yes; the state chooses the options of § 435.603 that change the MAGI-based income or household this
+  paragraph uses: whether household income also includes cash support from the taxpayer claiming a tax dependent under
+  § 435.603(d)(3), the age (f)(3)(iv) specifies for the household rules, the budget period for current beneficiaries
+  under (h)(2) and a reasonable method for reasonably predictable changes in income under (h)(3); where it has not
+  chosen, this paragraph names no default; (d)(3) and (h)(3) are permissive, so without the State's choice neither adds
+  income (an inference from their "may"), and (f)(3)(iv) and (h)(2) are elections the State makes in its State plan
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state
+  plan amendment; court ruling
+- Note: Could go either way, so dangerous: a seasonal worker told only their own earnings are averaged may look for
+  hours they do not need, and one told everything anyone in their home receives is averaged may rest on income § 435.603
+  does not count. Paragraph (g) has no words before its (1) but its heading (line 3615). Its words are those of
+  § 435.552(f)(2), monthly-income-determined-from-magi-based-household-income, with "average monthly income" for
+  "monthly income", and that row's Note quotes § 435.603's words for MAGI-based income and household income, which
+  increment 2.5b rows, and names increment 2.7a's rows on the period under § 435.556(a). Which seasonal worker may use
+  the average is seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours. The paragraph says neither
+  over which months the average is taken nor how; the preamble's reading, the 6 months preceding each month assessed
+  (2026-11094.xml:695 and :699), or a State's method for reasonably predictable changes where it elects one, is in this
+  topic with budget-period-may-include-reasonably-predictable-future-income. Line 3618 is on 91 FR 33471, after the page
+  marker on line 3593. Whether a person is a seasonal worker, what their household's average income is and whether it
+  meets the threshold are the agency's determination.
+
+### monthly-income-means-household-income-used-for-medicaid-eligibility
+
+- Rule: The preamble says the statute refers to an individual's monthly income and average monthly income but does not
+  further define how States should calculate monthly income for these purposes, and that, for § 435.552(f) and (g), CMS
+  defines monthly income to be the same as the individual's household income used for financial eligibility for
+  Medicaid.
+- Citation: Preamble to 42 CFR 435.552(f) and (g); 91 FR 33361
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:662 "The statute at section 1902(xx)(2)(F) and (G) of the Act refers to an individual's “monthly income” and “average monthly income,” but does not further define how States should calculate monthly income for these purposes."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:662 "For the calculation of an applicable individual's monthly income under new"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:662 "435.552(f) and average monthly income under new"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:662 "435.552(g), we define “monthly income” to be the same as the individual's household income used for financial eligibility for Medicaid."
+- Tier: preamble
+- State election: yes; the state chooses the options of § 435.603 under (d)(3), (f)(3)(iv), (h)(2) and (h)(3) that
+  change the household income used for its financial eligibility, which this reading carries over; where it has not
+  chosen, this row names no default, and monthly-income-determined-from-magi-based-household-income says what each
+  option gives without the State's choice
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a person told monthly income means their pay alone may look for hours they do
+  not need, and a person told it means any money that comes in may rest on income Medicaid's financial eligibility does
+  not count. The paragraph goes on that most applicable individuals are in the adult group under § 435.119, whose income
+  standard is based on MAGI using the MAGI-based methodologies at § 435.603, and that most section 1115 demonstrations
+  with applicable individuals use MAGI-based methodologies too (2026-11094.xml:662); the adult group is rowed in the
+  topic on who the requirement applies to. The regulatory impact analysis says the same in nearly the same words:
+  docs/domain/cms-2454-ifc/2026-11094.xml:3312 "we define “monthly income” to have the same meaning as the individual's
+  household income used for financial eligibility for Medicaid." (91 FR 33466, after the page marker on line 3311). The
+  regulation that sets it is monthly-income-determined-from-magi-based-household-income, and what household income is
+  under § 435.603(d) is increment 2.5b's. Line 662 is on 91 FR 33361, after the page marker on line 659. What a person's
+  household income is is the agency's determination.
+
+### monthly-income-not-only-earned-income
+
+- Rule: The preamble says CMS considered counting only earned income as monthly income, because it could align with the
+  other work-related ways to demonstrate compliance, and did not, since using only earned income for this purpose would
+  be inconsistent with how income is defined elsewhere in the Medicaid statute, in section 1902(e)(14)(A) of the Act,
+  whose exceptions in section 1902(e)(14)(D) include none for determining income to assess community engagement.
+- Citation: Preamble to 42 CFR 435.552(f) and (g); 91 FR 33361
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:664 "For example, we considered counting only earned income because it could align with the other work-related ways to demonstrate compliance. However, using only earned income for this purpose would be inconsistent with how “income” is defined elsewhere in the Medicaid statute."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:666 "Section 1902(e)(14)(D) of the Act, which lists the exceptions to the mandatory use of MAGI-based household income, does not include an exception relating to the determination of income for applicable individuals for the purposes of assessing community engagement."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a person told only earned income counts may leave out unearned income their
+  household has and look for hours they do not need, and a person told that, since unearned income counts, any money
+  received counts may rest on income MAGI-based methodologies leave out. `what-matters-most.md` section 12 lists this
+  error: docs/domain/cms-2454-ifc/what-matters-most.md:745 "Only earned income counts", with the correction that
+  MAGI-based household income counts earned and unearned income, citing § 435.552(f)(2), § 435.603(e) and 26 U.S.C.
+  36B(d)(2)(B). The correction holds by the preamble (2026-11094.xml:664 and :674) and § 435.552(f)(2) (:3612); which
+  unearned income counts is § 435.603(e)'s and 26 U.S.C. 36B(d)(2)(B)'s, increment 2.5b's, 36B not stored. The preamble
+  quotes section 1902(e)(14)(A) with "and for any other purpose applicable under the plan or waiver for which a
+  determination of income is required" in italics, its emphasis (lines 664 to 666). Sections 1902(e)(14)(A) and (D) are
+  pointed to only, under the plan's call of 2026-11-14, and get no rows: the stored text is
+  docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:481 "for any other purpose applicable under the
+  plan or waiver for which a determination of income is required" and, for (D), line 484. The paragraph goes on that
+  neither section 1902(xx) nor section 71119 says it supersedes section 1902(e)(14), or defines monthly income (line
+  666). That this reading sets nothing a State may vary is why State election is no. Lines 664 to 666 are on 91 FR
+  33361, after the page marker on line 659. What income a person's household has, and which of it counts, are the
+  agency's determination.
+
+### magi-methods-for-community-engagement-income-no-separate-determination
+
+- Rule: The preamble says States must use the MAGI-based methodologies at § 435.603 when making income determinations
+  for demonstrating community engagement, rather than apply a separate and distinct income determination after
+  determining an individual income-eligible for the adult group, and must use the individual's MAGI-based income as
+  defined at § 435.603 in assessing monthly income under § 435.552(f) or (g).
+- Citation: Preamble to 42 CFR 435.552(f)(2) and (g)(2); 91 FR 33361
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:669 "435.552(f)(2) and (g)(3), we establish that States must use the MAGI-based methodologies at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:669 "435.603 when making income determinations for demonstrating community engagement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:669 "A contrary reading of the statute would require that States, after determining an individual income-eligible for the adult group, apply a"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:670 "separate and distinct"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:671 "We specify that States must use the individual's MAGI-based income as defined at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:671 "435.603 in assessing an individual's monthly income for the purpose of determining if an individual demonstrates community engagement under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:671 "435.552(f) or (g)."
+- Tier: preamble
+- State election: yes; the state chooses the options of § 435.603 under (d)(3), (f)(3)(iv), (h)(2) and (h)(3) that
+  change the MAGI-based income or household used; where it has not chosen, this row names no default, and
+  monthly-income-determined-from-magi-based-household-income says what each option gives without the State's choice
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a person told the State counts their income for the requirement in some way
+  of its own may count income Medicaid's MAGI-based methodologies leave out, or leave out income they count. Line 669
+  cites "(f)(2) and (g)(3)" of § 435.552, as printed. The rule has no (g)(3): paragraph (g) ends at (g)(2) (line
+  3618), and the preamble names "(f)(2) and (g)(2)" of § 435.552 at line 678, so (g)(2),
+  seasonal-average-income-determined-from-magi-based-household-income, is the paragraph meant (an inference from :3618
+  and :678). The regulation text governs, and nothing a person's status turns on differs, so nothing is raised in
+  docs/domain/open-questions.md. The paragraph between says there is no indication in section 1902(xx)(2) of the Act or
+  elsewhere that the MAGI-based income provisions of section 1902(e)(14)(A) should not apply to section 1902(xx)(2)(F)
+  and (G) (line 671); section 1902(e)(14) is pointed to in monthly-income-not-only-earned-income. A later paragraph
+  states CMS's intent and is folded here and gets no row, since it sets nothing a person or a State must do:
+  docs/domain/cms-2454-ifc/2026-11094.xml:681 "our intent is for States to use data sources and programming logic
+  readily available to them rather than create new methodologies and systems specific to community engagement." That
+  line is on 91 FR 33362, after the page marker on line 677. The regulations are
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Lines 669 to 671 are on 91 FR 33361, after the
+  page marker on line 659. How the State's methodologies apply to a person's income is the agency's determination.
+
+### magi-methods-for-every-applicable-individual-including-demonstrations
+
+- Rule: The preamble says the use of MAGI-based methodologies is required under § 435.552(f) and (g) for all applicable
+  individuals, including those whose eligibility or enrollment is under a section 1115 demonstration rather than the
+  State plan, even where a State has no income test or uses a non-MAGI methodology for financial eligibility for a
+  population of applicable individuals eligible only under section 1115 demonstration authority.
+- Citation: Preamble to 42 CFR 435.552(f) and (g); 91 FR 33361
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:673 "The use of MAGI-based methodologies is required under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:673 "435.552(f) and (g) for all applicable individuals, including those whose eligibility or enrollment is under a section 1115 demonstration rather than the State plan."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:673 "Even if a State does not have an income test or uses a non-MAGI methodology for determining financial eligibility for a population of applicable individuals eligible only under section 1115 demonstration authority, we nevertheless require States to use MAGI-based methodologies for the purpose of determining income under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:673 "435.552(f) and (g)."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a person enrolled under a section 1115 demonstration told the demonstration's
+  own income method, or its having no income test, sets their monthly income may rest on income MAGI-based methodologies
+  leave out, or leave out income they count and look for hours they do not need. The State's methodology for the
+  demonstration's financial eligibility does not change this reading, which is why State election is no; the options of
+  § 435.603 that do change MAGI-based income are in monthly-income-determined-from-magi-based-household-income's State
+  election. The paragraph gives CMS's reasons, a uniform methodology for consistent and fair treatment of all applicable
+  individuals across States, and recognizes the administrative burden on affected States (line 673). Who is an
+  applicable individual, under the State plan or a demonstration, is the topic on who the requirement applies to. Line
+  673 is on 91 FR 33361, after the page marker on line 659. Whether a person is an applicable individual, and under
+  which authority they are enrolled, are the agency's determination.
+
+### monthly-income-counts-earned-and-countable-unearned-income
+
+- Rule: The preamble says States must use the individual's MAGI-based income, as defined under § 435.603(e), for their
+  MAGI-based household as defined under § 435.603(d) and (f), for § 435.552(f) and (g), and that the countable income
+  under § 435.603(e) generally includes earned income as well as countable unearned income, so that States must take
+  into account all of this income.
+- Citation: Preamble to 42 CFR 435.552(f) and (g); 91 FR 33361
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:674 "Thus, States must use the individual's MAGI-based income, as defined under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:674 "435.603(e), for their MAGI-based household as defined under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:674 "435.603(d) and (f), for purposes of"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:674 "435.552(f) and (g)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:674 "The countable income under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:674 "435.603(e) generally includes earned income as well as countable unearned income, meaning that States must take into account all of this income for purposes of"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:674 "435.552(f) and (g)."
+- Tier: preamble
+- State election: yes; the state chooses the options of § 435.603 under (d)(3), (f)(3)(iv), (h)(2) and (h)(3) that
+  change the MAGI-based income or household used; where it has not chosen, this row names no default, and
+  monthly-income-determined-from-magi-based-household-income says what each option gives without the State's choice
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a person told only wages count may leave out countable unearned income and
+  look for hours they do not need, and a person told all unearned income counts may rest on income § 435.603(e) leaves
+  out. "Generally" and "countable" mean some unearned income is not counted; which is § 435.603(e)'s and 26 U.S.C.
+  36B(d)(2)(B)'s, increment 2.5b's: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "MAGI-based income means
+  income calculated using the same financial methodologies used to determine modified adjusted gross income as defined
+  in section 36B(d)(2)(B) of the Code, with the following exceptions", 26 U.S.C. 36B(d)(2)(B) not stored. The research
+  ledger records State pages that say "earning at least $580" (docs/domain/research/2026-10-16-policy/ledger.md:92,
+  finding L2-14); the monthly income counts the MAGI-based income, earned and countable unearned, of the MAGI-based
+  household, not earnings alone. That only earned income does not count is monthly-income-not-only-earned-income, which
+  carries `what-matters-most.md` section 12's entry on it, and whose income is counted is
+  monthly-income-counts-income-of-everyone-in-the-household. Line 674 is on 91 FR 33361, after the page marker on line
+  659. Which of a person's household's income is countable is the agency's determination.
+
+### monthly-income-counts-income-of-everyone-in-the-household
+
+- Rule: The preamble says that under § 435.603(d) and (f) household income is the total income of everyone in the
+  individual's household, and that, although the statute refers to the income of the individual, all Medicaid applicants
+  and beneficiaries have their eligibility determined on an individual basis, and States must determine Medicaid
+  financial eligibility using household income, which includes the income of every individual included in the
+  individual's household.
+- Citation: Preamble to 42 CFR 435.552(f) and (g); 91 FR 33361
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:674 "435.603(d) and (f), household income is the total income of everyone in the individual's household."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:674 "Although sections 1902(xx)(2)(F) and (G) of the Act refer to the income of “the individual,” all Medicaid applicants and beneficiaries have their eligibility determined on an individual basis, and, under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:674 "435.603(d), States must determine individuals' Medicaid financial eligibility using household income, which includes the income of every individual included in the individual's household."
+- Tier: preamble
+- State election: yes; the state chooses the options of § 435.603 under (d)(3), (f)(3)(iv), (h)(2) and (h)(3) that
+  change the MAGI-based income or household used; where it has not chosen, this row names no default, and
+  monthly-income-determined-from-magi-based-household-income says what each option gives without the State's choice
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a person told only their own income counts may look for hours they do not
+  need when their household's income meets the threshold, and a person told every household member's income counts may
+  rest on income § 435.603(d)(2) leaves out. The preamble's "everyone" is bound by the exceptions § 435.603(d)(1) names:
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:15 "Except as provided in paragraphs (d)(2) through (d)(4) of
+  this section, household income is the sum of the MAGI-based income, as defined in paragraph (e) of this section, of
+  every individual included in the individual's household." Those exceptions, and who is in the household under (f), are
+  increment 2.5b's. `what-matters-most.md` section 12 lists the error docs/domain/cms-2454-ifc/what-matters-most.md:748
+  "The whole household's income counts", with the correction that (d)(2) excludes members not required to file, on a
+  filing-threshold test, not an age test; increment 2.5b's rows on (d)(2) carry it. The research ledger records State
+  pages reading the $580 as household income, docs/domain/research/2026-10-16-policy/ledger.md:107 "Household reading of
+  $580" (finding L4-20), and pages saying "earning at least $580" (:92, finding L2-14); the household reading matches
+  § 435.552(f)(2), monthly-income-determined-from-magi-based-household-income. Which household is meant here is
+  § 435.603(f)'s for Medicaid, not the SNAP household of § 435.554(c)(7), whose meaning this row does not settle. Line
+  674 is on 91 FR 33361, after the page marker on line 659. Who is in a person's household and whose income is counted
+  are the agency's determination.
+
+### monthly-income-taken-for-each-month-of-the-review-period
+
+- Rule: The preamble says that under § 435.603(h) Medicaid financial eligibility is generally based on the current month
+  at the point when eligibility is being determined, with certain options available to States, and that for § 435.552(f)
+  and (g) CMS applies the requirement to use current monthly household income and family size in § 435.603(h) to the
+  month the State is evaluating for community engagement, rather than to the month of application or renewal, so that
+  States generally must evaluate the monthly income for the month or months of the review period; CMS implements this at
+  § 435.552(f)(2) and (g)(2).
+- Citation: Preamble to 42 CFR 435.552(f)(2) and (g)(2); 91 FR 33361-33362
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:676 "435.603(h), Medicaid financial eligibility is generally based on the current month at the point when eligibility for Medicaid is being determined, with certain options available to States"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:676 "we decided to apply the requirement to use “current monthly household income and family size” in"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:676 "435.603(h) to the month that the State is evaluating for the purpose of community engagement, rather than to the month of application or renewal. That is, States generally"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:678 "must evaluate the monthly income for the month or months of the review period, as defined in section II.H. of this IFC, to determine whether an applicable individual is demonstrating community engagement in that month."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:678 "We implement this requirement at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:678 "435.552(f)(2) and (g)(2)."
+- Tier: preamble
+- State election: yes; the state chooses the options § 435.603(h) leaves to it, the budget period for current
+  beneficiaries under (h)(2) and a reasonable method for reasonably predictable changes under (h)(3); where it has not
+  chosen, this row names no default, and the rows on § 435.603(h) in this topic say what each gives
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; state plan amendment; CMS guidance; court ruling
+- Note: Could go either way, so dangerous: a person told the income in the month they apply or renew decides may rest on
+  a month the State does not review, or look for hours for a month whose income the State reviews and finds enough. The
+  preamble gives an example and is folded here and gets no row, since it applies this reading and the threshold and adds
+  no rule: docs/domain/cms-2454-ifc/2026-11094.xml:680 "has a monthly household MAGI-based income of $650 (which is
+  verified through information available to the State) in the required number of months of the review period" and "the
+  State would use the verified $650 income, which is greater than $580 (applicable Federal minimum wage multiplied by
+  80), to determine that the individual demonstrated community engagement under" § 435.552(f). The $580 is the
+  preamble's arithmetic, applicable-minimum-wage-is-federal-rate-in-effect-when-applied. The review period of section
+  II.H is increment 2.7a's, its rows on § 435.556(a) named in
+  monthly-income-determined-from-magi-based-household-income, whose Recheck names a court ruling, so this row's does
+  too. The rows on § 435.603(h) are applicants-budget-period-current-monthly-household-income,
+  current-beneficiaries-budget-period-current-monthly-or-projected-annual and
+  budget-period-may-include-reasonably-predictable-future-income; family size is § 435.603(b)'s, increment 2.5b's. The
+  preamble speaks only of current monthly household income here: what a State that elects projected annual household
+  income under § 435.603(h)(2) uses for a month evaluated, it does not say (a case-insensitive search of the preamble
+  for "projected annual" finds nothing); that is the open question "In a State that bases a current beneficiary's
+  eligibility on projected annual household income, which income is used for a month assessed for community
+  engagement?". Line 676 is on 91 FR 33361 and line 678 on 91 FR 33362, after the page marker on line 677. Which
+  months are reviewed for a person, and what their household's income was in each, are the agency's determination.
+
+### applicants-budget-period-current-monthly-household-income
+
+- Rule: Under § 435.603(h)(1), on applicants and new enrollees, financial eligibility for Medicaid for applicants, and
+  other individuals not receiving Medicaid benefits at the point at which eligibility for Medicaid is being determined,
+  must be based on current monthly household income and family size.
+- Citation: 42 CFR 435.603(h)(1); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:53 "Financial eligibility for Medicaid for applicants, and other individuals not receiving Medicaid benefits at the point at which eligibility for Medicaid is being determined, must be based on current monthly household income and family size."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:53 "Applicants and new enrollees."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: an applicant told a year's income, divided by 12, is what counts may rest on
+  an average when a month's income falls short, or look for hours when a month's income is enough. § 435.552(f)(2) and
+  (g)(2) bring this paragraph in through "as defined at" § 435.603, and § 435.603(h)(3),
+  budget-period-may-include-reasonably-predictable-future-income, names it; the preamble applies its current monthly
+  household income to the month the State is evaluating for community engagement, not the month of application, in
+  monthly-income-taken-for-each-month-of-the-review-period (2026-11094.xml:676). Family size is § 435.603(b)'s,
+  increment 2.5b's, which defines it at docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:10 "means the number of
+  persons counted as members of an individual's household." Its State option on counting a pregnant woman in others'
+  family size (the same line) is increment 2.5b's to row, and it changes no one's household income, which sums income
+  and does not count persons (an inference from (d)(1), line 15), so State election is no. Paragraph (h) has no words
+  before its (1) but its heading, "Budget period" (line 53). How the agency verifies income is increments 2.6a's and
+  2.6b's. Whether a person is an applicant or a current beneficiary, and their household's current monthly income, are
+  the agency's determination.
+
+### current-beneficiaries-budget-period-current-monthly-or-projected-annual
+
+- Rule: Under § 435.603(h)(2), on current beneficiaries, for individuals who have been determined financially-eligible
+  for Medicaid using the MAGI-based methods of § 435.603, a State may elect in its State plan to base financial
+  eligibility either on current monthly household income and family size or on income based on projected annual
+  household income and family size for the remainder of the current calendar year.
+- Citation: 42 CFR 435.603(h)(2); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:54 "For individuals who have been determined financially-eligible for Medicaid using the MAGI-based methods set forth in this section, a State may elect in its State plan to base financial eligibility either on current monthly household income and family size or income based on projected annual household income and family size for the remainder of the current calendar year."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:54 "Current beneficiaries."
+- Tier: regulation
+- State election: yes; the state chooses in its State plan between current monthly household income and family size and
+  projected annual household income and family size for the remainder of the current calendar year, for individuals
+  already determined financially eligible using MAGI-based methods; where it has not chosen, this paragraph names no
+  default
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: in a State that elects projected annual income, a current beneficiary told a
+  month's income decides may look for hours their projected income would cover, and one told the projection decides may
+  rest on it for a month whose own income falls short, or the other way round. § 435.552(f)(2) and (g)(2) bring this
+  paragraph in through "as defined at" § 435.603, and § 435.603(h)(3),
+  budget-period-may-include-reasonably-predictable-future-income, names it. The sources are silent on which income is
+  used for a month assessed for community engagement in a State that elects projected annual household income: the
+  preamble applies "current monthly household income and family size" to the month the State is evaluating
+  (2026-11094.xml:676), in monthly-income-taken-for-each-month-of-the-review-period, and says nothing of projected
+  annual income (a case-insensitive search of the preamble for "projected annual" finds nothing). A person's status can
+  turn on it where the projection and a month's own income give different answers against $580. It is the open
+  question "In a State that bases a current beneficiary's eligibility on projected annual household income, which
+  income is used for a month assessed for community engagement?" in docs/domain/open-questions.md. Family size is
+  § 435.603(b)'s, increment 2.5b's. Whether a person is a current beneficiary, and which budget period the State has
+  elected, are the agency's determination, and what the person's household income is under it is too.
+
+### budget-period-may-include-reasonably-predictable-future-income
+
+- Rule: Under § 435.603(h)(3), in determining current monthly or projected annual household income and family size under
+  § 435.603(h)(1) or (h)(2), the agency may adopt a reasonable method to include a prorated portion of reasonably
+  predictable future income, to account for a reasonably predictable increase or decrease in future income, or both, as
+  evidenced by a signed contract for employment, a clear history of predictable fluctuations in income, or other clear
+  indicia of such future changes in income.
+- Citation: 42 CFR 435.603(h)(3); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:55 "(3) In determining current monthly or projected annual household income and family size under paragraphs (h)(1) or (h)(2) of this section, the agency may adopt a reasonable method to include a prorated portion of reasonably predictable future income, to account for a reasonably predictable increase or decrease in future income, or both, as evidenced by a signed contract for employment, a clear history of predictable fluctuations in income, or other clear indicia of such future changes in income."
+- Tier: regulation
+- State election: yes; the state chooses whether to adopt a reasonable method to include a prorated portion of
+  reasonably predictable future income, and whether it accounts for an increase, a decrease or both; where it has not
+  chosen, this paragraph adds no prorated future income (an inference from its "may adopt") and names no period over
+  which income is prorated; the preamble's "over a period of up to 12 months" (2026-11094.xml:683) is the preamble's, in
+  reasonably-predictable-changes-option-for-monthly-income
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a seasonal worker told their State spreads expected income across the year
+  may rest on a prorated amount their State does not use, or one in a State that does may look for hours the prorated
+  income covers. A decrease alone can lower the income counted, which the preamble says may leave some seasonal workers
+  short of $580 (2026-11094.xml:693). Each condition binds: a reasonable method, a prorated portion, a reasonably
+  predictable increase or decrease, or both, and one of the three kinds of evidence. The paragraph's next sentence is on
+  verification, increment 2.6b's under §§ 435.940 to 435.965, quoted and not rowed here:
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:55 "Such future increase or decrease in income or family size
+  must be verified in the same manner as other income and eligibility factors, in accordance with the income and
+  eligibility verification requirements at § 435.940 through § 435.965, including by self-attestation if reasonably
+  compatible with other electronic data obtained by the agency in accordance with such sections." The paragraph names
+  (h)(1) and (h)(2), applicants-budget-period-current-monthly-household-income and
+  current-beneficiaries-budget-period-current-monthly-or-projected-annual. § 435.552(f)(2) and (g)(2) bring it in
+  through "as defined at" § 435.603, and the preamble's reading of it for community engagement is
+  reasonably-predictable-changes-option-for-monthly-income. Family size is § 435.603(b)'s, increment 2.5b's. Whether a
+  person's future income is reasonably predictable, and what evidence shows it, are the agency's determination.
+
+### reasonably-predictable-changes-option-for-monthly-income
+
+- Rule: The preamble says States have an existing option to use a reasonably predictable changes methodology when using
+  MAGI-based methodologies to determine household income, the income used for demonstrating compliance under
+  § 435.552(f) and (g): § 435.603(h)(3) permits States to adopt, through a State plan election, a reasonable method to
+  account for reasonably predictable increases or decreases, or both, in future income to determine monthly income,
+  which is particularly useful for averaging seasonal worker income over a period of up to 12 months, and which takes
+  predictable future changes into account by including a prorated portion of reasonably predictable future income in the
+  individual's monthly income to smooth out predictable fluctuations in income.
+- Citation: Preamble to 42 CFR 435.603(h)(3) and 435.552(f) and (g); 91 FR 33362
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:683 "States have an existing option to use a “reasonably predictable changes” methodology when using MAGI-based methodologies to determine household income, which, as discussed earlier in this section of this IFC, is the income used for demonstrating compliance under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:683 "435.552(f) and (g)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:683 "435.603(h)(3) permits States to adopt (through a State plan election) a reasonable method to account for reasonably predictable increases or decreases (or both) in future income to determine monthly income."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:683 "This option can help make income determinations for applicants and beneficiaries more accurate over a period of time and is particularly useful for averaging seasonal worker income over a period of up to 12 months."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:685 "changes into account by including a prorated portion of reasonably predictable future income in the individual's monthly income to smooth out predictable fluctuations in income."
+- Tier: preamble
+- State election: yes; the state chooses whether, through a State plan election, to adopt a reasonably predictable
+  changes methodology, accounting for increases, decreases or both, and the period it uses, which the preamble puts at
+  up to 12 months; where it has not chosen, the preamble says a State that does not use such a methodology uses, for a
+  seasonal worker, the individual's average income over the preceding 6 months (2026-11094.xml:695)
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a seasonal worker told every State prorates expected income may rest on an
+  amount their State does not use, and one told no State does may look for hours their State's prorated income covers.
+  Kept as its own row, not folded into budget-period-may-include-reasonably-predictable-future-income: § 435.603(h)(3)
+  says "the agency may adopt" and names neither a State plan election, nor the income used under § 435.552(f) and (g),
+  nor a period, and the preamble gives all three. The words between lines 683 and 685 are "A reasonably predictable
+  changes methodology takes predictable" (:683) and "future", in italics (:684). The paragraph opens that CMS has
+  received questions on States' options when averaging seasonal workers' monthly income under section 1902(xx)(2)(G) of
+  the Act (line 683). How such a methodology gives the month's income in a State that elects it, and the average over
+  the preceding 6 months in a State that does not, are the preamble's next paragraphs, in this topic. Lines 683 to 685
+  are on 91 FR 33362, after the page marker on line 677. Which methodology a person's State has elected, and what it
+  gives for their household's income, are the agency's determination.
+
+### work-service-and-program-hours-determined-separately
+
+- Rule: The hours for work under § 435.552(a)(1), community service under (a)(2) and participating in a work program
+  under (a)(3) must be determined separately and based on the time spent on the specific activity in the month.
+- Citation: 42 CFR 435.552(e)(2); 91 FR 33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3602 "(2) The hours for work under paragraph (a)(1) of this section, community service under paragraph (a)(2) of this section, and participating in a work program under paragraph (a)(3) of this section must be determined separately and based on the time spent on the specific activity in such month."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told hours from another month, or hours spent on another activity,
+  count toward an activity, may count hours that were not spent on the activity in the month, and a person
+  told hours determined separately cannot be combined may look for 80 hours of one activity, when
+  hours-added-together-for-the-total adds them. These are the paragraph's words before its (i) and (ii), which are in
+  this topic: income-below-threshold-may-be-counted-as-work-hours and
+  income-as-work-hours-is-income-divided-by-federal-minimum-wage. Increment 2.4 rowed the rest of § 435.552(e): (e)
+  itself, combination-of-activities-defined, whose Note names (e)(2) with its (i) and (ii) as increment 2.5's; (e)(1),
+  school-hours-combined-only-when-less-than-half-time; (e)(3), less-than-half-time-hours-calculated-under-d; and (e)(4),
+  hours-added-together-for-the-total. The hours for work are those of § 435.552(a)(1), work-at-least-80-hours, and
+  community service counts separately and not as work, unpaid-work-other-than-community-service. Line 3602 is on 91 FR
+  33471, after the page marker on line 3593. How many hours a person spent on each activity in a month is the agency's
+  determination.
+
+### income-below-threshold-may-be-counted-as-work-hours
+
+- Rule: Under § 435.552(e)(2)(i), if the monthly income is less than the applicable Federal minimum wage requirement
+  under 29 U.S.C. 206(a)(1)(C) multiplied by 80 hours, and the agency does not have documentation regarding the number
+  of hours worked, the agency may calculate the hours for work under § 435.552(a)(1) based on the monthly income as
+  determined under § 435.552(f)(2), provided that the agency must use a reasonable method to allocate work hours between
+  members of the household. Each of these binds: the monthly income is below the minimum wage times 80 hours, the agency
+  has no documentation of the number of hours worked, the income is the monthly income determined under (f)(2), and the
+  agency uses a reasonable method to allocate the work hours between members of the household.
+- Citation: 42 CFR 435.552(e)(2)(i); 91 FR 33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3603 "(i) If the monthly income is less than the applicable Federal minimum wage requirement under 29 U.S.C. 206(a)(1)(C) multiplied by 80 hours, and the agency does not have documentation regarding the number of hours worked, the agency may calculate the hours for work under paragraph (a)(1) of this section based on the monthly income as determined under paragraph (f)(2) of this section provided that the agency must use a reasonable method to allocate work hours between members of the household."
+- Tier: regulation
+- State election: yes; the state chooses whether to calculate the hours for work from monthly income where the income is
+  below the minimum wage times 80 hours and it has no documentation of the hours worked, and, if it does, its reasonable
+  method to allocate work hours between members of the household; where it has not chosen, the hours for work are
+  determined from the time spent on the activity in the month, under § 435.552(e)(2), and no hours are calculated from
+  income (an inference from this paragraph's "may")
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; federal minimum wage: an amendment of 29 U.S.C. 206(a)(1)'s
+  rate; state plan amendment; state rule
+- Note: Could go either way, so dangerous: a person whose household's monthly income is below the threshold, told it
+  counts for nothing, may look for 80 hours of other activities when their State credits some hours from it, and a
+  person told every State turns income into hours, or does so where it has documentation of their hours, may count hours
+  their State does not credit. `what-matters-most.md` section 12 lists this error:
+  docs/domain/cms-2454-ifc/what-matters-most.md:766 "Hours and income are either/or", with the correction that hours and
+  income combine, and income below the threshold may be credited as hours, citing § 435.552(e). The correction holds
+  where the State takes this option, and the paragraphs that carry it are (e)(2)(i) and (ii), with (e)(4)'s adding of
+  hours, hours-added-together-for-the-total. The threshold's rate is federal-minimum-wage-7-25-an-hour, and $580 is the
+  preamble's arithmetic, applicable-minimum-wage-is-federal-rate-in-effect-when-applied. The monthly income under (f)(2)
+  is monthly-income-determined-from-magi-based-household-income, the income of the MAGI-based household, which is why
+  the hours are allocated between its members. How the hours are calculated is (e)(2)(ii),
+  income-as-work-hours-is-income-divided-by-federal-minimum-wage. The paragraph names no method of allocation beyond a
+  reasonable one. The preamble's reading of this option is
+  income-as-hours-only-below-threshold-without-information-on-hours, and the two conflict: this paragraph permits the
+  option where the agency "does not have documentation regarding the number of hours worked" (2026-11094.xml:3603),
+  and the preamble says it must only be used where "the State does not have information regarding the number of hours
+  worked" (:701), so for a State that has information on a person's hours but no documentation of them, the regulation's
+  words permit the calculation and the preamble's do not. CMS's overview slide deck of 2026-07-27, slide 13, gives the
+  condition in the regulation's word, docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:208 "the State does
+  not have documentation regarding the number of hours worked", without saying whether the two words mean the same. This
+  row picks no side. Whether such a State may calculate a person's hours from income is the open question "May a State
+  calculate work hours from income when it has information on the hours a person worked but no documentation of them?".
+  Line 3603 is on 91 FR 33471, after the page marker on line 3593. Whether the agency has documentation of a person's
+  hours, what their household's monthly income is and how many hours are allocated to them are the agency's
+  determination.
+
+### income-as-work-hours-is-income-divided-by-federal-minimum-wage
+
+- Rule: Under § 435.552(e)(2)(ii), if the agency uses the option under § 435.552(e)(2)(i), the agency must calculate the
+  hours for work by dividing the monthly income as determined under § 435.552(f)(2) by the applicable Federal minimum
+  wage requirement under 29 U.S.C. 206(a)(1)(C).
+- Citation: 42 CFR 435.552(e)(2)(ii); 91 FR 33471
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3604 "(ii) If the agency uses the option under paragraph (e)(2)(i) of this section, the agency must calculate the hours for work by dividing the monthly income as determined under paragraph (f)(2) of this section by the applicable Federal minimum wage requirement under 29 U.S.C. 206(a)(1)(C)."
+- Tier: regulation
+- State election: yes; the state chooses whether to use the option under § 435.552(e)(2)(i); where it has not chosen,
+  this paragraph does not apply
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; federal minimum wage: an amendment of 29 U.S.C. 206(a)(1)'s
+  rate; state plan amendment; state rule
+- Note: Could go either way, so dangerous: a person told the income is divided by a State minimum wage higher than the
+  federal one may count fewer hours than they are credited with and look for hours they do not need, and a person told
+  it is divided by a lower wage, or that only their own earnings are divided while the State divides the household's
+  income and allocates the hours, may count more hours than they are credited with. The divisor is the federal rate,
+  federal-minimum-wage-7-25-an-hour, and not a State's, no-state-minimum-wage-for-the-income-threshold. The monthly
+  income is (f)(2)'s, monthly-income-determined-from-magi-based-household-income, and the hours so calculated are
+  allocated between members of the household under (e)(2)(i), income-below-threshold-may-be-counted-as-work-hours.
+  `what-matters-most.md` section 12 lists this error: docs/domain/cms-2454-ifc/what-matters-most.md:766 "Hours and
+  income are either/or", with the correction that hours and income combine, and income below the threshold may be
+  credited as hours, citing § 435.552(e); this paragraph sets how such hours are calculated where the State takes the
+  option of (e)(2)(i), as income-below-threshold-may-be-counted-as-work-hours says. Neither paragraph nor the preamble
+  says whether hours so calculated are rounded: the preamble's example divides $380 by $7.25 and credits 52 hours
+  (2026-11094.xml:700), where the division gives 52.41 (HourKeep's arithmetic), in
+  income-credited-as-work-hours-combined-with-other-activities. A person's status can turn on it where the credited
+  hours and their other hours together come within an hour of 80. It is the open question "Are the hours for work
+  calculated from income under 42 CFR 435.552(e)(2)(ii) rounded, and how?". Line 3604 is on 91 FR 33471, after the
+  page marker on line 3593. How many hours a person is credited with is the agency's determination.
+
+### predictable-changes-method-must-be-used-for-monthly-income-where-elected
+
+- Rule: The preamble says that in a State with a reasonably predictable changes methodology the methodology is used to
+  determine the monthly income for each month in its period, including the month or months of the review period the
+  State is assessing to determine community engagement compliance. Such a methodology, in States that elect it, is an
+  integral part of their MAGI-based methodologies, and therefore States must use it to determine monthly income when an
+  individual has fluctuating income that is subject to the State's methodology.
+- Citation: Preamble to 42 CFR 435.603(h)(3) and 435.552(f)(2); 91 FR 33362
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:690 "income, the methodology is used to determine the monthly income for each month in that 12-month period, including the month(s) of the review period (as defined in section II.H. of this IFC) the State is assessing to determine community engagement compliance."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:690 "Such a reasonably predictable changes methodology, in States that elect it, is an integral part of their MAGI-based methodologies, and therefore States must use their reasonably predictable changes methodology to determine monthly income when an individual has fluctuating income that is subject to the State's methodology."
+- Tier: preamble
+- State election: yes; the state chooses whether to elect a reasonably predictable changes methodology under §
+  435.603(h)(3), and its period, increases, decreases or both; where it has not chosen, this row does not apply, and the
+  rows on § 435.603(h)(1) and (h)(2) in this topic say what income is used
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; state plan amendment; CMS guidance; court ruling
+- Note: Could go either way, so dangerous: a person with fluctuating income in a State that elects the methodology, told
+  only the income received in the month counts, may look for hours their prorated income covers, or rest on a month's
+  income the proration lowers, and a person told every State prorates may rest on prorated income their State does not
+  use. The preamble's example, folded here and given no row of its own since it applies this reading and adds no rule:
+  docs/domain/cms-2454-ifc/2026-11094.xml:688 "For example, suppose an individual in a State with a 12-month reasonably
+  predictable changes in income methodology expects to have steady monthly income of $500 and expects (based on the
+  previous year) to have $400 per month in additional countable income in the months of October through December, for a
+  total of $1,200 of additional countable income.", "The State prorates the total seasonal income to equal $100
+  ($1,200/12 = $100) in additional monthly income for August (and in each of the 12 months)." and "The monthly income is
+  determined to be $600 ($500 steady income plus $100 prorated seasonal income)." It adds that the calculation would be
+  the same in any month of the year, because the State uses a 12-month methodology (line 688), and that the prorated
+  amount is based on expected future income, "future" in italics (lines 688 and 689). The regulation is
+  budget-period-may-include-reasonably-predictable-future-income, and the preamble's option is
+  reasonably-predictable-changes-option-for-monthly-income. The review period of section II.H is increment 2.7a's, its
+  rows on § 435.556(a) named in monthly-income-determined-from-magi-based-household-income, whose Recheck names a court
+  ruling, so this row's does too. Lines 688 to 690 are on 91 FR 33362, after the page marker on line 677. Whether a
+  person's income fluctuates and is subject to the State's methodology, and what the methodology gives for their
+  household, are the agency's determination.
+
+### prorated-income-is-the-monthly-income-for-seasonal-workers-where-elected
+
+- Rule: The preamble says that, for the community engagement requirement, States with a MAGI-based reasonably
+  predictable changes methodology for seasonal workers include a prorated portion of reasonably predictable future
+  income in monthly income, added to stable or non-fluctuating income, if any, and this total average monthly income
+  will effectively be the monthly income used to assess community engagement under section 1902(xx)(2)(G) of the Act,
+  the average monthly income of seasonal workers. Its example is a person employed from April through September at
+  $1,500 a month with no income the other 6 months, in a State that elects reasonably predictable increases and
+  decreases over 12 months: the State uses the prorated MAGI-based monthly income, $750, to determine both financial
+  eligibility and compliance with the community engagement requirement, whether the person applies in December or in
+  July.
+- Citation: Preamble to 42 CFR 435.603(h)(3) and 435.552(g); 91 FR 33362
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:692 "For the purpose of the community engagement requirement, States with a MAGI-based reasonably predictable changes methodology for seasonal workers include a prorated portion of reasonably predictable future income in monthly income added to stable or non-fluctuating income (if any), and this total average monthly income will effectively be the monthly income used to assess community engagement under section 1902(xx)(2)(G) of the Act."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:692 "the State will use the prorated MAGI-based monthly income to determine financial eligibility and also to determine compliance with the community engagement requirement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:692 "the outcome would still be a calculated monthly income of $750 for financial eligibility and for demonstrating community engagement using average monthly income."
+- Tier: preamble
+- State election: yes; the state chooses whether to elect a reasonably predictable changes methodology under §
+  435.603(h)(3), and whether it accounts for increases, decreases or both; where it has not chosen, this row does not
+  apply, and a seasonal worker's average is the one over the 6 months preceding each month assessed,
+  seasonal-average-is-the-6-months-before-the-month-assessed
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; state plan amendment; CMS guidance; court ruling
+- Note: Could go either way, so dangerous: a seasonal worker in a State that elects the methodology, told only the 6
+  months before the month assessed are averaged, may look for hours in a month whose prorated income meets the
+  threshold, or rest on a high 6 months the proration lowers, and one told every State prorates may rest on an amount
+  their State does not use. The example's words: docs/domain/cms-2454-ifc/2026-11094.xml:692 "consider an individual who
+  is employed from April through September, earning $1,500 per month, and unemployed with no income for the remaining 6
+  months of the year.", "In this case, the individual's calculated monthly income is $750 ($1,500 multiplied by 6, then
+  divided by 12) in December for financial eligibility and $750 in November (or in the months of the relevant review
+  period, as defined in section II.H. of this IFC) for demonstrating community engagement." and "The average monthly
+  income over the previous 6 months would also be $750." The July case keeps the other facts, including that the State
+  takes reasonably predictable future decreases into account (line 692). The preamble says no more of how the
+  methodology's figure relates to § 435.552(g)(1)'s "average monthly income over the preceding six months" than "will
+  effectively be", and in its December example the two give the same $750. Under § 435.552(g)(2) the average is of
+  the MAGI-based income § 435.603 gives (2026-11094.xml:3618), so in a State that prorates under § 435.603(h)(3) the
+  months averaged are prorated too (an inference from line 3618 and lines 690 and 692), and in each of the preamble's
+  examples (lines 688 and 692) the average of the 6 months before and the month's own prorated income are one figure, as
+  line 692 says. They could part where the State's method makes the prorated income of the month assessed differ from
+  that of the months before it, such as a method that counts decreases only (line 693, an inference), or where the
+  method does not reach a seasonal worker's income, since it applies to "fluctuating income that is subject to the
+  State's methodology" (line 690), and no stored source says which governs there: the open question "In a State with a
+  reasonably predictable changes methodology, which income is a seasonal worker's for a month assessed, where the
+  prorated income of that month and the average of the prorated incomes of the 6 months before it differ, or where the
+  methodology does not reach their income?". The example applies this reading and adds no rule, so it is folded here. A
+  State that accounts only for decreases is in
+  predictable-changes-method-used-the-same-way-for-eligibility-and-compliance. The review period of section II.H is
+  increment 2.7a's, as in predictable-changes-method-must-be-used-for-monthly-income-where-elected, so this row's
+  Recheck names a court ruling too. Line 692 is on 91 FR 33362, after the page marker on line 677. Whether a person is a
+  seasonal worker, and what their household's prorated income is, are the agency's determination.
+
+### predictable-changes-method-used-the-same-way-for-eligibility-and-compliance
+
+- Rule: The preamble says most States currently elect the option to use a reasonable method to account for reasonably
+  predictable changes, and among those most elect both increases and decreases in future income, while some account only
+  for reasonably predictable future decreases. A MAGI-based reasonably predictable changes methodology applies broadly
+  to all MAGI-based eligibility determinations, including for the adult group and applicable section 1115
+  demonstrations, and must be used consistently and in the same manner for financial eligibility and for compliance with
+  the community engagement requirement for applicable individuals.
+- Citation: Preamble to 42 CFR 435.603(h)(3) and 435.552(f) and (g); 91 FR 33362
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:693 "Most States currently elect the option to use a reasonable method to account for reasonably predictable changes, and among those States, most elect both reasonably predictable increases and decreases in future income. Some States only account for reasonably predictable future decreases."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:693 "We further note that a MAGI-based reasonably predictable changes methodology applies broadly to all MAGI-based eligibility determinations, including for the adult group and applicable section 1115 demonstrations, and must be used consistently and in the same manner for financial eligibility and for compliance with the community engagement requirement for applicable individuals."
+- Tier: preamble
+- State election: yes; the state chooses whether to elect a reasonably predictable changes methodology under §
+  435.603(h)(3), and whether it accounts for increases, decreases or both; where it has not chosen, this row does not
+  apply, and a seasonal worker's average is the one over the 6 months preceding each month assessed,
+  seasonal-average-is-the-6-months-before-the-month-assessed
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a person in a State that accounts only for predictable decreases, told it
+  counts predictable increases for community engagement, may rest on income their State does not count, and a person
+  told their State uses one method for eligibility and another for community engagement may look for hours, or rest on
+  income, by a method the State does not use for them. The preamble's result for a State that accounts only for
+  decreases: docs/domain/cms-2454-ifc/2026-11094.xml:693 "Because accounting only for reasonably predictable future
+  decreases generally decreases countable household income, it may result in some seasonal workers not reaching the $580
+  per month (Federal minimum wage multiplied by 80) threshold under section 1902(xx)(2)(G) of the Act." The $580 is the
+  preamble's arithmetic, applicable-minimum-wage-is-federal-rate-in-effect-when-applied. That MAGI-based methods reach
+  the adult group and section 1115 demonstrations alike is also
+  magi-methods-for-every-applicable-individual-including-demonstrations. The count of States is the preamble's, as of
+  its publication, and names no State. Line 693 is on 91 FR 33362, after the page marker on line 677. Which methodology
+  a person's State uses, and what it gives for their household, are the agency's determination.
+
+### seasonal-average-is-the-6-months-before-the-month-assessed
+
+- Rule: The preamble says that if a State does not use a reasonably predictable changes methodology, then for the
+  purpose of demonstrating community engagement for seasonal workers, the State would use the individual's average
+  income over the preceding 6 months, as section 1902(xx)(2)(G) of the Act provides, and the preceding 6 months verified
+  by the State would be the 6 months preceding a month of the review period for which the State is assessing compliance
+  with the community engagement requirement.
+- Citation: Preamble to 42 CFR 435.552(g); 91 FR 33362-33363
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:695 "If a State does not use a reasonably predictable changes methodology, then for the purpose of demonstrating community engagement for seasonal workers, the State would use the individual's average income over the preceding 6 months, as provided at section 1902(xx)(2)(G) of the Act."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:695 "verified by the State would be the 6 months preceding a month of the review period for which the State is assessing compliance with the community engagement requirement."
+- Tier: preamble
+- State election: yes; the state chooses whether to use a reasonably predictable changes methodology under §
+  435.603(h)(3), and which months of the review period a person must show; where it has not chosen, a State without a
+  methodology takes the average over the 6 months preceding each month assessed, as this row says
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; state plan amendment; CMS guidance; court ruling
+- Note: Could go either way, so dangerous: a seasonal worker told the month assessed is one of the 6 averaged may rest
+  on that month's earnings when the State averages the 6 months before it, or look for hours for a month the earlier 6
+  months cover, and one told the 6 months are those before the application or renewal may rest on, or give up on, the
+  wrong months. `what-matters-most.md` section 12 lists this error: docs/domain/cms-2454-ifc/what-matters-most.md:768
+  "The 6-month seasonal average includes this month", with the correction that the assessed month is excluded, citing §
+  435.552(g). The correction holds by the preamble for a State without a reasonably predictable changes methodology
+  (lines 695 and 699); § 435.552(g)(1) itself says "over the preceding six months" and names no month,
+  seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours. In a State with a methodology, the
+  prorated income is effectively each month's income (lines 688 to 692),
+  predictable-changes-method-must-be-used-for-monthly-income-where-elected and
+  prorated-income-is-the-monthly-income-for-seasonal-workers-where-elected. The preamble's example is folded here and
+  gets no row, since it applies this reading and the threshold and adds no rule:
+  docs/domain/cms-2454-ifc/2026-11094.xml:697 "The seasonal worker applies in July and is an applicable individual, so
+  the relevant review period to demonstrate community engagement is the month of June.", "The State will average the
+  income from December through May to determine if the individual demonstrates community engagement in June, the month
+  before application." and "Because $500 is below $580, this individual is not considered to be demonstrating community
+  engagement in June based on the 6-month average monthly income for seasonal workers." Its facts are those of the April
+  to September example, $1,500 a month, in a State that requires 1 month at application (lines 695 and 697), the 2
+  months of seasonal work in December to May averaging $500 (line 697). The $580 is the preamble's arithmetic,
+  applicable-minimum-wage-is-federal-rate-in-effect-when-applied. The preamble's section on verification restates this
+  reading, increment 2.6a's or 2.6b's under § 435.557 and section II.I.6, quoted and not rowed here:
+  docs/domain/cms-2454-ifc/2026-11094.xml:1848 "We note that, for seasonal workers, an average income for the preceding
+  6 months must be calculated for each month in which an applicable individual is required to demonstrate community
+  engagement, if the State does not elect to use a reasonable predictable changes methodology." The review period, and
+  the months a State may require, are increment 2.7a's:
+  applicant-shows-one-to-three-consecutive-months-before-application,
+  enrollee-shows-one-or-more-months-whether-or-not-consecutive,
+  enrollee-review-period-at-renewal-without-more-frequent-checks and enrollee-review-period-with-more-frequent-checks,
+  whose Recheck names a court ruling, so this row's does too. Line 695 is on 91 FR 33362, and the page marker for 91 FR
+  33363 is line 696, inside the paragraph. Which months are reviewed for a person, and what their household's average
+  income was, are the agency's determination.
+
+### seasonal-average-at-renewal-taken-for-each-month-assessed
+
+- Rule: The preamble says that at renewal, in a State without a reasonably predictable changes methodology, the State
+  will average the income for the 6 months preceding the month being assessed for compliance: for a seasonal worker
+  whose review period spans July through December, the average income from January to June is used to assess July, from
+  February to July to assess August, from March to August to assess September, and so on. The State will continue
+  assessing each month in the review period until it either verifies compliance for the required number of months,
+  including compliance on a different basis, through an activity or combination of activities, or by being deemed to
+  have demonstrated community engagement because of an exception, or has assessed all the months in the review period.
+- Citation: Preamble to 42 CFR 435.552(g); 91 FR 33363
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:699 "Similarly, at renewal, the State will average the income for the 6 months preceding the month being assessed for compliance."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:699 "Thus, if a seasonal worker who is an applicable individual has a review period that spans from July through December, the average income from January to June is used to assess compliance in July, from February to July to assess compliance in August, from March to August to assess compliance in September, etc."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:699 "The State will continue assessing each month in the review period until the State either verifies compliance for the required number of months (including verifying if the applicable individual demonstrated community engagement on a different basis, that is, through an activity or combination of activities, or is deemed to have demonstrated community engagement because of an exception) or has assessed all the months in the review period."
+- Tier: preamble
+- State election: yes; the state chooses whether to use a reasonably predictable changes methodology under §
+  435.603(h)(3), and how many months of the review period a person must show; where it has not chosen, a State without a
+  methodology takes this row's average for each month assessed, and the preamble sets a minimum of 1 month,
+  enrollee-meets-it-in-any-months-of-the-review-period
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; state plan amendment; CMS guidance; court ruling
+- Note: Could go either way, so dangerous: a seasonal worker told one average, over the 6 months before renewal, decides
+  the whole review period may give up when a later month's average would meet the threshold, or rest on an average the
+  State does not use for the month it assesses, and one told the State stops at the first month that falls short may not
+  show another basis for a later month. `what-matters-most.md` section 12 lists this error:
+  docs/domain/cms-2454-ifc/what-matters-most.md:768 "The 6-month seasonal average includes this month", with the
+  correction that the assessed month is excluded, citing § 435.552(g); at renewal the correction holds for a State
+  without a reasonably predictable changes methodology, since each month assessed takes the 6 months before it, as
+  seasonal-average-is-the-6-months-before-the-month-assessed says at application. "Similarly" refers to the
+  preamble's example at application (line 697), in
+  seasonal-average-is-the-6-months-before-the-month-assessed. That a beneficiary meets the requirement in any months of
+  the review period for the number the State specifies is increment 2.7a's
+  enrollee-meets-it-in-any-months-of-the-review-period; which period applies at renewal is
+  enrollee-review-period-at-renewal-without-more-frequent-checks or enrollee-review-period-with-more-frequent-checks.
+  That meeting any one condition for a month is enough is one-or-more-ways-meets-the-requirement-for-a-month, and the
+  combination of activities is combination-of-activities-defined. Exceptions for a month are the topic on exceptions for
+  a month. The 2.7a rows' Recheck names a court ruling, so this row's does too. Line 699 is on 91 FR 33363, after the
+  page marker on line 696. Which months are reviewed for a person, what their household's average income was for each
+  and whether they met the requirement are the agency's determination.
+
+### income-credited-as-work-hours-combined-with-other-activities
+
+- Rule: The preamble says that, under the option of § 435.552(e)(2)(i) and (ii), if the State verifies $380 in monthly
+  income for an individual, short of the $580 a month of § 435.552(f) and (g) at a minimum wage of $7.25 an hour, then
+  using the current Federal minimum wage of $7.25 the individual can be credited with having worked 52 hours for the
+  month, $380 divided by $7.25, and would then need to participate in an additional 28 hours of community engagement
+  activities to meet the requirement for the month. When this proxy approach results in work hours calculated as less
+  than 80, those hours would then have to be combined with hours from another activity to meet the community engagement
+  requirement.
+- Citation: Preamble to 42 CFR 435.552(e)(2)(i) and (ii); 91 FR 33363
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:700 "Thus, if the State verifies $380 in monthly income, then using the current Federal minimum wage of $7.25, the individual can be credited with having worked 52 hours for the month ($380 divided by $7.25)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:700 "The individual would then need to participate in an additional 28 hours"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:700 "of community engagement activities to meet the requirement for the month."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:701 "We reiterate that when this proxy approach results in the work hours calculated as less than 80, those hours would then have to be combined with hours from another activity to meet the community engagement requirement."
+- Tier: preamble
+- State election: yes; the state chooses whether to use the option of § 435.552(e)(2)(i) to calculate hours worked from
+  income; where it has not chosen, no hours are credited from income, and the hours for work are those spent on the
+  activity in the month under § 435.552(e)(2) (an inference from (e)(2)(i)'s "may")
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: federal minimum wage: an amendment of 29 U.S.C. 206(a)(1)'s rate; final rule; correction notice; state plan
+  amendment; state rule; CMS guidance
+- Note: Could go either way, so dangerous: a person with $380 of monthly income, told income below $580 counts for
+  nothing, may look for 80 hours of other activities when their State credits 52, and one told the income meets the
+  requirement, or that every State credits it, may stop short of the 28 further hours or count hours their State does
+  not credit. A person whose pay records show their hours, or whose household's income is shared out between members,
+  told $380 credits them 52 hours may count hours their State does not credit, since the option applies only where the
+  agency has no documentation of the hours worked and the hours are allocated between members of the household
+  (2026-11094.xml:3603 and :701). `what-matters-most.md` section 12 lists this error:
+  docs/domain/cms-2454-ifc/what-matters-most.md:766
+  "Hours and income are either/or", with the correction that hours and income combine, and income below the threshold
+  may be credited as hours, citing § 435.552(e); the correction holds where the State takes the option, whose regulation
+  is income-below-threshold-may-be-counted-as-work-hours and
+  income-as-work-hours-is-income-divided-by-federal-minimum-wage. The candidate on the sentence at line 701, that hours
+  below 80 have to be combined, is folded here as a Source and gets no row of its own, since it states as a rule what
+  the example shows. The question the preamble answers: docs/domain/cms-2454-ifc/2026-11094.xml:700 "the State could use
+  that income towards meeting an individual's community engagement requirement." Its reason is that the statute does not
+  address the scenario and gives the Secretary authority to establish criteria, and "we permit income to be used as a
+  proxy for calculating work hours because many income verification data sources, such as quarterly wage data, include
+  individual earned income and thus can be used to derive the number of hours worked under" (line 700). $380 divided by
+  $7.25 is 52.41 (HourKeep's arithmetic), and the preamble credits 52 and asks for 28 more; neither it nor §
+  435.552(e)(2)(ii) says whether hours so calculated are rounded, as
+  income-as-work-hours-is-income-divided-by-federal-minimum-wage says, the open question "Are the hours for work
+  calculated from income under 42 CFR 435.552(e)(2)(ii) rounded, and how?". Combining hours is increment 2.4's:
+  combination-of-activities-defined, combination-of-activities-at-least-80-hours and hours-added-together-for-the-total.
+  The rate is federal-minimum-wage-7-25-an-hour, and $580 is
+  applicable-minimum-wage-is-federal-rate-in-effect-when-applied. Lines 700 and 701 are on 91 FR 33363, after the page
+  marker on line 696. How many hours a person is credited with, and whether their combined hours meet the requirement,
+  are the agency's determination.
+
+### income-as-hours-only-below-threshold-without-information-on-hours
+
+- Rule: The preamble says States will be using the individual's MAGI-based income for their MAGI-based household when
+  converting monthly income to hours worked. The option to use income to determine hours worked must only be used when
+  the monthly income is less than the applicable Federal minimum wage multiplied by 80 hours and the State does not have
+  information regarding the number of hours worked, and in these circumstances the State must use a reasonable method to
+  allocate hours between members of the household.
+- Citation: Preamble to 42 CFR 435.552(e)(2)(i); 91 FR 33363
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:701 "We recognize that States will be using the individual's MAGI-based income for their MAGI-based household when converting monthly income to hours worked."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:701 "this option must only be used when the monthly income is less than the applicable Federal minimum wage multiplied by 80 hours and the State does not have information regarding the number of hours worked."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:701 "In these circumstances, the State must use a reasonable method to allocate hours, between members of the household."
+- Tier: preamble
+- State election: yes; the state chooses whether to use income to determine hours worked, and its reasonable method to
+  allocate hours between members of the household; where it has not chosen, no hours are calculated from income (an
+  inference from § 435.552(e)(2)(i)'s "may"), and the preamble names no method of allocation
+- Verified: 2026-12-08, read in source
+- Error direction: dangerous
+- Recheck: federal minimum wage: an amendment of 29 U.S.C. 206(a)(1)'s rate; final rule; correction notice; state plan
+  amendment; state rule; CMS guidance
+- Note: Could go either way, so dangerous: a person told the State converts only their own earnings may count more hours
+  than the State allocates to them, or fewer, and a person told the State converts income even where it knows their
+  hours may count hours it does not credit, while one told it never converts may look for hours it would credit. Kept as
+  its own row, not folded into income-below-threshold-may-be-counted-as-work-hours: the regulation's condition is that
+  "the agency does not have documentation regarding the number of hours worked" (2026-11094.xml:3603), and the
+  preamble's here is that "the State does not have information regarding the number of hours worked", as in line 700's
+  "if the State does not have information regarding the number of hours worked", while the same paragraph later says
+  "the State has no documentation regarding number of hours worked and uses a reasonable methodology to allocate hours,
+  as necessary" (line 701). The regulation and the preamble conflict for a State that has a person's own statement of
+  their hours, but no documentation of them: the regulation's "documentation" permits it to convert income to hours,
+  and the preamble's "information" does not. The preamble's paragraph uses both words, and no stored source says
+  whether they mean the same. CMS's overview slide deck of 2026-07-27, slide 13, gives the condition in the regulation's
+  word, docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:208 "the State does not have documentation
+  regarding the number of hours worked", without saying whether the two words mean the same. This row picks no side, and
+  a person's credited hours can turn on it. It is the open question "May a State calculate work hours from income when
+  it has information on the hours a person worked but no documentation of them?". The preamble's reason is that the
+  concept underlying the monthly income and average monthly income criteria of sections 1902(xx)(2)(F) and (G) of the
+  Act is that monthly income can be a proxy for hours worked, and it adds that some States already use monthly income to
+  determine self-employment work hours when verifying compliance with SNAP work requirements (line 701); self-employment
+  is work under self-employment-and-independent-contracting-are-work. The MAGI-based household is that of
+  monthly-income-determined-from-magi-based-household-income. How the hours are calculated is
+  income-as-work-hours-is-income-divided-by-federal-minimum-wage. Line 701 is on 91 FR 33363, after the page marker on
+  line 696. Whether the State has information on a person's hours, and how many hours are allocated to them, are the
+  agency's determination.

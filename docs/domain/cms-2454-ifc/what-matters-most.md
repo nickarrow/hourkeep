@@ -427,29 +427,17 @@ docs/domain/cms-2454-ifc/2026-11094.xml:3554 and :510.)
 
 ### Combination, and the income-to-hours proxy — § 435.552(e)
 
-Work, community service, and work program hours are determined **separately** for the month, then **added
-together**. Education combines **only** if enrolled less than half-time.
+Now rows work-service-and-program-hours-determined-separately, hours-added-together-for-the-total,
+school-hours-combined-only-when-less-than-half-time, income-below-threshold-may-be-counted-as-work-hours,
+income-as-work-hours-is-income-divided-by-federal-minimum-wage,
+income-credited-as-work-hours-combined-with-other-activities,
+income-as-hours-only-below-threshold-without-information-on-hours in docs/domain/community-engagement-extract.md
+(2026-12-08).
 
-**§ 435.552(e)(2) is the provision most likely to help someone and least likely to be mentioned.** When
-monthly income is **below** the threshold **and** the agency lacks hours documentation, the agency **may**
-credit:
-
-```
-workHours = monthlyIncome ÷ federalMinimumWage
-```
-
-and combine that with other activities. CMS's worked example: **$380 ÷ $7.25 = 52 hours**, needing 28 more.
-
-Three qualifications that matter:
-
-1. It is a **State option** — "may", not "must".
-2. § 435.552(e)(2)(i) requires the State to use a **reasonable method to allocate work hours between members
-   of the household**, so any figure you compute for one person is an **upper bound**. Say "up to", never
-   "about".
-3. It applies **only** when income is below the threshold and hours are unknown.
-
-**So hours and income are not mutually exclusive.** Any design or explanation that forces an either/or choice
-is stricter than the rule and against the person's interest.
+§ 435.552(e)(2)(i) requires the State to use a **reasonable method to allocate work hours between members of the
+household**, so any figure you compute for one person is an **upper bound**. Say "up to", never "about". (Added
+2026-12-08: an inference from the allocation the paragraph requires, which no row states; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:3603.)
 
 ---
 
@@ -545,14 +533,23 @@ continuous (29 CFR 500.20(s)(1)) — **and** retail workers employed exclusively
 > **Those two categories are inclusive examples, not a closed test, and the IFC provides no verification rule
 > for seasonal-worker status anywhere.** Do not invent a months-per-year threshold; there isn't one. An
 > earlier version of this project's own steering called it "an objective legal test… not self-declaration",
-> which was **unsupported** and restrictive against the person.
+> which was **unsupported** and restrictive against the person. Whether a worker outside agriculture and holiday
+> retail whose work comes only at certain seasons is a seasonal worker is the open question "Is a worker outside
+> agriculture and holiday retail whose work comes only at certain seasons a seasonal worker under 26 U.S.C.
+> 45R(d)(5)(B)?" in docs/domain/open-questions.md. (Added 2026-12-08; read in
+> docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:68.)
 
 Two computation paths:
 
 1. **State elects a "reasonably predictable changes" methodology** (§ 435.603(h)(3)) — income prorated across
-   up to 12 months. This is the more favourable path and goes unmentioned almost everywhere.
-2. **State does not** — average the **6 months preceding the month being assessed**. **The assessed month is
-   excluded.**
+   up to 12 months. In the preamble's example of a worker earning $1,500 a month from April through September, a
+   12-month methodology for increases and decreases gives $750 a month for a worker who applies in December or in July,
+   and a State without one gives $500 for June when the worker applies in July (item 2); the preamble says accounting
+   only for reasonably predictable future decreases "may result in some seasonal workers not reaching the $580 per
+   month" threshold. The path goes unmentioned almost everywhere. (Unverified 2026-12-08: no stored source holds this;
+   no source was searched for how often the path is mentioned.) (Corrected 2026-12-08: said "This is the more favourable
+   path and goes unmentioned almost everywhere."; read in docs/domain/cms-2454-ifc/2026-11094.xml:692, :693 and :697.)
+2. **State does not** — average the **6 months preceding the month being assessed**. **The assessed month is excluded.**
 
 CMS's example: apply in July with a 1-month review period → the review month is June → average **December
 through May**.
@@ -767,7 +764,7 @@ project's own documents or code at least once.
 | "Age 65+ is exempt" | They are **outside the group entirely** — a different mechanism | § 435.551, § 435.119 |
 | "Under 19 is an exclusion" | It is a **mandatory exception** | § 435.553(a)(1) |
 | "Hours and income are either/or" | They **combine**, and income below the threshold may be credited **as** hours | § 435.552(e) |
-| "Seasonal work means ≤ 6 months a year" | **No such test exists.** Inclusive examples only, and no verification rule | 26 U.S.C. 45R(d)(5)(B) |
+| "Seasonal work means ≤ 6 months a year" | **No such test exists.** Inclusive examples only, and no verification rule (Added 2026-12-08: whether a worker outside agriculture and holiday retail whose work comes only at certain seasons is a seasonal worker is the open question "Is a worker outside agriculture and holiday retail whose work comes only at certain seasons a seasonal worker under 26 U.S.C. 45R(d)(5)(B)?" in docs/domain/open-questions.md. The stored definitions set no count of months, and no definition by the Secretary of Labor beyond 29 CFR 500.20(s)(1) is stored. Treasury's regulation for the credit, 26 CFR 1.45R-1(a)(16), sets no count of months either; read in docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:68, docs/domain/sources/ecfr/2026-12-04/29-cfr-500.20.xml:61 and docs/domain/sources/ecfr/2026-12-04/26-cfr-1.45R-1.xml:34.) | 26 U.S.C. 45R(d)(5)(B) |
 | "The 6-month seasonal average includes this month" | The assessed month is **excluded** | § 435.552(g) |
 | "Renewal months must be consecutive" | CMS **forbids** requiring that | § 435.556 |
 | "You get 30 days from the notice" | 30 days from **receipt**, deemed 5 days after the notice date — about **35** | § 435.558(a)(2), (c)(4) |
