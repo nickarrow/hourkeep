@@ -28,15 +28,17 @@ What it reads:
   more Sources, in that order, none empty, with an optional Note last; every word in Raised shaped like an
   identifier, which must name a row; and every row whose Rule or Note says open question, which some question's
   Raised must name. Whether a Source quotes words on its line is not checked yet;
-- the skill, .kiro/skills/medicaid-community-engagement/: its main file, SKILL.md, with its frontmatter, its length,
-  its ## Topics, ## Precedence and ## Watch list headings, each exactly once, and the list items under ## Topics,
-  each starting with a link to a topic file that exists, at least one of them; and each topic file, every .md file
-  directly in references/, which must be linked and hold at least one rule item: its first line, # and its title,
-  its length, and each list item, which is a rule item, its ## group heading, continuation indent, words before the
-  identifier, identifier, citation and numbers, and that its row stands under the ## topic the file's title names;
-  and that each row of the extract has exactly one rule item across the topic files. A line inside a fenced code
-  block is neither a heading nor a rule item; the bracketed-identifier scan still reads it. An absent SKILL.md is
-  reported on a line of its own, references/ is not checked, and the rest is;
+- the skill, .kiro/skills/medicaid-community-engagement/: its main file, SKILL.md, with its frontmatter, its length, its
+  ## Topics, ## Precedence and ## Watch list headings, each exactly once, and the list items under ## Topics, each
+  starting with a link to a topic file that exists, at least one of them; the watch list file, watch-list.md, which must
+  exist, which the text under ## Watch list must link, and in which, as anywhere in the skill, a bracketed word shaped
+  like an identifier must name a row; and each topic file, every .md file directly in references/, which must be linked
+  and hold at least one rule item: its first line, # and its title, its length, and each list item, which is a rule
+  item, its ## group heading, continuation indent, words before the identifier, identifier, citation and numbers, and
+  that its row stands under the ## topic the file's title names; and that each row of the extract has exactly one rule
+  item across the topic files. A line inside a fenced code block is neither a heading nor a rule item; the
+  bracketed-identifier scan still reads it. An absent SKILL.md is reported on a line of its own, neither references/ nor
+  the watch list file is checked, and the rest is;
 - the review pages, docs/review/: each file there, at any depth, must be one scripts/build-review-pages.py makes and
   hold exactly its bytes, and each page it makes must be there. The pages are made in memory by importing the
   generator's package, scripts/review_pages/, which reads the corpus from the disk; nothing is written. When the

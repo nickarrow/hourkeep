@@ -147,14 +147,19 @@ NOT_PUBLISHED_KEYS = ("value", CHOICE_KEY, "counts_from")
 # TOPICS_HEADING in SKILL by a list item that starts with TOPIC_LINK. Every list item in a topic file is a rule item,
 # sits under a ## heading, and ends with `[identifier] citation`; a number is a run of digits with any comma or
 # decimal point inside; anywhere in the skill, a bracketed word shaped like an identifier and not followed by `(` must
-# name a row.
+# name a row. The skill's watch list is a file of its own, WATCH_LIST, which WATCH_LIST_HEADING in SKILL links by
+# WATCH_LIST_LINK (decision record 0021).
 SKILL_FOLDER = ".kiro/skills/medicaid-community-engagement/"
 REFERENCES = SKILL_FOLDER + "references/"
+WATCH_LIST = SKILL_FOLDER + "watch-list.md"
 SKILL_MAX_LINES = 500  # for the main file, the Agent Skills specification's figure
 TOPIC_MAX_LINES = 800  # for each topic file, decision record 0016
 SKILL_DESCRIPTION_MAX = 1024  # characters, the limit the Agent Skills specification sets
 TOPICS_HEADING = "## Topics"
-SKILL_HEADINGS = (TOPICS_HEADING, "## Precedence", "## Watch list")  # each exactly once, written exactly so
+WATCH_LIST_HEADING = "## Watch list"
+SKILL_HEADINGS = (TOPICS_HEADING, "## Precedence", WATCH_LIST_HEADING)  # each exactly once, written exactly so
+# A Markdown link to WATCH_LIST, relative to SKILL_FOLDER, written exactly so: link text in brackets, no image.
+WATCH_LIST_LINK = re.compile(r"(?<!!)\[[^\]\n]+\]\(watch-list\.md\)")
 TOPIC_LINK = re.compile(r"^\[[^\]]+\]\((references/[^)\s]*)\)")  # its target relative to SKILL_FOLDER
 TOPIC_NAME = re.compile(r"^references/[a-z0-9]+(?:-[a-z0-9]+)*\.md$")
 TOPIC_TITLE = re.compile(r"^# \S")

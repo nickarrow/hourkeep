@@ -58,10 +58,11 @@ these files, and the values the research checked for other states stay in the da
 0006). They start with the federal default and Colorado.
 
 A HourKeep domain skill, `.kiro/skills/medicaid-community-engagement/`, carries the operative rules in short form with
-pointers into the extract. It is a main file, `SKILL.md`, plus one file per topic (decision record 0004), and holds a
-rule item for each row. It also carries the Computed, Conditional and Deferred labels applied to HourKeep's numbers,
-CMS's vocabulary, a checklist of errors this corpus has already made, and a dated watch list. The generic
-`hhs-benefits` skill stays.
+pointers into the extract. It is a main file, `SKILL.md`, plus one file per topic (decision record 0004) and a watch
+list file, `watch-list.md` (Corrected 2026-12-09: said "plus one file per topic (decision record 0004), and holds";
+decision record 0021.), and holds a rule item for each row. It also carries the Computed, Conditional and Deferred
+labels applied to HourKeep's numbers, CMS's vocabulary, a checklist of errors this corpus has already made, and a dated
+watch list. The generic `hhs-benefits` skill stays.
 
 Four analysis files are retired and two move. `rule-extract.md` goes once every section in it is a pointer.
 `what-matters-most.md` goes once its priorities are in the topics' start-here rows and the order of the skill's
@@ -106,7 +107,8 @@ Where this section leaves a detail open, increment 1 settles it and writes it he
 | `docs/domain/research/` | The research records |
 | `docs/domain/prior-art/` | The Code for America summaries, from increment 3 |
 | `docs/review/` | The review pages, generated from the rows, the skill, the state facts and the open questions |
-| `.kiro/skills/medicaid-community-engagement/SKILL.md` | The domain skill's main file: how to use it, its topic files, precedence and the watch list |
+| `.kiro/skills/medicaid-community-engagement/SKILL.md` | The domain skill's main file: how to use it, its topic files, precedence and a link to the watch list (Corrected 2026-12-09: said "precedence and the watch list"; decision record 0021.) |
+| `.kiro/skills/medicaid-community-engagement/watch-list.md` | The domain skill's watch list: each date or event that could change a row or a state fact, with the rows it could change (Added 2026-12-09; decision record 0021.) |
 | `.kiro/skills/medicaid-community-engagement/references/` | One file of rule items for each topic of the corpus |
 | `scripts/check-corpus.py` | The checker's entry point: its command line, output and exit codes |
 | `scripts/corpus_check/` | The checker, one module for each part of the corpus it reads, with the constants, file listing and report they share |
@@ -397,12 +399,14 @@ part an open question is corrected, as "Pointers and dated corrections" says, to
 
 ### The skill
 
-The skill restates rows briefly and holds no rule of its own. It is a main file, `SKILL.md`, and one topic file for
-each topic of the corpus in `references/`, as decision record 0004 sets out, and it holds a rule item for each row.
-Its `name` matches its folder, and its description uses the words a person would use about the work, such as Medicaid
-work requirements, letters, deadlines and exemptions, because the description decides whether the skill loads at all.
-The description is at most 1,024 characters, the limit the Agent Skills specification sets, counted as the checker
-reads it: the text after `description:`, with any continuation lines joined by single spaces.
+The skill restates rows briefly and holds no rule of its own. It is a main file, `SKILL.md`, and one topic file for each
+topic of the corpus in `references/`, as decision record 0004 sets out, and a watch list file, `watch-list.md`, beside
+`SKILL.md`, as decision record 0021 sets out, and it holds a rule item for each row. (Corrected 2026-12-09: said "as
+decision record 0004 sets out, and it holds"; decision record 0021.) Its `name` matches its folder, and its description
+uses the words a person would use about the work, such as Medicaid work requirements, letters, deadlines and exemptions,
+because the description decides whether the skill loads at all. The description is at most 1,024 characters, the limit
+the Agent Skills specification sets, counted as the checker reads it: the text after `description:`, with any
+continuation lines joined by single spaces.
 
 `SKILL.md` has frontmatter holding `name` and `description` between `---` lines, as the other skills here do. The
 headings `## Topics`, `## Precedence` and `## Watch list` each appear exactly once, written exactly so, because a
@@ -410,8 +414,13 @@ misspelled heading would otherwise switch a check off without a sound. `## Topic
 markdown link `[<title>](references/<name>.md)`, then what the file covers, and that a session reads it before answering
 a question it covers. A `## Topics` that links no topic file fails. `## Precedence` says which source wins when two
 disagree and how a conflict between two sources is handled, and names no conflict itself, since each is named in its
-row's topic file. Each item of `## Watch list` is a date or an event and the rows it could change, and an item whose
-event has come and been dealt with is taken out. The list items in `SKILL.md` are not rule items and are left to review.
+row's topic file. Under `## Watch list` a short paragraph says what the watch list holds, links `watch-list.md` and says
+that a session reads it before answering a question on a court case or order, a rule, correction or guidance still to
+come, a State's election or CMS's approval of one, or a date the skill names, and before changing any row.
+`watch-list.md` opens with a `# ` title and one sentence saying what the file is and that it belongs to the skill.
+(Added 2026-12-09; decision record 0021.) Each item of the watch list is a date or an event and the rows it could
+change, and an item whose event has come and been dealt with is taken out. (Corrected 2026-12-09: said "Each item of
+`## Watch list` is"; decision record 0021.) The list items in `SKILL.md` are not rule items and are left to review.
 `SKILL.md` stays under 500 lines, as the [Agent Skills specification](https://agentskills.io/specification) recommends,
 and, as a target the checker does not count, about 1,500 words.
 
@@ -439,13 +448,15 @@ is a run of digits, with any comma or decimal point inside it, so `30`, `8.8` an
 a rule item before its identifier must equal a number in the row's Rule, whole against whole, so a `3` does not match
 inside a `30`. A number in parentheses that follows a letter, a digit or a closing parenthesis with no space between,
 as in `(c)(4)` or `1902(e)(14)`, is part of a citation and counts on neither side, while one after a space, as in
-`sixty (60)`, still counts. Anywhere in `SKILL.md` or a topic file, frontmatter and fences included, a word in square
-brackets that has the shape of an identifier and is not followed by `(` must name a row, so `[x]` fails too. A line
-inside a fenced code block is neither a heading nor a rule item, so a fence cannot stand in for a heading. Numbers
-written as words are left to review.
+`sixty (60)`, still counts. Anywhere in `SKILL.md`, `watch-list.md` or a topic file, frontmatter and fences included, a
+word in square brackets that has the shape of an identifier and is not followed by `(` must name a row, so `[x]` fails
+too. (Corrected 2026-12-09: said "Anywhere in `SKILL.md` or a topic file"; decision record 0021.) A line inside a fenced
+code block is neither a heading nor a rule item, so a fence cannot stand in for a heading. Numbers written as words are
+left to review.
 
-If `SKILL.md` is absent, the skill is absent: the checker says so, checks the rest, and does not check `references/`
-or whether each row has a rule item. The skill items it counts are the rule items in all topic files.
+If `SKILL.md` is absent, the skill is absent: the checker says so, checks the rest, and does not check `references/` or
+whether each row has a rule item. Nor does it check `watch-list.md`. (Added 2026-12-09; decision record 0021.) The skill
+items it counts are the rule items in all topic files.
 
 ### Pointers and dated corrections
 
@@ -514,6 +525,9 @@ anything git ignores, and fails, naming each problem, when:
   a row has no rule item or more than one, or a rule item names a row that does not exist, gives it a different
   citation, sits in a topic file whose title is not the `##` heading its row stands under, or states a number its row's
   Rule does not
+- the skill's watch list file, `watch-list.md`, is missing, or the text under `## Watch list` in `SKILL.md`, up to the
+  next `#` or `##` heading and outside fenced code blocks, holds no Markdown link to it, link text in square brackets
+  and the target written exactly `watch-list.md`, an image being no link (Added 2026-12-09; decision record 0021.)
 - a review page differs from what the generator makes or is missing, or a file in `docs/review/` is one the generator
   does not make, or the generator cannot make the pages, as when a start-here row is not in its topic file or an
   orientation names a row or an open question that does not exist

@@ -113,7 +113,16 @@ The regulation wins over a state agency page.
 
 ## Watch list
 
-- 2026-12-01 board meeting: [hearing-request-period]
+The dates and events that could change a row are in [watch-list.md](watch-list.md). Read it before changing a row.
+"""
+
+# The skill's watch list, which SKILL_TEXT links from ## Watch list.
+WATCH_LIST = ".kiro/skills/medicaid-community-engagement/watch-list.md"
+WATCH_LIST_TEXT = """# Watch list
+
+The skill's watch list.
+
+- 2026-12-01 board meeting: `hearing-request-period`
 """
 
 # The extract's one ## topic heading, which a topic file's title must be.
@@ -267,6 +276,7 @@ class Corpus:
             ECFR_SOURCE: ECFR_TEXT,
             OLDER_SOURCE: OLDER_TEXT,
             SKILL: SKILL_TEXT,
+            WATCH_LIST: WATCH_LIST_TEXT,
             TOPIC: TOPIC_TEXT,
             OPEN_QUESTIONS: OPEN_QUESTIONS_TEXT,
             ANALYSIS: ANALYSIS_TEXT,

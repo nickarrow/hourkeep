@@ -82,8 +82,10 @@ Checked 2026-10-16:
 - Corrections to dated claims are recorded with their date. Nothing is rewritten to look as if it was always right.
 - When rows change, the review pages are regenerated in the same change; the checker fails until they are.
 - Each increment checks the skill's watch list for items that have come due, by their date or their event, before it
-  drafts any row and again before its Done entry. The Done entry records each item checked and what it changed, or
-  that it changed nothing.
+  drafts any row and again before its Done entry. The Done entry records each item checked and what it changed, or that
+  it changed nothing. From decision record 0021, this plan's mentions of the skill's watch list mean its file of its
+  own, `.kiro/skills/medicaid-community-engagement/watch-list.md`, beside `SKILL.md`, as the record says. (Added
+  2026-12-09; decision record 0021.)
 - No app code. American English. The house style in `AGENTS.md`.
 - Each increment changes what HourKeep will say, so each gets the full review: a reviewer against the sources, one
   against the mechanism, a cold reader, a red team, and one who carries out the instructions.

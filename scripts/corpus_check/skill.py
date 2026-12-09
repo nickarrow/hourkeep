@@ -1,7 +1,8 @@
 """The skill, .kiro/skills/medicaid-community-engagement/: its main file, SKILL.md, with its frontmatter, length,
-headings and links to its topic files; and each topic file in references/, with its title, which is the ## heading
-of a topic in the extract and no other topic file's title, its length, its groups, and each rule item's identifier,
-citation and numbers, and that the item's row stands under the topic the file's title names."""
+headings, links to its topic files and link to its watch list file, watch-list.md, which must exist; and each topic
+file in references/, with its title, which is the ## heading of a topic in the extract and no other topic file's
+title, its length, its groups, and each rule item's identifier, citation and numbers, and that the item's row stands
+under the topic the file's title names."""
 
 from __future__ import annotations
 
@@ -11,7 +12,7 @@ from typing import Dict, List, Optional, Tuple
 from .constants import (
     BRACKETED, CITATION_PARAGRAPH, EXTRACT, FENCE, FRONTMATTER_KEY, HEADING, LIST_ITEM, NUMBER, REFERENCES, SKILL,
     SKILL_DESCRIPTION_MAX, SKILL_FOLDER, SKILL_HEADINGS, SKILL_ITEM_END, SKILL_MAX_LINES, TOPIC_LINK, TOPIC_MAX_LINES,
-    TOPIC_NAME, TOPIC_TITLE, TOPICS_HEADING,
+    TOPIC_NAME, TOPIC_TITLE, TOPICS_HEADING, WATCH_LIST, WATCH_LIST_HEADING, WATCH_LIST_LINK,
 )
 from .files import read_listed, split_lines
 from .report import Counts, Problem
@@ -108,6 +109,28 @@ def topic_links(lines: List[str], fenced: List[bool], problems: List[Problem]) -
     return links
 
 
+def check_watch_list(root: Path, files: Optional[List[str]], stripped: List[str], by_identifier: Dict[str, Row],
+                     problems: List[Problem]) -> None:
+    """The watch list file, WATCH_LIST, exists, and the text under WATCH_LIST_HEADING, up to the next # or ##
+    heading, links it (decision record 0021). A bracketed identifier-shaped word in the file must name a row, as
+    anywhere in the skill. `stripped` is SKILL.md's lines with those in a fenced code block emptied, so a fence holds
+    neither a heading nor the link. A missing heading is reported with the other headings rather than here."""
+    data = read_listed(root, WATCH_LIST, files)
+    if data is None:
+        problems.append(Problem(WATCH_LIST, 0, "the skill's watch list file is missing"))
+    else:
+        check_bracketed(WATCH_LIST, decoded_lines(data), by_identifier, problems)
+    if WATCH_LIST_HEADING not in stripped:
+        return
+    start = stripped.index(WATCH_LIST_HEADING) + 1
+    for line in stripped[start:]:
+        heading = HEADING.match(line)
+        if heading and len(heading.group(1)) <= 2:
+            break
+        if WATCH_LIST_LINK.search(line):
+            return
+    problems.append(Problem(SKILL, start, "{} does not link {}".format(WATCH_LIST_HEADING,
+                                                                       WATCH_LIST[len(SKILL_FOLDER):])))
 def reference_files(root: Path, files: Optional[List[str]]) -> List[str]:
     """Every .md file directly in references/, as git lists them, or from the disk when git could not list them."""
     if files is not None:
@@ -248,6 +271,7 @@ def check_skill(root: Path, files: Optional[List[str]], rows: List[Row], topics:
             problems.append(Problem(SKILL, 0, "the skill has no {} heading".format(heading)))
         elif len(found) > 1:
             problems.append(Problem(SKILL, found[1], "the skill has {} more than once".format(heading)))
+    check_watch_list(root, files, stripped, by_identifier, problems)
     links = topic_links(lines, fenced, problems)
     if TOPICS_HEADING in stripped and not links:
         problems.append(Problem(SKILL, stripped.index(TOPICS_HEADING) + 1, "{} links no topic file".format(

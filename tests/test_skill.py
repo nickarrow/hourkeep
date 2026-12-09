@@ -8,7 +8,7 @@ import unittest
 
 from corpus_fixture import (
     COUNTS_LINE, Corpus, CorpusTestCase, EXTRACT, NOTICE_ITEM, RULE_ITEM, SKILL, SKILL_TEXT, TOPIC, TOPIC_HEADING,
-    TOPIC_TEXT, extract_with, run_checker, skill_with, topic_with,
+    TOPIC_TEXT, WATCH_LIST, WATCH_LIST_TEXT, extract_with, run_checker, skill_with, topic_with,
 )
 
 REFERENCES = ".kiro/skills/medicaid-community-engagement/references/"
@@ -24,7 +24,7 @@ def skill_items(result: subprocess.CompletedProcess) -> str:
 
 class SkillMainFileTest(CorpusTestCase):
     """Formats, "The skill", SKILL.md. Line numbers are the valid main file's: 2 name, 3 description, 8 ## Topics,
-    10 its one link, 12 ## Precedence, 14 its prose, 16 ## Watch list, 18 its one item."""
+    10 its one link, 12 ## Precedence, 14 its prose, 16 ## Watch list, 18 its prose, linking the watch list file."""
 
     def check_skill(self, text) -> subprocess.CompletedProcess:
         corpus = Corpus()
@@ -136,6 +136,52 @@ class SkillMainFileTest(CorpusTestCase):
                 words = "more than once" if line else "the skill has no {} heading".format(heading)
                 self.assertFails(result, SKILL, line, words)
 
+    def test_a_missing_watch_list_file_fails(self):
+        # Decision record 0021: the watch list is a file of its own, watch-list.md, beside SKILL.md. A file git
+        # ignores counts as missing.
+        corpus = Corpus()
+        corpus.files[WATCH_LIST] = None
+        self.assertFails(run_checker(corpus), WATCH_LIST, 0, "the skill's watch list file is missing")
+        corpus = Corpus()
+        corpus.files[".gitignore"] = WATCH_LIST + "\n"
+        self.assertFails(run_checker(corpus), WATCH_LIST, 0, "the skill's watch list file is missing")
+        # An absent skill leaves the watch list unchecked.
+        corpus = Corpus()
+        corpus.files[SKILL] = None
+        corpus.files[WATCH_LIST] = None
+        result = run_checker(corpus)
+        self.assertPasses(result)
+        self.assertNotIn("watch list", result.stdout)
+    def test_a_watch_list_heading_that_does_not_link_the_file_fails(self):
+        # Decision record 0021: ## Watch list in SKILL.md links watch-list.md. Plain words, another target, a link
+        # under another heading or one in a fenced code block are no link; nor is a bare `](...)` or an image. The
+        # target is written exactly, so `./watch-list.md` and one with an anchor fail too.
+        link = "[watch-list.md](watch-list.md)"
+        self.assertPasses(self.check_skill(skill_with(link, "[the watch list](watch-list.md)")))
+        for new in ("watch-list.md", "[watch-list.md](references/watch-list.md)", "[the list](watch-list)",
+                    "the watch list file.\n\n```\n{}\n```".format(link), "](watch-list.md)",
+                    "not-a-link](watch-list.md)", "![the watch list](watch-list.md)",
+                    "[watch-list.md](./watch-list.md)", "[watch-list.md](watch-list.md#next-check)"):
+            with self.subTest(new=new):
+                result = self.check_skill(skill_with(link, new))
+                self.assertFails(result, SKILL, 16, "## Watch list does not link watch-list.md")
+        result = self.check_skill(skill_with("The regulation wins", "The regulation, " + link + ", wins").replace(
+            "are in " + link, "are in the file"))
+        self.assertFails(result, SKILL, 16, "## Watch list does not link watch-list.md")
+        # A missing heading is reported as missing, not as a heading that links nothing.
+        result = self.check_skill(skill_with("## Watch list\n", ""))
+        self.assertFails(result, SKILL, 0, "the skill has no ## Watch list heading")
+        self.assertNotIn("does not link", result.stdout)
+    def test_a_bracketed_identifier_in_the_watch_list_file_must_name_a_row(self):
+        # Decision record 0021 moved the watch list out of SKILL.md, and the bracket scan reads it in its own file as
+        # it did there. Line 5 is the fixture's one watch item.
+        corpus = Corpus()
+        corpus.files[WATCH_LIST] = WATCH_LIST_TEXT.replace("`hearing-request-period`", "[hearing-request-period]")
+        self.assertPasses(run_checker(corpus))
+        corpus = Corpus()
+        corpus.files[WATCH_LIST] = WATCH_LIST_TEXT.replace("`hearing-request-period`", "[no-such-row]")
+        self.assertFails(run_checker(corpus), WATCH_LIST, 5, "no-such-row")
+
     def test_a_topics_heading_that_links_no_topic_file_fails(self):
         link = "- [Fair hearings](references/fair-hearings.md): asking for a fair hearing."
         for replacement in ("", "Fair hearings are in references/fair-hearings.md."):
@@ -208,9 +254,10 @@ class SkillMainFileTest(CorpusTestCase):
                 self.assertFails(result, SKILL, line, bracketed + " names no row")
 
     def test_a_bracketed_identifier_anywhere_must_name_a_row(self):
-        result = self.check_skill(skill_with("2026-12-01 board meeting: [hearing-request-period]",
-                                             "2026-12-01 board meeting: [no-such-row]"))
-        self.assertFails(result, SKILL, 18, "no-such-row")
+        self.assertPasses(self.check_skill(skill_with("The regulation wins", "The regulation [hearing-request-period] "
+                                                      "wins")))
+        result = self.check_skill(skill_with("The regulation wins", "The regulation [no-such-row] wins"))
+        self.assertFails(result, SKILL, 14, "no-such-row")
         result = self.check_skill(skill_with("The regulation wins", "The [regulation] wins"))
         self.assertFails(result, SKILL, 14, "regulation")
 
