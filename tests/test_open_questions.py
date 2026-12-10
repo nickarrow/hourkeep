@@ -4,7 +4,9 @@ heading followed by a list holding, in order, Why it is open, which starts with 
 Who can answer, Raised, one or more Sources, and optionally a Note last. Review of the review pages 2026-10-21, M5.
 Every case of OpenQuestionsTest changes the valid corpus's one question, whose lines corpus_fixture.py gives.
 MovedQuestionTest covers a question whose part moved to the state facts, as decision record 0006 sets out, and a
-state fact named in Why it is open.
+state fact named in Why it is open. AnsweredQuestionTest covers a question a stored source answers, and
+NarrowedSentenceTest the sentence that ends Why it is open where a stored source answers part of a question, both as
+decision record 0022 sets out.
 """
 
 from __future__ import annotations
@@ -217,6 +219,169 @@ class MovedQuestionTest(CorpusTestCase):
                 with self.subTest(sentence=sentence, fact=name):
                     self.assertFails(self.check_questions(why_with(sentence.format(name))), OPEN_QUESTIONS, 7,
                                      "the state fact {!r} does not exist".format(name))
+
+
+# A question a stored source answers, after the valid one: its heading is line 15, Answered line 17, Rows line 18, its
+# Source line 19 and its Note line 20. Its Source is the fixture's stored eCFR section, whose line 3 holds the words.
+ANSWERED_TITLE = "Is the time to ask for a hearing at most 90 days?"
+ANSWERED_HEADING, ANSWERED_LINE, ROWS_LINE, SOURCE_LINE, ANSWER_NOTE_LINE = 15, 17, 18, 19, 20
+ANSWERED = "- Answered: 2026-12-09\n"
+ROWS = "- Rows: hearing-request-period\n"
+STORED_SOURCE = '- Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3 "not to exceed 90 days"\n'
+ANSWER_NOTE = "- Note: Synthetic answer.\n"
+ANSWERED_FORM = "Answered is YYYY-MM-DD"
+NOT_ANSWERED_FIELD = "an answered question holds no field but Answered, Rows, Source and Note"
+
+
+def with_answered(lines: str = ANSWERED + ROWS + STORED_SOURCE + ANSWER_NOTE) -> str:
+    """The valid open questions with an answered question after the one they hold, its list being `lines`."""
+    return OPEN_QUESTIONS_TEXT + "\n### " + ANSWERED_TITLE + "\n\n" + lines
+
+
+class AnsweredQuestionTest(CorpusTestCase):
+    """The form decision record 0022 sets for a question a stored source answers: its ### heading kept and, in place
+    of its fields, Answered, Rows, one or more Sources and a Note, in that order, Answered, Rows and Note once at most
+    and Source at least once, and nothing else. Answered is a day that exists, and each Source is checked as a row's
+    is: its path has a manifest entry, its line exists and its quoted words are on that line, its continuation lines
+    joined as a row's are."""
+
+    def check_questions(self, text: str):
+        corpus = Corpus()
+        corpus.files[OPEN_QUESTIONS] = text
+        return run_checker(corpus)
+
+    def test_an_answered_question_passes(self):
+        second = '- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4 "30 calendar days"\n'
+        for lines in (ANSWERED + ROWS + STORED_SOURCE + ANSWER_NOTE, ANSWERED + ROWS + STORED_SOURCE,
+                      ANSWERED + STORED_SOURCE, ANSWERED + "- Rows: none\n" + STORED_SOURCE,
+                      ANSWERED + ROWS + STORED_SOURCE + second + ANSWER_NOTE):
+            with self.subTest(lines=lines):
+                self.assertPasses(self.check_questions(with_answered(lines)))
+
+    def test_an_answered_field_out_of_order_fails_naming_the_line(self):
+        for lines, line, name in ((ANSWERED + STORED_SOURCE + ROWS, SOURCE_LINE, "Rows"),
+                                  (ANSWERED + ROWS + ANSWER_NOTE + STORED_SOURCE, ANSWER_NOTE_LINE, "Source"),
+                                  (ROWS + ANSWERED + STORED_SOURCE, ROWS_LINE, "Answered")):
+            with self.subTest(name=name):
+                self.assertFails(self.check_questions(with_answered(lines)), OPEN_QUESTIONS, line,
+                                 "{} is out of order; an answered question's fields go Answered, Rows, Source, "
+                                 "then an optional Note".format(name))
+
+    def test_a_field_not_in_the_answered_form_fails(self):
+        for field in (WHY, WHO, RAISED):
+            name = field[2:field.index(":")]
+            with self.subTest(field=name):
+                self.assertFails(self.check_questions(with_answered(ANSWERED + ROWS + STORED_SOURCE + field)),
+                                 OPEN_QUESTIONS, ANSWER_NOTE_LINE, "{}; {} is in {!r}".format(
+                                     NOT_ANSWERED_FIELD, name, ANSWERED_TITLE))
+
+    def test_answered_rows_or_note_given_twice_fails(self):
+        for lines, line, name in ((ANSWERED + ANSWERED + ROWS + STORED_SOURCE, ANSWERED_LINE + 1, "Answered"),
+                                  (ANSWERED + ROWS + ROWS + STORED_SOURCE, ROWS_LINE + 1, "Rows"),
+                                  (ANSWERED + ROWS + STORED_SOURCE + ANSWER_NOTE + ANSWER_NOTE, ANSWER_NOTE_LINE + 1,
+                                   "Note")):
+            with self.subTest(name=name):
+                self.assertFails(self.check_questions(with_answered(lines)), OPEN_QUESTIONS, line,
+                                 "{} appears more than once in {!r}".format(name, ANSWERED_TITLE))
+
+    def test_an_empty_answered_field_fails(self):
+        self.assertFails(self.check_questions(with_answered(ANSWERED + "- Rows:\n" + STORED_SOURCE)), OPEN_QUESTIONS,
+                         ROWS_LINE, "Rows is empty, which counts as missing")
+
+    def test_an_answered_question_without_a_source_fails_at_its_heading(self):
+        result = self.check_questions(with_answered(ANSWERED + ROWS + ANSWER_NOTE))
+        self.assertFails(result, OPEN_QUESTIONS, ANSWERED_HEADING, "{!r} lacks the Source field".format(ANSWERED_TITLE))
+        self.assertNotIn("lacks the Why it is open field", result.stdout)
+
+    def test_an_answered_value_not_in_the_date_form_fails(self):
+        for bad in ("December 9, 2026", "2026-12-9", "2026-12-09, by the bulletin"):
+            with self.subTest(answered=bad):
+                self.assertFails(self.check_questions(with_answered("- Answered: {}\n".format(bad) + STORED_SOURCE)),
+                                 OPEN_QUESTIONS, ANSWERED_LINE, "{}; {!r} is not".format(ANSWERED_FORM, bad))
+
+    def test_an_answered_date_that_does_not_exist_fails_naming_the_date(self):
+        for date in ("2026-02-30", "2026-13-01"):
+            with self.subTest(date=date):
+                result = self.check_questions(with_answered("- Answered: {}\n".format(date) + STORED_SOURCE))
+                self.assertFails(result, OPEN_QUESTIONS, ANSWERED_LINE,
+                                 "Answered's date {!r} is not a day that exists".format(date))
+                self.assertNotIn(ANSWERED_FORM, result.stdout)
+
+    def test_a_question_holding_moved_and_answered_fails_as_a_moved_question(self):
+        # Full review 2026-12-09, mechanism R2-6: Moved and Answered together had no failing fixture.
+        for lines, line in ((MOVED + ANSWERED + STORED_SOURCE, ANSWERED_LINE + 1), (ANSWERED + MOVED + STORED_SOURCE,
+                                                                                     ANSWERED_LINE)):
+            with self.subTest(lines=lines):
+                self.assertFails(self.check_questions(with_answered(lines)), OPEN_QUESTIONS, line,
+                                 "a moved question holds no field but Moved; Answered is in {!r}".format(
+                                     ANSWERED_TITLE))
+
+    def test_an_answered_source_whose_path_is_not_in_the_manifest_fails(self):
+        source = '- Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.222.xml:3 "not to exceed 90 days"\n'
+        self.assertFails(self.check_questions(with_answered(ANSWERED + ROWS + source)), OPEN_QUESTIONS, SOURCE_LINE,
+                         "Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.222.xml has no manifest entry")
+
+    def test_an_answered_source_whose_line_does_not_exist_fails(self):
+        source = '- Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:9 "not to exceed 90 days"\n'
+        self.assertFails(self.check_questions(with_answered(ANSWERED + ROWS + source)), OPEN_QUESTIONS, SOURCE_LINE,
+                         "Source: line 9 does not exist")
+
+    def test_an_answered_source_whose_words_are_not_on_its_line_fails(self):
+        source = '- Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3 "not to exceed 60 days"\n'
+        self.assertFails(self.check_questions(with_answered(ANSWERED + ROWS + source)), OPEN_QUESTIONS, SOURCE_LINE,
+                         "Source: the quoted words 'not to exceed 60 days' are not on line 3")
+
+    def test_an_answered_source_whose_words_run_onto_a_continuation_line_passes_joined_as_a_rows_are(self):
+        source = ('- Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3 "not to exceed\n'
+                  '  90 days"\n')
+        self.assertPasses(self.check_questions(with_answered(ANSWERED + ROWS + source + ANSWER_NOTE)))
+
+    def test_an_answered_source_not_stored_fails(self):
+        source = "- Source: not stored, https://www.ecfr.gov/current/title-42/section-431.221\n"
+        self.assertFails(self.check_questions(with_answered(ANSWERED + ROWS + source)), OPEN_QUESTIONS, SOURCE_LINE,
+                         "Source: an answered question rests on a stored source")
+
+    def test_rows_in_a_question_that_is_not_answered_fails(self):
+        self.assertFails(self.check_questions(questions_with(NOTE, ROWS)), OPEN_QUESTIONS, 13,
+                         "Rows is a field of an answered question only")
+
+
+# A narrowed sentence citing the fixture's stored eCFR section.
+NARROWED = ("Narrowed on 2026-12-09 by docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3: the ceiling is 90 "
+            "days.")
+NARROWED_FORM = ("a narrowed sentence is 'Narrowed on YYYY-MM-DD by <stored source path>:<line>: <what it "
+                 "settles>.'")
+
+
+class NarrowedSentenceTest(CorpusTestCase):
+    """The sentence decision record 0022 adds at the end of Why it is open when a stored source answers part of a
+    question, `Narrowed on YYYY-MM-DD by <stored source path>:<line>: <what it settles>.`, checked for a day that
+    exists and a path in the manifest."""
+
+    def check_questions(self, text: str):
+        corpus = Corpus()
+        corpus.files[OPEN_QUESTIONS] = text
+        return run_checker(corpus)
+
+    def test_a_narrowed_sentence_passes(self):
+        self.assertPasses(self.check_questions(why_with(NARROWED)))
+
+    def test_a_narrowed_sentence_whose_date_does_not_exist_fails(self):
+        for date in ("2026-02-30", "2026-12-9"):
+            with self.subTest(date=date):
+                self.assertFails(self.check_questions(why_with(NARROWED.replace("2026-12-09", date))),
+                                 OPEN_QUESTIONS, 7, "the narrowed sentence's date {!r} is not".format(date))
+
+    def test_a_narrowed_sentence_whose_path_is_not_in_the_manifest_fails(self):
+        path = "docs/domain/sources/ecfr/2026-10-14/42-cfr-431.222.xml"
+        self.assertFails(self.check_questions(why_with(NARROWED.replace("431.221.xml", "431.222.xml"))),
+                         OPEN_QUESTIONS, 7, "the narrowed sentence's path {} has no manifest entry".format(path))
+
+    def test_a_narrowed_sentence_not_in_its_form_fails(self):
+        for bad in ("Narrowed on 2026-12-09 by CMS's bulletin: the ceiling is 90 days.",
+                    "Narrowed on 2026-12-09 by docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml: the ceiling."):
+            with self.subTest(sentence=bad):
+                self.assertFails(self.check_questions(why_with(bad)), OPEN_QUESTIONS, 7, NARROWED_FORM)
 
 
 if __name__ == "__main__":

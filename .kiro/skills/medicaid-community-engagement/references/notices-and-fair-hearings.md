@@ -173,6 +173,17 @@ not approved, or for applications submitted and renewals initiated after a state
 harmless period are in the topic on which months are checked. Whether a State uses the period turns on its choice and on
 CMS's approval; whether a person has shown compliance is the agency's determination. (Added 2026-12-02; read in
 docs/domain/sources/cms/smd-26-006.txt:50 to :52 and :94 and :95.)
+A second conflict reaches no-restriction-on-reapplying and no-retroactive-coverage-for-a-month-of-a-denied-application,
+in the topic on renewals every 6 months: CMS's bulletin of 2026-11-18 says retroactive eligibility would be prohibited
+for any month in which an applicant filed an application but was found ineligible for any reason, while 42 CFR
+435.558(e), as the June 29, 2026 correction prints it, bars any restriction on a person's ability to receive coverage if
+determined eligible upon reapplication based on a prior denial for noncompliance, so for a person denied for
+noncompliance in one month who applies again later and is found eligible, the denied month can fall in the new
+application's retroactive period and the two texts give different answers for it; each row's Note names the other text,
+which governs is the open question "Does a person found eligible on applying again after a denial for noncompliance get
+retroactive coverage for the month of the denied application?", and it is not picked. (Added 2026-12-09; full review
+2026-12-09, red team R4-4; read in docs/domain/sources/cms/cib-2026-11-18.txt:651 and
+docs/domain/sources/federal-register/C1-2026-11094.xml:191.)
 
 - If the person makes no satisfactory showing within the 30 calendar days a notice of noncompliance gives them, the
   state must consider every other basis of eligibility before denying coverage at application or finding the person

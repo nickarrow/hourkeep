@@ -272,20 +272,24 @@ New Section 1932(j) requires managed care contracts to "promptly transmit to the
 Which of these two reaches a person described in SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section 1115
 demonstration, where the amended paragraph's first subparagraph names one who "is enrolled under paragraph
 (10)(A)(i)(VIII)" and its second one who "is not described in subparagraph (A)", is the open question "From 2027, how
-far back does Medicaid reach for a person described in SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section
-1115 demonstration: the month before the month of application, or the second month before?" in
-docs/domain/open-questions.md. (Added 2026-12-03; read in
+far back does Medicaid reach for a person described in SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section 1115
+demonstration: the month before the month of application, or the second month before?" in docs/domain/open-questions.md,
+which CMS's bulletin of 2026-11-18 narrows. (Added 2026-12-10, the words on the bulletin; decision record 0022; read in
+docs/domain/sources/cms/cib-2026-11-18.txt:513 to :517 and :532.) (Added 2026-12-03; read in
 docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14917 and :14927.)
 
 - Section 71112(a) amends SSA 1902(a)(34) to "furnished in or after the month before the month in which the individual
   made application" for an individual enrolled under paragraph (10)(A)(i)(VIII), and "in or after the second month
-  before the month in which the individual made application" for anyone else, while 42 CFR 435.915(a), in eCFR's text
-  as of 2026-11-30, still has the agency make eligibility effective "no later than the third month before the month of
-  application"; no stored source amends it or says how it and section 71112 apply together. Which governs is the open
-  question "For an applicant from 2027, which governs how far back eligibility reaches: the regulation's third month
-  before the month of application, or the statute's month before for the adult expansion group and second month before
-  for everyone else?" in docs/domain/open-questions.md. (Added 2026-12-02; full review 2026-12-01, corpus R3-1; read
-  in docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14917, :14920 to :14921 and :14930 to :14931, and
+  before the month in which the individual made application" for anyone else, while 42 CFR 435.915(a), in eCFR's text as
+  of 2026-11-30, still has the agency make eligibility effective "no later than the third month before the month of
+  application"; no stored source amends it, and CMS's bulletin of 2026-11-18 says states must implement the changes made
+  to SSA 1902(a)(34) and that CMS intends to propose changes to § 435.915 to align it with them. (Corrected 2026-12-09:
+  said "no stored source amends it or says how it and section 71112 apply together"; decision record 0022; read in
+  docs/domain/sources/cms/cib-2026-11-18.txt:482 to :484.) Which governs is the open question "For an applicant from
+  2027, which governs how far back eligibility reaches: the regulation's third month before the month of application, or
+  the statute's month before for the adult expansion group and second month before for everyone else?" in
+  docs/domain/open-questions.md. (Added 2026-12-02; full review 2026-12-01, corpus R3-1; read in
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14917, :14920 to :14921 and :14930 to :14931, and
   docs/domain/sources/ecfr/2026-11-30/42-cfr-435.915.xml:4.)
 - **Effective Date**: After December 31, 2026
 - **Implementation Funding**: $10M for FY 2026

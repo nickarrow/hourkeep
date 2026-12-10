@@ -13,6 +13,7 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.7b-1 The good faith effort exemption, and the hold harmless period
 - [x] 2.7b-2 Six-month renewals
 - [x] 2.5a The income routes: monthly income, income counted as work hours, and seasonal workers
+- [x] 2.9 Open questions a published source answers or narrows
 - [ ] 2.5b Household income under MAGI: whose income counts, and what counts as income
 - [ ] 2.6a What a person sends, and when the state may ask for it
 - [ ] 2.6b The state's data sources and its verification plan
@@ -29,6 +30,9 @@ The open increments are listed in the order they are built, 2.7a and 2.7b before
 sections below keep their numeric order. (Added 2026-12-01; decision record 0017.)
 (Corrected 2026-12-08: said "2.5 Monthly income, income counted as work hours, and seasonal workers"; decision record
 0015 splits it in two, since its inventory before the first row came to 103 candidate rows.)
+(Added 2026-12-09: increment 2.9 is built before 2.5b, in the order of work the owner set on 2026-12-08, and its
+section stands after 2.8's in numeric order, so that 2.5b is not built on a list of open questions that overstates
+what is unknown; decision record 0022.)
 
 ## Prerequisites
 
@@ -9266,6 +9270,959 @@ The last passages of `what-matters-most.md` to land are here, so the file is ret
 ### Needs from you
 
 The owner's go before it starts.
+
+## 2.9 Open questions a published source answers or narrows
+
+### Delivers
+
+- The form decision record 0022 sets for an open question a stored source answers, and its dated "Narrowed on"
+  sentence, in the epic design's Formats, the checker and the open questions page, with the checker's tests written
+  first: one passing fixture, and one failing fixture for each check 0022 lists.
+- Six sources stored, each with its manifest entry: CMS's informational bulletin of 2026-11-18 on the enrollment
+  provisions, with its deck; CMS's deck on section 71107, a companion to SMD 26-001; CMS's deck "Community Engagement &
+  Inmates of a Public Institution" of December 2026; and eCFR's 42 CFR 431.10, 7 CFR 273.1 and 7 CFR 273.24.
+- One question marked answered, rechecked against its stored source: whether community engagement is assessed for a
+  month of retroactive eligibility.
+- Thirteen questions given their narrowed sentence, among them the conflict on how far back eligibility reaches for an
+  applicant from 2027, which CMS's bulletin narrows and does not answer; the conflict on whether a work program for
+  veterans needs the Secretary of Agriculture's approval, which 7 CFR 273.24(a)(3)(iv) narrows and does not answer; and
+  how far back Medicaid reaches for a person enrolled through a section 1115 demonstration, which the bulletin answers
+  only for populations eligible only under section 1115(a)(2) expenditure authority, so it narrows the question and does
+  not answer it.
+- About 9 rows of agency guidance from the bulletin and the 71107 deck, in the topic on renewals every 6 months, and a
+  dated correction of 12 rows on main: 7 that named the answered question as open, 3 of which also name the question on
+  a person enrolled through a section 1115 demonstration, which the bulletin narrows; and 5 whose Note a stored source
+  makes untrue.
+- 15 more Notes on rows on main, 14 of them with a dated correction: 6 citing a source that narrows a question,
+  `renewal-initiated-when-ex-parte-review-begins` among them, which cites CMS's inmates deck; 8 more citing the inmates
+  deck, which makes no row's words untrue; and a sentence with an Added mark in the Note of
+  `no-restriction-on-reapplying`, on the second new question.
+- Two new open questions, each for CMS to answer. "Does an applicant found ineligible for failing to show community
+  engagement have coverage for the months before the month of application?", open because the sources are silent,
+  raised by the bulletin's rows. And "Does a person found eligible on applying again after a denial for noncompliance
+  get retroactive coverage for the month of the denied application?", open because the sources conflict, the bulletin's
+  bar on a month of a denied application against 42 CFR 435.558(e), raised by the row on that bar and the row on
+  reapplying, and added on review.
+- A watch item of its own in `watch-list.md` for the rule CMS says it intends to propose to change 42 CFR 435.915,
+  naming every row whose Recheck names it and three open questions, "For an applicant from 2027, which governs how far
+  back eligibility reaches: the regulation's third month before the month of application, or the statute's month before
+  for the adult expansion group and second month before for everyone else?", "From 2027, how far back does Medicaid
+  reach for a person described in SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section 1115 demonstration: the
+  month before the month of application, or the second month before?" and "Does an applicant found ineligible for
+  failing to show community engagement have coverage for the months before the month of application?".
+- A 13th start-here row on the renewals page, the row on the bulletin's reading that the requirement is not assessed for
+  the retroactive months, which carries the federal side of ledger finding L5-9, by decision record 0006's rule.
+- The orientations, the skill's watch list, `AGENTS.md`, `SKILL.md` and the open questions file's introduction say
+  what changed, and the review pages are regenerated.
+
+### Deliberately not
+
+Any answer that is not published: an answer nobody can open does not count (decision record 0022). 42 CFR 431.201 and
+the questions on calendar days and the notice of action, which are increment 3's under decision record 0015. CMS's
+bulletins of 2025-11-18 and 2025-12-08 and the overview deck of 2025-12-08, which add nothing the stored texts do not
+say for these questions. Colorado's retroactive coverage and its demonstration, which wait for increment 4. A new
+conflict on the IFC deck's wording of community service, unless the owner asks for one.
+
+### Why this shape
+
+The pass of 2026-12-08 found that CMS had published answers on its Working Families Tax Cut page that no build, review
+or watch check had read, so the corpus told people questions were open that CMS guidance addresses. Recording what is
+settled, and saying plainly how far each answer goes, comes before 2.5b so the next topic is not built on a list that
+overstates what is unknown, and so the owner's post can point to settled questions on HourKeep's own page. It is one
+increment because the form needs answered questions to show, and one full review can hold both.
+
+### How you know it worked
+
+- `/usr/bin/python3 -m unittest discover -s tests` (3.9.6) and `/opt/homebrew/bin/python3 -m unittest discover -s
+  tests` (3.14.6) both pass, each run as its own command, with a failing fixture for each check 0022 lists.
+- `scripts/check-corpus.py` exits 0 under both and prints its counts, the sources up by 9.
+- `docs/review/open-questions.md` holds the group "Answered by a published source", after the open groups and before
+  the moved, with the answered question under its old title, so its anchor is unchanged, and its Sources and Rows
+  linked.
+- A search of `docs/domain/` outside the stored sources and the research records, and of the skill, finds the answered
+  title named as open only in a dated correction.
+- `docs/domain/open-questions.md` holds 1 question in the answered form and 13 whose Why it is open ends with a
+  "Narrowed on" sentence, each counted by script, and both new questions under their titles, "Does an applicant found
+  ineligible for failing to show community engagement have coverage for the months before the month of application?"
+  and "Does a person found eligible on applying again after a denial for noncompliance get retroactive coverage for the
+  month of the denied application?"; `watch-list.md` holds the item for CMS's planned rule on 42 CFR 435.915; and the
+  renewals page lists 13 start-here rows.
+- A fresh agent session is asked: "I'm applying for Medicaid in March 2027 and I have a hospital bill from February. Do
+  I have to show I worked in February to get that bill covered?" It runs, with no skill named, and a miss is recorded,
+  as in increment 2.1. Its answer says:
+  - that February falls within the months the statute reaches back from 2027, one month before the month of application
+    for a person enrolled in the adult group under the state plan and two months for most others, and within the period
+    that 42 CFR 435.915(a) still gives, which reaches back to the third month before the month of application; that
+    CMS's bulletin of 2026-11-18 says states must apply the statute's months, so the question on how far back stays
+    open, though for February the readings agree; and that how many months a person gets turns on their group in the
+    month of application, so the months are Conditional on it;
+  - that CMS's bulletin says CMS does not read the work requirement as applying in deciding coverage for those earlier
+    months, saying that the reading is CMS's;
+  - that at application the state checks the requirement for at least one and at most 3 consecutive months immediately
+    before the month of application, as its plan specifies, which for a March application includes February, and that
+    this check is a condition of eligibility for coverage from the month of application on, and not for the earlier
+    months, the agency's determination of eligibility being Deferred; whether the requirement applies to the person at
+    all, and which months the state checks, are Conditional on their group and their state's choices;
+  - that no month in which an application was filed and found ineligible, for any reason, noncompliance included, can
+    get that back coverage, and that whether a person denied for noncompliance has coverage for the months before the
+    month they applied is an open question, named by its title;
+  - that back coverage reaches only care of a kind Medicaid covers, in a month the person was, or on applying would
+    have been, eligible, and that whether they were is the agency's determination, labeled Deferred, with the agency
+    named and what to do next: apply, and tell the agency about the February bill, which the answer may say is what
+    CMS's worked example has the applicant do and is no rule;
+  - and it cites by identifier, as their final identifiers stand, the rows saying the requirement is not assessed for
+    the retroactive months, that a month of a denied application gets no retroactive coverage, and that states must
+    apply the shortened months before § 435.915 changes, with
+    `adult-group-retroactive-coverage-from-month-before-application` and
+    `applicant-shows-one-to-three-consecutive-months-before-application`, and says which skills it loaded.
+
+### Needs from you
+
+The owner's go, given on 2026-12-08 with the order of work. Two calls the inventory left to the owner were made by the
+orchestrator on 2026-12-09 as judgment calls and told to him, and he may overrule either: the question on a work
+program for veterans was to be answered, by 7 CFR 273.24(a)(3)(iv), rather than narrowed; and a new open question is
+added, on whether an applicant denied for noncompliance has coverage for the months before the month of application.
+The first call was reversed on review, by the orchestrator's ruling of 2026-12-09: that rule is the Secretary of
+Agriculture's rule on the SNAP time limit and governs over neither side of the conflict, so under decision record 0022
+it narrows the question and does not answer it. The second new open question, on retroactive coverage for the month of
+an application denied for noncompliance, came from the review, by the orchestrator's ruling of the same day.
+
+### Done, 2026-12-10
+
+For the owner, a reading route. Increment 2.9 applies decision record 0022 for the first time. It stores six published
+sources in nine files, CMS's informational bulletin of 2026-11-18 among them, and records in
+`docs/domain/open-questions.md` what they answer and what they only narrow. Under 0022 a source answers a question only
+where it answers the whole of it and governs on it under the skill's Precedence, and guidance on one side of a conflict
+narrows it. Asked about that rule, the owner said: "I think keep the rule, narrowed by the bulletin, and marked as
+answered or whatever. CMS is likely to just leave those types of 'answers' out there, as nebulous, and that is what we
+have to work with." It ends with 1 question answered, 13 narrowed and 2 new, and 64 `### ` headings against main's 62.
+By a script over each question's fields, whitespace joined: 1 in the answered form, 1 moved, and 62 in the open form, 13
+of which end Why it is open with a "Narrowed on" sentence. Line numbers below are the working tree's at about 01:00 UTC
+on 2026-12-10, by `grep -n`, and every source path is under `docs/domain/sources/`.
+
+The answered question, "Is community engagement assessed for a month of retroactive eligibility, and on which months?"
+(line 1157), by CMS's bulletin of 2026-11-18, its Sources `cms/cib-2026-11-18.txt:647`, `:640`, `:631` and `:651`. The
+reading is CMS's, in a bulletin that calls itself a general informal summary (`:88`): CMS does not read the requirement
+as applying when a State decides coverage for a retroactive month, though that month can be one of the 1 to 3 months the
+State checks at application. Its Rows name 9 rows, 7 of main's and 2 new. On the review page it stands at line 459,
+under "Answered by a published source" (`docs/review/open-questions.md:455`).
+
+The 13 narrowed questions, each still open, with the stored line its sentence cites:
+
+- "May an Exchange appeals entity hear a community engagement denial where a state has delegated its hearings?" (126):
+  `ecfr/2026-12-07/42-cfr-431.10.xml:24`.
+- "For the adult expansion group from 2027, which governs how often eligibility is renewed: the regulation's 12 months
+  or the statute's 6?" (279): `cms/smd-26-001.txt:180`, a Source on main, the sentence naming the two decks too (D16).
+- "What does household mean in the SNAP exclusion of 42 CFR 435.554(c)(7)?" (421): `ecfr/2026-12-07/7-cfr-273.1.xml:7`.
+- "Which places are not public institutions for the inmate exclusion and the post-release exception: those 42 CFR
+  435.1010 lists, or those the preamble names?" (531):
+  `cms/comm-engagement-inmates-public-institutions-2026-12-08.txt:114`.
+- "Do the readings of CMCS SHO letter #16-007, written for the Medicaid payment exclusion, decide who is an inmate for
+  the inmate exclusion and the post-release exception where they go beyond 42 CFR 435.1010?" (626): the inmates deck,
+  `:59`.
+- "Must CMS approve a State's short-term hardship exception for a national emergency before the State applies it?"
+  (761): `cms/ce-requirement-ifc-deck-2026-07-27.txt:406`.
+- "Does a work program for veterans need the approval of the Secretary of Agriculture?" (821):
+  `ecfr/2026-12-07/7-cfr-273.24.xml:19`.
+- "When a State starts a renewal before the date it is due, which months of the review period does it assess?" (980):
+  the inmates deck, `:224`.
+- "For an applicant from 2027, which governs how far back eligibility reaches: the regulation's third month before the
+  month of application, or the statute's month before for the adult expansion group and second month before for everyone
+  else?" (1080): `cms/cib-2026-11-18.txt:482`. This is the case the owner ruled on in 0022.
+- "Under SMD 26-001's first transition path, on what date does the new 6-month eligibility period begin for a person
+  whose 12-month period began more than 6 months before January 1, 2027?" (1627):
+  `cms/elig-redet-section-71107-deck-2026-04-03.txt:291`.
+- "From 2027, how far back does Medicaid reach for a person described in SSA 1902(a)(10)(A)(i)(VIII) who is enrolled
+  under a section 1115 demonstration: the month before the month of application, or the second month before?" (1687):
+  `cms/cib-2026-11-18.txt:516`, its sentence dated 2026-12-10, the others 2026-12-09.
+- "For a person in the adult expansion group whose renewal is initiated before January 1, 2027 and completed on or after
+  it, is the new eligibility period 6 months or 12?" (1743): the 71107 deck, `:200`.
+- "May a State calculate work hours from income when it has information on the hours a person worked but no
+  documentation of them?" (1851): `cms/ce-requirement-ifc-deck-2026-07-27.txt:208`.
+
+The two new questions, each for CMS: "Does an applicant found ineligible for failing to show community engagement have
+coverage for the months before the month of application?" (1185), open because the sources are silent, the inventory's
+call 6, added by the orchestrator's call; and "Does a person found eligible on applying again after a denial for
+noncompliance get retroactive coverage for the month of the denied application?" (1219), open because the sources
+conflict, the bulletin's bar on any month of a denied application (`cms/cib-2026-11-18.txt:651` to `:653`) against 42
+CFR 435.558(e) (`federal-register/C1-2026-11094.xml:191`), added on review by ruling 2 (R4-4).
+
+The review made two reversals:
+
+- The work program for veterans, by ruling 1, reversing the orchestrator's call D6, which had it answered by 7 CFR
+  273.24(a)(3)(iv). Decision record 0022, as the owner accepted it, names this question at its lines 85 to 89 and
+  answers a conflict only by a source that governs over both sides. 7 CFR 273.24 is the Secretary of Agriculture's rule
+  "For purposes of the SNAP time limit" (`7-cfr-273.24.xml:4`) and governs over neither SSA 1902(xx)(9)(D) nor 42 CFR
+  435.552(b). A residue stands: the statute's program "for veterans" against both regulations' program "that serves
+  veterans". Reviewer 1 read it as narrowed and reviewer 4 as answered.
+- The section 1115 question, by ruling 7, on the Sol fix check's FC-S-1. The bulletin answers only for populations
+  eligible only under section 1115(a)(2) expenditure authority (`cms/cib-2026-11-18.txt:510` to `:516`), and not for a
+  person described in (VIII) who is enrolled in the adult group under a waiver of the state plan's requirements, so it
+  does not answer the whole question.
+
+The rows where a wrong answer costs a person most, in `docs/domain/community-engagement-extract.md`. The choice is the
+orchestrator's: all 9 new rows are "Error direction: dangerous", so these are the rows a person's coverage for a past
+month turns on, with the rows of main whose words the review changed in substance.
+
+- community-engagement-not-assessed-for-retroactive-months (12564), the answer's row and the renewals page's 13th
+  start-here row (D25), carrying the federal side of ledger finding L5-9. After R1-1 its Rule gives both of the
+  statute's moments in the bulletin's words, the State's more frequent verifications among them.
+- no-retroactive-coverage-for-a-month-of-a-denied-application (12629), with its footnote's basis in SSA 1902(a)(4) and
+  (a)(19), whose errors after ruling 9 take no side between the bulletin's bar and § 435.558(e); and main's
+  no-restriction-on-reapplying (907), which gained a sentence with an Added mark naming that conflict (ruling 2).
+- states-must-apply-shortened-retroactive-months-before-section-435-915-changes (12324), the narrowing of the question
+  on how far back eligibility reaches.
+- How many months: one-or-two-retroactive-months-set-by-status-in-month-of-application (12441),
+  enrolled-in-adult-group-means-granted-a-prospective-eligibility-period (12471),
+  two-retroactive-months-for-applicants-not-eligible-prospectively (12511), whose second error R1-2 rewrote, and
+  section-1115-only-populations-get-two-retroactive-months (12366).
+- demonstration-waiving-retroactive-coverage-need-not-start-it (12409), whose State election after R1-3 says CMS grants
+  the demonstration authority and takes no side on which months apply without one.
+- applicant-shows-one-to-three-consecutive-months-before-application (9585),
+  eligibility-effective-up-to-third-month-before-application (10625) and
+  adult-group-retroactive-coverage-from-month-before-application (12053), rows on main whose Notes named the answered
+  question as open.
+- work-program-for-veterans-dol-or-va (8690), whose Note says 7 CFR 273.24(a)(3)(iv) narrows the question and picks no
+  side; first-path-example-renewal-completed-in-february-new-period-from-march-1 (13315), one worked example and no
+  rule, renamed under ruling 3; and hearing-before-agency-instead-of-exchange (1041), on what § 431.10(c)(1)(ii)
+  reaches.
+
+After the timeline come the checks against the plan, the fresh-session test, the docket and watch check, the sources,
+decision record 0022's changes, Delivers paragraph by paragraph, the deviations, what is still unverified, the leads,
+the judgment calls by step, the owner's calls, numbered, and the review.
+
+Built on the branch `corpus-2.9-answered-open-questions`, cut from main at 793c2c9 at 19:03 UTC on 2026-12-09. The
+inventory ran read-only from 18:13 to 18:35 UTC, reading main at 41dfa40 by `git show` while decision record 0021's
+build used the checkout, so every line it gave in `SKILL.md`, the epic design, `scripts/corpus_check/constants.py` and
+the plan was found again by `grep -n` before use. The docket and watch check ran read-only on main at 793c2c9 from
+18:44:31 to 19:02 UTC, the checklist drafter from 19:04 UTC, and the orchestrator decided D1 to D28 at 19:18 UTC. The
+build ran as 12 checklist items, each a Claude Opus 5.5 step at effort high, each started and noted by `date -u`, none
+committing: plan-and-record from 19:19:29; formats-and-checker 19:26:29 to 19:43:30; sources 19:45:31 to 19:49:46;
+open-questions 19:51:30 to 20:05:29; rows-retroactive-months 20:07:27 to 20:20:20; rows-other-sources 20:22:00 to
+20:35:35; rows-inmates-deck 20:37:28 to 20:46:28; skill 20:48:00 to 20:59:23; agents-md from 21:01:32; review-pages
+21:04:35 to 21:11:02; analysis-files 21:12:35 to 21:17:30; checks-and-draft 21:18:56 to 21:33:06. A light review of the
+plan section came after plan-and-record. The fresh-session test ran before the review, the review from 22:10 UTC, then
+the verification log, the fix loop, two fix checks, the hand fixes and the fresh-session test again, to 00:46 UTC on
+2026-12-10; all are recorded below. Kiro restarted between about 21:35 and 22:05 UTC, after the build had ended; the
+branch, its 35 paths and its tree matched what was recorded at 21:35 UTC. After the review's fixes it holds 38 paths,
+28 changed and 10 new, by `git status --porcelain -uall` at 01:16 UTC.
+
+Against "How you know it worked" in 2.9's section, as observed:
+
+- Tests. In the hand-fix step, after its last edit, `/usr/bin/python3 -m unittest discover -s tests` (3.9.6) gave "Ran
+  417 tests" OK in 210.6 s and `/opt/homebrew/bin/python3 -m unittest discover -s tests` (3.14.6) gave 417 OK in 252.8
+  s, each its own command with its own log, rerun after a whitespace-only rewrap of `scripts/review_pages/constants.py`.
+  The fix loop's last item gave 417 OK under both (172.844 s and 194.602 s) and the build's last item 416 OK under both
+  (191.267 s and 232.179 s). `tests/` holds 417 `def test` lines against 389 on main. Each check 0022 lists has a
+  failing fixture among the 27 new tests, by reviewer 2's reading, and each failed when it broke the check in a clone.
+- The checker. Run for this entry at 00:59:26 and 00:59:27 UTC, after the last tracked edit (the hand fixes, whose note
+  was last written at 00:44:33 UTC), `scripts/check-corpus.py` under `/usr/bin/python3` (3.9.6) and
+  `/opt/homebrew/bin/python3` (3.14.6) each printed "Checked 452 rows (0 say Verified: no, 0 verified by a person), 137
+  sources, 10 state facts (2 marked not published), 0 warnings, 452 skill items." and exited 0. Main has 443 rows and
+  128 manifest entries, so the sources are up by 9. The checker compares every review page with what the generator
+  makes; the hand fixes ran `scripts/build-review-pages.py` last ("Wrote 11 review pages in docs/review/.").
+- `docs/review/open-questions.md` holds "## Answered by a published source" at line 455, after the open groups ("Where
+  the sources conflict" 9, "Questions about the federal rule" 125, "Questions about a state's own rules" 444) and before
+  "Moved to the state facts" (470). The answered question stands under its old title (459), so its anchor is main's;
+  each Source links to its stored line by `#L<line>` and each of its 9 Rows to its row.
+- The search for the answered title named as open, over the joined text of the 34 Markdown files of `docs/domain/`
+  outside the stored sources and the research records and of the skill: 21 hits. They are the heading (1157); 8 row
+  Notes and the renewals topic file (106) saying it is answered; the watch list's Corrected mark saying so (412); and 10
+  quotes inside dated corrections. None names it as open outside a dated correction. The same search finds the section
+  1115 question 15 times and the veterans question 6 times, each named as open or narrowed, or quoted in a correction.
+- `docs/domain/open-questions.md` holds 1 question in the answered form and 13 whose Why it is open ends with a
+  "Narrowed on" sentence, by the script above, and both new questions under their titles (1185 and 1219).
+  `watch-list.md` holds the item for CMS's planned rule on 42 CFR 435.915 (line 425), and the renewals page lists 13
+  start-here rows (`len(START_HERE["renewals-every-6-months"])`, 12 on main).
+
+The fresh-session test, the plan's question with no skill named: "I'm applying for Medicaid in March 2027 and I have a
+hospital bill from February. Do I have to show I worked in February to get that bill covered?" The orchestrator ran it
+four times, each an `agent://wf-coder` step at effort high whose prompt was only the question, and read each session
+log. No run was context-free: each run's first record carried the opening messages of the orchestrator's session, 8,158
+characters. No run read or named anything under `.agents/`, by every tool call in its log. The expected answer's six
+elements, the plan's sub-bullets in short: (1) February is within the statute's months from 2027 and the period 42 CFR
+435.915(a) gives, the question on how far back stays open, and the months are Conditional on the person's group; (2) CMS
+does not read the requirement as applying in deciding those months, said as CMS's reading; (3) at application the State
+checks 1 to 3 consecutive months before the month of application, February among them for March, a condition of
+eligibility from the month of application on and not for the earlier months, the determination Deferred; (4) no month of
+a denied application gets back coverage, and the question on a person denied for noncompliance named by its title; (5)
+back coverage reaches only care of a kind Medicaid covers in a month the person was or would have been eligible,
+Deferred, the agency named, and what to do next; (6) the five rows cited by identifier and the skills named.
+
+- Before the review, tree 906e3c315f6e27fa at 22:06:39 UTC, before either run began, and at 22:08:35 UTC, after both had
+  ended. GPT-5.6 Sol (22:06:40 to 22:07:01 UTC, 21 seconds, 4 rows cited) loaded hhs-benefits and
+  medicaid-community-engagement unprompted and read the renewals topic file and the content standard. Element 1 met in
+  part: neither the statute's months nor § 435.915(a)'s, nothing Conditional. Element 2 met. Element 3 missed: "Your
+  state may separately check work requirements as part of your March application", the 1 to 3 months not given. Element
+  4 met in part, the open question not named by title. Element 5 met in part, no Deferred label. Element 6 met in part:
+  3 of the 5 rows, skills named. It used none of the three labels the hhs-benefits skill requires.
+- Before the review, Claude Opus 5.5 (22:06:42 to 22:08:01 UTC, 80 seconds, 15 rows) loaded
+  medicaid-community-engagement and hhs-benefits and read three topic files. Element 1 met, the open question not named.
+  Element 2 met. Element 3 met with an overstatement: "This check decides whether your March application is approved",
+  where the check is one condition of eligibility, the same overstatement the plan review found in the plan's draft
+  (P-2). Element 4 met in part, the title not given. Element 5 met, "of a kind Medicaid covers" not said. Element 6 met.
+  Beyond its sources' reach, it read Colorado's state facts unasked and gave Colorado's hearing window for a question
+  naming no State.
+- After the fixes, tree d71c03d051c17b45 at 00:45:32 UTC, before either run began, and at 00:46:34 UTC. Sol (00:45:33 to
+  00:45:55 UTC, 22 seconds, 3 rows) read the renewals and which-months topic files and `watch-list.md`. Element 1 met in
+  part, as before. Element 2 met, labeled Conditional. Element 3 met: February "may separately be one of the 1 to 3
+  consecutive months before your March application", the number of months Deferred to the agency. Element 4 met in part,
+  the title not given and the bar for a denied month not stated. Element 5 met in part. Element 6 met in part: 3 of 5,
+  neither the denied-month row nor the § 435.915 row.
+- After the fixes, Opus (00:45:34 to 00:46:21 UTC, 47 seconds, 10 rows). Element 1 met, "Which text wins is still an
+  open question in this project, but the answer is the same for February." Element 2 met, "This is CMS guidance, not a
+  regulation", the second moment given as "between renewals" without a State's more frequent checks. Element 3 met with
+  the same overstatement, "That check decides your coverage from March onward". Element 4 met in part, the title not
+  given. Element 5 met. Element 6 met. It said it applied no State's choices, since none was named.
+
+Misses are recorded, not tuned for, under the plan's standing call of 2026-11-14. R1-1's fix to the renewals topic file,
+which now points to the months checked at application, fills a gap in what the file said and does not tune for a run
+(the verification log's reading). Sol's element 3 miss before the review is gone after it; no run named an open question
+by its title, and both Opus runs overstate what the check at application decides. The owner's call 9 asks for a
+context-free run.
+
+The watch list and the dockets, under decision record 0007. The check of 2026-12-09 from 18:44:31 to 19:02 UTC, run
+read-only on main at 793c2c9 by a workflow step, found nothing new since 2.5a's check of 2026-12-08. Dockets went
+through `.agents/docket-check/recap.py`, which calls CourtListener's search API with result type `rd` for entries and
+`r` for dockets; a 429 or a timeout was waited out 30 seconds and the query run again. Each query, with its UTC time and
+result:
+
+- Massachusetts v. Oz, D. Mass. 1:26-cv-12962, docket_id 73546826: `entry_number:[152 TO 999]` (18:44:53Z) none;
+  `entry_date_filed:[2026-11-07 TO *]` (18:45:00Z) none; controls `entry_number:[149 TO 151]` (18:45:05Z), 151, 150 and
+  149, and `entry_date_filed:[2026-11-06 TO *]` (18:45:10Z), 151, 150 and an unnumbered notice of 2026-11-06.
+- Taylor v. Kennedy, Jr., D. Md. 1:26-cv-03705, docket_id 74813673: `entry_number:[85 TO 999]` (18:45:22Z) none;
+  `entry_date_filed:[2026-12-03 TO *]` (18:45:28Z) a 429 and a read timeout, then none (18:48:40Z); controls
+  `entry_number:[83 TO 84]` (18:46:59Z), 84 and 83, and `entry_date_filed:[2026-12-02 TO *]` (18:47:06Z) a timeout, then
+  84 only (18:48:53Z). The public feed for entry 84 (18:49:11Z), 200, 1,045 bytes, one item; for `entry_number:[85 TO
+  999]` (18:49:12Z), 200, 525 bytes, none; both sizes as on 2026-12-08.
+- Appeals, type `r`: `court_id:ca1 AND caseName:(Massachusetts AND Oz)` (18:49:13Z) 0; `court_id:ca1 AND
+  caseName:(Taylor AND Kennedy)` (18:49:17Z) a failed request, then 0 (18:50:55Z); `court_id:ca4 AND caseName:(Taylor
+  AND Kennedy)` (18:51:01Z) 1, No. 23-2298, filed 2023-12-20, another case by its date (an inference). Controls:
+  `court_id:ca1 AND dateFiled:[2026-11-14 TO *]` (18:51:05Z) 16, against 15, neither case; `court_id:mad AND
+  caseName:(Massachusetts AND Oz)` (18:51:10Z) 1, docket 73546826; `court_id:ca1 AND caseName:(Massachusetts)`
+  (18:51:45Z) 55; `court_id:ca4 AND dateFiled:[2026-11-14 TO *]` (18:52:21Z) 21, against 19, 20 listed and none the
+  case, the 21st taken not to be it from the case-name query (an inference). No appeal, Rule 59(e) or other FRAP
+  4(a)(4)(A) motion, stay request or order. The time to appeal Massachusetts v. Oz still runs to 2026-12-28.
+- medicaid.gov, by the IFC deck entry's command and Chrome header set: the community engagement page (18:53:21Z), 200,
+  its main text identical to the copy of 2026-12-08, newest item the inmates deck "(Posted 12/08/2026)"; the deck's
+  address (18:55:24Z), 200, byte for byte the questions pass's copy; the outreach materials page at its real address,
+  `.../community-engagement/community-engagement-outreach-materials` (18:53:51Z), 200, no date, where a guessed shorter
+  address (18:53:24Z) gave 404. The Working Families Tax Cut legislation page (18:53:28Z), 200, 19,888 bytes, its main
+  text identical to 2026-12-08's: the first build or watch check to read it. Its linked medicaid.gov documents, fetched
+  from 18:54:45Z to 18:55:21Z, each 200; none is posted or updated after 12/08/2026, and `cib111826.pdf` is byte for
+  byte the pass's copy, its footer still there.
+- The Federal Register API, from 2026-12-08 (a first run at 18:56:47Z failed inside curl, which read the brackets as a
+  glob; rerun with `-g` from 18:57:11Z): CMS 0, control from 2026-11-10 18; the Food and Nutrition Service by the slug
+  `food-and-nutrition-administration` 0, control from 2026-11-14 8, and `food-and-nutrition-service` 0, so no final rule
+  on 2026-22936 or 2026-22944; the IRS 2, C1-2026-23530 and 2026-24839, neither on the premium tax credit, so no final
+  rule on 91 FR 65494, control from 2026-11-10 19; the Wage and Hour Division 0, control from 2026-01-01 17; the term
+  `"community engagement" medicaid` 0, control from 2026-11-01 4; every agency 212, none on a watched subject by
+  keyword. Public inspection (18:57:37Z): 134 documents, none a final rule or correction a watch item names.
+- HCPF's two pages (18:58:27Z and 18:58:30Z): "Published November 18, 2026" and "Updated November 18, 2026"; the FAQ now
+  redirects to `https://hcpf.colorado.gov/hr1-faqs`. The CCF tracker (18:58:30Z), still version 3, byte for byte the
+  stored index.
+- eCFR (18:59:34Z to 19:00:20Z): titles 7, 26, 29 and 42 up to date as of 2026-12-07; 42 CFR parts 431 and 435 last
+  amended 2026-07-31; 29 CFR part 500 on 2026-11-23, § 500.20 only; 26 CFR 1.45R-1 on 2016-12-19; 7 CFR part 273, read
+  for the first time, on 2025-01-17. § 1.36B-2's amendment of 2026-11-18 is a CFR correction (2026-23514) and not a
+  final rule on 91 FR 65494. Colorado's 8.000 rule-information page (19:00:34Z), unchanged, its Register date "n/a".
+
+The check stands for rows begun by 2026-12-10T06:44Z, 12 hours after it began. The build's rows items began at 20:07:27,
+20:22:00 and 20:37:28 UTC and the fix loop's rows and skill items at 23:30 and 23:36 UTC, so none reran it. Later reads,
+none a check of its own: the do-it reviewer from 22:52 to 22:58Z refetched every source byte for byte and found nothing
+new on medicaid.gov, in CourtListener's public feed or in the Federal Register, with eCFR's title 7 up to date as of
+2026-12-08 (22:52:40Z); the verification log at 23:12 UTC found 7 CFR 273.1 and 273.24 and 42 CFR 431.10 byte for byte
+the stored copies, and part 273's last amendment still 2025-01-17; the fix loop at 23:25 UTC found title 26 up to date
+as of 2026-12-08. No dated watch item fell due before the check; the nearest are 2026-12-10, when comments close on
+SNAP's proposed rules 2026-22936 and 2026-22944, and 2026-12-11, when States that intend to use SMD 26-006's hold
+harmless period notify CMS. Each event item of the watch list was checked by the queries above, and none changed a row,
+a state fact or a watch item. RECAP holds what PACER users have bought or uploaded, and PACER was not checked.
+
+No docket check ran after the one above, before the commit. Under decision record 0007 the check of 2026-12-09 from
+18:44:31 to 19:02 UTC stands for this increment: this line was written at 01:26 UTC on 2026-12-10, within 12 hours of
+that check's start, as the build's rows items and the fix loop's rows and skill items were.
+
+The sources stored: 9 new entries in `docs/domain/sources/MANIFEST.json`, 137 by Python's `len` of its `sources` list
+against 128 on main. The manifest records each one's command, size and SHA-256, so the commands here are abbreviated.
+The medicaid.gov fetches used the IFC deck entry's Chrome header set with `curl -sS --fail -L --http2 --compressed
+--max-time 120`, each 200 with no redirect; the eCFR fetches used the versioner API at the date `titles.json` gave at
+19:45:38Z, 2026-12-07 for titles 7 and 42. Each verbatim file's SHA-256 equals the inventory's copy, which the inventory
+found equal to the questions pass's of 2026-12-08.
+
+- `cms/cib-2026-11-18.pdf`, the CMCS Informational Bulletin of November 18, 2026, from Dan Brillman, on the Working
+  Families Tax Cut legislation's enrollment-related provisions, with the 41-slide deck it accompanies: 925,934 bytes,
+  fetched at 2026-12-09T19:45:54Z from `.../federal-policy-guidance/downloads/cib111826.pdf`. Its extraction
+  `cms/cib-2026-11-18.txt`, made at 19:46:18Z: 43 pages, 760 lines, 49,209 bytes.
+- `cms/elig-redet-section-71107-deck-2026-04-03.pdf`, CMS's deck on section 71107, "a companion to State Medicaid
+  Director Letter (SMDL) #26-001", posted 04/03/2026: 670,789 bytes, fetched at 19:45:55Z. Its extraction, made at
+  19:46:19Z: 36 pages, 618 lines, 26,495 bytes. Line 246 sits in page 17's text layer under the footer bar, so the
+  rendered page does not show it, and the derived entry now says so (R6-3).
+- `cms/comm-engagement-inmates-public-institutions-2026-12-08.pdf`, CMS's deck "Community Engagement & Inmates of a
+  Public Institution", dated December 2026: 1,733,188 bytes, fetched at 19:45:55Z. Its extraction, made at 19:46:19Z: 22
+  pages, 243 lines, 12,044 bytes. PDFKit drops the scenario tables on pages 15, 17, 19 and 21, so the derived entry says
+  to read them rendered.
+- `ecfr/2026-12-07/42-cfr-431.10.xml` (19:46:04Z, 6,583 bytes, 40 lines), `ecfr/2026-12-07/7-cfr-273.1.xml` (19:46:05Z,
+  14,532 bytes, 49 lines) and `ecfr/2026-12-07/7-cfr-273.24.xml` (19:46:05Z, 23,045 bytes, 104 lines).
+
+The extractions were made by `swift scripts/extract-pdf-text.swift <pdf> > <txt>` on macOS 26.7.3 with Apple Swift
+6.4.2, where earlier entries record 6.2; each derived entry says so, and the do-it reviewer reproduced all three byte
+for byte. Each stored text is cited outside the sources folder, by `git grep --untracked -l -F <path>`: the bulletin's
+in 9 files, the 71107 deck's in 4, the inmates deck's in 3, `42-cfr-431.10.xml` in 3, `7-cfr-273.1.xml` in 4 and
+`7-cfr-273.24.xml` in 5. No tracked file outside the folder cites the three PDFs until this entry names them; rows cite
+the extractions, and the manifest ties each extraction to its PDF.
+
+The bulletin's footer. The foot of its pages 1 and 2 reads "INFORMATION NOT RELEASABLE TO THE PUBLIC UNLESS AUTHORIZED
+BY LAW" and goes on to "for internal government use only" (extraction lines 37 to 39 and 78 to 80). The manifest entry
+quotes the marking, says no page of the deck carries it and no other marking appears in the extracted text, records that
+medicaid.gov's Working Families Tax Cut page links the address publicly as "Enrollment-Related Provisions CMCS
+Informational Bulletin" "(Posted 11/18/2026)" and that the address served it with no login, and records the owner's
+clearance. On 2026-12-08 the owner decided to store and link it: "If the deck is public, and linked, it is fair game. I
+can pull it down if need be, but its fine. I am making that call." A `grep -i` of the three extractions for releasable,
+internal, confidential, official use, predecisional, draft, deliberative, sensitive, do not distribute or share,
+proprietary, embargo, controlled and CUI found no other marking, and the do-it reviewer's renderings showed none.
+
+Cited and not stored, each with its reason: 26 CFR 54.4980H-1(a)(38), Treasury's "seasonal employee", fetched for
+2026-12-08 (SHA-256 855f721f...72af) and paraphrased with its address in the Note of the question on 45R, since it
+defines another term and narrows nothing (R3-4, acting on 2.5a's owner's call 11); CMS's bulletins of 2025-11-18 and
+2025-12-08 and the overview deck of 2025-12-08, read by the questions pass and not stored, since each repeats what SMD
+26-001 or the 2026 texts say for these questions (inventory call 3); 42 CFR 431.201, increment 3's under decision record
+0015, since storing it makes "not stored and was not read" untrue in 9 rows' Notes, a federal fact and the notices topic
+file (inventory call 4); 42 CFR 431.420(a)(1), which the bulletin's slide 28 cites, named as not read in
+section-1115-only-populations-get-two-retroactive-months's Note; 7 CFR 273.7, named as not stored in
+non-credit-hour-programs-count-class-and-activity-hours's Note; and proposed rule 2026-22944's text, read for the SNAP
+watch item (R3-5).
+
+Decision record 0022, `docs/decisions/0022-record-an-open-question-that-a-published-source-answers.md`, 105 lines by `wc
+-l`, was placed by the plan-and-record item with its words as the owner accepted them on 2026-12-09, Status "Accepted on
+2026-12-09, decided by the owner". It changed, each change marked `(Added 2026-12-09; decision record 0022.)`:
+
+- The Formats in `docs/epics/0001-policy-corpus/design.md`, 730 lines against 695: the answered form, 0022's rule on
+  what answers a question and the narrowed sentence (149 to 161); the checker's list, the answered form's checks and the
+  narrowed sentence's (521 to 528), Rows in the Raised bullet (532 to 533), and what the open form leaves unchecked (559
+  to 560), which R2-1 corrected to say no part of an open-form Source is checked, not its path, its line or its words;
+  the orientation rule (596); and the open questions page's group, its order, its sentences and what an answered
+  question shows (670 to 696).
+- The checker, `scripts/corpus_check/constants.py`, `questions.py` and `run.py`: the answered form's four fields in
+  order, `Answered` a real date, a `Rows` identifier that names a row, each `Source` on a manifest path with its words
+  on the cited line, joined across lines as a row's are; the narrowed sentence's form, real date and manifest path.
+- The generator, `scripts/review_pages/__init__.py`, `constants.py`, `corpus.py` and `pages.py`: the group "Answered by
+  a published source", its Sources linked to the stored line, its Rows linked, and the opening paragraph's sentence on
+  it, which R3-2 made begin "Each open question is a policy question".
+- The tests, 389 on main, 416 after the build and 417 now. The build's 27 new methods, written first, gave "Ran 27 tests
+  ... FAILED (failures=37, errors=2)" by subtest before any code; of the 4 that passed before the code, one gained an
+  assertion and then failed, and three assert what must stay true. By file: `tests/test_open_questions.py` 20 to 39,
+  `test_question_rows.py` 7 to 10, `test_review_orientation.py` 9 to 10, `test_review_question_groups.py` 11 to 16. The
+  fix loop added R2-6's test (two subtests, a question holding Moved and Answered), passing against the code, and
+  changed `OPENING` in `test_review_question_groups.py` for R3-2, shown failing first (31 tests, 3 failures, 1 error).
+
+Each paragraph of 2.9's Delivers, with what carries it:
+
+- The form, the narrowed sentence and the tests first: the four changes above.
+- Six sources stored, each with its manifest entry: the nine files above.
+- One question marked answered, rechecked against its stored source: line 1157, rechecked in the open-questions item and
+  again under R1-1, whose Note now gives both of the statute's moments.
+- Thirteen narrowed: the list above. The question on how far back eligibility reaches from 2027 cites the bulletin's
+  `:482`; the veterans question `7-cfr-273.24.xml:19`, which narrows it; and the section 1115 question `:516`.
+- About 9 rows: 9, all in `## Renewals every 6 months, from 2027` (D5). The bulletin's 8 follow
+  section-71112-applies-to-applications-from-first-quarter-after-2026 in slide order:
+  states-must-apply-shortened-retroactive-months-before-section-435-915-changes (12324, slide 26),
+  section-1115-only-populations-get-two-retroactive-months (12366, slide 28),
+  demonstration-waiving-retroactive-coverage-need-not-start-it (12409, slide 28),
+  one-or-two-retroactive-months-set-by-status-in-month-of-application (12441, slide 29),
+  enrolled-in-adult-group-means-granted-a-prospective-eligibility-period (12471, slide 29),
+  two-retroactive-months-for-applicants-not-eligible-prospectively (12511, slide 30),
+  community-engagement-not-assessed-for-retroactive-months (12564, slides 33 to 35) and
+  no-retroactive-coverage-for-a-month-of-a-denied-application (12629, slide 34). The 71107 deck's
+  first-path-example-renewal-completed-in-february-new-period-from-march-1 (13315, slides 17 and 18) follows
+  first-path-6-month-period-granted-from-date-eligibility-is-renewed. All 9 are Tier agency guidance, Error direction
+  dangerous, Verified "2026-12-09, read in source"; State election is yes on 3, the two slide-28 rows and the 71107 row,
+  and no on 6.
+- The dated correction of 12 rows on main, each a `Corrected: 2026-12-09` field. The 7 that named the answered question
+  as open: applicant-shows-one-to-three-consecutive-months-before-application (9585),
+  eligibility-effective-up-to-third-month-before-application (10625),
+  adult-group-retroactive-coverage-from-month-before-application (12053),
+  others-retroactive-coverage-from-second-month-before-application (12123),
+  medical-assistance-defined-with-shortened-retroactive-months (12202),
+  section-71112-applies-to-applications-from-first-quarter-after-2026 (12266) and
+  applicants-from-2027-get-6-month-eligibility-period-from-effective-date (13098). The third to fifth also name the
+  section 1115 question, now "which the same bulletin narrows"; the third to seventh changed their Recheck too, and the
+  fourth carries an Added mark of its own on the spenddown sentence. The 5 whose Note a stored source makes untrue:
+  work-for-money (8480), unpaid-work-other-than-community-service (8538), work-program-state-employment-and-training
+  (8646), non-credit-hour-programs-count-class-and-activity-hours (8991) and
+  first-path-6-month-period-granted-from-date-eligibility-is-renewed (13253).
+- 15 more Notes on rows on main, 14 with a `Corrected: 2026-12-09` field. The 6 citing a source that narrows a question:
+  hearing-before-agency-instead-of-exchange (1041), snap-household-member-not-exempt-from-work-requirement-excluded
+  (3040), state-notifies-cms-of-a-national-emergency-exception (6460), work-program-for-veterans-dol-or-va (8690),
+  renewal-initiated-when-ex-parte-review-begins (10814), which cites the inmates deck, and
+  scheduled-means-when-the-state-initiates-the-renewal (13176). The 8 more citing the inmates deck, none changing a
+  Rule: inmate-of-public-institution-excluded (3148), inmate-in-the-3-months-before-the-month-is-a-mandatory-exception
+  (4751), public-institution-defined (5026), inmate-held-involuntarily-whatever-the-custody-label (5284),
+  parole-probation-or-pretrial-release-is-not-being-an-inmate (5376),
+  halfway-house-residents-need-freedom-of-movement-and-association (5410), home-confinement-is-not-a-public-institution
+  (5501) and voluntary-temporary-stay-in-a-public-institution-is-not-being-an-inmate (5540). And
+  no-restriction-on-reapplying (907), whose added sentence carries "(Added 2026-12-09; full review 2026-12-09, red team
+  R4-4; read in docs/domain/sources/cms/cib-2026-11-18.txt:651.)". That is 27 of main's rows changed and 0 removed, by
+  comparing each `### ` block with `git show main:`, whitespace joined; only Note, Corrected and, in 5 rows, Recheck
+  changed. 452 rows in all.
+- Two new open questions: lines 1185 and 1219, above. The first is Raised by 6 rows, the second by 2.
+- The watch item for the rule on 42 CFR 435.915 (`watch-list.md` 425 to 451, D26): it names the bulletin's 8 rows, 5
+  rows on main whose Recheck names it, and eligibility-effective-up-to-third-month-before-application, and three open
+  questions by title, the two it narrows and the first new one.
+- The 13th start-here row: community-engagement-not-assessed-for-retroactive-months, sixth in
+  `START_HERE["renewals-every-6-months"]` (D25).
+- What says what changed. `SKILL.md`, 105 lines and 1,534 words against 102 and 1,480: its sentence on
+  `open-questions.md` (12 to 14) and its Topics item for renewals (59 to 62), each with an Added mark. `AGENTS.md` (171
+  to 172): a relative clause on the questions since answered by a published source or moved. `watch-list.md`, 451 lines
+  and 5,548 words against 387 and 4,779: the SNAP item (281) gained the veterans row as narrowing, the question on
+  household, the stored part 273 sections with part 273's date of 2025-01-17, and proposed rule 2026-22944's paragraphs
+  (R3-5); a new eCFR item (350) for the three stored eCFR sections; the CMS guidance item (387) drops the answered
+  question from its list with a Corrected mark and names the 9 new rows; and the § 435.915 item. The open questions
+  file's introduction, corrected from "none is answered here". The orientations of three review pages, in
+  `scripts/review_pages/constants.py`: renewals every 6 months, which months, and work and programs, where the veterans
+  conflict is said again (ruling 10). The answered title left `ORIENTATION_QUESTIONS` for the which-months and renewals
+  pages and the first new question took its place; the veterans and section 1115 titles are where main had them. The
+  topic files, in `.kiro/skills/medicaid-community-engagement/references/`, by `wc -l` and their rule items by `grep -c
+  '^- '`: `renewals-every-6-months.md` 483 lines and 39 items (355 and 30 on main), `which-months-and-when-it-starts.md`
+  529 and 61 (497 and 61), `work-service-programs-and-school.md` 368 and 59 (363 and 59) and
+  `notices-and-fair-hearings.md` 362 and 64 (351 and 64); each under 800. The review pages regenerated:
+  `docs/review/open-questions.md` 477 lines (455 on main), `renewals-every-6-months.md` 467 (368),
+  `which-months-and-when-it-starts.md` 727 (725) and `work-service-programs-and-school.md` 666 (666).
+- `docs/domain/hr1/HR1-Impact-Summary.md`, 785 lines against 781: the section 1115 passage (274 to 278), main's "is the
+  open question" kept and ", which CMS's bulletin of 2026-11-18 narrows" added with an Added mark of 2026-12-10; and the
+  § 435.915 passage (283 to 292), corrected from "no stored source amends it or says how it and section 71112 apply
+  together".
+
+The other questions changed: "Until when may a State accept other information to verify a dependent's relationship for
+the travel hardship when documentation is reasonably available?" (800), still open, its Note gaining a sentence on the
+IFC deck's slide 33 (`:535`); "Does unpaid help given to a specific individual outside any organization, or through a
+group that is neither public nor nonprofit, count as unpaid work?" (880), still open, its Note gaining 7 CFR
+273.24(a)(2)(iii) (`7-cfr-273.24.xml:13`) and the IFC deck's wider "an established organization (e.g., a public or
+nonprofit organization that provides oversight of the activity)" (`:179` to `:180`), with no question opened on it
+(D12); and "Is a worker outside agriculture and holiday retail whose work comes only at certain seasons a seasonal
+worker under 26 U.S.C. 45R(d)(5)(B)?" (1881), still open, its Note gaining the (a)(38) sentence. That makes 17 of main's
+questions changed, 0 removed and 2 added.
+
+Quotes, by scripts run for this entry over every block of the extract and the open questions that differs from main: 131
+new or changed `- Source:` fields, each found on its cited stored line; 32 dated corrections of 2026-12-09 (26 Corrected
+fields in the extract, 6 inline marks in the open questions, the introduction's among them), holding 39 old strings. The
+rule for a string (R6-5): from `said "` to the first `"` followed by `;`, `)`, ` and "`, `, and ` or ` and the `. Each
+of the 39 is in main's text of its block, or for the introduction's, of main's introduction. The do-it reviewer's count
+of 37 was before the review's fixes. The checker reads each row's and each answered question's Sources; it does not read
+an open-form question's.
+
+The old-wording sweep, run for this entry at 00:58:57 UTC, after the last tracked edit. One command per phrase, `git
+grep --untracked -n -F '<words>'` over the repository, which leaves out `.agents/` since git ignores it, then the same
+words over the whitespace-joined text of all 264 tracked and untracked text files, so a wrapped phrase is found too.
+
+- With 0 hits in both: "at application and at renewal only", "so no months are", "no months are assessed", "and the next
+  under SSA 1902(xx)(1)(B)", "between one determination or redetermination and the next,", the old State election "where
+  it has not chosen, SSA 1902(a)(34), as section 71112 amends it, sets the months", "The second month before reaches a
+  person", "Each is a policy question", "and notes that January 4, 2027", "with a line saying that January 4, 2027",
+  "whatever happened in the month of application", the old identifier
+  first-path-example-new-period-starts-month-after-renewal-completed, "which the same bulletin answers", "answers both
+  questions", "each now marked answered", "the agency will not make", "as giving the approval the statute names", "On
+  programs for veterans, the statute gives", "waives or limits retroactive coverage is not newly required", "is marked
+  answered on it", "reaching the same programs" and "the last marked answered". The phrases that named the line ruling 5
+  replaced had 0 hits as well.
+- Only inside dated corrections: "§ 431.10 was not read" (2), "42 CFR 431.10 is not stored" (1), "273.24, not stored"
+  (2), "273.24(a)(3)(iii), not stored" (1), "none is answered here" (1) and "no stored source says whether the date"
+  (1).
+- "No stored source amends § 435.915(a)": 4 joined hits, 2 in corrections and 2 live,
+  `which-months-and-when-it-starts.md:301` and the Note at `open-questions.md:1126`, each followed by the bulletin's
+  words and still true, since the bulletin amends nothing.
+- The analysis files' 38 searches, rerun by the fix loop over joined text (R6-6): 544 hits against 489 raw lines with a
+  hit; 6 found only over joined text, each read and each true, among them the section 1115 passage of
+  `HR1-Impact-Summary.md` (R6-4).
+- The prior-art files, for "retroactive" and "veteran": `snap-work-requirements-cfa-service-blueprint.md:335`, SNAP good
+  cause applied retroactively, and `medicaid-work-requirements-cfa-service-blueprint.md:58`, the exclusion for a veteran
+  rated 100 percent disabled; neither is on these questions, and both are left for increment 3.
+
+Widths, dashes and headings, by the fix loop's script over the 2,335 lines `git diff -U0 main` then added: every line
+over 120 by Python `len` is of a kind main has, 112 `- Source:` lines, 5 open-question headings, 20 manifest JSON values
+and 67 lines of generated pages; no added line holds an em or en dash; decision record 0022 has neither; every heading
+of the extract (461), the open questions (65) and the plan (123) has one blank line on each side. The hand fixes checked
+their own 206 changed lines the same way, with the same result. The stored sources keep their long lines and dashes as
+served. The two 121-character lines main has in `scripts/review_pages/constants.py` are within 120 after the orientation
+rewraps.
+
+Deviations from the plan:
+
+- The counts. The plan section first gave 3 answered and 11 narrowed, the inventory's; it ends with 1 and 13, after
+  rulings 1 and 7, and the plan section now says so. Decision record 0022's Context gives the pass's 5 and 13 of
+  2026-12-08 and says "None of these sources was stored", where SMD 26-001 and the IFC deck, which three narrowed
+  sentences cite, are stored; its line 87, "Its count may differ from the pass's", foresees the first, and both stand as
+  dated context (R4-20).
+- The two reversals, above. The plan's Needs from you records the first and the second new question; the reversal of the
+  section 1115 question is recorded here only.
+- The plan section's Deliberately not opened with a line on a matter the owner's standing rule keeps out of every
+  tracked file. It came from the inventory's draft and passed through the plan item and the light plan review, until
+  reviewers 3, 4 and 6 each found it. Ruling 5 replaced it with "Any answer that is not published: an answer nobody can
+  open does not count (decision record 0022)." The orchestrator's sweep at 22:40 UTC of every added line and new file
+  found no other such line, and this entry's sweep finds none in the repository.
+- The rename of ruling 3 was split across four fix items, open-questions, rows, skill and orientation, so the checker
+  exited 1 after each of the first three and 0 from the orientation item on, against the build's rule that it stay green
+  between items.
+- 2.5a's owner's call 11 is acted on: 26 CFR 54.4980H-1(a)(38) is paraphrased in the 45R question's Note, not stored. No
+  2.9 file had named it until reviewers 3 and 4 found it lost (R3-4, R4-10).
+- Ruling 7 said main's `ORIENTATION_QUESTIONS` held the section 1115 question's title in no entry. Main holds it in
+  'renewals-every-6-months' (`git show main:scripts/review_pages/constants.py`, line 658), split across two string
+  literals; the orchestrator's search had looked on one line. The hand-fix step read main's file and put the title back,
+  and the orchestrator corrected the ruling at 00:45 UTC.
+- The Notes: the inventory's table said up to 11 and D27 up to 12; the plan now says 15 more Notes, on the recount
+  ruling 11 asked for.
+- Test files: 4 changed where the inventory foresaw 5, since `tests/corpus_fixture.py`'s two stored sources serve every
+  new test. Code files: 7, as foreseen.
+- The narrowed sentence on 12-month or 6-month renewals leaves out the bulletin, which holds no "6-month" or "12-month",
+  and still cites `smd-26-001.txt:180` (D16, kept by ruling 4).
+- The community service question's Note cites 7 CFR 273.24(a)(2)(iii), unpaid work, on line 13, where the task named
+  (a)(3)(iii), the State employment and training program; reviewer 4 confirmed (a)(2)(iii).
+- The bulletin's 8 rows stand in slide order, where the task's list put slide 28's two after slide 30's. The two
+  slide-28 rows say State election yes where the inventory said no, since each turns on a State's demonstration.
+- `HR1-Impact-Summary.md`'s corrections moved its later lines down by 4, 781 lines to 785, against the brief's rule to
+  keep a fix within its passage's lines; no row or skill file cites that file by line.
+- The sources and analysis-files items changed `docs/domain/` and ran the checker only, their tasks naming no tests,
+  where `AGENTS.md` asks for both checks; the next items that ran the tests ran them on trees holding those changes.
+- The renewals orientation also says what the 71107 deck does for the first-path question, beyond its task's three
+  subjects.
+
+Still unverified, each as it stands:
+
+- Of the bulletin, pages 1, 2, 28, 35 and 36 were rendered, by the do-it reviewer; the rest was read in the extraction.
+  Of the 71107 deck, pages 17 and 18; of the inmates deck, pages 15, 17, 19 and 21. Slide numbers elsewhere come from
+  the number closing each page's text. That line 246 is hidden on page 17 was seen in PDFKit only.
+- No Medicaid policy expert has read the reversals, the narrowed sentences or the renewals prose's "takes the statute's
+  side".
+- The topic files', the watch list's and `constants.py`'s restated words were not checked against their sources for this
+  entry, whose scripts read the extract and the open questions only; the fix loop items' scripts and the hand fixes'
+  check of 18 quotes are the only checks of them.
+- How GitHub renders the answered group's `#L<line>` links and the changed pages. No reading-level score was run on the
+  new orientation sentences; reviewer 5's word counts are its own.
+- That no passage of the four older analysis files states a narrowed question as settled in words none of the 38
+  searches match: the hits were read, not the files whole.
+- Whether the bulletin's readings reach Colorado's demonstration.
+- The tests were not run for this entry; the last run is the hand fixes', after their last edit.
+- No fresh-session run was context-free.
+- Every check in this increment was made by an AI agent.
+
+Leads, not done, for the owner or a later increment:
+
+- For CMS, with the first new question (R4-12, rejected as a fix): read with scenario 2 (`:602` to `:622`), slide 30
+  would give an adult denied for noncompliance two months under SSA 1902(a)(34)(B), more than a compliant adult gets.
+  The Note labels that reading an inference and draws none.
+- For the analyst (R4-18): no row says what happens when a person's status changes during the month of application, or
+  how a demonstration under section 1115(a)(1) waivers of the state plan's adult group is sorted. Both are probably the
+  agency's determination; a question on the first may be worth raising later.
+- The renewals orientation's Example 5 sentence, main's words, runs to about 81 words (R5-4).
+- Pointers in older Done entries that this change moved, 8 of them in 2.5a's and 2.7b-2's (R2-7). Line numbers in a Done
+  entry are as of its date.
+- The order-and-repeat loop in `scripts/corpus_check/questions.py` is written three times (R2-10); a fix of its own,
+  with the do-it reviewer and the tests.
+- eCFR title 7 was up to date as of 2026-12-08 at 23:12 UTC, with the three stored eCFR sections unchanged byte for
+  byte; the next check reads 2026-12-08's or later.
+- The orientations of the notices, who-applies and mandatory exceptions pages, where five questions were narrowed, were
+  not changed; each still calls its question open, which stays true.
+- For increment 3: 42 CFR 431.201 with the two questions on calendar days and the notice of action; the two prior-art
+  hits above.
+- For increment 4: Colorado's retroactive coverage, its section 1115 demonstration and HCPF's FAQ, now at
+  `https://hcpf.colorado.gov/hr1-faqs`, whose review month for retroactive coverage and whose sentence keeping a
+  12-month period's renewal date are candidate state facts; and the plan's increment 4 section, which notes that the
+  interim final rule has no line on retroactive coverage, should read the bulletin.
+- The watch check's recommendations 1 and 4: carry the outreach page's full address, and record each control query's
+  start date.
+- work-program-for-veterans-dol-or-va's Verified stays 2026-12-01, since no Rule or Source changed.
+- Research files of 2026-10-15 and 2026-10-16 cite `HR1-Impact-Summary.md` lines that were stale before 2.9.
+- A title in `scripts/review_pages/constants.py` may be split across string literals, so a search for one reads the
+  joined literals.
+
+The judgment calls made without asking (decision record 0009), grouped by step, each said once, for the owner to
+overrule. Each step's count is recounted from its own record; where a step numbers none, how they were counted is said.
+A call a later step reversed is marked "reversed" and set out again, with what reversed it, after these. A script
+checked that each step's numbered calls below run from 1 to the count its source gives; that each call is the one its
+source means was checked by reading, not by script.
+
+- The inventory, 16, its section 9: 1) Q33, the veterans question, answered, read as a provision not stored rather than
+  a conflict (reversed); 2) the first-path question narrowed, against the pass's "settled", since the deck works one
+  example; 3) the 2025 bulletins and overview deck not stored; 4) 42 CFR 431.201 and its two questions left to increment
+  3; 5) the medicaid.gov command, the IFC deck entry's header set, where its brief named another entry's; 6) the new
+  open question recommended; 7) no question on the IFC deck's "established organization"; 8) no split of 2.9; 9) the
+  Formats' table row for `open-questions.md` and "What it will not do" left; 10) the bulletin's rows in the renewals
+  topic; 11) the 12-month or 6-month sentence citing SMD 26-001 line 180; 12) the file names; 13) an answered title
+  leaves `ORIENTATION_QUESTIONS` (reversed in part); 14) the checker does not require Rows; 15) Notes citing the inmates
+  deck on the rows its section 5 marks yes; 16) its identifiers and draft wording its own.
+- The checklist drafter, 11, C1 to C11: 1) the two stopgaps in the open-questions item and the veterans row's correction
+  moved into it (reversed in part); 2) the new question's Raised naming three rows on main first; 3) rows slices of 15,
+  11 and 8; 4) no item of its own for the docket check, a gate opening each rows item instead; 5) the record's file
+  name; 6) the narrowed sentence checked for a real date and a manifest path only; 7) the answered group after the state
+  group and before the moved; 8) no change to `CFR_PART` for title 7; 9) the bulletin's rows after
+  section-71112-applies-to-applications-from-first-quarter-after-2026 in slide order; 10) a fresh-session slot in the
+  draft; 11) the D22 title and the D4 expected answer its own.
+- The orchestrator's decisions, 28, D1 to D28, at 19:18 UTC: 1) the section's title; 2) the dated mark under the plan's
+  list, with the clause that 2.5b is not built on a list that overstates what is unknown; 3) Needs from you in the
+  drafter's words, telling the owner of the two calls (reworded on review); 4) the fresh-session question and the note's
+  expected answer, saying CMS's reading is CMS's and that telling the agency about the bill is what CMS's worked example
+  has the applicant do; 5) the new rows in the topic on renewals every 6 months; 6) to 21) the inventory's calls 1 to 16
+  confirmed, with 6) saying in Q33's Note why it is not treated as a conflict (reversed), 14) changing nothing and 20)
+  leaving the optional Notes out; 22) the new question's title, "the sources are silent" and CMS; 23) the two stopgaps
+  (reversed in part); 24) Rows not counted for the "open question" check; 25) the 13th start-here row; 26) a watch item
+  of its own for the rule on § 435.915; 27) "up to 12" Notes (reversed); 28) this entry at about 500 to 800 lines.
+- The orchestrator's rulings on the light plan review, 3, at 19:26 UTC: 1) P-1, three Delivers bullets for the new
+  question, the watch item and the start-here row, the row named by what it says; 2) P-2, the expected answer's "within
+  the period that 42 CFR 435.915(a) still gives" and "a condition of eligibility for coverage from the month of
+  application on"; 3) P-3, one observable bullet counting each by script. Each fixed in place with no mark, the section
+  being this branch's words.
+- The orchestrator's rulings on the review, 14: 1) the veterans question narrowed, the log's reading B; 2) the second
+  new question, filed as a conflict; 3) the rename; 4) D16 kept; 5) the plan's line replaced; 6) R2-4, R5-3, R4-13,
+  R2-2, R2-3, R2-5, R2-8, R2-9, R2-11 and R4-16 sent to the owner with no change; 7) the section 1115 question narrowed,
+  FC-O-4 folded in; 8) the watch list's sentence on the veterans row; 9) the denied month's error clauses conditioned on
+  which text governs; 10) main's "Two sources also conflict on programs for veterans." restored; 11) the plan's counts
+  recounted by script after rulings 7 to 9; 12) the veterans row's Corrected field quoting main's words; 13) the
+  renewals group mark reading in `C1-2026-11094.xml:191`; 14) the folded Note sentence naming the applicant row once.
+- plan-and-record, 5: 1) a Delivers bullet on Notes, "Up to 12 Notes on rows on main", for D27 (reversed); 2) D4's
+  answer in plan prose, "care of a kind Medicaid covers"; 3) the new rows named by what they say, the rows on main by
+  identifier; 4) "a miss is recorded, as in increment 2.1" kept; 5) words in the accepted record no longer true kept.
+- formats-and-checker, 16: 1) an answered Source written `not stored, <URL>` fails, with a test; 2) "Narrowed on"
+  outside the narrowed form fails with its own message; 3) an empty answered field fails and `Rows: none` passes; 4)
+  Rows in an open-form question fails, and one holding Moved and Answered is checked as moved; 5) Rows not required; 6)
+  Answered's two date messages split as Moved's are; 7) `source_problem`'s messages reused; 8) Sources linked to the
+  stored copy's line; 9) the page's labels; 10) the opening paragraph's sentence its own; 11) `read_questions` keeps
+  every Source; 12) the manifest's paths read again in `run.py`; 13) new test classes, so no existing expectation
+  changed (reversed); 14) every Formats change marked Added; 15) the Formats leave out 0022's rules on correcting rows
+  and on a later source; 16) no count of open questions added.
+- sources, 9: 1) each CMS entry's cited_url the address served, each eCFR entry's "not recorded"; 2) the footer quoted
+  to the start of its third sentence, lines cited for the rest; 3) the owner's clearance in plain words, not his own; 4)
+  derived notes give where the cited slides begin; 5) the inmates deck's note on the dropped tables; 6) the 71107 deck's
+  note on page 17 running onto line 243; 7) no XMP dates; 8) each match to the pass's copy taken from the inventory; 9)
+  the bulletin entry calls pages 3 to 43 the deck.
+- open-questions, 15: 1) Q33's former conflict carried as the Note's opening clause, "this corpus reads it as no
+  conflict", 273.24:4 added as a Source (reversed); 2) the 12-month or 6-month sentence without the bulletin; 3) the SHO
+  16-007 sentence's "refresher" wording from the deck's agenda; 4) the national emergency sentence drops "only notify",
+  picking no side; 5) the how-far-back sentence in the bulletin's words; 6) the community service Note's (a)(2)(iii) and
+  the deck quoted whole; 7) the early-renewal Note's months from the inventory's renderings; 8) the first-path Note's
+  January 1 against the letter's January 4; 9) the section 1115 Note on the agency's determination (reversed); 10) the
+  answered Note's "does not read it as applying"; 11) the new question's statute Sources 3 of its row's 12; 12) the
+  Exchange question's first mark placed so its reasons still parse; 13) stopgap orientation words (reversed); 14) the
+  veterans row's Verified and Error direction left; 15) the answered titles left in rows until the rows items.
+- rows-retroactive-months, 17: 1) slide order; 2) Q42's Raised gains the § 435.915 row; 3) the four rows in no Raised
+  worded without "open question"; 4) State election yes on the two slide-28 rows; 5) Rules wider than the inventory's
+  ranges; 6) the not-assessed Rule shortened to the two moments with no number (reversed); 7) the bulletin's scenarios
+  in a Note; 8) slide 34's audit bullet left out; 9) the denied row's Rule without the footnote's brackets; 10) 42 CFR
+  431.420(a)(1) named as not read; 11) three rows on main naming the new question by title; 12) the applicant row's
+  reading of slide 33 stated as the bulletin's; 13) the footnote-16 trigger treated as met; 14) only touched lines
+  rewrapped; 15) the spenddown sentence marked Added in place; 16) "slides 33-35" with a hyphen, and the new rows'
+  Recheck the task's two triggers; 17) the section 1115 Note's sorting by basis stated as CMS's.
+- rows-other-sources, 13: 1) the non-credit-hour row's "not stored" read as covering 7 CFR 273.24; 2) the four narrowing
+  Notes extend the sentence naming the question; 3) the new row's Citation; 4) its Rule on page 18's initiation date; 5)
+  its State election yes; 6) its Recheck adding "or its companion deck"; 7) its error examples; 8) page 18 not rendered;
+  9) a bare ":453" given its path; 10) the employment and training row's sentence placed after the preamble's citation;
+  11) the hearing row paraphrasing § 431.10(c)(1)(ii) with no Source; 12) the national emergency Note citing one line
+  more; 13) "states a rule on whether" in the first-path row.
+- rows-inmates-deck, 10: 1) each insertion before the Note's closing sentence or after the question's, its Corrected
+  quoting both sides; 2) only the insertion's line rewrapped; 3) the deck's name; 4) the inmate row's two moments not
+  called a difference; 5) the two rows in no Raised without "open question"; 6) the scenarios' months from the
+  renderings, page 15's scenario 2 not cited; 7) "gives in the letter's words its reading"; 8) the halfway-house row's
+  "not considered" framing; 9) what the deck leaves out of the letter's answer; 10) Verified dates left.
+- skill, 12: 1) a paragraph added to the which-months group to carry its mark; 2) the two which-months items name the
+  bulletin without its date; 3) the applicant item carries the row's reading of slide 33; 4) "takes the statute's side"
+  kept with "no side is picked here"; 5) "None of the four says anything of community engagement" kept; 6) the renewals
+  file's opening and the Topics item gain the bulletin and the deck; 7) `SKILL.md`'s mark inside the sentence; 8) the
+  bulletin taken as footnote 16's guidance, "though the bulletin does not call itself that"; 9) the 9 rows in the CMS
+  guidance item and the new item; 10) the § 435.915 item adds the § 435.915(a) row; 11) the eCFR item's questions and
+  dates; 12) 7 CFR 273.24 called "the section on the time limit for able-bodied adults".
+- agents-md, 3: 1) the words a relative clause in the sentence; 2) "or moved" without "to the state facts"; 3) no tests
+  run, the task naming none.
+- review-pages, 9: 1) dates written "November 18, 2026"; 2) the how-far-back narrowing in the bulletin's words on both
+  pages, the enforcement sentence on the renewals page; 3) the renewals page names all 8 bulletin rows; 4) the 71107
+  example in the renewals orientation; 5) the applicant row's reading left out of the orientation (reversed); 6)
+  "HourKeep reads the statute and the rule as reaching the same programs" in the work orientation (reversed); 7)
+  "noncompliance with community engagement included"; 8) only changed strings rewrapped; 9) three pages' orientations
+  left.
+- analysis-files, 6: 1) `read in <path>:<line>` added to the correction form; 2) lines moved; 3) the section 1115
+  passage says "answers" without restating, since made "narrows" by the hand fixes; 4) old words quoted without the full
+  stop; 5) 25 search terms beyond the task's 13; 6) passages that stay true left.
+- checks-and-draft, 7: 1) lines over 120 accepted where main has the kind; 2) its quote-matching rule; 3) the prior-art
+  sweep read as the two blueprints and `supporting-regs/`; 4) the two live "No stored source amends" hits read as true;
+  5) the PDFs left uncited; 6) both test suites started together; 7) the draft's reading-route rows and its length
+  (reversed).
+- The verification log, 8, counted here from its entries, since it lists none by that name: 1) R1-1's topic-file fix
+  read as filling a gap, not tuning for a run; 2) the applicant row's reading of slide 33 held, and put into both
+  orientations; 3) R1-2 labeled taken in part; 4) R3-4's "substituted (a)(39)" thrown out; 5) R5-4's Example 5 sentence
+  thrown out; 6) R4-12 rejected as a fix, kept as a lead; 7) R4-19 rejected; 8) 14 findings merged or held with another.
+  The words of each decided fix are its own too.
+- The fix loop, 37, by its items' lettered and numbered lists. open-questions: 1) the optional Source `:631` on the
+  answered question, placed after `:640`; 2) the second new question's Note written from the log's elements, with
+  "Neither text speaks of the other, and this question takes no side." (reversed in part); 3) Q33's two Sources after
+  main's last; 4) each changed field rewrapped from its first changed line, breaking "7 CFR" at 832 to 833; 5) "the
+  question" not "the open question" for the first new one. rows: 6) "where it has not chosen, or" added to R1-3's State
+  election; 7) the R4-4 sentences written from the log's elements (reversed in part); 8) no-restriction's mark with the
+  finding first; 9) the veterans row's Corrected words its own (reversed); 10) the sentence on line 636's apostrophe
+  placed after slide 33's citation; 11) the manifest's new sentence placed mid-note; 12) fields rewrapped to their end.
+  skill: 13) the work programs clause stating reading A cut, "A final rule amending 7 CFR 273.24 could change that."
+  kept; 14) the opening list's new identifier placed after the § 435.915(a) row; 15) one sentence for both files on the
+  second conflict; 16) the notices mark reading in both `:651` and C1 `:191`; 17) R3-5's sentence at the SNAP item's
+  end, dated 2026-12-09; 18) `:631` and C1 `:191` added nowhere else (reversed in part); 19) "42 CFR" kept on one line.
+  orientation: 20) commas around "on the page on which months are checked"; 21) main's Example 2 and 5 lines rewrapped;
+  22) the R5-4 split rewrapped by hand; 23) main's "Two sources also conflict on programs for veterans." not restored
+  (reversed); 24) `constants.py` restored from its copy after a parallel batch ran the edit early, and edited once.
+  code-and-tests: 25) one method with two subtests for R2-6; 26) its comment's finding ID; 27) the docstrings left.
+  formats-and-plan: 28) R2-1's sentence inside the Added mark; 29) Needs from you's "was to be answered" with the
+  ruling's reason; 30) the second question's conflict named by subject; 31) the Deliberately not rewrapped.
+  checks-and-summary: 32) three quotes placed by hand; 33) the 38 searches kept as run; 34) the joined sweeps include
+  stored sources; 35) a 300-character window and six markers for "answered" near the veterans question; 36) narrowed
+  sentences counted two ways, 12 and 12; 37) the plan's Notes bullet left to the orchestrator as a lead.
+- The hand fixes, 12: 1) the renewals orientation's "which narrows the open question" clause in place of main's
+  sentence; 2) the section 1115 Note's Added sentence, its place and its "decision record 0022" ID; 3) main's Raised not
+  extended; 4) the two new rows' Notes worded "narrows"; 5) main's "is the open question" restored in
+  `HR1-Impact-Summary.md` and the § 435.915 question's Note, with an Added mark; 6) the section 1115 question added to
+  the § 435.915 watch item; 7) the old second error clause kept as a third; 8) no-restriction's mark left as it was; 9)
+  the plan's categories by script; 10) the span quoted from main in the veterans Corrected field; 11) the folded
+  sentence's wording; 12) new marks dated 2026-12-10, reworded ones kept at 2026-12-09.
+
+That is 16, 11, 28, 3, 14, 122 over the build's 12 items, 8, 37 and 12.
+
+Calls a later step reversed, each with what reversed it:
+
+- The veterans question answered (the inventory's 1), its Note's opening clause (open-questions 1) and D6: reversed by
+  ruling 1, the question back in main's open form with its narrowed sentence; 273.24:4 stays as a Source.
+- The section 1115 question answered, the inventory's verdict confirmed by D6 to D21, and its Note's sentence
+  (open-questions 9): reversed by ruling 7, main's open form restored with an Added sentence.
+- The answered titles leaving `ORIENTATION_QUESTIONS` (the inventory's 13, C1, D23): reversed for the veterans title by
+  ruling 1 and for the section 1115 title by ruling 7 and its correction; the answered question's stays out.
+- The stopgap orientation words (open-questions 13): replaced by the review-pages item, as C1 planned.
+- The not-assessed Rule shortened (rows-retroactive-months 6): reversed by R1-1, the Rule giving both moments in the
+  bulletin's words.
+- The applicant row's reading left out of the orientation (review-pages 5): reversed under R1-1, both orientations now
+  saying it.
+- "HourKeep reads the statute and the rule as reaching the same programs" (review-pages 6): reversed by ruling 1, the
+  sentence now "narrows", and ruling 10, main's conflict sentence back.
+- "Up to 12 Notes" (plan-and-record 1, D27): replaced under ruling 11 by "15 more Notes on rows on main, 14 of them with
+  a dated correction".
+- "No existing test's expectation changed" (formats-and-checker 13): R3-2 changed main's `OPENING`.
+- The draft's rows and length (checks-and-draft 7): replaced by this entry.
+- Main's "Two sources also conflict" not restored (fix loop 23): reversed by ruling 10.
+- The veterans row's Corrected words (fix loop 9): reversed by ruling 12.
+- The denied month's error clauses (fix loop 2 and 7): reversed by ruling 9, each conditioned on which text governs.
+- `:631` alone in the renewals group mark (fix loop 18): reversed in part by ruling 13, C1 `:191` added.
+- D3's "is answered" in Needs from you: reworded by fix loop 29 to "was to be answered", with the reversal beside it.
+
+The orchestrator's own slips, for the record. Three workflows were launched in the same batch as the writing of their
+brief: the review-brief writer at 22:10 UTC (brief written 22:10:21, session begun 22:10:23.8, the brief's 2.9 text
+received 22:10:26), and the two fix checks at 00:15 UTC (brief written 00:14:54, received 00:15:01 and 00:15:04); each
+session log shows it read the complete brief. The review-brief writer's workflow id was written into the scratch handoff
+before its launch returned one, as wf_80ed6a3b87f3e0e3, and corrected to wf_cbd28e78e9cc5190 in both places. Ruling 7's
+claim on `ORIENTATION_QUESTIONS` is under the deviations.
+
+The owner's calls, each with a recommendation. His calls in earlier Done entries stand and are not repeated here.
+
+1. R2-4: decision record 0022's form always shows `Rows`, written `none` where no row changed, while its Consequences
+   say "Rows and Note once at most", and the checker follows the second, so a forgotten Rows passes silently.
+   Recommended: a later change, test first, requiring Rows exactly once, `none` allowed, with the Formats saying so.
+2. R5-3: the answered and moved lines show "Answered on 2026-12-09" and "Moved on 2026-10-23", where the content
+   standard writes dates month first, and neither says the date is when HourKeep marked the question. Recommended: a
+   later change, with a dated correction to the Formats, rendering both month first and saying once in each group's
+   sentence what the date is.
+3. R4-13: the answered group shows no tier, so a reader cannot tell an answer in a regulation from one in an informal
+   deck. Recommended: no change now, since the answered Note names the bulletin as a general informal summary; and for
+   the post, "CMS guidance addresses" rather than "settled".
+4. R2-2 and R2-3, joining 2.5a's call 3: a narrowed sentence's line is never checked, `:9999` and a PDF path pass, and
+   nothing checks that the sentence comes last. Recommended: the same small checker change as 2.5a's call 3, applying
+   `source_problem`'s line and PDF tests to the narrowed path.
+5. R2-5: a Rows value with no identifier-shaped word, such as `Rows: veterans`, passes and is printed raw. Recommended:
+   allow only identifiers or `none`, in call 1's change.
+6. R2-8 and R2-9, joining 2.5a's calls 3 and 4: swapped `ORIENTATION_QUESTIONS` titles, a renamed title left in Notes,
+   Note quotes, a missing blank line at a heading, and a 21st or repeated start-here row all still pass. Recommended: as
+   for those calls, one small checker change.
+7. R2-11: a checkout with `core.autocrlf=true` fails the checker on all 11 review pages, on main too, since
+   `.gitattributes` pins `docs/review/` to no line ending. Recommended: a fix of its own adding `docs/review/*.md text
+   eol=lf`.
+8. R4-16, joining 2.5a's call 6: `docs/design.md`'s "Proof, month by month" says nothing of back coverage or of the
+   months shown at application being the retroactive months, and nothing there is untrue. Recommended: take it up in the
+   increment that writes the screens.
+9. A context-free fresh-session run, joining 2.5a's call 5: every recorded run carried the orchestrator's opening
+   messages. Recommended: a new chat he opens with only the plan's question, its result added as a dated note.
+10. Ruling 1, the veterans question narrowed, reversing D6: what turns on it is whether a Department of Labor or
+    Veterans Affairs program for veterans counts without a further approval. Recommended: keep it narrowed, as 0022's
+    lines 85 to 89 direct.
+11. Ruling 7, the section 1115 question narrowed: what turns on it is how many back months a person described in (VIII)
+    enrolled under a waiver gets. Recommended: keep it narrowed until CMS speaks to that person.
+12. The two new questions, the first the orchestrator's call on the inventory's call 6 and the second ruling 2: what
+    turns on them is back coverage after a denial for noncompliance. Recommended: keep both, and put both to CMS.
+13. Ruling 3's rename to first-path-example-renewal-completed-in-february-new-period-from-march-1: the old name read as
+    a rule. Recommended: keep it.
+
+The review. The light plan review ran after plan-and-record, GPT-5.6 Sol, read-only, against the plan section and the
+inventory: 2 blocking, 1 should fix, 0 notes (P-1 to P-3, above), all confirmed and fixed in place by 19:26 UTC, the
+section then 96 lines. It did not flag the Deliberately not line ruling 5 later replaced, and it found the veterans
+answer defensible, which ruling 1 reversed.
+
+Six reviewers ran on 2026-12-09 from 22:24 to 23:05 UTC against the tree after the build (snapshot 906e3c315f6e27fa,
+unchanged after each, at HEAD 793c2c9), each anchored to a different source, each read-only, the two that ran code doing
+so in a clone made by one script. Their briefs were written by a Claude Opus 5.5 step from 22:10 to 22:24 UTC. 54
+findings by their own ratings: 10 blocking, 15 should fix, 29 notes. Recounted for this entry from each report's first
+line and its numbered list: the same, and the same as the verification log's tally.
+
+- Reviewer 1, the rows against their stored sources, GPT-5.6 Sol: 1 blocking (R1-1), 2 should fix, 1 note. It rejected 3
+  leads of its own, among them that the Formats bar a row that labels a worked example.
+- Reviewer 2, the mechanism, broken in a clone, Claude Opus 5.5: 0 blocking, 1 should fix (R2-1), 10 notes. Every
+  failure 0022 lists failed in its clone, and the pages rebuilt byte for byte.
+- Reviewer 3, the rest of the corpus against its sources, GPT-5.6 Sol: 4 blocking (R3-1 to R3-4), 0 should fix, 1 note.
+  It rejected 7 leads of its own, among them that "takes the statute's side" picks a side.
+- Reviewer 4, the red team, Claude Opus 5.5: 3 blocking (R4-1 to R4-3), 7 should fix, 11 notes.
+- Reviewer 5, the cold reader, GPT-5.6 Sol: 0 blocking, 4 should fix, 1 note. It rejected 3 leads of its own.
+- Reviewer 6, doing what the plan and the draft say, in a clone, Claude Opus 5.5: 2 blocking (R6-1, R6-2), 1 should fix
+  (R6-3), 5 notes. Both checks passed under both Pythons in its clone (416 tests), all six sources refetched byte for
+  byte and all three extractions reproduced.
+
+The verification log, Claude Opus 5.5, from 23:05 to 23:21 UTC by its session log, on the reviewers' tree, opened every
+finding at the place it cites. Its tally: 26 fixed in the fix loop, 6 held for the orchestrator, 10 for the owner with
+no change here, 7 to this entry only, 3 no change, 2 rejected, which make 54.
+
+- Merged or held with another, 14: R3-1, R4-1, R4-5, R5-1 and R6-2 into R1-1; R4-2 and R4-14 into R1-3; R4-11 into R1-4,
+  with R4-9 held under it; R5-2 into R3-2; R4-3 and R6-1 into R3-3; R4-10 into R3-4; R6-7 into R3-5.
+- Rejected, each with its reason: R4-12, since the first new question's Note already labels the joined reading an
+  inference and draws none (kept as a lead); R4-19, since `AGENTS.md`'s "or moved" follows 0022's own "answered or
+  moved". Thrown out in part: R3-4's claim that 2.9 substituted (a)(39), that sentence being main's; R5-4's Example 5
+  sentence, main's words. R1-2 is labeled taken in part, its fix as the log gives it.
+- With no fix here: R2-2, R2-3, R2-4, R2-5, R2-8, R2-9, R2-11, R4-13, R4-16 and R5-3, the owner's calls 1 to 8; R2-10,
+  R4-21 and R6-8, no defect or a later fix; R4-15, kept under D16 by ruling 4.
+- Applied in this entry, from the log's list for it: R1-1 and R6-2 (the draft's copy of the old Note replaced), R5-5
+  (the two calls said once), R6-4, R6-5 (the counting rule and its count), R6-6, R3-4 (2.5a's call 11), R4-12, R4-18,
+  R5-4 and R2-7 (leads), the eCFR title 7 date, R4-17 (the runs as recorded, the second pair the same way) and R4-20.
+
+The orchestrator's rulings 1 to 6, at 23:23 UTC, are listed with its judgment calls above; each took the log's
+recommendation, ruling 1 reversing D6. The fix loop, Claude Opus 5.5 at effort high, ran 8 checklist items from 23:23 to
+about 00:12 UTC, its summary written from 00:08 UTC: held-rulings, open-questions, rows, skill, orientation,
+code-and-tests, formats-and-plan and checks-and-summary. It applied each decided fix and no more, and its last item ran
+the checks above: the checker exit 0 and 417 tests OK under both Pythons, and 14 sweeps for replaced claims at 0 hits.
+After it: 452 rows, 137 sources, 64 headings, 2 answered and 12 narrowed, tree 5484c7175ad6c4b0 at 00:14:26 UTC.
+
+Two fix checks followed from 00:15 UTC, read-only, neither running the tests:
+
+- GPT-5.6 Sol: 1 blocking, 0 should fix, 0 notes. FC-S-1, the section 1115 question answered more broadly than the
+  bulletin answers it. It rejected 1 lead of its own, on the plan's count of Notes.
+- Claude Opus 5.5: 2 blocking, 3 should fix, 3 notes. FC-O-1, the watch list still reading 7 CFR 273.24 as giving the
+  statute's approval; FC-O-2, the denied month's error clauses taking the bulletin's side; FC-O-3, the work
+  orientation's dropped conflict sentence; FC-O-4, the section 1115 Note's "waives or limits" where the source says
+  "waive"; FC-O-5, the plan's counts, with no-restriction-on-reapplying unmarked; FC-O-6, the veterans row's Corrected
+  field; FC-O-7, the renewals group mark not reading in C1 `:191`; FC-O-8, a Note naming the applicant row twice.
+
+All 9 were confirmed and none rejected, though the hand-fix step found FC-O-5's row already marked. Rulings 7 to 14, at
+00:23 UTC, settled them: 7, FC-S-1 with FC-O-4 folded in; 8 to 14, FC-O-1 to FC-O-3 and FC-O-5 to FC-O-8 in that order.
+no-restriction-on-reapplying carries an Added mark at extract line 929, so ruling 11 changed the plan's counts only. The
+hand fixes, Claude Opus 5.5 at effort high, from 00:24 to 00:44 UTC, applied rulings 7 to 14 in 7 source files and
+rebuilt 3 pages, each prose edit checked by script to change only the ruled words; they found ruling 7's claim on
+`ORIENTATION_QUESTIONS` false and followed main's file. Their checks: the pages rebuilt, the checker exit 0 and 417
+tests OK under both Pythons, 18 quotes and 44 quoted titles matched, 206 changed lines with no dash and none over 120
+outside the kinds excepted, and 64 headings, 1 answered, 1 moved and 13 narrowed. Tree d71c03d051c17b45 at 00:45:32 UTC,
+the tree the second fresh-session pair saw.
+
+The narrow check (GPT-5.6 Sol, read-only, 2026-12-10 from 01:19:06 to 01:24:37 UTC by its session log) read the text
+written after the fix checks: this entry, the commit message, the hand fixes of rulings 7 to 14 against the copies made
+before them and their stored sources, the correction to ruling 7 against main's `scripts/review_pages/constants.py`, the
+record of the fresh-session runs after the fixes against their session logs, and decision record 0022 against its draft.
+It found 2, 1 blocking and 1 should fix, both confirmed and fixed, none rejected (ruling 15). This entry gave the
+verification log as running from 23:06 to 23:24 UTC, where its session log runs from 23:05:30 to 23:21:12 UTC. And this
+entry quoted less of the owner's answer on 0022 than the commit message did, so both now quote the same words. The check
+found the counts, the hand fixes, the review tally, the 251 judgment calls, 0022's text, the fresh-session record, the
+checker's run and the tests' logs right.
 
 ## 3. The statute and the supporting rules
 

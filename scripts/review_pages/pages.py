@@ -1,20 +1,23 @@
-"""The text of each review page but the landing page: one per topic file, the open questions, with the questions
-moved to the state facts last, and the state facts, with a choice fact's line for which of its two rows applies."""
+"""The text of each review page but the landing page: one per topic file, the open questions, with the questions a
+published source answers after the open ones and those moved to the state facts last, and the state facts, with a
+choice fact's line for which of its two rows applies."""
 
 from __future__ import annotations
 
 import re
 from typing import Dict, List, Sequence, Set
 
-from corpus_check.constants import CHOICE_KEY, CHOICE_PAIRS, IDENTIFIER_SHAPED, MOVED, MOVED_FIELD
+from corpus_check.constants import (
+    ANSWERED_FIELD, CHOICE_KEY, CHOICE_PAIRS, DOMAIN, IDENTIFIER_SHAPED, MOVED, MOVED_FIELD, ROWS_FIELD, SOURCE,
+)
 from corpus_check.questions import open_reasons
 from corpus_check.rows import Row
 
 from . import links
 from .constants import (
-    CONFLICT_GROUP, CONFLICT_REASON, EXTRACT_FROM_REVIEW, FEDERAL_GROUP, LANDING_PAGE, MOVED_GROUP, MOVED_OPENING,
-    NOT_STORED_ADDRESS, OPEN_QUESTIONS_PAGE, QUESTION_GROUPS, STATE_CHOICE_GROUP, STATE_CHOICE_REASON,
-    STATE_RULES_GROUP,
+    ANSWERED_GROUP, ANSWERED_OPENING, CONFLICT_GROUP, CONFLICT_REASON, DOMAIN_FROM_REVIEW, EXTRACT_FROM_REVIEW,
+    FEDERAL_GROUP, LANDING_PAGE, MOVED_GROUP, MOVED_OPENING, NOT_STORED_ADDRESS, OPEN_QUESTIONS_PAGE, QUESTION_GROUPS,
+    STATE_CHOICE_GROUP, STATE_CHOICE_REASON, STATE_RULES_GROUP,
 )
 from .corpus import Question, Topic
 
@@ -148,11 +151,14 @@ def row_link(identifier: str, pages: Dict[str, str]) -> str:
 
 
 def question_group(question: Question) -> str:
-    """The group a question goes in: the moved questions if it holds Moved, else the conflicts if a source
-    conflicts, else a state's choice if it turns on one, else the federal rule if CMS is named first to answer it,
-    else a state's own rules. Its reasons are read as the checker reads them."""
+    """The group a question goes in: the moved questions if it holds Moved, else the answered questions if it holds
+    Answered, else the conflicts if a source conflicts, else a state's choice if it turns on one, else the federal
+    rule if CMS is named first to answer it, else a state's own rules. Its reasons are read as the checker reads
+    them."""
     if MOVED_FIELD in question.fields:
         return MOVED_GROUP
+    if ANSWERED_FIELD in question.fields:
+        return ANSWERED_GROUP
     reasons = open_reasons(question.fields.get("Why it is open", ""))
     if CONFLICT_REASON in reasons:
         return CONFLICT_GROUP
@@ -193,12 +199,45 @@ def moved_section(question: Question) -> List[str]:
             "- Comment: " + links.comment_links(name), ""]
 
 
+def source_link(value: str) -> str:
+    """An answered question's Source with its path and line linked to that line of the stored copy, which a reader
+    can open to see the quoted words; a value not in a Source's form, which the checker reports, is shown as it
+    is."""
+    match = SOURCE.match(value)
+    if match is None or not match.group(1).startswith(DOMAIN):
+        return value
+    path, number, words = match.groups()
+    return '[{0}:{1}]({2}{3}#L{1}) "{4}"'.format(path, number, DOMAIN_FROM_REVIEW, path[len(DOMAIN):], words)
+
+
+def answered_section(question: Question, rows: Dict[str, Row], pages: Dict[str, str]) -> List[str]:
+    """A question a stored source answers, as decision record 0022 sets out: its old title, the date it was
+    answered, every Source linked to the stored copy, the rows its Rows names that exist, each linked, or its value
+    as it is when it names none, such as none, its Note, and the comment links carrying its title."""
+    lines = ["### " + question.heading, "", "- Answered on " + question.fields[ANSWERED_FIELD]]
+    lines += ["- Source: " + source_link(source) for source in question.sources]
+    if ROWS_FIELD in question.fields:
+        named: List[str] = []
+        for word in IDENTIFIER_WORD.findall(question.fields[ROWS_FIELD]):
+            if word in rows and word not in named:
+                named.append(word)
+        lines.append("- Rows the answer changed or added: " + (", ".join(row_link(identifier, pages)
+                                                                   for identifier in named)
+                                                         or question.fields[ROWS_FIELD]))
+    if "Note" in question.fields:
+        lines.append("- Note: " + links.cite_in_text(question.fields["Note"]))
+    return lines + ["- Comment: " + links.comment_links(question.heading), ""]
+
+
 def questions_page(questions: List[Question], rows: Dict[str, Row], pages: Dict[str, str]) -> str:
     """The open questions under the groups of QUESTION_GROUPS, in its order, each group in the file's order; a group
-    with no question is left out. The opening paragraph names the moved group when it is there."""
-    opening = ("Each is a policy question only CMS, a state or a policy person can answer, and the rows it names "
-               "wait on the answer. They are grouped by why they are open, with conflicts first, since each of "
-               "those has two sources that say different things.")
+    with no question is left out. The opening paragraph names the answered group and the moved group when each is
+    there."""
+    opening = ("Each open question is a policy question only CMS, a state or a policy person can answer, and the rows "
+               "it names wait on the answer. They are grouped by why they are open, with conflicts first, since each "
+               "of those has two sources that say different things.")
+    if any(question_group(question) == ANSWERED_GROUP for question in questions):
+        opening += " " + ANSWERED_OPENING
     if any(question_group(question) == MOVED_GROUP for question in questions):
         opening += " " + MOVED_OPENING
     lines = header("Open questions") + [opening, ""]
@@ -207,8 +246,12 @@ def questions_page(questions: List[Question], rows: Dict[str, Row], pages: Dict[
         if in_group:
             lines += ["## " + group, "", sentence, ""]
             for question in in_group:
-                lines += (moved_section(question) if group == MOVED_GROUP
-                          else question_section(question, rows, pages))
+                if group == MOVED_GROUP:
+                    lines += moved_section(question)
+                elif group == ANSWERED_GROUP:
+                    lines += answered_section(question, rows, pages)
+                else:
+                    lines += question_section(question, rows, pages)
     return "\n".join(lines)
 
 

@@ -1,0 +1,243 @@
+[[page 1]]
+Community Engagement & Inmates of a Public
+Institution
+December 2026
+This communication was printed, published, or produced and disseminated at U.S. taxpayer expense. The information provided in
+this document is intended only to be a general informal summary of technical legal standards. It is not intended to take the place
+of the statutes, regulations, or formal policy guidance that it is based upon. This document summarizes current policy and
+operations as of the date it was presented. We encourage readers to refer to the applicable statutes, regulations, and other
+interpretive materials for complete and current information.
+[[page 2]]
+Agenda
+• Refresher on Inmates of a Public Institution
+• Medicaid Inmate Payment Exclusion
+• Definitions of Inmates and a Public Institution
+• Community Engagement and Inmates of a Public
+Institution
+• Exclusion - Inmates of a Public Institution
+• Mandatory Exceptions for Individuals Who Were
+Previously Inmates of a Public Institution
+• Scenarios & Timelines
+• Questions
+2
+[[page 3]]
+Refresher on Inmates of a
+Public Institution
+[[page 4]]
+Medicaid Inmate Payment Exclusion
+Medicaid inmate of a public institution payment exclusion:
+• Individuals who are held involuntarily in a public institution may be eligible for
+and enrolled in Medicaid, but federal Medicaid funds generally may not be
+used to pay for services for such individuals while they are incarcerated.
+• The payment exclusion does not apply to services received while an inmate is
+an inpatient in a medical institution (e.g., an inpatient hospital or nursing
+facility); services furnished to an eligible juvenile under section 1902(a)(84)(D)
+of the Act or; at the option of the state, to an eligible juvenile pending
+disposition of charges; or services authorized under an approved section 1115
+reentry demonstration.
+4
+[[page 5]]
+Definitions of Inmates and a Public Institution (slide 1 of 3)
+Medicaid and inmates of a public institution:
+• Medicaid regulations at 42 CFR 435.1010 define an inmate of a public
+institution as “a person who is living in a public institution […]” and a public
+institution as “an institution that is the responsibility of a governmental unit or
+over which a governmental unit exercises administrative control […].”
+• A correctional institution is considered a public institution and may include
+state or federal prisons, local jails, detention facilities, or other penal settings
+(e.g., boot camps, wilderness camps).
+• CMS considers an individual of any age to be an inmate if the individual is in
+custody and held involuntarily through operation of law enforcement
+authorities in a public institution.
+5
+[[page 6]]
+Definitions of Inmates and a Public Institution (slide 2 of 3)
+• CMS issued a State Health Official (SHO) letter on April 28, 2016, to provide
+guidance to states on facilitating access to Medicaid-covered services for
+individuals reentering the community and address frequently asked questions
+(FAQs).
+• In the 2016 SHO, CMS clarified that:
+• Individuals on parole, probation, or who have been released to the community
+pending trial (including those under pretrial supervision) are not inmates.
+• An individual on home confinement is not subject to the inmate payment
+exclusion because the individual’s private residence is generally not a public
+institution.
+• An individual who voluntarily resides in a public institution for a temporary period
+after the individual’s case has been adjudicated while arrangements are being
+made for transfer to a community residence is not considered an inmate.
+6
+[[page 7]]
+Definitions of Inmates and a Public Institution (slide 3 of 3)
+• CMS has previously explained that individuals living in certain state or local
+corrections-related supervised community residential facilities are not considered
+inmates if they have freedom of movement and association according to the
+following tenets:
+• Residents are not precluded from working outside the facility in
+employment available to individuals not under justice system supervision.
+• Residents can use community resources "at will.
+"
+• Residents can seek health care treatment in the broader community to the
+same or similar extent as other Medicaid enrollees in the state.
+• For this purpose, "at will" includes and is consistent with requirements
+related to operational house rules where, for example, the residence may
+be closed or locked during certain hours or where residents are required to
+report during certain times and sign in and out.
+7
+[[page 8]]
+Community Engagement and
+Inmates of a Public Institution:
+Exclusion and Mandatory
+Exceptions
+[[page 9]]
+Key Terminology Used in this Deck
+Applicable Individuals: The community engagement requirement applies to applicable
+individuals. Applicable individuals must demonstrate compliance with the community engagement
+requirement as a condition of Medicaid eligibility.
+Review Period:
+• At application, applicable individuals must demonstrate community engagement for at least
+one month preceding the month of application. States may elect to require compliance for
+up to three consecutive months immediately preceding the month of application.
+• At renewal, if the state does not elect to conduct more frequent verifications, the review
+period is the eligibility coverage period that ends when the renewal is due.
+Exclusions: Apply to specified excluded individuals who are excluded from the definition of
+applicable individuals and are therefore not subject to the community engagement requirement.
+Mandatory Exceptions: Apply to applicable individuals who meet the criteria for a mandatory
+exception and are therefore deemed compliant with the community engagement requirement in
+a month.
+§§ 435.551, 435.553, 435.554 9
+[[page 10]]
+Exclusion
+Inmate of a Public Institution
+Section 1902(xx)(9)(A)(ii)(VIII) establishes an exclusion from the community
+engagement (C-E) requirement for individuals who are inmates of a public
+institution.
+If an individual meets the definition of an inmate of a public institution, as defined at 42
+CFR 435.1010, in the month of application or when the state processes the renewal,
+they would be a specified excluded individual (SEI), as specified at 42 CFR
+435.554(c)(9).
+The SEI status of an individual must be determined first to determine whether
+the individual must be assessed for compliance with the C-E requirement.
+Specified excluded individuals are not subject to the C-E requirement.
+§ 435.554 10
+[[page 11]]
+Mandatory Exceptions
+Former Specified Excluded Individual
+Section 1902(xx)(3)(A)(i)(I) establishes a mandatory exception for applicable individuals
+if, for part or all of a month in a review period, the individual was a specified excluded
+individual (including because the individual was an inmate of a public institution).
+Recent Inmate of a Public Institution
+The mandatory exception at section 1902(xx)(3)(A)(ii) applies to an individual who was
+an inmate of a public institution, as defined at 42 CFR 435.1010, at any point during
+the 3-month period ending on the first day of a month in which the individual would
+otherwise have to demonstrate community engagement.
+§ 435.553 11
+[[page 12]]
+Scenario #1:
+Exclusion – Inmate of a Public Institution
+1. Anthony is an inmate of a public institution and applies
+for Medicaid in the month of May as part of a reentry
+program for his correctional facility.
+2. The state determines that Anthony generally meets the
+eligibility requirements for the Medicaid adult group.
+3. Because Anthony is an inmate of a public institution, the
+state determines that he is a specified excluded
+individual and therefore is not subject to the C-E
+requirement.
+12
+[[page 13]]
+Scenario #1:
+Exclusion – Inmate of a Public Institution
+At application
+Anthony is not subject to the C-E requirement  Medicaid eligibility approved
+13
+§ 435.554
+[[page 14]]
+1. 2. 3. 4. Scenario #2:
+Mandatory Exception – Former Specified
+Excluded Individual
+Linda applies for Medicaid in the month of May.
+The state finds that Linda generally meets the eligibility
+requirements for the Medicaid adult group.
+Linda resides in a state that requires one month of
+compliance with C-E at application. The state checks for
+compliance with C-E in April.
+The state finds that Linda is an applicable individual and
+that in April, she was an inmate of a public institution but
+was released by the end of the month.
+[[page 15]]
+Scenario #2:
+Mandatory Exception – Former Specified Excluded Individual
+State that requires 1 month of compliance with C-E at application
+Linda is deemed compliant for the 1 month required by the state  Medicaid eligibility approved
+§ 435.553 15
+[[page 16]]
+Scenario #3:
+Mandatory Exception – Recent Inmate of a Public
+Institution
+1. 2. 3. 4. Tracy applies for Medicaid in the month of May.
+The state finds that Tracy generally meets the eligibility
+requirements for the Medicaid adult group.
+Tracy resides in a state that requires one month of compliance
+with C-E at application. The state checks for compliance with
+C-E in the month of April.
+In its review, the state determines that Tracy is an applicable
+individual and finds that she was an inmate of a public
+institution in January but was released by the end of the
+month.
+16
+[[page 17]]
+Scenario #3:
+Mandatory Exception – Recent Inmate of a Public Institution
+State that requires 1 month of compliance with C-E at application
+Tracy is deemed compliant for the 1 month required by the state  Medicaid eligibility approved
+= 3-month period ending on the first day of the month being assessed
+§ 435.553 17
+[[page 18]]
+Scenario #4:
+Mandatory Exception – Recent Inmate of a
+Public Institution
+1. 2. 3. 4. 5. Jules is currently a Medicaid beneficiary and his 6-month eligibility period
+is July through December.
+Jules lives in a state that initiates renewals approximately 75 days before
+the renewal is due. His renewal is initiated (ex parte process) in October.
+Jules lives in a state that requires 1 month of compliance with C-E at
+renewal and does not conduct more frequent compliance checks.
+The state has information to determine that Jules generally meets the
+eligibility requirements for the Medicaid adult group, but it does not have
+information indicating he is a specified excluded individual.
+In April, Jules was an inmate of a public institution and was released by
+the end of that month.
+18
+[[page 19]]
+Scenario #4:
+Mandatory Exception – Recent Inmate of a Public Institution
+State that requires 1 month of compliance with C-E at renewal
+Jules is deemed compliant for the 1 month required by the state  Medicaid eligibility approved
+= 3-month period ending on the first day of the month being assessed
+§ 435.553 19
+[[page 20]]
+Scenario #5:
+Mandatory Exceptions – Former Specified Excluded Individual &
+Recent Inmate of a Public Institution
+1. 2. 3. 4. 5. Henry is currently a Medicaid beneficiary and his 6-month eligibility period
+is July through December.
+The state initiates renewals approximately 3 months before the renewal is
+due and initiates Henry's renewal (ex parte process) at the beginning of
+October.
+Henry resides in a state that requires 3 months of compliance with C-E
+at renewal and does not conduct more frequent compliance checks.
+The state has information to indicate Henry continues to generally meet
+the eligibility requirements for the Medicaid adult group, but the state does
+not have information to determine he is a specified excluded individual.
+The state has information that Henry was an inmate of a public institution
+during July and until the middle of August, when he was released.
+[[page 21]]
+Scenario #5:
+Mandatory Exceptions – Former SEI & Recent Inmate of a
+Public Institution
+State that requires 3 months of compliance with C-E at renewal
+Henry is deemed compliant for the 3 months required by the state  Medicaid eligibility approved
+= 3-month period ending on the first day of the month being assessed
+§ 435.553 21
+[[page 22]]
+Questions

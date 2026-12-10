@@ -2,8 +2,10 @@
 each with its sentence, the conflicts first and the questions moved to the state facts last; which group a question
 goes in, decided from a Moved line, then its reasons and then who can answer it; the opening paragraph's sentence on
 the moved group; file order within a group; an empty group left out; and every question shown once. The owner
-decided on 2026-10-22 that conflicts come first. The fixture is test_review_pages.py's with the open questions below.
-Its wording is illustration, not a checked statement of any rule.
+decided on 2026-10-22 that conflicts come first. AnsweredGroupTest adds a question a stored source answers, as
+decision record 0022 sets out: its group, after the open groups and before the moved one, with its sentence, the
+opening paragraph's sentence on it, and what an answered question shows. The fixture is test_review_pages.py's with
+the open questions below. Its wording is illustration, not a checked statement of any rule.
 """
 
 from __future__ import annotations
@@ -11,11 +13,11 @@ from __future__ import annotations
 import re
 import unittest
 
-from test_review_pages import OPEN_QUESTIONS, GeneratorTestCase, fixture
+from test_review_pages import OPEN_QUESTIONS, GeneratorTestCase, comment_line, fixture
 
-OPENING = ("Each is a policy question only CMS, a state or a policy person can answer, and the rows it names wait on "
-           "the answer. They are grouped by why they are open, with conflicts first, since each of those has two "
-           "sources that say different things.")
+OPENING = ("Each open question is a policy question only CMS, a state or a policy person can answer, and the rows it "
+           "names wait on the answer. They are grouped by why they are open, with conflicts first, since each of "
+           "those has two sources that say different things.")
 CONFLICTS = ("## Where the sources conflict\n\nTwo sources say different things, and HourKeep does not pick a side "
              "until someone who can decide says which governs.\n")
 FEDERAL = ("## Questions about the federal rule\n\nThe federal rule raises these and does not answer them. CMS can "
@@ -165,6 +167,76 @@ class QuestionGroupsTest(GeneratorTestCase):
         self.assertNotIn("A state's own rules or its Medicaid agency's pages", page)
         self.assertEqual(re.findall(r"(?m)^## .*$", page),
                          [group.split("\n")[0] for group in GROUPS if group != STATE_RULES])
+
+    def test_with_no_answered_question_the_page_has_no_answered_group_or_sentence(self):
+        page = self.page("open-questions.md")
+        self.assertNotIn(OPENING_ANSWERED, page)
+        self.assertNotIn("## Answered by a published source", page)
+
+
+# A question a stored source answers, as decision record 0022 sets out, its second Source running onto a continuation
+# line, and the group the page gives it, with the sentence the opening paragraph gains.
+ANSWERED_TITLE = "Is the time to ask for a hearing at most 90 days?"
+ANSWERED_TEXT = """### Is the time to ask for a hearing at most 90 days?
+
+- Answered: 2026-12-09
+- Rows: hearing-request-period, notice-response-period
+- Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3 "not to exceed 90 days"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4 "30 calendar
+  days"
+- Note: The ceiling is in 42 CFR 431.221(d).
+"""
+ANSWERED = ("## Answered by a published source\n\nThese were open questions. A published source now answers each, "
+            "named under its old title.\n")
+OPENING_ANSWERED = ("A group after the open questions holds questions a published source now answers, each under its "
+                    "old title.")
+
+
+def answered_fixture():
+    corpus = fixture()
+    corpus.files[OPEN_QUESTIONS] = questions_text(QUESTIONS) + "\n" + ANSWERED_TEXT
+    return corpus
+
+
+class AnsweredGroupTest(GeneratorTestCase):
+    corpus_factory = staticmethod(answered_fixture)
+    section = QuestionGroupsTest.section
+
+    def test_puts_the_answered_group_after_the_open_groups_and_before_the_moved(self):
+        page = self.page("open-questions.md")
+        self.assertEqual(re.findall(r"(?m)^## .*$", page), [group.split("\n")[0] for group in
+                                                             (CONFLICTS, FEDERAL, STATE_RULES, STATE_CHOICE, ANSWERED,
+                                                              MOVED)])
+        self.assertIn("\n" + ANSWERED + "\n", page)
+
+    def test_gives_the_answered_question_its_title_as_its_heading_in_its_group(self):
+        page = self.page("open-questions.md")
+        self.assertEqual(re.findall(r"(?m)^### (.*)$", self.section(page, ANSWERED)), [ANSWERED_TITLE])
+
+    def test_adds_the_sentence_on_the_answered_group_to_the_opening_paragraph_before_the_moved_one(self):
+        self.assertIn("\n\n" + OPENING + " " + OPENING_ANSWERED + " " + OPENING_MOVED + "\n\n",
+                      self.page("open-questions.md"))
+
+    def test_shows_the_date_every_source_linked_each_row_linked_the_note_and_comment_links_under_the_old_title(self):
+        section = self.section(self.page("open-questions.md"), ANSWERED)
+        self.assertIn("\n".join([
+            "### " + ANSWERED_TITLE,
+            "",
+            "- Answered on 2026-12-09",
+            "- Source: [docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3](../domain/sources/ecfr/2026-10-14/"
+            '42-cfr-431.221.xml#L3) "not to exceed 90 days"',
+            "- Source: [docs/domain/cms-2454-ifc/2026-11094.xml:4](../domain/cms-2454-ifc/2026-11094.xml#L4) "
+            '"30 calendar days"',
+            "- Rows the answer changed or added: [hearing-request-period](fair-hearings.md#hearing-request-period), "
+            "[notice-response-period](fair-hearings.md#notice-response-period)",
+            "- Note: The ceiling is in [42 CFR 431.221(d)](https://www.ecfr.gov/current/title-42/section-431.221"
+            "#p-431.221%28d%29).",
+            comment_line("Is%20the%20time%20to%20ask%20for%20a%20hearing%20at%20most%2090%20days%3F"),
+            "",
+        ]), section)
+        for absent in ("Why it is open", "Who can answer", "Rows it holds up"):
+            with self.subTest(absent=absent):
+                self.assertNotIn(absent, section)
 
 
 if __name__ == "__main__":

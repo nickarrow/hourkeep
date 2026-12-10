@@ -3,14 +3,22 @@ This file holds the skill's rule items for one topic of the corpus: renewals eve
 group under SSA 1902(e)(14)(L)(i) and (iii), which Public Law 119-21 section 71107(a) adds; the preamble's reminder that
 most of the people required to demonstrate community engagement are also subject to renewals every 6 months; how far
 back coverage reaches for applications from 2027, under section 71112(a), (b) and (d) of the same law; what CMS's letter
-SMD 26-001 says of renewals in 2027, on its pages 3 to 13; and how the preamble reads them. The exemption in SSA
+SMD 26-001 says of renewals in 2027, on its pages 3 to 13; and how the preamble reads them. It also holds what CMS's
+bulletin of 2026-11-18 says of the retroactive months from 2027, community engagement in them included, and the worked
+example of SMD 26-001's first path in CMS's companion deck. (Added 2026-12-09; read in
+docs/domain/sources/cms/cib-2026-11-18.txt:647 and
+docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.txt:291.) The exemption in SSA
 1902(e)(14)(L)(ii), six-month-renewals-do-not-apply-to-exempt-american-indians-and-alaska-natives, and SMD 26-001's two
 paths for renewals already scheduled in 2027, reschedule-2027-renewals-to-six-months and keep-scheduled-2027-renewals,
 are rows of the topic on notices of noncompliance and fair hearings, so they have no rule items here. The rows this file
 names from the topic on which months are checked, renewal-initiated-when-ex-parte-review-begins,
+eligibility-effective-up-to-third-month-before-application,
+applicant-shows-one-to-three-consecutive-months-before-application,
+hold-harmless-applies-only-to-conditioning-eligibility and cms-may-temporarily-exempt-a-state-showing-good-faith-effort,
+have their rule items in that topic's file, and postpartum-period-runs-from-the-end-of-pregnancy has its rule item in
+the topic on who the requirement applies to. (Corrected 2026-12-09: said "renewal-initiated-when-ex-parte-review-begins,
 eligibility-effective-up-to-third-month-before-application, hold-harmless-applies-only-to-conditioning-eligibility and
-cms-may-temporarily-exempt-a-state-showing-good-faith-effort, have their rule items in that topic's file, and
-postpartum-period-runs-from-the-end-of-pregnancy has its rule item in the topic on who the requirement applies to. Each
+cms-may-temporarily-exempt-a-state-showing-good-faith-effort"; full review 2026-12-09, cold reader R5-1.) Each
 item restates one row of `docs/domain/community-engagement-extract.md` in short form, and where an item and its row
 differ, the row wins. Paths that begin with docs/ are from the repository root, not from this skill's folder. Each item
 ends with its row's identifier in square brackets and the row's citation. In these items, the requirement is the
@@ -85,14 +93,50 @@ conditions are met, eligibility-effective-up-to-third-month-before-application. 
 governs is the open question "For an applicant from 2027, which governs how far back eligibility reaches: the
 regulation's third month before the month of application, or the statute's month before for the adult expansion group
 and second month before for everyone else?". Which governs is not picked. None of the four says anything of community
-engagement, and whether the requirement is assessed for a month of retroactive eligibility, and on which months, is the
-open question "Is community engagement assessed for a month of retroactive eligibility, and on which months?". Which of
-the two subparagraphs reaches a person described in SSA 1902(a)(10)(A)(i)(VIII) and enrolled under a waiver is the open
-question "From 2027, how far back does Medicaid reach for a person described in SSA 1902(a)(10)(A)(i)(VIII) who is
-enrolled under a section 1115 demonstration: the month before the month of application, or the second month before?".
-CMS's letter SMD 26-001 reads the date as applications made on or after January 1, 2027, says CMS expects to issue
-additional guidance on section 71112, and says that months of coverage under the retroactive eligibility period would
-not be included in an individual's eligibility period.
+engagement. CMS's bulletin of 2026-11-18, in
+states-must-apply-shortened-retroactive-months-before-section-435-915-changes, takes the statute's side: it says states
+must implement the changes section 71112 made to SSA 1902(a)(34), that CMS intends to propose changes to 42 CFR 435.915
+to align the regulations with SSA 1902(a)(34), and that if a final rule on this topic is not effective before January 1,
+2027, CMS anticipates that it would not take enforcement action against a state that applied the implementing policies
+its deck discusses. The bulletin is guidance and amends neither text, and § 435.915(a) still says the third month, so
+the question stays open, narrowed under decision record 0022, and no side is picked here. The same bulletin answers one
+question this group named as open, now marked answered under its old title in docs/domain/open-questions.md, and narrows
+another. CMS does not interpret SSA 1902(xx)(1)(A) or (B) to apply when determining whether an individual is eligible
+for coverage during the retroactive eligibility period, community-engagement-not-assessed-for-retroactive-months, which
+answers "Is community engagement assessed for a month of retroactive eligibility, and on which months?". The months an
+applicant shows at application, applicant-shows-one-to-three-consecutive-months-before-application in the topic on which
+months are checked, are the 1 to 3 consecutive months immediately before the month of application, so they can be the
+same calendar months as the retroactive months; the bulletin has that showing made as a condition of eligibility at
+application, and does not read it as deciding coverage for those months. CMS reads SSA
+1902(a)(34)(A) as reaching individuals enrolled, as CMS interprets that word, in the adult group under the state plan,
+and (B) as reaching populations eligible only under section 1115(a)(2) expenditure authority unless the demonstration
+authorities expressly make it not applicable, enrolled-in-adult-group-means-granted-a-prospective-eligibility-period and
+section-1115-only-populations-get-two-retroactive-months, which narrows the open question "From 2027, how far back does
+Medicaid reach for a person described in SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section 1115 demonstration:
+the month before the month of application, or the second month before?". The bulletin also says retroactive eligibility
+would be prohibited for any month in which an applicant filed an application but was found ineligible for any reason,
+no-retroactive-coverage-for-a-month-of-a-denied-application, and whether an applicant found ineligible for failing to
+show community engagement has coverage for the months before the month of application is the open question "Does an
+applicant found ineligible for failing to show community engagement have coverage for the months before the month of
+application?". A second conflict reaches no-retroactive-coverage-for-a-month-of-a-denied-application and the row on
+42 CFR 435.558(e) in the topic on notices of noncompliance and fair hearings: CMS's bulletin of 2026-11-18 says
+retroactive eligibility would be prohibited for any month in which an applicant filed an application but was found
+ineligible for any reason, while 42 CFR 435.558(e), as the June 29, 2026 correction prints it, bars any restriction on a
+person's ability to receive coverage if determined eligible upon reapplication based on a prior denial for
+noncompliance, so for a person denied for noncompliance in one month who applies again later and is found eligible, the
+denied month can fall in the new application's retroactive period and the two texts give different answers for it; each
+row's Note names the other text, which governs is the open question "Does a person found eligible on applying again
+after a denial for noncompliance get retroactive coverage for the month of the denied application?", and it is not
+picked. CMS's letter SMD 26-001 reads the date as applications made on or after January 1, 2027, says CMS expects
+to issue additional guidance on section 71112, and says that months of coverage under the retroactive eligibility period
+would not be included in an individual's eligibility period. (Corrected 2026-12-09: said "None of the four says anything
+of community engagement, and whether the requirement is assessed for a month of retroactive eligibility, and on which
+months, is the open question "Is community engagement assessed for a month of retroactive eligibility, and on which
+months?". Which of the two subparagraphs reaches a person described in SSA 1902(a)(10)(A)(i)(VIII) and enrolled under a
+waiver is the open question "From 2027, how far back does Medicaid reach for a person described in SSA
+1902(a)(10)(A)(i)(VIII) who is enrolled under a section 1115 demonstration: the month before the month of application,
+or the second month before?"."; decision record 0022; read in docs/domain/sources/cms/cib-2026-11-18.txt:482, :516,
+:535, :631, :647 and :651, and docs/domain/sources/federal-register/C1-2026-11094.xml:191.)
 - SSA 1902(a)(34), as Public Law 119-21 section 71112(a) amends it, has a State plan provide that, in the case of any
   individual who has been determined to be eligible for medical assistance under the plan and is enrolled under SSA
   1902(a)(10)(A)(i)(VIII), such assistance will be made available to the individual for care and services included under
@@ -118,6 +162,76 @@ not be included in an individual's eligibility period.
   pregnancy-related assistance with respect to individuals whose eligibility for such assistance is based on an
   application made on or after the first day of the first quarter that begins after December 31, 2026.
   [section-71112-applies-to-applications-from-first-quarter-after-2026] Pub. L. 119-21, sec. 71112(d)
+- CMS's bulletin of 2026-11-18 says that section 71112 of Public Law 119-21 amends SSA 1902(a)(34) to change the
+  retroactive eligibility period in Medicaid for applications made on or after January 1, 2027; that states must
+  implement the changes made to SSA 1902(a)(34); that CMS intends to propose changes to 42 CFR 435.915 to align the
+  regulations with SSA 1902(a)(34); that if a final rule on this topic is not effective before January 1, 2027, CMS
+  anticipates that it would not take enforcement action against a state that applied the implementing policies discussed
+  in the bulletin's deck; and that these changes apply to all 50 states, D.C., and the territories.
+  [states-must-apply-shortened-retroactive-months-before-section-435-915-changes] CMS CIB of 2026-11-18, slide 26
+- CMS's bulletin of 2026-11-18 says that, under longstanding section 1115 demonstration special terms and conditions,
+  all requirements of the Medicaid program expressed in federal laws, regulations, and policy statements that are not
+  waived or identified as not applicable apply to the demonstration, so CMS has long interpreted SSA 1902(a)(34) to
+  apply to populations eligible only under section 1115(a)(2) expenditure authority unless it is expressly made not
+  applicable to that population in the demonstration authorities; that CMS will continue to interpret SSA 1902(a)(34) as
+  applying to such populations unless made non-applicable in the demonstration authorities; and that, because such
+  populations are not eligible under the state plan in the adult group, CMS will consider the two-month retroactive
+  eligibility period in SSA 1902(a)(34)(B) to apply to them unless it is expressly made not applicable.
+  [section-1115-only-populations-get-two-retroactive-months] CMS CIB of 2026-11-18, slide 28
+- CMS's bulletin of 2026-11-18 says that some states are authorized through a section 1115 demonstration to waive the
+  requirement to provide retroactive eligibility or to limit the length of the statutory retroactive eligibility period
+  for a state plan population, and that the changes made by section 71112 of the WFTC legislation, Public Law 119-21, do
+  not newly require states that waive retroactive eligibility to begin providing retroactive coverage or end existing
+  demonstration authority. [demonstration-waiving-retroactive-coverage-need-not-start-it] CMS CIB of 2026-11-18, slide
+  28
+- CMS's bulletin of 2026-11-18 says that states must rely on the individual's eligibility status and, if applicable,
+  eligibility group for the month in which the application is made to determine whether an individual could receive one
+  or two months of retroactive eligibility, and that in either case medical assistance is available for care and
+  services furnished during the retroactive eligibility period only if the individual was (or upon application would
+  have been) eligible for such assistance when the care and services were furnished.
+  [one-or-two-retroactive-months-set-by-status-in-month-of-application] CMS CIB of 2026-11-18, slide 29
+- CMS's bulletin of 2026-11-18 says that SSA 1902(a)(34)(A) applies to individuals who are enrolled in the adult group
+  under the state plan; that CMS interprets enrolled in SSA 1902(a)(34)(A) to mean that the individual has been granted
+  an eligibility period for prospective coverage that is consistent with the renewal time frames in SSA 1902(e)(14)(L)
+  or 42 CFR 435.916, based on eligibility in the month in which the application is made; and that therefore individuals
+  enrolled, as that term is interpreted, in the adult group under the state plan may receive up to 1 month of
+  retroactive eligibility prior to the month of application if the individual was eligible for medical assistance when
+  the care or services were furnished. [enrolled-in-adult-group-means-granted-a-prospective-eligibility-period] CMS CIB
+  of 2026-11-18, slide 29
+- CMS's bulletin of 2026-11-18 says that SSA 1902(a)(34)(B) applies to individuals not described in SSA 1902(a)(34)(A),
+  that is, individuals not enrolled in the adult group under the state plan for whom retroactive eligibility applies,
+  who may receive up to 2 months of retroactive eligibility prior to the month of application if the individual was
+  eligible for medical assistance when the care or services were furnished; that because SSA 1902(a)(34)(B) does not
+  specify that an individual must be eligible or enrolled in the month of application to receive retroactive coverage,
+  it applies to any individuals for whom retroactive eligibility applies, but who are not eligible for prospective
+  coverage based on their eligibility in the month of application; and that this includes individuals who are not
+  eligible for prospective coverage but received Medicaid-covered services and were eligible in the adult group during
+  one or both months of the retroactive eligibility period, who are not considered enrolled in the adult group for
+  purposes of retroactive eligibility because they were not enrolled based on eligibility in the month of application
+  and granted an eligibility period. [two-retroactive-months-for-applicants-not-eligible-prospectively] CMS CIB of
+  2026-11-18, slide 30
+- CMS's bulletin of 2026-11-18 says that, under SSA 1902(xx)(1)(A), an applicable individual who has filed an
+  application must, as a condition of eligibility, demonstrate community engagement for at least 1 but not more than 3
+  consecutive months, as specified by the state, immediately preceding the month of application; that, under SSA
+  1902(xx)(1)(B), an applicable individual must, as a condition of eligibility, demonstrate community engagement for one
+  or more months, as specified by the state, during the period between the individual's most recent determination or
+  redetermination of eligibility and the next regularly scheduled redetermination of eligibility, or, if the state has
+  elected to verify compliance with community engagement more frequently, between the most recent and next such
+  verification; that SSA 1902(xx) requires a demonstration of community engagement only at these two moments, and does
+  not directly require an applicable individual to demonstrate community engagement as a condition of eligibility for
+  coverage in the retroactive eligibility period or provide clear direction regarding the application of a community
+  engagement requirement in the retroactive eligibility period; that because the community engagement statute applies at
+  those two distinct points, CMS does not interpret SSA 1902(xx)(1)(A) or (B) to apply when determining whether an
+  individual is eligible for coverage during the retroactive eligibility period; and, in a footnote, that the
+  requirements established at section 1902(a)(xx)(1) to establish a community engagement requirement for applicable
+  individuals do not apply to the retroactive eligibility requirements established at SSA 1902(a)(34).
+  [community-engagement-not-assessed-for-retroactive-months] CMS CIB of 2026-11-18, slides 33-35
+- CMS's bulletin of 2026-11-18 says that retroactive eligibility would be prohibited for any month in which an applicant
+  filed an application but was found ineligible for any reason, including due to noncompliance with community
+  engagement, and, in a footnote, that this prohibition would ensure the proper and efficient operation of the state
+  plan under SSA 1902(a)(4) and assure that eligibility for care and services will be determined in a manner consistent
+  with simplicity of administration under SSA 1902(a)(19). [no-retroactive-coverage-for-a-month-of-a-denied-application]
+  CMS CIB of 2026-11-18, slide 34
 ## Who CMS's letter SMD 26-001 says is renewed every 6 months
 The conflict at the start of the group on renewals every 6 months under the statute reaches
 other-groups-keep-renewals-every-12-months, whose Note sets the letter's account of 42 CFR 435.916 (2023) beside §
@@ -225,7 +339,12 @@ second-path-next-renewal-scheduled-6-months-after-new-period-begins, whose Notes
 conflict at the start of the group on how far back coverage reaches bears on the first of them too; no side is picked.
 On the first path, the date the new 6-month period begins is the open question "Under SMD 26-001's first transition
 path, on what date does the new 6-month eligibility period begin for a person whose 12-month period began more than 6
-months before January 1, 2027?". The letter's reading of scheduled sits beside the preamble's reading of initiated, in
+months before January 1, 2027?". CMS's companion deck to SMD 26-001 works the letter's Example 2 as one case,
+first-path-example-renewal-completed-in-february-new-period-from-march-1, in which a renewal completed in February gives
+a new period that starts in March; it states no rule for other dates, so the question stays open, narrowed under
+decision record 0022. (Added 2026-12-09; read in
+docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.txt:291.) The
+letter's reading of scheduled sits beside the preamble's reading of initiated, in
 renewal-initiated-when-ex-parte-review-begins, for when an enrollee is first checked, and the two are not merged. The
 conflict at the start of the group on who CMS's letter SMD 26-001 says is renewed every 6 months, for a person in the
 adult expansion group whose renewal is initiated before January 1, 2027 and completed on or after it, reaches
@@ -266,6 +385,15 @@ period 6 months or 12?"; no side is picked.
   reschedule-2027-renewals-to-six-months. The letter does not give the date on which the person's eligibility is
   renewed, or the first or last day of the new period, and the example does not name community engagement.
   [first-path-6-month-period-granted-from-date-eligibility-is-renewed] CMS SMD 26-001, pp. 4, 8-9
+- In CMS's companion deck to SMD 26-001, working the letter's Example 2 for a state that reschedules renewal initiation
+  dates, the state initiates on January 1, 2027 the renewal of a person enrolled in the adult expansion group whose
+  eligibility period is May 1, 2026, to April 30, 2027, to transition them to a 6-month renewal schedule; if the state
+  completes the renewal in February, and the person is found eligible, they would be granted a new, 6-month eligibility
+  period that would start in March, March 1, 2027 through August 31, 2027. It is one worked example, and the deck
+  states no rule for a renewal completed in another month or for the day a new period begins. The state's path is
+  reschedule-2027-renewals-to-six-months.
+  [first-path-example-renewal-completed-in-february-new-period-from-march-1] CMS section 71107 overview slide deck of
+  2026-04-03, slides 17-18
 - In SMD 26-001's Example 5, in a state that does not reschedule already-set 2027 renewal initiation dates, a person
   enrolled in the adult expansion group before January 1, 2027 whose Medicaid eligibility period is August 1, 2026,
   through July 31, 2027, has their renewal initiated on May 3, 2027, as was already planned; the state determines they

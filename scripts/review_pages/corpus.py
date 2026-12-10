@@ -26,9 +26,11 @@ class Topic(NamedTuple):
 
 
 class Question(NamedTuple):
-    """An open question: its ### heading and its fields, each name to its value with continuation lines joined."""
+    """An open question: its ### heading, its fields, each name to its first value with continuation lines joined,
+    and the value of every Source it holds, likewise joined, which an answered question shows."""
     heading: str
     fields: Dict[str, str]
+    sources: List[str]
 
 
 def read_bytes(root: Path, path: str) -> Optional[bytes]:
@@ -89,27 +91,35 @@ def read_topics(root: Path) -> List[Topic]:
 
 
 def read_questions(root: Path) -> List[Question]:
-    """Each ### question of the open questions file with its list of fields. A field name that repeats, as Source
-    does, keeps its first value; the pages show none of those."""
+    """Each ### question of the open questions file with its list of fields. A field name that repeats keeps its
+    first value in `fields`, and every Source is kept in `sources` too, since an answered question shows them all."""
     data = read_bytes(root, OPEN_QUESTIONS)
     if data is None:
         return []
     questions: List[Question] = []
     field: Optional[str] = None  # the field whose value continuation lines extend, if it is the first of its name
+    source = False  # whether continuation lines extend the question's last Source
     for line in decoded_lines(data):
         heading = HEADING.match(line)
         match = None if heading else FIELD.match(line)
         if heading:
-            field = None
+            field, source = None, False
             if heading.group(1) == "###":
-                questions.append(Question(heading.group(2).strip(), {}))
+                questions.append(Question(heading.group(2).strip(), {}, []))
         elif match and questions:
+            value = (match.group(2) or "").strip()
             field = None if match.group(1) in questions[-1].fields else match.group(1)
-            questions[-1].fields.setdefault(match.group(1), (match.group(2) or "").strip())
-        elif field is not None and line.startswith("  ") and line.strip():
-            questions[-1].fields[field] = (questions[-1].fields[field] + " " + line.strip()).strip()
+            questions[-1].fields.setdefault(match.group(1), value)
+            source = match.group(1) == "Source"
+            if source:
+                questions[-1].sources.append(value)
+        elif (field is not None or source) and line.startswith("  ") and line.strip():
+            if field is not None:
+                questions[-1].fields[field] = (questions[-1].fields[field] + " " + line.strip()).strip()
+            if source:
+                questions[-1].sources[-1] = (questions[-1].sources[-1] + " " + line.strip()).strip()
         else:
-            field = None
+            field, source = None, False
     return questions
 
 

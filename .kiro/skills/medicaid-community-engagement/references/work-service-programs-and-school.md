@@ -121,7 +121,12 @@ of Labor or the Department of Veterans Affairs, with no approval by a Secretary,
 training program of the Department of Labor or Veterans Affairs that serves veterans must be an approved work program.
 Section 1902(xx)(9)(D) of the Act gives work program the meaning of section 6(o)(1) of the Food and Nutrition Act of
 2008, whose fourth kind is also approved by the Secretary, whom the preamble names as the Secretary of Agriculture. The
-preamble gives no reading of the change for veterans. Which governs is not picked.
+preamble gives no reading of the change for veterans. Which governs is not picked. The Secretary of Agriculture's own
+rule, 7 CFR 273.24(a)(3)(iv), for purposes of the SNAP time limit, says any employment and training program of the
+Department of Labor or Veterans Affairs that serves veterans shall be an approved work program, which narrows the open
+question "Does a work program for veterans need the approval of the Secretary of Agriculture?" and does not answer it. A
+final rule amending 7 CFR 273.24 could change that. (Added 2026-12-09; read in
+docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:19; decision record 0022.)
 - For § 435.552, a work program means a program that is one of the five kinds § 435.552(b) lists. The first is a program
   under title I of the Workforce Innovation and Opportunity Act, Pub. L. 113-128, 29 U.S.C. 3111 et seq.
   [work-program-wioa-title-i] 42 CFR 435.552(b); 91 FR 33470

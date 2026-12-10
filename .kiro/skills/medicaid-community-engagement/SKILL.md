@@ -9,7 +9,9 @@ This skill restates rows of `docs/domain/community-engagement-extract.md` in sho
 Its rule items are in the topic files listed under Topics, and each ends with its row's identifier and citation. The
 row, with its stored source, quoted words and limits, is the authority, and where the skill and a row differ, the row
 wins. State facts are in `docs/domain/states/federal.json` and `docs/domain/states/co.json`; policy questions nobody
-has answered yet are in `docs/domain/open-questions.md`. Paths that begin with docs/ are from the repository root,
+has answered yet are in `docs/domain/open-questions.md`, which also keeps, under their old titles, the questions a
+published source has since answered and those whose part moved to the state facts (Added 2026-12-09; decision record
+0022). Paths that begin with docs/ are from the repository root,
 not from this skill's folder. Every check so far, of the rows and of the skill, was made by an AI agent.
 
 The rule items say what the rules are and where they come from. Whether a requirement applies to a person, whether they
@@ -54,9 +56,10 @@ cross-check.
   date coverage takes effect, the good faith effort exemption CMS may grant a state, and the optional hold harmless
   period of CMS's letter SMD 26-006. Read it before answering those.
 - [Renewals every 6 months, from 2027](references/renewals-every-6-months.md): renewals every 6 months for the adult
-  expansion group, how far back coverage reaches for applications from 2027, and what CMS's letter SMD 26-001 says of
-  renewals in 2027, such as for people who apply, for households and on moving between groups. Read it before
-  answering those.
+  expansion group, how far back coverage reaches for applications from 2027 and whether the requirement is assessed for
+  those months, and what CMS's letter SMD 26-001 says of renewals in 2027, such as for people who apply, for households
+  and on moving between groups. Read it before answering those. (Added 2026-12-09, the words on whether the requirement
+  is assessed for those months; read in docs/domain/sources/cms/cib-2026-11-18.txt:647.)
 - [Monthly income, income counted as work hours, and seasonal workers](references/income-and-seasonal-work.md): a
   monthly income of at least the federal minimum wage times 80 hours, the 6-month average for seasonal workers and who
   they are, how monthly income is determined, and income counted as hours of work. Read it before answering those.

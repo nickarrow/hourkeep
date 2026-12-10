@@ -25,6 +25,13 @@ for those months, and when the requirement started for them are the agency's det
 reaches for a person are Conditional, as `SKILL.md` says: they turn on the State's start date, the number of months the
 State chooses and when their renewal is initiated.
 ## The requirement, and the months an applicant shows
+CMS's bulletin of 2026-11-18 answers the question on whether the requirement is assessed for a month of retroactive
+eligibility, which the item for applicant-shows-one-to-three-consecutive-months-before-application named as open; it is
+marked answered in docs/domain/open-questions.md, and the item now names the open question on an applicant found
+ineligible for failing to show community engagement. (Corrected 2026-12-09: the item said "Whether the requirement is
+assessed for a month of retroactive eligibility before the month of application, and on which months, is the open
+question "Is community engagement assessed for a month of retroactive eligibility, and on which months?"."; decision
+record 0022; read in docs/domain/sources/cms/cib-2026-11-18.txt:647 and :651.)
 - A State must require applicable individuals, as defined at § 435.551, to demonstrate community engagement under §
   435.552, or be deemed to demonstrate community engagement under § 435.553 or, if applicable, § 435.555, as a condition
   of eligibility for medical assistance. Where the State does not offer the short-term hardship exception of § 435.555,
@@ -34,9 +41,14 @@ State chooses and when their renewal is initiated.
 - For an applicable individual who files an application for medical assistance under a State plan, or a waiver of such
   plan, the State must require demonstration of community engagement for at least one, but not more than 3, consecutive
   months, as specified in the State plan, immediately preceding the month of application. The State chooses the number,
-  and the month of application itself is not one of those months. Whether the requirement is assessed for a month of
-  retroactive eligibility before the month of application, and on which months, is the open question "Is community
-  engagement assessed for a month of retroactive eligibility, and on which months?".
+  and the month of application itself is not one of those months. CMS's informational bulletin on the Working Families
+  Tax Cut legislation says CMS does not interpret the statute's requirement to apply when determining whether an
+  individual is eligible for coverage during the retroactive eligibility period,
+  community-engagement-not-assessed-for-retroactive-months, in the topic on renewals; the months this
+  paragraph assesses can fall in that period, and CMS reads their showing as a condition of eligibility at application,
+  and not of coverage in those months. Whether an applicant found ineligible for failing to show community engagement
+  has coverage for the months before the month of application is the open question "Does an applicant found ineligible
+  for failing to show community engagement have coverage for the months before the month of application?".
   [applicant-shows-one-to-three-consecutive-months-before-application] 42 CFR 435.556(a), (a)(1); 91 FR 33473
 - The preamble interprets the requirement to mean that, at a minimum, States must require applicable individuals to
   demonstrate community engagement in the 1 month prior to the month of application, and that States may elect to extend
@@ -286,16 +298,36 @@ care and services furnished in or after the second month before that month, wher
 application made on or after the first day of the first quarter that begins after December 31, 2026. Section 71112(b)
 amends SSA 1905(a) the same way. CMS's letter SMD 26-001 reads the amendment as limiting individuals in the adult group
 to a maximum of one month of retroactive eligibility prior to the month of application, for applications made on or
-after January 1, 2027. No stored source amends § 435.915(a) or says how it and either subparagraph apply together. The
-open question is "For an applicant from 2027, which governs how far back eligibility reaches: the regulation's third
-month before the month of application, or the statute's month before for the adult expansion group and second month
-before for everyone else?". Which governs is not picked.
+after January 1, 2027. No stored source amends § 435.915(a). CMS's bulletin of 2026-11-18,
+states-must-apply-shortened-retroactive-months-before-section-435-915-changes in the topic on renewals every 6 months,
+takes the statute's side: it says states must implement the changes section 71112 made to SSA 1902(a)(34), that CMS
+intends to propose changes to § 435.915 to align the regulations with SSA 1902(a)(34), and that if a final rule on this
+topic is not effective before January 1, 2027, CMS anticipates that it would not take enforcement action against a state
+that applied the implementing policies its deck discusses. The bulletin is guidance and amends neither text. The open
+question is "For an applicant from 2027, which governs how far back eligibility reaches: the regulation's third month
+before the month of application, or the statute's month before for the adult expansion group and second month before for
+everyone else?". Which governs is not picked, and the question stays open, narrowed under decision record 0022. The same
+bulletin answers the question on whether the requirement is assessed for a month of retroactive eligibility, which the
+item for eligibility-effective-up-to-third-month-before-application named as open, and says no month in which an
+applicant filed an application and was found ineligible for any reason gets retroactive coverage,
+no-retroactive-coverage-for-a-month-of-a-denied-application. (Corrected 2026-12-09: said "No stored source amends §
+435.915(a) or says how it and either subparagraph apply together.", and the item for
+eligibility-effective-up-to-third-month-before-application said "Whether the requirement is assessed for a month of
+retroactive eligibility, and on which months, is the open question "Is community engagement assessed for a month of
+retroactive eligibility, and on which months?"."; decision record 0022; read in
+docs/domain/sources/cms/cib-2026-11-18.txt:482, :647 and :651.)
 - The agency must make eligibility for Medicaid effective no later than the third month before the month of application
   if the individual received Medicaid services, at any time during that period, of a type covered under the plan, and
   would have been eligible for Medicaid at the time they received the services if they had applied, or someone had
-  applied for them, regardless of whether the individual is alive when application for Medicaid is made. Whether the
-  requirement is assessed for a month of retroactive eligibility, and on which months, is the open question "Is
-  community engagement assessed for a month of retroactive eligibility, and on which months?".
+  applied for them, regardless of whether the individual is alive when application for Medicaid is made. CMS's
+  informational bulletin on the Working Families Tax Cut legislation says CMS does not interpret the statute's
+  requirement to apply when determining whether an individual is eligible for coverage during the retroactive
+  eligibility period, community-engagement-not-assessed-for-retroactive-months, and that retroactive eligibility would
+  be prohibited for any month in which an applicant filed an application but was found ineligible for any reason,
+  noncompliance with community engagement included, no-retroactive-coverage-for-a-month-of-a-denied-application; both
+  are in the topic on renewals. Whether an applicant found ineligible for failing to show community
+  engagement has coverage for the months before the month of application is the open question "Does an applicant found
+  ineligible for failing to show community engagement have coverage for the months before the month of application?".
   [eligibility-effective-up-to-third-month-before-application] 42 CFR 435.915(a), (a)(1), (a)(2); eCFR 2026-11-30
 - The agency may make eligibility for Medicaid effective on the first day of a month if an individual was eligible at
   any time during that month. [eligibility-may-start-first-day-of-month] 42 CFR 435.915(b); eCFR 2026-11-30

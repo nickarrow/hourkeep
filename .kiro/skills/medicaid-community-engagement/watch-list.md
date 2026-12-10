@@ -289,6 +289,18 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   agency `food-and-nutrition-administration`, not `food-and-nutrition-service`, which returned none of them on
   2026-12-01, so each check uses the first. On 2026-12-01 there was no final rule on either. (Added 2026-12-01; the
   API's agency list and documents, read 2026-12-01, not stored.)
+  Rows also: `work-program-for-veterans-dol-or-va`, in the topic on work, community service, work programs and school,
+  whose Note cites 7 CFR 273.24(a)(3)(iv), in the section on the time limit for able-bodied adults, as narrowing the
+  question "Does a work program for veterans need the approval of the Secretary of Agriculture?" without answering it.
+  Open question also: "What does household mean in the SNAP exclusion of 42 CFR 435.554(c)(7)?", whose narrowed sentence
+  cites 7 CFR 273.1(a). The stored copies of 7 CFR 273.1 and 273.24, as of 2026-12-07, in
+  docs/domain/sources/ecfr/2026-12-07/, are the baseline: on 2026-12-09 eCFR gave 2025-01-17 as part 273's last
+  amendment, so neither proposed rule had reached it. (Added 2026-12-09; decision record 0022; eCFR's versions for part
+  273, read 2026-12-09, not stored; read in docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:19 and
+  docs/domain/sources/ecfr/2026-12-07/7-cfr-273.1.xml:7.) Proposed rule 2026-22944, as published, revises § 273.24's
+  heading, to "SNAP Time Limit", and its paragraphs (a)(5), (c) and (f), and adds (m); it leaves (a)(3), and so
+  (a)(3)(iv), as stored, and a final rule would make this item's words on the section's heading stale. (Read 2026-12-09
+  in https://www.federalregister.gov/documents/full_text/text/2026/11/10/2026-22944.txt, not stored.)
 - The start of a new matching program between CMS and the Department of Education's Federal Student Aid, whose notice
   CMS published on 2026-11-16, Federal Register document 2026-23237 at 91 FR 73601, "Privacy Act of 1974; Matching
   Program", so that CMS and state agencies can verify educational enrollment for community engagement under section
@@ -335,6 +347,19 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   Treasury's definitions for the credit of 26 U.S.C. 45R, stored as of 2026-12-04, which the Notes of
   `seasonal-worker-defined` and `seasonal-basis-defined` quote. (Added 2026-12-08; full review 2026-12-08, corpus R3-1;
   read in docs/domain/sources/ecfr/2026-12-04/26-cfr-1.45R-1.xml:4 and :34.)
+- The next eCFR check of 42 CFR 431.10, 7 CFR 273.1 and 7 CFR 273.24, stored as of 2026-12-07 in
+  docs/domain/sources/ecfr/2026-12-07/. On 2026-12-09 eCFR gave 2026-07-31 as part 431's last amendment and 2025-01-17
+  as part 273's. Event: eCFR shows an amendment of any of the three. Rows, each citing its section in its Note: for §
+  431.10, `hearing-before-agency-instead-of-exchange`; for § 273.1,
+  `snap-household-member-not-exempt-from-work-requirement-excluded`; for § 273.24, `work-for-money`,
+  `unpaid-work-other-than-community-service`, `work-program-state-employment-and-training`,
+  `work-program-for-veterans-dol-or-va` and `non-credit-hour-programs-count-class-and-activity-hours`. Open questions
+  citing them: "May an Exchange appeals entity hear a community engagement denial where a state has delegated its
+  hearings?", on § 431.10; "What does household mean in the SNAP exclusion of 42 CFR 435.554(c)(7)?", on § 273.1; and
+  "Does unpaid help given to a specific individual outside any organization, or through a group that is neither public
+  nor nonprofit, count as unpaid work?" and "Does a work program for veterans need the approval of the Secretary of
+  Agriculture?", the last narrowed, on § 273.24. (Added 2026-12-09; read in the manifest entries for the three
+  files, in the rows' Notes and in docs/domain/open-questions.md.)
 - An amendment of the federal minimum wage rate in 29 U.S.C. 206(a)(1), whose (C) sets $7.25 an hour, the rate 42 CFR
   435.552(a)(6), (a)(7), (e)(2), (f) and (g) use; the $580 the preamble gives for 2026 is $7.25 times 80 hours, and it
   changes when the rate does. Event: an Act amending the rate, or a later edition of the United States Code that shows
@@ -379,9 +404,48 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   regulation's third month before the month of application, or the statute's month before for the adult expansion group
   and second month before for everyone else?", "From 2027, how far back does Medicaid reach for a person described in
   SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section 1115 demonstration: the month before the month of
-  application, or the second month before?", "Is community engagement assessed for a month of retroactive eligibility,
-  and on which months?", "Under SMD 26-001's first transition path, on what date does the new 6-month eligibility
-  period begin for a person whose 12-month period began more than 6 months before January 1, 2027?" and "For a person
-  in the adult expansion group whose renewal is initiated before January 1, 2027 and completed on or after it, is the
-  new eligibility period 6 months or 12?". (Added 2026-12-03; decision record 0018; full review 2026-12-03, red team
-  R4-1; read in docs/domain/sources/cms/smd-26-001.txt:176 and :250.)
+  application, or the second month before?", "Under SMD 26-001's first transition path, on what date does the new
+  6-month eligibility period begin for a person whose 12-month period began more than 6 months before January 1, 2027?"
+  and "For a person in the adult expansion group whose renewal is initiated before January 1, 2027 and completed on or
+  after it, is the new eligibility period 6 months or 12?". (Added 2026-12-03; decision record 0018; full review
+  2026-12-03, red team R4-1; read in docs/domain/sources/cms/smd-26-001.txt:176 and :250.) (Corrected 2026-12-09: the
+  list of open questions also named "Is community engagement assessed for a month of retroactive eligibility, and on
+  which months?", which CMS's bulletin of 2026-11-18 answers and which is marked answered under decision record 0022;
+  read in docs/domain/sources/cms/cib-2026-11-18.txt:647.) CMS's bulletin of 2026-11-18, stored in increment 2.9, was
+  checked on 2026-12-09: it gives guidance on section 71112, which this corpus takes as the additional guidance SMD
+  26-001's footnote 16 says CMS expects to issue, though the bulletin does not call itself that, and it names the
+  changes to 42 CFR 435.915 that CMS intends to propose, which have an item of their own below. Rows also: the 9 rows
+  increment 2.9 adds in the topic on renewals every 6 months, the bulletin's 8, from
+  `states-must-apply-shortened-retroactive-months-before-section-435-915-changes` to
+  `no-retroactive-coverage-for-a-month-of-a-denied-application`, whose Recheck names the proposed rule on 42 CFR 435.915
+  as CMS guidance, and `first-path-example-renewal-completed-in-february-new-period-from-march-1`, from CMS's companion
+  deck to SMD 26-001, whose Recheck names guidance that revises SMD 26-001 or its companion deck. (Added 2026-12-09;
+  read in docs/domain/sources/cms/cib-2026-11-18.txt:484 and in the rows' Recheck in
+  docs/domain/community-engagement-extract.md.)
+- A proposed rule changing 42 CFR 435.915, which CMS's bulletin of 2026-11-18 says CMS intends to propose to align the
+  regulations with SSA 1902(a)(34), as Public Law 119-21 section 71112 amends it, and a final rule on it. The bulletin
+  says that if a final rule on this topic is not effective before January 1, 2027, CMS anticipates that it would not
+  take enforcement action against a state that applied the implementing policies its deck discusses. Event: the proposed
+  rule's publication, or a final rule. Rows: every row whose Recheck names it, the bulletin's 8,
+  `states-must-apply-shortened-retroactive-months-before-section-435-915-changes`,
+  `section-1115-only-populations-get-two-retroactive-months`,
+  `demonstration-waiving-retroactive-coverage-need-not-start-it`,
+  `one-or-two-retroactive-months-set-by-status-in-month-of-application`,
+  `enrolled-in-adult-group-means-granted-a-prospective-eligibility-period`,
+  `two-retroactive-months-for-applicants-not-eligible-prospectively`,
+  `community-engagement-not-assessed-for-retroactive-months` and
+  `no-retroactive-coverage-for-a-month-of-a-denied-application`, and 5 rows on main,
+  `adult-group-retroactive-coverage-from-month-before-application`,
+  `others-retroactive-coverage-from-second-month-before-application`,
+  `medical-assistance-defined-with-shortened-retroactive-months`,
+  `section-71112-applies-to-applications-from-first-quarter-after-2026` and
+  `applicants-from-2027-get-6-month-eligibility-period-from-effective-date`; and
+  `eligibility-effective-up-to-third-month-before-application`, the row on § 435.915(a), whose Recheck names a final
+  rule and an eCFR amendment. Open questions: "For an applicant from 2027, which governs how far back eligibility
+  reaches: the regulation's third month before the month of application, or the statute's month before for the adult
+  expansion group and second month before for everyone else?" and "From 2027, how far back does Medicaid reach for a
+  person described in SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section 1115 demonstration: the month before
+  the month of application, or the second month before?", both narrowed by the bulletin, and "Does an applicant found
+  ineligible for failing to show community engagement have coverage for the months before the month of application?".
+  (Added 2026-12-09; decision record 0022; read in docs/domain/sources/cms/cib-2026-11-18.txt:482, :484, :485 and :516,
+  and in the rows' Recheck in docs/domain/community-engagement-extract.md.)

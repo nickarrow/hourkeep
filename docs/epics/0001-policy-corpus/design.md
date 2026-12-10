@@ -146,6 +146,19 @@ state's part moved ends Why it is open with a sentence naming the fact, in the f
 `Colorado's part moved on YYYY-MM-DD to the state fact co: <row>.`, so the review page, which shows Why it is open and
 not the Note, says where the part went.
 
+A question a stored source answers, as decision record 0022 sets out, keeps its `###` heading and, in place of its
+fields, holds these, in this order: `- Answered: YYYY-MM-DD`, the date it was marked; `- Rows:` each row the answer
+changed or added, or `none`; `- Source:` once for each stored source the answer rests on, and at least once, in the form
+of a row's Source; and an optional `- Note:`, which says in one or two sentences what the answer is and what it leaves
+open. A source answers a question only where it answers the whole question and governs on it under the skill's
+Precedence. For a question open because the sources conflict, that is only a source that governs over both sides, such
+as a correction notice, a final rule, or a court order within its reach, and guidance that takes one side narrows the
+question. A question about a state's own choice is not marked answered, and an answer that is not published does not
+count. A question a source answers in part stays in the open form, and its Why it is open ends, after its one or two
+sentences, with a sentence in the form `Narrowed on YYYY-MM-DD by <stored source path>:<line>: <what it settles>.`, as a
+question whose state's part moved ends with its sentence, so the review page says what was settled and where. (Added
+2026-12-09; decision record 0022.)
+
 ### A rule row
 
 A row is a `###` section in the extract. Its heading is its identifier: lowercase words joined by single hyphens,
@@ -505,11 +518,19 @@ anything git ignores, and fails, naming each problem, when:
   listed, or starts `Why it is open` with anything but the four reasons the Formats name. A question holding
   `Moved` is the exception to the required fields and their order: it fails if it holds any other field or holds
   `Moved` twice, or if its value is not `YYYY-MM-DD, to the state fact <state>: <row>.` with a real date. A value
-  in that form whose date is no day that exists, such as 2026-02-30, is told so in a message of its own
+  in that form whose date is no day that exists, such as 2026-02-30, is told so in a message of its own. A question
+  holding `Answered` and no `Moved` is the other exception: it fails if it holds a field other than `Answered`, `Rows`,
+  `Source` and `Note`, holds them out of that order or one empty, holds `Answered`, `Rows` or `Note` twice or no
+  `Source`, has an `Answered` value that is not `YYYY-MM-DD` or, in a message of its own, is no day that exists, or has
+  a `Source` that is not stored or that fails as a row's Source does, read with its continuation lines joined to it as a
+  row's are. A question holding neither fails if it holds `Rows`. A sentence in Why it is open that starts `Narrowed on`
+  fails if it is not in the narrowed sentence's form, if its date is no day that exists or if its path has no manifest
+  entry; its line and words are not checked (Added 2026-12-09; decision record 0022.)
 - a state fact named as `the state fact <state>: <row>`, in a `Moved` line or in Why it is open, does not exist, with
   "the" or "The" before it and the name bare or in backticks. The names are built from each state file's `state` and
   each fact's `row`, so `co: <row>` exists only where `co.json` has a fact on that row
-- a word in an open question's Raised shaped like an identifier names no row, or a row whose Rule or Note says "open
+- a word in an open question's Raised, or in an answered question's Rows (Added 2026-12-09; decision record 0022.),
+  shaped like an identifier names no row, or a row whose Rule or Note says "open
   question", in any case and also as the start of "open questions", is named in no question's Raised, so a question
   deleted while its rows still wait on it fails. A word is shaped like an identifier when it starts with a lowercase
   letter, is made of lowercase letters and digits joined by hyphens, has at least one hyphen and has no letter, digit or
@@ -535,7 +556,8 @@ anything git ignores, and fails, naming each problem, when:
 It prints how many rows it checked, how many of them say `Verified: no` and how many a person verified, and how many
 sources, state facts, facts marked `not published`, warnings and skill items it matched. If the skill is absent it
 says so and checks the rest, since deleting a skill is allowed. If `docs/review/` is absent, it says so on a line of
-its own and checks the rest. It does not check that an open question's Source quotes words on its cited line. It
+its own and checks the rest. It checks no part of an open question's Source in the open form, not its path, its line or
+its words, as it checks an answered question's. (Added 2026-12-09; decision record 0022.) It
 does not check the words a row's Note quotes either, though decision record 0015 puts in a Note the citation of a
 provision that names a fact the state holds or a public body publishes, and the words a topic relies on from a
 provision another increment owns. (Added 2026-11-14: the Note's quotes; full review 2026-11-14, mechanism R2-3.) It
@@ -571,6 +593,7 @@ stand, at that question's heading on the open questions page, whose anchor is th
 words in lowercase, with every character taken out but letters, digits, hyphens, underscores and spaces, and each space
 made a hyphen. An orientation that names no questions may hold one "open question", which links to the page. A word that
 names no row, a title that is not a question still open on the page, which a question moved to the state facts is not,
+nor is one a published source answers (Added 2026-12-09; decision record 0022.),
 more or fewer titles than the paragraph has "open question", or more than one with none named stops the build. A key of
 `START_HERE`, `ORIENTATION` or `ORIENTATION_QUESTIONS` that names no topic file is passed over, since the tests' corpora
 have topic files of their own, and a test that reads this repository's skill fails it. For
@@ -644,20 +667,32 @@ The open questions page groups the questions by why each is open, with conflicts
 sources that say different things; the owner decided that order on 2026-10-22. Its opening paragraph says so. Each
 group is a `##` heading with one sentence under it, and each question a `###` heading with its title unchanged, so
 its anchor and the name it is commented under stay the same. A question goes in the first of these groups that fits
-it, and so in exactly one: "Moved to the state facts" if it holds `Moved`; "Where the sources conflict" if its
+it, and so in exactly one: "Moved to the state facts" if it holds `Moved`; "Answered by a published source" if it holds
+`Answered` (Added 2026-12-09; decision record 0022.); "Where the sources conflict" if its
 reasons include `the sources conflict`; "Waiting on a choice a state has not published" if they include `it turns on
 a choice the state has not published`; "Questions about the federal rule" if its Who can answer starts with `CMS`;
 and "Questions about a state's own rules" otherwise. Its reasons are read as the checker reads them. The page shows
-the conflicts, then the federal rule, then a state's own rules, then a state's choice, then the moved questions,
+the conflicts, then the federal rule, then a state's own rules, then a state's choice, then the questions a published
+source answers (Added 2026-12-09; decision record 0022.), then the moved questions,
 last, and leaves out a group with no question. Within a group the questions keep the order of `open-questions.md`.
 When the moved group is there, the opening paragraph adds "The last group holds questions whose part moved to the
 state facts, each under its old title.", and the group's sentence is "These were open questions. Each is now a state
-fact, named under its old title, and comments on it go to the fact."
+fact, named under its old title, and comments on it go to the fact." When the answered group is there, the opening
+paragraph adds, before the moved group's sentence, "A group after the open questions holds questions a published source
+now answers, each under its old title.", and the group's sentence is "These were open questions. A published source now
+answers each, named under its old title." (Added 2026-12-09; decision record 0022.)
 
 A moved question shows its old title as its heading and, in place of Why it is open, Who can answer and Rows it holds
 up, the line "Moved on YYYY-MM-DD to the state fact `<state>: <row>`" and three comment links that carry the fact's
 name, so a comment filed under the old title can still be matched and a new one goes to the fact. The fact's name is
 text and not a link, there and in Why it is open.
+
+An answered question shows its old title as its heading and, in place of Why it is open, Who can answer and Rows it
+holds up, the line "Answered on YYYY-MM-DD"; each Source, its path and line linked to that line of the stored copy and
+followed by its quoted words; the line "Rows the answer changed or added:" with each row its Rows names linked, or its
+value as it stands where it names no row, such as `none`; its Note, its CFR and Federal Register citations linked as in
+Why it is open; and three comment links that carry its title, so a comment filed under the title still matches. (Added
+2026-12-09; decision record 0022.)
 
 The checker fails when `docs/review/` is not what the generator makes. If `docs/review/` is absent, the checker says so
 and checks the rest, as it does for an absent skill.

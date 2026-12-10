@@ -1,0 +1,618 @@
+[[page 1]]
+Implementation of “Eligibility
+Redeterminations,” Section 71107 of the
+“Working Families Tax Cut” Legislation
+(Public Law 119-21)
+April 2026
+[[page 2]]
+Objectives
+• These slides are a companion to State Medicaid Director Letter (SMDL) #26-001,
+Implementation of “Eligibility Redeterminations,” Section 71107 of the “Working Families Tax
+Cut” Legislation (Public Law 119-21).
+• These slides provide an overview of the changes to redeterminations of eligibility made
+by Section 71107 of Public Law 119-21, which the Centers for Medicare & Medicaid Services
+(CMS) refers to as the Working Families Tax Cut (WFTC) legislation.
+• Section 71107 amends section 1902(e)(14) of the Social Security Act (the Act) to require
+states to complete eligibility redeterminations once every 6 months for certain individuals.
+• This SMDL and deck are part of a series of guidance documents that the Center for Medicaid
+and CHIP Services (CMCS) expects to issue to support the WFTC legislation implementation.
+2
+[[page 3]]
+Content Overview
+• Overview of Section 71107 of the Working Families Tax Cut Legislation
+• Transitioning to 6-Month Renewals
+• Special Considerations
+• State Next Steps
+3
+[[page 4]]
+Overview of Section 71107
+[[page 5]]
+Current Federal Requirements for Certain Medicaid
+Beneficiaries
+• Federal regulations at 42 C.F.R. § 435.916 (2023)1 outline the requirements for states to
+conduct periodic renewals of eligibility for all beneficiaries. These regulations require
+states to redetermine eligibility:
+ once every 12 months, and no more frequently than once every 12 months, for
+Medicaid beneficiaries whose financial eligibility is determined using methodologies
+based on modified adjusted gross income (MAGI), and
+ at least once every 12 months for individuals enrolled in non-MAGI based eligibility
+groups.
+1. Section 71102 of the WFTC legislation imposed a moratorium prohibiting CMS from implementing, administering, or enforcing certain amendments made
+by the CMS 2024 E&E Final Rule that had a compliance date after July 4, 2025. For more, see: November 18, 2025, CMCS Informational Bulletin “Working
+Families Tax Cut” Legislation,” Public Law 119-21: Summary of Medicaid and Children’s Health Insurance Program (CHIP) Related Provisions.” Available
+at: https://www.medicaid.gov/federal-policy-guidance/downloads/cib11182025.pdf.
+5
+[[page 6]]
+Populations Subject to 6-Month Renewals
+Section 71107 of the WFTC legislation amends section 1902(e)(14) of the Social Security
+Act (the Act) to add a new subparagraph (L) that requires the 50 states and the District of
+Columbia to conduct renewals of eligibility once every 6 months, instead of once every 12
+months, for two groups of beneficiaries whose financial eligibility is determined using
+MAGI methodologies beginning with renewals scheduled on or after January 1, 2027:
+• Almost all individuals enrolled under the state plan in the Medicaid adult group2
+• Individuals enrolled in coverage only through a section 1115 demonstration that
+provides coverage equivalent to minimum essential coverage (MEC)3 to all individuals
+described in the Medicaid adult group
+The SMDL and these slides refer to all individuals subject to 6-month renewals as the
+“adult expansion group.”
+2. 3. Section 1902(a)(10)(A)(i)(VIII) of the Act.
+This refers to MEC as described in section 5000A(f)(1)(A) of the Internal Revenue Code of 1986 and determined in accordance with standards prescribed
+by the Secretary in regulations.
+6
+[[page 7]]
+Populations Exempt from 6-Month Renewals & Treatment of
+Other Eligibly Groups
+• The 6-month renewal requirement in section 1902(e)(14)(L) of the Act does not apply to:
+ Certain American Indians and Alaska Natives4 who are enrolled under the state plan
+in the Medicaid adult group;
+ Certain American Indians and Alaska Natives5 “under a waiver” of the state plan that
+provides coverage equivalent to MEC to all individuals described at section
+1902(a)(10)(A)(i)(VIII) of the Act;
+ Individuals enrolled in other MAGI-based eligibility groups; and
+ Individuals enrolled in non-MAGI-based eligibility groups.
+• In addition, this requirement does not apply to the territories.
+4. American Indians and Alaska Natives exempt from the 6-month renewal requirement are: an Indian or Urban Indian (as such terms are defined in
+paragraphs (13) and (28) of section 4 of the Indian Health Care Improvement Act); a California Indian described in section 809(a) of such Act; or
+those who have otherwise been determined eligible as an Indian for the Indian Health Service under regulations promulgated by the Secretary. 42
+C.F.R. § 435.916 (2023).
+5. See Footnote 4.
+7
+[[page 8]]
+Implications for Requirement for States to Establish Medicaid
+Community Engagement Requirements
+• Many of the individuals who will be required to undergo renewals once every 6 months
+will also be required to demonstrate community engagement as described in section
+1902(xx) of the Act,6 beginning January 1, 2027.
+• Regardless of whether a member of the “adult expansion group” will be subject to
+community engagement requirements, all individuals enrolled in the “adult expansion
+group” will be subject to 6-month renewals unless exempt as noted on slide 7.
+• CMS plans to release future guidance to states on how to implement the community
+engagement requirements and implications of these requirements for renewals of
+eligibility.
+8
+6. As added by section 71119 of the WFTC legislation.
+[[page 9]]
+Federal MAGI Medicaid Renewal Requirements
+States must continue to complete renewals for all MAGI and non-MAGI beneficiaries as described in
+requirements at 42 C.F.R. § 435.916 (2023), regardless of whether someone is subject to renewals once every
+6 or 12 months. For MAGI-based7 eligibility groups, states must:
+ Begin the process by checking available, reliable information to attempt to redetermine eligibility without
+contacting the beneficiary (an ex parte renewal)
+ Send a prepopulated renewal form to beneficiaries whose eligibility cannot be renewed based on
+available information and request the information needed to complete the redetermination of eligibility
+at renewal
+ Provide beneficiaries with a minimum of 30 days to return the prepopulated renewal form and any other
+requested information
+ Consider eligibility on all bases prior to making a determination of ineligibility
+ Provide a minimum of 10 days advance notice and fair hearing rights prior to termination or other adverse
+action
+7. To support states as they implement section 1902(e)(14)(L) of the Act, we focus on MAGI-based groups, including the “adult expansion group” where
+individuals are subject to the 6-month renewal requirement.
+9
+[[page 10]]
+Transitioning to 6-Month Renewals
+[[page 11]]
+Establishing Eligibility Periods for New Applicants
+• States must provide a 6-month eligibility period for applicants who apply and whose
+effective date of coverage in the “adult expansion group” is on or after January 1, 2027.
+ An individual’s effective date of coverage (which marks the start of their eligibility period) is
+determined in accordance with the state plan and may be either the date of application or
+the first day of the month of application.8
+• Any months of coverage provided prior to that date under the retroactive eligibility
+period, per sections 1902(a)(34) and 1905(a) of the Act, would not be included in an
+individual’s eligibility period.9
+8. 9. 42 C.F.R. §§ 435.915(b) and (c)
+Effective for applications made on or after January 1, 2027, section 71112 of the WFTC legislation amends sections 1902(a)(34) and 1905(a) of the Act to
+shorten the retroactive eligibility period in Medicaid. Notably, individuals enrolled in the Medicaid adult group under section 1902(a)(10)(A)(i)(VIII) of the
+Act will be limited to a maximum of one month of retroactive eligibility prior to the month of application. CMS expects to issue additional guidance
+regarding section 71112 of the WFTC legislation.
+11
+[[page 12]]
+Example 1: Establishing a 6-Month Eligibility
+Period for New Applicants (1/2)
+Example
+1
+David applies for Medicaid on June 5, 2027, and he is subject to the
+community engagement requirement. In his state, applicants must demonstrate compliance with community engagement one month before application.
+David demonstrates compliance with community engagement and meets all other eligibility criteria; thus, David is determined eligible for the “adult expansion group.”
+Because David’s effective date of coverage is after January 1, 2027, he
+is granted a 6-month eligibility period. His eligibility period is June 1, 2027, through November 30, 2027.
+12
+[[page 13]]
+Example 1: Establishing a 6-Month Eligibility
+Period for New Applicants (2/2)
+Example
+1
+2027
+2028
+May
+Jun
+July
+Aug
+Sep
+Oct
+Nov
+Dec
+Jan
+Feb
+Mar
+Apr
+May
+DAVID'S
+ELIGIBILITY
+PERIOD
+AND
+RENEWAL
+SCHEDULE
+Community
+engagement
+review
+period
+June 5, 2027
+David submits his
+Medicaid application
+and is found eligible
+David's Eligibility Period
+June 1, 2027 – November 30, 2027
+Sep 1, 2027
+State initiates renewal
+approximately 90 days
+in advance
+David's Next Eligibility Period:
+December 1, 2027 –May 31, 2028
+If he remains eligible, David’s new 6 –month
+eligibility period begins
+13
+[[page 14]]
+Transitioning to 6-Month Renewals for Existing Enrollees
+• States have two options for implementing the new 6-month renewal requirement for individuals who are already
+enrolled in a 12-month eligibility period in the “adult expansion group” on January 1, 2027, and whose annual
+renewals have already been scheduled to occur in 2027.
+• Under both options, CMS interprets “scheduled” to refer to the date when the state initiates10 the renewal process,
+because the renewal process is not a single moment or day and can take several weeks or months.
+ Under option 1, “scheduled” refers to a renewal initiation date.11
+ Under option 2, “scheduled” refers to the act of setting a future renewal initiation date since when a state
+determines an individual eligible for Medicaid and grants a new eligibility period, the state is considered to have
+scheduled the initiation date for the next renewal.
+• States are reminded that regardless of when a beneficiary transitions to a 6-month renewal schedule, the state must
+redetermine eligibility between regular renewals when someone experiences a change in circumstances that
+potentially affects eligibility, as further described in 42 C.F.R. § 435.916(d) (2023).
+10.CMS considers the key date to be the date on which renewals for the cohort are initiated, rather than the date on which a particular individual’s renewal is
+completed because the initiated date is known in advanced and established consistently for all individuals with the same eligibility period.
+11.When a state determines an individual eligible for Medicaid and grants a new eligibility period, the state is considered to have scheduled the initiation
+date for the next renewal.
+14
+[[page 15]]
+Option 1: Reschedule Renewal Initiation Dates for
+Beneficiaries Enrolled as of January 1, 2027 (1/2)
+• Under this option, states would reschedule previously set 2027 renewal initiation dates to
+transition beneficiaries already enrolled in the “adult expansion group” before 2027 to as close
+to a 6-month renewal cadence as possible but would not reschedule these renewal initiation
+dates to a date before January 1, 2027.
+• States implementing this option would need to identify individuals whose renewal initiation
+dates would need to be rescheduled (and when), initiate a large volume of renewals as early as
+January 1, 2027, and maintain that renewal schedule into the future.
+• States would also need to ensure they did not shorten an individual’s eligibility period in a
+manner that is inconsistent with Section 1902(e)(14)(L)(i) of the Act by renewing eligibility more
+frequently than once every 6 months (that is, states should not shorten the previously approved
+eligibility period of a person enrolled in the “adult expansion group” as of January 1, 2027, so
+that it is shorter than 6 months).
+15
+[[page 16]]
+Option 1: Reschedule Renewal Initiation Dates for
+Beneficiaries Enrolled as of January 1, 2027 (2/2)
+• States will have to weigh several operational considerations if they take this option.
+ Many individuals will be several months into their eligibility period as of January 1, 2027,
+such that it is impossible to initiate and complete their renewals to give them a 6-month
+eligibility period. States implementing option 1 would need to reschedule renewal initiation
+dates for these individuals promptly and shorten their eligibility periods to be as close to 6
+months as is practically feasible.
+ Other individuals will have been enrolled for a shorter time on January 1, 2027, but would
+need to have their previously scheduled 2027 renewal initiations rescheduled to a new date
+that would give them a 6-month eligibility period.
+16
+[[page 17]]
+Example 2: Option 1 - Reschedule Renewal Initiation Dates
+Example
+2
+Individual is More than 6 Months into their Eligibility Period By 1/1/27 (1/2)
+Jill is enrolled in the “adult expansion group” and her eligibility period is May 1, 2026, to April 30, 2027.
+The state elects to immediately transition beneficiaries already enrolled in the “adult expansion group” on January 1, 2027, to a 6-month
+renewal cycle.
+Because Jill’s eligibility period began more than 6 months before
+January 1, 2027, the state would initiate Jill’s renewal on January 1, 2027. If Jill continues to be eligible for the “adult expansion group” and meets all factors of eligibility, including community engagement, the
+state would grant her a 6-month eligibility period based on the date on
+which Jill’s eligibility is renewed.
+January 4, 2027, is the first business day after the New Year’s Day holiday. 17
+17
+[[page 18]]
+Example 2: Option 1 - Reschedule Renewal Initiation Dates
+Example
+2
+Individual is More than 6 Months into their Eligibility Period By 1/1/27 (2/2)
+2026
+2027
+May
+Jun
+July
+Aug
+Sep
+Oct
+Nov
+Dec
+Jan
+Feb
+Mar
+Apr
+May
+Jun
+July
+Aug
+ORIGINAL
+RENEWAL
+SCHEDULE
+Jill's Original Eligibility Period
+May 1, 2026 – April 30, 2027
+TRANSITION
+TO 6 MONTH
+RENEWAL
+SCHEDULE
+(OPTION 1)
+October 31, 2026, is
+6 months into Jill's
+original eligibility
+period
+State initiates Jill’s renewal on January 1,
+2027, to transition her to a 6-month
+renewal schedule. If the state completes
+Jill's renewal in February, and she is
+found eligible, then she would be
+granted a new, 6-month eligibility period
+that would start in March.
+Jill’s Next Eligibility Period
+March 1, 2027 – August 31, 2027
+18
+[[page 19]]
+Example 3: Option 1 - Reschedule Renewal Initiation Dates
+Example
+3
+Individual is Less than 6 Months into their Eligibility Period By 1/1/27 (1/2)
+Max is enrolled in the “adult expansion group” before January 1, 2027,
+and his original 12-month eligibility period is November 1, 2026, to
+October 31, 2027.
+The state elects to immediately transition beneficiaries already enrolled in the “adult expansion group” on January 1, 2027, to a 6-
+month renewal cycle.
+Because Max has not yet received 6 months of coverage, the state adjusts his eligibility period from 12 to 6 months. His eligibility period now ends April 30, 2027. The state must notify Max of his new renewal date.
+19
+[[page 20]]
+Example 3: Option 1 - Reschedule Renewal Initiation Dates
+Example
+3
+Individual is Less than 6 Months into their Eligibility Period By 1/1/27 (2/2)
+2026
+2027
+Nov
+Dec
+Jan
+Feb
+Mar
+Apr
+May
+Jun
+July
+Aug
+Sep
+Oct
+ORIGINAL
+RENEWAL
+SCHEDULE
+Max's Original 12 Month Eligibility Period
+November 1, 2026 – October 31, 2027
+TRANSITION
+TO 6 MONTH
+RENEWAL
+SCHEDULE
+(OPTION 1)
+Max's Adjusted 6-Month Eligibility Period
+November 1, 2026 – April 30, 2027
+The state adjusts the eligibility period from 12 to 6 months
+The state notifies
+Max of his new
+renewal date
+(April 30, 2027)
+Max's Next 6-Month Eligibility Period:
+May 1, 2027 – October 31, 2027
+If eligible, the state would renew eligibility for another 6-months
+Max 's renewal is initiated
+March 1, 2027
+(approximately 60 days in
+advance of renewal date)
+20
+[[page 21]]
+Example
+4
+Example 4: Option 1 - Reschedule Renewal Initiation Date
+Adjusted Eligibility Period Ends in Early 2027 (1/2)
+James is enrolled in the “adult expansion group” before January 1,
+2027, and his original 12-month eligibility period is September 1,
+2026, to August 31, 2027.
+The state elects to immediately transition beneficiaries already
+enrolled in the “adult expansion group” on January 1, 2027, to a 6-
+month renewal cycle.
+His eligibility period now ends February 28, 2027. Because the state
+takes about 60 days to complete all the steps in the renewal process,
+the state initiates renewals on January 1, 2027, for beneficiaries
+whose eligibility period ends on February 28, 2027.
+21
+[[page 22]]
+Example 4: Option 1 - Reschedule Renewal Initiation Dates
+Example
+4
+Adjusted Eligibility Period Ends in Early 2027 (2/2)
+2026
+2027
+Sep
+Oct
+Nov
+Dec
+Jan
+Feb
+Mar
+Apr
+May
+Jun
+July
+Aug
+ORIGINAL
+RENEWAL
+SCHEDULE
+James' Eligibility Period
+September 1, 2026 – August 31, 2027
+James' Adjusted 6-month Eligibility Period:
+September 1, 2026 – February 28, 2027
+TRANSITION
+TO 6 MONTH
+RENEWAL
+SCHEDULE
+(OPTION 1)
+James' Next Eligibility Period
+March 1, 2027 – August 31, 2027
+If eligible, the state would renew eligibility for another 6-months
+The state initiates renewal
+Jan 1, 2027 (approximately 60
+days in advance of renewal date)
+22
+[[page 23]]
+Option 2: Transition Beneficiaries Enrolled on January 1,
+2027, at Their Next Scheduled Renewal
+• Under this option, states could retain an individual’s 12-month eligibility period granted
+before January 1, 2027, and (if applicable) provide a 6-month eligibility period following
+that already-scheduled 2027 renewal for beneficiaries who remain eligible in the “adult
+expansion group.”
+• Because this option allows states to continue processing renewals in 2027 based on (and
+without moving) already-scheduled renewal initiation dates, it enables states to avoid a
+large cluster of renewals in January 2027 due to having to redetermine eligibility for
+many beneficiaries enrolled in the “adult expansion group” at once and thus would also
+enable states to retain a more even renewal distribution into the future.
+23
+[[page 24]]
+Example 5: Option 2 - Transition Based on
+Scheduling the Next Renewal Initiation Date (1/2)
+Example
+5
+Jane is enrolled in the “adult expansion group” before January 1, 2027, and her
+Medicaid eligibility period is August 1, 2026, through July 31, 2027.
+The state takes approximately 90 days to complete all steps in the renewal process
+before the end of an eligibility period and initiates Jane’s renewal on May 3, 2027,
+as was already planned.
+The state determines she continues to be eligible for the “adult expansion group,”
+and that she meets the community engagement requirements that became
+applicable on January 1, 2027. Because Jane’s previously scheduled renewal
+process was initiated in May 2027 based on the date her eligibility period ends
+(July 31, 2027), the state schedules Jane’s next renewal for January 31, 2028,
+which is 6 months after the date on which her new eligibility period begins, August
+1, 2027.
+24
+[[page 25]]
+Example 5: Option 2 - Transition Based on Scheduling
+the Next Renewal Initiation Date (2/2)
+Example
+5
+2026
+2027
+2028
+Aug
+Sep
+Oct
+Nov
+Dec
+Jan
+Feb
+Mar
+Apr
+May
+Jun
+July
+Aug
+Sep
+Oct
+Nov
+Dec
+Jan
+ORIGINAL
+RENEWAL
+SCHEDULE
+Jane's Original Eligibility Period
+August 1, 2026 – July 31, 2027
+Jane's Eligibility Period Is Retained:
+August 1, 2026 – July 31, 2027
+TRANSITION
+to 6-MONTH
+RENEWALS
+(OPTION 2)
+The state initiates Jane’s
+renewal on May 3, 2027,
+as was already planned.
+Jane's Next Eligibility Period
+Aug 1, 2027 – Jan 31, 2028
+If eligible, the state would renew eligibility for 6-months
+The state initiates Jane’s
+renewal on November 1, 2027.
+25
+25
+[[page 26]]
+Special Considerations
+[[page 27]]
+Households with Different Renewal Schedules
+• Section 1902(e)(14)(L) of the Act does not modify states’ obligations to determine and
+redetermine Medicaid eligibility on an individual basis.
+ This will in many instances result in members of the same household having
+different eligibility periods because they qualify for the program under different
+eligibility groups that have different eligibility periods (e.g., 6 months versus 12
+months).
+• States may not shorten nor extend an individual’s eligibility period to align renewal dates
+across members of a household.
+• If the beneficiary whose eligibility is being renewed provides information that affects the
+eligibility of other household members, the state must promptly act on that information
+for the affected household member and redetermine eligibility.12
+12. 42 C.F.R. § 435.916 (2023).
+27
+[[page 28]]
+Movement Between Eligibility Groups at Renewal
+• When redetermining eligibility at renewal, states must consider all bases of eligibility
+prior to making a determination of ineligibility.13
+• States must account for additional factors of eligibility (e.g., community engagement
+requirements) that are relevant for the group in which the individual is potentially
+eligible.14
+• When moving a beneficiary from an eligibility group with a 12-month eligibility period to
+a group with a 6-month eligibility period, the state must also provide a minimum of 10
+days advance notice with fair hearing rights.
+• Because the state is granting a new eligibility period following a successful renewal, the
+state will apply the appropriate eligibility period for the new group.
+13. 42 C.F.R. § 435.916(f)(1) (2023).
+14. 42 C.F.R. §§ 435.916(f)(1) (2023) and 435.911(c)(2) and (d)(1) (2023).
+28
+[[page 29]]
+Example 6: Moving Between Eligibility Groups
+at Renewal (1/2)
+Example
+6
+Mary is enrolled in the eligibility group for pregnant women in a state
+that provides 12 months of postpartum coverage. Her 12-month
+extended postpartum coverage period ends May 31, 2027.
+The state initiates her renewal on March 1, 2027.
+At renewal, the state determines that Mary is no longer eligible for
+the pregnant women group and considers eligibility on all other
+bases.
+29
+[[page 30]]
+Example 6: Moving Between Eligibility Groups
+at Renewal (2/2)
+Example
+6
+Consider Eligibility
+on All Other Bases
+Consider All Factors
+of Eligibility
+Follow Noticing
+Requirements
+The state determines Mary is no
+longer eligible for the pregnant
+women group and considers
+eligibility on all other bases.
+Mary is potentially eligible for the
+“adult expansion group,” which
+means the state must also evaluate
+whether Mary meets all factors of
+eligibility, including compliance
+with or exception from community
+engagement requirements (as
+applicable).
+The state determines Mary is
+eligible for the “adult expansion
+group,” provides at least 10 days
+advance notice and fair hearing
+rights prior to the effective date of
+this change and renews her
+eligibility for 6 months.
+30
+[[page 31]]
+Coordination with Other Human Services Program
+Recertifications or Reviews
+• For some individuals, a 6-month Medicaid renewal may align with the 6-month review
+or recertification for another human services program. However, this does not change
+the new Medicaid renewal requirements.
+• While states may include information and questions only needed for other programs on
+a multi-benefit renewal form, they must ensure multi-benefit renewal forms include
+clear instructions on which questions must be answered and what information must be
+provided for purposes of renewing Medicaid eligibility.
+31
+[[page 32]]
+State Next Steps
+[[page 33]]
+Application and Renewal Processing and Fair Hearing
+Requests
+• CMS recognizes that transitioning to a 6-month renewal schedule will result in a change
+in state operations and workload.
+• States should make every effort now to maintain timely application, renewal, and fair
+hearing request processing and plan for sufficient capacity to process additional
+requests or, if needed, resolve application, renewal, and fair hearing request backlogs.
+• States that do not resolve existing backlogs or develop new backlogs prior to
+implementation of section 71107 will have challenges addressing the potential increase
+resulting from implementation of the eligibility provisions of the WFTC legislation.
+33
+[[page 34]]
+State Plan Amendment and Demonstration Changes
+• States that cover the adult group under section 1902(a)(10)(A)(i)(VIII) in their Medicaid
+state plan must submit a state plan amendment (SPA) attesting the state will conduct
+eligibility redeterminations every 6 months for the relevant population.
+ CMS is developing a MACPro reviewable unit, targeted for release in the second half
+of 2026, so states may submit this SPA no later than March 31, 2027, to ensure
+compliance by January 1, 2027.
+• States that do not provide coverage to the eligibility groups subject to the 6-month
+renewal requirement do not need to submit a SPA.
+• States with individuals described in 1902(a)(10)(A)(i)(VIII) who are enrolled in coverage
+“under a waiver” of the state plan that provides coverage equivalent to MEC to all
+individuals described in section 1902(a)(10)(A)(i)(VIII) should contact their 1115
+demonstration project officer.
+34
+[[page 35]]
+Medicaid Information Technology (IT) System Costs
+• States will need to make process and system changes to operationalize 6-month
+renewals as well as other eligibility changes made by the WFTC legislation.
+• State Medicaid agency IT systems costs necessary to support requirements could be
+eligible for enhanced FFP.
+ A state may submit an Advanced Planning Document (APD) requesting approval for
+enhanced FFP for the design, development, and installation of their Medicaid
+Enterprise Systems (MES) initiatives contributing to the economic and efficient
+operation of the program, or for the operations of these systems (including
+maintenance).15
+35
+15. 45 C.F.R. Part 95 Subpart F and 42 C.F.R. Part 433 Subpart C.
+[[page 36]]
+Next Steps
+• CMS is committed to supporting state efforts to complete timely and accurate Medicaid
+renewals of eligibility and is available to provide ongoing technical assistance and
+support to states.
+• For additional information, please email MedicaidReforms@cms.hhs.gov.
+36

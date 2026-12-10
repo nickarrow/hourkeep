@@ -25,6 +25,11 @@ STATE_CHOICE_GROUP = "Waiting on a choice a state has not published"
 # the opening paragraph gains MOVED_OPENING when one does.
 MOVED_GROUP = "Moved to the state facts"
 MOVED_OPENING = "The last group holds questions whose part moved to the state facts, each under its old title."
+# A question a stored source answers, as decision record 0022 sets out, goes in this group, after the open groups and
+# before the moved one, and the opening paragraph gains ANSWERED_OPENING, before MOVED_OPENING, when one does.
+ANSWERED_GROUP = "Answered by a published source"
+ANSWERED_OPENING = ("A group after the open questions holds questions a published source now answers, each under "
+                    "its old title.")
 QUESTION_GROUPS = (
     (CONFLICT_GROUP, "Two sources say different things, and HourKeep does not pick a side until someone who can "
                      "decide says which governs."),
@@ -34,6 +39,7 @@ QUESTION_GROUPS = (
                         "Medicaid agency can settle them."),
     (STATE_CHOICE_GROUP, "The federal rule lets a state choose, and no stored source says what the state chose. The "
                          "state's adopted rules, or its Medicaid agency, can settle these."),
+    (ANSWERED_GROUP, "These were open questions. A published source now answers each, named under its old title."),
     (MOVED_GROUP, "These were open questions. Each is now a state fact, named under its old title, and comments on "
                   "it go to the fact."),
 )
@@ -232,16 +238,17 @@ ORIENTATION = {
         "direct benefit of the community under the auspices of public or nonprofit organizations. The preamble "
         "reads community service completed to fulfill a court order or other mandate as countable, in "
         "court-ordered-or-other-mandated-service-counts. Whether service that another mandate requires, such as a "
-        "school's, counts is an open question. Two sources also conflict on programs for "
-        "veterans. The statute gives work program the meaning of section 6(o)(1) of the Food and Nutrition Act of "
-        "2008, whose fourth kind is a program of employment and training for veterans operated by the Department of "
-        "Labor or the Department of Veterans Affairs and approved by the Secretary, whom the preamble names as the "
-        "Secretary of Agriculture. The rule's fourth kind, in work-program-for-veterans-dol-or-va, has no such "
-        "approval, and adds that any employment and training program of the Department of Labor or Veterans "
-        "Affairs that serves veterans must be an approved work program. Whether such a program needs that approval "
-        "is another open question. Whether an activity counts, how many hours count and whether a person met the "
-        "requirement for a month are the agency's determination, and a person's enrollment status is the school's "
-        "or institution's."
+        "school's, counts is an open question. Two sources also conflict on programs for veterans. The statute gives "
+        "work program the meaning of section 6(o)(1) of the Food and Nutrition Act of 2008, whose fourth kind is a "
+        "program of employment and training for veterans operated by the Department of Labor or the Department of "
+        "Veterans Affairs and approved by the Secretary, whom the preamble names as the Secretary of Agriculture. The "
+        "rule's fourth kind, in work-program-for-veterans-dol-or-va, has no such approval, and adds that any "
+        "employment and training program of the Department of Labor or Veterans Affairs that serves veterans must be "
+        "an approved work program. The Secretary of Agriculture's own rule on the time limit in the Supplemental "
+        "Nutrition Assistance Program, 7 CFR 273.24(a)(3)(iv), says any such program shall be an approved work "
+        "program, which narrows the open question of whether such a program needs that approval and does not answer "
+        "it. Whether an activity counts, how many hours count and whether a person met the requirement for a month are "
+        "the agency's determination, and a person's enrollment status is the school's or institution's."
     ),
     "which-months-and-when-it-starts": (
         "This page holds which months a State checks when a person applies and when they renew, under 42 CFR "
@@ -304,8 +311,23 @@ ORIENTATION = {
         "expansion group for care and services furnished in or after the month before the month of application, and to "
         "everyone else in or after the second month before it. Its rows, under section 71112 of Public Law 119-21, "
         "are on the page on renewals every 6 months, from 2027. Which governs is an open question, since the two "
-        "conflict. Whether the requirement is assessed for a month of retroactive eligibility, and on which months, is "
-        "another open question.\n\n"
+        "conflict. CMS's informational bulletin of November 18, 2026 says states must implement the statute's "
+        "change, and that CMS intends to propose changes to § 435.915 to align it with the statute. The bulletin is "
+        "guidance and amends neither text, so it narrows that question and does not settle it.\n\n"
+        "The same bulletin says the statute requires a showing of community engagement only at application and "
+        "between one determination or redetermination and the next regularly scheduled one, or between more "
+        "frequent verifications where a State elects them, and that CMS does not read the requirement as "
+        "applying when a State determines whether a person is eligible for coverage in the months of retroactive "
+        "eligibility, in community-engagement-not-assessed-for-retroactive-months, on the page on renewals every 6 "
+        "months, from 2027. The months an applicant shows at application, in "
+        "applicant-shows-one-to-three-consecutive-months-before-application, can be the same calendar months; the "
+        "bulletin has that showing made as a condition of eligibility at application, and not of coverage in those "
+        "months. It also says retroactive eligibility would be prohibited for any month in which an "
+        "applicant filed an application but was found ineligible for any reason, noncompliance with community "
+        "engagement included, in no-retroactive-coverage-for-a-month-of-a-denied-application. Whether an applicant "
+        "found ineligible for failing to show community engagement has coverage for the months before the month of "
+        "application is another open question. Whether a person was eligible in an earlier month, and whether they "
+        "met the requirement, are the agency's determination.\n\n"
         "The good faith effort exemption is a grant by CMS to a State, not a status of a person. CMS temporarily may "
         "exempt a State from the requirement to implement §§ 435.550 through 435.559 and 435.561 through 435.563 if "
         "both of the following hold: the State submits a request that includes information on all of the criteria in § "
@@ -362,8 +384,9 @@ ORIENTATION = {
         "at SSA 1902(e)(14)(L), which section 71107(a) of Public Law 119-21 adds, and the preamble's reminder that "
         "most of the people required to "
         "demonstrate community engagement are also subject to them; how far back coverage reaches for applications "
-        "from 2027, under section 71112 of the same law; and what CMS's letter SMD 26-001 says about renewals in "
-        "2027.\n\n"
+        "from 2027, under section 71112 of the same law, and what CMS's informational bulletin of November 18, 2026 "
+        "says of those months, community engagement in them included; and what CMS's letter SMD 26-001, and CMS's "
+        "companion deck to it, say about renewals in 2027.\n\n"
         "SSA 1902(e)(14)(L)(i), subject to the exemption in its clause (ii), has a State make a redetermination of "
         "eligibility once every 6 months, for redeterminations scheduled on or after the first day of the first "
         "quarter that begins after December 31, 2026, in "
@@ -398,10 +421,43 @@ ORIENTATION = {
         "application would have been, eligible when the care and services were furnished. Section 71112 makes the same "
         "change to the definition of medical assistance, in "
         "medical-assistance-defined-with-shortened-retroactive-months. Which governs, the rule or the statute, is an "
-        "open question, since the two conflict. Whether a person described in SSA 1902(a)(10)(A)(i)(VIII) who is "
-        "enrolled under a section 1115 demonstration is covered from the month before or from the second month before "
-        "is another open question. Whether the requirement is assessed for a month of retroactive eligibility, and on "
-        "which months, is another open question.\n\n"
+        "open question, since the two conflict.\n\n"
+        "CMS's informational bulletin of November 18, 2026 says states must implement the statute's change, and that "
+        "CMS intends to propose changes to 42 CFR 435.915 to align it with the statute. It says that if a final rule "
+        "is not effective before January 1, 2027, CMS anticipates it would not take enforcement action against a "
+        "state that applied the implementing policies discussed in the bulletin's deck, in "
+        "states-must-apply-shortened-retroactive-months-before-section-435-915-changes. The bulletin is guidance and "
+        "amends neither text, so it narrows the question of which governs and does not settle it. It has a State use "
+        "a person's eligibility status and group in the month of application to decide whether 1 or 2 months of "
+        "retroactive eligibility apply, in one-or-two-retroactive-months-set-by-status-in-month-of-application. It "
+        "reads enrolled, in SSA 1902(a)(34)(A), which gives the month before, as granted an eligibility period for "
+        "coverage going forward based on eligibility in the month of application, in "
+        "enrolled-in-adult-group-means-granted-a-prospective-eligibility-period. It reads the second month before, in "
+        "SSA 1902(a)(34)(B), as reaching a person for whom retroactive eligibility applies but who is not eligible "
+        "for coverage going forward based on their eligibility in the month of application, in "
+        "two-retroactive-months-for-applicants-not-eligible-prospectively, and a population eligible only under a "
+        "section 1115 demonstration's expenditure authority, unless the demonstration expressly makes it not "
+        "applicable, in section-1115-only-populations-get-two-retroactive-months, which narrows the open question of "
+        "whether a person described in SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section 1115 demonstration "
+        "is covered from the month before or from the second month before, and does not answer it. A State that waives "
+        "retroactive eligibility through a section 1115 demonstration is not newly required to begin providing it, in "
+        "demonstration-waiving-retroactive-coverage-need-not-start-it. Whether 1 month or 2, medical assistance is "
+        "available for care and services furnished in those months only if the person was, or upon application "
+        "would have been, eligible when they were furnished.\n\n"
+        "The bulletin also says CMS does not read the requirement as applying when a State determines whether a "
+        "person is eligible for coverage in the months of retroactive eligibility, since the statute requires a "
+        "showing of community engagement only at application and between one determination or redetermination and "
+        "the next regularly scheduled one, or between more frequent verifications where a State elects them, in "
+        "community-engagement-not-assessed-for-retroactive-months. The months an applicant shows at application, in "
+        "applicant-shows-one-to-three-consecutive-months-before-application, on the page on which months are "
+        "checked, can be the same calendar months; the bulletin has that showing made as a condition of "
+        "eligibility at application, and not of coverage in those months. It says retroactive eligibility would "
+        "be prohibited for any month in which an applicant filed an application but was found ineligible for any "
+        "reason, noncompliance with community engagement included, in "
+        "no-retroactive-coverage-for-a-month-of-a-denied-application. Whether an applicant found ineligible for "
+        "failing to show community engagement has coverage for the months before the month of application is "
+        "another open question. Whether a person was eligible in an earlier month, and whether they met the "
+        "requirement, are the agency's determination.\n\n"
         "CMS's letter SMD 26-001 says the two groups, whose financial eligibility is determined using MAGI "
         "methodologies, are almost all individuals enrolled under the state plan in the adult group, in "
         "six-month-renewals-for-almost-all-in-state-plan-adult-group, and almost all "
@@ -458,7 +514,12 @@ ORIENTATION = {
         "group and meet all factors of eligibility, the state grants a 6-month eligibility period based on the date "
         "their eligibility is renewed, in first-path-6-month-period-granted-from-date-eligibility-is-renewed. On what "
         "date that new period begins, for a person whose 12-month period began more than 6 months before January 1, "
-        "2027, is an open question. In Example 5, on the second path, a person whose eligibility period is August 1, "
+        "2027, is an open question. CMS's companion deck to the letter works Example 2 for one case: a renewal "
+        "initiated on January 1, 2027 and completed in February, with the person found eligible, gives a new 6-month "
+        "period from March 1, 2027 through August 31, 2027, in "
+        "first-path-example-renewal-completed-in-february-new-period-from-march-1. The deck states no rule for a "
+        "renewal completed in another month, so the question stays open. In Example 5, on the second path, a "
+        "person whose eligibility period is August 1, "
         "2026, through July 31, 2027 has their renewal initiated on May 3, 2027, as already planned; the state "
         "determines they continue to be eligible for the adult expansion group and meet the community engagement "
         "requirements, and schedules the next renewal for January 31, 2028, which the letter says is 6 months after "
@@ -627,7 +688,8 @@ ORIENTATION_QUESTIONS = {
         "For an applicant from 2027, which governs how far back eligibility reaches: the regulation's third month "
         "before the month of application, or the statute's month before for the adult expansion group and second "
         "month before for everyone else?",
-        "Is community engagement assessed for a month of retroactive eligibility, and on which months?",
+        "Does an applicant found ineligible for failing to show community engagement have coverage for the months "
+        "before the month of application?",
         "When a State's good faith effort exemption expires or CMS ends it early, from what date is the requirement a "
         "condition of eligibility, and at which renewal is an enrollee first checked?",
         "During a state's hold harmless period, which governs a person who has not shown compliance: the denial and "
@@ -657,7 +719,8 @@ ORIENTATION_QUESTIONS = {
         "From 2027, how far back does Medicaid reach for a person described in SSA 1902(a)(10)(A)(i)(VIII) who is "
         "enrolled under a section 1115 demonstration: the month before the month of application, or the second month "
         "before?",
-        "Is community engagement assessed for a month of retroactive eligibility, and on which months?",
+        "Does an applicant found ineligible for failing to show community engagement have coverage for the months "
+        "before the month of application?",
         "For a person in the adult expansion group whose renewal is initiated before January 1, 2027 and completed on "
         "or after it, is the new eligibility period 6 months or 12?",
         "Under SMD 26-001's first transition path, on what date does the new 6-month eligibility period begin for a "
@@ -793,6 +856,7 @@ START_HERE = {
         "six-month-redeterminations-for-adult-group-under-whole-group-waiver",
         "six-month-redeterminations-apply-in-the-50-states-and-dc",
         "most-subject-to-community-engagement-also-renewed-every-6-months",
+        "community-engagement-not-assessed-for-retroactive-months",
         "six-month-renewals-under-demonstration-covering-whole-adult-group",
         "no-six-month-renewals-where-adult-group-not-wholly-covered",
         "six-month-renewals-begin-with-renewals-scheduled-from-january-1-2027",

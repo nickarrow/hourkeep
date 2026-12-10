@@ -14,6 +14,7 @@ from .report import Counts, Problem
 from .review import check_review_pages
 from .rows import check_extract
 from .skill import check_skill
+from .sources import manifest_paths
 from .states import check_state_facts
 
 
@@ -27,7 +28,7 @@ def check(root: Path) -> Tuple[List[Problem], List[Problem], Counts]:
     check_manifest(root, files, problems, counts)
     check_unlisted_files(root, files, problems)
     facts = check_state_facts(root, rows, files, problems, warnings, counts)
-    check_open_questions(root, files, problems, facts, rows)
+    check_open_questions(root, files, problems, facts, rows, manifest_paths(root, files))
     check_skill(root, files, rows, topics, problems, counts)
     check_review_pages(root, files, problems)
     return problems, warnings, counts

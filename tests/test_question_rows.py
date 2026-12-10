@@ -1,7 +1,8 @@
 """Tests that the open questions and the rows name each other, as the Formats section of
 docs/epics/0001-policy-corpus/design.md says under "The checker": every word in a question's Raised shaped like an
 identifier names a row, and every row whose Rule or Note says "open question" is named in some question's Raised, so
-a question deleted while its rows still wait on it fails. Full review 2026-10-29, mechanism note 3. The fixture is
+a question deleted while its rows still wait on it fails. Full review 2026-10-29, mechanism note 3. Every word in an
+answered question's Rows shaped like an identifier names a row too, as decision record 0022 sets out. The fixture is
 corpus_fixture.py's valid corpus, whose one question raises both rows.
 """
 
@@ -85,6 +86,43 @@ class RowsWaitingOnAQuestionTest(CorpusTestCase):
         result = run_checker(corpus)
         self.assertFails(result, OPEN_QUESTIONS, 0, "the open questions are missing")
         self.assertNotIn("says open question", result.stdout)
+
+
+# A question a stored source answers, after the valid one, as decision record 0022 sets out: its Rows line is 18.
+ANSWERED_ROWS_LINE = 18
+
+
+def with_answered(rows: str) -> str:
+    """The valid open questions with an answered question after the one they hold, its Rows value being `rows`."""
+    return (OPEN_QUESTIONS_TEXT + "\n### Is the time to ask for a hearing at most 90 days?\n\n- Answered: 2026-12-09\n"
+            "- Rows: " + rows + "\n"
+            '- Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3 "not to exceed 90 days"\n')
+
+
+class AnsweredRowsTest(CorpusTestCase):
+    """An answered question's Rows is read as Raised is for words shaped like an identifier, each of which must name
+    a row. Rows does not stand in for Raised: a row saying "open question" is still named in some question's Raised,
+    which decision record 0022 does not ask Rows to do."""
+
+    def test_rows_naming_rows_that_exist_or_none_pass(self):
+        for rows in ("hearing-request-period", "hearing-request-period, notice-response-period", "none"):
+            with self.subTest(rows=rows):
+                corpus = Corpus()
+                corpus.files[OPEN_QUESTIONS] = with_answered(rows)
+                self.assertPasses(run_checker(corpus))
+
+    def test_a_rows_word_shaped_like_an_identifier_that_names_no_row_fails_at_its_line(self):
+        corpus = Corpus()
+        corpus.files[OPEN_QUESTIONS] = with_answered("hearing-request-period, notice-responce-period")
+        self.assertFails(run_checker(corpus), OPEN_QUESTIONS, ANSWERED_ROWS_LINE,
+                         "Rows: notice-responce-period names no row")
+
+    def test_a_row_saying_open_question_named_only_in_rows_still_fails(self):
+        corpus = raising_first_row()
+        corpus.files[OPEN_QUESTIONS] = with_answered("hearing-request-period").replace(
+            RAISED, "- Raised: 2026-10-17, by row notice-response-period\n")
+        self.assertFails(run_checker(corpus), EXTRACT, FIRST_ROW_LINE,
+                         "hearing-request-period says open question, and no open question's Raised names it")
 
 
 if __name__ == "__main__":

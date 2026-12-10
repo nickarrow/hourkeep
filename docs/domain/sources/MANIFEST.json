@@ -329,6 +329,84 @@
       "note": "Made at 2026-12-02T17:58:35Z; 50 pages, each opened by a line [[page N]], 769 lines and 44181 bytes. Slide 8 begins on line 78, slide 9 on line 93, slide 16 on line 234, slide 18 on line 262, slide 28 on line 420, slide 29 on line 439, slide 41 on line 630, slide 42 on line 647 and slide 47 on line 709, PDF page N carrying slide N. Each slide's citation of the rule, such as \"§ 435.560\" on slide 42, is joined to its slide number on the page's last line (line 664). PDFKit puts slide 28's footnote after its slide number (lines 437 and 438), so read a cited slide on the rendered page. Byte-identical by SHA-256 to the extraction made of the fetch test's copy that day."
     },
     {
+      "path": "docs/domain/sources/cms/cib-2026-11-18.pdf",
+      "sha256": "447b8f0ffb3cdf341eae7fa62bedd973e2d082a75a2eed4b3a8402d726a507e7",
+      "kind": "verbatim",
+      "cited_url": "https://www.medicaid.gov/federal-policy-guidance/downloads/cib111826.pdf",
+      "retrievals": [
+        {
+          "served_url": "https://www.medicaid.gov/federal-policy-guidance/downloads/cib111826.pdf",
+          "command": "curl -sS --fail -L --http2 --compressed --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7' -H 'Accept-Language: en-US,en;q=0.9' -H 'Accept-Encoding: gzip, deflate' -H 'sec-ch-ua: \"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"' -H 'sec-ch-ua-mobile: ?0' -H 'sec-ch-ua-platform: \"macOS\"' -H 'Sec-Fetch-Dest: document' -H 'Sec-Fetch-Mode: navigate' -H 'Sec-Fetch-Site: none' -H 'Sec-Fetch-User: ?1' -H 'Upgrade-Insecure-Requests: 1' -o docs/domain/sources/cms/cib-2026-11-18.pdf -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.medicaid.gov/federal-policy-guidance/downloads/cib111826.pdf'",
+          "retrieved": "2026-12-09T19:45:54Z"
+        }
+      ],
+      "superseded": [],
+      "note": "CMCS Informational Bulletin dated November 18, 2026, from Dan Brillman, subject \"Working Families Tax Cut\" Legislation, Public Law 119-21: Summary of Medicaid and Children's Health Insurance Program (CHIP) Enrollment-Related Provisions (extraction lines 6 to 12), with the slide deck it accompanies. 43 pages: pages 1 and 2 are the bulletin's letter, and pages 3 to 43 the deck, whose title page reads November 2026 (line 86) and calls the deck \"a general informal summary of technical legal standards\" (line 88). The bulletin has no number of its own; the name of this file gives its date. The foot of pages 1 and 2 carries the marking \"INFORMATION NOT RELEASABLE TO THE PUBLIC UNLESS AUTHORIZED BY LAW: This information has not been publicly disclosed and may be privileged and confidential. It is for internal government use only\" (lines 37 to 39 and 78 to 80); no page of the deck carries it, and no other marking appears in the extracted text of any page. medicaid.gov's Working Families Tax Cut page, https://www.medicaid.gov/resources-for-states/working-families-tax-cut-legislation, read at 2026-12-09T19:47:05Z and not stored, links this address publicly as \"Enrollment-Related Provisions CMCS Informational Bulletin\" and follows the link's description with \"(Posted 11/18/2026)\", and the address served the file to a request with no login. On 2026-12-08 the owner cleared storing and citing it as a document CMS links publicly, with the marking recorded here. The address answered 200 application/pdf, 925934 bytes, with no redirect, to the Chrome header set in the command, with no Referer and Sec-Fetch-Site none. The bytes match, by SHA-256, the copy the inventory of increment 2.9 fetched from the same address on 2026-12-09, which matched the open-questions pass's copy of 2026-12-08. The stored file is 925934 bytes."
+    },
+    {
+      "path": "docs/domain/sources/cms/cib-2026-11-18.txt",
+      "sha256": "a4e3aa3abb5c8191e5d55f43ef6f32014f4f9e9ae2ef1b1c978d0dac50078c4d",
+      "kind": "derived",
+      "cited_url": "not recorded",
+      "retrievals": [],
+      "superseded": [],
+      "derived_from": "docs/domain/sources/cms/cib-2026-11-18.pdf",
+      "derivation": "swift scripts/extract-pdf-text.swift docs/domain/sources/cms/cib-2026-11-18.pdf > docs/domain/sources/cms/cib-2026-11-18.txt, run from the repository root; script SHA-256 acc232701cc1f8e2858dcc4615960e1af322ebad22ed61c1d9848c423996d577; macOS 26.7.3 (25G342); Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)",
+      "note": "Made at 2026-12-09T19:46:18Z; 43 pages, each opened by a line [[page N]], 760 lines and 49209 bytes. PDF page N carries slide N minus 2, the deck starting on page 3 after the two pages of letter: its slide number closes the extracted text of pages 4 to 43, except page 26, where the slide's citation follows the number 24. Slide 26 begins on line 470, slide 28 on line 505, slide 29 on line 524, slide 30 on line 542, slide 33 on line 629, slide 34 on line 644 and slide 35 on line 659. The marking at the foot of pages 1 and 2 is on lines 37 to 39 and 78 to 80. Byte-identical by SHA-256 to the extraction the inventory of increment 2.9 made of its copy that day, with Swift 6.4.2; the manifest's earlier extractions record Swift 6.2."
+    },
+    {
+      "path": "docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.pdf",
+      "sha256": "ef310ad483fe08f9e346cf44dabe614f3d42b12ce2f3572eea688742909eb5b3",
+      "kind": "verbatim",
+      "cited_url": "https://www.medicaid.gov/resources-for-states/downloads/comm-engagement-inmates-public-institutions.pdf",
+      "retrievals": [
+        {
+          "served_url": "https://www.medicaid.gov/resources-for-states/downloads/comm-engagement-inmates-public-institutions.pdf",
+          "command": "curl -sS --fail -L --http2 --compressed --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7' -H 'Accept-Language: en-US,en;q=0.9' -H 'Accept-Encoding: gzip, deflate' -H 'sec-ch-ua: \"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"' -H 'sec-ch-ua-mobile: ?0' -H 'sec-ch-ua-platform: \"macOS\"' -H 'Sec-Fetch-Dest: document' -H 'Sec-Fetch-Mode: navigate' -H 'Sec-Fetch-Site: none' -H 'Sec-Fetch-User: ?1' -H 'Upgrade-Insecure-Requests: 1' -o docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.pdf -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.medicaid.gov/resources-for-states/downloads/comm-engagement-inmates-public-institutions.pdf'",
+          "retrieved": "2026-12-09T19:45:55Z"
+        }
+      ],
+      "superseded": [],
+      "note": "CMS's slide deck Community Engagement & Inmates of a Public Institution, dated December 2026 on its title page (extraction lines 2 to 4), 22 pages. Page 1 calls it \"a general informal summary of technical legal standards\", \"not intended to take the place of the statutes, regulations, or formal policy guidance that it is based upon\" (lines 6 and 7). No page carries a marking restricting its release, in the extracted text or on pages 15, 17, 19 and 21 rendered by the inventory of increment 2.9. medicaid.gov's community engagement page, https://www.medicaid.gov/resources-for-states/working-families-tax-cut-legislation/community-engagement, read at 2026-12-09T19:47:05Z and not stored, links this address under the heading Interim Final Rule as \"Community Engagement & Inmates of a Public Institution Slide Deck (Posted 12/08/2026)\"; the date in this file's name is that posting date. The address answered 200 application/pdf, 1733188 bytes, with no redirect, to the Chrome header set in the command, with no Referer and Sec-Fetch-Site none. The bytes match, by SHA-256, the copy the inventory of increment 2.9 fetched from the same address on 2026-12-09, which matched the open-questions pass's copy of 2026-12-08. The stored file is 1733188 bytes."
+    },
+    {
+      "path": "docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt",
+      "sha256": "4e558ce487544a792ada3377ee772595af0b9c9ffbd883efd20b328efbb39fee",
+      "kind": "derived",
+      "cited_url": "not recorded",
+      "retrievals": [],
+      "superseded": [],
+      "derived_from": "docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.pdf",
+      "derivation": "swift scripts/extract-pdf-text.swift docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.pdf > docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt, run from the repository root; script SHA-256 acc232701cc1f8e2858dcc4615960e1af322ebad22ed61c1d9848c423996d577; macOS 26.7.3 (25G342); Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)",
+      "note": "Made at 2026-12-09T19:46:19Z; 22 pages, each opened by a line [[page N]], 243 lines and 12044 bytes. PDF page N carries slide N: the number closes the extracted text of 15 pages, and comes before the page's citation of the rule on page 13 (lines 152 and 153). Page 5 begins on line 39, page 10 on line 108, page 11 on line 122, page 18 on line 195 and page 20 on line 218. PDFKit drops the tables of the scenarios on pages 15, 17, 19 and 21, read rendered by the inventory of increment 2.9, and page 13's extracted text reads the same way, keeping only each page's title, its outcome line and its legend, as on lines 212 to 217, so read a scenario's months on the rendered page. Byte-identical by SHA-256 to the extraction the inventory of increment 2.9 made of its copy that day, with Swift 6.4.2; the manifest's earlier extractions record Swift 6.2."
+    },
+    {
+      "path": "docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.pdf",
+      "sha256": "3abd4358acdd8aafe7511f9c5b8ac90303f033934419a501216f1c8404d40680",
+      "kind": "verbatim",
+      "cited_url": "https://www.medicaid.gov/medicaid/downloads/elig-redet-section-71107-deck.pdf",
+      "retrievals": [
+        {
+          "served_url": "https://www.medicaid.gov/medicaid/downloads/elig-redet-section-71107-deck.pdf",
+          "command": "curl -sS --fail -L --http2 --compressed --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36' -H 'Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7' -H 'Accept-Language: en-US,en;q=0.9' -H 'Accept-Encoding: gzip, deflate' -H 'sec-ch-ua: \"Google Chrome\";v=\"141\", \"Not?A_Brand\";v=\"8\", \"Chromium\";v=\"141\"' -H 'sec-ch-ua-mobile: ?0' -H 'sec-ch-ua-platform: \"macOS\"' -H 'Sec-Fetch-Dest: document' -H 'Sec-Fetch-Mode: navigate' -H 'Sec-Fetch-Site: none' -H 'Sec-Fetch-User: ?1' -H 'Upgrade-Insecure-Requests: 1' -o docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.pdf -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.medicaid.gov/medicaid/downloads/elig-redet-section-71107-deck.pdf'",
+          "retrieved": "2026-12-09T19:45:55Z"
+        }
+      ],
+      "superseded": [],
+      "note": "CMS's slide deck Implementation of \"Eligibility Redeterminations,\" Section 71107 of the \"Working Families Tax Cut\" Legislation (Public Law 119-21), dated April 2026 on its title page (extraction lines 2 to 6), 36 pages. Page 2 says the slides \"are a companion to State Medicaid Director Letter (SMDL) #26-001\" (line 9), stored as cms/smd-26-001.pdf. No page carries a marking restricting its release in the extracted text. medicaid.gov's Working Families Tax Cut page, https://www.medicaid.gov/resources-for-states/working-families-tax-cut-legislation, read at 2026-12-09T19:47:05Z and not stored, links this address as \"Section 71107 (Eligibility Redeterminations) Overview Slide Deck\" and follows the link's description with \"(Posted 04/03/2026)\"; the date in this file's name is that posting date. The address answered 200 application/pdf, 670789 bytes, with no redirect, to the Chrome header set in the command, with no Referer and Sec-Fetch-Site none. The bytes match, by SHA-256, the copy the inventory of increment 2.9 fetched from the same address on 2026-12-09, which matched the open-questions pass's copy of 2026-12-08. The stored file is 670789 bytes."
+    },
+    {
+      "path": "docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.txt",
+      "sha256": "57c20767f662376e03d9397b9ec8b13433e71e45d7d342196d3cfae51208eed0",
+      "kind": "derived",
+      "cited_url": "not recorded",
+      "retrievals": [],
+      "superseded": [],
+      "derived_from": "docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.pdf",
+      "derivation": "swift scripts/extract-pdf-text.swift docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.pdf > docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.txt, run from the repository root; script SHA-256 acc232701cc1f8e2858dcc4615960e1af322ebad22ed61c1d9848c423996d577; macOS 26.7.3 (25G342); Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)",
+      "note": "Made at 2026-12-09T19:46:19Z; 36 pages, each opened by a line [[page N]], 618 lines and 26495 bytes. PDF page N carries slide N: the number closes the extracted text of 29 pages. Page 14 begins on line 186, its footnote 10 on line 200, page 17 on line 234 and page 18 on line 248. PDFKit runs most of page 17's slide onto one line of 215 characters, line 243, and puts each footnote's number at the start of its line, as on line 200, so read a cited slide on the rendered page. Line 246 is in page 17's text layer and sits under the footer bar, so the rendered page does not show it. Byte-identical by SHA-256 to the extraction the inventory of increment 2.9 made of its copy that day, with Swift 6.4.2; the manifest's earlier extractions record Swift 6.2."
+    },
+    {
       "path": "docs/domain/sources/cms/implementing-medical-frailty-deck-2026-09-08.pdf",
       "sha256": "7fda30e19a053b0d58e7739c260a8d5c15529e5a6cc7b155f3037b084be92103",
       "kind": "verbatim",
@@ -1241,6 +1319,54 @@
       "superseded": [],
       "ecfr_date": "2026-12-04",
       "note": "eCFR date 2026-12-04 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-08T17:53:12Z, where latest_amended_on was 2026-11-30 and latest_issue_date 2026-11-30; the response's meta said import_in_progress false, with date 2026-12-04. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 4604, the compressed transfer. Section 435.603, Application of modified adjusted gross income (MAGI): the section head is line 3; paragraph (a) is line 4; (b), Definitions, line 7, its Family size line 10 and Tax dependent, which has the meaning provided in § 435.4, line 13; (c) line 14; (d), Household income, line 15, (d)(2) line 16, (d)(3) line 18 and (d)(4) line 19; (e), MAGI-based income, line 20; (f), Household, line 34, (f)(2) line 35, (f)(3) line 41, (f)(4), Married couples, line 48 and (f)(5) line 49; (g) line 50; (h), Budget period, line 53, whose (h)(1), Applicants and new enrollees, is on the same line, (h)(2), Current beneficiaries, line 54 and (h)(3) line 55; (i) line 56, (j) line 57 and (k) line 64. The source note on line 68 is '[77 FR 17206, Mar. 23, 2012, as amended at 78 FR 42302, July 15, 2013; 81 FR 86456, Nov. 30, 2016]'. The bytes match, by cmp, the inventory's copy for the same date, .agents/increment-2.5-2026-12-08/fetched/42-cfr-435.603-2026-12-04.xml, and the sizing's copy for 2026-11-10, .agents/sizing-2026-11-13/fetched/2.5/42-cfr-435.603.xml, both scratch. docs/domain/supporting-regs/README.md section 1 is a derived extract of this section; where the two differ, this text governs. Stored in increment 2.5a, for the rows on (h)(1) to (h)(3) and for the Notes of its rows on 42 CFR 435.552(f) and (g) that quote (b)'s family size, (d), (e) and (f), which increment 2.5b rows. No HourKeep document cites an address for this file. The stored file is 15575 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-07/42-cfr-431.10.xml",
+      "sha256": "9418fb0299b5882ddaa7bf915ca496dfb06ac43b4d43497ead9f9ad6ac2bcdce",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=431&section=431.10",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-07/42-cfr-431.10.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-42.xml?part=431&section=431.10'",
+          "retrieved": "2026-12-09T19:46:04Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-07",
+      "note": "eCFR date 2026-12-07 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-09T19:45:38Z, where latest_amended_on was 2026-12-07 and latest_issue_date 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-07. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 2440, the compressed transfer. Section 431.10, Single State agency: the section head is line 3, and line 24, paragraph (c)(1)(ii), lets the agency delegate authority to conduct fair hearings for denials of eligibility for individuals whose income eligibility is determined on the MAGI standard of § 435.911(c) to an Exchange or Exchange appeals entity. The source note on line 38 ends with 89 FR 22865, Apr. 2, 2024; eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=431&section=431.10, read at 2026-12-09T19:47:46Z, gave its latest_amendment_date as 2024-06-03. The bytes match, by SHA-256, the copy the inventory of increment 2.9 fetched for the same address on 2026-12-09, and its copy dated 2026-12-04. The stored file is 6583 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-07/7-cfr-273.1.xml",
+      "sha256": "f7aa5326a23bb5d45ec777901d683373d0e40182277243a6bff23f748921497f",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-7.xml?part=273&section=273.1",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-07/7-cfr-273.1.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-7.xml?part=273&section=273.1'",
+          "retrieved": "2026-12-09T19:46:05Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-07",
+      "note": "eCFR date 2026-12-07 is title 7's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-09T19:45:38Z, where latest_amended_on was 2026-12-07 and latest_issue_date 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-07. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 4655, the compressed transfer. Section 273.1, Household concept, of the Department of Agriculture's SNAP rules: the section head is line 3, line 4 opens paragraph (a), General household definition, and line 7, paragraph (a)(3), reads \"A group of individuals who live together and customarily purchase food and prepare meals together for home consumption.\" The source note on line 45 is '[Amdt. 132, 43 FR 47889, Oct. 17, 1978]'. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-7.json?part=273, read at 2026-12-09T19:47:46Z, gave part 273's latest_amendment_date as 2025-01-17 and its latest_issue_date as 2026-11-06, and this section's latest amendment_date as 2019-06-14. The bytes match, by SHA-256, the copy the inventory of increment 2.9 fetched for the same address on 2026-12-09, and its copy dated 2026-12-04. The stored file is 14532 bytes."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml",
+      "sha256": "3979ed9de0d133fd815ec43f5dab2fb4acbfa46048e60b6bd96b28c6870397fb",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-7.xml?part=273&section=273.24",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-07/title-7.xml?part=273&section=273.24'",
+          "retrieved": "2026-12-09T19:46:05Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-07",
+      "note": "eCFR date 2026-12-07 is title 7's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-09T19:45:38Z, where latest_amended_on was 2026-12-07 and latest_issue_date 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-07. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 7087, the compressed transfer. Section 273.24, Time limit for able-bodied adults, of the Department of Agriculture's SNAP rules: the section head is line 3, and line 19, paragraph (a)(3)(iv), names as a work program \"A program of employment and training for veterans operated by the Department of Labor or the Department of Veterans Affairs\" and says \"any employment and training program of the Department of Labor or Veterans Affairs that serves veterans shall be an approved work program\". The source note on line 102 ends with 89 FR 102362, Dec. 17, 2024; 89 FR 90569, Nov. 18, 2024. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-7.json?part=273, read at 2026-12-09T19:47:46Z, gave part 273's latest_amendment_date as 2025-01-17 and its latest_issue_date as 2026-11-06, and this section's latest amendment_date as 2025-01-17. The bytes match, by SHA-256, the copy the inventory of increment 2.9 fetched for the same address on 2026-12-09, and its copy dated 2026-12-04. The stored file is 23045 bytes."
     },
     {
       "path": "docs/domain/sources/federal-register/C1-2026-11094.xml",

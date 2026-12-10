@@ -4,8 +4,9 @@ to the question ORIENTATION_QUESTIONS names for it, at that question's heading o
 anchor is the one GitHub gives the heading. A word that names no row, a title that is not an open question still
 open on the page, a count of named questions other than the paragraph's, or more than one "open question" with none
 named stops the build. Full review 2026-10-29, mechanism should fix 1 and cold reader 2; fix check 2026-11-04,
-mechanism should fix 1, 2 and 4. The fixture is test_review_pages.py's, with a second open question and a question
-moved to the state facts added here.
+mechanism should fix 1, 2 and 4. A question a stored source answers, as decision record 0022 sets out, is no open
+question still open either. The fixture is test_review_pages.py's, with a second open question, a question moved to
+the state facts and an answered question added here.
 """
 
 from __future__ import annotations
@@ -17,6 +18,7 @@ from test_review_pages import OPEN_QUESTIONS, OPEN_QUESTIONS_TEXT, REVIEW, Gener
 FIRST = "Are the 30 days calendar days?"
 SECOND = "Who sets the time to ask for a hearing, in a state's own rules?"
 MOVED = "Which hearing window did Colorado choose?"
+ANSWERED = "Is the time to ask for a hearing at most 90 days?"
 SECOND_QUESTION = """
 ### Who sets the time to ask for a hearing, in a state's own rules?
 
@@ -28,6 +30,12 @@ SECOND_QUESTION = """
 ### Which hearing window did Colorado choose?
 
 - Moved: 2026-10-23, to the state fact co: hearing-request-period.
+
+### Is the time to ask for a hearing at most 90 days?
+
+- Answered: 2026-12-09
+- Rows: hearing-request-period
+- Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3 "not to exceed 90 days"
 """
 ONE_QUESTION = "The time to answer is an open question."
 TWO_QUESTIONS = ("The time to answer is an open question, and who sets the time to ask for a hearing is another open "
@@ -73,6 +81,10 @@ class OrientationTest(GeneratorTestCase):
 
     def test_a_named_question_that_moved_to_the_state_facts_stops_the_build(self):
         self.assertStops(TWO_QUESTIONS, (FIRST, MOVED), "not open questions on the open questions page: " + MOVED)
+
+    def test_a_named_question_a_published_source_answers_stops_the_build(self):
+        self.assertStops(TWO_QUESTIONS, (FIRST, ANSWERED),
+                         "not open questions on the open questions page: " + ANSWERED)
 
     def test_naming_more_or_fewer_questions_than_the_paragraph_holds_stops_the_build(self):
         for questions in ((FIRST,), (FIRST, SECOND, FIRST)):

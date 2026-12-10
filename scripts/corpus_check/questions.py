@@ -1,10 +1,12 @@
 """The open questions, docs/domain/open-questions.md: each question is a ### heading followed by a list holding, in
 order, Why it is open, Who can answer, Raised, one or more Sources, and optionally a Note last. Why it is open starts
-with one or more of the four reasons, separated by semicolons. A question whose part moved to the state facts holds
-one field, Moved, and none of the others, its date a day that exists. A state fact named in a Moved line or in Why
-it is open exists. Each word in Raised shaped like an identifier names a row, and each row whose Rule or Note says
-open question is named in some question's Raised. Whether a Source quotes words on its line is not checked here
-yet."""
+with one or more of the four reasons, separated by semicolons, and a narrowed sentence in it has a day that exists and
+a path in the manifest. A question whose part moved to the state facts holds one field, Moved, and none of the
+others, its date a day that exists. A question a stored source answers holds Answered, Rows, one or more Sources and
+a Note, in that order, and none of the others, its date a day that exists and each Source checked as a row's is
+(decision record 0022). A state fact named in a Moved line or in Why it is open exists. Each word in Raised or Rows
+shaped like an identifier names a row, and each row whose Rule or Note says open question is named in some question's
+Raised. Whether an open question's Source quotes words on its line is not checked here."""
 
 from __future__ import annotations
 
@@ -12,13 +14,16 @@ from pathlib import Path
 from typing import List, Optional, Set
 
 from .constants import (
-    EXTRACT, FIELD, HEADING, IDENTIFIER_SHAPED, MOVED, MOVED_FIELD, MOVED_FORM, OPEN_QUESTION_WORDS, OPEN_QUESTIONS,
-    OPEN_REASONS, QUESTION_FIELDS, QUESTION_REQUIRED_FIELDS, STATE_FACT_NAME,
+    ANSWERED_FIELD, ANSWERED_FIELDS, ANSWERED_FORM, DATE, EXTRACT, FIELD, HEADING, IDENTIFIER_SHAPED, MOVED,
+    MOVED_FIELD, MOVED_FORM, NARROWED, NARROWED_FORM, NARROWED_START, NOT_STORED, OPEN_FORM_FIELDS,
+    OPEN_QUESTION_WORDS, OPEN_QUESTIONS, OPEN_REASONS, QUESTION_FIELDS, QUESTION_REQUIRED_FIELDS, ROWS_FIELD,
+    STATE_FACT_NAME,
 )
 from .dates import is_date
 from .files import read_listed, split_lines
 from .report import Problem
 from .rows import Field, Row
+from .sources import source_problem
 
 
 class Question:
@@ -34,9 +39,12 @@ def problem(problems: List[Problem], line: int, message: str) -> None:
     problems.append(Problem(OPEN_QUESTIONS, line, message))
 
 
-def parse_questions(lines: List[bytes], problems: List[Problem], facts: Optional[Set[str]] = None) -> List[Question]:
+def parse_questions(lines: List[bytes], problems: List[Problem], facts: Optional[Set[str]] = None,
+                    root: Optional[Path] = None, listed: Optional[Set[str]] = None) -> List[Question]:
     """The questions, reporting every problem with where their fields may go. Prose may stand before the first.
-    `facts` are the state facts' names, `<state>: <row>`; where it is None, a named fact is not looked for."""
+    `facts` are the state facts' names, `<state>: <row>`; where it is None, a named fact is not looked for. `listed`
+    are the manifest's paths, against which an answered question's Sources, read from `root`, and a narrowed
+    sentence's path are checked; where either is None, they are not."""
     questions: List[Question] = []
     # Where the reader is: "prose" outside any question, "heading" after a ### heading and before its first field,
     # "fields" inside its list, "after" past a blank line that follows the list.
@@ -79,8 +87,10 @@ def parse_questions(lines: List[bytes], problems: List[Problem], facts: Optional
     for question in questions:
         if any(field.name == MOVED_FIELD for field in question.fields):
             check_moved_question(question, problems)
+        elif any(field.name == ANSWERED_FIELD for field in question.fields):
+            check_answered_question(question, problems, root, listed)
         else:
-            check_question_fields(question, problems)
+            check_question_fields(question, problems, listed)
         if facts is not None:
             check_named_facts(question, facts, problems)
     return questions
@@ -102,6 +112,55 @@ def check_moved_question(question: Question, problems: List[Problem]) -> None:
             problem(problems, field.line, "Moved is {!r}; {!r} is not".format(MOVED_FORM, field.value))
         elif not is_date(match.group(1)):
             problem(problems, field.line, "Moved's date {!r} is not a day that exists".format(match.group(1)))
+
+
+def check_answered_question(question: Question, problems: List[Problem], root: Optional[Path],
+                            listed: Optional[Set[str]]) -> None:
+    """A question a stored source answers: Answered, Rows, Source and Note in that order, Answered, Rows and Note once
+    at most and Source at least once, and no other field; Answered a day that exists; and each Source a stored source
+    checked as a row's is, its continuation lines already joined to it, where `root` and `listed` are given."""
+    order = "an answered question's fields go {}, then an optional Note".format(", ".join(ANSWERED_FIELDS[:3]))
+    position = -1
+    previous = ""
+    present = set()
+    for field in question.fields:
+        if field.name not in ANSWERED_FIELDS:
+            problem(problems, field.line, "an answered question holds no field but {} and Note; {} is in {!r}".format(
+                ", ".join(ANSWERED_FIELDS[:3]), field.name, question.title))
+            continue
+        index = ANSWERED_FIELDS.index(field.name)
+        if field.value == "":
+            problem(problems, field.line, "{} is empty, which counts as missing".format(field.name))
+        if index < position:
+            problem(problems, field.line, "{} is out of order; {}".format(field.name, order))
+        elif field.name in present and not (field.name == "Source" and previous == "Source"):
+            problem(problems, field.line, "{} appears more than once in {!r}".format(field.name, question.title))
+        else:
+            position = index
+        if field.value != "":
+            present.add(field.name)
+            check_answered_value(field, problems, root, listed)
+        previous = field.name
+    if "Source" not in present:
+        problem(problems, question.line, "{!r} lacks the Source field".format(question.title))
+
+
+def check_answered_value(field: Field, problems: List[Problem], root: Optional[Path],
+                         listed: Optional[Set[str]]) -> None:
+    """An answered question's Answered, a day that exists, or its Source, a stored source checked as a row's is."""
+    if field.name == ANSWERED_FIELD:
+        if not DATE.match(field.value):
+            problem(problems, field.line, "Answered is {}; {!r} is not".format(ANSWERED_FORM, field.value))
+        elif not is_date(field.value):
+            problem(problems, field.line, "Answered's date {!r} is not a day that exists".format(field.value))
+    elif field.name == "Source":
+        if field.value.startswith(NOT_STORED):
+            problem(problems, field.line, "Source: an answered question rests on a stored source; {!r} is not "
+                    "stored".format(field.value))
+        elif root is not None and listed is not None:
+            reason = source_problem(root, field.value, listed)
+            if reason is not None:
+                problem(problems, field.line, "Source: {}".format(reason))
 
 
 def check_named_facts(question: Question, facts: Set[str], problems: List[Problem]) -> None:
@@ -127,13 +186,19 @@ def read_field(question: Question, line: str, number: int, problems: List[Proble
     question.fields.append(Field(name, value, number))
 
 
-def check_question_fields(question: Question, problems: List[Problem]) -> None:
-    """The fields in the listed order, each once except Source, which repeats in a run; Note, if any, last."""
+def check_question_fields(question: Question, problems: List[Problem], listed: Optional[Set[str]] = None) -> None:
+    """The fields in the listed order, each once except Source, which repeats in a run; Note, if any, last; and no
+    field of another form. Each narrowed sentence in Why it is open is checked against `listed`, the manifest's paths,
+    where it is given."""
     order = "the fields go {}, then an optional Note".format(", ".join(QUESTION_REQUIRED_FIELDS))
     position = -1
     previous = ""
     present = set()
     for field in question.fields:
+        if field.name not in OPEN_FORM_FIELDS:
+            problem(problems, field.line, "{} is a field of an answered question only; {!r} holds no {}".format(
+                field.name, question.title, ANSWERED_FIELD))
+            continue
         index = QUESTION_FIELDS.index(field.name)
         if field.value == "":
             problem(problems, field.line, "{} is empty, which counts as missing".format(field.name))
@@ -147,12 +212,30 @@ def check_question_fields(question: Question, problems: List[Problem]) -> None:
             reason = reasons_problem(field.value)
             if reason is not None:
                 problem(problems, field.line, reason)
+            check_narrowed_sentences(field, problems, listed)
         if field.value != "":
             present.add(field.name)
         previous = field.name
     for name in QUESTION_REQUIRED_FIELDS:
         if name not in present:
             problem(problems, question.line, "{!r} lacks the {} field".format(question.title, name))
+
+
+def check_narrowed_sentences(field: Field, problems: List[Problem], listed: Optional[Set[str]]) -> None:
+    """Each sentence of Why it is open that starts "Narrowed on" is in NARROWED's form, with a day that exists and,
+    where `listed` is given, a path in the manifest. Its line and the words after it are not checked."""
+    for start in NARROWED_START.finditer(field.value):
+        match = NARROWED.match(field.value, start.start())
+        if match is None:
+            problem(problems, field.line, "a narrowed sentence is {!r}; {!r} is not".format(
+                NARROWED_FORM, field.value[start.start():].split(". ", 1)[0]))
+            continue
+        date, path = match.group(1), match.group(2)
+        if not is_date(date):
+            problem(problems, field.line, "the narrowed sentence's date {!r} is not YYYY-MM-DD, a day that "
+                    "exists".format(date))
+        if listed is not None and path not in listed:
+            problem(problems, field.line, "the narrowed sentence's path {} has no manifest entry".format(path))
 
 
 def open_reasons(value: str) -> List[str]:
@@ -171,19 +254,21 @@ def reasons_problem(value: str) -> Optional[str]:
 
 
 def check_raised_rows(questions: List[Question], rows: List[Row], problems: List[Problem]) -> None:
-    """Each word shaped like an identifier in a question's Raised names a row, and each row whose Rule or Note says
-    open question is named in some question's Raised, so a question deleted while its rows wait on it fails."""
+    """Each word shaped like an identifier in a question's Raised, or in an answered question's Rows, names a row,
+    and each row whose Rule or Note says open question is named in some question's Raised, so a question deleted
+    while its rows wait on it fails. Rows does not stand in for Raised there, which decision record 0022 does not
+    ask for."""
     identifiers = {row.identifier for row in rows}
     raised: Set[str] = set()
     for question in questions:
         for field in question.fields:
-            if field.name != "Raised":
+            if field.name not in ("Raised", ROWS_FIELD):
                 continue
             for word in IDENTIFIER_SHAPED.findall(field.value):
-                if word in identifiers:
+                if word not in identifiers:
+                    problem(problems, field.line, "{}: {} names no row".format(field.name, word))
+                elif field.name == "Raised":
                     raised.add(word)
-                else:
-                    problem(problems, field.line, "Raised: {} names no row".format(word))
     for row in rows:
         if row.identifier not in raised and any(OPEN_QUESTION_WORDS.search(value)
                                                 for value in row.values("Rule") + row.values("Note")):
@@ -192,12 +277,12 @@ def check_raised_rows(questions: List[Question], rows: List[Row], problems: List
 
 
 def check_open_questions(root: Path, files: Optional[List[str]], problems: List[Problem], facts: Set[str],
-                         rows: List[Row]) -> None:
-    """The open questions, against `facts`, the state facts' names that check_state_facts returns, and `rows`, the
-    rows of the extract, which their Raised names and which name them."""
+                         rows: List[Row], listed: Set[str]) -> None:
+    """The open questions, against `facts`, the state facts' names that check_state_facts returns, `rows`, the rows
+    of the extract, which their Raised and Rows name and which name them, and `listed`, the manifest's paths."""
     data = read_listed(root, OPEN_QUESTIONS, files)
     if data is None:
         problem(problems, 0, "the open questions are missing")
         return
-    questions = parse_questions(split_lines(data), problems, facts)
+    questions = parse_questions(split_lines(data), problems, facts, root, listed)
     check_raised_rows(questions, rows, problems)

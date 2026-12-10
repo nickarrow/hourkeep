@@ -1,10 +1,13 @@
 # Open questions
 
 Policy questions that only CMS, a state or a policy person can answer, each with who can answer it, the rows that
-wait on the answer and the stored lines it rests on; none is answered here, and every check so far was made by an AI
-agent. Each question still open says why: the sources conflict, the sources are silent, it turns on a choice the state
-has not published, or the answer may be in a provision the corpus has not stored. A question whose part moved to the
-state facts keeps its heading, with a `Moved` line naming the fact that now holds it.
+wait on the answer and the stored lines it rests on, and every check so far was made by an AI agent. The file also
+keeps, under their old titles, the questions a published source has since answered and those whose part moved to the
+state facts. (Corrected 2026-12-09: said "none is answered here"; decision record 0022.) Each question still open says
+why: the sources conflict, the sources are silent, it turns on a choice the state has not published, or the answer may
+be in a provision the corpus has not stored. A question whose part moved to the state facts keeps its heading, with a
+`Moved` line naming the fact that now holds it, and one a published source answers keeps its heading, with an
+`Answered` line, the rows the answer changed and the stored lines it rests on.
 
 ### Which renewal option applies where a state's plan records no choice?
 
@@ -122,16 +125,23 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
 
 ### May an Exchange appeals entity hear a community engagement denial where a state has delegated its hearings?
 
-- Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. 42 CFR
-  431.206(d) says what the agency must tell a person where it has delegated the hearing, but nothing read says
-  whether an Exchange or Exchange appeals entity hears an appeal of a denial or disenrollment under 42 CFR
-  435.558(d), and 42 CFR 431.10 is not stored and was not read.
+- Why it is open: the sources are silent. (Corrected 2026-12-09: said "the sources are silent; the answer may be in
+  a provision the corpus has not stored."; decision record 0022.) 42 CFR 431.206(d) says what the agency must tell a
+  person where it has delegated the hearing, but nothing read says whether an Exchange or Exchange appeals entity
+  hears an appeal of a denial or disenrollment under 42 CFR 435.558(d). (Corrected 2026-12-09: said "435.558(d), and
+  42 CFR 431.10 is not stored and was not read."; decision record 0022.) Narrowed on 2026-12-09 by
+  docs/domain/sources/ecfr/2026-12-07/42-cfr-431.10.xml:24: § 431.10(c)(1)(ii) lets the agency delegate fair hearings
+  on denials of eligibility for people whose income eligibility is determined on the MAGI standard to an Exchange or
+  Exchange appeals entity, if the person may choose the Medicaid agency instead, and names no termination.
 - Who can answer: CMS, or Colorado's HCPF for Colorado
 - Raised: 2026-10-17, by row hearing-before-agency-instead-of-exchange
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-431.206.xml:14 "the agency has delegated authority to the Exchange"
+- Source: docs/domain/sources/ecfr/2026-12-07/42-cfr-431.10.xml:24 "Delegate authority to conduct fair hearings under subpart E of this part for denials of eligibility"
 - Note: 42 CFR 431.206(d) says what the agency must tell a person where it has delegated the hearing. Nothing read
   says whether an Exchange or Exchange appeals entity hears an appeal of a denial or disenrollment under
-  42 CFR 435.558(d). § 431.10 was not read.
+  42 CFR 435.558(d). § 431.10(c)(1)(ii) names denials of eligibility and not a disenrollment, and does not say
+  whether a denial for failing to show community engagement is one it reaches. (Corrected 2026-12-09: said
+  "§ 431.10 was not read."; read in docs/domain/sources/ecfr/2026-12-07/42-cfr-431.10.xml:24; decision record 0022.)
 
 ### Which SMD 26-001 transition path did Colorado take for renewals already scheduled in 2027?
 
@@ -271,7 +281,11 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
 - Why it is open: the sources conflict. 42 CFR 435.916(a)(1), as the interim final rule reprints it, has eligibility
   determined on MAGI-based income renewed once every 12 months, while SSA 1902(e)(14)(L)(i), added by Pub. L.
   119-21, has a State redetermine it once every 6 months for the adult expansion group, and no stored source says
-  how the two are reconciled.
+  how the two are reconciled. Narrowed on 2026-12-09 by docs/domain/sources/cms/smd-26-001.txt:180: SMD 26-001 and
+  CMS's deck on section 71107 say renewals for the adult expansion group change from once every 12 months to once
+  every 6 months, and CMS's deck of December 2026 on inmates gives adult group members 6-month eligibility periods in
+  its worked renewals; none of them says how § 435.916(a)(1), as the interim final rule reprints it, keeps its 12
+  months.
 - Who can answer: CMS
 - Raised: 2026-10-18, by rows reschedule-2027-renewals-to-six-months, keep-scheduled-2027-renewals and
   first-path-period-not-shorter-than-six-months; 2026-12-01, by row
@@ -289,6 +303,8 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
 - Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14712 "a State shall make such a redetermination once"
 - Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14713 "every 6 months for the following individuals:"
 - Source: docs/domain/sources/cms/smd-26-001.txt:180 "from once every 12 months to once every 6 months"
+- Source: docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.txt:49 "Columbia to conduct renewals of eligibility once every 6 months, instead of once every 12"
+- Source: docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt:199 "Jules is currently a Medicaid beneficiary and his 6-month eligibility period"
 - Note: The two conflict. 42 CFR 435.916(a)(1), as the interim final rule reprints it (91 FR 33480), says the
   eligibility of beneficiaries whose financial eligibility is determined using MAGI-based income must be renewed
   once every 12 months, and no more frequently than once every 12 months, except as its paragraph (d) provides. SSA
@@ -407,12 +423,17 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
 - Why it is open: the sources are silent. 42 CFR 435.554(c)(7) excludes a member of a household that receives SNAP
   benefits, and no stored source defines household for it; the preamble describes the SNAP household and has States
   use SNAP household eligibility from the SNAP agency, which points to the SNAP household without saying so.
+  Narrowed on 2026-12-09 by docs/domain/sources/ecfr/2026-12-07/7-cfr-273.1.xml:7: SNAP's own rule defines a household
+  as, among others, a group of individuals who live together and customarily purchase food and prepare meals together
+  for home consumption, the definition the preamble paraphrases; whether § 435.554(c)(7) means that household is
+  unsaid.
 - Who can answer: CMS
 - Raised: 2026-10-23, by rows snap-household-member-not-exempt-from-work-requirement-excluded and
   snap-exclusion-covers-general-and-time-limit-work-requirements
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3689 "The individual is a member of a household that receives Supplemental Nutrition Assistance Program (SNAP) benefits"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:915 "In SNAP, a household is defined as everyone who lives together and purchases and prepares meals together."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1972 "SNAP household eligibility and work requirement exemption and exception status"
+- Source: docs/domain/sources/ecfr/2026-12-07/7-cfr-273.1.xml:7 "A group of individuals who live together and customarily purchase food and prepare meals together for home consumption."
 - Note: The line on the SNAP household (91 FR 33370) comes in the preamble's discussion of the dependent child, and
   the line on SNAP agency data (91 FR 33407) in its discussion of verification. Research L2 labels the meaning open
   and reads it as the SNAP household as the SNAP agency determined it, not the MAGI household of § 435.603
@@ -517,7 +538,10 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   institutions, or medical institutions, institutions for mental diseases among them. CMCS SHO letter #16-007,
   which the preamble cites for its reading of inmate, gives a third list: a child care institution, a publicly
   operated community residence that serves no more than 16 residents, and a public educational or vocational
-  training institution for a person there to secure education or training.
+  training institution for a person there to secure education or training. Narrowed on 2026-12-09 by
+  docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt:114: CMS's deck of December 2026
+  applies the definition at 42 CFR 435.1010 to the inmate exclusion and the post-release exception by name, and names
+  neither the preamble's list nor any place either list leaves out.
 - Who can answer: CMS
 - Raised: 2026-11-13, by rows public-institution-defined, inmate-means-held-involuntarily-in-custody and
   medical-institution-defined; 2026-11-14, by row inmate-held-involuntarily-whatever-the-custody-label
@@ -527,6 +551,8 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1270 "Public institutions do not include educational or vocational training institutions; child care institutions; or medical institutions, including institutions for mental diseases (IMDs)"
 - Source: docs/domain/sources/cms/sho-16-007.txt:72 "a child care institution, publicly operated community residence that serves no more than 16"
 - Source: docs/domain/sources/cms/sho-16-007.txt:73 "residents, or a public educational or vocational training institution for purposes of securing"
+- Source: docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt:114 "If an individual meets the definition of an inmate of a public institution, as defined at 42"
+- Source: docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt:130 "an inmate of a public institution, as defined at 42 CFR 435.1010, at any point during"
 - Note: The preamble says it adopts the existing definition at § 435.1010 for the exclusion of § 435.554(c)(9)
   (docs/domain/cms-2454-ifc/2026-11094.xml:1276, 91 FR 33378), and § 435.553(b) reaches the definition through the
   preamble's footnote 43 (:724). The two differ for a person living in a public child-care institution who is not a
@@ -603,7 +629,12 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   that an inmate is in custody and held involuntarily through operation of law enforcement, and adopts the
   definition of 42 CFR 435.1010 for § 435.554(c)(9); § 435.553(b) reaches that definition through the preamble's
   footnote 43. No stored source says whether the letter's other readings, given for federal financial
-  participation under the payment exclusion for inmates, decide who is an inmate for either paragraph.
+  participation under the payment exclusion for inmates, decide who is an inmate for either paragraph. Narrowed on
+  2026-12-09 by docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt:59: in a deck on
+  community engagement, in a section it calls a refresher on inmates of a public institution, after a slide on the
+  Medicaid payment exclusion, CMS restates the letter's readings on parole,
+  probation and pretrial release, home confinement, a voluntary temporary stay and corrections-related community
+  residential facilities, without saying they decide who is an inmate for either paragraph.
 - Who can answer: CMS
 - Raised: 2026-11-14, by rows inmate-means-held-involuntarily-in-custody,
   inmate-held-involuntarily-whatever-the-custody-label, correctional-institutions-include-contracted-and-penal-settings,
@@ -624,6 +655,7 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
 - Source: docs/domain/sources/cms/sho-16-007.txt:125 "suspended while serving a duly adjudicated term of incarceration in a federal facility or RRC."
 - Source: docs/domain/sources/cms/sho-16-007.txt:154 "of the residence is critical; an individual would be considered an inmate during temporary"
 - Source: docs/domain/sources/cms/sho-16-007.txt:425 "exclusively to serve inmates are considered correctional institutions and FFP would not be"
+- Source: docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt:59 "In the 2016 SHO, CMS clarified that:"
 - Note: Where the letter goes beyond § 435.1010, it counts a facility operated under contract with a
   government, including by a private entity, as a correctional institution (sho-16-007.txt:74 to :75, :166), where
   § 435.1010's public institution is the responsibility of a governmental unit or under its administrative control
@@ -732,7 +764,10 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   effectuate an exception for an emergency under the National Emergencies Act, and (d)(2)(iii) has CMS review the
   State's use of it; neither says CMS approves. The preamble speaks of areas in which, for a national emergency,
   "CMS has approved the designation of a short-term hardship, as described previously", and the passage it points
-  back to describes a notice and a review.
+  back to describes a notice and a review. Narrowed on 2026-12-09 by
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:406: CMS's overview deck has a State request and
+  receive CMS's approval for the unemployment exception and, for an emergency under the National Emergencies Act,
+  notify CMS timely of its plan, in the regulation's words, and does not say that CMS approves it.
 - Who can answer: CMS
 - Raised: 2026-11-14, by rows state-notifies-cms-of-a-national-emergency-exception and
   county-hardship-exception-applied-automatically
@@ -740,6 +775,8 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3762 "CMS will review States' use and implementation of a short-term hardship exception based on an emergency declared pursuant to the National Emergencies Act"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1580 "(and in which, in the latter circumstance, CMS has approved the designation of a short-term hardship, as described previously)"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1522 "we are also requiring at § 435.555(d)(2)(iii) that a State notify CMS timely of its plan"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:405 "States request and receive approval from CMS when seeking to implement the unemployment-related short-"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:406 "term hardship exception and a state must notify CMS timely of its plan to effectuate an emergency exception"
 - Note: Getting it wrong could go either way: a person in a county a national emergency affects, told the exception
   waits on CMS's approval, may gather proof for a month the State deems met, and a person told the State's plan
   alone settles it may count on a month that CMS's review later finds the emergency did not reach. For high
@@ -776,6 +813,10 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   legal instrument. Getting it wrong could go either way: a parent asked in the spring of 2027 for their child's
   birth certificate, told the State must take their word until 2028, may not send it and may lose the month, and a
   parent told documents are required from February 2027 may spend weeks getting papers the State could do without.
+  CMS's overview deck, slide 33, says that prior to January 1, 2028, States may require documentation or accept other
+  information, the correction's date, and says nothing of the relationship to a dependent, so it settles neither of
+  the preamble's dates for it. (Added 2026-12-09; read in
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:535; decision record 0022.)
 
 ### Does a work program for veterans need the approval of the Secretary of Agriculture?
 
@@ -788,7 +829,12 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   this second sentence of the regulation's fourth kind supplies the approval the statute names, and the sources do
   not say whether it does. The preamble says the regulation incorporates the statute's definition with one
   modification, and the modification it goes on to describe is the subsidiary job search of the third kind; it gives
-  no reading of the change for veterans.
+  no reading of the change for veterans. Narrowed on 2026-12-09 by
+  docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:19: the Secretary of Agriculture's rule on the SNAP time limit, 7
+  CFR 273.24(a)(3)(iv), makes any employment and training program of the Department of Labor or Veterans Affairs that
+  serves veterans an approved work program, which is the approval the statute's definition names if that approval
+  carries into Medicaid's use of the definition; no stored source says whether it does, or whether the statute's program
+  for veterans reaches every program that serves veterans.
 - Who can answer: CMS
 - Raised: 2026-12-01, by row work-program-for-veterans-dol-or-va
 - Source: docs/domain/hr1/119hr1enr-title7-part3.md:746 "has the meaning given such term in section 6(o)(1) of the Food and Nutrition Act of 2008."
@@ -798,13 +844,20 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:482 "We incorporate this definition into our regulation at"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:482 "with one modification as described further in this section."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:484 "we will permit a program of employment and training that meets the definition of work program under"
+- Source: docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:19 "any employment and training program of the Department of Labor or Veterans Affairs that serves veterans shall be an approved work program"
+- Source: docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:4 "For purposes of the SNAP time limit, the terms below have the following meanings:"
 - Note: The statute is quoted from govinfo's United States Code, 2025 Edition, current through 2026-01-23, in which
   section 6(o)(1) reads as in the 2024 Edition. The preamble's discussion of work programs, lines 481 to 500 of
-  the rule's XML (91 FR 33356 to 33357), names veterans only in its restatement of the statute at line 482. No
-  stored source says which programs for veterans the Secretary of Agriculture has approved. Getting it wrong could
-  go either way: a veteran in a Department of Labor program for veterans, told it counts only with the Secretary
-  of Agriculture's approval, may look for other hours the regulation would not ask of them, and a veteran told
-  any such program counts may count hours the statute's approval would not reach.
+  the rule's XML (91 FR 33356 to 33357), names veterans only in its restatement of the statute at line 482.
+  The Secretary of Agriculture's rule approves, for the SNAP time limit, every employment and training program of the
+  Department of Labor or Veterans Affairs that serves veterans (docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:19
+  and :4), and 7 U.S.C. 2015(o)(1) defines work program "In this subsection"
+  (docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:305). (Corrected 2026-12-09: said "No stored
+  source says which programs for veterans the Secretary of Agriculture has approved."; full review 2026-12-09, rows
+  R1-4; read in docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:19.) Getting it wrong could go either way: a
+  veteran in a Department of Labor program for veterans, told it counts only with the Secretary of Agriculture's
+  approval, may look for other hours the regulation would not ask of them, and a veteran told any such program counts
+  may count hours the statute's approval would not reach.
 
 ### Does community service required by a mandate other than a court order count?
 
@@ -850,7 +903,13 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   91 FR 33470. Getting it wrong could go either way: a person who gives unpaid help through a mutual aid group, told
   it is neither community service nor work, may look for hours the agency could count as work, and a person told any
   unpaid help to a friend is work may count hours the agency does not. Whether a person's hours are work is the
-  agency's determination.
+  agency's determination. CMS's overview deck says the definition of work is in general alignment with SNAP's,
+  7 CFR 273.24(a)(2), whose (iii) is unpaid work "verified under standards established by the State agency" and names
+  no organization, as 42 CFR 435.552(b) names none; neither settles either part of this question. The deck describes
+  community service as under the auspices of "an established organization (e.g., a public or nonprofit organization
+  that provides oversight of the activity)", wider than the regulation's "public or nonprofit organizations", and no
+  question is opened on that here. (Added 2026-12-09; read in docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:13
+  and docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:177, :179 and :180; decision record 0022.)
 
 ### Does the month in which a student's enrollment status begins partway count as a month of enrollment?
 
@@ -927,7 +986,10 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   months when that happens. 42 CFR 435.558(b)(2)(i) has the State unable to verify when the reliable information
   accessed at renewal is not sufficient for the months the State plan requires. No stored source says whether the months
   between the start of the renewal and the date it is due are assessed, or whether the State may find it cannot verify a
-  person's months before those months have passed.
+  person's months before those months have passed. Narrowed on 2026-12-09 by
+  docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt:224: in CMS's two worked renewals
+  in its deck of December 2026, every month the state assesses comes before the renewal is initiated, and the deck
+  states no rule on the months between initiation and the due date.
 - Who can answer: CMS
 - Raised: 2026-12-01, by rows enrollee-review-period-at-renewal-without-more-frequent-checks and
   renewal-initiated-when-ex-parte-review-begins
@@ -937,6 +999,8 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:2149 "A renewal is considered initiated when the State begins reviewing reliable information available to the State"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1680 "may only have been enrolled in their current eligibility period for approximately 3 months when the State initiates the next renewal"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:151 "Reliable information available to the State accessed at renewal"
+- Source: docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt:201 "Jules lives in a state that initiates renewals approximately 75 days before"
+- Source: docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt:224 "The state initiates renewals approximately 3 months before the renewal is"
 - Note: Line 3798 of the rule's XML is on 91 FR 33474, line 1680 on 91 FR 33390 and line 2149 on 91 FR 33416; line 151
   of the correction is on 91 FR 39031. Under 42 CFR 435.558(c)(1)(i)(A), a notice of noncompliance must say "Which
   month(s) will be assessed by the State in accordance with § 435.556(a)", notice-says-how-to-show-compliance (read in
@@ -945,7 +1009,12 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   question 3); Colorado's part is a state fact for increment 4. Getting it wrong could go either way: a person told only
   the months before the renewal starts count may not count a month that would have met it, and a person told the months
   up to the due date count may wait for a month the State does not assess. Whether a person met the requirement is the
-  agency's determination.
+  agency's determination. In CMS's deck of December 2026, scenario 4 initiates a renewal due in December in October
+  and assesses July, and scenario 5 initiates one at the start of October and assesses July, August and September;
+  the months are in the tables on the deck's pages 19 and 21, which the stored text extraction leaves out, and were
+  read on those pages rendered. (Added 2026-12-09; read in
+  docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt:199 to :202 and :222 to :226;
+  decision record 0022.)
 
 ### Does the review period after a change in circumstances end before the month the person becomes an applicable individual or before the month they enroll in the new group?
 
@@ -1017,13 +1086,20 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   under paragraph (10)(A)(i)(VIII) for care and services furnished in or after the month before the month in which the
   individual made application, and, in its subparagraph (B), to an individual not described in subparagraph (A) for care
   and services furnished in or after the second month before the month in which the individual made application.
+  Narrowed on 2026-12-09 by docs/domain/sources/cms/cib-2026-11-18.txt:482: CMS's bulletin of 2026-11-18 says states
+  must implement the changes section 71112 made to SSA 1902(a)(34), that CMS intends to propose changes to
+  § 435.915 to align it with them, and that if a final rule is not effective before January 1, 2027, CMS anticipates
+  it would not take enforcement action against a state that applied the policies its deck discusses; § 435.915(a)
+  still says the third month.
 - Who can answer: CMS
 - Raised: 2026-12-01, by row eligibility-effective-up-to-third-month-before-application; 2026-12-02, by rows
   adult-group-retroactive-coverage-from-month-before-application,
   others-retroactive-coverage-from-second-month-before-application,
   medical-assistance-defined-with-shortened-retroactive-months,
   section-71112-applies-to-applications-from-first-quarter-after-2026 and
-  applicants-from-2027-get-6-month-eligibility-period-from-effective-date
+  applicants-from-2027-get-6-month-eligibility-period-from-effective-date; 2026-12-09, by rows
+  states-must-apply-shortened-retroactive-months-before-section-435-915-changes and
+  demonstration-waiving-retroactive-coverage-need-not-start-it
 - Source: docs/domain/sources/ecfr/2026-11-30/42-cfr-435.915.xml:4 "no later than the third month before the month of application"
 - Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14917 "is enrolled under paragraph (10)(A)(i)(VIII)"
 - Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14920 "furnished in or after the month before the month in"
@@ -1038,13 +1114,20 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
 - Source: docs/domain/sources/cms/smd-26-001.txt:247 "Effective for applications made on or after January 1, 2027, section 71112 of the WFTC legislation amends sections"
 - Source: docs/domain/sources/cms/smd-26-001.txt:249 "will be limited to a maximum of one month"
 - Source: docs/domain/sources/cms/smd-26-001.txt:250 "of retroactive eligibility prior to the month of application. CMS expects to issue additional guidance regarding section"
+- Source: docs/domain/sources/cms/cib-2026-11-18.txt:482 "States must implement the changes made to section 1902(a)(34) of the Act"
+- Source: docs/domain/sources/cms/cib-2026-11-18.txt:484 "42 CFR 435.915 that CMS intends to propose to align the regulations with section 1902(a)(34) of the Act."
+- Source: docs/domain/sources/cms/cib-2026-11-18.txt:485 "If a final rule on this topic is not effective before January 1, 2027, CMS anticipates that it would not take"
+- Source: docs/domain/sources/cms/cib-2026-11-18.txt:486 "enforcement action against a state that applied the implementing policies discussed in this deck."
 - Note: Section 71112(b) amends SSA 1905(a) the same way, striking its third month before the month of application, and
   section 71112(d) applies the amendments where eligibility is based on an application made on or after the first day of
   the first quarter that begins after December 31, 2026. CMS's letter SMD 26-001 reads the amendment as limiting
   individuals enrolled in the adult group under section 1902(a)(10)(A)(i)(VIII) to a maximum of one month of retroactive
   eligibility prior to the month of application, effective for applications made on or after January 1, 2027, and says
-  CMS expects to issue additional guidance on section 71112. No stored source amends § 435.915(a) or says how it and
-  either subparagraph apply together, and the interim final rule's preamble does not discuss section 71112. Line 4 of
+  CMS expects to issue additional guidance on section 71112. No stored source amends § 435.915(a); CMS's bulletin of
+  2026-11-18 says states are to apply the statute's months before CMS changes it, and the interim final rule's
+  preamble does not discuss section 71112. (Corrected 2026-12-09: said "No stored source amends § 435.915(a) or says
+  how it and either subparagraph apply together"; read in docs/domain/sources/cms/cib-2026-11-18.txt:482 to :486;
+  decision record 0022.) Line 4 of
   the eCFR copy is § 435.915(a); lines 14907 to 14973 of the stored Public Law are (a) to (d) of section 71112, its
   subparagraph (A) at lines 14917 to 14926, (B) at lines 14927 to 14936 and section 71112(b) at lines 14938 to 14946;
   lines 247 to 251 of SMD 26-001 are its footnote 16, on page 6. The difference from § 435.915(a) reaches every
@@ -1064,56 +1147,103 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   so none settles the question. Where a person described in SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section
   1115 demonstration falls between the two subparagraphs is the open question "From 2027, how far back does Medicaid
   reach for a person described in SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section 1115 demonstration: the
-  month before the month of application, or the second month before?". (Added 2026-12-03; read in
+  month before the month of application, or the second month before?", which CMS's bulletin of 2026-11-18 narrows.
+  (Added 2026-12-10, the words on the bulletin; decision record 0022; read in
+  docs/domain/sources/cms/cib-2026-11-18.txt:516.) (Added 2026-12-03; read in
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14917, :14927, :14938 and :14967, and
   docs/domain/sources/cms/smd-26-001.txt:229.) Whether a person would have been eligible in an earlier month is the
   agency's determination.
 
 ### Is community engagement assessed for a month of retroactive eligibility, and on which months?
 
-- Why it is open: the sources are silent. 42 CFR 435.915(a), in eCFR's text as of 2026-11-30, has the agency make
-  eligibility effective no later than the third month before the month of application where its conditions are met. No
-  stored source says whether the requirement is assessed for a month of retroactive eligibility before the month of
-  application, or, if it is, which months are assessed for it.
-- Who can answer: CMS
-- Raised: 2026-12-02, by rows eligibility-effective-up-to-third-month-before-application,
+- Answered: 2026-12-09
+- Rows: eligibility-effective-up-to-third-month-before-application,
   applicant-shows-one-to-three-consecutive-months-before-application,
   adult-group-retroactive-coverage-from-month-before-application,
   others-retroactive-coverage-from-second-month-before-application,
   medical-assistance-defined-with-shortened-retroactive-months,
-  section-71112-applies-to-applications-from-first-quarter-after-2026 and
-  applicants-from-2027-get-6-month-eligibility-period-from-effective-date
-- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3996 "as a condition of eligibility for medical assistance furnished on or after January 1, 2027."
-- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3792 "immediately preceding the month of application."
-- Source: docs/domain/sources/ecfr/2026-11-30/42-cfr-435.915.xml:4 "no later than the third month before the month of application"
-- Source: docs/domain/sources/cms/smd-26-001.txt:229 "Any months of coverage provided prior to that date under the retroactive"
-- Source: docs/domain/sources/cms/smd-26-001.txt:230 "would not be included in an"
-- Source: docs/domain/sources/cms/smd-26-001.txt:231 "eligibility period."
-- Note: 42 CFR 435.559(a) has the agency require applicable individuals to comply with the requirement as a condition of
-  eligibility for medical assistance furnished on or after January 1, 2027, and 42 CFR 435.556(a)(1) has an applicant
-  show community engagement for the months the State plan specifies immediately preceding the month of application.
-  CMS's letter SMD 26-001 says that months of coverage provided before an individual's effective date of coverage under
-  the retroactive eligibility period would not be included in their eligibility period, and does not say whether the
-  requirement is assessed for those months. Line 3792 of the rule's XML is on 91 FR 33473 and line 3996 on 91 FR 33478.
-  Lines 229 to 231 of SMD 26-001 are on its page 6, where "that date" is an individual's effective date of coverage,
-  which marks the start of their eligibility period (lines 226 to 228); SMD 26-001's page 6 is increment 2.7b's to row,
-  under decision record 0015. A search of the interim final rule's XML for "retroactiv" found no line. The research
-  records, from an HCPF FAQ, that retroactive requests are reviewed for the month before the retroactive month, and
-  rates the point Dangerous (docs/domain/research/2026-10-16-policy/ledger.md:115, L5-9); Colorado's part is a state
-  fact for increment 4. The rows are eligibility-effective-up-to-third-month-before-application and
-  applicant-shows-one-to-three-consecutive-months-before-application. Getting it wrong could go either way: an applicant
-  from 2027 with a bill from a month before the month they apply, told a retroactive month needs no months of community
-  engagement, may count on coverage the agency does not give for it, and one told it needs months of its own may gather
-  proof for months the agency does not assess, or not ask about that month at all. Rechecked on 2026-12-03 against the
-  rows of increment 2.7b-2: SMD 26-001's lines 229 to 231 are
-  applicants-from-2027-get-6-month-eligibility-period-from-effective-date, and how far back eligibility reaches from
-  2027 is adult-group-retroactive-coverage-from-month-before-application,
+  section-71112-applies-to-applications-from-first-quarter-after-2026,
+  applicants-from-2027-get-6-month-eligibility-period-from-effective-date,
+  community-engagement-not-assessed-for-retroactive-months and
+  no-retroactive-coverage-for-a-month-of-a-denied-application
+- Source: docs/domain/sources/cms/cib-2026-11-18.txt:647 "CMS does not interpret section 1902(xx)(1)(A) or (B) to apply when determining"
+- Source: docs/domain/sources/cms/cib-2026-11-18.txt:640 "does not directly require an applicable individual to demonstrate community engagement as a condition"
+- Source: docs/domain/sources/cms/cib-2026-11-18.txt:631 "Under section 1902(xx)(1)(A) of the Act, an applicable individual who has filed an application must, as a"
+- Source: docs/domain/sources/cms/cib-2026-11-18.txt:651 "Retroactive eligibility would be prohibited for any month in which an applicant filed an"
+- Note: CMS's bulletin of 2026-11-18, guidance that calls itself a general informal summary
+  (docs/domain/sources/cms/cib-2026-11-18.txt:88), says the statute requires a showing of community engagement at
+  application, for the 1 to 3 consecutive months before the month of application, and for months between one
+  determination or redetermination and the next regularly scheduled one, or between more frequent verifications where
+  the State elects them, and that CMS does not read the requirement as applying when a State decides coverage for a
+  retroactive month, so no retroactive month is assessed for its own coverage, though it can be one of the months
+  checked at application; later guidance or a rule could change that reading. It also says no month in which an
+  applicant filed an application and was found ineligible for any reason, noncompliance included, may get retroactive
+  coverage, and whether an applicant denied for noncompliance has coverage for the months before the month of
+  application is the open question "Does an applicant found ineligible for failing to show community engagement have
+  coverage for the months before the month of application?".
+
+### Does an applicant found ineligible for failing to show community engagement have coverage for the months before the month of application?
+
+- Why it is open: the sources are silent. CMS's bulletin of 2026-11-18 prohibits retroactive coverage for a month in
+  which an applicant filed an application and was found ineligible for any reason, noncompliance with community
+  engagement included, and reads SSA 1902(a)(34)(B), which reaches the second month before the month of application,
+  as reaching people who are not eligible for prospective coverage in the month of application; no stored source says
+  whether an applicant found ineligible for noncompliance has coverage for the months before the month they applied.
+- Who can answer: CMS
+- Raised: 2026-12-09, by rows applicant-shows-one-to-three-consecutive-months-before-application,
+  eligibility-effective-up-to-third-month-before-application,
   others-retroactive-coverage-from-second-month-before-application,
-  medical-assistance-defined-with-shortened-retroactive-months and
-  section-71112-applies-to-applications-from-first-quarter-after-2026. None says whether the requirement is assessed for
-  a month of retroactive eligibility, so none settles the question. (Added 2026-12-03; read in
-  docs/domain/sources/cms/smd-26-001.txt:229 and docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14917 and
-  :14927.) Whether a person would have been eligible in an earlier month, and whether they met the requirement, is the
+  two-retroactive-months-for-applicants-not-eligible-prospectively,
+  community-engagement-not-assessed-for-retroactive-months and
+  no-retroactive-coverage-for-a-month-of-a-denied-application
+- Source: docs/domain/sources/cms/cib-2026-11-18.txt:550 "month of application to receive retroactive coverage, section 1902(a)(34)(B) applies to any individuals"
+- Source: docs/domain/sources/cms/cib-2026-11-18.txt:551 "for whom retroactive eligibility applies, but who are not eligible for prospective coverage based on"
+- Source: docs/domain/sources/cms/cib-2026-11-18.txt:552 "their eligibility in the month of application."
+- Source: docs/domain/sources/cms/cib-2026-11-18.txt:651 "Retroactive eligibility would be prohibited for any month in which an applicant filed an"
+- Source: docs/domain/sources/cms/cib-2026-11-18.txt:652 "application but was found ineligible for any reason, including due to noncompliance with"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14927 "is not described in subparagraph (A), such"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14930 "in or after the second month before the month in which"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14934 "(or upon application would have been) eligible for such"
+- Note: The bulletin's slide 30 (lines 545 to 557) puts under SSA 1902(a)(34)(B) anyone for whom retroactive
+  eligibility applies but who is not eligible for prospective coverage based on their eligibility in the month of
+  application, and its scenario 2, on slide 32, gives two months of retroactive coverage to an applicant found
+  ineligible in the month of application because her income was above the threshold (lines 602 to 622). Its slide 34
+  prohibits retroactive eligibility for any month in which an applicant filed an application and was found
+  ineligible, noncompliance included (lines 651 to 653), and the bulletin does not say in words whether the months
+  before that month stay open to an applicant denied for noncompliance; reading slides 30 and 34 together to say so
+  would be an inference, and this question draws none. Getting it wrong could go either way: an applicant denied for
+  noncompliance, told the months before have no coverage, may not ask about a bill from them that the agency would
+  cover, and one told they have it may count on coverage the agency does not give. Whether a person was eligible in
+  an earlier month, and whether they met the requirement, is the agency's determination.
+
+### Does a person found eligible on applying again after a denial for noncompliance get retroactive coverage for the month of the denied application?
+
+- Why it is open: the sources conflict. CMS's bulletin of 2026-11-18 prohibits retroactive eligibility for any month in
+  which an applicant filed an application and was found ineligible for any reason, noncompliance with community
+  engagement included, and 42 CFR 435.558(e), as the June 29, 2026 correction prints it, bars any restriction on a
+  person's ability to receive coverage if determined eligible upon reapplication based on a prior denial for
+  noncompliance; for a person denied in one month who applies again later and is found eligible, the denied month can
+  fall in the new application's retroactive period, and the two texts give different answers for it.
+- Who can answer: CMS
+- Raised: 2026-12-09, by rows no-retroactive-coverage-for-a-month-of-a-denied-application and
+  no-restriction-on-reapplying
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:191 "or their ability to receive coverage if determined eligible upon reapplication based on a prior denial of eligibility or disenrollment for noncompliance under this section."
+- Source: docs/domain/sources/cms/cib-2026-11-18.txt:651 "Retroactive eligibility would be prohibited for any month in which an applicant filed an"
+- Source: docs/domain/sources/cms/cib-2026-11-18.txt:652 "application but was found ineligible for any reason, including due to noncompliance with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2104 "regardless of a prior denial of eligibility or disenrollment for noncompliance under"
+- Note: A retroactive month comes before the month of the application it belongs to (the bulletin's slides 28 to 30), so
+  slide 34's prohibition (lines 651 to 653) can reach a month in which an application was denied only through a later
+  application; the bulletin rests the prohibition, in its footnote 1, on SSA 1902(a)(4) and (a)(19) (lines 657 and 658).
+  The preamble reads § 435.558(e) with SSA 1902(a)(8) and (a)(10) as having States furnish benefits to eligible
+  applicable individuals with reasonable promptness regardless of a prior denial of eligibility or disenrollment for
+  noncompliance, and as barring a waiting period or lock-out period after such a denial (line 2104 of the rule's XML).
+  Neither text speaks of the other, and this question takes no side. A denial for another reason, such as income, is
+  outside § 435.558(e), which reaches denials for noncompliance only. Whether an applicant denied for noncompliance has
+  coverage for the months before the month of the denied application is the question "Does an applicant found ineligible
+  for failing to show community engagement have coverage for the months before the month of application?". Getting it
+  wrong could go either way: a person who reapplies after a denial for noncompliance, told the denied month can have no
+  back coverage, may not ask about a bill from it that § 435.558(e) may protect; and one told it can may count on
+  payment the agency may not make. Whether a person was eligible in that month, and the reason for a denial, are the
   agency's determination.
 
 ### Must the number of months a State requires at a check between renewals equal the number it requires at renewal?
@@ -1500,9 +1630,13 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   SMD 26-001, in its Example 2, has a State on its first transition path grant such a person a 6-month eligibility
   period based on the date on which their eligibility is renewed, and neither the letter nor any other stored source
   gives that date or the new period's first day; the letter applies 42 CFR 435.916 as in effect in 2023, which is not
-  stored.
+  stored. Narrowed on 2026-12-09 by docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.txt:291: CMS's
+  companion deck to SMD 26-001 works the letter's Example 2, and if the state completes the renewal in February, the
+  new 6-month period starts in March and runs from March 1, 2027 through August 31, 2027; it states no rule for other
+  dates.
 - Who can answer: CMS
-- Raised: 2026-12-02, by row first-path-6-month-period-granted-from-date-eligibility-is-renewed
+- Raised: 2026-12-02, by row first-path-6-month-period-granted-from-date-eligibility-is-renewed; 2026-12-09, by row
+  first-path-example-renewal-completed-in-february-new-period-from-march-1
 - Source: docs/domain/sources/cms/smd-26-001.txt:291 "individual as close to a 6-month eligibility period as possible from the effective date of their last"
 - Source: docs/domain/sources/cms/smd-26-001.txt:296 "eligibility determination. The state would provide a 6-month eligibility period at that renewal, if"
 - Source: docs/domain/sources/cms/smd-26-001.txt:337 "renewal cycle. Because Jill’s eligibility period began more than 6 months before January 1, 2027,"
@@ -1512,6 +1646,9 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
 - Source: docs/domain/sources/cms/smd-26-001.txt:287 "renewal completion date, which is not known in advance and can be different for different"
 - Source: docs/domain/sources/cms/smd-26-001.txt:350 "grant Max a 6-month eligibility period, May 1, 2027, through October 31, 2027."
 - Source: docs/domain/sources/cms/smd-26-001.txt:107 "CMS refers to the renewal requirements at 42 C.F.R. § 435.916 in"
+- Source: docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.txt:287 "renewal schedule. If the state completes"
+- Source: docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.txt:288 "Jill's renewal in February, and she is"
+- Source: docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.txt:291 "that would start in March."
 - Note: On the first path the State shortens the eligibility period of a person enrolled in the adult expansion group
   whose renewal is set to be initiated on or after January 1, 2027, to give as close to a 6-month eligibility period as
   possible from the effective date of their last eligibility determination, and provides a 6-month eligibility period
@@ -1539,7 +1676,13 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   it. Getting it wrong could go either way: a person told their new 6 months run from a later day may expect their
   next renewal after it comes and not answer it, and lose coverage; and one told they run from an earlier day may
   gather proof for a renewal before anyone asks for it. Which path a State took, when a person's eligibility is
-  renewed and when their new period begins and ends are the agency's determination.
+  renewed and when their new period begins and ends are the agency's determination. CMS's companion deck works the
+  same Example 2 on its pages 17 and 18, with the renewal completed in February and the new period starting in March,
+  as one case; its page 17 has the state initiate the renewal on January 1, 2027 and its text layer, under the footer
+  bar and not seen on the rendered page, says that January 4, 2027 is the first business day after the holiday, where
+  the letter has January 4. (Added 2026-12-09; read in
+  docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.txt:243, :246 and :285 to :293; decision record
+  0022.)
 
 ### From 2027, how far back does Medicaid reach for a person described in SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section 1115 demonstration: the month before the month of application, or the second month before?
 
@@ -1549,7 +1692,12 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   subparagraph (A), and does not say in words which subparagraph reaches a person described in paragraph
   (10)(A)(i)(VIII) who is enrolled under a waiver. Section 71107(a) of the same law sets such a person apart from
   individuals enrolled under the subsection, and reading that contrast into paragraph (34) would put them under
-  subparagraph (B), an inference this question does not draw; the demonstrations' own terms are not stored.
+  subparagraph (B), an inference this question does not draw; the demonstrations' own terms are not stored. Narrowed on
+  2026-12-10 by docs/domain/sources/cms/cib-2026-11-18.txt:516: CMS reads the two months of SSA 1902(a)(34)(B) as
+  reaching populations eligible only under section 1115(a)(2) expenditure authority, unless the demonstration expressly
+  makes them not applicable, since such populations are not eligible under the state plan in the adult group; it does
+  not say which subparagraph reaches a person described in paragraph (10)(A)(i)(VIII) who is enrolled in the adult group
+  under a waiver of the state plan's requirements.
 - Who can answer: CMS
 - Raised: 2026-12-02, by rows adult-group-retroactive-coverage-from-month-before-application,
   others-retroactive-coverage-from-second-month-before-application and
@@ -1563,6 +1711,7 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
 - Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14722 "such subsection who are otherwise"
 - Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14723 "enrolled under a waiver of such plan"
 - Source: docs/domain/sources/cms/smd-26-001.txt:249 "in the Medicaid adult group under section 1902(a)(10)(A)(i)(VIII) of the Act will be limited to a maximum of one month"
+- Source: docs/domain/sources/cms/cib-2026-11-18.txt:516 "month retroactive eligibility period in 1902(a)(34)(B) to apply to such populations unless it is expressly"
 - Note: Lines 14911 to 14936 of the stored Public Law are paragraph (34) as section 71112(a) amends it: it opens with
   any individual who has been determined to be eligible for medical assistance under the plan, its subparagraph (A)
   reaches care and services furnished in or after the month before the month of application for one who is enrolled
@@ -1574,11 +1723,18 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   would be an inference, and this question draws none. CMS's letter SMD 26-001, in its footnote 16, says individuals
   enrolled in the Medicaid adult group under section 1902(a)(10)(A)(i)(VIII) will be limited to a maximum of one
   month of retroactive eligibility prior to the month of application (lines 248 to 250, page 6), and does not speak
-  of a person enrolled under a waiver. Whether a demonstration's own terms change retroactive coverage for its
-  enrollees is in those terms, which the corpus has not stored. The question "For an applicant from 2027, which
-  governs how far back eligibility reaches: the regulation's third month before the month of application, or the
-  statute's month before for the adult expansion group and second month before for everyone else?" is on the
-  regulation against the statute, and this one on which of the statute's two subparagraphs reaches the person.
+  of a person enrolled under a waiver. Whether a demonstration's own terms change retroactive coverage for its enrollees
+  is in those terms, which the corpus has not stored. In CMS's bulletin of 2026-11-18, guidance that calls itself a
+  general informal summary of technical legal standards (docs/domain/sources/cms/cib-2026-11-18.txt:88), CMS reads SSA
+  1902(a)(34)(A) as applying to individuals enrolled in the adult group under the state plan and the two months of (B)
+  as reaching populations eligible only under section 1115(a)(2) expenditure authority, unless made not applicable, and
+  says a State whose demonstration waives retroactive eligibility is not newly required to begin providing it; the
+  reading is CMS's, and it leaves open which subparagraph reaches a person described in paragraph (10)(A)(i)(VIII) who
+  is enrolled in the adult group under a waiver of the state plan's requirements. (Added 2026-12-10; decision record
+  0022; read in docs/domain/sources/cms/cib-2026-11-18.txt:516, :521, :522 and :532.) The question "For an applicant
+  from 2027, which governs how far back eligibility reaches: the regulation's third month before the month of
+  application, or the statute's month before for the adult expansion group and second month before for everyone else?"
+  is on the regulation against the statute, and this one on which of the statute's two subparagraphs reaches the person.
   Getting it wrong could go either way: a person told Medicaid reaches the second month back may count on it to pay a
   bill from a month it does not reach, and one told it reaches only the month before may not ask the State about care
   in the second month back. Whether a person is enrolled under the group or a demonstration, and whether they were
@@ -1591,7 +1747,10 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   eligibility renewed every 6 months, and also reads "scheduled" in SSA 1902(e)(14)(L)(i) as the date the State
   initiates the renewal, so that a renewal initiated before that date is not one scheduled on or after it; for a
   renewal initiated before January 1, 2027 and completed on or after it, the first passage reaches the person, the
-  second leaves them out, and no stored source reconciles the two.
+  second leaves them out, and no stored source reconciles the two. Narrowed on 2026-12-09 by
+  docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.txt:200: CMS's companion deck to SMD 26-001 repeats
+  the letter's reading that the key date is when renewals for the cohort are initiated, and does not repeat its gloss
+  on people determined or redetermined eligible from January 1, 2027.
 - Who can answer: CMS
 - Raised: 2026-12-03, by rows six-month-renewals-begin-with-renewals-scheduled-from-january-1-2027 and
   scheduled-means-when-the-state-initiates-the-renewal
@@ -1603,6 +1762,7 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
 - Source: docs/domain/sources/cms/smd-26-001.txt:301 "2027, and therefore section 1902(e)(14)(L)(i) would not apply."
 - Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14710 "plan) scheduled on or after the first day of the"
 - Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14711 "first quarter that begins after December 31, 2026,"
+- Source: docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.txt:200 "CMS considers the key date to be the date on which renewals for the cohort are initiated"
 - Note: Each passage of the letter is used for something else. Lines 125 to 131, on page 4, state the rule, that a
   state that covers the two groups must redetermine eligibility for individuals in them once every 6 months,
   beginning with renewals scheduled on or after January 1, 2027, and then gloss it: "This means that, unless
@@ -1695,7 +1855,9 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   the hours for work from monthly income, since it "does not have documentation regarding the number of hours worked",
   and the preamble does not, since it says the option "must only be used" when the State "does not have information
   regarding the number of hours worked". The preamble's same paragraph also says the State "has no documentation
-  regarding number of hours worked", and no stored source says whether the two words mean the same.
+  regarding number of hours worked", and no stored source says whether the two words mean the same. Narrowed on
+  2026-12-09 by docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:208: CMS's overview deck gives the
+  condition in the regulation's word, documentation, and not the preamble's information.
 - Who can answer: CMS
 - Raised: 2026-12-08, by rows income-as-hours-only-below-threshold-without-information-on-hours and
   income-below-threshold-may-be-counted-as-work-hours
@@ -1752,10 +1914,15 @@ state facts keeps its heading, with a `Moved` line naming the fact that now hold
   of the eCFR later that day found one other Treasury definition of the term, 26 CFR 54.4980H-1(a)(39), made for the
   employer shared responsibility rule of 26 U.S.C. 4980H in the same words as 26 CFR 1.45R-1(a)(16), not stored, and
   again no definition by the Secretary of Labor; the Department of Labor's site was not searched, so that none exists is
-  unverified. Getting it wrong could go either way: a worker in seasonal work outside agriculture and holiday retail,
-  told they are not a seasonal worker, may look for hours each month where the seasonal average would show they meet the
-  requirement, and one told they are may rest on an average the rule does not give them. Whether a person is a seasonal
-  worker is the agency's determination.
+  unverified. The same section's (a)(38) defines a different term, a seasonal employee, as an employee who is hired into
+  a position for which the customary annual employment is six months or less (eCFR, title 26 as of 2026-12-08,
+  https://www.ecfr.gov/api/versioner/v1/full/2026-12-08/title-26.xml?part=54&section=54.4980H-1, not stored); it is not
+  the statute's seasonal worker and narrows nothing here, and that it is where section 12 of
+  docs/domain/cms-2454-ifc/what-matters-most.md took its error on six months a year is an inference. (Added 2026-12-09;
+  full review 2026-12-09, corpus R3-4.) Getting it wrong could go either way: a worker in seasonal work outside
+  agriculture and holiday retail, told they are not a seasonal worker, may look for hours each month where the seasonal
+  average would show they meet the requirement, and one told they are may rest on an average the rule does not give
+  them. Whether a person is a seasonal worker is the agency's determination.
 
 ### In a State with a reasonably predictable changes methodology, which income is a seasonal worker's for a month assessed, where the prorated income of that month and the average of the prorated incomes of the 6 months before it differ, or where the methodology does not reach their income?
 

@@ -14,7 +14,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Dict, Mapping, Optional, Sequence
 
-from corpus_check.constants import MOVED_FIELD
+from corpus_check.constants import ANSWERED_FIELD, MOVED_FIELD
 
 from . import links
 from .constants import (
@@ -43,7 +43,8 @@ def build(root: Path, start_here: Optional[Mapping[str, Sequence[str]]] = None,
     topics = read_topics(root)
     manifest = read_manifest(root)
     questions = read_questions(root)
-    headings = {question.heading for question in questions if MOVED_FIELD not in question.fields}
+    headings = {question.heading for question in questions
+                if MOVED_FIELD not in question.fields and ANSWERED_FIELD not in question.fields}
     pages = {identifier: topic.name for topic in topics for _, group in topic.groups for identifier in group}
     texts = {LANDING_PAGE: landing_page(topics, start_here)}
     for topic in topics:

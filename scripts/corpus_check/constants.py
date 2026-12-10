@@ -180,9 +180,23 @@ FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,})")
 # An open question's fields: the required ones in the order they must come, Source repeating, then an optional Note
 # last. Why it is open starts with one or more of OPEN_REASONS, separated by semicolons, before its first full stop.
 # A question whose part moved to the state facts holds MOVED_FIELD alone, in MOVED's form, and none of the others.
+# A question a stored source answers, as decision record 0022 sets out, holds ANSWERED_FIELDS in their order,
+# Answered, Rows and Note once at most and Source at least once, and none of the others; Rows is its field alone.
 MOVED_FIELD = "Moved"
-QUESTION_FIELDS = ("Why it is open", "Who can answer", "Raised", "Source", "Note", MOVED_FIELD)
+ANSWERED_FIELD = "Answered"
+ROWS_FIELD = "Rows"
+QUESTION_FIELDS = ("Why it is open", "Who can answer", "Raised", "Source", "Note", MOVED_FIELD, ANSWERED_FIELD,
+                   ROWS_FIELD)
 QUESTION_REQUIRED_FIELDS = QUESTION_FIELDS[:4]
+OPEN_FORM_FIELDS = QUESTION_FIELDS[:5]
+ANSWERED_FIELDS = (ANSWERED_FIELD, ROWS_FIELD, "Source", "Note")
+ANSWERED_FORM = "YYYY-MM-DD"
+# The sentence that ends Why it is open where a stored source answers part of a question (decision record 0022): its
+# date and its stored source's path, which must be a day that exists and a path in the manifest. "Narrowed on" starts
+# each, and one not in NARROWED's form is told so.
+NARROWED_START = re.compile(r"\bNarrowed on\b")
+NARROWED = re.compile(r"Narrowed on (\S+) by ([^\s:]+):(\d+): \S")
+NARROWED_FORM = "Narrowed on YYYY-MM-DD by <stored source path>:<line>: <what it settles>."
 MOVED = re.compile(r"^(\d{4}-\d{2}-\d{2}), to the state fact ((?:federal|[a-z]{2}): [a-z0-9]+(?:-[a-z0-9]+)*)\.$")
 MOVED_FORM = "YYYY-MM-DD, to the state fact <state>: <row>."
 # A state fact named in a Moved line or in Why it is open, by its name `<state>: <row>`, which must exist. "The" may
