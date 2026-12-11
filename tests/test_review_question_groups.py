@@ -4,7 +4,11 @@ goes in, decided from a Moved line, then its reasons and then who can answer it;
 the moved group; file order within a group; an empty group left out; and every question shown once. The owner
 decided on 2026-10-22 that conflicts come first. AnsweredGroupTest adds a question a stored source answers, as
 decision record 0022 sets out: its group, after the open groups and before the moved one, with its sentence, the
-opening paragraph's sentence on it, and what an answered question shows. The fixture is test_review_pages.py's with
+opening paragraph's sentence on it, and what an answered question shows. WorkingAnswerGroupTest adds questions holding
+an understanding or a working answer, as decision record 0023 sets out: the group of those holding a working answer,
+after the open groups and before the answered one, with its sentence, whatever their reasons; each understanding, the
+working answer, its error direction and next step, labeled; an understanding with no working answer in its own group;
+and the opening paragraph's sentence on the labels. The fixture is test_review_pages.py's with
 the open questions below. Its wording is illustration, not a checked statement of any rule.
 """
 
@@ -12,6 +16,7 @@ from __future__ import annotations
 
 import re
 import unittest
+from urllib.parse import quote
 
 from test_review_pages import OPEN_QUESTIONS, GeneratorTestCase, comment_line, fixture
 
@@ -237,6 +242,150 @@ class AnsweredGroupTest(GeneratorTestCase):
         for absent in ("Why it is open", "Who can answer", "Rows it holds up"):
             with self.subTest(absent=absent):
                 self.assertNotIn(absent, section)
+
+
+# Questions holding the lines decision record 0023 lets an open question hold after its last Source: a conflict with
+# two understandings, the first running onto a continuation line, and a working answer citing 42 CFR and the Federal
+# Register; a federal question with a working answer and no understanding; and a conflict with an understanding and no
+# working answer, which stays in its own group. The group the page gives the first two, and the sentence the opening
+# paragraph gains.
+WORKING_CONFLICT_TITLE = "Which day is the first of the 30?"
+WORKING_CONFLICT_TEXT = question(
+    WORKING_CONFLICT_TITLE, "the sources conflict. Two rules count differently.", "CMS") + "\n".join([
+        "- Understood: 2026-12-10, from a synthetic call with vendors, November 2026: CMS said the first day is the",
+        "  day after the date on the notice.",
+        "- Understood: 2026-12-10, from a synthetic call with vendors, December 2026: CMS said it would not change "
+        "that.",
+        "- Working answer: 2026-12-10: HourKeep counts from the day after the date on the notice, under 42 CFR",
+        "  435.558(a)(2) and 91 FR 39030.",
+        "- Error direction: dangerous",
+        "- Next step: Answer by the date printed on the letter, and call the office that sent it.",
+        "- Note: Synthetic question.",
+        "",
+    ])
+WORKING_FEDERAL_TITLE = "Is the notice a notice of action?"
+WORKING_FEDERAL_TEXT = question(
+    WORKING_FEDERAL_TITLE, "the sources are silent. The rule does not say.", "CMS") + "\n".join([
+        "- Working answer: 2026-12-10: HourKeep treats the notice as a notice of action.",
+        "- Error direction: burdensome",
+        "- Next step: Ask for a fair hearing if you disagree with the notice.",
+        "",
+    ])
+UNDERSTOOD_ONLY_TITLE = "Which synthetic text governs?"
+UNDERSTOOD_ONLY_TEXT = question(
+    UNDERSTOOD_ONLY_TITLE, "the sources conflict. Two synthetic texts differ.", "CMS") + "\n".join([
+        "- Understood: 2026-12-10, from a synthetic call with vendors, December 2026: CMS said the first synthetic "
+        "text governs.",
+        "",
+    ])
+WORKING = ("## Open, with a working answer HourKeep acts on\n\nThese are still open. Until a published source settles "
+           "each, HourKeep acts on the working answer shown, which its maintainer approved and CMS has not "
+           "published.\n")
+OPENING_WORKING = ("A group after the other open questions holds those on which HourKeep acts on a working answer "
+                   "until a published source settles them, whatever their reasons, so a question whose sources "
+                   "conflict may stand there. A working answer is what HourKeep does meanwhile, and an understanding "
+                   "is what HourKeep's maintainer understood CMS to say where CMS did not publish it. The date beside "
+                   "each is the day the maintainer approved its words. CMS has published neither, neither answers the "
+                   "question, and anyone who can confirm or correct one can comment on it.")
+UNDERSTOOD_LABEL = "- What HourKeep's maintainer understood CMS to say, not published by CMS ("
+WORKING_ANSWER_LABEL = "- HourKeep's working answer, not published by CMS ("
+
+
+def working_fixture():
+    corpus = fixture()
+    corpus.files[OPEN_QUESTIONS] = "\n".join([questions_text(QUESTIONS), WORKING_CONFLICT_TEXT, UNDERSTOOD_ONLY_TEXT,
+                                              WORKING_FEDERAL_TEXT, ANSWERED_TEXT])
+    return corpus
+
+
+class WorkingAnswerGroupTest(GeneratorTestCase):
+    corpus_factory = staticmethod(working_fixture)
+    section = QuestionGroupsTest.section
+
+    def rewrite(self, *texts: str) -> str:
+        """The open questions page with the open questions file made of QUESTIONS and `texts`."""
+        self.corpus.files[OPEN_QUESTIONS] = "\n".join((questions_text(QUESTIONS),) + texts)
+        self.corpus.write(self.root)
+        return self.page("open-questions.md")
+
+    def test_puts_the_group_after_the_open_groups_and_before_the_answered_with_its_sentence(self):
+        page = self.page("open-questions.md")
+        self.assertEqual(re.findall(r"(?m)^## .*$", page), [group.split("\n")[0] for group in
+                                                             (CONFLICTS, FEDERAL, STATE_RULES, STATE_CHOICE, WORKING,
+                                                              ANSWERED, MOVED)])
+        self.assertIn("\n" + WORKING + "\n", page)
+
+    def test_a_question_holding_a_working_answer_goes_to_the_group_whatever_its_reasons_in_file_order(self):
+        page = self.page("open-questions.md")
+        self.assertEqual(re.findall(r"(?m)^### (.*)$", self.section(page, WORKING)),
+                         [WORKING_CONFLICT_TITLE, WORKING_FEDERAL_TITLE])
+        self.assertNotIn("\n### " + WORKING_CONFLICT_TITLE + "\n", self.section(page, CONFLICTS))
+
+    def test_shows_what_an_open_question_shows_then_each_understanding_in_order_and_the_working_answer_labeled(self):
+        section = self.section(self.page("open-questions.md"), WORKING)
+        self.assertIn("\n".join([
+            "### " + WORKING_CONFLICT_TITLE,
+            "",
+            "- Why it is open: the sources conflict. Two rules count differently.",
+            "- Who can answer: CMS",
+            "- Rows it holds up: [notice-response-period](fair-hearings.md#notice-response-period)",
+            UNDERSTOOD_LABEL + "2026-12-10, from a synthetic call with vendors, November 2026): CMS said the first "
+            "day is the day after the date on the notice.",
+            UNDERSTOOD_LABEL + "2026-12-10, from a synthetic call with vendors, December 2026): CMS said it would not "
+            "change that.",
+            WORKING_ANSWER_LABEL + "2026-12-10): HourKeep counts from the day after the date on the notice, under "
+            "[42 CFR 435.558(a)(2)](https://www.ecfr.gov/current/title-42/section-435.558#p-435.558%28a%29%282%29) "
+            "and [91 FR 39030](https://www.federalregister.gov/citation/91-FR-39030).",
+            "- If this working answer were wrong: a person on Medicaid could do less than the rules ask of them.",
+            "- What HourKeep tells a person to do: Answer by the date printed on the letter, and call the office that "
+            "sent it.",
+            comment_line(quote(WORKING_CONFLICT_TITLE, safe=":")),
+            "",
+        ]), section)
+
+    def test_a_working_answer_with_no_understanding_shows_no_understanding(self):
+        section = self.section(self.page("open-questions.md"), WORKING)
+        self.assertIn("\n".join([
+            "- Rows it holds up: [notice-response-period](fair-hearings.md#notice-response-period)",
+            WORKING_ANSWER_LABEL + "2026-12-10): HourKeep treats the notice as a notice of action.",
+            "- If this working answer were wrong: a person on Medicaid could do more than the rules ask of them.",
+            "- What HourKeep tells a person to do: Ask for a fair hearing if you disagree with the notice.",
+            comment_line(quote(WORKING_FEDERAL_TITLE, safe=":")),
+        ]), section)
+        self.assertEqual(section.count(UNDERSTOOD_LABEL), 2)
+
+    def test_an_understanding_with_no_working_answer_stays_in_its_group_shown_labeled(self):
+        page = self.page("open-questions.md")
+        conflicts = self.section(page, CONFLICTS)
+        self.assertIn("\n".join([
+            "### " + UNDERSTOOD_ONLY_TITLE,
+            "",
+            "- Why it is open: the sources conflict. Two synthetic texts differ.",
+            "- Who can answer: CMS",
+            "- Rows it holds up: [notice-response-period](fair-hearings.md#notice-response-period)",
+            UNDERSTOOD_LABEL + "2026-12-10, from a synthetic call with vendors, December 2026): CMS said the first "
+            "synthetic text governs.",
+            comment_line(quote(UNDERSTOOD_ONLY_TITLE, safe=":")),
+            "",
+        ]), conflicts)
+        for absent in (WORKING_ANSWER_LABEL, "If this working answer were wrong", "What HourKeep tells a person"):
+            with self.subTest(absent=absent):
+                self.assertNotIn(absent, conflicts)
+
+    def test_adds_the_sentence_on_the_labels_to_the_opening_paragraph_before_the_answered_one(self):
+        self.assertIn("\n\n" + " ".join([OPENING, OPENING_WORKING, OPENING_ANSWERED, OPENING_MOVED]) + "\n\n",
+                      self.page("open-questions.md"))
+
+    def test_an_understanding_alone_gives_the_opening_sentence_and_no_group(self):
+        page = self.rewrite(UNDERSTOOD_ONLY_TEXT)
+        self.assertIn("\n\n" + " ".join([OPENING, OPENING_WORKING, OPENING_MOVED]) + "\n\n", page)
+        self.assertNotIn(WORKING.split("\n")[0], page)
+
+    def test_with_neither_line_the_page_has_no_group_and_no_sentence(self):
+        page = self.rewrite(ANSWERED_TEXT)
+        self.assertNotIn(OPENING_WORKING, page)
+        self.assertNotIn(WORKING.split("\n")[0], page)
+        self.assertNotIn("not published by CMS", page)
 
 
 if __name__ == "__main__":

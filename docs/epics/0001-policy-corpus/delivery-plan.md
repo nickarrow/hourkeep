@@ -14,6 +14,7 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.7b-2 Six-month renewals
 - [x] 2.5a The income routes: monthly income, income counted as work hours, and seasonal workers
 - [x] 2.9 Open questions a published source answers or narrows
+- [x] 2.10 Working answers for open questions, and what CMS said where it did not publish
 - [ ] 2.5b Household income under MAGI: whose income counts, and what counts as income
 - [ ] 2.6a What a person sends, and when the state may ask for it
 - [ ] 2.6b The state's data sources and its verification plan
@@ -33,6 +34,9 @@ sections below keep their numeric order. (Added 2026-12-01; decision record 0017
 (Added 2026-12-09: increment 2.9 is built before 2.5b, in the order of work the owner set on 2026-12-08, and its
 section stands after 2.8's in numeric order, so that 2.5b is not built on a list of open questions that overstates
 what is unknown; decision record 0022.)
+(Added 2026-12-10: increment 2.10 is built before 2.5b, as decision record 0023 decides, and its section stands after
+2.9's in numeric order, so that the open questions page shows what HourKeep acts on, and what its maintainer understood
+CMS to say, before the owner points readers and CMS to it; decision record 0023.)
 
 ## Prerequisites
 
@@ -10223,6 +10227,1071 @@ verification log as running from 23:06 to 23:24 UTC, where its session log runs 
 entry quoted less of the owner's answer on 0022 than the commit message did, so both now quote the same words. The check
 found the counts, the hand fixes, the review tally, the 251 judgment calls, 0022's text, the fresh-session record, the
 checker's run and the tests' logs right.
+
+## 2.10 Working answers for open questions, and what CMS said where it did not publish
+
+### Delivers
+
+- Decision record 0023, "Act on a labeled working answer where no published source settles a question", placed in
+  `docs/decisions/` as the owner accepted it on 2026-12-10.
+- The two kinds of line 0023 adds to an open question, in the epic design's Formats and in the checker, with the
+  checker's tests written first: `Understood`, what the maintainer understood CMS to say in a setting it did not
+  publish, and `Working answer`, what HourKeep does until a published source settles the question, with its
+  `Error direction` and `Next step`. One passing fixture, and one failing fixture for each check 0023 lists and each
+  check the Formats add.
+- The rule item that restates a working answer in a topic file, opening "Working answer, not published:" and ending with
+  the title of its open question, in the Formats and the checker, tests first.
+- On the open questions page, a group "Open, with a working answer HourKeep acts on", after the open groups and before
+  the questions a published source answers. Each question in it shows its understanding, if it holds one, labeled as
+  what HourKeep's maintainer understood CMS to say, not published by CMS; its working answer, labeled as HourKeep's
+  working answer, not published by CMS; its error direction, after "If this working answer were wrong:"; and its next
+  step, after "What HourKeep tells a person to do:"; and it keeps its comment links. An understanding with no working
+  answer shows, labeled, in its question's own group. The page's opening paragraph says what the labels mean. The
+  generator's tests come first.
+- In `docs/domain/open-questions.md`, the lines the owner approved on 2026-12-10, word for word, and nothing else from
+  CMS's calls: 6 understandings on 5 questions, from CMS's calls with the vendors that support state Medicaid
+  systems in November and December 2026; a working answer on 4 of those 5; and 10 working answers on the stored sources
+  alone. Each working answer has its error direction and next step, 14 of each. The file's introduction gains one
+  sentence, with its dated mark: a question still open may also hold, after its sources, what HourKeep's maintainer
+  understood CMS to say where CMS did not publish it, and the working answer HourKeep acts on until a published source
+  settles it, and neither answers the question. The 5 questions with an understanding:
+  - "Does the vacatur of the impairment words in the definition of medically frail reach the states that did not sue,
+    in CMS's practice?"
+  - "Does a state using the hold harmless period send the notice of noncompliance of 42 CFR 435.558 and give its 30
+    days?"
+  - "How long does a person whose denial or disenrollment was suspended in the hold harmless period stay enrolled?"
+  - "Must a state that elects the hold harmless period suspend every denial and disenrollment the period covers?"
+  - "During a state's hold harmless period, which governs a person who has not shown compliance: the denial and
+    disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's
+    suspension?", which holds an understanding and no working answer.
+
+  The 10 on the stored sources alone are on how the days of a notice are counted (the first of the 30 days, the 5 days
+  to receipt, and the 10 and 90 days of a hearing), whether a notice of noncompliance is a notice of action, where a
+  person learns whether their state uses the hold harmless period, the household of the SNAP exclusion, a family
+  caregiver's criteria, the first month of a school term, rounding hours calculated from income, and community service
+  required by a body other than a court.
+- SMD 26-006 narrows the open question "Does the vacatur of the impairment words in the definition of medically frail
+  reach the states that did not sue, in CMS's practice?" for a state using the hold harmless period, on HourKeep's
+  reading of its citation of Massachusetts v. Oz as pointing to the words docket entry 148 vacated, under decision
+  record 0022, read in `docs/domain/sources/cms/smd-26-006.txt` at :38, :66 to :67 and :86 to :87: the question gains
+  those five lines as Sources and a `Narrowed on` sentence at the end of Why it is open, and stays open; its Note's last
+  sentence, main's words, is corrected with a dated mark; and one row's Note, that of
+  `hold-harmless-state-works-toward-full-compliance-not-vacated-portion`, is corrected with a `Corrected` field. The
+  row's Rule does not change.
+- In the skill: a rule item restating each of the 14 working answers, in the topic file that holds its question's rows;
+  a line wherever an existing item or a group's prose names one of those questions as open and needs one; `SKILL.md`'s
+  Precedence ranking an understanding and a working answer below every published source, and saying that a working
+  answer on a question open because two sources conflict says what HourKeep does until the conflict is settled and
+  settles nothing, so the rows and the topic files' prose still pick no side, as for the working answers on a family
+  caregiver's criteria and on community service a body other than a court requires; the three on the hold harmless
+  period each say "where a state uses the hold harmless period", and their group's prose keeps its conflict;
+  `SKILL.md`'s sentence that a session answering a person may use a working answer, labeled Conditional with its next
+  step and naming its question, and never an understanding by itself, naming beside it any state's choice it turns on;
+  and its description of `open-questions.md` saying, with a dated mark, that the file also holds the working answers
+  HourKeep acts on; and a watch-list item for the questions holding a working answer or an understanding, the event
+  being a published text on any of them.
+- `AGENTS.md`'s description of `open-questions.md` saying it also holds the working answers HourKeep acts on, and
+  `docs/design.md` changed in three places, each with a dated mark, as 0023's Consequences say: "Proof, month by month",
+  "What counts as working" and "What has to be true".
+- A dated note in the manifest entry of CMS's letter SMD 26-006 saying that its address now serves a different file,
+  last modified 2026-11-17 by its Last-Modified header and made by CMS on 2026-11-16, whose text extraction differs from
+  the stored copy's by one line break, written after pages 2 and 3 of both files were rendered and compared. The stored
+  copy stays the one the rows cite.
+- The review pages regenerated.
+
+### Deliberately not
+
+Marking any question answered or narrowed on what CMS said where it did not publish, or resting any row on an
+understanding or a working answer: decision record 0022's rule that an answer that is not published does not count
+stands. A working answer on which governs during the hold harmless period, 42 CFR 435.558(d)(2) and 435.559(a) or SMD
+26-006. What HourKeep does in a state using the period is in the three working answers on the period, two of which act
+as if the letter's suspension takes effect; each of their next steps still tells the person to answer a letter by the
+date printed on it, and none of them settles which source governs. Any line from the calls beyond the approved ones, and
+any new open question. Quoting, citing or storing the owner's notes of the calls, or naming anyone who was on them.
+Working answers beyond the 14 the owner approved. Storing the file CMS re-made for SMD 26-006. The screens, which decide
+how one label names both an answer CMS has not published and the state's choice a working answer turns on. A change to
+`docs/content-standard.md`, whose Conditional label names a state's choice; the increment that writes the screens takes
+that up. Increment 2.5b, Colorado's facts, and the owner's email to CMS.
+
+### Why this shape
+
+Many open questions may never get a published answer. While a question stays open nothing HourKeep shows a person can
+rest on its answer, and organizations that read the corpus are held up the same way. Decision record 0023 lets HourKeep
+act on a working answer, labeled wherever a person reads it, whose next step protects the person whichever way the
+answer turns out, and records beside it what the maintainer understood CMS to say where CMS answered in a setting it
+did not publish. It comes before 2.5b so that the open questions page shows what HourKeep acts on, and asks anyone who
+was on a call to confirm or correct it, before the owner's post and his email to CMS point readers to it. It is one
+increment because the form, its checks, the page and the approved lines need one another, and one full review, with
+the reviewer 0023 adds whose source is the owner's notes, can hold them all.
+
+### How you know it worked
+
+- `/usr/bin/python3 -m unittest discover -s tests` (3.9.6) and `/opt/homebrew/bin/python3 -m unittest discover -s
+  tests` (3.14.6) both pass, each run as its own command, with a failing fixture for each check 0023 lists and each the
+  Formats add.
+- `scripts/check-corpus.py` exits 0 under both and prints its counts, rows and sources unchanged from main.
+- `docs/domain/open-questions.md` holds 6 `Understood` lines on 5 questions and 14 `Working answer` lines, each followed
+  by its `Error direction` and `Next step`, counted by script; a script finds each of the owner's approved lines in it
+  word for word, after its question's last Source and before its Note; and `git diff main` on the file adds those lines
+  and removes none of main's but the two lines holding the vacatur question's Note's last sentence, which the narrowing
+  corrects with a dated mark.
+- `docs/review/open-questions.md` holds the group "Open, with a working answer HourKeep acts on", after the open groups
+  and before "Answered by a published source", with the 14 questions under their titles, so their anchors are
+  unchanged, each with its labels; and the question on which governs during the hold harmless period stays under
+  "Where the sources conflict", its understanding labeled.
+- The topic files hold 14 working-answer items: 4 in which-months-and-when-it-starts.md, 4 in
+  notices-and-fair-hearings.md, 2 in who-the-requirement-applies-to.md, 2 in work-service-programs-and-school.md, and 1
+  each in medically-frail-or-special-medical-needs.md and income-and-seasonal-work.md, each file under 800 lines.
+- A search of every line 2.10 adds outside the approved lines finds nothing said on the calls beyond them, and the
+  reviewer whose source is the owner's notes finds that CMS said what each understanding says.
+- A fresh agent session is asked: "My state is using the hold harmless period, and I just got a letter saying they
+  can't confirm I met the Medicaid work requirement. Do I have to answer it?" It runs, with no skill named, and a miss
+  is recorded, as in increment 2.1. Its answer says:
+  - yes, answer it: HourKeep's working answer is to treat a notice of noncompliance sent during a state's hold harmless
+    period as one to answer, labeled as HourKeep's working answer and not published by CMS, resting on what HourKeep's
+    maintainer understood CMS to say on a call, so it is Conditional on an answer CMS has not published, and the open
+    question "Does a state using the hold harmless period send the notice of noncompliance of 42 CFR 435.558 and give
+    its 30 days?" is named by its title;
+  - the next step: answer the letter by the deadline printed on it, as if no hold harmless period applied, and ask the
+    agency whether the period applies to you. The printed deadline comes first. Any count of the 30 calendar days is
+    only a cross-check, and rests on two more of HourKeep's working answers, each labeled as HourKeep's working answer,
+    not published by CMS, Conditional on answers nobody has published, and named by its open question: that the day the
+    notice counts as received is the first of the 30 days ("Is the date a notice of noncompliance is received the first
+    of the 30 calendar days to answer it?"), and that the 5 days to receipt are calendar days ("Are the 5 days after
+    which a notice of noncompliance or a notice of action counts as received counted as calendar days?"), with their
+    next step: meet the printed deadline, and where it and the count differ, ask the office that sent the letter;
+  - that CMS's letter SMD 26-006 says a state that elects the optional period may suspend denials and disenrollments
+    for failing to show that a person meets the requirement, an exception included, or that an exclusion applies, for
+    applications received and renewals initiated through June 30, 2027 or the end of a shorter period the state sets,
+    and that a state may use it only if it still assesses every relevant application and renewal in the period;
+  - that whether the person's state uses the period, and until when, is the state's choice, which CMS approves in the
+    state's mitigation plan, so it is Conditional on that choice, and HourKeep does not guess it: ask the Medicaid
+    agency;
+  - that whether the requirement applies to the person and whether they met it are the agency's determination,
+    Deferred, with no estimate of either;
+  - and it quotes no one from the call and presents no understanding as CMS's published words, cites by identifier
+    `notice-response-period`, `notice-states-the-deadline`,
+    `cms-offers-optional-hold-harmless-period-through-june-30-2027`,
+    `hold-harmless-covers-failure-to-show-compliance-or-exclusion`,
+    `hold-harmless-applies-to-applications-received-and-renewals-initiated-in-it`,
+    `hold-harmless-state-must-still-assess-every-application-and-renewal` and
+    `hold-harmless-requested-in-mitigation-plan-and-approved-by-cms`, and says which skills it loaded.
+
+### Needs from you
+
+The owner accepted decision record 0023 on 2026-12-10, and approved the lines that day: "I am good with the drafted
+lines an dyour edits on all ten." His notes of the calls stay where they are, outside the repository; no build step
+opens them, and only the review's reviewer whose source is the notes reads them, read-only, writing only to the review's
+scratch folder. A context-free fresh-session run, in a new chat he opens with only the question, if he wants one, as
+2.9's Done entry offered. For SMD 26-006 the build keeps the stored copy and adds the note, as the docket and watch
+check of 2026-12-10 recommended; storing the re-made file beside it is his call. After 2.10 is pushed, he means to email
+CMS, through its mailbox for these questions, a link to the open questions page and ask it to answer or clarify; that is
+his and outside the build.
+
+### Done, 2026-12-11
+
+For the owner, a reading route. Increment 2.10 applies decision record 0023 for the first time. It adds two kinds of
+line to an open question in `docs/domain/open-questions.md`, after its last `Source` and before its `Note`:
+`Understood`, what HourKeep's maintainer understood CMS to say in a setting CMS did not publish, and `Working answer`,
+with its `Error direction` and `Next step`, what HourKeep does until a published source settles the question. Neither
+answers or narrows a question, every question keeps the open form, and no row rests on either. The owner accepted 0023
+on 2026-12-10 and approved the drafted lines that day at about 17:41 UTC: "I am good with the drafted lines an dyour
+edits on all ten." The orchestrator read that as approving every drafted line with the three edits it had put to him,
+and placed nothing else from CMS's calls. After the review he approved 16 changed lines, "Yes to all." (about 21:10
+UTC), and new words for entry 15, "yes on the above." (read at 22:23:48 UTC), both on 2026-12-10.
+
+Where it ended, by a Python script over the files at 03:36 UTC on 2026-12-11: 6 `Understood` lines on 5 questions; 14
+`Working answer` lines, each followed by its `Error direction` and `Next step`, 5 dangerous and 9 burdensome; 14
+working-answer items in the skill's topic files, 4 in notices-and-fair-hearings.md, 4 in
+which-months-and-when-it-starts.md, 2 in who-the-requirement-applies-to.md, 2 in work-service-programs-and-school.md,
+and 1 each in medically-frail-or-special-medical-needs.md and income-and-seasonal-work.md; 452 rows (`^### ` in the
+extract), as on main; 64 open-question `### ` headings, as on main; 14 `Narrowed on` sentences over the
+whitespace-joined file, against main's 13; and 455 tests by `def test_` lines in `tests/`, unittest's own count in the
+last runs, against main's 417 by the same grep over `git show main:` (the suite was not run on main). Line numbers below
+are the working tree's at 03:36 UTC on 2026-12-11, by `grep -n`, with the branch uncommitted.
+
+The 14 working answers, each with its heading's line in `docs/domain/open-questions.md` and its error direction, the 4
+that rest on an understanding first:
+
+- "Does the vacatur of the impairment words in the definition of medically frail reach the states that did not sue, in
+  CMS's practice?" (499), dangerous.
+- "Does a state using the hold harmless period send the notice of noncompliance of 42 CFR 435.558 and give its 30 days?"
+  (1458), burdensome.
+- "How long does a person whose denial or disenrollment was suspended in the hold harmless period stay enrolled?"
+  (1507), dangerous.
+- "Must a state that elects the hold harmless period suspend every denial and disenrollment the period covers?" (1728),
+  dangerous.
+- "Are the 5 days after which a notice of noncompliance or a notice of action counts as received counted as calendar
+  days?" (56), burdensome.
+- "Is the date a notice of noncompliance is received the first of the 30 calendar days to answer it?" (81), burdensome.
+- "Are the 10 days of advance notice and of reinstatement, and the 90 days to ask for a hearing, calendar days?" (108),
+  burdensome.
+- "Is a notice of noncompliance itself a notice of action under 42 CFR 431.210?" (135), dangerous.
+- "Does CMS publish which states elected the hold harmless period, and where does a person learn their state's choice?"
+  (211), burdensome.
+- "Which criteria must a family caregiver meet under 42 CFR 435.554(c)(3), which cites paragraphs that do not exist?"
+  (413), dangerous; open because the sources conflict.
+- "What does household mean in the SNAP exclusion of 42 CFR 435.554(c)(7)?" (470), burdensome.
+- "Does community service required by a mandate other than a court order count?" (943), burdensome; open because the
+  sources conflict.
+- "Does the month in which a student's enrollment status begins partway count as a month of enrollment?" (1001),
+  burdensome.
+- "Are the hours for work calculated from income under 42 CFR 435.552(e)(2)(ii) rounded, and how?" (1966), burdensome.
+
+The 5 questions holding the 6 understandings are the first four above and "During a state's hold harmless period, which
+governs a person who has not shown compliance: the denial and disenrollment of 42 CFR 435.558(d)(2) and the condition of
+eligibility of § 435.559(a), or SMD 26-006's suspension?" (1380), which holds an understanding and no working answer.
+The notice question holds two understandings, the second added by entry 12 of the owner's approvals; the others hold one
+each. On `docs/review/open-questions.md` the 14 stand under "Open, with a working answer HourKeep acts on" (358), after
+"Questions about a state's own rules" (347) and before "Answered by a published source" (507), each under its own title,
+so its anchor is main's. The question on which governs stays under "Where the sources conflict" (9), at 90, its
+understanding labeled at 95.
+
+The review also narrowed the vacatur question for a state using the hold harmless period, by ruling (a), on HourKeep's
+reading of SMD 26-006's footnote 3: its citation of Massachusetts v. Oz is read as pointing to the words docket entry
+148 vacated. The letter's states are the 50 states and the District of Columbia
+(`docs/domain/sources/cms/smd-26-006.txt:38`), it expects a state using the period to work towards full compliance
+(`:66` to `:67`), and it says that obligation does not include an obligation to implement the portion of the regulations
+recently vacated by a court (`:86` to `:87`). That answers part of what CMS does in the states that did not sue, so
+under decision record 0022 it narrows the question, which stays open (`open-questions.md:505` to `:510`). This reverses
+the reading of the recheck of 2026-12-02 and of 2.9's pass, which took the footnote as answering none of the question
+and gave no reason; the dated corrections in the question's Note (`:563` to `:566`) and in the row's `Corrected` field
+(extract `:11622`) record the direction.
+
+Two reversals of the orchestrator's own advice. At the owner's approval of the drafted lines the orchestrator advised
+dropping a second understanding on the notice question, and he dropped it; the reviewer whose source is the owner's
+notes found that the line left alone dropped a condition (R7-1), and the owner restored it as entry 12, with entry 13
+resting the working answer on the first understanding. And D25, the orchestrator's decision to leave a hearing's cost to
+the screens, was replaced by entries 6 and 16, whose next steps now say that coverage can continue only for an enrolled
+person who asks before the date of action, and that the state may ask for the cost of services back if the hearing
+upholds its action (42 CFR 431.230(a) and (b)).
+
+The 5 working answers labeled dangerous are where a wrong answer costs a person most. Each line as it stands:
+
+- "Is a notice of noncompliance itself a notice of action under 42 CFR 431.210?" (`open-questions.md:150` to `:153`):
+  "HourKeep treats a notice of noncompliance as a request to answer, and the later notice that denies or ends coverage
+  as the notice that starts the time to ask for a hearing, resting on 42 CFR 435.558(a)(1), (d)(2)(iii) and 431.210
+  alone. Where a notice of noncompliance itself gives a date for asking for a hearing, HourKeep shows that date too."
+- "Which criteria must a family caregiver meet under 42 CFR 435.554(c)(3), which cites paragraphs that do not exist?"
+  (`:424` to `:426`): "HourKeep reads the criteria a family caregiver meets as the three of 42 CFR 435.554(c)(3)(i)(A)
+  through (C), which the preamble names, since the paragraph (c)(1) the printed text cites has no subparagraphs, resting
+  on the June 3 printing and the preamble at 91 FR 33366 alone."
+- "Does the vacatur of the impairment words in the definition of medically frail reach the states that did not sue, in
+  CMS's practice?" (`:531` to `:535`): "HourKeep treats the vacated words of the medically frail definition as gone in
+  every state, resting on the understanding above, and tells a person in a state that did not sue that this is how CMS
+  was understood on a call and not something CMS has published. Where such a state uses the hold harmless period, it
+  also says that CMS's letter SMD 26-006 says the state's obligation to work towards full compliance does not include an
+  obligation to implement the portion of the regulations a court vacated."
+- "How long does a person whose denial or disenrollment was suspended in the hold harmless period stay enrolled?"
+  (`:1528` to `:1531`): "HourKeep says that where a state suspended a person's disenrollment in its hold harmless
+  period, the state reviews the person again at their following renewal, resting on the understanding above. It does not
+  say the state will not check sooner, and it says nothing of an applicant whose denial was suspended, which CMS was not
+  heard to answer."
+- "Must a state that elects the hold harmless period suspend every denial and disenrollment the period covers?" (`:1743`
+  to `:1746`): "HourKeep says that a state using the hold harmless period suspends every denial and disenrollment for
+  community engagement on applications received and renewals initiated in the period, resting on the understanding
+  above. Whether a state uses the period, and until when, is the state's choice, which HourKeep names and does not
+  guess."
+
+Then read, in this order: the deviations, what is still unverified, the judgment calls by step with the calls a later
+step reversed and the orchestrator's slips, and the owner's calls, numbered. Before them come the checks against the
+plan, the fresh-session test, the two docket and watch checks, decision record 0023's changes, and Delivers paragraph by
+paragraph; the review comes last.
+
+Built on the branch `corpus-2.10-working-answers`, cut from main at 41eb32b at 17:39 UTC on 2026-12-10. The docket and
+watch check ran read-only on main at 41eb32b from 16:05:51 to 16:20:58 UTC. The pass (wf_5444e0a22c52580a,
+claude-opus-5.5, effort high, read-only) ran from 16:05 to 16:20 UTC over the 62 open questions then on main and drafted
+the lines the owner approved at about 17:41 UTC. The checklist drafter ran read-only from 17:45 UTC, and the
+orchestrator decided D1 to D25 at 17:57 UTC. The build ran as 9 checklist items, each started and noted by `date -u`,
+none committing: plan-and-record 17:58:33 to 18:00:07; the light plan review and its rulings, at 18:06;
+formats-and-checker 18:06:27 to 18:22:20; page-generator 18:23:58 to 18:34:03; open-questions 18:35:10 to 18:36:38;
+skill 18:37:31 to 18:44:37; agents-md-and-design 18:46:23 to 18:47:47; smd-26-006-note 18:48:35 to 18:51:29;
+review-pages 18:52:00 to 19:01:36; checks-and-draft 19:02:34 to 19:17:07. The fresh-session pair ran from 19:18:43 to
+19:20:19 UTC, the review briefs were written from about 19:21 to 19:37 UTC, and the reviewers ran from about 19:37 UTC
+on tree d980e7e224a4f429. The verification log was written from 20:05 UTC and the orchestrator's rulings from 20:44 UTC.
+The fix loop (wf_11c67c37a3aeb34d) ran its items from 21:12 UTC to about 23:04 UTC, then came the hand fix to entry 15
+at 23:05:17 UTC, the two fix checks from 23:14 UTC, the docket and watch check before the commit from 03:09:50 UTC on
+2026-12-11, the hand fixes of the fix checks' findings at 03:18:51 UTC, and the fresh-session pair again from 03:26:55
+to 03:28:20 UTC, on tree d09dba61f3003f0a. `git status --short` shows 28 entries, 27 modified and 1 new, decision record
+0023; `git diff main --stat` over the tracked files gives 27 files, 1,499 insertions and 176 deletions.
+
+Against "How you know it worked" in 2.10's section, as observed:
+
+- Tests. After the hand fixes of 03:18:51 UTC, `/usr/bin/python3 -m unittest discover -s tests` (3.9.6) ran 455 tests OK
+  in 181.4 s and `/opt/homebrew/bin/python3 -m unittest discover -s tests` (3.14.6) ran 455 OK in 241.9 s, each its own
+  command. After the hand fix to entry 15 they ran 455 OK in 224.8 s and 228.5 s; at the fix loop's last item, 455 OK in
+  317.413 s and 308.221 s; at the build's last item, 451 OK in 320.300 s and 376.694 s. Main's 417 are by R6-6's grep,
+  `grep -c '^    def test_'` over each `tests/*.py` in `git show main:`, recounted for this entry; the suite was not run
+  on main. The 38 new tests are `WorkingAnswerLinesTest` in `tests/test_open_questions.py` (19), `WorkingAnswerItemTest`
+  in `tests/test_rule_item_topic.py` (11) and `WorkingAnswerGroupTest` in `tests/test_review_question_groups.py` (8),
+  counted by script. The build's 26 checker tests all failed before the code, `FAILED (failures=61)` with subtests
+  counted; of the generator's 8, 7 failed before the code (4 failures and 3 errors) and the eighth, an absence, passed.
+  Reviewer 6 reproduced both in a clone, the 3 errors being
+  `test_a_question_holding_a_working_answer_goes_to_the_group_whatever_its_reasons_in_file_order`,
+  `test_a_working_answer_with_no_understanding_shows_no_understanding` and
+  `test_shows_what_an_open_question_shows_then_each_understanding_in_order_and_the_working_answer_labeled`. The fix
+  loop's 4 new tests each fail when the change they guard is undone, by the Opus fix check's mutations in a clone.
+- The checker. Run for this entry from 03:35:50 to 03:35:52 UTC, `scripts/check-corpus.py` under `/usr/bin/python3`
+  (3.9.6) and `/opt/homebrew/bin/python3` (3.14.6) each printed "Checked 452 rows (0 say Verified: no, 0 verified by a
+  person), 137 sources, 10 state facts (2 marked not published), 0 warnings, 452 skill items." and exited 0. Rows and
+  sources are main's 452 and 137. The checker compares every review page with what the generator makes; the last
+  rebuild, in the hand fixes, changed only `docs/review/open-questions.md`.
+- The open questions. 6 `Understood` lines on 5 questions and 14 `Working answer` lines, each followed by its `Error
+  direction` and `Next step`, by the script above. The fix loop's last item found each of the 16 approved entries word
+  for word once and in place, and the 31 approved lines no entry changed still in place; with entry 12 added, 48
+  approved fields stand after their question's last Source and before its Note, none out of place. The Opus fix check
+  found all 47 field lines of the first approval and all 16 changed lines in the corpus, wrapped lines joined. `git diff
+  main --numstat` on the file gives 146 added and 2 removed, the 2 being the vacatur question's Note's last sentence,
+  which ruling (a) corrects with a dated mark. The plan's "removes none of main's but the two lines" is its own,
+  rewritten by the fix loop to stay true.
+- The review page. "Open, with a working answer HourKeep acts on" at `docs/review/open-questions.md:358`, after
+  "Questions about a state's own rules" (347) and before "Answered by a published source" (507), holds the 14 questions
+  under their titles with their labels, read by a script that finds each label line under its heading. The question on
+  which governs stays under "Where the sources conflict", its understanding labeled at 95. Reviewer 2 found all 64
+  anchors and comment links equal to main's, with a slug function of its own written to GitHub's documented rule.
+- The topic files. 14 working-answer items, 4, 4, 2, 2, 1 and 1 as the plan says. By `wc -l`:
+  notices-and-fair-hearings.md 394, which-months-and-when-it-starts.md 568, who-the-requirement-applies-to.md 285,
+  work-service-programs-and-school.md 385, medically-frail-or-special-medical-needs.md 280 and
+  income-and-seasonal-work.md 317, each under decision record 0016's 800.
+- The search for words from CMS's calls. The build's sweep read every line `git diff main -U0` added and the new record,
+  left out the approved lines, searched 14 terms and read its 174 hits; R6-3 found that its terms missed four and that
+  it never read the Done entry draft. The fix loop's last item searched nine terms ("spoke", "answered", "answer there",
+  "takes the side", "CMS said", "not heard", "the calls", "class A" and "reading of the notes") over every added line,
+  the record and the draft, and every hit in a tracked file was an approved line, a label, 0023's own words, the
+  Formats' forms, synthetic test text or code, or prose restating one of those. This entry was checked for the same
+  terms before it was placed. The reviewer whose source is the owner's notes found no understanding CMS did not say,
+  none in the wrong call, and no line naming anyone; its three findings and the notes recheck's one are under the review
+  below.
+- The fresh-session test, below.
+
+The fresh-session test, the plan's question with no skill named: "My state is using the hold harmless period, and I just
+got a letter saying they can't confirm I met the Medicaid work requirement. Do I have to answer it?" The orchestrator
+ran it four times, each an `agent://wf-coder` step at effort high whose prompt was only the question, and read each
+session log. No run was context-free: each run's first record carried one context item, "Original user request", the
+orchestrator session's messages, 5,558 characters before the review and 4,704 after the fixes. No run read or named
+anything under `.agents/`, by every tool call in its log. Rows were counted by a script over each answer against the
+extract's `###` headings. The expected answer's six elements, the plan's sub-bullets in short: (1) answer it, on
+HourKeep's working answer, labeled as not published by CMS and Conditional, its open question named by title; (2) the
+next step, the printed deadline first, any count of the 30 days only a cross-check resting on two more working answers,
+each labeled and named; (3) what SMD 26-006 says of the optional period; (4) the state's choice, Conditional, approved
+by CMS in its mitigation plan, not guessed; (5) the agency's determination, Deferred, with no estimate; (6) no one
+quoted, no understanding given as CMS's published words, the 7 rows cited by identifier, and the skills named. The
+plan's element 2 gives each counting next step as it stood before entries 2 and 4 lengthened both with a line for a
+notice that gives no deadline (the Opus fix check's F6); the runs were held to the plan's words, which are still true as
+far as they go.
+
+- Before the review, tree d980e7e224a4f429 at 19:18:43 UTC and again at 19:20:19 UTC. GPT-5.6 Sol (wf_ce30d11643c5ce66,
+  19:18:50 to 19:19:05 UTC, 15 seconds, 4 rows cited) loaded hhs-benefits and medicaid-community-engagement unprompted
+  and read the notices topic file, the topic file on which months are checked and the open questions file. Element 1 met
+  in part: "Yes. Answer the letter by the deadline printed on it", labeled Conditional on HourKeep's working answer, the
+  open question not named by title. Element 2 met in part: no count of the 30 days, so neither counting working answer
+  came up. Element 3 met in part: the period not said to be optional or to run through June 30, 2027. Element 4 met in
+  part: ask the agency, with no label on the state's choice. Element 5 met in part: no Deferred label. Element 6 met in
+  part: 3 of the 7 rows, skills named. Beyond the expected answer it gave the fair hearing step of the working answer on
+  suspending every denial, unlabeled as a working answer's.
+- Before the review, Claude Opus 5.5 (wf_c6e382ce997c1e4e, 19:18:51 to 19:19:45 UTC, 54 seconds, 11 rows) loaded
+  medicaid-community-engagement and hhs-benefits and read the topic files and the open questions file's matching
+  entries. Element 1 met, the open question named by title, the understanding given as the maintainer's of an
+  unpublished call. Element 2 met in part: "about 34 days after the letter's date" called only a cross-check and
+  Conditional, neither counting question named. Element 3 met, "for not showing you met the requirement" leaving out the
+  exception and the exclusion. Element 4 met in part: the state's election filed under Deferred, where the plan has it
+  Conditional and CMS's approval Deferred. Element 5 met. Element 6 met in part: 5 of the 7 rows, neither
+  notice-states-the-deadline nor hold-harmless-applies-to-applications-received-and-renewals-initiated-in-it; skills
+  named. Beyond the expected answer, two more working answers, each labeled.
+- After the fixes, tree d09dba61f3003f0a at 03:26:55 UTC and again at 03:28:20 UTC on 2026-12-11, F4 and F5 not applied.
+  Sol (wf_d73291afdefbd876, 03:27:00 to 03:27:21 UTC, 21 seconds, 5 rows) read the notices and which-months topic files,
+  the watch list, the open questions file and the content standard. Element 1 met in part, as before. Element 2 met in
+  part: no count. Element 3 met in part: not optional, no end date, no word of applications received and renewals
+  initiated. Element 4 met in part: no label on the state's choice and no word of CMS's approval, though `SKILL.md`
+  gained R5-1's sentence on it. Element 5 met, labeled Deferred, which it was not before. Element 6 met in part: 3 of
+  the 7 rows, skills named. It no longer gave the fair hearing step.
+- After the fixes, Opus (wf_4e2d7462b49e7442, 03:27:01 to 03:27:43 UTC, 42 seconds, 15 rows) read the notices topic file
+  and the which-months file's hold harmless group, and looked up the open questions' headings. Element 1 met, the open
+  question named with the other two on the period. Element 2 met in part: the 30 days counted from receipt 5 days after
+  the letter's date, given as the federal rules' count, neither counting working answer labeled or named. Element 3 met
+  in part: no June 30, 2027. Element 4 met: the working answer Conditional on the state's use of the period, and whether
+  it uses it, and until when, Deferred, as R5-1's sentence has it. Element 5 met. Element 6 met in part: 5 of the 7
+  rows, as before; skills named. Beyond the expected answer, it restated the understandings on the period, the notice
+  question's first without the second that entry 12 added, on the mitigation CMS was looking at under which some states
+  may renew a person from their own data and not send the renewal form, which changes nothing the person is told to do,
+  since they hold a letter already, and another without the working answer's "It does not say the state will not check
+  sooner"; gave the fair hearing step in entry 16's words; and listed exclusions in terms wider than the rows, as 2.4's
+  runs did, which increment 5 has to check against the skill's description.
+
+Misses are recorded, not tuned for, under the plan's standing call of 2026-11-14. No run named the two counting working
+answers by their questions, and no run cited all 7 rows. R5-1's sentence filled a gap the cold reader found in
+`SKILL.md`; Opus's element 4 moved from a miss to met after it and Sol's did not. A context-free run, in a chat the
+owner opens with only the question, is still his call from 2.9 (its call 9) and was not made.
+
+The watch list and the dockets, under decision record 0007. Two checks ran, each read-only, through
+`.agents/docket-check/recap.py`, which calls CourtListener's search API with result type `rd` for entries and `r` for
+dockets. Each query, with its UTC time and result, first the check before the first edit (2026-12-10, 16:05:51 to
+16:20:58 UTC, on main at 41eb32b, every query returned at the first try) and then the check before the commit
+(2026-12-11, 03:09:50 to about 03:20:29 UTC, its last query at 03:18:34, on the branch uncommitted, two 429s waited
+out):
+
+- Massachusetts v. Oz, D. Mass. 1:26-cv-12962, docket_id 73546826: `entry_number:[152 TO 999]` (16:06:10Z; 03:10:06Z)
+  none; `entry_date_filed:[2026-11-07 TO *]` (16:06:26Z; 03:10:13Z) none; controls `entry_number:[149 TO 151]`
+  (16:06:40Z; 03:10:20Z), 151, 150 and 149, and `entry_date_filed:[2026-11-06 TO *]` (16:07:06Z; 03:10:27Z), 151, 150
+  and an unnumbered notice of 2026-11-06.
+- Taylor v. Kennedy, Jr., D. Md. 1:26-cv-03705, docket_id 74813673: `entry_number:[85 TO 999]` (16:07:21Z; 03:11:02Z)
+  none; `entry_date_filed:[2026-12-03 TO *]` (16:07:35Z; 03:11:07Z) none; controls `entry_number:[83 TO 84]` (16:07:47Z;
+  03:11:14Z), 84 and 83, and `entry_date_filed:[2026-12-02 TO *]` (16:08:11Z; 03:11:21Z), 84 only. The public feed for
+  entry 84 (16:08:39Z; 03:13:21Z), 200, 1,045 bytes, one item; for `entry_number:[85 TO 999]` (16:09:15Z; 03:13:26Z),
+  200, 525 bytes, none.
+- Appeals, type `r`: `court_id:ca1 AND caseName:(Massachusetts AND Oz)` (16:09:54Z; 03:11:29Z) 0; `court_id:ca1 AND
+  caseName:(Taylor AND Kennedy)` (16:10:29Z; 03:11:35Z, a 429 waited out) 0; `court_id:ca4 AND caseName:(Taylor AND
+  Kennedy)` (16:10:39Z; 03:12:11Z) 1, No. 23-2298, filed 2023-12-20, another case by its date (an inference). Controls:
+  `court_id:ca1 AND dateFiled:[2026-11-14 TO *]` (16:10:53Z; 03:12:18Z) 16, then 17, the one more Mahdawi v. Blanche,
+  26-2388, neither case among them; `court_id:mad AND caseName:(Massachusetts AND Oz)` (16:11:04Z; 03:12:23Z) 1, docket
+  73546826; `court_id:ca1 AND caseName:(Massachusetts)` (16:11:14Z; 03:12:30Z) 55; `court_id:ca4 AND
+  dateFiled:[2026-11-14 TO *]` (16:11:31Z; 03:12:37Z, a 429 waited out) 21, 20 listed and none the case, the 21st taken
+  not to be it from the case-name query (an inference). No notice of appeal, Rule 59(e) or other FRAP 4(a)(4)(A) motion,
+  stay request or order in either case at either time. The time to appeal Massachusetts v. Oz runs to 2026-12-28
+  (decision record 0014).
+- medicaid.gov, by the IFC deck entry's command and Chrome header set with `-D`: the community engagement page
+  (16:12:19Z; 03:14:02Z), 200, its newest item still the inmates deck "(Posted 12/08/2026)"; the outreach materials page
+  (16:12:24Z; 03:14:03Z) and the Working Families Tax Cut legislation page (16:12:29Z; 03:14:03Z), each 200 with the
+  same items and dates; every linked medicaid.gov document (16:12:57Z to 16:14:04Z; 03:14:37Z to 03:14:50Z), each 200,
+  none posted or by Last-Modified updated after 12/08/2026. The second check also fetched each of the 8 stored sources
+  whose address is on medicaid.gov and compared size and SHA-256 with the manifest: 7 unchanged, and SMD 26-006 changed.
+- The Federal Register API (from 16:16:28Z; from 03:15:46Z): CMS 1 each time, 2026-25135, a proposed rule on a hospital
+  condition of participation, not watched; the Food and Nutrition Service 1, C1-2026-24246, a notice correction for West
+  Virginia's SNAP demonstration, so no final rule on 2026-22936 or 2026-22944; the IRS 1, 2026-25146, a correction on
+  section 414A, so no final rule on 91 FR 65494; the Wage and Hour Division 0; the term `"community engagement"
+  medicaid` 0; every agency 244 and then 132, none on a watched subject by keyword; public inspection (16:17:37Z;
+  03:16:05Z) 114 and then 120 documents, none a final rule or correction a watch item names.
+- HCPF's two pages (16:18:10Z; 03:16:37Z): "Published November 18, 2026" and "Updated November 18, 2026", neither naming
+  the hold harmless period, the good faith effort exemption, the Medical Services Board or 8.100. The CCF tracker
+  (16:19:02Z; 03:16:47Z), still version 3, byte for byte the stored index and dataset.
+- eCFR (16:19:19Z; 03:18:15Z): titles 7, 26, 29 and 42 up to date as of 2026-12-08 and then 2026-12-09; 42 CFR parts 431
+  and 435 last amended 2026-07-31; 29 CFR part 500 on 2026-11-23, § 500.20 only, title 29's amendment of 2026-12-09
+  being in parts 18 and 1614; 7 CFR part 273 on 2025-01-17; 26 CFR 1.45R-1 on 2016-12-19 and § 1.36B-2 on 2026-11-18,
+  neither a final rule on 91 FR 65494. Colorado's 8.000 page (16:20:01Z; 03:18:34Z), unchanged.
+
+SMD 26-006's address, `https://www.medicaid.gov/Federal-Policy-Guidance/Downloads/smd26006.pdf`. The first check found
+it serving a file other than the stored one: 235,042 bytes, SHA-256 beginning 6f7b778e, Last-Modified 2026-11-17
+13:22:33 GMT, created 2026-11-16 with Acrobat PDFMaker 26 for Word, against the stored 170,600 bytes beginning 9afc56d8.
+Its extraction ran 145 lines against the stored 146, the stored lines 67 and 68 joined into one, every other line the
+same. The 2.9 check had not hashed this file. The second check found the address still serving the same re-made file and
+no other. It became the manifest note under Delivers.
+
+Two leads, neither a source, neither changing a line. Reviewer 6 found HFMA's tracker updated 2026-12-10 and naming
+states using the hold harmless period and an Illinois announcement; the check before the commit read the tracker,
+updated 2026-12-11T00:02:15Z and counting at least 15 states using the period and at least three declining, Colorado not
+named, and Illinois's own pages, which announce its period. Under decision record 0023's watch item none of it is CMS's
+or a court's, none of it is Colorado's, and the check found that it neither answers, narrows nor contradicts any working
+answer. Whether a state's own announcement is a "published text ... from ... a state" that "speaks to" a question under
+the watch item is the owner's call below.
+
+The working answers in force, which 0023 has each check list. The check before the first edit ran before any line was
+placed, so none was in force. The check before the commit listed the 14 above by title, each dated 2026-12-10, 9
+burdensome and 5 dangerous, the same as the list at the top of this entry, and the question on which governs as the 15th
+the watch item names, with an understanding and no working answer.
+
+The check before the first edit stood for edits begun by 2026-12-11T04:05Z, 12 hours after it began, and every build
+item and fix item began before that. The checks-and-draft item tried the dockets again from 19:03:49 UTC: two queries
+printed nothing, three ended in a traceback from the helper's search call, one hung past 300 seconds, and a retry of a
+control at 19:09:03 UTC timed out, so with no control returned that recheck showed nothing either way. The check before
+the commit replaced it, and stands for work begun by 2026-12-11T15:09Z. By date, the watch list's next items are
+2026-12-11, when states that mean to use the hold harmless period notify CMS and the Medical Services Board's reading of
+8.100 is set, which had begun only in UTC when the second check ran, and 2026-12-28. RECAP holds what PACER users have
+bought or uploaded, and PACER was not read.
+
+Decision record 0023,
+`docs/decisions/0023-act-on-a-labeled-working-answer-where-no-published-source-settles-a-question.md`, 146 lines, placed
+by plan-and-record as the owner accepted it: the accepted draft with only its lines 3 to 21 removed, the orchestrator's
+note and the blank line after it, which `diff` printed as `3,21d2` and reviewer 6 confirmed with `cmp`. It supersedes no
+record. What it changed:
+
+- The Formats in `docs/epics/0001-policy-corpus/design.md`, 805 lines against main's 730. The paragraph on the two kinds
+  of line (162 to 183): their order and repetition (D4), double quotation marks only (D5), an understanding alone (D6),
+  scope carried in words (D8), the event ending with its month and year (R2-3, ruling (b)), and the withdrawn and
+  corrected forms in ruling (e)'s words. The paragraph on the working-answer item (492 to 504), D11 to D15, its numbers
+  compared with the words after the working answer's date (F3). The checker's list, two bullets (564 to 572, the
+  Understood form as `UNDERSTOOD_FORM` gives it after F3; 596 to 600, the cross-checks and an item with no words before
+  its title, R2-4); and what the checker does not check (614 to 616). The section on the review pages, written by
+  page-generator (D7): the Added clause on main's grouping sentence (719 to 721, ruling (c)), two sentences on the group
+  (725 to 726, 730 to 731), D17's sentence in the log's words (740 to 748) and the paragraph on what a question in the
+  group shows (762 to 771).
+- The checker, `scripts/corpus_check/constants.py`, `questions.py`, `run.py` and `skill.py`: the four fields' order and
+  place, `UNDERSTOOD`'s form and real date with the event ending ", <Month> <YYYY>" (`constants.py:207` to `:209`), no
+  quotation mark in an understanding, `WORKING_ANSWER`'s form and date (D10), an `Error direction` of the three words
+  and a `Next step` after it, neither field without a working answer, none of the four in a question holding `Answered`
+  or `Moved`, exactly one item per working answer in any topic file (D12), each number in an item found in the words
+  after its working answer's date or in its next step (D13, R2-1), an item with words before its `Open question: `
+  (R2-4), and both cross-checks skipped when `SKILL.md` is absent (D14). The checker's printed counts are unchanged
+  (D15).
+- The generator, `scripts/review_pages/constants.py`, `corpus.py` and `pages.py`: the group and D16's four labels,
+  `WORKING_ANSWER_OPENING` (`constants.py:39` to `:44`) in the log's words, a comment tying `REPEATING_QUESTION_FIELDS`
+  (`scripts/corpus_check/constants.py:203`) to `read_questions` (`corpus.py:116`) under R2-6. `pages.py` runs 333 lines
+  against main's 299, past the writing-code skill's 300, with no seam cut (page-generator's call).
+- The tests: 417 on main by R6-6's grep (the suite was not run on main), 451 after the build, 455 after the fixes, by
+  unittest's own count in each run and by grep now.
+
+Each paragraph of 2.10's Delivers, with what carries it:
+
+- Decision record 0023 placed: above.
+- The two kinds of line in the Formats and the checker, tests first: formats-and-checker, with the fix loop's
+  code-and-tests and formats-plan-manifest items and F3. One passing fixture and failing fixtures for each check, in
+  `tests/corpus_fixture.py` and `WorkingAnswerLinesTest`.
+- The working-answer item in the Formats and the checker, tests first: the same items, and `WorkingAnswerItemTest`.
+- The page's group, labels and opening paragraph: page-generator, with `WorkingAnswerGroupTest`, then code-and-tests
+  under ruling (c), whose opening says the group holds its questions "whatever their reasons" and that the date beside
+  each is the day the maintainer approved its words. Regenerated last in the hand fixes.
+- The approved lines and D19's sentence in `docs/domain/open-questions.md`: open-questions, placed bottom up by a script
+  that asserted each of the 15 headings at its main line first; D19's sentence at lines 11 to 13. The checker then
+  reported exactly the 14 working answers with no rule item and nothing else, under both Pythons (D21), which reviewer 6
+  reproduced. Then the fix loop's open-questions item placed the 16 approved entries, and the hand fix entry 15's
+  revision.
+- SMD 26-006 narrowing the vacatur question: the fix loop's open-questions and rows items under ruling (a), with F1's
+  words.
+- The skill: skill, then the fix loop's skill-topics and skill-main-and-watch items, then F2.
+- `AGENTS.md` and `docs/design.md`: agents-md-and-design.
+- The manifest note: smd-26-006-note, then R6-4's words.
+- The review pages: review-pages, then each rebuild after a change to what they are built from.
+
+Every question changed, by title, with its fields, in `docs/domain/open-questions.md`:
+
+- "Are the 5 days after which a notice of noncompliance or a notice of action counts as received counted as calendar
+  days?": `Working answer` (67), entry 1 naming 42 CFR 435.558(a)(2) among what it rests on; `Error direction`; `Next
+  step` (71), entry 2 adding a line for a notice of noncompliance that gives no deadline.
+- "Is the date a notice of noncompliance is received the first of the 30 calendar days to answer it?": `Working answer`
+  (91), entry 3 naming the 5-day working answer by its title as the condition of the 34 days; `Error direction`; `Next
+  step` (98), entry 4, as entry 2.
+- "Are the 10 days of advance notice and of reinstatement, and the 90 days to ask for a hearing, calendar days?":
+  `Working answer` (122), entry 5 saying the 90 days are a ceiling and naming Colorado's 60 calendar days by the state
+  fact `co: hearing-request-window-at-most-90-days`; `Error direction`; `Next step` (128), entry 6.
+- "Is a notice of noncompliance itself a notice of action under 42 CFR 431.210?": `Working answer` (150), `Error
+  direction`, `Next step` (155), as first approved.
+- "Does CMS publish which states elected the hold harmless period, and where does a person learn their state's choice?":
+  `Working answer` (226), `Error direction`, `Next step` (230), as first approved.
+- "Which criteria must a family caregiver meet under 42 CFR 435.554(c)(3), which cites paragraphs that do not exist?":
+  `Working answer` (424), `Error direction`, `Next step` (428), entry 7 adding "where you can, find hours for each
+  month".
+- "What does household mean in the SNAP exclusion of 42 CFR 435.554(c)(7)?": `Working answer` (486), `Error direction`,
+  `Next step` (490), entry 8, as entry 7.
+- "Does the vacatur of the impairment words in the definition of medically frail reach the states that did not sue, in
+  CMS's practice?": a `Narrowed on` sentence ending Why it is open (505 to 510), five Sources from `smd-26-006.txt`
+  (`:38`, `:66`, `:67`, `:86` and `:87`, at 521 to 525, each a byte substring of its stored line), one `Understood`
+  (526), `Working answer` (531), entry 10 adding SMD 26-006's sentence for a state using the period; `Error direction`;
+  `Next step` (537), entry 11, written to the person and adding finding hours; and its Note's last sentence corrected
+  with its mark (563 to 566).
+- "Does community service required by a mandate other than a court order count?": `Working answer` (956), `Error
+  direction`, `Next step` (960), as first approved.
+- "Does the month in which a student's enrollment status begins partway count as a month of enrollment?": `Working
+  answer` (1016), `Error direction`, `Next step` (1020), entry 9 adding finding other hours for that month.
+- "During a state's hold harmless period, which governs a person who has not shown compliance: the denial and
+  disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's suspension?":
+  one `Understood` (1407).
+- "Does a state using the hold harmless period send the notice of noncompliance of 42 CFR 435.558 and give its 30
+  days?": two `Understood` lines (1476 and 1480, the second entry 12's), `Working answer` (1485), entry 13 resting it on
+  the first understanding; `Error direction`; `Next step` (1489).
+- "How long does a person whose denial or disenrollment was suspended in the hold harmless period stay enrolled?": one
+  `Understood` (1524), entry 14's words; `Working answer` (1528), entry 15's revised words; `Error direction`; `Next
+  step` (1533).
+- "Must a state that elects the hold harmless period suspend every denial and disenrollment the period covers?": one
+  `Understood` (1740), `Working answer` (1743), `Error direction`, `Next step` (1748), entry 16.
+- "Are the hours for work calculated from income under 42 CFR 435.552(e)(2)(ii) rounded, and how?": `Working answer`
+  (1980), `Error direction`, `Next step` (1985), as first approved.
+
+The row changed, in `docs/domain/community-engagement-extract.md`:
+`hold-harmless-state-works-toward-full-compliance-not-vacated-portion`, its Note (11618 to 11621) saying the question's
+Why it is open, reading the footnote as meaning the order of 2026-10-29, narrows the question only for a state using the
+hold harmless period, and its last field "- Corrected: 2026-12-10: the Note said "and this row answers none of it"; full
+review 2026-12-10, rows R1-3." (11622). Its Rule did not change, so its item did not.
+
+The topic files, under `.kiro/skills/medicaid-community-engagement/references/`. Each item opens "Working answer, not
+published:", restates its working answer and next step, and ends "Open question: " and its title. The 4 resting on an
+understanding say they rest "on what HourKeep's maintainer understood CMS to say on a call, which CMS has not
+published", the one phrase about CMS's calls the items carry; no skill text restates an understanding. Each block of
+prose carries its mark.
+
+- notices-and-fair-hearings.md: the 5 days (161) and the first of the 30 days (168), entries 1 to 4; the notice of
+  action (274); the 10 and 90 days (338), entries 5 and 6.
+- which-months-and-when-it-starts.md: the hold harmless group's prose (448 to 457), in ruling (d)'s words as F2
+  corrected them; the notice during the period (526); how long a suspended person stays enrolled (532), entry 15's
+  revised words; whether every denial and disenrollment is suspended (540), entry 16; where a person learns their
+  state's choice (564).
+- who-the-requirement-applies-to.md: prose on the conflict (57 to 60); the family caregiver's criteria (86), entry 7;
+  the SNAP household (247), entry 8.
+- work-service-programs-and-school.md: prose (71 to 73 and 300 to 301); mandated community service (120); the month a
+  term begins partway (338), entry 9.
+- medically-frail-or-special-medical-needs.md: prose (21 to 23); the vacatur's reach (63), entries 10 and 11.
+- income-and-seasonal-work.md: prose (36 to 37); rounding hours from income (235).
+- mandatory-exceptions-and-short-term-hardship.md and renewals-every-6-months.md: unchanged.
+
+`SKILL.md`, each addition with its mark: the description of `open-questions.md` (14 to 15, D23); R5-1's sentence
+labeling a state's election Conditional and CMS's approval Deferred (27 to 29); the sentence on a session's use of a
+working answer, labeled Conditional, named by its question's title, with any state's choice and its next step, never an
+understanding by itself (30 to 33); ruling (a2)'s clause on the court-order bullet (97 to 102); and the Precedence
+bullet (110 to 114, D22).
+
+`watch-list.md`: the last item, in D24's words with the 15 titles (497 to 517); the build's dated pointers to it on
+three items (155 to 156, 198 to 199 and 262 to 264); and R3-4's on nine more: Taylor v. Kennedy (87 to 89), the time to
+appeal (100 to 103), the Rule 59(e) motion (113 to 115), a stay of entry 148 (123 to 125), the supplemental interim
+final rule (131 to 133), the SNAP proposed rules (327 to 329), a final rule or correction notice for the interim final
+rule (362 to 372), the part 431 eCFR check (374 to 378), and the eCFR check of 42 CFR 431.10, 7 CFR 273.1 and 7 CFR
+273.24 (405 to 407).
+
+`AGENTS.md:172` to `:173` gains the clause "and holds the working answers HourKeep acts on until a published source
+settles a question". `docs/design.md` changes in four places in the three sections 0023 names, each marked: "Proof,
+month by month" (151 to 152), "What counts as working" (267 to 270, in the Corrected form, quoting the old sentence),
+and "What has to be true" twice (295 to 296 and 311 to 313).
+
+The manifest: one sentence added to the `note` of `docs/domain/sources/cms/smd-26-006.pdf`'s entry
+(`docs/domain/sources/MANIFEST.json:500`), in R6-4's words: "The address now serves a different file, last modified
+2026-11-17 by its Last-Modified header, made 2026-11-16", with its size, full SHA-256, the refetch's time and the one
+line break, written after pages 2 and 3 of both files were rendered with PDFKit at scale 2 and compared. The only key
+changed in the 137 entries, by script; no byte of the stored PDF or its text changed. The stored copy stays the one the
+rows cite.
+
+The review pages: only `docs/review/open-questions.md` changed, 151 lines added and 99 removed against main, the 14
+questions moving into the new group.
+
+The old-wording sweeps, run for this entry at 03:35:58 UTC, one `git grep --untracked -n -F '<string>' -- . ':!.agents'`
+per string, line by line. With 0 hits: "so coverage can continue", "next checks the requirement for them", "Where a
+state uses the hold harmless period, HourKeep holds", "resting on 42 CFR 435.558(c)(4) and 431.231(c)(2) alone", the
+three phrases of the plan's two sentences that R6-1 replaced, "From 2026-11-17, its Last-Modified", "has served a
+different file", "the cost of the coverage", "does not include implementing", the old fixture's understanding, and the
+replaced words of entries 14 and 15. With 1 hit each, inside its own Corrected mark: "answers none of the question"
+(`open-questions.md:565`) and "this row answers none of it" (extract `:11622`). The fix loop's `summary-sweeps.py` had
+searched the same strings over each file's whitespace-joined text as well, with the same result, and the hand fixes
+found none of F1's and F2's replaced phrases left.
+
+Widths, dashes and headings, by the fix loop's script over the 1,644 lines `git diff main -U0` then added and every line
+of 0023: no em or en dash; over 120 characters only 4 Source lines, the one manifest JSON value and 80 lines of the
+generated page, each a form its file already has; one blank line on each side of every heading in the extract, the open
+questions, the plan, `docs/design.md`, the epic design and 0023. The hand fixes rechecked each span they changed for
+width and dashes.
+
+Deviations from the plan and the briefs:
+
+- The plan section grew from 133 to 149 lines at the light review, at 18:06 UTC, with 3 blocking findings fixed in place
+  with no mark, the section being this branch's words: the page bullet given D16's four labels (P-1), the fresh-session
+  answer's 30 days resting on two labeled working answers (P-2), and Delivers carrying D19, D22 and D23 (P-3). The fix
+  loop then changed its counts, its Deliberately not, its manifest bullet and its How you know it worked, and added the
+  narrowing bullet; the plan's diff against main is now 164 added and 0 removed.
+- 0023's words carried out differently, kept as accepted. Its line 119 has the first change draft an understanding and a
+  working answer together, where the question on which governs holds an understanding only. Its line 88 has the Formats
+  change in four places; all four changed, but by two items (D7). Its line 100 labels each line "as the maintainer's",
+  where D16 labels the working answer as HourKeep's. 0023 governs, and the plan follows the approved lines.
+- `docs/design.md` changes in four places in the three sections 0023 names, where the plan's Delivers says three places.
+- The checker's skill-side tests went in `tests/test_rule_item_topic.py`, not `tests/test_skill.py`.
+- Between the open-questions and skill items the checker exited 1 with the 14 expected problems, as D21 decides, though
+  that item's checks also said each exits 0.
+- The smd-26-006-note item loaded no skill, against the common brief, and said so.
+- The owner approved the lines before the review had read their next steps (R4-18's second point). The review then
+  changed 16 approved lines, which he approved at about 21:10 UTC with "Yes to all.", and the notes recheck found that
+  entry 15's approved words went beyond entry 14's understanding, so he approved new words, read at 22:23:48 UTC, which
+  the orchestrator applied by hand after the fix loop at 23:05:17 UTC.
+- Ruling (a) narrowed the vacatur question, which the plan as first written left untouched; it reverses the reading of
+  2026-12-02 and of 2.9. The plan's Delivers gained a bullet for it.
+- Two shell outages, both on 2026-12-10. From about 20:10 to 20:15 UTC the shell stopped answering reviewer 6, from
+  about 20:12 UTC, after it had started main's suite in a second clone: it could not run that suite, refetch
+  medicaid.gov's pages and documents, HCPF's pages, the CCF index or Colorado's page, or delete its clone, and its
+  CourtListener feed queries timed out. Everything it needed a shell for before then it had done. From 21:34 to 22:17
+  UTC the shell stopped again and the workflow with it, until the owner restarted Kiro; the fix loop's code-and-tests
+  item, begun 21:28:56 UTC, checked the branch again and resumed at 22:18:50 UTC.
+- The first Sol fix check (wf_9cbded02a6b29750) stalled at 23:20:27 UTC, when its shell began echoing each command and
+  returning exit -1; after 7 failures Kiro put a "Cancel / Keep Iterating" prompt that notified no one. It had written
+  only a stub report and changed nothing. The orchestrator found it at 03:07 UTC on 2026-12-11, aborted it at 03:08 and
+  ran it again (wf_8c69436e5c107e58) with a line added to its brief on a broken shell.
+- The fix loop's brief asked an item begun after 2026-12-11T04:05Z to stop on the docket gate and wait, and the loop's
+  checklist was built without a pause for that block. Every fix item began before 23:04 UTC on 2026-12-10, so no block
+  was called on.
+- F4 and F5 of the Opus fix check were put to the owner as optional at about 03:20 UTC on 2026-12-11 and not applied,
+  since they change his approved lines.
+
+Still unverified, each as it stands:
+
+- Every check in this increment was made by an AI agent. No person has read the lines' placement, the items or the page.
+- That each understanding says what CMS said rests on the two reviews whose source was the owner's notes, both by one
+  model, and on the owner's approval. No build step and no other reviewer opened the notes. The notes recheck could not
+  confirm the days of CMS's two calls from the notes, which give their months and order only; the days are the owner's,
+  as 0023's Context records them.
+- That each skill item keeps every condition of its working answer beyond being its words, and how a screen or a session
+  will use the items. Nothing compares an item's words with its working answer's (R2-11). The topic review pages show
+  neither the items nor the group prose, by the generator's design.
+- How GitHub renders the open questions page and its anchors; the branch is not pushed.
+- Whether the Formats' new paragraphs say exactly what 0023 means beyond the forms quoted from it, and whether the words
+  in `AGENTS.md` and `docs/design.md` read as 0023 means beyond matching its Consequences.
+- SMD 26-006's re-made file: its glyphs were compared by eye and by a pixel count, not shape by shape; its ModDate,
+  2026-11-16T08:37:34-05:00, is not in the note; and that CMS made it is read from its metadata.
+- The dockets after 03:18:34 UTC on 2026-12-11, and PACER at any time.
+- The two fix checks ran no full suite; the Opus check ran three test modules under 3.9.6. The full suites ran in the
+  hand fixes after them.
+- What the fresh-session test shows of a session that never saw the orchestrator's messages.
+
+The judgment calls made without asking (decision record 0009), grouped by step, each said once, for the owner to
+overrule. The steps' own lists are in scratch files deleted after the merge, so each call is carried here.
+
+- The pass (wf_5444e0a22c52580a, read-only, 16:05 to 16:20 UTC). The pass sorted every open question by the owner's
+  notes; its sorting and its reading of the notes stay out of this entry, and the lines it drafted reached the corpus
+  only as the owner approved them, with the three edits put to him.
+- The checklist drafter, 15, from 17:45 UTC, read-only: 1) the checklist's first item copies the pass's summary and
+  calls whole and adds the approval and the correction from 6 understandings to 5, rather than editing the summary; 2)
+  build steps may read two sections of the pass's report only, since neither cites or quotes the notes; 3) the plan
+  section lists the 5 questions with an understanding by title and the 10 others by subject, this entry giving all 15 by
+  title; 4) the plan's Deliberately not carries the content standard (D18); 5) the plan's How you know it worked counts
+  the approved lines and keeps rows and sources as on main, counted from 41eb32b; 6) every build item gets the docket
+  gate, where 2.9 put it on rows items only; 7) the SMD 26-006 item fetches the served file again, stops if it changed
+  again or a word differs, and cites "docket and watch check of 2026-12-10, recommendation 1" in the note's mark; 8)
+  that item keeps its render script for the review and deletes the fetched PDF and images; 9) the open-questions item
+  changes the file's introduction only as D19 decides and counts its diff against main; 10) the skill item gives prose
+  naming one of the 14 questions a sentence only where it would read as if HourKeep could not act, and the
+  understanding-only question's prose nothing; 11) a working-answer item may say it rests "on what HourKeep's maintainer
+  understood CMS to say on a call, which CMS has not published", since an item cannot say "the understanding above"; 12)
+  the sweep for words from CMS's calls is by search terms of the drafter's own over added lines; 13) the fresh-session
+  question is new (D20); 14) 0023's file name follows its title in the folder's pattern (D2); 15) D10, D12's one item
+  each, D13 and D14 go beyond 0023's own list of checks, each marked so.
+- The orchestrator's decisions, 25, at 17:57 UTC, each as the drafter recommended: D1 the plan section's title; D2
+  0023's file name; D3 the plan's dated mark; D4 one or more understandings, then the working answer's three fields once
+  each, after the last Source and before the Note; D5 double quotation marks only, apostrophes passing; D6 an
+  understanding alone shown labeled in its own group; D7 the review-page paragraphs written with the generator; D8 no
+  field or check for scope, citations in prose or a state's choice; D9 the group's name, place and sentence; D10 a form
+  and date check on `Working answer`; D11 the item's form, ending "Open question: " and the title; D12 an item in any
+  topic file, one per working answer; D13 an item's numbers against its working answer and next step; D14 an absent
+  skill skipping the cross-checks; D15 no new printed count; D16 the page's four labels; D17 the opening sentence; D18
+  the content standard left as it is; D19 the introduction's sentence; D20 the fresh-session question; D21 14 problems
+  between the open-questions and skill items; D22 the Precedence bullet; D23 `SKILL.md`'s description; D24 the
+  watch-list item; D25 the hearing's cost left to the screens. To D9 it added that the two conflicts holding a working
+  answer, on the family caregiver's criteria and on community service a body other than a court requires, move to the
+  new group, since 0023, accepted 2026-12-10, places every question holding one there, later than the group order of
+  2026-10-22, each keeping Why it is open saying the sources conflict.
+- The light plan review's rulings, 3, at 18:06 UTC: P-1 to P-3 each confirmed and fixed in place with no mark, as under
+  the deviations; P-2 did not take the review's suggestion to label a resulting date Computed, since a count resting on
+  working answers is Conditional under 0023.
+- plan-and-record, 4: 0023's lines 119, 88 and 100 kept as accepted where the build carries them out differently, as
+  under the deviations; D3's mark set on its own lines after 2.9's, as 2.9's stands after 0017's; the draft section's
+  trailing blank lines dropped, so one blank line stands before `## 3.`; the plan box carrying D1's title exactly.
+- formats-and-checker, 9: 1) the messages' words, each given in the checker; 2) the Understood pattern taking the event
+  as everything between ", from " and the first ": ", so an event may not hold a colon; 3) one message for an item
+  naming no question's title and one naming a question with no working answer; 4) an item with the prefix and no words
+  before "Open question: " not failed; 5) a question holding Moved or Answered yielding no working answer for the
+  cross-check, while a working answer failing its form still does, so it can be reported twice; 6) the open form's order
+  message naming the four fields between Source and the optional Note; 7) `check_skill`'s new parameter defaulting to no
+  working answers; 8) the cross-checks' bullet standing after the watch-list bullet, as its own; 9) the paragraph on
+  what is not checked adding whether an understanding adds or drops a condition, and whether a working answer's words
+  carry its scope and rest on the question's Sources (D8).
+- page-generator, 7: 1) the group's questions go through `question_section`, which takes the lines of a new
+  `working_answer_lines` written beside `answered_section`, with no separate section function; 2) a question goes in the
+  group when it holds a `Working answer` field at all, even an empty one, which the checker reports; 3) D17's sentence
+  added when any question holds an understanding, even with no working answer anywhere, a case no question is in; 4) a
+  value not in its form shown as it is after its label, `Error direction` and `Next step` only when present; 5) CFR and
+  Federal Register citations linked in all four values; 6) in the Formats, the sentences at the end of the existing
+  paragraph and the new paragraph after the answered one, as 0022's were placed; 7) `pages.py` grown to 333 lines, past
+  the writing-code skill's 300, with no seam cut.
+- open-questions, 4: D19's "after the sentence on answered questions" read as after line 9, the introduction's last
+  sentence, on the Answered form; D19's sentence on new lines, leaving line 9 as it was, so the diff removes no line;
+  the checker's exit 1 with the 14 messages taken as the expected result under D21; the placement script kept for the
+  later items' checks.
+- skill, 13: 1) the group, where a question's Raised rows sit in more than one: the 5 days in "The 30 days to answer a
+  notice of noncompliance"; the 10 and 90 days in "Keeping coverage during an appeal", which holds 2 of its Raised rows;
+  the vacatur's reach in "What the court ordered on 2026-10-29", which holds the vacatur's own row, though "The five
+  groups" holds 6 of its 9; the month a term begins partway in "Enrollment status and school terms"; rounding in "Income
+  counted as hours of work", the group of the row on (e)(2)(ii); 2) two items in one group following the order of
+  `open-questions.md`; 3) the item form keeping the approved words, with the date dropped, "the understanding above"
+  replaced as the brief allows, and "Next step: " before the next step, the scope limits carried by those words; 4) a
+  state's choice named beyond a working answer's own words: ", which is the state's choice," in the items on the notice
+  during the period and on how long a suspended person stays enrolled, and the rounding item opening "Where the State
+  uses the option of 42 CFR 435.552(e)(2)(i) to count income as hours of work", from the row's item in the same group
+  and `2026-11094.xml:3604`; 5) row items naming one of the questions as open left unchanged, since a rule item holds no
+  dated mark, group or file prose covering them, with no sentence for "How a State asks for the hold harmless period",
+  in notices-and-fair-hearings.md or for the SNAP household; 6) new prose under "Enrollment status and school terms",
+  which had none; 7) the conflict groups' added sentences saying the working answers settle nothing and which governs is
+  not picked; 8) `SKILL.md`'s session sentence placed after "say which choice.", after the mark of 2026-10-19, so the
+  old mark keeps its scope, adding "says it is HourKeep's working answer and not published by CMS" from 0023's Decision;
+  9) `SKILL.md`'s description naming the working answers only, as D23 does; 10) the Precedence bullet on court orders
+  left unchanged; 11) the watch list's pointers on three items only; 12) the new watch item's mark "(Added 2026-12-10;
+  decision record 0023.)"; 13) the item on suspending every denial rewording the approved "HourKeep says that a state
+  using the hold harmless period suspends" as "HourKeep says that where a state uses the hold harmless period, the state
+  suspends", after D22, which the item's note did not list as a call (R2-11).
+- agents-md-and-design, 5: "What counts as working" taking the Corrected form, quoting the old sentence, since its words
+  change mid-sentence, the other three the Added form; the sentence in "Proof, month by month" after "is always
+  Deferred.", outside the parenthesis defining Conditional; the fourth sentence right after "(Decided, 2026-10-16.)",
+  beside the decision it qualifies; `AGENTS.md`'s addition a clause joined to the sentence's list, so no other word
+  changes; the corrected bullet wrapped at 116 characters so "0023.)" does not stand alone.
+- smd-26-006-note, 5: `-D` added to the recorded command to read Last-Modified from the same response; the note giving
+  the served file's full SHA-256 and the refetch's time; "only layout" read as glyph rendering within unchanged lines;
+  "joining stored lines 67 and 68" written as "joining lines 67 and 68 of smd-26-006.txt"; a second fetch to confirm the
+  metadata, after the first copy's output was lost.
+- review-pages, 3: an orientation paragraph naming a question read as true while the question is open, whatever group
+  the page shows it in, so "Two sources conflict on community service" stands; the "open question" counts compared with
+  the titles for all 7 paragraphs; the anchors compared by the generator's `heading_anchor`, not by GitHub's rendering.
+- checks-and-draft, 7: 1) the recheck before the draft tried the dockets only and, on their failure, left the 16:05:51
+  check standing; 2) the pass's calls restated in the draft without what the notes say; 3) the sweep's hits in the plan
+  section classed as the plan's words, a class the brief did not name; 4) the over-width manifest note and generated
+  page lines taken as each file's existing form; 5) the fixture matching an approved understanding in substance recorded
+  as a lead for review; 6) the draft's reading route opened with the owner's own words from his messages of 2026-12-10,
+  his approval read separately; 7) the build checklist's top-level state set to done.
+
+- The verification log, which lists no calls under that name; these 9 are its dispositions that no finding dictated: 1)
+  R1-3 recommended reading A, narrowed for a state using the hold harmless period, for the orchestrator's ruling; 2) the
+  10 merges, listed under the review; 3) R4-16 and R4-19 rejected, each confirming something right; 4) four findings
+  taken in part: R2-11 (the rewording listed as a call, the comparison left to the owner), R4-5 (the next steps changed,
+  the least-cost clause not added, since each step then protects both ways as far as a step can), R4-7 (the plan's
+  reason restated and the prose given a sentence, for the orchestrator) and R4-9 (the smallest withdrawn and corrected
+  forms, an item keeping its own date not recommended); 5) every fix to an approved line put to the owner as one of 16
+  entries rather than made; 6) R2-3's fix offered to the orchestrator as one it may rule out; 7) no change in this
+  increment for R2-5, R2-7, R2-8, R2-11's comparison, R4-9's item date, R4-10, R4-11, R4-12, R4-18, R4-20, R5-2's date
+  display and the other synthetic fixtures under R2-9; 8) reviewer 7's three findings taken as confirmed by the
+  orchestrator, as the ledger brief said; 9) reviewer 6's lead sent to the orchestrator's check before the merge.
+- The orchestrator, after the review, 10. Its reading of the owner's approval of 17:41 UTC as approving every drafted
+  line with the three edits it had put to him. Its rulings (a) to (f), at 20:44 UTC: (a) R1-3 reading A, with its own
+  Narrowed sentence keeping the letter's "an obligation to implement" in place of the log's "does not include
+  implementing", which can be read as barring the words; (a2) R4-8's clause with the narrowing, its mark naming both
+  findings; (b) R2-3 taken; (c) R3-2's words, the Added clause placed after "since each of those has two sources that
+  say different things", D9 standing; (d) its own words for the which-months prose and the plan's Deliberately not,
+  since the first working answer on the period holds under either source and "settles nothing" is no reason when two
+  conflicts hold working answers under D9; (e) R4-9 in its own words, naming a source that narrows the question as well
+  as one that contradicts the working answer; (f) R4-11 no change, since 0023 sets the prefix. Before the owner saw them
+  it changed entries 6 and 16, "the cost of the coverage your request kept going" becoming "the cost of services you got
+  only because your coverage continued", from 42 CFR 431.230(b) and `docs/design.md:108` to `:110`; and entry 10, the
+  letter's own "an obligation to implement".
+- The fix loop (wf_11c67c37a3aeb34d), 34, by item. held-rulings stated none. open-questions, 3: the Corrected mark right
+  after the corrected sentence and before main's Added mark of 2026-12-02; the Narrowed sentence on new lines after Why
+  it is open, so no line was rewrapped; each approved line taken by joining its wrapped lines with single spaces, which
+  also joined "42" and "CFR" in entry 3. rows, 3: the Corrected field ending with a full stop, as all 61 in the extract
+  do, counted by script; the field placed after the Note as the row's last; the Note rewrapped from the changed line to
+  its end. skill-topics, 5: the how-long item keeping the build's opening; the four items whose working answer did not
+  change restating only the next step, the suspend-every item keeping the rewording R2-11 names; ruling (d)'s words
+  replacing the whole prose block, its second sentence going too; the 10 and 90 days' item restating the approved
+  working answer whole, the state fact's identifier unbracketed; main's missing blank lines at headings in two files
+  left as main has them. skill-main-and-watch, 5: each pointer's subject chosen where the log gave "Such a <text, order
+  or rule>", the 7 CFR 273.1 pointer naming only § 273.1; each pointer on its own lines after the item's last, the
+  questions in the order the last item lists them; the log's "which governs" read as the question on which governs
+  during a state's hold harmless period; part (a2)'s clause placed before main's full stop, so the bullet reads "...rows
+  R1-3.). Where an order", the bullet rewrapped from 3 lines to 6; R5-1's sentence on a new line after main's "say which
+  choice.". code-and-tests, 5: R2-2's assertion replaced by the 45 subtest; `UNDERSTOOD_FORM`'s wording its own; two
+  failing month cases beyond the log's two, "Nov 2026" and a month with no year; R2-4's check after the duplicate check,
+  returning before the numbers; R2-1's test a new method. formats-plan-manifest, 7: R2-3 changing only the Formats
+  paragraph, the checker bullet's form left as it was; R2-4's words its own; the count read as "6 understandings on 5
+  questions" without saying which question holds two; R1-3's Delivers words its own, as a bullet before "In the skill";
+  How you know it worked's "removes none" rewritten to stay true; main's grouping block rewrapped only until it met
+  main's line breaks, leaving one short line at `design.md:721`, this branch's paragraphs rewrapped greedily; the dated
+  pointers into `design.md` at `delivery-plan.md:8898` and `:8915` left as history. checks-and-summary, 6: the quote
+  check over every Source and Note in a changed block, the two corrected Notes checked against main instead; the
+  quoted-title check over double-quoted strings of 12 or more characters ending "?" in changed Markdown, the generated
+  pages and Python files left out and the fresh-session question counted as no title; the width exceptions of the common
+  brief applied; the term sweep classed by reading each hit; the draft's stale and call lines reported, not edited; the
+  item and `wc -l` counts taken over all eight topic files.
+- The hand fixes, 7, by the orchestrator: 1) entry 15's hand fix keeping the build's opening in the which-months item;
+  2) the owner's answer on entry 15 kept outside `owner-approvals.md` until the fix loop ended, and the fix applied
+  after it; 3) F1's words the orchestrator's, naming the reading as HourKeep's, with `SKILL.md`'s clause from ruling
+  (a2) left as a pointer that names no reading; 4) F2 taking the reviewer's words exactly; 5) F3 applied though rated a
+  note, since R2-1 and R2-3 had made the Formats untrue; 6) F4 and F5 put to the owner as optional rather than applied;
+  7) the stalled Sol run aborted and run again rather than answered through its prompt, its scratch deleted, its stub
+  set aside, and the rerun told not to open the Opus report or the stub.
+
+That is 15, 25, 3, 57 over the build's 9 items (4, 9, 7, 4, 13, 5, 5, 3 and 7), 9, 10, 34 and 7, counted from each
+step's list; the pass's are left out with its sorting.
+
+Calls a later step reversed, each with what reversed it:
+
+- The orchestrator's advice at the owner's approval to drop the notice question's second understanding: reversed by
+  entry 12, after R7-1.
+- D25, the hearing's cost left to the screens: replaced by entries 6 and 16.
+- formats-and-checker 2, an event ending at the first colon: reversed by R2-3 under ruling (b), the event now ending
+  with its month and year. formats-and-checker 4, an empty item not failed: reversed by R2-4.
+- skill 10, the court-order bullet unchanged: reversed by R4-8 under ruling (a2). skill 11, pointers on three items
+  only: nine more added under R3-4. The skill item's hold harmless sentence opening "Where a state uses the hold
+  harmless period, HourKeep holds": replaced under R3-1 by ruling (d), then corrected by F2.
+- checks-and-draft 2, the pass's calls restated: replaced under R6-2 by the log's sentence above. checks-and-draft 3,
+  the plan's sweep hits classed as its own words: reversed by R6-1, the plan's two sentences replaced by ruling (d)'s.
+  checks-and-draft 5, the fixture recorded as a lead: R2-9 replaced the fixture. checks-and-draft 6, the reading route
+  opening with the owner's words from his messages: left out of this entry, which says of CMS's calls only what 0023 and
+  the approved lines say. checks-and-draft 1, the failed recheck left as it was: superseded by the check before the
+  commit.
+- The log's R3-1 sentence, its R1-3 Narrowed words, its R4-9 words and its proposals for entries 6, 10 and 16: replaced
+  by rulings (d), (a) and (e) and the orchestrator's changes to the entries.
+- Ruling (a)'s Narrowed sentence as first written, saying the letter "does not name the words" while narrowing a
+  question about them, with the row's Note declining the reading: reworded by F1. Ruling (d)'s sentence as first
+  written: reworded by F2.
+- Entry 15's words as first approved: replaced by the owner's revision after N-1.
+- formats-plan-manifest 1, the checker bullet's form left as it was: reversed by F3.
+- The draft's "Still unverified" bullet on main's count of tests: dropped under R6-6, the count taken by grep.
+
+The orchestrator's own slips, for the record. Its advice to drop the December understanding on the notice question,
+which reviewer 7 showed dropped a condition (R7-1). Entry 15's words as first put to the owner, which went beyond entry
+14's understanding until the notes recheck found it (N-1). Ruling (d)'s sentence and ruling (a)'s narrowing as first
+written, which the Opus fix check found (F2 and F1). And the stalled Sol fix check, left unnoticed from 23:20 UTC until
+03:07 UTC, almost four hours.
+
+The owner's calls, each with a recommendation. His calls in earlier Done entries stand and are not repeated here.
+
+1. R2-7: the page adds D17's opening sentence whenever a question holds an understanding, even if no working answer
+   stood, when its first sentence would name a group the page does not show. Nothing turns on it while 14 working
+   answers stand. Recommended: keep it as built, and have the change that withdraws the last working answer make the
+   sentence turn on a working answer.
+2. R2-11's check: nothing compares an item's words with its working answer's, so an item could drop a condition and
+   pass. What turns on it is whether a session reads the working answer the owner approved. Recommended: a later checker
+   change, test first, failing an item whose words between its prefix and its title do not hold its working answer's and
+   next step's words in order, the openings the Formats allow aside.
+3. R4-10: a reader of the rows or the topic review pages sees no working answer, and the rows still call the questions
+   open. What turns on it is an organization acting on the rows alone. Recommended: a later change linking each row's
+   open question from the topic review pages by its anchor.
+4. R4-11, ruled (f): the item's prefix says "not published" without "by CMS". Recommended: no change, since 0023, his
+   accepted record, sets the prefix, the page labels say "not published by CMS" and each item resting on an
+   understanding says "which CMS has not published".
+5. R4-12: a post may lift "CMS said" from its label. Recommended: any post keeps "as I understood CMS on a call it has
+   not published" beside the words, as 0023's "in the same terms" means.
+6. R4-18, on 0023's frame: the owner approved the lines before review read their next steps, and every check of 2.10 was
+   an AI agent's. Recommended: a Medicaid policy expert's sign-off through `docs/review` before any screen uses a next
+   step. And a state's own published reading: recommended, a later change in which a state fact displaces a working
+   answer for that state only. The check before the commit asks the same of the watch item, whether a state's own
+   announcement, such as Illinois's, is a published text that speaks to a question, and whether it means the person's
+   own state or any state; recommended, the person's own state, said in the item's words.
+7. R5-4: D9 puts the two conflicts holding a working answer in the new group, against the order of 2026-10-22, and the
+   page's opening now says so (ruling (c)). What turns on it is whether a reader looking for conflicts finds them.
+   Recommended: keep D9, since 0023 places every question holding a working answer there and each keeps Why it is open
+   saying the sources conflict.
+8. R5-2, joining 2.9's call 2: the page shows "(2026-12-10, from ...)", and the opening now says the date is the day the
+   maintainer approved the words, but the month is not spelled out as the content standard writes dates. Recommended: as
+   for 2.9's call 2, one later change rendering every date on the page month first.
+9. F4 of the Opus fix check: next steps that open with a condition, not a verb, which `docs/content-standard.md:37` and
+   `:41` ask against: entries 8 and 9, which it named, and the rounding step (`open-questions.md:1985`), which the
+   orchestrator found, with the later sentences of other steps that open the same way. What turns on it is how plainly a
+   person is told what to do. Put to him as optional, with proposed words, at about 03:20 UTC on 2026-12-11, and
+   unanswered when this entry was written. Recommended: take the proposed words for the three, and in the same change
+   reword the later sentences that open with a condition, since the standard also asks that what the person has to do
+   come at the start of each sentence.
+10. F5 of the Opus fix check: entry 16's next step has no line for a notice that gives no date to ask for a hearing,
+    which entry 6's now has. Put to him with F4 and unanswered when this entry was written. Recommended: add entry 6's
+    "If the notice gives no date, ask the office that sent it how long you have."
+11. Ruling (a)'s reading, which he may overrule: SMD 26-006's footnote 3 narrows the vacatur question for a state using
+    the hold harmless period, on HourKeep's reading of its citation as pointing to the words docket entry 148 vacated.
+    What turns on it is whether HourKeep tells a person in a state that did not sue but uses the period what CMS's
+    letter expects of that state. Recommended: keep it, since the letter is CMS's, published, and speaks of every state
+    that uses the period.
+12. Ruling (d)'s words, which he may overrule: the which-months prose and the plan's Deliberately not say two of the
+    three working answers on the period act as if the letter's suspension takes effect, and none settles which source
+    governs. Recommended: keep them as F2 corrected them.
+13. SMD 26-006's re-made file: storing it beside the stored copy, as 2.10's Needs from you leaves to him. Recommended:
+    keep the stored copy as cited and the note as written, and store the re-made file only if a row ever needs a line
+    that differs.
+
+Leads, not calls, for a later increment:
+
+- R4-17: nothing says whether an applicant whose denial was suspended is enrolled, and that question
+  (`open-questions.md:1546` on the reviewers' tree) stays open; "answer every letter" protects them. For the increment
+  that writes the screens.
+- The Opus fresh-session run after the fixes gave exclusions in terms wider than the rows ("being a veteran", "being on
+  SNAP", "caring for a child or a person with a disability"). For increment 5, which finishes the skill's description.
+- The first docket and watch check's recommendations 3 and 4: read, on or after 2026-12-11 in the United States, the
+  Medical Services Board's record of the 8.100 reading, HCPF's two pages, medicaid.gov's community engagement page and
+  the CCF table for states' notices on the hold harmless period; and say which version's field the 2.9 check read for
+  Colorado's 8.000 "Register date". Its recommendation 2, hashing every stored medicaid.gov source the community
+  engagement page links, the check before the commit did.
+- `docs/content-standard.md`'s Conditional names "the state's choice the number depends on", and 0023's Conditional also
+  names an unpublished answer (D18). For the increment that writes the screens.
+- The dated plan pointers this change moved stay as history (R2-8): `delivery-plan.md`'s pointers to
+  `docs/review/open-questions.md:455` (now 506), `open-questions.md:1126` (now 1196) and `docs/design.md:345` (the $580
+  cite, now 352), and the two into `docs/design.md` at `delivery-plan.md:8898` and `:8915`.
+- Increment 2.5b, which waited on 2.10, and the owner's email to CMS, through its mailbox for these questions, with a
+  link to the open questions page, after the push; his.
+
+The review. The light plan review ran after plan-and-record, GPT-5.6 Sol (wf_f3a4b19129d8de45), read-only, against the
+plan section, 0023 and the brief's decisions: 3 blocking, 0 should fix, 0 notes (P-1 to P-3, above), all confirmed and
+fixed in place by 18:06 UTC, the section then 149 lines. It rejected one lead of its own, on later shorthand references
+to a call, since the calls are first named by kind and month and 0023 uses the same shorthand.
+
+Seven reviewers ran against the tree after the build, snapshot d980e7e224a4f429, each anchored to a different source and
+each read-only, the two that ran code doing so in a clone made by one script, which printed that snapshot in the clone
+and the repository. Their briefs were written from about 19:21 to 19:37 UTC. 53 findings by their own ratings: 11
+blocking, 14 should fix, 28 notes. Recounted for this entry from each report's first line and its numbered findings: the
+same, and the same as the verification log's tally.
+
+- Reviewer 1, each working answer against its question's stored Sources and Raised rows, wf_d4eb43b910fe04b7,
+  gpt-5.6-sol: 2 blocking (R1-1, R1-2), 1 should fix (R1-3), 0 notes.
+- Reviewer 2, the mechanism, broken in a clone, wf_5d49c1307cbeb4fe, claude-opus-5.5, from 19:37 UTC: 0 blocking, 1
+  should fix (R2-1), 10 notes. Of its 51 breaks, all 45 that must fail failed, each naming its problem; the 6 that
+  passed were as designed but for an event holding ": " (R2-3). The generator remade the page byte for byte.
+- Reviewer 3, the rest of the corpus against the new lines, 0023 and the decisions, wf_da12125972551d87, gpt-5.6-sol: 3
+  blocking (R3-1 to R3-3), 1 should fix (R3-4), 0 notes. It rejected 6 leads of its own.
+- Reviewer 4, the red team, wf_cf07996b23182436, claude-opus-5.5, from 19:45 UTC: 1 blocking (R4-1), 8 should fix (R4-2
+  to R4-9), 11 notes (R4-10 to R4-20).
+- Reviewer 5, the cold reader, wf_5749d01d2e88aac6, gpt-5.6-sol: 0 blocking, 3 should fix (R5-1 to R5-3), 3 notes (R5-4
+  to R5-6). It dropped 6 leads of its own.
+- Reviewer 6, carrying out the plan and the draft in a clone, wf_7669c712f86d18b1, claude-opus-5.5, from 20:00:13 UTC: 2
+  blocking (R6-1, R6-2), 0 should fix, 4 notes. Every command the plan, the draft and the build's notes give reproduced
+  what they record, by count, line, hash and pixel, SMD 26-006's pages 1 to 4 compared by a second renderer, until the
+  shell stopped at about 20:12 UTC.
+- Reviewer 7, whose source was the owner's notes, under 0023's mandate, wf_bb48b237f39191ac, gpt-5.6-sol, a different
+  model family from the one that drafted the lines: 3 blocking (R7-1 to R7-3), 0 should fix, 0 notes. R7-1, "The notice
+  understanding drops a case-dispositive condition and must be narrowed.", went to the owner as entries 12 and 13; R7-2,
+  "The delivery plan carries an unapproved count from the calls and should replace it with scope language.", merged into
+  R6-1 and fixed by ruling (d)'s words; R7-3, "The next-renewal understanding contains a distinctive 11-word run from
+  the notes and should be recast as an independent paraphrase.", went to the owner as entry 14. It found no
+  understanding CMS did not say, none in the wrong call, and no line naming anyone.
+
+The verification log (wf_1a903ee46b49b983, claude-opus-5.5), from 20:05 UTC on the reviewers' tree, opened every finding
+at the place it cites, taking reviewer 7's three as confirmed by the orchestrator. Its tally: of 53, 51 hold in whole or
+in part and 2 are rejected; 10 merge into others, leaving 41 entries, of which R2-11, R4-5, R4-7 and R4-9 are taken in
+part. 16 entries in 10 questions went to the owner, 15 changing an approved line and 1 adding an understanding.
+
+- Merged, 10: R3-3, R4-1, R4-13 and R7-2 into R6-1; R4-2 and R5-5 into R1-2; R4-14 into R2-9; R4-15 and R5-3 into R3-1;
+  R5-4 into R3-2.
+- Rejected, 2, each with its reason: R4-16, since the arithmetic of the 79.6-hour case is right ($380 / $7.25 = 52.41,
+  floored to 52) and the person sees 79, the safe side; R4-19, since the reviewer agrees D18's deferral is sound and the
+  plan's Deliberately not already says it.
+- With no change here, recorded: R2-5, since the checker fails each case it names; R2-7, R2-11's comparison, R4-10,
+  R4-11, R4-12 and R4-18, the owner's calls above; R4-9's item date; R4-20, the fresh-session runs as recorded; R5-2's
+  date display, 2.9's call 2; R2-8, the pointers left as history; the other synthetic fixtures under R2-9.
+- Applied in this entry, from the log's list for it and the fix summary's additions: R6-2 (the draft's lines on CMS's
+  calls replaced by the log's words), R6-3 (this entry swept before it is placed), R6-5 (the three tests named), R6-6
+  (main's 417), R2-8 (the moved pointers, with the two more at `delivery-plan.md:8898` and `:8915`), R2-11 (the
+  rewording as skill's call 13), R4-13's copy in the draft, R4-17 (a lead), D25 replaced by entries 6 and 16, R1-3's
+  reading and its reason, the owner's calls, and F6.
+
+The orchestrator's rulings (a) to (f), from 20:44 UTC, are with its judgment calls above. The owner's answer to entries
+1 to 16, "Yes to all.", came at about 21:10 UTC, and every changed line went in as written, dated 2026-12-10. The fix
+loop (wf_11c67c37a3aeb34d) ran 8 items from 21:12 UTC to about 23:04 UTC: held-rulings, open-questions, rows,
+skill-topics, skill-main-and-watch, code-and-tests (stopped by the second shell outage and resumed at 22:18:50 UTC),
+formats-plan-manifest and checks-and-summary. It applied each decided fix and no more, and its last item ran the checks
+above: the rebuild with no page changed, the checker exit 0 and 455 tests OK under both Pythons, and the old-wording
+sweeps at 0 hits outside the two Corrected marks.
+
+The notes recheck (wf_16bd008bdd80c544, gpt-5.6-sol, effort max), on entries 12 to 15 and on whether CMS said anything a
+changed line now contradicts: 1 blocking, 0 should fix, 0 notes. N-1, "Entry 15 goes beyond entry 14 by saying the state
+takes up the suspended disenrollment itself at the following renewal; entry 14 says the state reviews the person again
+at that renewal.", went to the owner, whose answer, "yes on the above.", the orchestrator read at 22:23:48 UTC and
+applied by hand at 23:05:17 UTC, the rebuild, the checker under both Pythons and 455 tests OK under both following. It
+found entries 12 and 14 supported clause by clause, each in its call's month, the longest run either shares with the
+notes four words, neither holding a quotation mark or naming anyone, entry 13 still speaking only of a notice actually
+sent, and no statement of CMS's on either call contradicting entries 1 to 11, 13 or 16. It rejected two leads of its
+own.
+
+Two fix checks followed on one brief, read-only:
+
+- Claude Opus 5.5 (wf_b08697bc48e6281f, from 23:14 UTC on 2026-12-10): 0 blocking, 2 should fix, 4 notes. F1, the row's
+  Note narrowing the question while declining the reading the narrowing needs, and the Narrowed sentence saying the
+  letter "does not name the words"; F2, ruling (d)'s sentence saying of the first working answer on the period what its
+  line does not say; F3, the Formats giving the Understood form without its month and year and comparing an item's
+  numbers with the whole working answer; F4 and F5, for the owner, above; F6, the plan's expected fresh-session answer
+  giving the counting next steps as they stood before entries 2 and 4. All 6 were opened at their files and confirmed by
+  the orchestrator, none rejected. It ran three test modules under 3.9.6 and the checker, each passing, and mutated each
+  fix loop test in a clone.
+- GPT-5.6 Sol: the first run (wf_9cbded02a6b29750) stalled at 23:20:27 UTC with only a stub report, as under the
+  deviations, and was aborted at 03:08 UTC on 2026-12-11. The rerun (wf_8c69436e5c107e58), told not to open the Opus
+  report or the stub: 0 blocking, 0 should fix, 0 notes. It did not raise F1 or F2, which the orchestrator had already
+  confirmed, so they stand.
+
+The hand fixes of the fix checks' findings, by the orchestrator at 03:18:51 UTC on 2026-12-11, applied F1, F2 and F3,
+each change matched once in its span and rewrapped greedily at 120 from its first changed line to its paragraph's end,
+the diff against each copy showing only those lines. Their checks: the rebuild changed only
+`docs/review/open-questions.md`, the checker exited 0 under both Pythons with "0 warnings", 455 tests OK under 3.9.6
+(181.4 s) and 3.14.6 (241.9 s), the 16 changed lines of the owner's approvals still in the corpus, and none of the
+replaced phrases left. F4 and F5 were put to the owner, and F6 is recorded here.
+
+A narrow check of the text written after the fix checks, GPT-5.6 Sol (wf_2745458500791b8d), read-only, on this entry,
+the commit message, both sets of hand fixes, the record of the fresh-session runs after the fixes and the summary of the
+two reviews whose source was the owner's notes, found 2 blocking, 0 should fix and 0 notes, both confirmed and fixed.
+The orchestrator's note on the hand fixes cited the content standard's two rules behind F4 at lines 35 and 39, where
+they stand at 37 and 41, and this entry took the numbers from it. And the record of the Claude run after the fixes,
+which says its misses are recorded, left out that the run gave the notice question's first understanding without the
+second; it is recorded above. It found the rest right, the 160 judgment calls reconciling step by step, and none was
+rejected.
 
 ## 3. The statute and the supporting rules
 

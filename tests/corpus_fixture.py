@@ -450,6 +450,42 @@ def topic_with(old: str, new: str) -> str:
     return TOPIC_TEXT.replace(old, new, 1)
 
 
+# The lines decision record 0023 lets an open question hold after its last Source and before its Note, for the valid
+# question, whose title is OPEN_TITLE. Put between its Sources and its Note, the Understood line is lines 13 and 14,
+# Working answer line 15, Error direction line 16, Next step line 17 and the Note line 18. The words are synthetic.
+OPEN_TITLE = "Are the 30 days calendar days?"
+UNDERSTOOD_LINE = ("- Understood: 2026-12-10, from a synthetic call with vendors, November 2026: CMS said the 30 days "
+                   "are\n  calendar days, as a person's notice says.\n")
+WORKING_ANSWER_LINE = ("- Working answer: 2026-12-10: HourKeep counts the 30 days as calendar days, resting on the "
+                       "understanding above.\n")
+ERROR_DIRECTION_LINE = "- Error direction: burdensome\n"
+NEXT_STEP_LINE = "- Next step: Answer the notice within 30 calendar days and ask the agency how it counts them.\n"
+WORKING_ANSWER_LINES = UNDERSTOOD_LINE + WORKING_ANSWER_LINE + ERROR_DIRECTION_LINE + NEXT_STEP_LINE
+# The rule item that restates the working answer, as the Formats say under "The skill", and the group it is put in.
+WORKING_ANSWER_ITEM = ("- Working answer, not published: HourKeep counts the 30 days as calendar days, and tells a "
+                       "person to\n  answer within 30 calendar days and ask the agency how it counts them. Open "
+                       "question: Are the 30 days\n  calendar days?\n")
+WORKING_ANSWER_GROUP = "\n## Working answers\n\n"
+
+
+def questions_holding(lines: str) -> str:
+    """The valid open questions with `lines` between the question's Sources and its Note."""
+    note = "- Note: Synthetic question.\n"
+    if note not in OPEN_QUESTIONS_TEXT:
+        raise AssertionError("fixture text not found: " + repr(note))
+    return OPEN_QUESTIONS_TEXT.replace(note, lines + note, 1)
+
+
+def with_working_answer(lines: str = WORKING_ANSWER_LINES, item: Optional[str] = WORKING_ANSWER_ITEM) -> Corpus:
+    """The valid corpus with `lines` in its open question and, unless `item` is None, `item` in a ## group of its own
+    at the end of the topic file. By default it passes, with 2 skill items."""
+    corpus = Corpus()
+    corpus.files[OPEN_QUESTIONS] = questions_holding(lines)
+    if item is not None:
+        corpus.files[TOPIC] = TOPIC_TEXT + WORKING_ANSWER_GROUP + item
+    return corpus
+
+
 # Two of the pairs of rows a state chooses between, as decision record 0006 names them and CHOICE_PAIRS in
 # scripts/corpus_check/constants.py holds them, each pair's first row first. The valid corpus has none of these rows;
 # with_choice_pairs adds them.

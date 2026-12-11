@@ -145,7 +145,8 @@ NOT_PUBLISHED_KEYS = ("value", CHOICE_KEY, "counts_from")
 
 # The skill: its main file, SKILL, and a topic file for each topic, REFERENCES/<name>.md, each linked from
 # TOPICS_HEADING in SKILL by a list item that starts with TOPIC_LINK. Every list item in a topic file is a rule item,
-# sits under a ## heading, and ends with `[identifier] citation`; a number is a run of digits with any comma or
+# sits under a ## heading, and ends with `[identifier] citation`, unless it restates a working answer and opens with
+# WORKING_ANSWER_ITEM (decision record 0023); a number is a run of digits with any comma or
 # decimal point inside; anywhere in the skill, a bracketed word shaped like an identifier and not followed by `(` must
 # name a row. The skill's watch list is a file of its own, WATCH_LIST, which WATCH_LIST_HEADING in SKILL links by
 # WATCH_LIST_LINK (decision record 0021).
@@ -182,15 +183,38 @@ FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,})")
 # A question whose part moved to the state facts holds MOVED_FIELD alone, in MOVED's form, and none of the others.
 # A question a stored source answers, as decision record 0022 sets out, holds ANSWERED_FIELDS in their order,
 # Answered, Rows and Note once at most and Source at least once, and none of the others; Rows is its field alone.
+# A question in the open form may hold, after its last Source and before its Note, WORKING_ANSWER_FIELDS in their
+# order, as decision record 0023 sets out: one or more Understood lines, in UNDERSTOOD's form, then a Working answer,
+# in WORKING_ANSWER's form, with an Error direction of ERROR_DIRECTIONS and a Next step after it, each once. An
+# Understood value holds none of QUOTATION_MARKS, the straight and curly double quotes; an apostrophe is allowed.
 MOVED_FIELD = "Moved"
 ANSWERED_FIELD = "Answered"
 ROWS_FIELD = "Rows"
-QUESTION_FIELDS = ("Why it is open", "Who can answer", "Raised", "Source", "Note", MOVED_FIELD, ANSWERED_FIELD,
-                   ROWS_FIELD)
+UNDERSTOOD_FIELD = "Understood"
+WORKING_ANSWER_FIELD = "Working answer"
+NEXT_STEP_FIELD = "Next step"
+QUESTION_FIELDS = ("Why it is open", "Who can answer", "Raised", "Source", UNDERSTOOD_FIELD, WORKING_ANSWER_FIELD,
+                   "Error direction", NEXT_STEP_FIELD, "Note", MOVED_FIELD, ANSWERED_FIELD, ROWS_FIELD)
 QUESTION_REQUIRED_FIELDS = QUESTION_FIELDS[:4]
-OPEN_FORM_FIELDS = QUESTION_FIELDS[:5]
+WORKING_ANSWER_FIELDS = QUESTION_FIELDS[4:8]
+OPEN_FORM_FIELDS = QUESTION_FIELDS[:9]
+# read_questions in scripts/review_pages/corpus.py keeps each of REPEATING_QUESTION_FIELDS in a list of its own, so a
+# field added here needs a list there.
+REPEATING_QUESTION_FIELDS = ("Source", UNDERSTOOD_FIELD)  # each may repeat, in a run
 ANSWERED_FIELDS = (ANSWERED_FIELD, ROWS_FIELD, "Source", "Note")
 ANSWERED_FORM = "YYYY-MM-DD"
+# The event ends with its month, spelled out, and its year, such as ", November 2026".
+UNDERSTOOD = re.compile(r"^(\d{4}-\d{2}-\d{2}), from ([^:]+?, (?:January|February|March|April|May|June|July|August"
+                        r"|September|October|November|December) \d{4}): (\S.*)$")
+UNDERSTOOD_FORM = "YYYY-MM-DD, from <event>, <Month> <YYYY>: <what the owner understood CMS to say>"
+QUOTATION_MARKS = ('"', "\u201c", "\u201d")
+WORKING_ANSWER = re.compile(r"^(\d{4}-\d{2}-\d{2}): (\S.*)$")
+WORKING_ANSWER_FORM = "YYYY-MM-DD: <what HourKeep does, and what that rests on>"
+# A rule item in a topic file that restates a working answer opens with WORKING_ANSWER_ITEM and ends with
+# WORKING_ANSWER_TITLE and its open question's title, the title being everything after the item's last
+# WORKING_ANSWER_TITLE, read with the item's lines joined by single spaces.
+WORKING_ANSWER_ITEM = "Working answer, not published:"
+WORKING_ANSWER_TITLE = "Open question: "
 # The sentence that ends Why it is open where a stored source answers part of a question (decision record 0022): its
 # date and its stored source's path, which must be a day that exists and a path in the manifest. "Narrowed on" starts
 # each, and one not in NARROWED's form is told so.

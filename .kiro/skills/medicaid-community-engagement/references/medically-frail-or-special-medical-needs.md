@@ -18,6 +18,9 @@ that did not sue is an open question. The rows on the definition quote its text 
 in force. Whether a person is medically frail, and whether what they send is enough to show it, is the agency's
 determination. A person's facts may point to more than one group, or to another exclusion as well, and an answer
 names each.
+On whether the vacatur reaches the states that did not sue, HourKeep holds a working answer, restated at the end of the
+group on what the court ordered, under the open question "Does the vacatur of the impairment words in the definition of
+medically frail reach the states that did not sue, in CMS's practice?". (Added 2026-12-10; decision record 0023.)
 
 ## The exclusion and its definition
 
@@ -57,6 +60,15 @@ entry 148 and entry 147 on what the six months reach.
   Neither gives an end date, and the memorandum says the stay has no impact on the January 1, 2027 deadline for
   implementation. [six-months-without-penalty-for-plaintiff-states] Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962,
   docket entry 148, p. 2; docket entry 147, pp. 1-2, 15-16
+- Working answer, not published: HourKeep treats the vacated words of the medically frail definition as gone in every
+  state, resting on what HourKeep's maintainer understood CMS to say on a call, which CMS has not published, and tells a
+  person in a state that did not sue that this is how CMS was understood on a call and not something CMS has published.
+  Where such a state uses the hold harmless period, it also says that CMS's letter SMD 26-006 says the state's
+  obligation to work towards full compliance does not include an obligation to implement the portion of the regulations
+  a court vacated. Next step: Claim the medically frail exclusion if you live in a state that did not sue and the
+  definition names your condition, and ask the agency to confirm it. Until it does, keep a record of any hours and,
+  where you can, find hours for each month. Open question: Does the vacatur of the impairment words in the definition of
+  medically frail reach the states that did not sue, in CMS's practice?
 
 ## The five groups, and how CMS and the preamble read two of them
 

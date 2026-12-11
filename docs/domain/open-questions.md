@@ -8,6 +8,9 @@ why: the sources conflict, the sources are silent, it turns on a choice the stat
 be in a provision the corpus has not stored. A question whose part moved to the state facts keeps its heading, with a
 `Moved` line naming the fact that now holds it, and one a published source answers keeps its heading, with an
 `Answered` line, the rows the answer changed and the stored lines it rests on.
+A question still open may also hold, after its sources, what HourKeep's maintainer understood CMS to say where CMS did
+not publish it, and the working answer HourKeep acts on until a published source settles it; neither answers the
+question. (Added 2026-12-10; decision record 0023.)
 
 ### Which renewal option applies where a state's plan records no choice?
 
@@ -61,6 +64,13 @@ be in a provision the corpus has not stored. A question whose part moved to the 
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:174 "Is considered to be received 5 days after the date on the notice"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:136 "a period of 30 calendar days beginning on the date on which such notice of noncompliance is received by the individual"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-431.231.xml:8 "considered to be 5 days after the date on the notice"
+- Working answer: 2026-12-10: HourKeep's cross-check counts the 5 days after which a notice of noncompliance or a notice
+  of action counts as received as calendar days, as 42 CFR 435.558(a)(2) counts the 30, which gives the earlier date,
+  resting on 42 CFR 435.558(a)(2), (c)(4) and 431.231(c)(2) alone. The date printed on the letter still comes first.
+- Error direction: burdensome
+- Next step: Meet the deadline printed on the letter. Where it and HourKeep's count differ, ask the office that sent the
+  letter. If a notice of noncompliance gives no deadline, answer it within 30 days of the date on it, and ask the office
+  which date it counts from.
 - Note: 42 CFR 435.558(a)(2) says calendar days for the 30 days; (c)(4) does not say it for the 5. 42 CFR
   431.231(c)(2) presumes a notice of action received 5 days after the date on it and does not say calendar days
   either. The preamble calls the first presumption consistent with established timelines for receipt of a notice of
@@ -78,6 +88,16 @@ be in a provision the corpus has not stored. A question whose part moved to the 
   for notice-response-period
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:136 "a period of 30 calendar days beginning on the date on which such notice of noncompliance is received by the individual"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:174 "Is considered to be received 5 days after the date on the notice"
+- Working answer: 2026-12-10: HourKeep's cross-check of a notice of noncompliance counts the day the notice counts as
+  received as the first of the 30 calendar days, which gives the earlier of the two possible last days, resting on 42
+  CFR 435.558(a)(2) and (c)(4) alone. With the 5 days counted as calendar days, as HourKeep's working answer on "Are the
+  5 days after which a notice of noncompliance or a notice of action counts as received counted as calendar days?"
+  counts them, that last day is 34 days after the date on the notice. The deadline printed on the letter still comes
+  first.
+- Error direction: burdensome
+- Next step: Meet the deadline printed on the letter. Where it and HourKeep's count differ, ask the office that sent the
+  letter. If a notice of noncompliance gives no deadline, answer it within 30 days of the date on it, and ask the office
+  which date it counts from.
 - Note: 42 CFR 435.558(a)(2) has the 30 calendar days begin on the date of receipt, and (c)(4) presumes receipt 5
   days after the date on the notice unless the person shows that they did not receive it within the 5-day period.
   Neither says whether the date of receipt is
@@ -99,6 +119,16 @@ be in a provision the corpus has not stored. A question whose part moved to the 
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-431.231.xml:4 "not more than 10 days after the date of action"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-431.231.xml:8 "within 10 days from the date that the individual receives the notice of action"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-431.221.xml:10 "not to exceed 90 days from the date that notice of action is mailed"
+- Working answer: 2026-12-10: HourKeep counts the 10 days of 42 CFR 431.231 for reinstating coverage and the 90 days of
+  42 CFR 431.221(d) to ask for a hearing as calendar days, which gives the earliest date for each, resting on those
+  sections alone. The 90 days are the most a state may allow, so a state's own shorter time, such as Colorado's 60
+  calendar days in the state fact co: hearing-request-window-at-most-90-days, and the date the notice gives for asking
+  for a hearing still come first.
+- Error direction: burdensome
+- Next step: Ask for a hearing before the date of action on the notice if you can, and no later than the date the notice
+  gives for asking. If the notice gives no date, ask the office that sent it how long you have. If you are enrolled and
+  ask before the date of action, your coverage can continue until the hearing decision, and if the hearing upholds the
+  state's action, the state may ask you to pay back the cost of services you got only because your coverage continued.
 - Note: None of the four paragraphs says calendar days. 42 CFR 431.201, which § 431.206(c)(2) cites for what an
   action is, is not stored and was not read, so whether it settles this is not known.
 
@@ -117,6 +147,13 @@ be in a provision the corpus has not stored. A question whose part moved to the 
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-431.210.xml:4 "of this subpart must contain"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-431.206.xml:11 "or takes other action, as defined at"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:184 "Include in the clear statement of the specific reasons supporting the intended action"
+- Working answer: 2026-12-10: HourKeep treats a notice of noncompliance as a request to answer, and the later notice
+  that denies or ends coverage as the notice that starts the time to ask for a hearing, resting on 42 CFR 435.558(a)(1),
+  (d)(2)(iii) and 431.210 alone. Where a notice of noncompliance itself gives a date for asking for a hearing, HourKeep
+  shows that date too.
+- Error direction: dangerous
+- Next step: Answer the notice of noncompliance by the deadline printed on it. If any letter says how to ask for a
+  hearing and by when, note that date, and ask for a hearing by the date on any notice that denies or ends coverage.
 - Note: § 431.210 covers notices required under § 431.206(c)(2), (c)(3) or (c)(4). Nothing read says whether the
   notice of noncompliance is one of them, or whether only the later denial or disenrollment notice is, which
   § 435.558(d)(2)(iii) ties to § 431.210(b). One reading is that only the later notice is, because the notice of
@@ -186,6 +223,12 @@ be in a provision the corpus has not stored. A question whose part moved to the 
 - Source: docs/domain/sources/cms/smd-26-006.txt:112 "must obtain CMS approval prior to implementing the hold"
 - Source: docs/domain/sources/cms/smd-26-006.txt:118 "States may need to work with CMS to"
 - Source: docs/domain/sources/cms/smd-26-006.txt:119 "update their mitigation plans as their implementation evolves."
+- Working answer: 2026-12-10: HourKeep says it does not know whether a person's state uses the hold harmless period, or
+  until when, unless the state or CMS has published that CMS approved its use, and it does not treat a list of states
+  seeking the period as that, resting on SMD 26-006 alone.
+- Error direction: burdensome
+- Next step: Ask your Medicaid agency whether it uses the hold harmless period and until when, and answer every letter
+  by the date printed on it whatever the answer.
 - Note: The letter tells apart a state's request (line 100), its notice of intent (lines 105 and 106), CMS's approval
   (lines 102, 103, 112 and 113) and updates to an approved plan (lines 118 and 119), and says CMS will monitor use of
   the period (lines 113 to 115). It does not say any of them is made public. On 2026-12-02 the extraction was searched,
@@ -378,6 +421,12 @@ be in a provision the corpus has not stored. A question whose part moved to the 
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3670 "meets one of the criteria identified at paragraphs (c)(1)(i)(A) through (C) of this section"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3668 "The individual meets the definition of the eligibility group serving former foster care children"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:781 "must also meet certain criteria specified at new"
+- Working answer: 2026-12-10: HourKeep reads the criteria a family caregiver meets as the three of 42 CFR
+  435.554(c)(3)(i)(A) through (C), which the preamble names, since the paragraph (c)(1) the printed text cites has no
+  subparagraphs, resting on the June 3 printing and the preamble at 91 FR 33366 alone.
+- Error direction: dangerous
+- Next step: Tell the agency you care for someone and which of the three descriptions fits, and until the agency
+  confirms the exclusion, keep a record of any hours and, where you can, find hours for each month.
 - Note: The preamble line goes on to name § 435.554(c)(3)(i) (91 FR 33366), whose three criteria are rows
   family-caregiver-living-with-care-recipient, family-caregiver-relative-living-apart and
   family-caregiver-unrelated-living-apart-80-hours. The June 29 correction republished only §§ 435.557 and 435.558,
@@ -434,6 +483,12 @@ be in a provision the corpus has not stored. A question whose part moved to the 
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:915 "In SNAP, a household is defined as everyone who lives together and purchases and prepares meals together."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1972 "SNAP household eligibility and work requirement exemption and exception status"
 - Source: docs/domain/sources/ecfr/2026-12-07/7-cfr-273.1.xml:7 "A group of individuals who live together and customarily purchase food and prepare meals together for home consumption."
+- Working answer: 2026-12-10: HourKeep reads the household of the SNAP exclusion as the SNAP household, resting on 42
+  CFR 435.554(c)(7), the preamble at 91 FR 33370 and 33407, and 7 CFR 273.1. Where a person lives with someone who gets
+  SNAP and is not on that SNAP case, it says the agency decides.
+- Error direction: burdensome
+- Next step: If anyone you live with gets SNAP, tell the agency, even if you are not on their case, and until the agency
+  says whether the exclusion applies to you, keep a record of any hours and, where you can, find hours for each month.
 - Note: The line on the SNAP household (91 FR 33370) comes in the preamble's discussion of the dependent child, and
   the line on SNAP agency data (91 FR 33407) in its discussion of verification. Research L2 labels the meaning open
   and reads it as the SNAP household as the SNAP agency determined it, not the MAGI household of § 435.603
@@ -447,6 +502,12 @@ be in a provision the corpus has not stored. A question whose part moved to the 
   aside the words of 42 CFR 435.554(c)(5)(i) that require a condition to significantly impair a person's ability to
   comply, naming no party, while its injunctions name only the plaintiff states, and no stored source says how CMS
   applies the vacatur in the states that did not sue.
+  Narrowed on 2026-12-10 by docs/domain/sources/cms/smd-26-006.txt:87: CMS's letter SMD 26-006, whose states are the 50
+  states and the District of Columbia, says that a state using its hold harmless period is expected to work towards full
+  compliance with the statute and applicable regulations, and that this obligation does not include an obligation to
+  implement the portion of the regulations recently vacated by a court, citing Massachusetts v. Oz, whose case name and
+  date HourKeep reads as pointing to the words docket entry 148 vacated; it does not name the words, say whether such a
+  state may still apply them, or speak of a state that does not use the period or of the time after it.
 - Who can answer: CMS
 - Raised: 2026-10-29, by rows medically-frail-defined, medically-frail-impairment-phrase-vacated,
   medically-frail-blind-or-disabled, medically-frail-substance-use-disorder, medically-frail-disabling-mental-disorder,
@@ -457,6 +518,25 @@ be in a provision the corpus has not stored. A question whose part moved to the 
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 "VACATED and SET ASIDE pursuant to 5 U.S.C."
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:29 "enforcing, or otherwise applying this provision to Plaintiff States."
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:333 "left unresolved and that the parties have the clarity needed to comply with"
+- Source: docs/domain/sources/cms/smd-26-006.txt:38 "in this letter refers to the 50 states and the District of Columbia."
+- Source: docs/domain/sources/cms/smd-26-006.txt:66 "States choosing to use the hold harmless period will be expected to work towards full"
+- Source: docs/domain/sources/cms/smd-26-006.txt:67 "compliance with the statute and applicable regulations."
+- Source: docs/domain/sources/cms/smd-26-006.txt:86 "The obligation to work towards full compliance with the statute and applicable regulations does not include an"
+- Source: docs/domain/sources/cms/smd-26-006.txt:87 "obligation to implement the portion of the regulations recently vacated by a court."
+- Understood: 2026-12-10, from a CMS call with the vendors that support state Medicaid systems, December 2026: CMS said
+  the court's vacatur, in October 2026, of the words in the medically frail definition about a condition that impairs a
+  person's ability to comply with the requirement reaches every state, not only those that sued, so every state must
+  take those words out of its eligibility system and data matching. A state that cannot do so by January 1, 2027 is to
+  work out a mitigation with CMS or use the hold harmless period.
+- Working answer: 2026-12-10: HourKeep treats the vacated words of the medically frail definition as gone in every
+  state, resting on the understanding above, and tells a person in a state that did not sue that this is how CMS was
+  understood on a call and not something CMS has published. Where such a state uses the hold harmless period, it also
+  says that CMS's letter SMD 26-006 says the state's obligation to work towards full compliance does not include an
+  obligation to implement the portion of the regulations a court vacated.
+- Error direction: dangerous
+- Next step: Claim the medically frail exclusion if you live in a state that did not sue and the definition names your
+  condition, and ask the agency to confirm it. Until it does, keep a record of any hours and, where you can, find hours
+  for each month.
 - Note: Paragraph (a) of the order vacates the words and names no party; paragraphs (b) and (c), the injunctions,
   are limited to the plaintiff states, Colorado among them (massachusetts-v-oz-1-26-cv-12962-147.txt:15). The
   memorandum says vacatur ensures the parties have the clarity needed to comply with the January 1, 2027 deadline
@@ -481,8 +561,9 @@ be in a provision the corpus has not stored. A question whose part moved to the 
   "at *5–6". It gives the case's number as 26-12692, where the docket is 1:26-cv-12962. (Added 2026-11-13; read in
   docs/domain/sources/cms/smd-26-006.txt:38, :66 to :68 and :86 to :88.) Rechecked on 2026-12-02 against
   hold-harmless-state-works-toward-full-compliance-not-vacated-portion, the row on footnote 3, which says no more than
-  the footnote and answers none of the question. (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:66
-  to :68 and :86 to :88.)
+  the footnote; on the reading Why it is open gives, the footnote narrows the question only for a state using the hold
+  harmless period. (Corrected 2026-12-10: said "and answers none of the question"; full review 2026-12-10, rows R1-3.)
+  (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:66 to :68 and :86 to :88.)
 
 ### Which describes the six months in Massachusetts v. Oz: the order's bar on penalties for errors or delays in implementing the rule, or the memorandum's stay of enforcement for decisions on medical frailty?
 
@@ -872,6 +953,12 @@ be in a provision the corpus has not stored. A question whose part moved to the 
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:479 "Whether community service is completed voluntarily or because of a mandate, such as court-ordered community service, the community service still benefits the community."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:479 "we believe it is appropriate to use community service activities completed to fulfill a court order or other mandate as countable hours towards meeting the Medicaid community engagement requirement."
 - Source: docs/domain/hr1/119hr1enr-title7-part3.md:578 "(B) The individual completes not less than 80 hours of community service."
+- Working answer: 2026-12-10: HourKeep adds to a month's logged total community service a person did voluntarily or
+  because a court ordered it. Service another body required, such as a school, it logs and puts in the package as hours
+  the agency decides, resting on 42 CFR 435.552(b) and the preamble at 91 FR 33356 alone.
+- Error direction: burdensome
+- Next step: Log the service with who required it and a contact who can confirm the hours, and where you can, find other
+  hours for that month until the agency says whether they count.
 - Note: The preamble's passage, line 479 of the rule's XML (91 FR 33356), gives court-ordered service as its one
   example of a mandate and names no other. Getting it wrong could go either way: a person doing service a school
   requires, told it does not count, may look for hours they do not need, and a person told it counts may rely on
@@ -926,6 +1013,13 @@ be in a provision the corpus has not stored. A question whose part moved to the 
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3580 "(1) The enrollment status of the individual begins on the first day of the school term for the educational program."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3582 "(3) The enrollment status will end at the end of the month that the student is expelled"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3700 "for a month in which, for all or part of such month, the individual experiences any one of the short-term hardship events described in paragraph (d) of this section"
+- Working answer: 2026-12-10: HourKeep does not show the month in which a half-time school term begins partway as
+  covered by enrollment alone. It shows that month as one the agency decides and asks for any hours or pay the person
+  has for it, resting on 42 CFR 435.552(a)(4) and (c)(1) alone.
+- Error direction: burdensome
+- Next step: For the month your term starts, gather any pay stubs or hours for that month along with your enrollment
+  record, and tell the agency the date the term began. Where you can, find other hours for that month until the agency
+  says whether it counts.
 - Note: 42 CFR 435.555(a), at line 3700, lets a State deem a person to have met the requirement for a month in which,
   for all or part of such month, they experience a short-term hardship event; § 435.552 has no such words. Lines 3523
   to 3582 are on 91 FR 33470 and line 3700 on 91 FR 33472. Getting it wrong could go either way: a student whose
@@ -1310,6 +1404,10 @@ be in a provision the corpus has not stored. A question whose part moved to the 
 - Source: docs/domain/sources/cms/smd-26-006.txt:52 "when applicable individuals do not demonstrate compliance with community engagement."
 - Source: docs/domain/sources/cms/smd-26-006.txt:59 "If a state chooses to use the hold harmless period, CMS will not take enforcement action against"
 - Source: docs/domain/sources/cms/smd-26-006.txt:60 "it for failing to condition eligibility on community engagement during that period."
+- Understood: 2026-12-10, from a CMS call with the vendors that support state Medicaid systems, November 2026: CMS said
+  that during the hold harmless period a state's system treats a person who has not shown they meet the requirement as
+  still eligible, so they are enrolled or stay enrolled whatever the outcome on community engagement, while denials and
+  disenrollments for other reasons go ahead as usual.
 - Note: As printed, § 435.558(d) says that if no satisfactory showing is made after the 30-calendar day period, the
   State must, for individuals determined ineligible after considering all bases of eligibility, as applicable, deny the
   application and provide written notice and fair hearing rights, or disenroll the beneficiary not later than the end of
@@ -1375,6 +1473,21 @@ be in a provision the corpus has not stored. A question whose part moved to the 
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:133 "If a State is unable to verify that an applicable individual has met the requirement to demonstrate community engagement"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:135 "(1) Provide such individual with the notice of noncompliance described in paragraph (c) of this section;"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:136 "(2) Provide such individual with a period of 30 calendar days beginning on the date on which such notice of noncompliance is received by the individual"
+- Understood: 2026-12-10, from a CMS call with the vendors that support state Medicaid systems, November 2026: CMS said
+  a state using the hold harmless period still goes through its full process at application and at renewal, and still
+  sends a notice of noncompliance where it cannot verify that a person meets the requirement or is excluded from it.
+  Only the denial or disenrollment for community engagement at the end of that process is suspended.
+- Understood: 2026-12-10, from a CMS call with the vendors that support state Medicaid systems, December 2026: CMS said
+  it was looking at a mitigation for a state using the hold harmless period whose system, once it sends a renewal form,
+  cannot keep a person from being disenrolled for community engagement: where community engagement is the only reason to
+  send the form, the state may renew the person from its own data and not send it. It said it would discuss this with
+  states.
+- Working answer: 2026-12-10: HourKeep treats a notice of noncompliance sent during a state's hold harmless period as
+  one to answer, showing its printed deadline first and HourKeep's count of the 30 days as a cross-check, as for any
+  other notice, resting on the first understanding above.
+- Error direction: burdensome
+- Next step: Answer the notice by the deadline printed on it, as if no hold harmless period applied, and ask the agency
+  whether the period applies to you.
 - Note: The letter's word for the step it requires is "assess" (smd-26-006.txt:69), and it says doing so "will let
   states test and refine their systems and processes before enforcement begins" (lines 71 and 72). The letter answers
   whether a state using the period assesses; it does not say whether the notice of noncompliance goes out and the 30
@@ -1408,6 +1521,17 @@ be in a provision the corpus has not stored. A question whose part moved to the 
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:2097 "the time frame to complete the disenrollment should not be used as a waiting period to provide coverage beyond the end of an individual's eligibility period"
 - Source: docs/domain/sources/cms/smd-26-001.txt:215 "CMS reminds states that they generally must complete"
 - Source: docs/domain/sources/cms/smd-26-001.txt:216 "the renewal process by the end of the beneficiary’s eligibility period to comply with the requirement"
+- Understood: 2026-12-10, from a CMS call with the vendors that support state Medicaid systems, November 2026: CMS said
+  a state using the hold harmless period keeps a person whose disenrollment it suspends on coverage, and reviews the
+  person again at their following renewal, usually 6 months later for this group. It said states are not expected to
+  take these cases up when the period ends, and wait for each person's next renewal.
+- Working answer: 2026-12-10: HourKeep says that where a state suspended a person's disenrollment in its hold harmless
+  period, the state reviews the person again at their following renewal, resting on the understanding above. It does not
+  say the state will not check sooner, and it says nothing of an applicant whose denial was suspended, which CMS was not
+  heard to answer.
+- Error direction: dangerous
+- Next step: Keep proof of hours, school, or anything that may mean the rule does not apply, for every month from the
+  suspension on, answer any letter by the date printed on it, and ask the agency when it will next check.
 - Note: The letter ties the period to applications received and renewals initiated in it (smd-26-006.txt:64 to :66)
   and the denial or termination to applications submitted and renewals initiated after it (lines 94 to 96). It speaks
   of no person whose suspended denial or disenrollment comes up again. For an enrolled beneficiary, § 435.558(a)(3) has
@@ -1613,6 +1737,19 @@ be in a provision the corpus has not stored. A question whose part moved to the 
 - Source: docs/domain/sources/cms/smd-26-006.txt:54 "States may also seek CMS approval to adopt other mitigations and strategies to"
 - Source: docs/domain/sources/cms/smd-26-006.txt:55 "support successful implementation and address or prevent compliance deficiencies."
 - Source: docs/domain/sources/cms/smd-26-006.txt:61 "CMS will not take enforcement action if a state suspends eligibility denials and disenrollments"
+- Understood: 2026-12-10, from a CMS call with the vendors that support state Medicaid systems, November 2026: CMS said
+  that while a state's hold harmless period is in effect, the state suspends any denial or disenrollment for community
+  engagement that would otherwise happen, on every application received and every renewal initiated in the period.
+- Working answer: 2026-12-10: HourKeep says that a state using the hold harmless period suspends every denial and
+  disenrollment for community engagement on applications received and renewals initiated in the period, resting on the
+  understanding above. Whether a state uses the period, and until when, is the state's choice, which HourKeep names and
+  does not guess.
+- Error direction: dangerous
+- Next step: Answer every letter by the date printed on it. If a notice denies or ends coverage for community engagement
+  while your state says it uses the period, ask for a fair hearing by the date the notice gives, and ask the agency
+  whether the period applies to you. If you are enrolled, ask before the date of action, so your coverage can continue
+  until the hearing decision; if the hearing upholds the state's action, the state may ask you to pay back the cost of
+  services you got only because your coverage continued.
 - Note: The letter's word for a state that elects the option is "may suspend" (smd-26-006.txt:51), and it says CMS
   "will not take enforcement action if a state suspends eligibility denials and disenrollments" based on an
   individual's failure to show compliance or an exclusion (lines 61 to 64). It does not say whether a state that
@@ -1840,6 +1977,13 @@ be in a provision the corpus has not stored. A question whose part moved to the 
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:700 "the individual can be credited with having worked 52 hours for the month ($380 divided by $7.25)."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:700 "The individual would then need to participate in an additional 28 hours"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3606 "After the agency determines an applicable individual's hours for work, completing community service, participating in a work program, and less than half-time enrollment in an educational program, the hours must be added together."
+- Working answer: 2026-12-10: HourKeep shows hours calculated from income with the division in full, to two places, and
+  adds to a month's logged total only the whole hours, rounding down, which gives the 52 hours the preamble's example
+  credits for $380, resting on 42 CFR 435.552(e)(2)(ii) and the preamble at 91 FR 33363 alone. Where a part of an hour
+  would decide whether a total reaches 80, it labels the total Conditional and says why.
+- Error direction: burdensome
+- Next step: If your total reaches 80 only with a part of an hour from income, log at least one more hour of another
+  activity for that month if you can, and ask the agency how it counts parts of an hour.
 - Note: $380 divided by $7.25 is 52.41 to two places, which is HourKeep's arithmetic; 52 is the preamble's. Rounding
   52.41 down and rounding it to the nearest hour both give 52, so the example does not tell the two apart. Lines 3604
   and 3606 of the rule's XML are on 91 FR 33471 and line 700 on 91 FR 33363. Adding the hours is

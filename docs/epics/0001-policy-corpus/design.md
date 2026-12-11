@@ -159,6 +159,28 @@ sentences, with a sentence in the form `Narrowed on YYYY-MM-DD by <stored source
 question whose state's part moved ends with its sentence, so the review page says what was settled and where. (Added
 2026-12-09; decision record 0022.)
 
+An open question may also hold two kinds of line, as decision record 0023 sets out, after its last `Source` and before
+its `Note`. Both are the owner's, in words he approves. Neither answers or narrows the question, which keeps the open
+form with its reasons, and decision record 0022's rule that an answer that is not published does not count stands.
+The first records what CMS said where it did not publish:
+`- Understood: YYYY-MM-DD, from <event>: <what the owner understood CMS to say>`, the date the owner approved the line,
+the setting by its kind and month, ending with its month and year, such as `November 2026`, naming no person, and his
+paraphrase of CMS's answer in one or two plain sentences. It holds no double quotation mark, straight or curly, because
+it is his understanding and not CMS's words, and an apostrophe, straight or curly, is allowed. The second says what
+HourKeep does until a published source settles the question: `- Working answer: YYYY-MM-DD: <what HourKeep does, and
+what that rests on>`, then `- Error direction:` one of a row's three words, by a row's definitions, for what follows if
+the working answer is wrong, and `- Next step:` what HourKeep tells a person to do. One or more `Understood` lines come
+first, each its own field, then `Working answer`, `Error direction` and `Next step`, once each and in that order. An
+understanding may stand with no working answer. A working answer needs both of its fields, and neither field stands
+without it. A working answer's words carry its scope where it covers part of the question, the sources it rests on,
+which review checks against the question's Sources, and any choice of the state it turns on; no field holds any of them.
+A working answer that is withdrawn, by the owner or because a published source narrows its question or contradicts it,
+as decision record 0023 sets out, is taken out with its `Error direction`, its `Next step` and its rule item, and the
+question's Note gains `(Withdrawn YYYY-MM-DD: the working answer said "<its words>"; <why>.)`. One that is corrected
+changes in place, its date becoming the day the owner approved the new words, and where the main branch held the old
+words, the question's Note gains `(Corrected YYYY-MM-DD: the working answer said "<its old words>"; <why>.)`. The
+checker checks neither. (Added 2026-12-10; decision record 0023.)
+
 ### A rule row
 
 A row is a `###` section in the extract. Its heading is its identifier: lowercase words joined by single hyphens,
@@ -467,6 +489,19 @@ too. (Corrected 2026-12-09: said "Anywhere in `SKILL.md` or a topic file"; decis
 code block is neither a heading nor a rule item, so a fence cannot stand in for a heading. Numbers written as words are
 left to review.
 
+A rule item that restates an open question's working answer, as decision record 0023 sets out, opens with
+`Working answer, not published:`, restates the working answer and its next step, keeping every limit of their scope,
+and ends with `Open question: ` and the question's title exactly as its `###` heading gives it, where a row's item
+ends with its identifier and citation. It is read with its lines joined by single spaces, as any rule item is, and its
+title is everything after its last `Open question: `. It sits under a `##` group like any rule item, and it goes in
+the topic file holding most of the rows its question's Raised names, which the checker does not check, since one
+question's rows may sit in two topic files; the checker accepts it in any topic file. Each working answer has exactly
+one such item across the topic files. Each number in the item before `Open question: ` must equal a number in the words
+of its question's `Working answer` after its date, or in its `Next step`, by the rules a row's item follows against its
+Rule. The item is no row's, and the skill items the checker counts do not include it. If `SKILL.md` is absent, the
+checker does not look for these items or check the working answers against them, and still checks the open questions'
+own lines. (Added 2026-12-10; decision record 0023.)
+
 If `SKILL.md` is absent, the skill is absent: the checker says so, checks the rest, and does not check `references/` or
 whether each row has a rule item. Nor does it check `watch-list.md`. (Added 2026-12-09; decision record 0021.) The skill
 items it counts are the rule items in all topic files.
@@ -526,6 +561,15 @@ anything git ignores, and fails, naming each problem, when:
   row's are. A question holding neither fails if it holds `Rows`. A sentence in Why it is open that starts `Narrowed on`
   fails if it is not in the narrowed sentence's form, if its date is no day that exists or if its path has no manifest
   entry; its line and words are not checked (Added 2026-12-09; decision record 0022.)
+- an open question in the open form holds an `Understood` value not in its form,
+  `YYYY-MM-DD, from <event>, <Month> <YYYY>: <what the owner understood CMS to say>`, or, in a message of its own, whose
+  date is no day that exists, or one holding a double quotation mark, straight or curly, where an apostrophe passes; a
+  `Working answer` value not in its form, `YYYY-MM-DD: <what HourKeep does, and what that rests on>`, or, in a message
+  of its own, whose date is no day that exists; a `Working answer` with no `Error direction` of a row's three words or
+  no `Next step` after it; an `Error direction` or `Next step` with no `Working answer` before it; or any of the four
+  before its last `Source`, after its `Note` or out of the order `Understood`, `Working answer`, `Error direction`,
+  `Next step`, or given twice, except `Understood`, which repeats in a run. Any of the four in a question holding
+  `Moved` or `Answered` fails as any other field there does (Added 2026-12-10; decision record 0023.)
 - a state fact named as `the state fact <state>: <row>`, in a `Moved` line or in Why it is open, does not exist, with
   "the" or "The" before it and the name bare or in backticks. The names are built from each state file's `state` and
   each fact's `row`, so `co: <row>` exists only where `co.json` has a fact on that row
@@ -549,6 +593,11 @@ anything git ignores, and fails, naming each problem, when:
 - the skill's watch list file, `watch-list.md`, is missing, or the text under `## Watch list` in `SKILL.md`, up to the
   next `#` or `##` heading and outside fenced code blocks, holds no Markdown link to it, link text in square brackets
   and the target written exactly `watch-list.md`, an image being no link (Added 2026-12-09; decision record 0021.)
+- the skill is present and an open question's working answer has no item restating it in the topic files, or a second
+  item restates it, or an item opening `Working answer, not published:` ends with no `Open question: ` and title of an
+  open question holding a working answer, or has no words between that opening and its `Open question: `, or states a
+  number that neither the words of its question's `Working answer` after its date nor its `Next step` holds (Added
+  2026-12-10; decision record 0023.)
 - a review page differs from what the generator makes or is missing, or a file in `docs/review/` is one the generator
   does not make, or the generator cannot make the pages, as when a start-here row is not in its topic file or an
   orientation names a row or an open question that does not exist
@@ -562,6 +611,9 @@ does not check the words a row's Note quotes either, though decision record 0015
 provision that names a fact the state holds or a public body publishes, and the words a topic relies on from a
 provision another increment owns. (Added 2026-11-14: the Note's quotes; full review 2026-11-14, mechanism R2-3.) It
 cannot tell whether a skill item's words match its row's meaning; review does that.
+It does not check whether an understanding says what CMS said, adds or drops a condition, or names no one, nor whether
+a working answer's words carry its scope and rest on the question's Sources; review does those. (Added 2026-12-10;
+decision record 0023.)
 
 It finds the repository root from its own path, so it runs from any working directory. It lists files with
 `git ls-files -z --cached --others --exclude-standard`, which leaves out what git ignores, and asks
@@ -664,15 +716,19 @@ identifier in `CHOICE_PAIRS`, because the fact's name gives the pair's first row
 row's words follow "the state", so they are written as "sends the notice with the renewal form".
 
 The open questions page groups the questions by why each is open, with conflicts first, since each of those has two
-sources that say different things; the owner decided that order on 2026-10-22. Its opening paragraph says so. Each
+sources that say different things (Added 2026-12-10: apart from the questions holding a working answer, which have a
+group of their own whatever their reasons; full review 2026-12-10, corpus R3-2.); the owner decided that order on
+2026-10-22. Its opening paragraph says so. Each
 group is a `##` heading with one sentence under it, and each question a `###` heading with its title unchanged, so
 its anchor and the name it is commented under stay the same. A question goes in the first of these groups that fits
 it, and so in exactly one: "Moved to the state facts" if it holds `Moved`; "Answered by a published source" if it holds
-`Answered` (Added 2026-12-09; decision record 0022.); "Where the sources conflict" if its
+`Answered` (Added 2026-12-09; decision record 0022.); "Open, with a working answer HourKeep acts on" if it holds a
+`Working answer`, whatever its reasons (Added 2026-12-10; decision record 0023.); "Where the sources conflict" if its
 reasons include `the sources conflict`; "Waiting on a choice a state has not published" if they include `it turns on
 a choice the state has not published`; "Questions about the federal rule" if its Who can answer starts with `CMS`;
 and "Questions about a state's own rules" otherwise. Its reasons are read as the checker reads them. The page shows
-the conflicts, then the federal rule, then a state's own rules, then a state's choice, then the questions a published
+the conflicts, then the federal rule, then a state's own rules, then a state's choice, then the questions holding a
+working answer (Added 2026-12-10; decision record 0023.), then the questions a published
 source answers (Added 2026-12-09; decision record 0022.), then the moved questions,
 last, and leaves out a group with no question. Within a group the questions keep the order of `open-questions.md`.
 When the moved group is there, the opening paragraph adds "The last group holds questions whose part moved to the
@@ -681,6 +737,15 @@ fact, named under its old title, and comments on it go to the fact." When the an
 paragraph adds, before the moved group's sentence, "A group after the open questions holds questions a published source
 now answers, each under its old title.", and the group's sentence is "These were open questions. A published source now
 answers each, named under its old title." (Added 2026-12-09; decision record 0022.)
+When any question holds an understanding or a working answer, the opening paragraph adds, before the answered group's
+sentence, "A group after the other open questions holds those on which HourKeep acts on a working answer until a
+published source settles them, whatever their reasons, so a question whose sources conflict may stand there. A working
+answer is what HourKeep does meanwhile, and an understanding is what HourKeep's maintainer understood CMS to say where
+CMS did not publish it. The date beside each is the day the maintainer approved its words. CMS has published neither,
+neither answers the question, and anyone who can confirm or correct one can comment on it.", and the group of the
+questions holding a working answer has the sentence "These are still open. Until a published source settles each,
+HourKeep acts on the working answer shown, which its maintainer approved and CMS has not published." (Added 2026-12-10;
+decision record 0023.)
 
 A moved question shows its old title as its heading and, in place of Why it is open, Who can answer and Rows it holds
 up, the line "Moved on YYYY-MM-DD to the state fact `<state>: <row>`" and three comment links that carry the fact's
@@ -693,6 +758,16 @@ followed by its quoted words; the line "Rows the answer changed or added:" with 
 value as it stands where it names no row, such as `none`; its Note, its CFR and Federal Register citations linked as in
 Why it is open; and three comment links that carry its title, so a comment filed under the title still matches. (Added
 2026-12-09; decision record 0022.)
+
+A question holding an understanding or a working answer shows its title, Why it is open, Who can answer and Rows it
+holds up as any open question does, and after them, each on a line of its own: each understanding, in the order it
+stands, after "What HourKeep's maintainer understood CMS to say, not published by CMS (YYYY-MM-DD, from <event>):"; the
+working answer after "HourKeep's working answer, not published by CMS (YYYY-MM-DD):"; "If this working answer were
+wrong:" and a row's sentence for its Error direction word, as "If this row were wrong:" gives it; and the next step
+after "What HourKeep tells a person to do:". Their CFR and Federal Register citations are linked as in Why it is open,
+and a value not in the checker's form is shown as it is after its label. Then come three comment links that carry its
+title. An understanding with no working answer is shown, so labeled, in its question's own group. (Added 2026-12-10;
+decision record 0023.)
 
 The checker fails when `docs/review/` is not what the generator makes. If `docs/review/` is absent, the checker says so
 and checks the rest, as it does for an absent skill.

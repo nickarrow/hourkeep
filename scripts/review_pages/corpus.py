@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Dict, List, NamedTuple, Optional, Tuple
 
 from corpus_check.constants import (
-    EXTRACT, FIELD, HEADING, LIST_ITEM, MANIFEST, SKILL, SKILL_FOLDER, SKILL_ITEM_END, STATES_FOLDER,
+    EXTRACT, FIELD, HEADING, LIST_ITEM, MANIFEST, SKILL, SKILL_FOLDER, SKILL_ITEM_END, STATES_FOLDER, UNDERSTOOD_FIELD,
 )
 from corpus_check.files import split_lines
 from corpus_check.rows import Row, parse_extract
@@ -27,10 +27,12 @@ class Topic(NamedTuple):
 
 class Question(NamedTuple):
     """An open question: its ### heading, its fields, each name to its first value with continuation lines joined,
-    and the value of every Source it holds, likewise joined, which an answered question shows."""
+    the value of every Source it holds, likewise joined, which an answered question shows, and of every Understood,
+    which the page shows in order (decision record 0023)."""
     heading: str
     fields: Dict[str, str]
     sources: List[str]
+    understood: List[str]
 
 
 def read_bytes(root: Path, path: str) -> Optional[bytes]:
@@ -92,34 +94,37 @@ def read_topics(root: Path) -> List[Topic]:
 
 def read_questions(root: Path) -> List[Question]:
     """Each ### question of the open questions file with its list of fields. A field name that repeats keeps its
-    first value in `fields`, and every Source is kept in `sources` too, since an answered question shows them all."""
+    first value in `fields`, and every Source is kept in `sources` and every Understood in `understood` too, since an
+    answered question shows all its Sources and an open question all its understandings."""
     data = read_bytes(root, OPEN_QUESTIONS)
     if data is None:
         return []
     questions: List[Question] = []
     field: Optional[str] = None  # the field whose value continuation lines extend, if it is the first of its name
-    source = False  # whether continuation lines extend the question's last Source
+    repeated: Optional[List[str]] = None  # the list, sources or understood, whose last value they extend, if any
     for line in decoded_lines(data):
         heading = HEADING.match(line)
         match = None if heading else FIELD.match(line)
         if heading:
-            field, source = None, False
+            field, repeated = None, None
             if heading.group(1) == "###":
-                questions.append(Question(heading.group(2).strip(), {}, []))
+                questions.append(Question(heading.group(2).strip(), {}, [], []))
         elif match and questions:
             value = (match.group(2) or "").strip()
             field = None if match.group(1) in questions[-1].fields else match.group(1)
             questions[-1].fields.setdefault(match.group(1), value)
-            source = match.group(1) == "Source"
-            if source:
-                questions[-1].sources.append(value)
-        elif (field is not None or source) and line.startswith("  ") and line.strip():
+            # One list for each of REPEATING_QUESTION_FIELDS in scripts/corpus_check/constants.py.
+            repeated = {"Source": questions[-1].sources, UNDERSTOOD_FIELD: questions[-1].understood}.get(
+                match.group(1))
+            if repeated is not None:
+                repeated.append(value)
+        elif (field is not None or repeated is not None) and line.startswith("  ") and line.strip():
             if field is not None:
                 questions[-1].fields[field] = (questions[-1].fields[field] + " " + line.strip()).strip()
-            if source:
-                questions[-1].sources[-1] = (questions[-1].sources[-1] + " " + line.strip()).strip()
+            if repeated is not None:
+                repeated[-1] = (repeated[-1] + " " + line.strip()).strip()
         else:
-            field, source = None, False
+            field, repeated = None, None
     return questions
 
 

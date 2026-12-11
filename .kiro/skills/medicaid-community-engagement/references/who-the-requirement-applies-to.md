@@ -54,6 +54,10 @@ Two sources conflict here. For parent-guardian-caretaker-relative-or-family-care
 the June 3 printing gives it, has a family caregiver meet one of the criteria at paragraphs (c)(1)(i)(A) through (C),
 which do not exist, where the preamble says the criteria are at § 435.554(c)(3)(i). The row cites both, and which
 governs is an open question.
+HourKeep holds a working answer on it, restated at the end of this group under the open question "Which criteria must a
+family caregiver meet under 42 CFR 435.554(c)(3), which cites paragraphs that do not exist?"; it says what HourKeep does
+until the conflict is settled and settles nothing, so which governs is still not picked. (Added 2026-12-10; decision
+record 0023.)
 
 - A parent, guardian, caretaker relative or family caregiver, as § 435.554(a) defines each, is a specified excluded
   individual, and a family caregiver must also meet one of the criteria the paragraph cites as (c)(1)(i)(A) through
@@ -79,6 +83,12 @@ governs is an open question.
   [caregiving-hours-below-80-count-as-unpaid-work] Preamble to 42 CFR 435.554(c)(3)(i)(C); 91 FR 33371
 - More than one parent, guardian, caretaker relative or family caregiver in one residence may each be a specified
   excluded individual. [more-than-one-excluded-in-a-residence] 42 CFR 435.554(c)(3)(ii); 91 FR 33472
+- Working answer, not published: HourKeep reads the criteria a family caregiver meets as the three of 42 CFR
+  435.554(c)(3)(i)(A) through (C), which the preamble names, since the paragraph (c)(1) the printed text cites has no
+  subparagraphs, resting on the June 3 printing and the preamble at 91 FR 33366 alone. Next step: Tell the agency you
+  care for someone and which of the three descriptions fits, and until the agency confirms the exclusion, keep a record
+  of any hours and, where you can, find hours for each month. Open question: Which criteria must a family caregiver meet
+  under 42 CFR 435.554(c)(3), which cites paragraphs that do not exist?
 
 ## The definitions behind the exclusion for parents, guardians, caretaker relatives and family caregivers
 
@@ -234,6 +244,12 @@ governs is an open question.
   publicly operated community mental health center, to provide treatment that can lead to rehabilitation, and States
   decide which programs meet the definition.
   [treatment-program-defined-by-food-and-nutrition-act] Preamble to 42 CFR 435.554(c)(8); 91 FR 33378
+- Working answer, not published: HourKeep reads the household of the SNAP exclusion as the SNAP household, resting on 42
+  CFR 435.554(c)(7), the preamble at 91 FR 33370 and 33407, and 7 CFR 273.1. Where a person lives with someone who gets
+  SNAP and is not on that SNAP case, it says the agency decides. Next step: If anyone you live with gets SNAP, tell the
+  agency, even if you are not on their case, and until the agency says whether the exclusion applies to you, keep a
+  record of any hours and, where you can, find hours for each month. Open question: What does household mean in the SNAP
+  exclusion of 42 CFR 435.554(c)(7)?
 
 ## Inmates, and pregnancy and postpartum
 

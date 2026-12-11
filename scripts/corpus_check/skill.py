@@ -2,7 +2,8 @@
 headings, links to its topic files and link to its watch list file, watch-list.md, which must exist; and each topic
 file in references/, with its title, which is the ## heading of a topic in the extract and no other topic file's
 title, its length, its groups, and each rule item's identifier, citation and numbers, and that the item's row stands
-under the topic the file's title names."""
+under the topic the file's title names. An item that restates an open question's working answer is checked against
+the working answers instead, each of which has exactly one such item (decision record 0023)."""
 
 from __future__ import annotations
 
@@ -10,9 +11,10 @@ from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
 from .constants import (
-    BRACKETED, CITATION_PARAGRAPH, EXTRACT, FENCE, FRONTMATTER_KEY, HEADING, LIST_ITEM, NUMBER, REFERENCES, SKILL,
-    SKILL_DESCRIPTION_MAX, SKILL_FOLDER, SKILL_HEADINGS, SKILL_ITEM_END, SKILL_MAX_LINES, TOPIC_LINK, TOPIC_MAX_LINES,
-    TOPIC_NAME, TOPIC_TITLE, TOPICS_HEADING, WATCH_LIST, WATCH_LIST_HEADING, WATCH_LIST_LINK,
+    BRACKETED, CITATION_PARAGRAPH, EXTRACT, FENCE, FRONTMATTER_KEY, HEADING, LIST_ITEM, NUMBER, OPEN_QUESTIONS,
+    REFERENCES, SKILL, SKILL_DESCRIPTION_MAX, SKILL_FOLDER, SKILL_HEADINGS, SKILL_ITEM_END, SKILL_MAX_LINES,
+    TOPIC_LINK, TOPIC_MAX_LINES, TOPIC_NAME, TOPIC_TITLE, TOPICS_HEADING, WATCH_LIST, WATCH_LIST_HEADING,
+    WATCH_LIST_LINK, WORKING_ANSWER_ITEM, WORKING_ANSWER_TITLE,
 )
 from .files import read_listed, split_lines
 from .report import Counts, Problem
@@ -219,11 +221,45 @@ def check_rule_item(path: str, text: str, first: int, by_identifier: Dict[str, R
         counts.skill_items += 1
 
 
+def check_working_answer_item(path: str, text: str, first: int, answers: Dict[str, Tuple[str, int]],
+                              problems: List[Problem], restated: Dict[str, Tuple[str, int]]) -> None:
+    """One item restating a working answer: it ends with WORKING_ANSWER_TITLE and the title of an open question in
+    `answers`, the working answers by title, and each number before that is in the question's Working answer or Next
+    step. `restated` maps each title to where its first item stands; a second one is reported. The item is not
+    counted among the skill items matched (decision record 0023)."""
+    if WORKING_ANSWER_TITLE not in text:
+        problems.append(Problem(path, first, "a working-answer item ends with {!r} and the title of its open "
+                                "question".format(WORKING_ANSWER_TITLE)))
+        return
+    before, title = text.rsplit(WORKING_ANSWER_TITLE, 1)
+    title = title.strip()
+    if title not in answers:
+        problems.append(Problem(path, first, "a working-answer item ends with {!r} and the title of its open "
+                                "question; {!r} names no open question holding a working answer".format(
+                                    WORKING_ANSWER_TITLE, title)))
+        return
+    if title in restated:
+        problems.append(Problem(path, first, "the working answer of {!r} has more than one rule item; the first is at "
+                                "{}:{}".format(title, *restated[title])))
+    else:
+        restated[title] = (path, first)
+    if before[len(WORKING_ANSWER_ITEM):].strip() == "":
+        problems.append(Problem(path, first, "a working-answer item has words before its open question"))
+        return
+    in_answer = set(NUMBER.findall(CITATION_PARAGRAPH.sub(" ", answers[title][0])))
+    for number in NUMBER.findall(CITATION_PARAGRAPH.sub(" ", before[len(WORKING_ANSWER_ITEM):])):
+        if number not in in_answer:
+            problems.append(Problem(path, first, "the number {} is not in the Working answer or Next step of "
+                                    "{!r}".format(number, title)))
+
+
 def check_topic_file(path: str, data: bytes, by_identifier: Dict[str, Row], topics: List[str],
                      problems: List[Problem], counts: Counts, found: Dict[str, Tuple[str, int]],
-                     titles: Dict[str, str]) -> None:
+                     titles: Dict[str, str], answers: Dict[str, Tuple[str, int]],
+                     restated: Dict[str, Tuple[str, int]]) -> None:
     """One topic file. `topics` holds the text of the extract's ## topic headings, one of which is its title, and
-    `titles` each title an earlier topic file has, with that file's path; no two topic files share one."""
+    `titles` each title an earlier topic file has, with that file's path; no two topic files share one. An item that
+    opens with WORKING_ANSWER_ITEM is checked against `answers`, the working answers, with `restated`."""
     lines = decoded_lines(data)
     check_length(path, lines, TOPIC_MAX_LINES, problems)
     title = lines[0][2:].strip() if lines else ""
@@ -247,11 +283,18 @@ def check_topic_file(path: str, data: bytes, by_identifier: Dict[str, Row], topi
     for text, first, grouped in items:
         if not grouped:
             problems.append(Problem(path, first, "a list item in a topic file sits under a ## heading"))
-        check_rule_item(path, text, first, by_identifier, problems, counts, found, topic)
+        if text.startswith(WORKING_ANSWER_ITEM):
+            check_working_answer_item(path, text, first, answers, problems, restated)
+        else:
+            check_rule_item(path, text, first, by_identifier, problems, counts, found, topic)
 
 
 def check_skill(root: Path, files: Optional[List[str]], rows: List[Row], topics: List[str],
-                problems: List[Problem], counts: Counts) -> None:
+                problems: List[Problem], counts: Counts,
+                answers: Optional[Dict[str, Tuple[str, int]]] = None) -> None:
+    """The skill. `answers` are the open questions' working answers, as check_open_questions returns them, each of
+    which a topic file's item restates; when the skill is absent, neither they nor the rows' items are looked for."""
+    answers = answers if answers is not None else {}
     data = read_listed(root, SKILL, files)
     if data is None:
         print("{}: the skill is absent, so it was not checked".format(SKILL))
@@ -306,9 +349,15 @@ def check_skill(root: Path, files: Optional[List[str]], rows: List[Row], topics:
     # one at the row's heading.
     found: Dict[str, Tuple[str, int]] = {}
     titles: Dict[str, str] = {}
+    restated: Dict[str, Tuple[str, int]] = {}
     for path, topic in topic_files:
-        check_topic_file(path, topic, by_identifier, topics, problems, counts, found, titles)
+        check_topic_file(path, topic, by_identifier, topics, problems, counts, found, titles, answers, restated)
     for row in rows:
         if row.identifier not in found:
             problems.append(Problem(EXTRACT, row.line, "{} has no rule item in the skill's topic files".format(
                 row.identifier)))
+    # Each working answer has exactly one item, reported missing at its Working answer line.
+    for title, (_, line) in answers.items():
+        if title not in restated:
+            problems.append(Problem(OPEN_QUESTIONS, line, "the working answer of {!r} has no rule item in the "
+                                    "skill's topic files".format(title)))

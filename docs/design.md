@@ -148,7 +148,8 @@ full: "Logged: 85 hours. Threshold: 80 hours. 38 + 41 + 6 = 85." Every number Ho
 the person's own entries by a published formula, shown with the formula and the citation), Conditional (depends on a
 choice the state may have made, which is named), or Deferred (depends on facts only the state has, so HourKeep asks the
 screening question and names who to ask). Whether the requirement applies to a person, and whether they have met it,
-is always Deferred.
+is always Deferred. Conditional also covers what depends on an answer CMS has not published, named with its working
+answer. (Added 2026-12-10; decision record 0023.)
 
 Two Deferred cases matter most. Income for this rule is the household's income under Medicaid's tax-based rules
 (42 CFR 435.552(f)(2), 435.603; 91 FR 33361). Who counts in that household mostly follows tax filing for people who
@@ -263,8 +264,10 @@ the SNAP exclusion needs only that they are subject to SNAP's.
 - A person holding a notice can, on a phone and in one sitting, record the letter, see the deadline with the printed
   date first, see what the letter asks for, attach proof for each month it names, and produce a package they can print,
   email, upload or hand in, and talk through with a caseworker on the phone.
-- Every rule HourKeep applies traces to a citation in the verified corpus, and every number on screen carries its
-  label.
+- Every rule HourKeep applies traces to a citation in the verified corpus or is a working answer, labeled and traced
+  to its open question, and every number on screen carries its label. (Corrected 2026-12-10: said "Every rule
+  HourKeep applies traces to a citation in the verified corpus, and every number on screen carries its label.";
+  decision record 0023.)
 - After the first visit it works with no connection. An installed copy keeps its data, and a backup restores on another
   device.
 - Every screen works by keyboard and screen reader and meets WCAG 2.2 AA, in English and in Spanish.
@@ -289,7 +292,8 @@ ledger rates dangerous and those about an event or a publication that no topic c
 wait for their own topics. Before HourKeep tells anyone anything, `docs/domain/` becomes one verified extract, files of
 state facts each with its source and date, and a HourKeep domain skill, the instructions AI agents working on HourKeep
 load. The skill lists each rule with its citation and points to its row in the extract, which carries the date it was
-verified, the direction an error would cost a person, and what should trigger a recheck. Already on the skill's watch
+verified, the direction an error would cost a person, and what should trigger a recheck. It also lists each working
+answer with its open question. (Added 2026-12-10; decision record 0023.) Already on the skill's watch
 list: Massachusetts v. Oz (research L1-11), in which the court on October 29, 2026 vacated and set aside the words of
 the medically frail definition requiring that a condition significantly impair a person's ability to comply, enjoined
 CMS from applying them to the states that sued, Colorado among them, and dismissed the case, with the time to appeal
@@ -304,7 +308,9 @@ pending rule (L7-10).
 
 That sets the pace. Work on the app that no person reads, such as storage, backup, capture and the package's
 plumbing, can start once the corpus epic's first increment has landed. Anything a person reads waits until the rules
-it uses are verified. (Decided, 2026-10-16.) The owner expects the corpus to come first in practice.
+it uses are verified. (Decided, 2026-10-16.) A working answer, which no source can verify, may be used once the owner
+has approved it and the review that added it has checked it. (Added 2026-12-10; decision record 0023.) The owner
+expects the corpus to come first in practice.
 
 Records on the device have to survive. Browsers can clear a site's storage. WebKit, the engine behind Safari, deletes
 a site's IndexedDB, local storage and service worker data after 7 days without the person interacting with the site,

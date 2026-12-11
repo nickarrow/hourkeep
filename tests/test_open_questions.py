@@ -6,14 +6,19 @@ Every case of OpenQuestionsTest changes the valid corpus's one question, whose l
 MovedQuestionTest covers a question whose part moved to the state facts, as decision record 0006 sets out, and a
 state fact named in Why it is open. AnsweredQuestionTest covers a question a stored source answers, and
 NarrowedSentenceTest the sentence that ends Why it is open where a stored source answers part of a question, both as
-decision record 0022 sets out.
+decision record 0022 sets out. WorkingAnswerLinesTest covers the understandings and working answers decision record
+0023 adds.
 """
 
 from __future__ import annotations
 
 import unittest
 
-from corpus_fixture import OPEN_QUESTIONS, OPEN_QUESTIONS_TEXT, Corpus, CorpusTestCase, run_checker
+from corpus_fixture import (
+    ERROR_DIRECTION_LINE, NEXT_STEP_LINE, OPEN_QUESTIONS, OPEN_QUESTIONS_TEXT, OPEN_TITLE, UNDERSTOOD_LINE,
+    WORKING_ANSWER_ITEM, WORKING_ANSWER_LINE, WORKING_ANSWER_LINES, Corpus, CorpusTestCase, run_checker,
+    with_working_answer,
+)
 
 HEADING = 5
 WHY = ("- Why it is open: the sources are silent; it turns on a choice the state has not published. The rule says\n"
@@ -382,6 +387,184 @@ class NarrowedSentenceTest(CorpusTestCase):
                     "Narrowed on 2026-12-09 by docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml: the ceiling."):
             with self.subTest(sentence=bad):
                 self.assertFails(self.check_questions(why_with(bad)), OPEN_QUESTIONS, 7, NARROWED_FORM)
+
+
+# The lines of decision record 0023 in the valid question, from corpus_fixture.py: Understood lines 13 and 14, Working
+# answer 15, Error direction 16, Next step 17, Note 18.
+UNDERSTOOD_AT, WORKING_AT, ERROR_AT, NEXT_AT = 13, 15, 16, 17
+UNDERSTOOD_FORM = "Understood is 'YYYY-MM-DD, from <event>, <Month> <YYYY>: <what the owner understood CMS to say>'"
+WORKING_FORM = "Working answer is 'YYYY-MM-DD: <what HourKeep does, and what that rests on>'"
+
+
+def understood(value: str) -> str:
+    return "- Understood: {}\n".format(value)
+
+
+def working(value: str) -> str:
+    return "- Working answer: {}\n".format(value)
+
+
+class WorkingAnswerLinesTest(CorpusTestCase):
+    """The two kinds of line decision record 0023 lets an open question hold, after its last Source and before its
+    Note: one or more `- Understood: YYYY-MM-DD, from <event>, <Month> <YYYY>: <words>` lines, the month spelled out,
+    each with no double quotation mark, straight or curly, then `- Working answer: YYYY-MM-DD: <words>` with
+    `- Error direction:` one of a row's three words and `- Next step:` after it, each once. An understanding may
+    stand alone; a working answer needs both its fields, and neither stands without it. None of the four goes in a
+    moved or an answered question. The fixture's topic file restates the working answer, so the skill's cross-check
+    passes."""
+
+    def check(self, lines: str, item=WORKING_ANSWER_ITEM):
+        return run_checker(with_working_answer(lines, item))
+
+    def test_a_question_with_an_understanding_and_a_working_answer_passes(self):
+        self.assertPasses(self.check(WORKING_ANSWER_LINES))
+
+    def test_a_question_with_an_understanding_only_passes(self):
+        self.assertPasses(self.check(UNDERSTOOD_LINE, item=None))
+
+    def test_more_than_one_understanding_in_a_run_passes(self):
+        second = understood("2026-12-10, from a second synthetic call, December 2026: CMS said the same.")
+        self.assertPasses(self.check(UNDERSTOOD_LINE + second + WORKING_ANSWER_LINE + ERROR_DIRECTION_LINE
+                                     + NEXT_STEP_LINE))
+
+    def test_a_working_answer_with_no_understanding_passes(self):
+        self.assertPasses(self.check(WORKING_ANSWER_LINE + ERROR_DIRECTION_LINE + NEXT_STEP_LINE))
+
+    def test_an_understanding_not_in_its_form_fails(self):
+        for bad in ("2026-12-10: CMS said the days are calendar days.", "from a call: CMS said so.",
+                    "2026-12-10, a call: CMS said so.", "2026-12-10, from a call", "December 10, 2026, from a call: "
+                    "CMS said so."):
+            with self.subTest(understood=bad):
+                self.assertFails(self.check(understood(bad), item=None), OPEN_QUESTIONS, UNDERSTOOD_AT,
+                                 UNDERSTOOD_FORM)
+
+    def test_an_understanding_whose_event_does_not_end_with_its_month_and_year_fails(self):
+        for bad in ("2026-12-10, from a synthetic call: one with vendors, November 2026: CMS said so.",
+                    "2026-12-10, from a synthetic call with vendors: CMS said so.",
+                    "2026-12-10, from a synthetic call with vendors, Nov 2026: CMS said so.",
+                    "2026-12-10, from a synthetic call with vendors, November: CMS said so."):
+            with self.subTest(understood=bad):
+                self.assertFails(self.check(understood(bad), item=None), OPEN_QUESTIONS, UNDERSTOOD_AT,
+                                 UNDERSTOOD_FORM)
+
+    def test_an_understanding_whose_date_does_not_exist_fails_naming_the_date(self):
+        for date in ("2026-02-30", "2026-13-01"):
+            with self.subTest(date=date):
+                result = self.check(understood("{}, from a call, November 2026: CMS said so.".format(date)),
+                                    item=None)
+                self.assertFails(result, OPEN_QUESTIONS, UNDERSTOOD_AT,
+                                 "Understood's date {!r} is not a day that exists".format(date))
+                self.assertNotIn(UNDERSTOOD_FORM, result.stdout)
+
+    def test_an_understanding_holding_a_double_quotation_mark_fails(self):
+        for mark in ('"', "\u201c", "\u201d"):
+            with self.subTest(mark=mark):
+                line = understood("2026-12-10, from a call, November 2026: CMS said {}calendar days.".format(mark))
+                self.assertFails(self.check(line, item=None), OPEN_QUESTIONS, UNDERSTOOD_AT,
+                                 "an Understood line holds no quotation mark")
+
+    def test_an_understanding_holding_an_apostrophe_passes(self):
+        for mark in ("'", "\u2019"):
+            with self.subTest(mark=mark):
+                line = understood("2026-12-10, from a call, November 2026: CMS said the court{}s order.".format(mark))
+                self.assertPasses(self.check(line, item=None))
+
+    def test_a_working_answer_not_in_its_form_fails(self):
+        for bad in ("HourKeep counts calendar days.", "2026-12-10 HourKeep counts calendar days.", "2026-12-10:",
+                    "2026-12-10, from a call: HourKeep counts calendar days."):
+            with self.subTest(working=bad):
+                lines = working(bad) + ERROR_DIRECTION_LINE + NEXT_STEP_LINE
+                self.assertFails(self.check(lines, item=None), OPEN_QUESTIONS, 13, WORKING_FORM)
+
+    def test_a_working_answer_whose_date_does_not_exist_fails_naming_the_date(self):
+        for date in ("2026-02-30", "2026-13-01"):
+            with self.subTest(date=date):
+                lines = working("{}: HourKeep counts calendar days.".format(date)) + ERROR_DIRECTION_LINE \
+                    + NEXT_STEP_LINE
+                result = self.check(lines, item=None)
+                self.assertFails(result, OPEN_QUESTIONS, 13,
+                                 "Working answer's date {!r} is not a day that exists".format(date))
+                self.assertNotIn(WORKING_FORM, result.stdout)
+
+    def test_a_working_answer_lacking_its_error_direction_or_next_step_fails_at_the_working_answer(self):
+        for lines, name in ((UNDERSTOOD_LINE + WORKING_ANSWER_LINE + NEXT_STEP_LINE, "an Error direction"),
+                            (UNDERSTOOD_LINE + WORKING_ANSWER_LINE + ERROR_DIRECTION_LINE, "a Next step"),
+                            (UNDERSTOOD_LINE + WORKING_ANSWER_LINE + "- Error direction:\n" + NEXT_STEP_LINE,
+                             "an Error direction")):
+            with self.subTest(lacking=name):
+                self.assertFails(self.check(lines), OPEN_QUESTIONS, WORKING_AT,
+                                 "a Working answer needs {} after it".format(name))
+
+    def test_an_error_direction_not_one_of_the_three_words_fails(self):
+        for bad in ("unclear", "Dangerous", "dangerous; burdensome"):
+            with self.subTest(direction=bad):
+                lines = WORKING_ANSWER_LINES.replace(ERROR_DIRECTION_LINE, "- Error direction: {}\n".format(bad))
+                self.assertFails(self.check(lines), OPEN_QUESTIONS, ERROR_AT,
+                                 "Error direction {!r} is not one of dangerous, burdensome, neither".format(bad))
+
+    def test_an_error_direction_or_next_step_with_no_working_answer_fails(self):
+        for lines, line, name in ((UNDERSTOOD_LINE + ERROR_DIRECTION_LINE + NEXT_STEP_LINE, 15, "Error direction"),
+                                  (UNDERSTOOD_LINE + NEXT_STEP_LINE, 15, "Next step"),
+                                  (ERROR_DIRECTION_LINE, 13, "Error direction")):
+            with self.subTest(lines=lines):
+                self.assertFails(self.check(lines, item=None), OPEN_QUESTIONS, line,
+                                 "{} needs a Working answer before it".format(name))
+
+    def test_a_line_out_of_its_place_fails_naming_the_line(self):
+        source = SOURCES.split("\n", 1)[1]
+        cases = (
+            (WORKING_ANSWER_LINE + UNDERSTOOD_LINE + ERROR_DIRECTION_LINE + NEXT_STEP_LINE, 14, "Understood"),
+            (UNDERSTOOD_LINE + WORKING_ANSWER_LINE + NEXT_STEP_LINE + ERROR_DIRECTION_LINE, 17, "Error direction"),
+            (ERROR_DIRECTION_LINE + WORKING_ANSWER_LINE + NEXT_STEP_LINE, 14, "Working answer"),
+        )
+        for lines, line, name in cases:
+            with self.subTest(name=name):
+                self.assertFails(self.check(lines), OPEN_QUESTIONS, line, "{} is out of order".format(name))
+        # Before the last Source, the Source is out of order; after the Note, the line is.
+        text = questions_with(source, UNDERSTOOD_LINE + source)
+        self.assertFails(run_checker_on(text), OPEN_QUESTIONS, 14, "Source is out of order")
+        text = questions_with(NOTE, NOTE + UNDERSTOOD_LINE)
+        self.assertFails(run_checker_on(text), OPEN_QUESTIONS, 14, "Understood is out of order")
+
+    def test_a_working_answer_error_direction_or_next_step_given_twice_fails(self):
+        for lines, line, name in (
+                (WORKING_ANSWER_LINE + WORKING_ANSWER_LINE + ERROR_DIRECTION_LINE + NEXT_STEP_LINE, 14,
+                 "Working answer"),
+                (WORKING_ANSWER_LINE + ERROR_DIRECTION_LINE + ERROR_DIRECTION_LINE + NEXT_STEP_LINE, 15,
+                 "Error direction"),
+                (WORKING_ANSWER_LINE + ERROR_DIRECTION_LINE + NEXT_STEP_LINE + NEXT_STEP_LINE, 16, "Next step")):
+            with self.subTest(name=name):
+                self.assertFails(self.check(lines), OPEN_QUESTIONS, line,
+                                 "{} appears more than once in {!r}".format(name, OPEN_TITLE))
+
+    def test_an_empty_understanding_fails(self):
+        self.assertFails(self.check("- Understood:\n", item=None), OPEN_QUESTIONS, UNDERSTOOD_AT,
+                         "Understood is empty, which counts as missing")
+
+    def test_an_empty_working_answer_or_next_step_fails(self):
+        for lines, line, name in (("- Working answer:\n" + ERROR_DIRECTION_LINE + NEXT_STEP_LINE, 13, "Working answer"),
+                                  (WORKING_ANSWER_LINE + ERROR_DIRECTION_LINE + "- Next step:\n", 15, "Next step")):
+            with self.subTest(name=name):
+                self.assertFails(self.check(lines, item=None), OPEN_QUESTIONS, line,
+                                 "{} is empty, which counts as missing".format(name))
+
+    def test_any_of_the_four_in_a_moved_or_an_answered_question_fails(self):
+        for field in (UNDERSTOOD_LINE, WORKING_ANSWER_LINE, ERROR_DIRECTION_LINE, NEXT_STEP_LINE):
+            name = field[2:field.index(":")]
+            with self.subTest(field=name, form="moved"):
+                self.assertFails(run_checker_on(with_moved(MOVED + field)), OPEN_QUESTIONS, MOVED_LINE + 1,
+                                 "a moved question holds no field but Moved; {} is in".format(name))
+            with self.subTest(field=name, form="answered"):
+                self.assertFails(run_checker_on(with_answered(ANSWERED + ROWS + STORED_SOURCE + field)),
+                                 OPEN_QUESTIONS, ANSWER_NOTE_LINE, "{}; {} is in {!r}".format(
+                                     NOT_ANSWERED_FIELD, name, ANSWERED_TITLE))
+
+
+def run_checker_on(text: str):
+    """The checker's result on the valid corpus with `text` as its open questions."""
+    corpus = Corpus()
+    corpus.files[OPEN_QUESTIONS] = text
+    return run_checker(corpus)
 
 
 if __name__ == "__main__":

@@ -84,6 +84,9 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   On 2026-12-04 RECAP held entry 84, filed 2026-12-02, "Reply to Response to Motion", on the day the last brief was
   due; that it is that brief is an inference from its date and entry 28's order, since RECAP gives no filer. No order
   on a challenged provision. (Added 2026-12-04; RECAP docket check of 2026-12-04, not stored.)
+  Such an order is also an event of the item on the open questions that hold a working answer or an understanding, the
+  last on this list, for "Does the vacatur of the impairment words in the definition of medically frail reach the states
+  that did not sue, in CMS's practice?". (Added 2026-12-10; decision record 0023.)
 - 2026-12-28: the time to appeal Massachusetts v. Oz ends for any party, 60 days after the judgment under Federal
   Rule of Appellate Procedure 4(a)(1)(B), unless another party's notice of appeal, a motion, an extension or a
   reopening gives more, so a check on or after that day records what the docket held and does not say the ruling
@@ -94,6 +97,10 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `cms-2454-ifc/rule-extract.md`, `what-matters-most.md` and `state-options.md` corrected on 2026-10-29 under
   decision record 0013. (Corrected 2026-11-04: said "4(a)(1)(B) (decision record 0013), so the States may appeal";
   decision record 0014.)
+  A notice of appeal, and any order on the appeal, is also an event of the item on the open questions that hold a
+  working answer or an understanding, the last on this list, for "Does the vacatur of the impairment words in the
+  definition of medically frail reach the states that did not sue, in CMS's practice?". (Added 2026-12-10; decision
+  record 0023.)
 - A motion to alter or amend the judgment in Massachusetts v. Oz under Federal Rule of Civil Procedure 59(e), due by
   2026-11-27, since the 28 days after the judgment end on Thanksgiving Day, or another motion that Federal Rule of
   Appellate Procedure 4(a)(4)(A) lists. A timely one would have the time to appeal run from the order disposing of the
@@ -103,6 +110,9 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   decision record 0014.) RECAP held no such motion on 2026-12-01. It can lag the court's own docket: on 2026-11-14 it
   did not yet hold Taylor v. Kennedy's entries 75 to 82, filed before then. (Added 2026-12-01; RECAP docket check of
   2026-12-01, not stored.)
+  An order disposing of such a motion is also an event of the item on the open questions that hold a working answer or
+  an understanding, the last on this list, for "Does the vacatur of the impairment words in the definition of medically
+  frail reach the states that did not sue, in CMS's practice?". (Added 2026-12-10; decision record 0023.)
 - A request to stay entry 148, and any stay or reversal of it, each an event of its own whenever it comes. A stay or
   a reversal would bring a dated correction to every place the order touches (decision record 0013). Rows: every
   row whose Citation names docket entry 148 or 147. Places: the topic file's opening paragraph, the review page's
@@ -110,11 +120,17 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   also: `hold-harmless-state-works-toward-full-compliance-not-vacated-portion`, since a stay or a reversal would change
   what its footnote 3 calls the portion of the regulations recently vacated by a court (an inference). (Added
   2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:86 and :87.)
+  Such a stay or reversal is also an event of the item on the open questions that hold a working answer or an
+  understanding, the last on this list, for "Does the vacatur of the impairment words in the definition of medically
+  frail reach the states that did not sue, in CMS's practice?". (Added 2026-12-10; decision record 0023.)
 - A supplemental interim final rule, which the government told the court CMS was likely to issue to reimpose the
   provisions if the court vacated them (docket entry 142, ECF page 19, not stored; decision record 0013). Rows and
   places: `medically-frail-defined`, `medically-frail-impairment-phrase-vacated`, the five group rows, from
   `medically-frail-blind-or-disabled` to `medically-frail-serious-or-complex-condition`,
   `disabling-mental-disorder-examples` and the review page's orientation.
+  Such a rule is also an event of the item on the open questions that hold a working answer or an understanding, the
+  last on this list, for "Does the vacatur of the impairment words in the definition of medically frail reach the states
+  that did not sue, in CMS's practice?". (Added 2026-12-10; decision record 0023.)
 - 2027-04-29: six months from the order of 2026-10-29, by HourKeep's count, since neither entry 148 nor entry 147
   gives an end date. Row: `six-months-without-penalty-for-plaintiff-states`.
 - 2027-03-31: the date by which CMS's letter SMD 26-001 says states that cover the adult group under SSA
@@ -136,6 +152,8 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   portion of the regulations recently vacated by a court. A public CMS statement on whether a State that did not sue
   applies the definition of medically frail without the vacated words is such a response, with the open question on the
   vacatur's reach. (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:86 and :87.)
+  Such a statement is also an event of the item on the open questions that hold a working answer or an understanding,
+  the last on this list, for the open question on the vacatur's reach. (Added 2026-12-10; decision record 0023.)
 - 2026-12-11: CMS's letter SMD 26-006, dated 2026-11-13, asks the states that intend to use its optional "hold
   harmless" period beginning 2027-01-01 to notify CMS by this date (`docs/domain/sources/cms/smd-26-006.txt`, lines
   105 and 106). The period runs through 2027-06-30, and during it a state that elects it "may suspend denials of
@@ -177,6 +195,8 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   open question "How long does a person whose denial or disenrollment was suspended in the hold harmless period stay
   enrolled?" quotes. CMS saying more about the period could reach each of them (an inference). (Added 2026-12-03; read
   in docs/domain/sources/cms/smd-26-006.txt:76 to :78.)
+  CMS saying more about the period is also an event of the item on the open questions that hold a working answer or an
+  understanding, the last on this list, where it speaks to one of them. (Added 2026-12-10; decision record 0023.)
 - States' decisions on the hold harmless period of CMS's letter SMD 26-006 and on good faith effort exemptions under 42
   CFR 435.560, and CMS's approvals of them, each an event of its own whenever it comes. Each step is told apart from the
   others: a State's request; its election; CMS's approval, of the period as part of the State's mitigation plan and of
@@ -239,6 +259,9 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   docs/domain/sources/cms/smd-26-006.txt:100, :112 and :118,
   docs/domain/sources/multistate/good-faith-effort-exemption-request-2026-11-19.txt:102 and
   docs/domain/sources/ccf/datawrapper-iaZrT-v3-dataset-2026-12-02.csv:1 to :4.)
+  A State's published election, CMS's published approval or further CMS guidance is also an event of the item on the
+  open questions that hold a working answer or an understanding, the last on this list, where it speaks to one of them.
+  (Added 2026-12-10; decision record 0023.)
 - CMS's anticipated five-year lookback, to verify that a person is not in recovery from a substance use disorder for
   5 years or more, notwithstanding the 12-month limit; no row carries it
   (`docs/domain/sources/cms/implementing-medical-frailty-deck-2026-09-08.txt`, lines 755 to 758). Event: guidance or
@@ -301,6 +324,9 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   heading, to "SNAP Time Limit", and its paragraphs (a)(5), (c) and (f), and adds (m); it leaves (a)(3), and so
   (a)(3)(iv), as stored, and a final rule would make this item's words on the section's heading stale. (Read 2026-12-09
   in https://www.federalregister.gov/documents/full_text/text/2026/11/10/2026-22944.txt, not stored.)
+  Such a final rule is also an event of the item on the open questions that hold a working answer or an understanding,
+  the last on this list, for "What does household mean in the SNAP exclusion of 42 CFR 435.554(c)(7)?". (Added
+  2026-12-10; decision record 0023.)
 - The start of a new matching program between CMS and the Department of Education's Federal Student Aid, whose notice
   CMS published on 2026-11-16, Federal Register document 2026-23237 at 91 FR 73601, "Privacy Act of 1974; Matching
   Program", so that CMS and state agencies can verify educational enrollment for community engagement under section
@@ -333,7 +359,23 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   Three of them rest on texts outside the interim final rule, `federal-minimum-wage-7-25-an-hour`,
   `seasonal-worker-defined` and `seasonal-basis-defined`, and a final rule could change how § 435.552 uses them (an
   inference). (Added 2026-12-08; read in the rows' Recheck in docs/domain/community-engagement-extract.md.)
+  Such a final rule or correction notice is also an event of the item on the open questions that hold a working answer
+  or an understanding, the last on this list, for "Are the 5 days after which a notice of noncompliance or a notice of
+  action counts as received counted as calendar days?", "Is the date a notice of noncompliance is received the first of
+  the 30 calendar days to answer it?", "Is a notice of noncompliance itself a notice of action under 42 CFR 431.210?",
+  "Which criteria must a family caregiver meet under 42 CFR 435.554(c)(3), which cites paragraphs that do not exist?",
+  "Does community service required by a mandate other than a court order count?", "Does the month in which a student's
+  enrollment status begins partway count as a month of enrollment?", "Are the hours for work calculated from income
+  under 42 CFR 435.552(e)(2)(ii) rounded, and how?", "Does a state using the hold harmless period send the notice of
+  noncompliance of 42 CFR 435.558 and give its 30 days?" and "During a state's hold harmless period, which governs a
+  person who has not shown compliance: the denial and disenrollment of 42 CFR 435.558(d)(2) and the condition of
+  eligibility of § 435.559(a), or SMD 26-006's suspension?". (Added 2026-12-10; decision record 0023.)
 - The next eCFR check of the part 431 sections, read as of 2026-10-15. Every row citing 42 CFR part 431.
+  An amendment of a part 431 section that the check finds is also an event of the item on the open questions that hold a
+  working answer or an understanding, the last on this list, for "Are the 5 days after which a notice of noncompliance
+  or a notice of action counts as received counted as calendar days?", "Are the 10 days of advance notice and of
+  reinstatement, and the 90 days to ask for a hearing, calendar days?" and "Is a notice of noncompliance itself a notice
+  of action under 42 CFR 431.210?". (Added 2026-12-10; decision record 0023.)
 - The next eCFR check of 29 CFR 500.20 and 42 CFR 435.603, stored as of 2026-12-04. The stored text of § 500.20 links to
   an amendment published at 91 FR 75737, Nov. 23, 2026, Federal Register document 2026-23777, effective 2027-01-22,
   which amends § 500.20(h)(4) only and leaves (s)(1) as stored. Event: eCFR shows an amendment of either section. Rows:
@@ -360,6 +402,9 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   nor nonprofit, count as unpaid work?" and "Does a work program for veterans need the approval of the Secretary of
   Agriculture?", the last narrowed, on § 273.24. (Added 2026-12-09; read in the manifest entries for the three
   files, in the rows' Notes and in docs/domain/open-questions.md.)
+  An amendment of 7 CFR 273.1 is also an event of the item on the open questions that hold a working answer or an
+  understanding, the last on this list, for "What does household mean in the SNAP exclusion of 42 CFR 435.554(c)(7)?".
+  (Added 2026-12-10; decision record 0023.)
 - An amendment of the federal minimum wage rate in 29 U.S.C. 206(a)(1), whose (C) sets $7.25 an hour, the rate 42 CFR
   435.552(a)(6), (a)(7), (e)(2), (f) and (g) use; the $580 the preamble gives for 2026 is $7.25 times 80 hours, and it
   changes when the rate does. Event: an Act amending the rate, or a later edition of the United States Code that shows
@@ -449,3 +494,24 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   ineligible for failing to show community engagement have coverage for the months before the month of application?".
   (Added 2026-12-09; decision record 0022; read in docs/domain/sources/cms/cib-2026-11-18.txt:482, :484, :485 and :516,
   and in the rows' Recheck in docs/domain/community-engagement-extract.md.)
+- A published text, from CMS, a court or a state, that speaks to an open question holding a working answer or an
+  understanding (decision record 0023). Event: such a text on any of these: "Are the 5 days after which a notice of
+  noncompliance or a notice of action counts as received counted as calendar days?", "Is the date a notice of
+  noncompliance is received the first of the 30 calendar days to answer it?", "Are the 10 days of advance notice and of
+  reinstatement, and the 90 days to ask for a hearing, calendar days?", "Is a notice of noncompliance itself a notice of
+  action under 42 CFR 431.210?", "Does CMS publish which states elected the hold harmless period, and where does a
+  person learn their state's choice?", "Which criteria must a family caregiver meet under 42 CFR 435.554(c)(3), which
+  cites paragraphs that do not exist?", "What does household mean in the SNAP exclusion of 42 CFR 435.554(c)(7)?", "Does
+  the vacatur of the impairment words in the definition of medically frail reach the states that did not sue, in CMS's
+  practice?", "Does community service required by a mandate other than a court order count?", "Does the month in which a
+  student's enrollment status begins partway count as a month of enrollment?", "During a state's hold harmless period,
+  which governs a person who has not shown compliance: the denial and disenrollment of 42 CFR 435.558(d)(2) and the
+  condition of eligibility of § 435.559(a), or SMD 26-006's suspension?", "Does a state using the hold harmless period
+  send the notice of noncompliance of 42 CFR 435.558 and give its 30 days?", "How long does a person whose denial or
+  disenrollment was suspended in the hold harmless period stay enrolled?", "Must a state that elects the hold harmless
+  period suspend every denial and disenrollment the period covers?" and "Are the hours for work calculated from income
+  under 42 CFR 435.552(e)(2)(ii) rounded, and how?". When one answers a question, the question takes decision record
+  0022's answered form, its working answer and any understanding leave it, and its Note says whether the published
+  answer matched them; when one narrows a question or contradicts its working answer, the working answer is corrected
+  with its date or withdrawn. Rows: those each question's Raised names. Each docket and watch check lists the working
+  answers in force, by title. (Added 2026-12-10; decision record 0023.)

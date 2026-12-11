@@ -11615,9 +11615,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   the corpus cites is 1:26-cv-12962. Its pin cite, at *5 and *6 of the Westlaw report, is to a copy not stored. Whether
   the vacatur reaches the states that did not sue is the open question "Does the vacatur of the impairment words in the
   definition of medically frail reach the states that did not sue, in CMS's practice?", which already quotes this
-  footnote and footnote 1, and this row answers none of it. The footnote's marker stands in the text at the start of
-  line 68, after the sentence on lines 66 and 67, and the footnote is on lines 86 to 88, on page 2. Whether a person is
-  medically frail is the agency's determination.
+  footnote and footnote 1, and whose Why it is open, reading the footnote as meaning the order of 2026-10-29, says the
+  footnote narrows the question only for a state using the hold harmless period. The footnote's marker stands in the
+  text at the start of line 68, after the sentence on lines 66 and 67, and the footnote is on lines 86 to 88, on page 2.
+  Whether a person is medically frail is the agency's determination.
+- Corrected: 2026-12-10: the Note said "and this row answers none of it"; full review 2026-12-10, rows R1-3.
 
 ### hold-harmless-state-must-still-assess-every-application-and-renewal
 

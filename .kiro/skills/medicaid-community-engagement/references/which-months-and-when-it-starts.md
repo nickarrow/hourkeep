@@ -445,6 +445,16 @@ between renewals under 42 CFR 435.557(d) that a state starts during the hold har
 harmless period is a State option, not a status of a person: whether a State uses it, and for how long, turns on its
 choice and on CMS's approval, and whether the requirement applies to a person, and whether they have shown compliance or
 an exclusion, is the agency's determination.
+HourKeep holds a working answer on "Does a state using the hold harmless period send the notice of noncompliance of 42
+CFR 435.558 and give its 30 days?", "How long does a person whose denial or disenrollment was suspended in the hold
+harmless period stay enrolled?" and "Must a state that elects the hold harmless period suspend every denial and
+disenrollment the period covers?", each restated at the end of this group. The first says how HourKeep treats a notice
+sent during the period, and the second and third say what HourKeep takes a state that uses the period to do, acting as
+if the letter's suspension takes effect. None of them settles which governs a person, which stays the open question this
+group's opening names, and each of their next steps still tells the person to answer a letter by the date printed on it.
+HourKeep also holds a working answer on "Does the vacatur of the impairment words in the definition of medically frail
+reach the states that did not sue, in CMS's practice?", restated in the topic on people who are medically frail, which
+covers every state, whether or not it uses the period. (Added 2026-12-10; decision record 0023.)
 - CMS's letter SMD 26-006 says CMS is offering all states an optional hold harmless period through June 30, 2027, during
   which states that elect the option may suspend denials of eligibility and disenrollments when applicable individuals
   do not demonstrate compliance with community engagement. The period applies to applicants and beneficiaries who are
@@ -513,6 +523,30 @@ an exclusion, is the agency's determination.
   period under the letter, and the denial and disenrollment of the rule's noncompliance procedures and the rule's
   condition of eligibility then stand as printed. [after-hold-harmless-ends-state-must-deny-or-terminate] CMS SMD
   26-006, p. 3
+- Working answer, not published: Where a state uses the hold harmless period, which is the state's choice, HourKeep
+  treats a notice of noncompliance sent during the period as one to answer, showing its printed deadline first and
+  HourKeep's count of the 30 days as a cross-check, as for any other notice, resting on what HourKeep's maintainer
+  understood CMS to say on a call, which CMS has not published. Next step: Answer the notice by the deadline printed on
+  it, as if no hold harmless period applied, and ask the agency whether the period applies to you. Open question: Does a
+  state using the hold harmless period send the notice of noncompliance of 42 CFR 435.558 and give its 30 days?
+- Working answer, not published: Where a state uses the hold harmless period, which is the state's choice, and suspended
+  a person's disenrollment in it, HourKeep says the state reviews the person again at their following renewal, resting
+  on what HourKeep's maintainer understood CMS to say on a call, which CMS has not published. It does not say the state
+  will not check sooner, and it says nothing of an applicant whose denial was suspended, which CMS was not heard to
+  answer. Next step: Keep proof of hours, school, or anything that may mean the rule does not apply, for every month
+  from the suspension on, answer any letter by the date printed on it, and ask the agency when it will next check. Open
+  question: How long does a person whose denial or disenrollment was suspended in the hold harmless period stay
+  enrolled?
+- Working answer, not published: HourKeep says that where a state uses the hold harmless period, the state suspends
+  every denial and disenrollment for community engagement on applications received and renewals initiated in the period,
+  resting on what HourKeep's maintainer understood CMS to say on a call, which CMS has not published. Whether a state
+  uses the period, and until when, is the state's choice, which HourKeep names and does not guess. Next step: Answer
+  every letter by the date printed on it. If a notice denies or ends coverage for community engagement while your state
+  says it uses the period, ask for a fair hearing by the date the notice gives, and ask the agency whether the period
+  applies to you. If you are enrolled, ask before the date of action, so your coverage can continue until the hearing
+  decision; if the hearing upholds the state's action, the state may ask you to pay back the cost of services you got
+  only because your coverage continued. Open question: Must a state that elects the hold harmless period suspend every
+  denial and disenrollment the period covers?
 ## How a State asks for the hold harmless period
 - SMD 26-006 says states that wish to use the hold harmless period should request it as an optional strategy in their
   mitigation plans, which are submitted to Medicaidworks@cms.hhs.gov and their state lead, and CMS will approve use of
@@ -527,3 +561,8 @@ an exclusion, is the agency's determination.
   harmless period begin, if CMS approves it after January 1, 2027?". Where a state has not chosen the period, or CMS has
   not approved its use, the state uses no hold harmless period under the letter.
   [hold-harmless-requested-in-mitigation-plan-and-approved-by-cms] CMS SMD 26-006, p. 3
+- Working answer, not published: HourKeep says it does not know whether a person's state uses the hold harmless period,
+  or until when, unless the state or CMS has published that CMS approved its use, and it does not treat a list of states
+  seeking the period as that, resting on SMD 26-006 alone. Next step: Ask your Medicaid agency whether it uses the hold
+  harmless period and until when, and answer every letter by the date printed on it whatever the answer. Open question:
+  Does CMS publish which states elected the hold harmless period, and where does a person learn their state's choice?

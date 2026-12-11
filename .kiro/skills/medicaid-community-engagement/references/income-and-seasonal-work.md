@@ -33,6 +33,8 @@ agriculture and holiday retail whose work comes only at certain seasons a season
 and "In a State with a reasonably predictable changes methodology, which income is a seasonal worker's for a month
 assessed, where the prorated income of that month and the average of the prorated incomes of the 6 months before it
 differ, or where the methodology does not reach their income?".
+HourKeep holds a working answer on the second, restated at the end of the group on income counted as hours of work.
+(Added 2026-12-10; decision record 0023.)
 ## The federal minimum wage times 80 hours
 - An applicable individual demonstrates community engagement for a month if the individual has a monthly income that is
   not less than the applicable minimum wage requirement under section 6 of the Fair Labor Standards Act of 1938, 29
@@ -230,6 +232,14 @@ documentation of them?".
   requirement under 29 U.S.C. 206(a)(1)(C). Where the State has not chosen that option, this paragraph does not apply.
   Whether the hours so calculated are rounded, and how, is an open question named at the start of this file.
   [income-as-work-hours-is-income-divided-by-federal-minimum-wage] 42 CFR 435.552(e)(2)(ii); 91 FR 33471
+- Working answer, not published: Where the State uses the option of 42 CFR 435.552(e)(2)(i) to count income as hours of
+  work, HourKeep shows hours calculated from income with the division in full, to two places, and adds to a month's
+  logged total only the whole hours, rounding down, which gives the 52 hours the preamble's example credits for $380,
+  resting on 42 CFR 435.552(e)(2)(ii) and the preamble at 91 FR 33363 alone. Where a part of an hour would decide
+  whether a total reaches 80, it labels the total Conditional and says why. Next step: If your total reaches 80 only
+  with a part of an hour from income, log at least one more hour of another activity for that month if you can, and ask
+  the agency how it counts parts of an hour. Open question: Are the hours for work calculated from income under 42 CFR
+  435.552(e)(2)(ii) rounded, and how?
 ## Reasonably predictable changes, and the seasonal average, in the preamble
 - The preamble says that in a State with a reasonably predictable changes methodology the methodology is used to
   determine the monthly income for each month in its period, including the month or months of the review period the

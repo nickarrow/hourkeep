@@ -1,6 +1,6 @@
-"""The text of each review page but the landing page: one per topic file, the open questions, with the questions a
-published source answers after the open ones and those moved to the state facts last, and the state facts, with a
-choice fact's line for which of its two rows applies."""
+"""The text of each review page but the landing page: one per topic file, the open questions, with those holding a
+working answer after the other open ones, the questions a published source answers after them and those moved to the
+state facts last, and the state facts, with a choice fact's line for which of its two rows applies."""
 
 from __future__ import annotations
 
@@ -8,7 +8,8 @@ import re
 from typing import Dict, List, Sequence, Set
 
 from corpus_check.constants import (
-    ANSWERED_FIELD, CHOICE_KEY, CHOICE_PAIRS, DOMAIN, IDENTIFIER_SHAPED, MOVED, MOVED_FIELD, ROWS_FIELD, SOURCE,
+    ANSWERED_FIELD, CHOICE_KEY, CHOICE_PAIRS, DOMAIN, IDENTIFIER_SHAPED, MOVED, MOVED_FIELD, NEXT_STEP_FIELD,
+    ROWS_FIELD, SOURCE, UNDERSTOOD, WORKING_ANSWER, WORKING_ANSWER_FIELD,
 )
 from corpus_check.questions import open_reasons
 from corpus_check.rows import Row
@@ -16,8 +17,9 @@ from corpus_check.rows import Row
 from . import links
 from .constants import (
     ANSWERED_GROUP, ANSWERED_OPENING, CONFLICT_GROUP, CONFLICT_REASON, DOMAIN_FROM_REVIEW, EXTRACT_FROM_REVIEW,
-    FEDERAL_GROUP, LANDING_PAGE, MOVED_GROUP, MOVED_OPENING, NOT_STORED_ADDRESS, OPEN_QUESTIONS_PAGE, QUESTION_GROUPS,
-    STATE_CHOICE_GROUP, STATE_CHOICE_REASON, STATE_RULES_GROUP,
+    FEDERAL_GROUP, IF_WORKING_ANSWER_WRONG, LANDING_PAGE, MOVED_GROUP, MOVED_OPENING, NEXT_STEP_LABEL,
+    NOT_STORED_ADDRESS, OPEN_QUESTIONS_PAGE, QUESTION_GROUPS, STATE_CHOICE_GROUP, STATE_CHOICE_REASON,
+    STATE_RULES_GROUP, UNDERSTOOD_LABEL, WORKING_ANSWER_GROUP, WORKING_ANSWER_LABEL, WORKING_ANSWER_OPENING,
 )
 from .corpus import Question, Topic
 
@@ -152,13 +154,15 @@ def row_link(identifier: str, pages: Dict[str, str]) -> str:
 
 def question_group(question: Question) -> str:
     """The group a question goes in: the moved questions if it holds Moved, else the answered questions if it holds
-    Answered, else the conflicts if a source conflicts, else a state's choice if it turns on one, else the federal
-    rule if CMS is named first to answer it, else a state's own rules. Its reasons are read as the checker reads
-    them."""
+    Answered, else those with a working answer if it holds one, whatever its reasons, else the conflicts if a source
+    conflicts, else a state's choice if it turns on one, else the federal rule if CMS is named first to answer it,
+    else a state's own rules. Its reasons are read as the checker reads them."""
     if MOVED_FIELD in question.fields:
         return MOVED_GROUP
     if ANSWERED_FIELD in question.fields:
         return ANSWERED_GROUP
+    if WORKING_ANSWER_FIELD in question.fields:
+        return WORKING_ANSWER_GROUP
     reasons = open_reasons(question.fields.get("Why it is open", ""))
     if CONFLICT_REASON in reasons:
         return CONFLICT_GROUP
@@ -170,6 +174,8 @@ def question_group(question: Question) -> str:
 
 
 def question_section(question: Question, rows: Dict[str, Row], pages: Dict[str, str]) -> List[str]:
+    """An open question: its title, why it is open, who can answer it, the rows it holds up, each linked, then any
+    understandings and working answer it holds, labeled, and the comment links carrying its title."""
     held_up: List[str] = []
     for word in IDENTIFIER_WORD.findall(question.fields.get("Raised", "")):
         if word in rows and word not in held_up:
@@ -180,6 +186,7 @@ def question_section(question: Question, rows: Dict[str, Row], pages: Dict[str, 
         "- Why it is open: " + links.cite_in_text(question.fields.get("Why it is open", "")),
         "- Who can answer: " + links.cite_in_text(question.fields.get("Who can answer", "")),
         "- Rows it holds up: " + ", ".join(row_link(identifier, pages) for identifier in held_up),
+    ] + working_answer_lines(question) + [
         "- Comment: " + links.comment_links(question.heading),
         "",
     ]
@@ -229,13 +236,40 @@ def answered_section(question: Question, rows: Dict[str, Row], pages: Dict[str, 
     return lines + ["- Comment: " + links.comment_links(question.heading), ""]
 
 
+def working_answer_lines(question: Question) -> List[str]:
+    """What an open question holds under decision record 0023, each labeled as not published by CMS: every
+    understanding, in order, with its date and event, then the working answer with its date, the error direction's
+    sentence, as a row's is, and the next step, each CFR and Federal Register citation linked as in Why it is open. A
+    value not in the checker's form, which the checker reports, is shown as it is after its label."""
+    lines: List[str] = []
+    for value in question.understood:
+        match = UNDERSTOOD.match(value)
+        lines.append("- {} ({}, from {}): {}".format(UNDERSTOOD_LABEL, match.group(1), match.group(2),
+                                                     links.cite_in_text(match.group(3))) if match
+                     else "- {}: {}".format(UNDERSTOOD_LABEL, links.cite_in_text(value)))
+    if WORKING_ANSWER_FIELD not in question.fields:
+        return lines
+    value = question.fields[WORKING_ANSWER_FIELD]
+    match = WORKING_ANSWER.match(value)
+    lines.append("- {} ({}): {}".format(WORKING_ANSWER_LABEL, match.group(1), links.cite_in_text(match.group(2)))
+                 if match else "- {}: {}".format(WORKING_ANSWER_LABEL, links.cite_in_text(value)))
+    if "Error direction" in question.fields:
+        lines.append("- {} {}".format(IF_WORKING_ANSWER_WRONG, links.if_wrong(question.fields["Error direction"])))
+    if NEXT_STEP_FIELD in question.fields:
+        lines.append("- {} {}".format(NEXT_STEP_LABEL, links.cite_in_text(question.fields[NEXT_STEP_FIELD])))
+    return lines
+
+
 def questions_page(questions: List[Question], rows: Dict[str, Row], pages: Dict[str, str]) -> str:
     """The open questions under the groups of QUESTION_GROUPS, in its order, each group in the file's order; a group
-    with no question is left out. The opening paragraph names the answered group and the moved group when each is
-    there."""
+    with no question is left out. The opening paragraph says what the labels of decision record 0023 mean when any
+    question holds an understanding or a working answer, and names the answered group and the moved group when each
+    is there."""
     opening = ("Each open question is a policy question only CMS, a state or a policy person can answer, and the rows "
                "it names wait on the answer. They are grouped by why they are open, with conflicts first, since each "
                "of those has two sources that say different things.")
+    if any(question.understood or WORKING_ANSWER_FIELD in question.fields for question in questions):
+        opening += " " + WORKING_ANSWER_OPENING
     if any(question_group(question) == ANSWERED_GROUP for question in questions):
         opening += " " + ANSWERED_OPENING
     if any(question_group(question) == MOVED_GROUP for question in questions):

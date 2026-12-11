@@ -4,20 +4,24 @@ with one or more of the four reasons, separated by semicolons, and a narrowed se
 a path in the manifest. A question whose part moved to the state facts holds one field, Moved, and none of the
 others, its date a day that exists. A question a stored source answers holds Answered, Rows, one or more Sources and
 a Note, in that order, and none of the others, its date a day that exists and each Source checked as a row's is
-(decision record 0022). A state fact named in a Moved line or in Why it is open exists. Each word in Raised or Rows
+(decision record 0022). A question in the open form may hold, after its last Source and before its Note, one or more
+Understood lines and a Working answer with its Error direction and Next step, each in its form (decision record
+0023). A state fact named in a Moved line or in Why it is open exists. Each word in Raised or Rows
 shaped like an identifier names a row, and each row whose Rule or Note says open question is named in some question's
 Raised. Whether an open question's Source quotes words on its line is not checked here."""
 
 from __future__ import annotations
 
 from pathlib import Path
-from typing import List, Optional, Set
+from typing import Dict, List, Optional, Set, Tuple
 
 from .constants import (
-    ANSWERED_FIELD, ANSWERED_FIELDS, ANSWERED_FORM, DATE, EXTRACT, FIELD, HEADING, IDENTIFIER_SHAPED, MOVED,
-    MOVED_FIELD, MOVED_FORM, NARROWED, NARROWED_FORM, NARROWED_START, NOT_STORED, OPEN_FORM_FIELDS,
-    OPEN_QUESTION_WORDS, OPEN_QUESTIONS, OPEN_REASONS, QUESTION_FIELDS, QUESTION_REQUIRED_FIELDS, ROWS_FIELD,
-    STATE_FACT_NAME,
+    ANSWERED_FIELD, ANSWERED_FIELDS, ANSWERED_FORM, DATE, ERROR_DIRECTIONS, EXTRACT, FIELD, HEADING,
+    IDENTIFIER_SHAPED, MOVED, MOVED_FIELD, MOVED_FORM, NARROWED, NARROWED_FORM, NARROWED_START, NEXT_STEP_FIELD,
+    NOT_STORED, OPEN_FORM_FIELDS, OPEN_QUESTION_WORDS, OPEN_QUESTIONS, OPEN_REASONS, QUESTION_FIELDS,
+    QUESTION_REQUIRED_FIELDS, QUOTATION_MARKS, REPEATING_QUESTION_FIELDS, ROWS_FIELD, STATE_FACT_NAME, UNDERSTOOD,
+    UNDERSTOOD_FIELD, UNDERSTOOD_FORM, WORKING_ANSWER, WORKING_ANSWER_FIELD, WORKING_ANSWER_FIELDS,
+    WORKING_ANSWER_FORM,
 )
 from .dates import is_date
 from .files import read_listed, split_lines
@@ -187,13 +191,17 @@ def read_field(question: Question, line: str, number: int, problems: List[Proble
 
 
 def check_question_fields(question: Question, problems: List[Problem], listed: Optional[Set[str]] = None) -> None:
-    """The fields in the listed order, each once except Source, which repeats in a run; Note, if any, last; and no
-    field of another form. Each narrowed sentence in Why it is open is checked against `listed`, the manifest's paths,
-    where it is given."""
-    order = "the fields go {}, then an optional Note".format(", ".join(QUESTION_REQUIRED_FIELDS))
+    """The fields in the listed order, each once except Source and Understood, which repeat in a run; Note, if any,
+    last; and no field of another form. A Working answer has an Error direction and a Next step after it, and neither
+    stands without one before it. Each narrowed sentence in Why it is open is checked against `listed`, the
+    manifest's paths, where it is given."""
+    order = "the fields go {}, then any of {}, then an optional Note".format(", ".join(QUESTION_REQUIRED_FIELDS),
+                                                                          ", ".join(WORKING_ANSWER_FIELDS))
     position = -1
     previous = ""
     present = set()
+    seen = set()  # every field name met so far, empty or not
+    working: Optional[Field] = None
     for field in question.fields:
         if field.name not in OPEN_FORM_FIELDS:
             problem(problems, field.line, "{} is a field of an answered question only; {!r} holds no {}".format(
@@ -204,10 +212,17 @@ def check_question_fields(question: Question, problems: List[Problem], listed: O
             problem(problems, field.line, "{} is empty, which counts as missing".format(field.name))
         if index < position:
             problem(problems, field.line, "{} is out of order; {}".format(field.name, order))
-        elif field.name in present and not (field.name == "Source" and previous == "Source"):
+        elif field.name in present and not (field.name in REPEATING_QUESTION_FIELDS and previous == field.name):
             problem(problems, field.line, "{} appears more than once in {!r}".format(field.name, question.title))
         else:
             position = index
+        if field.name in ("Error direction", NEXT_STEP_FIELD) and WORKING_ANSWER_FIELD not in seen:
+            problem(problems, field.line, "{} needs a Working answer before it; {!r} has none".format(
+                field.name, question.title))
+        if field.name == WORKING_ANSWER_FIELD and working is None:
+            working = field
+        if field.value != "" and field.name in WORKING_ANSWER_FIELDS:
+            check_working_answer_value(field, problems)
         if field.name == "Why it is open" and field.value != "":
             reason = reasons_problem(field.value)
             if reason is not None:
@@ -215,10 +230,42 @@ def check_question_fields(question: Question, problems: List[Problem], listed: O
             check_narrowed_sentences(field, problems, listed)
         if field.value != "":
             present.add(field.name)
+        seen.add(field.name)
         previous = field.name
     for name in QUESTION_REQUIRED_FIELDS:
         if name not in present:
             problem(problems, question.line, "{!r} lacks the {} field".format(question.title, name))
+    if working is not None:
+        for name, article in (("Error direction", "an"), (NEXT_STEP_FIELD, "a")):
+            if name not in present:
+                problem(problems, working.line, "a Working answer needs {} {} after it; {!r} has none".format(
+                    article, name, question.title))
+
+
+def check_working_answer_value(field: Field, problems: List[Problem]) -> None:
+    """An Understood value in UNDERSTOOD's form, a day that exists and holding no double quotation mark; a Working
+    answer in WORKING_ANSWER's form and a day that exists; an Error direction one of a row's three words. A Next step
+    is only words."""
+    if field.name == UNDERSTOOD_FIELD:
+        match = UNDERSTOOD.match(field.value)
+        if match is None:
+            problem(problems, field.line, "Understood is {!r}; {!r} is not".format(UNDERSTOOD_FORM, field.value))
+        elif not is_date(match.group(1)):
+            problem(problems, field.line, "Understood's date {!r} is not a day that exists".format(match.group(1)))
+        if any(mark in field.value for mark in QUOTATION_MARKS):
+            problem(problems, field.line, "an Understood line holds no quotation mark, straight or curly, since it is "
+                    "the owner's understanding and not CMS's words; {!r} holds one".format(field.value))
+    elif field.name == WORKING_ANSWER_FIELD:
+        match = WORKING_ANSWER.match(field.value)
+        if match is None:
+            problem(problems, field.line, "Working answer is {!r}; {!r} is not".format(WORKING_ANSWER_FORM,
+                                                                                     field.value))
+        elif not is_date(match.group(1)):
+            problem(problems, field.line, "Working answer's date {!r} is not a day that exists".format(
+                match.group(1)))
+    elif field.name == "Error direction" and field.value not in ERROR_DIRECTIONS:
+        problem(problems, field.line, "Error direction {!r} is not one of {}".format(
+            field.value, ", ".join(ERROR_DIRECTIONS)))
 
 
 def check_narrowed_sentences(field: Field, problems: List[Problem], listed: Optional[Set[str]]) -> None:
@@ -276,13 +323,33 @@ def check_raised_rows(questions: List[Question], rows: List[Row], problems: List
                                     "names it".format(row.identifier)))
 
 
+def working_answers(questions: List[Question]) -> Dict[str, Tuple[str, int]]:
+    """Each question in the open form holding a Working answer that is not empty, by its title: the words of its
+    Working answer after its date and its Next step, joined by a space, which a rule item's numbers are checked
+    against, and the Working answer's line. A title given twice keeps its first question."""
+    found: Dict[str, Tuple[str, int]] = {}
+    for question in questions:
+        names = [field.name for field in question.fields]
+        if MOVED_FIELD in names or ANSWERED_FIELD in names or question.title in found:
+            continue
+        working = [field for field in question.fields if field.name == WORKING_ANSWER_FIELD and field.value != ""]
+        if working:
+            steps = [field.value for field in question.fields if field.name == NEXT_STEP_FIELD]
+            match = WORKING_ANSWER.match(working[0].value)  # its words without its date, when in its form
+            words = match.group(2) if match else working[0].value
+            found[question.title] = (" ".join([words] + steps), working[0].line)
+    return found
+
+
 def check_open_questions(root: Path, files: Optional[List[str]], problems: List[Problem], facts: Set[str],
-                         rows: List[Row], listed: Set[str]) -> None:
+                         rows: List[Row], listed: Set[str]) -> Dict[str, Tuple[str, int]]:
     """The open questions, against `facts`, the state facts' names that check_state_facts returns, `rows`, the rows
-    of the extract, which their Raised and Rows name and which name them, and `listed`, the manifest's paths."""
+    of the extract, which their Raised and Rows name and which name them, and `listed`, the manifest's paths. Returns
+    the working answers, as working_answers gives them, for the skill's cross-check (decision record 0023)."""
     data = read_listed(root, OPEN_QUESTIONS, files)
     if data is None:
         problem(problems, 0, "the open questions are missing")
-        return
+        return {}
     questions = parse_questions(split_lines(data), problems, facts, root, listed)
     check_raised_rows(questions, rows, problems)
+    return working_answers(questions)

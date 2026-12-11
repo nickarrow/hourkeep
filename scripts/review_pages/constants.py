@@ -30,6 +30,22 @@ MOVED_OPENING = "The last group holds questions whose part moved to the state fa
 ANSWERED_GROUP = "Answered by a published source"
 ANSWERED_OPENING = ("A group after the open questions holds questions a published source now answers, each under "
                     "its old title.")
+# An open question holding a working answer, as decision record 0023 sets out, goes in this group whatever its
+# reasons, after the other open groups and before the answered one. The opening paragraph gains WORKING_ANSWER_OPENING,
+# before ANSWERED_OPENING, when any question holds an understanding or a working answer. Each understanding, the
+# working answer, its error direction and its next step are shown after the question's Rows it holds up, under the
+# labels below, and an understanding with no working answer is shown, so labeled, in its question's own group.
+WORKING_ANSWER_GROUP = "Open, with a working answer HourKeep acts on"
+WORKING_ANSWER_OPENING = (
+    "A group after the other open questions holds those on which HourKeep acts on a working answer until a published "
+    "source settles them, whatever their reasons, so a question whose sources conflict may stand there. A working "
+    "answer is what HourKeep does meanwhile, and an understanding is what HourKeep's maintainer understood CMS to say "
+    "where CMS did not publish it. The date beside each is the day the maintainer approved its words. CMS has "
+    "published neither, neither answers the question, and anyone who can confirm or correct one can comment on it.")
+UNDERSTOOD_LABEL = "What HourKeep's maintainer understood CMS to say, not published by CMS"
+WORKING_ANSWER_LABEL = "HourKeep's working answer, not published by CMS"
+IF_WORKING_ANSWER_WRONG = "If this working answer were wrong:"
+NEXT_STEP_LABEL = "What HourKeep tells a person to do:"
 QUESTION_GROUPS = (
     (CONFLICT_GROUP, "Two sources say different things, and HourKeep does not pick a side until someone who can "
                      "decide says which governs."),
@@ -39,6 +55,8 @@ QUESTION_GROUPS = (
                         "Medicaid agency can settle them."),
     (STATE_CHOICE_GROUP, "The federal rule lets a state choose, and no stored source says what the state chose. The "
                          "state's adopted rules, or its Medicaid agency, can settle these."),
+    (WORKING_ANSWER_GROUP, "These are still open. Until a published source settles each, HourKeep acts on the working "
+                           "answer shown, which its maintainer approved and CMS has not published."),
     (ANSWERED_GROUP, "These were open questions. A published source now answers each, named under its old title."),
     (MOVED_GROUP, "These were open questions. Each is now a state fact, named under its old title, and comments on "
                   "it go to the fact."),

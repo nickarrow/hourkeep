@@ -68,6 +68,9 @@ court-ordered-or-other-mandated-service-counts gives it, reads community service
 order or other mandate as countable hours. Service that a mandate other than a court order requires, such as a school's,
 is not completed by court order, and whether it is completed voluntarily the sources do not say. Which governs is not
 picked.
+HourKeep holds a working answer on it, restated at the end of this group under the open question "Does community service
+required by a mandate other than a court order count?"; it says what HourKeep does until the conflict is settled and
+settles nothing, so which governs is still not picked. (Added 2026-12-10; decision record 0023.)
 - For § 435.552, community service means unpaid work, completed voluntarily or because of a mandate by court order, with
   a structured program, that is completed for the direct benefit of the community under the auspices of public or
   nonprofit organizations. It includes embedded activities of the program that allow a person to develop skills
@@ -114,6 +117,12 @@ picked.
   It reads community service activities completed to fulfill a court order or other mandate as countable hours toward
   meeting the requirement. Whether a mandate other than a court order counts is the open question at the start of this
   group. [court-ordered-or-other-mandated-service-counts] Preamble to 42 CFR 435.552(b); 91 FR 33356
+- Working answer, not published: HourKeep adds to a month's logged total community service a person did voluntarily or
+  because a court ordered it. Service another body required, such as a school, it logs and puts in the package as hours
+  the agency decides, resting on 42 CFR 435.552(b) and the preamble at 91 FR 33356 alone. Next step: Log the service
+  with who required it and a contact who can confirm the hours, and where you can, find other hours for that month until
+  the agency says whether they count. Open question: Does community service required by a mandate other than a court
+  order count?
 ## Work programs
 Two sources conflict here, and the conflict is an open question: work-program-for-veterans-dol-or-va gives the fourth
 kind of work program in 42 CFR 435.552(b), a program of employment and training for veterans operated by the Department
@@ -288,6 +297,8 @@ docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:19; decision record 0022.)
   it has not chosen, no program is one of this kind. [self-study-outside-a-state-approved-program-does-not-count]
   Preamble to 42 CFR 435.552(b); 91 FR 33357
 ## Enrollment status and school terms
+HourKeep holds a working answer on the open question "Does the month in which a student's enrollment status begins
+partway count as a month of enrollment?", restated at the end of this group. (Added 2026-12-10; decision record 0023.)
 - An applicable individual's enrollment status in an educational program, full-time, half-time or less than half-time,
   is determined by the school or institution. [school-determines-enrollment-status] 42 CFR 435.552(c); 91 FR 33470
 - For the title IV programs of the Higher Education Act, a half-time student is, except as the definition's paragraph
@@ -324,6 +335,12 @@ docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:19; decision record 0022.)
   application, from one to three, a person must show, as the example's State chose a 1-month review period; where it has
   not chosen, the rule on review periods sets no default. [school-break-keeps-the-status-before-the-break] Preamble to
   42 CFR 435.552(c)(2) and (c)(3); 91 FR 33358
+- Working answer, not published: HourKeep does not show the month in which a half-time school term begins partway as
+  covered by enrollment alone. It shows that month as one the agency decides and asks for any hours or pay the person
+  has for it, resting on 42 CFR 435.552(a)(4) and (c)(1) alone. Next step: For the month your term starts, gather any
+  pay stubs or hours for that month along with your enrollment record, and tell the agency the date the term began.
+  Where you can, find other hours for that month until the agency says whether it counts. Open question: Does the month
+  in which a student's enrollment status begins partway count as a month of enrollment?
 ## School hours when enrollment is less than half-time
 - If an applicable individual is enrolled in an educational program less than half-time, as the school determines, the
   educational program hours are as § 435.552(d) says. For a program that uses credit hours, each credit hour of

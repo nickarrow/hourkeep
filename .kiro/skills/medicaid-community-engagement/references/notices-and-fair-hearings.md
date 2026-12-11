@@ -158,6 +158,22 @@ docs/domain/sources/cms/smd-26-006.txt:50 to :52.)
   [showing-requirement-does-not-apply] 42 CFR 435.558(a)(2)(ii); 91 FR 39030
 - A person already enrolled keeps getting Medicaid until they are determined ineligible in the way the regulation
   requires. [coverage-continues-during-noncompliance] 42 CFR 435.558(a)(3); 91 FR 39030
+- Working answer, not published: HourKeep's cross-check counts the 5 days after which a notice of noncompliance or a
+  notice of action counts as received as calendar days, as 42 CFR 435.558(a)(2) counts the 30, which gives the earlier
+  date, resting on 42 CFR 435.558(a)(2), (c)(4) and 431.231(c)(2) alone. The date printed on the letter still comes
+  first. Next step: Meet the deadline printed on the letter. Where it and HourKeep's count differ, ask the office that
+  sent the letter. If a notice of noncompliance gives no deadline, answer it within 30 days of the date on it, and ask
+  the office which date it counts from. Open question: Are the 5 days after which a notice of noncompliance or a notice
+  of action counts as received counted as calendar days?
+- Working answer, not published: HourKeep's cross-check of a notice of noncompliance counts the day the notice counts as
+  received as the first of the 30 calendar days, which gives the earlier of the two possible last days, resting on 42
+  CFR 435.558(a)(2) and (c)(4) alone. With the 5 days counted as calendar days, as HourKeep's working answer on "Are the
+  5 days after which a notice of noncompliance or a notice of action counts as received counted as calendar days?"
+  counts them, that last day is 34 days after the date on the notice. The deadline printed on the letter still comes
+  first. Next step: Meet the deadline printed on the letter. Where it and HourKeep's count differ, ask the office that
+  sent the letter. If a notice of noncompliance gives no deadline, answer it within 30 days of the date on it, and ask
+  the office which date it counts from. Open question: Is the date a notice of noncompliance is received the first of
+  the 30 calendar days to answer it?
 
 ## When the 30 days end without a satisfactory showing
 
@@ -255,6 +271,12 @@ or on an exception, say so, point the person to the dates on their own notice, a
   hearing is requested. [notice-of-action-explains-continued-coverage] 42 CFR 431.210(e); eCFR 2026-10-15
 - The agency must send a notice of action at least 10 days before the date of action, except where the regulations
   allow otherwise. [advance-notice-at-least-10-days] 42 CFR 431.211; eCFR 2026-10-15
+- Working answer, not published: HourKeep treats a notice of noncompliance as a request to answer, and the later notice
+  that denies or ends coverage as the notice that starts the time to ask for a hearing, resting on 42 CFR 435.558(a)(1),
+  (d)(2)(iii) and 431.210 alone. Where a notice of noncompliance itself gives a date for asking for a hearing, HourKeep
+  shows that date too. Next step: Answer the notice of noncompliance by the deadline printed on it. If any letter says
+  how to ask for a hearing and by when, note that date, and ask for a hearing by the date on any notice that denies or
+  ends coverage. Open question: Is a notice of noncompliance itself a notice of action under 42 CFR 431.210?
 
 ## Asking for a hearing
 
@@ -313,6 +335,16 @@ docs/domain/states/co.json:38.)
   reinstated if their whereabouts become known while they are eligible. The paragraph of the regulation requiring this
   sunsets on October 1, 2034.
   [reinstate-when-whereabouts-become-known] 42 CFR 431.231(d); 91 FR 33469
+- Working answer, not published: HourKeep counts the 10 days of 42 CFR 431.231 for reinstating coverage and the 90 days
+  of 42 CFR 431.221(d) to ask for a hearing as calendar days, which gives the earliest date for each, resting on those
+  sections alone. The 90 days are the most a state may allow, so a state's own shorter time, such as Colorado's 60
+  calendar days in the state fact co: hearing-request-window-at-most-90-days, and the date the notice gives for asking
+  for a hearing still come first. Next step: Ask for a hearing before the date of action on the notice if you can, and
+  no later than the date the notice gives for asking. If the notice gives no date, ask the office that sent it how long
+  you have. If you are enrolled and ask before the date of action, your coverage can continue until the hearing
+  decision, and if the hearing upholds the state's action, the state may ask you to pay back the cost of services you
+  got only because your coverage continued. Open question: Are the 10 days of advance notice and of reinstatement, and
+  the 90 days to ask for a hearing, calendar days?
 
 ## Renewals every 6 months, and renewals already scheduled in 2027 (CMS letter SMD 26-001)
 

@@ -11,7 +11,8 @@ row, with its stored source, quoted words and limits, is the authority, and wher
 wins. State facts are in `docs/domain/states/federal.json` and `docs/domain/states/co.json`; policy questions nobody
 has answered yet are in `docs/domain/open-questions.md`, which also keeps, under their old titles, the questions a
 published source has since answered and those whose part moved to the state facts (Added 2026-12-09; decision record
-0022). Paths that begin with docs/ are from the repository root,
+0022). The file also holds the working answers HourKeep acts on until a published source settles a question (Added
+2026-12-10; decision record 0023). Paths that begin with docs/ are from the repository root,
 not from this skill's folder. Every check so far, of the rows and of the skill, was made by an AI agent.
 
 The rule items say what the rules are and where they come from. Whether a requirement applies to a person, whether they
@@ -23,6 +24,13 @@ of their facts as met, names every category their facts may point to and what ea
 Deferred and says what to do next. The hhs-benefits skill, `.kiro/skills/hhs-benefits/SKILL.md`, defines the three
 labels, Computed, Conditional and Deferred, under "Label every number shown to a person". (Added 2026-10-19; full
 review 2026-10-19, cold reader a3.) Where an answer turns on a choice the state makes, say which choice.
+Label an answer that turns on a state's election, such as its use of the hold harmless period, Conditional on that
+election, name it and do not guess it; whether CMS approved it is Deferred until the state or CMS publishes it, and the
+person asks their Medicaid agency. (Added 2026-12-10; full review 2026-12-10, cold reader R5-1.)
+A session answering a person may use a working answer in `docs/domain/open-questions.md`, as decision record 0023 sets
+out: it labels it Conditional, says it is HourKeep's working answer and not published by CMS, names its open question
+by title and any state's choice it turns on, and gives its next step. It never uses an understanding by itself. (Added
+2026-12-10; decision record 0023.)
 Before naming the calendar months a rule reaches for a person, label them Conditional and say why: the months that
 count turn on when the requirement started for that person, which turns on the year and the state's start date, and
 on which months the state chooses to review. (Added 2026-11-14; full review 2026-11-14, cold reader R5-S4 and red
@@ -86,9 +94,12 @@ When two sources disagree, this is the order. It comes from the epic design,
   on the provision quotes the text as printed and cites the order, and the rule item says what is in force. On
   2026-10-29, in Massachusetts v. Oz, D. Mass. 1:26-cv-12962, docket entry 148 vacated and set aside a phrase of
   42 CFR 435.554(c)(5)(i), so the rule items on medical frailty give the definition without it in the plaintiff
-  states, Colorado among them, and call its reach elsewhere an open question. Where an order does not state its
-  reach, or an order and its memorandum differ, the row quotes each and picks no side, and the question goes in
-  `docs/domain/open-questions.md`. A ruling that upholds a provision changes no row.
+  states, Colorado among them, and call its reach elsewhere an open question, on which HourKeep holds a working answer,
+  restated in the topic on people who are medically frail; the injunctions, limited to the plaintiff states, say nothing
+  of the vacatur's reach elsewhere and do not displace it; for a state using the hold harmless period, SMD 26-006
+  narrows the question (Added 2026-12-10; full review 2026-12-10, red team R4-8 and rows R1-3.). Where an order does not
+  state its reach, or an order and its memorandum differ, the row quotes each and picks no side, and the question goes
+  in `docs/domain/open-questions.md`. A ruling that upholds a provision changes no row.
 - Where federal law lets a state choose, the state's own rule governs within the federal limit. Colorado's 60
   calendar days to ask for a hearing sit inside the 90-day ceiling of 42 CFR 431.221(d), and Colorado's rule makes
   the reinstatement that 42 CFR 431.231(a) leaves optional a must. Both are in `docs/domain/states/co.json`. A
@@ -96,6 +107,11 @@ When two sources disagree, this is the order. It comes from the epic design,
 - Where two sources conflict, whatever their tiers, the row cites both, the question goes in
   `docs/domain/open-questions.md`, and the topic file that holds the row says there is a conflict without picking
   a side, in prose at the start of the row's group.
+- An understanding or a working answer in `docs/domain/open-questions.md`, as decision record 0023 sets out, ranks
+  below every published source, and no row rests on either. A published source that speaks to the question governs as
+  soon as it does. A working answer on a question open because two sources conflict says what HourKeep does until the
+  conflict is settled and settles nothing, so the rows and the topic file's prose still pick no side. (Added
+  2026-12-10; decision record 0023.)
 
 ## Watch list
 
