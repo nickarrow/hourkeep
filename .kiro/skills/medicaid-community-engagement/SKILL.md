@@ -71,6 +71,11 @@ cross-check.
 - [Monthly income, income counted as work hours, and seasonal workers](references/income-and-seasonal-work.md): a
   monthly income of at least the federal minimum wage times 80 hours, the 6-month average for seasonal workers and who
   they are, how monthly income is determined, and income counted as hours of work. Read it before answering those.
+- [Household income: whose income counts, and what counts as income](references/household-income.md): who is in a
+  person's household, whose income household income sums and whose it leaves out, what counts as income and what is
+  left out of it, and who must file a tax return. Read it before answering those. The household here is the household
+  of 42 CFR 435.603(f), for income; the household of the SNAP exclusion is another, in the open question "What does
+  household mean in the SNAP exclusion of 42 CFR 435.554(c)(7)?".
 
 ## Precedence
 

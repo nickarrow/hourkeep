@@ -443,116 +443,147 @@ docs/domain/cms-2454-ifc/2026-11094.xml:3603.)
 
 ## 6. Income is MAGI-based *household* income — the most misunderstood provision
 
+Now rows monthly-income-determined-from-magi-based-household-income,
+magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods,
+modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts in
+docs/domain/community-engagement-extract.md (2026-12-13).
+
 > **Cite the raw text for anything in this section:**
 > [`../supporting-regs/42cfr-supporting-sections.txt`](../supporting-regs/42cfr-supporting-sections.txt).
 > The IFC's *characterization* of § 435.603 is not § 435.603, and this project has shipped three separate
 > errors in this area, all in the direction unfavourable to the person.
 
-**§ 435.552(f)(2)** requires **MAGI-based income (§ 435.603(e))** for the **MAGI-based household
-(§ 435.603(d) and (f))**.
-
-**§ 435.603(e)**, raw: MAGI-based income means income calculated using the same financial methodologies used
-to determine modified adjusted gross income **as defined in section 36B(d)(2)(B) of the Code**, with three
-exceptions.
-
-**26 U.S.C. § 36B(d)(2)(B)** is adjusted gross income **increased by** excluded foreign earned income,
-**tax-exempt interest**, and the portion of **Social Security benefits not included in gross income**.
-
 ### What that means concretely
 
-**Counts** — earned **and** unearned:
+Now rows monthly-income-counts-earned-and-countable-unearned-income, monthly-income-not-only-earned-income,
+gross-income-is-all-income-from-whatever-source-derived, unemployment-compensation-is-in-gross-income,
+modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts,
+social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit,
+lump-sum-counted-as-income-only-in-month-received, education-scholarships-awards-and-fellowships-excluded-from-income,
+alaska-native-corporation-and-settlement-trust-distributions-excluded,
+federally-restricted-trust-property-distributions-excluded,
+payments-from-rights-in-trust-or-former-reservation-lands-excluded,
+payments-from-off-reservation-hunting-fishing-gathering-rights-excluded,
+natural-resource-property-distributions-on-or-near-reservation-excluded,
+natural-resource-property-distributions-from-protected-rights-excluded,
+payments-for-culturally-significant-items-or-subsistence-rights-excluded,
+bureau-of-indian-affairs-student-financial-assistance-excluded in docs/domain/community-engagement-extract.md
+(2026-12-13).
 
-- Wages, tips, commissions
-- Self-employment, freelance, contract, gig work
-- **Unemployment compensation** (in gross income under IRC § 85)
-- **Interest and dividends, including tax-exempt interest** — added back by § 36B(d)(2)(B)
-- **Rental income**, whether or not it is a business
-- **Social Security benefits including the non-taxable portion** — so **SSDI**
+**Counts:** tips, in "Wages, tips, commissions". (Added 2026-12-13: 26 CFR 1.61-2(a)(1) names tips among the
+compensation that is income to the recipients unless excluded by law, tips-are-income-to-the-recipient; read in
+docs/domain/sources/ecfr/2026-12-10/26-cfr-1.61-2.xml:4.)
 
 **Does not count:**
 
 - **SSI** — Title XVI, not a Title II Social Security benefit, never in gross income. § 435.603(j)(1) puts
-  SSI recipients outside MAGI methods entirely
-- **Child support received**
+  SSI recipients outside MAGI methods entirely (Added 2026-12-13: CMS's guidance on MAGI lists SSI as not taxable,
+  cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi; that it is paid under title XVI is
+  an inference in social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit; they answer
+  the question "Does supplemental security income count in the MAGI-based income tested for community engagement?".
+  § 435.603(j)(1) is on the Medicaid eligibility of individuals whose eligibility does not require a determination of
+  income, such as SSI recipients eligible under § 435.120, and does not say whether SSI counts in another person's
+  household income; no row covers § 435.603(j); read in docs/domain/sources/cms/faq-92581-2026-12-13.html:1866,
+  docs/domain/open-questions.md:2242 and docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:57 and :58.)
+- **Child support received** (Added 2026-12-13: CMS's guidance on MAGI says child support is not counted as income under
+  MAGI-based methodologies, cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi, answering
+  the question "Does child support received count in the MAGI-based income tested for community engagement?"; read in
+  docs/domain/sources/cms/faq-93156-2026-12-13.html:1866 and docs/domain/open-questions.md:2257.)
 - **Gifts and loans**, generally — but see the narrow election below
-- Three exclusions in § 435.603(e) itself: **(e)(1)** a lump sum counts **only in the month received**;
-  **(e)(2)** scholarships, awards, and fellowship grants **used for education** and not living expenses;
-  **(e)(3)** six categories of **American Indian / Alaska Native** income
-
-**CMS considered and rejected counting only earned income.**
+  (Added 2026-12-13: gifts-and-inheritances-not-in-gross-income-but-income-from-them-is and
+  employer-transfers-to-employee-not-excluded-as-gifts, on 26 U.S.C. 102, and the election,
+  cash-support-from-claiming-taxpayer-in-household-income-at-state-option; read in
+  docs/domain/sources/govinfo/26-usc-102-2024-edition-2026-12-13.html:20 to :24 and :29 and
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:18.) (Unverified 2026-12-13: for loans; a search of the stored
+  Code sections, 26 CFR 1.61-2 and 42 CFR 435.603 for "loan" finds only other matters.)
 
 ### The household is a tax household, and it is not everyone in the house
 
-**§ 435.603(d)(1):** household income is the **sum** of the MAGI-based income of every individual in the
-individual's household — *except* as provided in (d)(2) through (d)(4).
+Now rows household-income-is-sum-of-magi-based-income-of-household-members,
+child-income-not-in-household-income-when-not-required-to-file,
+tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file,
+cash-support-from-claiming-taxpayer-in-household-income-at-state-option,
+household-of-taxpayer-not-claimed-as-tax-dependent,
+household-of-individual-claimed-as-tax-dependent-is-claiming-taxpayers,
+tax-dependent-other-than-spouse-or-child-household-under-nonfiler-rules,
+child-claimed-by-one-parent-of-parents-not-filing-jointly-household-under-nonfiler-rules,
+child-claimed-by-non-custodial-parent-household-under-nonfiler-rules,
+custody-order-or-binding-agreement-establishing-physical-custody-controls,
+custodial-parent-is-parent-with-whom-child-spends-most-nights,
+household-of-nonfiler-is-individual-and-relatives-living-with-them,
+nonfiler-household-includes-spouse-living-with-individual, nonfiler-household-includes-children-under-specified-age,
+nonfiler-under-specified-age-household-includes-parents-and-siblings,
+household-rules-age-is-19-or-21-for-full-time-students-as-state-elects,
+married-couple-living-together-each-in-other-spouses-household,
+taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules,
+monthly-income-counts-income-of-everyone-in-the-household, monthly-income-taken-for-each-month-of-the-review-period
+in docs/domain/community-engagement-extract.md (2026-12-13).
 
-**§ 435.603(d)(2) excludes** the MAGI-based income of a child or tax dependent who is **not expected to be
-required to file a tax return** under IRC § 6012(a)(1) — *whether or not they actually file*. **The test is
-the filing threshold, not age.** A 16-year-old earning above it **is** counted; a 30-year-old dependent below
-it is not.
+**The test is the filing threshold, not age.** A 16-year-old earning above it **is** counted; a 30-year-old dependent
+below it is not. (Added 2026-12-13: the examples apply § 435.603(d)(2)(i) to an individual in the household of their
+parent, and no row states them; which test and which amounts decide whether a person is required to file for a
+taxable year beginning in 2026 is the open question "Which test and which amounts decide whether a person is required
+to file a tax return under 26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses
+it?" in docs/domain/open-questions.md; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 and
+docs/domain/open-questions.md:2150.)
 
-**§ 435.603(d)(3)** is a narrow **State option**, quoted in full because it is routinely overstated:
-
-> In the case of individuals described in paragraph (f)(2)(i) of this section, household income **may, at
-> State option**, also include **actually available cash support, exceeding nominal amounts**, provided by
-> **the person claiming such individual as a tax dependent**.
-
-And **§ 435.603(f)(2)(i)** limits it to *"Individuals **other than a spouse or child** who expect to be
-claimed as a tax dependent by another taxpayer."* **A gift from a friend is not in it.**
-
-**§ 435.603(f)** composition follows **tax filing relationships**, not residence, and is **asymmetric and
+**§ 435.603(f)** composition follows **tax filing relationships**, and who lives with the individual where (f)(3)
+and (f)(4) ask it, and is **asymmetric and
 per-person** — there is no single "the household", only *the applicant's* household. Two adults in one
 dwelling can have different MAGI households.
-
-**Evaluated for each month of the review period**, not the month of application.
+(Corrected 2026-12-13: said "composition follows **tax filing relationships**, not residence, and is"; read in
+docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:41 and :48.) (Added 2026-12-13: "asymmetric and
+per-person" is an inference from § 435.603(f) that no row states; read in
+docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:34 to :49.)
 
 ### Two consequences
 
-**A married person whose spouse works may already satisfy the income pathway without working a single
-hour.** Telling that person to find 80 hours of volunteering is a harmful false negative.
+Now rows married-couple-living-together-each-in-other-spouses-household,
+household-income-is-sum-of-magi-based-income-of-household-members,
+monthly-income-determined-from-magi-based-household-income in docs/domain/community-engagement-extract.md
+(2026-12-13).
 
 **And the message is two-sided.** More household income helps this pathway. Separately, enough household
 income ends eligibility for the adult group entirely — 133% FPL plus the 5 percentage point disregard at
 § 435.603(d)(4). That is a **different** question that points at Marketplace coverage and premium tax
 credits, not a community-engagement failure. Never imply a spouse's income is disqualifying.
+(Added 2026-12-13: the 133 percent is § 435.119's, for the adult group, and the 5 percentage points are
+five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group, which § 435.603(d)(4) subtracts only to
+determine eligibility under the eligibility group with the highest income standard using MAGI-based methodologies,
+and not for a particular eligibility group; whether they apply to the monthly income tested for community engagement
+is the open question "Does the subtraction of 5 percentage points of the federal poverty level in 42 CFR 435.603(d)(4)
+apply to the monthly income tested for community engagement?" in docs/domain/open-questions.md; read in
+docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:10, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:19 and
+docs/domain/open-questions.md:2119.)
 
 ### The threshold
 
-`federalMinimumWage × 80`. In 2026: **$7.25 × 80 = $580**. § 435.552(f).
-
-The minimum wage is the one **in effect when the State applies the threshold**, so the value is dynamic if
-the FLSA is amended. States **may not** use the tipped wage, the **$4.25 youth** wage, or a **State** minimum
-wage even if higher — only 29 U.S.C. 206(a)(1)(C).
+Now rows monthly-income-at-least-federal-minimum-wage-times-80-hours, federal-minimum-wage-7-25-an-hour,
+applicable-minimum-wage-is-federal-rate-in-effect-when-applied, no-tipped-wage-for-the-income-threshold,
+no-youth-introductory-wage-for-the-income-threshold, no-state-minimum-wage-for-the-income-threshold in
+docs/domain/community-engagement-extract.md (2026-12-13).
 
 ### Seasonal workers — § 435.552(g)
 
-**"Seasonal worker" is defined by 26 U.S.C. 45R(d)(5)(B):** labor performed on a seasonal basis **as defined
-by the Secretary of Labor** — *including* work that by its nature pertains to certain seasons and may not be
-continuous (29 CFR 500.20(s)(1)) — **and** retail workers employed exclusively during holiday seasons.
+Now rows seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours, seasonal-worker-defined,
+seasonal-basis-defined, seasonal-average-income-determined-from-magi-based-household-income,
+budget-period-may-include-reasonably-predictable-future-income,
+reasonably-predictable-changes-option-for-monthly-income,
+predictable-changes-method-must-be-used-for-monthly-income-where-elected,
+prorated-income-is-the-monthly-income-for-seasonal-workers-where-elected,
+predictable-changes-method-used-the-same-way-for-eligibility-and-compliance,
+seasonal-average-is-the-6-months-before-the-month-assessed, seasonal-average-at-renewal-taken-for-each-month-assessed
+in docs/domain/community-engagement-extract.md (2026-12-13).
 
-> **Those two categories are inclusive examples, not a closed test, and the IFC provides no verification rule
-> for seasonal-worker status anywhere.** Do not invent a months-per-year threshold; there isn't one. An
-> earlier version of this project's own steering called it "an objective legal test… not self-declaration",
-> which was **unsupported** and restrictive against the person. Whether a worker outside agriculture and holiday
-> retail whose work comes only at certain seasons is a seasonal worker is the open question "Is a worker outside
-> agriculture and holiday retail whose work comes only at certain seasons a seasonal worker under 26 U.S.C.
-> 45R(d)(5)(B)?" in docs/domain/open-questions.md. (Added 2026-12-08; read in
-> docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:68.)
+> **The IFC provides no verification rule for seasonal-worker status anywhere.** An earlier version of this project's
+> own steering called it "an objective legal test… not self-declaration", which was **unsupported** and restrictive
+> against the person. (Added 2026-12-13: no row covers the first sentence yet; the rows on verification are increments
+> 2.6a's and 2.6b's.)
 
-Two computation paths:
-
-1. **State elects a "reasonably predictable changes" methodology** (§ 435.603(h)(3)) — income prorated across
-   up to 12 months. In the preamble's example of a worker earning $1,500 a month from April through September, a
-   12-month methodology for increases and decreases gives $750 a month for a worker who applies in December or in July,
-   and a State without one gives $500 for June when the worker applies in July (item 2); the preamble says accounting
-   only for reasonably predictable future decreases "may result in some seasonal workers not reaching the $580 per
-   month" threshold. The path goes unmentioned almost everywhere. (Unverified 2026-12-08: no stored source holds this;
-   no source was searched for how often the path is mentioned.) (Corrected 2026-12-08: said "This is the more favourable
-   path and goes unmentioned almost everywhere."; read in docs/domain/cms-2454-ifc/2026-11094.xml:692, :693 and :697.)
-2. **State does not** — average the **6 months preceding the month being assessed**. **The assessed month is excluded.**
-
-CMS's example: apply in July with a 1-month review period → the review month is June → average **December
-through May**.
+1. **State elects a "reasonably predictable changes" methodology** (§ 435.603(h)(3)). The path goes unmentioned almost
+   everywhere. (Unverified 2026-12-08: no stored source holds this; no source was searched for how often the path is
+   mentioned.) (Corrected 2026-12-08: said "This is the more favourable path and goes unmentioned almost
+   everywhere."; read in docs/domain/cms-2454-ifc/2026-11094.xml:692, :693 and :697.)
 
 ---
 
@@ -737,39 +768,52 @@ docs/domain/cms-2454-ifc/2026-11094.xml:3645, :3649, :3661 and :3670, and :905 f
 
 ## 12. The things most often gotten wrong
 
-A checklist, each with the correction and the cite. Every one of these has been gotten wrong in this
-project's own documents or code at least once.
+Now rows monthly-income-not-only-earned-income, gross-income-is-all-income-from-whatever-source-derived,
+modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts,
+unemployment-compensation-is-in-gross-income,
+social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit,
+child-income-not-in-household-income-when-not-required-to-file,
+tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file,
+monthly-income-counts-income-of-everyone-in-the-household,
+cash-support-from-claiming-taxpayer-in-household-income-at-state-option,
+specified-excluded-individual-meets-one-category, inmate-in-the-3-months-before-the-month-is-a-mandatory-exception,
+work-for-money, work-for-goods-or-services, unpaid-work-other-than-community-service,
+unpaid-internships-and-job-trial-periods-are-work, combination-of-activities-at-least-80-hours,
+combination-of-activities-defined, hours-added-together-for-the-total, educational-program-at-least-half-time,
+no-combining-school-hours-when-at-least-half-time, school-hours-combined-only-when-less-than-half-time,
+school-determines-enrollment-status, six-semester-hours-can-be-half-time-if-the-institution-says-so,
+six-credit-hours-less-than-half-time-count-as-77-point-94-hours,
+community-service-organizations-include-501c3-and-others, state-may-not-limit-community-service-to-501c3-organizations,
+community-service-defined, court-ordered-or-other-mandated-service-counts, work-program-wioa-title-i,
+work-program-trade-act-section-236, work-program-state-employment-and-training, work-program-for-veterans-dol-or-va,
+work-program-workforce-partnership, provider-run-programs-and-medicaid-supported-employment-are-not-work-programs,
+snap-household-member-not-exempt-from-work-requirement-excluded,
+veteran-paid-at-total-rate-for-unemployability-excluded, state-develops-list-of-frailty-conditions,
+request-consideration-when-condition-not-listed, postpartum-period-runs-from-the-end-of-pregnancy,
+postpartum-move-to-adult-group-notice-before-effective-date-then-6-months, applicable-individual-under-the-state-plan,
+under-19-for-part-of-the-month-is-a-mandatory-exception, income-below-threshold-may-be-counted-as-work-hours,
+income-as-work-hours-is-income-divided-by-federal-minimum-wage,
+income-credited-as-work-hours-combined-with-other-activities, seasonal-worker-defined, seasonal-basis-defined,
+seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours,
+seasonal-average-is-the-6-months-before-the-month-assessed, seasonal-average-at-renewal-taken-for-each-month-assessed,
+enrollee-shows-one-or-more-months-whether-or-not-consecutive, state-may-not-require-consecutive-or-specific-months,
+notice-response-period, coverage-continues-during-noncompliance, no-waiver-of-community-engagement in
+docs/domain/community-engagement-extract.md (2026-12-13).
 
-| Common error | Correction | Cite |
-|---|---|---|
-| "Only earned income counts" | MAGI-based household income counts **earned and unearned** | § 435.552(f)(2), § 435.603(e), 26 U.S.C. 36B(d)(2)(B) |
-| "SSDI, unemployment, investment, and rental income don't count" | All generally **do**. **SSI** and **child support** are the ones excluded | § 435.603(e) |
-| "Taxable interest and dividends count" | **Tax-exempt interest counts too** — it is added back | 26 U.S.C. 36B(d)(2)(B) |
-| "The whole household's income counts" | (d)(2) **excludes** members not required to file, on a **filing-threshold test, not an age test** | § 435.603(d)(2) |
-| "Money from family counts" | Only a narrow **State option**: cash support above nominal amounts from the person **claiming you as a tax dependent**, and only for (f)(2)(i) individuals | § 435.603(d)(3), (f)(2)(i) |
-| Citing the exclusions as § 435.554(a)(1)–(10) | The categories are **(c)(1)–(c)(10)**; **(a)** is definitions | 91 FR 33364 ff. |
-| Citing the post-release exception as § 435.553(a)(5) | It is **§ 435.553(b)** | 91 FR 33364 (Corrected 2026-11-13: said "91 FR 33363"; read in docs/domain/cms-2454-ifc/2026-11094.xml:713.) |
-| "Work means paid employment" | Three components: money, **in-kind**, **unpaid** | § 435.552(b) |
-| "Unpaid internships don't count" | They **do** | § 435.552(b); 91 FR 33355 |
-| "Each activity needs 80 hours" | 80 is a **monthly total across activities** | § 435.552(a)(5), (e), (e)(4) (Corrected 2026-12-01: said "§ 435.552(a)(5), (e)(1)"; read in docs/domain/cms-2454-ifc/2026-11094.xml:3529, :3599 and :3606.) |
-| "Half-time school contributes hours toward 80" | It satisfies the requirement **on its own**, needs **zero** hours, and **may not be combined** | § 435.552(a)(4), (a)(5) |
-| "6 credit hours is half-time" | The **school** decides, and 6 semester hours can be half-time if it says so. If it says they are less than half-time, 6 credits convert to **77.94** hours, below 80 (Corrected 2026-12-01: said "The **school** decides. And 6 credits converts to **77.94** hours, below 80"; read in docs/domain/cms-2454-ifc/2026-11094.xml:574 and :576.) | § 435.552(c), (d)(1) |
-| "Community service must be a 501(c)(3)" | States **may not** restrict it that way | § 435.552(b) |
-| "Court-ordered service doesn't count" | It **does** | § 435.552(b) |
-| "Job training programs generally count" | Five kinds, the third taking any program of employment and training a State or political subdivision operates or supervises that meets standards the Governor approves. Programs operated by health providers that do not qualify as programs a State operates or supervises are not work programs, and Medicaid supported employment does **not** independently satisfy the work program way (Corrected 2026-12-01: said "A **closed list of five**. Health-provider-run and Medicaid supported employment do **not**"; read in docs/domain/cms-2454-ifc/2026-11094.xml:3572 and :482.) | § 435.552(b) |
-| "The SNAP test is complying with SNAP work rules" | It is being **subject to** them, and it is **household**-based | § 435.554(c)(7) |
-| "Veterans need a 100% schedular rating" | **Temporary or permanent** total, and **TDIU** counts | § 435.554(c)(4); 91 FR 33372 |
-| "Medically frail means having a listed diagnosis" | Being in **one of five groups**, each as it defines itself. A State's list identifies people and does not define the exclusion, and there is a **request path** for unlisted conditions. On 2026-10-29 a federal court vacated and set aside the rule's added condition that the person's condition significantly impair their ability to comply, and enjoined CMS from applying it to the plaintiff States, Colorado among them; whether the vacatur reaches the other States is an open question (Corrected 2026-10-29: said "Two-part test with a **functional** gate, plus a **request path** for unlisted conditions"; decision record 0013; read in docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 and :29 and docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:15.) | § 435.554(c)(5); Massachusetts v. Oz, D. Mass. 1:26-cv-12962, docket entry 148 |
-| "Postpartum is 60 days" | Often **12 months** under SSA § 1902(e)(16) | § 435.554(c)(10) |
-| "Age 65+ is exempt" | They are **outside the group entirely** — a different mechanism | § 435.551, § 435.119 |
-| "Under 19 is an exclusion" | It is a **mandatory exception** | § 435.553(a)(1) |
-| "Hours and income are either/or" | They **combine**, and income below the threshold may be credited **as** hours | § 435.552(e) |
-| "Seasonal work means ≤ 6 months a year" | **No such test exists.** Inclusive examples only, and no verification rule (Added 2026-12-08: whether a worker outside agriculture and holiday retail whose work comes only at certain seasons is a seasonal worker is the open question "Is a worker outside agriculture and holiday retail whose work comes only at certain seasons a seasonal worker under 26 U.S.C. 45R(d)(5)(B)?" in docs/domain/open-questions.md. The stored definitions set no count of months, and no definition by the Secretary of Labor beyond 29 CFR 500.20(s)(1) is stored. Treasury's regulation for the credit, 26 CFR 1.45R-1(a)(16), sets no count of months either; read in docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:68, docs/domain/sources/ecfr/2026-12-04/29-cfr-500.20.xml:61 and docs/domain/sources/ecfr/2026-12-04/26-cfr-1.45R-1.xml:34.) | 26 U.S.C. 45R(d)(5)(B) |
-| "The 6-month seasonal average includes this month" | The assessed month is **excluded** | § 435.552(g) |
-| "Renewal months must be consecutive" | CMS **forbids** requiring that | § 435.556 |
-| "You get 30 days from the notice" | 30 days from **receipt**, deemed 5 days after the notice date — about **35** | § 435.558(a)(2), (c)(4) |
-| "Coverage stops when the notice arrives" | Coverage **continues** until a determination of ineligibility | § 435.558(a)(3) |
-| "A State can get an 1115 waiver from this" | **No waiver path exists** | § 435.563 |
+Every one of these errors has been gotten wrong in this project's own documents or code at least once.
+
+The correction of the error "SSDI, unemployment, investment, and rental income don't count" says **SSI** and **child
+support** are excluded. (Corrected 2026-12-13: said "**SSI** and **child support** are the ones excluded"; read in
+docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:22 and :23, where (e)(2) and (e)(3) exclude other income.) (Added
+2026-12-13: CMS's guidance on MAGI lists supplemental security income and child support among common types of income
+that are not taxable, and so excluded from MAGI,
+cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi, which answers the questions "Does
+supplemental security income count in the MAGI-based income tested for community engagement?" and "Does child support
+received count in the MAGI-based income tested for community engagement?" in docs/domain/open-questions.md; read in
+docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2242 and :2257.)
+
+The correction of the error "Seasonal work means ≤ 6 months a year" says there is no verification rule. (Added
+2026-12-13: no row covers this yet; the rows on verification are increments 2.6a's and 2.6b's.)
 
 ---
 

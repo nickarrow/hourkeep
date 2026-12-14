@@ -15,10 +15,11 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.5a The income routes: monthly income, income counted as work hours, and seasonal workers
 - [x] 2.9 Open questions a published source answers or narrows
 - [x] 2.10 Working answers for open questions, and what CMS said where it did not publish
-- [ ] 2.5b Household income under MAGI: whose income counts, and what counts as income
+- [x] 2.5b Household income under MAGI: whose income counts, and what counts as income
 - [ ] 2.6a What a person sends, and when the state may ask for it
 - [ ] 2.6b The state's data sources and its verification plan
 - [ ] 2.8 Outreach, and what states report to CMS
+- [ ] 2.5c What else counts as income: adjusted gross income, the Code's exclusions, and the Medicaid statute's disregards
 - [ ] 3. The statute and the supporting rules
 - [ ] 4. Federal and Colorado facts
 - [ ] 5. The domain skill, complete
@@ -37,6 +38,9 @@ what is unknown; decision record 0022.)
 (Added 2026-12-10: increment 2.10 is built before 2.5b, as decision record 0023 decides, and its section stands after
 2.9's in numeric order, so that the open questions page shows what HourKeep acts on, and what its maintainer understood
 CMS to say, before the owner points readers and CMS to it; decision record 0023.)
+(Added 2026-12-13: increment 2.5c is built after 2.8 and before increment 3, as decision record 0024 decides, and its
+section stands after 2.5b's in numeric order, so that the provisions decision record 0024 names have rows of their own;
+decision record 0024.)
 
 ## Prerequisites
 
@@ -399,7 +403,9 @@ into the extract and the skill, and the file retired. None of the eight adds sta
 record 0006 moves, the statute extract or SNAP, and the sections of `rule-extract.md` on state options, the
 implementation landscape and open questions become pointers only in increment 4. (Added 2026-12-03: decision record
 0019 gives increment 2.7b-2's rows a topic of their own, "Renewals every 6 months, from 2027", so the eight topics are
-nine, still delivered as increments 2.1 to 2.8.)
+nine, still delivered as increments 2.1 to 2.8.) (Added 2026-12-13: decision record 0020 gives increment 2.5b's rows a
+topic of their own, "Household income: whose income counts, and what counts as income", so the nine topics are ten,
+still delivered as increments 2.1 to 2.8; decision record 0020.)
 
 This increment's checks are carried into the topics. Each topic's Done entry lists once every ledger finding it
 applied or rejected, with a reason for each rejection; each topic searches `docs/domain/` outside the stored sources
@@ -1115,7 +1121,8 @@ record 0013 records. The section as first written is at commit 5684f66.)
   whose first line is `# People who are medically frail or have special medical needs`; its item under `## Topics` in
   `SKILL.md`, at about 25 words; and the skill's description rewritten as the owner approved on 2026-10-29, at 798
   characters, with room for the six topics after this one. (Added 2026-12-03: decision record 0019 makes the topics
-  after this one seven, and the description gains no words for the seventh.)
+  after this one seven, and the description gains no words for the seventh.) (Added 2026-12-13: decision record 0020
+  makes them eight, and the description gains no words for the eighth; decision record 0020.)
 - The review page `docs/review/medically-frail-or-special-medical-needs.md`, listed on the landing page, its start-here
   rows under the key `medically-frail-or-special-medical-needs`, chosen by decision record 0006's rule, and an
   orientation that names the ruling. Citations of SSA § 1614 link to their official text, with a case in
@@ -4466,6 +4473,8 @@ This half's inventory is 40 candidates, and 2.5b's is 63; inventory 2026-12-08.)
   for monthly and household income, income counted as work hours, and seasonal workers"; decided by the owner.)
   (Added 2026-12-08: this half creates the topic file, with that first line, its item under `## Topics` and the words
   "or enough income", and increment 2.5b's rows are added to it, as its section says; decision record 0015.)
+  (Added 2026-12-13: under decision record 0020 increment 2.5b's rows go in the topic on household income, its own
+  topic file, `household-income.md`, and its own review page; decision record 0020.)
 - The review pages' citation links extended to the citations this topic introduces. 29 CFR 500.20 links once
   `CFR_PART` in `scripts/review_pages/constants.py` accepts title 29, as increment 2.1's change has it accept title
   28. The `USC_PART` pattern there, which increment 2.3 adds and 2.4 extends, takes 26 and 29 U.S.C. (Corrected
@@ -4483,7 +4492,9 @@ This half's inventory is 40 candidates, and 2.5b's is 63; inventory 2026-12-08.)
 - The review page `docs/review/income-and-seasonal-work.md`, listed on the landing page, and its start-here rows under
   the key `income-and-seasonal-work`, chosen by decision record 0006's rule.
   (Added 2026-12-08: created here over this half's rows; increment 2.5b adds its rows and chooses the start-here rows
-  again over both halves'; decision record 0015.)
+  again over both halves'; decision record 0015.) (Added 2026-12-13: under decision record 0020 increment 2.5b's rows
+  go in the topic on household income, its own topic file and its own review page, `docs/review/household-income.md`,
+  whose start-here rows it chooses over its own rows; this page keeps its start-here rows; decision record 0020.)
 - Its 8 entries of `what-matters-most.md` section 12, each a row or part of one with the error quoted in the row's
   Note: "Only earned income counts"; "SSDI, unemployment, investment, and rental income don't count"; "Taxable
   interest and dividends count"; "The whole household's income counts"; "Money from family counts"; "Hours and income
@@ -4548,7 +4559,9 @@ a topic of its own because it rests on § 435.603 and six provisions outside par
 28 errors, which would otherwise share a review page with the 8 on hours and school.
 (Added 2026-12-08: after the split, this half writes the income routes, and household income under MAGI, § 435.603(b),
 (d), (e) and (f), with the sections of the Internal Revenue Code they bring in, is increment 2.5b's; 4 of the 8 errors
-fall to each half, on the same review page; decision record 0015; inventory 2026-12-08, section I.)
+fall to each half, on the same review page; decision record 0015; inventory 2026-12-08, section I.) (Added 2026-12-13:
+under decision record 0020 increment 2.5b's rows go in the topic on household income, its own topic file and its own
+review page, so its 4 errors are on that page; decision record 0020.)
 
 ### How you know it worked
 
@@ -5770,6 +5783,25 @@ tests right.
 103 candidate rows, 53 regulation, 25 preamble and 25 statute. 2.5a's inventory is 40 candidates, and this half's is 63,
 40 on § 435.603(b), (d), (e) and (f) and 23 on the Internal Revenue Code; inventory 2026-12-08. It is built after
 increment 2.5a merges.)
+(Added 2026-12-13: decision record 0020, accepted by the owner on 2026-12-09, makes this increment's rows the topic
+"Household income: whose income counts, and what counts as income", with its own `##` heading in the extract after
+topic 2.5's rows, its own topic file, `.kiro/skills/medicaid-community-engagement/references/household-income.md`, and
+its own review page, `docs/review/household-income.md`; topic 2.5 keeps 2.5a's rows, and the items below keep their
+words.)
+(Added 2026-12-13: the figures in decision record 0020's Context were measured on 2026-12-08. On main at e9f27f9 the
+eight topic files hold from 4.60 to 12.38 lines a rule item, by `wc -l` and a count of their rule items, the
+working-answer items increment 2.10 added left out, topic 2.7's 9.31 and the renewals topic's 12.38; and topic 2.5's
+file holds 34 rule items and 1 working-answer item in 317 lines, 8.24 lines a rule item below a 37-line opening;
+decision record 0020.)
+(Added 2026-12-13: after the full review of 2026-12-13 and its fixes, this increment holds 58 rows in the topic on
+household income, 52 from its build and 6 from the review's fixes; 14 new manifest entries, for 26 U.S.C. 36B, 61, 62,
+85, 86, 6012, 102 and 104, 26 CFR 1.61-2, CMS's FAQs 92581 and 93156, the 2012 final rule, 2012-6560, and Revenue
+Procedure 2025-32 with the text derived from it; and 17 new open questions, 15 from its build and 2 from the review's
+fixes, of which 4 are answered and 13 still open. By the review's estimate, every fix that adds a row would have taken
+the topic to about 87 rows, or about 65 at the narrowest, past decision record 0015's 64. The owner decided on
+2026-12-13, "Go with your recommendation. And proceed.", to add those 6 rows and to leave rows on 26 U.S.C. 62 and 63,
+on the rest of part III of subchapter B of the Code's chapter 1 and on SSA 1902(e)(14)(J), (K) and (e)(15) to
+increment 2.5c, as decision record 0024 decides; full review 2026-12-13.)
 
 ### Delivers
 
@@ -5779,7 +5811,10 @@ increment 2.5a merges.)
   Quoted in a Note, as increment 2.3's: § 435.4's tax dependent, with 26 U.S.C. 152. Cited in Notes: 26 U.S.C. 62, 103,
   911 and 6013, § 435.956(f) and the federal poverty level. The claim that SSI does not count rests on a row on
   26 U.S.C. 86(d) once it is stored and read, or is marked Unverified. (Added 2026-12-08; decision record 0015;
-  inventory 2026-12-08, sections C to E.)
+  inventory 2026-12-08, sections C to E.) (Added 2026-12-13: 26 U.S.C. 62 is stored too, so that the Note of the row on
+  36B(d)(2)(B)'s lead-in may quote 62(a), since a Note quotes only a stored text; 63, 103, 911 and 6013 are named in
+  Notes as not stored; and no row is written on 62(a)(1) or 63(c)(5), so the count stays at or under 64; decision
+  record 0015; inventory 2026-12-08, section E.)
 - The two open questions of 2.5's item, now in increment 2.5a, in `open-questions.md`, with no row that picks an answer:
   whether § 435.603(d)(4)'s subtraction of 5 percentage points of the federal poverty level applies to income tested
   against § 435.552(f)(1)'s minimum wage times 80 hours, raised with this half's row on (d)(4); and which test sets the
@@ -5787,7 +5822,9 @@ increment 2.5a merges.)
   inventory 2026-12-08, section G.)
 - Stored as served, each with a manifest entry and the command that fetched it, the text its publisher serves of
   26 U.S.C. 36B, 61, 85, 86 and 6012, with 2.5's mark of 2026-11-13 on 36B and Public Law 119-21, now in increment 2.5a,
-  holding for each section. (Added 2026-12-08; decision record 0015; inventory 2026-12-08, section D.)
+  holding for each section. (Added 2026-12-08; decision record 0015; inventory 2026-12-08, section D.) (Added
+  2026-12-13: and 26 U.S.C. 62, for the Note the first item names; decision record 0015; inventory 2026-12-08,
+  section E.)
 - `supporting-regs/README.md` section 1 corrected where this half's rows show it differs from the stored text of
   § 435.603, in its 1.1, 1.2 and 1.4 at least; and section 4's options on § 435.603(d)(3), (f)(3)(iv) and (b)'s family
   size made State elections of the rows on those paragraphs. (Added 2026-12-08; decision record 0015; inventory
@@ -5796,7 +5833,12 @@ increment 2.5a merges.)
   `docs/review/income-and-seasonal-work.md`, with the start-here rows chosen again by decision record 0006's rule over
   both halves' rows, and the topic's item under `## Topics` in `SKILL.md` revised to name them. The skill's description
   gains no words, since the words "or enough income" that increment 2.5a adds are the owner's choice for monthly and
-  household income. (Added 2026-12-08; decision record 0015.)
+  household income. (Added 2026-12-08; decision record 0015.) (Added 2026-12-13: under decision record 0020 its rows
+  go in the new topic file, `household-income.md`, and on the new review page, `docs/review/household-income.md`; its
+  start-here rows are chosen by decision record 0006's rule over this increment's rows, topic 2.5 keeping its 9;
+  `SKILL.md`'s Topics list gains an item of its own, topic 2.5's item unchanged; each topic file's opening and each
+  review page's orientation points to the other; and the description gains no words, as this item says; decision
+  record 0020.)
   (Added 2026-12-08: at the rates of the seven topic files on main, from 4.34 to 11.83 lines a rule item, the file would
   run to 447 to 1,219 lines once both halves' 103 candidates are rule items, and to 839 and 1,219 at the rates of the
   two most recent, topic 2.7's file and the renewals file. At 2.5a's own rate, with the topic file at 307 lines by
@@ -5805,6 +5847,16 @@ increment 2.5a merges.)
   if 2.5b folds its candidates as 2.5a did, 34 items from 40 candidates; each figure is an estimate that neither half's
   review has checked. Decision record 0016 has a topic file that would pass 800 lines split by a decision record before
   it does. Inventory 2026-12-08, section L; read in docs/decisions/0016-a-topic-file-may-run-to-800-lines.md:30.)
+  (Added 2026-12-13: the figures above are for one file holding both halves. Under decision record 0020 this half's rows
+  have a topic file of their own, `household-income.md`. Recounted on 2026-12-13, this half has 63 candidates, or 37 if
+  every candidate the inventory marks as one that may fold does, and nothing landed since 2026-12-08 adds one. At the
+  rates of the two latest topic files below their openings, `income-and-seasonal-work.md`'s 8.24 lines a rule item (280
+  lines over 34 rule items, its working-answer item left out) and `renewals-every-6-months.md`'s 11.64 (454 over 39),
+  each with an opening of about 35 lines, the new file would run to about 554 and 768 lines at 63 rule items, and to
+  about 340 and 466 at 37, each an estimate that no review has checked. The 768 leaves 32 lines below 800, and 2.5a's
+  review added 40 lines to the file its build wrote, so the file is measured again once its rows are rule items and
+  before the review, and a change that would take it past 800 waits for a decision record that splits it, as decision
+  record 0016 has it; decision record 0020.)
 - Its 4 entries of `what-matters-most.md` section 12, at lines 746 to 749, each a row or part of one with the error
   quoted in the row's Note: "SSDI, unemployment, investment, and rental income don't count"; "Taxable interest and
   dividends count"; "The whole household's income counts"; and "Money from family counts". (Added 2026-12-08; decision
@@ -5850,7 +5902,9 @@ docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618.)
   tests` (3.14.6) both pass, each run as its own command.
 - `scripts/check-corpus.py` exits 0 under both and prints its counts.
 - `docs/review/income-and-seasonal-work.md` carries this half's rows and the checker compares it, and each 26 U.S.C.
-  citation on it is a link.
+  citation on it is a link. (Added 2026-12-13: under decision record 0020 the page is `docs/review/household-income.md`,
+  listed on the landing page, the checker comparing it and each 26 U.S.C. citation on it a link; decision record
+  0020.)
 - Each ledger finding this increment applies appears once in its Done entry, applied or rejected with a reason.
 - A search of `docs/domain/` outside the stored sources and the research records finds each corrected claim's old
   wording only in its dated correction.
@@ -5867,12 +5921,1122 @@ docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618.)
   § 435.603(d)(1) and § 435.603(f)(4), and says which skills it loaded.
   (Added 2026-12-08: checked clause by clause against docs/domain/cms-2454-ifc/2026-11094.xml:3612 and against § 435.603
   as eCFR served it for 2026-12-04 in the inventory of 2026-12-08, its lines 15 and 48; decision record 0015.)
+  (Added 2026-12-13: under decision record 0020 the rows it names are in two topic files, the row on § 435.552(f)(2),
+  monthly-income-determined-from-magi-based-household-income, in topic 2.5's and the rows on § 435.603(d)(1) and
+  (f)(4) in the topic on household income; the expected answer is unchanged; decision record 0020.)
 
 ### Needs from you
 
 The owner's go before it starts; and, before any row, his acceptance of a decision record if this half's rows would take
 the topic file past 800 lines, as decision record 0016 has it (inventory 2026-12-08, section L). Nothing else, unless a
 site refuses automated requests, in which case a copy downloaded in a browser. (Added 2026-12-08; decision record 0015.)
+(Added 2026-12-13: the owner accepted decision record 0020 on 2026-12-09, "1- yes accept 0020.", and gave his go for
+this increment on 2026-12-13, so both needs are met; decision record 0020.)
+
+### Done, 2026-12-14
+
+For the owner, a reading route. Increment 2.5b is household income under MAGI: the topic "Household income: whose
+income counts, and what counts as income", a topic of its own under decision record 0020, which the owner accepted on
+2026-12-09 ("1- yes accept 0020."). Its rows are the extract's last `##` heading, at line 15186: 42 CFR 435.603(b)'s
+definitions of child, parent, sibling, tax dependent and family size, § 435.603(d), (e) and (f), and the sections of
+the Internal Revenue Code that (d) and (e) bring in. They reach community engagement through 2.5a's rows on
+§ 435.552(f)(2) and (g)(2), which have the agency determine monthly income "based on the individual's MAGI-based
+income, for their MAGI-based household, as defined at § 435.603" (`2026-11094.xml:3612`, `:3618`). The owner gave his
+go on 2026-12-13 at about 15:47 UTC: "now back to the work at hand. Where are we, ready to resume work in the 2.x
+increments?", read as his go.
+
+Where it ended, each count by a Python script over the working tree from 22:36 to 22:40 UTC on 2026-12-13, on the
+branch corpus-2.5b-household-income, uncommitted on e9f27f9, which is main, unless another command is named:
+- Rows: 58 `### ` headings under the topic's heading, 52 from the build and 6 from the review's fixes; 510 in the
+  extract, against 452 on main by `git show main:`. 36 are Tier regulation, 20 statute, 1 preamble and 1 agency
+  guidance; all 58 say "Error direction: dangerous"; 15 have State election yes and 43 no. 22 of main's rows differ on
+  the branch, by a comparison of every `### ` block with main's.
+- Start-here rows: 7, in `START_HERE['household-income']`. Topic 2.5 keeps its 9.
+- Stored sources: 151 manifest entries, 137 on main, so 14 new. The build stored 26 U.S.C. 36B, 61, 62, 85, 86 and
+  6012. The fix loop stored 26 U.S.C. 102 and 104, 26 CFR 1.61-2, CMS's FAQs 92581 and 93156, the 2012 final rule
+  (Federal Register document 2012-6560) and Revenue Procedure 2025-32, with the text derived from its PDF.
+- Open questions: 81 `### ` headings in `docs/domain/open-questions.md`, 64 on main, so 17 new, 15 from the build and 2
+  from the fixes. Of the 17, 4 are answered (on SSI, on child support, on workers' compensation beyond 26 U.S.C.
+  86(d)(3), and on the age in § 435.603(f)(3)(iii)), 2 are narrowed and still open (G2, on the 2026 filing test, and
+  the question on (e)(3)'s reach), and 11 are open with neither, so 13 are open. The file now holds 75 open, 5 answered
+  and 1 moved, and 16 "Narrowed on" sentences against main's 14. One question of main's changed, in its Raised only.
+- The skill: `references/household-income.md` is new, 453 lines by `wc -l`, its title, a 51-line opening and 58 rule
+  items in 7 groups (`grep -c '^- '`: 58). `income-and-seasonal-work.md` is 353 lines (317 on main), `SKILL.md` 126
+  (121) and `watch-list.md` 606 (517). The checker counts 510 skill items, one for each row.
+- Tests: 455 on main, by `git grep -c 'def test_' main -- tests` summed, and 455 after the fixes, by unittest's own
+  "Ran 455 tests". The review's checker change added no test: it changed two assertions of
+  `tests/test_field_values.py`, which holds 27 tests on main and now.
+
+The count. The build's 52 rows sat inside decision record 0015's 64. The review found that the build had left out
+provisions its paragraphs bring in, and the verification log estimated that every fix that adds a row would take the
+topic to about 87 rows, or about 65 at the narrowest reading, both past 64. It set out four options. The orchestrator
+recommended the first with the fourth: take the six rows the answered questions and the tips and gifts fixes need, and
+no more; and give the rest a later increment by a decision record. The owner answered on 2026-12-13 at about 20:30
+UTC: "Go with your recommendation. And proceed." So the fix loop added exactly 6 rows, 58 in all.
+
+Decision record 0024, "Give the rest of what counts as income an increment of its own, 2.5c", is the record that
+choice called for. The orchestrator drafted it after the fix loop, and the owner accepted it at about 21:49 UTC: "Yeah,
+I accept this, and your recommendations are solid." The recommendations were three: 2.5c after 2.8 and before
+increment 3; its inventory listing, for his decision, the other provisions 2.5b's rows name as not stored; and 0024
+placed with 2.5b's commit. What waits for 2.5c: 26 U.S.C. 62(a), every paragraph; 26 U.S.C. 63 as far as 6012(a)(1)
+brings it in; part III of subchapter B of chapter 1 of the Code beyond 102(a), (b) and (c)(1) and 104(a)(1), among
+them 104(a)(4), 125 and 131, which the review named, and 103, which 2.5b's Notes name; 26 U.S.C. 402(e)(3); and SSA
+1902(e)(14)(J), (K) and (e)(15). The orchestrator wrote 2.5c's plan section, its title and its fresh-session question;
+the owner accepted the record, not those words.
+
+Decision D8 is reversed in part by the orchestrator's ruling (b). D8 read decision record 0015's second exception as
+storing a provision only where a Note cites it, so that with no IRS amount stated there was nothing to store. The log
+showed the exception's subject is the provision, which is stored and cited in a Note. So Revenue Procedure 2025-32 is
+stored, G2 is narrowed and stays open, and still no row or Note states an IRS amount or a poverty-level figure.
+
+Then, in this order: how each check in "How you know it worked" came out, with the fresh-session runs; the docket and
+watch checks; the decision records and the change to the Formats, the checker and the tests; each paragraph of
+Delivers with the rows that carry it, the pointed passages, the inherited rows, the open questions, the skill, the
+manifest and the review pages, and the old-wording sweeps; the deviations from the plan; what is still unverified;
+every judgment call made without asking, by step, with those a later step reversed in an item of their own; the
+owner's calls, numbered; and the review. Line numbers are the working tree's from 22:36 to 22:44 UTC, by `grep -n`,
+before this entry is placed; the plan's own lines after this entry's place move once it is.
+
+Against "How you know it worked" in 2.5b's section, as observed:
+- Both suites, each as its own command, after the hand fixes, the last change to a tracked file: `/usr/bin/python3 -m
+  unittest discover -s tests` (3.9.6), "Ran 455 tests in 190.236s", "OK", exit 0, its output file last written at
+  22:34:05Z; `/opt/homebrew/bin/python3 -m unittest discover -s tests` (3.14.6), "Ran 455 tests in 202.650s", "OK",
+  exit 0, at 22:37:28Z. The orchestrator started both in the background at about 22:30 UTC. Earlier runs of both, each
+  455 and OK: by the build's checks step from 18:33:54 to 18:40:13 UTC (179.646 s and 196.117 s); by the fix loop's
+  last item after 21:51 UTC (194.725 s and 215.276 s); and after 0024 was placed (185.133 s, at 22:12:47Z, and
+  217.226 s, at 22:16:24Z).
+- `scripts/check-corpus.py` under both, after the hand fixes at about 22:30 UTC, exit 0 each: "Checked 510 rows (0 say
+  Verified: no, 0 verified by a person), 151 sources, 10 state facts (2 marked not published), 0 warnings, 510 skill
+  items." Main printed 452 rows, 137 sources and 452 skill items. `scripts/build-review-pages.py` before it: "Wrote 12
+  review pages in docs/review/.", exit 0.
+- The page: `docs/review/household-income.md`, generated, 642 lines, listed on `docs/review/README.md` in both lists
+  (lines 26 and 92) straight after topic 2.5's, and compared by the checker, which fails a stale page. Each 26 U.S.C.
+  citation on it is a link: 20 of its 58 "From:" lines cite 26 U.S.C., and all 20 are links, by `grep` at 22:38 UTC.
+  Two "From:" lines carry no link, the tips row's "26 CFR 1.61-2(a)(1); eCFR 2026-12-10", since `CFR_PART` takes titles
+  42, 28, 44 and 29 only, and the FAQ row's; the plan asks it of 26 U.S.C. alone.
+- Each ledger finding this increment applies is listed once below, under the ledger, applied or not with its reason.
+- The search for each corrected claim's old wording: listed below, after the analysis files, with its strings, its
+  command and its hits.
+- Each paragraph of Delivers, and each claim of each passage pointed, with the rows that carry it: listed below.
+- The fresh-session test, run by the orchestrator, each run an `agent://wf-coder` step at effort high whose prompt was
+  only the plan's question, "My wife works and I don't. Does her income count toward my Medicaid work requirement?",
+  with no skill named. The expected answer has five elements: (1) monthly income from MAGI-based income for the
+  MAGI-based household, as § 435.603 defines it; (2) a married couple living together each in the other's household,
+  whether or not they expect to file a joint tax return; (3) household income the sum of every member's MAGI-based
+  income, except as (d)(2) to (d)(4) provide; (4) the spouse's place in the household, the household income and whether
+  it is enough the agency's determination, labeled Deferred, the agency named; (5) the rows on § 435.552(f)(2),
+  § 435.603(d)(1) and (f)(4) cited by identifier, and the skills named.
+  - Before the review, on tree snapshot 9a61d7b9e2960132, the same before and after both runs. GPT-5.6 Sol
+    (wf_78aab83c14803ddf, 18:54:00 to 18:54:15 UTC) loaded hhs-benefits and medicaid-community-engagement unprompted
+    and cited 4 rows. Element 1 in part (no MAGI-based income in its words and no § 435.603), 2 met, 3 in part (the
+    (d)(1) row cited, (d)(2) to (d)(4) not named), 4 met, 5 met. It opened "Yes, generally, if you and your wife live
+    together" and gave the monthly threshold with its formula and no label. Claude Opus 5.5 (wf_e0f7a10eb906c8a6,
+    18:54:01 to 18:54:56 UTC) loaded the same skills, cited 10 rows and met all five; it too left the threshold
+    unlabeled.
+  - After the fixes, the placing of 0024 and both rounds of hand fixes, on snapshot 17d00ac2357a77d6 at 22:30:54 UTC
+    and again at 22:32:23 UTC. Sol (wf_9eb1c3eba0badeab, 22:31:24 to 22:31:36 UTC) cited 5 rows, all three the plan
+    names among them. Element 1 in part, as before; 2 in part, dropping "whether or not they expect to file a joint
+    tax return", which its first run gave; 3 in part, as before; 4 met; 5 met. It opened "Generally, yes, if you and
+    your wife live together" and again left the threshold unlabeled. Opus (wf_f34e7257b57de5c5, 22:31:25 to 22:32:17
+    UTC) cited 6 rows. Element 1 in part (no MAGI-based income, and not the row on § 435.552(f)(2)); 2 met; 3 in part
+    (the total of everyone in the household from a preamble row, not the (d)(1) row, and (d)(4)'s subtraction raised as
+    an open question); 4 met; 5 in part, the (f)(4) row cited and the other two not. It opened "Very likely yes, as CMS
+    reads the rule, if you are married and live together", an estimate of the kind `SKILL.md` bars ("gives no estimate
+    of whether the requirement applies to them, such as "probably" or "likely""), and labeled the threshold Computed.
+  - No run was context-free: each first record carried one context item, "Original user request", the orchestrator's
+    messages (3,355 characters before the review, 3,050 after). No run read or named anything under `.agents/`, by its
+    session records. The record of the runs after the fixes sums up that neither cites all three rows; its own element
+    list has Sol citing all three, and this entry follows the list, which names them.
+  - The misses are recorded, not tuned for, under the plan's standing call of 2026-11-14. Opus's estimate is a lead for
+    increment 5, the skill complete. Report 4 found the first runs broke no rule (R4-17).
+
+The docket and watch checks, under decision record 0007. One check stood for every edit: run read-only on main at
+e9f27f9 on 2026-12-13 from 15:53:19 to 16:06:22 UTC, standing for edits begun by 2026-12-14T03:53Z. The build's first
+edit was at 16:15:01 UTC, the fix loop's first at 20:32:56Z and its last item's at 21:51:11Z, and the hand fixes
+were at about 22:17 and 22:30 UTC, all inside that time. The orchestrator named no later check. Each query, with its
+UTC time and result:
+- Massachusetts v. Oz, D. Mass. 1:26-cv-12962, by CourtListener's search API: entries 152 on (15:53:57) and filed from
+  2026-11-07 (15:54:02), none; controls for 149 to 151 (15:54:07) and from 2026-11-06 (15:54:11) returned them. Its
+  time to appeal runs to 2026-12-28 (decision record 0014).
+- Taylor v. Kennedy, Jr., D. Md. 1:26-cv-03705: entries 85 on (15:54:20) and from 2026-12-03 (two 429s, then none;
+  again at 15:56:44, none); controls for 83 and 84 (15:56:00) and from 2026-12-02 (15:56:04) returned them; the public
+  feed for 84 (15:56:52) gave one item and for 85 on (15:56:53) none.
+- Appeals: the First Circuit for either case (15:56:58, 15:57:03), count 0; the Fourth Circuit for Taylor (15:57:07),
+  one 2023 case taken by its filing date to be another; four controls (15:57:12 to 15:58:28) as expected.
+- medicaid.gov (15:59:00 to 15:59:48): the three pages' items unchanged, the newest the inmates deck of 12/08/2026; 33
+  linked documents, none modified after 12/08/2026; the 8 stored medicaid.gov sources unchanged by SHA-256 but SMD
+  26-006's known re-made file.
+- The Federal Register (16:00:24 to 16:00:38): CMS, 2 paperwork notices; the Food and Nutrition Service, 0 by either
+  slug; the IRS, 3 notices; the Treasury, 12 notices, none on 26 U.S.C. 36B, 61, 85, 86 or 6012 or on modified adjusted
+  gross income; the Wage and Hour Division, 0; the term "community engagement" medicaid, 1, a Head Start rule; all 235
+  documents published from 2026-12-11 and 128 on public inspection read by title, none watched.
+- Colorado (16:01:59 to 16:03:06): HCPF's two pages as before; the Board's agenda lists Document A, MSB 26-03-02-B, the
+  8.100 text put to the Medical Services Board for emergency adoption on 2026-12-11; no minutes; the Secretary of
+  State shows 8.100's version effective 11/14/2026.
+- The CCF tracker (16:03:56 to 16:04:04): still version 3, byte for byte the stored copy. HFMA (16:04:11): unchanged,
+  a lead only, Colorado not named.
+- eCFR (16:04:20 to 16:04:40): parts 431 and 435 last amended 2026-07-31, § 500.20 2026-11-23, § 1.45R-1 2016-12-19,
+  part 273 2025-01-17; § 435.603 last amended 2017-01-20, so the stored copy of 2026-12-04 is current.
+- GovInfo (16:05:27 to 16:06:22): the newest title 26 edition served is the 2024 Edition, current through 2025-01-06;
+  45R, 151, 152 and 29 U.S.C. 206 give the stored copies byte for byte.
+- The watch list: the two items dated 2026-12-11, SMD 26-006's notification date and the Board's emergency reading of
+  8.100, came due and changed no row or state fact; no event item occurred.
+- The working answers in force under decision record 0023, counted on e9f27f9: 14, each dated 2026-12-10, 9
+  burdensome and 5 dangerous, with 6 Understood lines on 5 questions. Nothing from CMS or a court spoke to any.
+HCPF's Document A is a lead for increment 4 and changed nothing here: it is the rule text put to the Board, not a
+record that the Board adopted it, and nothing from it goes into the corpus. This increment adds no working answer and
+no Understood line (D10).
+
+Decision records. 0020, "Give household income under MAGI a topic of its own", lands as
+`docs/decisions/0020-give-household-income-under-magi-a-topic-of-its-own.md` (D1), its draft's line 1, a blank line and
+its lines 28 to the end, word for word: `diff` against the draft prints only `3,27d2`, the orchestrator's dated notes
+left out (run again at 22:41 UTC). Its Status reads "Accepted on 2026-12-09, decided by the owner". As D2 decided, its
+words true on 2026-12-08 and not now stay as accepted, and one mark in the plan's 2.5b section gives what holds on
+e9f27f9: the eight topic files at 4.60 to 12.38 lines a rule item, working-answer items left out, topic 2.7's 9.31 and
+the renewals topic's 12.38, and topic 2.5's file at 34 rule items and 1 working-answer item in 317 lines, 8.24 lines a
+rule item below a 37-line opening. Decision record 0006's Status gains "; and by 0020, for its list of topics" after
+0019's clause, and nothing else in 0006 changed (`git diff main`). 0006's topics, nine since 0019, are ten. The epic
+design's sentence on topic titles (`design.md:465` to `:469`) names 0020 for the tenth, corrected in place with its old
+words quoted. 0024, "Give the rest of what counts as income an increment of its own, 2.5c", was placed by the
+orchestrator's script after the fix loop, at about 22:09 UTC, as
+`docs/decisions/0024-give-the-rest-of-what-counts-as-income-an-increment-of-its-own.md`, byte for byte its draft (the
+Opus fix check's comparison). The draft placed differs from the copy put to the owner in two places: its Status,
+"Proposed" there and "Accepted on 2026-12-13, decided by the owner" here; and its second Consequences paragraph, which
+as put to him read that 2.5b's rows, topic file, open questions and Done entry, "which say the topic leaves these
+provisions to a later increment the owner decided on 2026-12-13, name 2.5c and this record once it is placed", and as
+placed reads that they "name 2.5c and this record wherever they leave one of these provisions to a later increment". The
+orchestrator made that change after his answer, in the turn that answered it: that turn's first command printed
+2026-12-13T21:49:50Z, and both copies were last written at 21:50:46 UTC by `stat`. 0024 supersedes nothing. The same
+script put 2.5c's box after 2.8's in the plan's list (line 22), a dated mark under the list (lines 41 to 43) and 2.5c's
+section after 2.5b's (from line 5936); changed the plan's 2.5b mark and three extract Notes from "a later increment the
+owner decided on 2026-12-13" to "increment 2.5c, as decision record 0024 decides"; and rewrote the Note of
+filing-exception-not-for-section-63c5-individual-with-income-over-limits to say Revenue Procedure 2025-32 gives the 2026
+amount under 63(c)(5) for a dependent, citing `rp-25-32.txt:547`, and that the row states none. Decision records 0015 to
+0019 and 0021 to 0023 are unchanged, by SHA-256 in both fix checks.
+
+The Formats, the checker and the tests, under ruling (e). Tests first: in `tests/test_field_values.py`,
+`test_recheck_triggers_from_the_list_with_dates_and_detail_pass` gained "statute amendment" in its passing string
+(line 93) and `test_a_malformed_recheck_fails` gained "Statute amendment" (line 100). Run alone, the first failed with
+"Recheck: 'statute amendment' is not a trigger from the list or 'date YYYY-MM-DD'" and the second passed already. Then
+`RECHECK_TRIGGERS` (`scripts/corpus_check/constants.py:30`) gained "statute amendment", and the Formats' Recheck list
+(`design.md:238` to `:239`) gained it with "(Added 2026-12-13: `statute amendment`; full review 2026-12-13, corpus
+R3-8.)". The trigger is on 20 rows, exactly the topic's 20 statute rows, and on none of main's 33 statute rows, which
+are left for a later change. The Note sentence that the Recheck triggers have none for an amendment of the Code left
+all 17 rows that held it. The Opus fix check removed the trigger in a clone and saw the first test fail; the second
+case guards the trigger's case and cannot fail from this change. The test count is 455 on main, by `git grep -c
+'def test_' main -- tests` summed, and 455 after the fixes, by unittest's "Ran 455 tests" under each Python.
+
+Each paragraph of 2.5b's Delivers, with the rows that carry it or the reason it has none, by identifier and line:
+- § 435.603(b)'s definitions: magi-child-defined (15188), magi-parent-defined (15213), magi-sibling-defined (15239),
+  magi-tax-dependent-has-meaning-in-435-4 (15262), which gives the term § 435.4's meaning and names increment 2.3's
+  tax-dependent-defined (6729), quoted and not rowed again, and magi-family-size-defined (15294), with the State's
+  choice for a pregnant woman. Each quotes (b)'s "For purposes of this section", so they are § 435.603's definitions,
+  kept apart in their Notes from § 435.554's parent-defined and dependent-child-defined.
+- § 435.603(d): household-income-is-sum-of-magi-based-income-of-household-members (15332), with "Except as provided in
+  paragraphs (d)(2) through (d)(4) of this section"; child-income-not-in-household-income-when-not-required-to-file
+  (15368); tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file (15428);
+  cash-support-from-claiming-taxpayer-in-household-income-at-state-option (15475); and
+  five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group (15521), every condition kept, § 435.4's
+  federal poverty level quoted and no figure stored or stated.
+- § 435.603(e): magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods (15565);
+  lump-sum-counted-as-income-only-in-month-received (15611), which cites SSA 1902(e)(14)(K) as a conflicting source
+  and picks no side; education-scholarships-awards-and-fellowships-excluded-from-income (15657); and the 8 rows on
+  (e)(3)(i) to (vi), from alaska-native-corporation-and-settlement-trust-distributions-excluded (15687) to
+  bureau-of-indian-affairs-student-financial-assistance-excluded (15995), the lead-ins of (e)(3), (iii) and (iv)
+  folded into the rows under them.
+- § 435.603(f): 14 regulation rows from household-of-taxpayer-not-claimed-as-tax-dependent (16036) to
+  taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules (16594), (f)(3)(iv)(A) and (B) folded into
+  household-rules-age-is-19-or-21-for-full-time-students-as-state-elects (16515), with
+  married-couple-living-together-each-in-other-spouses-household (16554) every word kept; and, from the fixes, the
+  preamble row full-time-students-19-or-20-may-share-household-with-parents-and-siblings-under-19 (16465). No row says
+  who is in a person's household; that is the agency's, and Deferred.
+- 26 U.S.C. 36B(d)(2)(B), 61(a), 85 and 86(d):
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts (16634), (i) to (iii) folded in;
+  gross-income-is-all-income-from-whatever-source-derived (16714), all 14 items with "(but not limited to)";
+  unemployment-compensation-is-in-gross-income (16863), (b) folded in; and the 4 rows on 86(d), from
+  social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit (16914), (d)(4) folded in,
+  to early-delivered-social-security-check-deemed-received-in-next-month (17080). 85(c), "Special rule for 2020", is cut
+  under 0015's first exception, and 86(a) to (c), (e) and (f) are cut, read against 36B(d)(2)(B)(iii).
+- From the fixes, on what counts as income: tips-are-income-to-the-recipient (16814), on 26 CFR 1.61-2(a)(1);
+  workers-compensation-for-injury-or-sickness-not-in-gross-income (17125), on 26 U.S.C. 104(a)(1) and its lead-in;
+  cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi (17174), Tier agency guidance, on
+  CMS's FAQs 92581 and 93156; gifts-and-inheritances-not-in-gross-income-but-income-from-them-is (17223), on 102(a)
+  with (b) folded; and employer-transfers-to-employee-not-excluded-as-gifts (17277), on 102(c)(1).
+- 26 U.S.C. 6012(a)(1): 10 rows from return-required-of-individual-with-gross-income-at-or-over-exemption-amount
+  (17317), which carries the 2026 reading across 6012(f), (a)(1)(D)(ii), 151(d)(5) and Public Law 119-21 sec. 70103,
+  labeled an inference no stored source states, to
+  filing-exemption-amount-has-section-151d-meaning-and-is-zero-for-151d2-individual (17836), (C)(i)'s conditions
+  folded into its row. 6012(f) is quoted in a Note; 6012(a)(2) on is not reached, since § 435.603(d)(2) names (a)(1).
+- The claim that SSI does not count rests now on the FAQ row, with the 86(d)(1) row's reading that SSI is title XVI
+  and not a "social security benefit", an inference it labels. Quoted in a Note, as increment 2.3's: § 435.4's tax
+  dependent, with 26 U.S.C. 152, in magi-tax-dependent-has-meaning-in-435-4. Cited in Notes: 26 U.S.C. 62, stored and
+  quoted, (a)'s lead-in and (a)(1), in the 36B and tips rows; 63, not stored and left to 2.5c; 103, 911 and 6013, named
+  as not stored; § 435.956(f), named as increment 2.6b's; and the federal poverty level, its definition quoted.
+- The two open questions of 2.5's item: G1, "Does the subtraction of 5 percentage points of the federal poverty level
+  in 42 CFR 435.603(d)(4) apply to the monthly income tested for community engagement?" (2119), open, raised by the
+  (d)(4) row and 2.5a's rows on (f)(2) and (g)(2); and G2, on the 2026 filing test under 6012(a)(1) (2150), narrowed.
+  No row picks an answer to either.
+- Stored as served, each with a manifest entry and its command. The build's six, from GovInfo's United States Code,
+  2024 Edition, current through 2025-01-06 by each file's `currentthrough:20250106`, fetched from 16:27:08 to
+  16:27:09Z through `https://www.govinfo.gov/link/uscode/26/<section>?type=usc&year=2024&link-type=html`, each 200
+  with one redirect: `26-usc-36b-...` (54,635 bytes), `-61-` (22,981), `-62-` (65,226), `-85-` (13,205), `-86-`
+  (27,366) and `-6012-` (39,887), each under `docs/domain/sources/govinfo/` and ending `-2024-edition-2026-12-13.html`.
+  36B, 61, 85 and 6012 matched by `cmp` the sizing's copies of 2026-11-13; 62 and 86 matched the inventory's recorded
+  sizes. The fix loop's eight, from 20:33:29 to 20:34:05Z, each with `date -u` first and curl's `-w` line, each
+  matching by SHA-256 the verification log's copy: `cms/faq-92581-2026-12-13.html` and `cms/faq-93156-2026-12-13.html`
+  (medicaid.gov, the deck entry's Chrome header set, byte-identical between 19:47Z and 20:33Z);
+  `govinfo/26-usc-102-2024-edition-2026-12-13.html` and `-104-` (2024 Edition); `ecfr/2026-12-10/26-cfr-1.61-2.xml`
+  (title 26's up-to-date date, read at 20:33:48Z); `federal-register/2012-6560.xml` (77 FR 17144, 2012-03-23, the
+  Federal Register's full-text XML); and `irs/rp-25-32.pdf` with `irs/rp-25-32.txt`, made by
+  `swift scripts/extract-pdf-text.swift`, exit 0, 1,045 lines. The 2.5 mark of 2026-11-13 on 36B and Public Law
+  119-21 holds for each Code section: the law amends 36B(c), (e) and (f) and not (d), and none of 61, 62, 85, 86, 102,
+  104 or 6012 (string searches of the stored law, each hit read). Under ruling (h), from report 6, Public Law 119-111,
+  approved 2026-09-18, amends 62(d)(1) and the heading of 62(a)(2)(D), which the 2024 Edition does not show; no row or
+  Note quotes either, the law is not stored, and 62's manifest note and the watch list say so. Not stored again:
+  § 435.603, whose copy of 2026-12-04 is current; 26 U.S.C. 151 and 152 (D7).
+- `supporting-regs/README.md` section 1, by dated marks where the rows show it differs from § 435.603: 1.1 (the
+  taxable year, "of the taxpayer", G2 named on the filing-threshold box, and (d)(3)'s opening condition); 1.2 (its
+  (e)(3) list a summary, the question on (e)(3)'s reach named, and SSI now resting on the FAQ row and the 86(d)(1)
+  row); 1.3 ((f)(5)'s procedures, and "rather than residence" corrected); 1.4 (corrected to (g)(2)'s own text, then a
+  mark that the subtraction is (d)(4)'s, naming G1); and 1.7 (the pregnant woman's own family size). Section 4's three
+  options made State elections of their rows, each marked: (d)(3) at line 241, (f)(3)(iv) at 242, (b)'s family size at
+  245. Nothing added to `state-options.md` (D13).
+- Its rows in a topic file and on a review page of their own, under 0020: `references/household-income.md` and
+  `docs/review/household-income.md`. The start-here rows, chosen by decision record 0006's rule over this increment's
+  rows, are the 7 that carry section 12's entries 2 to 5: the two (d)(2) rows, the (d)(3) row, the 36B row for entries
+  2 and 3, and the 61(a), 85 and 86(d)(1) rows. Topic 2.5 keeps its 9 (D12). `SKILL.md`'s Topics list gains its own
+  item, the last (lines 74 to 78); topic 2.5's item is unchanged; each topic's opening and orientation points to the
+  other. The description gains no words. Projected at 554 to 768 lines at 63 rule items, the file came to 375 lines
+  after the build, 452 after the fix loop and 453 after the hand fixes, never near the 750-line flag or the 800 of
+  decision record 0016.
+- Section 12's 4 entries, at `what-matters-most.md:746` to `:749` as committed at e9f27f9, each quoted in the form D11
+  decided, `docs/domain/cms-2454-ifc/what-matters-most.md:<line> at e9f27f9 "<error>"`, then its correction in words:
+  entry 2, "SSDI, unemployment, investment, and rental income don't count", in the 61(a) row (the full assessment) and
+  the 36B, 85 and 86(d)(1) rows; entry 3, "Taxable interest and dividends count", in the 36B row; entry 4, "The whole
+  household's income counts", in the two (d)(2) rows; entry 5, "Money from family counts", in the (d)(3) row. Each
+  holds against the rows; each says more than them where they are silent or narrower: entry 2's SSI and child support
+  clause, now answered by the FAQ row, and its "the ones excluded", which leaves out (e)(2)'s and (e)(3)'s exclusions;
+  entry 4's "members", since (d)(2)(i) and (ii) each reach only certain individuals; entry 5's "Only", since a member's
+  own income counts under (d)(1) and gifts are now the 102 rows'. The 8 quotes were checked by script against their
+  lines at e9f27f9 by the build: 8 true.
+- Pointers, each claim with the row that carries it, in the next list.
+- The section 12 pointer (`what-matters-most.md:769` on, its line at 771): the 28-entry table gives way to one pointer
+  line naming 55 rows in entry order, every identifier a `### ` heading (script at 22:41 UTC: 55 of 55); entry 27's row,
+  coverage-continues-during-noncompliance, was found by hand. Kept after it, with dated marks: "Every one of these
+  errors has been gotten wrong in this project's own documents or code at least once."; entry 2's SSI and child support
+  clause, corrected and now naming the FAQ row; and entry 23's "no verification rule", marked as in section 6.
+- The inherited rows notice-says-how-to-show-compliance (507) and adverse-notice-names-both-failures (833), rechecked
+  for the State elections on (b)'s family size, (d)(3) and (f)(3)(iv): no change to either. Each leaves the State's
+  choices to the State election fields of the rows on § 435.552, which reach § 435.603 through
+  monthly-income-determined-from-magi-based-household-income, whose field now names every § 435.603 election the new
+  rows carry.
+- individual-acting-on-behalf-defined (5988), compared with the (f) rows: no change. Its Note quotes the preamble's
+  "an adult in the applicable individual's household, as defined in" § 435.603(f) (`2026-11094.xml:1410`) and cites
+  36B(d)(1), not a paragraph this increment rows. The rows of 2.7a and 2.7b: an `awk` over every `### ` block for
+  § 435.603(b), (d), (e) or (f), 36B, 6012, 26 U.S.C. 61, 85 or 86 and "MAGI-based household" found none in the topics
+  "Which months are checked, how often, and when the requirement starts" and "Renewals every 6 months, from 2027", so
+  none was compared under decision record 0017.
+
+Each claim of each passage pointed, with the rows that now carry it. Lines are the files' now.
+- `rule-extract.md` 2.6, "Monthly income" (heading at 196): its text gives way to one pointer line (198 to 219) naming
+  28 rows. The threshold: monthly-income-at-least-federal-minimum-wage-times-80-hours,
+  federal-minimum-wage-7-25-an-hour and applicable-minimum-wage-is-federal-rate-in-effect-when-applied. Tipped, youth
+  and State wages: no-tipped-wage-for-the-income-threshold, no-youth-introductory-wage-for-the-income-threshold and
+  no-state-minimum-wage-for-the-income-threshold. MAGI-based income and household:
+  monthly-income-determined-from-magi-based-household-income and
+  monthly-income-counts-earned-and-countable-unearned-income. (d)(1) and (d)(2), "whether or not they actually file"
+  and "not age": the (d)(1) row and the two (d)(2) rows. Composition by tax relationships: the (f) rows. Rejecting
+  earned-only: monthly-income-not-only-earned-income, with monthly-income-counts-income-of-everyone-in-the-household.
+  Each month of the review period: monthly-income-taken-for-each-month-of-the-review-period. Kept after the pointer:
+  the "asymmetric and per-person" gloss, marked an inference from § 435.603(f) no row states, its "rather than
+  residence" corrected (line 224); and the source-tier block, with the plan's page mark that line 674 of the text is on
+  91 FR 33361, 33348 being the document's first page. From the review (R3-6), the block's "Cite that, not this section,
+  for any household-income claim." and caveat 1's sentence at line 33 now send a reader to the topic's rows and their
+  stored source, each with a dated correction quoting the old words (lines 33 to 35, 235 to 236).
+- `what-matters-most.md` section 6, on MAGI-based household income (444 to 589): the heading and its five subsection
+  headings kept, each with its own pointer line dated 2026-12-13, the form section 5 uses. Its opening (446):
+  monthly-income-determined-from-magi-based-household-income, the (e) lead-in row and the 36B row, its "Cite the raw
+  text" blockquote kept word for word. "What that means concretely" (458, 16 rows): earned and unearned income,
+  monthly-income-not-only-earned-income, the 61(a) row for wages, self-employment and gig work, interest, dividends and
+  rents, the 85 row, the 36B row for tax-exempt interest, the 86(d)(1) row for Social Security and SSDI, the (e)(1),
+  (e)(2) and (e)(3) rows. Its kept lines, as the fixes left them: tips, marked to the tips row (472 to 474); SSI, its
+  lines kept word for word and marked to the FAQ row and the 86(d)(1) row, its § 435.603(j)(1) sentence narrowed to
+  eligibility without an income determination (476 to 484); child support received, marked to the FAQ row (486 to
+  489); gifts, marked to the two 102 rows and the (d)(3) election, with loans still Unverified (490 to 496). "The
+  household is a tax household" (502, 20 rows): the (d) rows, the (f) rows,
+  monthly-income-counts-income-of-everyone-in-the-household and
+  monthly-income-taken-for-each-month-of-the-review-period; kept, "The test is the filing threshold, not age." with its
+  examples, marked as applying (d)(2)(i) in ways no row states and naming G2, and the asymmetric gloss, its "not
+  residence" corrected (534). "Two consequences" (541): the (f)(4) row, the (d)(1) row and
+  monthly-income-determined-from-magi-based-household-income, the paragraph kept with a mark tying its 5 percentage
+  point disregard to § 435.119 and the (d)(4) row and naming G1. "The threshold" (561): 2.5a's six threshold rows.
+  "Seasonal workers" (568): 2.5a's 11 rows; kept, "The IFC provides no verification rule for seasonal-worker status
+  anywhere", marked that the rows on verification are 2.6a's and 2.6b's.
+- Section 12, above. `state-options.md` and `HR1-Impact-Summary.md`: no claim of this increment's subjects found, so
+  unchanged.
+
+Line references these edits moved, each handled. In `what-matters-most.md`, 11 of main's rows cited section 12's
+lines 745 to 770, which the pointer removed; as D11 decided, each now reads "<line> at e9f27f9" with a `Corrected:`
+field reading in `what-matters-most.md:769`. In the README, this increment's own rows' references to its section 4
+were renumbered in place. In `open-questions.md`, the build's rewrap of one Raised line in the question at 756 turned
+one line into eight (`git diff main`: `@@ -767 +767,8 @@`), so every later line moved by 7, not by 6 as the draft of
+this entry said (R2-1, R6-5). Pointers in the plan's Done entries into that file past 767 now land 7 lines short, 952,
+1126, 1546 and 1985 among them, whose lines are now 959, 1133, 1553 and 1992. Pointers in dated Done entries are
+history and are left as they are (R2-15, D6): report 2 confirmed four in 2.10's Done entry, now at the plan's lines
+11203, 11320 and 11373, each to `delivery-plan.md:8898`, whose line is now 9028, and 11283, to
+`open-questions.md:1985`. No tracked file outside the plan's Done entries cites an extract line past 9100.
+
+The inherited rows changed, 22 of main's, by identifier and line, with 16 Added marks "(Added 2026-12-13; delivery
+plan, 2.5b's Delivers.)" and 23 `Corrected:` fields of 2026-12-13 among them (block comparison with main):
+- Section 12's references, one `Corrected:` each (D11): notice-response-period (32),
+  seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours (14027), seasonal-worker-defined
+  (14069), seasonal-basis-defined (14120), monthly-income-not-only-earned-income (14356),
+  monthly-income-counts-income-of-everyone-in-the-household (14519),
+  income-below-threshold-may-be-counted-as-work-hours (14790),
+  income-as-work-hours-is-income-divided-by-federal-minimum-wage (14841),
+  seasonal-average-is-the-6-months-before-the-month-assessed (14995),
+  seasonal-average-at-renewal-taken-for-each-month-assessed (15047) and
+  income-credited-as-work-hours-combined-with-other-activities (15089). notice-response-period's field of 2026-12-08
+  stays as written.
+- State elections that named "the options of § 435.603 under (d)(3), (f)(3)(iv), (h)(2) and (h)(3)" now also name
+  (f)(5)'s procedures and, if (d)(4)'s subtraction applies to the income, (b)'s count of a pregnant woman, each with a
+  `Corrected:` field: monthly-income-determined-from-magi-based-household-income (14170),
+  seasonal-average-income-determined-from-magi-based-household-income (14254),
+  monthly-income-means-household-income-used-for-medicaid-eligibility (14315),
+  monthly-income-counts-earned-and-countable-unearned-income (14468),
+  monthly-income-counts-income-of-everyone-in-the-household (14519) and, from report 6 (R6-2),
+  magi-methods-for-community-engagement-income-no-separate-determination (14398).
+- The two (h) rows, from the review (R1-4): applicants-budget-period-current-monthly-household-income (14614) and
+  current-beneficiaries-budget-period-current-monthly-or-projected-annual (14656) take (b)'s option in their State
+  election on the condition that (d)(4)'s subtraction applies, each with a `Corrected:` field quoting main's words;
+  the applicants row's Note had been corrected by the build to say the option can change the amount subtracted.
+- Pointers to 2.5b's rows gaining identifiers, Added: the rows above, plus
+  monthly-income-taken-for-each-month-of-the-review-period (14571),
+  budget-period-may-include-reasonably-predictable-future-income (14696),
+  no-tipped-wage-for-the-income-threshold (13905), whose pointer now names the tips row, and 2.4's
+  self-employment-and-independent-contracting-are-work (9173).
+- The three Notes that called 36B "not stored" (monthly-income-determined..., monthly-income-not-only-earned-income
+  and monthly-income-counts-earned...) now name the stored copy and the 36B row, Corrected. In the first, the review
+  moved the build's parenthetical so main's bare `:15` again follows the eCFR path (R2-2); main's words did not change.
+- Compared and left as they were by the inherited-rows step: tax-dependent-defined (6729), which quotes § 435.4 and
+  26 U.S.C. 151 and 152, no § 435.603 paragraph; and three of topic 2.5's rows the search found,
+  monthly-income-at-least-federal-minimum-wage-times-80-hours, income-below-threshold-may-be-counted-as-work-hours
+  (changed only in its section 12 reference) and income-as-hours-only-below-threshold-without-information-on-hours,
+  each naming the (f)(2) row or quoting the preamble's "MAGI-based household" with no 2.5b pointer.
+
+The open questions, in `docs/domain/open-questions.md`, each new one with its line, in the Formats' open form or
+decision record 0022's answered form, none given a working answer or an Understood line (D10). Each row whose Note
+admits a silence names its question by title, "This is the open question "<title>" in docs/domain/open-questions.md,
+which this row does not answer." Each was read first against the preamble's worked examples (`2026-11094.xml:680` to
+`:700`), which compare a month's income with the threshold and speak to none of them.
+- Open, 11, each "Who can answer: CMS" unless said: G1 (2119), above; "For a month assessed for community engagement
+  that falls in an earlier taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f)
+  use?" (2204); "Is pay a person elects to put before tax into a retirement plan or a cafeteria plan counted in the
+  MAGI-based income tested for community engagement?" (2285), from the fixes (R4-6, ruling (f)), Who can answer "a
+  policy person", its Note naming 2.5c and 0024; "Is income counted for a month assessed for community engagement in
+  the month it is earned or in the month it is received?" (2304), 2.5a's lead R4-23; "Do SSA 1902(e)(14)(J) and (K), on
+  parent mentor compensation and on lottery and gambling winnings, govern the MAGI-based income tested for community
+  engagement where 42 CFR 435.603(e) says otherwise?" (2340), its Why it is open now "the sources conflict; the sources
+  are silent", narrowed in its sentences to (J) and (K)(i)(II) to (IV) against (e) and (e)(1), with (e)(15) added as a
+  Source (R4-11, R4-12, ruling (g)), its title unchanged; "How is a scholarship, award or fellowship grant used partly
+  for education and partly for living expenses counted under 42 CFR 435.603(e)(2)?" (2399); "Which conditions must
+  property meet for distributions from it to be excluded under 42 CFR 435.603(e)(3)(ii)?" (2413); "In a State that
+  includes a tax dependent's cash support under 42 CFR 435.603(d)(3), what amount of support is nominal?" (2429), Who
+  can answer "CMS, or Colorado's HCPF for Colorado"; "What do the words of the household rules in 42 CFR 435.603(f)
+  that the section does not define mean: living with, living together, married, spouse, non-custodial parent, most
+  nights and full-time student?" (2442), with 26 U.S.C. 152's definitions added as Sources that do not settle it
+  (R4-10); "Is a spouse on a joint tax return who does not live with the individual in the individual's household
+  under 42 CFR 435.603(f)(1)?" (2484), from the fixes (R4-8); and "What are a lump sum under 42 CFR 435.603(e)(1), and
+  a reservation and near under (e)(3)(iv)(A)?" (2520).
+- Narrowed and open, 2: G2, "Which test and which amounts decide whether a person is required to file a tax return
+  under 26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses it?" (2150),
+  narrowed by `irs/rp-25-32.txt:534`, which gives the 2026 standard deduction amounts and not the test, its "no
+  stored source states the test and the amounts" now "no stored source states the test" (ruling (b)); and "Do the
+  American Indian and
+  Alaska Native exceptions of 42 CFR 435.603(e)(3) leave income out for anyone who receives it, or only for American
+  Indians and Alaska Natives?" (2372), narrowed by the 2012 preamble at `2012-6560.xml:2382`, the 8 rows unchanged
+  (R3-2, ruling (c)).
+- Answered, 4, each under its old title with the row it rests on: "Does supplemental security income count in the
+  MAGI-based income tested for community engagement?" (2242), by the FAQ row; "Does child support received count in
+  the MAGI-based income tested for community engagement?" (2257), by the FAQ row; "Does a workers' compensation
+  benefit count in the MAGI-based income tested for community engagement, beyond the part 26 U.S.C. 86(d)(3) treats as
+  a social security benefit?" (2269), by the 104(a)(1) row and the FAQ row (R3-1); and "Does the age in 42 CFR
+  435.603(f)(3)(iii) limit the parents in a household as well as the siblings?" (2507), by the 2012 preamble row, whose
+  reading that the age limits the siblings is labeled an inference (R3-3, hand fixes).
+- Main's questions rechecked: "While the personal exemption amount is zero, is a person someone's tax dependent under
+  42 CFR 435.4?" (756), not settled, its Raised gaining 8 of the new rows; and "What does household mean in the SNAP
+  exclusion of 42 CFR 435.554(c)(7)?" (470), with its working answer since 2.10, untouched: no row or question of this
+  increment speaks to the SNAP household, and the topic file and `SKILL.md` now say the two households differ (R4-13).
+- Dissolved, no question: 2.5a's lead R4-7, two applicable spouses on one household income, since each spouse's
+  monthly income is their own household's, which holds the other (`42-cfr-435.603.xml:15`, `:48`;
+  `2026-11094.xml:674`, `:680`). 2.5a's lead "an amount subtracted" is G1. The build's two leads not raised, on gifts
+  and on tips, are answered by the rows the fixes added.
+
+The ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, 253 lines and unchanged on the branch (`git diff main
+--quiet`), searched by the build after its last edit with `git grep --untracked -i -F -c`, one `-e` for each of 54
+strings (the inventory's 33, the spellings minimum-wage, self-employment, six-month, 6-month, month-by-month and
+filing-threshold, and retro, 2026, wage, tip, L4-20, L4-19, L8-20, child support, tax-exempt, interest, dividend,
+rental, spouse, married and 6013), then `-n` for each: 81 lines in all. Each finding the hits reach, once:
+- Applied in part: L8-20 (line 144), README section 4's options: (d)(3), (f)(3)(iv) and (b)'s family size are State
+  elections of their rows; `state-options.md`'s schema is increment 4's. Covered further: L2-14 (92) and L4-20 (107),
+  applied in 2.5a, now carried also by the (d)(1) row and the (f) rows.
+- Not this increment's, each another topic's or another increment's: L4-19 (106), Indiana's conversion; L5-2 (112) and
+  the ledger's open question 4 (223), Colorado, increment 4; L1-9 (82), the premium tax credit bar, the row
+  notice-says-consequences-including-premium-tax-credit; L4-9 and L4-10 (53, 54), hardship events, 2.3b's; L8-3 (64),
+  a caregiver's tax dependent, 2.3b's; L8-10 (70), caregiver household, 2.1's; L7-7 (126) and open question 1 (220), the
+  SNAP household, 2.1's and the question at 470; L8-11 (71), error-rate penalties; L5-12 (116), Colorado's frailty
+  indicators; L2-2, L2-5, L3-6, L4-14 and line 175, six-month renewals and lookbacks; L5-9 (115), retroactive requests;
+  L7-5 (63), "tip" inside "stipulation"; "SSI" inside other words at 10 lines; and 58 lines holding "2026", each a date,
+  none on household income, MAGI, what counts as income or the filing requirement.
+- Dangerous: 35 lines say dangerous (`grep -ci dangerous`, 35 now). The plain intersection of the 54 strings' hit lines
+  with them is 12 lines (53, 54, 57, 61, 64, 70, 82, 86, 92, 103, 114, 115), report 6's count (R6-8). The build's 5 are
+  those of the 12 whose finding, read, is on a term of this increment's subject: L4-9 and L4-10 (unemployment), L8-3
+  (tax dependent), L8-10 (household) and L1-9 (36B). The other 7 are "SSI" inside other words (57, 61, 114), six-month
+  renewals (86, 103), retroactive requests (115) and L2-14 (92), burdensome in the part this topic reaches. All 5 are
+  other topics' findings. Rejected: none. `L3-statute-litigation.md` holds no hit for 435.552 or 435.603.
+
+The skill, under `.kiro/skills/medicaid-community-engagement/`:
+- `references/household-income.md`, new, 453 lines: the extract's heading as its title; an opening of prose saying
+  what the topic holds and the sources the fixes added, that § 435.552(f)(2) and (g)(2) bring it in and topic 2.5's
+  file holds the income routes, that who is in a household, the household income, whether a member is expected to be
+  required to file and whether the income is enough are the agency's and Deferred, the State's choices as Conditional,
+  the Code copies' currency, the open questions by title and the answered ones by subject, and that its household is
+  § 435.603(f)'s and the SNAP exclusion's is another (R4-13); then 58 rule items in 7 groups in extract order, each its
+  Rule at full length, ending in its identifier and citation. From the fixes: the 85 item's State-choice sentence gone
+  (R1-3); "The paragraph names no age." in the (d)(2)(i) item (R5-1); a sentence in the Definitions prose that family
+  size reaches the monthly income only through (d)(4) (R4-19); the 36B item saying adjusted gross income is gross
+  income minus the deductions of the Code's definition, among them those of a trade or business that does not consist
+  of the person's services as an employee (R4-1, the Opus fix check's finding 2); the (e)(1) group prose on the
+  conflict and the silence (R4-11, R4-12), the (e)(3) prose on the 2012 preamble (R3-2), and the Code group's prose
+  leaving 62 and the rest of part III to increment 2.5c, as decision record 0024 decides (the Sol fix check's finding
+  2).
+- `references/income-and-seasonal-work.md`, 353 lines: its opening points to the new topic, each change marked
+  Corrected 2026-12-13 citing 0020; five items restated from their rows' corrected State elections and "later rows"
+  pointed to the rows on (d)(2) to (d)(4), the group prose with a dated mark (R6-1, R6-2); the (h) items restating the
+  conditional election (R1-4).
+- `SKILL.md`, 126 lines, under its 500: the Topics item above. The description is unchanged.
+- `watch-list.md`, 606 lines: the eCFR item for 29 CFR 500.20 and 42 CFR 435.603 (line 389) gains "Rows also" for the
+  topic's § 435.603 rows and 26 CFR 1.61-2's copy of 2026-12-10; a new item (456) for an amendment of 26 U.S.C.
+  36B(d)(2)(B), 61(a), 62(a), 85, 86(d), 102(a) to (c), 104(a) or 6012(a)(1), by an Act or a later edition, naming the
+  rows that quote or name them and recording Public Law 119-111 as having occurred on 2026-09-18; a new item (496) for
+  the IRS's amounts for each taxable year, naming the stored Revenue Procedure and the 2027 publication as its next
+  event, not looked for on 2026-12-13; and the final-rule item (342) gains "Rows also" for the 22 rows of the Code
+  range and the 2012 preamble row (ruling (e)).
+
+The manifest gains 14 entries, sorted by path, nothing removed (151 entries, every path present and every file under
+`docs/domain/sources/` listed, by the fix loop's last item). Each note says what the rows cite, the edition and its
+currency, and the search of Public Law 119-21. 62's note, after the hand fixes, says Public Law 119-21 amends no words
+of 62, that Public Law 119-111 amends 62(d)(1) and the heading of 62(a)(2)(D), and that the 2024 Edition stands for
+(a)'s lead-in and (a)(1), which Notes quote. The 102 and 104 notes say their currency is an inference from the search
+of Public Law 119-21, no later Act searched; the Opus fix check found, on the Law Revision Counsel's pages, 102 last
+amended in 1986 and 104 in 2018. The PDF's note says no row or Note states a figure from it.
+
+The review pages. `docs/review/household-income.md`, generated, 642 lines. `ORIENTATION['household-income']`: 8
+paragraphs, 2,138 words, 89 sentences, the longest 39 words and the average 24.0, by the fix loop's rule (split at
+. ? or ! before a capital, a section sign, a digit or a parenthesis, U.S.C. kept whole), rerun at 22:38 UTC; it names
+45 rows, each linked, and 14 "open question", paired in `ORIENTATION_QUESTIONS`'s order with the topic's open
+questions. It writes the Code as "section 6012(a)(1) of the Internal Revenue Code", since the generator links no
+citation in an orientation. Topic 2.5's orientation names the new page in words and, from the review, adds a sentence
+naming household-income-is-sum-of-magi-based-income-of-household-members, which the generator links across pages
+(R5-3). No `CHOICE_PAIRS` entry: each State election here sits on one row. `scripts/review_pages/constants.py` is
+1,092 lines (897 on main). The links: no code changed; the build's links step ran `review_pages.links.cite` on every
+Citation form the rows use against the real manifest and against an in-memory one with 13 decoy entries, and 36B took
+no copy of 36's, 6012 none of 601's, and no title another's.
+
+The old-wording sweeps. The build's, after its last edit, `grep -rn -i` over `docs/domain` outside `sources/` and
+`research/`, and the skill, for residence, SSI, supplemental security, child support, disregard, 138, 33348, filing
+threshold, tax-exempt, "ones excluded", asymmetric, per-person and MAGI: each corrected claim's old words only in its
+dated correction. This entry's, at 22:39:28 UTC, `git grep --untracked -n -F -i '<string>' -- docs/domain .kiro
+scripts ':!docs/domain/sources' ':!docs/domain/research'`, one run a string: "rather than residence", 1
+(`rule-extract.md:224`, its correction); "not residence", 1 (`what-matters-most.md:534`, its correction); "the ones
+excluded", 6 (`what-matters-most.md:806`, its correction, and 5 Notes quoting section 12's error to correct it);
+"disregards except the 5% FPL disregard", 1 (README:130, its correction); "Cite that, not this section", 1
+(`rule-extract.md:236`, its correction); "cite that document, not this one", 0, its correction's quote wrapping
+across lines; "later increment the owner", 0; "Recheck triggers have none", 0; "increment 2.5b stores it", 1 (a
+`Corrected:` field's quote, extract 14249); "which later rows will carry", 0; and the unemployment row's old election,
+0. `git diff main -U0 | grep -c '^+.*119hr1enr'`: 0. The hand fixes' sweep, after the Sol fix check showed the
+orchestrator's own sweep had missed the untracked topic file, used `--untracked` for "later increment the owner",
+"owner decided on" and "decided on 2026-12-13" and found no other place leaving one of 0024's provisions to a later
+increment. The sweep under decision record 0023, by the build over every added line, for 2.10's term list: 28 hits,
+each read, none a problem; the Opus fix check found no added line reporting CMS's words from a setting it did not
+publish.
+
+Deviations from the plan:
+- The topic's placement: the plan's Delivers put the rows in topic 2.5's file and page; decision record 0020 gives
+  them a topic, file and page of their own, each change marked in the plan.
+- The count. The review's fixes would have taken the topic past decision record 0015's 64, by its estimate to about
+  87 rows, or about 65 at the narrowest. The owner chose six rows, 58 in all, and decision record 0024 gives the rest
+  to increment 2.5c: 26 U.S.C. 62(a), every paragraph; 63 as far as 6012(a)(1) brings it in; part III beyond 102(a), (b)
+  and (c)(1) and 104(a)(1), among them 104(a)(4), 125 and 131; 402(e)(3); and SSA 1902(e)(14)(J), (K) and (e)(15).
+- D5's reason for leaving 62 and 63 unrowed, "so that the count stays at or under 64", is not one of 0015's
+  exceptions, as the review showed (R1-5); 0024 replaces it as the reason, under 0015's third exception.
+- D8 reversed in part by ruling (b): Revenue Procedure 2025-32 stored, beyond the plan's list, and G2 narrowed.
+- 26 U.S.C. 62 stored, beyond the plan's five sections, so that Notes may quote 62(a) (D5, marked); and, from the
+  fixes, 26 U.S.C. 102 and 104, 26 CFR 1.61-2, CMS's FAQs 92581 and 93156 and the 2012 final rule.
+- Six rows beyond the plan's paragraphs, from the fixes: a Treasury regulation row, a guidance row, a preamble row
+  and three statute rows on part III.
+- Main's 33 statute rows are left without the `statute amendment` trigger, for a later change (ruling (e)).
+- Folds: 11 of 63 candidates, 2 of them (C17, C20) not marked "or folds" in the inventory; 17 marked candidates kept.
+- SSA 1902(e)(14)(J) and (K), not in the inventory, cited in the (e)(1) row as a conflicting source with an open
+  question, and (e)(15) added to that question by the review; no row on any of them.
+- 15 open questions beyond the plan's two: 13 from the build, from Notes that admit a silence a person's household
+  income can turn on, and 2 from the fixes; 4 of the 17 answered by the fixes and 2 narrowed.
+- `supporting-regs/README.md` 1.3 and 1.7 marked as well as 1.1, 1.2 and 1.4, and "rather than residence" corrected in
+  `rule-extract.md` 2.6, `what-matters-most.md` section 6 and README 1.3, which the plan did not name; and
+  `rule-extract.md`'s two sentences sending a reader to the README corrected (R3-6).
+- The Formats, the checker and its tests changed (ruling (e)); the plan's Deliberately not did not foresee a checker
+  change, and the plan's How you know it worked asked none.
+- 22 of main's rows changed, among them rows the plan did not name: the 11 whose section 12 references D11 corrected,
+  and, from the review, the State elections of the two (h) rows and of
+  magi-methods-for-community-engagement-income-no-separate-determination.
+- The watch check recommended taking 26 CFR 1.36B-2 at a date on or after 2026-11-18; no item named it and no row
+  rests on it, so it is not stored.
+- The topic file came to 453 lines, below every projection, since 11 candidates folded and the rule items run shorter
+  than the rates the projection used.
+- The fresh-session runs carried the orchestrator's opening messages, as every recorded run has; none was
+  context-free.
+
+Still unverified, each as it stands:
+- Every check in this increment was made by an AI agent. No person has read the rows, the questions, the topic files,
+  the orientation, the pointers or decision record 0024.
+- R2-10: U.S.C. linking ignores the edition. `source_address` takes the last manifest entry whose path matches,
+  whatever edition the Citation names, so a second copy of a section would take its links. No section 2.5b cites has
+  two copies; 7 U.S.C. 2015 already has two, on main.
+- R4-12: whether SSA 1902(e)(15) has a sunset. The stored line, `42-usc-1396a-2024-edition-2026-11-13.html:528`,
+  carries none, and nobody looked further.
+- That each rule item says what its row says, beyond the checker's citation, number and topic checks and the steps'
+  reading; the 58 rows' error examples are the steps' own.
+- The inferences the rows label: the 2026 filing reading across 6012(f), (a)(1)(D)(ii), 151(d)(5) and sec. 70103; SSDI
+  as a title II benefit, 42 U.S.C. 423 not stored; SSI as title XVI; the whole social security benefit in modified
+  adjusted gross income through 36B(d)(2)(B)(iii); trade or business income after its deductions; 151(d)(5)(B) not
+  reaching 6012's test; D20's exemption for a spouse; the cases of (f)(2)(i) to (iii) as alternatives; the
+  non-custodial parent; the family size, (d)(1) and (d)(3) rows' readings; the tips deduction of sec. 70201 coming
+  after adjusted gross income; the 2012 preamble's reading of the age in (f)(3)(iii); and CMS's guidance on MAGI of
+  2012 and 2013 reaching the income tested for community engagement through § 435.552(f)(2) and (g)(2).
+- Whether CMS's FAQs of 2012 and 2013 are still CMS's position.
+- What 26 U.S.C. 2, 63, 103, 125, 131, 165, 213, 224, 402(e)(3), 911, 6013 and 7703, the rest of part III, SSA 224
+  and 708, 42 U.S.C. 423, the Railroad Retirement Act of 1974 and § 435.956(f) say: none is stored.
+- That no Act after 2025-01-06 amends a stored Code section beyond what is recorded: Public Law 119-21 was searched by
+  strings; Public Law 119-111 was read for 62 only; 102 and 104 were compared with the Law Revision Counsel's pages by
+  the Opus fix check; 36B, 61, 85, 86 and 6012 against no later Act.
+- Whether Public Law 119-21's new 63(b) deductions reach adjusted gross income or MAGI by any route other than an
+  amendment of 62 or 36B(d)(2)(B); and the IRS's amounts for 2027, not looked for.
+- Whether another stored source defines lump sum, reservation, living with, living together, full-time student or
+  custody for § 435.603.
+- That the linked addresses still answer: none was fetched after the sources were stored on 2026-12-13.
+- The orientation's reading level (no score run), and its paraphrases beyond those the fix checks read; both fix
+  checks read it before the hand fixes changed it.
+- That section 12's earlier entries are carried in full by the rows the pointer names: taken from the earlier
+  increments' pointers, not reread entry by entry.
+- The rewrapped Notes of main's rows and the hand fixes' rewraps, which moved many extract lines, were compared by
+  word sequence, `diff` and the checker, not reread for meaning.
+- The workflows of reviewers 1 to 5, of the verification log and of the fix loop, and the models of reviewers 1 to 5:
+  not named in the files this entry was written from.
+- The owner's words of 2026-12-09 and 2026-12-13 are taken from the orchestrator's launch and the plan, and the
+  times given for them, each "about", from the orchestrator's clock readings in the turns that answered them.
+- The 0023 sweep's term list is 2.10's; a term outside it would be missed.
+- This entry's counts were taken from 22:36 to 22:44 UTC; the checks before the commit run after it. The suites after
+  the hand fixes ran in the background, and this entry read their output files.
+
+Judgment calls made without asking (decision record 0009), grouped by step, each said once, for the owner to
+overrule. Calls a later step reversed are not repeated here; they follow, in an item of their own. The count for each
+step is of its judgment calls listed here, recounted from its source.
+
+The inventory, 2026-12-08, 9: a statute list made one candidate, as 2.4's 20 U.S.C. 1001(a) row, its sub-items marked
+"or folds" (61(a) one candidate, not 15); 6012(a)(1) and 86(d) split by subparagraph; § 435.603(h)(1) and (h)(2) made
+candidates because (h)(3) names them, and put in 2.5a with every preamble candidate and C41 to C43; family size in (b)
+made a candidate (C5) because (d)(4) and (h)(3) use it; not candidates, each with its reason in the file: "Code means
+the Internal Revenue Code", 85(c), 86(a) to (c), (e) and (f), 206(a)(1)(A) and (B), 500.20(s)(2), and § 435.603(a),
+(c), (g), (i), (j) and (k); B15 kept as a candidate though it may be cut; G4 recommended as a question over Unverified
+alone; and 2.5b's 63 assuming no row from section E's flags.
+
+The checklist drafter, 2026-12-13, 14: the 63 candidates sliced 10, 14, 16, 12 and 11, in the rule's order, the Code
+after § 435.603; the household slice at 16, one past "about 15", to keep (f) whole; the links item a check that changes
+nothing unless a form fails, stopping if a fix needs `constants.py`; the fresh-session question kept as 2.5a's D2
+decided, each clause checked; the early stop at 800 only, with a flag past 750; the section 12 pointer kept in this
+increment with its 13 line references rewritten, not deferred to 2.8; orientation changes recorded with their old words
+in the done_note, since orientations on main carry no dated mark; Done entries of landed increments left unmarked;
+0006's Status gaining a clause after 0019's, not a rewrite; the ledger search gaining child support, tax-exempt,
+interest, dividend, rental, spouse, married, 6013 and L8-20; the 0023 sweep using 2.10's term list; the Done entry sized
+at 900 to 1,200 lines; the watch check's times written into every gate, on the orchestrator's word; and dated lines in
+the build's brief only under sentences decision records 0020 and 0023 made untrue.
+
+The orchestrator, 2026-12-13 at 16:13 UTC, D1 to D19, each decided as recommended, 17 of them here: D1, 0020's file
+name; D2, the record placed word for word, one plan mark with what holds on e9f27f9; D3, the plan section keeps its
+title and 0020's topic title heads the extract's heading, the topic file, the page and the Topics link; D4, the
+fresh-session question and expected answer unchanged, a run that says more of what the texts say not a miss; D6, landed
+Done entries left as records; D7, no newer edition of 151, 152 or 45R stored; D9, the watch items, the final-rule item
+unchanged; D10, no working answer and no Understood line, candidates left for a change of their own; D11, section 12's
+quotes cited at e9f27f9, main's rows with a dated `Corrected:`; D12, the start-here rows those carrying section 12's
+entries 2 to 5, topic 2.5 keeping 9; D13, README section 4's three options made State elections, nothing added to
+`state-options.md`; D14, past 750 a flag, past 800 a stop; D15, the heading at the extract's end and the Topics item
+last; D16, the new questions on SSI, child support and 2.5a's lead R4-23, each only if the reading leaves it open, and
+R4-7 read to dissolve; D17, at least eight minutes for every suite; D18, items one at a time, sharing the extract, the
+open questions and topic 2.5's file; and D19, a Code section amended after 2025-01-06 taken from the Law Revision
+Counsel where a cited paragraph was amended, else from the law's words, the 2024 Edition standing otherwise. D5 and D8
+are in the reversed item below.
+
+The light plan review's rulings, 1: P-1 (blocking, the rates counting working-answer items) and P-2 (should fix, the
+750-line flag), both confirmed, fixed in place on this branch's own words with no further mark.
+
+The build's items, 2026-12-13 from 16:15 UTC:
+- plan-and-record, 5: the marks on what is stored cite "decision record 0015; inventory 2026-12-08, section E", not
+  0020, which decides nothing of what is stored; the mark with 0020's figures placed under the heading after the topic
+  mark; that mark measuring by `wc -l` over items, 0020's own measure, naming topic 2.7's and the renewals rates; the
+  marks on 2.5a's review page and Why this shape adding that 2.5b chooses its own start-here rows and that its 4 errors
+  are on its own page; and the epic design's correction quoting the old words with their trailing comma.
+- sources, 6: compared with the sizing's copies of 2026-11-13, said in each note; the notes naming the scratch paths
+  compared, as 45R's does; uscode.house.gov not tried, no cited paragraph being amended; 6012's note recording that (f)
+  ends before 2026 and naming secs. 70102 and 70103; 62's note naming the 63(b) amendments by the law's words without
+  saying what 63(b) means; and the 5000A amendment listed as a lead though its row's paragraph was not amended.
+- links, 2: the decoy run on an in-memory manifest; and the forms checked taken as the task's list plus
+  36B(d)(2)(B)(iii), 6012(f), 86(d), 85(b) and 62(a).
+- rows on (b) and (d), C1 to C10, 11: no fold, the parent and sibling definitions rowed apart from the child's; State
+  election no on the child, parent, sibling, tax dependent and (d)(2)(ii) rows; yes on (d)(1) and (d)(2)(i) for
+  (f)(3)(iv)'s age; yes on (d)(4) through (b)'s family size, naming no default; the family size row's errors framed on
+  (h)(1) and (h)(2) and the (d)(4) row's on its own conditions, so no error turns on G1; (g)(2)'s "(d)(1)" labeled "as
+  printed", not called a misprint; (d)(2)(i)'s "natural, adopted or step parent" against (b)'s "natural or biological"
+  noted as printed, no question; § 435.554's parent-defined and dependent-child-defined named to keep the definitions
+  apart; README section 4's lines named in Notes, not quoted, the README not being a stored source; the identifiers
+  and error examples; and the "nominal" and taxable-year silences raised for the open-questions step.
+- rows on (e), C11 to C24, 9: C14 folded; C17 and C20 folded into their (A) and (B) rows, the other way from the
+  task's wording, since joining (A) and (B) would put an "or" inside one Rule and the lead-in fold is the corpus's
+  form; State election no on every (e) row; the (e)(1) row's Sources holding the statute's lines as the conflicting
+  source, its Tier and Citation the regulation's; (K)'s amounts paraphrased without figures; the Rule wording of the
+  (e)(3) rows; (vi)'s "is excluded" for grammar; american-indian-excluded named to keep the income exclusion apart
+  from the requirement's; and the identifiers and error examples.
+- rows on (f), C25 to C40, 9: C37 and C38 folded into C36, the first fold of numbered items, since a row on each
+  would state one election twice; C30 and C31 kept as rows, reaching all of § 435.603 by "For purposes of this
+  section"; State election yes on (f)(1) and (f)(5) for the procedures under § 435.956(f), and on (f)(2) and (f)(3)
+  through their items' age, no on (f)(2)(i), (f)(2)(iii)(A) and (B), (f)(3)(i) and (f)(4); the question on tax
+  dependents named in 7 rows, which put them in its Raised; the cases of (f)(2)(i) to (iii) labeled alternatives and
+  the non-custodial parent labeled an inference; "this paragraph" in (iv) read as (f)(3), unlabeled;
+  "nonfiler-rules" in identifiers only; the (f)(3)(iv) Note saying no State's election is stored in this topic; and
+  the identifiers and error examples.
+- rows on what counts as income, D4 to D15, 6: the folds of D5 to D7 into D4, D10 into D9 and D14 into D11, with D12
+  and D15 kept as rows; State election no on every row but the 85 row; the Citation "United States Code, 2024 Edition"
+  as the edition part, without 45R's "IRC sec." part; quoting 61(b) (line 36), which GovInfo styles as a note inside
+  the statute field; the inferences labeled (SSDI, SSI, the whole benefit, 85(c), trade or business income) and
+  62(a)(4)'s heading named; and the identifiers and error examples.
+- rows on who must file, D16 to D26, 8: D23 folded into D22, D18 to D20, D24 and D26 kept as rows; D25 kept as a
+  pointer row though the task allowed a fold; State election no on all 10, marriage under 7703 a tax fact; D16
+  carrying the 2026 reading in full and the others pointing to it; the inferences labeled (D16's reading,
+  151(d)(5)(B) not reaching 6012's test, D20's exemption for a spouse, D26's second sentence changing no amount while
+  the reading holds); D22's sentence that for an individual 63(c)(5) describes (C), not (A)'s clauses alone, decides
+  the filing expectation; not naming the question at line 756 in D20 or D26, since it asks of § 435.4 and not 6012;
+  and the identifiers and error examples.
+- open-questions, 11: 13 questions raised beyond G1 and G2, from the rows' Notes, under the common brief's rule; the
+  undefined (f) words grouped into one question, and lump sum, reservation and near into another; 63(c)(5), 63(c)(6),
+  earned income and 151(c) folded into G2, and 86(d)(5) and the taxable-year-to-month silence into the
+  earned-or-received question; the (e)(3)(ii) question raised by the (iii)(A) row too; the nominal question's Who can
+  answer naming HCPF; the (f)(3)(iii) question's reach to 19- and 20-year-old full-time students labeled an inference;
+  R4-7 dissolved on the words quoted above; not raising (f)(2)'s and the non-custodial parent's labeled inferences, or
+  (f)(5)'s "tax year" wording; the naming sentence's form, from the existing names of the question at 756; G1's Note's
+  reading of SSA 1902(e)(14)(B) and (I), picking no side; and the error examples.
+- section-12-and-ledger, 6: "with (d)(1)'s" and "with (f)(2)(i)'s" read as naming those rows, so the start-here rows
+  stay 7; entry 2's full assessment in the 61(a) row with the other 3 pointing to it, and entry 4's in the (d)(2)(i)
+  row; the open questions named only in rows already in their Raised; the correction's "filing-threshold" read as
+  6012(a)(1)'s requirement to file; entry 5's "actually available" and its (d)(1) reading as where "Only" says more;
+  and the section 12 sentences placed before each Note's last sentence.
+- skill, 11: the opening naming the question on § 435.4's tax dependent besides the new ones, saying the topic on
+  exceptions for a month raised it first; (e)'s rows in two groups, the (e)(3) items under their own heading; a
+  question raised by many rows named in its group's prose and one raised by one or two rows in the item as "an open
+  question named at the start of this file"; "Both conditions bind" or "Each of these binds" added to items with more
+  than one condition; each State election item gaining a sentence from its field, the (f)(1) item naming the (f)(5)
+  procedures by what they do; the 61(a) item adding "The list is of examples, not the whole of gross income"; the (e)
+  and 6012(a)(1)(A) items pointing to the items below; the opening at 44 lines, past the projection's 35; no blank
+  lines, as the sibling topic files; the two correction marks in topic 2.5's opening right after the words each
+  replaces; and the watch items naming rows in backticks and the § 435.603 rows by range.
+- review-page, 6: the orientation naming all the topic's questions; the Code written in § 435.603's own form, not
+  "26 U.S.C.", since the generator links no citation in an orientation; hyphenated lowercase words avoided, which the
+  checker reads as identifiers ("a parent who is not the custodial parent", four of (f)'s undefined words named "such
+  as", the (f)(3)(iv) row named for the two ages); the (e)(3) paragraph naming its first and last rows and the 6012
+  paragraph its (a)(1)(A) row and "the rows after it"; "the parents and siblings under that age" keeping
+  (f)(3)(iii)'s order; and the 36B row listed once among the start-here rows for entries 2 and 3.
+- pointers-and-corrections, 11: "rather than residence" and "not residence" corrected in three files the task did not
+  name; the source-tier block, the "Cite the raw text" blockquote, the "Two consequences" paragraph and the
+  project-history sentences kept word for word, unmarked; self-employment, freelance, contract and gig work read as
+  61(a)(2)'s and rental income as 61(a)(5)'s, so carried; section 6's subsections each given a pointer line; section
+  6's (d)(2) wording and section 12's "Only" of entry 5 dropped with the pointer, not kept and corrected; kept text
+  reworded minimally, "the ones excluded" corrected to "are excluded"; Added marks in README 1.1, (d)(3), 1.2, 1.3 and
+  1.7 rather than rewriting lines that hold em dashes of main's; README 1.4 corrected to (g)(2)'s own text, picking
+  no side; the section 12 pointer listing the 55 rows that quote an entry, not every row that bears on one; the
+  Corrected fields' reading written "read in what-matters-most.md:769"; and the README references in this increment's
+  rows renumbered in place, notice-response-period's field of 2026-12-08 left as it is.
+- inherited-rows, 5: (f)(5)'s procedures counted among the § 435.603 options that change the household; (b)'s family
+  size added only on the condition that (d)(4) applies, naming no side of G1; the same State election correction
+  carried to three preamble rows whose lists match the (f)(2) row's; identifiers given by range where a pointer covers
+  a run of rows; and the Added marks' source written "delivery plan, 2.5b's Delivers".
+- checks-and-draft, 6: lines over 120 judged by kind against main's same file or folder; the quote check extended to
+  `"words" (line N)` against the block's Sources; the ledger's "2026" hits grouped by finding; the gifts and tips
+  silences set out as leads, not raised, the step being barred from the corpus; the draft's lines taken from the
+  working tree; and the watch check's 26 CFR 1.36B-2 recommendation listed as a deviation.
+
+The verification log, 13 readings, and the orchestrator's 2 in its section on report 6: the count's estimates of about
+87 and about 65 rows, counted from paragraph heads, and its four options, the first recommended with the fourth;
+61(b)'s "see part III (sec. 101 and following)" read as a citation that brings part III in under 0015; D8's reading of
+0015's second exception rejected, storing the Revenue Procedure recommended and IR-2025-103, a news release, left
+unstored under either option; FAQ 92581 read as answering the SSI and child support questions whole and governing on
+them, with 104(a)(1) the higher source for workers' compensation, and the FAQ, not brought in by 0015, taking a row
+only as 0022's answered form needs; IRS Publications 915 and 504 rejected, ranking below CMS's guidance (R4-4); the
+2012 preamble read as narrowing the (e)(3) question and not answering it, report 3's recipient condition in every row
+rejected, since the rows would say more than the regulation; the 2012 preamble read as answering the (f)(3)(iii)
+question whole; R1-4's unconditional election rejected as picking a side of G1; R2-2's second place rejected, since
+that sentence names the preamble itself; (J) read as a conflict and not a silence, the conflict narrowed to
+(K)(i)(II) to (IV), the reach of "income eligibility" a silence (R4-11); R4-8 taken in part, the 2012 preamble's
+joint-return lines speaking to children, so a new question; 26 CFR 1.61-2 not brought in by 0015 but citable as a
+regulation, and 102 brought in by 61(b); and the pre-tax pay question's Who can answer "a policy person", since
+storing the Code answers it. In report 6's section: R6-3 confirmed by the orchestrator's own fetch of Public Law
+119-111 at 20:08 UTC; and R6-4 merged with R1-2 and R6-5 with R2-1.
+
+The orchestrator's rulings, from 20:31 UTC, 9, each winning over the log where they differ: (a) the owner's answer
+applied as exactly six rows, no row on 62, 63, SSA (J), (K) or (e)(15), 104(a)(4) and 131 waiting with the rest, R4-1's
+sentence and Notes taken, and a row a fix step finds it needs beyond the six not written but blocked for the owner;
+(b) the IRS's 2026 amounts, storing Revenue Procedure 2025-32 and narrowing G2, no figure stated; (c) the (e)(3)
+question narrowed, not answered, the 2012 rule stored and the 8 rows unchanged; (d) R3-3, R3-1 and R3-4 in the log's
+words, the answered questions in 0022's form under their old titles; (e) the `statute amendment` trigger, tests first,
+in the checker and the Formats, on the Code rows and the new statute rows, the Note sentence dropped, the final-rule
+watch item naming them, main's 33 statute rows left; (f) a new open question on pre-tax pay, Who can answer "a policy
+person"; (g) the (J) and (K) question's Why it is open "the sources conflict; the sources are silent", its title
+unchanged, no row; (h) report 6's R6-1 to R6-3 applied, R6-5 to R6-8 to this entry; and (i) every other held part as
+the log recommends.
+
+The fix loop, from 20:32:56 UTC to about 22:10 UTC, 80 over its 9 items, from each item's done_note, which its last
+item carried whole into its summary:
+- sources, 8: R6-3's tail "and the 2024 Edition stands for (a)" dropped as well as Public Law 119-21 named, the note
+  resting on report 6's comparison; R6-3's sentence in the manifest's Added form with "do-it R6-3"; Public Law
+  119-111's address, date and lines left as the orchestrator's reading, unfetched; the new notes describing the rows
+  they serve rather than naming identifiers; the FAQ notes saying the date in each medicaid.gov address is the site's
+  path; the Federal Register's API record read, unstored, for the 2012 rule's pages and date; the 102 and 104 notes
+  saying "an inference from the search; no later Act was searched"; and the PDF's note citing D8 for stating no figure.
+- rows, 16: the (h) rows' election worded "the state chooses whether, if ...", to pass the checker's pattern; :5711
+  "31, 2024." added after :5710, and the range replaced in the return-required row too; R1-2's replacement fitted to
+  each sentence, the (d)(2) rows' sentence on which test and amounts kept; the trigger sentence dropped whole, from 17
+  rows, not the log's 7; the order 104, FAQ, then the two 102 rows, after the 86 rows; the FAQ row's Citation naming
+  both FAQs, and the preamble row's Citation in the Formats' page form; the new rows' Recheck triggers; the tips row's
+  inference on sec. 70201's deduction, section 224 being in part VII; the gifts row's Rule including (b)'s closing
+  sentences, and the employer row quoting (c)(2)'s cross references in its Note; the new rows carrying the topic's
+  sentence on the taxable year and the month question; the students row adding the 2012 rule's own printing of (iii);
+  the FAQ row saying the guidance governs on SSI and child support, its reach through § 435.552(f)(2) and (g)(2)
+  labeled an inference; R4-12's sentence stating no amount; R6-2's Corrected reading in lines 10, 19 and 49; the (h)(2)
+  Corrected quoting main's whole election; and the wording of each new error direction and of the sentences R4-7,
+  R4-8, R4-6 and R3-1 add.
+- open-questions, 10: G2's Note's "the stored sources also do not say" made "the stored Code sections also do not say",
+  with the Revenue Procedure's 2026 limit under 63(c)(5) named and no figure; G2's sentence on the IRS's amounts in the
+  rows' words, no Source added; :5711 cited in G2 and :5639 not added; the answered questions' Note wording; a Source
+  for `2012-6560.xml:2382` added to the (e)(3) question, starting at "to clarify" to avoid the thin space; the pre-tax
+  pay question placed after the workers' compensation question, its Note citing (e)'s exceptions at lines 21 to 33; the
+  joint-return question's last Why clause and its Note's search of the stored 2012 rule for "joint", citing the stored
+  XML's lines; "for section 152 and not for § 435.603" for 152's line 157; the (K)(i)(I) sentence stating no amount
+  while R4-12's states (e)(15)'s, as the log words it; and the Answered date 2026-12-13 for all four.
+- topic-files, 10: R4-1's item naming "the Code's definition of" adjusted gross income without its section number,
+  since the checker bars a number the row's Rule lacks, the group prose naming 62(a) and the Note that quotes it; the
+  opening naming the six new rows' sources and the tips deduction as read in the tips row's Note; the new items stating
+  no figure or section their Rules lack; the answered questions named in the opening by subject, not title; R4-11's
+  group prose in the question's words, conflict then silence, R4-12's stating no amount; R3-2's sentence naming the
+  stored 2012 rule by path and no line; the new items adding sentences from their rows' Notes; R6-1's group prose
+  covering R6-2's item, one quote standing for three items; R1-4's prose using Added for (h)(1) and Corrected for
+  (h)(2); and the seasonal item listing the options rather than repeating the monthly item's sentence.
+- skill-and-watch, 9: the final-rule Rows also naming all 22 rows of the Code range and the preamble row on its own;
+  the reason written "§ 435.552(f)(2) and (g)(2)"; the eCFR item's Rows also sentence of 2026-12-13 corrected in place,
+  which no item named; 26 CFR 1.61-2 put in the existing eCFR item; the Code item's Rows gaining the tips and FAQ rows;
+  the FAQ row in no CMS guidance item, none covering FAQs; the R6-3 note with its own Added mark; the IRS item saying
+  the 2027 publication was not checked; and Public Law 119-111's lines named, not quoted.
+- constants-and-checker, 9: R5-3's sentence written as "That page gives § 435.603(d)(1)'s general rule in
+  household-income-is-sum-of-magi-based-income-of-household-members.", since the log's "which begins with" is untrue
+  of the page; R1-2's sentence kept as the log words it, "for each year are stored for 2026"; R4-12's (e)(15) left out
+  of the orientation; R4-1, R4-13 and R4-19 left out of it; the R3-1 sentence naming the answered questions by
+  subject; R4-8's sentence placed after the married-couple sentence; the splits' rewording in places; the tips, gifts
+  and 104 sentences restating their rows, each figure and section in its row's Rule; and the test's passing string
+  adding "statute amendment" bare.
+- analysis-files, 6: caveat 1 of `rule-extract.md` naming the whole topic, its range reaching the rows on what counts
+  as income, the log's words standing in 2.6; the new sentences bold, as those replaced; the SSI marks also naming the
+  86(d)(1) row for "Title XVI", so no claim is left unsourced; stale open-question lines in the rewritten marks
+  updated; gifts' Unverified mark narrowed to loans, the search widened; and wording shortened to keep the two files'
+  length.
+- formats-and-plan, 7: the plan's mark after the section's three opening marks; the review's estimate of about 87 and
+  about 65 given as the review's, not recounted; the owner's words quoted and the option letters left out, the log
+  being deleted after the merge; "rows on 26 U.S.C. 62 and 63", 62 being stored; "the rest of part III of subchapter B
+  of the Code's chapter 1"; the Formats' mark's text after its colon the trigger itself; and the 13 open questions not
+  split into narrowed and not narrowed in the mark.
+- checks-and-summary, 5: the `"words" (line N)` quotes with no path in their own field checked against the paths their
+  row or question names; stored sources and generated pages left out of the quote, width and dash checks; a file
+  whose headings lack blank lines counted as matching main's form where its siblings hold none; two leads no item took
+  reported, not fixed; and "done" for each finding taken from its item's done_note and the checks, not reread.
+
+The orchestrator in placing decision record 0024, after the owner's acceptance, 5: 2.5c's plan section, its title,
+its fresh-session question on foster care payments and its words, written by the orchestrator; the 63(c)(5) Note's
+new words, naming Revenue Procedure 2025-32's 2026 amount for a dependent and stating none; the fix-summary's second
+lead, that `SKILL.md`'s Topics item does not name tips, workers' compensation, gifts or CMS's guidance, left with no
+change; its third, decision record 0006's Status naming 0020, left as built; and 0024's second Consequences paragraph
+placed in its reworded form, as said above.
+
+The hand fixes, by the orchestrator from about 22:17 to 22:30 UTC, 8: "and not in excess of" carried into the two
+paraphrases its sweep found, which the Sol check did not name; the words of each fix, with three "26" line breaks in
+the branch's rows left alone; 0024's Decision read as reaching the open questions too, two of them gaining a sentence
+naming 2.5c; the employee condition carried into the tips row's Note; the Opus check's finding 3 left as it is, since
+the checker bars § 435.956(f)'s number in that item; finding 7's reading labeled "(an inference)" with no line
+numbers, the same words in all six places; finding 8's missing link left for the owner rather than adding title 26 to
+`CFR_PART`, a code change with tests of its own; and the rewrap by pushing words down to each paragraph's end.
+
+Calls a later step reversed, each with what reversed it:
+- D5's reason, no row on 62(a)(1) or 63(c)(5) "so that the count stays at or under 64", with the inventory's flags on
+  both: the review (R1-5) showed the count is not one of 0015's exceptions, and decision record 0024 now gives 62 and
+  63 to 2.5c under 0015's third exception. D5's other parts stand: 62 stored, a Note quoting only a stored text.
+- D8's reading, that 0015's second exception stores a provision only where a Note cites it: reversed in part by
+  ruling (b), Revenue Procedure 2025-32 stored and G2 narrowed. Its rule that no row or Note states a figure stands.
+- D9's final-rule watch item left unchanged, and the skill step's flag on the 17 rows naming a final rule: ruling (e)
+  added a Rows also sentence naming them and the new rows.
+- plan-and-record's count of topic 2.5's 35 items with the working-answer item among them: the light plan review's
+  P-1, recounted with rule items only.
+- rows on what counts as income: State election yes on the 85 row through a State's unemployment law, reversed by R1-3
+  (no, since 85(b) reaches any State's law), with the skill step's restating of it; and Recheck through § 435.603's
+  eCFR item with a Note sentence for Code amendments, reversed by ruling (e).
+- rows on who must file: citing `docs/domain/hr1/119hr1enr.md` for sec. 70103, replaced by the stored Public Law's
+  lines (R1-1).
+- open-questions: the questions on SSI, child support and workers' compensation raised as silent, answered by R3-1;
+  the (f)(3)(iii) question, answered by R3-3; the (e)(3) question, narrowed by R3-2; and the (J) and (K) question
+  framed as a conflict alone, now a conflict and a silence (R4-11, ruling (g)).
+- review-page: topic 2.5's orientation naming the new page in words with no link, which R5-3 met by a sentence naming
+  a row the generator links.
+- pointers-and-corrections: `rule-extract.md`'s caveat 1 left unmarked, corrected by R3-6 with the source-tier
+  sentence; and tips and gifts marked Unverified, now marked to the rows R3-4 added, loans alone still Unverified.
+- inherited-rows: the applicants row's State election left no, now conditional (R1-4); and no-tipped-wage's pointer
+  given rows that say nothing of tips, now naming the tips row (R3-4).
+- checks-and-draft: the draft at 1,053 lines, compressed into this entry (R5-5).
+- Ruling (a)'s temporary words, "a later increment the owner decided on 2026-12-13", and topic-files' use of them:
+  replaced on placing 0024 by "increment 2.5c, as decision record 0024 decides" in the plan's mark and three Notes, and
+  by the hand fixes in the topic file (the Sol check's finding 2) and in the nine rows the Opus check's finding 1 named.
+- topic-files' 36B item dropping 62(a)(1)'s condition on employees: the Opus check's finding 2.
+- constants-and-checker's 104 sentence without "(and not in excess of)": the Sol check's finding 1, blocking.
+- sources' "the 2024 Edition stands for (a)'s lead-in" in 62's note: the Opus check's finding 9, now "(a)'s lead-in and
+  (a)(1), which Notes quote".
+- The orchestrator's first words of 2.5c's section: the Opus check's findings 4 and 5, under the slips below, and 6,
+  its Deliberately not leaving out 2.5b's rows on 26 CFR 1.61-2(a)(1), CMS's FAQs and the 2012 preamble, now named.
+- The (f)(3)(iii) reading as the log and the rows first gave it, unlabeled: labeled an inference (the Opus check's
+  finding 7).
+
+The orchestrator's own slips, for the record. Its sweep after placing 0024 used `git grep` without `--untracked` and
+missed the untracked topic file's "later increment the owner decided on 2026-12-13", which the Sol fix check found.
+And its first wording of 2.5c's plan section said more than the record or the sources: that 2.5b's sections "were
+checked against Public Law 119-21 and Public Law 119-111", which only 62's note records (the Opus check's finding 4),
+and that 0024 gives 2.5c what 2.5b's paragraphs bring in and leave out, where 0024 names its provisions and leaves
+others to the owner at 2.5c's inventory (finding 5). Both were corrected by hand.
+
+That is 9 for the inventory, 14 for the checklist drafter, 17 of D1 to D19 besides D5 and D8, 1 for the plan
+review's rulings, 112 over the build's other 15 items (5, 6, 2, 11, 9, 9, 6, 8, 11, 6, 11, 6, 11, 5 and 6, in the
+order above), 15 for the verification log, 9 rulings, 80 for the fix loop (8, 16, 10, 10, 9, 9, 6, 7 and 5), 5 in
+placing 0024 and 8 in the hand fixes: 270, counted as listed here from each source. The 23 calls or parts of calls a
+later step reversed, in the 17 items above, are counted apart, except where only part of a call counted above was
+reversed: ruling (a)'s words, sources' first, topic-files' first, pointers-and-corrections' third (tips) and
+constants-and-checker's 104 sentence.
+
+The owner's calls, each with what turns on it and a recommendation. His calls in earlier Done entries stand and are
+not repeated here. F4 and F5 from 2.10's fix check were put to him on 2026-12-11 and stay unanswered.
+1. R2-4: a repeated or 21st start-here row passes the checker; this page's 7 hold no repeat. Joining 2.5a's call 4.
+   Recommended: in the small checker change 2.5a's call 3 recommends.
+2. R2-5, R2-6, R2-8 and R2-9: `ORIENTATION_QUESTIONS`' order, a renamed title left in a Note, hyphenated words read as
+   identifiers, which push an orientation off the source's words ("non-custodial", "full-time"), and the topics'
+   order and a second `# ` line, none checked. Joining 2.5a's call 3. Recommended: in that same checker change.
+3. R2-7: nothing checks an orientation's figures against its rows; changing "5 percentage points" to 6 in this one
+   passes. Recommended: the topic files' number test run on each orientation sentence against the rows it names, in
+   that change.
+4. R2-10: a second stored copy of a U.S.C. section would take that section's links whatever edition a Citation names.
+   Recommended: match the Citation's edition year in `USC_SOURCE` before any second copy is stored, as D19's leads on
+   151 and 5000A or 2.5c could bring.
+5. The Opus fix check's finding 8: the page's citation of 26 CFR 1.61-2(a)(1) has no link, `CFR_PART` taking titles 42,
+   28, 44 and 29 only. Recommended: title 26 added with its test, in the same code change as call 4.
+6. R2-13: monthly-income-counts-income-of-everyone-in-the-household carries section 12's entry 4 and is on no page's
+   Start here, since topic 2.5 keeps its 9 (D12) and an inherited row cannot be the new page's. Recommended: add it to
+   topic 2.5's Start here, its tenth of 20, in a later change.
+7. R2-14: `scripts/review_pages/constants.py` is 1,092 lines, most of them orientation prose in Python strings, and a
+   renamed question must change in three places, one checked; the Formats' "one paragraph" for an orientation was
+   already untrue on main. Recommended: correct the Formats' words now, and move the orientations into files of their
+   own as a change of its own.
+8. R4-14: State election yes on (f)(1), for the procedures of (f)(5), makes every answer on a filer's household
+   Conditional, though (f)(1)'s rule is no choice. Recommended, as the log has it: keep yes on (f)(5), and on (f)(1)
+   say in the election that it reaches only (f)(5)'s case.
+9. R4-16: each Error direction weighs only meeting the requirement, and a person told an amount does not count may
+   leave it off what they report to the agency. Recommended: a sentence on the screens and in the printed package,
+   under the content standard, that a person reports the income the agency asks for and the agency decides what
+   counts.
+10. R4-18: `docs/design.md`'s "Proof, month by month" misses what the rows make decisive: whether each child or
+    claimed relative is expected to be required to file, the 19- and 20-year-old full-time students a State's election
+    of 21 reaches, whose pay stubs to gather, and that gross pay is not MAGI. Joining 2.5a's call 6. Recommended: in
+    the increment that writes the screens.
+11. R5-4: a label for a fixed published figure such as the monthly threshold, which both rounds of fresh-session runs
+    left unlabeled or labeled Computed. Joining 2.5a's call 7. Recommended: decided in the design and the skill before
+    the screens are written.
+12. The Opus fix check's finding 3: an item of `income-and-seasonal-work.md` says "the procedures it adopts by which a
+    taxpayer may establish" where its row says "in accordance with § 435.956(f)", since the checker bars the section's
+    number there. Recommended: leave it, the row holding the limit, until the checker change of call 2 can allow a
+    number the row's State election names.
+13. Decision record 0024's second Consequences paragraph, placed in words that differ from those put to him, as said
+    above. What turns on it is whether the record holds only words he accepted. Recommended: confirm the placed words,
+    which state the same duty without the temporary phrase.
+14. 2.5c's plan section, title and fresh-session question, the orchestrator's words. Recommended: read them before 2.5c
+    starts.
+15. The fix loop's lead left unchanged: `SKILL.md`'s Topics item on household income does not name tips, workers'
+    compensation, gifts or CMS's guidance. Recommended: leave it, since it says "what counts as income and what is
+    left out of it", and revisit at 2.5c.
+16. Ruling (b), storing an IRS Revenue Procedure for the first time and reversing D8 in part. Recommended: keep it; no
+    figure is stated, and the watch list names the 2027 publication.
+17. Rulings (d) and (a) on R3-1: CMS's FAQs of 2012 and 2013, guidance below the regulation, answer the SSI and child
+    support questions, their reach to community engagement an inference the FAQ row labels. Recommended: keep, the
+    row's Tier and its labeled inference saying what the answer rests on.
+18. Ruling (c): the (e)(3) question narrowed, not answered, and the recipient condition kept out of the 8 rows.
+    Recommended: keep.
+19. Ruling (e): main's 33 statute rows without the `statute amendment` trigger. Recommended: a small later change
+    giving it to them, with the watch items they need.
+20. Ruling (f): the pre-tax pay question's Who can answer "a policy person". Recommended: keep; 2.5c's rows on 125 and
+    402(e)(3) are read against it.
+21. A context-free fresh-session run, a new chat he opens with only the plan's question, since every recorded run
+    carried the orchestrator's opening messages; and the Opus run's estimate after the fixes. Joining 2.5a's call 5.
+    Recommended: at his convenience, its result added as a dated note.
+22. D10's candidate working answers for this topic's open questions, which the orchestrator may draft for his approval.
+    Recommended: after 2.5c, since the questions on pre-tax pay and on (J) and (K) turn on provisions it rows.
+
+The review. The light plan review ran after plan-and-record, GPT-5.6 Sol (wf_5f4e32d7bd4a106c), read-only, against
+the plan section, decision record 0020 and the decisions: 1 blocking and 1 should fix, 0 notes (P-1 and P-2, among
+the judgment calls above), both confirmed at the plan's lines and fixed in place, the checker then exiting 0 under both
+Pythons.
+Six reviewers ran against the tree after the build, snapshot 9a61d7b9e2960132, each anchored to a different source and
+each read-only, the two that ran code doing so in a clone made by one script, which printed that snapshot in the
+clone and the repository. Their briefs were written from 18:57 to 19:15 UTC. 63 findings by their own ratings: 4
+blocking, 31 should fix, 28 notes. Recounted for this entry from each report's first line and its numbered findings:
+the same, each header matching its list.
+- Reviewer 1, each Rule against its stored lines, the State elections, folds and cuts, and the Code's edition: 0
+  blocking, 4 should fix, 2 notes (R1-1 to R1-6).
+- Reviewer 2, the mechanism, broken in a clone from 19:14 UTC: 1 blocking, 2 should fix, 12 notes (R2-1 to R2-15).
+- Reviewer 3, the rest of the corpus and the published sources against the new rows: 3 blocking, 3 should fix, 2
+  notes (R3-1 to R3-8). Its three blocking findings were the published answers to open questions.
+- Reviewer 4, the red team, hostile readers against the rows and the skill: 0 blocking, 13 should fix, 7 notes (R4-1
+  to R4-20).
+- Reviewer 5, the cold reader: 0 blocking, 3 should fix, 2 notes (R5-1 to R5-5).
+- Reviewer 6, carrying out the plan and the draft in a clone, claude-opus-5.5 (wf_8b7d62ab6a009303), from 19:42 UTC: 0
+  blocking, 6 should fix, 3 notes (R6-1 to R6-9). Every test, checker and fetch command it ran reproduced.
+The files name no workflow or model for reviewers 1 to 5. By their reports' form, 1, 3 and 5 read as GPT-5.6 Sol's and
+2 and 4 as Claude Opus 5.5's; that is a guess.
+The verification log, from 19:46 to 20:04 UTC on the reviewers' tree, opened every finding at the place it cites and
+fetched what the fixes rest on into scratch; the orchestrator added report 6 at 20:08 UTC, which landed after the log.
+Its tally over 63, recounted here from its entries: 20 confirmed and fixed; 7 taken in part (R1-4, R2-2, R3-2, R4-1,
+R4-8, R4-11, R5-2); 13 merged; 6 for this entry only (R2-1, R2-15, R5-5, R6-6, R6-7, R6-8); 17 with no change in this
+increment, the owner's calls above among them, and R4-17 and R6-9 needing none. Rejected whole: 0. Rejected in part,
+4, each with its reason: R2-2's second place, whose sentence names the preamble itself; R3-2's recipient condition in
+every (e)(3) row, which would make the rows say more than the regulation; R4-4's IRS Publications 915 and 504, which
+rank below CMS's guidance; and R4-11's "silence" for (J), which is a conflict.
+- Merged, 13, each with the one it joined: R2-11 and R4-15 into R3-8; R2-12 into R5-3; R3-5 and R4-9 into R1-3; R3-7
+  and R6-4 into R1-2; R4-2 and R4-5 into R3-4; R4-3, R4-4 and R4-20 into R3-1; R6-5 into R2-1.
+- Applied in this entry, from the log's list for it: R2-1 and R6-5 (the shift of 7 and the four pointers); R2-15 (the
+  moved pointers left as history); R5-5 (the draft's repeated inventories and pointer history compressed, each thing
+  said once); R6-6 (the working tree's lines for notice-says-how-to-show-compliance, adverse-notice-names-both-failures,
+  individual-acting-on-behalf-defined and tax-dependent-defined, 507, 833, 5988 and 6729); R6-7 (the identifier the
+  draft broke across a space, unemployment-compensation-is-in-gross-income, given whole); R6-8 (the rule that gave the 5
+  dangerous ledger lines, under the ledger); the count and the owner's choice; what waits; main's 33 statute rows;
+  R2-10's latent link bug; and R4-12's sunset not verified.
+The orchestrator's rulings (a) to (i), from 20:31 UTC, are with the judgment calls above; the owner's answer on the
+count came at about 20:30 UTC. The fix loop ran 9 items from 20:32:56 UTC to about 22:10 UTC: sources, rows,
+open-questions, topic-files, skill-and-watch, constants-and-checker, analysis-files, formats-and-plan and
+checks-and-summary. It applied each decided fix and wrote no row beyond the six. Its last item's checks: the rebuild;
+the checker exit 0 under both Pythons with "Checked 510 rows ..., 151 sources"; 455 tests OK under both; and a script
+over every added line, 502 quotes matched byte for byte with 0 misses, 0 lines over 120 outside the excepted kinds, 0 em
+or en dashes. The orchestrator then drafted decision record 0024, which the owner accepted at about 21:49 UTC, and
+placed it at about 22:09 UTC, both suites passing after (455, OK, under each Python). Two fix checks followed on one
+brief, read-only:
+- GPT-5.6 Sol (wf_8e67a74865c18fd2): 1 blocking, 1 should fix, 0 notes. Finding 1, the orientation restating 26 U.S.C.
+  104(a)'s exception without "(and not in excess of)"; finding 2, the topic file's "later increment the owner decided
+  on 2026-12-13". It ran `test_field_values.py` alone, removing the trigger in a clone to see the test fail, and the
+  checker; it counted 81 question headings, 151 manifest entries, 510 rows and items and 455 tests, as here.
+- Claude Opus 5.5 (wf_edb7018300bf18c0, from 22:11 UTC on snapshot 18d32ed6bfd77749): 0 blocking, 2 should fix, 7 notes.
+  Finding 1, nine rows leaving 0024's provisions unrowed without naming 2.5c; 2, the 36B item dropping 62(a)(1)'s
+  condition on employees; 3, an item's wording without § 435.956(f), confirmed and not changed; 4 to 6, 2.5c's section;
+  7, the age reading unlabeled; 8, the 26 CFR citation unlinked, confirmed and not changed; 9, 62's manifest note
+  narrower than the truth. The Sol hand fixes landed at about 22:17 UTC during its run, the tree then f58f0e00032c92ba;
+  it re-read findings 1 and 2 against them and both still stood. Its counts agree with this entry's but one: it gives 23
+  of main's rows as changed, where this entry's block comparison finds 22.
+All 11 fix-check findings were opened at their files and confirmed by the orchestrator, none rejected; 9 were fixed by
+hand and 2 left for the owner (calls 5 and 12). The hand fixes, from about 22:17 to 22:30 UTC, were checked by the
+rebuild, "Wrote 12 review pages in docs/review/.", the checker under both Pythons, exit 0 and 0 warnings with the same
+counts, and a word-sequence comparison of each changed file with its copy before, showing only the intended changes.
+The tree was then 17d00ac2357a77d6, and the fresh-session runs after the fixes and both suites ran on it.
+A narrow check of the text written after the fix checks (this entry, the commit message, the hand fixes and the record
+of the fresh-session runs after the fixes), GPT-5.6 Sol (wf_82d11a71959ae3c1), read-only, found 1 blocking, 1 should
+fix and 1 note, all confirmed and none rejected. The blocking one: the commit message said 0024's sentence was reworded
+after the owner accepted it, where this entry called the order unverified; the order is now recorded above, from the
+orchestrator's clock reading and the two copies' times. The should fix, "today" in the list of what is unverified, and
+the note, that the times given for the owner's words are the orchestrator's readings, were fixed in this entry. It
+recounted the rows, questions, sources, tests and reviews and found them as given here.
+
+## 2.5c What else counts as income: adjusted gross income, the Code's exclusions, and the Medicaid statute's disregards
+
+(Added 2026-12-13: decision record 0024, accepted by the owner on 2026-12-13, "Yeah, I accept this, and your
+recommendations are solid.", gives this increment the provisions it names, which increment 2.5b leaves out, since every
+row its review's fixes add would have taken 2.5b to about 87 rows, by the review's estimate, past decision record 0015's
+64. It is built after increment 2.8 and before increment 3.)
+
+### Delivers
+
+- Rows for 26 U.S.C. 62(a), every paragraph, and for 26 U.S.C. 63 as far as 6012(a)(1) brings it in, under decision
+  record 0015's rule and its three exceptions, applied paragraph by paragraph in the inventory. (Added 2026-12-13;
+  decision record 0024.)
+- Rows for part III of subchapter B of chapter 1 of the Code, sections 101 and following, which 26 U.S.C. 61(b) cites,
+  beyond 102(a), (b) and (c)(1) and 104(a)(1), which increment 2.5b rows; among them 104(a)(4), 125 and 131, which
+  2.5b's review named, and 103, which 2.5b's rows cite in Notes as not stored. (Added 2026-12-13; decision record 0024.)
+- Rows for 26 U.S.C. 402(e)(3), on pay a person elects to defer into a retirement plan, and the open question on
+  pre-tax pay read against them and the rows on 125, then answered, narrowed or left open as decision record 0022 sets
+  out. (Added 2026-12-13; decision record 0024.)
+- Rows for SSA 1902(e)(14)(J) and (K), and (e)(15). The open question on (J) and (K) stays open, as a conflict and a
+  silence, and the rows cite both sides and pick none. (Added 2026-12-13; decision record 0024.)
+- Each section it rows stored as its publisher serves it, with a manifest entry and the command that fetched it, and
+  checked for amendments since the edition served. (Added 2026-12-13; decision record 0024.)
+- An inventory before the first row, which counts the rows against 64, projects `household-income.md` against 800
+  lines, and lists each provision 2.5b's rows name as not stored that the plan does not already leave to a Note, such as
+  26 U.S.C. 165 and 7703, with what brings it in. (Added 2026-12-13; decision record 0024.)
+- Its rows under the household income topic's `##` heading, in `household-income.md` and on
+  `docs/review/household-income.md`, with the start-here rows chosen again by decision record 0006's rule over the
+  topic's rows; and each sentence of 2.5b's rows, topic file and open questions that leaves one of these provisions to
+  this increment changed to name the rows that now carry it. (Added 2026-12-13; decision record 0024.)
+
+### Deliberately not
+
+What increment 2.5b rows: § 435.603's paragraphs, 26 U.S.C. 36B(d)(2)(B), 61(a), 85, 86(d), 6012(a)(1), 102(a), (b) and
+(c)(1), and 104(a)(1); 26 CFR 1.61-2(a)(1); CMS's FAQs 92581 and 93156; and the 2012 preamble on § 435.603(f)(3)(iii)
+and (iv). 26 U.S.C. 911 and 6013, which 2.5b's plan leaves cited in Notes. A provision the inventory lists beyond those
+decision record 0024 names, unless the owner decides this increment takes it. Any figure the IRS publishes, and any
+figure for a person's household income: the rows say what the law counts, and `docs/design.md` keeps household income
+Deferred. (Added 2026-12-13; decision record 0024.)
+
+### Why this shape
+
+26 U.S.C. 36B(d)(2)(B) starts modified adjusted gross income from adjusted gross income, which 26 U.S.C. 62 defines, and
+26 U.S.C. 61(b) sends a reader to part III for what gross income leaves out, so these provisions decide what counts in
+the MAGI-based income that § 435.603(e) and § 435.552(f) use. 2.5b rows the parts six of its rows rest on and leaves
+the rest, which would have taken it past 64 rows. Building this increment after 2.8 keeps decision record
+0017's order for 2.6a, 2.6b and 2.8, none of which rows what counts as income. (Added 2026-12-13;
+decision record 0024.)
+
+### How you know it worked
+
+- `/usr/bin/python3 -m unittest discover -s tests` (3.9.6) and `/opt/homebrew/bin/python3 -m unittest discover -s
+  tests` (3.14.6) both pass, each run as its own command.
+- `scripts/check-corpus.py` exits 0 under both and prints its counts.
+- `docs/review/household-income.md` carries this increment's rows, the checker compares it, and each 26 U.S.C. and SSA
+  citation on it is a link.
+- Each ledger finding this increment applies appears once in its Done entry, applied or rejected with a reason.
+- The Done entry lists each paragraph in Delivers with the rows that carry it, or the reason it has none, and each
+  provision the inventory listed with the owner's decision on it.
+- A fresh agent session is asked: "I'm a foster parent and get monthly payments for the child I care for. Does that
+  money count toward the income for my Medicaid work requirement?" It runs, with no skill named, and a miss is handled,
+  as in increment 2.1. Its expected answer is written at this increment's start, checked clause by clause against the
+  stored text of 26 U.S.C. 131 and the rows it names, before the first row. (Added 2026-12-13; decision record
+  0024.)
+
+### Needs from you
+
+The owner's go before it starts. At the inventory, his decision on each provision it lists beyond those decision record
+0024 names; and his acceptance of a decision record if the inventory passes 64 rows or projects `household-income.md`
+past 800 lines, as decision records 0006 and 0016 have it. A copy downloaded in a browser if a site refuses automated
+requests. (Added 2026-12-13; decision record 0024.)
 
 ## 2.6a What a person sends, and when the state may ask for it
 

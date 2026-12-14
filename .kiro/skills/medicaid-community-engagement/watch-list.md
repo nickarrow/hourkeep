@@ -359,6 +359,16 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   Three of them rest on texts outside the interim final rule, `federal-minimum-wage-7-25-an-hour`,
   `seasonal-worker-defined` and `seasonal-basis-defined`, and a final rule could change how § 435.552 uses them (an
   inference). (Added 2026-12-08; read in the rows' Recheck in docs/domain/community-engagement-extract.md.)
+  Rows also: the 22 rows increment 2.5b adds in the topic on household income from
+  `modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts` to
+  `filing-exemption-amount-has-section-151d-meaning-and-is-zero-for-151d2-individual`, which are the 17 on 26 U.S.C.
+  36B, 61, 85, 86 and 6012, the three on 26 U.S.C. 102 and 104, `tips-are-income-to-the-recipient`, on 26 CFR 1.61-2,
+  and `cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi`, on CMS's guidance; and
+  `full-time-students-19-or-20-may-share-household-with-parents-and-siblings-under-19`, a preamble row that rests on the
+  preamble of the 2012 final rule, docs/domain/sources/federal-register/2012-6560.xml, and not on the interim final
+  rule's. Each of the 23 names a final rule in its Recheck, and a final rule could change how § 435.552(f)(2) and (g)(2)
+  bring § 435.603 and its Code sections in (an inference). (Added 2026-12-13; full review 2026-12-13, corpus R3-8; read
+  in the rows' Recheck in docs/domain/community-engagement-extract.md.)
   Such a final rule or correction notice is also an event of the item on the open questions that hold a working answer
   or an understanding, the last on this list, for "Are the 5 days after which a notice of noncompliance or a notice of
   action counts as received counted as calendar days?", "Is the date a notice of noncompliance is received the first of
@@ -389,6 +399,20 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   Treasury's definitions for the credit of 26 U.S.C. 45R, stored as of 2026-12-04, which the Notes of
   `seasonal-worker-defined` and `seasonal-basis-defined` quote. (Added 2026-12-08; full review 2026-12-08, corpus R3-1;
   read in docs/domain/sources/ecfr/2026-12-04/26-cfr-1.45R-1.xml:4 and :34.)
+  Rows also: the 36 rows increment 2.5b adds in the topic on household income from `magi-child-defined` to
+  `taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules`, which are 35 on 42 CFR 435.603(b), (d),
+  (e) and (f) and `full-time-students-19-or-20-may-share-household-with-parents-and-siblings-under-19`, on the 2012
+  preamble to (f)(3)(iii) and (iv); and the increment's 21 rows from
+  `modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts` to
+  `filing-exemption-amount-has-section-151d-meaning-and-is-zero-for-151d2-individual` other than
+  `tips-are-income-to-the-recipient`, which are the 20 on 26 U.S.C. 36B, 61, 85, 86, 102, 104 and 6012 and
+  `cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi`, name this check in their Recheck
+  too, and the item on an amendment of those sections of the Code holds them. (Added 2026-12-13; read in the rows'
+  Recheck in docs/domain/community-engagement-extract.md.) The check reads 26 CFR 1.61-2 too, the Treasury's regulation
+  on compensation for services, stored as of 2026-12-10 in docs/domain/sources/ecfr/2026-12-10/26-cfr-1.61-2.xml, which
+  `tips-are-income-to-the-recipient` quotes and names in its Recheck; eCFR showing an amendment of it is an event of
+  this item. (Added 2026-12-13; full review 2026-12-13, corpus R3-4; read in
+  docs/domain/sources/ecfr/2026-12-10/26-cfr-1.61-2.xml:4 and its manifest entry.)
 - The next eCFR check of 42 CFR 431.10, 7 CFR 273.1 and 7 CFR 273.24, stored as of 2026-12-07 in
   docs/domain/sources/ecfr/2026-12-07/. On 2026-12-09 eCFR gave 2026-07-31 as part 431's last amendment and 2025-01-17
   as part 273's. Event: eCFR shows an amendment of any of the three. Rows, each citing its section in its Note: for §
@@ -429,6 +453,71 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `income-as-hours-only-below-threshold-without-information-on-hours`. (Added 2026-12-08; read in
   docs/domain/sources/govinfo/29-usc-206-2024-edition-2026-12-08.html:21 and
   docs/domain/cms-2454-ifc/2026-11094.xml:634.)
+- An amendment of 26 U.S.C. 36B(d)(2)(B), 61(a), 62(a), 85, 86(d), 102(a) to (c), 104(a) or 6012(a)(1), stored as the
+  United States Code, 2024 Edition, current through 2025-01-06, which predates Public Law 119-21; the manifest entry of
+  each section says a
+  search of the stored law found no amendment of the paragraph named here. Event: an Act amending one of them, or a
+  later edition of the United States Code that shows one. Rows: every row that quotes or names one of them,
+  `monthly-income-determined-from-magi-based-household-income`, `monthly-income-not-only-earned-income`,
+  `monthly-income-counts-earned-and-countable-unearned-income`,
+  `child-income-not-in-household-income-when-not-required-to-file`,
+  `tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file`,
+  `magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods`,
+  `modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts`,
+  `gross-income-is-all-income-from-whatever-source-derived`, `tips-are-income-to-the-recipient`,
+  `unemployment-compensation-is-in-gross-income`,
+  `social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit`,
+  `social-security-benefits-reduced-by-repayments-during-year`,
+  `workers-compensation-substituted-for-reduced-social-security-benefit-counts-as-one`,
+  `early-delivered-social-security-check-deemed-received-in-next-month`,
+  `workers-compensation-for-injury-or-sickness-not-in-gross-income`,
+  `cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi`,
+  `gifts-and-inheritances-not-in-gross-income-but-income-from-them-is`,
+  `employer-transfers-to-employee-not-excluded-as-gifts`,
+  `return-required-of-individual-with-gross-income-at-or-over-exemption-amount`,
+  `unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction`,
+  `head-of-household-not-required-to-file-below-exemption-plus-basic-standard-deduction`,
+  `surviving-spouse-not-required-to-file-below-exemption-plus-basic-standard-deduction`,
+  `spouses-sharing-a-home-not-required-to-file-below-joint-return-threshold`,
+  `filing-thresholds-increased-by-additional-standard-deduction-for-age-65`,
+  `filing-exception-not-for-section-63c5-individual-with-income-over-limits`,
+  `filing-exception-not-for-individual-whose-standard-deduction-is-zero`,
+  `filing-standard-deduction-terms-have-section-63c-meanings` and
+  `filing-exemption-amount-has-section-151d-meaning-and-is-zero-for-151d2-individual`. (Added 2026-12-13; read in the
+  rows' Notes and in the manifest entries of the eight sections,
+  docs/domain/sources/govinfo/26-usc-<section>-2024-edition-2026-12-13.html.) The event occurred on 2026-09-18, when
+  Public Law 119-111 was approved, which amends 26 U.S.C. 62(d)(1) and the heading of 62(a)(2)(D), inside the 62(a)
+  named here, https://www.govinfo.gov/content/pkg/PLAW-119publ111/html/PLAW-119publ111.htm, lines 1460 and 1487. The
+  stored 2024 Edition does not show either amendment, no row or Note quotes either paragraph, the full review's
+  comparison with the text of the Office of the Law Revision Counsel found no quoted word changed, and the law is not
+  stored. (Added 2026-12-13; full review 2026-12-13, do-it R6-3; read by the orchestrator on GovInfo at
+  2026-12-13T20:08Z, not stored, and in the manifest entry of
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html.)
+- The IRS's amounts for each taxable year that set the filing thresholds of 26 U.S.C. 6012(a)(1): the exemption amount,
+  which (a)(1)(D)(ii) gives the meaning of 26 U.S.C. 151(d), and the standard deduction, basic standard deduction and
+  additional standard deduction, which (a)(1)(D)(i) gives the meanings of 26 U.S.C. 63(c). Section 63 is not stored.
+  The IRS's amounts for taxable years beginning in 2026 are stored in Revenue Procedure 2025-32,
+  docs/domain/sources/irs/rp-25-32.pdf, with its text at docs/domain/sources/irs/rp-25-32.txt, whose section on the
+  standard deduction begins at line 533; no row or Note states an amount. Event: the IRS publishes the amounts for a
+  taxable year a month assessed for community engagement falls in; the next is its publication of the amounts for
+  taxable years beginning in 2027, and whether it is out was not checked on 2026-12-13. Rows:
+  `return-required-of-individual-with-gross-income-at-or-over-exemption-amount`,
+  `unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction`,
+  `head-of-household-not-required-to-file-below-exemption-plus-basic-standard-deduction`,
+  `surviving-spouse-not-required-to-file-below-exemption-plus-basic-standard-deduction`,
+  `spouses-sharing-a-home-not-required-to-file-below-joint-return-threshold`,
+  `filing-thresholds-increased-by-additional-standard-deduction-for-age-65`,
+  `filing-exception-not-for-section-63c5-individual-with-income-over-limits`,
+  `filing-exception-not-for-individual-whose-standard-deduction-is-zero`,
+  `filing-standard-deduction-terms-have-section-63c-meanings`,
+  `filing-exemption-amount-has-section-151d-meaning-and-is-zero-for-151d2-individual`,
+  `child-income-not-in-household-income-when-not-required-to-file` and
+  `tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file`. Open question: "Which test and
+  which amounts decide whether a person is required to file a tax return under 26 U.S.C. 6012(a)(1) for a taxable year
+  beginning in 2026, as 42 CFR 435.603(d)(2) uses it?", narrowed on 2026-12-13 by the Revenue Procedure. (Added
+  2026-12-13; read in docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:38 and :39, in
+  docs/domain/sources/irs/rp-25-32.txt:533 and :534 and in the Note of
+  `return-required-of-individual-with-gross-income-at-or-over-exemption-amount`.)
 - A CMS model notice of noncompliance, which the research found none of (ledger L2-17, research L6 finding 1), or
   further CMS guidance. The seven rows
   for what the notice must say, from `notice-says-how-to-show-compliance` to

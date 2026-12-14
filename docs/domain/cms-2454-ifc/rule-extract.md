@@ -27,8 +27,12 @@ folded in and for content this extract still omits.
 > 1. It extracts the **IFC only.** The income pathway depends on **§ 435.603** (MAGI methodology), which is
 >    pre-existing regulation. **Its text is now extracted at
 >    [`../supporting-regs/README.md`](../supporting-regs/README.md) § 1** (added 2026-08-16, commit
->    `b9b9594`). **For any household-income or countable-income claim, cite that document, not this one.**
->    Anything § 435.603-related in this file is the IFC's *characterization* of § 435.603 and is one source
+>    `b9b9594`). **Cite the rows of the topic on household income, from magi-child-defined to
+>    filing-exemption-amount-has-section-151d-meaning-and-is-zero-for-151d2-individual in
+>    docs/domain/community-engagement-extract.md, and their stored source, for any household-income or countable-income
+>    claim.** (Corrected 2026-12-13: said "For any household-income or countable-income claim, cite that document, not
+>    this one."; full review 2026-12-13, corpus R3-6.) Anything § 435.603-related in this file is the IFC's
+>    *characterization* of § 435.603 and is one source
 >    tier down.
 > 2. Where this document breaks out § 435.603 into `(d)`, `(e)`, `(f)`, that breakdown is **preamble**.
 >    The regulatory text at § 435.552(f)(2) and (g)(2) says only "as defined at § 435.603."
@@ -191,43 +195,51 @@ income-as-hours-only-below-threshold-without-information-on-hours in docs/domain
 
 ### 2.6 Monthly income — § 435.552(f) · **the largest divergence from HourKeep**
 
-The threshold is `applicable federal minimum wage × 80`. In 2026 that is **$7.25 × 80 = $580**.
+Now rows monthly-income-at-least-federal-minimum-wage-times-80-hours, federal-minimum-wage-7-25-an-hour,
+applicable-minimum-wage-is-federal-rate-in-effect-when-applied, no-tipped-wage-for-the-income-threshold,
+no-youth-introductory-wage-for-the-income-threshold, no-state-minimum-wage-for-the-income-threshold,
+monthly-income-determined-from-magi-based-household-income, monthly-income-counts-earned-and-countable-unearned-income,
+household-income-is-sum-of-magi-based-income-of-household-members,
+child-income-not-in-household-income-when-not-required-to-file,
+tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file,
+household-of-taxpayer-not-claimed-as-tax-dependent,
+household-of-individual-claimed-as-tax-dependent-is-claiming-taxpayers,
+tax-dependent-other-than-spouse-or-child-household-under-nonfiler-rules,
+child-claimed-by-one-parent-of-parents-not-filing-jointly-household-under-nonfiler-rules,
+child-claimed-by-non-custodial-parent-household-under-nonfiler-rules,
+custody-order-or-binding-agreement-establishing-physical-custody-controls,
+custodial-parent-is-parent-with-whom-child-spends-most-nights,
+household-of-nonfiler-is-individual-and-relatives-living-with-them,
+nonfiler-household-includes-spouse-living-with-individual, nonfiler-household-includes-children-under-specified-age,
+nonfiler-under-specified-age-household-includes-parents-and-siblings,
+household-rules-age-is-19-or-21-for-full-time-students-as-state-elects,
+married-couple-living-together-each-in-other-spouses-household,
+taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules,
+monthly-income-counts-income-of-everyone-in-the-household, monthly-income-not-only-earned-income,
+monthly-income-taken-for-each-month-of-the-review-period in docs/domain/community-engagement-extract.md (2026-12-13).
 
-- The minimum wage is the one **in effect when the State applies the threshold** — so the value is
-  dynamic if the FLSA is amended.
-- States **may not** use the tipped wage (FLSA § 3(m)), the $4.25 youth introductory wage (FLSA
-  § 6(g)), or a **State** minimum wage, even if higher. Only 29 U.S.C. 206(a)(1)(C).
+Under § 435.603(f) composition follows **tax filing relationships**, and who lives with the individual where (f)(3)
+and (f)(4) ask it, so it is **asymmetric and per-person**: two adults in one dwelling can have different households,
+and there is no "the household," only *this individual's* household. (Corrected 2026-12-13: said "And under
+§ 435.603(f) composition follows **tax filing relationships rather than residence**, so it is"; read in
+docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:41 and :48.) (Added 2026-12-13: "asymmetric and per-person"
+is an inference from § 435.603(f) that no row states; read in
+docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:34 to :49.)
 
-**Income is MAGI-based household income**, not individual earned income:
-
-> States must use the individual's MAGI-based income as defined at § 435.603(e), for their MAGI-based
-> household as defined at § 435.603(d) and (f).
-
-- Countable income under § 435.603(e) includes **earned income and countable unearned income**.
-- Household income under § 435.603(d)(1) is the **sum of the MAGI-based income of every individual included
-  in that individual's household** — **but (d)(2) excludes** two categories, in each case **whether or not
-  they actually file**: (i) an individual in the household of a **natural, adopted, or step parent** who is
-  **not expected to be required to file** under IRC § 6012(a)(1) *for the taxable year in which eligibility is
-  being determined*, and (ii) a **tax dependent** described in (f)(2)(i) meeting the same filing test. **The
-  test is the filing threshold for that year, not age.**
-  And under § 435.603(f) composition follows **tax filing relationships rather than residence**, so it is
-  **asymmetric and per-person**: two adults in one dwelling can have different households, and there is no
-  "the household," only *this individual's* household.
-
-  > ⚠️ **Source tier.** An earlier version of this line read "the total income of everyone in the household."
+  > ⚠ **Source tier.** An earlier version of this line read "the total income of everyone in the household."
   > That is **CMS's preamble gloss** (91 FR 33348, at `2026-11094.txt:674`), **not the regulation**, and it
   > overstates income — the user-unfavorable direction, and exactly the error ADR-0003 exists to prevent. The
   > regulatory text is extracted at
-  > [`../supporting-regs/README.md` § 1.1](../supporting-regs/README.md). **Cite that, not this section, for
-  > any household-income claim.**
+  > [`../supporting-regs/README.md` § 1.1](../supporting-regs/README.md). **Cite the rows of the topic on household
+  > income, from magi-child-defined to taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules in
+  > docs/domain/community-engagement-extract.md, and their stored source, for any household-income claim.** (Corrected
+  > 2026-12-13: said "Cite that, not this section, for any household-income claim."; full review 2026-12-13, corpus
+  > R3-6.) (Added 2026-12-13: line 674 of the text is on 91 FR 33361, between its page markers for 91 FR 33361 at line
+  > 658 and 91 FR 33362 at line 678; 91 FR 33348 is the document's first page, as line 7 of this file gives it; read in
+  > docs/domain/cms-2454-ifc/2026-11094.txt:658 and :678 and docs/domain/cms-2454-ifc/rule-extract.md:7.)
   >
   > This is also why HourKeep must not compute a household figure: the blocker is **eliciting** the user's
   > tax filing structure, not summing. See ADR-0003.
-- CMS explicitly **considered and rejected** counting only earned income, reasoning that
-  § 1902(e)(14)(A) mandates MAGI for "any other purpose applicable under the plan for which a
-  determination of income is required," and § 1902(xx) does not override it.
-- The income is evaluated **for each month of the review period**, not the month of application
-  (§ 435.552(f)(2), applying § 435.603(h) to the review month).
 
 ### 2.7 Seasonal workers — § 435.552(g)
 

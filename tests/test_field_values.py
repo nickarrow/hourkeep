@@ -90,12 +90,14 @@ class FieldValuesTest(CorpusTestCase):
 
     def test_recheck_triggers_from_the_list_with_dates_and_detail_pass(self):
         good = ("court ruling; CMS guidance; state plan amendment; state rule: 10 CCR 2505-10 8.100 adopted; "
-                "federal minimum wage; eCFR amendment; date 2026-12-01; date 2027-01-15: board meeting")
+                "federal minimum wage; eCFR amendment; statute amendment; date 2026-12-01; "
+                "date 2027-01-15: board meeting")
         self.assertPasses(self.change("- Recheck: final rule; correction notice", "- Recheck: " + good))
 
     def test_a_malformed_recheck_fails(self):
         for bad in ("final rule, correction notice", "court", "Final rule", "final rule;", "; final rule",
-                    "date 2026-12", "date 2026-12-01x", "date", "final rule:", "state rule 10 CCR 2505-10"):
+                    "date 2026-12", "date 2026-12-01x", "date", "final rule:", "state rule 10 CCR 2505-10",
+                    "Statute amendment"):
             with self.subTest(value=bad):
                 result = self.change("- Recheck: final rule; correction notice", "- Recheck: " + bad)
                 self.assertFails(result, EXTRACT, 29, "Recheck")

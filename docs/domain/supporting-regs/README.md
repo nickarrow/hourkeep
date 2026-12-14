@@ -34,17 +34,27 @@ where the individual:
   be required to file a tax return** under IRC § 6012(a)(1) for the taxable year — *whether or not they
   actually file*; or
 - **(ii)** is a tax dependent described in (f)(2)(i) who is not expected to be required to file.
+  (Added 2026-12-13: in (i) and (ii) the taxable year is the one in which eligibility for Medicaid is being
+  determined, and in (ii) the income is not included in the household income of the taxpayer, words the lead above
+  leaves out; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 and :17.)
 
 > **The test is the tax-filing requirement, not age.** Our earlier phrasing ("a teenager's part-time wages
 > generally don't count") was directionally right but imprecise. A 16-year-old earning above the filing
-> threshold **is** counted; a 30-year-old dependent below it is not.
+> threshold **is** counted; a 30-year-old dependent below it is not. (Added 2026-12-13: which test and which amounts
+> decide whether a person is required to file for a taxable year beginning in 2026 is the open question "Which test
+> and which amounts decide whether a person is required to file a tax return under 26 U.S.C. 6012(a)(1) for a taxable
+> year beginning in 2026, as 42 CFR 435.603(d)(2) uses it?" in docs/domain/open-questions.md; read in
+> docs/domain/open-questions.md:2150.)
 
 **(d)(3) — STATE OPTION.** Household income **may, at State option, also include actually available cash
-support, exceeding nominal amounts,** provided by the person claiming the individual as a tax dependent.
+support, exceeding nominal amounts,** provided by the person claiming the individual as a tax dependent. (Added
+2026-12-13: only in the case of individuals described in paragraph (f)(2)(i), the condition the paragraph opens with;
+read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:18.)
 
 **(d)(4)** The **5 percentage point FPL disregard** applies only when determining eligibility for the group
 with the **highest income standard** using MAGI methods — not for a particular group. This is the mechanism
-behind "133% effectively 138%."
+behind "133% effectively 138%." (Unverified 2026-12-13: no stored source holds this; searched the stored 42 CFR
+435.603 and 435.119 and the June 3 printing for "138", which find only § 435.138 and two footnote numbers.)
 
 ### 1.2 What counts as income — (e)
 
@@ -60,12 +70,24 @@ income under IRC § 36B(d)(2)(B)**, with three exceptions:
    off-reservation rights; distributions from real property ownership interests related to natural resources
    near a reservation; payments from ownership or usage rights in items of religious, spiritual, traditional,
    or cultural significance, or rights supporting subsistence or a traditional lifestyle; and BIA student
-   financial assistance.
+   financial assistance. (Added 2026-12-13: the list is a summary, and the rows on (e)(3), such as
+   federally-restricted-trust-property-distributions-excluded and
+   natural-resource-property-distributions-on-or-near-reservation-excluded, give each category in the rule's words;
+   whether the exceptions leave income out for anyone who receives it, or only for American Indians and Alaska Natives,
+   is the open question "Do the American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3) leave income out
+   for anyone who receives it, or only for American Indians and Alaska Natives?" in docs/domain/open-questions.md, which
+   CMS's 2012 preamble narrows; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 to :33,
+   docs/domain/sources/federal-register/2012-6560.xml:2382 and docs/domain/open-questions.md:2370.)
 
 > **§ 36B(d)(2)(B) is the ACA premium-tax-credit MAGI definition:** adjusted gross income increased by
 > excluded foreign earned income, tax-exempt interest, and **the portion of Social Security benefits not
 > included in gross income.** That last clause is why **SSDI generally counts** — including the non-taxable
 > portion. **SSI is Title XVI, is not a Social Security benefit under Title II, and is not counted.**
+> (Added 2026-12-13: CMS's guidance on MAGI lists SSI as not taxable,
+> cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi; that it is paid under title XVI is
+> an inference in social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit; they answer
+> the question "Does supplemental security income count in the MAGI-based income tested for community engagement?"; read
+> in docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2242.)
 
 ### 1.3 Household composition — (f) · asymmetric and per-person
 
@@ -87,17 +109,32 @@ order, or otherwise the parent the child spends most nights with).
 they file jointly** and regardless of whether one claims the other as a dependent.
 
 **(f)(5)** If a taxpayer cannot reasonably establish that someone is their tax dependent, that person's
-inclusion is determined under (f)(3).
+inclusion is determined under (f)(3). (Added 2026-12-13: for purposes of (f)(1), and consistent with the procedures
+the State adopts in accordance with § 435.956(f), which are the State election of
+taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules; read in
+docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:49.)
 
 > **This is what makes composition asymmetric.** Two adults sharing a dwelling can have different MAGI
-> households, because composition follows tax filing relationships rather than residence. There is no "the
+> households, because composition follows tax filing relationships, and who lives with the individual where (f)(3)
+> and (f)(4) ask it. (Corrected 2026-12-13: said "because composition follows tax filing relationships rather than
+> residence."; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:41 and :48.) There is no "the
 > household" — only *this individual's* household. It is also why HourKeep must not attempt to compute a
-> figure: you would have to correctly elicit the user's entire tax filing structure first.
+> figure: you would have to correctly elicit the user's entire tax filing structure first. (Added 2026-12-13:
+> "asymmetric and per-person", here and in the heading, is an inference from (f) that no row states; read in
+> docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:34 to :49.)
 
 ### 1.4 No asset test — (g)
 
 The agency **must not** apply any assets or resources test, and **must not** apply income or expense
-disregards except the 5% FPL disregard.
+disregards under sections 1902(r)(2) or 1931(b)(2)(C), or otherwise under title XIX of the Act, except as provided in
+paragraph (d)(1) of § 435.603, as printed. (Corrected 2026-12-13: said "disregards except the 5% FPL disregard."; read
+in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:52.) (Added 2026-12-13: the subtraction of 5 percentage
+points of the Federal poverty level is in (d)(4),
+five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group; whether it applies to the monthly income
+tested for community engagement is the open question "Does the subtraction of 5 percentage points of the federal
+poverty level in 42 CFR 435.603(d)(4) apply to the monthly income tested for community engagement?" in
+docs/domain/open-questions.md; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:19 and
+docs/domain/open-questions.md:2119.)
 
 > **Product constraint: HourKeep should never ask about assets or savings.** It is not part of this
 > determination and collecting it would be both useless and invasive.
@@ -158,7 +195,10 @@ cost-sharing** assistance; and **medically needy** coverage.
 
 - **(b) Family size and pregnancy.** When determining the family size of *others* who have a pregnant woman
   in their household, she is counted **at State option** as either 1 or 2 persons, or as herself plus the
-  number of children she is expected to deliver.
+  number of children she is expected to deliver. (Added 2026-12-13: in determining the family size of the pregnant
+  woman herself, she is counted as herself plus the number of children she is expected to deliver; family size is the
+  number of persons counted as members of an individual's household, magi-family-size-defined, whose State election
+  carries the option; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:10.)
 
 ---
 
@@ -200,11 +240,11 @@ Found in § 435.603 and not previously in `state-options.md`:
 
 | Parameter | Citation | Options |
 |---|---|---|
-| Cash support from a claiming taxpayer counted in household income | § 435.603(d)(3) | include / not |
-| Household age threshold | § 435.603(f)(3)(iv) | 19, or 19 with full-time students to 21 |
+| Cash support from a claiming taxpayer counted in household income | § 435.603(d)(3) | include / not (Added 2026-12-13: the State election of cash-support-from-claiming-taxpayer-in-household-income-at-state-option and of household-income-is-sum-of-magi-based-income-of-household-members; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:18.) |
+| Household age threshold | § 435.603(f)(3)(iv) | 19, or 19 with full-time students to 21 (Added 2026-12-13: the State election of household-rules-age-is-19-or-21-for-full-time-students-as-state-elects and of each row that uses its age, such as household-of-nonfiler-is-individual-and-relatives-living-with-them and child-income-not-in-household-income-when-not-required-to-file; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:45 to :47.) |
 | Budget period for current beneficiaries | § 435.603(h)(2) | current monthly / projected annual |
 | Reasonably predictable changes methodology | § 435.603(h)(3) | increases / decreases / both / none, and the window (Added 2026-12-08: § 435.603(h)(3) names no window; the preamble calls the option particularly useful for averaging seasonal worker income "over a period of up to 12 months", at 91 FR 33362, reasonably-predictable-changes-option-for-monthly-income; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:55 and docs/domain/cms-2454-ifc/2026-11094.xml:683.) |
-| Pregnant-woman counting in others' family size | § 435.603(b) | 1 / 2 / herself + expected children |
+| Pregnant-woman counting in others' family size | § 435.603(b) | 1 / 2 / herself + expected children (Added 2026-12-13: the State election of magi-family-size-defined and of five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:10.) |
 
 That brings the tracked State-configurable parameter count to **29**.
 

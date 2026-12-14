@@ -27,7 +27,7 @@ TIERS = (
 ERROR_DIRECTIONS = ("dangerous", "burdensome", "neither")
 RECHECK_TRIGGERS = (
     "final rule", "correction notice", "court ruling", "CMS guidance", "state plan amendment", "state rule",
-    "federal minimum wage", "eCFR amendment",
+    "federal minimum wage", "eCFR amendment", "statute amendment",
 )
 
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")

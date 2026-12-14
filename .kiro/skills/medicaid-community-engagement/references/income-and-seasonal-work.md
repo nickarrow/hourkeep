@@ -7,12 +7,14 @@ U.S.C. 45R(d)(5)(B) and 29 CFR 500.20(s)(1); how the agency determines the month
 § 435.552(f)(2) and (g)(2), with the budget periods and the reasonably predictable changes of § 435.603(h)(1) to (h)(3);
 counting a monthly income below the threshold as hours of work, under § 435.552(e)(2); and how the preamble reads them.
 Household income under MAGI, meaning what § 435.603(b), (d), (e) and (f) and the sections of the Internal Revenue Code
-they bring in say of whose income counts and what counts as income, is increment 2.5b's and has no rule items yet; the
-items here that name MAGI-based income or the MAGI-based household take those words from § 435.603 and do not say what
-they hold. The items below on the preamble's reading of household income give the general rule, and § 435.603(d)(1)
-itself begins "Except as provided in paragraphs (d)(2) through (d)(4) of this section", so some household members'
-income is left out, and some income may be added or an amount subtracted, which these items do not say and increment
-2.5b's rows will. The other ways of meeting the requirement for a month, and how activities are added together, are in
+they bring in say of whose income counts and what counts as income, is the topic on household income,
+`household-income.md` (Corrected 2026-12-13: said "is increment 2.5b's and has no rule items yet"; decision record
+0020.); the items here that name MAGI-based income or the MAGI-based household take those words from § 435.603 and do
+not say what they hold. The items below on the preamble's reading of household income give the general rule, and
+§ 435.603(d)(1) itself begins "Except as provided in paragraphs (d)(2) through (d)(4) of this section", so some
+household members' income is left out, and some income may be added or an amount subtracted, which these items do not
+say and that topic's items do. (Corrected 2026-12-13: said "and increment 2.5b's rows will"; decision record 0020.) The
+other ways of meeting the requirement for a month, and how activities are added together, are in
 the topic on work, community service, work programs and school, `work-service-programs-and-school.md`. Each item
 restates one row of `docs/domain/community-engagement-extract.md` in short form, and where an item and its row differ,
 the row wins. Paths that begin with docs/ are from the repository root, not from this skill's folder. Each item ends
@@ -102,22 +104,37 @@ HourKeep holds a working answer on the second, restated at the end of the group 
   is the open question "Is a worker outside agriculture and holiday retail whose work comes only at certain seasons a
   seasonal worker under 26 U.S.C. 45R(d)(5)(B)?". [seasonal-basis-defined] 29 CFR 500.20(s)(1); eCFR 2026-12-04
 ## How monthly income is determined
+The items on how the agency determines the monthly income and the seasonal average, on the preamble's MAGI-based methods
+with no separate determination, on earned and countable unearned income and on the income of everyone in the household
+restate the State elections of their rows as the build and full review of increment 2.5b corrected them, after its rows
+on § 435.603(b), (d)(4) and (f)(5) showed more of the State's choices; the item on everyone in the household names the
+rows on (d)(2) to (d)(4). (Corrected 2026-12-13: the items said "the age (f)(3)(iv) specifies for the household rules;
+the budget period for current beneficiaries under (h)(2); and a reasonable method for reasonably predictable changes in
+income under (h)(3)", "and (f)(3)(iv) and (h)(2) are elections the State makes in its State plan", "the same options of
+§ 435.603, under (d)(3), (f)(3)(iv), (h)(2) and (h)(3), as for monthly income", "The State chooses the options of
+§ 435.603 under (d)(3), (f)(3)(iv), (h)(2) and (h)(3) that change the MAGI-based income or household used" and "which
+later rows will carry"; full review 2026-12-13, do-it R6-1 and R6-2.)
 - Under § 435.552(f), on monthly income, the agency must determine the monthly income based on the individual's
   MAGI-based income, for their MAGI-based household, as defined at § 435.603, and applied to a month in the period under
   § 435.556(a), as applicable for demonstrating community engagement. The State chooses the options of § 435.603 that
   change the MAGI-based income or household this paragraph uses: whether household income also includes cash support
   from the taxpayer claiming a tax dependent, under § 435.603(d)(3); the age (f)(3)(iv) specifies for the household
-  rules; the budget period for current beneficiaries under (h)(2); and a reasonable method for reasonably predictable
-  changes in income under (h)(3). Where it has not chosen, this paragraph names no default: (d)(3) and (h)(3) are
-  permissive, so without the State's choice neither adds income (an inference from their "may"), and (f)(3)(iv) and
-  (h)(2) are elections the State makes in its State plan. [monthly-income-determined-from-magi-based-household-income]
-  42 CFR 435.552(f)(2); 91 FR 33471
+  rules; the procedures it adopts by which a taxpayer may establish that another individual is their tax dependent,
+  which decide under (f)(5) whether that individual is in the taxpayer's household; the budget period for current
+  beneficiaries under (h)(2); a reasonable method for reasonably predictable changes in income under (h)(3); and, if
+  § 435.603(d)(4)'s subtraction for the applicable family size applies to this paragraph's income, whether (b) counts a
+  pregnant woman in the family size of others in her household as one person, as two persons or as herself plus the
+  number of children she is expected to deliver. Where it has not chosen, this paragraph names no default: (d)(3) and
+  (h)(3) are permissive, so without the State's choice neither adds income (an inference from their "may"), (f)(3)(iv)
+  and (h)(2) are elections the State makes in its State plan, and (f)(5) names no procedure.
+  [monthly-income-determined-from-magi-based-household-income] 42 CFR 435.552(f)(2); 91 FR 33471
 - Under § 435.552(g), on average monthly income for seasonal workers, the agency must determine the average monthly
   income based on the individual's MAGI-based income, for their MAGI-based household, as defined at § 435.603, and
   applied to a month in the period under § 435.556(a), as applicable for demonstrating community engagement. The State
-  chooses the same options of § 435.603, under (d)(3), (f)(3)(iv), (h)(2) and (h)(3), as for monthly income, with the
-  same result where it has not chosen. [seasonal-average-income-determined-from-magi-based-household-income] 42 CFR
-  435.552(g)(2); 91 FR 33471
+  chooses the same options of § 435.603 as for monthly income, under (d)(3), (f)(3)(iv), (f)(5), (h)(2) and (h)(3), and,
+  if § 435.603(d)(4)'s subtraction for the applicable family size applies to this paragraph's income, its option under
+  (b) on counting a pregnant woman in the family size of others in her household, with the same result where it has not
+  chosen. [seasonal-average-income-determined-from-magi-based-household-income] 42 CFR 435.552(g)(2); 91 FR 33471
 - The preamble says the statute refers to an individual's monthly income and average monthly income but does not further
   define how States should calculate monthly income for these purposes, and that, for § 435.552(f) and (g), CMS defines
   monthly income to be the same as the individual's household income used for financial eligibility for Medicaid. The
@@ -133,10 +150,12 @@ HourKeep holds a working answer on the second, restated at the end of the group 
   demonstrating community engagement, rather than apply a separate and distinct income determination after determining
   an individual income-eligible for the adult group, and must use the individual's MAGI-based income as defined at
   § 435.603 in assessing monthly income under § 435.552(f) or (g). The State chooses the options of § 435.603 under
-  (d)(3), (f)(3)(iv), (h)(2) and (h)(3) that change the MAGI-based income or household used; where it has not chosen, no
-  default is named, and the item on how the agency determines the monthly income says what each option gives without the
-  State's choice. [magi-methods-for-community-engagement-income-no-separate-determination] Preamble to 42 CFR
-  435.552(f)(2) and (g)(2); 91 FR 33361
+  (d)(3), (f)(3)(iv), (f)(5), (h)(2) and (h)(3) that change the MAGI-based income or household used, and its option
+  under (b) on counting a pregnant woman in the family size for which (d)(4) makes its subtraction, if that subtraction
+  applies to the income used; where it has not chosen, no default is named, and the item on how the agency determines
+  the monthly income says what each option gives without the State's choice.
+  [magi-methods-for-community-engagement-income-no-separate-determination] Preamble to 42 CFR 435.552(f)(2) and (g)(2);
+  91 FR 33361
 - The preamble says the use of MAGI-based methodologies is required under § 435.552(f) and (g) for all applicable
   individuals, including those whose eligibility or enrollment is under a section 1115 demonstration rather than the
   State plan, even where a State has no income test or uses a non-MAGI methodology for financial eligibility for a
@@ -146,20 +165,25 @@ HourKeep holds a working answer on the second, restated at the end of the group 
 - The preamble says States must use the individual's MAGI-based income, as defined under § 435.603(e), for their
   MAGI-based household as defined under § 435.603(d) and (f), for § 435.552(f) and (g), and that the countable income
   under § 435.603(e) generally includes earned income as well as countable unearned income, so that States must take
-  into account all of this income. The State chooses the options of § 435.603 under (d)(3), (f)(3)(iv), (h)(2) and
-  (h)(3) that change the MAGI-based income or household used; where it has not chosen, no default is named, and the item
-  on how the agency determines the monthly income says what each option gives without the State's choice.
-  [monthly-income-counts-earned-and-countable-unearned-income] Preamble to 42 CFR 435.552(f) and (g); 91 FR 33361
+  into account all of this income. The State chooses the options of § 435.603 under (d)(3), (f)(3)(iv), (f)(5), (h)(2)
+  and (h)(3) that change the MAGI-based income or household used, and its option under (b) on counting a pregnant woman
+  in the family size for which (d)(4) makes its subtraction, if that subtraction applies to the income used; where it
+  has not chosen, no default is named, and the item on how the agency determines the monthly income says what each
+  option gives without the State's choice. [monthly-income-counts-earned-and-countable-unearned-income] Preamble to 42
+  CFR 435.552(f) and (g); 91 FR 33361
 - The preamble says that under § 435.603(d) and (f) household income is the total income of everyone in the individual's
   household, and that, although the statute refers to the income of the individual, all Medicaid applicants and
   beneficiaries have their eligibility determined on an individual basis, and States must determine Medicaid financial
   eligibility using household income, which includes the income of every individual included in the individual's
   household. The preamble's "everyone" is bound by the exceptions § 435.603(d)(1) names in its opening words, "Except as
-  provided in paragraphs (d)(2) through (d)(4) of this section", which later rows will carry. The State chooses the
-  options of § 435.603 under (d)(3), (f)(3)(iv), (h)(2) and (h)(3) that change the MAGI-based income or household used;
-  where it has not chosen, no default is named, and the item on how the agency determines the monthly income says what
-  each option gives without the State's choice. [monthly-income-counts-income-of-everyone-in-the-household] Preamble to
-  42 CFR 435.552(f) and (g); 91 FR 33361
+  provided in paragraphs (d)(2) through (d)(4) of this section", which the rows on § 435.603(d)(2) to (d)(4) in the
+  topic on household income carry, from child-income-not-in-household-income-when-not-required-to-file to
+  five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group. The State chooses the options of § 435.603
+  under (d)(3), (f)(3)(iv), (f)(5), (h)(2) and (h)(3) that change the MAGI-based income or household used, and its
+  option under (b) on counting a pregnant woman in the family size for which (d)(4) makes its subtraction, if that
+  subtraction applies to the income used; where it has not chosen, no default is named, and the item on how the agency
+  determines the monthly income says what each option gives without the State's choice.
+  [monthly-income-counts-income-of-everyone-in-the-household] Preamble to 42 CFR 435.552(f) and (g); 91 FR 33361
 - The preamble says that under § 435.603(h) Medicaid financial eligibility is generally based on the current month at
   the point when eligibility is being determined, with certain options available to States, and that for § 435.552(f)
   and (g) CMS applies the requirement to use current monthly household income and family size in § 435.603(h) to the
@@ -170,19 +194,31 @@ HourKeep holds a working answer on the second, restated at the end of the group 
   [monthly-income-taken-for-each-month-of-the-review-period] Preamble to 42 CFR 435.552(f)(2) and (g)(2); 91 FR
   33361-33362
 ## Budget periods, and reasonably predictable changes in income
+The rows on § 435.603(h)(1) and (h)(2) name in their State elections, since the full review of increment 2.5b, the
+State's option under § 435.603(b) on counting a pregnant woman in the family size of others in her household, on the
+condition that (d)(4)'s subtraction applies to the income tested for community engagement, which is an open question in
+the topic on household income; their items restate it. (Added 2026-12-13, the State's choice in the item on (h)(1); full
+review 2026-12-13, rows R1-4.) (Corrected 2026-12-13: the item on (h)(2) said "Where the State has not chosen, the
+paragraph names no default."; full review 2026-12-13, rows R1-4.)
 - Under § 435.603(h)(1), on applicants and new enrollees, financial eligibility for Medicaid for applicants, and other
   individuals not receiving Medicaid benefits at the point at which eligibility for Medicaid is being determined, must
-  be based on current monthly household income and family size. The preamble applies this current monthly household
-  income to the month the State evaluates for community engagement, not the month of application, in
-  monthly-income-taken-for-each-month-of-the-review-period. [applicants-budget-period-current-monthly-household-income]
-  42 CFR 435.603(h)(1); eCFR 2026-12-04
+  be based on current monthly household income and family size. The State chooses whether, if § 435.603(d)(4)'s
+  subtraction for the applicable family size applies to the income tested for community engagement, (b) counts a
+  pregnant woman in the family size of others in her household as one person, as two persons or as herself plus the
+  number of children she is expected to deliver; where it has not chosen, (b) names no default. The preamble applies
+  this current monthly household income to the month the State evaluates for community engagement, not the month of
+  application, in monthly-income-taken-for-each-month-of-the-review-period.
+  [applicants-budget-period-current-monthly-household-income] 42 CFR 435.603(h)(1); eCFR 2026-12-04
 - Under § 435.603(h)(2), on current beneficiaries, for individuals who have been determined financially-eligible for
   Medicaid using the MAGI-based methods of § 435.603, a State may elect in its State plan to base financial eligibility
   either on current monthly household income and family size or on income based on projected annual household income and
-  family size for the remainder of the current calendar year. Where the State has not chosen, the paragraph names no
-  default. Which income is used for a month assessed for community engagement where the State chose projected annual
-  income is the open question "In a State that bases a current beneficiary's eligibility on projected annual household
-  income, which income is used for a month assessed for community engagement?".
+  family size for the remainder of the current calendar year. The State chooses between the two, and whether, if
+  § 435.603(d)(4)'s subtraction for the applicable family size applies to the income tested for community engagement,
+  (b) counts a pregnant woman in the family size of others in her household as one person, as two persons or as herself
+  plus the number of children she is expected to deliver. Where the State has not chosen, the paragraph names no
+  default, and (b) names none. Which income is used for a month assessed for community engagement where the State chose
+  projected annual income is the open question "In a State that bases a current beneficiary's eligibility on projected
+  annual household income, which income is used for a month assessed for community engagement?".
   [current-beneficiaries-budget-period-current-monthly-or-projected-annual] 42 CFR 435.603(h)(2); eCFR 2026-12-04
 - Under § 435.603(h)(3), in determining current monthly or projected annual household income and family size under
   § 435.603(h)(1) or (h)(2), the agency may adopt a reasonable method to include a prorated portion of reasonably

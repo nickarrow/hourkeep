@@ -234,8 +234,9 @@ The fields, all required, and a field with an empty value counts as missing:
   definitions. A rule that could go wrong either way is `dangerous`. The value is the word alone; a reason goes in
   `Note:`.
 - Recheck: one or more triggers, separated by semicolons, from this list: `final rule`, `correction notice`,
-  `court ruling`, `CMS guidance`, `state plan amendment`, `state rule`, `federal minimum wage`, `eCFR amendment`, or
-  `date YYYY-MM-DD` for a known event such as a board meeting. A trigger may add detail after a colon.
+  `court ruling`, `CMS guidance`, `state plan amendment`, `state rule`, `federal minimum wage`, `eCFR amendment`,
+  `statute amendment`, or `date YYYY-MM-DD` for a known event such as a board meeting. (Added 2026-12-13:
+  `statute amendment`; full review 2026-12-13, corpus R3-8.) A trigger may add detail after a colon.
 
 Two optional fields may follow: `Corrected:`, once for each dated correction, saying what the row said before and why
 it changed, and `Note:`.
@@ -461,9 +462,11 @@ and, as a target the checker does not count, about 1,500 words.
 
 A topic file is `references/<name>.md`, its name lowercase words joined by hyphens, with no frontmatter. Its first line
 is `# <title>`, and the title is the `##` heading of one topic in the extract, written exactly as the heading is, so the
-topic's one title, which decision record 0006 sets for eight topics and decision record 0019 for the ninth, on renewals
-every 6 months, cannot drift between the two. (Corrected 2026-12-04: said "which decision record 0006 sets"; decision
-record 0019; fix check 2026-12-04, FC-O-6.) No two topic files share a title.
+topic's one title, which decision record 0006 sets for eight topics, decision record 0019 for the ninth, on renewals
+every 6 months, and decision record 0020 for the tenth, on household income, cannot drift between the two. (Corrected
+2026-12-04: said "which decision record 0006 sets"; decision record 0019; fix check 2026-12-04, FC-O-6.) (Corrected
+2026-12-13: said "which decision record 0006 sets for eight topics and decision record 0019 for the ninth, on renewals
+every 6 months,"; decision record 0020.) No two topic files share a title.
 Every `.md` file directly in `references/` is linked from `## Topics`, and every link there names a file that exists.
 Prose may stand under the title or at the start of a group, and holds no rule; it is left to review. Where two sources
 conflict on a row, prose at the start of the row's group says so, names what each says and picks no side, and the

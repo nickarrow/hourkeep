@@ -54,7 +54,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   did not receive it within those 5 days. Section 12's correction puts the total at about 35 days, a count that turns
   on the open question "Is the date a notice of noncompliance is received the first of the 30 calendar days to answer
   it?"; the deadline printed on the letter is the one to meet. (Added 2026-12-01; read in
-  docs/domain/cms-2454-ifc/what-matters-most.md:770.)
+  docs/domain/cms-2454-ifc/what-matters-most.md:770 at e9f27f9.)
 - Corrected: 2026-10-19: the Rule said "with receipt fixed by paragraph (c)(4)"; full review 2026-10-19, cold reader
   b1, and read in docs/domain/sources/federal-register/C1-2026-11094.xml:174: paragraph (c)(4) presumes receipt 5
   days after the date on the notice unless the person shows they did not receive it within the 5-day period, so
@@ -62,6 +62,9 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-08: the Note said "docs/domain/cms-2454-ifc/what-matters-most.md:773."; full review 2026-12-08,
   rows R1-7, and read in docs/domain/cms-2454-ifc/what-matters-most.md:770, where the entry stands after increment
   2.5a's changes above it took 3 lines out of the file.
+- Corrected: 2026-12-13: the Note said "docs/domain/cms-2454-ifc/what-matters-most.md:770"; read in
+  docs/domain/cms-2454-ifc/what-matters-most.md:769, where increment 2.5b made section 12 a pointer, so the Note cites
+  the line as committed at e9f27f9.
 
 ### showing-of-compliance-or-exception
 
@@ -9188,9 +9191,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   income of the MAGI-based household, monthly-income-determined-from-magi-based-household-income; where the State
   takes the option of § 435.552(e)(2)(i), hours for work may be calculated from monthly income,
   income-below-threshold-may-be-counted-as-work-hours, all in the topic on monthly income, income counted as work
-  hours, and seasonal workers. What MAGI-based income includes is § 435.603(e)'s, increment 2.5b's, and how the State
-  verifies the hours is increment 2.6a's. Line 436 is on 91 FR 33354, between the page markers on lines 418 and 439.
-  Whether a person's hours are work is the agency's determination.
+  hours, and seasonal workers. What MAGI-based income includes is § 435.603(e)'s, increment 2.5b's, in the rows from
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods to
+  bureau-of-indian-affairs-student-financial-assistance-excluded and from
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts to
+  early-delivered-social-security-check-deemed-received-in-next-month (Added 2026-12-13; delivery plan, 2.5b's
+  Delivers.), and how the State verifies the hours is increment 2.6a's. Line 436 is on 91 FR 33354, between the page
+  markers on lines 418 and 439. Whether a person's hours are work is the agency's determination.
 - Corrected: 2026-12-08: the Note said "Income from self-employment as its own way to meet the requirement is
   § 435.552(a)(6), increment 2.5's, and how the State verifies the hours is increment 2.6a's."; the rows on
   § 435.552(a)(6) and (f)(2) written in increment 2.5a show that the income (a)(6) measures is the MAGI-based income of
@@ -13915,8 +13922,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   for hours they do not need (an inference: the preamble turns down the tipped wage only as the threshold's rate).
   Footnote 42 (line 648) cites 29 U.S.C. 203(m), which is pointed to only and not stored (the call of 2026-11-14 in
   the plan's standing constraints). Whether tips count in a person's income is household income under MAGI, which
-  increment 2.5b rows. The rate that is used is applicable-minimum-wage-is-federal-rate-in-effect-when-applied. Line
-  637 is on 91 FR 33360, after the page marker on line 606.
+  increment 2.5b rows from magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods to
+  bureau-of-indian-affairs-student-financial-assistance-excluded and from
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts to
+  early-delivered-social-security-check-deemed-received-in-next-month, and tips-are-income-to-the-recipient says tips
+  are income to the recipients unless excluded by law (Added 2026-12-13; delivery plan, 2.5b's Delivers.). The rate that
+  is used is applicable-minimum-wage-is-federal-rate-in-effect-when-applied. Line 637 is on 91 FR 33360, after the page
+  marker on line 606.
 
 ### no-youth-introductory-wage-for-the-income-threshold
 
@@ -14038,19 +14050,21 @@ that person met it, is the agency's decision, and nothing here decides it.
   seasonal-worker-defined, with seasonal-basis-defined. Which months are the preceding six, and how the average is
   taken, are the preamble's reading in this topic (lines 695 to 699), and how the agency determines the average is
   § 435.552(g)(2), in this topic. `what-matters-most.md` section 12 lists this error:
-  docs/domain/cms-2454-ifc/what-matters-most.md:768 "The 6-month seasonal average includes this month", with the
-  correction that the assessed month is excluded, citing § 435.552(g). This paragraph says "over the preceding six
+  docs/domain/cms-2454-ifc/what-matters-most.md:768 at e9f27f9 "The 6-month seasonal average includes this month", with
+  the correction that the assessed month is excluded, citing § 435.552(g). This paragraph says "over the preceding six
   months" and names no month they precede; the correction holds by the preamble for a State without a reasonably
   predictable changes methodology (lines 695 and 699), seasonal-average-is-the-6-months-before-the-month-assessed and
   seasonal-average-at-renewal-taken-for-each-month-assessed, and in a State with one the prorated income is effectively
   each month's income (lines 688 to 692), predictable-changes-method-must-be-used-for-monthly-income-where-elected and
-  prorated-income-is-the-monthly-income-for-seasonal-workers-where-elected. Which income counts where the two differ
-  is the open question "In a State with a reasonably predictable changes methodology, which income is a seasonal
-  worker's for a month assessed, where the prorated income of that month and the average of the prorated incomes of
-  the 6 months before it differ, or where the methodology does not reach their income?". Line 3616 is on 91 FR 33471,
-  after the
-  page marker on line 3593. Whether a person is a seasonal worker and whether their average income meets the
-  threshold are the agency's determination.
+  prorated-income-is-the-monthly-income-for-seasonal-workers-where-elected. Which income counts where the two differ is
+  the open question "In a State with a reasonably predictable changes methodology, which income is a seasonal worker's
+  for a month assessed, where the prorated income of that month and the average of the prorated incomes of the 6 months
+  before it differ, or where the methodology does not reach their income?". Line 3616 is on 91 FR 33471, after the page
+  marker on line 3593. Whether a person is a seasonal worker and whether their average income meets the threshold are
+  the agency's determination.
+- Corrected: 2026-12-13: the Note said "docs/domain/cms-2454-ifc/what-matters-most.md:768"; read in
+  docs/domain/cms-2454-ifc/what-matters-most.md:769, where increment 2.5b made section 12 a pointer, so the Note cites
+  the line as committed at e9f27f9.
 
 ### seasonal-worker-defined
 
@@ -14071,21 +14085,21 @@ that person met it, is the agency's decision, and nothing here decides it.
   worker is one who works 6 months a year or less may not use the seasonal average and look for hours they do not need,
   and a worker in steady part-time or short-term work told any such work is seasonal may rest on an average the rule
   does not give them. `what-matters-most.md` section 12 lists this error:
-  docs/domain/cms-2454-ifc/what-matters-most.md:767 "Seasonal work means ≤ 6 months a year", with the correction that no
-  such test exists, the two named groups being inclusive examples only, and that there is no verification rule. The
-  stored definitions, 26 U.S.C. 45R(d)(5)(B) and 29 CFR 500.20(s)(1), set no count of months, and "including" makes the
-  two named groups examples within it, not the whole of it; whether there is a verification rule for seasonal status is
-  for increments 2.6a and 2.6b to check, and this row picks no side. The definition opens "For purposes of this
-  subsection" (26-usc-45r-2024-edition-2026-12-08.html:64), and § 435.552 takes it by naming it. Subparagraph (A),
-  docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:66 "unless the worker works for the employer on
-  more than 120 days during the taxable year.", is a rule for the employer's credit and not part of the definition. Its
-  "as defined by the Secretary of Labor" names a definition the stored texts do not hold beyond 29 CFR 500.20(s)(1),
-  which the statute names; no other definition by the Secretary of Labor is stored, and the full review of 2026-12-08
-  found none (unverified). Treasury's regulation for the credit, 26 CFR 1.45R-1, defines its terms for its own sections:
-  docs/domain/sources/ecfr/2026-12-04/26-cfr-1.45R-1.xml:4 "The definitions in this section apply to this section and
-  §§ 1.45R-2, 1.45R-3, 1.45R-4, and 1.45R-5." Its (a)(16) repeats the statute with "(but not limited to)" after
-  "including", which reads the two named groups as examples, as this row does, and sets no count of months either: :34
-  "means a worker who performs labor or services on a seasonal basis as defined by the Secretary of Labor, including
+  docs/domain/cms-2454-ifc/what-matters-most.md:767 at e9f27f9 "Seasonal work means ≤ 6 months a year", with the
+  correction that no such test exists, the two named groups being inclusive examples only, and that there is no
+  verification rule. The stored definitions, 26 U.S.C. 45R(d)(5)(B) and 29 CFR 500.20(s)(1), set no count of months, and
+  "including" makes the two named groups examples within it, not the whole of it; whether there is a verification rule
+  for seasonal status is for increments 2.6a and 2.6b to check, and this row picks no side. The definition opens "For
+  purposes of this subsection" (26-usc-45r-2024-edition-2026-12-08.html:64), and § 435.552 takes it by naming it.
+  Subparagraph (A), docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:66 "unless the worker works for
+  the employer on more than 120 days during the taxable year.", is a rule for the employer's credit and not part of the
+  definition. Its "as defined by the Secretary of Labor" names a definition the stored texts do not hold beyond 29 CFR
+  500.20(s)(1), which the statute names; no other definition by the Secretary of Labor is stored, and the full review of
+  2026-12-08 found none (unverified). Treasury's regulation for the credit, 26 CFR 1.45R-1, defines its terms for its
+  own sections: docs/domain/sources/ecfr/2026-12-04/26-cfr-1.45R-1.xml:4 "The definitions in this section apply to this
+  section and §§ 1.45R-2, 1.45R-3, 1.45R-4, and 1.45R-5." Its (a)(16) repeats the statute with "(but not limited to)"
+  after "including", which reads the two named groups as examples, as this row does, and sets no count of months either:
+  :34 "means a worker who performs labor or services on a seasonal basis as defined by the Secretary of Labor, including
   (but not limited to) workers covered by 29 CFR 500.20(s)(1), and retail workers employed exclusively during holiday
   seasons." It is cited here and not as a Source, since § 435.552 and the preamble name only 26 U.S.C. 45R(d)(5)(B),
   which names a definition by the Secretary of Labor and no Treasury regulation. Whether a Medicaid agency reads
@@ -14099,6 +14113,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   119-21 has one line holding "45R", docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15486, in SSA
   1902(xx)(2)(G)'s citation of this subparagraph, not an amendment of it (grep). Whether a person is a seasonal worker
   is the agency's determination.
+- Corrected: 2026-12-13: the Note said "docs/domain/cms-2454-ifc/what-matters-most.md:767"; read in
+  docs/domain/cms-2454-ifc/what-matters-most.md:769, where increment 2.5b made section 12 a pointer, so the Note cites
+  the line as committed at e9f27f9.
 
 ### seasonal-basis-defined
 
@@ -14120,9 +14137,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   told that work for most of the year is not seasonal may look for hours they do not need, and a worker in work that
   ordinarily goes on all year told it is seasonal may rest on an average the rule does not give them. It carries, with
   seasonal-worker-defined, `what-matters-most.md` section 12's entry "Seasonal work means ≤ 6 months a year"
-  (docs/domain/cms-2454-ifc/what-matters-most.md:767): the paragraph speaks of what ordinarily is performed at certain
-  seasons and sets no count of months. The preamble's quotation of it (2026-11094.xml:660) leaves out "ordinarily," and
-  the second sentence; this text governs. Section 500.20 defines its terms
+  (docs/domain/cms-2454-ifc/what-matters-most.md:767 at e9f27f9): the paragraph speaks of what ordinarily is performed
+  at certain seasons and sets no count of months. The preamble's quotation of it (2026-11094.xml:660) leaves out
+  "ordinarily," and the second sentence; this text governs. Section 500.20 defines its terms
   docs/domain/sources/ecfr/2026-12-04/29-cfr-500.20.xml:5 "For purposes of this part:", part 500 being the Department of
   Labor's rules under the Migrant and Seasonal Agricultural Worker Protection Act (its manifest entry's note). Paragraph
   (s)(2), on other temporary basis, is not reached, since 26 U.S.C. 45R(d)(5)(B) names (s)(1) alone, and § 500.20(r)'s
@@ -14146,6 +14163,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   to which its definitions apply (line 4), and whether a Medicaid agency reads (s)(1) that way is part of that open
   question; seasonal-worker-defined quotes the regulation's definition. Whether a person's work is on a seasonal basis
   is the agency's determination.
+- Corrected: 2026-12-13: the Note said "docs/domain/cms-2454-ifc/what-matters-most.md:767"; read in
+  docs/domain/cms-2454-ifc/what-matters-most.md:769, where increment 2.5b made section 12 a pointer, so the Note cites
+  the line as committed at e9f27f9.
 
 ### monthly-income-determined-from-magi-based-household-income
 
@@ -14160,10 +14180,20 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Tier: regulation
 - State election: yes; the state chooses the options of § 435.603 that change the MAGI-based income or household this
   paragraph uses: whether household income also includes cash support from the taxpayer claiming a tax dependent under
-  § 435.603(d)(3), the age (f)(3)(iv) specifies for the household rules, the budget period for current beneficiaries
-  under (h)(2) and a reasonable method for reasonably predictable changes in income under (h)(3); where it has not
-  chosen, this paragraph names no default; (d)(3) and (h)(3) are permissive, so without the State's choice neither adds
-  income (an inference from their "may"), and (f)(3)(iv) and (h)(2) are elections the State makes in its State plan
+  § 435.603(d)(3), the age (f)(3)(iv) specifies for the household rules, the procedures it adopts in accordance with
+  § 435.956(f), by which a taxpayer may establish that another individual is their tax dependent, which decides under
+  (f)(5) whether that individual is in the taxpayer's household, the budget period for current beneficiaries under
+  (h)(2) and a reasonable method for reasonably predictable changes in income under (h)(3), and, if § 435.603(d)(4)'s
+  subtraction of 5 percentage points of the Federal poverty level for the applicable family size applies to this
+  paragraph's income, whether (b) counts a pregnant woman in the family size of others in her household as 1 person, as
+  2 persons or as herself plus the number of children she is expected to deliver, as the State election fields of
+  cash-support-from-claiming-taxpayer-in-household-income-at-state-option,
+  household-rules-age-is-19-or-21-for-full-time-students-as-state-elects,
+  taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules, magi-family-size-defined and
+  five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group name; where it has not chosen, this
+  paragraph names no default; (d)(3) and (h)(3) are permissive, so without the State's choice neither adds income (an
+  inference from their "may"), (f)(3)(iv) and (h)(2) are elections the State makes in its State plan, and (f)(5) names
+  no procedure
 - Verified: 2026-12-08, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state
@@ -14178,14 +14208,19 @@ that person met it, is the agency's decision, and nothing here decides it.
   monthly-income-counts-income-of-everyone-in-the-household.
   Paragraph (f) has no words before its (1) but its heading, "Monthly income." (2026-11094.xml:3609). What "MAGI-based
   income" and
-  "MAGI-based household" mean is § 435.603's, which increment 2.5b rows:
-  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "MAGI-based income means income calculated using the same
-  financial methodologies used to determine modified adjusted gross income as defined in section 36B(d)(2)(B) of the
-  Code" (26 U.S.C. 36B(d)(2)(B) not stored; increment 2.5b stores it), :15 "household income is the sum of the
-  MAGI-based income, as defined in paragraph (e) of this section, of every individual included in the individual's
-  household", subject to the exceptions in (d)(2) to (d)(4) that line names, and paragraph (f), on who is in the
-  household, from line 34. The budget period of § 435.603(h) is in this topic:
-  applicants-budget-period-current-monthly-household-income,
+  "MAGI-based household" mean is § 435.603's, which increment 2.5b rows, in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods,
+  household-income-is-sum-of-magi-based-income-of-household-members and the rows on (f) from
+  household-of-taxpayer-not-claimed-as-tax-dependent to
+  taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules (Added 2026-12-13; delivery plan, 2.5b's
+  Delivers.): docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "MAGI-based income means income calculated using
+  the same financial methodologies used to determine modified adjusted gross income as defined in section 36B(d)(2)(B)
+  of the Code", :15 "household income is the sum of the MAGI-based income, as defined in paragraph (e) of this section,
+  of every individual included in the individual's household", subject to the exceptions in (d)(2) to (d)(4) that line
+  names, and paragraph (f), on who is in the household, from line 34 (26 U.S.C. 36B(d)(2)(B) stored as
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html, in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts). The budget period of § 435.603(h)
+  is in this topic: applicants-budget-period-current-monthly-household-income,
   current-beneficiaries-budget-period-current-monthly-or-projected-annual and
   budget-period-may-include-reasonably-predictable-future-income. The period under § 435.556(a) is increment 2.7a's, in
   the topic on which months are checked: applicant-shows-one-to-three-consecutive-months-before-application,
@@ -14196,8 +14231,25 @@ that person met it, is the agency's decision, and nothing here decides it.
   and the preamble's reading of this paragraph follows in this topic, from
   monthly-income-means-household-income-used-for-medicaid-eligibility on. The same determination for a seasonal worker's
   average is seasonal-average-income-determined-from-magi-based-household-income. Line 3612 is on 91 FR 33471, after the
-  page marker on line 3593. What a person's household income is, who is in their household and whether the income meets
-  the threshold are the agency's determination.
+  page marker on line 3593. Whether § 435.603(d)(4)'s subtraction of 5 percentage points of the Federal poverty level,
+  one of the exceptions line 15 names, applies to the monthly income this paragraph determines, the sources do not say,
+  and no row picks a side: it is the open question "Does the subtraction of 5 percentage points of the federal poverty
+  level in 42 CFR 435.603(d)(4) apply to the monthly income tested for community engagement?" in
+  docs/domain/open-questions.md, which this row does not answer, raised with
+  five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group (Added 2026-12-13; delivery plan, 2.5b's
+  Delivers.) What a person's household income is, who is in their household and whether the income meets the threshold
+  are the agency's determination.
+- Corrected: 2026-12-13: the State election said "the age (f)(3)(iv) specifies for the household rules, the budget
+  period for current beneficiaries under (h)(2) and a reasonable method for reasonably predictable changes in income
+  under (h)(3); where it has not chosen" and "and (f)(3)(iv) and (h)(2) are elections the State makes in its State
+  plan"; the rows on § 435.603(b), (d)(4) and (f)(5) written in increment 2.5b show that (f)(5) leaves to the procedures
+  the State adopts in accordance with § 435.956(f) whether an individual a taxpayer claims is in the taxpayer's
+  household, and that (d)(4)'s subtraction is for a family size in which (b) lets the State choose how a pregnant woman
+  is counted; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:10, :19 and :49.
+- Corrected: 2026-12-13: the Note said "(26 U.S.C. 36B(d)(2)(B) not stored; increment 2.5b stores it)"; increment 2.5b
+  stored 26 U.S.C. 36B and rowed (d)(2)(B) in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; read in
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216.
 
 ### seasonal-average-income-determined-from-magi-based-household-income
 
@@ -14212,10 +14264,20 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Tier: regulation
 - State election: yes; the state chooses the options of § 435.603 that change the MAGI-based income or household this
   paragraph uses: whether household income also includes cash support from the taxpayer claiming a tax dependent under
-  § 435.603(d)(3), the age (f)(3)(iv) specifies for the household rules, the budget period for current beneficiaries
-  under (h)(2) and a reasonable method for reasonably predictable changes in income under (h)(3); where it has not
-  chosen, this paragraph names no default; (d)(3) and (h)(3) are permissive, so without the State's choice neither adds
-  income (an inference from their "may"), and (f)(3)(iv) and (h)(2) are elections the State makes in its State plan
+  § 435.603(d)(3), the age (f)(3)(iv) specifies for the household rules, the procedures it adopts in accordance with
+  § 435.956(f), by which a taxpayer may establish that another individual is their tax dependent, which decides under
+  (f)(5) whether that individual is in the taxpayer's household, the budget period for current beneficiaries under
+  (h)(2) and a reasonable method for reasonably predictable changes in income under (h)(3), and, if § 435.603(d)(4)'s
+  subtraction of 5 percentage points of the Federal poverty level for the applicable family size applies to this
+  paragraph's income, whether (b) counts a pregnant woman in the family size of others in her household as 1 person, as
+  2 persons or as herself plus the number of children she is expected to deliver, as the State election fields of
+  cash-support-from-claiming-taxpayer-in-household-income-at-state-option,
+  household-rules-age-is-19-or-21-for-full-time-students-as-state-elects,
+  taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules, magi-family-size-defined and
+  five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group name; where it has not chosen, this
+  paragraph names no default; (d)(3) and (h)(3) are permissive, so without the State's choice neither adds income (an
+  inference from their "may"), (f)(3)(iv) and (h)(2) are elections the State makes in its State plan, and (f)(5) names
+  no procedure
 - Verified: 2026-12-08, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state
@@ -14225,13 +14287,30 @@ that person met it, is the agency's decision, and nothing here decides it.
   does not count. Paragraph (g) has no words before its (1) but its heading (line 3615). Its words are those of
   § 435.552(f)(2), monthly-income-determined-from-magi-based-household-income, with "average monthly income" for
   "monthly income", and that row's Note quotes § 435.603's words for MAGI-based income and household income, which
-  increment 2.5b rows, and names increment 2.7a's rows on the period under § 435.556(a). Which seasonal worker may use
-  the average is seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours. The paragraph says neither
+  increment 2.5b rows, in magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods,
+  household-income-is-sum-of-magi-based-income-of-household-members and the rows on (f) from
+  household-of-taxpayer-not-claimed-as-tax-dependent to
+  taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules (Added 2026-12-13; delivery plan, 2.5b's
+  Delivers.), and names increment 2.7a's rows on the period under § 435.556(a). Which seasonal worker may use the
+  average is seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours. The paragraph says neither
   over which months the average is taken nor how; the preamble's reading, the 6 months preceding each month assessed
   (2026-11094.xml:695 and :699), or a State's method for reasonably predictable changes where it elects one, is in this
   topic with budget-period-may-include-reasonably-predictable-future-income. Line 3618 is on 91 FR 33471, after the page
-  marker on line 3593. Whether a person is a seasonal worker, what their household's average income is and whether it
-  meets the threshold are the agency's determination.
+  marker on line 3593. Whether § 435.603(d)(4)'s subtraction of 5 percentage points of the Federal poverty level, one of
+  the exceptions line 15 names, applies to the average monthly income this paragraph determines, the sources do not say,
+  and no row picks a side: it is the open question "Does the subtraction of 5 percentage points of the federal poverty
+  level in 42 CFR 435.603(d)(4) apply to the monthly income tested for community engagement?" in
+  docs/domain/open-questions.md, which this row does not answer, raised with
+  five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group (Added 2026-12-13; delivery plan, 2.5b's
+  Delivers.) Whether a person is a seasonal worker, what their household's average income is and whether it meets the
+  threshold are the agency's determination.
+- Corrected: 2026-12-13: the State election said "the age (f)(3)(iv) specifies for the household rules, the budget
+  period for current beneficiaries under (h)(2) and a reasonable method for reasonably predictable changes in income
+  under (h)(3); where it has not chosen" and "and (f)(3)(iv) and (h)(2) are elections the State makes in its State
+  plan"; the rows on § 435.603(b), (d)(4) and (f)(5) written in increment 2.5b show that (f)(5) leaves to the procedures
+  the State adopts in accordance with § 435.956(f) whether an individual a taxpayer claims is in the taxpayer's
+  household, and that (d)(4)'s subtraction is for a family size in which (b) lets the State choose how a pregnant woman
+  is counted; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:10, :19 and :49.
 
 ### monthly-income-means-household-income-used-for-medicaid-eligibility
 
@@ -14245,10 +14324,11 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:662 "435.552(f) and average monthly income under new"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:662 "435.552(g), we define “monthly income” to be the same as the individual's household income used for financial eligibility for Medicaid."
 - Tier: preamble
-- State election: yes; the state chooses the options of § 435.603 under (d)(3), (f)(3)(iv), (h)(2) and (h)(3) that
-  change the household income used for its financial eligibility, which this reading carries over; where it has not
-  chosen, this row names no default, and monthly-income-determined-from-magi-based-household-income says what each
-  option gives without the State's choice
+- State election: yes; the state chooses the options of § 435.603 under (d)(3), (f)(3)(iv), (f)(5), (h)(2) and (h)(3)
+  that change the household income used for its financial eligibility, which this reading carries over, and its option
+  under (b) on counting a pregnant woman in the family size for which (d)(4) subtracts 5 percentage points of the
+  Federal poverty level, if that subtraction carries over too; where it has not chosen, this row names no default, and
+  monthly-income-determined-from-magi-based-household-income says what each option gives without the State's choice
 - Verified: 2026-12-08, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; state plan amendment; CMS guidance
@@ -14261,8 +14341,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/cms-2454-ifc/2026-11094.xml:3312 "we define “monthly income” to have the same meaning as the individual's
   household income used for financial eligibility for Medicaid." (91 FR 33466, after the page marker on line 3311). The
   regulation that sets it is monthly-income-determined-from-magi-based-household-income, and what household income is
-  under § 435.603(d) is increment 2.5b's. Line 662 is on 91 FR 33361, after the page marker on line 659. What a person's
-  household income is is the agency's determination.
+  under § 435.603(d) is increment 2.5b's, in the rows from
+  household-income-is-sum-of-magi-based-income-of-household-members to
+  five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group (Added 2026-12-13; delivery plan, 2.5b's
+  Delivers.). Line 662 is on 91 FR 33361, after the page marker on line 659. What a person's household income is is the
+  agency's determination.
+- Corrected: 2026-12-13: the State election said "the options of § 435.603 under (d)(3), (f)(3)(iv), (h)(2) and (h)(3)
+  that change the household income used for its financial eligibility, which this reading carries over"; the rows on
+  § 435.603(b), (d)(4) and (f)(5) written in increment 2.5b show that (f)(5) leaves to the procedures the State adopts
+  in accordance with § 435.956(f) whether an individual a taxpayer claims is in the taxpayer's household, and that
+  (d)(4)'s subtraction is for a family size in which (b) lets the State choose how a pregnant woman is counted; read in
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:10, :19 and :49.
 
 ### monthly-income-not-only-earned-income
 
@@ -14281,19 +14370,30 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a person told only earned income counts may leave out unearned income their
   household has and look for hours they do not need, and a person told that, since unearned income counts, any money
   received counts may rest on income MAGI-based methodologies leave out. `what-matters-most.md` section 12 lists this
-  error: docs/domain/cms-2454-ifc/what-matters-most.md:745 "Only earned income counts", with the correction that
-  MAGI-based household income counts earned and unearned income, citing § 435.552(f)(2), § 435.603(e) and 26 U.S.C.
+  error: docs/domain/cms-2454-ifc/what-matters-most.md:745 at e9f27f9 "Only earned income counts", with the correction
+  that MAGI-based household income counts earned and unearned income, citing § 435.552(f)(2), § 435.603(e) and 26 U.S.C.
   36B(d)(2)(B). The correction holds by the preamble (2026-11094.xml:664 and :674) and § 435.552(f)(2) (:3612); which
-  unearned income counts is § 435.603(e)'s and 26 U.S.C. 36B(d)(2)(B)'s, increment 2.5b's, 36B not stored. The preamble
-  quotes section 1902(e)(14)(A) with "and for any other purpose applicable under the plan or waiver for which a
-  determination of income is required" in italics, its emphasis (lines 664 to 666). Sections 1902(e)(14)(A) and (D) are
-  pointed to only, under the plan's call of 2026-11-14, and get no rows: the stored text is
+  unearned income counts is § 435.603(e)'s and 26 U.S.C. 36B(d)(2)(B)'s, increment 2.5b's, in the rows from
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods to
+  bureau-of-indian-affairs-student-financial-assistance-excluded and from
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts to
+  early-delivered-social-security-check-deemed-received-in-next-month (Added 2026-12-13; delivery plan, 2.5b's
+  Delivers.), 36B stored as docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html. The preamble quotes
+  section 1902(e)(14)(A) with "and for any other purpose applicable under the plan or waiver for which a determination
+  of income is required" in italics, its emphasis (lines 664 to 666). Sections 1902(e)(14)(A) and (D) are pointed to
+  only, under the plan's call of 2026-11-14, and get no rows: the stored text is
   docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:481 "for any other purpose applicable under the
   plan or waiver for which a determination of income is required" and, for (D), line 484. The paragraph goes on that
   neither section 1902(xx) nor section 71119 says it supersedes section 1902(e)(14), or defines monthly income (line
-  666). That this reading sets nothing a State may vary is why State election is no. Lines 664 to 666 are on 91 FR
-  33361, after the page marker on line 659. What income a person's household has, and which of it counts, are the
+  666). That this reading sets nothing a State may vary is why State election is no. Lines 664 to 666 are on
+  91 FR 33361, after the page marker on line 659. What income a person's household has, and which of it counts, are the
   agency's determination.
+- Corrected: 2026-12-13: the Note said "docs/domain/cms-2454-ifc/what-matters-most.md:745"; read in
+  docs/domain/cms-2454-ifc/what-matters-most.md:769, where increment 2.5b made section 12 a pointer, so the Note cites
+  the line as committed at e9f27f9.
+- Corrected: 2026-12-13: the Note said "increment 2.5b's, 36B not stored."; increment 2.5b stored 26 U.S.C. 36B and
+  rowed (d)(2)(B) in modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; read in
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216.
 
 ### magi-methods-for-community-engagement-income-no-separate-determination
 
@@ -14310,8 +14410,10 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:671 "435.603 in assessing an individual's monthly income for the purpose of determining if an individual demonstrates community engagement under"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:671 "435.552(f) or (g)."
 - Tier: preamble
-- State election: yes; the state chooses the options of § 435.603 under (d)(3), (f)(3)(iv), (h)(2) and (h)(3) that
-  change the MAGI-based income or household used; where it has not chosen, this row names no default, and
+- State election: yes; the state chooses the options of § 435.603 under (d)(3), (f)(3)(iv), (f)(5), (h)(2) and (h)(3)
+  that change the MAGI-based income or household used, and its option under (b) on counting a pregnant woman in the
+  family size for which (d)(4) subtracts 5 percentage points of the Federal poverty level, if that subtraction applies
+  to the income used; where it has not chosen, this row names no default, and
   monthly-income-determined-from-magi-based-household-income says what each option gives without the State's choice
 - Verified: 2026-12-08, read in source
 - Error direction: dangerous
@@ -14332,6 +14434,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   monthly-income-determined-from-magi-based-household-income and
   seasonal-average-income-determined-from-magi-based-household-income. Lines 669 to 671 are on 91 FR 33361, after the
   page marker on line 659. How the State's methodologies apply to a person's income is the agency's determination.
+- Corrected: 2026-12-13: the State election said "the options of § 435.603 under (d)(3), (f)(3)(iv), (h)(2) and (h)(3)
+  that change the MAGI-based income or household used"; full review 2026-12-13, do-it R6-2; read in
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:10, :19 and :49.
 
 ### magi-methods-for-every-applicable-individual-including-demonstrations
 
@@ -14375,8 +14480,10 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:674 "435.603(e) generally includes earned income as well as countable unearned income, meaning that States must take into account all of this income for purposes of"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:674 "435.552(f) and (g)."
 - Tier: preamble
-- State election: yes; the state chooses the options of § 435.603 under (d)(3), (f)(3)(iv), (h)(2) and (h)(3) that
-  change the MAGI-based income or household used; where it has not chosen, this row names no default, and
+- State election: yes; the state chooses the options of § 435.603 under (d)(3), (f)(3)(iv), (f)(5), (h)(2) and (h)(3)
+  that change the MAGI-based income or household used, and its option under (b) on counting a pregnant woman in the
+  family size for which (d)(4) subtracts 5 percentage points of the Federal poverty level, if that subtraction applies
+  to the income used; where it has not chosen, this row names no default, and
   monthly-income-determined-from-magi-based-household-income says what each option gives without the State's choice
 - Verified: 2026-12-08, read in source
 - Error direction: dangerous
@@ -14384,15 +14491,30 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a person told only wages count may leave out countable unearned income and
   look for hours they do not need, and a person told all unearned income counts may rest on income § 435.603(e) leaves
   out. "Generally" and "countable" mean some unearned income is not counted; which is § 435.603(e)'s and 26 U.S.C.
-  36B(d)(2)(B)'s, increment 2.5b's: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "MAGI-based income means
-  income calculated using the same financial methodologies used to determine modified adjusted gross income as defined
-  in section 36B(d)(2)(B) of the Code, with the following exceptions", 26 U.S.C. 36B(d)(2)(B) not stored. The research
-  ledger records State pages that say "earning at least $580" (docs/domain/research/2026-10-16-policy/ledger.md:92,
-  finding L2-14); the monthly income counts the MAGI-based income, earned and countable unearned, of the MAGI-based
-  household, not earnings alone. That only earned income does not count is monthly-income-not-only-earned-income, which
-  carries `what-matters-most.md` section 12's entry on it, and whose income is counted is
-  monthly-income-counts-income-of-everyone-in-the-household. Line 674 is on 91 FR 33361, after the page marker on line
-  659. Which of a person's household's income is countable is the agency's determination.
+  36B(d)(2)(B)'s, increment 2.5b's, in the rows from
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods to
+  bureau-of-indian-affairs-student-financial-assistance-excluded and from
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts to
+  early-delivered-social-security-check-deemed-received-in-next-month (Added 2026-12-13; delivery plan, 2.5b's
+  Delivers.): docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "MAGI-based income means income calculated using
+  the same financial methodologies used to determine modified adjusted gross income as defined in section 36B(d)(2)(B)
+  of the Code, with the following exceptions", 26 U.S.C. 36B(d)(2)(B) stored as
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html. The research ledger records State pages that say
+  "earning at least $580" (docs/domain/research/2026-10-16-policy/ledger.md:92, finding L2-14); the monthly income
+  counts the MAGI-based income, earned and countable unearned, of the MAGI-based household, not earnings alone. That
+  only earned income does not count is monthly-income-not-only-earned-income, which carries `what-matters-most.md`
+  section 12's entry on it, and whose income is counted is monthly-income-counts-income-of-everyone-in-the-household.
+  Line 674 is on 91 FR 33361, after the page marker on line 659. Which of a person's household's income is countable is
+  the agency's determination.
+- Corrected: 2026-12-13: the State election said "the options of § 435.603 under (d)(3), (f)(3)(iv), (h)(2) and (h)(3)
+  that change the MAGI-based income or household used"; the rows on § 435.603(b), (d)(4) and (f)(5) written in increment
+  2.5b show that (f)(5) leaves to the procedures the State adopts in accordance with § 435.956(f) whether an individual
+  a taxpayer claims is in the taxpayer's household, and that (d)(4)'s subtraction is for a family size in which (b) lets
+  the State choose how a pregnant woman is counted; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:10,
+  :19 and :49.
+- Corrected: 2026-12-13: the Note said "26 U.S.C. 36B(d)(2)(B) not stored."; increment 2.5b stored 26 U.S.C. 36B and
+  rowed (d)(2)(B) in modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; read in
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216.
 
 ### monthly-income-counts-income-of-everyone-in-the-household
 
@@ -14406,8 +14528,10 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:674 "Although sections 1902(xx)(2)(F) and (G) of the Act refer to the income of “the individual,” all Medicaid applicants and beneficiaries have their eligibility determined on an individual basis, and, under"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:674 "435.603(d), States must determine individuals' Medicaid financial eligibility using household income, which includes the income of every individual included in the individual's household."
 - Tier: preamble
-- State election: yes; the state chooses the options of § 435.603 under (d)(3), (f)(3)(iv), (h)(2) and (h)(3) that
-  change the MAGI-based income or household used; where it has not chosen, this row names no default, and
+- State election: yes; the state chooses the options of § 435.603 under (d)(3), (f)(3)(iv), (f)(5), (h)(2) and (h)(3)
+  that change the MAGI-based income or household used, and its option under (b) on counting a pregnant woman in the
+  family size for which (d)(4) subtracts 5 percentage points of the Federal poverty level, if that subtraction applies
+  to the income used; where it has not chosen, this row names no default, and
   monthly-income-determined-from-magi-based-household-income says what each option gives without the State's choice
 - Verified: 2026-12-08, read in source
 - Error direction: dangerous
@@ -14418,15 +14542,31 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:15 "Except as provided in paragraphs (d)(2) through (d)(4) of
   this section, household income is the sum of the MAGI-based income, as defined in paragraph (e) of this section, of
   every individual included in the individual's household." Those exceptions, and who is in the household under (f), are
-  increment 2.5b's. `what-matters-most.md` section 12 lists the error docs/domain/cms-2454-ifc/what-matters-most.md:748
-  "The whole household's income counts", with the correction that (d)(2) excludes members not required to file, on a
-  filing-threshold test, not an age test; increment 2.5b's rows on (d)(2) carry it. The research ledger records State
-  pages reading the $580 as household income, docs/domain/research/2026-10-16-policy/ledger.md:107 "Household reading of
-  $580" (finding L4-20), and pages saying "earning at least $580" (:92, finding L2-14); the household reading matches
-  § 435.552(f)(2), monthly-income-determined-from-magi-based-household-income. Which household is meant here is
-  § 435.603(f)'s for Medicaid, not the SNAP household of § 435.554(c)(7), whose meaning this row does not settle. Line
-  674 is on 91 FR 33361, after the page marker on line 659. Who is in a person's household and whose income is counted
-  are the agency's determination.
+  increment 2.5b's, in the rows from child-income-not-in-household-income-when-not-required-to-file to
+  five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group and from
+  household-of-taxpayer-not-claimed-as-tax-dependent to
+  taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules (Added 2026-12-13; delivery plan, 2.5b's
+  Delivers.). `what-matters-most.md` section 12 lists the error docs/domain/cms-2454-ifc/what-matters-most.md:748 at
+  e9f27f9 "The whole household's income counts", with the correction that (d)(2) excludes members not required to file,
+  on a filing-threshold test, not an age test; increment 2.5b's rows on (d)(2) carry it,
+  child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file (Added 2026-12-13; delivery plan,
+  2.5b's Delivers.). The research ledger records State pages reading the $580 as household income,
+  docs/domain/research/2026-10-16-policy/ledger.md:107 "Household reading of $580" (finding L4-20), and pages saying
+  "earning at least $580" (:92, finding L2-14); the household reading matches § 435.552(f)(2),
+  monthly-income-determined-from-magi-based-household-income. Which household is meant here is § 435.603(f)'s for
+  Medicaid, not the SNAP household of § 435.554(c)(7), whose meaning this row does not settle. Line 674 is on
+  91 FR 33361, after the page marker on line 659. Who is in a person's household and whose income is counted are the
+  agency's determination.
+- Corrected: 2026-12-13: the Note said "docs/domain/cms-2454-ifc/what-matters-most.md:748"; read in
+  docs/domain/cms-2454-ifc/what-matters-most.md:769, where increment 2.5b made section 12 a pointer, so the Note cites
+  the line as committed at e9f27f9.
+- Corrected: 2026-12-13: the State election said "the options of § 435.603 under (d)(3), (f)(3)(iv), (h)(2) and (h)(3)
+  that change the MAGI-based income or household used"; the rows on § 435.603(b), (d)(4) and (f)(5) written in increment
+  2.5b show that (f)(5) leaves to the procedures the State adopts in accordance with § 435.956(f) whether an individual
+  a taxpayer claims is in the taxpayer's household, and that (d)(4)'s subtraction is for a family size in which (b) lets
+  the State choose how a pregnant woman is counted; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:10,
+  :19 and :49.
 
 ### monthly-income-taken-for-each-month-of-the-review-period
 
@@ -14462,13 +14602,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   monthly-income-determined-from-magi-based-household-income, whose Recheck names a court ruling, so this row's does
   too. The rows on § 435.603(h) are applicants-budget-period-current-monthly-household-income,
   current-beneficiaries-budget-period-current-monthly-or-projected-annual and
-  budget-period-may-include-reasonably-predictable-future-income; family size is § 435.603(b)'s, increment 2.5b's. The
-  preamble speaks only of current monthly household income here: what a State that elects projected annual household
-  income under § 435.603(h)(2) uses for a month evaluated, it does not say (a case-insensitive search of the preamble
-  for "projected annual" finds nothing); that is the open question "In a State that bases a current beneficiary's
-  eligibility on projected annual household income, which income is used for a month assessed for community
-  engagement?". Line 676 is on 91 FR 33361 and line 678 on 91 FR 33362, after the page marker on line 677. Which
-  months are reviewed for a person, and what their household's income was in each, are the agency's determination.
+  budget-period-may-include-reasonably-predictable-future-income; family size is § 435.603(b)'s, increment 2.5b's, in
+  magi-family-size-defined (Added 2026-12-13; delivery plan, 2.5b's Delivers.). The preamble speaks only of current
+  monthly household income here: what a State that elects projected annual household income under § 435.603(h)(2) uses
+  for a month evaluated, it does not say (a case-insensitive search of the preamble for "projected annual" finds
+  nothing); that is the open question "In a State that bases a current beneficiary's eligibility on projected annual
+  household income, which income is used for a month assessed for community engagement?". Line 676 is on 91 FR 33361 and
+  line 678 on 91 FR 33362, after the page marker on line 677. Which months are reviewed for a person, and what their
+  household's income was in each, are the agency's determination.
 
 ### applicants-budget-period-current-monthly-household-income
 
@@ -14479,7 +14620,10 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:53 "Financial eligibility for Medicaid for applicants, and other individuals not receiving Medicaid benefits at the point at which eligibility for Medicaid is being determined, must be based on current monthly household income and family size."
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:53 "Applicants and new enrollees."
 - Tier: regulation
-- State election: no
+- State election: yes; the state chooses whether, if § 435.603(d)(4)'s subtraction of 5 percentage points of the Federal
+  poverty level for the applicable family size applies to the income tested for community engagement, (b) counts a
+  pregnant woman in the family size of others in her household as 1 person, as 2 persons or as herself plus the number
+  of children she is expected to deliver; where it has not chosen, (b) names no default
 - Verified: 2026-12-08, read in source
 - Error direction: dangerous
 - Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
@@ -14489,13 +14633,25 @@ that person met it, is the agency's decision, and nothing here decides it.
   budget-period-may-include-reasonably-predictable-future-income, names it; the preamble applies its current monthly
   household income to the month the State is evaluating for community engagement, not the month of application, in
   monthly-income-taken-for-each-month-of-the-review-period (2026-11094.xml:676). Family size is § 435.603(b)'s,
-  increment 2.5b's, which defines it at docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:10 "means the number of
-  persons counted as members of an individual's household." Its State option on counting a pregnant woman in others'
-  family size (the same line) is increment 2.5b's to row, and it changes no one's household income, which sums income
-  and does not count persons (an inference from (d)(1), line 15), so State election is no. Paragraph (h) has no words
-  before its (1) but its heading, "Budget period" (line 53). How the agency verifies income is increments 2.6a's and
-  2.6b's. Whether a person is an applicant or a current beneficiary, and their household's current monthly income, are
-  the agency's determination.
+  increment 2.5b's, in magi-family-size-defined (Added 2026-12-13; delivery plan, 2.5b's Delivers.), which defines it at
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:10 "means the number of persons counted as members of an
+  individual's household." Its State option on counting a pregnant woman in others' family size (the same line) is
+  increment 2.5b's to row, in magi-family-size-defined (Added 2026-12-13; delivery plan, 2.5b's Delivers.), and it
+  changes no one's household income under (d)(1)'s general rule, which sums income and does not count persons (an
+  inference from (d)(1), line 15), so the State election names it only on that condition; (d)(1) names (d)(4) among its
+  exceptions, and the 5 percentage points of the Federal poverty level (d)(4) subtracts are for the applicable family
+  size (line 19), so the option can change the amount subtracted, as the State election of
+  five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group says, and whether (d)(4) reaches the income
+  tested for community engagement is said in that row, which picks no side. Paragraph (h) has no words before its (1)
+  but its heading, "Budget period" (line 53). How the agency verifies income is increments 2.6a's and 2.6b's. Whether a
+  person is an applicant or a current beneficiary, and their household's current monthly income, are the agency's
+  determination.
+- Corrected: 2026-12-13: the Note said "and it changes no one's household income, which sums income and does not count
+  persons (an inference from (d)(1), line 15), so State election is no."; the row on § 435.603(d)(4) written in
+  increment 2.5b shows that (d)(1)'s exceptions include a subtraction for the applicable family size, so the State's
+  option on counting a pregnant woman can change the amount subtracted; read in
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:15 and :19.
+- Corrected: 2026-12-13: the State election said "no"; full review 2026-12-13, rows R1-4
 
 ### current-beneficiaries-budget-period-current-monthly-or-projected-annual
 
@@ -14509,8 +14665,11 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Tier: regulation
 - State election: yes; the state chooses in its State plan between current monthly household income and family size and
   projected annual household income and family size for the remainder of the current calendar year, for individuals
-  already determined financially eligible using MAGI-based methods; where it has not chosen, this paragraph names no
-  default
+  already determined financially eligible using MAGI-based methods, and whether, if § 435.603(d)(4)'s subtraction of 5
+  percentage points of the Federal poverty level for the applicable family size applies to the income tested for
+  community engagement, (b) counts a pregnant woman in the family size of others in her household as 1 person, as 2
+  persons or as herself plus the number of children she is expected to deliver; where it has not chosen, this paragraph
+  names no default, and (b) names none
 - Verified: 2026-12-08, read in source
 - Error direction: dangerous
 - Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
@@ -14526,8 +14685,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   turn on it where the projection and a month's own income give different answers against $580. It is the open
   question "In a State that bases a current beneficiary's eligibility on projected annual household income, which
   income is used for a month assessed for community engagement?" in docs/domain/open-questions.md. Family size is
-  § 435.603(b)'s, increment 2.5b's. Whether a person is a current beneficiary, and which budget period the State has
-  elected, are the agency's determination, and what the person's household income is under it is too.
+  § 435.603(b)'s, increment 2.5b's, in magi-family-size-defined (Added 2026-12-13; delivery plan, 2.5b's Delivers.).
+  Whether a person is a current beneficiary, and which budget period the State has elected, are the agency's
+  determination, and what the person's household income is under it is too.
+- Corrected: 2026-12-13: the State election said "yes; the state chooses in its State plan between current monthly
+  household income and family size and projected annual household income and family size for the remainder of the
+  current calendar year, for individuals already determined financially eligible using MAGI-based methods; where it has
+  not chosen, this paragraph names no default"; full review 2026-12-13, rows R1-4
 
 ### budget-period-may-include-reasonably-predictable-future-income
 
@@ -14560,8 +14724,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   (h)(1) and (h)(2), applicants-budget-period-current-monthly-household-income and
   current-beneficiaries-budget-period-current-monthly-or-projected-annual. § 435.552(f)(2) and (g)(2) bring it in
   through "as defined at" § 435.603, and the preamble's reading of it for community engagement is
-  reasonably-predictable-changes-option-for-monthly-income. Family size is § 435.603(b)'s, increment 2.5b's. Whether a
-  person's future income is reasonably predictable, and what evidence shows it, are the agency's determination.
+  reasonably-predictable-changes-option-for-monthly-income. Family size is § 435.603(b)'s, increment 2.5b's, in
+  magi-family-size-defined (Added 2026-12-13; delivery plan, 2.5b's Delivers.). Whether a person's future income is
+  reasonably predictable, and what evidence shows it, are the agency's determination.
 
 ### reasonably-predictable-changes-option-for-monthly-income
 
@@ -14647,18 +14812,19 @@ that person met it, is the agency's decision, and nothing here decides it.
   counts for nothing, may look for 80 hours of other activities when their State credits some hours from it, and a
   person told every State turns income into hours, or does so where it has documentation of their hours, may count hours
   their State does not credit. `what-matters-most.md` section 12 lists this error:
-  docs/domain/cms-2454-ifc/what-matters-most.md:766 "Hours and income are either/or", with the correction that hours and
-  income combine, and income below the threshold may be credited as hours, citing § 435.552(e). The correction holds
-  where the State takes this option, and the paragraphs that carry it are (e)(2)(i) and (ii), with (e)(4)'s adding of
-  hours, hours-added-together-for-the-total. The threshold's rate is federal-minimum-wage-7-25-an-hour, and $580 is the
-  preamble's arithmetic, applicable-minimum-wage-is-federal-rate-in-effect-when-applied. The monthly income under (f)(2)
-  is monthly-income-determined-from-magi-based-household-income, the income of the MAGI-based household, which is why
-  the hours are allocated between its members. How the hours are calculated is (e)(2)(ii),
+  docs/domain/cms-2454-ifc/what-matters-most.md:766 at e9f27f9 "Hours and income are either/or", with the correction
+  that hours and income combine, and income below the threshold may be credited as hours, citing § 435.552(e). The
+  correction holds where the State takes this option, and the paragraphs that carry it are (e)(2)(i) and (ii), with
+  (e)(4)'s adding of hours, hours-added-together-for-the-total. The threshold's rate is
+  federal-minimum-wage-7-25-an-hour, and $580 is the preamble's arithmetic,
+  applicable-minimum-wage-is-federal-rate-in-effect-when-applied. The monthly income under (f)(2) is
+  monthly-income-determined-from-magi-based-household-income, the income of the MAGI-based household, which is why the
+  hours are allocated between its members. How the hours are calculated is (e)(2)(ii),
   income-as-work-hours-is-income-divided-by-federal-minimum-wage. The paragraph names no method of allocation beyond a
   reasonable one. The preamble's reading of this option is
   income-as-hours-only-below-threshold-without-information-on-hours, and the two conflict: this paragraph permits the
-  option where the agency "does not have documentation regarding the number of hours worked" (2026-11094.xml:3603),
-  and the preamble says it must only be used where "the State does not have information regarding the number of hours
+  option where the agency "does not have documentation regarding the number of hours worked" (2026-11094.xml:3603), and
+  the preamble says it must only be used where "the State does not have information regarding the number of hours
   worked" (:701), so for a State that has information on a person's hours but no documentation of them, the regulation's
   words permit the calculation and the preamble's do not. CMS's overview slide deck of 2026-07-27, slide 13, gives the
   condition in the regulation's word, docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:208 "the State does
@@ -14668,6 +14834,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   Line 3603 is on 91 FR 33471, after the page marker on line 3593. Whether the agency has documentation of a person's
   hours, what their household's monthly income is and how many hours are allocated to them are the agency's
   determination.
+- Corrected: 2026-12-13: the Note said "docs/domain/cms-2454-ifc/what-matters-most.md:766"; read in
+  docs/domain/cms-2454-ifc/what-matters-most.md:769, where increment 2.5b made section 12 a pointer, so the Note cites
+  the line as committed at e9f27f9.
 
 ### income-as-work-hours-is-income-divided-by-federal-minimum-wage
 
@@ -14690,16 +14859,19 @@ that person met it, is the agency's decision, and nothing here decides it.
   federal-minimum-wage-7-25-an-hour, and not a State's, no-state-minimum-wage-for-the-income-threshold. The monthly
   income is (f)(2)'s, monthly-income-determined-from-magi-based-household-income, and the hours so calculated are
   allocated between members of the household under (e)(2)(i), income-below-threshold-may-be-counted-as-work-hours.
-  `what-matters-most.md` section 12 lists this error: docs/domain/cms-2454-ifc/what-matters-most.md:766 "Hours and
-  income are either/or", with the correction that hours and income combine, and income below the threshold may be
-  credited as hours, citing § 435.552(e); this paragraph sets how such hours are calculated where the State takes the
-  option of (e)(2)(i), as income-below-threshold-may-be-counted-as-work-hours says. Neither paragraph nor the preamble
-  says whether hours so calculated are rounded: the preamble's example divides $380 by $7.25 and credits 52 hours
-  (2026-11094.xml:700), where the division gives 52.41 (HourKeep's arithmetic), in
+  `what-matters-most.md` section 12 lists this error: docs/domain/cms-2454-ifc/what-matters-most.md:766 at e9f27f9
+  "Hours and income are either/or", with the correction that hours and income combine, and income below the threshold
+  may be credited as hours, citing § 435.552(e); this paragraph sets how such hours are calculated where the State takes
+  the option of (e)(2)(i), as income-below-threshold-may-be-counted-as-work-hours says. Neither paragraph nor the
+  preamble says whether hours so calculated are rounded: the preamble's example divides $380 by $7.25 and credits 52
+  hours (2026-11094.xml:700), where the division gives 52.41 (HourKeep's arithmetic), in
   income-credited-as-work-hours-combined-with-other-activities. A person's status can turn on it where the credited
   hours and their other hours together come within an hour of 80. It is the open question "Are the hours for work
-  calculated from income under 42 CFR 435.552(e)(2)(ii) rounded, and how?". Line 3604 is on 91 FR 33471, after the
-  page marker on line 3593. How many hours a person is credited with is the agency's determination.
+  calculated from income under 42 CFR 435.552(e)(2)(ii) rounded, and how?". Line 3604 is on 91 FR 33471, after the page
+  marker on line 3593. How many hours a person is credited with is the agency's determination.
+- Corrected: 2026-12-13: the Note said "docs/domain/cms-2454-ifc/what-matters-most.md:766"; read in
+  docs/domain/cms-2454-ifc/what-matters-most.md:769, where increment 2.5b made section 12 a pointer, so the Note cites
+  the line as committed at e9f27f9.
 
 ### predictable-changes-method-must-be-used-for-monthly-income-where-elected
 
@@ -14840,10 +15012,10 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a seasonal worker told the month assessed is one of the 6 averaged may rest
   on that month's earnings when the State averages the 6 months before it, or look for hours for a month the earlier 6
   months cover, and one told the 6 months are those before the application or renewal may rest on, or give up on, the
-  wrong months. `what-matters-most.md` section 12 lists this error: docs/domain/cms-2454-ifc/what-matters-most.md:768
-  "The 6-month seasonal average includes this month", with the correction that the assessed month is excluded, citing §
-  435.552(g). The correction holds by the preamble for a State without a reasonably predictable changes methodology
-  (lines 695 and 699); § 435.552(g)(1) itself says "over the preceding six months" and names no month,
+  wrong months. `what-matters-most.md` section 12 lists this error: docs/domain/cms-2454-ifc/what-matters-most.md:768 at
+  e9f27f9 "The 6-month seasonal average includes this month", with the correction that the assessed month is excluded,
+  citing § 435.552(g). The correction holds by the preamble for a State without a reasonably predictable changes
+  methodology (lines 695 and 699); § 435.552(g)(1) itself says "over the preceding six months" and names no month,
   seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours. In a State with a methodology, the
   prorated income is effectively each month's income (lines 688 to 692),
   predictable-changes-method-must-be-used-for-monthly-income-where-elected and
@@ -14868,6 +15040,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   whose Recheck names a court ruling, so this row's does too. Line 695 is on 91 FR 33362, and the page marker for 91 FR
   33363 is line 696, inside the paragraph. Which months are reviewed for a person, and what their household's average
   income was, are the agency's determination.
+- Corrected: 2026-12-13: the Note said "docs/domain/cms-2454-ifc/what-matters-most.md:768"; read in
+  docs/domain/cms-2454-ifc/what-matters-most.md:769, where increment 2.5b made section 12 a pointer, so the Note cites
+  the line as committed at e9f27f9.
 
 ### seasonal-average-at-renewal-taken-for-each-month-assessed
 
@@ -14894,13 +15069,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   the whole review period may give up when a later month's average would meet the threshold, or rest on an average the
   State does not use for the month it assesses, and one told the State stops at the first month that falls short may not
   show another basis for a later month. `what-matters-most.md` section 12 lists this error:
-  docs/domain/cms-2454-ifc/what-matters-most.md:768 "The 6-month seasonal average includes this month", with the
-  correction that the assessed month is excluded, citing § 435.552(g); at renewal the correction holds for a State
+  docs/domain/cms-2454-ifc/what-matters-most.md:768 at e9f27f9 "The 6-month seasonal average includes this month", with
+  the correction that the assessed month is excluded, citing § 435.552(g); at renewal the correction holds for a State
   without a reasonably predictable changes methodology, since each month assessed takes the 6 months before it, as
-  seasonal-average-is-the-6-months-before-the-month-assessed says at application. "Similarly" refers to the
-  preamble's example at application (line 697), in
-  seasonal-average-is-the-6-months-before-the-month-assessed. That a beneficiary meets the requirement in any months of
-  the review period for the number the State specifies is increment 2.7a's
+  seasonal-average-is-the-6-months-before-the-month-assessed says at application. "Similarly" refers to the preamble's
+  example at application (line 697), in seasonal-average-is-the-6-months-before-the-month-assessed. That a beneficiary
+  meets the requirement in any months of the review period for the number the State specifies is increment 2.7a's
   enrollee-meets-it-in-any-months-of-the-review-period; which period applies at renewal is
   enrollee-review-period-at-renewal-without-more-frequent-checks or enrollee-review-period-with-more-frequent-checks.
   That meeting any one condition for a month is enough is one-or-more-ways-meets-the-requirement-for-a-month, and the
@@ -14908,6 +15082,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   a month. The 2.7a rows' Recheck names a court ruling, so this row's does too. Line 699 is on 91 FR 33363, after the
   page marker on line 696. Which months are reviewed for a person, what their household's average income was for each
   and whether they met the requirement are the agency's determination.
+- Corrected: 2026-12-13: the Note said "docs/domain/cms-2454-ifc/what-matters-most.md:768"; read in
+  docs/domain/cms-2454-ifc/what-matters-most.md:769, where increment 2.5b made section 12 a pointer, so the Note cites
+  the line as committed at e9f27f9.
 
 ### income-credited-as-work-hours-combined-with-other-activities
 
@@ -14938,10 +15115,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   told $380 credits them 52 hours may count hours their State does not credit, since the option applies only where the
   agency has no documentation of the hours worked and the hours are allocated between members of the household
   (2026-11094.xml:3603 and :701). `what-matters-most.md` section 12 lists this error:
-  docs/domain/cms-2454-ifc/what-matters-most.md:766
-  "Hours and income are either/or", with the correction that hours and income combine, and income below the threshold
-  may be credited as hours, citing § 435.552(e); the correction holds where the State takes the option, whose regulation
-  is income-below-threshold-may-be-counted-as-work-hours and
+  docs/domain/cms-2454-ifc/what-matters-most.md:766 at e9f27f9 "Hours and income are either/or", with the correction
+  that hours and income combine, and income below the threshold may be credited as hours, citing § 435.552(e); the
+  correction holds where the State takes the option, whose regulation is
+  income-below-threshold-may-be-counted-as-work-hours and
   income-as-work-hours-is-income-divided-by-federal-minimum-wage. The candidate on the sentence at line 701, that hours
   below 80 have to be combined, is folded here as a Source and gets no row of its own, since it states as a rule what
   the example shows. The question the preamble answers: docs/domain/cms-2454-ifc/2026-11094.xml:700 "the State could use
@@ -14958,6 +15135,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   applicable-minimum-wage-is-federal-rate-in-effect-when-applied. Lines 700 and 701 are on 91 FR 33363, after the page
   marker on line 696. How many hours a person is credited with, and whether their combined hours meet the requirement,
   are the agency's determination.
+- Corrected: 2026-12-13: the Note said "docs/domain/cms-2454-ifc/what-matters-most.md:766"; read in
+  docs/domain/cms-2454-ifc/what-matters-most.md:769, where increment 2.5b made section 12 a pointer, so the Note cites
+  the line as committed at e9f27f9.
 
 ### income-as-hours-only-below-threshold-without-information-on-hours
 
@@ -15002,3 +15182,2712 @@ that person met it, is the agency's decision, and nothing here decides it.
   income-as-work-hours-is-income-divided-by-federal-minimum-wage. Line 701 is on 91 FR 33363, after the page marker on
   line 696. Whether the State has information on a person's hours, and how many hours are allocated to them, are the
   agency's determination.
+
+## Household income: whose income counts, and what counts as income
+
+### magi-child-defined
+
+- Rule: For § 435.603, child means a natural or biological, adopted or step child.
+- Citation: 42 CFR 435.603(b), definition of child; eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:7 "For purposes of this section"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:8 "means a natural or biological, adopted or step child."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a person told a stepchild living with them is not their child may leave the
+  stepchild out of the household § 435.603(f)(3)(ii) gives them, and a person told a child they care for but have not
+  adopted, such as a foster child, is their child may place in their household a person the definition does not reach;
+  either changes whose MAGI-based income household income sums under (d)(1). Paragraph (b) opens "For purposes of this
+  section" (line 7), which binds every definition under it, so this is § 435.603's definition and not § 435.554's, whose
+  dependent-child-defined is in the topic on who the requirement applies to. The term is used in (f)(2)(i),
+  (f)(2)(iii)(B) and (f)(3)(ii) (lines 36, 40 and 43), rowed in this topic. § 435.552(f)(2) and (g)(2) bring § 435.603
+  into community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income,
+  based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person is someone's child is the
+  agency's determination.
+
+### magi-parent-defined
+
+- Rule: For § 435.603, parent means a natural or biological, adopted or step parent.
+- Citation: 42 CFR 435.603(b), definition of parent; eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:7 "For purposes of this section"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:11 "means a natural or biological, adopted or step parent."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a young person told a stepparent they live with is not their parent may leave
+  the stepparent out of the household § 435.603(f)(3)(iii) gives them, and one told a grandparent who raises them is
+  their parent may place in it a person the definition does not reach; either changes whose MAGI-based income household
+  income sums under (d)(1). Paragraph (b)'s "For purposes of this section" (line 7) binds the definition, so it is §
+  435.603's and not § 435.554's, whose parent-defined is in the topic on who the requirement applies to. The term is
+  used in (f)(2)(ii), (f)(2)(iii), (f)(2)(iii)(B) and (f)(3)(iii) (lines 37, 38, 40 and 44), rowed in this topic.
+  (d)(2)(i) names the parent in its own words, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "natural,
+  adopted or step parent", as printed, without the definition's "or biological". § 435.552(f)(2) and (g)(2) bring §
+  435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's average monthly
+  income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person is someone's parent is the
+  agency's determination.
+
+### magi-sibling-defined
+
+- Rule: For § 435.603, sibling means natural or biological, adopted, half, or step sibling.
+- Citation: 42 CFR 435.603(b), definition of sibling; eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:7 "For purposes of this section"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:12 "means natural or biological, adopted, half, or step sibling."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a young person told a half sibling they live with is not their sibling may
+  leave the half sibling out of the household § 435.603(f)(3)(iii) gives them, and one told a cousin raised with them is
+  their sibling may place in it a person the definition does not reach; either changes whose MAGI-based income household
+  income sums under (d)(1). Paragraph (b)'s "For purposes of this section" (line 7) binds the definition. The term is
+  used in (f)(3)(iii) (line 44), for siblings under the age (f)(3)(iv) specifies, rowed in this topic. § 435.552(f)(2)
+  and (g)(2) bring § 435.603 into community engagement: the agency determines the monthly income, and a seasonal
+  worker's average monthly income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person is someone's sibling is the
+  agency's determination.
+
+### magi-tax-dependent-has-meaning-in-435-4
+
+- Rule: For § 435.603, tax dependent has the meaning provided in § 435.4.
+- Citation: 42 CFR 435.603(b), definition of tax dependent; eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:7 "For purposes of this section"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:13 "has the meaning provided in"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:13 "435.4 of this part."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; eCFR amendment: 42 CFR 435.4; CMS
+  guidance
+- Note: Could go either way, so dangerous: a person told tax dependent means anyone they support may place in their
+  household under § 435.603(f)(1) a person § 435.4's meaning does not reach, and a person told it means only their
+  children may leave out a relative they expect to claim; either changes whose MAGI-based income household income sums
+  under (d)(1). Paragraph (b)'s "For purposes of this section" (line 7) binds the definition. § 435.4's meaning is
+  increment 2.3's tax-dependent-defined, in the topic on exceptions for a month, quoted here and not rowed again
+  (decision record 0015): docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml:107 "under section 152 of the Internal
+  Revenue Code, as an individual for whom another individual claims a deduction for a personal exemption under section
+  151 of the Internal Revenue Code for a taxable year." 26 U.S.C. 152 and 151 are stored, in their 2024 Edition, and
+  that row quotes them. Whether, while the personal exemption amount is zero, a person is someone's tax dependent under
+  § 435.4 is the open question "While the personal exemption amount is zero, is a person someone's tax dependent under
+  42 CFR 435.4?" in docs/domain/open-questions.md, which this row does not answer. The term is used in (d)(2)(ii),
+  (d)(3), (f)(1), (f)(2) and its (i) to (iii), (f)(3), (f)(4) and (f)(5) (lines 17, 18, 34 to 38, 41, 48 and 49), rowed
+  in this topic. § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement: the agency determines the monthly
+  income, and a seasonal worker's average monthly income, based on the individual's MAGI-based income for their
+  MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based
+  household, as defined at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person is someone's tax dependent is
+  the agency's determination.
+
+### magi-family-size-defined
+
+- Rule: For § 435.603, family size means the number of persons counted as members of an individual's household. In
+  determining the family size of a pregnant woman, she is counted as herself plus the number of children she is expected
+  to deliver. In determining the family size of other individuals who have a pregnant woman in their household, she is
+  counted, at State option, as either 1 or 2 persons or as herself plus the number of children she is expected to
+  deliver.
+- Citation: 42 CFR 435.603(b), definition of family size; eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:7 "For purposes of this section"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:10 "means the number of persons counted as members of an individual's household."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:10 "In the case of determining the family size of a pregnant woman, the pregnant woman is counted as herself plus the number of children she is expected to deliver."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:10 "In the case of determining the family size of other individuals who have a pregnant woman in their household, the pregnant woman is counted, at State option, as either 1 or 2 person(s) or as herself plus the number of children she is expected to deliver."
+- Tier: regulation
+- State election: yes; the state chooses whether a pregnant woman is counted, in the family size of other individuals
+  who have her in their household, as 1 person, as 2 persons or as herself plus the number of children she is expected
+  to deliver; where it has not chosen, this row names no default
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a household told a pregnant woman counts as one person where its State counts
+  her as herself plus the children she is expected to deliver, or the reverse, may take a family size the agency does
+  not use, and § 435.603(h)(1) and (h)(2) base financial eligibility for Medicaid on household income and family size
+  (lines 53 and 54). Paragraph (b)'s "For purposes of this section" (line 7) binds the definition. Family size counts
+  persons; household income under (d)(1) sums the MAGI-based income of every individual included in the household (line
+  15) and does not count persons (an inference from (d)(1), as applicants-budget-period-current-monthly-household-income
+  says). The term is used by (d)(4)'s "applicable family size" (line 19), in
+  five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group, and by (h)(1) to (h)(3) (lines 53 to 55),
+  in topic 2.5's applicants-budget-period-current-monthly-household-income,
+  current-beneficiaries-budget-period-current-monthly-or-projected-annual and
+  budget-period-may-include-reasonably-predictable-future-income. The option is listed among § 435.603's State options
+  in docs/domain/supporting-regs/README.md:247. § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement:
+  the agency determines the monthly income, and a seasonal worker's average monthly income, based on the individual's
+  MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based
+  income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Who is in a household, its family size and the
+  State's choice under the option are the agency's determination.
+
+### household-income-is-sum-of-magi-based-income-of-household-members
+
+- Rule: Under § 435.603(d)(1), the general rule, except as provided in paragraphs (d)(2) through (d)(4) of § 435.603,
+  household income is the sum of the MAGI-based income, as defined in paragraph (e), of every individual included in the
+  individual's household.
+- Citation: 42 CFR 435.603(d)(1); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:15 "Except as provided in paragraphs (d)(2) through (d)(4) of this section, household income is the sum of the MAGI-based income, as defined in paragraph (e) of this section, of every individual included in the individual's household."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:15 "General rule."
+- Tier: regulation
+- State election: yes; the state chooses whether household income also includes, for individuals described in §
+  435.603(f)(2)(i), actually available cash support from the person claiming them as a tax dependent under (d)(3), and
+  the age § 435.603(f)(3)(iv) specifies, which decides for some individuals who is included in their household; where it
+  has not chosen, (f)(3)(iv) names no default, being an election the State makes in its State plan; (d)(3) is
+  permissive, so without the State's choice it adds no cash support (an inference from its "may")
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a person told only their own income counts may look for hours they do not
+  need when the MAGI-based income of everyone included in their household meets the threshold, and a person told the
+  income of everyone in their home counts may rest on income (d)(2) leaves out, or on a person (f) does not include in
+  their household. Paragraph (d) has no words before its (1) but its heading, "Household income" (line 15). § 435.4
+  points back to this paragraph: docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml:39 "has the meaning provided in" §
+  435.603(d). MAGI-based income is (e)'s and who is included in the household is (f)'s, rowed in this topic; the
+  exceptions are (d)(2)(i), (d)(2)(ii), (d)(3) and (d)(4),
+  child-income-not-in-household-income-when-not-required-to-file,
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file,
+  cash-support-from-claiming-taxpayer-in-household-income-at-state-option and
+  five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group. The preamble's reading for community
+  engagement is topic 2.5's monthly-income-counts-income-of-everyone-in-the-household. § 435.552(f)(2) and (g)(2) bring
+  § 435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's average monthly
+  income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Who is included in a person's household and what
+  its household income is are the agency's determination.
+
+### child-income-not-in-household-income-when-not-required-to-file
+
+- Rule: Under § 435.603(d)(2)(i), on income of children and tax dependents, the MAGI-based income of an individual who
+  is included in the household of his or her natural, adopted or step parent and is not expected to be required to file
+  a tax return under section 6012(a)(1) of the Code for the taxable year in which eligibility for Medicaid is being
+  determined is not included in household income whether or not the individual files a tax return.
+- Citation: 42 CFR 435.603(d)(2)(i); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "(i) The MAGI-based income of an individual who is included in the household of his or her natural, adopted or step parent and is not expected to be required to file a tax return under section 6012(a)(1) of the Code for the taxable year in which eligibility for Medicaid is being determined, is not included in household income whether or not the individual files a tax return."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "Income of children and tax dependents."
+- Tier: regulation
+- State election: yes; the state chooses the age § 435.603(f)(3)(iv) specifies, which decides for some individuals who
+  is included in their household; where it has not chosen, (f)(3)(iv) names no default, being an election the State
+  makes in its State plan
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a parent told a child's earnings always count may rest on income (d)(2)(i)
+  leaves out, and a parent told a child's income never counts, by the child's age alone, may look for hours they do not
+  need where the child is expected to be required to file and their income counts; and an applicable individual included
+  in their own parent's household, such as an adult claimed by the parent they live with, told their own wages are left
+  out may rest on that. As a reading of the words, labelled as one: (d)(2)(i) says the income
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "is not included in household income" and names no
+  household, while (d)(2)(ii) says docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:17 "the household income of
+  the taxpayer". Paragraph (d)(2) has a heading and no words before its (i). The test is whether the individual is
+  expected to be required to file under 6012(a)(1) for the taxable year in which eligibility is being determined,
+  whether or not they file; the paragraph names no age. The parent is named in the paragraph's own words, natural,
+  adopted or step parent, as printed, and not by (b)'s defined term, magi-parent-defined. Code is (b)'s:
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:9 "means the Internal Revenue Code." 26 U.S.C. 6012(a)(1) is
+  stored, docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html, the 2024 Edition, current through
+  2025-01-06, which the stored Public Law 119-21 does not amend, and this topic's rows on it say who must file. Which
+  test and which amounts set the requirement to file for a taxable year beginning in 2026 the stored texts do not state:
+  6012(f), by its words, reaches a taxable year docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:70
+  "beginning after December 31, 2017, and before January 1, 2026", and the IRS publishes the amounts for 2026 in Revenue
+  Procedure 2025-32, docs/domain/sources/irs/rp-25-32.txt:533 "Standard Deduction.", and this row states none. A
+  person's status can turn on it, and no row picks an answer. This is the open question "Which test and which amounts
+  decide whether a person is required to file a tax return under 26 U.S.C. 6012(a)(1) for a taxable year beginning in
+  2026, as 42 CFR 435.603(d)(2) uses it?" in docs/domain/open-questions.md, which this row does not answer. The sources
+  also do not say which taxable year the paragraph means for a month assessed for community engagement that falls in an
+  earlier taxable year than the determination. This is the open question "For a month assessed for community engagement
+  that falls in an earlier taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?"
+  in docs/domain/open-questions.md, which this row does not answer. § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. `what-matters-most.md` section 12 lists this
+  error: docs/domain/cms-2454-ifc/what-matters-most.md:748 at e9f27f9 "The whole household's income counts", with the
+  correction that (d)(2) excludes members not required to file, on a filing-threshold test and not an age test, citing §
+  435.603(d)(2). Against this row and tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file
+  the correction holds on its test: (d)(2) names no age, and turns on whether the individual is expected to be required
+  to file under 6012(a)(1), whether or not they file, though whether a child is included in a parent's household can
+  turn on the age (f)(3)(iv) specifies, household-rules-age-is-19-or-21-for-full-time-students-as-state-elects. It says
+  more than the rows where it speaks of members not required to file. (d)(2)(i) reaches only an individual included in
+  the household of their natural, adopted or step parent, and (d)(2)(ii) only a tax dependent described in (f)(2)(i),
+  and only the household income of the taxpayer; the MAGI-based income of every other individual included in the
+  household stays in under (d)(1), household-income-is-sum-of-magi-based-income-of-household-members, (d)(3) and (d)(4)
+  aside. Its filing-threshold test is 6012(a)(1)'s requirement to file, whose test and amounts for a taxable year
+  beginning in 2026 are the first open question named above. Whether an individual is included in a parent's household,
+  and whether they are expected to be required to file, are the agency's determination.
+
+### tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file
+
+- Rule: Under § 435.603(d)(2)(ii), on income of children and tax dependents, the MAGI-based income of a tax dependent
+  described in paragraph (f)(2)(i) who is not expected to be required to file a tax return under section 6012(a)(1) of
+  the Code for the taxable year in which eligibility for Medicaid is being determined is not included in the household
+  income of the taxpayer whether or not such tax dependent files a tax return.
+- Citation: 42 CFR 435.603(d)(2)(ii); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:17 "(ii) The MAGI-based income of a tax dependent described in paragraph (f)(2)(i) of this section who is not expected to be required to file a tax return under section 6012(a)(1) of the Code for the taxable year in which eligibility for Medicaid is being determined is not included in the household income of the taxpayer whether or not such tax dependent files a tax return."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "Income of children and tax dependents."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a taxpayer told the income of a relative they claim always counts may rest on
+  income (d)(2)(ii) leaves out of their household income, and one told it never counts may look for hours they do not
+  need where the relative is expected to be required to file. What the paragraph leaves out is the tax dependent's
+  income from the household income of the taxpayer, in its words "of the taxpayer" (line 17); it says nothing of the tax
+  dependent's own household income. The individuals of (f)(2)(i) are
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:36 "Individuals other than a spouse or child who expect to be
+  claimed as a tax dependent by another taxpayer", whose own household (f)(2) determines under (f)(3) (line 35). Tax
+  dependent is magi-tax-dependent-has-meaning-in-435-4. 26 U.S.C. 6012(a)(1) is stored,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html, the 2024 Edition, current through 2025-01-06,
+  which the stored Public Law 119-21 does not amend, and this topic's rows on it say who must file. Which test and which
+  amounts set the requirement to file for a taxable year beginning in 2026 the stored texts do not state: 6012(f), by
+  its words, reaches a taxable year docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:70 "beginning
+  after December 31, 2017, and before January 1, 2026", and the IRS publishes the amounts for 2026 in Revenue Procedure
+  2025-32, docs/domain/sources/irs/rp-25-32.txt:533 "Standard Deduction.", and this row states none. A person's status
+  can turn on it, and no row picks an answer. This is the open question "Which test and which amounts decide whether a
+  person is required to file a tax return under 26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR
+  435.603(d)(2) uses it?" in docs/domain/open-questions.md, which this row does not answer. The sources also do not say
+  which taxable year the paragraph means for a month assessed for community engagement that falls in an earlier taxable
+  year than the determination. This is the open question "For a month assessed for community engagement that falls in an
+  earlier taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. `what-matters-most.md` section 12 lists this
+  error: docs/domain/cms-2454-ifc/what-matters-most.md:748 at e9f27f9 "The whole household's income counts", with the
+  correction that (d)(2) excludes members not required to file, on a filing-threshold test and not an age test, citing §
+  435.603(d)(2); child-income-not-in-household-income-when-not-required-to-file says where the correction holds against
+  (d)(2)'s rows and where it says more than they do. For this paragraph the exclusion reaches only a tax dependent
+  described in (f)(2)(i), and only the household income of the taxpayer. Whether a person is a tax dependent described
+  in (f)(2)(i), and whether they are expected to be required to file, are the agency's determination.
+
+### cash-support-from-claiming-taxpayer-in-household-income-at-state-option
+
+- Rule: Under § 435.603(d)(3), in the case of individuals described in paragraph (f)(2)(i), household income may, at
+  State option, also include actually available cash support, exceeding nominal amounts, provided by the person claiming
+  such individual as a tax dependent.
+- Citation: 42 CFR 435.603(d)(3); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:18 "(3) In the case of individuals described in paragraph (f)(2)(i) of this section, household income may, at State option, also include actually available cash support, exceeding nominal amounts, provided by the person claiming such individual as a tax dependent."
+- Tier: regulation
+- State election: yes; the state chooses whether household income also includes, for individuals described in §
+  435.603(f)(2)(i), actually available cash support exceeding nominal amounts provided by the person claiming them as a
+  tax dependent; where it has not chosen, household income does not include that support (an inference from its "may, at
+  State option, also include")
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: in a State that has not chosen the option, a person told money from a
+  relative who claims them counts may rest on income their household income does not include, and in a State that has, a
+  person told money from family never counts may look for hours they do not need. Each condition binds: the individual
+  is described in (f)(2)(i), docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:36 "Individuals other than a spouse
+  or child who expect to be claimed as a tax dependent by another taxpayer"; the support is cash, actually available and
+  exceeding nominal amounts; and it is provided by the person claiming the individual as a tax dependent. No stored
+  source says what amount is nominal, and the preamble does not use the word (a case-insensitive search of
+  2026-11094.xml for "nominal" finds nothing); in a State that chooses the option, a person's status can turn on it.
+  This is the open question "In a State that includes a tax dependent's cash support under 42 CFR 435.603(d)(3), what
+  amount of support is nominal?" in docs/domain/open-questions.md, which this row does not answer. The option is listed
+  among § 435.603's State options in docs/domain/supporting-regs/README.md:243, and topic 2.5's
+  monthly-income-determined-from-magi-based-household-income names it in its State election. Tax dependent is
+  magi-tax-dependent-has-meaning-in-435-4. § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement: the
+  agency determines the monthly income, and a seasonal worker's average monthly income, based on the individual's
+  MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based
+  income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. `what-matters-most.md` section 12 lists this
+  error: docs/domain/cms-2454-ifc/what-matters-most.md:749 at e9f27f9 "Money from family counts", with the correction
+  that only a narrow State option counts it, cash support above nominal amounts from the person claiming the individual
+  as a tax dependent, and only for individuals described in (f)(2)(i), citing § 435.603(d)(3) and (f)(2)(i). The
+  correction holds by this row's conditions, with
+  tax-dependent-other-than-spouse-or-child-household-under-nonfiler-rules for the individuals (f)(2)(i) describes, and
+  leaves one out: the support must be actually available. Its word only says more than the rows do. The MAGI-based
+  income of a family member included in the individual's household counts under (d)(1),
+  household-income-is-sum-of-magi-based-income-of-household-members, and whether another amount a family member gives is
+  income is gross-income-is-all-income-from-whatever-source-derived's, whose part III excludes gifts and inheritances,
+  gifts-and-inheritances-not-in-gross-income-but-income-from-them-is, and keeps in an employer's transfers to an
+  employee, employer-transfers-to-employee-not-excluded-as-gifts. Whether the State has chosen the option, and whether
+  support is actually available and exceeds nominal amounts, are the agency's determination.
+
+### five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group
+
+- Rule: Under § 435.603(d)(4), effective January 1, 2014, in determining the eligibility of an individual using
+  MAGI-based income, a state must subtract an amount equivalent to 5 percentage points of the Federal poverty level for
+  the applicable family size only to determine the eligibility of an individual for medical assistance under the
+  eligibility group with the highest income standard using MAGI-based methodologies in the applicable Title of the Act,
+  but not to determine eligibility for a particular eligibility group.
+- Citation: 42 CFR 435.603(d)(4); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:19 "(4) Effective January 1, 2014, in determining the eligibility of an individual using MAGI-based income, a state must subtract an amount equivalent to 5 percentage points of the Federal poverty level for the applicable family size only to determine the eligibility of an individual for medical assistance under the eligibility group with the highest income standard using MAGI-based methodologies in the applicable Title of the Act, but not to determine eligibility for a particular eligibility group."
+- Tier: regulation
+- State election: yes; the state chooses under § 435.603(b) whether a pregnant woman is counted in the family size of
+  other individuals who have her in their household as 1 person, as 2 persons or as herself plus the number of children
+  she is expected to deliver, which sets the applicable family size for those individuals; where it has not chosen, this
+  row names no default
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a person told the 5 percentage points are subtracted to determine eligibility
+  for a particular eligibility group may count on a lower income than the agency uses for that group, and a person told
+  they are never subtracted may misjudge their eligibility under the group with the highest income standard. Each
+  condition binds: effective January 1, 2014; using MAGI-based income; 5 percentage points of the Federal poverty level
+  for the applicable family size; only to determine eligibility under the eligibility group with the highest income
+  standard using MAGI-based methodologies in the applicable Title of the Act; and not to determine eligibility for a
+  particular eligibility group. The Federal poverty level is § 435.4's,
+  docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml:38 "by the Secretary of Health and Human Services under the
+  authority of 42 U.S.C. 9902(2)"; the figures HHS publishes are not stored, and no row states one. Family size is
+  magi-family-size-defined. Paragraph (g), not rowed, says that for individuals whose financial eligibility is
+  determined under § 435.603 the agency must not, at docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:52 "(2)
+  Apply any income or expense disregards under sections 1902(r)(2) or 1931(b)(2)(C), or otherwise under title XIX of the
+  Act, except as provided in paragraph (d)(1) of this section.", naming (d)(1), as printed, where the subtraction is in
+  (d)(4). The sources are silent on whether (d)(4)'s subtraction applies to the income § 435.552(f) and (g) test against
+  the federal minimum wage times 80 hours: § 435.552(f)(2) takes the individual's MAGI-based income, for their
+  MAGI-based household, as defined at § 435.603 (2026-11094.xml:3612), and a case-insensitive search of the June 3
+  printing for "5 percent", "percentage point" and "435.603(d)(4)" finds nothing on it. A person's status can turn on it
+  where the subtraction would take the income counted below the threshold, and no row picks a side. This is the open
+  question "Does the subtraction of 5 percentage points of the federal poverty level in 42 CFR 435.603(d)(4) apply to
+  the monthly income tested for community engagement?" in docs/domain/open-questions.md, which this row does not answer.
+  § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement: the agency determines the monthly income, and a
+  seasonal worker's average monthly income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Which eligibility group has the highest income
+  standard, a person's family size and their household income are the agency's determination.
+
+### magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods
+
+- Rule: Under § 435.603(e), for the purposes of § 435.603, MAGI-based income means income calculated using the same
+  financial methodologies used to determine modified adjusted gross income as defined in section 36B(d)(2)(B) of the
+  Code, with the following exceptions, those of (e)(1) to (e)(3).
+- Citation: 42 CFR 435.603(e); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "For the purposes of this section, MAGI-based income means income calculated using the same financial methodologies used to determine modified adjusted gross income as defined in section 36B(d)(2)(B) of the Code, with the following exceptions"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "MAGI-based income."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a person told MAGI-based income is their wages alone may look for hours they
+  do not need, and a person told it is every amount they receive may rest on amounts (e)'s exceptions exclude. Code is
+  (b)'s, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:9 "means the Internal Revenue Code." Modified adjusted
+  gross income is 36B(d)(2)(B)'s, stored, docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means
+  adjusted gross income increased by", in the 2024 Edition, current through 2025-01-06, whose subsection (d) the stored
+  Public Law 119-21 does not amend; this topic's rows on 26 U.S.C. 36B(d)(2)(B) and the sections it names say what it
+  adds. The exceptions are this topic's rows on (e)(1), (e)(2) and the items of (e)(3). § 435.4 points back to this
+  paragraph, docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml:47 "has the meaning provided in" § 435.603(e). The
+  preamble reads (e) as generally including earned income as well as countable unearned income (2026-11094.xml:674), in
+  topic 2.5's monthly-income-counts-earned-and-countable-unearned-income, and says nothing of (e)'s exceptions: line 674
+  is the only line of 2026-11094.xml that names § 435.603(e). The Social Security Act says more of income for an
+  individual whose eligibility is determined based on modified adjusted gross income than (e)'s exceptions do, in SSA
+  1902(e)(14)(J), docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:508 "Exclusion of parent mentor
+  compensation from income determination", and (K),
+  docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:509 "Treatment of certain lottery winnings and
+  income received as a lump sum"; (e) names neither, and lump-sum-counted-as-income-only-in-month-received says how (K)
+  and (e)(1) differ. SSA 1902(e)(15) disregards for income eligibility an amount an individual receives,
+  docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:528 "as compensation for participation in a
+  clinical trial meeting the requirements of section 1382a(b)(26) of this title shall be disregarded for purposes of
+  determining the income eligibility of such individual", which (e) does not name either, and whether it reaches the
+  income tested for community engagement is the same question as for (J) and (K). Whether (J) and (K) reach the
+  MAGI-based income § 435.552(f)(2) and (g)(2) take as defined at § 435.603 the stored sources do not say, and no row
+  picks a side. This is the open question "Do SSA 1902(e)(14)(J) and (K), on parent mentor compensation and on lottery
+  and gambling winnings, govern the MAGI-based income tested for community engagement where 42 CFR 435.603(e) says
+  otherwise?" in docs/domain/open-questions.md, which this row does not answer. The topic leaves SSA 1902(e)(14)(J) and
+  (K) and (e)(15) to increment 2.5c, as decision record 0024 decides. § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. A person's MAGI-based income is the agency's
+  determination.
+
+### lump-sum-counted-as-income-only-in-month-received
+
+- Rule: Under § 435.603(e)(1), one of the exceptions § 435.603(e) makes to the methodologies of MAGI-based income, an
+  amount received as a lump sum is counted as income only in the month received.
+- Citation: 42 CFR 435.603(e), (e)(1); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:21 "(1) An amount received as a lump sum is counted as income only in the month received."
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:509 "Treatment of certain lottery winnings and income received as a lump sum"
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:510 "a State shall, in determining such eligibility, include such winnings or income (as applicable) as income received"
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:516 "shall be counted in equal monthly installments over the period of months specified under such subclause"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a person told a lump sum counts in the months after it is received may rest
+  on it in months it does not count, and a person told a lump sum never counts may look for hours they do not need in
+  the month it is received. It is one of the exceptions to the methodologies of MAGI-based income,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods. The paragraph says in which month the
+  amount counts: the month received, and only that month. § 435.603 does not define a lump sum. This is the open
+  question "What are a lump sum under 42 CFR 435.603(e)(1), and a reservation and near under (e)(3)(iv)(A)?" in
+  docs/domain/open-questions.md, which this row does not answer. The preamble says nothing of (e)(1): a case-insensitive
+  search of 2026-11094.xml for "lump" finds nothing; for community engagement it applies the current month to the month
+  the State is evaluating (2026-11094.xml:676), in topic 2.5's monthly-income-taken-for-each-month-of-the-review-period.
+  The statute and the regulation say different things for some lump sums, and no row picks a side: SSA 1902(e)(14)(K),
+  stored, has a State, for an individual whose eligibility is determined based on modified adjusted gross income and who
+  receives qualified lottery winnings or qualified lump sum income,
+  docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:510 "include such winnings or income (as
+  applicable) as income received" in the month received below an amount (K)(i) sets and over 2 months or more, up to
+  120, at or above it, docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:516 "counted in equal
+  monthly installments"; (K)(vi) defines qualified lump sum income as income
+  docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:526 "received as a lump sum from monetary
+  winnings from gambling". (e)(1) makes no exception for them. Whether (K) reaches the MAGI-based income § 435.552(f)(2)
+  and (g)(2) take as defined at § 435.603 the stored sources do not say; a person's income in a month assessed can turn
+  on it. This is the open question "Do SSA 1902(e)(14)(J) and (K), on parent mentor compensation and on lottery and
+  gambling winnings, govern the MAGI-based income tested for community engagement where 42 CFR 435.603(e) says
+  otherwise?" in docs/domain/open-questions.md, which this row does not answer. The topic leaves SSA 1902(e)(14)(J) and
+  (K) to increment 2.5c, as decision record 0024 decides. § 435.552(f)(2) and (g)(2) bring § 435.603 into community
+  engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based on the
+  individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618
+  "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether an amount is a lump sum, and the month it
+  was received, are the agency's determination.
+
+### education-scholarships-awards-and-fellowships-excluded-from-income
+
+- Rule: Under § 435.603(e)(2), one of the exceptions § 435.603(e) makes to the methodologies of MAGI-based income,
+  scholarships, awards, or fellowship grants used for education purposes and not for living expenses are excluded from
+  income.
+- Citation: 42 CFR 435.603(e), (e)(2); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:22 "(2) Scholarships, awards, or fellowship grants used for education purposes and not for living expenses are excluded from income."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a person told a scholarship they use for tuition counts may rest on income
+  the paragraph excludes, and a person told any scholarship is excluded may leave out a grant they use for living
+  expenses and look for hours they do not need. It is one of the exceptions to the methodologies of MAGI-based income,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods. Both conditions bind: used for education
+  purposes, and not for living expenses. The paragraph does not say how a grant used partly for each is counted, and §
+  435.603 defines neither purpose; the stored sources do not say, and no row says. This is the open question "How is a
+  scholarship, award or fellowship grant used partly for education and partly for living expenses counted under 42 CFR
+  435.603(e)(2)?" in docs/domain/open-questions.md, which this row does not answer. The preamble says nothing of (e)(2):
+  a case-insensitive search of 2026-11094.xml for "scholarship" and "fellowship" finds nothing. § 435.552(f)(2) and
+  (g)(2) bring § 435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's
+  average monthly income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. What a grant was used for is the agency's
+  determination.
+
+### alaska-native-corporation-and-settlement-trust-distributions-excluded
+
+- Rule: Under § 435.603(e)(3)(i), one of the exceptions § 435.603(e) makes to the methodologies of MAGI-based income,
+  headed American Indian/Alaska Native exceptions, distributions from Alaska Native Corporations and Settlement Trusts
+  are excluded from income.
+- Citation: 42 CFR 435.603(e), (e)(3), (e)(3)(i); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "American Indian/Alaska Native exceptions."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "The following are excluded from income:"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:24 "(i) Distributions from Alaska Native Corporations and Settlement Trusts;"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a person told distributions from an Alaska Native Corporation count may rest
+  on income the paragraph excludes, and a person told a payment the paragraph does not describe is excluded may look for
+  hours they do not need. It is one of the exceptions to the methodologies of MAGI-based income,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods. The lead-in of (e)(3),
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23, its heading and "The following are excluded from income:",
+  is folded into this Rule, since it states no rule without one of its items, as the lead-ins are folded in
+  hearing-required-on-request and hearing-request-by-any-modality. (e)(3)(i) cites no provision on Alaska Native
+  Corporations or Settlement Trusts, and none is stored; they are named here only. The heading names American Indians
+  and Alaska Natives, and the lead-in names no person; § 435.603 defines neither term and (e)(3) cites no definition.
+  Whether the exclusion reaches only income an American Indian or Alaska Native receives, or anyone who receives income
+  the item describes, the stored sources do not say, and no row says; a person's income can turn on it. This is the open
+  question "Do the American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3) leave income out for anyone who
+  receives it, or only for American Indians and Alaska Natives?" in docs/domain/open-questions.md, which this row does
+  not answer. Whether an individual is excluded from the requirement as an Indian is american-indian-excluded, in the
+  topic on who the requirement applies to; this paragraph is on income only. The preamble says nothing of (e)(3): a
+  case-insensitive search of 2026-11094.xml for "Alaska Native Corporation", "Settlement Trust", "Secretary of the
+  Interior", "Tribal Law" and "Bureau of Indian Affairs" finds nothing. § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person's income is income the item
+  describes is the agency's determination.
+
+### federally-restricted-trust-property-distributions-excluded
+
+- Rule: Under § 435.603(e)(3)(ii), one of the exceptions § 435.603(e) makes to the methodologies of MAGI-based income,
+  headed American Indian/Alaska Native exceptions, distributions from any property held in trust, subject to Federal
+  restrictions, located within the most recent boundaries of a prior Federal reservation, or otherwise under the
+  supervision of the Secretary of the Interior are excluded from income.
+- Citation: 42 CFR 435.603(e), (e)(3), (e)(3)(ii); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "American Indian/Alaska Native exceptions."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "The following are excluded from income:"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:25 "(ii) Distributions from any property held in trust, subject to Federal restrictions, located within the most recent boundaries of a prior Federal reservation, or otherwise under the supervision of the Secretary of the Interior;"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a person told distributions from trust land count may rest on income the
+  paragraph excludes, and a person told a payment from property the paragraph does not describe is excluded may look for
+  hours they do not need. It is one of the exceptions to the methodologies of MAGI-based income,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods. The lead-in of (e)(3),
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23, its heading and "The following are excluded from income:",
+  is folded into this Rule, since it states no rule without one of its items, as the lead-ins are folded in
+  hearing-required-on-request and hearing-request-by-any-modality. The Rule keeps the paragraph's words and commas as
+  printed. The paragraph does not say whether "held in trust", "subject to Federal restrictions" and "located within the
+  most recent boundaries of a prior Federal reservation" must each be true of the property, or which of them "or
+  otherwise under the supervision of the Secretary of the Interior" is an alternative to; the stored sources do not say,
+  and no row picks a reading. This is the open question "Which conditions must property meet for distributions from it
+  to be excluded under 42 CFR 435.603(e)(3)(ii)?" in docs/domain/open-questions.md, which this row does not answer.
+  (e)(3)(ii) cites no provision on the Secretary of the Interior's supervision, and none is stored. (e)(3)(iii)(A) names
+  the lands this paragraph describes. The heading names American Indians and Alaska Natives, and the lead-in names no
+  person; § 435.603 defines neither term and (e)(3) cites no definition. Whether the exclusion reaches only income an
+  American Indian or Alaska Native receives, or anyone who receives income the item describes, the stored sources do not
+  say, and no row says; a person's income can turn on it. This is the open question "Do the American Indian and Alaska
+  Native exceptions of 42 CFR 435.603(e)(3) leave income out for anyone who receives it, or only for American Indians
+  and Alaska Natives?" in docs/domain/open-questions.md, which this row does not answer. Whether an individual is
+  excluded from the requirement as an Indian is american-indian-excluded, in the topic on who the requirement applies
+  to; this paragraph is on income only. The preamble says nothing of (e)(3): a case-insensitive search of 2026-11094.xml
+  for "Alaska Native Corporation", "Settlement Trust", "Secretary of the Interior", "Tribal Law" and "Bureau of Indian
+  Affairs" finds nothing. § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement: the agency determines
+  the monthly income, and a seasonal worker's average monthly income, based on the individual's MAGI-based income for
+  their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person's income is income the item
+  describes is the agency's determination.
+
+### payments-from-rights-in-trust-or-former-reservation-lands-excluded
+
+- Rule: Under § 435.603(e)(3)(iii)(A), one of the exceptions § 435.603(e) makes to the methodologies of MAGI-based
+  income, headed American Indian/Alaska Native exceptions, distributions and payments from rents, leases, rights of way,
+  royalties, usage rights, or natural resource extraction and harvest from rights of ownership or possession in any
+  lands described in paragraph (e)(3)(ii) are excluded from income.
+- Citation: 42 CFR 435.603(e), (e)(3), (e)(3)(iii), (e)(3)(iii)(A); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "American Indian/Alaska Native exceptions."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "The following are excluded from income:"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:26 "(iii) Distributions and payments from rents, leases, rights of way, royalties, usage rights, or natural resource extraction and harvest from"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:27 "(A) Rights of ownership or possession in any lands described in paragraph (e)(3)(ii) of this section; or"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a person told rent from a lease of trust land they hold counts may rest on
+  income the paragraph excludes, and a person told rent from land the paragraph does not describe is excluded may look
+  for hours they do not need. It is one of the exceptions to the methodologies of MAGI-based income,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods. The lead-in of (e)(3),
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23, its heading and "The following are excluded from income:",
+  is folded into this Rule, since it states no rule without one of its items, as the lead-ins are folded in
+  hearing-required-on-request and hearing-request-by-any-modality. (e)(3)(iii)'s own words end before (A) and (B) and
+  state no rule without one of them, so they are folded into this Rule and into
+  payments-from-off-reservation-hunting-fishing-gathering-rights-excluded, joined in (iii) by "or", in the same way as
+  (e)(3)'s lead-in. The lands are those of (e)(3)(ii), whose words name property, in
+  federally-restricted-trust-property-distributions-excluded. The heading names American Indians and Alaska Natives, and
+  the lead-in names no person; § 435.603 defines neither term and (e)(3) cites no definition. Whether the exclusion
+  reaches only income an American Indian or Alaska Native receives, or anyone who receives income the item describes,
+  the stored sources do not say, and no row says; a person's income can turn on it. This is the open question "Do the
+  American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3) leave income out for anyone who receives it, or
+  only for American Indians and Alaska Natives?" in docs/domain/open-questions.md, which this row does not answer. This
+  is the open question "Which conditions must property meet for distributions from it to be excluded under 42 CFR
+  435.603(e)(3)(ii)?" in docs/domain/open-questions.md, which this row does not answer. Whether an individual is
+  excluded from the requirement as an Indian is american-indian-excluded, in the topic on who the requirement applies
+  to; this paragraph is on income only. The preamble says nothing of (e)(3): a case-insensitive search of 2026-11094.xml
+  for "Alaska Native Corporation", "Settlement Trust", "Secretary of the Interior", "Tribal Law" and "Bureau of Indian
+  Affairs" finds nothing. § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement: the agency determines
+  the monthly income, and a seasonal worker's average monthly income, based on the individual's MAGI-based income for
+  their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person's income is income the item
+  describes is the agency's determination.
+
+### payments-from-off-reservation-hunting-fishing-gathering-rights-excluded
+
+- Rule: Under § 435.603(e)(3)(iii)(B), one of the exceptions § 435.603(e) makes to the methodologies of MAGI-based
+  income, headed American Indian/Alaska Native exceptions, distributions and payments from rents, leases, rights of way,
+  royalties, usage rights, or natural resource extraction and harvest from federally protected rights regarding
+  off-reservation hunting, fishing, gathering, or usage of natural resources are excluded from income.
+- Citation: 42 CFR 435.603(e), (e)(3), (e)(3)(iii), (e)(3)(iii)(B); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "American Indian/Alaska Native exceptions."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "The following are excluded from income:"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:26 "(iii) Distributions and payments from rents, leases, rights of way, royalties, usage rights, or natural resource extraction and harvest from"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:28 "(B) Federally protected rights regarding off-reservation hunting, fishing, gathering, or usage of natural resources;"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a person told payments from federally protected fishing rights count may rest
+  on income the paragraph excludes, and a person told payments from rights the paragraph does not describe are excluded
+  may look for hours they do not need. It is one of the exceptions to the methodologies of MAGI-based income,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods. The lead-in of (e)(3),
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23, its heading and "The following are excluded from income:",
+  is folded into this Rule, since it states no rule without one of its items, as the lead-ins are folded in
+  hearing-required-on-request and hearing-request-by-any-modality. (e)(3)(iii)'s own words end before (A) and (B) and
+  state no rule without one of them, so they are folded into this Rule and into
+  payments-from-rights-in-trust-or-former-reservation-lands-excluded, joined in (iii) by "or", in the same way as
+  (e)(3)'s lead-in. (e)(3)(iii)(B) cites no provision that protects the rights, and none is stored. The heading names
+  American Indians and Alaska Natives, and the lead-in names no person; § 435.603 defines neither term and (e)(3) cites
+  no definition. Whether the exclusion reaches only income an American Indian or Alaska Native receives, or anyone who
+  receives income the item describes, the stored sources do not say, and no row says; a person's income can turn on it.
+  This is the open question "Do the American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3) leave income
+  out for anyone who receives it, or only for American Indians and Alaska Natives?" in docs/domain/open-questions.md,
+  which this row does not answer. Whether an individual is excluded from the requirement as an Indian is
+  american-indian-excluded, in the topic on who the requirement applies to; this paragraph is on income only. The
+  preamble says nothing of (e)(3): a case-insensitive search of 2026-11094.xml for "Alaska Native Corporation",
+  "Settlement Trust", "Secretary of the Interior", "Tribal Law" and "Bureau of Indian Affairs" finds nothing. §
+  435.552(f)(2) and (g)(2) bring § 435.603 into community engagement: the agency determines the monthly income, and a
+  seasonal worker's average monthly income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person's income is income the item
+  describes is the agency's determination.
+
+### natural-resource-property-distributions-on-or-near-reservation-excluded
+
+- Rule: Under § 435.603(e)(3)(iv)(A), one of the exceptions § 435.603(e) makes to the methodologies of MAGI-based
+  income, headed American Indian/Alaska Native exceptions, distributions resulting from real property ownership
+  interests related to natural resources and improvements located on or near a reservation or within the most recent
+  boundaries of a prior Federal reservation are excluded from income.
+- Citation: 42 CFR 435.603(e), (e)(3), (e)(3)(iv), (e)(3)(iv)(A); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "American Indian/Alaska Native exceptions."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "The following are excluded from income:"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:29 "(iv) Distributions resulting from real property ownership interests related to natural resources and improvements"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:30 "(A) Located on or near a reservation or within the most recent boundaries of a prior Federal reservation; or"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a person told distributions from a natural resource interest near a
+  reservation count may rest on income the paragraph excludes, and a person told distributions from property the
+  paragraph does not describe are excluded may look for hours they do not need. It is one of the exceptions to the
+  methodologies of MAGI-based income, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following
+  exceptions", in magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods. The lead-in of (e)(3),
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23, its heading and "The following are excluded from income:",
+  is folded into this Rule, since it states no rule without one of its items, as the lead-ins are folded in
+  hearing-required-on-request and hearing-request-by-any-modality. (e)(3)(iv)'s own words end before (A) and (B) and
+  state no rule without one of them, so they are folded into this Rule and into
+  natural-resource-property-distributions-from-protected-rights-excluded, joined in (iv) by "or", in the same way as
+  (e)(3)'s lead-in. § 435.603 does not define a reservation or say how near is near. This is the open question "What are
+  a lump sum under 42 CFR 435.603(e)(1), and a reservation and near under (e)(3)(iv)(A)?" in
+  docs/domain/open-questions.md, which this row does not answer. The heading names American Indians and Alaska Natives,
+  and the lead-in names no person; § 435.603 defines neither term and (e)(3) cites no definition. Whether the exclusion
+  reaches only income an American Indian or Alaska Native receives, or anyone who receives income the item describes,
+  the stored sources do not say, and no row says; a person's income can turn on it. This is the open question "Do the
+  American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3) leave income out for anyone who receives it, or
+  only for American Indians and Alaska Natives?" in docs/domain/open-questions.md, which this row does not answer.
+  Whether an individual is excluded from the requirement as an Indian is american-indian-excluded, in the topic on who
+  the requirement applies to; this paragraph is on income only. The preamble says nothing of (e)(3): a case-insensitive
+  search of 2026-11094.xml for "Alaska Native Corporation", "Settlement Trust", "Secretary of the Interior", "Tribal
+  Law" and "Bureau of Indian Affairs" finds nothing. § 435.552(f)(2) and (g)(2) bring § 435.603 into community
+  engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based on the
+  individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618
+  "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person's income is income the item
+  describes is the agency's determination.
+
+### natural-resource-property-distributions-from-protected-rights-excluded
+
+- Rule: Under § 435.603(e)(3)(iv)(B), one of the exceptions § 435.603(e) makes to the methodologies of MAGI-based
+  income, headed American Indian/Alaska Native exceptions, distributions resulting from real property ownership
+  interests related to natural resources and improvements resulting from the exercise of federally-protected rights
+  relating to such real property ownership interests are excluded from income.
+- Citation: 42 CFR 435.603(e), (e)(3), (e)(3)(iv), (e)(3)(iv)(B); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "American Indian/Alaska Native exceptions."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "The following are excluded from income:"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:29 "(iv) Distributions resulting from real property ownership interests related to natural resources and improvements"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:31 "(B) Resulting from the exercise of federally-protected rights relating to such real property ownership interests;"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a person told distributions from the exercise of such rights count may rest
+  on income the paragraph excludes, and a person told distributions the paragraph does not describe are excluded may
+  look for hours they do not need. It is one of the exceptions to the methodologies of MAGI-based income,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods. The lead-in of (e)(3),
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23, its heading and "The following are excluded from income:",
+  is folded into this Rule, since it states no rule without one of its items, as the lead-ins are folded in
+  hearing-required-on-request and hearing-request-by-any-modality. (e)(3)(iv)'s own words end before (A) and (B) and
+  state no rule without one of them, so they are folded into this Rule and into
+  natural-resource-property-distributions-on-or-near-reservation-excluded, joined in (iv) by "or", in the same way as
+  (e)(3)'s lead-in. The paragraph writes federally-protected with a hyphen, as printed, where (e)(3)(iii)(B) writes
+  Federally protected without one. (e)(3)(iv)(B) cites no provision that protects the rights, and none is stored. The
+  heading names American Indians and Alaska Natives, and the lead-in names no person; § 435.603 defines neither term and
+  (e)(3) cites no definition. Whether the exclusion reaches only income an American Indian or Alaska Native receives, or
+  anyone who receives income the item describes, the stored sources do not say, and no row says; a person's income can
+  turn on it. This is the open question "Do the American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3)
+  leave income out for anyone who receives it, or only for American Indians and Alaska Natives?" in
+  docs/domain/open-questions.md, which this row does not answer. Whether an individual is excluded from the requirement
+  as an Indian is american-indian-excluded, in the topic on who the requirement applies to; this paragraph is on income
+  only. The preamble says nothing of (e)(3): a case-insensitive search of 2026-11094.xml for "Alaska Native
+  Corporation", "Settlement Trust", "Secretary of the Interior", "Tribal Law" and "Bureau of Indian Affairs" finds
+  nothing. § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement: the agency determines the monthly
+  income, and a seasonal worker's average monthly income, based on the individual's MAGI-based income for their
+  MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based
+  household, as defined at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person's income is income the item
+  describes is the agency's determination.
+
+### payments-for-culturally-significant-items-or-subsistence-rights-excluded
+
+- Rule: Under § 435.603(e)(3)(v), one of the exceptions § 435.603(e) makes to the methodologies of MAGI-based income,
+  headed American Indian/Alaska Native exceptions, payments resulting from ownership interests in or usage rights to
+  items that have unique religious, spiritual, traditional, or cultural significance or rights that support subsistence
+  or a traditional lifestyle according to applicable Tribal Law or custom are excluded from income.
+- Citation: 42 CFR 435.603(e), (e)(3), (e)(3)(v); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "American Indian/Alaska Native exceptions."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "The following are excluded from income:"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:32 "(v) Payments resulting from ownership interests in or usage rights to items that have unique religious, spiritual, traditional, or cultural significance or rights that support subsistence or a traditional lifestyle according to applicable Tribal Law or custom;"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a person told payments from the use of a culturally significant item they own
+  count may rest on income the paragraph excludes, and a person told payments the paragraph does not describe are
+  excluded may look for hours they do not need. It is one of the exceptions to the methodologies of MAGI-based income,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods. The lead-in of (e)(3),
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23, its heading and "The following are excluded from income:",
+  is folded into this Rule, since it states no rule without one of its items, as the lead-ins are folded in
+  hearing-required-on-request and hearing-request-by-any-modality. The paragraph turns on applicable Tribal Law or
+  custom, which it does not cite, and none is stored; it is named here only. The heading names American Indians and
+  Alaska Natives, and the lead-in names no person; § 435.603 defines neither term and (e)(3) cites no definition.
+  Whether the exclusion reaches only income an American Indian or Alaska Native receives, or anyone who receives income
+  the item describes, the stored sources do not say, and no row says; a person's income can turn on it. This is the open
+  question "Do the American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3) leave income out for anyone who
+  receives it, or only for American Indians and Alaska Natives?" in docs/domain/open-questions.md, which this row does
+  not answer. Whether an individual is excluded from the requirement as an Indian is american-indian-excluded, in the
+  topic on who the requirement applies to; this paragraph is on income only. The preamble says nothing of (e)(3): a
+  case-insensitive search of 2026-11094.xml for "Alaska Native Corporation", "Settlement Trust", "Secretary of the
+  Interior", "Tribal Law" and "Bureau of Indian Affairs" finds nothing. § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person's income is income the item
+  describes is the agency's determination.
+
+### bureau-of-indian-affairs-student-financial-assistance-excluded
+
+- Rule: Under § 435.603(e)(3)(vi), one of the exceptions § 435.603(e) makes to the methodologies of MAGI-based income,
+  headed American Indian/Alaska Native exceptions, student financial assistance provided under the Bureau of Indian
+  Affairs education programs is excluded from income.
+- Citation: 42 CFR 435.603(e), (e)(3), (e)(3)(vi); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "American Indian/Alaska Native exceptions."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "The following are excluded from income:"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:33 "(vi) Student financial assistance provided under the Bureau of Indian Affairs education programs."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a person told a Bureau of Indian Affairs education grant counts may rest on
+  income the paragraph excludes, and a person told student assistance from another program is excluded under this
+  paragraph may look for hours they do not need. It is one of the exceptions to the methodologies of MAGI-based income,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "with the following exceptions", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods. The lead-in of (e)(3),
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23, its heading and "The following are excluded from income:",
+  is folded into this Rule, since it states no rule without one of its items, as the lead-ins are folded in
+  hearing-required-on-request and hearing-request-by-any-modality. (e)(3)(vi) cites no provision on the Bureau of Indian
+  Affairs' education programs, and none is stored; they are named here only. Other scholarships and grants are
+  education-scholarships-awards-and-fellowships-excluded-from-income's. The heading names American Indians and Alaska
+  Natives, and the lead-in names no person; § 435.603 defines neither term and (e)(3) cites no definition. Whether the
+  exclusion reaches only income an American Indian or Alaska Native receives, or anyone who receives income the item
+  describes, the stored sources do not say, and no row says; a person's income can turn on it. This is the open question
+  "Do the American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3) leave income out for anyone who receives
+  it, or only for American Indians and Alaska Natives?" in docs/domain/open-questions.md, which this row does not
+  answer. Whether an individual is excluded from the requirement as an Indian is american-indian-excluded, in the topic
+  on who the requirement applies to; this paragraph is on income only. The preamble says nothing of (e)(3): a
+  case-insensitive search of 2026-11094.xml for "Alaska Native Corporation", "Settlement Trust", "Secretary of the
+  Interior", "Tribal Law" and "Bureau of Indian Affairs" finds nothing. § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person's income is income the item
+  describes is the agency's determination.
+
+### household-of-taxpayer-not-claimed-as-tax-dependent
+
+- Rule: Under § 435.603(f)(1), the basic rule for taxpayers not claimed as a tax dependent, in the case of an individual
+  who expects to file a tax return for the taxable year in which an initial determination or renewal of eligibility is
+  being made, and who does not expect to be claimed as a tax dependent by another taxpayer, the household consists of
+  the taxpayer and, subject to paragraph (f)(5), all persons whom such individual expects to claim as a tax dependent.
+- Citation: 42 CFR 435.603(f)(1); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:34 "Basic rule for taxpayers not claimed as a tax dependent."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:34 "In the case of an individual who expects to file a tax return for the taxable year in which an initial determination or renewal of eligibility is being made, and who does not expect to be claimed as a tax dependent by another taxpayer, the household consists of the taxpayer and, subject to paragraph (f)(5) of this section, all persons whom such individual expects to claim as a tax dependent."
+- Tier: regulation
+- State election: yes; the state chooses the procedures it adopts in accordance with § 435.956(f), by which a taxpayer
+  may establish that another individual is their tax dependent, which decides under (f)(5) whether that individual is in
+  the taxpayer's household; where it has not chosen, (f)(5) names no procedure, and this row names no default
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a taxpayer told a relative they expect to claim is not in their household may
+  leave that relative's income out and look for hours they do not need, and a taxpayer told someone they do not expect
+  to claim is in their household may rest on income that is not counted for them. Both conditions bind: the individual
+  expects to file a tax return for that taxable year, and does not expect to be claimed as a tax dependent by another
+  taxpayer. Its "subject to paragraph (f)(5)" is
+  taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules, under procedures the State adopts in
+  accordance with § 435.956(f), which is increment 2.6b's and not stored. A spouse living with the individual is in the
+  household under (f)(4) whether or not they are claimed,
+  married-couple-living-together-each-in-other-spouses-household. Whether a spouse on a joint tax return who does not
+  live with the individual is in the household (f)(1) gives the taxpayer the stored sources do not say, and no row says.
+  This is the open question "Is a spouse on a joint tax return who does not live with the individual in the individual's
+  household under 42 CFR 435.603(f)(1)?" in docs/domain/open-questions.md, which this row does not answer. Tax dependent
+  is (b)'s, magi-tax-dependent-has-meaning-in-435-4, which gives it the meaning of § 435.4, increment 2.3's
+  tax-dependent-defined, in the topic on exceptions for a month, quoted there and not rowed again (decision record
+  0015). Whether, while the personal exemption amount is zero, a person is someone's tax dependent under § 435.4 is the
+  open question "While the personal exemption amount is zero, is a person someone's tax dependent under 42 CFR 435.4?"
+  in docs/domain/open-questions.md, which this row does not answer. The paragraph turns on what the individual expects
+  for the taxable year in which an initial determination or renewal of eligibility is being made; the stored sources do
+  not say which taxable year that is for a month assessed for community engagement that falls in an earlier taxable year
+  than the determination, and no row says. This is the open question "For a month assessed for community engagement that
+  falls in an earlier taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. The preamble reads (d) and (f) together,
+  docs/domain/cms-2454-ifc/2026-11094.xml:674 "for their MAGI-based household as defined under" § 435.603(d) and (f), in
+  topic 2.5's monthly-income-counts-income-of-everyone-in-the-household, and says nothing of (f)'s paragraphs one by
+  one: a case-insensitive search of 2026-11094.xml for "435.603(f)" finds only lines 1410 and 1766, on who may act for
+  an individual, and "custod", "joint tax return", "married" and "most nights" find nothing on (f). § 435.552(f)(2) and
+  (g)(2) bring § 435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's
+  average monthly income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person expects to file or to be
+  claimed, and who is in their household, are the agency's determination.
+
+### household-of-individual-claimed-as-tax-dependent-is-claiming-taxpayers
+
+- Rule: Under § 435.603(f)(2), the basic rule for individuals claimed as a tax dependent, in the case of an individual
+  who expects to be claimed as a tax dependent by another taxpayer for the taxable year in which an initial
+  determination or renewal of eligibility is being made, the household is the household of the taxpayer claiming such
+  individual as a tax dependent, except that the household must be determined in accordance with paragraph (f)(3) in the
+  case of the individuals (f)(2)(i), (ii) and (iii) describe.
+- Citation: 42 CFR 435.603(f)(2); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:35 "Basic rule for individuals claimed as a tax dependent."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:35 "In the case of an individual who expects to be claimed as a tax dependent by another taxpayer for the taxable year in which an initial determination or renewal of eligibility is being made, the household is the household of the taxpayer claiming such individual as a tax dependent, except that the household must be determined in accordance with paragraph (f)(3) of this section in the case of"
+- Tier: regulation
+- State election: yes; the state chooses the age § 435.603(f)(3)(iv) specifies, which (f)(2)(ii) and (iii) use, so it
+  decides for some individuals who is in their household; where it has not chosen, (f)(3)(iv) names no default, being an
+  election the State makes in its State plan
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: an adult claimed by a relative, told they are in the relative's household
+  where (f)(2)(i) sends them to (f)(3), may rest on the relative's income, which is not counted for them, and a young
+  adult claimed by a parent, told their household is their own alone, may leave the parent's income out and look for
+  hours they do not need. The paragraph's words before its (i) state a rule of their own, so they are a row, and its (i)
+  to (iii) are rows: tax-dependent-other-than-spouse-or-child-household-under-nonfiler-rules,
+  child-claimed-by-one-parent-of-parents-not-filing-jointly-household-under-nonfiler-rules and
+  child-claimed-by-non-custodial-parent-household-under-nonfiler-rules. The "and" at the end of (f)(2)(i) and (ii), as
+  printed, joins the cases in a list; each names different individuals, so an individual need be in only one of them for
+  (f)(3) to set their household (an inference from the words). (f)(2) does not say how the household of the taxpayer is
+  determined; (f)(1) sets the household of a taxpayer who is not claimed,
+  household-of-taxpayer-not-claimed-as-tax-dependent. The age is
+  household-rules-age-is-19-or-21-for-full-time-students-as-state-elects, the State's election under (f)(3)(iv). Tax
+  dependent is (b)'s, magi-tax-dependent-has-meaning-in-435-4, which gives it the meaning of § 435.4, increment 2.3's
+  tax-dependent-defined, in the topic on exceptions for a month, quoted there and not rowed again (decision record
+  0015). Whether, while the personal exemption amount is zero, a person is someone's tax dependent under § 435.4 is the
+  open question "While the personal exemption amount is zero, is a person someone's tax dependent under 42 CFR 435.4?"
+  in docs/domain/open-questions.md, which this row does not answer. The paragraph turns on what the individual expects
+  for the taxable year in which an initial determination or renewal of eligibility is being made; the stored sources do
+  not say which taxable year that is for a month assessed for community engagement that falls in an earlier taxable year
+  than the determination, and no row says. This is the open question "For a month assessed for community engagement that
+  falls in an earlier taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. The preamble reads (d) and (f) together,
+  docs/domain/cms-2454-ifc/2026-11094.xml:674 "for their MAGI-based household as defined under" § 435.603(d) and (f), in
+  topic 2.5's monthly-income-counts-income-of-everyone-in-the-household, and says nothing of (f)'s paragraphs one by
+  one: a case-insensitive search of 2026-11094.xml for "435.603(f)" finds only lines 1410 and 1766, on who may act for
+  an individual, and "custod", "joint tax return", "married" and "most nights" find nothing on (f). § 435.552(f)(2) and
+  (g)(2) bring § 435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's
+  average monthly income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person expects to be claimed, and who
+  is in their household, are the agency's determination.
+
+### tax-dependent-other-than-spouse-or-child-household-under-nonfiler-rules
+
+- Rule: Under § 435.603(f)(2)(i), one of the cases (f)(2) excepts from its basic rule, the household of individuals
+  other than a spouse or child who expect to be claimed as a tax dependent by another taxpayer must be determined in
+  accordance with paragraph (f)(3).
+- Citation: 42 CFR 435.603(f)(2), (f)(2)(i); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:35 "except that the household must be determined in accordance with paragraph (f)(3) of this section in the case of"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:36 "(i) Individuals other than a spouse or child who expect to be claimed as a tax dependent by another taxpayer; and"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a grandparent claimed by an adult grandchild, told they are in the
+  grandchild's household, may rest on the grandchild's income, which (f)(3) does not count for them, and an adult child
+  claimed by a parent, told (i) reaches them, may leave the parent's income out and look for hours they do not need,
+  since a child is not among the individuals (i) names. Child is (b)'s, magi-child-defined; § 435.603 does not define
+  spouse. This is the open question "What do the words of the household rules in 42 CFR 435.603(f) that the section does
+  not define mean: living with, living together, married, spouse, non-custodial parent, most nights and full-time
+  student?" in docs/domain/open-questions.md, which this row does not answer. Their household is the one
+  household-of-nonfiler-is-individual-and-relatives-living-with-them sets. (d)(2)(ii) and (d)(3) name the individuals of
+  (f)(2)(i): tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file and
+  cash-support-from-claiming-taxpayer-in-household-income-at-state-option. The "and" at the end of (f)(2)(i) and (ii),
+  as printed, joins the cases in a list; each names different individuals, so an individual need be in only one of them
+  for (f)(3) to set their household (an inference from the words). Tax dependent is (b)'s,
+  magi-tax-dependent-has-meaning-in-435-4, which gives it the meaning of § 435.4, increment 2.3's tax-dependent-defined,
+  in the topic on exceptions for a month, quoted there and not rowed again (decision record 0015). Whether, while the
+  personal exemption amount is zero, a person is someone's tax dependent under § 435.4 is the open question "While the
+  personal exemption amount is zero, is a person someone's tax dependent under 42 CFR 435.4?" in
+  docs/domain/open-questions.md, which this row does not answer. § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person expects to be claimed, and who
+  is in their household, are the agency's determination.
+
+### child-claimed-by-one-parent-of-parents-not-filing-jointly-household-under-nonfiler-rules
+
+- Rule: Under § 435.603(f)(2)(ii), one of the cases (f)(2) excepts from its basic rule, the household of individuals
+  under the age specified by the State under paragraph (f)(3)(iv) who expect to be claimed by one parent as a tax
+  dependent and are living with both parents but whose parents do not expect to file a joint tax return must be
+  determined in accordance with paragraph (f)(3).
+- Citation: 42 CFR 435.603(f)(2), (f)(2)(ii); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:35 "except that the household must be determined in accordance with paragraph (f)(3) of this section in the case of"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:37 "(ii) Individuals under the age specified by the State under paragraph (f)(3)(iv) of this section who expect to be claimed by one parent as a tax dependent and are living with both parents but whose parents do not expect to file a joint tax return; and"
+- Tier: regulation
+- State election: yes; the state chooses the age § 435.603(f)(3)(iv) specifies, which this paragraph uses; where it has
+  not chosen, (f)(3)(iv) names no default, being an election the State makes in its State plan
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a young person living with both unmarried parents and claimed by one, told
+  their household is the claiming parent's, may leave the other parent's income out and look for hours they do not need,
+  and a young person told (ii) reaches them where one of its conditions fails may rest on income of a parent who is not
+  in their household. Every condition binds: under the age, expected to be claimed by one parent, living with both
+  parents, and parents who do not expect to file a joint tax return. Under (f)(3) their household includes the parents
+  and siblings (f)(3)(iii) names, if living with them,
+  nonfiler-under-specified-age-household-includes-parents-and-siblings. Parent is (b)'s, magi-parent-defined; § 435.603
+  does not define living with. This is the open question "What do the words of the household rules in 42 CFR 435.603(f)
+  that the section does not define mean: living with, living together, married, spouse, non-custodial parent, most
+  nights and full-time student?" in docs/domain/open-questions.md, which this row does not answer. The age is
+  household-rules-age-is-19-or-21-for-full-time-students-as-state-elects, the State's election under (f)(3)(iv). The
+  "and" at the end of (f)(2)(i) and (ii), as printed, joins the cases in a list; each names different individuals, so an
+  individual need be in only one of them for (f)(3) to set their household (an inference from the words). Tax dependent
+  is (b)'s, magi-tax-dependent-has-meaning-in-435-4, which gives it the meaning of § 435.4, increment 2.3's
+  tax-dependent-defined, in the topic on exceptions for a month, quoted there and not rowed again (decision record
+  0015). Whether, while the personal exemption amount is zero, a person is someone's tax dependent under § 435.4 is the
+  open question "While the personal exemption amount is zero, is a person someone's tax dependent under 42 CFR 435.4?"
+  in docs/domain/open-questions.md, which this row does not answer. § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person expects to be claimed, whom they
+  live with, and who is in their household, are the agency's determination.
+
+### child-claimed-by-non-custodial-parent-household-under-nonfiler-rules
+
+- Rule: Under § 435.603(f)(2)(iii), one of the cases (f)(2) excepts from its basic rule, the household of individuals
+  under the age specified by the State under paragraph (f)(3)(iv) who expect to be claimed as a tax dependent by a
+  non-custodial parent must be determined in accordance with paragraph (f)(3); for purposes of § 435.603, (f)(2)(iii)(A)
+  and (B) say who has custody.
+- Citation: 42 CFR 435.603(f)(2), (f)(2)(iii); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:35 "except that the household must be determined in accordance with paragraph (f)(3) of this section in the case of"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:38 "(iii) Individuals under the age specified by the State under paragraph (f)(3)(iv) of this section who expect to be claimed as a tax dependent by a non-custodial parent."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:38 "For purposes of this section"
+- Tier: regulation
+- State election: yes; the state chooses the age § 435.603(f)(3)(iv) specifies, which this paragraph uses; where it has
+  not chosen, (f)(3)(iv) names no default, being an election the State makes in its State plan
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a young person who lives with one parent and is claimed by the other, told
+  they are in the claiming parent's household, may rest on that parent's income, which (f)(3) does not count for them,
+  and a young person told (iii) reaches them where the claiming parent is the custodial one may leave that parent's
+  income out and look for hours they do not need. (iii)'s last words, "For purposes of this section", lead into (A) and
+  (B), custody-order-or-binding-agreement-establishing-physical-custody-controls and
+  custodial-parent-is-parent-with-whom-child-spends-most-nights, which reach all of § 435.603. § 435.603 does not define
+  a non-custodial parent; (A) and (B) speak of physical custody and of the custodial parent, so the non-custodial parent
+  is the parent who is not the custodial one under them (an inference from the words). This is the open question "What
+  do the words of the household rules in 42 CFR 435.603(f) that the section does not define mean: living with, living
+  together, married, spouse, non-custodial parent, most nights and full-time student?" in docs/domain/open-questions.md,
+  which this row does not answer. Parent is (b)'s, magi-parent-defined. The age is
+  household-rules-age-is-19-or-21-for-full-time-students-as-state-elects, the State's election under (f)(3)(iv). The
+  "and" at the end of (f)(2)(i) and (ii), as printed, joins the cases in a list; each names different individuals, so an
+  individual need be in only one of them for (f)(3) to set their household (an inference from the words). Tax dependent
+  is (b)'s, magi-tax-dependent-has-meaning-in-435-4, which gives it the meaning of § 435.4, increment 2.3's
+  tax-dependent-defined, in the topic on exceptions for a month, quoted there and not rowed again (decision record
+  0015). Whether, while the personal exemption amount is zero, a person is someone's tax dependent under § 435.4 is the
+  open question "While the personal exemption amount is zero, is a person someone's tax dependent under 42 CFR 435.4?"
+  in docs/domain/open-questions.md, which this row does not answer. § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person expects to be claimed, which
+  parent has custody, and who is in their household, are the agency's determination.
+
+### custody-order-or-binding-agreement-establishing-physical-custody-controls
+
+- Rule: Under § 435.603(f)(2)(iii)(A), for purposes of § 435.603, a court order or binding separation, divorce, or
+  custody agreement establishing physical custody controls.
+- Citation: 42 CFR 435.603(f)(2)(iii), (f)(2)(iii)(A); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:38 "For purposes of this section"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:39 "(A) A court order or binding separation, divorce, or custody agreement establishing physical custody controls; or"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a parent with a custody order, told the nights a child spends with each
+  parent decide, may treat the wrong parent as custodial and count income that is not counted, and a parent told any
+  agreement controls may set aside the most-nights test where a shared custody agreement brings it back and look for
+  hours they do not need. (A) and (B) are joined by "or": (B),
+  custodial-parent-is-parent-with-whom-child-spends-most-nights, applies if there is no such order or agreement or in
+  the event of a shared custody agreement. The paragraph names physical custody. Its words follow (f)(2)(iii)'s "For
+  purposes of this section", so they reach all of § 435.603; within § 435.603 custody is used only in (f)(2)(iii) and
+  its (A) and (B), lines 38 to 40 (a case-insensitive search for "custod"). The custody rule decides who is a
+  non-custodial parent in child-claimed-by-non-custodial-parent-household-under-nonfiler-rules. The preamble reads (d)
+  and (f) together, docs/domain/cms-2454-ifc/2026-11094.xml:674 "for their MAGI-based household as defined under" §
+  435.603(d) and (f), in topic 2.5's monthly-income-counts-income-of-everyone-in-the-household, and says nothing of
+  (f)'s paragraphs one by one: a case-insensitive search of 2026-11094.xml for "435.603(f)" finds only lines 1410 and
+  1766, on who may act for an individual, and "custod", "joint tax return", "married" and "most nights" find nothing on
+  (f). § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement: the agency determines the monthly income,
+  and a seasonal worker's average monthly income, based on the individual's MAGI-based income for their MAGI-based
+  household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household,
+  as defined at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether an order or agreement establishes
+  physical custody, and with whom, is the agency's determination.
+
+### custodial-parent-is-parent-with-whom-child-spends-most-nights
+
+- Rule: Under § 435.603(f)(2)(iii)(B), for purposes of § 435.603, if there is no court order or binding separation,
+  divorce, or custody agreement establishing physical custody, or in the event of a shared custody agreement, the
+  custodial parent is the parent with whom the child spends most nights.
+- Citation: 42 CFR 435.603(f)(2)(iii), (f)(2)(iii)(B); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:38 "For purposes of this section"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:40 "(B) If there is no such order or agreement or in the event of a shared custody agreement, the custodial parent is the parent with whom the child spends most nights."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a parent with a shared custody agreement, told the agreement decides, may
+  treat the wrong parent as custodial and count income that is not counted, and a parent told the most-nights test
+  applies where an order establishing physical custody controls may leave out income that is counted and look for hours
+  they do not need. "Such order or agreement" is (A)'s,
+  custody-order-or-binding-agreement-establishing-physical-custody-controls. The paragraph does not say over what period
+  the nights are counted; the stored sources do not say, and no row says. This is the open question "What do the words
+  of the household rules in 42 CFR 435.603(f) that the section does not define mean: living with, living together,
+  married, spouse, non-custodial parent, most nights and full-time student?" in docs/domain/open-questions.md, which
+  this row does not answer. Child is (b)'s, magi-child-defined. The preamble reads (d) and (f) together,
+  docs/domain/cms-2454-ifc/2026-11094.xml:674 "for their MAGI-based household as defined under" § 435.603(d) and (f), in
+  topic 2.5's monthly-income-counts-income-of-everyone-in-the-household, and says nothing of (f)'s paragraphs one by
+  one: a case-insensitive search of 2026-11094.xml for "435.603(f)" finds only lines 1410 and 1766, on who may act for
+  an individual, and "custod", "joint tax return", "married" and "most nights" find nothing on (f). § 435.552(f)(2) and
+  (g)(2) bring § 435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's
+  average monthly income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. With whom a child spends most nights is the
+  agency's determination.
+
+### household-of-nonfiler-is-individual-and-relatives-living-with-them
+
+- Rule: Under § 435.603(f)(3), the rules for individuals who neither file a tax return nor are claimed as a tax
+  dependent, in the case of individuals who do not expect to file a Federal tax return and do not expect to be claimed
+  as a tax dependent for the taxable year in which an initial determination or renewal of eligibility is being made, or
+  who are described in paragraph (f)(2)(i), (f)(2)(ii), or (f)(2)(iii), the household consists of the individual and, if
+  living with the individual, those (f)(3)(i) to (iii) name.
+- Citation: 42 CFR 435.603(f)(3); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:41 "Rules for individuals who neither file a tax return nor are claimed as a tax dependent."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:41 "In the case of individuals who do not expect to file a Federal tax return and do not expect to be claimed as a tax dependent for the taxable year in which an initial determination or renewal of eligibility is being made, or who are described in paragraph (f)(2)(i), (f)(2)(ii), or (f)(2)(iii) of this section, the household consists of the individual and, if living with the individual"
+- Tier: regulation
+- State election: yes; the state chooses the age § 435.603(f)(3)(iv) specifies, which (f)(3)(ii) and (iii) use, so it
+  decides for some individuals who is in their household; where it has not chosen, (f)(3)(iv) names no default, being an
+  election the State makes in its State plan
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a person who does not file and is not claimed, told their household is
+  themselves alone, may leave out the income of a spouse or parent they live with and look for hours they do not need,
+  and a person told everyone they live with is in their household may rest on income of a relative (f)(3) does not name.
+  Both conditions of its first case bind, not expecting to file and not expecting to be claimed; its second case is the
+  individuals of (f)(2)(i) to (iii), whose rows send them here. (f)(5) also sends some individuals here,
+  taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules. Its items are
+  nonfiler-household-includes-spouse-living-with-individual, nonfiler-household-includes-children-under-specified-age
+  and nonfiler-under-specified-age-household-includes-parents-and-siblings. (f)(3)'s opening words, "if living with the
+  individual" (line 41), bind each of its (i) to (iii); § 435.603 does not define living with, and the stored sources do
+  not say what it means. This is the open question "What do the words of the household rules in 42 CFR 435.603(f) that
+  the section does not define mean: living with, living together, married, spouse, non-custodial parent, most nights and
+  full-time student?" in docs/domain/open-questions.md, which this row does not answer. The age is
+  household-rules-age-is-19-or-21-for-full-time-students-as-state-elects, the State's election under (f)(3)(iv). Tax
+  dependent is (b)'s, magi-tax-dependent-has-meaning-in-435-4, which gives it the meaning of § 435.4, increment 2.3's
+  tax-dependent-defined, in the topic on exceptions for a month, quoted there and not rowed again (decision record
+  0015). Whether, while the personal exemption amount is zero, a person is someone's tax dependent under § 435.4 is the
+  open question "While the personal exemption amount is zero, is a person someone's tax dependent under 42 CFR 435.4?"
+  in docs/domain/open-questions.md, which this row does not answer. The paragraph turns on what the individual expects
+  for the taxable year in which an initial determination or renewal of eligibility is being made; the stored sources do
+  not say which taxable year that is for a month assessed for community engagement that falls in an earlier taxable year
+  than the determination, and no row says. This is the open question "For a month assessed for community engagement that
+  falls in an earlier taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. The preamble reads (d) and (f) together,
+  docs/domain/cms-2454-ifc/2026-11094.xml:674 "for their MAGI-based household as defined under" § 435.603(d) and (f), in
+  topic 2.5's monthly-income-counts-income-of-everyone-in-the-household, and says nothing of (f)'s paragraphs one by
+  one: a case-insensitive search of 2026-11094.xml for "435.603(f)" finds only lines 1410 and 1766, on who may act for
+  an individual, and "custod", "joint tax return", "married" and "most nights" find nothing on (f). § 435.552(f)(2) and
+  (g)(2) bring § 435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's
+  average monthly income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person expects to file or to be
+  claimed, whom they live with, and who is in their household, are the agency's determination.
+
+### nonfiler-household-includes-spouse-living-with-individual
+
+- Rule: Under § 435.603(f)(3)(i), the household (f)(3) sets includes, if living with the individual, the individual's
+  spouse.
+- Citation: 42 CFR 435.603(f)(3), (f)(3)(i); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:41 "the household consists of the individual and, if living with the individual"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:42 "(i) The individual's spouse;"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a person told a spouse they live with is not in their household may leave the
+  spouse's income out and look for hours they do not need, and a person told a spouse they do not live with is in it may
+  rest on income that is not counted. § 435.603 does not define spouse. (f)(4) puts each spouse of a married couple
+  living together in the other's household whatever their tax filing,
+  married-couple-living-together-each-in-other-spouses-household. (f)(3)'s opening words, "if living with the
+  individual" (line 41), bind each of its (i) to (iii); § 435.603 does not define living with, and the stored sources do
+  not say what it means. This is the open question "What do the words of the household rules in 42 CFR 435.603(f) that
+  the section does not define mean: living with, living together, married, spouse, non-custodial parent, most nights and
+  full-time student?" in docs/domain/open-questions.md, which this row does not answer. The household is
+  household-of-nonfiler-is-individual-and-relatives-living-with-them's. § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whom a person lives with, and who is in their
+  household, are the agency's determination.
+
+### nonfiler-household-includes-children-under-specified-age
+
+- Rule: Under § 435.603(f)(3)(ii), the household (f)(3) sets includes, if living with the individual, the individual's
+  children under the age specified in paragraph (f)(3)(iv).
+- Citation: 42 CFR 435.603(f)(3), (f)(3)(ii); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:41 "the household consists of the individual and, if living with the individual"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:43 "(ii) The individual's children under the age specified in paragraph (f)(3)(iv) of this section; and"
+- Tier: regulation
+- State election: yes; the state chooses the age § 435.603(f)(3)(iv) specifies, which this paragraph uses; where it has
+  not chosen, (f)(3)(iv) names no default, being an election the State makes in its State plan
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a parent told a child under the age who lives with them is not in their
+  household may leave the child's income out and look for hours they do not need, and a parent told an older child is in
+  it may rest on income (ii) does not count. (ii) names only children under the age. Child is (b)'s, magi-child-defined.
+  Whether a child's own income is in household income is child-income-not-in-household-income-when-not-required-to-file.
+  The age is household-rules-age-is-19-or-21-for-full-time-students-as-state-elects, the State's election under
+  (f)(3)(iv). (f)(3)'s opening words, "if living with the individual" (line 41), bind each of its (i) to (iii); §
+  435.603 does not define living with, and the stored sources do not say what it means. This is the open question "What
+  do the words of the household rules in 42 CFR 435.603(f) that the section does not define mean: living with, living
+  together, married, spouse, non-custodial parent, most nights and full-time student?" in docs/domain/open-questions.md,
+  which this row does not answer. § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement: the agency
+  determines the monthly income, and a seasonal worker's average monthly income, based on the individual's MAGI-based
+  income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for
+  their MAGI-based household, as defined at" § 435.603, in monthly-income-determined-from-magi-based-household-income
+  and seasonal-average-income-determined-from-magi-based-household-income. A child's age, whom a person lives with, and
+  who is in their household, are the agency's determination.
+
+### nonfiler-under-specified-age-household-includes-parents-and-siblings
+
+- Rule: Under § 435.603(f)(3)(iii), in the case of individuals under the age specified in paragraph (f)(3)(iv), the
+  household (f)(3) sets includes, if living with the individual, the individual's parents and siblings under the age
+  specified in paragraph (f)(3)(iv).
+- Citation: 42 CFR 435.603(f)(3), (f)(3)(iii); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:41 "the household consists of the individual and, if living with the individual"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:44 "(iii) In the case of individuals under the age specified in paragraph (f)(3)(iv) of this section, the individual's parents and siblings under the age specified in paragraph (f)(3)(iv) of this section."
+- Tier: regulation
+- State election: yes; the state chooses the age § 435.603(f)(3)(iv) specifies, which this paragraph uses; where it has
+  not chosen, (f)(3)(iv) names no default, being an election the State makes in its State plan
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a young person told a parent they live with is not in their household may
+  leave the parent's income out and look for hours they do not need, and a person at or over the age told their parents
+  are in it may rest on income (iii) does not count for them. The paragraph reaches only individuals under the age. Its
+  words "parents and siblings under the age specified" are kept together as printed; the preamble of the 2012 final rule
+  that wrote (iii) and (iv) reads the age as limiting the siblings, with the parents in the household (an inference),
+  full-time-students-19-or-20-may-share-household-with-parents-and-siblings-under-19,
+  docs/domain/sources/federal-register/2012-6560.xml:566 "members of the same household as the parents and other
+  siblings under age 19." It answers the question "Does the age in 42 CFR 435.603(f)(3)(iii) limit the parents in a
+  household as well as the siblings?", in docs/domain/open-questions.md, now marked answered. Parent and sibling are
+  (b)'s, magi-parent-defined and magi-sibling-defined. The age is
+  household-rules-age-is-19-or-21-for-full-time-students-as-state-elects, the State's election under (f)(3)(iv).
+  (f)(3)'s opening words, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:41 "if living with the individual",
+  bind each of its (i) to (iii); § 435.603 does not define living with, and the stored sources do not say what it means.
+  This is the open question "What do the words of the household rules in 42 CFR 435.603(f) that the section does not
+  define mean: living with, living together, married, spouse, non-custodial parent, most nights and full-time student?"
+  in docs/domain/open-questions.md, which this row does not answer. § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. A person's age, whom they live with, and who is
+  in their household, are the agency's determination.
+
+### full-time-students-19-or-20-may-share-household-with-parents-and-siblings-under-19
+
+- Rule: The preamble to the 2012 final rule that wrote § 435.603(f)(3)(iii) and (iv) says CMS does not think it
+  appropriate to prohibit States from counting parental income for full-time students age 19 and 20 whom the parents can
+  claim as qualifying children on their tax return, and that it revises (f)(3)(ii) and (iii) and adds (f)(3)(iv) to
+  provide States with the flexibility to consider children and siblings age 19 or 20 who are full-time students to be
+  members of the same household as the parents and other siblings under age 19.
+- Citation: Preamble to 42 CFR 435.603(f)(3)(iii) and (iv); 77 FR 17154-17155
+- Source: docs/domain/sources/federal-register/2012-6560.xml:564 "we do not think it appropriate to prohibit States from counting parental income for full-time students age 19 and 20 whom the parents can claim as qualifying children on their tax return."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:564 "we are revising the final regulations at"
+- Source: docs/domain/sources/federal-register/2012-6560.xml:564 "and adding a new paragraph at"
+- Source: docs/domain/sources/federal-register/2012-6560.xml:564 "to provide States with the flexibility to consider children and siblings age 19 or 20 who are full-time"
+- Source: docs/domain/sources/federal-register/2012-6560.xml:566 "students to be members of the same household as the parents and other siblings under age 19."
+- Tier: preamble
+- State election: yes; the state chooses in its State plan whether the age § 435.603(f)(3)(iv) specifies is 19, or 19
+  or, for full-time students, 21; where it has not chosen, (f)(3)(iv) names no default, being an election the State
+  makes in its State plan
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; final rule;
+  CMS guidance
+- Note: Could go either way, so dangerous: a full-time student of 19 or 20 living with a parent, in a State that elects
+  age 21 for full-time students, told the parent is out of their household because the parent is over the age, may leave
+  the parent's income out and look for hours they do not need, and one told a sibling at or over the age is in it may
+  rest on the sibling's income, which (iii) does not count for them. The regulation's words "parents and siblings under
+  the age specified" leave open whether the age limits the parents,
+  nonfiler-under-specified-age-household-includes-parents-and-siblings. The preamble of the rule that wrote (iii) and
+  (iv) reads the age as limiting the siblings, with the parents in the household (an inference): its aim is to let
+  States count parental income, docs/domain/sources/federal-register/2012-6560.xml:564 "counting parental income", and
+  it speaks of the parents and of the "other siblings under age 19" (line 566). Where the regulation's words are silent,
+  the preamble governs below them (the skill's Precedence). The 2012 rule printed (iii) as
+  docs/domain/sources/federal-register/2012-6560.xml:3419 "natural, adopted and step parents and natural, adoptive and
+  step siblings under the age specified", since reworded to docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:44
+  "the individual's parents and siblings under the age specified", in the same order (a reading of both texts). The ages
+  of 19 and 20 are those of full-time students under (f)(3)(iv)(B),
+  household-rules-age-is-19-or-21-for-full-time-students-as-state-elects. The preamble answers the question "Does the
+  age in 42 CFR 435.603(f)(3)(iii) limit the parents in a household as well as the siblings?", in
+  docs/domain/open-questions.md, now marked answered. What living with means is still the open question "What do the
+  words of the household rules in 42 CFR 435.603(f) that the section does not define mean: living with, living together,
+  married, spouse, non-custodial parent, most nights and full-time student?" in docs/domain/open-questions.md, which
+  this row does not answer. The 2026 preamble says nothing of (f)'s paragraphs one by one, by the search named in
+  household-of-taxpayer-not-claimed-as-tax-dependent. Line 564 is on 77 FR 17154, after the page marker on line 512, and
+  line 566 on 17155, after the marker on line 565. § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement:
+  the agency determines the monthly income, and a seasonal worker's average monthly income, based on the individual's
+  MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based
+  income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. A person's age, whether they are a full-time
+  student, whom they live with and who is in their household are the agency's determination.
+
+### household-rules-age-is-19-or-21-for-full-time-students-as-state-elects
+
+- Rule: Under § 435.603(f)(3)(iv), the age specified in (f)(3) is either of the following, as elected by the agency in
+  the State plan: age 19, under (f)(3)(iv)(A); or age 19 or, in the case of full-time students, age 21, under
+  (f)(3)(iv)(B).
+- Citation: 42 CFR 435.603(f)(3)(iv), (f)(3)(iv)(A), (f)(3)(iv)(B); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:45 "(iv) The age specified in this paragraph is either of the following, as elected by the agency in the State plan"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:46 "(A) Age 19; or"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:47 "(B) Age 19 or, in the case of full-time students, age 21."
+- Tier: regulation
+- State election: yes; the state chooses in its State plan whether the age is 19, or 19 or, for full-time students, 21;
+  where it has not chosen, (f)(3)(iv) names no default, being an election the State makes in its State plan
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a 20-year-old full-time student living with a parent, told the age is 19 in a
+  State that elects (B), may leave the parent's income out and look for hours they do not need, and one told the age is
+  21 in a State that elects (A) may rest on a parent's income that is not counted for them. (A) and (B) are folded into
+  this Rule: they are the two ages between which (iv) has the agency elect, neither states a rule apart from (iv)'s
+  "either of the following, as elected by the agency in the State plan", and (iv) states none without them, so a row on
+  each would state this election twice. "This paragraph" is (f)(3), of which (iv) is a part, and (f)(2)(ii) and (iii)
+  name the age as specified under (f)(3)(iv). The age is used by
+  child-claimed-by-one-parent-of-parents-not-filing-jointly-household-under-nonfiler-rules,
+  child-claimed-by-non-custodial-parent-household-under-nonfiler-rules,
+  nonfiler-household-includes-children-under-specified-age and
+  nonfiler-under-specified-age-household-includes-parents-and-siblings. § 435.603 does not define a full-time student;
+  the preamble's reading of enrollment status for § 435.552(c), at 2026-11094.xml:523, is on community engagement's
+  educational programs and not on (iv), and no row applies it here. This is the open question "What do the words of the
+  household rules in 42 CFR 435.603(f) that the section does not define mean: living with, living together, married,
+  spouse, non-custodial parent, most nights and full-time student?" in docs/domain/open-questions.md, which this row
+  does not answer. The option is listed among § 435.603's State options in docs/domain/supporting-regs/README.md:244,
+  and no State's election is stored in this topic. § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement:
+  the agency determines the monthly income, and a seasonal worker's average monthly income, based on the individual's
+  MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based
+  income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Which age a State elected, and whether a person
+  is a full-time student, are the agency's to say.
+
+### married-couple-living-together-each-in-other-spouses-household
+
+- Rule: Under § 435.603(f)(4), on married couples, in the case of a married couple living together, each spouse will be
+  included in the household of the other spouse, regardless of whether they expect to file a joint tax return under
+  section 6013 of the Code or whether one spouse expects to be claimed as a tax dependent by the other spouse.
+- Citation: 42 CFR 435.603(f)(4); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:48 "Married couples."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:48 "In the case of a married couple living together, each spouse will be included in the household of the other spouse, regardless of whether they expect to file a joint tax return under section 6013 of the Code or whether one spouse expects to be claimed as a tax dependent by the other spouse."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; CMS guidance
+- Note: Could go either way, so dangerous: a person whose spouse works, told the spouse's income does not count because
+  they file separately, may look for hours they do not need, and a person told a spouse they do not live with is in
+  their household, where the State leaves the spouse out, may rest on income that is not counted. Every word binds: a
+  married couple, living together; and the rule holds whether or not they expect to file jointly and whether or not one
+  expects to claim the other. Section 6013 of the Code is named here and not stored (decision record 0015). § 435.603
+  defines neither married nor living together, and the stored sources do not say what living together means, such as
+  while one spouse is away. This is the open question "What do the words of the household rules in 42 CFR 435.603(f)
+  that the section does not define mean: living with, living together, married, spouse, non-custodial parent, most
+  nights and full-time student?" in docs/domain/open-questions.md, which this row does not answer. (f)(4) needs a couple
+  living together, and (f)(1) puts the taxpayer and those they expect to claim in a filer's household,
+  household-of-taxpayer-not-claimed-as-tax-dependent; whether a spouse on a joint tax return who does not live with the
+  individual is in the individual's household the stored sources do not say, and no row says. This is the open question
+  "Is a spouse on a joint tax return who does not live with the individual in the individual's household under 42 CFR
+  435.603(f)(1)?" in docs/domain/open-questions.md, which this row does not answer. Household income sums the MAGI-based
+  income of everyone in the household, subject to (d)(2) to (d)(4),
+  household-income-is-sum-of-magi-based-income-of-household-members. The preamble reads (d) and (f) together,
+  docs/domain/cms-2454-ifc/2026-11094.xml:674 "for their MAGI-based household as defined under" § 435.603(d) and (f), in
+  topic 2.5's monthly-income-counts-income-of-everyone-in-the-household, and says nothing of (f)'s paragraphs one by
+  one: a case-insensitive search of 2026-11094.xml for "435.603(f)" finds only lines 1410 and 1766, on who may act for
+  an individual, and "custod", "joint tax return", "married" and "most nights" find nothing on (f). § 435.552(f)(2) and
+  (g)(2) bring § 435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's
+  average monthly income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a couple is married and living together,
+  and who is in a person's household, are the agency's determination.
+
+### taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules
+
+- Rule: Under § 435.603(f)(5), for purposes of paragraph (f)(1), if, consistent with the procedures adopted by the State
+  in accordance with § 435.956(f), a taxpayer cannot reasonably establish that another individual is a tax dependent of
+  the taxpayer for the tax year in which Medicaid is sought, the inclusion of such individual in the household of the
+  taxpayer is determined in accordance with paragraph (f)(3).
+- Citation: 42 CFR 435.603(f)(5); eCFR 2026-12-04
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:49 "(5) For purposes of paragraph (f)(1) of this section, if, consistent with the procedures adopted by the State in accordance with"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:49 "of this part, a taxpayer cannot reasonably establish that another individual is a tax dependent of the taxpayer for the tax year in which Medicaid is sought, the inclusion of such individual in the household of the taxpayer is determined in accordance with paragraph (f)(3) of this section."
+- Tier: regulation
+- State election: yes; the state chooses the procedures it adopts in accordance with § 435.956(f), by which it decides
+  whether a taxpayer can reasonably establish that another individual is their tax dependent; where it has not chosen,
+  (f)(5) names no procedure, and this row names no default
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
+- Note: Could go either way, so dangerous: a taxpayer told a relative they cannot show is their tax dependent stays in
+  their household may rest on the relative's income, which may not be counted, and a taxpayer told such a relative is
+  out of their household may leave out income (f)(3) counts where the relative is one it names and look for hours they
+  do not need. The paragraph reaches (f)(1) only, household-of-taxpayer-not-claimed-as-tax-dependent, whose "subject to
+  paragraph (f)(5)" it is. Where it applies, (f)(3) decides whether the individual is in the taxpayer's household,
+  household-of-nonfiler-is-individual-and-relatives-living-with-them. § 435.956(f) is increment 2.6b's and not stored;
+  it is named here only. The paragraph says "tax year in which Medicaid is sought" where (f)(1) says "taxable year in
+  which an initial determination or renewal of eligibility is being made", each as printed. Tax dependent is (b)'s,
+  magi-tax-dependent-has-meaning-in-435-4, which gives it the meaning of § 435.4, increment 2.3's tax-dependent-defined,
+  in the topic on exceptions for a month, quoted there and not rowed again (decision record 0015). Whether, while the
+  personal exemption amount is zero, a person is someone's tax dependent under § 435.4 is the open question "While the
+  personal exemption amount is zero, is a person someone's tax dependent under 42 CFR 435.4?" in
+  docs/domain/open-questions.md, which this row does not answer. The preamble reads (d) and (f) together,
+  docs/domain/cms-2454-ifc/2026-11094.xml:674 "for their MAGI-based household as defined under" § 435.603(d) and (f), in
+  topic 2.5's monthly-income-counts-income-of-everyone-in-the-household, and says nothing of (f)'s paragraphs one by
+  one: a case-insensitive search of 2026-11094.xml for "435.603(f)" finds only lines 1410 and 1766, on who may act for
+  an individual, and "custod", "joint tax return", "married" and "most nights" find nothing on (f). § 435.552(f)(2) and
+  (g)(2) bring § 435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's
+  average monthly income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a taxpayer can reasonably establish that
+  another individual is their tax dependent, and who is in their household, are the agency's determination.
+
+### modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts
+
+- Rule: Under 26 U.S.C. 36B(d)(2)(B), which § 435.603(e) names, for purposes of section 36B, the term modified adjusted
+  gross income means adjusted gross income increased by (i) any amount excluded from gross income under section 911,
+  (ii) any amount of interest received or accrued by the taxpayer during the taxable year which is exempt from tax, and
+  (iii) an amount equal to the portion of the taxpayer's social security benefits (as defined in section 86(d)) which is
+  not included in gross income under section 86 for the taxable year.
+- Citation: 26 U.S.C. 36B(d)(2)(B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:205 "For purposes of this section"
+- Source: docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by"
+- Source: docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:217 "(i) any amount excluded from gross income under section 911,"
+- Source: docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:218 "(ii) any amount of interest received or accrued by the taxpayer during the taxable year which is exempt from tax, and"
+- Source: docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:219 "(iii) an amount equal to the portion of the taxpayer's social security benefits (as defined in section 86(d)) which is not included in gross income under section 86 for the taxable year."
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code"
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 36B or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person told interest exempt from tax does not count may leave it out and
+  look for hours they do not need, and a person told every amount they receive is modified adjusted gross income may
+  rest on amounts that are not, and a self-employed person who counts gross receipts as income may rest on income the
+  rule does not count. Clauses (i), (ii) and (iii) are folded into this row, as increment 2.4 rowed the paragraphs of 20
+  U.S.C. 1001(a) in one, institution-of-higher-education-five-conditions: the words "increased by" and the three clauses
+  are one sum, no clause states a rule without the subparagraph's opening words, and those words state none without the
+  clauses. Subsection (d)'s opening "For purposes of this section" (line 205) binds the definition, and § 435.603(e)
+  takes it by its words, "as defined in" 36B(d)(2)(B); 36B(d)(2)(A), household income for the credit (lines 209 to 214),
+  is not reached, § 435.603(e) naming (d)(2)(B) alone. Adjusted gross income is 26 U.S.C. 62's, stored,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "means, in the case of an individual, gross
+  income minus the following deductions:", among them (a)(1),
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:22 "The deductions allowed by this chapter (other
+  than by part VII of this subchapter) which are attributable to a trade or business carried on by the taxpayer, if such
+  trade or business does not consist of the performance of services by the taxpayer as an employee." So the income of a
+  trade or business, such as self-employment, comes into adjusted gross income after the deductions attributable to it
+  (a reading of 62(a)'s words; 62 has no row, the topic leaving it to increment 2.5c, as decision record 0024 decides).
+  Whether pay a person elects to put before tax into a retirement plan or a cafeteria plan is counted the stored sources
+  do not say: 26 U.S.C. 125 and 402(e)(3) are not stored, and no row says, the topic leaving them to increment 2.5c, as
+  decision record 0024 decides. This is the open question "Is pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" in
+  docs/domain/open-questions.md, which this row does not answer. Gross income is
+  gross-income-is-all-income-from-whatever-source-derived. Section 911, which (i) names, is not stored, and no row says
+  what it excludes. (ii) names no section of the Code; 26 U.S.C. 103 is not stored, and no row says which interest is
+  exempt from tax. (iii) takes the term social security benefit as 86(d) defines it,
+  social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit, with
+  social-security-benefits-reduced-by-repayments-during-year,
+  workers-compensation-substituted-for-reduced-social-security-benefit-counts-as-one and
+  early-delivered-social-security-check-deemed-received-in-next-month, and adds back the portion section 86 does not
+  include in gross income; with the portion section 86 includes, which is in adjusted gross income, the whole of the
+  benefit is in modified adjusted gross income (an inference from (iii)'s words). For that reason 86(a) to (c), (e) and
+  (f), which set the portion included, or, in (f), treat a benefit as a pension or annuity for four sections (iii) does
+  not name, have no rows. Topic 2.5's monthly-income-counts-earned-and-countable-unearned-income and
+  monthly-income-not-only-earned-income say the same of unearned income from the preamble: it counts, and not earnings
+  alone. § 435.603(e) takes the financial methodologies used to determine modified adjusted gross income, and the Code
+  speaks of a taxable year; the months whose income is counted are § 435.603(h)'s, in topic 2.5's
+  applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. This is the open question "Is income counted for a month
+  assessed for community engagement in the month it is earned or in the month it is received?" in
+  docs/domain/open-questions.md, which this row does not answer. Quoted from govinfo's United States Code, 2024 Edition,
+  current through 2025-01-06, docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:12
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04; a search of the stored law,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, found amendments of 36B(c), (e) and (f) and none of (d) (the
+  section's manifest entry). § 435.603(e) brings 26 U.S.C. 36B(d)(2)(B) in,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods, and § 435.552(f)(2) and (g)(2) bring §
+  435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's average monthly
+  income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. `what-matters-most.md` section 12 lists two
+  errors this row speaks to. The first is docs/domain/cms-2454-ifc/what-matters-most.md:747 at e9f27f9 "Taxable interest
+  and dividends count", with the correction that tax-exempt interest counts too, being added back, citing 26 U.S.C.
+  36B(d)(2)(B). It holds by (ii) and says no more than this row does. The second is
+  docs/domain/cms-2454-ifc/what-matters-most.md:746 at e9f27f9 "SSDI, unemployment, investment, and rental income don't
+  count", with the correction that all of them generally do and that supplemental security income and child support are
+  the ones excluded, citing § 435.603(e). For Social Security Disability Insurance it holds by (iii), which with the
+  portion section 86 includes brings the whole benefit in, an inference this Note labels above; the row
+  gross-income-is-all-income-from-whatever-source-derived says how the rest holds against the rows and where it says
+  more than they do. What income a person has, and which of it counts, are the agency's determination.
+
+### gross-income-is-all-income-from-whatever-source-derived
+
+- Rule: Under 26 U.S.C. 61(a), except as otherwise provided in its subtitle, gross income means all income from whatever
+  source derived, including (but not limited to) these items: (1) compensation for services, including fees,
+  commissions, fringe benefits, and similar items; (2) gross income derived from business; (3) gains derived from
+  dealings in property; (4) interest; (5) rents; (6) royalties; (7) dividends; (8) annuities; (9) income from life
+  insurance and endowment contracts; (10) pensions; (11) income from discharge of indebtedness; (12) distributive share
+  of partnership gross income; (13) income in respect of a decedent; and (14) income from an interest in an estate or
+  trust.
+- Citation: 26 U.S.C. 61(a); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "Except as otherwise provided in this subtitle, gross income means all income from whatever source derived, including (but not limited to) the following items:"
+- Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:21 "(1) Compensation for services, including fees, commissions, fringe benefits, and similar items;"
+- Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:22 "(2) Gross income derived from business;"
+- Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:23 "(3) Gains derived from dealings in property;"
+- Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:24 "(4) Interest;"
+- Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:25 "(5) Rents;"
+- Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:26 "(6) Royalties;"
+- Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:27 "(7) Dividends;"
+- Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:28 "(8) Annuities;"
+- Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:29 "(9) Income from life insurance and endowment contracts;"
+- Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:30 "(10) Pensions;"
+- Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:31 "(11) Income from discharge of indebtedness;"
+- Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:32 "(12) Distributive share of partnership gross income;"
+- Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:33 "(13) Income in respect of a decedent; and"
+- Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:34 "(14) Income from an interest in an estate or trust."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 61 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person told only wages are income may leave out interest, rents or
+  dividends and look for hours they do not need, and a person told every amount they receive is gross income may rest on
+  an amount the subtitle excludes, and a self-employed person who counts gross receipts as income may rest on income the
+  rule does not count. One row holds the fourteen items, as increment 2.4 rowed the paragraphs of 20 U.S.C. 1001(a) in
+  one, institution-of-higher-education-five-conditions: the list is examples under "including (but not limited to)", and
+  no item states a rule of its own. The opening "Except as otherwise provided in this subtitle" binds every item, and
+  61(b) points to where the subtitle provides otherwise,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:36 "For items specifically excluded from gross
+  income, see part III (sec. 101 and following)." Of part III, 26 U.S.C. 102 and 104 are stored, in
+  gifts-and-inheritances-not-in-gross-income-but-income-from-them-is,
+  employer-transfers-to-employee-not-excluded-as-gifts and
+  workers-compensation-for-injury-or-sickness-not-in-gross-income; the rest of part III is not stored, and no row says
+  what it excludes, the topic leaving it to increment 2.5c, as decision record 0024 decides. The Treasury's regulation
+  on 61(a)(1) names tips, tips-are-income-to-the-recipient. 61(b) points also to part II,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:36 "For items specifically included in gross
+  income, see part II (sec. 71 and following).", which holds 26 U.S.C. 85 and 86,
+  unemployment-compensation-is-in-gross-income and
+  social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit. 61(a) is reached through
+  36B(d)(2)(B)'s adjusted gross income, which 26 U.S.C. 62(a) defines as gross income minus the deductions it lists,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:",
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, so an item of gross income may
+  come into modified adjusted gross income less a deduction 62(a) allows, such as those attributable to rents and
+  royalties, under the heading of 62(a)(4), which has no row. CMS's guidance says supplemental security income and child
+  support are not taxable and so are excluded from MAGI,
+  cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi,
+  docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 "are common types of income that are not taxable." and
+  docs/domain/sources/cms/faq-93156-2026-12-13.html:1866 "as child support is not counted as income under MAGI-based
+  methodologies." It answers the questions "Does supplemental security income count in the MAGI-based income tested for
+  community engagement?" and "Does child support received count in the MAGI-based income tested for community
+  engagement?", in docs/domain/open-questions.md, now marked answered. Whether pay a person elects to put before tax
+  into a retirement plan or a cafeteria plan is counted the stored sources do not say: 26 U.S.C. 125 and 402(e)(3) are
+  not stored, and no row says, the topic leaving them to increment 2.5c, as decision record 0024 decides. This is the
+  open question "Is pay a person elects to put before tax into a retirement plan or a cafeteria plan counted in the
+  MAGI-based income tested for community engagement?" in docs/domain/open-questions.md, which this row does not answer.
+  Topic 2.5's monthly-income-counts-earned-and-countable-unearned-income and monthly-income-not-only-earned-income say
+  the same of unearned income from the preamble: it counts, and not earnings alone. § 435.603(e) takes the financial
+  methodologies used to determine modified adjusted gross income, and the Code speaks of a taxable year; the months
+  whose income is counted are § 435.603(h)'s, in topic 2.5's applicants-budget-period-current-monthly-household-income,
+  and the stored sources do not say more of how a rule the Code writes for a taxable year applies to one month's income.
+  This is the open question "Is income counted for a month assessed for community engagement in the month it is earned
+  or in the month it is received?" in docs/domain/open-questions.md, which this row does not answer. Quoted from
+  govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:11 "currentthrough:20250106", which predates Public
+  Law 119-21 of 2025-07-04; a search of the stored law, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, found
+  no amendment of section 61 (the section's manifest entry). § 435.603(e) brings 26 U.S.C. 36B(d)(2)(B) in,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods, and § 435.552(f)(2) and (g)(2) bring §
+  435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's average monthly
+  income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. `what-matters-most.md` section 12 lists this
+  error: docs/domain/cms-2454-ifc/what-matters-most.md:746 at e9f27f9 "SSDI, unemployment, investment, and rental income
+  don't count", with the correction that all of them generally do and that supplemental security income and child
+  support are the ones excluded, citing § 435.603(e). Against the rows the correction holds for investment and rental
+  income by this row's interest, dividends, gains and rents, less a deduction 62(a) allows; for unemployment
+  compensation by unemployment-compensation-is-in-gross-income; and for a monthly benefit under title II, such as Social
+  Security Disability Insurance, by
+  social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit with
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, an inference that row labels. That
+  they generally do agrees with topic 2.5's monthly-income-counts-earned-and-countable-unearned-income. Its clauses on
+  supplemental security income and child support hold by CMS's guidance,
+  cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi. It says more than the rows in one
+  place: (e)'s exceptions exclude other amounts, in education-scholarships-awards-and-fellowships-excluded-from-income
+  and the eight rows on (e)(3), such as alaska-native-corporation-and-settlement-trust-distributions-excluded, which the
+  correction does not name. Its cite to § 435.603(e) alone is narrower than the claim, which rests on 26 U.S.C.
+  36B(d)(2)(B), which (e) names, and on 61(a), 85 and 86(d), which 36B(d)(2)(B) brings in, and on CMS's guidance. What
+  income a person has, and which of it counts, are the agency's determination.
+
+### tips-are-income-to-the-recipient
+
+- Rule: Under 26 CFR 1.61-2(a)(1), the Treasury's regulation on compensation for services, wages, salaries, commissions
+  paid salesmen, compensation for services on the basis of a percentage of profits, commissions on insurance premiums,
+  tips, bonuses (including Christmas bonuses), termination or severance pay, rewards, jury fees, marriage fees and other
+  contributions received by a clergyman for services, pay of persons in the military or naval forces of the United
+  States, retired pay of employees, pensions, and retirement allowances are income to the recipients unless excluded by
+  law.
+- Citation: 26 CFR 1.61-2(a)(1); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/26-cfr-1.61-2.xml:4 "In general."
+- Source: docs/domain/sources/ecfr/2026-12-10/26-cfr-1.61-2.xml:4 "(1) Wages, salaries, commissions paid salesmen, compensation for services on the basis of a percentage of profits, commissions on insurance premiums, tips, bonuses (including Christmas bonuses), termination or severance pay, rewards, jury fees, marriage fees and other contributions received by a clergyman for services, pay of persons in the military or naval forces of the United States, retired pay of employees, pensions, and retirement allowances are income to the recipients unless excluded by law."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: 26 CFR 1.61-2; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a worker paid in part in tips, told tips are not income, may leave them out
+  and look for hours they do not need, and a worker told tips that pass through their hands to others, such as a share
+  paid out of a tip pool, count as theirs may rest on income that is the recipients'. Both conditions bind: the items
+  are income to the recipients, and unless excluded by law. The paragraph's second sentence points to special rules for
+  members of the Armed Forces, the National Oceanic and Atmospheric Administration and the Public Health Service,
+  docs/domain/sources/ecfr/2026-12-10/26-cfr-1.61-2.xml:4 "see paragraph (b) of this section.", and paragraph (b) has no
+  row. 26 U.S.C. 61 does not cite the regulation, so under decision record 0015 it brings nothing in; this row cites it
+  as the Treasury's regulation on 61(a)(1)'s compensation for services,
+  gross-income-is-all-income-from-whatever-source-derived. Section 70201 of Public Law 119-21 allows a deduction for
+  qualified tips in a new section 224, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:6371 "Part VII of
+  subchapter B of chapter 1 is", and allows it to a person who does not itemize through 26 U.S.C. 63(b), :6461 "Section
+  63(b) is amended by". 26 U.S.C. 62(a)(1) takes in the deductions attributable to a trade or business that does not
+  consist of the person's services as an employee, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:22
+  "(other than by part VII of this subchapter)", and the stored 62(a), whose words Public Law 119-21 does not amend,
+  names no section 224 in its text, so the deduction comes after adjusted gross income and does not reduce the income §
+  435.603(e) counts (an inference from 62(a) and section 70201's words; 26 U.S.C. 63 and 224 are not stored, the topic
+  leaving 63 to increment 2.5c, as decision record 0024 decides). This row states no amount of the deduction. The tipped
+  wage the preamble turns down as the threshold's rate is topic 2.5's no-tipped-wage-for-the-income-threshold. The
+  stored copy is eCFR's title 26 as of 2026-12-10 (the section's manifest entry). § 435.603(e) takes the financial
+  methodologies used to determine modified adjusted gross income, and the Code speaks of a taxable year; the months
+  whose income is counted are § 435.603(h)'s, in topic 2.5's applicants-budget-period-current-monthly-household-income,
+  and the stored sources do not say more of how a rule the Code writes for a taxable year applies to one month's income.
+  This is the open question "Is income counted for a month assessed for community engagement in the month it is earned
+  or in the month it is received?" in docs/domain/open-questions.md, which this row does not answer. § 435.603(e) brings
+  26 U.S.C. 36B(d)(2)(B) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section
+  36B(d)(2)(B) of the Code", in magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods, and §
+  435.552(f)(2) and (g)(2) bring § 435.603 into community engagement: the agency determines the monthly income, and a
+  seasonal worker's average monthly income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether an amount a person receives is a tip, and
+  whose income it is, are the agency's determination.
+
+### unemployment-compensation-is-in-gross-income
+
+- Rule: Under 26 U.S.C. 85(a), in the case of an individual, gross income includes unemployment compensation, which,
+  under 85(b), for purposes of section 85, means any amount received under a law of the United States or of a State
+  which is in the nature of unemployment compensation.
+- Citation: 26 U.S.C. 85(a), (b); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-85-2024-edition-2026-12-13.html:20 "In the case of an individual, gross income includes unemployment compensation."
+- Source: docs/domain/sources/govinfo/26-usc-85-2024-edition-2026-12-13.html:22 "For purposes of this section, the term"
+- Source: docs/domain/sources/govinfo/26-usc-85-2024-edition-2026-12-13.html:22 "means any amount received under a law of the United States or of a State which is in the nature of unemployment compensation."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 85 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person receiving unemployment benefits told they are not income may leave
+  them out and look for hours they do not need, and a person told unemployment compensation they have applied for and
+  not received counts may rest on income they do not have, since (b) reaches an amount received. 85(b) is folded into
+  this row: it defines, for purposes of section 85, only the term (a) uses, and (a) cannot be applied without it. 85(c)
+  is left out under decision record 0015's first exception: by its words it reaches only a taxable year beginning in
+  2020, docs/domain/sources/govinfo/26-usc-85-2024-edition-2026-12-13.html:25 "In the case of any taxable year beginning
+  in 2020", and no month assessed for community engagement falls in one, the requirement coming from Public Law 119-21
+  of 2025-07-04 (an inference from the dates). An amount paid under the law of any State is in section 85(b), whichever
+  State runs the requirement; this topic stores no State's unemployment law. 85(a) adds to the gross income from which
+  26 U.S.C. 62(a) takes its deductions, and 61(b) points to part II, which holds section 85,
+  gross-income-is-all-income-from-whatever-source-derived; that gross income comes into 36B(d)(2)(B) through its
+  adjusted gross income, modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts. §
+  435.603(e) takes the financial methodologies used to determine modified adjusted gross income, and the Code speaks of
+  a taxable year; the months whose income is counted are § 435.603(h)'s, in topic 2.5's
+  applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. This is the open question "Is income counted for a month
+  assessed for community engagement in the month it is earned or in the month it is received?" in
+  docs/domain/open-questions.md, which this row does not answer. Quoted from govinfo's United States Code, 2024 Edition,
+  current through 2025-01-06, docs/domain/sources/govinfo/26-usc-85-2024-edition-2026-12-13.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04; a search of the stored law,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, found no amendment of section 85 (the section's manifest
+  entry). § 435.603(e) brings 26 U.S.C. 36B(d)(2)(B) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
+  defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods, and § 435.552(f)(2) and (g)(2) bring §
+  435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's average monthly
+  income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. `what-matters-most.md` section 12 lists this
+  error: docs/domain/cms-2454-ifc/what-matters-most.md:746 at e9f27f9 "SSDI, unemployment, investment, and rental income
+  don't count", with the correction that all of them generally do and that supplemental security income and child
+  support are the ones excluded, citing § 435.603(e). For unemployment compensation the correction holds by (a). The row
+  gross-income-is-all-income-from-whatever-source-derived says how the rest of the correction holds against the rows and
+  where it says more than they do. Whether an amount a person receives is unemployment compensation, and which of their
+  income counts, are the agency's determination.
+
+### social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit
+
+- Rule: Under 26 U.S.C. 86(d)(1), for purposes of section 86, the term social security benefit means any amount received
+  by the taxpayer by reason of entitlement to (A) a monthly benefit under title II of the Social Security Act, or (B) a
+  tier 1 railroad retirement benefit; and under 86(d)(4), for purposes of (d)(1), a tier 1 railroad retirement benefit
+  means (A) the amount of the annuity under the Railroad Retirement Act of 1974 equal to the amount of the benefit to
+  which the taxpayer would have been entitled under the Social Security Act if all of the service after December 31,
+  1936, of the employee (on whose employment record the annuity is being paid) had been included in the term employment
+  as defined in the Social Security Act, and (B) a monthly annuity amount under section 3(f)(3) of the Railroad
+  Retirement Act of 1974.
+- Citation: 26 U.S.C. 86(d)(1), (d)(4); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:59 "For purposes of this section, the term"
+- Source: docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:59 "means any amount received by the taxpayer by reason of entitlement to"
+- Source: docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:60 "(A) a monthly benefit under title II of the Social Security Act, or"
+- Source: docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:61 "(B) a tier 1 railroad retirement benefit."
+- Source: docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:70 "For purposes of paragraph (1), the term"
+- Source: docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:71 "(A) the amount of the annuity under the Railroad Retirement Act of 1974 equal to the amount of the benefit to which the taxpayer would have been entitled under the Social Security Act if all of the service after December 31, 1936, of the employee (on whose employment record the annuity is being paid) had been included in the term"
+- Source: docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:71 "as defined in the Social Security Act, and"
+- Source: docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:72 "(B) a monthly annuity amount under section 3(f)(3) of the Railroad Retirement Act of 1974."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 86 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person receiving a monthly disability benefit under title II told it does
+  not count may leave it out and look for hours they do not need, and a person told supplemental security income is a
+  social security benefit that (iii) adds back may rest on an amount CMS's guidance excludes from MAGI. 86(d)(4) is
+  folded into this row: "For purposes of paragraph (1)" (line 70), it defines only the term (d)(1)(B) uses, and states
+  no rule apart from it. Subsection (d) has a heading and no words before its (1). 36B(d)(2)(B)(iii) brings 86(d) in,
+  adding back the portion of the taxpayer's social security benefits (as defined in section 86(d)) not included in gross
+  income under section 86, modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts. The
+  United States Code writes title II of the Social Security Act as subchapter II of chapter 7 of title 42,
+  docs/domain/sources/govinfo/42-usc-426-2024-edition-2026-11-13.html:6 "SUBCHAPTER II - FEDERAL OLD-AGE, SURVIVORS, AND
+  DISABILITY INSURANCE BENEFITS", so a monthly old-age, survivors' or disability insurance benefit under it, such as
+  Social Security Disability Insurance, is a social security benefit (an inference from the heading; 42 U.S.C. 423 is
+  not stored). Supplemental security income is paid under title XVI, which the United States Code writes as subchapter
+  XVI, docs/domain/sources/govinfo/42-usc-1382-2024-edition-2026-11-14.html:6 "SUBCHAPTER XVI - SUPPLEMENTAL SECURITY
+  INCOME FOR AGED, BLIND, AND DISABLED", as mandatory-group-receiving-ssi-or-qualified-severely-impaired gives it, so
+  86(d)(1) does not make it a social security benefit, and (iii) does not add it back (an inference from the words).
+  CMS's guidance says supplemental security income is not taxable and so is excluded from MAGI,
+  cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi,
+  docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 "Supplemental Security Income (SSI)". It answers the question
+  "Does supplemental security income count in the MAGI-based income tested for community engagement?", in
+  docs/domain/open-questions.md, now marked answered. The Railroad Retirement Act of 1974 is not stored. § 435.603(e)
+  takes the financial methodologies used to determine modified adjusted gross income, and the Code speaks of a taxable
+  year; the months whose income is counted are § 435.603(h)'s, in topic 2.5's
+  applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. This is the open question "Is income counted for a month
+  assessed for community engagement in the month it is earned or in the month it is received?" in
+  docs/domain/open-questions.md, which this row does not answer. Quoted from govinfo's United States Code, 2024 Edition,
+  current through 2025-01-06, docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04; a search of the stored law,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, found no amendment of section 86 (the section's manifest
+  entry). § 435.603(e) brings 26 U.S.C. 36B(d)(2)(B) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
+  defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods, and § 435.552(f)(2) and (g)(2) bring §
+  435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's average monthly
+  income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. `what-matters-most.md` section 12 lists this
+  error: docs/domain/cms-2454-ifc/what-matters-most.md:746 at e9f27f9 "SSDI, unemployment, investment, and rental income
+  don't count", with the correction that all of them generally do and that supplemental security income and child
+  support are the ones excluded, citing § 435.603(e). For Social Security Disability Insurance the correction holds by
+  this row and modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, by the inference from
+  the heading above. Its clause on supplemental security income holds by
+  cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi, and the row
+  gross-income-is-all-income-from-whatever-source-derived says how the rest of the correction holds against the rows and
+  where it says more than they do. Whether an amount a person receives is a social security benefit, and which of their
+  income counts, are the agency's determination.
+
+### social-security-benefits-reduced-by-repayments-during-year
+
+- Rule: Under 26 U.S.C. 86(d)(2)(A), for purposes of section 86, the amount of social security benefits received during
+  any taxable year is reduced by any repayment made by the taxpayer during the taxable year of a social security benefit
+  previously received by the taxpayer, whether or not that benefit was received during the taxable year; and under
+  86(d)(2)(B), if, but for (B), any portion of those repayments would have been allowable as a deduction for the taxable
+  year under section 165, that portion is allowable as a deduction only to the extent it exceeds the social security
+  benefits received by the taxpayer during the taxable year and not repaid during it.
+- Citation: 26 U.S.C. 86(d)(2); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:64 "For purposes of this section, the amount of social security benefits received during any taxable year shall be reduced by any repayment made by the taxpayer during the taxable year of a social security benefit previously received by the taxpayer (whether or not such benefit was received during the taxable year)."
+- Source: docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:66 "If (but for this subparagraph) any portion of the repayments referred to in subparagraph (A) would have been allowable as a deduction for the taxable year under section 165, such portion shall be allowable as a deduction only to the extent it exceeds the social security benefits received by the taxpayer during the taxable year (and not repaid during such taxable year)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 86 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person repaying an overpaid benefit told the repayment changes nothing may
+  count more benefits than (A) leaves and rest on income they do not have, and a person told a repayment reduces
+  benefits of a year in which it was not made may count less and look for hours they do not need. (d)(2) is not folded
+  into social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit: it states a rule of
+  its own, on the amount of benefits received, where (d)(1) defines the term. 36B(d)(2)(B)(iii) brings 86(d) in, adding
+  back the portion of the taxpayer's social security benefits (as defined in section 86(d)) not included in gross income
+  under section 86, modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts. (B) bears on
+  adjusted gross income, through a deduction under section 165, which is not stored. (A) and (B) speak of the taxable
+  year in which the repayment is made. § 435.603(e) takes the financial methodologies used to determine modified
+  adjusted gross income, and the Code speaks of a taxable year; the months whose income is counted are § 435.603(h)'s,
+  in topic 2.5's applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of
+  how a rule the Code writes for a taxable year applies to one month's income. This is the open question "Is income
+  counted for a month assessed for community engagement in the month it is earned or in the month it is received?" in
+  docs/domain/open-questions.md, which this row does not answer. Quoted from govinfo's United States Code, 2024 Edition,
+  current through 2025-01-06, docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04; a search of the stored law,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, found no amendment of section 86 (the section's manifest
+  entry). § 435.603(e) brings 26 U.S.C. 36B(d)(2)(B) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
+  defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods, and § 435.552(f)(2) and (g)(2) bring §
+  435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's average monthly
+  income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person repaid a benefit, and which of
+  their income counts, are the agency's determination.
+
+### workers-compensation-substituted-for-reduced-social-security-benefit-counts-as-one
+
+- Rule: Under 26 U.S.C. 86(d)(3), for purposes of section 86, if, by reason of section 224 of the Social Security Act
+  (or of section 3(a)(1) of the Railroad Retirement Act of 1974), any social security benefit is reduced by reason of
+  the receipt of a benefit under a workmen's compensation act, the term social security benefit includes that portion of
+  the benefit received under the workmen's compensation act which equals the reduction.
+- Citation: 26 U.S.C. 86(d)(3); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:68 "For purposes of this section, if, by reason of section 224 of the Social Security Act (or by reason of section 3(a)(1) of the Railroad Retirement Act of 1974), any social security benefit is reduced by reason of the receipt of a benefit under a workmen's compensation act, the term"
+- Source: docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:68 "includes that portion of such benefit received under the workmen's compensation act which equals such reduction."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 86 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person whose disability benefit is reduced because they receive workers'
+  compensation, told the workers' compensation does not count, may leave out the portion (d)(3) counts and look for
+  hours they do not need, and a person told the whole workers' compensation benefit is a social security benefit may
+  rest on more than (d)(3) counts. Only the portion that equals the reduction is a social security benefit.
+  36B(d)(2)(B)(iii) brings 86(d) in, adding back the portion of the taxpayer's social security benefits (as defined in
+  section 86(d)) not included in gross income under section 86,
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts. Section 224 of the Social Security
+  Act and the Railroad Retirement Act of 1974 are not stored. The rest of a benefit received under workmen's
+  compensation acts as compensation for personal injuries or sickness is not in gross income under 26 U.S.C. 104(a)(1),
+  in the part III to which 61(b) points, workers-compensation-for-injury-or-sickness-not-in-gross-income, save amounts
+  attributable to, and not in excess of, deductions allowed under section 213 for any prior taxable year, and CMS's
+  guidance lists workers' compensation as not taxable,
+  cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi,
+  docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 "Workers' Compensation". They answer the question "Does a
+  workers' compensation benefit count in the MAGI-based income tested for community engagement, beyond the part 26
+  U.S.C. 86(d)(3) treats as a social security benefit?", in docs/domain/open-questions.md, now marked answered. §
+  435.603(e) takes the financial methodologies used to determine modified adjusted gross income, and the Code speaks of
+  a taxable year; the months whose income is counted are § 435.603(h)'s, in topic 2.5's
+  applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. This is the open question "Is income counted for a month
+  assessed for community engagement in the month it is earned or in the month it is received?" in
+  docs/domain/open-questions.md, which this row does not answer. Quoted from govinfo's United States Code, 2024 Edition,
+  current through 2025-01-06, docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04; a search of the stored law,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, found no amendment of section 86 (the section's manifest
+  entry). § 435.603(e) brings 26 U.S.C. 36B(d)(2)(B) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
+  defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods, and § 435.552(f)(2) and (g)(2) bring §
+  435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's average monthly
+  income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person's benefit was reduced, and which
+  of their income counts, are the agency's determination.
+
+### early-delivered-social-security-check-deemed-received-in-next-month
+
+- Rule: Under 26 U.S.C. 86(d)(5), for purposes of 86(a), in any case where section 708 of the Social Security Act causes
+  social security benefit checks to be delivered before the end of the calendar month for which they are issued, the
+  benefits involved are deemed to have been received in the succeeding calendar month.
+- Citation: 26 U.S.C. 86(d)(5); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:74 "For purposes of subsection (a), in any case where section 708 of the Social Security Act causes social security benefit checks to be delivered before the end of the calendar month for which they are issued, the benefits involved shall be deemed to have been received in the succeeding calendar month."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 86 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person whose benefit check for one month arrives at the end of the month
+  before may count two checks in one month and none in the next, and so rest on income in one month and look for hours
+  they do not need in the other. (d)(5) is not left out: it speaks to subsection (a), and the portion (iii) adds back is
+  the portion section 86 does not include in gross income for the taxable year, which (a) sets from the benefits
+  received during the taxable year, docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:22 "(A) one-half
+  of the social security benefits received during the taxable year, or", so the year in which (a) treats a check as
+  received is a thing (iii) uses. Nor is it folded into
+  social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit, since it sets when a
+  benefit is received, not what one is. 36B(d)(2)(B)(iii) brings 86(d) in, adding back the portion of the taxpayer's
+  social security benefits (as defined in section 86(d)) not included in gross income under section 86,
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts. Section 708 of the Social Security
+  Act is not stored. Whether (d)(5), written for subsection (a) and a taxable year, sets the month in which such a check
+  counts for the monthly income of § 435.552(f)(2), the stored sources do not say, and no row says either way. This is
+  the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
+  month it is received?" in docs/domain/open-questions.md, which this row does not answer. § 435.603(e) takes the
+  financial methodologies used to determine modified adjusted gross income, and the Code speaks of a taxable year; the
+  months whose income is counted are § 435.603(h)'s, in topic 2.5's
+  applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. Quoted from govinfo's United States Code, 2024 Edition,
+  current through 2025-01-06, docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04; a search of the stored law,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, found no amendment of section 86 (the section's manifest
+  entry). § 435.603(e) brings 26 U.S.C. 36B(d)(2)(B) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
+  defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods, and § 435.552(f)(2) and (g)(2) bring §
+  435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's average monthly
+  income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. When a person received a benefit, and which of
+  their income counts, are the agency's determination.
+
+### workers-compensation-for-injury-or-sickness-not-in-gross-income
+
+- Rule: Under 26 U.S.C. 104(a)(1), except in the case of amounts attributable to (and not in excess of) deductions
+  allowed under section 213 (relating to medical, etc., expenses) for any prior taxable year, gross income does not
+  include amounts received under workmen's compensation acts as compensation for personal injuries or sickness.
+- Citation: 26 U.S.C. 104(a)(1); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:20 "Except in the case of amounts attributable to (and not in excess of) deductions allowed under section 213 (relating to medical, etc., expenses) for any prior taxable year, gross income does not include"
+- Source: docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:21 "(1) amounts received under workmen's compensation acts as compensation for personal injuries or sickness;"
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 104 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person receiving workers' compensation for an injury, told it counts, may
+  rest on income that is not in gross income, and a person told none of it ever counts may leave out the portion 26
+  U.S.C. 86(d)(3) treats as a social security benefit, or an amount attributable to, and not in excess of, an earlier
+  year's medical deduction, and look for hours they do not need. Subsection (a)'s opening words bind (a)(1): the
+  exclusion does not reach amounts attributable to, and not in excess of, deductions allowed under section 213 for any
+  prior taxable year; section 213 is not stored. The portion 86(d)(3) treats as a social security benefit is counted
+  through 36B(d)(2)(B)(iii), workers-compensation-substituted-for-reduced-social-security-benefit-counts-as-one.
+  26 U.S.C. 61(b) points to part III for items excluded from gross income,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:36 "For items specifically excluded from gross
+  income, see part III (sec. 101 and following).", gross-income-is-all-income-from-whatever-source-derived, and section
+  104 is in part III; its other paragraphs, such as (a)(2) on damages and (a)(4) on pensions for injuries or sickness
+  from active service in the armed forces, have no row, the topic leaving them, with the rest of part III, to increment
+  2.5c, as decision record 0024 decides. CMS's guidance lists workers' compensation among income that is not taxable,
+  cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi. With it, this row answers the
+  question "Does a workers' compensation benefit count in the MAGI-based income tested for community engagement, beyond
+  the part 26 U.S.C. 86(d)(3) treats as a social security benefit?", in docs/domain/open-questions.md, now marked
+  answered. § 435.603(e) takes the financial methodologies used to determine modified adjusted gross income, and the
+  Code speaks of a taxable year; the months whose income is counted are § 435.603(h)'s, in topic 2.5's
+  applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. This is the open question "Is income counted for a month
+  assessed for community engagement in the month it is earned or in the month it is received?" in
+  docs/domain/open-questions.md, which this row does not answer. Quoted from govinfo's United States Code, 2024 Edition,
+  current through 2025-01-06, docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04; a search of the stored law,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, found no amendment of section 104 (the section's manifest
+  entry). § 435.603(e) brings 26 U.S.C. 36B(d)(2)(B) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
+  defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods, and § 435.552(f)(2) and (g)(2) bring §
+  435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's average monthly
+  income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether an amount a person receives is workers'
+  compensation for an injury or sickness, and which of their income counts, are the agency's determination.
+
+### cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi
+
+- Rule: CMS's guidance on MAGI says supplemental security income (SSI), Temporary Assistance to Needy Families (TANF),
+  veterans' disability, workers' compensation, child support, federal tax credits, and cash assistance are common types
+  of income that are not taxable, in answer to what some examples are of income that is not considered taxable, and
+  therefore excluded from MAGI; and, on section 1931 and Transitional Medical Assistance, that child support is not
+  counted as income under MAGI-based methodologies.
+- Citation: CMS, Medicaid and CHIP FAQ, 2013-08-09, medicaid.gov/faq/2020-04-13/92581; CMS, Medicaid and CHIP FAQ,
+  2012-05-21, medicaid.gov/faq/2020-04-14/93156
+- Source: docs/domain/sources/cms/faq-92581-2026-12-13.html:1844 "What are some examples of income that is not considered taxable, and therefore excluded from MAGI?"
+- Source: docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 "Supplemental Security Income (SSI), Temporary Assistance to Needy Families (TANF), Veterans' disability, Workers' Compensation, child support, federal tax credits, and cash assistance are common types of income that are not taxable."
+- Source: docs/domain/sources/cms/faq-93156-2026-12-13.html:1866 "as child support is not counted as income under MAGI-based methodologies."
+- Tier: agency guidance
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance; final rule; eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603
+- Note: Could go either way, so dangerous: a person receiving supplemental security income or child support, told it
+  counts, may rest on income CMS's guidance excludes from MAGI, and a person told every amount of a kind on the list is
+  left out, such as the portion of workers' compensation 26 U.S.C. 86(d)(3) treats as a social security benefit, may
+  leave it out and look for hours they do not need. The guidance ranks below the regulation. § 435.603(e) takes the
+  methodologies of modified adjusted gross income under 26 U.S.C. 36B(d)(2)(B) and leaves to the Code which amounts are
+  in it, magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods, and no higher stored source speaks
+  to supplemental security income or child support, so on them the guidance governs (the skill's Precedence). The pages
+  speak of MAGI in Medicaid eligibility and were written before the requirement; § 435.552(f)(2) and (g)(2) take the
+  individual's MAGI-based income as defined at § 435.603, so the guidance on MAGI reaches the income tested for
+  community engagement (an inference from their words). The list is of common types and does not say every amount of
+  each kind is excluded: the portion of workers' compensation 86(d)(3) treats as a social security benefit counts,
+  workers-compensation-substituted-for-reduced-social-security-benefit-counts-as-one, and the rest of a benefit for
+  injury or sickness is out under 26 U.S.C. 104(a)(1), workers-compensation-for-injury-or-sickness-not-in-gross-income.
+  The list's veterans' disability, TANF, federal tax credits and cash assistance have no other row in this topic. The
+  dates are the pages' own, docs/domain/sources/cms/faq-92581-2026-12-13.html:1877 "2013-08-09T12:00:00Z" and
+  docs/domain/sources/cms/faq-93156-2026-12-13.html:1878 "2012-05-21T12:00:00Z"; the date in each address is the site's
+  path. The guidance answers the questions "Does supplemental security income count in the MAGI-based income tested for
+  community engagement?" and "Does child support received count in the MAGI-based income tested for community
+  engagement?", in docs/domain/open-questions.md, now marked answered, and, with
+  workers-compensation-for-injury-or-sickness-not-in-gross-income, the question "Does a workers' compensation benefit
+  count in the MAGI-based income tested for community engagement, beyond the part 26 U.S.C. 86(d)(3) treats as a social
+  security benefit?", also marked answered. `what-matters-most.md` section 12 lists the error
+  docs/domain/cms-2454-ifc/what-matters-most.md:746 at e9f27f9 "SSDI, unemployment, investment, and rental income don't
+  count", with the correction that supplemental security income and child support are the ones excluded, citing §
+  435.603(e); on those two the correction holds by this row. § 435.552(f)(2) and (g)(2) bring § 435.603 into community
+  engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based on the
+  individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618
+  "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether an amount a person receives is one of
+  these kinds, and which of their income counts, are the agency's determination.
+
+### gifts-and-inheritances-not-in-gross-income-but-income-from-them-is
+
+- Rule: Under 26 U.S.C. 102(a), gross income does not include the value of property acquired by gift, bequest, devise,
+  or inheritance; under 102(b), subsection (a) does not exclude from gross income (1) the income from any property
+  referred to in subsection (a), or (2) where the gift, bequest, devise, or inheritance is of income from property, the
+  amount of such income; where, under the terms of the gift, bequest, devise, or inheritance, the payment, crediting, or
+  distribution of it is to be made at intervals, then, to the extent that it is paid or credited or to be distributed
+  out of income from property, it is treated for purposes of (b)(2) as a gift, bequest, devise, or inheritance of income
+  from property; and any amount included in the gross income of a beneficiary under subchapter J is treated the same
+  way.
+- Citation: 26 U.S.C. 102(a), (b); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-102-2024-edition-2026-12-13.html:20 "Gross income does not include the value of property acquired by gift, bequest, devise, or inheritance."
+- Source: docs/domain/sources/govinfo/26-usc-102-2024-edition-2026-12-13.html:22 "Subsection (a) shall not exclude from gross income"
+- Source: docs/domain/sources/govinfo/26-usc-102-2024-edition-2026-12-13.html:23 "(1) the income from any property referred to in subsection (a); or"
+- Source: docs/domain/sources/govinfo/26-usc-102-2024-edition-2026-12-13.html:24 "(2) where the gift, bequest, devise, or inheritance is of income from property, the amount of such income."
+- Source: docs/domain/sources/govinfo/26-usc-102-2024-edition-2026-12-13.html:26 "Where, under the terms of the gift, bequest, devise, or inheritance, the payment, crediting, or distribution thereof is to be made at intervals, then, to the extent that it is paid or credited or to be distributed out of income from property, it shall be treated for purposes of paragraph (2) as a gift, bequest, devise, or inheritance of income from property."
+- Source: docs/domain/sources/govinfo/26-usc-102-2024-edition-2026-12-13.html:26 "Any amount included in the gross income of a beneficiary under subchapter J shall be treated for purposes of paragraph (2) as a gift, bequest, devise, or inheritance of income from property."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 102 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person told money a relative gives them counts may rest on income gross
+  income does not include, and a person told an inheritance leaves out the interest or rent the inherited property later
+  earns may leave that income out and look for hours they do not need. (b) is folded into this row: it is a limit on
+  (a), which cannot be applied without it, and it states no rule apart from (a). Subsection (c)(1), on an amount an
+  employer transfers to an employee, states a rule of its own, employer-transfers-to-employee-not-excluded-as-gifts. 26
+  U.S.C. 61(b) points to part III for items excluded from gross income,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:36 "For items specifically excluded from gross
+  income, see part III (sec. 101 and following).", gross-income-is-all-income-from-whatever-source-derived, and section
+  102 is in part III; the rest of part III has no row, the topic leaving it to increment 2.5c, as decision record
+  0024 decides. Subchapter J is not stored. Cash support from the person who claims an individual as a tax dependent is
+  a State option of its own under § 435.603(d)(3),
+  cash-support-from-claiming-taxpayer-in-household-income-at-state-option, which this row does not change. § 435.603(e)
+  takes the financial methodologies used to determine modified adjusted gross income, and the Code speaks of a taxable
+  year; the months whose income is counted are § 435.603(h)'s, in topic 2.5's
+  applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. This is the open question "Is income counted for a month
+  assessed for community engagement in the month it is earned or in the month it is received?" in
+  docs/domain/open-questions.md, which this row does not answer. Quoted from govinfo's United States Code, 2024 Edition,
+  current through 2025-01-06, docs/domain/sources/govinfo/26-usc-102-2024-edition-2026-12-13.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04; a search of the stored law,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, found no amendment of section 102 (the section's manifest
+  entry). § 435.603(e) brings 26 U.S.C. 36B(d)(2)(B) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
+  defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods, and § 435.552(f)(2) and (g)(2) bring §
+  435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's average monthly
+  income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether an amount a person receives is a gift,
+  bequest, devise or inheritance, or income from one, and which of their income counts, are the agency's determination.
+
+### employer-transfers-to-employee-not-excluded-as-gifts
+
+- Rule: Under 26 U.S.C. 102(c)(1), on employee gifts, subsection (a) does not exclude from gross income any amount
+  transferred by or for an employer to, or for the benefit of, an employee.
+- Citation: 26 U.S.C. 102(c)(1); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-102-2024-edition-2026-12-13.html:29 "Subsection (a) shall not exclude from gross income any amount transferred by or for an employer to, or for the benefit of, an employee."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 102 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told a cash holiday gift from their employer is a gift and not
+  income may leave it out and look for hours they do not need, and an employee told everything an employer gives counts
+  may rest on an amount another section excludes. (c)(2)'s cross references point to two such sections,
+  docs/domain/sources/govinfo/26-usc-102-2024-edition-2026-12-13.html:31 "For provisions excluding certain employee
+  achievement awards from gross income, see section 74(c)." and :32 "For provisions excluding certain de minimis fringes
+  from gross income, see section 132(e).", neither of them stored, and no row says what they exclude. (c)(1) is not
+  folded into gifts-and-inheritances-not-in-gross-income-but-income-from-them-is: it states a rule of its own for an
+  employer's transfer, where (a) and (b) reach any gift. Compensation for services is 61(a)(1)'s,
+  gross-income-is-all-income-from-whatever-source-derived, and tips-are-income-to-the-recipient. § 435.603(e) takes the
+  financial methodologies used to determine modified adjusted gross income, and the Code speaks of a taxable year; the
+  months whose income is counted are § 435.603(h)'s, in topic 2.5's
+  applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. This is the open question "Is income counted for a month
+  assessed for community engagement in the month it is earned or in the month it is received?" in
+  docs/domain/open-questions.md, which this row does not answer. Quoted from govinfo's United States Code, 2024 Edition,
+  current through 2025-01-06, docs/domain/sources/govinfo/26-usc-102-2024-edition-2026-12-13.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04; a search of the stored law,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, found no amendment of section 102 (the section's manifest
+  entry). § 435.603(e) brings 26 U.S.C. 36B(d)(2)(B) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
+  defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods, and § 435.552(f)(2) and (g)(2) bring §
+  435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's average monthly
+  income, based on the individual's MAGI-based income for their MAGI-based household,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether an amount came from an employer to an
+  employee, and which of a person's income counts, are the agency's determination.
+
+### return-required-of-individual-with-gross-income-at-or-over-exemption-amount
+
+- Rule: Under 26 U.S.C. 6012(a)(1)(A), which § 435.603(d)(2) names, returns with respect to income taxes under subtitle
+  A must be made by every individual having for the taxable year gross income which equals or exceeds the exemption
+  amount, except that a return is not required of an individual described in clauses (i) to (iv) of (a)(1)(A).
+- Citation: 26 U.S.C. 6012(a)(1)(A); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:21 "Returns with respect to income taxes under subtitle A shall be made by the following:"
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:22 "(1)(A) Every individual having for the taxable year gross income which equals or exceeds the exemption amount, except that a return shall not be required of an individual"
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "not expected to be required to file a tax return under section 6012(a)(1) of the Code"
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household told a child or relative with any gross income must file may
+  count income § 435.603(d)(2) leaves out and rest on it, and one told a member whose gross income reaches the threshold
+  need not file may leave that member's income out and look for hours they do not need. Subsection (a)'s opening words
+  (line 21) bind (a)(1); § 435.603(d)(2) names (a)(1) alone, so (a)'s other paragraphs are not reached. The exceptions
+  are the rows on (i) to (iv), unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction,
+  head-of-household-not-required-to-file-below-exemption-plus-basic-standard-deduction,
+  surviving-spouse-not-required-to-file-below-exemption-plus-basic-standard-deduction and
+  spouses-sharing-a-home-not-required-to-file-below-joint-return-threshold; (B) raises their amounts for age 65 or more,
+  filing-thresholds-increased-by-additional-standard-deduction-for-age-65; and (C) keeps some individuals out of them,
+  filing-exception-not-for-section-63c5-individual-with-income-over-limits and
+  filing-exception-not-for-individual-whose-standard-deduction-is-zero. The terms are (D)'s,
+  filing-standard-deduction-terms-have-section-63c-meanings and
+  filing-exemption-amount-has-section-151d-meaning-and-is-zero-for-151d2-individual, and gross income is
+  gross-income-is-all-income-from-whatever-source-derived. Subsection (f) has no row:
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:70 "In the case of a taxable year beginning after
+  December 31, 2017, and before January 1, 2026, subsection (a)(1) shall not apply", so by its words it reaches no
+  taxable year from 2026 on, and the stored Public Law 119-21 amends it nowhere. Read with other stored texts, as an
+  inference that no stored source states: for a taxable year beginning in 2026, (f) does not displace (a)(1);
+  (a)(1)(D)(ii) gives the exemption amount the meaning of 26 U.S.C. 151(d); the stored 2024 Edition's 151(d)(5) makes it
+  zero, docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:43 "In the case of a taxable year beginning
+  after December 31, 2017, and before January 1, 2026" and :45 "means zero."; and section 70103 of Public Law 119-21,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5636 to :5711, amends that paragraph,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5639 "Section 151(d)(5) is amended", :5642 "by striking ``,
+  and before January 1, 2026'', and", :5709 "Effective Date.--The amendments made", :5710 "by this section shall apply
+  to taxable years beginning after December" and :5711 "31, 2024." So the exemption amount would be zero for 2026, and
+  the amounts of (i) to (iii) the basic standard deduction applicable to the individual. 151(d)(5)(B),
+  docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:47 "shall not be taken into account in determining
+  whether a deduction is allowed or allowable", speaks to whether a deduction is allowed under section 151, which is not
+  the test of (a)(1). The dollar amounts are set under 26 U.S.C. 63, which is not stored, the topic leaving it to
+  increment 2.5c, as decision record 0024 decides; the IRS publishes the amounts for 2026 in Revenue Procedure 2025-32,
+  docs/domain/sources/irs/rp-25-32.txt:533 "Standard Deduction.", and this row states none. A person's status can turn
+  on which test and which amounts apply for 2026, and no row picks an answer. This is the open question "Which test and
+  which amounts decide whether a person is required to file a tax return under 26 U.S.C. 6012(a)(1) for a taxable year
+  beginning in 2026, as 42 CFR 435.603(d)(2) uses it?" in docs/domain/open-questions.md, which this row does not answer.
+  The test is for a taxable year, and § 435.603(d)(2) asks it of the taxable year in which eligibility for Medicaid is
+  being determined; the stored sources do not say which taxable year that is for a month assessed for community
+  engagement that falls in an earlier taxable year than the determination. This is the open question "For a month
+  assessed for community engagement that falls in an earlier taxable year than the determination, which taxable year do
+  42 CFR 435.603(d)(2) and (f) use?" in docs/domain/open-questions.md, which this row does not answer. §
+  435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 and
+  :17 "under section 6012(a)(1) of the Code for the taxable year in which eligibility for Medicaid is being determined",
+  in child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. Quoted from
+  govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04; a search of the stored law, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html,
+  found no amendment of section 6012 (the section's manifest entry). § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person or a household member is
+  expected to be required to file, and what their gross income is, are the agency's determination.
+
+### unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction
+
+- Rule: Under 26 U.S.C. 6012(a)(1)(A)(i), a return is not required of an individual who is not married (determined by
+  applying section 7703), is not a surviving spouse (as defined in section 2(a)), is not a head of a household (as
+  defined in section 2(b)) and for the taxable year has gross income of less than the sum of the exemption amount plus
+  the basic standard deduction applicable to such an individual.
+- Citation: 26 U.S.C. 6012(a)(1)(A)(i); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:22 "except that a return shall not be required of an individual"
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:23 "(i) who is not married (determined by applying section 7703), is not a surviving spouse (as defined in section 2(a)), is not a head of a household (as defined in section 2(b)), and for the taxable year has gross income of less than the sum of the exemption amount plus the basic standard deduction applicable to such an individual,"
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household told an unmarried child or relative who is neither a surviving
+  spouse nor a head of a household with gross income below this amount must file may count income § 435.603(d)(2) leaves
+  out and rest on it, and one told such a member need not file at any income may leave out income that counts and look
+  for hours they do not need. Not folded with the other clauses of (a)(1)(A): each clause is its own alternative, the
+  four joined by "or" (line 25), with its own status and its own amount, so each states a rule with (A)'s opening words
+  and none needs another. 26 U.S.C. 7703 and 2, which (i) names for marriage, the surviving spouse and the head of a
+  household, are not stored, and no row says who is married, a surviving spouse or a head of a household. (B) raises the
+  amount for age 65 or more, filing-thresholds-increased-by-additional-standard-deduction-for-age-65, and (C) keeps some
+  individuals out of this exception, filing-exception-not-for-section-63c5-individual-with-income-over-limits and
+  filing-exception-not-for-individual-whose-standard-deduction-is-zero. The rule that a return is required is
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount. Which test and which amounts set the
+  requirement to file for a taxable year beginning in 2026 the stored texts do not state, as
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount says with the reading it labels an
+  inference; the IRS publishes the amounts for 2026 in Revenue Procedure 2025-32,
+  docs/domain/sources/irs/rp-25-32.txt:533 "Standard Deduction.", and this row states none, and no row picks an answer.
+  This is the open question "Which test and which amounts decide whether a person is required to file a tax return under
+  26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses it?" in
+  docs/domain/open-questions.md, which this row does not answer. The test is for a taxable year, and § 435.603(d)(2)
+  asks it of the taxable year in which eligibility for Medicaid is being determined; the stored sources do not say which
+  taxable year that is for a month assessed for community engagement that falls in an earlier taxable year than the
+  determination. This is the open question "For a month assessed for community engagement that falls in an earlier
+  taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1)
+  in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 and :17 "under section 6012(a)(1) of the Code for the
+  taxable year in which eligibility for Medicaid is being determined", in
+  child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. Quoted from
+  govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04; a search of the stored law, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html,
+  found no amendment of section 6012 (the section's manifest entry). § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person or a household member is
+  expected to be required to file, and what their gross income is, are the agency's determination.
+
+### head-of-household-not-required-to-file-below-exemption-plus-basic-standard-deduction
+
+- Rule: Under 26 U.S.C. 6012(a)(1)(A)(ii), a return is not required of an individual who is a head of a household (as
+  defined in section 2(b)) and for the taxable year has gross income of less than the sum of the exemption amount plus
+  the basic standard deduction applicable to such an individual.
+- Citation: 26 U.S.C. 6012(a)(1)(A)(ii); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:22 "except that a return shall not be required of an individual"
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:24 "(ii) who is a head of a household (as so defined) and for the taxable year has gross income of less than the sum of the exemption amount plus the basic standard deduction applicable to such an individual,"
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household told a member who is a head of a household with gross income
+  below this amount must file may count income § 435.603(d)(2) leaves out and rest on it, and one told such a member
+  need not file at any income may leave out income that counts and look for hours they do not need. Not folded with the
+  other clauses of (a)(1)(A): each clause is its own alternative, the four joined by "or" (line 25), with its own status
+  and its own amount, so each states a rule with (A)'s opening words and none needs another. 26 U.S.C. 7703 and 2, which
+  (i) names for marriage, the surviving spouse and the head of a household, are not stored, and no row says who is
+  married, a surviving spouse or a head of a household. (B) raises the amount for age 65 or more,
+  filing-thresholds-increased-by-additional-standard-deduction-for-age-65, and (C) keeps some individuals out of this
+  exception, filing-exception-not-for-section-63c5-individual-with-income-over-limits and
+  filing-exception-not-for-individual-whose-standard-deduction-is-zero. The rule that a return is required is
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount. Which test and which amounts set the
+  requirement to file for a taxable year beginning in 2026 the stored texts do not state, as
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount says with the reading it labels an
+  inference; the IRS publishes the amounts for 2026 in Revenue Procedure 2025-32,
+  docs/domain/sources/irs/rp-25-32.txt:533 "Standard Deduction.", and this row states none, and no row picks an answer.
+  This is the open question "Which test and which amounts decide whether a person is required to file a tax return under
+  26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses it?" in
+  docs/domain/open-questions.md, which this row does not answer. The test is for a taxable year, and § 435.603(d)(2)
+  asks it of the taxable year in which eligibility for Medicaid is being determined; the stored sources do not say which
+  taxable year that is for a month assessed for community engagement that falls in an earlier taxable year than the
+  determination. This is the open question "For a month assessed for community engagement that falls in an earlier
+  taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1)
+  in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 and :17 "under section 6012(a)(1) of the Code for the
+  taxable year in which eligibility for Medicaid is being determined", in
+  child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. Quoted from
+  govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04; a search of the stored law, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html,
+  found no amendment of section 6012 (the section's manifest entry). § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person or a household member is
+  expected to be required to file, and what their gross income is, are the agency's determination.
+
+### surviving-spouse-not-required-to-file-below-exemption-plus-basic-standard-deduction
+
+- Rule: Under 26 U.S.C. 6012(a)(1)(A)(iii), a return is not required of an individual who is a surviving spouse (as
+  defined in section 2(a)) and for the taxable year has gross income of less than the sum of the exemption amount plus
+  the basic standard deduction applicable to such an individual.
+- Citation: 26 U.S.C. 6012(a)(1)(A)(iii); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:22 "except that a return shall not be required of an individual"
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:25 "(iii) who is a surviving spouse (as so defined) and for the taxable year has gross income of less than the sum of the exemption amount plus the basic standard deduction applicable to such an individual, or"
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household told a member who is a surviving spouse with gross income below
+  this amount must file may count income § 435.603(d)(2) leaves out and rest on it, and one told such a member need not
+  file at any income may leave out income that counts and look for hours they do not need. Not folded with the other
+  clauses of (a)(1)(A): each clause is its own alternative, the four joined by "or" (line 25), with its own status and
+  its own amount, so each states a rule with (A)'s opening words and none needs another. 26 U.S.C. 7703 and 2, which (i)
+  names for marriage, the surviving spouse and the head of a household, are not stored, and no row says who is married,
+  a surviving spouse or a head of a household. (B) raises the amount for age 65 or more,
+  filing-thresholds-increased-by-additional-standard-deduction-for-age-65, and (C) keeps some individuals out of this
+  exception, filing-exception-not-for-section-63c5-individual-with-income-over-limits and
+  filing-exception-not-for-individual-whose-standard-deduction-is-zero. The rule that a return is required is
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount. Which test and which amounts set the
+  requirement to file for a taxable year beginning in 2026 the stored texts do not state, as
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount says with the reading it labels an
+  inference; the IRS publishes the amounts for 2026 in Revenue Procedure 2025-32,
+  docs/domain/sources/irs/rp-25-32.txt:533 "Standard Deduction.", and this row states none, and no row picks an answer.
+  This is the open question "Which test and which amounts decide whether a person is required to file a tax return under
+  26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses it?" in
+  docs/domain/open-questions.md, which this row does not answer. The test is for a taxable year, and § 435.603(d)(2)
+  asks it of the taxable year in which eligibility for Medicaid is being determined; the stored sources do not say which
+  taxable year that is for a month assessed for community engagement that falls in an earlier taxable year than the
+  determination. This is the open question "For a month assessed for community engagement that falls in an earlier
+  taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1)
+  in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 and :17 "under section 6012(a)(1) of the Code for the
+  taxable year in which eligibility for Medicaid is being determined", in
+  child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. Quoted from
+  govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04; a search of the stored law, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html,
+  found no amendment of section 6012 (the section's manifest entry). § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person or a household member is
+  expected to be required to file, and what their gross income is, are the agency's determination.
+
+### spouses-sharing-a-home-not-required-to-file-below-joint-return-threshold
+
+- Rule: Under 26 U.S.C. 6012(a)(1)(A)(iv), a return is not required of an individual who is entitled to make a joint
+  return and whose gross income, when combined with the gross income of his spouse, is, for the taxable year, less than
+  the sum of twice the exemption amount plus the basic standard deduction applicable to a joint return, but only if such
+  individual and his spouse, at the close of the taxable year, had the same household as their home. Clause (iv) does
+  not apply if for the taxable year such spouse makes a separate return or any other taxpayer is entitled to an
+  exemption for such spouse under section 151(c).
+- Citation: 26 U.S.C. 6012(a)(1)(A)(iv); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:22 "except that a return shall not be required of an individual"
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:26 "(iv) who is entitled to make a joint return and whose gross income, when combined with the gross income of his spouse, is, for the taxable year, less than the sum of twice the exemption amount plus the basic standard deduction applicable to a joint return, but only if such individual and his spouse, at the close of the taxable year, had the same household as their home."
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:28 "Clause (iv) shall not apply if for the taxable year such spouse makes a separate return or any other taxpayer is entitled to an exemption for such spouse under section 151(c)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household told a married member whose combined gross income is below this
+  amount must file may count income § 435.603(d)(2) leaves out and rest on it, and one told a married member need not
+  file, where the spouses did not share a home at the close of the year or the spouse files separately, may leave out
+  income that counts and look for hours they do not need. The sentence after the clause (line 28) is part of this row,
+  since it says only when (iv) does not apply. Not folded with the other clauses of (a)(1)(A): each clause is its own
+  alternative, the four joined by "or" (line 25), with its own status and its own amount, so each states a rule with
+  (A)'s opening words and none needs another. Section 151(c) is stored,
+  docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:24 "An exemption of the exemption amount for each
+  individual who is a dependent (as defined in section 152) of the taxpayer for the taxable year." Whether another
+  taxpayer is entitled to an exemption for the spouse while the exemption amount is zero the stored texts do not say in
+  words; read with 151(d)(5)(B), docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:47 "or whether a
+  taxpayer is entitled to a deduction, under this section", the zero would not be taken into account, an inference. 26
+  U.S.C. 7703 and 6013 are not stored, and no row says who is entitled to make a joint return. (B) raises the amount for
+  age 65 or more, filing-thresholds-increased-by-additional-standard-deduction-for-age-65, and (C) keeps some
+  individuals out of this exception, filing-exception-not-for-section-63c5-individual-with-income-over-limits and
+  filing-exception-not-for-individual-whose-standard-deduction-is-zero. The rule that a return is required is
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount. Which test and which amounts set the
+  requirement to file for a taxable year beginning in 2026 the stored texts do not state, as
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount says with the reading it labels an
+  inference; the IRS publishes the amounts for 2026 in Revenue Procedure 2025-32,
+  docs/domain/sources/irs/rp-25-32.txt:533 "Standard Deduction.", and this row states none, and no row picks an answer.
+  This is the open question "Which test and which amounts decide whether a person is required to file a tax return under
+  26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses it?" in
+  docs/domain/open-questions.md, which this row does not answer. The test is for a taxable year, and § 435.603(d)(2)
+  asks it of the taxable year in which eligibility for Medicaid is being determined; the stored sources do not say which
+  taxable year that is for a month assessed for community engagement that falls in an earlier taxable year than the
+  determination. This is the open question "For a month assessed for community engagement that falls in an earlier
+  taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1)
+  in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 and :17 "under section 6012(a)(1) of the Code for the
+  taxable year in which eligibility for Medicaid is being determined", in
+  child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. Quoted from
+  govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04; a search of the stored law, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html,
+  found no amendment of section 6012 (the section's manifest entry). § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person or a household member is
+  expected to be required to file, and what their gross income is, are the agency's determination.
+
+### filing-thresholds-increased-by-additional-standard-deduction-for-age-65
+
+- Rule: Under 26 U.S.C. 6012(a)(1)(B), the amount specified in clause (i), (ii), or (iii) of (a)(1)(A) is increased by
+  the amount of 1 additional standard deduction (within the meaning of section 63(c)(3)) in the case of an individual
+  entitled to such deduction by reason of section 63(f)(1)(A) (relating to individuals age 65 or more), and the amount
+  specified in clause (iv) is increased by the amount of the additional standard deduction for each additional standard
+  deduction to which the individual or his spouse is entitled by reason of section 63(f)(1).
+- Citation: 26 U.S.C. 6012(a)(1)(B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:29 "(B) The amount specified in clause (i), (ii), or (iii) of subparagraph (A) shall be increased by the amount of 1 additional standard deduction (within the meaning of section 63(c)(3)) in the case of an individual entitled to such deduction by reason of section 63(f)(1)(A) (relating to individuals age 65 or more), and the amount specified in clause (iv) of subparagraph (A) shall be increased by the amount of the additional standard deduction for each additional standard deduction to which the individual or his spouse is entitled by reason of section 63(f)(1)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a taxpayer whose relative of 65 or more is their tax dependent, told the
+  amount is the same at any age, may count the relative's income where (B) raises the amount above it and rest on it,
+  and one told the increase applies to every member may leave out income that counts and look for hours they do not
+  need. The words relating to individuals age 65 or more are 6012's own; 26 U.S.C. 63 is not stored, and no row says who
+  is entitled to an additional standard deduction, by reason of age or otherwise, or what its amount is, the topic
+  leaving 63 to increment 2.5c, as decision record 0024 decides. The amounts raised are those of
+  unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction,
+  head-of-household-not-required-to-file-below-exemption-plus-basic-standard-deduction,
+  surviving-spouse-not-required-to-file-below-exemption-plus-basic-standard-deduction and
+  spouses-sharing-a-home-not-required-to-file-below-joint-return-threshold. Which test and which amounts set the
+  requirement to file for a taxable year beginning in 2026 the stored texts do not state, as
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount says with the reading it labels an
+  inference; the IRS publishes the amounts for 2026 in Revenue Procedure 2025-32,
+  docs/domain/sources/irs/rp-25-32.txt:533 "Standard Deduction.", and this row states none, and no row picks an answer.
+  This is the open question "Which test and which amounts decide whether a person is required to file a tax return under
+  26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses it?" in
+  docs/domain/open-questions.md, which this row does not answer. The test is for a taxable year, and § 435.603(d)(2)
+  asks it of the taxable year in which eligibility for Medicaid is being determined; the stored sources do not say which
+  taxable year that is for a month assessed for community engagement that falls in an earlier taxable year than the
+  determination. This is the open question "For a month assessed for community engagement that falls in an earlier
+  taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1)
+  in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 and :17 "under section 6012(a)(1) of the Code for the
+  taxable year in which eligibility for Medicaid is being determined", in
+  child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. Quoted from
+  govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04; a search of the stored law, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html,
+  found no amendment of section 6012 (the section's manifest entry). § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person or a household member is
+  expected to be required to file, and what their gross income is, are the agency's determination.
+
+### filing-exception-not-for-section-63c5-individual-with-income-over-limits
+
+- Rule: Under 26 U.S.C. 6012(a)(1)(C)(i), the exception under (a)(1)(A) does not apply to any individual who is
+  described in section 63(c)(5) and who has (I) income (other than earned income) in excess of the sum of the amount in
+  effect under section 63(c)(5)(A) plus the additional standard deduction (if any) to which the individual is entitled,
+  or (II) total gross income in excess of the standard deduction.
+- Citation: 26 U.S.C. 6012(a)(1)(C)(i); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:30 "(C) The exception under subparagraph (A) shall not apply to any individual"
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:31 "(i) who is described in section 63(c)(5) and who has"
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:32 "(I) income (other than earned income) in excess of the sum of the amount in effect under section 63(c)(5)(A) plus the additional standard deduction (if any) to which the individual is entitled, or"
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:33 "(II) total gross income in excess of the standard deduction, or"
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household told a member 63(c)(5) describes need not file whenever their
+  gross income is below the amounts of (A)'s clauses may leave out income (C)(i) makes count and look for hours they do
+  not need, and one told such a member must file whenever they have any income other than earned income may count income
+  § 435.603(d)(2) leaves out and rest on it. Subparagraph (C)'s opening words (line 30) and its (i), with (I) and (II),
+  are one row: the opening words state no rule without a clause, (I) and (II) are the conditions of (i), joined by "or"
+  (line 32), and (i) is the clause this row states; (ii) states its own case and has its own row,
+  filing-exception-not-for-individual-whose-standard-deduction-is-zero. 26 U.S.C. 63 is not stored, and no stored
+  law says which individuals 63(c)(5) describes; 63(c)(5) has no row, the topic leaving 63 to increment 2.5c, as
+  decision record 0024 decides. Revenue Procedure 2025-32 gives the 2026 amount under 63(c)(5) for a dependent,
+  docs/domain/sources/irs/rp-25-32.txt:547 "amount under § 63(c)(5) for an individual who may be claimed", and this
+  row states none. Section 6012 does not define earned income, and no row says
+  what it is. Where an individual is one 63(c)(5) describes, this clause, and not (A)'s clauses alone, decides for §
+  435.603(d)(2) whether they are expected to be required to file. The exception this clause limits is in
+  unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction,
+  head-of-household-not-required-to-file-below-exemption-plus-basic-standard-deduction,
+  surviving-spouse-not-required-to-file-below-exemption-plus-basic-standard-deduction and
+  spouses-sharing-a-home-not-required-to-file-below-joint-return-threshold. Which test and which amounts set the
+  requirement to file for a taxable year beginning in 2026 the stored texts do not state, as
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount says with the reading it labels an
+  inference; the IRS publishes the amounts for 2026 in Revenue Procedure 2025-32,
+  docs/domain/sources/irs/rp-25-32.txt:533 "Standard Deduction.", and this row states none, and no row picks an answer.
+  This is the open question "Which test and which amounts decide whether a person is required to file a tax return under
+  26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses it?" in
+  docs/domain/open-questions.md, which this row does not answer. The test is for a taxable year, and § 435.603(d)(2)
+  asks it of the taxable year in which eligibility for Medicaid is being determined; the stored sources do not say which
+  taxable year that is for a month assessed for community engagement that falls in an earlier taxable year than the
+  determination. This is the open question "For a month assessed for community engagement that falls in an earlier
+  taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1)
+  in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 and :17 "under section 6012(a)(1) of the Code for the
+  taxable year in which eligibility for Medicaid is being determined", in
+  child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. Quoted from
+  govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04; a search of the stored law, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html,
+  found no amendment of section 6012 (the section's manifest entry). § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person or a household member is
+  expected to be required to file, and what their gross income is, are the agency's determination.
+
+### filing-exception-not-for-individual-whose-standard-deduction-is-zero
+
+- Rule: Under 26 U.S.C. 6012(a)(1)(C)(ii), the exception under (a)(1)(A) does not apply to any individual for whom the
+  standard deduction is zero under section 63(c)(6).
+- Citation: 26 U.S.C. 6012(a)(1)(C)(ii); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:30 "(C) The exception under subparagraph (A) shall not apply to any individual"
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:35 "(ii) for whom the standard deduction is zero under section 63(c)(6)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household told a member whose standard deduction is zero need not file
+  while their gross income is below the amounts of (A)'s clauses may leave out income that counts and look for hours
+  they do not need, and one told a member's standard deduction is zero where it is not may count income § 435.603(d)(2)
+  leaves out and rest on it. Not folded into filing-exception-not-for-section-63c5-individual-with-income-over-limits:
+  (C)'s opening words with (ii) state a rule of their own, for an individual whose standard deduction is zero, and (ii)
+  is joined to (i) by "or" (line 33). 26 U.S.C. 63 is not stored: for whom 63(c)(6) makes the standard deduction zero
+  the stored sources do not say, and no row says, the topic leaving 63 to increment 2.5c, as decision record 0024
+  decides. The exception this clause limits is in
+  unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction,
+  head-of-household-not-required-to-file-below-exemption-plus-basic-standard-deduction,
+  surviving-spouse-not-required-to-file-below-exemption-plus-basic-standard-deduction and
+  spouses-sharing-a-home-not-required-to-file-below-joint-return-threshold. Which test and which amounts set the
+  requirement to file for a taxable year beginning in 2026 the stored texts do not state, as
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount says with the reading it labels an
+  inference; the IRS publishes the amounts for 2026 in Revenue Procedure 2025-32,
+  docs/domain/sources/irs/rp-25-32.txt:533 "Standard Deduction.", and this row states none, and no row picks an answer.
+  This is the open question "Which test and which amounts decide whether a person is required to file a tax return under
+  26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses it?" in
+  docs/domain/open-questions.md, which this row does not answer. The test is for a taxable year, and § 435.603(d)(2)
+  asks it of the taxable year in which eligibility for Medicaid is being determined; the stored sources do not say which
+  taxable year that is for a month assessed for community engagement that falls in an earlier taxable year than the
+  determination. This is the open question "For a month assessed for community engagement that falls in an earlier
+  taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1)
+  in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 and :17 "under section 6012(a)(1) of the Code for the
+  taxable year in which eligibility for Medicaid is being determined", in
+  child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. Quoted from
+  govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04; a search of the stored law, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html,
+  found no amendment of section 6012 (the section's manifest entry). § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person or a household member is
+  expected to be required to file, and what their gross income is, are the agency's determination.
+
+### filing-standard-deduction-terms-have-section-63c-meanings
+
+- Rule: Under 26 U.S.C. 6012(a)(1)(D)(i), for purposes of subsection (a), the terms standard deduction, basic standard
+  deduction and additional standard deduction have the respective meanings given such terms by section 63(c).
+- Citation: 26 U.S.C. 6012(a)(1)(D)(i); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:37 "(D) For purposes of this subsection"
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:38 "have the respective meanings given such terms by section 63(c)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household that takes the standard deduction in some other meaning may set a
+  member's amount too high and leave out income that counts, and look for hours they do not need, or too low and count
+  income § 435.603(d)(2) leaves out, and rest on it. A pointer row, as magi-tax-dependent-has-meaning-in-435-4 is for §
+  435.603(b). Not folded into return-required-of-individual-with-gross-income-at-or-over-exemption-amount: (A)'s opening
+  words, which that row states, use none of these terms; they are used in (A)'s clauses, (B) and (C),
+  unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction,
+  head-of-household-not-required-to-file-below-exemption-plus-basic-standard-deduction,
+  surviving-spouse-not-required-to-file-below-exemption-plus-basic-standard-deduction,
+  spouses-sharing-a-home-not-required-to-file-below-joint-return-threshold,
+  filing-thresholds-increased-by-additional-standard-deduction-for-age-65,
+  filing-exception-not-for-section-63c5-individual-with-income-over-limits and
+  filing-exception-not-for-individual-whose-standard-deduction-is-zero. 26 U.S.C. 63 is not stored, and no row says what
+  the standard deduction is or what its amounts are, the topic leaving 63 to increment 2.5c, as decision record 0024
+  decides; the IRS publishes the amounts for 2026 in Revenue Procedure 2025-32, docs/domain/sources/irs/rp-25-32.txt:533
+  "Standard Deduction.", and this row states none. The test is for a taxable year, and § 435.603(d)(2) asks it of the
+  taxable year in which eligibility for Medicaid is being determined; the stored sources do not say which taxable year
+  that is for a month assessed for community engagement that falls in an earlier taxable year than the determination.
+  This is the open question "For a month assessed for community engagement that falls in an earlier taxable year than
+  the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in docs/domain/open-questions.md, which
+  this row does not answer. § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1) in,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 and :17 "under section 6012(a)(1) of the Code for the
+  taxable year in which eligibility for Medicaid is being determined", in
+  child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. Quoted from
+  govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04; a search of the stored law, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html,
+  found no amendment of section 6012 (the section's manifest entry). § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person or a household member is
+  expected to be required to file, and what their gross income is, are the agency's determination.
+
+### filing-exemption-amount-has-section-151d-meaning-and-is-zero-for-151d2-individual
+
+- Rule: Under 26 U.S.C. 6012(a)(1)(D)(ii), for purposes of subsection (a), the term exemption amount has the meaning
+  given such term by section 151(d), and in the case of an individual described in section 151(d)(2), the exemption
+  amount is zero.
+- Citation: 26 U.S.C. 6012(a)(1)(D)(ii); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:37 "(D) For purposes of this subsection"
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:39 "has the meaning given such term by section 151(d). In the case of an individual described in section 151(d)(2), the exemption amount shall be zero."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-13, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household that adds an exemption amount to the amount of a member whose
+  exemption amount is zero may leave out income of a member who must file, and look for hours they do not need, and one
+  that sets a member's exemption amount too low may count income § 435.603(d)(2) leaves out, and rest on it. Not folded
+  into return-required-of-individual-with-gross-income-at-or-over-exemption-amount: the second sentence states a rule of
+  its own, a zero exemption amount for an individual 151(d)(2) describes, which that row's words do not. Section 151(d)
+  is stored, docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:26 "For purposes of this section", and
+  its (2), docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:30 "In the case of an individual with
+  respect to whom a deduction under this section is allowable to another taxpayer"; increment 2.3's
+  tax-dependent-defined quotes section 151 and section 152, and this row does not row them again (decision record 0015).
+  The stored copy is the 2024 Edition, docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:11
+  "currentthrough:20250106", which predates section 70103 of Public Law 119-21,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5636 to :5711, which amends 151(d)(5) for taxable years
+  beginning after December 31, 2024, and not the words of 6012;
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount gives, as an inference, the reading of
+  151(d)(5) with section 70103 for 2026. While that reading holds, every individual's exemption amount would be zero, so
+  the second sentence would change no amount, also an inference. Which test and which amounts set the requirement to
+  file for a taxable year beginning in 2026 the stored texts do not state, as
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount says with the reading it labels an
+  inference; the IRS publishes the amounts for 2026 in Revenue Procedure 2025-32,
+  docs/domain/sources/irs/rp-25-32.txt:533 "Standard Deduction.", and this row states none, and no row picks an answer.
+  This is the open question "Which test and which amounts decide whether a person is required to file a tax return under
+  26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses it?" in
+  docs/domain/open-questions.md, which this row does not answer. The test is for a taxable year, and § 435.603(d)(2)
+  asks it of the taxable year in which eligibility for Medicaid is being determined; the stored sources do not say which
+  taxable year that is for a month assessed for community engagement that falls in an earlier taxable year than the
+  determination. This is the open question "For a month assessed for community engagement that falls in an earlier
+  taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1)
+  in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 and :17 "under section 6012(a)(1) of the Code for the
+  taxable year in which eligibility for Medicaid is being determined", in
+  child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. Quoted from
+  govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04; a search of the stored law, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html,
+  found no amendment of section 6012 (the section's manifest entry). § 435.552(f)(2) and (g)(2) bring § 435.603 into
+  community engagement: the agency determines the monthly income, and a seasonal worker's average monthly income, based
+  on the individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and
+  :3618 "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
+  monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Whether a person or a household member is
+  expected to be required to file, and what their gross income is, are the agency's determination.
