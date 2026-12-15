@@ -2,7 +2,8 @@
 
 Date: 2026-12-14
 
-Status: Accepted on 2026-12-14, decided by the owner
+Status: Accepted on 2026-12-14, decided by the owner; superseded in part by 0027, for increment 2.6c's preamble
+sections, its topic's title and the topic file 2.6a and 2.6b were to share
 
 ## Context
 

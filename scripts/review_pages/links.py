@@ -12,9 +12,9 @@ from corpus_check.constants import STATE_ELECTION
 
 from .constants import (
     CCR_DRAFT_PART, CCR_DRAFT_SOURCE, CCR_PART, CCR_SOURCE, CFR_DEFINITIONS, CFR_LISTED, CFR_PARAGRAPH, CFR_PART,
-    CFR_SECTION_SIGN, CFR_TITLE, CFR_TITLE_42, CFR_URL, COURT_CASES, DOCKET_ENTRY_PART, EMAIL, FR_PART, FR_URL,
-    GOOGLE_FORM_FOR, ISSUE_FORM, NOT_RECORDED, PUBLIC_LAW_PART, PUBLIC_LAW_URL, SMD_PART, SMD_SOURCE, SSA_PART, SSA_URL,
-    USC_PART, USC_SOURCE,
+    CFR_SECTION_SIGN, CFR_TITLE, CFR_TITLE_42, CFR_URL, COURT_CASES, DOCKET_ENTRY_PART, EMAIL, FAQ_PART, FAQ_SOURCE,
+    FR_PART, FR_URL, GOOGLE_FORM_FOR, ISSUE_FORM, NOT_RECORDED, PUBLIC_LAW_PART, PUBLIC_LAW_URL, SMD_PART, SMD_SOURCE,
+    SSA_PART, SSA_URL, USC_PART, USC_SOURCE,
 )
 
 IF_WRONG = {
@@ -87,6 +87,7 @@ def cite_part(part: str, manifest: dict, entries: Optional[str] = None) -> str:
         (CFR_PART, cfr_address),
         (FR_PART, lambda match: FR_URL.format(match.group(1), match.group(2))),
         (SMD_PART, lambda match: source_address(manifest, lambda path: path == SMD_SOURCE[match.group(1)])),
+        (FAQ_PART, lambda match: source_address(manifest, re.compile(FAQ_SOURCE.format(match.group(1))).match)),
         (CCR_PART, lambda match: source_address(manifest, lambda path: CCR_SOURCE.match(path) is not None)),
         (CCR_DRAFT_PART,
          lambda match: source_address(manifest, lambda path: CCR_DRAFT_SOURCE.match(path) is not None)),

@@ -493,12 +493,12 @@ docs/domain/sources/ecfr/2026-12-10/26-cfr-1.61-2.xml:4.)
   § 435.603(j)(1) is on the Medicaid eligibility of individuals whose eligibility does not require a determination of
   income, such as SSI recipients eligible under § 435.120, and does not say whether SSI counts in another person's
   household income; no row covers § 435.603(j); read in docs/domain/sources/cms/faq-92581-2026-12-13.html:1866,
-  docs/domain/open-questions.md:2251 and docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:57 and :58.) (Corrected
+  docs/domain/open-questions.md:2270 and docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:57 and :58.) (Corrected
   2026-12-14: said ":2242"; full review 2026-12-14, red team R4-7.)
 - **Child support received** (Added 2026-12-13: CMS's guidance on MAGI says child support is not counted as income under
   MAGI-based methodologies, cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi, answering
   the question "Does child support received count in the MAGI-based income tested for community engagement?"; read in
-  docs/domain/sources/cms/faq-93156-2026-12-13.html:1866 and docs/domain/open-questions.md:2266.) (Corrected 2026-12-14:
+  docs/domain/sources/cms/faq-93156-2026-12-13.html:1866 and docs/domain/open-questions.md:2285.) (Corrected 2026-12-14:
   said ":2257"; full review 2026-12-14, red team R4-7.)
 - **Gifts and loans**, generally — but see the narrow election below
   (Added 2026-12-13: gifts-and-inheritances-not-in-gross-income-but-income-from-them-is and
@@ -536,7 +536,7 @@ parent, and no row states them; which test and which amounts decide whether a pe
 taxable year beginning in 2026 is the open question "Which test and which amounts decide whether a person is required
 to file a tax return under 26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses
 it?" in docs/domain/open-questions.md; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 and
-docs/domain/open-questions.md:2159.) (Corrected 2026-12-14: said ":2150"; full review 2026-12-14, red team R4-7.)
+docs/domain/open-questions.md:2178.) (Corrected 2026-12-14: said ":2150"; full review 2026-12-14, red team R4-7.)
 
 **§ 435.603(f)** composition follows **tax filing relationships**, and who lives with the individual where (f)(3)
 and (f)(4) ask it, and is **asymmetric and
@@ -565,7 +565,7 @@ and not for a particular eligibility group; whether they apply to the monthly in
 is the open question "Does the subtraction of 5 percentage points of the federal poverty level in 42 CFR 435.603(d)(4)
 apply to the monthly income tested for community engagement?" in docs/domain/open-questions.md; read in
 docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:10, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:19 and
-docs/domain/open-questions.md:2128.) (Corrected 2026-12-14: said ":2119"; full review 2026-12-14, red team R4-7.)
+docs/domain/open-questions.md:2147.) (Corrected 2026-12-14: said ":2119"; full review 2026-12-14, red team R4-7.)
 
 ### The threshold
 
@@ -590,7 +590,7 @@ in docs/domain/community-engagement-extract.md (2026-12-13).
 > own steering called it "an objective legal test… not self-declaration", which was **unsupported** and restrictive
 > against the person. (Added 2026-12-13: no row covers the first sentence yet; the rows on verification are increments
 > 2.6a's and 2.6b's.) (Added 2026-12-14: the preamble on verifying each activity, its section II.I.6, is increment
-> 2.6c's, not 2.6a's; decision record 0025.)
+> 2.6c's, not 2.6a's; decision record 0025.) (Added 2026-12-15: II.I.6 is increment 2.6d's; decision record 0027.)
 
 1. **State elects a "reasonably predictable changes" methodology** (§ 435.603(h)(3)). The path goes unmentioned almost
    everywhere. (Unverified 2026-12-08: no stored source holds this; no source was searched for how often the path is
@@ -647,17 +647,17 @@ They are defined by what payroll data misses: unpaid and in-kind work, family ca
 gig income, less-than-half-time school. (Added 2026-12-14: "they" are the 8.8 million of
 burden-estimate-56-percent-due-for-renewal-verified-ex-parte-and-8-8-million-provide-information, which does not say
 what defines them; the preamble on verifying each activity, its section II.I.6, is increment 2.6c's, and this claim
-waits for its rows; decision record 0025.) **State focus groups estimated matching resolves only 60–80% of
-enrollees.** (Unverified 2026-12-14: no stored source holds this; searched
-docs/domain/cms-2454-ifc/2026-11094.xml, docs/domain/sources/federal-register/C1-2026-11094.xml and
-docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt for "focus group", "60 to 80", "60-80" (with a hyphen
-and with an en dash) and "80 percent".)
+waits for its rows; decision record 0025.) (Added 2026-12-15: II.I.6 is increment 2.6d's; decision record 0027.) **State
+focus groups estimated matching resolves only 60–80% of enrollees.** (Unverified 2026-12-14: no stored source holds
+this; searched docs/domain/cms-2454-ifc/2026-11094.xml, docs/domain/sources/federal-register/C1-2026-11094.xml and
+docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt for "focus group", "60 to 80", "60-80" (with a hyphen and
+with an en dash) and "80 percent".)
 
 **A corollary worth quoting:** the State **must not request** documentation when the hours already visible in
 its own data are sufficient. (Added 2026-12-14: the preamble says this in its section II.I.6.e, at 91 FR 33401, which
 is increment 2.6c's, whose rows will carry it; what § 435.557(c)(1)(i)(B) says is
 person-not-required-to-send-documentation-unless-reliable-information-could-not-verify; decision record 0025; read in
-docs/domain/cms-2454-ifc/2026-11094.xml:1844.)
+docs/domain/cms-2454-ifc/2026-11094.xml:1844.) (Added 2026-12-15: II.I.6.e is increment 2.6d's; decision record 0027.)
 
 ### Documentation posture
 
@@ -677,7 +677,7 @@ frailty-reverified-at-least-every-12-months in docs/domain/community-engagement-
 disability but do **not** qualify for an exclusion or exception, the IFC reminds States they **are required**
 to provide reasonable modifications under § 504, § 1557, and the ADA. (Added 2026-12-14: the preamble says this in
 its section II.I.7.e, at 91 FR 33407, which is increment 2.6c's, whose rows will carry it; decision record 0025; read
-in docs/domain/cms-2454-ifc/2026-11094.xml:1960.)
+in docs/domain/cms-2454-ifc/2026-11094.xml:1960.) (Added 2026-12-15: it is increment 2.6d's; decision record 0027.)
 
 ---
 
@@ -816,12 +816,13 @@ that are not taxable, and so excluded from MAGI,
 cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi, which answers the questions "Does
 supplemental security income count in the MAGI-based income tested for community engagement?" and "Does child support
 received count in the MAGI-based income tested for community engagement?" in docs/domain/open-questions.md; read in
-docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2251 and :2266.) (Corrected
+docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2270 and :2285.) (Corrected
 2026-12-14: said ":2242" and ":2257"; full review 2026-12-14, red team R4-7.)
 
 The correction of the error "Seasonal work means ≤ 6 months a year" says there is no verification rule. (Added
 2026-12-13: no row covers this yet; the rows on verification are increments 2.6a's and 2.6b's.) (Added 2026-12-14:
 the preamble on verifying each activity, its section II.I.6, is increment 2.6c's, not 2.6a's; decision record 0025.)
+(Added 2026-12-15: section II.I.6 is increment 2.6d's, not 2.6c's; decision record 0027.)
 
 ---
 

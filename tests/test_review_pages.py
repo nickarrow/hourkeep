@@ -431,6 +431,8 @@ MANIFEST = {"sources": [
      "cited_url": "https://example.gov/sec45R.htm", "retrievals": [{"served_url": "https://example.gov/45R.htm"}]},
     {"path": "docs/domain/sources/govinfo/26-usc-5000a-2024-edition-2026-12-02.html",
      "cited_url": "https://example.gov/sec5000A.htm", "retrievals": [{"served_url": "https://example.gov/5000A.htm"}]},
+    {"path": "docs/domain/sources/cms/faq-93181-2026-12-15.html", "cited_url": "https://example.gov/faq93181",
+     "retrievals": [{"served_url": "https://example.gov/served-faq93181"}]},
 ]}
 
 
@@ -569,6 +571,23 @@ class CitationLinkTest(unittest.TestCase):
         self.assertLinks("CMS SMD 26-001, p. 9", "CMS SMD 26-001, p. 9", manifest={"sources": []})
         self.assertLinks("CMS SMD 26-006, p. 2", "CMS SMD 26-006, p. 2", manifest={"sources": []})
         self.assertLinks("10 CCR 2505-10 8.057.5.A", "10 CCR 2505-10 8.057.5.A", manifest={"sources": []})
+
+    def test_a_cms_faq_links_to_the_address_the_manifest_cites_for_its_stored_copy_found_by_its_number(self):
+        self.assertLinks("CMS, Medicaid and CHIP FAQ, 2012-05-21, medicaid.gov/faq/2020-04-14/93181",
+                         "CMS, Medicaid and CHIP FAQ, 2012-05-21, "
+                         "[medicaid.gov/faq/2020-04-14/93181](https://example.gov/faq93181)")
+        self.assertLinks("CMS, Medicaid and CHIP FAQ, 2013-08-09, medicaid.gov/faq/2020-04-13/92581; "
+                         "CMS, Medicaid and CHIP FAQ, 2012-05-21, medicaid.gov/faq/2020-04-14/93181",
+                         "CMS, Medicaid and CHIP FAQ, 2013-08-09, medicaid.gov/faq/2020-04-13/92581; "
+                         "CMS, Medicaid and CHIP FAQ, 2012-05-21, "
+                         "[medicaid.gov/faq/2020-04-14/93181](https://example.gov/faq93181)")
+
+    def test_a_cms_faq_with_no_stored_copy_of_its_own_number_is_left_as_text(self):
+        for citation in ("CMS, Medicaid and CHIP FAQ, 2013-08-09, medicaid.gov/faq/2020-04-13/92581",
+                         "CMS, Medicaid and CHIP FAQ, 2012-05-21, medicaid.gov/faq/2020-04-14/931810",
+                         "CMS, Medicaid and CHIP FAQ, 2012-05-21, medicaid.gov/faq/2020-04-14/9318"):
+            with self.subTest(citation=citation):
+                self.assertLinks(citation, citation)
 
     def test_a_cms_letter_links_only_to_its_own_stored_copy(self):
         manifest = {"sources": [MANIFEST["sources"][0]]}

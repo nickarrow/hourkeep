@@ -143,6 +143,10 @@ disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435
 Which governs is not picked. Whether a State uses the period turns on its choice and on CMS's approval; whether a
 person has shown compliance is the agency's determination. (Added 2026-12-02; read in
 docs/domain/sources/cms/smd-26-006.txt:50 to :52.)
+These are the 30 days of the notice of noncompliance; whether they also give the reasonable period of 42 CFR
+435.952(c)(2)(iii) at application and renewal is the open question "At application and renewal, do the 30 days of 42 CFR
+435.558 give the reasonable period of 42 CFR 435.952(c)(2)(iii)?", in the topic on what a person may be asked for,
+`what-a-person-may-be-asked-for.md`. (Added 2026-12-15; full review 2026-12-15, cold reader R5-2.)
 
 - The state must give the person 30 calendar days to make a satisfactory showing, beginning on the date they receive
   the notice of noncompliance. The notice counts as received 5 days after the date on it, unless the person shows

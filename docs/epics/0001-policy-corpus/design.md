@@ -463,13 +463,17 @@ and, as a target the checker does not count, about 1,500 words.
 A topic file is `references/<name>.md`, its name lowercase words joined by hyphens, with no frontmatter. Its first line
 is `# <title>`, and the title is the `##` heading of one topic in the extract, written exactly as the heading is, so the
 topic's one title, which decision record 0006 sets for eight topics, decision record 0019 for the ninth, on renewals
-every 6 months, decision record 0020 for the tenth, on household income, and decision record 0025 for the eleventh, on
-what a person may be asked for, cannot drift between the two. (Corrected 2026-12-04: said "which decision record 0006
-sets"; decision record 0019; fix check 2026-12-04, FC-O-6.) (Corrected 2026-12-13: said "which decision record 0006 sets
-for eight topics and decision record 0019 for the ninth, on renewals every 6 months,"; decision record 0020.) (Corrected
-2026-12-14: said "which decision record 0006 sets for eight topics, decision record 0019 for the ninth, on renewals
-every 6 months, and decision record 0020 for the tenth, on household income,"; decision record 0025.) No two topic files
-share a title.
+every 6 months, decision record 0020 for the tenth, on household income, decision record 0025 for the eleventh, on what
+a person may be asked for, whose present title decision record 0027 sets, and decision record 0027 for two more, on the
+state's data sources and its verification plan and on how each activity and exclusion is verified, cannot drift between
+the two. (Corrected 2026-12-04: said "which decision record 0006 sets"; decision record 0019; fix check 2026-12-04,
+FC-O-6.) (Corrected 2026-12-13: said "which decision record 0006 sets for eight topics and decision record 0019 for the
+ninth, on renewals every 6 months,"; decision record 0020.) (Corrected 2026-12-14: said "which decision record 0006 sets
+for eight topics, decision record 0019 for the ninth, on renewals every 6 months, and decision record 0020 for the
+tenth, on household income,"; decision record 0025.) (Corrected 2026-12-15: said "which decision record 0006 sets for
+eight topics, decision record 0019 for the ninth, on renewals every 6 months, decision record 0020 for the tenth, on
+household income, and decision record 0025 for the eleventh, on what a person may be asked for,"; decision record 0027.)
+No two topic files share a title.
 Every `.md` file directly in `references/` is linked from `## Topics`, and every link there names a file that exists.
 Prose may stand under the title or at the start of a group, and holds no rule; it is left to review. Where two sources
 conflict on a row, prose at the start of the row's group says so, names what each says and picks no side, and the
@@ -687,7 +691,13 @@ as `§ 431.206(c)(2)`, where the question's text names 42 CFR and no other title
 in "§ 431.206(c)(2), (c)(3) or (c)(4)", stays text, and so does any Colorado section. Colorado's draft 10 CCR 2505-10
 8.100 links to the address the manifest records for the stored draft. A citation of CMS's letter SMD 26-001 or
 SMD 26-006 links to the address the manifest records for the stored letter, and a letter not stored stays text.
-(Added 2026-12-02.) A citation of the Social Security Act links to the
+(Added 2026-12-02.) A citation of a CMS Medicaid and CHIP FAQ by its address, `medicaid.gov/faq/<date>/<number>`, the
+date written YYYY-MM-DD, links to the address the manifest cites for the stored copy of that number,
+`docs/domain/sources/cms/faq-<number>-<date>.html`, or, where it cites none, the first address it records the copy as
+served from. The copy is found by the number, not by the date in the address, and where the manifest holds more than one
+copy of a number, the last it lists is linked. An FAQ not stored, or an address in an open question's text or a Note,
+stays text. (Added 2026-12-15; full review 2026-12-15, mechanism R2-3.)
+A citation of the Social Security Act links to the
 section's page in SSA's Compilation, whatever paragraph it names: `SSA 1614` to
 https://www.ssa.gov/OP_Home/ssact/title16b/1614.htm and `SSA 1902` to
 https://www.ssa.gov/OP_Home/ssact/title19/1902.htm; a citation of any other section of the Act stays text. A citation of

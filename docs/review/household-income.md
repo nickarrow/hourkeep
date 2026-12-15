@@ -512,7 +512,7 @@ Whether a household member is expected to be required to file a tax return turns
 ### cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi
 
 - The rule: CMS's guidance on MAGI says supplemental security income (SSI), Temporary Assistance to Needy Families (TANF), veterans' disability, workers' compensation, child support, federal tax credits, and cash assistance are common types of income that are not taxable, in answer to what some examples are of income that is not considered taxable, and therefore excluded from MAGI; and, on section 1931 and Transitional Medical Assistance, that child support is not counted as income under MAGI-based methodologies.
-- From: CMS, Medicaid and CHIP FAQ, 2013-08-09, medicaid.gov/faq/2020-04-13/92581; CMS, Medicaid and CHIP FAQ, 2012-05-21, medicaid.gov/faq/2020-04-14/93156
+- From: CMS, Medicaid and CHIP FAQ, 2013-08-09, [medicaid.gov/faq/2020-04-13/92581](https://www.medicaid.gov/faq/2020-04-13/92581); CMS, Medicaid and CHIP FAQ, 2012-05-21, [medicaid.gov/faq/2020-04-14/93156](https://www.medicaid.gov/faq/2020-04-14/93156)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-13 by an AI agent reading the stored text.

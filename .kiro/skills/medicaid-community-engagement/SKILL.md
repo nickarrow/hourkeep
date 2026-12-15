@@ -79,6 +79,9 @@ cross-check.
 - [How the state verifies: reliable information first, then what a person sends](references/how-the-state-verifies.md):
   how a state checks its records before asking a person, when it may ask, what documents it may require before and
   from 2028, what else it must accept, and the order of checks. Read it before answering those.
+- [What a person may be asked for](references/what-a-person-may-be-asked-for.md): when a state may ask for more, the
+  explanation or documents it may seek, the time to send them, no denial before asking, financial data from other
+  agencies, pregnancy, date of birth and household, and self-attestation. Read it before answering those.
 
 ## Precedence
 

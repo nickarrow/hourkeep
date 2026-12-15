@@ -367,13 +367,14 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   notice", on conditions it names. (Corrected 2026-12-01: said "2026-11-16: CMS and the Department of Education's
   Federal Student Aid publish notice of a new matching program", "Privacy Act; Matching Program" and "Event: its
   publication, and the matching program's start."; Federal Register API, read 2026-12-01, not stored.) Rows: none yet;
-  it bears on the verification rows of increments 2.6b and 2.6c, since the match reports an enrollment status that
+  it bears on the verification rows of increments 2.6b and 2.6d, since the match reports an enrollment status that
   the school or institution determines under 42 CFR 435.552(c), school-determines-enrollment-status. (Corrected
   2026-12-01: said "it bears on the rows on school and on verification that increments 2.4 and 2.6b write."; the
   notice, 91 FR 73601 to 73602, read 2026-12-01, not stored, gives the match as a way to verify enrollment.) (Added
   2026-11-13; the Federal Register's public inspection copy, read 2026-11-13, not stored.) (Corrected 2026-12-14: said
   "the rows on verification that increment 2.6b writes"; decision record 0025, which gives the preamble's section
-  II.I.6 on verifying each activity, school among them, to increment 2.6c.)
+  II.I.6 on verifying each activity, school among them, to increment 2.6c.) (Corrected 2026-12-15: said "increments 2.6b
+  and 2.6c"; decision record 0027, which gives the preamble's section II.I.6 to increment 2.6d.)
 - A final rule or a further correction notice for the interim final rule. Rows: every row citing a section the
   interim final rule adds or amends, 42 CFR 435.550 through 435.563 among them, and every row whose Tier is
   preamble, all of which rest on the interim final rule's preamble. (Corrected 2026-11-14: said "Every row citing
@@ -627,10 +628,50 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `person-not-required-to-send-documentation-unless-reliable-information-could-not-verify`, the second and third of
   which name the amendment in their Recheck; and increment 2.6c's rows on the section when they land (decision record
   0025). (Added 2026-12-14; read in the rows' Notes and Recheck in docs/domain/community-engagement-extract.md and in
-  the manifest entry of the stored section.)
+  the manifest entry of the stored section.) Increment 2.6c's rows landed in the topic on what a person may be asked
+  for, and the 24 of them whose Recheck names an amendment of 42 CFR 435.952 are rows of this item: every row of that
+  topic from `state-must-determine-or-renew-eligibility-on-reasonably-compatible-information` to
+  `cms-faq-states-have-broad-flexibility-under-435-956-and-may-accept-self-attestation-of-former-foster-care-status` but
+  the 4 on § 435.948(a) and (b),
+  `agency-must-request-financial-information-from-other-agencies-and-programs-to-the-extent-it-is-useful`,
+  `financial-information-on-wages-earnings-unearned-income-and-resources-from-swica-irs-ssa-and-named-programs`,
+  `financial-information-on-eligibility-or-enrollment-from-snap-tanf-and-other-insurance-affordability-programs` and
+  `financial-information-available-through-the-section-435-949-electronic-service-must-be-obtained-through-it`. (Added
+  2026-12-15; decision record 0027; read in the rows' Recheck in docs/domain/community-engagement-extract.md.)
+- An amendment of 42 CFR 435.948 or 435.956 on eCFR, stored as of 2026-12-10 in
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml and 42-cfr-435.956.xml, which eCFR gave as last amended
+  2017-01-01 and 2024-06-03. Event: eCFR shows an amendment of either section. Rows: the 12 rows of the topic on what a
+  person may be asked for whose Recheck names an amendment of either,
+  `section-435-948-codifies-section-1137-and-435-952-applies-to-financial-and-non-financial-verification`,
+  `applicants-cannot-decline-the-irs-match-but-may-present-alternative-documentation`,
+  `states-decide-when-financial-data-are-useful-and-no-denial-simply-because-wage-data-may-not-be-up-to-date`,
+  `agency-must-request-financial-information-from-other-agencies-and-programs-to-the-extent-it-is-useful`,
+  `financial-information-on-wages-earnings-unearned-income-and-resources-from-swica-irs-ssa-and-named-programs`,
+  `financial-information-on-eligibility-or-enrollment-from-snap-tanf-and-other-insurance-affordability-programs`,
+  `financial-information-available-through-the-section-435-949-electronic-service-must-be-obtained-through-it`,
+  `state-may-approve-on-self-attested-financial-information-and-match-after-enrollment-or-match-first`,
+  `agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible`,
+  `agency-may-verify-date-of-birth-and-household-under-section-435-945a-or-other-reasonable-procedures`,
+  `cms-faq-self-attestation-permitted-for-all-factors-of-eligibility-except-as-required-by-law` and
+  `cms-faq-states-have-broad-flexibility-under-435-956-and-may-accept-self-attestation-of-former-foster-care-status`.
+  (Added 2026-12-15; decision record 0027; read in the rows' Recheck in docs/domain/community-engagement-extract.md and
+  in the manifest entries of the stored sections.)
+- A revision or withdrawal of CMS's FAQ 93181 or 91841 on medicaid.gov, stored as served on 2026-12-15 in
+  docs/domain/sources/cms/faq-93181-2026-12-15.html and faq-91841-2026-12-15.html. Event: medicaid.gov revises or
+  withdraws either. Rows:
+  `cms-faq-states-have-broad-flexibility-under-435-956-and-may-accept-self-attestation-of-former-foster-care-status` and
+  `cms-faq-self-attestation-permitted-for-all-factors-of-eligibility-except-as-required-by-law`, each of whose Recheck
+  names a revision or withdrawal of its FAQ. (Added 2026-12-15; decision record 0027; read in the rows' Recheck in
+  docs/domain/community-engagement-extract.md and in the manifest entries of the stored sources.)
 - 2028-01-01: 42 CFR 435.557(b)(2)(ii) applies from this date, and (b)(2)(i), which applies before it, no longer does.
-  No row changes on the date: each states its paragraph's date, and a session answering on or after it applies
-  (b)(2)(ii). Rows: `before-2028-state-may-require-documentation-or-accept-other-information`,
+  No row changes on the date: each states its paragraph's date, which the paragraphs tie to what the agency may or must
+  require, docs/domain/sources/federal-register/C1-2026-11094.xml:50 "Before January 1, 2028, the agency may require
+  documentation or accept other information" and :51 "Beginning on January 1, 2028"; the stored sources read here do not
+  say which paragraph governs a request made before the date and answered after it, which the open question "Which rule
+  of 42 CFR 435.557(b)(2) governs a request for information made before January 1, 2028 and answered on or after it?"
+  asks, and a session picks no side. (Corrected 2026-12-15: said "and a session answering on or after it applies
+  (b)(2)(ii)."; full review 2026-12-15, red team R4-1; read in docs/domain/sources/federal-register/C1-2026-11094.xml:50
+  and :51.) Rows: `before-2028-state-may-require-documentation-or-accept-other-information`,
   `from-2028-state-must-require-documentation-whenever-reasonably-available`,
   `from-2028-documentation-generally-required-unless-none-exists-or-is-reasonably-available`,
   `through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available`,
@@ -640,7 +681,25 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   requires documentation under 42 CFR 435.557(b)(2)(i)?" and "Until when may a State accept other information to
   verify a dependent's relationship for the travel hardship when documentation is reasonably available?". (Added
   2026-12-14; read in docs/domain/sources/federal-register/C1-2026-11094.xml:50 and :51, and in the rows' Recheck in
-  docs/domain/community-engagement-extract.md.)
+  docs/domain/community-engagement-extract.md.) Rows also: the 7 rows of the topic on what a person may be asked for
+  whose Notes say the stored sources read there do not say whether § 435.952 governs what the agency may ask for from
+  this date, `no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible`,
+  `data-not-reasonably-compatible-agency-must-seek-additional-information-from-the-individual`,
+  `additional-information-may-be-a-statement-which-reasonably-explains-the-discrepancy`,
+  `other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective`,
+  `agency-must-provide-a-reasonable-period-to-furnish-additional-information`,
+  `agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-available`
+  and `documentation-requests-limited-to-where-an-electronic-data-match-would-not-be-effective`, each of which but
+  `no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible` names the
+  date in its Recheck; and the 4 more of that topic whose Recheck names the date,
+  `states-may-but-are-not-mandated-to-accept-self-attestation-unless-the-statute-requires-other-procedures`,
+  `state-retains-discretion-to-determine-the-length-of-the-reasonable-period-to-furnish-information`,
+  `cms-faq-self-attestation-permitted-for-all-factors-of-eligibility-except-as-required-by-law` and
+  `cms-faq-states-have-broad-flexibility-under-435-956-and-may-accept-self-attestation-of-former-foster-care-status`.
+  Open questions also: "From 2028, do 42 CFR 435.952(c)(2) and (c)(3) govern what a State may ask for under 42 CFR
+  435.557(b)(2)(ii) and (iii)?" and "Which rule of 42 CFR 435.557(b)(2) governs a request for information made before
+  January 1, 2028 and answered on or after it?". (Added 2026-12-15; decision record 0027; read in the rows' Note and
+  Recheck in docs/domain/community-engagement-extract.md.)
 - CMS guidance on verifying compliance under 42 CFR 435.557, such as an FAQ, a community engagement verification plan
   template or its instructions, or a model request for information; and CMS's informational bulletin of 2025-12-08 on
   section 71119, https://www.medicaid.gov/federal-policy-guidance/downloads/cib12082025.pdf, which research L2 lists as
@@ -649,7 +708,11 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `period-of-enrollment-defined` to
   `burden-estimate-56-percent-due-for-renewal-verified-ex-parte-and-8-8-million-provide-information`, 37 of which name
   CMS guidance in their Recheck. (Added 2026-12-14; read in docs/domain/research/2026-10-16-policy/L2-cms-guidance.md:46
-  and in the rows' Recheck in docs/domain/community-engagement-extract.md.)
+  and in the rows' Recheck in docs/domain/community-engagement-extract.md.) Rows also: the 26 rows of the topic on what
+  a person may be asked for from `state-must-determine-or-renew-eligibility-on-reasonably-compatible-information` to
+  `agency-may-verify-date-of-birth-and-household-under-section-435-945a-or-other-reasonable-procedures`, each of which
+  names CMS guidance under § 435.557 in its Recheck. (Added 2026-12-15; decision record 0027; read in the rows' Recheck
+  in docs/domain/community-engagement-extract.md.)
   On 2026-12-14 a document that may be such guidance was found: "Key Functional Requirements for Community Engagement
   Implementation", its footer "Updated Aug. 2026", at
   https://enterprise-cmcs.github.io/wftca/documents/Post-IFC_MVP_Refresh_Final.pdf, fetched at 2026-12-14T17:18:55Z,
@@ -658,7 +721,10 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   the 45 rows on 2026-12-14, it changes none of them and narrows no open question further than CMS's overview slide deck
   of 2026-07-27 does; whether to store it is for increment 2.6c's inventory, under decision records 0015 and 0022.
   (Added 2026-12-14; full review 2026-12-14, corpus R3-8; read in the copy fetched at 2026-12-14T17:18:55Z, lines 2, 6
-  to 8 and 28.)
+  to 8 and 28.) The inventory of 2026-12-15 weighed it, and decision record 0027 gives the decision on it to increment
+  2.6d; the owner's decision of 2026-12-15, to store it as agency guidance, is recorded in that increment's section of
+  the delivery plan. (Added 2026-12-15; decision record 0027; read in
+  docs/decisions/0027-give-2.6cs-preamble-sections-an-increment-of-their-own-and-2.6b-a-topic-of-its-own.md:69 to :70.)
 - A published text, from CMS, a court or a state, that speaks to an open question holding a working answer or an
   understanding (decision record 0023). Event: such a text on any of these: "Are the 5 days after which a notice of
   noncompliance or a notice of action counts as received counted as calendar days?", "Is the date a notice of

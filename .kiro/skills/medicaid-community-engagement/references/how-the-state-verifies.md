@@ -10,17 +10,26 @@ the paragraph of section II.I.6 that restates (c)(1)(i)(B); slides 32 to 34 of C
 on the interim final rule; and the preamble's estimate of the burden of the information collection at 91 FR 33434.
 
 The rest of § 435.557 is elsewhere: (d), checks between renewals, in the topic on which months are checked,
-`which-months-and-when-it-starts.md`; (e) in rows increment 2.6b will add to this file; (f), medical frailty, in the
-topic on people who are medically frail, `medically-frail-or-special-medical-needs.md`; and (g), the exceptions, in the
-topic on exceptions for a month, `mandatory-exceptions-and-short-term-hardship.md`. Increment 2.6c's topic, "What a
-person may be asked for, and how each activity and exclusion is verified", will hold the rules of 42 CFR 435.952 on what
-a person may be asked for and the preamble on verifying each activity and each exclusion, under decision record 0025;
-until it lands, the items here name § 435.952 only as their rows' Rules do. The Notes of
-before-2028-state-may-require-documentation-or-accept-other-information and
+`which-months-and-when-it-starts.md`; (e) in increment 2.6b's topic, "The state's data sources and its verification
+plan" (Corrected 2026-12-15: said "(e) in rows increment 2.6b will add to this file"; decision record 0027.); (f),
+medical frailty, in the topic on people who are medically frail, `medically-frail-or-special-medical-needs.md`; and (g),
+the exceptions, in the topic on exceptions for a month, `mandatory-exceptions-and-short-term-hardship.md`. The topic on
+what a person may be asked for, `what-a-person-may-be-asked-for.md`, holds the rules of 42 CFR 435.952 on what a person
+may be asked for, and increment 2.6d's topic, "How each activity and exclusion is verified", will hold the preamble on
+verifying each activity and each exclusion, under decision record 0027; the items here name § 435.952 only as their
+rows' Rules do. (Corrected 2026-12-15: said "Increment 2.6c's topic, "What a person may be asked for, and how each
+activity and exclusion is verified", will hold the rules of 42 CFR 435.952 on what a person may be asked for and the
+preamble on verifying each activity and each exclusion, under decision record 0025; until it lands, the items here";
+decision record 0027.) The Notes of before-2028-state-may-require-documentation-or-accept-other-information and
 person-must-have-chance-to-furnish-information-before-denial-on-reliable-information quote § 435.952(c)(2), on a
 statement that reasonably explains a discrepancy, (c)(2)(iii), on a reasonable period to furnish information, and (d),
-on denial or termination, whose rows come with increment 2.6c under decision record 0025, and these items state no rule
-of them.
+on denial or termination, whose rows are in the topic on what a person may be asked for,
+data-not-reasonably-compatible-agency-must-seek-additional-information-from-the-individual,
+additional-information-may-be-a-statement-which-reasonably-explains-the-discrepancy,
+agency-must-provide-a-reasonable-period-to-furnish-additional-information and
+no-denial-termination-or-reduction-unless-agency-sought-more-information-and-gave-notice-and-hearing-rights, under
+decision record 0027 (Corrected 2026-12-15: said "whose rows come with increment 2.6c under decision record 0025"; full
+review 2026-12-15, red team R4-4.), and these items state no rule of them.
 
 Each item restates one row of `docs/domain/community-engagement-extract.md` in short form, and where an item and its row
 differ, the row wins. Paths that begin with docs/ are from the repository root, not from this skill's folder. Each item
@@ -214,6 +223,12 @@ side.
 In no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available, the words "where none exists
 or is reasonably available" are as printed; read as printed, "none" is the subject of both verbs, so they say where none
 exists or none is reasonably available, and that is a reading.
+Which of before-2028-state-may-require-documentation-or-accept-other-information and
+from-2028-state-must-require-documentation-whenever-reasonably-available governs a request for information made before
+January 1, 2028 and answered on or after it is the open question "Which rule of 42 CFR 435.557(b)(2) governs a request
+for information made before January 1, 2028 and answered on or after it?": each paragraph ties its date to what the
+agency may or must require, neither says which governs such a request, and these items pick no side. (Added 2026-12-15;
+full review 2026-12-15, red team R4-1.)
 - Except with respect to verifying an individual is a specified excluded individual on the basis of being medically
   frail or otherwise having special medical needs as defined at § 435.554(c)(5), and subject to § 435.557(g)(1), when
   there is no reliable information available to the State or the reliable information available to the State is not

@@ -443,7 +443,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   more-frequent-check-notice-after-data-check; that no separate request comes first is the preamble's. Lines 2068
   and 2070 sit on 91 FR 33412, between the page markers at :2036 and :2074. The preamble calls this Option 1 for
   paragraph (b)(3). § 435.952 is stored, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml, and its paragraph (d)
-  is rowed by increment 2.6c under decision record 0025; it was not read for this row.
+  is rowed by increment 2.6c under decision record 0025; it was not read for this row. (Added 2026-12-15: paragraph (d)
+  is rowed in
+  no-denial-termination-or-reduction-unless-agency-sought-more-information-and-gave-notice-and-hearing-rights, with the
+  2012 preamble on it in no-denial-or-termination-on-data-matches-without-an-opportunity-to-validate-or-dispute and
+  paragraph-d-covers-every-verification-rule-and-does-not-preclude-approval-on-electronic-data; compared with them, this
+  row keeps the preamble's words and states no rule of paragraph (d); decision record 0027.)
 - Corrected: 2026-12-14: the Note said "§ 435.952(d) is not stored and was not read for this row."; increment 2.6a
   stored § 435.952 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml, and decision record 0025 gives its
   paragraph (d) to increment 2.6c, which compares this row with it.
@@ -477,7 +482,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   request that is not answered, or not answered sufficiently, is the preamble's, in
   notice-after-unanswered-information-request. The preamble calls this Option 2 for paragraph (b)(3). § 435.952 is
   stored, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml, and its paragraph (d) is rowed by increment 2.6c
-  under decision record 0025; it was not read for this row. The words on the State plan's months are the lead-in of
+  under decision record 0025; it was not read for this row. (Added 2026-12-15: paragraph (d) is rowed in
+  no-denial-termination-or-reduction-unless-agency-sought-more-information-and-gave-notice-and-hearing-rights, with the
+  2012 preamble on it in no-denial-or-termination-on-data-matches-without-an-opportunity-to-validate-or-dispute and
+  paragraph-d-covers-every-verification-rule-and-does-not-preclude-approval-on-electronic-data; compared with them, this
+  row keeps the regulation's words and states no rule of paragraph (d); decision record 0027.) The words on the State
+  plan's months are the lead-in of
   paragraph (b)(3), at C1-2026-11094.xml:153.
 - Corrected: 2026-12-14: the Note said "§ 435.952(d) is not stored and was not read for this row."; increment 2.6a
   stored § 435.952 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml, and decision record 0025 gives its
@@ -511,7 +521,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   more-frequent-check-notice-after-information-request; that the notice follows is the preamble's. Line 2073 sits on
   91 FR 33412 and line 2075 on 91 FR 33413, either side of the page marker at :2074. The preamble calls this Option 2
   for paragraph (b)(3). § 435.952 is stored, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml, and its paragraph
-  (d) is rowed by increment 2.6c under decision record 0025; it was not read for this row.
+  (d) is rowed by increment 2.6c under decision record 0025; it was not read for this row. (Added 2026-12-15: paragraph
+  (d) is rowed in
+  no-denial-termination-or-reduction-unless-agency-sought-more-information-and-gave-notice-and-hearing-rights, with the
+  2012 preamble on it in no-denial-or-termination-on-data-matches-without-an-opportunity-to-validate-or-dispute and
+  paragraph-d-covers-every-verification-rule-and-does-not-preclude-approval-on-electronic-data; compared with them, this
+  row keeps the preamble's words and states no rule of paragraph (d); decision record 0027.)
 - Corrected: 2026-12-14: the Note said "§ 435.952(d) is not stored and was not read for this row."; increment 2.6a
   stored § 435.952 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml, and decision record 0025 gives its
   paragraph (d) to increment 2.6c, which compares this row with it.
@@ -2676,8 +2691,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   specifies (docs/domain/hr1/119hr1enr-title7-part3.md:698), and how the State verifies it is § 435.557, which
   increments 2.2 and 2.6 take. (Added 2026-12-14: § 435.557(a) to (c) are rowed in the topic on how the state verifies,
   from state-must-verify-from-reliable-information-before-asking-the-person, and the preamble on verifying each
-  exclusion, its section II.I.7, is increment 2.6c's; decision record 0025; full review 2026-12-14, corpus R3-9.)
+  exclusion, its section II.I.7, is increment 2.6d's under decision record 0027; decision record 0025; full review
+  2026-12-14, corpus R3-9.)
   Whether a person meets a category is the agency's determination.
+- Corrected: 2026-12-15: the Note said "its section II.I.7, is increment 2.6c's;"; decision record 0027, which gives the
+  preamble's section II.I.7 to increment 2.6d.
 
 ### specified-excluded-individual-meets-one-category
 
@@ -2769,9 +2787,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   (91 FR 33366). How a state verifies an exclusion is § 435.557, which increments 2.2 and 2.6 take. (Added 2026-12-14:
   § 435.557(a) to (c) are rowed in the topic on how the state verifies, from
   state-must-verify-from-reliable-information-before-asking-the-person, and the preamble on verifying each exclusion,
-  its section II.I.7, is increment 2.6c's; decision record 0025; full review 2026-12-14, corpus R3-9.) The definition is
+  its section II.I.7, is increment 2.6d's under decision record 0027; decision record 0025; full review 2026-12-14,
+  corpus R3-9.) The definition is
   in indian-defined-at-447-51 and urban-indian-criteria-at-447-51. Whether a person meets it is the agency's
   determination.
+- Corrected: 2026-12-15: the Note said "its section II.I.7, is increment 2.6c's;"; decision record 0027, which gives the
+  preamble's section II.I.7 to increment 2.6d.
 
 ### indian-defined-at-447-51
 
@@ -3034,8 +3055,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   reverified and a temporary one is reverified at least once every 12 months (:992); how a state verifies an
   exclusion is § 435.557, which increments 2.2 and 2.6 take. (Added 2026-12-14: § 435.557(a) to (c) are rowed in the
   topic on how the state verifies, from state-must-verify-from-reliable-information-before-asking-the-person, and the
-  preamble on verifying each exclusion, its section II.I.7, is increment 2.6c's; decision record 0025; full review
+  preamble on verifying each exclusion, its section II.I.7, is increment 2.6d's under decision record 0027; decision
+  record 0025; full review
   2026-12-14, corpus R3-9.) Whether a person receives compensation at the total rate is the agency's determination.
+- Corrected: 2026-12-15: the Note said "its section II.I.7, is increment 2.6c's;"; decision record 0027, which gives the
+  preamble's section II.I.7 to increment 2.6d.
 
 ### tanf-work-requirement-compliant-excluded
 
@@ -8169,11 +8193,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   must keep the organization's records themselves may do more than the rule asks. The preamble ties the tracking
   to the structured program at docs/domain/cms-2454-ifc/2026-11094.xml:471 "the public or nonprofit organization
   must provide oversight of the activity and have a process in place to track the community service completed by
-  individuals" (91 FR 33355). How the State verifies community service hours is increment 2.6c's under decision
-  record 0025 (:480, section II.I.6.b of the preamble). Whether an organization's process meets this is the agency's
+  individuals" (91 FR 33355). How the State verifies community service hours is increment 2.6d's under decision record
+  0027 (:480, section II.I.6.b of the preamble). Whether an organization's process meets this is the agency's
   determination.
 - Corrected: 2026-12-14: the Note said "How the State verifies community service hours is increment 2.6a's"; decision
   record 0025, which gives the preamble's section II.I.6 to increment 2.6c.
+- Corrected: 2026-12-15: the Note said "How the State verifies community service hours is increment 2.6c's under
+  decision record 0025"; decision record 0027, which gives the preamble's section II.I.6 to increment 2.6d.
 
 ### educational-program-institution-of-higher-education
 
@@ -8625,7 +8651,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   of unpaid work, 7 CFR 273.24(a)(2)(iii) (docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:13), has the work
   verified under standards the State agency sets; the regulation leaves those words out because Medicaid has its own
   verification requirements (docs/domain/cms-2454-ifc/2026-11094.xml:453, footnote 29, 91 FR 33355), which increments
-  2.6a and 2.6c write, the section II.I.6.a the footnote names being 2.6c's under decision record 0025. Line 3561 is on
+  2.6a, 2.6c and 2.6d write, the section II.I.6.a the footnote names being 2.6d's under decision record 0027. Line 3561
+  is on
   91 FR 33470, after the
   page marker on line 3493. Whether a person's unpaid hours are work is the agency's determination.
 - Corrected: 2026-12-09: the Note said "SNAP's definition of unpaid work, 7 CFR 273.24, not stored,
@@ -8635,6 +8662,9 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-14: the Note said "which increment 2.6a writes."; decision record 0025, which gives increment
   2.6c the preamble's section II.I.6, whose part II.I.6.a footnote 29 names; § 435.557(a) to (c) stay increment
   2.6a's.
+- Corrected: 2026-12-15: the Note said "which increments 2.6a and 2.6c write, the section II.I.6.a the footnote names
+  being 2.6c's under decision record 0025."; decision record 0027, which gives the preamble's section II.I.6 to
+  increment 2.6d and keeps § 435.948, § 435.952(b) to (d) and § 435.956(e) and (f) in increment 2.6c.
 
 ### work-program-wioa-title-i
 
@@ -8909,13 +8939,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   supplement its program; (N)(iii), the State agency's list of certified partnerships and its offer of the list to
   household members, the list a fact the State agency holds, at line 195; (N)(iv), the effect on other workers and
   on selection; and (N)(v), the limits on reporting, whose (IV), information for the State agency to verify a
-  participant's work requirements, is cited for increment 2.6c, under decision record 0025, at line 208. Quoted from
+  participant's work requirements, is cited for increment 2.6d, under decision record 0027, at line 208. Quoted from
   govinfo's United States
   Code, 2025 Edition, current through 2026-01-23, whose Amendments note names Public Law 119-21 for subsections (f)
   and (o) and not (d) (its manifest entry). Whether a program is certified is a fact the Secretary and the State
   agency hold.
 - Corrected: 2026-12-14: the Note said "is cited for increment 2.6a at line 208"; decision record 0025, which gives
   the preamble's section II.I.6, on verifying each activity, to increment 2.6c.
+- Corrected: 2026-12-15: the Note said "is cited for increment 2.6c, under decision record 0025, at line 208."; decision
+  record 0027, which gives the preamble's section II.I.6, on verifying each activity, to increment 2.6d.
 
 ### school-determines-enrollment-status
 
@@ -8939,13 +8971,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   Its reasons are the Department of Education's half-time student, which defers to the institution,
   half-time-student-as-the-institution-determines, and SNAP's student rule at 7 CFR 273.5(b)(10), not stored,
   https://www.ecfr.gov/current/title-7/section-273.5. The preamble adds that the status is reported to the
-  National Student Clearinghouse, a data source a State can use to verify enrollment (:523), which increment 2.6c
-  writes under decision record 0025. The statute says "at least half-time" and does not say who decides
+  National Student Clearinghouse, a data source a State can use to verify enrollment (:523), which increment 2.6d writes
+  under decision record 0027. The statute says "at least half-time" and does not say who decides
   (docs/domain/hr1/119hr1enr-title7-part3.md:582). Line 3578 is on 91 FR 33470, after the page marker on line
   3493. A person's enrollment status is a fact the school or institution holds, and whether their enrollment meets
   the requirement is the agency's determination.
 - Corrected: 2026-12-14: the Note said "which increment 2.6a writes."; decision record 0025, which gives the
   preamble's section II.I.6, on verifying each activity, to increment 2.6c.
+- Corrected: 2026-12-15: the Note said "which increment 2.6c writes under decision record 0025."; decision record 0027,
+  which gives the preamble's section II.I.6, on verifying each activity, to increment 2.6d.
 
 ### enrollment-begins-first-day-of-term
 
@@ -9266,7 +9300,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   bureau-of-indian-affairs-student-financial-assistance-excluded and from
   modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts to
   early-delivered-social-security-check-deemed-received-in-next-month (Added 2026-12-13; delivery plan, 2.5b's
-  Delivers.), and how the State verifies the hours is increment 2.6c's under decision record 0025. Line 436 is on 91
+  Delivers.), and how the State verifies the hours is increment 2.6d's under decision record 0027. Line 436 is on 91
   FR 33354, between the page
   markers on lines 418 and 439. Whether a person's hours are work is the agency's determination.
 - Corrected: 2026-12-08: the Note said "Income from self-employment as its own way to meet the requirement is
@@ -9276,6 +9310,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   and :3612.
 - Corrected: 2026-12-14: the Note said "and how the State verifies the hours is increment 2.6a's."; decision record
   0025, which gives the preamble's section II.I.6, on verifying each activity, to increment 2.6c.
+- Corrected: 2026-12-15: the Note said "and how the State verifies the hours is increment 2.6c's under decision record
+  0025."; decision record 0027, which gives the preamble's section II.I.6, on verifying each activity, to increment
+  2.6d.
 
 ### unpaid-internships-and-job-trial-periods-are-work
 
@@ -9919,7 +9956,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   The preamble says the State does not deem a specified excluded individual compliant,
   specified-excluded-individuals-are-not-deemed-compliant, and that a specified excluded individual need not meet the
   definition for the required number of months, the status being verified at application, renewal or on a change in
-  circumstances, which is section II.I.7 on verifying exclusions, increment 2.6c's under decision record 0025:
+  circumstances, which is section II.I.7 on verifying exclusions, increment 2.6d's under decision record 0027:
   docs/domain/cms-2454-ifc/2026-11094.xml:1854 "there is no requirement that an individual who is a specified excluded
   individual meet that definition for the required number of months during the review period" (91 FR 33402). The
   preamble adds that if a State identifies that an applicable individual meets an exclusion, "the person becomes a
@@ -9930,6 +9967,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   determination.
 - Corrected: 2026-12-14: the Note said "increment 2.6a's under decision record 0017:"; decision record 0025, which
   gives the preamble's section II.I.7 to increment 2.6c.
+- Corrected: 2026-12-15: the Note said "increment 2.6c's under decision record 0025:"; decision record 0027, which gives
+  the preamble's section II.I.7 to increment 2.6d.
 
 ### eligibility-notice-states-basis-or-intended-action-and-reasons
 
@@ -13136,7 +13175,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   the 30 days of the notice of noncompliance are told apart in increment 1's renewal-form-and-notice-give-two-periods.
   Footnote 12 cites §§ 435.916(a)(3) (2023) and 435.952(a)-(d), and footnote 13 cites § 435.916(a)(3)(i)(B) (2023)
   (lines 205 and 206, page 5). The 2023 text of § 435.916 is not stored, so the words here are the letter's, and
-  § 435.916 is increment 3's under decision record 0015 and § 435.952 increment 2.6c's under decision record 0025.
+  § 435.916 is increment 3's under decision record 0015 and § 435.952(b) to (d) increment 2.6c's under decision record
+  0025, in the rows from state-must-determine-or-renew-eligibility-on-reasonably-compatible-information to
+  paragraph-d-covers-every-verification-rule-and-does-not-preclude-approval-on-electronic-data, in the topic on what a
+  person may be asked for; the footnote's "435.952(a)-(d)" includes paragraph (a), which that topic leaves out under
+  decision record 0015's first exception.
   The row is kept apart from
   renewal-steps-unchanged-by-six-month-renewals, rather than folded into its Note, since the 30 days is a time a person
   must meet; it restates the letter, and no row here says what § 435.916 itself provides. Whether a person's eligibility
@@ -13144,6 +13187,10 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-14: the Note said "and §§ 435.916 and 435.952 are increment 3's under decision record 0015.";
   decision record 0025, which gives § 435.952(b) to (d) to increment 2.6c, whose own correction of this row names the
   rows that carry them.
+- Corrected: 2026-12-15: the Note said "and § 435.952 increment 2.6c's under decision record 0025."; footnote 12's
+  "435.952(a)-(d)" includes paragraph (a), which the topic on what a person may be asked for leaves out under decision
+  record 0015's first exception, and decision record 0027 keeps § 435.952(b) to (d) in increment 2.6c, whose rows the
+  Note now names.
 
 ### renewal-completed-by-end-of-eligibility-period
 
@@ -14047,13 +14094,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   (line 652). Its next sentence is folded here and gets no row: docs/domain/cms-2454-ifc/2026-11094.xml:654 "basis,
   including hours worked, regardless of the existence of a lower introductory wage in a State.", which ends the
   sentence that States must first attempt to verify community engagement on an ex parte basis (lines 652 to 654).
-  Ex parte verification is § 435.557, increments 2.6a's and 2.6b's, and the preamble's section II.I.6, increment
-  2.6c's under decision record 0025 (decision record 0015's third exception), and the sentence's own point here, that
+  Ex parte verification is § 435.557, increments 2.6a's and 2.6b's, and the preamble's section II.I.6, increment 2.6d's
+  under decision record 0027 (decision record 0015's third exception), and the sentence's own point here, that
   the lower wage changes nothing, is this row's. The
   rate that is used is federal-minimum-wage-7-25-an-hour. Lines 652 and 654 are on 91 FR 33360, after the page marker
   on line 606.
 - Corrected: 2026-12-14: the Note said "Ex parte verification is § 435.557 and the preamble's section II.I.6,
   increments 2.6a's and 2.6b's"; decision record 0025, which gives the preamble's section II.I.6 to increment 2.6c.
+- Corrected: 2026-12-15: the Note said "and the preamble's section II.I.6, increment 2.6c's under decision record 0025";
+  decision record 0027, which gives the preamble's section II.I.6 to increment 2.6d.
 
 ### no-state-minimum-wage-for-the-income-threshold
 
@@ -14184,8 +14233,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   correction that no such test exists, the two named groups being inclusive examples only, and that there is no
   verification rule. The stored definitions, 26 U.S.C. 45R(d)(5)(B) and 29 CFR 500.20(s)(1), set no count of months, and
   "including" makes the two named groups examples within it, not the whole of it; whether there is a verification rule
-  for seasonal status is for increments 2.6b and 2.6c to check, the preamble's section II.I.6 being 2.6c's under
-  decision record 0025, and this row picks no side. The definition opens "For
+  for seasonal status is for increments 2.6b and 2.6d to check, the preamble's section II.I.6 being 2.6d's under
+  decision record 0027, and this row picks no side. The definition opens "For
   purposes of this subsection" (26-usc-45r-2024-edition-2026-12-08.html:64), and § 435.552 takes it by naming it.
   Subparagraph (A), docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:66 "unless the worker works for
   the employer on more than 120 days during the taxable year.", is a rule for the employer's credit and not part of the
@@ -14216,6 +14265,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   record 0025, which gives the preamble's section II.I.6, whose passage on seasonal workers is
   docs/domain/cms-2454-ifc/2026-11094.xml:1847 and :1848, to increment 2.6c, and increment 2.6a's rows on
   § 435.557(a) to (c) give no rule for verifying seasonal status.
+- Corrected: 2026-12-15: the Note said "for increments 2.6b and 2.6c to check, the preamble's section II.I.6 being
+  2.6c's under decision record 0025,"; decision record 0027, which gives the preamble's section II.I.6 to increment
+  2.6d.
 
 ### seasonal-basis-defined
 
@@ -15136,7 +15188,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   to September example, $1,500 a month, in a State that requires 1 month at application (lines 695 and 697), the 2
   months of seasonal work in December to May averaging $500 (line 697). The $580 is the preamble's arithmetic,
   applicable-minimum-wage-is-federal-rate-in-effect-when-applied. The preamble's section on verification restates this
-  reading, increment 2.6c's under § 435.557 and section II.I.6, as decision record 0025 gives it, quoted and not
+  reading, increment 2.6d's under § 435.557 and section II.I.6, as decision record 0027 gives it, quoted and not
   rowed here:
   docs/domain/cms-2454-ifc/2026-11094.xml:1848 "We note that, for seasonal workers, an average income for the preceding
   6 months must be calculated for each month in which an applicable individual is required to demonstrate community
@@ -15153,6 +15205,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   the line as committed at e9f27f9.
 - Corrected: 2026-12-14: the Note said "reading, increment 2.6a's or 2.6b's under § 435.557 and section II.I.6,";
   decision record 0025, which gives the preamble's section II.I.6 to increment 2.6c.
+- Corrected: 2026-12-15: the Note said "increment 2.6c's under § 435.557 and section II.I.6, as decision record 0025
+  gives it,"; decision record 0027, which gives the preamble's section II.I.6 to increment 2.6d.
 
 ### seasonal-average-at-renewal-taken-for-each-month-assessed
 
@@ -16165,7 +16219,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   expects to file a tax return for that taxable year, and does not expect to be claimed as a tax dependent by another
   taxpayer. Its "subject to paragraph (f)(5)" is
   taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules, under procedures the State adopts in
-  accordance with § 435.956(f), which is increment 2.6c's under decision record 0025 and not stored. A spouse living
+  accordance with § 435.956(f), which is increment 2.6c's under decision record 0025, stored at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.956.xml:34 and rowed in
+  agency-may-verify-date-of-birth-and-household-under-section-435-945a-or-other-reasonable-procedures under decision
+  record 0027. A spouse living
   with the individual is in the
   household under (f)(4) whether or not they are claimed,
   married-couple-living-together-each-in-other-spouses-household. Whether a spouse on a joint tax return who does not
@@ -16194,6 +16251,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   claimed, and who is in their household, are the agency's determination.
 - Corrected: 2026-12-14: the Note said "which is increment 2.6b's and not stored."; decision record 0025, which
   gives § 435.956(e) and (f) to increment 2.6c.
+- Corrected: 2026-12-15: the Note said "which is increment 2.6c's under decision record 0025 and not stored."; increment
+  2.6c stored § 435.956 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.956.xml, and decision record 0027, which keeps
+  § 435.956(e) and (f) in increment 2.6c, has its paragraph (f) rowed in
+  agency-may-verify-date-of-birth-and-household-under-section-435-945a-or-other-reasonable-procedures.
 
 ### household-of-individual-claimed-as-tax-dependent-is-claiming-taxpayers
 
@@ -16725,8 +16786,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   out of their household may leave out income (f)(3) counts where the relative is one it names and look for hours they
   do not need. The paragraph reaches (f)(1) only, household-of-taxpayer-not-claimed-as-tax-dependent, whose "subject to
   paragraph (f)(5)" it is. Where it applies, (f)(3) decides whether the individual is in the taxpayer's household,
-  household-of-nonfiler-is-individual-and-relatives-living-with-them. § 435.956(f) is increment 2.6c's under
-  decision record 0025 and not stored;
+  household-of-nonfiler-is-individual-and-relatives-living-with-them. § 435.956(f) is increment 2.6c's under decision
+  record 0025, stored at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.956.xml:34 and rowed in
+  agency-may-verify-date-of-birth-and-household-under-section-435-945a-or-other-reasonable-procedures under decision
+  record 0027;
   it is named here only. The paragraph says "tax year in which Medicaid is sought" where (f)(1) says "taxable year in
   which an initial determination or renewal of eligibility is being made", each as printed. Tax dependent is (b)'s,
   magi-tax-dependent-has-meaning-in-435-4, which gives it the meaning of § 435.4, increment 2.3's tax-dependent-defined,
@@ -16746,6 +16809,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   another individual is their tax dependent, and who is in their household, are the agency's determination.
 - Corrected: 2026-12-14: the Note said "§ 435.956(f) is increment 2.6b's and not stored;"; decision record 0025,
   which gives § 435.956(e) and (f) to increment 2.6c.
+- Corrected: 2026-12-15: the Note said "§ 435.956(f) is increment 2.6c's under decision record 0025 and not stored;";
+  increment 2.6c stored § 435.956 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.956.xml, and decision record 0027,
+  which keeps § 435.956(e) and (f) in increment 2.6c, has its paragraph (f) rowed in
+  agency-may-verify-date-of-birth-and-household-under-section-435-945a-or-other-reasonable-procedures.
 
 ### modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts
 
@@ -18491,11 +18558,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   all applicable data sharing and privacy laws." and :1737 "States must also ensure they do not violate the civil rights
   protections under the ADA, section 504 of the Rehabilitation Act (section 504), section 1557 of the Affordable Care
   Act (section 1557), or any other applicable Federal or State civil rights laws." It reminds States of duties under
-  other laws and adds no condition to § 435.557; none of the Acts it names is stored, and whether those Acts get rows
-  waits for increment 2.6c under decision record 0025. The regulation's paragraph is
+  other laws and adds no condition to § 435.557; none of the Acts it names is stored, and whether those Acts get rows is
+  for increment 2.6d under decision record 0027, whose plan section records the owner's answer. The regulation's
+  paragraph is
   state-must-verify-from-reliable-information-before-asking-the-person. Lines 1720 to 1725 are on 91 FR 33392 and lines
   1727 to 1737 on 91 FR 33393, after the page marker on line 1726. Whether reliable information verifies a person's
   compliance or status is the agency's determination.
+- Corrected: 2026-12-15: the Note said "and whether those Acts get rows waits for increment 2.6c under decision record
+  0025."; decision record 0027, which gives the owner's call on the laws behind reasonable modifications to increment
+  2.6d.
 
 ### state-checks-excluded-status-first-where-possible-without-a-required-order
 
@@ -18697,7 +18768,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   obtained through an electronic data match shall be considered reasonably compatible with income information provided
   by or on behalf of an individual" and :7 "if both the information obtained electronically and the information provided
   by or on behalf of the individual are either above or at or below the applicable standard or other relevant
-  threshold." § 435.952 is increment 2.6c's under decision record 0025, and this row states no rule of it; the sources
+  threshold." (Added 2026-12-15: income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard
+  carries these words; decision record 0027.) § 435.952 is increment 2.6c's under decision record 0025, and this row
+  states no rule of it; the sources
   read here do not say whether its standard reaches the hours of community engagement, which, with what makes the two
   reasonably compatible, is the open question "What makes the State's reliable information reasonably compatible with
   what a person says under 42 CFR 435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?", and this
@@ -18754,7 +18827,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   or" :10 "Other information (which may include documentation), provided that documentation from the individual is
   permitted only to the extent electronic data are not available and establishing a data match would not be effective",
   and its (c)(2)(iii) reads :11 "The agency must provide the individual a reasonable period to furnish any additional
-  information required under paragraph (c) of this section." The sources read here do not say whether that limit on
+  information required under paragraph (c) of this section." (Added 2026-12-15: these words are carried by
+  no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible,
+  data-not-reasonably-compatible-agency-must-seek-additional-information-from-the-individual,
+  additional-information-may-be-a-statement-which-reasonably-explains-the-discrepancy,
+  other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective and
+  agency-must-provide-a-reasonable-period-to-furnish-additional-information, in that order; decision record 0027.) The
+  sources read here do not say whether that limit on
   documentation reaches this paragraph: the preamble,
   through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available, says States may
   require documentation or accept other information and does not name § 435.952(c)(2)(ii); that is the open question
@@ -18769,7 +18848,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   and this row picks no side. From January 1, 2028 the rule is
   from-2028-state-must-require-documentation-whenever-reasonably-available. Line 50 is on 91 FR 39028. Whether a State
   requires documentation or accepts other information is the State's to say, and whether information is reliable or
-  reasonably compatible is the agency's determination.
+  reasonably compatible is the agency's determination. (Added 2026-12-15: which of the two rules governs a request made
+  before January 1, 2028 and answered on or after it is the open question "Which rule of 42 CFR 435.557(b)(2) governs a
+  request for information made before January 1, 2028 and answered on or after it?"; full review 2026-12-15, red team
+  R4-1.)
 
 ### from-2028-state-must-require-documentation-whenever-reasonably-available
 
@@ -18807,7 +18889,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   rules are state-must-accept-other-information-when-no-documentation-is-reasonably-available and
   no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available. Before that date the rule is
   before-2028-state-may-require-documentation-or-accept-other-information. Line 51 is on 91 FR 39028. Whether
-  documentation is reasonably available to a person is the agency's determination.
+  documentation is reasonably available to a person is the agency's determination. (Added 2026-12-15: which of the two
+  rules governs a request made before January 1, 2028 and answered on or after it is the open question "Which rule of 42
+  CFR 435.557(b)(2) governs a request for information made before January 1, 2028 and answered on or after it?"; full
+  review 2026-12-15, red team R4-1.)
 
 ### state-must-accept-other-information-when-no-documentation-is-reasonably-available
 
@@ -18979,7 +19064,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   may not deny or terminate eligibility or reduce benefits for any individual on the basis of information received in
   accordance with regulations under" and :13 "unless the agency has sought additional information from the individual in
   accordance with paragraph (c) of this section, and provided proper notice and hearing rights to the individual in
-  accordance with this subpart and subpart E of part 431." Part 431 subpart E is increment 1's, in
+  accordance with this subpart and subpart E of part 431." (Added 2026-12-15:
+  no-denial-termination-or-reduction-unless-agency-sought-more-information-and-gave-notice-and-hearing-rights carries
+  these words; decision record 0027.) Part 431 subpart E is increment 1's, in
   hearing-required-on-request and the rows near it. The sections whose showing the paragraph names are rowed in their
   topics, as state-must-verify-from-reliable-information-before-asking-the-person says. The preamble restates the
   paragraph, docs/domain/cms-2454-ifc/2026-11094.xml:1764 "provide individuals the opportunity to furnish information
@@ -19010,7 +19097,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   and the preamble's list for the short-term hardship request is in individual-acting-on-behalf-defined, which also
   names § 435.907(a) as not stored. The preamble says there docs/domain/cms-2454-ifc/2026-11094.xml:1412 "Section
   435.907(a) requires that States accept from the particular individuals described in that regulation" any documentation
-  required to establish eligibility. Paragraph (b)(4) is also named by § 435.557(g)(1), on a change report, in
+  required to establish eligibility. (Added 2026-12-15: the 2012 preamble's words at
+  docs/domain/sources/federal-register/2012-6560.xml:1678 "individuals must be able to submit documents needed for
+  verification purposes in the same manner as the application" are quoted in
+  agency-must-provide-a-reasonable-period-to-furnish-additional-information; decision record 0027.) Paragraph (b)(4) is
+  also named by § 435.557(g)(1), on a change report, in
   state-may-elect-not-to-seek-more-on-a-mandatory-exception. Line 56 is on 91 FR 39028. Whether a given person may
   submit for another is the agency's determination.
 
@@ -19167,7 +19258,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   § 435.952(c)(2)(ii), which (b)(2)(i) brings in, and the regulation's row,
   before-2028-state-may-require-documentation-or-accept-other-information, quotes it; whether its limit reaches this
   choice is the open question "Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State
-  that requires documentation under 42 CFR 435.557(b)(2)(i)?". This row states the same side as
+  that requires documentation under 42 CFR 435.557(b)(2)(i)?". (Added 2026-12-15: § 435.952(c)(2)(ii) is rowed in
+  other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective; decision
+  record 0027.) This row states the same side as
   that row of the conflict on the travel hardship: through December 31, 2027 here, and through January 31, 2027 in the
   travel hardship passage at :2008, whose row is state-verifies-the-relationship-to-a-dependent, and the conflict is the
   open question "Until when may a State accept other information to verify a dependent's relationship for the travel
@@ -19371,7 +19464,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   (b)(2)(i) to (b)(2)(iii) it names. § 435.557 does not define "reasonably compatible", and that row's Note quotes
   § 435.952(c)(1), docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:7 "Income information obtained through an
   electronic data match shall be considered reasonably compatible with income information provided by or on behalf of an
-  individual", which is increment 2.6c's under decision record 0025 and of which this row states no rule. What makes the
+  individual", which is increment 2.6c's under decision record 0025 and of which this row states no rule. (Added
+  2026-12-15: income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard carries these
+  words; decision record 0027.) What makes the
   two reasonably compatible is the open question "What makes the State's reliable information reasonably compatible with
   what a person says under 42 CFR 435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?". The
   preamble restates the paragraph word for word in
@@ -19384,9 +19479,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   individual.", and is folded into this row and gets none: it names § 435.557(b), (b)(2) and § 435.558 and adds no
   condition, and it speaks of compliance where this paragraph speaks of information needed by the agency, which this row
   keeps. It is counted with increment 2.6a, as decision record 0025's table counts it; the other passages of section
-  II.I.6 are increment 2.6c's under that record. Line 71 is on 91 FR 39029, lines 59 and 60 on 91 FR 39028, line 1782 on
+  II.I.6 are increment 2.6d's under decision record 0027. Line 71 is on 91 FR 39029, lines 59 and 60 on 91 FR 39028,
+  line 1782 on
   91 FR 33397 and line 1807 on 91 FR 33398, after the page marker on line 1801. Whether the State's information could
   verify what it needs, and whether it is reasonably compatible with what a person said, is the agency's determination.
+- Corrected: 2026-12-15: the Note said "the other passages of section II.I.6 are increment 2.6c's under that record.";
+  decision record 0027, which gives the preamble's section II.I.6 to increment 2.6d.
 
 ### state-need-not-keep-checking-once-verified-unless-an-exclusion-may-apply
 
@@ -19668,10 +19766,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/federal-register/C1-2026-11094.xml:47 "policies and procedures for verifying compliance with the
   community engagement requirement under this subpart" and its data sources, and the slide names no provision for them
   beyond its footer; this row gives them as the deck's. They bear on the preamble's account of auditable community
-  service records, the ledger's finding L8-19, whose row is increment 2.6c's under decision record 0025. The slide was
+  service records, the ledger's finding L8-19, whose row is increment 2.6d's under decision record 0027. The slide was
   also read on its rendered page in the stored PDF, docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.pdf.
   Whether the State's information verifies a person's compliance, exception or exclusion, and whether it is reasonably
   compatible with what they reported, is the agency's determination.
+- Corrected: 2026-12-15: the Note said "whose row is increment 2.6c's under decision record 0025."; decision record
+  0027, which gives the preamble's section II.I.6, where its account of auditable community service records is, to
+  increment 2.6d.
 
 ### cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028
 
@@ -19715,7 +19816,18 @@ that person met it, is the agency's decision, and nothing here decides it.
   required to verify", and it does not carry (b)(3)'s :55 "before terminating or denying eligibility based on reliable
   information available to the State" or name §§ 435.558 and 435.952(d), which (b)(3) names. The second point does not
   carry (b)(2)(i)'s :50 "the agency may require documentation or accept other information as provided in" § 435.952(c);
-  § 435.952 is increment 2.6c's under decision record 0025, and this row states no rule of it. The regulation's words do
+  § 435.952 is increment 2.6c's under decision record 0025, and this row states no rule of it. (Added 2026-12-15:
+  § 435.952(d) is rowed in
+  no-denial-termination-or-reduction-unless-agency-sought-more-information-and-gave-notice-and-hearing-rights, and
+  § 435.952(c) in
+  no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible,
+  income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard,
+  data-not-reasonably-compatible-agency-must-seek-additional-information-from-the-individual,
+  additional-information-may-be-a-statement-which-reasonably-explains-the-discrepancy,
+  other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective,
+  agency-must-provide-a-reasonable-period-to-furnish-additional-information and
+  agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-available;
+  decision record 0027.) The regulation's words do
   not say that a self declaration under penalty of perjury is other information: (b)(2)(i) says accept other information
   and gives no example, and (b)(2)(iii)(A) names no kind, :53 "Accept information other than documentation to verify",
   in state-must-accept-other-information-when-no-documentation-is-reasonably-available. For medical frailty, which
@@ -19785,7 +19897,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   on the years before 2028 names the absence of available reliable information and not the case where reliable
   information is not reasonably compatible, which (b)(2)(i) names; and it says States may accept a self declaration,
   where (b)(2)(i) says the agency may require documentation or accept other information as provided in § 435.952(c) as
-  cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028 sets out. The slide is not folded into
+  cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028 sets out. (Added 2026-12-15:
+  § 435.952(c) is rowed in
+  no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible,
+  income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard,
+  data-not-reasonably-compatible-agency-must-seek-additional-information-from-the-individual,
+  additional-information-may-be-a-statement-which-reasonably-explains-the-discrepancy,
+  other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective,
+  agency-must-provide-a-reasonable-period-to-furnish-additional-information and
+  agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-available;
+  decision record 0027.) The slide is not folded into
   that row: it sets an order of three steps, says other information must be accepted regardless of the year, and puts
   the choice before 2028 in other words, and a fold would lose each. Whether there is sufficient information, whether
   documentation is reasonably available to a person and whether what they send is enough are each the agency's
@@ -19854,3 +19975,1556 @@ that person met it, is the agency's decision, and nothing here decides it.
   the row covers that correction and does not apply the finding again. Lines 2590 to 2597 are on 91 FR 33434, after the
   page marker on line 2584. Whether a person is asked for anything, and whether the State's information verifies their
   compliance, exception or exclusion, is the agency's determination.
+
+## What a person may be asked for
+
+### state-must-determine-or-renew-eligibility-on-reasonably-compatible-information
+
+- Rule: If information provided by or on behalf of an individual (on the application or renewal form or otherwise) is
+  reasonably compatible with information obtained by the agency, including information obtained in accordance with
+  § 435.948, § 435.949, § or 435.956 (as printed), the agency must determine or renew eligibility based on such
+  information.
+- Citation: 42 CFR 435.952(b); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:5 "(b) If information provided by or on behalf of an individual (on the application or renewal form or otherwise) is reasonably compatible with information obtained by the agency, including information obtained in accordance with § 435.948, § 435.949, § or 435.956, the agency must determine or renew eligibility based on such information."
+- Tier: regulation
+- State election: yes; the state chooses the circumstances in which information obtained through an electronic data
+  match is considered by the State to be reasonably compatible, set in the verification plan described in § 435.945(j),
+  as verification-plan-sets-when-a-data-match-is-reasonably-compatible says; where it has not chosen, this row names no
+  default, and income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard gives the rule of
+  § 435.952(c)(1) for income and resource information
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.952; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557
+- Note: Could go either way, so dangerous: a person told the State must go by what they said whenever its own
+  information roughly matches may not answer a request the State sends when it finds the two not reasonably compatible,
+  and may lose coverage, and a person told the State never relies on what they said may gather and send proof that
+  information the State obtained already supports. The parenthetical "(on the application or renewal form or otherwise)"
+  is kept, and "§ or 435.956" is quoted as printed. The 2012 final rule printed the paragraph without the words
+  "including information obtained", docs/domain/sources/federal-register/2012-6560.xml:3745 "is reasonably compatible
+  with information obtained by the agency in accordance with" the three sections "of this subpart"; read with the
+  present "including", the three sections name some of the information obtained by the agency and not all of it (a
+  reading). The stored sources do not show which later amendment wrote the present words. § 435.948 and § 435.956 are
+  stored as of 2026-12-10, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml and 42-cfr-435.956.xml, and this
+  topic's rows on § 435.948 and on § 435.956(e) and (f) carry them. § 435.949 is increment 2.6b's under decision record
+  0027, not stored, and this row states no rule of it. Its State election is yes because what makes information
+  reasonably compatible, beyond the rule of (c)(1), is set in the State's verification plan, as paragraph (c) and the
+  2012 preamble say. § 435.952 speaks of Medicaid eligibility in general, as written in 2012 and later amended.
+  § 435.557 brings in two of its paragraphs: before January 1, 2028, (b)(2)(i),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require documentation or accept other
+  information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with the requirements at" §§ 435.558
+  and 435.952(d); their rows are before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. No paragraph of §§ 435.557 and 435.558 names paragraph (b): a
+  grep of the correction finds § 435.952 at its lines 50, 55 and 155, naming (c) and (d). The stored sources read here
+  do not say whether paragraph (b) reaches the community engagement requirement, and this row picks no side. For that
+  requirement, § 435.557(b)(2) has the agency seek more from the person when the State's reliable information is not
+  reasonably compatible with what was provided by or on behalf of them,
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, and § 435.557 does not
+  define reasonably compatible: a grep of the correction finds the words at lines 49, 50, 51, 71 and 108 and no
+  definition. Whether information is reasonably compatible is the agency's determination.
+
+### no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible
+
+- Rule: An individual must not be required to provide additional information or documentation unless information needed
+  by the agency in accordance with § 435.948, § 435.949, § or 435.956 (as printed) cannot be obtained electronically or
+  information obtained electronically is not reasonably compatible, as provided in the verification plan described in
+  § 435.945(j) with information provided by or on behalf of the individual.
+- Citation: 42 CFR 435.952(c); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:6 "(c) An individual must not be required to provide additional information or documentation unless information needed by the agency in accordance with § 435.948, § 435.949, § or 435.956 cannot be obtained electronically or information obtained electronically is not reasonably compatible, as provided in the verification plan described in § 435.945(j) with information provided by or on behalf of the individual."
+- Tier: regulation
+- State election: yes; the state chooses the circumstances in which information obtained through an electronic data
+  match is considered by the State to be reasonably compatible, set in the verification plan described in § 435.945(j),
+  as verification-plan-sets-when-a-data-match-is-reasonably-compatible says; where it has not chosen, this row names no
+  default, and income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard gives the rule of
+  § 435.952(c)(1) for income and resource information
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.952; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557
+- Note: Could go either way, so dangerous: a person told the State may never ask them for anything may not answer a
+  request sent when the State could not obtain what it needs electronically, or found it not reasonably compatible, and
+  may lose coverage, and a person told they must always send documents may gather and send proof the State would not
+  require. As printed, the paragraph sets a comma after "not reasonably compatible" and none after "§ 435.945(j)", so
+  the words "as provided in the verification plan described in § 435.945(j)" stand between "not reasonably compatible"
+  and "with information provided by or on behalf of the individual"; the Rule keeps them where they are printed. Read as
+  printed, they make the verification plan say when information obtained electronically is not reasonably compatible
+  with what was provided (a reading), which agrees with
+  verification-plan-sets-when-a-data-match-is-reasonably-compatible; whether they also reach the first condition, that
+  information cannot be obtained electronically, the printed words do not say, and this row picks no side. The 2012
+  final rule printed the same comma placement, docs/domain/sources/federal-register/2012-6560.xml:3746 "is not
+  reasonably compatible, as provided in the verification plan described in". It named the three sections without the
+  misprint, and "§ or 435.956" is quoted here as eCFR prints it. § 435.945 is increment 2.6b's under decision record
+  0027, not stored, and this row states no rule of it; the interim final rule amends its paragraph (j),
+  docs/domain/cms-2454-ifc/2026-11094.xml:4310 "Section 435.945 is amended in paragraph (j) by removing the phrase
+  “provisions set forth in §§ 435.940 through 435.956 of this subpart” and adding in its place “provisions set forth in
+  § 435.557 and §§ 435.940 through 435.956”." The row on the plan's community engagement policies is
+  state-must-document-community-engagement-verification-in-its-verification-plan. § 435.948 and § 435.956 are stored as
+  of 2026-12-10 and this topic's rows on § 435.948 and on § 435.956(e) and (f) carry them; § 435.949 is increment 2.6b's
+  under decision record 0027, not stored. The paragraph's subparagraphs are
+  income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard and this topic's rows on (c)(2)
+  and (c)(3). § 435.952 speaks of Medicaid eligibility in general, as written in 2012 and later amended. § 435.557
+  brings in two of its paragraphs: before January 1, 2028, (b)(2)(i),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require documentation or accept other
+  information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with the requirements at" §§ 435.558
+  and 435.952(d); their rows are before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. From January 1, 2028, § 435.557(b)(2)(ii), :51 "the agency
+  must require documentation whenever documentation is reasonably available.", does not name § 435.952, and the stored
+  sources read here do not say whether this paragraph governs what the agency may ask for from that date; the open
+  question "From 2028, do 42 CFR 435.952(c)(2) and (c)(3) govern what a State may ask for under 42 CFR 435.557(b)(2)(ii)
+  and (iii)?" asks this of paragraphs (c)(2) and (c)(3), and this row picks no side. For community engagement, §
+  435.557(c)(1)(i)(B) has its own limit, :71 "An individual must not be required to
+  provide documentation or other additional information unless information needed by the agency could not be verified
+  using reliable information available to the State", rowed as
+  person-not-required-to-send-documentation-unless-reliable-information-could-not-verify. The 2012 final rule's
+  preamble, answering comments that data matching should not be required on an ongoing basis, says
+  docs/domain/sources/federal-register/2012-6560.xml:1402 "States are subject to all the verification requirements of"
+  § 435.952 "when responding to changes in an individual's circumstances." That sentence is folded into this row and
+  gets none: it names one more occasion on which the section applies and adds no condition to any of its paragraphs, and
+  for community engagement § 435.557(b) already reaches every time the State verifies,
+  ex-parte-verification-applies-every-time-the-state-verifies. The response's sentences before it, on how often a State
+  runs data matches between renewals, are on § 435.916, and its last sentence, on § 435.916(d), is increment 3's;
+  § 435.916(d) is not stored. Line 1402 is on 77 FR 17174, after the page marker on line 1390. Whether information can
+  be obtained electronically, and whether it is reasonably compatible, is the agency's determination.
+
+### income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard
+
+- Rule: Income information obtained through an electronic data match shall be considered reasonably compatible with
+  income information provided by or on behalf of an individual, and resource information obtained through an electronic
+  data match shall be considered reasonably compatible with resource information provided by or on behalf of an
+  individual, if both the information obtained electronically and the information provided by or on behalf of the
+  individual are either above or at or below the applicable standard or other relevant threshold.
+- Citation: 42 CFR 435.952(c)(1); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:7 "(1) Income information obtained through an electronic data match shall be considered reasonably compatible with income information provided by or on behalf of an individual, and resource information obtained through an electronic data match shall be considered reasonably compatible with resource information provided by or on behalf of an individual, if both the information obtained electronically and the information provided by or on behalf of the individual are either above or at or below the applicable standard or other relevant threshold."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.952; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557
+- Note: Could go either way, so dangerous: a person told their figure and the State's need only be close may not answer
+  a request sent when the two fall on different sides of the standard, and may lose coverage, and a person told any
+  difference between the two brings a request may gather proof the State would not ask for when both are on the same
+  side. The paragraph speaks of income information and resource information only, each matched with its own kind, and
+  every "and" and the words "either above or at or below" are kept. It is a rule, "shall be considered", and not a
+  choice, so its State election is no; the other circumstances in which a State considers information reasonably
+  compatible are set in its verification plan, verification-plan-sets-when-a-data-match-is-reasonably-compatible. The
+  2012 final rule printed it for income alone, docs/domain/sources/federal-register/2012-6560.xml:3747 "if both are
+  either above or at or below the applicable income standard or other relevant income threshold."; the resource words
+  came by a later amendment the stored sources do not identify, and the present words govern. § 435.952 speaks of
+  Medicaid eligibility in general, as written in 2012 and later amended. § 435.557 brings in two of its paragraphs:
+  before January 1, 2028, (b)(2)(i), docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require
+  documentation or accept other information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with
+  the requirements at" §§ 435.558 and 435.952(d); their rows are
+  before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. Paragraph (c), which (b)(2)(i) names, holds this paragraph.
+  § 435.557 does not define reasonably compatible: a grep of the correction finds the words at lines 49, 50, 51, 71 and
+  108 and no definition. The stored sources read here do not say whether this paragraph's rule for income and resources
+  reaches the hours of community engagement, or what makes the State's reliable information reasonably compatible with
+  what a person says about hours, which is the open question "What makes the State's reliable information reasonably
+  compatible with what a person says under 42 CFR 435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach
+  hours?", and this row picks no side. Whether information is above or at or below a standard,
+  and whether it is reasonably compatible, is the agency's determination.
+
+### section-435-948-codifies-section-1137-and-435-952-applies-to-financial-and-non-financial-verification
+
+- Rule: The preamble to the 2012 final rule says that § 435.948 codifies section 1137 of the Act, which requires
+  specific data matching arrangements in verifying financial eligibility for several Federal means-tested benefit
+  programs, including for purposes of Medicaid; that § 435.956 addresses verification of non-financial criteria; that
+  § 435.952 applies to both financial and non-financial verification; and that paragraph (c) of the Medicaid Eligibility
+  proposed rule required that, if self-attestation is not accepted for criteria other than citizenship/immigration
+  status, States must access available electronic data bases prior to requiring additional information (including
+  documentation) in verifying all factors of eligibility.
+- Citation: Preamble to 42 CFR 435.948 and 435.952; 77 FR 17176
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1504 "Section 435.948 codifies section 1137 of the Act, which requires specific data matching arrangements in verifying financial eligibility for several Federal means-tested benefit programs, including for purposes of Medicaid."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1504 "Section 435.956 of our regulations addresses verification of non-financial criteria."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1504 "435.952 applies to both financial and non-financial verification, and section (c) of the Medicaid Eligibility proposed rule required that, if self-attestation is not accepted for criteria other than citizenship/immigration status, States must access available electronic data bases prior to requiring additional information (including documentation) in verifying all factors of eligibility."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.948 or 435.952; final rule; CMS guidance: guidance on verifying
+  compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told § 435.952's limits on asking for more reach only income may
+  send documents of another fact before the State has tried its data, and a person told the preamble makes them reach
+  every part of the community engagement requirement may refuse a request the State is allowed to make, and lose
+  coverage. The preamble answers a comment, docs/domain/sources/federal-register/2012-6560.xml:1498 "One commenter
+  believed that" § 435.948 "is unduly narrow because it limits data-based verification required of States to financial
+  elements of Medicaid eligibility". It writes "Section" and then the section sign before 435.952, as printed. Its last
+  clause describes the proposed rule's paragraph (c), and the final paragraph (c) governs,
+  no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible. Section 1137
+  of the Act, 42 U.S.C. 1320b-7, is named and not stored. § 435.948 is stored as of 2026-12-10,
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml, last amended 2017-01-01 by eCFR's versions API (its manifest
+  entry), and this topic's rows on it carry it; § 435.956 is stored beside it and this topic's rows on its paragraphs
+  (e) and (f) carry them. The preamble speaks of Medicaid eligibility in general in 2012 and does not name community
+  engagement. § 435.952 speaks of Medicaid eligibility in general, as written in 2012 and later amended. § 435.557
+  brings in two of its paragraphs: before January 1, 2028, (b)(2)(i),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require documentation or accept other
+  information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with the requirements at" §§ 435.558
+  and 435.952(d); their rows are before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. The stored sources read here do not say whether § 435.952
+  reaches the requirement beyond those two paragraphs, or whether the requirement's facts are financial or non-financial
+  criteria in the preamble's sense, and this row picks no side. Line 1504 is on 77 FR 17176, after the page marker on
+  line 1499. How the State verifies a fact about a person, and whether it is verified, is the agency's determination.
+
+### verification-plan-sets-when-a-data-match-is-reasonably-compatible
+
+- Rule: The preamble to the 2012 final rule says that, to maintain State flexibility while providing greater
+  consistency, CMS revised § 435.952(c) to provide that household income information obtained through an electronic data
+  match is reasonably compatible with income information provided by or on behalf of an individual if both are above or
+  both are at or below the applicable income standard or other relevant income threshold; that under a new § 435.945(j)
+  Medicaid agencies will set forth their policies in verification plans which will include the circumstances in which
+  information obtained through an electronic data match is considered by the State to be reasonably compatible with
+  information provided by or on behalf of an applicant or beneficiary, or obtained through another source; and that CMS
+  will be working with States to develop a template for such plans.
+- Citation: Preamble to 42 CFR 435.952(c)(1); 77 FR 17179
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1652 "To maintain State flexibility while providing greater consistency, we have revised"
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1652 "to provide that household income information obtained through an electronic data match is reasonably compatible with income information provided by or on behalf of an individual if both are above or both are at or below the applicable income standard or other relevant income threshold."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1652 "we also are adding a new paragraph"
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1652 "under which Medicaid agencies will set forth their policies in verification plans which will include the circumstances in which information obtained through an electronic data match is considered by the State to be reasonably compatible with information provided by or on behalf of an applicant or beneficiary, or obtained through another source."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1652 "We will be working with States to develop a template for such plans."
+- Tier: preamble
+- State election: yes; the state chooses the circumstances in which information obtained through an electronic data
+  match is considered by the State to be reasonably compatible with information provided by or on behalf of an applicant
+  or beneficiary, or obtained through another source, set in its verification plan; where it has not chosen, this row
+  names no default, and income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard gives the
+  rule of § 435.952(c)(1) for income and resource information
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.952; final rule; CMS guidance: guidance on verification plans
+  under § 435.557(b)(1)(iii), such as a community engagement verification plan template
+- Note: Could go either way, so dangerous: a person told every State treats a small difference as a match may not answer
+  a request from a State whose plan does not, and may lose coverage, and a person told any difference brings a request
+  may gather proof their State's plan would not ask for. The preamble answers comments that asked CMS to define
+  reasonable compatibility further, docs/domain/sources/federal-register/2012-6560.xml:1648 "supported the concept of
+  reasonable compatibility in" § 435.952(b) "but recommended that CMS further define how this concept should be
+  applied." It describes the rule as written in 2012, for household income; the paragraph now reads otherwise, for
+  income and resource information, and its present words govern,
+  income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard. § 435.945(j) is increment
+  2.6b's under decision record 0027, not stored, and this row states no rule of it; the interim final rule's amendment
+  of it is quoted in
+  no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible. For
+  community engagement, § 435.557(b)(1)(iii) has the agency document in that plan its policies for verifying compliance,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:47 "its policies and procedures for verifying compliance with
+  the community engagement requirement under this subpart", rowed as
+  state-must-document-community-engagement-verification-in-its-verification-plan. The template is not stored. No stored
+  source holds a State's verification plan; Colorado's draft rule names its own,
+  docs/domain/sources/colorado/10-ccr-2505-10-8.100-draft-2026-09-28.txt:292 "The active interfaces are identified in
+  the Department", and a draft rule chooses nothing until it is adopted. § 435.952 speaks of Medicaid eligibility in
+  general, as written in 2012 and later amended. § 435.557 brings in two of its paragraphs: before January 1, 2028,
+  (b)(2)(i), docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require documentation or accept
+  other information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with the requirements at"
+  §§ 435.558 and 435.952(d); their rows are before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. The stored sources read here do not say what makes the State's
+  reliable information reasonably compatible with what a person says about community engagement, which is part of the
+  open question "What makes the State's reliable information reasonably compatible with what a person says under 42 CFR
+  435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?", and this row picks no side. Line 1652 is
+  on 77 FR 17179, after the page marker on line 1643. Whether information is reasonably compatible is
+  the agency's determination, under its plan.
+
+### data-over-90-days-old-may-be-used-and-state-may-accept-an-explanation-or-ask-for-more
+
+- Rule: The preamble to the 2012 final rule says that data that is more than 90 days old (such as IRS data) may be
+  relied upon to verify eligibility criteria if reasonably compatible with an individual's attestation; that where such
+  data is not reasonably compatible, the regulations do not require States to accept the attested information; and that
+  instead, States may accept a reasonable explanation provided by the individual explaining the discrepancy (for
+  example, that there has been a change in circumstances) or, where other electronic data is not available under the
+  standard set forth at § 435.952(c)(2)(ii), the State may request additional information from the individual.
+- Citation: Preamble to 42 CFR 435.952(c)(2); 77 FR 17179
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1660 "Data that is more than 90 days old (such as IRS data) may be relied upon to verify eligibility criteria if reasonably compatible with an individual's attestation."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1660 "Where such data is not reasonably compatible, the regulations do not require States to accept the attested information."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1660 "Instead, States may accept a reasonable explanation provided by the individual explaining the discrepancy (for example, that there has been a change in circumstances) or, where other electronic data is not available under the standard set forth at"
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1660 "the State may request additional information from the individual."
+- Tier: preamble
+- State election: yes; the state chooses whether to accept a reasonable explanation provided by the individual
+  explaining the discrepancy or, where other electronic data is not available under the standard of § 435.952(c)(2)(ii),
+  to request additional information from the individual; where it has not chosen, this row names no default, and
+  § 435.952(c)(2) has the agency seek additional information from the individual as this topic's rows on (c)(2) say
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.952; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557
+- Note: Could go either way, so dangerous: a person told data more than 90 days old cannot be used against them may not
+  answer a request based on it, and may lose coverage, and a person told the State need never take their explanation may
+  send documents when a statement explaining the difference would do. Both examples, "(such as IRS data)" and "(for
+  example, that there has been a change in circumstances)", are kept. The preamble answers a comment,
+  docs/domain/sources/federal-register/2012-6560.xml:1656 "A few commenters recommended that States should not be
+  permitted to ask individuals for additional information if the State's data match that triggered the apparent
+  incompatibility is more than 90 days old." Its "may" sets the State's choice between the two answers it names; the
+  regulation, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:8 "the agency must seek additional information from
+  the individual, including", has the agency seek more, and its words govern; the preamble and the regulation are read
+  together, as allowing a choice between a statement and other information, and not as a conflict (a reading). The
+  standard set forth at § 435.952(c)(2)(ii) is :10 "provided that documentation from the individual is permitted only to
+  the extent electronic data are not available and establishing a data match would not be effective", rowed in this
+  topic. The preamble speaks of eligibility criteria in general in 2012 and does not name community engagement.
+  § 435.952 speaks of Medicaid eligibility in general, as written in 2012 and later amended. § 435.557 brings in two of
+  its paragraphs: before January 1, 2028, (b)(2)(i), docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the
+  agency may require documentation or accept other information as provided in" § 435.952(c), and (b)(3), :55 "The agency
+  must comply with the requirements at" §§ 435.558 and 435.952(d); their rows are
+  before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. The stored sources read here do not say whether data more than
+  90 days old is reliable information available to the State for a month of community engagement, and this row picks no
+  side; the definition is reliable-information-available-to-the-state-defined, and the preamble's row on weighing the
+  age of records is state-must-use-other-effective-sources-and-weigh-accuracy-timeliness-and-age-of-records. Line 1660
+  is on 77 FR 17179, after the page marker on line 1643. Whether data is reasonably compatible, and whether an
+  explanation is reasonable, is the agency's determination.
+
+### data-not-reasonably-compatible-agency-must-seek-additional-information-from-the-individual
+
+- Rule: If information provided by or on behalf of an individual is not reasonably compatible with information obtained
+  through an electronic data match, the agency must seek additional information from the individual, including a
+  statement which reasonably explains the discrepancy, under paragraph (c)(2)(i), or other information, which may
+  include documentation within the limit of paragraph (c)(2)(ii).
+- Citation: 42 CFR 435.952(c)(2), (c)(2)(i), (c)(2)(ii); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:8 "(2) If information provided by or on behalf of an individual is not reasonably compatible with information obtained through an electronic data match, the agency must seek additional information from the individual, including—"
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:9 "(i) A statement which reasonably explains the discrepancy; or"
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:10 "(ii) Other information (which may include documentation), provided that documentation from the individual is permitted only to the extent electronic data are not available and establishing a data match would not be effective"
+- Tier: regulation
+- State election: yes; the state chooses the circumstances in which information obtained through an electronic data
+  match is considered by the State to be reasonably compatible, set in the verification plan described in § 435.945(j),
+  as verification-plan-sets-when-a-data-match-is-reasonably-compatible says, and, as
+  data-over-90-days-old-may-be-used-and-state-may-accept-an-explanation-or-ask-for-more reads the 2012 preamble, whether
+  to accept a reasonable explanation or request additional information; where it has not chosen, this row names no
+  default, and income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard gives the rule of
+  § 435.952(c)(1) for income and resource information
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.952; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a person told the State must go by what they said when its data do not match
+  may not answer a request for more, and may lose coverage, and a person told a mismatch ends their coverage may give
+  up, or send documents nobody asked for, before the State seeks anything. The em dash eCFR serves at the end of the
+  lead-in is quoted as served. The lead-in's list runs to three subparagraphs: (i) and (ii), joined by "or", name the
+  additional information, and (iii) is a sentence of its own on the period to furnish it,
+  agency-must-provide-a-reasonable-period-to-furnish-additional-information; read with "including", the two name some of
+  the additional information the agency may seek and not all of it (a reading). The 2012 final rule printed the lead-in
+  in the same words, docs/domain/sources/federal-register/2012-6560.xml:3748 "the agency must seek additional
+  information from the individual, including". § 435.952 speaks of Medicaid eligibility in general, as written in 2012
+  and later amended. § 435.557 brings in two of its paragraphs: before January 1, 2028, (b)(2)(i),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require documentation or accept other
+  information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with the requirements at" §§ 435.558
+  and 435.952(d); their rows are before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. Paragraph (c), which (b)(2)(i) names, holds this paragraph,
+  and paragraph (d), which (b)(3) brings in, names paragraph (c),
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:13 "unless the agency has sought additional information from
+  the individual in accordance with paragraph (c) of this section"; this topic's row on (d) carries it. From January 1,
+  2028, § 435.557(b)(2)(ii), docs/domain/sources/federal-register/C1-2026-11094.xml:51 "the agency must require
+  documentation whenever documentation is reasonably available.", does not name § 435.952, and the stored sources read
+  here do not say whether this paragraph governs what the agency may ask for from that date, which is the open question
+  "From 2028, do 42 CFR 435.952(c)(2) and (c)(3) govern what a State may ask for under 42 CFR 435.557(b)(2)(ii) and
+  (iii)?", and this row picks no side. For
+  community engagement, § 435.557(b)(2) has the agency seek additional information when there is no reliable information
+  available to the State or the reliable information available to the State is not reasonably compatible with what was
+  provided by or on behalf of the individual,
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible; this paragraph speaks
+  of information obtained through an electronic data match. Whether information is reasonably compatible is the agency's
+  determination.
+
+### additional-information-may-be-a-statement-which-reasonably-explains-the-discrepancy
+
+- Rule: When information provided by or on behalf of an individual is not reasonably compatible with information
+  obtained through an electronic data match, the additional information the agency must seek from the individual
+  includes a statement which reasonably explains the discrepancy; or other information, under paragraph (c)(2)(ii).
+- Citation: 42 CFR 435.952(c)(2), (c)(2)(i), (c)(2)(ii); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:8 "(2) If information provided by or on behalf of an individual is not reasonably compatible with information obtained through an electronic data match, the agency must seek additional information from the individual, including—"
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:9 "(i) A statement which reasonably explains the discrepancy; or"
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:10 "(ii) Other information (which may include documentation)"
+- Tier: regulation
+- State election: yes; the state chooses whether to accept a reasonable explanation provided by the individual
+  explaining the discrepancy or to request additional information, as
+  data-over-90-days-old-may-be-used-and-state-may-accept-an-explanation-or-ask-for-more reads the 2012 preamble; where
+  it has not chosen, this row names no default, and the agency must seek additional information from the individual, as
+  data-not-reasonably-compatible-agency-must-seek-additional-information-from-the-individual says
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.952; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a person told a statement always settles a mismatch may send only a statement
+  where the State asks for other information, and may lose coverage, and a person told a statement never counts may
+  spend time and money on documents where a statement which reasonably explains the discrepancy would do. The paragraph
+  ends "or", so the statement and the other information of (c)(2)(ii) are alternatives the lead-in lists (a reading).
+  The 2012 preamble gives an example of an explanation, docs/domain/sources/federal-register/2012-6560.xml:1660 "(for
+  example, that there has been a change in circumstances)", rowed as
+  data-over-90-days-old-may-be-used-and-state-may-accept-an-explanation-or-ask-for-more. The 2012 final rule printed the
+  paragraph in the same words, docs/domain/sources/federal-register/2012-6560.xml:3749 "(i) A statement which reasonably
+  explains the discrepancy; or". § 435.952 speaks of Medicaid eligibility in general, as written in 2012 and later
+  amended. § 435.557 brings in two of its paragraphs: before January 1, 2028, (b)(2)(i),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require documentation or accept other
+  information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with the requirements at" §§ 435.558
+  and 435.952(d); their rows are before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. Paragraph (c), which (b)(2)(i) names, holds this paragraph,
+  and paragraph (d), which (b)(3) brings in, names paragraph (c),
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:13 "unless the agency has sought additional information from
+  the individual in accordance with paragraph (c) of this section"; this topic's row on (d) carries it. Before January
+  1, 2028, § 435.557(b)(2)(i) lets the agency accept other information as provided in § 435.952(c), which holds this
+  paragraph; the stored sources read here do not say whether a statement under this paragraph is the other information
+  (b)(2)(i) names, which is part of the open question "Is a person's own statement information other than documentation
+  under 42 CFR 435.557(b)(2), and must it be made under penalty of perjury?", and this row picks no side. From January
+  1, 2028, § 435.557(b)(2)(ii),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:51 "the agency must require documentation whenever
+  documentation is reasonably available.", does not name § 435.952, and the stored sources read here do not say whether
+  this paragraph governs what the agency may ask for from that date, which is the open question "From 2028, do 42 CFR
+  435.952(c)(2) and (c)(3) govern what a State may ask for under 42 CFR 435.557(b)(2)(ii) and (iii)?", and this row
+  picks no side. Whether a statement
+  reasonably explains the discrepancy is the agency's determination.
+
+### other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective
+
+- Rule: When information provided by or on behalf of an individual is not reasonably compatible with information
+  obtained through an electronic data match, the additional information the agency must seek from the individual
+  includes other information (which may include documentation), provided that documentation from the individual is
+  permitted only to the extent electronic data are not available and establishing a data match would not be effective,
+  considering such factors as the administrative costs associated with establishing and using the data match compared
+  with the administrative costs associated with relying on paper documentation, and the impact on program integrity in
+  terms of the potential for ineligible individuals to be approved as well as for eligible individuals to be denied
+  coverage.
+- Citation: 42 CFR 435.952(c)(2), (c)(2)(ii); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:8 "(2) If information provided by or on behalf of an individual is not reasonably compatible with information obtained through an electronic data match, the agency must seek additional information from the individual, including—"
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:10 "(ii) Other information (which may include documentation), provided that documentation from the individual is permitted only to the extent electronic data are not available and establishing a data match would not be effective, considering such factors as the administrative costs associated with establishing and using the data match compared with the administrative costs associated with relying on paper documentation, and the impact on program integrity in terms of the potential for ineligible individuals to be approved as well as for eligible individuals to be denied coverage;"
+- Tier: regulation
+- State election: yes; the state chooses whether establishing a data match would not be effective, considering such
+  factors as the administrative costs and the impact on program integrity this paragraph names, as
+  documentation-requests-limited-to-where-an-electronic-data-match-would-not-be-effective reads the 2012 preamble; where
+  it has not chosen, this row names no default, and documentation from the individual is permitted only to the extent
+  this paragraph says
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.952; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a person told the State may never ask them for documents may send only a
+  statement where the State may require documentation, and may lose coverage, and a person told the State may always ask
+  for documents may spend weeks getting papers the paragraph does not permit the State to require. Every word of the
+  proviso is kept: "(which may include documentation)", "provided that", "only to the extent", both conditions, joined
+  by "and", and every factor. The 2012 final rule printed the paragraph in the same words,
+  docs/domain/sources/federal-register/2012-6560.xml:3750 "compared with the administrative costs associated with
+  relying on paper documentation". Its preamble reads the factors as a test of whether electronic data are available,
+  docs/domain/sources/federal-register/2012-6560.xml:1494 "in determining whether electronic data are available, States
+  need to consider the costs of establishing and using the matching capability against the cost of requiring, receiving,
+  and reviewing documentation", and describes the proposed paragraph, :1494 "documentation from an individual is
+  permitted only when electronic data are not available or information obtained from an electronic data source is not
+  reasonably compatible with information provided by or on behalf of an individual." Line 1494 is on 77 FR 17175, after
+  the page marker on line 1459. The preamble's row on the revision is
+  documentation-requests-limited-to-where-an-electronic-data-match-would-not-be-effective, and its row on applicants
+  presenting alternative documentation when IRS data do not reflect their current circumstances is
+  applicants-cannot-decline-the-irs-match-but-may-present-alternative-documentation. § 435.952 speaks of Medicaid
+  eligibility in general, as written in 2012 and later amended. § 435.557 brings in two of its paragraphs: before
+  January 1, 2028, (b)(2)(i), docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require
+  documentation or accept other information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with
+  the requirements at" §§ 435.558 and 435.952(d); their rows are
+  before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. Paragraph (c), which (b)(2)(i) names, holds this paragraph,
+  and paragraph (d), which (b)(3) brings in, names paragraph (c),
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:13 "unless the agency has sought additional information from
+  the individual in accordance with paragraph (c) of this section"; this topic's row on (d) carries it. Before January
+  1, 2028, § 435.557(b)(2)(i) lets the agency require documentation or accept other information as provided in
+  § 435.952(c); the stored sources read here do not say whether this paragraph's limit on documentation reaches a State
+  that requires documentation under (b)(2)(i), which is the open question "Before 2028, does the limit on documentation
+  in 42 CFR 435.952(c)(2)(ii) reach a State that requires documentation under 42 CFR 435.557(b)(2)(i)?", and this row
+  picks no side. The interim final rule's preamble restates
+  (b)(2)(i) without the limit, docs/domain/cms-2454-ifc/2026-11094.xml:1760 "States may require documentation or accept
+  other information (even if documentation is reasonably available)", rowed as
+  through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available. From January 1,
+  2028, § 435.557(b)(2)(ii), docs/domain/sources/federal-register/C1-2026-11094.xml:51 "the agency must require
+  documentation whenever documentation is reasonably available.", does not name § 435.952, and the stored sources read
+  here do not say whether this paragraph governs what the agency may ask for from that date, which is the open question
+  "From 2028, do 42 CFR 435.952(c)(2) and (c)(3) govern what a State may ask for under 42 CFR 435.557(b)(2)(ii) and
+  (iii)?", and this row picks no side.
+  Whether electronic data are available, whether a data match would be effective and whether documentation is reasonably
+  available is the agency's determination.
+
+### agency-must-provide-a-reasonable-period-to-furnish-additional-information
+
+- Rule: The agency must provide the individual a reasonable period to furnish any additional information required under
+  paragraph (c).
+- Citation: 42 CFR 435.952(c)(2)(iii); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:11 "(iii) The agency must provide the individual a reasonable period to furnish any additional information required under paragraph (c) of this section."
+- Tier: regulation
+- State election: yes; the state chooses the length of the period, as
+  state-retains-discretion-to-determine-the-length-of-the-reasonable-period-to-furnish-information reads the 2012
+  preamble; where it has not chosen, this row names no default, since the sources read here give none
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.952; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does; state rule:
+  a State's rule on the length of the period
+- Note: Could go either way, so dangerous: a person told they have a fixed number of days, such as 90, may answer after
+  their State's period ends, and may lose coverage, and a person told they must answer at once may rush to send
+  documents, or give up, when the State must give them a reasonable period. The paragraph reaches "any additional
+  information required under paragraph (c) of this section", so it reaches every request under (c), and not the
+  statement and other information of (c)(2) alone (a reading). The 2012 final rule printed it in the same words,
+  docs/domain/sources/federal-register/2012-6560.xml:3751 "a reasonable period to furnish any additional information
+  required under paragraph (c)". Its preamble says the period requires no benefits pending and specifies no 90 days, and
+  leaves its length to the State,
+  state-retains-discretion-to-determine-the-length-of-the-reasonable-period-to-furnish-information. § 435.952 speaks of
+  Medicaid eligibility in general, as written in 2012 and later amended. § 435.557 brings in two of its paragraphs:
+  before January 1, 2028, (b)(2)(i), docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require
+  documentation or accept other information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with
+  the requirements at" §§ 435.558 and 435.952(d); their rows are
+  before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. Paragraph (c), which (b)(2)(i) names, holds this paragraph,
+  and paragraph (d), which (b)(3) brings in, names paragraph (c),
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:13 "unless the agency has sought additional information from
+  the individual in accordance with paragraph (c) of this section"; this topic's row on (d) carries it. From January 1,
+  2028, § 435.557(b)(2)(ii), docs/domain/sources/federal-register/C1-2026-11094.xml:51 "the agency must require
+  documentation whenever documentation is reasonably available.", does not name § 435.952, and the stored sources read
+  here do not say whether this paragraph governs what the agency may ask for from that date, which is the open question
+  "From 2028, do 42 CFR 435.952(c)(2) and (c)(3) govern what a State may ask for under 42 CFR 435.557(b)(2)(ii) and
+  (iii)?", and this row picks no side. For a check between renewals under the option at § 435.558(b)(3)(i), the interim
+  final rule's preamble ties § 435.558's 30 days to § 435.952(d), docs/domain/cms-2454-ifc/2026-11094.xml:2070 "The
+  associated 30-calendar day period for the beneficiary to make a satisfactory showing of compliance with the community
+  engagement requirement fulfills the requirement in" § 435.952(d) "to seek additional information from an individual",
+  rowed as no-separate-request-before-notice-after-data-check, and the 30 days are notice-response-period's. The stored
+  sources read here do not say whether § 435.558's 30 days, or any other length, give the reasonable period of this
+  paragraph at application or at renewal; whether the 30 days give it is the open question "At application and renewal,
+  do the 30 days of 42 CFR 435.558 give the reasonable period of 42 CFR 435.952(c)(2)(iii)?", and this row picks no
+  side. Colorado's draft rule gives a period at renewal,
+  docs/domain/sources/colorado/10-ccr-2505-10-8.100-draft-2026-09-28.txt:1940 "The individual will be provided at least
+  10 business days to submit additional", and does not say whether it is this paragraph's period; a draft rule chooses
+  nothing until it is adopted, and the note of docs/domain/states/co.json's fact renewal-notice-with-renewal-form says
+  the draft does not say whether those days cover community engagement information or how they sit with its 30 calendar
+  days. The 2012 preamble says how documents may be sent, docs/domain/sources/federal-register/2012-6560.xml:1678
+  "individuals must be able to submit documents needed for verification purposes in the same manner as the application."
+  and :1678 "We have revised" § 435.907(a) "accordingly." That response is folded into this row and gets none: it says
+  how a person sends what this paragraph gives them time to furnish and adds no condition to the period; § 435.907(a) is
+  increment 3's and not stored, and for community engagement § 435.557(b)(4),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:56 "The agency must accept information and documentation
+  related to the community engagement requirement under this subpart from the individuals and via the modalities
+  specified at" § 435.907(a), is rowed as
+  state-must-accept-information-from-the-individuals-and-by-the-modalities-of-the-application. Line 1678 is on 77 FR
+  17179, after the page marker on line 1643. Whether a period given to a person is reasonable is the agency's
+  determination.
+
+### agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-available
+
+- Rule: Exception for special circumstances. The agency must establish an exception to permit, on a case-by-case basis,
+  self-attestation of individuals for all eligibility criteria when documentation does not exist at the time of
+  application or renewal, or is not reasonably available, such as in the case of individuals who are homeless or have
+  experienced domestic violence or a natural disaster. This exception does not apply if documentation is specifically
+  required under title XI or XIX, such as requirements for verifying citizenship and immigration status, as implemented
+  at § 435.956(a).
+- Citation: 42 CFR 435.952(c)(3); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:12 "Exception for special circumstances."
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:12 "The agency must establish an exception to permit, on a case-by-case basis, self-attestation of individuals for all eligibility criteria when documentation does not exist at the time of application or renewal, or is not reasonably available, such as in the case of individuals who are homeless or have experienced domestic violence or a natural disaster."
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:12 "This exception does not apply if documentation is specifically required under title XI or XIX, such as requirements for verifying citizenship and immigration status, as implemented at"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.952; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a person told their word must be taken whenever they lack documents may send
+  nothing more where the agency does not find their case one for the exception, and may lose coverage, and a person told
+  self-attestation is never allowed may give up when they have no documents to send. The heading, "on a case-by-case
+  basis", both conditions, joined by "or", and the examples are kept. The paragraph's second sentence, its limit, is in
+  this row and gets no row of its own: it qualifies the exception the first sentence sets, and a paragraph named takes
+  its own text (decision record 0006), so the exception is never read without it. § 435.956(a), on citizenship and
+  immigration status, is stored as of 2026-12-10, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.956.xml, and gets no
+  row in this topic. Title XIX's paragraph on verifying the community engagement requirement, SSA 1902(xx)(5), added by
+  section 71119 of Public Law 119-21, has the State use reliable information,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15601 "without requiring, where possible, the applicable"
+  :15602 "individual to submit additional information.", and section 71119, lines 15411 to 15992 of the stored law,
+  holds no form of the word "document" (a grep); so on its words SSA 1902(xx) does not specifically require
+  documentation for the requirement (a reading). SSA 1902(xx)(5) is increment 3's, quoted under decision record 0015's
+  third exception. The 2012 final rule printed no paragraph (c)(3), and its (d) follows (c)(2)(iii),
+  docs/domain/sources/federal-register/2012-6560.xml:3752 "(d) The agency may not deny or terminate eligibility"; the
+  stored sources do not show which later amendment added (c)(3), and no preamble of it is stored. § 435.952 speaks of
+  Medicaid eligibility in general, as written in 2012 and later amended. § 435.557 brings in two of its paragraphs:
+  before January 1, 2028, (b)(2)(i), docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require
+  documentation or accept other information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with
+  the requirements at" §§ 435.558 and 435.952(d); their rows are
+  before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. Paragraph (c), which (b)(2)(i) names, holds this paragraph.
+  From January 1, 2028, § 435.557(b)(2)(ii), docs/domain/sources/federal-register/C1-2026-11094.xml:51 "the agency must
+  require documentation whenever documentation is reasonably available.", does not name § 435.952, and the stored
+  sources read here do not say whether this paragraph governs a request under § 435.557(b)(2)(ii) and (iii) from that
+  date, which is the open question "From 2028, do 42 CFR 435.952(c)(2) and (c)(3) govern what a State may ask for under
+  42 CFR 435.557(b)(2)(ii) and (iii)?", and this row picks no side. For community engagement, § 435.557(b)(2)(iii) has
+  the agency accept information other
+  than documentation when there is no reasonably available documentation,
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available, and not deny or terminate
+  eligibility solely because the individual is unable to produce documentation where none exists or is reasonably
+  available, no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available. Whether
+  documentation exists or is reasonably available, and whether a person's case falls within the exception, is the
+  agency's determination.
+
+### states-may-but-are-not-mandated-to-accept-self-attestation-unless-the-statute-requires-other-procedures
+
+- Rule: The preamble to the 2012 final rule says that, within the boundaries established under the statute and these
+  regulations, States retain flexibility to establish verification procedures to be applied in their States; that
+  self-attestation should not be permitted where the law would not permit it; that CMS modified its regulations so that
+  States would have the option, but are not mandated to accept self-attestation unless the statute requires other
+  procedures (such as in the case of citizenship and immigration status); and that self-attestation would be required
+  for pregnancy, for which a State may seek additional information only if it has information not reasonably compatible
+  with the individual's attestation.
+- Citation: Preamble to 42 CFR 435.940 to 435.956; 77 FR 17172
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1307 "Within the boundaries established under the statute and these regulations, States retain flexibility to establish verification procedures to be applied in their States."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1307 "However, self-attestation should not be permitted where the law would not permit it."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1307 "We have modified our regulations so that States would have the option, but are not mandated to accept self-attestation unless the statute requires other procedures (such as in the case of citizenship and immigration status)."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1307 "self-attestation would be required for pregnancy, for which a State may seek additional information only if it has information not reasonably compatible with the individual's attestation."
+- Tier: preamble
+- State election: yes; the state chooses whether to accept self-attestation, unless the statute requires other
+  procedures, and its verification procedures within the boundaries of the statute and the regulations; where it has not
+  chosen, this row names no default, and
+  agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-available
+  gives the exception the agency must establish
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.945 or 435.952; final rule; CMS guidance: guidance on verifying
+  compliance under § 435.557; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a person told every State must take their word may send nothing more where
+  their State does not accept self-attestation, and may lose coverage, and a person told no State may take their word
+  may spend time and money on documents where their State accepts it. The parenthetical "(such as in the case of
+  citizenship and immigration status)" and the condition on pregnancy are kept. The preamble answers comments,
+  docs/domain/sources/federal-register/2012-6560.xml:1303 "Some commenters believed that the Medicaid Eligibility
+  proposed rule requires reliance on self-attestation and electronic data sources to a greater extent than is required
+  today". It names no section; the section the modification went into is § 435.945(a), printed in 2012 at
+  docs/domain/sources/federal-register/2012-6560.xml:3689 "(a) Except where the law requires other procedures (such as
+  for citizenship and immigration status information), the agency may accept attestation of information needed to
+  determine the eligibility of an individual for Medicaid" (a reading of which regulation it modified); § 435.945 is
+  increment 2.6b's under decision record 0027, its present text not stored, and this row states no rule of it. Its
+  answer to comments seeking protections for people without documents,
+  docs/domain/sources/federal-register/2012-6560.xml:1317 "Under the regulations, States may accept self-attestation,
+  except for where the law would require a separate set of procedures (such as in the case of citizenship and
+  immigration status) for individuals who do not have documentation and the State cannot verify the individual's
+  information using electronic data sources.", is folded into this row and gets none: it applies the same option to one
+  group and adds no condition to it. The preamble's "may" describes the rule as written in 2012, which printed no
+  paragraph (c)(3); § 435.952(c)(3) now has the agency establish an exception to permit self-attestation on a
+  case-by-case basis,
+  agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-available, and
+  the regulation's words govern. On pregnancy, this topic's row on § 435.956(e) carries the rule; the exclusion of a
+  pregnant or postpartum individual is pregnant-or-postpartum-excluded, and the interim final rule's preamble on
+  verifying it is increment 2.6d's under decision record 0027, of which this row states no rule. The preamble speaks of
+  Medicaid eligibility in general in 2012 and does not name community engagement. § 435.952 speaks of Medicaid
+  eligibility in general, as written in 2012 and later amended. § 435.557 brings in two of its paragraphs: before
+  January 1, 2028, (b)(2)(i), docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require
+  documentation or accept other information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with
+  the requirements at" §§ 435.558 and 435.952(d); their rows are
+  before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. The stored sources read here do not say whether a State may
+  accept a person's own statement as the other information of § 435.557(b)(2), which is part of the open question "Is a
+  person's own statement information other than documentation under 42 CFR 435.557(b)(2), and must it be made under
+  penalty of perjury?", and this row picks no side. Lines 1303 to
+  1317 are on 77 FR 17172, after the page marker on line 1298. Whether a State accepts self-attestation is the State's
+  to say, and whether what a person says verifies their eligibility is the agency's determination.
+
+### documentation-requests-limited-to-where-an-electronic-data-match-would-not-be-effective
+
+- Rule: The preamble to the 2012 final rule says that CMS revised § 435.952(c)(2) to clarify that requests for
+  documentation from the individual, whether in hard (paper) copy or in other formats, are to be limited to cases where
+  the State has determined that verification using an electronic data match, (including with another State agency) would
+  not be effective, considering such factors as the administrative costs associated with establishing and using the data
+  match, the administrative costs associated with relying on documentation, and the impact on program integrity and
+  error rates in terms of the potential both for ineligible individuals to be approved, as well as for eligible
+  individuals to be denied coverage.
+- Citation: Preamble to 42 CFR 435.952(c)(2)(ii); 77 FR 17172
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1310 "Therefore, in this final rule, we are revising"
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1310 "to clarify that requests for documentation from the individual, whether in hard (paper) copy or in other formats, are to be limited to cases where the State has determined that verification using an electronic data match, (including with another State agency) would not be effective, considering such factors as the administrative costs associated with establishing and using the data match, the administrative costs associated with relying on documentation, and the impact on program integrity and error rates in terms of the potential both for ineligible individuals to be approved, as well as for eligible individuals to be denied coverage."
+- Tier: preamble
+- State election: yes; the state chooses whether verification using an electronic data match, including with another
+  State agency, would not be effective, considering the factors the preamble names; where it has not chosen, this row
+  names no default, and
+  other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective gives the
+  limit of § 435.952(c)(2)(ii)
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.952; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a person told the State may never ask them for documents may not answer a
+  request for documentation the State may make, and may lose coverage, and a person told the State may ask for documents
+  whenever it likes may send papers before the State has tried its data. The parenthetical "(including with another
+  State agency)" is kept with the comma printed before it, and "(paper)" is kept. The preamble names the factors
+  differently from the paragraph, "relying on documentation" where the paragraph says "relying on paper documentation",
+  and "program integrity and error rates" where it says "program integrity"; the paragraph's words govern,
+  other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective. The
+  response gives the policy behind the revision, docs/domain/sources/federal-register/2012-6560.xml:1309 "States that
+  simply fail to access or pay for access to electronic data sources, even when cost effective and efficient, may
+  undermine this policy of electronic primacy". That paragraph is folded into this row and gets none: it gives the
+  reason for the revision this row states and sets no rule a person acts on. The response's sentence on removing a
+  reference to paper in § 435.945(a) is on a section that is increment 2.6b's under decision record 0027, and this row
+  states no rule of it. The preamble speaks of Medicaid eligibility in general in 2012 and does not name community
+  engagement. § 435.952 speaks of Medicaid eligibility in general, as written in 2012 and later amended. § 435.557
+  brings in two of its paragraphs: before January 1, 2028, (b)(2)(i),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require documentation or accept other
+  information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with the requirements at" §§ 435.558
+  and 435.952(d); their rows are before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. The stored sources read here do not say whether this limit on
+  documentation reaches a State that requires documentation under § 435.557(b)(2)(i) before 2028, which is the open
+  question "Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State that requires
+  documentation under 42 CFR 435.557(b)(2)(i)?", and this row picks no side. From January 1, 2028, § 435.557(b)(2)(ii),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:51 "the agency
+  must require documentation whenever documentation is reasonably available.", does not name § 435.952, and the stored
+  sources read here do not say whether this paragraph governs what the agency may ask for from that date, which is the
+  open question "From 2028, do 42 CFR 435.952(c)(2) and (c)(3) govern what a State may ask for under 42 CFR
+  435.557(b)(2)(ii) and (iii)?", and this row picks no side. Lines 1309 and 1310 are on 77 FR 17172, after the page
+  marker on line 1298. Whether a data match would be
+  effective is the State's determination, and whether documentation may be asked of a person is the agency's.
+
+### applicants-cannot-decline-the-irs-match-but-may-present-alternative-documentation
+
+- Rule: The preamble to the 2012 final rule says that, as part of the application process, under section 1137 of the
+  Act, applicants must provide their SSN and must be advised how the SSN will be used, including obtaining IRS data;
+  that applicants do not have an opportunity to decline that process, but do have an opportunity to present alternative
+  documentation if IRS data do not reflect their current circumstances; that non-applicants are not required to provide
+  an SSN to enable an IRS match, although they may do so voluntarily; and that statutory privacy and confidentiality
+  protections apply to the disclosure, use, and maintenance of the IRS data.
+- Citation: Preamble to 42 CFR 435.940 to 435.956; 77 FR 17174
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1442 "As part of the application process, under section 1137 of the Act, applicants must provide their SSN and must be advised how the SSN will be used, including obtaining IRS data."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1442 "Applicants do not have an opportunity to decline that process, but do have an opportunity to present alternative documentation if IRS data do not reflect their current circumstances."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1442 "Non-applicants are not required to provide an SSN to enable an IRS match, although they may do so voluntarily."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1442 "Statutory privacy and confidentiality protections apply to the disclosure, use, and maintenance of the IRS data."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.948 or 435.952; final rule; CMS guidance: guidance on verifying
+  compliance under § 435.557
+- Note: Could go either way, so dangerous: an applicant told IRS data settle their case may not present documentation of
+  their current circumstances, and may lose coverage, and an applicant told they may refuse the IRS match may withhold
+  what the application requires. The response answers a comment, docs/domain/sources/federal-register/2012-6560.xml:1438
+  "One commenter asked if an individual can decline to have States check IRS data because they know it is inaccurate or
+  want to keep it private and instead provide income verification to the agency." It speaks of applicants and of
+  non-applicants, and "although they may do so voluntarily" is kept. Section 1137 of the Act, 42 U.S.C. 1320b-7, is
+  named and not stored. The response names no paragraph of § 435.952; read with it, alternative documentation is other
+  information under § 435.952(c)(2)(ii), within that paragraph's limit,
+  other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective (a
+  reading). § 435.948(a)(1) names the IRS among the sources of information related to wages, net earnings from
+  self-employment, unearned income and resources the agency must request, to the extent it determines such information
+  is useful, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml:5 "the Internal Revenue Service (IRS)", and this
+  topic's rows on § 435.948 carry it. The preamble speaks of Medicaid eligibility in general in 2012 and does not name
+  community engagement. § 435.952 speaks of Medicaid eligibility in general, as written in 2012 and later amended.
+  § 435.557 brings in two of its paragraphs: before January 1, 2028, (b)(2)(i),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require documentation or accept other
+  information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with the requirements at" §§ 435.558
+  and 435.952(d); their rows are before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. The stored sources read here do not say whether IRS data are
+  reliable information available to the State for a month of community engagement, and this row picks no side; the
+  definition is reliable-information-available-to-the-state-defined, and the preamble's row on weighing the age of
+  records is state-must-use-other-effective-sources-and-weigh-accuracy-timeliness-and-age-of-records. Line 1442 is on
+  77 FR 17174, after the page marker on line 1390. Whether IRS data reflect a person's current circumstances is the
+  agency's determination.
+
+### state-retains-discretion-to-determine-the-length-of-the-reasonable-period-to-furnish-information
+
+- Rule: The preamble to the 2012 final rule says that there is no 90-day reasonable opportunity period addressed in its
+  regulation, the 90-day reasonable opportunity period related to the APTCs being addressed in the Exchange final rule
+  at 45 CFR 155.315(f); that for purposes of Medicaid eligibility the Exchange's reasonable opportunity period of 90
+  days, which section 1411(e)(3) and (4) of the Affordable Care Act requires, does not apply to all eligibility
+  criteria; that the reasonable period referenced in proposed § 435.952 does not require the provision of benefits
+  pending receipt of additional information requested by the agency from the individual nor does it specify a 90-day
+  period; and that CMS does not believe it is necessary for inter-program coordination to align the length of this
+  period with the 90-day reasonable opportunity provided in the Exchange regulations at 45 CFR 155.315(f), and therefore
+  is retaining the discretion afforded States to determine the length of this period.
+- Citation: Preamble to 42 CFR 435.952(c)(2)(iii); 77 FR 17173, 17179
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1369 "There is no 90-day reasonable opportunity period addressed in this regulation."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1668 "Section 1411(e)(3) and (4) of the Affordable Care Act requires that to the extent there is an inconsistency between the data obtained by the Exchange and applicant information, the Exchange provide an applicant with a"
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1670 "However, for purposes of Medicaid eligibility, this"
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1670 "does not apply to all eligibility criteria."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1671 "does not require the provision of benefits pending receipt of additional information requested by the agency from the individual nor does it specify a 90-day period."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1671 "We do not believe it is necessary for inter-program coordination to align the length of this period with the 90-day"
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1671 "are retaining the discretion afforded States to determine the length of this period."
+- Tier: preamble
+- State election: yes; the state chooses the length of the reasonable period to furnish additional information; where it
+  has not chosen, this row names no default, since the preamble gives none
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.952; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does; state rule:
+  a State's rule on the length of the period
+- Note: Could go either way, so dangerous: a person told they have 90 days, as on the Exchange, may answer after their
+  State's period ends, and may lose coverage, and a person told their coverage continues while they gather information
+  may count on a protection the period does not require. The preamble's quotation marks around "reasonable opportunity
+  period" and "reasonable opportunity" are curly in the stored XML and are left out of the quoted words. The response
+  answers comments, docs/domain/sources/federal-register/2012-6560.xml:1365 "One commenter indicated that the 90-day
+  timeframe for resolving discrepancies conflicts with rules for other public assistance programs", and :1664 "one
+  commenter recommended 30 days." It speaks of the reasonable period of the proposed § 435.952, which the final rule
+  kept in the words eCFR serves for paragraph (c)(2)(iii),
+  agency-must-provide-a-reasonable-period-to-furnish-additional-information. 45 CFR 155.315(f) and section 1411(e) of
+  the Affordable Care Act are named and not stored. The Exchange's 90 days are an Exchange rule and not the period of
+  (c)(2)(iii). That the period does not require benefits pending is the preamble's account of the paragraph; for an
+  enrolled person, § 435.952(d) bars a termination on such information unless the agency has sought additional
+  information under (c) and provided proper notice and hearing rights,
+  no-denial-termination-or-reduction-unless-agency-sought-more-information-and-gave-notice-and-hearing-rights, and for
+  community engagement docs/domain/sources/federal-register/C1-2026-11094.xml:139 "Continue to furnish Medicaid for an
+  enrolled beneficiary until the individual is determined ineligible" is rowed as
+  coverage-continues-during-noncompliance; the stored sources read here do not say whether (d) bars a termination before
+  the reasonable period ends, and this row picks no side. The preamble speaks of Medicaid eligibility in general in 2012
+  and does not name community engagement. § 435.952 speaks of Medicaid eligibility in general, as written in 2012 and
+  later amended. § 435.557 brings in two of its paragraphs: before January 1, 2028, (b)(2)(i),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require documentation or accept other
+  information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with the requirements at" §§ 435.558
+  and 435.952(d); their rows are before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. The stored sources read here do not say whether § 435.558's 30
+  days give the reasonable period at application or at renewal, which is the open question "At application and renewal,
+  do the 30 days of 42 CFR 435.558 give the reasonable period of 42 CFR 435.952(c)(2)(iii)?", and this row picks no
+  side; agency-must-provide-a-reasonable-period-to-furnish-additional-information quotes what the interim final rule's
+  preamble says of them for a check between renewals. Lines 1365 and 1369 are on 77 FR 17173, after the page marker on
+  line 1337, lines 1664 to 1671 on 77 FR 17179, after the page marker on line 1643, and line 139 on 91 FR 39030, after
+  the page marker on line 100. The length of the period is the State's to set, and whether a period given to a person is
+  reasonable is the agency's determination.
+
+### no-denial-termination-or-reduction-unless-agency-sought-more-information-and-gave-notice-and-hearing-rights
+
+- Rule: The agency may not deny or terminate eligibility or reduce benefits for any individual on the basis of
+  information received in accordance with regulations under § 435.940 through § 435.960 of this subpart unless the
+  agency has sought additional information from the individual in accordance with paragraph (c) of this section, and
+  provided proper notice and hearing rights to the individual in accordance with this subpart and subpart E of part 431.
+- Citation: 42 CFR 435.952(d); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:13 "(d) The agency may not deny or terminate eligibility or reduce benefits for any individual on the basis of information received in accordance with regulations under § 435.940 through § 435.960 of this subpart unless the agency has sought additional information from the individual in accordance with paragraph (c) of this section, and provided proper notice and hearing rights to the individual in accordance with this subpart and subpart E of part 431."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.952; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557
+- Note: Could go either way, so dangerous: a person told the State can end their coverage on what its records show,
+  without asking them first, may not answer a request or a notice, or may not know they can dispute a record that is
+  wrong, and may lose coverage for a requirement they meet, and a person told the State can never act on information it
+  received may not answer a request or a notice in time. The paragraph is one sentence and is one row: its two
+  conditions are joined by "and", the agency having sought additional information from the individual in accordance with
+  paragraph (c) and having provided proper notice and hearing rights, and neither is read without the other. It reaches
+  denial and termination of eligibility and reduction of benefits, and information received in accordance with
+  regulations under § 435.940 through § 435.960 of the subpart; §§ 435.940 and 435.960 are named and not stored, and
+  this topic's rows on § 435.948 and § 435.956 carry two of the sections in that range. The 2012 final rule printed the
+  paragraph in the same words, docs/domain/sources/federal-register/2012-6560.xml:3752 "(d) The agency may not deny or
+  terminate eligibility or reduce benefits for any individual on the basis of information received in accordance with
+  regulations under". Paragraph (c), which the first condition names, is rowed in this topic, its lead-in as
+  no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible and its
+  paragraph (c)(2) as data-not-reasonably-compatible-agency-must-seek-additional-information-from-the-individual, with
+  the rows on (c)(1), (c)(2)(i) to (iii) and (c)(3). Its State election is no: the paragraph turns on no choice of the
+  State's, and the choices paragraph (c) gives a State are in the rows on (c). Paragraph (a), which names the same
+  range, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:4 "The agency must promptly evaluate information
+  received or obtained by it in accordance with regulations under § 435.940 through § 435.960 of this subpart to
+  determine whether such information may affect the eligibility of an individual or the benefits to which he or she is
+  entitled.", gets no row under decision record 0015's first exception: it sets a duty on the agency's handling of
+  information and cannot change whether the requirement applies to a person, whether they meet it or what they must do.
+  § 435.952 speaks of Medicaid eligibility in general, as written in 2012 and later amended. For community engagement,
+  § 435.557(b)(3) brings in this paragraph, docs/domain/sources/federal-register/C1-2026-11094.xml:55 "(3) The agency
+  must comply with the requirements at" §§ 435.558 and 435.952(d), :55 "provide individuals with the opportunity to
+  furnish information and documentation" and :55 "before terminating or denying eligibility based on reliable
+  information available to the State."; its row is
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception, and before January 1, 2028, (b)(2)(i), :50 "the agency may
+  require documentation or accept other information as provided in" § 435.952(c), is rowed as
+  before-2028-state-may-require-documentation-or-accept-other-information. § 435.558, the noncompliance procedures, is
+  increment 1's: for a check between renewals, § 435.558(b)(3)(ii) names the State's procedures under this paragraph,
+  :155 "following the State's procedures under" § 435.952(d) and :155 "to request information from the individual, when
+  the requested information is not returned or the information returned is not sufficient.", rowed as
+  more-frequent-check-notice-after-information-request, and the interim final rule's preamble on the two options of
+  § 435.558(b)(3) is rowed as no-separate-request-before-notice-after-data-check and
+  notice-after-unanswered-information-request. Part 431 subpart E is increment 1's, in hearing-required-on-request and
+  the rows near it. Three responses in the 2012 preamble on this paragraph are folded into this row and get none, since
+  each points to a provision another row carries and adds no condition to the paragraph. To comments that the word delay
+  be added to it, docs/domain/sources/federal-register/2012-6560.xml:1696 "We have provided additional guidance at
+  redesignated" § 435.912 "regarding the timeliness standards which States are required to establish." and :1698
+  "already provide that any time standards adopted by the State agency may not be used as a waiting period to delay
+  eligibility."; § 435.912 is increment 3's and not stored. To comments that the protection of the deleted § 435.955(f)
+  be kept, :1706 "The language cited by the commenters is maintained in" § 435.952(d) and :1706 "of that subpart
+  contains the protection at issue in the comment.", the subpart being subpart E of part 431 and the section named
+  § 431.211 (written "Section" and then the section sign, as printed), stored as
+  docs/domain/sources/ecfr/2026-10-15/42-cfr-431.211.xml and rowed by increment 1 as advance-notice-at-least-10-days. To
+  comments that a person who does not respond be suspended rather than terminated, :1714 "We do not believe it is
+  appropriate to require States to suspend rather than terminate Medicaid eligibility once timely and appropriate notice
+  has been provided." and :1714 "If a beneficiary seeks a timely hearing, benefits are continued in accordance with"
+  § 431.230, stored as docs/domain/sources/ecfr/2026-10-15/42-cfr-431.230.xml and rowed by increment 1 as
+  services-maintained-when-hearing-requested-before-action, whose conditions are § 431.230(a)'s. Line 1696 is on
+  77 FR 17179, after the page marker on line 1643, and lines 1698 to 1714 on 77 FR 17180, after the page marker on line
+  1697. Whether the agency has sought additional information as paragraph (c) provides, whether notice and hearing
+  rights were proper and whether eligibility is denied or terminated are the agency's determination.
+
+### no-denial-or-termination-on-data-matches-without-an-opportunity-to-validate-or-dispute
+
+- Rule: The preamble to the 2012 final rule says that, under § 435.952(d), States may not deny or terminate eligibility
+  based on information obtained through data matches without providing the individual with an opportunity to validate or
+  dispute such information.
+- Citation: Preamble to 42 CFR 435.952(d); 77 FR 17174
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1450 "States may not deny or terminate eligibility based on information obtained through data matches without providing the individual with an opportunity to validate or dispute such information."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.952; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557
+- Note: Could go either way, so dangerous: a person told a data match settles their case may not dispute a record that
+  is wrong, and may lose coverage, and a person told the State can never act on a data match may not answer a request or
+  a notice in time. The response answers comments, docs/domain/sources/federal-register/2012-6560.xml:1446 "Many
+  commenters were concerned that individuals would not have an opportunity to review and either validate or correct data
+  that is imported into their application." An opportunity to validate or dispute is the preamble's account of the
+  paragraph, whose own conditions are seeking additional information under paragraph (c) and proper notice and hearing
+  rights, in
+  no-denial-termination-or-reduction-unless-agency-sought-more-information-and-gave-notice-and-hearing-rights; this row
+  keeps the preamble's words. The interim final rule's preamble speaks of reliable information available to the State in
+  like words, in no-denial-on-reliable-information-without-chance-to-dispute-and-state-decides-what-is-sufficient, in
+  the topic on how the state verifies. The preamble speaks of Medicaid eligibility in general in 2012 and does not name
+  community engagement. § 435.952 speaks of Medicaid eligibility in general, as written in 2012 and later amended.
+  § 435.557 brings in two of its paragraphs: before January 1, 2028, (b)(2)(i),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require documentation or accept other
+  information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with the requirements at" §§ 435.558
+  and 435.952(d); their rows are before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. Line 1450 is on 77 FR 17174, after the page marker on line
+  1390. Whether information obtained through a data match is right is the agency's determination.
+
+### states-decide-when-financial-data-are-useful-and-no-denial-simply-because-wage-data-may-not-be-up-to-date
+
+- Rule: The preamble to the 2012 final rule says that CMS does not believe it is possible or preferable for the
+  Secretary to prescribe all the situations in which financial data sources are useful, and believes that States are in
+  the best position to make such a determination; that States currently use wage data that lags behind in making
+  eligibility determinations and the data often is sufficient, notwithstanding the time lag, for the State to confirm
+  the information provided by the applicant; that the requirements at § 435.952(d) ensure that individuals will not be
+  denied eligibility simply because available wage data may not be up to date, as States must request additional
+  information if necessary before denying or terminating eligibility based upon a data match; and that the time lag in
+  the availability of quarterly wage data would not justify a State concluding that such data is not useful to verifying
+  income eligibility and routinely relying instead on documentation provided by the individual.
+- Citation: Preamble to 42 CFR 435.948(a) and 435.952(d); 77 FR 17175
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1485 "We do not believe it is possible or preferable for the Secretary to prescribe all the situations in which financial data sources are useful and believe that States are in the best position to make such a determination."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1485 "States currently use wage data that lags behind in making eligibility determinations and the data often is sufficient, notwithstanding the time lag, for the State to confirm the information provided by the applicant."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1485 "The requirements at"
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1485 "ensure that individuals will not be denied eligibility simply because available wage data may not be up to date, as States must request additional information if necessary before denying or terminating eligibility based upon a data match."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1487 "The time lag in the availability of quarterly wage data would not justify a State concluding that such data is not useful to verifying income eligibility and routinely relying instead on documentation provided by the individual."
+- Tier: preamble
+- State election: yes; the state chooses the situations in which financial data sources are useful, as § 435.948(a) has
+  the agency request information relating to financial eligibility to the extent it determines such information is
+  useful, within the 2012 preamble's account that the time lag of quarterly wage data would not justify concluding that
+  such data is not useful and routinely relying instead on documentation provided by the individual; where it has not
+  chosen, this row names no default
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.948 or 435.952; final rule; CMS guidance: guidance on verifying
+  compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told wage data that lag behind settle their case may not answer a
+  request for additional information, and may lose coverage, and a person told the State may never rely on wage data
+  that lag behind may send proof the State does not need. The response answers comments on § 435.948(a), among them,
+  docs/domain/sources/federal-register/2012-6560.xml:1481 "One other commenter was concerned that many eligible
+  individuals will be denied coverage in real time simply because the databases to be used in verifying wages and other
+  income do not rely on". "The data often is sufficient" and "if necessary" are kept as printed. The preamble speaks of
+  denial and then of denying or terminating; the paragraph's own words, which reach reduction of benefits too, are in
+  no-denial-termination-or-reduction-unless-agency-sought-more-information-and-gave-notice-and-hearing-rights.
+  § 435.948(a), docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml:4 "to the extent the agency determines such
+  information is useful to verifying the financial eligibility of an individual", is carried by this topic's rows on
+  § 435.948, and the usefulness the preamble leaves to the State is the choice this row's State election names. The
+  preamble speaks of Medicaid eligibility in general in 2012 and does not name community engagement. § 435.948 speaks of
+  Medicaid eligibility in general, as written in 2012 and later amended, and the stored sources read here do not say how
+  far it reaches the community engagement requirement; this row picks no side. § 435.952 speaks of Medicaid eligibility
+  in general, as written in 2012 and later amended. § 435.557 brings in two of its paragraphs: before January 1, 2028,
+  (b)(2)(i), docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require documentation or accept
+  other information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with the requirements at"
+  §§ 435.558 and 435.952(d); their rows are before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. Line 1485 is on 77 FR 17175, after the page marker on line
+  1459. Line 1487, the response's second paragraph, is on 77 FR 17175 too, and its other two sentences,
+  docs/domain/sources/federal-register/2012-6560.xml:1487 "Conversely, a State could determine that accessing quarterly
+  wage data is not useful if income data received from the IRS is reasonably compatible with information provided by
+  the individual." and :1487 "In that situation, the agency would have obtained reliable verification of income.", give
+  one case of the usefulness the State decides, folded here. Whether a data source is useful is the State's to decide,
+  and whether wage data are sufficient to confirm what a person provided is the agency's determination.
+
+### paragraph-d-covers-every-verification-rule-and-does-not-preclude-approval-on-electronic-data
+
+- Rule: The preamble to the 2012 final rule says that § 435.952(d) cites all the verification regulations, not just the
+  ones requiring matches with electronic data sources; that it provides that States may not deny or terminate an
+  individual's eligibility based on the information obtained through the verification process unless and until the State
+  has provided an opportunity for the individual to provide additional information, and proper notice and hearing rights
+  to the individual in accordance with part 431; and that it does not preclude States from approving eligibility based
+  on electronic data sources.
+- Citation: Preamble to 42 CFR 435.952(d); 77 FR 17179
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1686 "cites all the verification regulations, not just the ones requiring matches with electronic data sources."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1686 "This section provides that States may not deny or terminate an individual's eligibility based on the information obtained through the verification process unless and until the State has provided an opportunity for the individual to provide additional information, and proper notice and hearing rights to the individual in accordance with part 431."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1686 "It does not preclude States from approving eligibility based on electronic data sources."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.952; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557
+- Note: Could go either way, so dangerous: a person told the protection reaches data matches alone may not answer a
+  request after the State finds what they sent does not support their case, and may lose coverage, and a person told the
+  State cannot approve them on electronic data without asking them first may send proof the State does not need. The
+  response answers a comment, docs/domain/sources/federal-register/2012-6560.xml:1682 "One commenter believed that
+  proposed" and :1682 "means that the States cannot use the electronic verification sources as true verification if it
+  results in eligibility". Line 1686 opens with "Section" and then the section sign, as printed, and the first quoted
+  words of the Source begin after them. The preamble writes "unless and until" and "part 431", where the paragraph
+  writes "unless" and "subpart E of part 431" and names seeking additional information under paragraph (c), in
+  no-denial-termination-or-reduction-unless-agency-sought-more-information-and-gave-notice-and-hearing-rights; this row
+  keeps the preamble's words. For community engagement, the agency verifies first from reliable information available to
+  the State, as state-must-verify-from-reliable-information-before-asking-the-person says, in the topic on how the state
+  verifies. The preamble speaks of Medicaid eligibility in general in 2012 and does not name community engagement.
+  § 435.952 speaks of Medicaid eligibility in general, as written in 2012 and later amended. § 435.557 brings in two of
+  its paragraphs: before January 1, 2028, (b)(2)(i), docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the
+  agency may require documentation or accept other information as provided in" § 435.952(c), and (b)(3), :55 "The agency
+  must comply with the requirements at" §§ 435.558 and 435.952(d); their rows are
+  before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. Line 1686 is on 77 FR 17179, after the page marker on line
+  1643. Whether the information obtained supports eligibility is the agency's determination.
+
+### agency-must-request-financial-information-from-other-agencies-and-programs-to-the-extent-it-is-useful
+
+- Rule: The agency must in accordance with this section request the following information relating to financial
+  eligibility from other agencies in the State and other States and Federal programs to the extent the agency determines
+  such information is useful to verifying the financial eligibility of an individual: the information paragraphs (a)(1)
+  and (a)(2) of § 435.948 list.
+- Citation: 42 CFR 435.948(a); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml:4 "(a) The agency must in accordance with this section request the following information relating to financial eligibility from other agencies in the State and other States and Federal programs to the extent the agency determines such information is useful to verifying the financial eligibility of an individual:"
+- Tier: regulation
+- State election: yes; the state chooses the extent to which the information is useful to verifying the financial
+  eligibility of an individual, as § 435.948(a) has the agency determine, and, by the 2012 preamble's account of
+  § 435.945(k), whether to adopt, subject to Secretarial approval, alternative data sources to those listed in
+  § 435.948(a); where it has not chosen, this row names no default
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.948; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557
+- Note: Could go either way, so dangerous: a person told the State always obtains their financial information from other
+  agencies may not answer a request the State sends when it has found that information not useful or not available, and
+  may lose coverage, and a person told the State never asks other agencies may gather and send proof of income the State
+  obtains itself. The words "in accordance with this section" and "to the extent the agency determines such information
+  is useful to verifying the financial eligibility of an individual" are kept, and they bind both paragraphs the lead-in
+  introduces,
+  financial-information-on-wages-earnings-unearned-income-and-resources-from-swica-irs-ssa-and-named-programs and
+  financial-information-on-eligibility-or-enrollment-from-snap-tanf-and-other-insurance-affordability-programs. The 2012
+  final rule printed the section in the same words, docs/domain/sources/federal-register/2012-6560.xml:3719 "(a) The
+  agency must in accordance with this section request the following information relating to financial eligibility"
+  (compared by script with the stored copy, tags stripped). The preamble's account of the usefulness the State decides
+  is states-decide-when-financial-data-are-useful-and-no-denial-simply-because-wage-data-may-not-be-up-to-date, and of
+  what § 435.948 codifies,
+  section-435-948-codifies-section-1137-and-435-952-applies-to-financial-and-non-financial-verification. The second
+  paragraph of the response, docs/domain/sources/federal-register/2012-6560.xml:1487, is carried in
+  states-decide-when-financial-data-are-useful-and-no-denial-simply-because-wage-data-may-not-be-up-to-date, its first
+  sentence in the Rule and the rest in the Note. The response to a comment on cost effectiveness, :1490 "One commenter
+  sought confirmation that States may consider the cost effectiveness of a data match in determining its usefulness
+  under" § 435.948(a), is folded in, :1494 "We agree that cost-effectiveness is an appropriate consideration in
+  determining the usefulness of electronic data matches under" § 435.948(a) and :1494 "States cannot be expected to
+  obtain all possible electronic data, but, at the same time, State agencies should rely on electronic data when it is
+  cost-effective to do so.": cost-effectiveness is one consideration within the usefulness this row's State election
+  names, and the response's last two sentences describe the factors § 435.952(c)(2)(ii) now prints, in
+  other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective and
+  documentation-requests-limited-to-where-an-electronic-data-match-would-not-be-effective, so it adds no condition on
+  what a person may be asked for. Lines 1487 and 1494 are on 77 FR 17175, after the page marker on line 1459. Paragraph
+  (c) of § 435.948, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml:8 "(c) The agency must request the
+  information by SSN, or if an SSN is not available, using other personally identifying information in the individual's
+  account, if possible.", gets no row under decision record 0015's first exception: it sets the identifier the agency's
+  request uses and cannot change whether the requirement applies to a person, whether they meet it or what they must do.
+  § 435.945, paragraph (k) among its paragraphs, is increment 2.6b's under decision record 0027, not stored, and this
+  row states no rule of it; the 2012 preamble describes paragraph (k),
+  docs/domain/sources/federal-register/2012-6560.xml:1544 "in the final rule, which allows, subject to Secretarial
+  approval, States to adopt alternative data sources to those listed in" § 435.948(a). § 435.948 speaks of Medicaid
+  eligibility in general, as written in 2012: its source note, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml:9
+  "[77 FR 17211, Mar. 23, 2012]", names no later amendment, and eCFR's versions API gives one version, of 2017-01-01
+  (its manifest entry). § 435.952(b) and (c) name it, in
+  state-must-determine-or-renew-eligibility-on-reasonably-compatible-information and
+  no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible. § 435.952
+  speaks of Medicaid eligibility in general, as written in 2012 and later amended. § 435.557 brings in two of its
+  paragraphs: before January 1, 2028, (b)(2)(i), docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency
+  may require documentation or accept other information as provided in" § 435.952(c), and (b)(3), :55 "The agency must
+  comply with the requirements at" §§ 435.558 and 435.952(d); their rows are
+  before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. § 435.557 does not name § 435.948: a grep of the correction
+  finds no § 435.948 in it. The stored sources read here do not say how far § 435.948 reaches the community engagement
+  requirement beyond what § 435.952(c) brings in, and this row picks no side. Whether information is useful to verifying
+  a person's financial eligibility is the State's to decide, and whether it verifies that eligibility is the agency's
+  determination.
+
+### financial-information-on-wages-earnings-unearned-income-and-resources-from-swica-irs-ssa-and-named-programs
+
+- Rule: The information the agency must request under § 435.948(a), to the extent the agency determines such information
+  is useful to verifying the financial eligibility of an individual, includes information related to wages, net earnings
+  from self-employment, unearned income and resources from the State Wage Information Collection Agency (SWICA), the
+  Internal Revenue Service (IRS), the Social Security Administration (SSA), the agencies administering the State
+  unemployment compensation laws, the State-administered supplementary payment programs under section 1616(a) of the
+  Act, and any State program administered under a plan approved under Titles I, X, XIV, or XVI of the Act; paragraph
+  (a)(2) lists the rest.
+- Citation: 42 CFR 435.948(a), (a)(1); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml:4 "to the extent the agency determines such information is useful to verifying the financial eligibility of an individual"
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml:5 "(1) Information related to wages, net earnings from self-employment, unearned income and resources from the State Wage Information Collection Agency (SWICA), the Internal Revenue Service (IRS), the Social Security Administration (SSA), the agencies administering the State unemployment compensation laws, the State-administered supplementary payment programs under section 1616(a) of the Act, and any State program administered under a plan approved under Titles I, X, XIV, or XVI of the Act; and"
+- Tier: regulation
+- State election: yes; the state chooses the extent to which the information is useful to verifying the financial
+  eligibility of an individual, as § 435.948(a) has the agency determine, and, by the 2012 preamble's account of
+  § 435.945(k), whether to adopt, subject to Secretarial approval, alternative data sources to those listed in
+  § 435.948(a); where it has not chosen, this row names no default
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.948; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557
+- Note: Could go either way, so dangerous: a person told the State holds their wages and other income from these bodies
+  may not answer a request the State sends when it has not found that information useful, and may lose coverage, and a
+  person told the State cannot see any of it may gather and send proof the State obtains itself. The lead-in's
+  condition, the extent the agency determines such information is useful, binds this paragraph, and the lead-in is
+  agency-must-request-financial-information-from-other-agencies-and-programs-to-the-extent-it-is-useful. The paragraph
+  ends "; and", joining it to paragraph (a)(2),
+  financial-information-on-eligibility-or-enrollment-from-snap-tanf-and-other-insurance-affordability-programs. SWICA is
+  defined in § 435.4, stored as of 2026-11-12, docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml:106 "means the State
+  Wage Information Collection Agency under section 1137(a) of the Act." and :106 "It is the State agency administering
+  the State unemployment compensation law; a separate agency administering a quarterly wage reporting system; or a State
+  agency administering an alternative system"; the definition names the State body that holds wage data and is cited
+  here under decision record 0015's second exception. Section 1137 of the Act, 42 U.S.C. 1320b-7, which the definition
+  names and which § 435.948 codifies by the 2012 preamble's account in
+  section-435-948-codifies-section-1137-and-435-952-applies-to-financial-and-non-financial-verification, is named and
+  not stored: its matching arrangements are duties of the State, left out under decision record 0015's first exception.
+  The IRS, SSA, the State unemployment compensation agencies, the supplementary payment programs under section 1616(a)
+  of the Act and the programs under Titles I, X, XIV and XVI are bodies that hold the information, named under the
+  second exception. Increment 2.5a's applicants-budget-period-current-monthly-household-income and
+  budget-period-may-include-reasonably-predictable-future-income name § 435.948 in their Notes, and how monthly income
+  is determined for the requirement is in the topic on monthly income. § 435.945, paragraph (k) among its paragraphs, is
+  increment 2.6b's under decision record 0027, not stored, and this row states no rule of it; the 2012 preamble
+  describes paragraph (k), docs/domain/sources/federal-register/2012-6560.xml:1544 "in the final rule, which allows,
+  subject to Secretarial approval, States to adopt alternative data sources to those listed in" § 435.948(a). § 435.948
+  speaks of Medicaid eligibility in general, as written in 2012: its source note,
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml:9 "[77 FR 17211, Mar. 23, 2012]", names no later amendment, and
+  eCFR's versions API gives one version, of 2017-01-01 (its manifest entry). § 435.952(b) and (c) name it, in
+  state-must-determine-or-renew-eligibility-on-reasonably-compatible-information and
+  no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible. § 435.952
+  speaks of Medicaid eligibility in general, as written in 2012 and later amended. § 435.557 brings in two of its
+  paragraphs: before January 1, 2028, (b)(2)(i), docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency
+  may require documentation or accept other information as provided in" § 435.952(c), and (b)(3), :55 "The agency must
+  comply with the requirements at" §§ 435.558 and 435.952(d); their rows are
+  before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. § 435.557 does not name § 435.948: a grep of the correction
+  finds no § 435.948 in it. The stored sources read here do not say how far § 435.948 reaches the community engagement
+  requirement beyond what § 435.952(c) brings in, and this row picks no side. Whether information from any of these
+  bodies is useful is the State's to decide, and what a person's wages, earnings, income or resources are is the
+  agency's determination.
+
+### financial-information-on-eligibility-or-enrollment-from-snap-tanf-and-other-insurance-affordability-programs
+
+- Rule: The information the agency must request under § 435.948(a), to the extent the agency determines such information
+  is useful to verifying the financial eligibility of an individual, also includes information related to eligibility or
+  enrollment from the Supplemental Nutrition Assistance Program, the State program funded under part A of title IV of
+  the Act, and other insurance affordability programs.
+- Citation: 42 CFR 435.948(a), (a)(2); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml:4 "to the extent the agency determines such information is useful to verifying the financial eligibility of an individual"
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml:6 "(2) Information related to eligibility or enrollment from the Supplemental Nutrition Assistance Program, the State program funded under part A of title IV of the Act, and other insurance affordability programs."
+- Tier: regulation
+- State election: yes; the state chooses the extent to which the information is useful to verifying the financial
+  eligibility of an individual, as § 435.948(a) has the agency determine, and, by the 2012 preamble's account of
+  § 435.945(k), whether to adopt, subject to Secretarial approval, alternative data sources to those listed in
+  § 435.948(a); where it has not chosen, this row names no default
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.948; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557
+- Note: Could go either way, so dangerous: a person told the State always sees their SNAP or TANF records may not answer
+  a request the State sends when it has not found that information useful, and may lose coverage, and a person told the
+  State cannot see them may gather and send proof the State obtains itself. The lead-in's words, "information relating
+  to financial eligibility" and the extent the agency determines such information is useful to verifying the financial
+  eligibility of an individual, bind this paragraph, and the section's heading is
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml:3 "Verifying financial information."; the lead-in is
+  agency-must-request-financial-information-from-other-agencies-and-programs-to-the-extent-it-is-useful. Insurance
+  affordability program is defined in § 435.4, docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml:40 "means a program
+  that is one of the following:", and its lines 41 to 45 list the programs, cited under decision record 0015's second
+  exception. The 2012 preamble's response to comments on SNAP is folded into this row and gets none,
+  docs/domain/sources/federal-register/2012-6560.xml:1508 "A few commenters recommended that States be required to
+  accept income information verified by SNAP to determine Medicaid income eligibility.", :1512 "The standards set out in
+  these rules establish an appropriate basis for States to assess the usefulness of SNAP, as well as other data in
+  verifying financial eligibility." and :1512 "We note that the reference to the Title IV-A program (TANF) was
+  inadvertently admitted from": the response restates this paragraph read with the lead-in's usefulness, and the
+  restored reference to title IV-A is the history of these words, so it adds no condition. Its "inadvertently admitted"
+  and the section it names after those words are as printed. Line 1512 is on 77 FR 17176, after the page marker on line
+  1499. The exclusions that turn on SNAP and TANF are tanf-work-requirement-compliant-excluded and
+  snap-household-member-not-exempt-from-work-requirement-excluded. The interim final rule's preamble on how a State
+  learns whether a person meets either, docs/domain/cms-2454-ifc/2026-11094.xml:1971 "States must have a process to
+  obtain information from the TANF agency and from the SNAP agency to determine whether an individual meets either of
+  these criteria.", on 91 FR 33407, after the page marker on line 1945, is in its section II.I.7, increment 2.6d's under
+  decision record 0027, quoted and not rowed here, and this row states no rule of it. § 435.945, paragraph (k) among its
+  paragraphs, is increment 2.6b's under decision record 0027, not stored, and this row states no rule of it; the 2012
+  preamble describes paragraph (k), docs/domain/sources/federal-register/2012-6560.xml:1544 "in the final rule, which
+  allows, subject to Secretarial approval, States to adopt alternative data sources to those listed in" § 435.948(a).
+  § 435.948 speaks of Medicaid eligibility in general, as written in 2012: its source note,
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml:9 "[77 FR 17211, Mar. 23, 2012]", names no later amendment, and
+  eCFR's versions API gives one version, of 2017-01-01 (its manifest entry). § 435.952(b) and (c) name it, in
+  state-must-determine-or-renew-eligibility-on-reasonably-compatible-information and
+  no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible. § 435.952
+  speaks of Medicaid eligibility in general, as written in 2012 and later amended. § 435.557 brings in two of its
+  paragraphs: before January 1, 2028, (b)(2)(i), docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency
+  may require documentation or accept other information as provided in" § 435.952(c), and (b)(3), :55 "The agency must
+  comply with the requirements at" §§ 435.558 and 435.952(d); their rows are
+  before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. § 435.557 does not name § 435.948: a grep of the correction
+  finds no § 435.948 in it. The stored sources read here do not say how far § 435.948 reaches the community engagement
+  requirement beyond what § 435.952(c) brings in, and this row picks no side. Whether SNAP, TANF or other program
+  information is useful is the State's to decide, and whether a person is excluded, or what their financial eligibility
+  is, is the agency's determination.
+
+### financial-information-available-through-the-section-435-949-electronic-service-must-be-obtained-through-it
+
+- Rule: To the extent that the information identified in § 435.948(a) is available through the electronic service
+  established in accordance with § 435.949, the agency must obtain the information through such service.
+- Citation: 42 CFR 435.948(b); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml:7 "(b) To the extent that the information identified in paragraph (a) of this section is available through the electronic service established in accordance with § 435.949 of this subpart, the agency must obtain the information through such service."
+- Tier: regulation
+- State election: yes; the state chooses whether to obtain needed information, subject to Secretarial approval, through
+  a mechanism other than the Federal data services hub described in § 435.949(a), as the 2012 preamble describes
+  § 435.945(k); where it has not chosen, the agency must obtain the information through the electronic service
+  established in accordance with § 435.949, to the extent it is available through it
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.948 or 435.949; final rule; CMS guidance: guidance on verifying
+  compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State obtains everything through the federal service may
+  not answer a request for information the service does not hold, and may lose coverage, and a person told the State has
+  no such service may gather and send proof the State obtains through it. The paragraph reaches the information
+  paragraph (a) identifies, to the extent that it is available through the service. § 435.949 is increment 2.6b's under
+  decision record 0027, not stored, and this row states no rule of it. The 2012 preamble's response on the service is
+  folded into this row and gets none, docs/domain/sources/federal-register/2012-6560.xml:1544 "Information needed to
+  verify eligibility which is available through the Federal data services hub described in" § 435.949, :1544 "must be
+  obtained through that service.", :1544 "If needed information is not available through that service but can be
+  obtained through an electronic match directly from another agency or program, as is the case with the information
+  described in" § 435.948, :1544 "the State must obtain the information from such agency or program." and :1544 "as we
+  believe these requirements are already included in other parts of the regulation": its first sentence restates this
+  paragraph, its second describes, in the preamble's own words, a requirement it says other parts of the regulation
+  already include, such as the request of
+  agency-must-request-financial-information-from-other-agencies-and-programs-to-the-extent-it-is-useful, and the rest is
+  the history of the proposed paragraphs and the State's alternatives under § 435.945(k), so it adds no condition on
+  what a person may be asked for. The response's last sentence ends, :1544 "to ensure that the goals of maximizing
+  administrative accuracy and efficiency, minimizing consumer burden, meeting confidentiality requirements, and
+  promoting coordination.", as printed. Line 1544 is on 77 FR 17176, after the page marker on line 1499. § 435.945,
+  paragraph (k) among its paragraphs, is increment 2.6b's under decision record 0027, not stored, and this row states no
+  rule of it; the 2012 preamble describes paragraph (k), docs/domain/sources/federal-register/2012-6560.xml:1544 "in the
+  final rule, which allows, subject to Secretarial approval, States to adopt alternative data sources to those listed
+  in" § 435.948(a). The State election rests on that account. § 435.948 speaks of Medicaid eligibility in general, as
+  written in 2012: its source note, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml:9 "[77 FR 17211, Mar. 23,
+  2012]", names no later amendment, and eCFR's versions API gives one version, of 2017-01-01 (its manifest entry).
+  § 435.952(b) and (c) name it, in state-must-determine-or-renew-eligibility-on-reasonably-compatible-information and
+  no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible. § 435.952
+  speaks of Medicaid eligibility in general, as written in 2012 and later amended. § 435.557 brings in two of its
+  paragraphs: before January 1, 2028, (b)(2)(i), docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency
+  may require documentation or accept other information as provided in" § 435.952(c), and (b)(3), :55 "The agency must
+  comply with the requirements at" §§ 435.558 and 435.952(d); their rows are
+  before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. § 435.557 does not name § 435.948: a grep of the correction
+  finds no § 435.948 in it. The stored sources read here do not say how far § 435.948 reaches the community engagement
+  requirement beyond what § 435.952(c) brings in, and this row picks no side. Whether information is available through
+  the service is the agency's determination.
+
+### state-may-approve-on-self-attested-financial-information-and-match-after-enrollment-or-match-first
+
+- Rule: The preamble to the 2012 final rule says that the regulations provide States with the flexibility to decide the
+  usefulness, frequency and time-frame for conducting electronic data matches, and that a State may therefore approve
+  eligibility based on self-attested financial information without requesting further information (including
+  documentation from the individual) and follow up with data matching in accordance with § 435.948 after enrollment, or
+  the State can choose to conduct the match prior to finalizing the eligibility determination, subject to timeliness
+  standards established in accordance with § 435.912.
+- Citation: Preamble to 42 CFR 435.948; 77 FR 17173
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1353 "The regulations provide States with the flexibility to decide the usefulness, frequency and time-frame for conducting electronic data matches."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1353 "Thus, a State may approve eligibility based on self-attested financial information without requesting further information (including documentation from the individual) and follow up with data matching in accordance with"
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1353 "after enrollment, or the State can choose to conduct the match prior to finalizing the eligibility determination, subject to timeliness standards established in accordance with"
+- Tier: preamble
+- State election: yes; the state chooses whether to approve eligibility based on self-attested financial information and
+  follow up with data matching in accordance with § 435.948 after enrollment, or to conduct the match prior to
+  finalizing the eligibility determination, subject to timeliness standards established in accordance with § 435.912;
+  where it has not chosen, this row names no default
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.948 or 435.952; final rule; CMS guidance: guidance on verifying
+  compliance under § 435.557
+- Note: Could go either way, so dangerous: a person approved on what they said, and told nothing more will be asked, may
+  not answer a request the State sends after a later data match, and may lose coverage, and a person told the State must
+  match their information before it approves them may gather and send proof the State would not ask for before
+  enrollment. The response answers comments, docs/domain/sources/federal-register/2012-6560.xml:1349 "The commenters
+  requested clarification that a determination may be made based on self-attested information subject to a later request
+  for further information if financial information cannot otherwise be verified." The parenthetical "(including
+  documentation from the individual)" and the condition "subject to timeliness standards established in accordance with"
+  § 435.912 are kept; § 435.912 is increment 3's, not stored. The response goes on, :1353 "permits States to accept
+  self-attestation of most elements of Medicaid eligibility", of § 435.945(a), and :1353 "provides that States must
+  request and use information relevant to determining eligibility in accordance with" §§ 435.948 through 435.956, of
+  § 435.945(b); § 435.945 is increment 2.6b's under decision record 0027, not stored, and this row states no rule of it.
+  The usefulness the response names is the State's choice in
+  agency-must-request-financial-information-from-other-agencies-and-programs-to-the-extent-it-is-useful and
+  states-decide-when-financial-data-are-useful-and-no-denial-simply-because-wage-data-may-not-be-up-to-date. The
+  preamble speaks of financial eligibility and of Medicaid eligibility in general in 2012 and does not name community
+  engagement. For community engagement, the agency must establish processes to use reliable information available to the
+  State before requesting additional information from the individual, as
+  state-must-verify-from-reliable-information-before-asking-the-person says, in the topic on how the state verifies, and
+  ex-parte-verification-applies-every-time-the-state-verifies. § 435.948 speaks of Medicaid eligibility in general, as
+  written in 2012: its source note, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml:9 "[77 FR 17211, Mar. 23,
+  2012]", names no later amendment, and eCFR's versions API gives one version, of 2017-01-01 (its manifest entry).
+  § 435.952(b) and (c) name it, in state-must-determine-or-renew-eligibility-on-reasonably-compatible-information and
+  no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible. § 435.952
+  speaks of Medicaid eligibility in general, as written in 2012 and later amended. § 435.557 brings in two of its
+  paragraphs: before January 1, 2028, (b)(2)(i), docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency
+  may require documentation or accept other information as provided in" § 435.952(c), and (b)(3), :55 "The agency must
+  comply with the requirements at" §§ 435.558 and 435.952(d); their rows are
+  before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. § 435.557 does not name § 435.948: a grep of the correction
+  finds no § 435.948 in it. The stored sources read here do not say how far § 435.948 reaches the community engagement
+  requirement beyond what § 435.952(c) brings in, and this row picks no side. Line 1353 is on 77 FR 17173, after the
+  page marker on line 1337. Whether the State approves a person before or after a data match is the State's to decide,
+  and whether the person is eligible is the agency's determination.
+
+### agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible
+
+- Rule: The agency must accept self-attestation of pregnancy unless the State has information that is not reasonably
+  compatible with such attestation, subject to the requirements of § 435.952.
+- Citation: 42 CFR 435.956(e); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.956.xml:33 "The agency must accept self-attestation of pregnancy unless the State has information that is not reasonably compatible with such attestation, subject to the requirements of § 435.952 of this subpart."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.956 or 435.952; final rule; CMS guidance: guidance on verifying
+  compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State must always take their word that they are pregnant
+  may not answer a request the State sends when it has information that is not reasonably compatible, and may lose
+  coverage, and a person told they must prove a pregnancy may gather and send proof the State must accept their word
+  for. The paragraph speaks of pregnancy; its condition, information that is not reasonably compatible with such
+  attestation, and "subject to the requirements of" § 435.952 are kept. What § 435.952 then allows is in this topic's
+  rows on it, among them
+  no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible, and the
+  choices it gives a State are in those rows, so this row's State election is no. The 2012 final rule printed the
+  paragraph in the same words, docs/domain/sources/federal-register/2012-6560.xml:3792 "The agency must accept
+  self-attestation of pregnancy unless the State has information that is not reasonably compatible with such
+  attestation, subject to the requirements of" (compared by script with the stored copy, tags stripped). The 2012
+  preamble's response on pregnancy is folded into this row and gets none, :1736 "Many commenters supported
+  self-attestation for pregnancy; however, one commenter suggested that for States that provide full Medicaid benefits
+  to this population, verification of pregnancy should be an option.", :1740 "To promote a streamlined system, we
+  maintain self-attestation of pregnancy as a requirement for States regardless of the benefit package provided by the
+  State", :1740 "if a State has information that is not reasonably compatible with the attestation, the State may verify
+  pregnancy in a manner consistent with" § 435.952 and :1740 "States have flexibility whether to accept self-attestation
+  of multiple births which relates to household size, verification of which is codified at" § 435.956(f): its first
+  sentence restates this paragraph, whose words name no benefit package, with its condition, and its second is a case of
+  the household size paragraph (f) lets the agency verify, in
+  agency-may-verify-date-of-birth-and-household-under-section-435-945a-or-other-reasonable-procedures, so it adds no
+  condition. Line 1740 is on 77 FR 17180, after the page marker on line 1697. The 2012 preamble's statement that
+  self-attestation would be required for pregnancy is in
+  states-may-but-are-not-mandated-to-accept-self-attestation-unless-the-statute-requires-other-procedures. § 435.956
+  speaks of Medicaid eligibility in general, as written in 2012 and later amended, by its source note,
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.956.xml:35 "as amended at 81 FR 86459, Nov. 30, 2016; 89 FR 22871, Apr.
+  2, 2024]". § 435.557 does not name § 435.956: a grep of the correction finds no § 435.956 in it. The exclusion of a
+  pregnant or postpartum individual is pregnant-or-postpartum-excluded. The interim final rule's preamble reads this
+  paragraph with that exclusion, docs/domain/cms-2454-ifc/2026-11094.xml:1988 "the State must accept an attestation of
+  pregnancy or entitlement to postpartum medical assistance unless the State has information that is not reasonably
+  compatible with such attestation." and :1988 "the State must use such information to determine whether an individual
+  qualifies as a specified excluded individual on the basis of pregnancy or eligibility for postpartum coverage without
+  requiring information from the individual.", on 91 FR 33408, after the page marker on line 1975; its words on
+  entitlement to postpartum medical assistance are the preamble's and not this paragraph's. That account is in the
+  interim final rule's preamble section II.I.7, increment 2.6d's under decision record 0027, quoted and not rowed here,
+  and this row states no rule of it. § 435.952 speaks of Medicaid eligibility in general, as written in 2012 and later
+  amended. § 435.557 brings in two of its paragraphs: before January 1, 2028, (b)(2)(i),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require documentation or accept other
+  information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with the requirements at" §§ 435.558
+  and 435.952(d); their rows are before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. Beyond that account and what § 435.952(c) brings in, the
+  stored sources read here do not say how far this paragraph reaches the community engagement requirement, and this row
+  picks no side. Whether the State has information that is not reasonably compatible, and whether a person is pregnant,
+  is the agency's determination.
+
+### agency-may-verify-date-of-birth-and-household-under-section-435-945a-or-other-reasonable-procedures
+
+- Rule: The agency may verify date of birth and the individuals that comprise an individual's household, as defined in
+  § 435.603(f), in accordance with § 435.945(a) or through other reasonable verification procedures consistent with the
+  requirements in § 435.952.
+- Citation: 42 CFR 435.956(f); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.956.xml:34 "The agency may verify date of birth and the individuals that comprise an individual's household, as defined in § 435.603(f) of this part, in accordance with § 435.945(a) of this subpart or through other reasonable verification procedures consistent with the requirements in § 435.952 of this subpart."
+- Tier: regulation
+- State election: yes; the state chooses whether to verify date of birth and the individuals that comprise an
+  individual's household, and whether it does so in accordance with § 435.945(a) or through other reasonable
+  verification procedures consistent with the requirements in § 435.952; where it has not chosen, this row names no
+  default
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.956 or 435.952; final rule; CMS guidance: guidance on verifying
+  compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State must take their word for who is in their household or
+  for their date of birth may not answer a request the State sends to verify either, and may lose coverage, and a person
+  told they must always prove both may gather and send proof the State would accept their word for. The paragraph's
+  heading, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.956.xml:34 "Age, date of birth and household size.", names age
+  and household size, and its words name date of birth and the individuals that comprise an individual's household; "may
+  verify", "as defined in" § 435.603(f), and both ways of verifying, "in accordance with" § 435.945(a) "or through other
+  reasonable verification procedures consistent with the requirements in" § 435.952, are kept. The paragraph is one
+  sentence and one row: its "may verify" governs date of birth and the household together, and a row for each would read
+  one without the procedures the sentence gives both. The 2012 final rule printed it in the same words,
+  docs/domain/sources/federal-register/2012-6560.xml:3797 "The agency may verify date of birth and the individuals that
+  comprise an individual's household, as defined in" (compared by script with the stored copy, tags stripped).
+  § 435.945(a) is increment 2.6b's under decision record 0027, not stored, and this row states no rule of it; the 2012
+  preamble says of it, :1353 "permits States to accept self-attestation of most elements of Medicaid eligibility". The
+  household is § 435.603(f), stored as of 2026-12-04, rowed in the topic on household income from
+  household-of-taxpayer-not-claimed-as-tax-dependent on, under decision record 0015's third exception; its paragraph
+  (f)(5) names this paragraph, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:49 "consistent with the procedures
+  adopted by the State in accordance with" § 435.956(f), rowed as
+  taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules, and the rows on monthly income, among them
+  monthly-income-counts-income-of-everyone-in-the-household, name the same procedures. The 2012 preamble's response on
+  household size is folded into this row and gets none, docs/domain/sources/federal-register/2012-6560.xml:1611 "we are
+  removing the requirement that States must accept self-attestation of household size." and :1611 "Instead, verification
+  of household size is now contained in" § 435.956(f), with age and date of birth: it gives how the final rule came to
+  this paragraph's "may verify", which the row carries, so it adds no condition. Line 1611 is on 77 FR 17178, after the
+  page marker on line 1590. The 2012 preamble's words on multiple births, which it relates to household size, are in
+  agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible. A date of birth
+  bears on the exception for an individual under 19, under-19-for-part-of-the-month-is-a-mandatory-exception, in the
+  topic on exceptions for a month. § 435.956 speaks of Medicaid eligibility in general, as written in 2012 and later
+  amended, by its source note, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.956.xml:35 "as amended at 81 FR 86459,
+  Nov. 30, 2016; 89 FR 22871, Apr. 2, 2024]". § 435.557 does not name § 435.956: a grep of the correction finds no
+  § 435.956 in it. § 435.952 speaks of Medicaid eligibility in general, as written in 2012 and later amended. § 435.557
+  brings in two of its paragraphs: before January 1, 2028, (b)(2)(i),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require documentation or accept other
+  information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with the requirements at" §§ 435.558
+  and 435.952(d); their rows are before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. The stored sources read here do not say how far this paragraph
+  reaches the community engagement requirement beyond what § 435.952(c) brings in, and this row picks no side. Whether
+  the State verifies a person's date of birth or household, and who is in the household, is the agency's determination.
+
+### cms-faq-self-attestation-permitted-for-all-factors-of-eligibility-except-as-required-by-law
+
+- Rule: CMS's FAQ on the eligibility factors for which States can or cannot accept self-attestation says that
+  self-attestation is permitted for all factors of eligibility, except as required by law (i.e. citizenship and
+  immigration status).
+- Citation: CMS, Medicaid and CHIP FAQ, 2012-05-21, medicaid.gov/faq/2020-04-14/93181
+- Source: docs/domain/sources/cms/faq-93181-2026-12-15.html:1908 "What are the eligibility factors for which States can/cannot accept self-attestation?"
+- Source: docs/domain/sources/cms/faq-93181-2026-12-15.html:1866 "Self-attestation is permitted for all factors of eligibility, except as required by law (i.e. citizenship and immigration status)."
+- Tier: agency guidance
+- State election: yes; the state chooses whether to accept self-attestation for a factor of eligibility, except as
+  required by law (i.e. citizenship and immigration status); where it has not chosen, this row names no default, and
+  agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-available
+  gives the exception the agency must establish
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision or withdrawal of FAQ 93181; eCFR amendment: an amendment of 42 CFR 435.952 or
+  435.956; final rule; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a person told every factor may be self-attested may send only their own
+  statement where their State asks for documents, and may lose coverage, and a person told their word is never enough
+  may spend time and money on documents their State would take their word for. The parenthetical "(i.e. citizenship and
+  immigration status)" is kept. Compared with § 435.952(c)(3),
+  agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-available, the
+  FAQ's sentence differs in two ways. It says self-attestation is permitted, an option, where (c)(3) has the agency
+  establish an exception to permit self-attestation, on a case-by-case basis, when documentation does not exist at the
+  time of application or renewal or is not reasonably available. And its limit is what is required by law, with "i.e."
+  before citizenship and immigration status, where (c)(3)'s second sentence limits the exception to documentation
+  specifically required under title XI or XIX, with "such as" before the requirements for verifying citizenship and
+  immigration status. On their words the two do not conflict, since one says what a State may permit and the other what
+  the agency must establish (a reading); where their words differ, the regulation's govern. The 2012 final rule printed
+  no paragraph (c)(3), as that row says. The FAQ says in fewer words what the 2012 preamble says,
+  states-may-but-are-not-mandated-to-accept-self-attestation-unless-the-statute-requires-other-procedures, and what the
+  2012 final rule printed as § 435.945(a), docs/domain/sources/federal-register/2012-6560.xml:3689 "(a) Except where the
+  law requires other procedures (such as for citizenship and immigration status information), the agency may accept
+  attestation of information needed to determine the eligibility of an individual for Medicaid" (a reading); § 435.945
+  is increment 2.6b's under decision record 0027, its present text not stored, and this row states no rule of it. The
+  answer's second sentence is folded into this row and gets none, docs/domain/sources/cms/faq-93181-2026-12-15.html:1866
+  "States must accept self-attestation of pregnancy, unless information provided is not reasonably compatible with other
+  information in the State's files.": it restates § 435.956(e),
+  agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible, with its
+  condition, and adds no condition. It differs from (e) in two ways: it compares the information provided with other
+  information in the State's files, where (e) speaks of information the State has that is not reasonably compatible with
+  such attestation, and it leaves out (e)'s "subject to the requirements of" § 435.952; the regulation's words govern.
+  The FAQ answers for Medicaid eligibility in general, in 2012 by the date the page gives itself,
+  docs/domain/sources/cms/faq-93181-2026-12-15.html:1878 "2012-05-21T12:00:00Z", before the interim final rule; the date
+  in its address is the site's path. Its answer does not name the community engagement requirement, and those words
+  appear on the page only in the site's menu, on line 292 (a grep). § 435.557,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:16 "Verifying compliance with or exception or exclusion from
+  the community engagement requirement.", governs the community engagement requirement, and a regulation ranks above
+  agency guidance (the skill's Precedence). From January 1, 2028, its (b)(2)(ii) has the agency require documentation
+  whenever documentation is reasonably available, when there is no reliable information available to the State or the
+  reliable information is not reasonably compatible with the information provided by or on behalf of the individual, :51
+  "the agency must require documentation whenever documentation is reasonably available.", rowed as
+  from-2028-state-must-require-documentation-whenever-reasonably-available in the topic on how the state verifies. The
+  FAQ does not speak to the community engagement requirement. § 435.952 speaks of Medicaid eligibility in general, as
+  written in 2012 and later amended. § 435.557 brings in two of its paragraphs: before January 1, 2028, (b)(2)(i),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require documentation or accept other
+  information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with the requirements at" §§ 435.558
+  and 435.952(d); their rows are before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. The stored sources read here do not say whether a State may
+  accept a person's own statement as the other information of § 435.557(b)(2), which is part of the open question "Is a
+  person's own statement information other than documentation under 42 CFR 435.557(b)(2), and must it be made under
+  penalty of perjury?", and this row picks no side. Whether a
+  State accepts self-attestation for a factor is the State's to say, and whether what a person says verifies their
+  eligibility is the agency's determination.
+
+### cms-faq-states-have-broad-flexibility-under-435-956-and-may-accept-self-attestation-of-former-foster-care-status
+
+- Rule: CMS's FAQ on whether § 435.956 effectively imposes a requirement on States to maintain a roster of former foster
+  care young adults says that States have broad flexibility under the final regulations at section 435.956 regarding
+  verification of non-financial eligibility requirements, other than citizenship and immigration status, and that States
+  may, for example, accept self-attestation of the former foster care status and enrollment in Medicaid required for
+  eligibility under the group for former foster care children.
+- Citation: CMS, Medicaid and CHIP FAQ, 2013-12-27, medicaid.gov/faq/2020-04-09/91841
+- Source: docs/domain/sources/cms/faq-91841-2026-12-15.html:1911 "effectively impose a requirement on states to maintain a roster of former foster care young adults receiving Medicaid"
+- Source: docs/domain/sources/cms/faq-91841-2026-12-15.html:1866 "States have broad flexibility under the final regulations at section 435.956 regarding verification of non-financial eligibility requirements, other than citizenship and immigration status."
+- Source: docs/domain/sources/cms/faq-91841-2026-12-15.html:1866 "States may, for example, accept self-attestation of the former foster care status and enrollment in Medicaid required for eligibility under this group."
+- Tier: agency guidance
+- State election: yes; the state chooses how it verifies non-financial eligibility requirements other than citizenship
+  and immigration status, within the flexibility the FAQ reads in § 435.956, and may, for example, accept
+  self-attestation of the former foster care status and enrollment in Medicaid required for eligibility under the group;
+  where it has not chosen, this row names no default, and
+  other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective gives the
+  limit on documentation from the individual
+- Verified: 2026-12-15, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision or withdrawal of FAQ 91841; eCFR amendment: an amendment of 42 CFR 435.952 or
+  435.956; final rule; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a person told the State must take their word that they were in foster care
+  may send nothing more when their State asks for more, and may lose coverage, and a person told they must prove it with
+  papers may give up, or spend weeks on records, where their State may take their word or use its own data. "Other than
+  citizenship and immigration status", "for example" and "enrollment in Medicaid required for eligibility under this
+  group" are kept. The question calls the section an eligibility category, as printed,
+  docs/domain/sources/cms/faq-91841-2026-12-15.html:1911 "Does this eligibility category, section 435.956,", and asks,
+  :1911 "If not, how can states operationalize eligibility under this group?"; by its words on former foster care young
+  adults, the group is the eligibility group for former foster care children (a reading). The stored § 435.956,
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.956.xml:3 "Verification of other non-financial information.", names no
+  foster care status (a grep), and the FAQ reads its flexibility as reaching that status. The answer's next paragraph
+  opens with a sentence folded into this row, which gets none, docs/domain/sources/cms/faq-91841-2026-12-15.html:1868
+  "In addition, section 435.952(c)(2)(ii) provides that the state may not require paper documentation unless electronic
+  data to verify the individual's status as a former foster care individual is not available and establishing such a
+  data match would not be effective." Compared with § 435.952(c)(2)(ii),
+  other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective, it keeps
+  both conditions, joined by "and", and applies them to one status. It differs in three ways: it says "paper
+  documentation" where the paragraph says "documentation from the individual", whose limit on its words reaches
+  documentation in any form (a reading); it leaves out the factors the paragraph names, the administrative costs and the
+  impact on program integrity; and it leaves out the condition of (c)(2)'s lead-in, that the information provided by or
+  on behalf of the individual is not reasonably compatible with information obtained through an electronic data match.
+  It adds no condition, and the paragraph's words govern; whether that limit reaches a State that requires documentation
+  under § 435.557(b)(2)(i) before 2028 is the open question "Before 2028, does the limit on documentation in 42 CFR
+  435.952(c)(2)(ii) reach a State that requires documentation under 42 CFR 435.557(b)(2)(i)?", and this row picks no
+  side. The rest of that paragraph and the next get no row: that
+  States without such a data base should consider developing it is advice on a State's systems, and its federal match,
+  :1868 "through Dec. 2015", ended in 2015 by its own words; the transition planning of the next paragraph, :1870 "Title
+  IV-E/B agencies are required to assist and support a foster youth in developing a transition plan", is a duty of child
+  welfare agencies; neither can change whether the requirement applies to a person, whether they meet it or what they
+  must do. The exclusion of an individual described in the group for former foster care children is
+  former-foster-care-child-excluded, with the group's criteria in
+  former-foster-care-criteria-apply-whatever-the-age-18-date, in the topic on who the requirement applies to; the FAQ
+  speaks of eligibility under the group and not of the exclusion. The interim final rule's preamble on verifying that
+  exclusion, docs/domain/cms-2454-ifc/2026-11094.xml:1861 "States should use these existing data in the State's
+  eligibility system to verify an individual's status as a specified excluded individual under this category." and :1863
+  "States do not have to reverify someone's status as an FFCC for exclusion from the community engagement requirement
+  until the individual turns age 26", on 91 FR 33402 and 33403, after the page markers on lines 1853 and 1862, is in
+  section II.I.7, increment 2.6d's under decision record 0027, quoted and not rowed here, and this row states no rule of
+  it. The FAQ answers for Medicaid eligibility in general, in 2013 by the date the page gives itself,
+  docs/domain/sources/cms/faq-91841-2026-12-15.html:1881 "2013-12-27T12:00:00Z", before the interim final rule; the date
+  in its address is the site's path. Its answer does not name the community engagement requirement, and those words
+  appear on the page only in the site's menu, on line 292 (a grep). § 435.557,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:16 "Verifying compliance with or exception or exclusion from
+  the community engagement requirement.", governs the community engagement requirement, and a regulation ranks above
+  agency guidance (the skill's Precedence). From January 1, 2028, its (b)(2)(ii) has the agency require documentation
+  whenever documentation is reasonably available, when there is no reliable information available to the State or the
+  reliable information is not reasonably compatible with the information provided by or on behalf of the individual, :51
+  "the agency must require documentation whenever documentation is reasonably available.", rowed as
+  from-2028-state-must-require-documentation-whenever-reasonably-available in the topic on how the state verifies. The
+  FAQ does not speak to the community engagement requirement. § 435.952 speaks of Medicaid eligibility in general, as
+  written in 2012 and later amended. § 435.557 brings in two of its paragraphs: before January 1, 2028, (b)(2)(i),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require documentation or accept other
+  information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with the requirements at" §§ 435.558
+  and 435.952(d); their rows are before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
+  verifies, under decision record 0015's third exception. § 435.557 does not name § 435.956: a grep of the correction
+  finds no § 435.956 in it. The stored sources read here do not say how far § 435.956 reaches the community engagement
+  requirement beyond what § 435.952(c) brings in, and this row picks no side. Whether a person was in foster care,
+  whether they are excluded and whether documentation is reasonably available is the agency's determination.

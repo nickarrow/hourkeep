@@ -257,8 +257,9 @@ outside agriculture and holiday retail whose work comes only at certain seasons 
 docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:68.)
 
 The IFC provides no verification rule for seasonal-worker status anywhere. (Added 2026-12-08: no row covers this yet;
-the rows on verification are increments 2.6a's and 2.6b's.) (Added 2026-12-14: the preamble on verifying each
-activity, its section II.I.6, is increment 2.6c's, not 2.6a's; decision record 0025.)
+the rows on verification are increments 2.6a's and 2.6b's.) (Added 2026-12-14: the preamble on verifying each activity,
+its section II.I.6, is increment 2.6c's, not 2.6a's; decision record 0025.) (Added 2026-12-15: section II.I.6 is
+increment 2.6d's, not 2.6c's; decision record 0027.)
 
 ---
 
@@ -338,11 +339,21 @@ docs/domain/community-engagement-extract.md (2026-10-29).
 - **(8)** Distinct from the SUD medically-frail exclusion, which does not require active treatment. The preamble
   says so at 91 FR 33374. (Added 2026-10-29; read in docs/domain/cms-2454-ifc/2026-11094.xml:1098.)
 - **(10) Pregnant or entitled to postpartum.** **Verified by attestation** — under § 435.956(e) the State **must
-  accept** an attestation of pregnancy or postpartum entitlement unless it holds information that is not reasonably
-  compatible with it. No document needed. The preamble says so at 91 FR 33408; how a State verifies an exclusion is
-  § 435.557, which increment 2.6 rows. (Added 2026-10-29; read in docs/domain/cms-2454-ifc/2026-11094.xml:1988.)
-  (Added 2026-12-14: § 435.956(e), and the preamble on verifying each exclusion, its section II.I.7, are increment
-  2.6c's, and § 435.557(a) to (c) are increment 2.6a's; decision record 0025.)
+  accept** an attestation of pregnancy unless it holds information that is not reasonably compatible with it. (Corrected
+  2026-12-15: said "an attestation of pregnancy or postpartum entitlement"; decision record 0027; read in
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.956.xml:33.) No document needed. Where the State holds information that
+  is not reasonably compatible with the attestation, § 435.952(c)(2) has it seek additional information: a statement
+  which reasonably explains the discrepancy, or other information, which may include documentation only to the extent
+  electronic data are not available and establishing a data match would not be effective. (Corrected 2026-12-15: said
+  "No document needed."; full review 2026-12-15, corpus R3-5; read in
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.956.xml:33.) The preamble says so at 91 FR 33408; how a State verifies
+  an exclusion is § 435.557, which increment 2.6 rows. (Added 2026-10-29; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:1988.) (Added 2026-12-14: § 435.956(e), and the preamble on verifying each
+  exclusion, its section II.I.7, are increment 2.6c's, and § 435.557(a) to (c) are increment 2.6a's; decision record
+  0025.) (Added 2026-12-15: § 435.956(e) is increment 2.6c's, in
+  agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible, and the
+  preamble's section II.I.7, whose words on entitlement to postpartum medical assistance are its own and not §
+  435.956(e)'s, is increment 2.6d's; decision record 0027; read in docs/domain/cms-2454-ifc/2026-11094.xml:1988.)
 
 ---
 
@@ -468,7 +479,8 @@ Corollary from § II.I.6.e: the State **must not request** documentation when th
 its own data are sufficient. (Added 2026-12-14: the preamble's section II.I.6 is increment 2.6c's, whose rows will
 carry this; what § 435.557(c)(1)(i)(B) says is
 person-not-required-to-send-documentation-unless-reliable-information-could-not-verify; decision record 0025; read in
-docs/domain/cms-2454-ifc/2026-11094.xml:1844.)
+docs/domain/cms-2454-ifc/2026-11094.xml:1844.) (Added 2026-12-15: section II.I.6 is increment 2.6d's, not 2.6c's;
+decision record 0027.)
 
 **Reasonable modifications (§ 504, § 1557, ADA).** For applicable individuals who meet the definition of a person with a
 disability but do **not** qualify for an exclusion or exception, the IFC reminds States they **are required to provide
@@ -476,7 +488,8 @@ reasonable modifications** to comply with the requirement. This is the fallback 
 Tier 1 and Tier 2, and it belongs in the UI. (Unverified 2026-12-14: no stored source holds this; searched
 docs/domain/cms-2454-ifc/2026-11094.xml for "fallback".) (Added 2026-12-14: the preamble's reminder on reasonable
 modifications is in its section II.I.7.e, at 91 FR 33407, which is increment 2.6c's, whose rows will carry it; decision
-record 0025; read in docs/domain/cms-2454-ifc/2026-11094.xml:1960.)
+record 0025; read in docs/domain/cms-2454-ifc/2026-11094.xml:1960.) (Added 2026-12-15: the paragraph on reasonable
+modifications in section II.I.7.e is increment 2.6d's, not 2.6c's; decision record 0027.)
 
 ### 7.3 The January 1, 2028 hardening date — § 435.557(b)(2)
 
