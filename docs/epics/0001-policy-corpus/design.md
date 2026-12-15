@@ -463,10 +463,13 @@ and, as a target the checker does not count, about 1,500 words.
 A topic file is `references/<name>.md`, its name lowercase words joined by hyphens, with no frontmatter. Its first line
 is `# <title>`, and the title is the `##` heading of one topic in the extract, written exactly as the heading is, so the
 topic's one title, which decision record 0006 sets for eight topics, decision record 0019 for the ninth, on renewals
-every 6 months, and decision record 0020 for the tenth, on household income, cannot drift between the two. (Corrected
-2026-12-04: said "which decision record 0006 sets"; decision record 0019; fix check 2026-12-04, FC-O-6.) (Corrected
-2026-12-13: said "which decision record 0006 sets for eight topics and decision record 0019 for the ninth, on renewals
-every 6 months,"; decision record 0020.) No two topic files share a title.
+every 6 months, decision record 0020 for the tenth, on household income, and decision record 0025 for the eleventh, on
+what a person may be asked for, cannot drift between the two. (Corrected 2026-12-04: said "which decision record 0006
+sets"; decision record 0019; fix check 2026-12-04, FC-O-6.) (Corrected 2026-12-13: said "which decision record 0006 sets
+for eight topics and decision record 0019 for the ninth, on renewals every 6 months,"; decision record 0020.) (Corrected
+2026-12-14: said "which decision record 0006 sets for eight topics, decision record 0019 for the ninth, on renewals
+every 6 months, and decision record 0020 for the tenth, on household income,"; decision record 0025.) No two topic files
+share a title.
 Every `.md` file directly in `references/` is linked from `## Topics`, and every link there names a file that exists.
 Prose may stand under the title or at the start of a group, and holds no rule; it is left to review. Where two sources
 conflict on a row, prose at the start of the row's group says so, names what each says and picks no side, and the
@@ -673,9 +676,11 @@ A CFR citation of title 42, 28, 44 or 29 links to its section on eCFR's current 
 `28 CFR 35.108`, which 42 CFR 435.554(a) incorporates, links as a 42 CFR citation does, and so does
 `29 CFR 500.20(s)(1)`; a citation of any other title, such as 34 CFR, stays text. (Corrected 2026-12-08: said "title
 42, 28 or 44" and "such as 29 CFR, stays text"; delivery plan, 2.5a's item on the citation links.) One that names a
-paragraph, such as `42 CFR 435.558(a)(1)`, links to that paragraph, at the
-fragment `#p-` followed by the section and paragraph percent-encoded: `#p-435.558%28a%29%281%29`. A range links to its
-first paragraph. Every CFR and Federal Register citation in an open question's text is linked the same way. So is a
+paragraph, such as `42 CFR 435.558(a)(1)`, links to that paragraph, at the fragment `#p-` followed by the section and
+paragraph percent-encoded: `#p-435.558%28a%29%281%29`. A range links to its first paragraph. (Added 2026-12-14: an item
+of the definitions in 42 CFR 435.557(a), such as `42 CFR 435.557(a)(vii)`, links to (a) itself, `#p-435.557%28a%29`,
+since eCFR gives those items ids by the defined term and none by the item's number; full review 2026-12-14, mechanism
+R2-1.) Every CFR and Federal Register citation in an open question's text is linked the same way. So is a
 section of title 42's parts 400 to 499 listed bare straight after a 42 CFR reference, and not after a 28 CFR one, as
 431.221 and 431.231 are in "42 CFR 431.211, 431.221 and 431.231", and a section-sign reference to such a section, such
 as `§ 431.206(c)(2)`, where the question's text names 42 CFR and no other title. A paragraph alone, such as the (c)(3)

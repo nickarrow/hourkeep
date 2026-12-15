@@ -62,7 +62,7 @@ docs/domain/sources/cms/smd-26-001.txt:318 to :326.)
 | **July 31, 2026** | IFC effective. Already in force | 91 FR 33348 |
 | July–Sept 2026 | States send initial outreach notices, 4–6 months before implementation | § 435.561 |
 | **January 1, 2027** | **A condition of eligibility**, unless the State is granted an exemption under § 435.560. Some are earlier. Whether the condition governs a person who has not shown compliance during a hold harmless period, which CMS's letter SMD 26-006 offers States through June 30, 2027 and in which a State that elects it "may suspend denials of eligibility and disenrollments when applicable individuals do not demonstrate compliance with community engagement", is the open question "During a state's hold harmless period, which governs a person who has not shown compliance: the denial and disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's suspension?" in docs/domain/open-questions.md. (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:50 to :52.) | § 435.559(a), (b) |
-| **January 1, 2028** | **Documentation hardening.** States must require documentation whenever reasonably available | § 435.557(b)(2)(ii) |
+| **January 1, 2028** | **Documentation hardening.** Outside medical frailty, which § 435.557(b)(2) excepts, when there is no reliable information available to the State or it is not reasonably compatible with what the person provided, States must require documentation whenever it is reasonably available (Corrected 2026-12-14: said "States must require documentation whenever reasonably available"; full review 2026-12-14, corpus R3-6; read in docs/domain/sources/federal-register/C1-2026-11094.xml:49 and :51.) | § 435.557(b)(2)(ii) |
 | **December 31, 2028** | Last possible expiry of a good-faith-effort exemption. **Cannot be renewed beyond it** | § 435.560(c) |
 
 (Corrected 2026-12-01: said "**States must implement.** Some are earlier"; read in
@@ -139,14 +139,23 @@ docs/domain/cms-2454-ifc/2026-11094.xml:3996, :3997 and :3998.)
 
 ### Documentation hardening is per-State, not national
 
-Federally it is January 1, 2028 (§ 435.557(b)(2)(ii)). But several States require medical-frailty
+Federally it is January 1, 2028 (§ 435.557(b)(2)(ii)); for medical frailty, which § 435.557(b)(2) excepts, from that
+date § 435.557(f)(1)(ii) lets the State accept a statement under penalty of perjury only once during the period of
+enrollment. (Corrected 2026-12-14: said "Federally it is January 1, 2028 (§ 435.557(b)(2)(ii))."; read in
+docs/domain/sources/federal-register/C1-2026-11094.xml:49 and :109.) But several States require medical-frailty
 documentation from January 2027. *(outside the IFC — State legislation and plan amendments; see
 `rule-extract.md` § 10 and `validation-findings-2026-08.md`.)* Treat the 2028 date as a federal floor and the
 per-State date as a policy-profile value.
 
-**Even after hardening, documentation that does not exist cannot sink a claim.** § 435.557 requires the State
-to accept other information where documentation is not reasonably available, and prohibits denial or
-termination **solely** because someone cannot produce a document that does not exist.
+**Even after hardening, a lack of documentation where none exists or is reasonably available cannot by itself sink a
+claim.** (Corrected 2026-12-14: said "**Even after hardening, documentation that does not exist cannot sink a claim.**";
+full review 2026-12-14, red team R4-1; read in docs/domain/sources/federal-register/C1-2026-11094.xml:54.) Outside
+medical frailty, which § 435.557(b)(2) excepts, § 435.557(b)(2)(iii) requires the State to accept other information
+where documentation is not reasonably available, and prohibits denial or termination **solely** because someone is
+unable to produce documentation where none exists or is reasonably available. (Corrected 2026-12-14: said "§ 435.557
+requires the State" and "because someone cannot produce a document that does not exist."; read in
+docs/domain/sources/federal-register/C1-2026-11094.xml:49, :53 and :54 and
+docs/domain/cms-2454-ifc/2026-11094.xml:1761.)
 
 ### Early implementers
 
@@ -484,11 +493,13 @@ docs/domain/sources/ecfr/2026-12-10/26-cfr-1.61-2.xml:4.)
   § 435.603(j)(1) is on the Medicaid eligibility of individuals whose eligibility does not require a determination of
   income, such as SSI recipients eligible under § 435.120, and does not say whether SSI counts in another person's
   household income; no row covers § 435.603(j); read in docs/domain/sources/cms/faq-92581-2026-12-13.html:1866,
-  docs/domain/open-questions.md:2242 and docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:57 and :58.)
+  docs/domain/open-questions.md:2251 and docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:57 and :58.) (Corrected
+  2026-12-14: said ":2242"; full review 2026-12-14, red team R4-7.)
 - **Child support received** (Added 2026-12-13: CMS's guidance on MAGI says child support is not counted as income under
   MAGI-based methodologies, cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi, answering
   the question "Does child support received count in the MAGI-based income tested for community engagement?"; read in
-  docs/domain/sources/cms/faq-93156-2026-12-13.html:1866 and docs/domain/open-questions.md:2257.)
+  docs/domain/sources/cms/faq-93156-2026-12-13.html:1866 and docs/domain/open-questions.md:2266.) (Corrected 2026-12-14:
+  said ":2257"; full review 2026-12-14, red team R4-7.)
 - **Gifts and loans**, generally — but see the narrow election below
   (Added 2026-12-13: gifts-and-inheritances-not-in-gross-income-but-income-from-them-is and
   employer-transfers-to-employee-not-excluded-as-gifts, on 26 U.S.C. 102, and the election,
@@ -525,7 +536,7 @@ parent, and no row states them; which test and which amounts decide whether a pe
 taxable year beginning in 2026 is the open question "Which test and which amounts decide whether a person is required
 to file a tax return under 26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses
 it?" in docs/domain/open-questions.md; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 and
-docs/domain/open-questions.md:2150.)
+docs/domain/open-questions.md:2159.) (Corrected 2026-12-14: said ":2150"; full review 2026-12-14, red team R4-7.)
 
 **§ 435.603(f)** composition follows **tax filing relationships**, and who lives with the individual where (f)(3)
 and (f)(4) ask it, and is **asymmetric and
@@ -554,7 +565,7 @@ and not for a particular eligibility group; whether they apply to the monthly in
 is the open question "Does the subtraction of 5 percentage points of the federal poverty level in 42 CFR 435.603(d)(4)
 apply to the monthly income tested for community engagement?" in docs/domain/open-questions.md; read in
 docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:10, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:19 and
-docs/domain/open-questions.md:2119.)
+docs/domain/open-questions.md:2128.) (Corrected 2026-12-14: said ":2119"; full review 2026-12-14, red team R4-7.)
 
 ### The threshold
 
@@ -578,7 +589,8 @@ in docs/domain/community-engagement-extract.md (2026-12-13).
 > **The IFC provides no verification rule for seasonal-worker status anywhere.** An earlier version of this project's
 > own steering called it "an objective legal test… not self-declaration", which was **unsupported** and restrictive
 > against the person. (Added 2026-12-13: no row covers the first sentence yet; the rows on verification are increments
-> 2.6a's and 2.6b's.)
+> 2.6a's and 2.6b's.) (Added 2026-12-14: the preamble on verifying each activity, its section II.I.6, is increment
+> 2.6c's, not 2.6a's; decision record 0025.)
 
 1. **State elects a "reasonably predictable changes" methodology** (§ 435.603(h)(3)). The path goes unmentioned almost
    everywhere. (Unverified 2026-12-08: no stored source holds this; no source was searched for how often the path is
@@ -619,59 +631,53 @@ becomes an applicable individual or before the month they enroll in the new grou
 (Corrected 2026-10-23: the heading said "Verification — ex parte first, and it covers most people"; L8-9; read in
 docs/domain/cms-2454-ifc/2026-11094.xml:2592 to :2594.)
 
-**§ 435.557(a)** defines the reliable information available to the State. **§ 435.557(b)** imposes the duty to
-use it **before requesting anything from the individual**. Cite the pair — the June 29, 2026 correction
-notice (91 FR 39028) republished §§ 435.557 and 435.558 in full, and (a) and (b) of § 435.557 read word for word
-as printed June 3. (Corrected 2026-10-17: said "republished § 435.557 and shifted paragraph designations inside
-it"; L1-5.)
+Now rows reliable-information-available-to-the-state-defined,
+state-must-verify-from-reliable-information-before-asking-the-person,
+reliable-information-includes-claims-adjudicated-in-preceding-12-months,
+reliable-information-includes-encounter-data-for-preceding-12-months,
+state-must-use-existing-sources-and-other-agencies-data-such-as-snap-tanf-jail-and-school,
+burden-estimate-56-percent-due-for-renewal-verified-ex-parte-and-8-8-million-provide-information in
+docs/domain/community-engagement-extract.md (2026-12-14).
 
-The information set includes payroll data, **adjudicated claims from the preceding 12 months — paid, pended,
-or denied** — and **encounter data**. States must also require SNAP and TANF information, incarceration data
-from correctional facilities, and education information from schools and equivalency programs.
-*(the SNAP/TANF, incarceration, and education specifics are preamble at 91 FR 33392 ff.)*
+Cite the pair — the June 29, 2026 correction notice (91 FR 39028) republished §§ 435.557 and 435.558 in full, and
+(a) and (b) of § 435.557 read word for word as printed June 3. (Corrected 2026-10-17: said "republished § 435.557
+and shifted paragraph designations inside it"; L1-5.)
 
-**How much this covers — CMS's own burden estimate:**
-
-> Based on State-reported renewal data from calendar year 2025, we estimate that approximately **56 percent**
-> of the approximately **20 million** total applicable individuals that will be due for renewal will have
-> their compliance with, or exception or exclusion from, the community engagement requirement verified
-> [ex parte]
-
-**That leaves roughly 8.8 million people who must submit something**, at an estimated 2 hours each. They are
-defined by what payroll data misses: unpaid and in-kind work, family caregiving, community service, unmatched
-gig income, less-than-half-time school. **State focus groups estimated matching resolves only 60–80% of
-enrollees.**
+They are defined by what payroll data misses: unpaid and in-kind work, family caregiving, community service, unmatched
+gig income, less-than-half-time school. (Added 2026-12-14: "they" are the 8.8 million of
+burden-estimate-56-percent-due-for-renewal-verified-ex-parte-and-8-8-million-provide-information, which does not say
+what defines them; the preamble on verifying each activity, its section II.I.6, is increment 2.6c's, and this claim
+waits for its rows; decision record 0025.) **State focus groups estimated matching resolves only 60–80% of
+enrollees.** (Unverified 2026-12-14: no stored source holds this; searched
+docs/domain/cms-2454-ifc/2026-11094.xml, docs/domain/sources/federal-register/C1-2026-11094.xml and
+docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt for "focus group", "60 to 80", "60-80" (with a hyphen
+and with an en dash) and "80 percent".)
 
 **A corollary worth quoting:** the State **must not request** documentation when the hours already visible in
-its own data are sufficient.
+its own data are sufficient. (Added 2026-12-14: the preamble says this in its section II.I.6.e, at 91 FR 33401, which
+is increment 2.6c's, whose rows will carry it; what § 435.557(c)(1)(i)(B) says is
+person-not-required-to-send-documentation-unless-reliable-information-could-not-verify; decision record 0025; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:1844.)
 
 ### Documentation posture
 
-| Period | Rule |
-|---|---|
-| Through Dec 31, 2027 | The State **may** require documentation **or** accept other information |
-| **From Jan 1, 2028** | The State **must require documentation whenever reasonably available** |
-
-**Always:** the State must accept other information where no documentation is reasonably available, and
-**may not deny or terminate solely** because someone cannot produce documentation that does not exist.
-
-**Documentation CMS names as reasonably available:** paystubs; a document from a community service
-organization; transcripts or class schedules; a VA disability document; SNAP or TANF approval notices.
-
-**Documentation CMS says often does not exist:** family caregiving outside any employment or contractual
-relationship; records lost to fire or flood.
-
-**Submission channels — § 435.907(a):** online, telephone, mail, in person, and other commonly available
-electronic means. **Who may submit:** the individual; an adult in their household or family; an authorized
-representative; or someone acting responsibly if they are incapacitated.
-
-**Medically-frail verification:** claims and encounter data first. A penalty-of-perjury statement may be
-accepted each time through 2027, but **only once per period of enrollment** from January 1, 2028. Must be
-reverified at least every 12 months.
+Now rows before-2028-state-may-require-documentation-or-accept-other-information,
+through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available,
+from-2028-state-must-require-documentation-whenever-reasonably-available,
+state-must-accept-other-information-when-no-documentation-is-reasonably-available,
+no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available,
+documentation-generally-reasonably-available-such-as-paystubs,
+from-2028-documentation-generally-required-unless-none-exists-or-is-reasonably-available,
+state-must-accept-information-from-the-individuals-and-by-the-modalities-of-the-application,
+who-may-submit-information-and-how, frailty-verified-first-from-reliable-information,
+frailty-documentation-or-sworn-statement-before-2028, one-sworn-statement-per-period-of-enrollment-from-2028,
+frailty-reverified-at-least-every-12-months in docs/domain/community-engagement-extract.md (2026-12-14).
 
 **Reasonable modifications.** For applicable individuals who meet the definition of a person with a
 disability but do **not** qualify for an exclusion or exception, the IFC reminds States they **are required**
-to provide reasonable modifications under § 504, § 1557, and the ADA.
+to provide reasonable modifications under § 504, § 1557, and the ADA. (Added 2026-12-14: the preamble says this in
+its section II.I.7.e, at 91 FR 33407, which is increment 2.6c's, whose rows will carry it; decision record 0025; read
+in docs/domain/cms-2454-ifc/2026-11094.xml:1960.)
 
 ---
 
@@ -810,10 +816,12 @@ that are not taxable, and so excluded from MAGI,
 cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi, which answers the questions "Does
 supplemental security income count in the MAGI-based income tested for community engagement?" and "Does child support
 received count in the MAGI-based income tested for community engagement?" in docs/domain/open-questions.md; read in
-docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2242 and :2257.)
+docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2251 and :2266.) (Corrected
+2026-12-14: said ":2242" and ":2257"; full review 2026-12-14, red team R4-7.)
 
 The correction of the error "Seasonal work means ≤ 6 months a year" says there is no verification rule. (Added
-2026-12-13: no row covers this yet; the rows on verification are increments 2.6a's and 2.6b's.)
+2026-12-13: no row covers this yet; the rows on verification are increments 2.6a's and 2.6b's.) (Added 2026-12-14:
+the preamble on verifying each activity, its section II.I.6, is increment 2.6c's, not 2.6a's; decision record 0025.)
 
 ---
 
@@ -881,10 +889,13 @@ the attestation limit. See § 4. (Corrected 2026-10-29: said "**Litigation could
 See § 4."; decision record 0013, L1-12; read in
 docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 and :29.)
 
-**Not verified in the IFC regulatory text**, and flagged as such rather than asserted: that § 435.557(a)
-names SNAP/TANF and school enrollment specifically as opposed to the preamble discussing them; the
-post-relapse self-identification right for substance use disorder; the per-State early
-medical-documentation dates; and the composition of the 44 jurisdictions. Each is stated somewhere in this
+Now rows reliable-information-available-to-the-state-defined,
+state-must-use-existing-sources-and-other-agencies-data-such-as-snap-tanf-jail-and-school in
+docs/domain/community-engagement-extract.md (2026-12-14).
+
+**Not verified in the IFC regulatory text**, and flagged as such rather than asserted: the post-relapse
+self-identification right for substance use disorder; the per-State early medical-documentation dates; and the
+composition of the 44 jurisdictions. Each is stated somewhere in this
 repo's secondary material — none should be relied on for a user-facing claim without a page cite.
 
 ---
@@ -894,13 +905,10 @@ repo's secondary material — none should be relied on for a user-facing claim w
 The rule is more favourable than it sounds, and the favourable parts are the under-communicated ones. If you
 take three things from this document into copy:
 
-1. **CMS estimates that more than half of the people due for renewal will not be asked for anything**: about 56
-   percent of the roughly 20 million applicable individuals due for renewal will have their compliance with, or
-   exception or exclusion from, the requirement verified ex parte, and the other 44 percent, 8.8 million people,
-   will need to provide information to the State (91 FR 33434). The estimate is for people due for renewal, not for
-   applicants. (Corrected 2026-10-23: said "**Most people will not be asked for anything** — 56% verified ex
-   parte,"; L8-9; read in docs/domain/cms-2454-ifc/2026-11094.xml:2592 to :2594.) And States must exhaust their own
-   records before asking.
+1. Now rows burden-estimate-56-percent-due-for-renewal-verified-ex-parte-and-8-8-million-provide-information,
+   state-must-verify-from-reliable-information-before-asking-the-person,
+   state-may-ask-and-start-noncompliance-procedures-only-after-checking-all-reliable-information in
+   docs/domain/community-engagement-extract.md (2026-12-14).
 2. **Existing enrollees are assessed at their first renewal *initiated* on or after their State's
    implementation date**, and a State may implement before January 1, 2027. In a State that implements on
    January 1, 2027, take adults already in a 12-month eligibility period in the adult expansion group on that

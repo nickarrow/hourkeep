@@ -1,6 +1,6 @@
 ---
 name: medicaid-community-engagement
-description: Use for anything about Medicaid work requirements, also called community engagement, and the letters about them. Covers who must meet them and who is exempt or excluded, such as parents and caregivers, pregnant or postpartum people, veterans, American Indians and Alaska Natives, former foster youth, people on SNAP or TANF, in treatment or in jail, and people who are medically frail or have special medical needs, such as a serious illness, disability, mental illness or substance use disorder; what counts, such as 80 hours of work, volunteering, training or school, or enough income; exceptions for a month, such as a hospital stay, a disaster or high unemployment; which months the state checks; letters saying the state cannot confirm someone met them, deadlines and when a letter counts as received; losing coverage, appeals and fair hearings; the 2027 renewal changes; and Colorado's deadlines. Restates cited rows from docs/domain/community-engagement-extract.md.
+description: Use for anything about Medicaid work requirements, also called community engagement, and the letters about them. Covers who must meet them and who is exempt or excluded, such as parents and caregivers, pregnant or postpartum people, veterans, American Indians and Alaska Natives, former foster youth, people on SNAP or TANF, in treatment or in jail, and people who are medically frail or have special medical needs, such as a serious illness, disability, mental illness or substance use disorder; what counts, such as 80 hours of work, volunteering, training or school, or enough income; exceptions for a month, such as a hospital stay, a disaster or high unemployment; how the state checks its records or a person's proof, and which months; letters saying the state cannot confirm someone met them, deadlines and when a letter counts as received; losing coverage, appeals and fair hearings; the 2027 renewal changes; and Colorado's deadlines. Restates cited rows from docs/domain/community-engagement-extract.md.
 ---
 
 # Medicaid community engagement
@@ -76,6 +76,9 @@ cross-check.
   left out of it, and who must file a tax return. Read it before answering those. The household here is the household
   of 42 CFR 435.603(f), for income; the household of the SNAP exclusion is another, in the open question "What does
   household mean in the SNAP exclusion of 42 CFR 435.554(c)(7)?".
+- [How the state verifies: reliable information first, then what a person sends](references/how-the-state-verifies.md):
+  how a state checks its records before asking a person, when it may ask, what documents it may require before and
+  from 2028, what else it must accept, and the order of checks. Read it before answering those.
 
 ## Precedence
 

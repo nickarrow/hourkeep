@@ -442,7 +442,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   30 days. The regulation text of § 435.558(b)(3)(i) says only when the agency is unable to verify, in
   more-frequent-check-notice-after-data-check; that no separate request comes first is the preamble's. Lines 2068
   and 2070 sit on 91 FR 33412, between the page markers at :2036 and :2074. The preamble calls this Option 1 for
-  paragraph (b)(3). § 435.952(d) is not stored and was not read for this row.
+  paragraph (b)(3). § 435.952 is stored, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml, and its paragraph (d)
+  is rowed by increment 2.6c under decision record 0025; it was not read for this row.
+- Corrected: 2026-12-14: the Note said "§ 435.952(d) is not stored and was not read for this row."; increment 2.6a
+  stored § 435.952 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml, and decision record 0025 gives its
+  paragraph (d) to increment 2.6c, which compares this row with it.
 
 ### more-frequent-check-notice-after-information-request
 
@@ -471,9 +475,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   alternatives with "or". That the State selects one is the preamble's (2026-11094.xml:2068, 91 FR 33412), which the
   State election carries; the Rule rests on the regulation's text alone. That the notice of noncompliance follows a
   request that is not answered, or not answered sufficiently, is the preamble's, in
-  notice-after-unanswered-information-request. The preamble calls this Option 2 for paragraph (b)(3). § 435.952(d)
-  is not stored and was not read for this row. The words on the State plan's months are the lead-in of paragraph
-  (b)(3), at C1-2026-11094.xml:153.
+  notice-after-unanswered-information-request. The preamble calls this Option 2 for paragraph (b)(3). § 435.952 is
+  stored, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml, and its paragraph (d) is rowed by increment 2.6c
+  under decision record 0025; it was not read for this row. The words on the State plan's months are the lead-in of
+  paragraph (b)(3), at C1-2026-11094.xml:153.
+- Corrected: 2026-12-14: the Note said "§ 435.952(d) is not stored and was not read for this row."; increment 2.6a
+  stored § 435.952 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml, and decision record 0025 gives its
+  paragraph (d) to increment 2.6c, which compares this row with it.
 
 ### notice-after-unanswered-information-request
 
@@ -502,7 +510,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   text of § 435.558(b)(3)(ii) says only when the agency is unable to verify, in
   more-frequent-check-notice-after-information-request; that the notice follows is the preamble's. Line 2073 sits on
   91 FR 33412 and line 2075 on 91 FR 33413, either side of the page marker at :2074. The preamble calls this Option 2
-  for paragraph (b)(3). § 435.952(d) is not stored and was not read for this row.
+  for paragraph (b)(3). § 435.952 is stored, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml, and its paragraph
+  (d) is rowed by increment 2.6c under decision record 0025; it was not read for this row.
+- Corrected: 2026-12-14: the Note said "§ 435.952(d) is not stored and was not read for this row."; increment 2.6a
+  stored § 435.952 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml, and decision record 0025 gives its
+  paragraph (d) to increment 2.6c, which compares this row with it.
 
 ### notice-says-how-to-show-compliance
 
@@ -2662,7 +2674,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   paragraphs of § 435.554(c), which this row does not restate; (c)(5), medical frailty, is increment 2.2's. The
   statute has the State determine who is a specified excluded individual, in accordance with standards the Secretary
   specifies (docs/domain/hr1/119hr1enr-title7-part3.md:698), and how the State verifies it is § 435.557, which
-  increments 2.2 and 2.6 take. Whether a person meets a category is the agency's determination.
+  increments 2.2 and 2.6 take. (Added 2026-12-14: § 435.557(a) to (c) are rowed in the topic on how the state verifies,
+  from state-must-verify-from-reliable-information-before-asking-the-person, and the preamble on verifying each
+  exclusion, its section II.I.7, is increment 2.6c's; decision record 0025; full review 2026-12-14, corpus R3-9.)
+  Whether a person meets a category is the agency's determination.
 
 ### specified-excluded-individual-meets-one-category
 
@@ -2751,7 +2766,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   § 447.51 because it holds each group the statute lists, and says States may not reverify the status:
   docs/domain/cms-2454-ifc/2026-11094.xml:771 "incorporates each of the specific groups listed in section
   1902(xx)(9)(A)(ii)(II)(aa) through (cc) of the Act" and "States will not be required to (and may not) reverify"
-  (91 FR 33366). How a state verifies an exclusion is § 435.557, which increments 2.2 and 2.6 take. The definition is
+  (91 FR 33366). How a state verifies an exclusion is § 435.557, which increments 2.2 and 2.6 take. (Added 2026-12-14:
+  § 435.557(a) to (c) are rowed in the topic on how the state verifies, from
+  state-must-verify-from-reliable-information-before-asking-the-person, and the preamble on verifying each exclusion,
+  its section II.I.7, is increment 2.6c's; decision record 0025; full review 2026-12-14, corpus R3-9.) The definition is
   in indian-defined-at-447-51 and urban-indian-criteria-at-447-51. Whether a person meets it is the agency's
   determination.
 
@@ -3014,8 +3032,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   guide for the State plan page does not mention individual unemployability and does not contradict the preamble
   (research L2 section E3); the guide is not stored. The preamble also says a permanent and total rating may not be
   reverified and a temporary one is reverified at least once every 12 months (:992); how a state verifies an
-  exclusion is § 435.557, which increments 2.2 and 2.6 take. Whether a person receives compensation at the total rate
-  is the agency's determination.
+  exclusion is § 435.557, which increments 2.2 and 2.6 take. (Added 2026-12-14: § 435.557(a) to (c) are rowed in the
+  topic on how the state verifies, from state-must-verify-from-reliable-information-before-asking-the-person, and the
+  preamble on verifying each exclusion, its section II.I.7, is increment 2.6c's; decision record 0025; full review
+  2026-12-14, corpus R3-9.) Whether a person receives compensation at the total rate is the agency's determination.
 
 ### tanf-work-requirement-compliant-excluded
 
@@ -3818,7 +3838,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the 12-month window (ledger L1-12), and on
   2026-10-29 its docket held no order on a challenged provision, as the delivery plan's section 2.2 records. The
   definition this paragraph cites is in medically-frail-defined. Paragraph (f) is on 91 FR 39030, after the page
-  marker on line 100. Whether a person is medically frail is the agency's determination.
+  marker on line 100. (Added 2026-12-14: what date the 12 months count back from is the open question "Which date do the
+  12 months of claims and encounter data in 42 CFR 435.557(a)(vii) and (a)(viii) count back from?"; full review
+  2026-12-14, corpus R3-4.) Whether a person is medically frail is the agency's determination.
 
 ### frailty-documentation-or-sworn-statement-before-2028
 
@@ -3994,14 +4016,20 @@ that person met it, is the agency's decision, and nothing here decides it.
   redetermination, or at a more frequent verification, unless the agency has information that the status changed:
   docs/domain/sources/federal-register/C1-2026-11094.xml:91 "The agency may not reverify the specified excluded
   status of an individual between regularly scheduled redeterminations". These 12 months count how often the
-  status is reverified; the 12-month window the court upheld is the one in paragraph (f)(1), on how old the
-  information may be. The three provisions
+  status is reverified; the 12-month window the court upheld is the one the court's memorandum places in
+  § 435.557(a)(vii) and (viii) (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:110), whose 12
+  months for claims paragraph (f)(1) repeats, on how old the information may be. The three provisions
   the States challenged in Massachusetts v. Oz did not include this paragraph
   (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:32 to :36), and ledger L1-12's list of
   Taylor v. Kennedy's challenges does not name it. § 435.557(a) defines reliable information available to the
   State: docs/domain/sources/federal-register/C1-2026-11094.xml:29 "information necessary for determining
   eligibility to which the agency has access or should have access". Whether the person is still medically frail
   is the agency's determination.
+- Corrected: 2026-12-14: the Note said "the 12-month window the court upheld is the one in paragraph (f)(1), on how
+  old the information may be."; read in docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:108 to
+  :110, which places the twelve months in § 435.557(a)(vii) and (viii), as
+  reliable-information-includes-claims-adjudicated-in-preceding-12-months and
+  reliable-information-includes-encounter-data-for-preceding-12-months say; decision record 0017.
 
 ### frailty-verification-data-privacy
 
@@ -4123,7 +4151,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   Taylor v. Kennedy, D.
   Md. 1:26-cv-03705, still challenges the 12-month window (ledger L1-12), and on 2026-10-29 its docket held no order
   on a challenged provision, as the delivery plan's section 2.2 records. Line 1931 is on 91 FR 33405, after the page
-  marker on line 1884. Whether the State's information shows a person is medically frail is the agency's
+  marker on line 1884. (Added 2026-12-14: what date the 12 months count back from is the open question "Which date do
+  the 12 months of claims and encounter data in 42 CFR 435.557(a)(vii) and (a)(viii) count back from?"; full review
+  2026-12-14, corpus R3-4.) Whether the State's information shows a person is medically frail is the agency's
   determination.
 
 ### frailty-checked-in-state-records-before-person-asked
@@ -5681,14 +5711,28 @@ that person met it, is the agency's decision, and nothing here decides it.
   before January 1, 2028, the agency may require documentation or accept other information as provided in
   § 435.952(c) (:50); under (b)(2)(ii), from that date, it must require documentation whenever documentation is
   reasonably available (:51); and under (b)(2)(iii) it must accept other information where there is no reasonably
-  available documentation and may not deny or terminate eligibility solely because the individual cannot produce
-  documentation that does not exist or is not reasonably available (:53, :54). § 435.557(a) defines reliable
+  available documentation and may not deny or terminate eligibility solely because the individual is unable to
+  produce documentation "where none exists or is reasonably available", but may establish criteria for requiring the
+  individual to provide specific information considered sufficient in the absence of reasonably available
+  documentation (:53, :54). § 435.557(a) defines reliable
   information available to the State: :29 "information necessary for determining eligibility to which the agency has
-  access or should have access". Verification in general, § 435.557(a) to (c), is increment 2.6a's. The preamble
+  access or should have access". Verification in general, § 435.557(a) to (c), is increment 2.6a's. Its rows are in
+  the topic on how the state verifies, from period-of-enrollment-defined to
+  state-must-enroll-promptly-and-verify-a-possible-exclusion-after-enrollment, with rows on the preamble among and
+  after them; paragraph (b)(2) is
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible and the five rows
+  after it, to state-may-set-criteria-for-information-sufficient-without-documentation. (Added 2026-12-14; decision
+  record 0017.) The preamble
   says States must establish connections with other State or local agencies that provide reliable information on a
   person's status as an inmate of a public institution (docs/domain/cms-2454-ifc/2026-11094.xml:1996, 91 FR 33409).
   Line 121 is on 91 FR 39030, between the page markers on lines 100 and 147. Whether a person qualifies for an
   exception, and whether information is reliable or reasonably compatible, is the agency's determination.
+- Corrected: 2026-12-14: the Note said "may not deny or terminate eligibility solely because the individual cannot
+  produce documentation that does not exist or is not reasonably available (:53, :54)"; read in
+  docs/domain/sources/federal-register/C1-2026-11094.xml:54, whose words "where none exists or is reasonably
+  available" no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available keeps as printed
+  and states a reading of, labeled one, and whose criteria are
+  state-may-set-criteria-for-information-sufficient-without-documentation; decision record 0017.
 
 ### state-may-elect-not-to-seek-more-on-a-mandatory-exception
 
@@ -7471,7 +7515,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   agency seek more from the individual, as mandatory-exception-verified-as-paragraph-b2-says quotes. The preamble
   says States may not have claims data, or it may lag (docs/domain/cms-2454-ifc/2026-11094.xml:2001,
   91 FR 33409), and for travel, that the State must first try to verify the condition and the services, with where
-  and when they were received (:2004). Verification in general, § 435.557(a) to (c), is increment 2.6a's. The
+  and when they were received (:2004). Verification in general, § 435.557(a) to (c), is increment 2.6a's. Its rows
+  are in the topic on how the state verifies, from period-of-enrollment-defined to
+  state-must-enroll-promptly-and-verify-a-possible-exclusion-after-enrollment, with rows on the preamble among and
+  after them; the definition of reliable information available to the State is
+  reliable-information-available-to-the-state-defined and the four rows after it, and paragraph (b)(2) is
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible. (Added 2026-12-14;
+  decision record 0017.) The
   request itself is still needed (hardship-event-for-part-of-a-month-subject-to-request). Line 124 is on 91 FR
   39030, between the page markers on lines 100 and 147. Whether a person received the care or had to travel is the
   agency's determination.
@@ -7791,7 +7841,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   information that is not reasonably compatible; § 435.557(b)(2)(ii) reaches both for each. The Rule reads the
   printed "in the absence or reasonably available documentation" (:2006) as "in the absence of", an inference.
   That the State tries reliable information first is hardship-stay-or-travel-verified-first-from-reliable-information,
-  and verification in general, § 435.557(a) to (c), is increment 2.6a's. Lines 2001 and 2004 are on 91 FR 33409,
+  and verification in general, § 435.557(a) to (c), is increment 2.6a's. Its rows are in the topic on how the state
+  verifies, from period-of-enrollment-defined to
+  state-must-enroll-promptly-and-verify-a-possible-exclusion-after-enrollment, with rows on the preamble among and
+  after them; paragraphs (b)(2)(i) to (iii) are before-2028-state-may-require-documentation-or-accept-other-information,
+  from-2028-state-must-require-documentation-whenever-reasonably-available,
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available,
+  no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available and
+  state-may-set-criteria-for-information-sufficient-without-documentation. (Added 2026-12-14; decision record 0017.)
+  Lines 2001 and 2004 are on 91 FR 33409,
   and line 2006 on 91 FR 33410, after the page marker on line 2005. Whether documentation is reasonably available,
   and whether a person qualifies, is the agency's determination.
 
@@ -8111,8 +8169,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   must keep the organization's records themselves may do more than the rule asks. The preamble ties the tracking
   to the structured program at docs/domain/cms-2454-ifc/2026-11094.xml:471 "the public or nonprofit organization
   must provide oversight of the activity and have a process in place to track the community service completed by
-  individuals" (91 FR 33355). How the State verifies community service hours is increment 2.6a's (:480, section
-  II.I.6.b of the preamble). Whether an organization's process meets this is the agency's determination.
+  individuals" (91 FR 33355). How the State verifies community service hours is increment 2.6c's under decision
+  record 0025 (:480, section II.I.6.b of the preamble). Whether an organization's process meets this is the agency's
+  determination.
+- Corrected: 2026-12-14: the Note said "How the State verifies community service hours is increment 2.6a's"; decision
+  record 0025, which gives the preamble's section II.I.6 to increment 2.6c.
 
 ### educational-program-institution-of-higher-education
 
@@ -8563,13 +8624,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   not counted as work" (:462), and its hours can still be combined with work's under § 435.552(a)(5). SNAP's definition
   of unpaid work, 7 CFR 273.24(a)(2)(iii) (docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:13), has the work
   verified under standards the State agency sets; the regulation leaves those words out because Medicaid has its own
-  verification requirements (docs/domain/cms-2454-ifc/2026-11094.xml:453, footnote 29, 91 FR 33355), which increment
-  2.6a writes. Line 3561 is on 91 FR 33470, after the
+  verification requirements (docs/domain/cms-2454-ifc/2026-11094.xml:453, footnote 29, 91 FR 33355), which increments
+  2.6a and 2.6c write, the section II.I.6.a the footnote names being 2.6c's under decision record 0025. Line 3561 is on
+  91 FR 33470, after the
   page marker on line 3493. Whether a person's unpaid hours are work is the agency's determination.
 - Corrected: 2026-12-09: the Note said "SNAP's definition of unpaid work, 7 CFR 273.24, not stored,
   https://www.ecfr.gov/current/title-7/section-273.24, has the work verified" and "requirements (:453, footnote 29,
   91 FR 33355)"; 7 CFR 273.24 is stored in increment 2.9, and the preamble's line is now given with its path, since a
   path to another file comes before it; read in docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:13.
+- Corrected: 2026-12-14: the Note said "which increment 2.6a writes."; decision record 0025, which gives increment
+  2.6c the preamble's section II.I.6, whose part II.I.6.a footnote 29 names; § 435.557(a) to (c) stay increment
+  2.6a's.
 
 ### work-program-wioa-title-i
 
@@ -8844,10 +8909,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   supplement its program; (N)(iii), the State agency's list of certified partnerships and its offer of the list to
   household members, the list a fact the State agency holds, at line 195; (N)(iv), the effect on other workers and
   on selection; and (N)(v), the limits on reporting, whose (IV), information for the State agency to verify a
-  participant's work requirements, is cited for increment 2.6a at line 208. Quoted from govinfo's United States
+  participant's work requirements, is cited for increment 2.6c, under decision record 0025, at line 208. Quoted from
+  govinfo's United States
   Code, 2025 Edition, current through 2026-01-23, whose Amendments note names Public Law 119-21 for subsections (f)
   and (o) and not (d) (its manifest entry). Whether a program is certified is a fact the Secretary and the State
   agency hold.
+- Corrected: 2026-12-14: the Note said "is cited for increment 2.6a at line 208"; decision record 0025, which gives
+  the preamble's section II.I.6, on verifying each activity, to increment 2.6c.
 
 ### school-determines-enrollment-status
 
@@ -8871,11 +8939,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   Its reasons are the Department of Education's half-time student, which defers to the institution,
   half-time-student-as-the-institution-determines, and SNAP's student rule at 7 CFR 273.5(b)(10), not stored,
   https://www.ecfr.gov/current/title-7/section-273.5. The preamble adds that the status is reported to the
-  National Student Clearinghouse, a data source a State can use to verify enrollment (:523), which increment 2.6a
-  writes. The statute says "at least half-time" and does not say who decides
+  National Student Clearinghouse, a data source a State can use to verify enrollment (:523), which increment 2.6c
+  writes under decision record 0025. The statute says "at least half-time" and does not say who decides
   (docs/domain/hr1/119hr1enr-title7-part3.md:582). Line 3578 is on 91 FR 33470, after the page marker on line
   3493. A person's enrollment status is a fact the school or institution holds, and whether their enrollment meets
   the requirement is the agency's determination.
+- Corrected: 2026-12-14: the Note said "which increment 2.6a writes."; decision record 0025, which gives the
+  preamble's section II.I.6, on verifying each activity, to increment 2.6c.
 
 ### enrollment-begins-first-day-of-term
 
@@ -9196,13 +9266,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   bureau-of-indian-affairs-student-financial-assistance-excluded and from
   modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts to
   early-delivered-social-security-check-deemed-received-in-next-month (Added 2026-12-13; delivery plan, 2.5b's
-  Delivers.), and how the State verifies the hours is increment 2.6a's. Line 436 is on 91 FR 33354, between the page
+  Delivers.), and how the State verifies the hours is increment 2.6c's under decision record 0025. Line 436 is on 91
+  FR 33354, between the page
   markers on lines 418 and 439. Whether a person's hours are work is the agency's determination.
 - Corrected: 2026-12-08: the Note said "Income from self-employment as its own way to meet the requirement is
   § 435.552(a)(6), increment 2.5's, and how the State verifies the hours is increment 2.6a's."; the rows on
   § 435.552(a)(6) and (f)(2) written in increment 2.5a show that the income (a)(6) measures is the MAGI-based income of
   the MAGI-based household, not income from self-employment alone; read in docs/domain/cms-2454-ifc/2026-11094.xml:3530
   and :3612.
+- Corrected: 2026-12-14: the Note said "and how the State verifies the hours is increment 2.6a's."; decision record
+  0025, which gives the preamble's section II.I.6, on verifying each activity, to increment 2.6c.
 
 ### unpaid-internships-and-job-trial-periods-are-work
 
@@ -9846,7 +9919,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   The preamble says the State does not deem a specified excluded individual compliant,
   specified-excluded-individuals-are-not-deemed-compliant, and that a specified excluded individual need not meet the
   definition for the required number of months, the status being verified at application, renewal or on a change in
-  circumstances, which is section II.I.7 on verifying exclusions, increment 2.6a's under decision record 0017:
+  circumstances, which is section II.I.7 on verifying exclusions, increment 2.6c's under decision record 0025:
   docs/domain/cms-2454-ifc/2026-11094.xml:1854 "there is no requirement that an individual who is a specified excluded
   individual meet that definition for the required number of months during the review period" (91 FR 33402). The
   preamble adds that if a State identifies that an applicable individual meets an exclusion, "the person becomes a
@@ -9855,6 +9928,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   or from the person reporting a change in their status (line 1694). Line 3802 is on 91 FR 33474, after the page marker
   on line 3795, and line 1694 on 91 FR 33391. Whether a person is a specified excluded individual is the agency's
   determination.
+- Corrected: 2026-12-14: the Note said "increment 2.6a's under decision record 0017:"; decision record 0025, which
+  gives the preamble's section II.I.7 to increment 2.6c.
 
 ### eligibility-notice-states-basis-or-intended-action-and-reasons
 
@@ -10337,7 +10412,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   activities or other means of demonstrating community engagement" are on lines 65 and 67 of the June 29 correction. The
   preamble also says these States "must comply with all" ex parte verification requirements under section 1902(xx)(5) of
   the Act (lines 1786 to 1788), which the stored Public Law gives at lines 15589 to 15602. § 435.557(a) to (c) are
-  increment 2.6a's to row, under decision record 0017. The rows on § 435.552 are in the topic on work, community
+  increment 2.6a's to row, under decision record 0017. Its rows are in the topic on how the state verifies, from
+  period-of-enrollment-defined to state-must-enroll-promptly-and-verify-a-possible-exclusion-after-enrollment, with
+  rows on the preamble among and after them, and paragraph (c)(1) is
+  state-must-not-limit-reliable-information-checked-and-must-check-until-verified. (Added 2026-12-14; decision record
+  0017.) The rows on § 435.552 are in the topic on work, community
   service, work programs and school, those on §§ 435.553 and 435.555 in the topic on exceptions for a month, and those
   on § 435.556 in this topic. Paragraph (d)(1) is on 91 FR 39029, between the page markers on lines 66 and 100. Whether
   a person met the requirement, or is deemed to have met it, is the agency's determination.
@@ -10374,7 +10453,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   correction), which increment 2.6a rows under decision record 0017. Its (a)(vii) and (a)(viii), the 12-month limits on
   claims and encounter data, are what decision record 0007 says the States' motion in Massachusetts v. Oz pressed and
   Taylor v. Kennedy challenges, and the court in Massachusetts v. Oz upheld the twelve-month lookback, as
-  frailty-verification-uses-no-information-older-than-12-months says; the rows on them are 2.6a's. Who is a specified
+  frailty-verification-uses-no-information-older-than-12-months says; the rows on them are 2.6a's. The definition is
+  reliable-information-available-to-the-state-defined, and (a)(vii) and (a)(viii) are
+  reliable-information-includes-claims-adjudicated-in-preceding-12-months and
+  reliable-information-includes-encounter-data-for-preceding-12-months, in the topic on how the state verifies. (Added
+  2026-12-14; decision record 0017.) Who is a specified
   excluded individual is § 435.554, in the topic on who the requirement applies to, and
   specified-excluded-individual-not-subject-to-community-engagement says such a person is not subject to the
   requirement. Paragraph (d)(2) is on 91 FR 39029. Whether a person newly qualifies as a specified excluded individual
@@ -10411,6 +10494,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   435.557(a) to (c), the definition of reliable information available to the State and the requests to the person
   "consistent with this section" among them, are increment 2.6a's under decision record 0017; the account of the
   lawsuits on § 435.557(a)(vii) and (a)(viii) is in check-for-a-new-exclusion-before-each-more-frequent-check. The
+  rows on § 435.557(a) to (c) are in the topic on how the state verifies, from period-of-enrollment-defined to
+  state-must-enroll-promptly-and-verify-a-possible-exclusion-after-enrollment, with rows on the preamble among and
+  after them; the definition is reliable-information-available-to-the-state-defined, and paragraph (b)(2), which the
+  preamble names, is state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible.
+  (Added 2026-12-14; decision record 0017.) The
   relevant months are those of enrollee-review-period-with-more-frequent-checks. The noncompliance procedures after a
   check between renewals are more-frequent-check-notice-after-data-check and
   more-frequent-check-notice-after-information-request, and the open question "Which option applies to checks between
@@ -13047,11 +13135,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/design.md decides under "The letter", and a count of 30 days is only a cross-check. The renewal form's period and
   the 30 days of the notice of noncompliance are told apart in increment 1's renewal-form-and-notice-give-two-periods.
   Footnote 12 cites §§ 435.916(a)(3) (2023) and 435.952(a)-(d), and footnote 13 cites § 435.916(a)(3)(i)(B) (2023)
-  (lines 205 and 206, page 5). The 2023 text of § 435.916 is not stored, so the words here are the letter's, and §§
-  435.916 and 435.952 are increment 3's under decision record 0015. The row is kept apart from
+  (lines 205 and 206, page 5). The 2023 text of § 435.916 is not stored, so the words here are the letter's, and
+  § 435.916 is increment 3's under decision record 0015 and § 435.952 increment 2.6c's under decision record 0025.
+  The row is kept apart from
   renewal-steps-unchanged-by-six-month-renewals, rather than folded into its Note, since the 30 days is a time a person
   must meet; it restates the letter, and no row here says what § 435.916 itself provides. Whether a person's eligibility
   can be renewed from the information the State holds is the agency's determination.
+- Corrected: 2026-12-14: the Note said "and §§ 435.916 and 435.952 are increment 3's under decision record 0015.";
+  decision record 0025, which gives § 435.952(b) to (d) to increment 2.6c, whose own correction of this row names the
+  rows that carry them.
 
 ### renewal-completed-by-end-of-eligibility-period
 
@@ -13955,10 +14047,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   (line 652). Its next sentence is folded here and gets no row: docs/domain/cms-2454-ifc/2026-11094.xml:654 "basis,
   including hours worked, regardless of the existence of a lower introductory wage in a State.", which ends the
   sentence that States must first attempt to verify community engagement on an ex parte basis (lines 652 to 654).
-  Ex parte verification is § 435.557 and the preamble's section II.I.6, increments 2.6a's and 2.6b's (decision record
-  0015's third exception), and the sentence's own point here, that the lower wage changes nothing, is this row's. The
+  Ex parte verification is § 435.557, increments 2.6a's and 2.6b's, and the preamble's section II.I.6, increment
+  2.6c's under decision record 0025 (decision record 0015's third exception), and the sentence's own point here, that
+  the lower wage changes nothing, is this row's. The
   rate that is used is federal-minimum-wage-7-25-an-hour. Lines 652 and 654 are on 91 FR 33360, after the page marker
   on line 606.
+- Corrected: 2026-12-14: the Note said "Ex parte verification is § 435.557 and the preamble's section II.I.6,
+  increments 2.6a's and 2.6b's"; decision record 0025, which gives the preamble's section II.I.6 to increment 2.6c.
 
 ### no-state-minimum-wage-for-the-income-threshold
 
@@ -14089,7 +14184,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   correction that no such test exists, the two named groups being inclusive examples only, and that there is no
   verification rule. The stored definitions, 26 U.S.C. 45R(d)(5)(B) and 29 CFR 500.20(s)(1), set no count of months, and
   "including" makes the two named groups examples within it, not the whole of it; whether there is a verification rule
-  for seasonal status is for increments 2.6a and 2.6b to check, and this row picks no side. The definition opens "For
+  for seasonal status is for increments 2.6b and 2.6c to check, the preamble's section II.I.6 being 2.6c's under
+  decision record 0025, and this row picks no side. The definition opens "For
   purposes of this subsection" (26-usc-45r-2024-edition-2026-12-08.html:64), and § 435.552 takes it by naming it.
   Subparagraph (A), docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:66 "unless the worker works for
   the employer on more than 120 days during the taxable year.", is a rule for the employer's credit and not part of the
@@ -14116,6 +14212,10 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-13: the Note said "docs/domain/cms-2454-ifc/what-matters-most.md:767"; read in
   docs/domain/cms-2454-ifc/what-matters-most.md:769, where increment 2.5b made section 12 a pointer, so the Note cites
   the line as committed at e9f27f9.
+- Corrected: 2026-12-14: the Note said "for seasonal status is for increments 2.6a and 2.6b to check"; decision
+  record 0025, which gives the preamble's section II.I.6, whose passage on seasonal workers is
+  docs/domain/cms-2454-ifc/2026-11094.xml:1847 and :1848, to increment 2.6c, and increment 2.6a's rows on
+  § 435.557(a) to (c) give no rule for verifying seasonal status.
 
 ### seasonal-basis-defined
 
@@ -14643,7 +14743,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   size (line 19), so the option can change the amount subtracted, as the State election of
   five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group says, and whether (d)(4) reaches the income
   tested for community engagement is said in that row, which picks no side. Paragraph (h) has no words before its (1)
-  but its heading, "Budget period" (line 53). How the agency verifies income is increments 2.6a's and 2.6b's. Whether a
+  but its heading, "Budget period" (line 53). How the agency verifies income is increments 2.6a's, 2.6b's and
+  2.6c's, the last under decision record 0025, which gives it § 435.948 and § 435.952(b) to (d). Whether a
   person is an applicant or a current beneficiary, and their household's current monthly income, are the agency's
   determination.
 - Corrected: 2026-12-13: the Note said "and it changes no one's household income, which sums income and does not count
@@ -14652,6 +14753,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   option on counting a pregnant woman can change the amount subtracted; read in
   docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:15 and :19.
 - Corrected: 2026-12-13: the State election said "no"; full review 2026-12-13, rows R1-4
+- Corrected: 2026-12-14: the Note said "How the agency verifies income is increments 2.6a's and 2.6b's."; decision
+  record 0025, which gives § 435.948 and § 435.952(b) to (d) to increment 2.6c.
 
 ### current-beneficiaries-budget-period-current-monthly-or-projected-annual
 
@@ -14716,7 +14819,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   income covers. A decrease alone can lower the income counted, which the preamble says may leave some seasonal workers
   short of $580 (2026-11094.xml:693). Each condition binds: a reasonable method, a prorated portion, a reasonably
   predictable increase or decrease, or both, and one of the three kinds of evidence. The paragraph's next sentence is on
-  verification, increment 2.6b's under §§ 435.940 to 435.965, quoted and not rowed here:
+  verification, increment 2.6b's under §§ 435.940 to 435.965 but for § 435.948, § 435.952(b) to (d) and
+  § 435.956(e) and (f), which are increment 2.6c's under decision record 0025, quoted and not rowed here:
   docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:55 "Such future increase or decrease in income or family size
   must be verified in the same manner as other income and eligibility factors, in accordance with the income and
   eligibility verification requirements at § 435.940 through § 435.965, including by self-attestation if reasonably
@@ -14727,6 +14831,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   reasonably-predictable-changes-option-for-monthly-income. Family size is § 435.603(b)'s, increment 2.5b's, in
   magi-family-size-defined (Added 2026-12-13; delivery plan, 2.5b's Delivers.). Whether a person's future income is
   reasonably predictable, and what evidence shows it, are the agency's determination.
+- Corrected: 2026-12-14: the Note said "verification, increment 2.6b's under §§ 435.940 to 435.965, quoted and not
+  rowed here:"; decision record 0025, which gives § 435.948, § 435.952(b) to (d) and § 435.956(e) and (f) to
+  increment 2.6c; the rest of the range is left for increment 2.6b.
 
 ### reasonably-predictable-changes-option-for-monthly-income
 
@@ -15029,7 +15136,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   to September example, $1,500 a month, in a State that requires 1 month at application (lines 695 and 697), the 2
   months of seasonal work in December to May averaging $500 (line 697). The $580 is the preamble's arithmetic,
   applicable-minimum-wage-is-federal-rate-in-effect-when-applied. The preamble's section on verification restates this
-  reading, increment 2.6a's or 2.6b's under § 435.557 and section II.I.6, quoted and not rowed here:
+  reading, increment 2.6c's under § 435.557 and section II.I.6, as decision record 0025 gives it, quoted and not
+  rowed here:
   docs/domain/cms-2454-ifc/2026-11094.xml:1848 "We note that, for seasonal workers, an average income for the preceding
   6 months must be calculated for each month in which an applicable individual is required to demonstrate community
   engagement, if the State does not elect to use a reasonable predictable changes methodology." The review period, and
@@ -15043,6 +15151,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-13: the Note said "docs/domain/cms-2454-ifc/what-matters-most.md:768"; read in
   docs/domain/cms-2454-ifc/what-matters-most.md:769, where increment 2.5b made section 12 a pointer, so the Note cites
   the line as committed at e9f27f9.
+- Corrected: 2026-12-14: the Note said "reading, increment 2.6a's or 2.6b's under § 435.557 and section II.I.6,";
+  decision record 0025, which gives the preamble's section II.I.6 to increment 2.6c.
 
 ### seasonal-average-at-renewal-taken-for-each-month-assessed
 
@@ -16055,7 +16165,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   expects to file a tax return for that taxable year, and does not expect to be claimed as a tax dependent by another
   taxpayer. Its "subject to paragraph (f)(5)" is
   taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules, under procedures the State adopts in
-  accordance with § 435.956(f), which is increment 2.6b's and not stored. A spouse living with the individual is in the
+  accordance with § 435.956(f), which is increment 2.6c's under decision record 0025 and not stored. A spouse living
+  with the individual is in the
   household under (f)(4) whether or not they are claimed,
   married-couple-living-together-each-in-other-spouses-household. Whether a spouse on a joint tax return who does not
   live with the individual is in the household (f)(1) gives the taxpayer the stored sources do not say, and no row says.
@@ -16081,6 +16192,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
   seasonal-average-income-determined-from-magi-based-household-income. Whether a person expects to file or to be
   claimed, and who is in their household, are the agency's determination.
+- Corrected: 2026-12-14: the Note said "which is increment 2.6b's and not stored."; decision record 0025, which
+  gives § 435.956(e) and (f) to increment 2.6c.
 
 ### household-of-individual-claimed-as-tax-dependent-is-claiming-taxpayers
 
@@ -16612,7 +16725,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   out of their household may leave out income (f)(3) counts where the relative is one it names and look for hours they
   do not need. The paragraph reaches (f)(1) only, household-of-taxpayer-not-claimed-as-tax-dependent, whose "subject to
   paragraph (f)(5)" it is. Where it applies, (f)(3) decides whether the individual is in the taxpayer's household,
-  household-of-nonfiler-is-individual-and-relatives-living-with-them. § 435.956(f) is increment 2.6b's and not stored;
+  household-of-nonfiler-is-individual-and-relatives-living-with-them. § 435.956(f) is increment 2.6c's under
+  decision record 0025 and not stored;
   it is named here only. The paragraph says "tax year in which Medicaid is sought" where (f)(1) says "taxable year in
   which an initial determination or renewal of eligibility is being made", each as printed. Tax dependent is (b)'s,
   magi-tax-dependent-has-meaning-in-435-4, which gives it the meaning of § 435.4, increment 2.3's tax-dependent-defined,
@@ -16630,6 +16744,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
   seasonal-average-income-determined-from-magi-based-household-income. Whether a taxpayer can reasonably establish that
   another individual is their tax dependent, and who is in their household, are the agency's determination.
+- Corrected: 2026-12-14: the Note said "§ 435.956(f) is increment 2.6b's and not stored;"; decision record 0025,
+  which gives § 435.956(e) and (f) to increment 2.6c.
 
 ### modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts
 
@@ -17891,3 +18007,1850 @@ that person met it, is the agency's decision, and nothing here decides it.
   monthly-income-determined-from-magi-based-household-income and
   seasonal-average-income-determined-from-magi-based-household-income. Whether a person or a household member is
   expected to be required to file, and what their gross income is, are the agency's determination.
+
+## How the state verifies: reliable information first, then what a person sends
+
+### period-of-enrollment-defined
+
+- Rule: For purposes of § 435.557, period of enrollment means a continuous period of enrollment in coverage under the
+  State plan or waiver without the individual being disenrolled, regardless of the number of consecutive eligibility
+  periods, of redeterminations or renewals, or of transitions between eligibility groups.
+- Citation: 42 CFR 435.557(a), definition of period of enrollment; 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:20 "For purposes of this section"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:24 "Period of enrollment"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:25 "means a continuous period of enrollment in coverage under the State plan or waiver without the individual being disenrolled, regardless of the number of consecutive eligibility periods, of redeterminations or renewals, or of transitions between eligibility groups."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told that a renewal, a new eligibility period or a move to another
+  eligibility group starts a new period of enrollment may count on a second statement under penalty of perjury from
+  2028, where one-sworn-statement-per-period-of-enrollment-from-2028 lets the agency accept one only once during the
+  period, and a person told their period of enrollment runs on after they were disenrolled may gather other proof where
+  a new period has begun. The lead-in of paragraph (a), docs/domain/sources/federal-register/C1-2026-11094.xml:20 "For
+  purposes of this section", is folded into this Rule and into reliable-information-available-to-the-state-defined,
+  since it states no rule without one of the definitions under it, as the lead-ins are folded in
+  hearing-required-on-request; its words bind both. None of "State plan or waiver", "disenrolled", "eligibility
+  periods", "redeterminations or renewals" and "eligibility groups" is defined in § 435.557 or in the stored § 435.4,
+  docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml, so this row reads them in their plain meaning. The rows
+  one-sworn-statement-per-period-of-enrollment-from-2028 and
+  second-frailty-claim-after-sworn-statement-needs-other-proof, in the topic on people who are medically frail, quote
+  this definition. Lines 17 to 26 are on 91 FR 39028. Whether a person was disenrolled, and when their period of
+  enrollment began, are the agency's determination.
+
+### reliable-information-available-to-the-state-defined
+
+- Rule: For purposes of § 435.557, reliable information available to the State means, for purposes of verifying
+  compliance, deemed compliance or exclusion from the community engagement requirement in accordance with §§ 435.550
+  through 435.563, information necessary for determining eligibility to which the agency has access or should have
+  access including, but not limited to: information from other State or local agencies; information in the State's
+  eligibility system; information in the individual's case record; payroll data; and the kinds of information paragraphs
+  (a)(i), (a)(iii), (a)(vii) and (a)(viii) list.
+- Citation: 42 CFR 435.557(a), definition of reliable information available to the State, and (a)(ii), (a)(iv), (a)(v)
+  and (a)(vi); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:20 "For purposes of this section"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:28 "Reliable information available to the State"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:29 "means, for purposes of verifying compliance, deemed compliance or exclusion from the community engagement requirement in accordance with"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:29 "information necessary for determining eligibility to which the agency has access or should have access including, but not limited to:"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:32 "(ii) Information from other State or local agencies;"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:34 "(iv) Information in the State's eligibility system;"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:35 "(v) Information in the individual's case record;"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:36 "(vi) Payroll data;"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State will use only what they send may gather proof the
+  State must first look for in information it has or should have, and a person told the State will find everything in
+  its own records may not answer when it asks them for more, and may not meet a requirement that applies to them. The
+  definition's opening words, docs/domain/sources/federal-register/C1-2026-11094.xml:29 "for purposes of verifying
+  compliance, deemed compliance or exclusion from the community engagement requirement in accordance with" §§ 435.550
+  through 435.563, bind every kind of information under it, the kinds in these rows included:
+  reliable-information-includes-effective-electronic-data-sources-in-verification-plan,
+  reliable-information-includes-federal-data-through-the-secretarys-electronic-service,
+  reliable-information-includes-claims-adjudicated-in-preceding-12-months and
+  reliable-information-includes-encounter-data-for-preceding-12-months. Paragraphs (a)(ii), (a)(iv), (a)(v) and (a)(vi),
+  lines 32 and 34 to 36, are folded into this Rule: each names one kind of information, carries no condition of its own
+  and states no rule without the definition's opening words, as hearing-required-on-request holds § 431.220(a)(1) and
+  its items (i) to (vi) in one row. Paragraphs (a)(i), (a)(iii), (a)(vii) and (a)(viii) each carry a condition of their
+  own, a determination recorded in a plan, a federal service, or a period of 12 months, and have rows. The lead-in of
+  paragraph (a), line 20, "For purposes of this section", is folded here and into period-of-enrollment-defined. The
+  agency is § 435.4's, docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml:11 "means a single State agency designated
+  or established by a State in accordance with" § 431.10(b). Neither § 435.557 nor the stored § 435.4 defines "payroll
+  data"; since the list is "including, but not limited to", this row reads no person's status as turning on whether a
+  given record is payroll data, which is a reading of the words. The sections the definition reaches are rowed in their
+  topics: §§ 435.550, 435.551, 435.554 and 435.563 under who the requirement applies to, § 435.554(c)(5) under people
+  who are medically frail, §§ 435.553 and 435.555 under exceptions for a month, § 435.552 under work, community service,
+  work programs and school and under monthly income, §§ 435.556, 435.559 and 435.560 under which months are checked, and
+  § 435.558 under notices of noncompliance and fair hearings; §§ 435.561 and 435.562 are increment 2.8's, as decision
+  record 0006 lists them. The preamble's paragraph on the eligibility system and the case record,
+  docs/domain/cms-2454-ifc/2026-11094.xml:1747 "we specify that information in the State's eligibility system and an
+  individual's case record is reliable information available to the State", is folded into this row and gets no row: it
+  gives examples, :1747 "States collect information pertaining to pregnancy to determine whether continuous eligibility
+  applies", and its duty, :1747 "When possible, States must use this information", is the duty § 435.557(b) and
+  (c)(1)(i) state, which this topic rows with them. Lines 17 to 38 are on 91 FR 39028. Whether the State has or should
+  have access to a piece of information, and whether it shows a person's compliance or status, are the agency's
+  determination.
+
+### reliable-information-includes-effective-electronic-data-sources-in-verification-plan
+
+- Rule: For purposes of § 435.557, and of verifying compliance, deemed compliance or exclusion from the community
+  engagement requirement in accordance with §§ 435.550 through 435.563, reliable information available to the State
+  includes information from electronic data sources that the agency has determined to be effective consistent with
+  paragraph (b)(1)(ii), as documented in the agency's verification plan in accordance with paragraph (b)(1)(iii).
+- Citation: 42 CFR 435.557(a)(i); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:29 "means, for purposes of verifying compliance, deemed compliance or exclusion from the community engagement requirement in accordance with"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:31 "(i) Information from electronic data sources that the agency has determined to be effective consistent with paragraph (b)(1)(ii) of this section, as documented in the agency's verification plan in accordance with paragraph (b)(1)(iii) of this section;"
+- Tier: regulation
+- State election: yes; the state chooses which electronic data sources it determines to be effective, consistent with
+  paragraph (b)(1)(ii), and documents in its verification plan under paragraph (b)(1)(iii); where it has not chosen,
+  this row names no default
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on verification plans under §
+  435.557(b)(1)(iii), such as a community engagement verification plan template
+- Note: Could go either way, so dangerous: a person told every electronic source counts may wait for the State to find
+  information in a source it has not determined to be effective, and send nothing, and a person told no electronic
+  source counts may gather proof the State must first look for. The definition's opening words bind this paragraph, as
+  reliable-information-available-to-the-state-defined says. Paragraph (b)(1)(ii),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:46 "May determine that establishing a connection to or process
+  to obtain information from a data source would not be effective", and (b)(1)(iii), :47 "Must document in its
+  verification plan under" § 435.945(j), are rowed in this topic. The verification plan is § 435.945(j)'s, increment
+  2.6b's; § 435.945 is not stored, and the interim final rule amends its paragraph (j),
+  docs/domain/cms-2454-ifc/2026-11094.xml:4310 "is amended in paragraph (j) by removing the phrase", adding words that
+  name § 435.557. Line 31 is on 91 FR 39028. Which data sources a State has determined to be effective, and what its
+  plan documents, are the State's to say, and whether a source is effective is the agency's determination.
+
+### reliable-information-includes-federal-data-through-the-secretarys-electronic-service
+
+- Rule: For purposes of § 435.557, and of verifying compliance, deemed compliance or exclusion from the community
+  engagement requirement in accordance with §§ 435.550 through 435.563, reliable information available to the State
+  includes information related to community engagement from Federal agencies and other data sources provided through the
+  electronic service established by the Secretary, in accordance with § 435.949.
+- Citation: 42 CFR 435.557(a)(iii); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:29 "means, for purposes of verifying compliance, deemed compliance or exclusion from the community engagement requirement in accordance with"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:33 "(iii) Information related to community engagement from Federal agencies and other data sources provided through the electronic service established by the Secretary, in accordance with"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: CMS's notice that information related to
+  community engagement is provided through the Hub or another Federal service
+- Note: Could go either way, so dangerous: a person told the State will find federal information on them through the
+  electronic service may wait for a match the service does not yet provide, and send nothing, and a person told no
+  federal information counts may gather proof the State must first look for. The definition's opening words bind this
+  paragraph, as reliable-information-available-to-the-state-defined says. § 435.949 is increment 2.6b's and is not
+  stored. The preamble calls the service the Hub, docs/domain/cms-2454-ifc/2026-11094.xml:1740 "The Federal Data
+  Services Hub", and says, docs/domain/cms-2454-ifc/2026-11094.xml:1745 "we expect to provide States information related
+  to community engagement through the Hub and/or another Federally operated electronic service" and "Once those data
+  sources are established, States will be required to access that information through the Hub or another Federal
+  service, unless the State has approval to use an alternative mechanism." State election is no: this row reads the
+  paragraph as naming no State choice, and the approval of an alternative mechanism the preamble names is a matter for §
+  435.949, increment 2.6b's; this is a reading of the words. Line 33 is on 91 FR 39028, and line 1745 on 91 FR 33394,
+  after the page marker on line 1744. Whether the service holds information on a person, and what it shows, are the
+  agency's determination.
+
+### reliable-information-includes-claims-adjudicated-in-preceding-12-months
+
+- Rule: For purposes of § 435.557, and of verifying compliance, deemed compliance or exclusion from the community
+  engagement requirement in accordance with §§ 435.550 through 435.563, reliable information available to the State
+  includes claims relevant to the individual that have been adjudicated in the preceding 12 months, including those that
+  have been paid, pended or denied.
+- Citation: 42 CFR 435.557(a)(vii); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:29 "means, for purposes of verifying compliance, deemed compliance or exclusion from the community engagement requirement in accordance with"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:37 "(vii) Claim(s) relevant to the individual that have been adjudicated in the preceding 12 months, including those that have been paid, pended or denied; and"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; court ruling: an appeal, a stay or a new order in
+  Massachusetts v. Oz, or a ruling in Taylor v. Kennedy, on § 435.557(a)(vii) or (a)(viii)
+- Note: Could go either way, so dangerous: a person told claims older than 12 months count may rely on them and send
+  nothing newer, and not meet a requirement that applies to them, and a person told paid claims alone count may gather
+  proof of care that a pended or denied claim may already show. The paragraph writes "Claim(s)"; the Rule says claims.
+  The definition's opening words bind this paragraph, as reliable-information-available-to-the-state-defined says.
+  Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962: the States challenged the twelve-month lookback period, and the
+  court's memorandum, docket entry 147, describes (a)(vii) and (a)(viii) this way,
+  docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:108 "Only claims and encounter data from the
+  twelve months", :109 "preceding the date an application is filed are considered reliable for the" and :110 "purposes
+  of verifying medical frailty." (p. 5), and upholds them, :284 "objections to the twelve-month lookback" and :286
+  "falling well short of the arbitrary or capricious standard under the APA." (p. 12). The judgment, entry 149, gave the
+  defendants partial judgment as to Count II, docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-149.txt:19
+  "partial judgment in favor of" and :20 "defendants as to Count II.". Under decision record 0013 a ruling that upholds
+  a provision changes no row, so this row states the paragraph as printed. The memorandum describes the limits as limits
+  for verifying medical frailty, and the definition's opening words reach every verification under §§ 435.550 through
+  435.563 (docs/domain/sources/federal-register/C1-2026-11094.xml:29); this row picks no side on the memorandum's
+  description. At the docket check of 2026-12-14 from 13:22:54 to 13:37:26 UTC, Massachusetts v. Oz held no entry after
+  151 and no notice of appeal, no motion of a kind Federal Rule of Appellate Procedure 4(a)(4)(A) lists and no stay, and
+  no First Circuit docket was found; the time to appeal runs for every party, to 2026-12-28 and in some cases past it,
+  as decision record 0014 sets out. Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the 12-month window
+  (ledger L1-12), and research L3 lists (a)(vii) and (a)(viii) among its claims
+  (docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:132); at the same check its docket ended at entry 88
+  and held no order on them. Neither (a)(vii) nor (a)(viii) says what date the 12 months precede: the memorandum says
+  the date an application is filed (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:109), and the
+  preamble says "from the last 12 months", docs/domain/cms-2454-ifc/2026-11094.xml:1748 "relevant to an individual's
+  medical condition from the last 12 months"; the stored sources do not settle it, which is the open question "Which
+  date do the 12 months of claims and encounter data in 42 CFR 435.557(a)(vii) and (a)(viii) count back from?", and this
+  row picks no side. The
+  preamble names other exclusions and exceptions these records help establish, in
+  state-must-use-payroll-claims-and-encounter-data-even-if-systems-must-be-built. The rows
+  frailty-verified-first-from-reliable-information and frailty-verification-uses-no-information-older-than-12-months, in
+  the topic on people who are medically frail, restate the same 12 months for § 435.557(f)(1). Line 37 is on 91 FR
+  39028. Whether a claim is relevant to a person, and what it shows, are the agency's determination.
+
+### reliable-information-includes-encounter-data-for-preceding-12-months
+
+- Rule: For purposes of § 435.557, and of verifying compliance, deemed compliance or exclusion from the community
+  engagement requirement in accordance with §§ 435.550 through 435.563, reliable information available to the State
+  includes encounter data, as relevant to the individual, for the preceding 12 months.
+- Citation: 42 CFR 435.557(a)(viii); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:29 "means, for purposes of verifying compliance, deemed compliance or exclusion from the community engagement requirement in accordance with"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:38 "(viii) Encounter data, as relevant to the individual, for the preceding 12 months."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; court ruling: an appeal, a stay or a new order in
+  Massachusetts v. Oz, or a ruling in Taylor v. Kennedy, on § 435.557(a)(vii) or (a)(viii)
+- Note: Could go either way, so dangerous: a person told encounter data older than 12 months count may rely on them and
+  send nothing newer, and not meet a requirement that applies to them, and a person told encounter data do not count may
+  gather proof of care the State's records may already show. The definition's opening words bind this paragraph, as
+  reliable-information-available-to-the-state-defined says. § 435.557 does not define encounter data; § 438.2's
+  definition of enrollee encounter data is increment 2.6b's, and § 438.2 is not stored. Massachusetts v. Oz, D. Mass.
+  No. 1:26-cv-12962: the States challenged the twelve-month lookback period, and the court's memorandum, docket entry
+  147, describes (a)(vii) and (a)(viii) this way,
+  docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:108 "Only claims and encounter data from the
+  twelve months", :109 "preceding the date an application is filed are considered reliable for the" and :110 "purposes
+  of verifying medical frailty." (p. 5), and upholds them, :284 "objections to the twelve-month lookback" and :286
+  "falling well short of the arbitrary or capricious standard under the APA." (p. 12). The judgment, entry 149, gave the
+  defendants partial judgment as to Count II, docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-149.txt:19
+  "partial judgment in favor of" and :20 "defendants as to Count II.". Under decision record 0013 a ruling that upholds
+  a provision changes no row, so this row states the paragraph as printed. The memorandum describes the limits as limits
+  for verifying medical frailty, and the definition's opening words reach every verification under §§ 435.550 through
+  435.563 (docs/domain/sources/federal-register/C1-2026-11094.xml:29); this row picks no side on the memorandum's
+  description. At the docket check of 2026-12-14 from 13:22:54 to 13:37:26 UTC, Massachusetts v. Oz held no entry after
+  151 and no notice of appeal, no motion of a kind Federal Rule of Appellate Procedure 4(a)(4)(A) lists and no stay, and
+  no First Circuit docket was found; the time to appeal runs for every party, to 2026-12-28 and in some cases past it,
+  as decision record 0014 sets out. Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the 12-month window
+  (ledger L1-12), and research L3 lists (a)(vii) and (a)(viii) among its claims
+  (docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:132); at the same check its docket ended at entry 88
+  and held no order on them. Neither (a)(vii) nor (a)(viii) says what date the 12 months precede: the memorandum says
+  the date an application is filed (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:109), and the
+  preamble says "from the last 12 months", docs/domain/cms-2454-ifc/2026-11094.xml:1748 "relevant to an individual's
+  medical condition from the last 12 months"; the stored sources do not settle it, which is the open question "Which
+  date do the 12 months of claims and encounter data in 42 CFR 435.557(a)(vii) and (a)(viii) count back from?", and this
+  row picks no side. The row
+  frailty-verified-first-from-reliable-information, in the topic on people who are medically frail, restates encounter
+  data for § 435.557(f)(1). Line 38 is on 91 FR 39028. Whether encounter data are relevant to a person, and what they
+  show, are the agency's determination.
+
+### state-must-have-a-process-to-get-reliable-information-without-asking-the-person
+
+- Rule: The preamble says States must have a process to obtain the information defined as reliable information available
+  to the State without seeking information from the individual, and that the process may be automated, such as through
+  an Application Programming Interface (API) or other electronic interface, or could require a worker to manually obtain
+  the information from its source.
+- Citation: Preamble to 42 CFR 435.557(a); 91 FR 33393
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1740 "States must have a process to obtain the information defined as reliable information available to the State without seeking information from the individual."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1740 "The process may be automated, such as through an Application Programming Interface (API) or other electronic interface or could require a worker to manually obtain the information from its source."
+- Tier: preamble
+- State election: yes; the state chooses whether its process is automated, such as through an API or other electronic
+  interface, or requires a worker to obtain the information manually from its source; where it has not chosen, this row
+  names no default
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person told the State may ask them first for information it can obtain
+  itself may gather proof the State must first look for, and a person told the State will always obtain everything
+  without them may not answer when it asks, and may not meet a requirement that applies to them. Kept as its own row and
+  not folded into reliable-information-available-to-the-state-defined: the paragraph's first sentences restate the
+  definition, which that row holds, and the process, and how it may run, are the preamble's addition, a row of its own
+  tier under the Formats. The paragraph writes "claims(s)", as printed, where (a)(vii) writes "Claim(s)":
+  docs/domain/cms-2454-ifc/2026-11094.xml:1740 "payroll data; claims(s) relevant to the individual". Line 1740 is on 91
+  FR 33393, after the page marker on line 1726. Whether a State's process reaches a given source, and what it finds, are
+  the agency's determination.
+
+### state-must-use-payroll-claims-and-encounter-data-even-if-systems-must-be-built
+
+- Rule: The preamble says States are also required to use payroll data available to the State, such as payments for
+  caregiver services or other State employee payroll information; must use adjudicated claims data relevant to an
+  individual's medical condition from the last 12 months, pended or denied claims data as well as paid claims, so long
+  as the underlying claims data are useful in verifying an exclusion or exception to the community engagement
+  requirement; and must use encounter data from the last 12 months as relevant to the individual. It says adjudicated
+  claims and encounter data are State Medicaid agency records, useful in establishing qualification for certain
+  exceptions and certain specified exclusions, including medical frailty or otherwise having special medical needs,
+  participation in a drug addiction or alcoholic treatment and rehabilitation program, or other criteria such as
+  hospitalization, and that States are required to access this information even if this requires system builds or other
+  process enhancements to obtain or translate the data.
+- Citation: Preamble to 42 CFR 435.557(a)(vi), (a)(vii) and (a)(viii); 91 FR 33394
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1748 "States are also required to use payroll data available to the State, such as payments for caregiver services or other State employee payroll information."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1748 "States must use adjudicated claims data relevant to an individual's medical condition from the last 12 months."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1748 "to also account for pended or denied claims data, in addition to paid claims, from within the last 12 months, so long as the underlying claims data are useful in verifying an exclusion or exception to the community engagement requirement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1748 "States must use encounter data from the last 12 months as relevant to the individual as a source of reliable information available to the State."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1748 "Adjudicated claims and encounter data are State Medicaid agency records and are useful verification sources in establishing qualification for certain exceptions to the community engagement requirement and certain specified exclusions, including medical frailty or otherwise having special medical needs, participation in a drug addiction or alcoholic treatment and rehabilitation program, or other criteria such as hospitalization."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1748 "States are required to access this information, even if this requires system builds or other process enhancements to obtain or translate the data"
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; court ruling: an appeal, a stay or a new order in Massachusetts v. Oz, or a ruling in Taylor v.
+  Kennedy, on § 435.557(a)(vii) or (a)(viii); CMS guidance
+- Note: Could go either way, so dangerous: a person told the State will not look at its own claims, encounter or payroll
+  records until it builds a system may gather proof the State must first look for, and a person told those records will
+  always settle their status may not answer when the State asks, and may not meet a requirement that applies to them.
+  Kept as its own row: it adds, at the preamble's tier, the examples of payroll data, the condition on pended and denied
+  claims, the exclusions and exceptions the records serve and the duty to build systems, none of which (a)(vi), (a)(vii)
+  or (a)(viii) states. The 12 months are those of
+  reliable-information-includes-claims-adjudicated-in-preceding-12-months and
+  reliable-information-includes-encounter-data-for-preceding-12-months, which give the two suits that challenge them,
+  the memorandum's description of them as limits for verifying medical frailty, and the date the 12 months precede,
+  which the stored sources do not settle; this paragraph names other exclusions and exceptions as well, and this row
+  picks no side on the memorandum's description. Under decision record 0013 the ruling that upheld the 12 months changes
+  no row. The exclusions it names are in the topics on who the requirement applies to and on people who are medically
+  frail, and hospitalization in the topic on exceptions for a month. Line 1748 is on 91 FR 33394, after the page marker
+  on line 1744. Whether a record is useful for a person, and what it shows, are the agency's determination.
+
+### state-must-verify-from-reliable-information-before-asking-the-person
+
+- Rule: The agency must establish processes to use reliable information available to the State to verify that an
+  applicable individual has demonstrated community engagement in accordance with §§ 435.552 and 435.556, or was deemed
+  to have demonstrated community engagement under § 435.553 or, if applicable, § 435.555, or that an individual is a
+  specified excluded individual under § 435.554, before requesting additional information from the individual.
+- Citation: 42 CFR 435.557(b); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:41 "Requirement to verify eligibility."
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:42 "The agency must establish processes to use reliable information available to the State to verify that an applicable individual has demonstrated community engagement in accordance with"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:42 "435.552 and 435.556, or was deemed to have demonstrated community engagement under"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:42 "435.553 or, if applicable,"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:42 "435.555, or that an individual is a specified excluded individual under"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:42 "435.554, before requesting additional information from the individual."
+- Tier: regulation
+- State election: yes; the state chooses whether to provide the short-term hardship exception under § 435.555, which
+  this paragraph names "if applicable"; where it has not chosen, § 435.555 does not apply, and the paragraph names §§
+  435.552, 435.553, 435.554 and 435.556
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State will ask them first may gather proof the State must
+  first look for in reliable information available to it, and a person told the State never asks may not answer when it
+  does, and may not meet a requirement that applies to them. Reliable information available to the State is defined in
+  reliable-information-available-to-the-state-defined. The paragraph governs every verification of compliance, deemed
+  compliance and exclusion; paragraph (c)(1)(i)(B), on the verification at application and renewal, says nearly the same
+  for that verification and is kept apart from this row. The sections it names are rowed in their topics, under decision
+  record 0015's third exception: §§ 435.552 and 435.556 under work, community service, work programs and school, under
+  monthly income and under which months are checked; § 435.553 and § 435.555 under exceptions for a month; § 435.554
+  under who the requirement applies to and under people who are medically frail. Whether a State provides the short-term
+  hardship exception is its election, in the topic on exceptions for a month. The statute this paragraph implements, SSA
+  1902(xx)(5), is quoted in ex-parte-verification-applies-every-time-the-state-verifies. Lines 39 to 43 are on 91 FR
+  39028. Whether reliable information verifies a person's compliance, deemed compliance or exclusion is the agency's
+  determination.
+
+### state-must-identify-data-sources-of-reliable-information
+
+- Rule: The agency must identify data sources that provide reliable information relevant to verifying that an applicable
+  individual demonstrated or is deemed to have demonstrated community engagement or that an individual is a specified
+  excluded individual.
+- Citation: 42 CFR 435.557(b)(1)(i); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:44 "(1) The agency"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:45 "(i) Must identify data sources that provide reliable information relevant to verifying that that an applicable individual demonstrated or is deemed to have demonstrated community engagement or that an individual is a specified excluded individual."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told the State need look in no source beyond what they send may
+  gather proof a source the State must identify already holds, and a person told the State will find every fact about
+  them in some source may not answer when it asks, and may not meet a requirement that applies to them. The paragraph
+  writes "verifying that that an applicable individual", as printed,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:45 "verifying that that an applicable individual"; the Rule
+  says it once. The lead-in of paragraph (b)(1), line 44, "(1) The agency", is folded into this Rule and gets no row: it
+  states no rule without one of the items under it, as the lead-ins are folded in hearing-required-on-request, and it is
+  the subject of each of them, so its words bind
+  state-may-find-a-data-source-not-effective-after-weighing-costs-and-program-integrity,
+  state-must-document-community-engagement-verification-in-its-verification-plan and
+  state-must-request-and-use-the-data-sources-in-its-verification-plan as well. The preamble's account of the other
+  sources a State must identify is
+  state-must-use-other-effective-sources-and-weigh-accuracy-timeliness-and-age-of-records. Line 45 is on 91 FR 39028.
+  Which sources a State identifies is the State's to say, and whether a source holds reliable information on a person is
+  the agency's determination.
+
+### state-may-find-a-data-source-not-effective-after-weighing-costs-and-program-integrity
+
+- Rule: The agency may determine that establishing a connection to or process to obtain information from a data source
+  would not be effective, but the agency must consider such factors as the administrative costs associated with
+  establishing and using the data match compared with the administrative costs associated with relying on documentation
+  and the impact on program integrity in terms of the potential for ineligible individuals to be enrolled and for
+  eligible individuals to be denied coverage.
+- Citation: 42 CFR 435.557(b)(1)(ii); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:44 "(1) The agency"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:46 "(ii) May determine that establishing a connection to or process to obtain information from a data source would not be effective, but the agency must consider such factors as the administrative costs associated with establishing and using the data match compared with the administrative costs associated with relying on documentation and the impact on program integrity in terms of the potential for ineligible individuals to be enrolled and for eligible individuals to be denied coverage."
+- Tier: regulation
+- State election: yes; the state chooses whether to determine that establishing a connection to or process to obtain
+  information from a data source would not be effective, after considering such factors as the administrative costs of
+  the data match compared with those of relying on documentation and the impact on program integrity; where it has not
+  chosen, the paragraph gives no default for a given source, and paragraph (b)(1)(iv) has the agency request and use
+  information from the data sources identified and documented in its verification plan
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on verification plans under §
+  435.557(b)(1)(iii), such as a community engagement verification plan template
+- Note: Could go either way, so dangerous: a person told the State must connect to every source may wait for a match
+  from a source the State has determined would not be effective, and send nothing, and a person told the State may pass
+  over any source it likes may gather proof a source the State uses already holds. The words "such factors as" name
+  factors the agency must consider and do not close the list; the preamble adds others, such as the accuracy of the
+  information and the age of the records, in
+  state-must-use-other-effective-sources-and-weigh-accuracy-timeliness-and-age-of-records. The words of the lead-in,
+  line 44, bind this paragraph, as state-must-identify-data-sources-of-reliable-information says. A source the agency
+  has determined effective under this paragraph, and documented in its plan, is reliable information available to the
+  State, in reliable-information-includes-effective-electronic-data-sources-in-verification-plan. Line 46 is on 91 FR
+  39028. Whether a source would be effective is the agency's determination.
+
+### state-must-document-community-engagement-verification-in-its-verification-plan
+
+- Rule: The agency must document in its verification plan under § 435.945(j) its policies and procedures for verifying
+  compliance with the community engagement requirement under this subpart, including an identification of the electronic
+  data sources that the agency uses consistent with paragraph (b)(1)(i).
+- Citation: 42 CFR 435.557(b)(1)(iii); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:44 "(1) The agency"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:47 "(iii) Must document in its verification plan under"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:47 "435.945(j) its policies and procedures for verifying compliance with the community engagement requirement under this subpart, including an identification of the electronic data sources that the agency uses consistent with paragraph (b)(1)(i) of this section."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on verification plans under §
+  435.557(b)(1)(iii), such as a community engagement verification plan template
+- Note: Could go either way, so dangerous: a person told the plan binds the State to check a given source for them may
+  wait for a match from a source it does not use at that point, and send nothing, and a person told the State keeps no
+  record of the sources it uses may gather proof a documented source already holds. The words of the lead-in, line 44,
+  bind this paragraph, as state-must-identify-data-sources-of-reliable-information says. The verification plan is §
+  435.945(j)'s, increment 2.6b's; § 435.945 is not stored. The interim final rule amends its paragraph (j),
+  docs/domain/cms-2454-ifc/2026-11094.xml:4310 "13. Section 435.945 is amended in paragraph (j) by removing the phrase"
+  and :4310 "“provisions set forth in §§ 435.940 through 435.956 of this subpart” and adding in its place “provisions
+  set forth in § 435.557 and §§ 435.940 through 435.956”". The preamble's account of the plan's community engagement
+  supplement is verification-plan-supplement-names-other-sources-and-when-they-are-used. Line 47 is on 91 FR 39028. What
+  a State's plan documents is the State's to say.
+
+### state-must-request-and-use-the-data-sources-in-its-verification-plan
+
+- Rule: The agency must request and use information from the data sources identified and documented in its verification
+  plan consistent with paragraphs (b)(1)(i) and (iii).
+- Citation: 42 CFR 435.557(b)(1)(iv); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:44 "(1) The agency"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:48 "(iv) Must request and use information from the data sources identified and documented in its verification plan consistent with paragraphs (b)(1)(i) and (iii) of this section."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told the State need not use the sources in its plan may gather proof
+  one of those sources already holds, and a person told the State will use every source it could may wait for a match
+  from a source outside its plan, and send nothing. Kept as its own row and not folded into
+  state-must-identify-data-sources-of-reliable-information, though the inventory allowed it: paragraph (b)(1)(i) has the
+  agency identify sources, and this paragraph adds a duty of its own, to request and use information from the sources
+  identified and documented, which (b)(1)(i) does not state. The words of the lead-in, line 44, bind this paragraph, as
+  state-must-identify-data-sources-of-reliable-information says. Line 48 is on 91 FR 39028. Which sources a State's plan
+  documents is the State's to say, and what a source shows about a person is the agency's determination.
+
+### ex-parte-verification-applies-every-time-the-state-verifies
+
+- Rule: The preamble says section 1902(xx)(5) of the Act, implemented at § 435.557(b), requires States to conduct ex
+  parte verification of compliance and deemed compliance with the community engagement requirement, and qualification as
+  a specified excluded individual; that in the context of community engagement ex parte verification is not specific to
+  the renewal process but refers to the requirement that States first attempt to verify compliance with, or exception or
+  exclusion from, the community engagement requirement using reliable information available to the State, without
+  requiring additional information from an applicant or beneficiary; that the statute limits neither the information the
+  State must attempt to obtain, beyond that it be reliable and available to the State, nor the points in the process
+  when the State must seek these data; and that CMS interprets section 1902(xx)(5) to require that States attempt to
+  verify on an ex parte basis that an individual is a specified excluded individual or meets the community engagement
+  requirement, either via compliance or deemed compliance via an exception, every time the State verifies compliance.
+- Citation: Preamble to 42 CFR 435.557(b); 91 FR 33392-33393
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1721 "Section 1902(xx)(5) of the Act, implemented at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1721 "requires States to conduct"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1723 "verification of compliance and deemed compliance with the community engagement requirement, and qualification as a specified excluded individual."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1725 "verification is not specific to the renewal process but instead refers to the requirement that States first attempt to verify compliance with, or exception or exclusion from, the community engagement requirement using reliable information available to the State, without requiring additional information from an applicant or beneficiary."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1727 "The language in the statute neither limits the information the State must attempt to obtain (beyond that it be reliable and available to the State) nor the points in the process when the State must seek these data"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1729 "Thus, we interpret section 1902(xx)(5) to require that States attempt to verify on an"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1731 "basis that an individual is a specified excluded individual or meets the community engagement requirement (either via compliance or deemed compliance via an exception) every time the State verifies compliance."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; statute amendment; CMS guidance
+- Note: Could go either way, so dangerous: a person told the State looks in its own records only at renewal may gather
+  proof at application, or at a check between renewals, that the State must first look for, and a person told the State
+  never asks may not answer when it does, and may not meet a requirement that applies to them. The statute, SSA
+  1902(xx)(5), is increment 3's; the stored Public Law reads,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15590 "verifications.--For purposes of verifying that an
+  applicable", :15596 "accordance with standards established by the Secretary,", :15597 "establish processes and use
+  reliable information available to", :15598 "the State (such as payroll data or payments or encounter data", :15601
+  "title) without requiring, where possible, the applicable" and :15602 "individual to submit additional information."
+  (lines 15589 to 15602). The paragraph that follows in the preamble, lines 1734 to 1738, is folded into this Note and
+  gets no row, as the orchestrator decided (D16): docs/domain/cms-2454-ifc/2026-11094.xml:1737 "States must comply with
+  all applicable data sharing and privacy laws." and :1737 "States must also ensure they do not violate the civil rights
+  protections under the ADA, section 504 of the Rehabilitation Act (section 504), section 1557 of the Affordable Care
+  Act (section 1557), or any other applicable Federal or State civil rights laws." It reminds States of duties under
+  other laws and adds no condition to § 435.557; none of the Acts it names is stored, and whether those Acts get rows
+  waits for increment 2.6c under decision record 0025. The regulation's paragraph is
+  state-must-verify-from-reliable-information-before-asking-the-person. Lines 1720 to 1725 are on 91 FR 33392 and lines
+  1727 to 1737 on 91 FR 33393, after the page marker on line 1726. Whether reliable information verifies a person's
+  compliance or status is the agency's determination.
+
+### state-checks-excluded-status-first-where-possible-without-a-required-order
+
+- Rule: The preamble says that before assessing compliance the State must first attempt to confirm that the individual
+  is an applicable individual as defined at § 435.551, which means the State must first attempt, where possible, to
+  determine whether the applicant or beneficiary is a specified excluded individual defined at § 435.554; that, to the
+  extent possible, the State must first attempt to verify an individual's specified excluded individual status based on
+  reliable information available to the State and, if it cannot, proceed to check reliable information available to the
+  State to verify the individual has demonstrated community engagement or was deemed to have demonstrated community
+  engagement based on a mandatory or optional exception, if applicable; that the State may practically collect all
+  reliable information available to it at once, and may be able to obtain reliable information about certain criteria,
+  such as income, more quickly than others, for example medical frailty; that CMS is not, in general, requiring States
+  to change their existing procedures for verifying other factors of eligibility not related to community engagement, or
+  to implement a specific hierarchy when checking reliable information available to the State to verify an individual's
+  specified excluded individual status or compliance or deemed compliance; and that States must make every effort to
+  ensure they do not seek information to verify compliance or deemed compliance with community engagement for a
+  specified excluded individual.
+- Citation: Preamble to 42 CFR 435.557(b); 91 FR 33393
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1733 "before assessing compliance, the State must first attempt to confirm that the individual is an applicable individual as defined at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1733 "This means that the State must first attempt, where possible, to determine whether the applicant or beneficiary is a specified excluded individual defined at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1733 "to the extent possible, the State must first attempt to verify an individual's specified excluded individual status based on reliable information available to the State and, if the State cannot verify that the individual is a specified excluded individual, proceed to check reliable information available to the State to verify the individual has demonstrated community engagement or was deemed to have demonstrated community engagement based on a mandatory or optional exception (if applicable)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1733 "the State may practically collect all reliable information available to the State at once."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1733 "the State may be able to more quickly obtain reliable information about certain criteria (such as income) than other criteria (for example, regarding an individual's specified excluded individual status based on medical frailty)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1733 "In general, we are not requiring States to change their existing procedures for verifying other factors of eligibility not related to community engagement in order to implement the community engagement verification requirements or to implement a specific hierarchy when checking reliable information available to the State to verify an individual's specified excluded individual status or compliance or deemed compliance with the community engagement requirement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1733 "States must make every effort to ensure they do not seek information to verify compliance or deemed compliance with community engagement for a specified excluded individual."
+- Tier: preamble
+- State election: yes; the state chooses its procedures and order for checking reliable information, since the preamble
+  requires no specific hierarchy and lets it collect all reliable information at once; where it has not chosen, the
+  preamble says that, to the extent possible, the State must first attempt to verify specified excluded individual
+  status before checking compliance or deemed compliance
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person who may be excluded, told the State checks their work hours first,
+  may gather proof of hours they need not show, and a person told the State settles every exclusion before anything else
+  may wait for that and not answer a request about their hours, and may not meet a requirement that applies to them. The
+  paragraph says both that the State must first attempt, to the extent possible, to verify excluded status, and that CMS
+  requires no specific hierarchy; it joins them with the State's practical ways of collecting information, and this row
+  keeps both, picking no side. It points to section II.H.1 of the preamble, on the applicable individual. CMS's frailty
+  deck, in state-may-check-exclusions-in-own-records-first in the topic on people who are medically frail, says States
+  may wish to first look at exclusions their own system readily shows. § 435.551 and § 435.554 are rowed in the topic on
+  who the requirement applies to, under decision record 0015's third exception. Line 1733 is on 91 FR 33393, after the
+  page marker on line 1726. Whether a person is a specified excluded individual is the agency's determination.
+
+### state-must-use-existing-sources-and-other-agencies-data-such-as-snap-tanf-jail-and-school
+
+- Rule: The preamble says that, wherever possible, States must use existing data sources the State relies upon to verify
+  other eligibility criteria, for example income data sources, to verify compliance with the community engagement
+  requirement, and connect to other data sources, in addition to those specifically enumerated, when doing so is
+  effective; that CMS is requiring States to obtain and use information from other State agencies, and, for example,
+  States must require information from SNAP and TANF agencies and incarceration data from State, county or other local
+  correctional facilities to verify if an individual meets certain specified excluded individual criteria or the
+  mandatory exception for individuals who were inmates of a public institution; that, to the extent allowable under
+  applicable data sharing and privacy laws, States must also use education information from State colleges or other
+  educational institutions such as community colleges, high school equivalency programs, and high schools, among others,
+  to verify if an individual is meeting the community engagement requirement based on at least half-time enrollment
+  status in an educational program; and that States must use all available information from other State and local
+  agencies to the extent it is relevant to verifying compliance or deemed compliance with the community engagement
+  requirement or an individual's specified excluded individual status, and may need to establish connections to these
+  sources or implement manual procedures to access and use it.
+- Citation: Preamble to 42 CFR 435.557(a)(i) and (a)(ii); 91 FR 33393
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1741 "wherever possible, States must use existing data sources the State relies upon to verify other eligibility criteria (for example, income data sources) to verify compliance with the community engagement requirement and connect to other data sources (in addition to those specifically enumerated) when doing so is effective"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1741 "are requiring States to obtain and use information from other State agencies."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1741 "States must require information from SNAP and TANF agencies and incarceration data from State, county or other local correctional facilities to verify if an individual meets certain specified excluded individual criteria or the mandatory exception for individuals who were inmates of a public institution."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1741 "To the extent allowable under applicable data sharing and privacy laws, States must also use education information from State colleges or other educational institutions such as community colleges, high school equivalency programs, and high schools, among others, to verify if an individual is meeting the community engagement requirement based on at least half-time enrollment status in an educational program."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1741 "States must use all available information from other State and local agencies to the extent such information is relevant to verifying compliance or deemed compliance with the community engagement requirement or an individual's specified excluded individual status and may need to establish connections to these sources or implement manual procedures to access and use the reliable information contained in other State and local agencies' systems."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person who gets SNAP or TANF, was recently released, or is in school at
+  least half-time, told the State will not look at those agencies' records, may gather proof the State must first look
+  for, and a person told those records will always settle their status may not answer when the State asks, and may not
+  meet a requirement that applies to them. The regulation's paragraph (a), lines 27 to 38 of the correction read whole,
+  names neither SNAP and TANF nor school enrollment; it names docs/domain/sources/federal-register/C1-2026-11094.xml:32
+  "(ii) Information from other State or local agencies;", and the preamble names SNAP and TANF agencies, correctional
+  facilities and educational institutions as its examples. So the SNAP, TANF and school sources are the preamble's, at
+  its tier. This settles, for the pointers item, the claim the analysis file lists as not verified,
+  docs/domain/cms-2454-ifc/what-matters-most.md:885 at 284c895 "names SNAP/TANF and school enrollment specifically as
+  opposed to the preamble discussing them" (section 13). The education duty holds "To the extent allowable under
+  applicable data sharing and privacy laws", which the Rule keeps. The exclusions for SNAP and TANF are in the topic on
+  who the requirement applies to, the mandatory exception for people who were inmates in the topic on exceptions for a
+  month, and half-time enrollment in the topic on work, community service, work programs and school. Line 1741 is on 91
+  FR 33393, after the page marker on line 1726. Whether another agency's record shows a person's compliance or status is
+  the agency's determination.
+
+### state-must-use-other-effective-sources-and-weigh-accuracy-timeliness-and-age-of-records
+
+- Rule: The preamble says States must also request and use data from other sources that provide reliable information
+  that is relevant to determining eligibility, to the extent that establishing a connection or process to obtain
+  information from the source would be effective; that, to comply with section 1902(xx)(5), States must identify data
+  sources, in addition to those specifically enumerated at § 435.557(a), that provide reliable information, and request
+  and use information from them to the extent that establishing a connection or process to obtain the information would
+  be effective; and that States should exercise reasonable judgment in determining that establishing a data match with a
+  data source would not be effective, considering such factors as the accuracy of the information, the timeliness of the
+  information returned, the complexity of accessing the data or data source, the age of the records, the
+  comprehensiveness of the data, any limitations imposed by the owner of the data on its use, as well as other relevant
+  factors, including the impact on program integrity.
+- Citation: Preamble to 42 CFR 435.557(b)(1)(i), (b)(1)(ii) and (b)(1)(iv); 91 FR 33394
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1749 "States must also request and use data from other sources that provide reliable information that is relevant to determining eligibility, to the extent that establishing a connection or process to obtain information from the source would be effective."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1749 "States must identify data sources (in addition to those specifically enumerated at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1749 "that provide reliable information and request and use information from such data sources to the extent that establishing a connection or process to obtain the information would be effective."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1749 "States should exercise reasonable judgment in determining that establishing a data match with a data source would not be effective, considering such factors as the accuracy of the information, the timeliness of the information returned, the complexity of accessing the data or data source, the age of the records, the comprehensiveness of the data, any limitations imposed by the owner of the data on its use, as well as other relevant factors, including the impact on program integrity."
+- Tier: preamble
+- State election: yes; the state chooses whether establishing a data match with a data source would not be effective,
+  exercising reasonable judgment on such factors as the accuracy of the information, its timeliness and the age of the
+  records; where it has not chosen, the preamble says States must request and use information from sources that provide
+  reliable information to the extent that establishing a connection or process to obtain it would be effective
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance: guidance on verification plans under § 435.557(b)(1)(iii), such as a community
+  engagement verification plan template
+- Note: Could go either way, so dangerous: a person told the State uses the sources the regulation lists and no others
+  may gather proof another source the State uses already holds, and a person told the State must use every source there
+  is may wait for a match from a source it has found would not be effective, and send nothing. The paragraph restates
+  the factors of paragraph (b)(1)(ii), in
+  state-may-find-a-data-source-not-effective-after-weighing-costs-and-program-integrity, and adds the ones this Rule
+  lists; its "should" is the preamble's word, and the Rule keeps it. The sources specifically enumerated at § 435.557(a)
+  are those of reliable-information-available-to-the-state-defined and the rows on its items. Line 1749 is on 91 FR
+  33394, after the page marker on line 1744. Whether a source would be effective, and what it shows about a person, are
+  the agency's determination.
+
+### verification-plan-supplement-names-other-sources-and-when-they-are-used
+
+- Rule: The preamble says § 435.557(b)(1)(iii) incorporates § 435.945(j)'s verification plan for the purpose of
+  verifying that an individual has met, is deemed to have met, or is excluded from the community engagement requirement;
+  that CMS has updated the MAGI verification plan to include a supplement specific to community engagement; that each
+  State must document in its verification plan supplement the policies and procedures it will implement to verify
+  compliance or deemed compliance with the community engagement requirement or an individual's specified excluded
+  status; and that, in addition to the data sources in the definition of reliable information available to the State,
+  States must also document any other data sources the State has determined to be effective, in accordance with the
+  factors described at § 435.557(b)(1)(ii), and will use for community engagement verification, as well as when the
+  identified data sources will be used, for example at application, renewal or both.
+- Citation: Preamble to 42 CFR 435.557(b)(1)(iii); 91 FR 33394
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1750 "we incorporate this requirement for the purpose of verifying that an individual has met, is deemed to have met, or is excluded from the community engagement requirement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1750 "we have updated the MAGI verification plan to include a supplement specific to community engagement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1750 "Each State must document in its verification plan supplement the policies and procedures the State will implement to verify compliance or deemed compliance with the community engagement requirement or an individual's specified excluded status."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1750 "States must also document any other data sources the State has determined to be effective (in accordance with factors described at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1750 "and will use for community engagement verification as well as when the identified data sources will be used (for example, at application, renewal or both)."
+- Tier: preamble
+- State election: yes; the state chooses which other data sources it has determined to be effective and will use, and
+  when each identified data source will be used, for example at application, renewal or both; where it has not chosen,
+  this row names no default
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance: guidance on verification plans under § 435.557(b)(1)(iii), such as a community
+  engagement verification plan template
+- Note: Could go either way, so dangerous: a person told the State checks every source at every verification may wait at
+  application for a match from a source its plan uses at renewal, and send nothing, and a person told the State checks a
+  source only at renewal may gather proof at application that the State's plan has it look for then. § 435.945(j) is
+  increment 2.6b's and is not stored; the preamble quotes it, docs/domain/cms-2454-ifc/2026-11094.xml:1750 "develop, and
+  update as modified, and submit to the Secretary, upon request, a verification plan describing the verification
+  policies and procedures adopted by the State agency to implement the provisions set forth in", and names its
+  amendment, :1750 "we are also making a technical amendment to", which
+  state-must-document-community-engagement-verification-in-its-verification-plan quotes from the amendatory text. The
+  regulation's paragraph is that row. Line 1750 is on 91 FR 33394, after the page marker on line 1744. What a State's
+  plan supplement documents is the State's to say.
+
+### state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible
+
+- Rule: Except with respect to verifying an individual is a specified excluded individual on the basis of being
+  medically frail or otherwise having special medical needs as defined at § 435.554(c)(5), and subject to
+  § 435.557(g)(1), when there is no reliable information available to the State or the reliable information available to
+  the State is not reasonably compatible with the information provided by or on behalf of the individual, the agency
+  must seek additional information from the individual to verify the individual has demonstrated or is deemed to have
+  demonstrated community engagement or that the individual is a specified excluded individual, in accordance with the
+  rules of paragraphs (b)(2)(i) to (b)(2)(iii).
+- Citation: 42 CFR 435.557(b)(2); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:49 "(2) Except with respect to verifying an individual is a specified excluded individual on the basis of being medically frail or otherwise having special medical needs as defined at"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:49 "435.554(c)(5), subject to paragraph (g)(1) of this section, when there is no reliable information available to the State or the reliable information available to the State is not reasonably compatible with the information provided by or on behalf of the individual, the agency must seek additional information from the individual to verify the individual has demonstrated or is deemed to have demonstrated community engagement or that the individual is a specified excluded individual, in accordance with the following rules:"
+- Tier: regulation
+- State election: yes; the state chooses whether to elect the option of § 435.557(g)(1) not to seek further information
+  from the individual where they indicated on a form or in a change report that they qualify for a mandatory exception
+  and there is no reliable information available to the State; where it has not chosen, this paragraph applies to
+  verifying a mandatory exception and the agency must seek additional information from the individual
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State never asks them for anything may not answer when its
+  information is missing or does not match what they said, and may not meet a requirement that applies to them, and a
+  person told the State always asks may gather proof the State would not seek, or send proof of medical frailty under
+  this paragraph when the frailty rules govern instead. Every condition of the paragraph is in the Rule. The exception
+  for medical frailty and special medical needs names § 435.554(c)(5), rowed in the topic on people who are medically
+  frail, from medically-frail-or-special-medical-needs-excluded, where the verification of that status, § 435.557(f), is
+  frailty-verified-first-from-reliable-information and the rows after it, among them
+  one-sworn-statement-per-period-of-enrollment-from-2028. Paragraph (g)(1), which this paragraph is subject to, is rowed
+  in the topic on exceptions for a month as mandatory-exception-verified-as-paragraph-b2-says and
+  state-may-elect-not-to-seek-more-on-a-mandatory-exception; both are under decision record 0015's third exception. The
+  words "in accordance with the following rules" bring in paragraphs (b)(2)(i) to (b)(2)(iii), which are
+  before-2028-state-may-require-documentation-or-accept-other-information,
+  from-2028-state-must-require-documentation-whenever-reasonably-available,
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available,
+  no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available and
+  state-may-set-criteria-for-information-sufficient-without-documentation. Reliable information available to the State
+  is reliable-information-available-to-the-state-defined. § 435.557 does not define "reasonably compatible" (its lines
+  15 to 82 read, and grep finds no definition; the words are used at :49 to :51, :71 and :108). § 435.952(c)(1) gives a
+  standard for income and resources, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:7 "Income information
+  obtained through an electronic data match shall be considered reasonably compatible with income information provided
+  by or on behalf of an individual" and :7 "if both the information obtained electronically and the information provided
+  by or on behalf of the individual are either above or at or below the applicable standard or other relevant
+  threshold." § 435.952 is increment 2.6c's under decision record 0025, and this row states no rule of it; the sources
+  read here do not say whether its standard reaches the hours of community engagement, which, with what makes the two
+  reasonably compatible, is the open question "What makes the State's reliable information reasonably compatible with
+  what a person says under 42 CFR 435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?", and this
+  row picks no reading. The preamble's overview of the paragraph, docs/domain/cms-2454-ifc/2026-11094.xml:1756 "the
+  State must seek
+  additional information from the individual to verify compliance or deemed compliance with the community engagement
+  requirement" (it writes "provided by or on behalf the individual", as printed), is folded into this row and gets none:
+  it restates the paragraph, opening with "In general", and says the section describes the requirements for January 1,
+  2028 and the options before it, which the rows on (b)(2)(i) and (ii) carry. The preamble's paragraph on the two
+  exceptions, :1761 "there are two exceptions to the policies described in this section", the first for medical frailty
+  and special medical needs and the second for mandatory exceptions, is folded into this row too: it names the two
+  conditions this Rule already holds and points to sections II.I.7.e and II.I.8, and adds no condition. Line 49 is on 91
+  FR 39028; lines 1756 and 1761 are on 91 FR 33395, after the page marker on line 1753. Whether the State has reliable
+  information on a person, and whether it is reasonably compatible with what they said, is the agency's determination.
+
+### before-2028-state-may-require-documentation-or-accept-other-information
+
+- Rule: Except with respect to verifying an individual is a specified excluded individual on the basis of being
+  medically frail or otherwise having special medical needs as defined at § 435.554(c)(5), and subject to
+  § 435.557(g)(1), before January 1, 2028, the agency may require documentation or accept other information as provided
+  in § 435.952(c) when there is no reliable information available to the State or the reliable information is not
+  reasonably compatible with the information provided by or on behalf of the individual.
+- Citation: 42 CFR 435.557(b)(2) introductory text and (b)(2)(i); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:49 "(2) Except with respect to verifying an individual is a specified excluded individual on the basis of being medically frail or otherwise having special medical needs as defined at"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:49 "435.554(c)(5), subject to paragraph (g)(1) of this section, when there is no reliable information available to the State or the reliable information available to the State is not reasonably compatible with the information provided by or on behalf of the individual, the agency must seek additional information from the individual to verify the individual has demonstrated or is deemed to have demonstrated community engagement or that the individual is a specified excluded individual, in accordance with the following rules:"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:50 "(i) Before January 1, 2028, the agency may require documentation or accept other information as provided in"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:50 "435.952(c) when there is no reliable information available to the State or the reliable information is not reasonably compatible with the information provided by or on behalf of the individual."
+- Tier: regulation
+- State election: yes; the state chooses whether to require documentation or to accept other information as provided in
+  § 435.952(c) before January 1, 2028; where it has not chosen, this row names no default; and the state chooses whether
+  to elect the option of § 435.557(g)(1) not to seek further information from the individual where they indicated on a
+  form or in a change report that they qualify for a mandatory exception and there is no reliable information available
+  to the State; where it has not chosen, this paragraph applies to verifying a mandatory exception and the agency must
+  seek additional information from the individual
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment: an amendment of 42 CFR 435.952; date 2028-01-01:
+  § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a person told the State must take their word before 2028 may not send
+  documentation a State that requires it asks for, and may not meet a requirement that applies to them, and a person
+  told they must send documents may give up, or gather documents a State that accepts other information would not ask
+  for. The Rule carries (b)(2)'s lead-in, its exception for medical frailty and special medical needs, its condition of
+  § 435.557(g)(1) and its trigger, since (b)(2) makes these paragraphs the rules the agency follows,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:49 "in accordance with the following rules:"; the lead-in's row
+  is state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible. The source gives no
+  default for a State that has not said which it does. The words "as provided in" § 435.952(c) are kept: § 435.952 is
+  increment 2.6c's under decision record 0025, quoted here from the stored copy, and this row states no rule of it. Its
+  paragraph (c) reads docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:6 "An individual must not be required to
+  provide additional information or documentation unless information needed by the agency in accordance with § 435.948,
+  § 435.949, § or 435.956 cannot be obtained electronically or information obtained electronically is not reasonably
+  compatible" ("§ or 435.956" as printed), and its (c)(2) reads :8 "If information provided by or on behalf of an
+  individual is not reasonably compatible with information obtained through an electronic data match, the agency must
+  seek additional information from the individual, including" :9 "A statement which reasonably explains the discrepancy;
+  or" :10 "Other information (which may include documentation), provided that documentation from the individual is
+  permitted only to the extent electronic data are not available and establishing a data match would not be effective",
+  and its (c)(2)(iii) reads :11 "The agency must provide the individual a reasonable period to furnish any additional
+  information required under paragraph (c) of this section." The sources read here do not say whether that limit on
+  documentation reaches this paragraph: the preamble,
+  through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available, says States may
+  require documentation or accept other information and does not name § 435.952(c)(2)(ii); that is the open question
+  "Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State that requires documentation
+  under 42 CFR 435.557(b)(2)(i)?", and this row picks no reading. This row states one side of a conflict on the travel
+  hardship: the preamble's passage on verifying the relationship to a dependent,
+  docs/domain/cms-2454-ifc/2026-11094.xml:2008 "allowing States to accept other information even if documentation is
+  reasonably available through January 31, 2027, does not apply to verifying guardianship status.", gives the latitude
+  an end of January 31, 2027, where this paragraph says before January 1, 2028; the row on it is
+  state-verifies-the-relationship-to-a-dependent, the conflict is the open question "Until when may a State accept other
+  information to verify a dependent's relationship for the travel hardship when documentation is reasonably available?",
+  and this row picks no side. From January 1, 2028 the rule is
+  from-2028-state-must-require-documentation-whenever-reasonably-available. Line 50 is on 91 FR 39028. Whether a State
+  requires documentation or accepts other information is the State's to say, and whether information is reliable or
+  reasonably compatible is the agency's determination.
+
+### from-2028-state-must-require-documentation-whenever-reasonably-available
+
+- Rule: Except with respect to verifying an individual is a specified excluded individual on the basis of being
+  medically frail or otherwise having special medical needs as defined at § 435.554(c)(5), and subject to
+  § 435.557(g)(1), beginning on January 1, 2028, when there is no reliable information available to the State or the
+  reliable information is not reasonably compatible with the information provided by or on behalf of the individual, the
+  agency must require documentation whenever documentation is reasonably available.
+- Citation: 42 CFR 435.557(b)(2) introductory text and (b)(2)(ii); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:49 "(2) Except with respect to verifying an individual is a specified excluded individual on the basis of being medically frail or otherwise having special medical needs as defined at"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:49 "435.554(c)(5), subject to paragraph (g)(1) of this section, when there is no reliable information available to the State or the reliable information available to the State is not reasonably compatible with the information provided by or on behalf of the individual, the agency must seek additional information from the individual to verify the individual has demonstrated or is deemed to have demonstrated community engagement or that the individual is a specified excluded individual, in accordance with the following rules:"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:51 "(ii) Beginning on January 1, 2028, when there is no reliable information available to the State or the reliable information is not reasonably compatible with the information provided by or on behalf of the individual, the agency must require documentation whenever documentation is reasonably available."
+- Tier: regulation
+- State election: yes; the state chooses whether to elect the option of § 435.557(g)(1) not to seek further information
+  from the individual where they indicated on a form or in a change report that they qualify for a mandatory exception
+  and there is no reliable information available to the State; where it has not chosen, this paragraph applies to
+  verifying a mandatory exception and the agency must seek additional information from the individual
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on verifying compliance under
+  § 435.557; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a person told their word is enough from 2028 may not send documentation they
+  have, and may not meet a requirement that applies to them, and a person told they must always send documents may give
+  up when none exists or none is reasonably available to them, where paragraph (b)(2)(iii) has the agency accept other
+  information. The Rule carries (b)(2)'s lead-in, its exception for medical frailty and special medical needs, its
+  condition of § 435.557(g)(1) and its trigger, since (b)(2) makes these paragraphs the rules the agency follows,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:49 "in accordance with the following rules:"; the lead-in's row
+  is state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible. § 435.557 does not
+  define "reasonably available" (its lines 15 to 82 read; the words are used at :51, :53 and :54); the preamble gives
+  examples of documentation it expects to be reasonably available, in
+  documentation-generally-reasonably-available-such-as-paystubs, and of circumstances in which none exists or none is
+  reasonably available, in from-2028-documentation-generally-required-unless-none-exists-or-is-reasonably-available. The
+  sources read here give no standard for when documentation is reasonably available, which is the open question "What
+  makes documentation reasonably available under 42 CFR 435.557(b)(2)?", and this row picks none. Where none is, the
+  rules are state-must-accept-other-information-when-no-documentation-is-reasonably-available and
+  no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available. Before that date the rule is
+  before-2028-state-may-require-documentation-or-accept-other-information. Line 51 is on 91 FR 39028. Whether
+  documentation is reasonably available to a person is the agency's determination.
+
+### state-must-accept-other-information-when-no-documentation-is-reasonably-available
+
+- Rule: Except with respect to verifying an individual is a specified excluded individual on the basis of being
+  medically frail or otherwise having special medical needs as defined at § 435.554(c)(5), and subject to
+  § 435.557(g)(1), when there is no reliable information available to the State or the reliable information available to
+  the State is not reasonably compatible with the information provided by or on behalf of the individual, the agency
+  must accept information other than documentation to verify an individual's eligibility when there is no reasonably
+  available documentation.
+- Citation: 42 CFR 435.557(b)(2) introductory text, (b)(2)(iii) introductory text and (b)(2)(iii)(A); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:49 "(2) Except with respect to verifying an individual is a specified excluded individual on the basis of being medically frail or otherwise having special medical needs as defined at"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:49 "435.554(c)(5), subject to paragraph (g)(1) of this section, when there is no reliable information available to the State or the reliable information available to the State is not reasonably compatible with the information provided by or on behalf of the individual, the agency must seek additional information from the individual to verify the individual has demonstrated or is deemed to have demonstrated community engagement or that the individual is a specified excluded individual, in accordance with the following rules:"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:52 "(iii) The agency must:"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:53 "(A) Accept information other than documentation to verify an individual's eligibility when there is no reasonably available documentation; and"
+- Tier: regulation
+- State election: yes; the state chooses whether to elect the option of § 435.557(g)(1) not to seek further information
+  from the individual where they indicated on a form or in a change report that they qualify for a mandatory exception
+  and there is no reliable information available to the State; where it has not chosen, this paragraph applies to
+  verifying a mandatory exception and the agency must seek additional information from the individual
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State takes only documents may give up when they have none,
+  and may lose coverage for a requirement they meet, and a person told the State must take their word may send no
+  documentation they have, where from 2028 the agency must require it whenever it is reasonably available. The lead-in
+  of paragraph (b)(2)(iii), line 52, "The agency must:", is folded into the rows on its items,
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available,
+  no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available and
+  state-may-set-criteria-for-information-sufficient-without-documentation, and gets no row: it states no rule without
+  one of the items under it, as the lead-ins are folded in hearing-required-on-request, and it is the subject of each.
+  The Rule carries (b)(2)'s lead-in, its exception for medical frailty and special medical needs, its condition of
+  § 435.557(g)(1) and its trigger, since (b)(2) makes these paragraphs the rules the agency follows,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:49 "in accordance with the following rules:"; the lead-in's row
+  is state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible. Unlike (b)(2)(i)
+  and (ii) it names no date. The regulation does not say what information other than documentation includes. CMS's
+  overview deck gives an example before 2028, docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:536 "self
+  declaration under penalty of perjury) when there is no reliable information available to the" and says of other
+  information :559 "States must accept other information when no" :560 "documentation is reasonably available
+  (regardless of the year)." The deck is agency guidance and this row rests on the regulation; the sources read here do
+  not say whether a person's own statement is information other than documentation after 2028, which is the open
+  question "Is a person's own statement information other than documentation under 42 CFR 435.557(b)(2), and must it be
+  made under penalty of perjury?", and this row picks no reading of what counts as other information. Whether a showing
+  is enough is state-may-set-criteria-for-information-sufficient-without-documentation, and the preamble's account is
+  no-denial-on-reliable-information-without-chance-to-dispute-and-state-decides-what-is-sufficient. Lines 52 and 53 are
+  on 91 FR 39028. Whether documentation is reasonably available to a person, and whether what they send verifies their
+  eligibility, is the agency's determination.
+
+### no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available
+
+- Rule: Except with respect to verifying an individual is a specified excluded individual on the basis of being
+  medically frail or otherwise having special medical needs as defined at § 435.554(c)(5), and subject to
+  § 435.557(g)(1), when there is no reliable information available to the State or the reliable information available to
+  the State is not reasonably compatible with the information provided by or on behalf of the individual, the agency may
+  not deny or terminate eligibility solely because the individual is unable to produce documentation where none exists
+  or is reasonably available.
+- Citation: 42 CFR 435.557(b)(2) introductory text, (b)(2)(iii) introductory text and (b)(2)(iii)(B); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:49 "(2) Except with respect to verifying an individual is a specified excluded individual on the basis of being medically frail or otherwise having special medical needs as defined at"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:49 "435.554(c)(5), subject to paragraph (g)(1) of this section, when there is no reliable information available to the State or the reliable information available to the State is not reasonably compatible with the information provided by or on behalf of the individual, the agency must seek additional information from the individual to verify the individual has demonstrated or is deemed to have demonstrated community engagement or that the individual is a specified excluded individual, in accordance with the following rules:"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:52 "(iii) The agency must:"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:54 "(B) May not deny or terminate eligibility solely because the individual is unable to produce documentation where none exists or is reasonably available"
+- Tier: regulation
+- State election: yes; the state chooses whether to elect the option of § 435.557(g)(1) not to seek further information
+  from the individual where they indicated on a form or in a change report that they qualify for a mandatory exception
+  and there is no reliable information available to the State; where it has not chosen, this paragraph applies to
+  verifying a mandatory exception and the agency must seek additional information from the individual
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told coverage ends whenever they cannot produce a document may give
+  up on a requirement they meet, and a person told coverage can never end without a document may send nothing else the
+  State asks for, where the bar reaches a denial solely for want of documentation where none exists or is reasonably
+  available, and the State may still require specific information. The lead-in of paragraph (b)(2)(iii), line 52, "The
+  agency must:", is folded into the rows on its items,
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available,
+  no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available and
+  state-may-set-criteria-for-information-sufficient-without-documentation, and gets no row: it states no rule without
+  one of the items under it, as the lead-ins are folded in hearing-required-on-request, and it is the subject of each.
+  The words "where none exists or is reasonably available" are quoted as printed. Read as printed, "none" is the subject
+  of both verbs, so the words say where none exists or none is reasonably available; (b)(2)(iii)(A)'s
+  docs/domain/sources/federal-register/C1-2026-11094.xml:53 "when there is no reasonably available documentation" and
+  (b)(2)(iii)(B)'s :54 "in the absence of reasonably available documentation" read the same way, and the preamble
+  describes the same circumstances at docs/domain/cms-2454-ifc/2026-11094.xml:1758 "However, there will be circumstances
+  in which no documentation exists, or documentation is not reasonably available."; that is a reading, and the row keeps
+  the printed words. Paragraph (B) holds two rules a person acts on separately, this bar and the State's criteria, so
+  the criteria are state-may-set-criteria-for-information-sufficient-without-documentation, and the inventory's one
+  candidate is two rows. The Rule carries (b)(2)'s lead-in, its exception for medical frailty and special medical needs,
+  its condition of § 435.557(g)(1) and its trigger, since (b)(2) makes these paragraphs the rules the agency follows,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:49 "in accordance with the following rules:"; the lead-in's row
+  is state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible. What the agency
+  must do before any denial is person-must-have-chance-to-furnish-information-before-denial-on-reliable-information.
+  Line 54 is on 91 FR 39028. Whether documentation exists or is reasonably available to a person, and whether their
+  eligibility is denied or terminated, is the agency's determination.
+
+### state-may-set-criteria-for-information-sufficient-without-documentation
+
+- Rule: Except with respect to verifying an individual is a specified excluded individual on the basis of being
+  medically frail or otherwise having special medical needs as defined at § 435.554(c)(5), and subject to
+  § 435.557(g)(1), when there is no reliable information available to the State or the reliable information available to
+  the State is not reasonably compatible with the information provided by or on behalf of the individual, the agency may
+  establish criteria for requiring the individual to provide specific information considered sufficient to verify the
+  individual's eligibility in the absence of reasonably available documentation.
+- Citation: 42 CFR 435.557(b)(2) introductory text, (b)(2)(iii) introductory text and (b)(2)(iii)(B); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:49 "(2) Except with respect to verifying an individual is a specified excluded individual on the basis of being medically frail or otherwise having special medical needs as defined at"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:49 "435.554(c)(5), subject to paragraph (g)(1) of this section, when there is no reliable information available to the State or the reliable information available to the State is not reasonably compatible with the information provided by or on behalf of the individual, the agency must seek additional information from the individual to verify the individual has demonstrated or is deemed to have demonstrated community engagement or that the individual is a specified excluded individual, in accordance with the following rules:"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:52 "(iii) The agency must:"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:54 "but may establish criteria for requiring the individual to provide specific information considered sufficient to verify the individual's eligibility in the absence of reasonably available documentation."
+- Tier: regulation
+- State election: yes; the state chooses whether to establish criteria for requiring specific information considered
+  sufficient in the absence of reasonably available documentation, and what they are; where it has not chosen, the
+  source sets no criteria, and the agency must still accept information other than documentation under
+  § 435.557(b)(2)(iii)(A); and the state chooses whether to elect the option of § 435.557(g)(1) not to seek further
+  information from the individual where they indicated on a form or in a change report that they qualify for a mandatory
+  exception and there is no reliable information available to the State; where it has not chosen, this paragraph applies
+  to verifying a mandatory exception and the agency must seek additional information from the individual
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on verifying compliance under
+  § 435.557; state rule: a State's criteria for information sufficient without documentation
+- Note: Could go either way, so dangerous: a person told any statement will do may not send the specific information a
+  State's criteria require, and may not meet a requirement that applies to them, and a person told only a document will
+  do may give up when none is reasonably available. The lead-in of paragraph (b)(2)(iii), line 52, "The agency must:",
+  is folded into the rows on its items,
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available,
+  no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available and
+  state-may-set-criteria-for-information-sufficient-without-documentation, and gets no row: it states no rule without
+  one of the items under it, as the lead-ins are folded in hearing-required-on-request, and it is the subject of each.
+  The criteria are the second rule of paragraph (B), after
+  no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available. The Rule carries (b)(2)'s
+  lead-in, its exception for medical frailty and special medical needs, its condition of § 435.557(g)(1) and its
+  trigger, since (b)(2) makes these paragraphs the rules the agency follows,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:49 "in accordance with the following rules:"; the lead-in's row
+  is state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible. The paragraph's
+  "may establish" is a State's choice; the preamble says States "must determine what information is considered
+  sufficient", in no-denial-on-reliable-information-without-chance-to-dispute-and-state-decides-what-is-sufficient, and
+  calls that "as implemented at" paragraph (b)(2)(iii); this row keeps the paragraph's words. The two describe different
+  acts, each State deciding what information suffices and a State choosing to require specific information, and so do
+  not conflict; that is a reading. No state fact in docs/domain/states/co.json is on this paragraph (grep for 435.557(b)
+  finds none). Line 54 is on 91 FR 39028. What a State's criteria are is the State's to say, and whether information is
+  sufficient is the agency's determination.
+
+### person-must-have-chance-to-furnish-information-before-denial-on-reliable-information
+
+- Rule: The agency must comply with the requirements at §§ 435.558 and 435.952(d) and provide individuals with the
+  opportunity to furnish information and documentation required to verify that the individual has demonstrated community
+  engagement or is deemed to have demonstrated community engagement in accordance with §§ 435.552 and 435.556, or
+  § 435.553 or, if applicable, § 435.555, or is a specified excluded individual as defined at § 435.554, before
+  terminating or denying eligibility based on reliable information available to the State.
+- Citation: 42 CFR 435.557(b)(3); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:55 "(3) The agency must comply with the requirements at"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:55 "435.558 and 435.952(d) and provide individuals with the opportunity to furnish information and documentation required to verify that the individual has demonstrated community engagement or is deemed to have demonstrated community engagement in accordance with"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:55 "435.552 and 435.556, or"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:55 "435.553 or, if applicable,"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:55 "435.555, or is a specified excluded individual as defined at"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:55 "435.554, before terminating or denying eligibility based on reliable information available to the State."
+- Tier: regulation
+- State election: yes; the state chooses whether to provide the short-term hardship exception under § 435.555, which
+  this paragraph names "if applicable"; where it has not chosen, § 435.555 does not apply, and the paragraph names
+  §§ 435.552, 435.553, 435.554 and 435.556
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment: an amendment of 42 CFR 435.952
+- Note: Could go either way, so dangerous: a person told the State can end coverage on what its records show may not
+  answer, or may not know they can send information first, and may lose coverage for a requirement they meet, and a
+  person told the State can never act on its records may not answer a notice in time. § 435.558, the noncompliance
+  procedures, is increment 1's, rowed in the topic on notices of noncompliance from send-notice-of-noncompliance,
+  unable-to-verify-at-application and the rows after them to notice-after-unanswered-information-request, under decision
+  record 0015's third exception. § 435.952(d) is increment 2.6c's under decision record 0025, quoted here from the
+  stored copy, and this row states no rule of it: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:13 "The agency
+  may not deny or terminate eligibility or reduce benefits for any individual on the basis of information received in
+  accordance with regulations under" and :13 "unless the agency has sought additional information from the individual in
+  accordance with paragraph (c) of this section, and provided proper notice and hearing rights to the individual in
+  accordance with this subpart and subpart E of part 431." Part 431 subpart E is increment 1's, in
+  hearing-required-on-request and the rows near it. The sections whose showing the paragraph names are rowed in their
+  topics, as state-must-verify-from-reliable-information-before-asking-the-person says. The preamble restates the
+  paragraph, docs/domain/cms-2454-ifc/2026-11094.xml:1764 "provide individuals the opportunity to furnish information
+  and documentation required to verify that the individual has demonstrated community engagement or is deemed to have
+  demonstrated community engagement for a required month", adding "for a required month", which the paragraph does not
+  write; the months verified are § 435.556's, in the topic on which months are checked, and this row keeps the
+  paragraph's words. The preamble's own row on a chance to dispute is
+  no-denial-on-reliable-information-without-chance-to-dispute-and-state-decides-what-is-sufficient. Line 55 is on 91 FR
+  39028; line 1764 is on 91 FR 33395. Whether a person has met the requirement, and whether their eligibility is denied
+  or terminated, is the agency's determination.
+
+### state-must-accept-information-from-the-individuals-and-by-the-modalities-of-the-application
+
+- Rule: The agency must accept information and documentation related to the community engagement requirement under this
+  subpart from the individuals and via the modalities specified at § 435.907(a).
+- Citation: 42 CFR 435.557(b)(4); 91 FR 39028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:56 "(4) The agency must accept information and documentation related to the community engagement requirement under this subpart from the individuals and via the modalities specified at"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment: an amendment of 42 CFR 435.907(a)
+- Note: Could go either way, so dangerous: a person told only they may send information, or only by one means, may miss
+  a deadline that a family member or another channel could have met, and a person told anyone may send it by any means
+  may rely on a sender or a channel § 435.907(a) does not name. § 435.907(a) is increment 3's and is not stored, so this
+  row does not say which individuals or modalities it names, nor whether it leaves a State any choice; State election is
+  no on the paragraph's own words. The preamble's list of who may submit and how is who-may-submit-information-and-how,
+  and the preamble's list for the short-term hardship request is in individual-acting-on-behalf-defined, which also
+  names § 435.907(a) as not stored. The preamble says there docs/domain/cms-2454-ifc/2026-11094.xml:1412 "Section
+  435.907(a) requires that States accept from the particular individuals described in that regulation" any documentation
+  required to establish eligibility. Paragraph (b)(4) is also named by § 435.557(g)(1), on a change report, in
+  state-may-elect-not-to-seek-more-on-a-mandatory-exception. Line 56 is on 91 FR 39028. Whether a given person may
+  submit for another is the agency's determination.
+
+### documentation-generally-reasonably-available-such-as-paystubs
+
+- Rule: The preamble says that CMS anticipates that, for the new community engagement criteria, there will generally be
+  documentation reasonably available for individuals to verify their compliance or deemed compliance or status as a
+  specified excluded individual, though it recognizes there will be instances in which there is no reliable information
+  available to the State; that examples of reasonably available documentation include paystubs to verify work hours or
+  income, a document from a community service organization that demonstrates the number of hours an individual
+  volunteered, transcripts or class schedules as proof of half-time enrollment in an educational program, a document
+  from VA showing disability status and approval notices from SNAP or TANF, to name a few; and that CMS expects seeking
+  documentation to verify eligibility generally should impose minimal burden. It says that community engagement is an
+  entirely new factor of eligibility, so States must consider criteria that were not previously applicable to Medicaid
+  eligibility and establish new policies and procedures for verifying whether an individual meets those criteria, for
+  all the ways in which an individual may qualify as a specified excluded individual, demonstrate community engagement,
+  or be deemed to demonstrate community engagement.
+- Citation: Preamble to 42 CFR 435.557(b)(2); 91 FR 33395
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1757 "Community engagement is an entirely new factor of eligibility, and as such, States must consider criteria that were not previously applicable to Medicaid eligibility and establish new policies and procedures for verifying whether an individual meets those criteria."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1757 "However, we recognize there will be instances in which there is no reliable information available to the State."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1757 "We anticipate that, for the new community engagement criteria, there will generally be documentation reasonably available for individuals to verify their compliance or deemed compliance or status as a specified excluded individual."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1757 "Examples of reasonably available documentation include paystubs to verify work hours or income, a document from a community service organization that demonstrates the number of hours an individual volunteered, transcripts or class schedules as proof of half-time enrollment in an educational program, a document from VA showing disability status and approval notices from SNAP or TANF, to name a few."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1757 "we expect that seeking documentation to verify eligibility generally should impose minimal burden"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1757 "States do not need to establish policies and procedures for verifying one piece of information as is the case for some other factors of eligibility (for example, income), but rather for all the ways in which an individual may qualify as a specified excluded individual, demonstrate community engagement, or be deemed to demonstrate community engagement"
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State always has their records may not keep paystubs or a
+  volunteer letter and may not meet a requirement that applies to them when the State asks, and a person told every
+  example is required may gather documents the State would not seek, or give up when they have none. The list is the
+  preamble's, "to name a few", so it closes nothing; the preamble's word is "paystubs". It sits beside
+  § 435.557(b)(2)(ii), from-2028-state-must-require-documentation-whenever-reasonably-available, which does not define
+  "reasonably available"; the sources read here give no standard for it beyond these examples and the circumstances in
+  from-2028-documentation-generally-required-unless-none-exists-or-is-reasonably-available, which is the open question
+  "What makes documentation reasonably available under 42 CFR 435.557(b)(2)?", and this row picks none. The
+  preamble says it detailed the sources of reliable information States must use,
+  docs/domain/cms-2454-ifc/2026-11094.xml:1757 "As such, we have detailed sources of reliable information available to
+  the State that States must use", which are reliable-information-available-to-the-state-defined and the rows after it.
+  Line 1757 is on 91 FR 33395, after the page marker on line 1753. Whether documentation is reasonably available to a
+  person, and whether a document verifies their compliance or status, is the agency's determination.
+
+### from-2028-documentation-generally-required-unless-none-exists-or-is-reasonably-available
+
+- Rule: The preamble says that beginning on January 1, 2028, when there is no reliable information available to the
+  State, or the reliable information available to the State is not reasonably compatible with the information provided
+  by or on behalf of the individual, the State must generally require documentation to verify that an individual
+  demonstrated community engagement, is deemed to have demonstrated community engagement, or is a specified excluded
+  individual, if such documentation is reasonably available; that there will be circumstances in which no documentation
+  exists, or documentation is not reasonably available; that, for example, an individual who lives with and provides
+  regular assistance to their disabled parents may qualify for an exclusion on the basis of being a family caregiver,
+  and, because of the personal nature of this type of assistance, which often occurs outside of an employer/employee or
+  other contractual relationship, is unlikely to have documentation to provide that demonstrates qualification for the
+  exclusion; and that individuals may also experience exceptional circumstances that prevent them from accessing or
+  result in the loss of documentation, such as a housefire or flood.
+- Citation: Preamble to 42 CFR 435.557(b)(2)(ii); 91 FR 33395
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1758 "Thus, beginning on January 1, 2028, when there is no reliable information available to the State, or the reliable information available to the State is not reasonably compatible with the information provided by or on behalf of the individual, the State must generally require documentation to verify that an individual demonstrated community engagement, is deemed to have demonstrated community engagement, or is a specified excluded individual, if such documentation is reasonably available."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1758 "However, there will be circumstances in which no documentation exists, or documentation is not reasonably available."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1758 "For example, an individual who lives with and provides regular assistance to their disabled parents may qualify for an exclusion on the basis of being a family caregiver."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1758 "Because of the personal nature of this type of assistance, it often occurs outside of an employer/employee or other contractual relationship. As such, an individual is unlikely to have documentation to provide that demonstrates qualification for the exclusion."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1758 "Individuals may also experience exceptional circumstances that prevent them from accessing or result in the loss of documentation, such as a housefire or flood."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance: guidance on verifying compliance under § 435.557; date 2028-01-01:
+  § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a family caregiver, or a person who lost their papers in a fire or flood,
+  told they must produce documents from 2028 may give up on a requirement they meet or an exclusion that applies to
+  them, and a person told they never need documents may not send what they have, where the State must require it
+  whenever it is reasonably available. The preamble writes "must generally require" and says it implements the
+  requirement at § 435.557(b)(2)(ii), docs/domain/cms-2454-ifc/2026-11094.xml:1758 "We implement this requirement at"
+  that paragraph, which writes docs/domain/sources/federal-register/C1-2026-11094.xml:51 "the agency must require
+  documentation whenever documentation is reasonably available"; the regulation's words are
+  from-2028-state-must-require-documentation-whenever-reasonably-available, and this row keeps the preamble's words.
+  Read with the preamble's paragraph on the two exceptions, docs/domain/cms-2454-ifc/2026-11094.xml:1761 "there are two
+  exceptions to the policies described in this section", the first for medical frailty and special medical needs and the
+  second for mandatory exceptions, the preamble's "generally" refers to those two exceptions; that is a reading. The
+  family caregiver exclusion is § 435.554's, rowed in the topic on who the requirement applies to from
+  family-caregiver-defined. Where none exists or none is reasonably available, the rules are
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available and
+  no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available. Line 1758 is on 91 FR 33395.
+  Whether documentation exists or is reasonably available to a person, and whether they are a family caregiver, is the
+  agency's determination.
+
+### no-denial-on-reliable-information-without-chance-to-dispute-and-state-decides-what-is-sufficient
+
+- Rule: The preamble says that States may not deny or terminate eligibility based on reliable information available to
+  the State without first providing the individual with the opportunity to dispute the information available to the
+  State and furnish information to verify their eligibility; that, as implemented at § 435.557(b)(2)(iii), States must
+  accept other information when no documentation is reasonably available to verify that an individual demonstrated
+  community engagement, is deemed to have demonstrated community engagement or is a specified excluded individual; that
+  States must determine what information is considered sufficient to verify a given activity or other basis for
+  demonstrating community engagement or exception or exclusion when such cannot be verified using reliable information
+  available to the State and documentation is not reasonably available; and that States should document their policies
+  regarding what documentation is required and what information is sufficient in the absence of reasonably available
+  documentation in policy manuals, standard operating procedures, or other relevant documents internal to the State for
+  training and audit purposes.
+- Citation: Preamble to 42 CFR 435.557(b)(2)(iii); 91 FR 33395
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1759 "States may not deny or terminate eligibility based on reliable information available to the State without first providing the individual with the opportunity to dispute the information available to the State and furnish information to verify their eligibility."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1759 "States must accept other information when no documentation is reasonably available to verify that an individual demonstrated community engagement, is deemed to have demonstrated community engagement or is a specified excluded individual."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1759 "States must determine what information is considered sufficient to verify a given activity or other basis for demonstrating community engagement or exception or exclusion when such cannot be verified using reliable information available to the State and documentation is not reasonably available."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1759 "States should document their policies regarding what documentation is required and what information is sufficient in the absence of reasonably available documentation in policy manuals, standard operating procedures, or other relevant documents internal to the State for training and audit purposes."
+- Tier: preamble
+- State election: yes; the state chooses what information is considered sufficient to verify a given activity or other
+  basis for demonstrating community engagement or an exception or exclusion where reliable information cannot verify it
+  and documentation is not reasonably available; where it has not chosen, this row names no default
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance: guidance on verifying compliance under § 435.557; state rule: a State's policies on
+  what information is sufficient
+- Note: Could go either way, so dangerous: a person told the State's records settle the matter may not dispute a record
+  that is wrong, and may lose coverage for a requirement they meet, and a person told any statement will do may not send
+  what the State has decided is sufficient. The preamble writes that States "must determine" what is sufficient, where
+  § 435.557(b)(2)(iii)(B) says the agency "may establish criteria", in
+  state-may-set-criteria-for-information-sufficient-without-documentation; this row keeps the preamble's words. The two
+  describe different acts, each State deciding what information suffices and a State choosing to require specific
+  information, and so do not conflict; that is a reading. The regulation's rows are
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available,
+  no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available and, on the chance to furnish
+  information, person-must-have-chance-to-furnish-information-before-denial-on-reliable-information. The policies the
+  preamble says States should document are in documents "internal to the State", so a person may have no copy; no state
+  fact in docs/domain/states/co.json records Colorado's. Line 1759 is on 91 FR 33395. What a State decides is sufficient
+  is the State's to say, and whether a person's information is sufficient is the agency's determination.
+
+### through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available
+
+- Rule: The preamble says that, while most States require documentation for other factors of eligibility when there is
+  no reliable information available to the State or the information is not reasonably compatible with the information
+  provided by or on behalf of the individual, some States may need to make system and process changes to implement these
+  documentation requirements for community engagement, and that accordingly, as provided in § 435.557(b)(2)(i), States
+  may require documentation or accept other information (even if documentation is reasonably available) to verify an
+  individual's compliance or deemed compliance with the community engagement requirement or status as a specified
+  excluded individual through December 31, 2027.
+- Citation: Preamble to 42 CFR 435.557(b)(2)(i); 91 FR 33395
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1760 "we recognize that some States may need to make system and process changes to implement these documentation requirements for community engagement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1760 "States may require documentation or accept other information (even if documentation is reasonably available) to verify an individual's compliance or deemed compliance with the community engagement requirement or status as a specified excluded individual through December 31, 2027."
+- Tier: preamble
+- State election: yes; the state chooses whether to require documentation or to accept other information, even if
+  documentation is reasonably available, through December 31, 2027; where it has not chosen, this row names no default
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance: guidance on verifying compliance under § 435.557; date 2028-01-01:
+  § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a person told their word is enough through 2027 may not send documentation a
+  State that requires it asks for, and may not meet a requirement that applies to them, and a person told they must send
+  documents in 2027 may give up, or gather documents a State that accepts other information would not ask for. The
+  parenthetical "(even if documentation is reasonably available)" follows "or accept other information" and comes before
+  "to verify", so on its words it may qualify accepting other information alone or both choices. The preamble's passage
+  on the travel hardship describes this latitude as docs/domain/cms-2454-ifc/2026-11094.xml:2008 "allowing States to
+  accept other information even if documentation is reasonably available", which reads it with accepting other
+  information; this row keeps the sentence as printed and picks no reading. The sentence does not name
+  § 435.952(c)(2)(ii), which (b)(2)(i) brings in, and the regulation's row,
+  before-2028-state-may-require-documentation-or-accept-other-information, quotes it; whether its limit reaches this
+  choice is the open question "Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State
+  that requires documentation under 42 CFR 435.557(b)(2)(i)?". This row states the same side as
+  that row of the conflict on the travel hardship: through December 31, 2027 here, and through January 31, 2027 in the
+  travel hardship passage at :2008, whose row is state-verifies-the-relationship-to-a-dependent, and the conflict is the
+  open question "Until when may a State accept other information to verify a dependent's relationship for the travel
+  hardship when documentation is reasonably available?"; it picks no side. Line
+  1760 is on 91 FR 33395. Whether a State requires documentation or accepts other information is the State's to say, and
+  whether documentation is reasonably available to a person is the agency's determination.
+
+### who-may-submit-information-and-how
+
+- Rule: The preamble says that, under § 435.557(b)(4), the State must allow the individual, an adult who is in the
+  individual's household, as defined in § 435.603(f), or family, as defined in section 36B(d)(1) of the Code, an
+  authorized representative, or, if the individual is incapacitated, someone acting responsibly for the individual to
+  submit any required information using any of the modalities through which States are required to accept applications,
+  including online, by phone, by mail, in person, or via other commonly available electronic means, in accordance with
+  § 435.907(a).
+- Citation: Preamble to 42 CFR 435.557(b)(4); 91 FR 33395-33396
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1764 "We also provide at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1764 "435.557(b)(4) that the State must allow the individual, an adult who is in the individual's"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1766 "household, as defined in"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1766 "435.603(f), or family, as defined in section 36B(d)(1) of the Code, an authorized representative, or, if the individual is incapacitated, someone acting responsibly for the individual to submit any required information using any of the modalities through which States are required to accept applications, including online, by phone, by mail, in person, or via other commonly available electronic means, in accordance with"
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance: guidance on verifying compliance under § 435.557; eCFR amendment: an amendment of
+  42 CFR 435.907(a)
+- Note: Could go either way, so dangerous: a person told only they may send information, or only by mail, may miss a
+  deadline a household adult or another channel could have met, and a person told anyone may send it may rely on a
+  sender the list does not name. Every item of the passage's two lists is in the Rule. The list is the preamble's; the
+  regulation names "the individuals" and "the modalities" of § 435.907(a), which is increment 3's and is not stored, in
+  state-must-accept-information-from-the-individuals-and-by-the-modalities-of-the-application. The household of
+  § 435.603(f) is rowed in the topic on household income, from household-of-taxpayer-not-claimed-as-tax-dependent to
+  taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules, under decision record 0015's third
+  exception. 26 U.S.C. 36B is stored, and its (d)(1) reads
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:206 "(1) Family size" :207 "The family size
+  involved with respect to any taxpayer shall be equal to the number of individuals for whom the taxpayer is allowed a
+  deduction under section 151"; no row in the extract cites 36B(d)(1). The preamble's list for the short-term hardship
+  request, quoted in individual-acting-on-behalf-defined, says someone acting responsibly where the individual is
+  docs/domain/cms-2454-ifc/2026-11094.xml:1412 "a minor (in a State in which an individual 19 or older is a minor) or
+  incapacitated", and this passage says "if the individual is incapacitated"; this row keeps this passage's words and
+  picks no reading. Lines 1764 and 1766 are on 91 FR 33395 and 33396, around the page marker on line 1765. Whether a
+  person may submit for another is the agency's determination.
+
+### state-must-not-limit-reliable-information-checked-and-must-check-until-verified
+
+- Rule: At application and renewal, the State must verify that an applicable individual has demonstrated or is deemed
+  to have demonstrated community engagement for the period specified at § 435.556. The State may not limit the reliable
+  information available to the State that is checked to specific activities or other means of demonstrating community
+  engagement under § 435.552, or to specific means of being deemed to have demonstrated community engagement under
+  § 435.553 or, if applicable, § 435.555, or to specific specified excluded individual statuses under § 435.554, but
+  must continue to check reliable information available to the State until the agency verifies whether an individual
+  who appears to be an applicable individual has demonstrated community engagement, is deemed to have demonstrated
+  community engagement, or is not an applicable individual because they are a specified excluded individual.
+- Citation: 42 CFR 435.557(c), (c)(1); 91 FR 39028-39029
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:59 "Verification at application and renewal."
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:60 "The State must verify that an applicable individual has demonstrated or is deemed to have demonstrated community engagement for the period specified at"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:64 "Requirement to check all reliable information available to the State."
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:65 "The State may not limit the reliable"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:67 "information available to the State that is checked to specific activities or other means of demonstrating community engagement under"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:67 "or to specific means of being deemed to have demonstrated community engagement under"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:67 "435.553 or, if applicable,"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:67 "or to specific specified excluded individual statuses under"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:67 "but must continue to check reliable information available to the State until the agency verifies whether an individual who appears to be an applicable individual has demonstrated community engagement, is deemed to have demonstrated community engagement, or is not an applicable individual because they are a specified excluded individual."
+- Tier: regulation
+- State election: yes; the state chooses whether to provide the short-term hardship exception under § 435.555, which
+  this paragraph names "if applicable", and the number of months of the period at § 435.556, in its State plan; where
+  it has not chosen, § 435.555 does not apply, and § 435.556 sets no number beyond at least one and not more than 3
+  consecutive months at application and 1 or more months for an enrollee
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State checks its records only for the activity they
+  reported may gather proof of another activity, an exception or an exclusion the State's records already show, and a
+  person told the State keeps checking until it finds a way they met the requirement may not answer when it asks after
+  its checks, and may not meet a requirement that applies to them. The lead-in of paragraph (c), lines 57 to 61, is
+  carried in this Rule with its Sources and gets no row of its own: its words, the duty to verify at application and
+  renewal and the period it names, are in the Rule word for word, as the rows on § 435.556(a) carry that paragraph's
+  lead-in with its first paragraph in applicant-shows-one-to-three-consecutive-months-before-application; as the heading
+  of paragraph (c), its words bind (c)(1) to (c)(3) as well. The period of § 435.556 is rowed in the topic on which
+  months are checked, in applicant-shows-one-to-three-consecutive-months-before-application,
+  enrollee-shows-one-or-more-months-whether-or-not-consecutive and the review-period rows after it, under decision
+  record 0015's third exception. The sections the paragraph names are rowed in their topics in the same way: § 435.552
+  under work, community service, work programs and school and under monthly income; § 435.553 and § 435.555 under
+  exceptions for a month; § 435.554 under who the requirement applies to and under people who are medically frail; and
+  the applicable individual of § 435.551 in applicable-individual-defined. The preamble's paragraph on (c) and (c)(1),
+  docs/domain/cms-2454-ifc/2026-11094.xml:1770 "The State must first attempt to complete the verification on an" (the
+  next lines read "ex parte" and "basis"), and :1772 "may not limit the reliable information available to the State
+  that is checked to specific activities or other means of demonstrating community engagement or being deemed to have
+  demonstrated community engagement, or to specific excluded statuses.", is folded into this row and gets none: it
+  restates (c), (c)(1), (c)(1)(i) and (c)(1)(i)(A), naming each, and adds no condition. It writes "is to deemed to have
+  demonstrated" at :1770, as printed, and names § 435.556(a) where the regulation names § 435.556. Its last sentence,
+  on when the State may request information or begin the noncompliance procedures, is carried by
+  state-may-ask-and-start-noncompliance-procedures-only-after-checking-all-reliable-information, and its "for the
+  required number of months during the review period" is quoted in
+  state-must-try-all-reliable-information-for-all-relevant-months-before-asking. Lines 57 to 65 are on 91 FR 39028 and
+  line 67 is on 91 FR 39029, after the page marker on line 66; lines 1770 and 1772 are on 91 FR 33396. Whether a person
+  is an applicable individual, and whether the State's information verifies that they met the requirement, were deemed
+  to or are excluded, is the agency's determination.
+
+### state-must-try-all-reliable-information-for-all-relevant-months-before-asking
+
+- Rule: At application and renewal, where the State must verify compliance or deemed compliance for the period specified
+  at § 435.556, the agency must attempt to verify the individual's specified excluded individual status or that the
+  individual demonstrated community engagement or was deemed to have demonstrated community engagement using all
+  reliable information available to the State for all relevant months before requesting additional information from the
+  individual.
+- Citation: 42 CFR 435.557(c) introductory text and (c)(1)(i); 91 FR 39028-39029
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:59 "Verification at application and renewal."
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:60 "The State must verify that an applicable individual has demonstrated or is deemed to have demonstrated community engagement for the period specified at"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:69 "(i) The agency must attempt to verify the individual's specified excluded individual status or that the individual demonstrated community engagement or was deemed to have demonstrated community engagement using all reliable information available to the State for all relevant months before requesting additional information from the individual."
+- Tier: regulation
+- State election: yes; the state chooses the number of months of the period at § 435.556, which the lead-in of
+  paragraph (c) names, in its State plan; where it has not chosen, § 435.556 sets no number beyond at least one and not
+  more than 3 consecutive months at application and 1 or more months for an enrollee
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State looks only at the latest month may send proof for
+  months its records already cover, and a person told the State's records cover every month may not answer a request
+  for a month they lack, and may not meet a requirement that applies to them. The Rule carries (c)'s scope; the
+  paragraph sits under (c)(1), whose duty is
+  state-must-not-limit-reliable-information-checked-and-must-check-until-verified. § 435.557 does not define "relevant
+  months" (its lines 15 to 82 read; the words are used at :69 and :90). The lead-in of paragraph (c) names "the period
+  specified at" § 435.556, and the preamble's paragraph on (c)(1)(i) reads docs/domain/cms-2454-ifc/2026-11094.xml:1772
+  "for the required number of months during the review period."; this row keeps the regulation's words. The same words,
+  "for all relevant months", are in § 435.557(d)(3), for checks between renewals, in
+  more-frequent-check-uses-all-reliable-information-before-asking. The statute this paragraph implements, SSA
+  1902(xx)(5), is quoted in ex-parte-verification-applies-every-time-the-state-verifies. Reliable information available
+  to the State is reliable-information-available-to-the-state-defined. Paragraphs (c)(1)(i)(A) and (B) are
+  state-may-ask-and-start-noncompliance-procedures-only-after-checking-all-reliable-information and
+  person-not-required-to-send-documentation-unless-reliable-information-could-not-verify. Line 69 is on 91 FR 39029,
+  lines 59 and 60 on 91 FR 39028, and line 1772 on 91 FR 33396. Which months the State checks for a person, and whether
+  its information verifies their compliance, deemed compliance or exclusion, is the agency's determination.
+
+### state-may-ask-and-start-noncompliance-procedures-only-after-checking-all-reliable-information
+
+- Rule: At application and renewal, where the State must verify compliance or deemed compliance for the period specified
+  at § 435.556 and the agency must attempt to verify using all reliable information available to the State for all
+  relevant months before requesting additional information from the individual, only after checking all reliable
+  information available to the State without successfully verifying compliance, deemed compliance, or specified excluded
+  individual status may the agency request additional information from the individual and initiate the noncompliance
+  procedures under § 435.558, as appropriate.
+- Citation: 42 CFR 435.557(c) introductory text, (c)(1)(i) and (c)(1)(i)(A); 91 FR 39028-39029
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:59 "Verification at application and renewal."
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:60 "The State must verify that an applicable individual has demonstrated or is deemed to have demonstrated community engagement for the period specified at"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:69 "(i) The agency must attempt to verify the individual's specified excluded individual status or that the individual demonstrated community engagement or was deemed to have demonstrated community engagement using all reliable information available to the State for all relevant months before requesting additional information from the individual."
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:70 "(A) Only after checking all reliable information available to the State without successfully verifying compliance, deemed compliance, or specified excluded individual status may the agency request additional information from the individual and initiate the noncompliance procedures under"
+- Tier: regulation
+- State election: yes; the state chooses the number of months of the period at § 435.556, which the lead-in of paragraph
+  (c) names, in its State plan; where it has not chosen, § 435.556 sets no number beyond at least one and not more than
+  3 consecutive months at application and 1 or more months for an enrollee
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State must ask them before it starts the noncompliance
+  procedures may set aside a notice of noncompliance that comes with their renewal form, and lose coverage, and a person
+  told the State may start them at once may send proof before the State has checked its records. The paragraph names the
+  request and the noncompliance procedures together, after the checks, and sets no order between them; the preamble's
+  example in renewal-example-check-exceptions-and-every-other-way-before-the-renewal-form has the State send the renewal
+  form or begin the noncompliance process with it, "consistent with" § 435.558(b). It does not say when the procedures
+  are "appropriate"; the rows on § 435.558 named below say when the agency is unable to verify compliance. The Rule
+  carries (c)'s scope and (c)(1)(i)'s condition. The noncompliance procedures of § 435.558 are increment 1's, under
+  decision record 0015's third exception: at application, unable-to-verify-at-application; at renewal, the State's
+  choice between renewal-notice-with-renewal-form and renewal-notice-after-renewal-form-period. The preamble's paragraph
+  on (c)(1)(i) restates this one, docs/domain/cms-2454-ifc/2026-11094.xml:1772 "and may only request additional
+  information or initiate noncompliance procedures under" § 435.558, and is folded into
+  state-must-not-limit-reliable-information-checked-and-must-check-until-verified. Line 70 is on 91 FR 39029, and lines
+  59 and 60 on 91 FR 39028. Whether the State's information verifies a person's compliance, deemed compliance or
+  exclusion is the agency's determination.
+
+### person-not-required-to-send-documentation-unless-reliable-information-could-not-verify
+
+- Rule: At application and renewal, where the State must verify compliance or deemed compliance for the period specified
+  at § 435.556 and the agency must attempt to verify using all reliable information available to the State for all
+  relevant months before requesting additional information from the individual, an individual must not be required to
+  provide documentation or other additional information unless information needed by the agency could not be verified
+  using reliable information available to the State, including when there is no reliable information available to the
+  State or the reliable information is not reasonably compatible with the information provided by or on behalf of the
+  individual.
+- Citation: 42 CFR 435.557(c) introductory text, (c)(1)(i) and (c)(1)(i)(B); 91 FR 39028-39029
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:59 "Verification at application and renewal."
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:60 "The State must verify that an applicable individual has demonstrated or is deemed to have demonstrated community engagement for the period specified at"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:69 "(i) The agency must attempt to verify the individual's specified excluded individual status or that the individual demonstrated community engagement or was deemed to have demonstrated community engagement using all reliable information available to the State for all relevant months before requesting additional information from the individual."
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:71 "(B) An individual must not be required to provide documentation or other additional information unless information needed by the agency could not be verified using reliable information available to the State, including when there is no reliable information available to the State or the reliable information is not reasonably compatible with the information provided by or on behalf of the individual."
+- Tier: regulation
+- State election: yes; the state chooses the number of months of the period at § 435.556, which the lead-in of paragraph
+  (c) names, in its State plan; where it has not chosen, § 435.556 sets no number beyond at least one and not more than
+  3 consecutive months at application and 1 or more months for an enrollee
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told they must always send pay stubs or other proof may gather
+  documents the State's records make needless, or give up, and a person told they never have to send anything may not
+  answer a request made when the State's information could not verify what it needs, and may not meet a requirement that
+  applies to them. The words "including when" give two cases in which information could not be verified and do not say
+  there are no others; this row picks no reading. The paragraph is kept apart from
+  state-must-verify-from-reliable-information-before-asking-the-person, the row on paragraph (b), which says nearly the
+  same for every verification; this paragraph sits under (c)(1)(i) and (c)'s lead-in, at application and renewal, and
+  the Rule carries (c)'s scope and (c)(1)(i)'s condition. When the State does ask, the rules are
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible and the rows on
+  (b)(2)(i) to (b)(2)(iii) it names. § 435.557 does not define "reasonably compatible", and that row's Note quotes
+  § 435.952(c)(1), docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:7 "Income information obtained through an
+  electronic data match shall be considered reasonably compatible with income information provided by or on behalf of an
+  individual", which is increment 2.6c's under decision record 0025 and of which this row states no rule. What makes the
+  two reasonably compatible is the open question "What makes the State's reliable information reasonably compatible with
+  what a person says under 42 CFR 435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?". The
+  preamble restates the paragraph word for word in
+  forms-must-ask-about-compliance-and-exclusions-and-verification-starts-with-reliable-information, at
+  docs/domain/cms-2454-ifc/2026-11094.xml:1782 "an individual must not be required to provide documentation or other
+  additional information unless information needed by the agency could not be verified". The paragraph of the preamble's
+  section II.I.6 at line 1807 (heading at line 1798) restates (b) and this paragraph, :1807 "States may request
+  documentation or additional information only if there is no reliable information available to the State to verify
+  compliance or the reliable information is not reasonably compatible with information provided by or on behalf of the
+  individual.", and is folded into this row and gets none: it names § 435.557(b), (b)(2) and § 435.558 and adds no
+  condition, and it speaks of compliance where this paragraph speaks of information needed by the agency, which this row
+  keeps. It is counted with increment 2.6a, as decision record 0025's table counts it; the other passages of section
+  II.I.6 are increment 2.6c's under that record. Line 71 is on 91 FR 39029, lines 59 and 60 on 91 FR 39028, line 1782 on
+  91 FR 33397 and line 1807 on 91 FR 33398, after the page marker on line 1801. Whether the State's information could
+  verify what it needs, and whether it is reasonably compatible with what a person said, is the agency's determination.
+
+### state-need-not-keep-checking-once-verified-unless-an-exclusion-may-apply
+
+- Rule: At application and renewal, the agency is not required to continue checking reliable information available to
+  the State after the agency verifies compliance, deemed compliance, or status as a specified excluded individual,
+  unless the agency has information indicating an individual whom the agency verified demonstrated or is deemed to have
+  demonstrated community engagement may qualify as a specified excluded individual, as described in § 435.557(c)(2).
+- Citation: 42 CFR 435.557(c) introductory text and (c)(1)(ii); 91 FR 39028-39029
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:59 "Verification at application and renewal."
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:72 "(ii) The agency is not required to continue checking reliable information available to the State after the agency verifies compliance, deemed compliance, or status as a specified excluded individual, unless the agency has information indicating an individual whom the agency verified demonstrated or is deemed to have demonstrated community engagement may qualify as a specified excluded individual, as described in paragraph (c)(2) of this section."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State stops checking once it finds one way they met the
+  requirement may not tell it of a status that would exclude them, and a person told the State keeps checking every
+  source may send proof of other activities it does not need. The Rule carries (c)'s scope; the paragraph sits under
+  (c)(1), whose duty is state-must-not-limit-reliable-information-checked-and-must-check-until-verified. The exclusion
+  it names is state-must-apply-an-exclusion-whenever-it-has-sufficient-information. The preamble's paragraph on
+  (c)(1)(ii) and (c)(2), docs/domain/cms-2454-ifc/2026-11094.xml:1775 "the State is not generally required to check
+  additional sources of reliable information available to the State after the State verifies compliance, deemed
+  compliance, or that the individual is a specified excluded individual.", with its example of a monthly income equal to
+  the Federal minimum wage multiplied by 80 hours and :1775 "The only exception is when the State has information (for
+  example, information provided on the application) indicating the individual may also qualify for an exclusion.", is
+  folded into this row and the row on (c)(2) and gets none: it restates both paragraphs, naming each, and its examples
+  add no condition. It writes "not generally required" where the regulation writes "not required", and names as its one
+  exception the regulation's own, information indicating an exclusion; this row keeps the regulation's words. The income
+  of its example is rowed in the topic on monthly income. Line 72 is on 91 FR 39029, line 59 on 91 FR 39028, and line
+  1775 on 91 FR 33396. Whether the State has verified a person's compliance, and whether its information indicates they
+  may be excluded, is the agency's determination.
+
+### state-must-apply-an-exclusion-whenever-it-has-sufficient-information
+
+- Rule: At application and renewal, the agency must determine that an individual is a specified excluded individual
+  whenever the agency has sufficient information to determine the individual qualifies as such, regardless of whether
+  the individual also demonstrates community engagement in accordance with §§ 435.552 and 435.556 or meets the criteria
+  for an exception under § 435.553 or, if applicable, § 435.555.
+- Citation: 42 CFR 435.557(c) introductory text and (c)(2); 91 FR 39028-39029
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:59 "Verification at application and renewal."
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:75 "Requirement to apply exclusions."
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:76 "The agency must determine that an individual is a specified excluded individual whenever the agency has sufficient information to determine the individual qualifies as such, regardless of whether the individual also demonstrates community engagement in accordance with"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:76 "or meets the criteria for an exception under"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:76 "435.553 or, if applicable,"
+- Tier: regulation
+- State election: yes; the state chooses whether to provide the short-term hardship exception under § 435.555, which
+  this paragraph names "if applicable"; where it has not chosen, § 435.555 does not apply, and the paragraph names
+  §§ 435.552, 435.553 and 435.556
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told that meeting the requirement settles their case may not report
+  a status that would exclude them, and stay subject to a requirement that would not apply to them, and a person told
+  the State will always find their exclusion may not answer a request about their compliance where the State does not
+  have sufficient information on the exclusion. The Rule carries (c)'s scope, as
+  state-must-not-limit-reliable-information-checked-and-must-check-until-verified says. The preamble's paragraph on
+  (c)(1)(ii) and (c)(2) is folded into this row and
+  state-need-not-keep-checking-once-verified-unless-an-exclusion-may-apply, and gets none; on (c)(2) it reads
+  docs/domain/cms-2454-ifc/2026-11094.xml:1775 "specified excluded individuals are not applicable individuals and
+  therefore not required to demonstrate community engagement as a condition of eligibility." and :1775 "the exclusion
+  takes precedence even if the State has also verified an individual demonstrates community engagement or meets the
+  criteria for an exception.", which restate this paragraph and the exclusions of § 435.554 and add no condition. The
+  same paragraph says :1775 "States must confirm an individual is subject to the community engagement requirement prior
+  to assessing their compliance", as described throughout the rule; the rows that carry it are
+  assessment-not-applied-to-specified-excluded-individuals, on § 435.556(c), and the preamble's
+  state-checks-excluded-status-first-where-possible-without-a-required-order. A month in which a person was a specified
+  excluded individual is a mandatory exception for that month, in
+  specified-excluded-individual-is-a-mandatory-exception. § 435.557 does not define "sufficient information". The
+  exclusions of § 435.554 are rowed in the topics on who the requirement applies to and on people who are medically
+  frail, under decision record 0015's third exception. Line 76 is on 91 FR 39029, line 59 on 91 FR 39028, and line 1775
+  on 91 FR 33396. Whether the State's information is sufficient, and whether a person is a specified excluded
+  individual, is the agency's determination.
+
+### state-must-enroll-promptly-and-verify-a-possible-exclusion-after-enrollment
+
+- Rule: At application and renewal, if the agency has sufficient information to verify an individual meets or is deemed
+  to meet the community engagement requirement and has information that suggests, but needs more information to verify,
+  that the individual is a specified excluded individual, the agency must enroll the individual promptly using the
+  verified information and attempt to verify eligibility for the exclusion post-enrollment or, if the individual is
+  already enrolled, following the redetermination of eligibility.
+- Citation: 42 CFR 435.557(c) introductory text and (c)(3); 91 FR 39028-39029
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:59 "Verification at application and renewal."
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:80 "Requirement to enroll eligible individuals and verify potential exclusion post-enrollment."
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:81 "If the agency has sufficient information to verify an individual meets or is deemed to meet the community engagement requirement and has information that suggests, but needs more information to verify that the individual is a specified excluded individual, the agency must enroll the individual promptly using the verified information and attempt to verify eligibility for the exclusion post-enrollment or, if the individual is already enrolled, following the redetermination of eligibility."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State holds their application until it checks a possible
+  exclusion may wait for coverage the State must give promptly, and a person told the exclusion is settled when they are
+  enrolled may not answer the State's later request to verify it. The Rule carries (c)'s scope, as
+  state-must-not-limit-reliable-information-checked-and-must-check-until-verified says. The Rule adds a comma after "to
+  verify", which the paragraph does not print. § 435.557 does not say how soon "promptly" is, and gives no number of
+  days. The preamble's paragraph on (c)(3), docs/domain/cms-2454-ifc/2026-11094.xml:1776 "the State may not delay the
+  individual's enrollment solely to complete the verification of the individual's qualification for the exclusion.",
+  with :1776 "provided all other eligibility criteria are satisfied" and :1776 "consistent with the requirements at"
+  § 435.557(b)(2), is folded into this row and gets none: the bar on delay is the paragraph's "promptly", the other
+  eligibility criteria are the "eligible individuals" of the paragraph's heading, and paragraph (b)(2), whose row is
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, governs any request to
+  the person; its example of an exclusion, a veteran with a total disability rating, is
+  veteran-with-total-disability-rating-excluded. Line 81 is on 91 FR 39029, line 59 on 91 FR 39028, and line 1776 on 91
+  FR 33396. Whether the State's information is sufficient or suggests an exclusion, and whether a person is excluded, is
+  the agency's determination.
+
+### renewal-example-check-exceptions-and-every-other-way-before-the-renewal-form
+
+- Rule: The preamble gives as an example an enrolled, applicable individual who demonstrated community engagement at
+  application on the basis of working 80 hours per month, and says that at renewal, after confirming the individual is
+  not a specified excluded individual, the State checks the data sources relied upon to verify work hours but does not
+  locate information in the data sources sufficient to verify continued compliance on this basis; that before
+  requesting information from the individual, the State must also check available information to determine if the
+  individual meets an exception under §§ 435.553 or 435.555, if applicable, and to verify whether the individual met
+  the community engagement requirement in another way provided at § 435.552 (for example, participation in an
+  educational program, participation in a work program, community service, or income sufficient to meet the standard
+  at § 435.552(a)(6) or (7)); and that only after completing these steps, if still unable to verify that the
+  individual has demonstrated community engagement, is deemed to have demonstrated community engagement, or is a
+  specified excluded individual, may the State send the renewal form to request information from the individual or
+  initiate the noncompliance process concurrently with the renewal form, consistent with § 435.558(b).
+- Citation: Preamble to 42 CFR 435.557(c)(1); 91 FR 33396
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1774 "As an example, consider an enrolled, applicable individual who demonstrated community engagement at application on the basis of working 80 hours per month."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1774 "At renewal, after confirming the individual is not a specified excluded individual, the State checks the data sources relied upon to verify work hours but does not locate information in the data sources sufficient to verify continued compliance on this basis."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1774 "Before requesting information from the individual, the State must also check available information to determine if the individual meets an exception under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1774 "if applicable, and to verify whether the individual met the community engagement requirement in another way provided at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1774 "(for example, participation in an educational program, participation in a work program, community service, or income sufficient to meet the standard at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1774 "Only after completing these steps, if still unable to verify that the individual has demonstrated community engagement, is deemed to have demonstrated community engagement, or is a specified excluded individual, may the State send the renewal form to request information from the individual or initiate the noncompliance process concurrently with the renewal form, consistent with"
+- Tier: preamble
+- State election: yes; the state chooses whether to provide the short-term hardship exception under § 435.555, which
+  the example names "if applicable", and, under § 435.558(b)(2), whether its notice of noncompliance at renewal comes
+  with the renewal form or after the renewal form's period; where it has not chosen, § 435.555 does not apply, and this
+  row names no default for the notice
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State checks at renewal only the activity they showed at
+  application may send proof of school, a work program, community service or income its records already show, and a
+  person told the State will find any way they met the requirement may not answer the renewal form or a notice of
+  noncompliance that comes with it, and may lose coverage. The example applies paragraphs (c)(1) and (c)(1)(i)(A),
+  state-must-not-limit-reliable-information-checked-and-must-check-until-verified and
+  state-may-ask-and-start-noncompliance-procedures-only-after-checking-all-reliable-information, at a renewal. The two
+  ways § 435.558(b)(2) lets a State send its notice at renewal are increment 1's renewal-notice-with-renewal-form and
+  renewal-notice-after-renewal-form-period, and renewal-notice-with-renewal-form says what the sources give where a
+  State has not chosen. CMS's
+  letter SMD 26-001 says, in renewal-begins-ex-parte-then-form-with-30-days-to-return, that every State must begin the
+  renewal process by checking available, reliable information and send a prepopulated renewal form when eligibility
+  cannot be renewed on it; this example adds, for community engagement, the checks of the exceptions and of every other
+  way of meeting the requirement before the renewal form is sent, and the two do not differ on the order. The
+  activities and the income named are rowed in the topics on work, community service, work programs and school and on
+  monthly income, and the exceptions in the topic on exceptions for a month. Line 1774 is on 91 FR 33396. Whether the
+  State's information verifies a person's compliance, an exception or an exclusion is the agency's determination.
+
+### state-encouraged-to-apply-the-longer-lasting-exclusion-such-as-american-indian-over-parent
+
+- Rule: The preamble encourages States to design their process in such a manner to reduce administrative burden; says
+  States should consider prioritizing categories under which an individual may be excluded or, in the case of
+  applicable individuals, excepted for a longer period of time over those that require more frequent verification
+  based on the State's verification policies; gives the example that, if an individual qualifies for an exclusion on
+  the basis of being an American Indian as well as being a parent to a dependent child 13 years of age or under, CMS
+  encourages the State to apply the exclusion based on their American Indian status because American Indian status is
+  not subject to change and therefore does not need to be reverified; and says States may also wish to consider factors
+  such as the availability of reliable information and reasonably available documentation in the absence of reliable
+  information available to the State, as well as how the number of months for which an individual must demonstrate or
+  be deemed to demonstrate community engagement and the State's election with respect to conducting more frequent
+  verifications may impact the level of administrative burden.
+- Citation: Preamble to 42 CFR 435.557(c); 91 FR 33396
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1777 "We also encourage States to design their process in such a manner to reduce administrative burden."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1777 "States should consider prioritizing categories under which an individual may be excluded or, in the case of applicable individuals, excepted for a longer period of time over those that require more frequent verification based on the State's verification policies."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1777 "For example, if an individual qualifies for an exclusion on the basis of being an American Indian as well as being a parent to a dependent child 13 years of age or under, we encourage the State to apply the exclusion based on their American Indian status because American Indian status is not subject to change and therefore does not need to be reverified."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1777 "In developing their process, States may also wish to consider factors such as the availability of reliable information and reasonably available documentation in the absence of reliable information available to the State"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1777 "as well as how the number of months for which an individual must demonstrate or be deemed to demonstrate community engagement and the State's election with respect to conducting more frequent verifications may impact the level of administrative burden."
+- Tier: preamble
+- State election: yes; the state chooses whether, and how, to prioritize the categories under which an individual may
+  be excluded or excepted for a longer period of time; where it has not chosen, the preamble requires no order
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State must apply the exclusion that lasts longest may not
+  answer a request about another status the State chose to verify, and a person told the State may pick any exclusion
+  may send proof of a status that must be checked again when the State's records show one that need not be. The preamble
+  encourages and does not require. CMS's frailty deck, slide 10, in state-may-check-exclusions-in-own-records-first,
+  encourages another order, exclusions for which reliable information is readily available in the State's system first,
+  and the preamble's state-checks-excluded-status-first-where-possible-without-a-required-order says CMS is not
+  requiring a specific hierarchy; none of the three sets an order a State must follow, and this row picks none. The
+  exclusions of the example are american-indian-excluded and
+  parent-guardian-caretaker-relative-or-family-caregiver-excluded, in the topic on who the requirement applies to.
+  Whether an excluded status is checked again between renewals is
+  excluded-status-not-rechecked-between-renewals-without-new-information, in the topic on which months are checked. Line
+  1777 is on 91 FR 33396. Which exclusion a State applies is its process to design, and whether a person is excluded is
+  the agency's determination.
+
+### forms-must-ask-about-compliance-and-exclusions-and-verification-starts-with-reliable-information
+
+- Rule: The preamble says that States must include questions on their applications and renewal and other supplemental
+  forms allowing applicants and beneficiaries an opportunity to provide information demonstrating compliance with the
+  community engagement requirement, deemed compliance, and status as a specified excluded individual; that when States
+  receive this information at application, renewal, or based on a reported change between regular renewals, States
+  must begin the verification process by checking the reliable information available to the State, including
+  information obtained electronically, to verify the information; and that if there is no reliable information
+  available to the State, or the information provided by or on behalf of the individual is not reasonably compatible
+  with reliable information available to the State, the State must seek additional information from the individual, in
+  accordance with § 435.557(b)(2), or other additional information relevant to verifying compliance or deemed
+  compliance with the community engagement requirement or an individual's specified excluded status that cannot be
+  verified using reliable information available to the State.
+- Citation: Preamble to 42 CFR 435.557(c); 91 FR 33396-33397
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1780 "States must include questions on their applications and renewal and other supplemental forms allowing applicants and beneficiaries an opportunity to provide information demonstrating compliance with the community engagement requirement, deemed compliance, and status as a specified"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1782 "excluded individual."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1782 "When States receive this information at application, renewal, or based on a reported change between regular renewals, States must begin the verification process by checking the reliable information available to the State, including information obtained electronically, to verify the information."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1782 "If there is no reliable information available to the State, or the information provided by or on behalf of the individual is not reasonably compatible with reliable information available to the State, the State must seek additional information from the individual, in accordance with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1782 "or other additional information relevant to verifying compliance or deemed compliance with the community engagement requirement or an individual's specified excluded status that cannot be verified using reliable information available to the State."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the questions on the form do not matter may leave out an
+  exclusion or an activity the State would then have to ask about, and a person told what they write on the form
+  settles the matter may not answer a request made when the State's information does not verify it. The passage names
+  no paragraph of the regulation for the questions on the forms, and this row states none. Its heading, at line 1778,
+  names information reported between regular renewals as well as at application and renewal; the checks between
+  renewals are § 435.557(d), in the topic on which months are checked, among them
+  more-frequent-check-uses-all-reliable-information-before-asking. The rules for seeking more from the person are
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible and the rows it names.
+  The passage's last sentence restates § 435.557(c)(1)(i)(B), naming it, and is quoted in
+  person-not-required-to-send-documentation-unless-reliable-information-could-not-verify. Line 1780 is on 91 FR 33396
+  and line 1782 on 91 FR 33397, after the page marker on line 1781. Whether the State's information verifies what a
+  person put on a form, and whether it is reasonably compatible with it, is the agency's determination.
+
+### cms-deck-says-ex-parte-first-records-kept-then-seek-more-from-the-person
+
+- Rule: CMS's overview slide deck of 2026-07-27 on the interim final rule says that States must first attempt to use
+  reliable information available to the State to verify an individual's compliance with, or exception or exclusion from,
+  the community engagement requirement, without requiring additional information from an applicant or beneficiary, and
+  that the use of ex parte verification for community engagement is required at application, renewal, and more frequent
+  verifications (if adopted by the state); that States must document in their verification plan policies and procedures
+  for verifying compliance with the community engagement requirement, including the data sources the State will use, and
+  must retain and be able to produce all information, data, and documentation (when applicable) used to make an
+  eligibility determination; and that States must seek additional information or documentation from individuals when
+  reliable information is not available to the State, or the information available to the State is not reasonably
+  compatible with the information provided by the applicant or beneficiary on their application or renewal form, to
+  verify an individual's compliance or excluded or excepted status.
+- Citation: CMS IFC overview slide deck of 2026-07-27, slide 32
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:512 "States must first attempt to use reliable information available to the State to verify an individual"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:513 "compliance with, or exception or exclusion from, the community engagement requirement using"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:514 "reliable information available to the State, without requiring additional information from an"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:515 "applicant or beneficiary. The use of ex parte verification for community engagement is required at"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:516 "application, renewal, and more frequent verifications (if adopted by the state)."
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:517 "States must document in their verification plan policies and procedures for verifying compliance with"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:518 "the community engagement requirement, including the data sources the State will use and must"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:519 "retain and be able to produce all information, data, and documentation (when applicable) used to"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:520 "make an eligibility determination."
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:521 "States must seek additional information or documentation from individuals when reliable"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:522 "information is not available to the State, or the information available to the State is not reasonably"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:523 "compatible with the information provided by the applicant or beneficiary on their application or"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:524 "renewal form, to verify an individual"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:524 "compliance or excluded or excepted status."
+- Tier: agency guidance
+- State election: yes; the state chooses whether to conduct more frequent verifications, which the slide names "if
+  adopted by the state"; where it has not chosen, the slide names ex parte verification at application and renewal
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revised deck; final rule
+- Note: Could go either way, so dangerous: a person told the State will find everything in its own records may not
+  answer a request it sends when its information is missing or does not match what they reported, and may lose coverage,
+  and a person told the State will ask them first may gather and send proof the State must first look for itself. Slide
+  32 begins on line 509, and its footer names § 435.557(a) and (b) (line 527). The regulation's paragraphs it restates
+  are rows of their own, and they govern: state-must-verify-from-reliable-information-before-asking-the-person for (b);
+  ex-parte-verification-applies-every-time-the-state-verifies for verification at application, renewal and between
+  renewals; state-must-document-community-engagement-verification-in-its-verification-plan for (b)(1)(iii); and
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible for (b)(2). Whether a
+  State checks between renewals is state-may-check-more-often-than-each-renewal, in the topic on which months are
+  checked. The slide's first sentence names reliable information available to the State twice, as printed (lines 512 to
+  514); this row's Rule gives it once. Its third point speaks of the information provided by the applicant or
+  beneficiary on their application or renewal form, where paragraph (b)(2) says
+  docs/domain/sources/federal-register/C1-2026-11094.xml:49 "the information provided by or on behalf of the
+  individual", and it does not name (b)(2)'s exception for medical frailty, which the slide's box sends to slides 35 and
+  36 (lines 525 and 526); this row keeps the slide's words, and the regulation's row governs. The slide's words that the
+  State must retain and be able to produce all information, data and documentation used to make an eligibility
+  determination are not in paragraph (b)(1)(iii), which names the plan's
+  docs/domain/sources/federal-register/C1-2026-11094.xml:47 "policies and procedures for verifying compliance with the
+  community engagement requirement under this subpart" and its data sources, and the slide names no provision for them
+  beyond its footer; this row gives them as the deck's. They bear on the preamble's account of auditable community
+  service records, the ledger's finding L8-19, whose row is increment 2.6c's under decision record 0025. The slide was
+  also read on its rendered page in the stored PDF, docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.pdf.
+  Whether the State's information verifies a person's compliance, exception or exclusion, and whether it is reasonably
+  compatible with what they reported, is the agency's determination.
+
+### cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028
+
+- Rule: CMS's overview slide deck of 2026-07-27 says that States must provide an individual the opportunity to furnish
+  information and documentation needed to verify their compliance or deemed compliance via an exception with the
+  community engagement requirement or that they are a specified excluded individual prior to denying or terminating
+  eligibility; that prior to January 1, 2028, States may require documentation or accept other information (e.g., self
+  declaration under penalty of perjury) when there is no reliable information available to the State or the reliable
+  information is not reasonably compatible with the information provided by or on behalf of the individual; and that
+  beginning on January 1, 2028, States must require documentation, wherever documentation is reasonably available, if
+  there is no reliable information available to the State or reliable information is not reasonably compatible with
+  information provided by or on behalf of the individual.
+- Citation: CMS IFC overview slide deck of 2026-07-27, slide 33
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:531 "States must provide an individual the opportunity to furnish information and documentation"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:532 "needed to verify their compliance or deemed compliance via an exception with the community"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:533 "engagement requirement or that they are a specified excluded individual prior to denying or"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:534 "terminating eligibility."
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:535 "Prior to January 1, 2028, States may require documentation or accept other information (e.g.,"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:536 "self declaration under penalty of perjury) when there is no reliable information available to the"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:537 "State or the reliable information is not reasonably compatible with the information provided by"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:538 "or on behalf of the individual."
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:539 "Beginning on January 1, 2028, States must require documentation, wherever documentation is"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:540 "reasonably available, if there is no reliable information available to the State or reliable"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:541 "information is not reasonably compatible with information provided by or on behalf of the"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:542 "individual."
+- Tier: agency guidance
+- State election: yes; the state chooses whether to require documentation or accept other information before January 1,
+  2028; where it has not chosen, this row names no default
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revised deck; final rule; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and
+  (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a person told the State must take their sworn word before 2028 may not send
+  documentation a State that requires it asks for, and may lose coverage, and a person told they must send documents may
+  give up when they have none, or gather documents a State that accepts other information would not ask for. Slide 33
+  begins on line 528, and its footer names § 435.557 (line 545). Its points restate three paragraphs, whose rows govern:
+  (b)(3), person-must-have-chance-to-furnish-information-before-denial-on-reliable-information; (b)(2)(i),
+  before-2028-state-may-require-documentation-or-accept-other-information; and (b)(2)(ii),
+  from-2028-state-must-require-documentation-whenever-reasonably-available. The first point says needed to verify, where
+  paragraph (b)(3) says docs/domain/sources/federal-register/C1-2026-11094.xml:55 "information and documentation
+  required to verify", and it does not carry (b)(3)'s :55 "before terminating or denying eligibility based on reliable
+  information available to the State" or name §§ 435.558 and 435.952(d), which (b)(3) names. The second point does not
+  carry (b)(2)(i)'s :50 "the agency may require documentation or accept other information as provided in" § 435.952(c);
+  § 435.952 is increment 2.6c's under decision record 0025, and this row states no rule of it. The regulation's words do
+  not say that a self declaration under penalty of perjury is other information: (b)(2)(i) says accept other information
+  and gives no example, and (b)(2)(iii)(A) names no kind, :53 "Accept information other than documentation to verify",
+  in state-must-accept-other-information-when-no-documentation-is-reasonably-available. For medical frailty, which
+  (b)(2) excepts, paragraph (f)(1)(i) names before 2028 :108 "accept a statement or other information under penalty of
+  perjury", in frailty-documentation-or-sworn-statement-before-2028; (b)(2) names no such statement. The self
+  declaration is the deck's example, and the regulation's rows do not rest on it. The sources read here do not say
+  whether a person's own statement, sworn or not, is information other than documentation from 2028, which is the open
+  question "Is a person's own statement information other than documentation under 42 CFR 435.557(b)(2), and must it be
+  made under penalty of perjury?", and this row picks no reading. Slide 34,
+  cms-deck-verification-hierarchy-data-then-documentation-then-other-information, puts the choice
+  before 2028 in other words. The date of the second point, before January 1, 2028, is the one the preamble's January
+  31, 2027 for the travel hardship is read against in
+  before-2028-state-may-require-documentation-or-accept-other-information, in the open question "Until when may a State
+  accept other information to verify a dependent's relationship for the travel hardship when documentation is reasonably
+  available?", and this row picks no side. Whether there is
+  reliable information, whether it is reasonably compatible, whether documentation is reasonably available to a person
+  and whether what they send is enough are each the agency's determination.
+
+### cms-deck-verification-hierarchy-data-then-documentation-then-other-information
+
+- Rule: CMS's overview slide deck of 2026-07-27, under the heading Verification Hierarchy, gives three steps in order:
+  first, ex parte (available information): States must first attempt to verify information using available data, and if
+  there is sufficient information available through data sources to verify eligibility, the State must use that
+  information to complete a determination and may not require additional information or documentation from the
+  individual; second, documentation: beginning on January 1, 2028, states must require documentation, wherever
+  documentation is reasonably available, if there is no reliable information available to the State or reliable
+  information is not reasonably compatible with information provided by the individual, and prior to 2028, states may
+  accept self declaration under penalty of perjury in the absence of available reliable information; and third, other
+  information: States must accept other information when no documentation is reasonably available (regardless of the
+  year).
+- Citation: CMS IFC overview slide deck of 2026-07-27, slide 34
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:547 "Verification Hierarchy"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:548 "Ex parte (available information): States must first attempt to verify"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:549 "information using available data. If there is sufficient information available"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:550 "through data sources to verify eligibility, the State must use that information"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:551 "to complete a determination and may not require additional information or"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:552 "documentation from the individual."
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:553 "Documentation: Beginning on January 1, 2028, states must require"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:554 "documentation, wherever documentation is reasonably available, if there is"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:555 "no reliable information available to the State or reliable information is not"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:556 "reasonably compatible with information provided by the individual."
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:557 "Prior to 2028, states may accept self declaration under penalty of perjury in"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:558 "the absence of available reliable information."
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:559 "Other information: States must accept other information when no"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:560 "documentation is reasonably available (regardless of the year)."
+- Tier: agency guidance
+- State election: yes; the state chooses whether to accept self declaration under penalty of perjury in the absence of
+  available reliable information before 2028; where it has not chosen, the slide names no default
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revised deck; final rule; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and
+  (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a person told the State may not ask them for anything may not answer a
+  request sent when its data do not verify them, and may lose coverage, and a person told a sworn statement is always
+  enough, or never enough, may send the wrong thing or nothing. Slide 34 begins on line 546, and its footer names
+  § 435.557(b) and (c) (line 561). The text extraction puts the step numbers together on line 548, as 1. 2. 3.; the
+  order of the steps, and that the sentence on line 557 sits under the second step, were read on the rendered page 34 of
+  the stored PDF, docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.pdf. The steps restate rows that govern:
+  the first, state-must-verify-from-reliable-information-before-asking-the-person and
+  person-not-required-to-send-documentation-unless-reliable-information-could-not-verify; the second,
+  from-2028-state-must-require-documentation-whenever-reasonably-available and
+  before-2028-state-may-require-documentation-or-accept-other-information; the third,
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available, whose paragraph names no date, and
+  the slide's regardless of the year agrees with that. The slide's words differ from the regulation's, and the
+  regulation's rows govern: the second step says provided by the individual (line 556), where paragraph (b)(2)(ii) says
+  docs/domain/sources/federal-register/C1-2026-11094.xml:51 "provided by or on behalf of the individual"; its sentence
+  on the years before 2028 names the absence of available reliable information and not the case where reliable
+  information is not reasonably compatible, which (b)(2)(i) names; and it says States may accept a self declaration,
+  where (b)(2)(i) says the agency may require documentation or accept other information as provided in § 435.952(c) as
+  cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028 sets out. The slide is not folded into
+  that row: it sets an order of three steps, says other information must be accepted regardless of the year, and puts
+  the choice before 2028 in other words, and a fold would lose each. Whether there is sufficient information, whether
+  documentation is reasonably available to a person and whether what they send is enough are each the agency's
+  determination.
+
+### burden-estimate-56-percent-due-for-renewal-verified-ex-parte-and-8-8-million-provide-information
+
+- Rule: The preamble's estimate of the burden of the information collection says that, based on State-reported renewal
+  data from calendar year 2025, CMS estimates that approximately 56 percent of the approximately 20 million total
+  applicable individuals that will be due for renewal will have their compliance with, or exception or exclusion from,
+  the community engagement requirement verified ex parte, and that the remaining 44 percent, or 8.8 million
+  beneficiaries, will need to provide information to the State; that CMS also estimates, on average, it will take 2
+  hours at $12.92/hr for a beneficiary to document and submit their information or documentation regarding community
+  engagement to the State every 6 months; and that, while it acknowledges the options at § 435.557(d) for States to
+  conduct more frequent verifications for applicable individuals, notes that some applicable individuals enrolled in
+  Medicaid under an 1115 demonstration will continue to have their eligibility renewed once every 12 months instead of
+  every 6 months, and notes that, as described at § 435.557(f)(1)(iii), States may elect to reverify continued medical
+  frailty status once every 12 months for individuals whose status was initially verified based on available information
+  or documentation, CMS believes, on balance, for the purpose of estimating burden, that the vast majority of States
+  will verify compliance with, or exception or exclusion from, the community engagement requirement, and that certain
+  adults may be required to submit information to verify their compliance, every 6 months. The estimate is for
+  applicable individuals due for renewal, not for applicants.
+- Citation: Preamble to 42 CFR 435.557(b); 91 FR 33434
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2592 "Based on State-reported renewal data from calendar year 2025, we estimate that approximately 56 percent of the approximately 20 million total applicable individuals that will be due for renewal will have their compliance with, or exception or exclusion from, the community engagement requirement verified"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2593 "ex parte,"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2594 "and that the remaining 44 percent, or 8.8 million beneficiaries, will need to provide information to the State."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2597 "We also estimate, on average, it will take 2 hours at $12.92/hr for a beneficiary to document and submit their information or documentation regarding community engagement to the State every 6 months."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2597 "We acknowledge the options at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2597 "435.557(d) for States to conduct more frequent verifications for applicable individuals."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2597 "We also note that some applicable individuals enrolled in Medicaid under an 1115 demonstration will continue to have their eligibility renewed once every 12 months instead of every 6 months."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2597 "States may elect to reverify continued medical frailty status once every 12 months for individuals whose specified excluded status on the basis of being medically frail or otherwise have special medical needs was initially verified based on available information or documentation."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2597 "on balance, we believe that for the purpose of estimating burden, the vast majority of States will verify compliance with, or exception or exclusion from, the community engagement requirement, and that certain adults may be required to submit information to verify their compliance, every 6 months."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-14, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told most people will not be asked for anything may not answer a
+  request the State sends them, and may lose coverage, and a person told everyone must send proof may gather and send
+  proof the State's own records already hold. The passage is in section IV.C.5 of the preamble, on the information
+  collection for updates to applications, under the heading at docs/domain/cms-2454-ifc/2026-11094.xml:2574 "ICRs
+  Regarding Beneficiary Application Updates", and is an estimate of burden that sets no rule. It counts people in the
+  aggregate and says nothing of whether a given person will be asked for anything. Its figures rest on footnote 121,
+  :2602 "State Medicaid and CHIP Eligibility Processing Data, updated April 24, 2026." The paragraph before it, line
+  2590, is folded into this row and gets no row of its own: it says :2590 "Beneficiaries will have to submit
+  documentation or other information if the State cannot verify compliance based on available information, including
+  data sources." and restates § 435.557(b)(2), rowed in
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, adding no condition,
+  and it does not name the case where reliable information is not reasonably compatible, which that row's paragraph
+  names. The estimate is for applicable individuals due for renewal; the preamble estimates applicants apart, :2610 "we
+  estimate that 3.75 million new applicants will have to submit their information to the State to demonstrate compliance
+  with the requirements.", which this row does not carry. The State options the passage names are rows of their own, and
+  they govern: § 435.557(d)'s checks between renewals, state-may-check-more-often-than-each-renewal, in the topic on
+  which months are checked; and § 435.557(f)(1)(iii), frailty-reverified-at-least-every-12-months, in the topic on
+  people who are medically frail, whose paragraph says docs/domain/sources/federal-register/C1-2026-11094.xml:112 "the
+  agency must reverify this status at least every 12 months." where the passage says States may elect to reverify once
+  every 12 months. Read with docs/domain/cms-2454-ifc/2026-11094.xml:1952 "although States may reverify more frequently,
+  such as at each renewal", the passage's election is the choice of reverifying once every 12 months rather than more
+  often, and the rule is frailty-reverified-at-least-every-12-months; that is a reading. Its State election is no
+  because the estimate states no rule a State chooses; the choices it names are in those rows. Renewals every 6 months
+  are rowed in the topic on renewals every 6 months. This row carries the subject of the ledger's finding L8-9,
+  docs/domain/research/2026-10-16-policy/ledger.md line 69, rated Dangerous, that the 56 percent applies to applicable
+  individuals due for renewal and that 8.8 million submit every 6 months, and the claims of what-matters-most.md's
+  Writing for people, not about the rule item 1 (lines 897 to 903 at 284c895) and rule-extract.md section 7.2's
+  paragraph (lines 455 to 461 at 284c895), which the fix of 2026-10-23 corrected in place against lines 2592 to 2594;
+  the row covers that correction and does not apply the finding again. Lines 2590 to 2597 are on 91 FR 33434, after the
+  page marker on line 2584. Whether a person is asked for anything, and whether the State's information verifies their
+  compliance, exception or exclusion, is the agency's determination.

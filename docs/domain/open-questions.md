@@ -893,7 +893,10 @@ question. (Added 2026-12-10; decision record 0023.)
   verifying the relationship to a dependent for the travel hardship of 42 CFR 435.555(d)(4) describes that latitude
   as running through January 31, 2027.
 - Who can answer: CMS
-- Raised: 2026-11-14, by row state-verifies-the-relationship-to-a-dependent
+- Raised: 2026-11-14, by row state-verifies-the-relationship-to-a-dependent; 2026-12-14, by rows
+  before-2028-state-may-require-documentation-or-accept-other-information,
+  through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available and
+  cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:50 "(i) Before January 1, 2028, the agency may require documentation or accept other information as provided in"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1760 "States may require documentation or accept other information (even if documentation is reasonably available) to verify an individual's compliance or deemed compliance with the community engagement requirement or status as a specified excluded individual through December 31, 2027."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:2008 "allowing States to accept other information even if documentation is reasonably available through January 31, 2027, does not apply to verifying guardianship status."
@@ -2023,11 +2026,17 @@ question. (Added 2026-12-10; decision record 0023.)
   regulation's word, docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:208 "the State does not have
   documentation regarding the number of hours worked", without saying whether the two words mean the same, and this
   question still picks no side. Line 3603 of the rule's XML is on 91 FR 33471 and lines 700 and 701 on 91 FR 33363. How
-  a State verifies a person's statement of their hours is the verification of §§ 435.940 to 435.965 and § 435.557,
-  increments 2.6a's and 2.6b's. Getting it wrong could go either way: a person who has told the State their hours but
-  has no pay records, told the State may not calculate hours from their income, may look for hours of other activities
-  their State would credit from income, and one told it may count hours from income their State does not credit. Whether
-  the State has information or documentation of a person's hours is the agency's determination.
+  a State verifies a person's statement of their hours is the verification of § 435.557, in
+  state-must-verify-from-reliable-information-before-asking-the-person,
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible and the rows after it,
+  and of §§ 435.940 to 435.965, among them §§ 435.945 and 435.949, increment 2.6b's, and §§ 435.948, 435.952 and
+  435.956(e) and (f), with the preamble's section II.I.6 but for the paragraph at
+  docs/domain/cms-2454-ifc/2026-11094.xml:1807, which restates § 435.557(c)(1)(i)(B), increment 2.6c's under decision
+  record 0025. (Corrected 2026-12-14: said "the verification of §§ 435.940 to 435.965 and § 435.557, increments 2.6a's
+  and 2.6b's"; decision record 0025.) Getting it wrong could go either way: a person who has told the State their hours
+  but has no pay records, told the State may not calculate hours from their income, may look for hours of other
+  activities their State would credit from income, and one told it may count hours from income their State does not
+  credit. Whether the State has information or documentation of a person's hours is the agency's determination.
 
 ### Is a worker outside agriculture and holiday retail whose work comes only at certain seasons a seasonal worker under 26 U.S.C. 45R(d)(5)(B)?
 
@@ -2534,3 +2543,154 @@ question. (Added 2026-12-10; decision record 0023.)
   household told property is near a reservation where the State finds it is not may look for hours they do not need,
   while one told it is not near where the State finds it is may rest on income the State does not count. A household's
   income is the agency's determination.
+
+### Which date do the 12 months of claims and encounter data in 42 CFR 435.557(a)(vii) and (a)(viii) count back from?
+
+- Why it is open: the sources are silent. 42 CFR 435.557(a)(vii) and (a)(viii) make claims adjudicated in, and
+  encounter data for, the preceding 12 months reliable information available to the State without saying what date
+  the 12 months precede, and the preamble says from the last 12 months; the court's memorandum in Massachusetts v. Oz
+  describes them as the twelve months preceding the date an application is filed, which the paragraphs do not say.
+- Who can answer: CMS
+- Raised: 2026-12-14, by rows reliable-information-includes-claims-adjudicated-in-preceding-12-months,
+  reliable-information-includes-encounter-data-for-preceding-12-months, frailty-verified-first-from-reliable-information
+  and frailty-verification-uses-no-information-older-than-12-months
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:37 "(vii) Claim(s) relevant to the individual that have been adjudicated in the preceding 12 months, including those that have been paid, pended or denied; and"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:38 "(viii) Encounter data, as relevant to the individual, for the preceding 12 months."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1748 "Additionally, States must use adjudicated claims data relevant to an individual's medical condition from the last 12 months."
+- Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:108 "Only claims and encounter data from the twelve months"
+- Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:109 "preceding the date an application is filed are considered reliable for the"
+- Note: The memorandum describes the paragraphs in a ruling that upholds them, and under decision record 0013 a ruling
+  that upholds a provision changes no row, so this question picks no side. The definition reaches every verification
+  under §§ 435.550 through 435.563, docs/domain/sources/federal-register/C1-2026-11094.xml:29 "means, for purposes of
+  verifying compliance, deemed compliance or exclusion from the community engagement requirement in accordance with",
+  and the memorandum names no date for a verification that is not an application. The preamble's account of
+  § 435.557(f)(1), on medical frailty, says docs/domain/cms-2454-ifc/2026-11094.xml:1931 "States may not consider
+  information older than 12 months when verifying medical frailty or other special medical needs", and paragraph (f)(1)
+  uses the same words, docs/domain/sources/federal-register/C1-2026-11094.xml:106 "adjudicated in the preceding 12
+  months". On reverifying, the preamble says docs/domain/cms-2454-ifc/2026-11094.xml:1952 "States must attempt this
+  verification and each verification thereafter using adjudicated claims or encounter data as relevant to the individual
+  for the preceding 12 months". Read on their words, lines 1931 and 1952 measure the information's age when the State
+  verifies, so the 12 months would count back from each verification; that is a reading, and the memorandum's
+  description, the twelve months preceding the date an application is filed, differs from it at application. Getting it
+  wrong could go either way: a person whose last claim for a condition is 13 months before the State checks, told the 12
+  months count back from their application, may send no other proof of a status that would exclude them, and one told
+  they count back from the check may gather proof the State's records already hold. Lines 29, 37 and 38 are on 91 FR
+  39028, line 1748 on 91 FR 33394 and lines 1931 and 1952 on 91 FR 33405. Whether a claim or an encounter falls within
+  the 12 months, and what it shows, is the agency's determination.
+
+### What makes the State's reliable information reasonably compatible with what a person says under 42 CFR 435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?
+
+- Why it is open: the sources are silent; it turns on a choice the state has not published. 42 CFR 435.557(b)(2) has the
+  agency seek more from a person when the State's reliable information is not reasonably compatible with what was
+  provided by or on behalf of them, and § 435.557 does not say what makes the two reasonably compatible; § 435.952(c)(1)
+  gives a rule for income and resource information from an electronic data match and none for hours, and § 435.952(c)
+  points to the State's verification plan, which no stored source holds.
+- Who can answer: CMS, or Colorado's HCPF for Colorado
+- Raised: 2026-12-14, by rows
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible and
+  person-not-required-to-send-documentation-unless-reliable-information-could-not-verify
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:49 "the reliable information available to the State is not reasonably compatible with the information provided by or on behalf of the individual, the agency must seek additional information from the individual"
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:6 "information obtained electronically is not reasonably compatible, as provided in the verification plan described in § 435.945(j) with information provided by or on behalf of the individual."
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:7 "if both the information obtained electronically and the information provided by or on behalf of the individual are either above or at or below the applicable standard or other relevant threshold."
+- Note: § 435.952 is increment 2.6c's under decision record 0025, which rows its paragraphs, and this question states
+  no rule of it. The 2012 final rule's preamble says docs/domain/sources/federal-register/2012-6560.xml:1652 "Medicaid
+  agencies will set forth their policies in verification plans which will include the circumstances in which
+  information obtained through an electronic data match is considered by the State to be reasonably compatible", and
+  § 435.557(b)(1)(iii) has the agency document its policies for verifying compliance in that plan,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:47 "its policies and procedures for verifying compliance with
+  the community engagement requirement under this subpart". No stored source holds Colorado's verification plan:
+  docs/domain/sources/colorado/ and docs/domain/states/co.json, searched on 2026-12-14, hold none and name none. Whether
+  the applicable standard or other relevant threshold of § 435.952(c)(1) reaches the monthly income of community
+  engagement is part of the question. Getting it wrong could go either way: a person who said they worked 82 hours in a
+  month where the State's payroll data show 78, told a small difference does not matter, may not answer the State's
+  request and may not meet a requirement that applies to them, and one told any difference brings a request may gather
+  proof the State would not ask for. Lines 47 and 49 are on 91 FR 39028. Whether the State's information is reasonably
+  compatible with what a person said is the agency's determination.
+
+### Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State that requires documentation under 42 CFR 435.557(b)(2)(i)?
+
+- Why it is open: the sources are silent. 42 CFR 435.557(b)(2)(i) lets the agency require documentation or accept other
+  information "as provided in § 435.952(c)", whose paragraph (c)(2)(ii) permits documentation only to the extent
+  electronic data are not available and a data match would not be effective, and its words, which put the phrase after
+  accepting other information, do not say whether it qualifies requiring documentation as well. Neither the preamble nor
+  CMS's overview deck says, and each restates (b)(2)(i) without the phrase.
+- Who can answer: CMS
+- Raised: 2026-12-14, by rows before-2028-state-may-require-documentation-or-accept-other-information and
+  through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:50 "(i) Before January 1, 2028, the agency may require documentation or accept other information as provided in"
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:10 "provided that documentation from the individual is permitted only to the extent electronic data are not available and establishing a data match would not be effective"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1760 "States may require documentation or accept other information (even if documentation is reasonably available) to verify an individual's compliance or deemed compliance"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:535 "Prior to January 1, 2028, States may require documentation or accept other information (e.g.,"
+- Note: § 435.952 is increment 2.6c's under decision record 0025, which rows its paragraphs, and this question states
+  no rule of it. Paragraph (c)(2) speaks of information that is not reasonably compatible with an electronic data
+  match, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:8 "If information provided by or on behalf of an
+  individual is not reasonably compatible with information obtained through an electronic data match, the agency must
+  seek additional information from the individual, including", and § 435.557(b)(2)(i) reaches the case where there is
+  no reliable information as well. The preamble's parenthetical follows "or accept other information", so on its words
+  it may qualify accepting other information alone or both choices; it speaks of documentation being reasonably
+  available and not of electronic data, and it does not name § 435.952(c)(2)(ii). From January 1, 2028,
+  § 435.557(b)(2)(ii) has the agency require documentation whenever it is reasonably available. Getting it wrong could
+  go either way: a person in 2027 whose State's data do not match what they said, told the State may not ask them for
+  documents, may send only a statement where their State requires documents, and may not meet a requirement that
+  applies to them, and one told the State may always ask for documents may spend weeks getting papers the State could
+  not require. Line 50 is on 91 FR 39028 and line 1760 on 91 FR 33395. Whether a State requires documentation is the
+  State's to say, and whether electronic data are available is the agency's determination.
+
+### What makes documentation reasonably available under 42 CFR 435.557(b)(2)?
+
+- Why it is open: the sources are silent. 42 CFR 435.557(b)(2)(ii) and (iii) turn on whether documentation is
+  reasonably available and do not say what makes it so, and the preamble gives examples, such as paystubs, and
+  circumstances in which there is none, such as a family caregiver's help to a parent or a housefire, and no standard.
+- Who can answer: CMS
+- Raised: 2026-12-14, by rows from-2028-state-must-require-documentation-whenever-reasonably-available and
+  documentation-generally-reasonably-available-such-as-paystubs
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:51 "the agency must require documentation whenever documentation is reasonably available."
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:53 "(A) Accept information other than documentation to verify an individual's eligibility when there is no reasonably available documentation; and"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1757 "Examples of reasonably available documentation include paystubs to verify work hours or income"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1758 "However, there will be circumstances in which no documentation exists, or documentation is not reasonably available."
+- Note: The preamble's examples of circumstances are docs/domain/cms-2454-ifc/2026-11094.xml:1758 "an individual who
+  lives with and provides regular assistance to their disabled parents may qualify for an exclusion on the basis of
+  being a family caregiver" and :1758 "such as a housefire or flood". It says States should document their policies on
+  what documentation is required in documents internal to the State, :1759 "States should document their policies
+  regarding what documentation is required and what information is sufficient in the absence of reasonably available
+  documentation", and no stored source holds Colorado's. § 435.952(c)(3) gives examples of documentation that does not
+  exist or is not reasonably available, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:12 "such as in the case
+  of individuals who are homeless or have experienced domestic violence or a natural disaster"; § 435.952 is increment
+  2.6c's under decision record 0025, which reads whether that paragraph reaches the requirement, and this question
+  states no rule of it. Getting it wrong could go either way: a person told any document they could get is reasonably
+  available may spend weeks and money getting papers where their State must accept other information, and one told a
+  document they do not have in hand is not reasonably available may not ask an employer for a paystub their State
+  requires, and may not meet a requirement that applies to them. Lines 51 and 53 are on 91 FR 39028, and lines 1757 to
+  1759 on 91 FR 33395. Whether documentation is reasonably available to a person is the agency's determination.
+
+### Is a person's own statement information other than documentation under 42 CFR 435.557(b)(2), and must it be made under penalty of perjury?
+
+- Why it is open: the sources are silent. 42 CFR 435.557(b)(2)(i) and (b)(2)(iii)(A) name other information and
+  information other than documentation without saying whether a person's own statement is either, and
+  (b)(2)(iii)(B) lets the agency set criteria for what is sufficient. Narrowed on 2026-12-14 by
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:536: before January 1, 2028, CMS's overview deck
+  gives a self declaration under penalty of perjury as an example of the other information a State may accept.
+- Who can answer: CMS, or Colorado's HCPF for Colorado
+- Raised: 2026-12-14, by rows state-must-accept-other-information-when-no-documentation-is-reasonably-available and
+  cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:53 "(A) Accept information other than documentation to verify an individual's eligibility when there is no reasonably available documentation; and"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:54 "but may establish criteria for requiring the individual to provide specific information considered sufficient to verify the individual's eligibility in the absence of reasonably available documentation."
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:535 "Prior to January 1, 2028, States may require documentation or accept other information (e.g.,"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:536 "self declaration under penalty of perjury) when there is no reliable information available to the"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:557 "Prior to 2028, states may accept self declaration under penalty of perjury in"
+- Note: The deck is agency guidance. Its slides 33 and 34 give the example for the years before 2028, and of the third
+  step of its hierarchy slide 34 says docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:559 "States must
+  accept other information when no" :560 "documentation is reasonably available (regardless of the year)." with no
+  example. The preamble leaves what is sufficient to the State, as at docs/domain/cms-2454-ifc/2026-11094.xml:1829
+  "the State must have a process to accept other information sufficient (as determined by the State)", and names a
+  statement for particular cases, such as :1871 "in the form of a statement or screening tool" on the disabled
+  individual a family caregiver cares for. For medical frailty, which § 435.557(b)(2) excepts, paragraph (f)(1)(i)
+  names before 2028 docs/domain/sources/federal-register/C1-2026-11094.xml:108 "accept a statement or other
+  information under penalty of perjury". § 435.952(c)(3) has the agency permit self-attestation case by case where
+  documentation does not exist or is not reasonably available; § 435.952 is increment 2.6c's under decision record
+  0025, which reads whether that paragraph reaches the requirement from 2028, and this question leaves that part to it.
+  Getting it wrong could go either way: a person with no documents, told their own word will do from 2028, may send
+  nothing more where their State requires specific information, and may not meet a requirement that applies to them,
+  and one told a statement never counts may give up on a requirement they meet. Lines 53 and 54 are on 91 FR 39028,
+  line 1829 on 91 FR 33400 and line 1871 on 91 FR 33403. What a State finds sufficient is the State's to say, and
+  whether what a person sends verifies their eligibility is the agency's determination.

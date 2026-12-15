@@ -9,7 +9,9 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
 - 2026-10-29: Massachusetts v. Oz, D. Mass. 1:26-cv-12962, was decided and dismissed in docket entries 147 to 149
   (ledger L1-11). Event: a new order. Rows: every row that cites entry 148 or 147. The States' motion presses the
   medically frail gate of § 435.554(c)(5)(i) and § 435.557(a)(vii), (a)(viii), (f) and (f)(1); (f) and (f)(1) now have
-  rows, and (a)(vii) and (a)(viii) wait for increment 2.6. Each topic holding a provision either suit challenges, in its
+  rows, and (a)(vii) and (a)(viii) have rows in increment 2.6a's topic on how the state verifies, named below.
+  (Corrected 2026-12-14: said "and (a)(vii) and (a)(viii) wait for increment 2.6"; read in the rows' Citation in
+  docs/domain/community-engagement-extract.md.) Each topic holding a provision either suit challenges, in its
   complaint or motion, checks both dockets first (decision record 0007). (Corrected 2026-10-23: said "The case
   challenges the medically frail rules. The research names no row in this topic it would change"; full review
   2026-10-23, corpus against source 9.) (Corrected 2026-10-29: said "2026-10-22: the summary judgment hearing in
@@ -57,6 +59,15 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `seasonal-average-is-the-6-months-before-the-month-assessed` and
   `seasonal-average-at-renewal-taken-for-each-month-assessed`. A new order on § 435.556(a) could reach them (an
   inference). (Added 2026-12-08; read in the rows' Recheck and Notes in docs/domain/community-engagement-extract.md.)
+  Rows also: the rows increment 2.6a adds, in the topic on how the state verifies, on § 435.557(a)(vii) and (a)(viii),
+  `reliable-information-includes-claims-adjudicated-in-preceding-12-months` and
+  `reliable-information-includes-encounter-data-for-preceding-12-months`, whose Notes quote entry 147 upholding them,
+  and the preamble row `state-must-use-payroll-claims-and-encounter-data-even-if-systems-must-be-built`;
+  each names in its Recheck an appeal, a stay or a new order in this case, or a ruling in Taylor v. Kennedy, on
+  § 435.557(a)(vii) or (a)(viii). (Added 2026-12-14; read in the rows' Recheck and Notes in
+  docs/domain/community-engagement-extract.md.)
+  At the checks of 2026-12-14, 01:57:30 to 02:09:17 and 13:22:54 to 13:37:26 UTC, RECAP held no entry after 151 and the
+  First Circuit no docket. (Added 2026-12-14; RECAP docket checks of 2026-12-14, not stored; decision record 0007.)
 - Taylor v. Kennedy, Jr., D. Md. 1:26-cv-03705 (ledger L1-12), which challenges the words Massachusetts v. Oz vacated,
   stable recovery in § 435.554(c)(5)(i)(B), and the 12-month limit and the one sworn statement of § 435.557(f)(1). Under
   its order of 2026-10-14, entry 28, the government's cross-motion is due 2026-11-03 and the last brief 2026-12-02, with
@@ -87,6 +98,18 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   Such an order is also an event of the item on the open questions that hold a working answer or an understanding, the
   last on this list, for "Does the vacatur of the impairment words in the definition of medically frail reach the states
   that did not sue, in CMS's practice?". (Added 2026-12-10; decision record 0023.)
+  Research L3 lists the 12-month window of § 435.557(a)(vii) and (a)(viii) among the case's claims, as well as that of
+  § 435.557(f)(1), the only one this item's first sentence names. (Added 2026-12-14; read in
+  docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:132.)
+  Rows also: `reliable-information-includes-claims-adjudicated-in-preceding-12-months`,
+  `reliable-information-includes-encounter-data-for-preceding-12-months` and
+  `state-must-use-payroll-claims-and-encounter-data-even-if-systems-must-be-built`, the rows increment 2.6a adds on
+  § 435.557(a)(vii) and (a)(viii) and the preamble on them, whose Recheck names a ruling in this case on them. (Added
+  2026-12-14; read in the rows' Recheck in docs/domain/community-engagement-extract.md.)
+  On 2026-12-14 RECAP held entries 85 to 88, filed from 2026-12-03 to 2026-12-09: a motion for leave to file an amicus
+  brief, a disclosure statement, a response in opposition to that motion and a notice of administrative-record
+  materials. None is an order on a challenged provision, and RECAP held no entry after 88. (Added 2026-12-14; RECAP
+  docket check of 2026-12-14, entries 85 to 88 by their descriptions, not stored.)
 - 2026-12-28: the time to appeal Massachusetts v. Oz ends for any party, 60 days after the judgment under Federal
   Rule of Appellate Procedure 4(a)(1)(B), unless another party's notice of appeal, a motion, an extension or a
   reopening gives more, so a check on or after that day records what the docket held and does not say the ruling
@@ -101,6 +124,11 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   working answer or an understanding, the last on this list, for "Does the vacatur of the impairment words in the
   definition of medically frail reach the states that did not sue, in CMS's practice?". (Added 2026-12-10; decision
   record 0023.)
+  Rows also: `reliable-information-includes-claims-adjudicated-in-preceding-12-months` and
+  `reliable-information-includes-encounter-data-for-preceding-12-months`, whose Notes say the court upheld
+  § 435.557(a)(vii) and (a)(viii), and `state-must-use-payroll-claims-and-encounter-data-even-if-systems-must-be-built`,
+  whose Recheck names an appeal in this case on them; an appeal on Count II could reach them (an inference). (Added
+  2026-12-14; read in the rows' Recheck and Notes in docs/domain/community-engagement-extract.md.)
 - A motion to alter or amend the judgment in Massachusetts v. Oz under Federal Rule of Civil Procedure 59(e), due by
   2026-11-27, since the 28 days after the judgment end on Thanksgiving Day, or another motion that Federal Rule of
   Appellate Procedure 4(a)(4)(A) lists. A timely one would have the time to appeal run from the order disposing of the
@@ -123,6 +151,11 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   Such a stay or reversal is also an event of the item on the open questions that hold a working answer or an
   understanding, the last on this list, for "Does the vacatur of the impairment words in the definition of medically
   frail reach the states that did not sue, in CMS's practice?". (Added 2026-12-10; decision record 0023.)
+  Rows also: `reliable-information-includes-claims-adjudicated-in-preceding-12-months`,
+  `reliable-information-includes-encounter-data-for-preceding-12-months` and
+  `state-must-use-payroll-claims-and-encounter-data-even-if-systems-must-be-built`, whose Recheck names a stay in this
+  case on § 435.557(a)(vii) or (a)(viii); a reversal of the judgment on Count II could reach them (an inference). (Added
+  2026-12-14; read in the rows' Recheck and Notes in docs/domain/community-engagement-extract.md.)
 - A supplemental interim final rule, which the government told the court CMS was likely to issue to reimpose the
   provisions if the court vacated them (docket entry 142, ECF page 19, not stored; decision record 0013). Rows and
   places: `medically-frail-defined`, `medically-frail-impairment-phrase-vacated`, the five group rows, from
@@ -334,11 +367,13 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   notice", on conditions it names. (Corrected 2026-12-01: said "2026-11-16: CMS and the Department of Education's
   Federal Student Aid publish notice of a new matching program", "Privacy Act; Matching Program" and "Event: its
   publication, and the matching program's start."; Federal Register API, read 2026-12-01, not stored.) Rows: none yet;
-  it bears on the rows on verification that increment 2.6b writes, since the match reports an enrollment status that
+  it bears on the verification rows of increments 2.6b and 2.6c, since the match reports an enrollment status that
   the school or institution determines under 42 CFR 435.552(c), school-determines-enrollment-status. (Corrected
   2026-12-01: said "it bears on the rows on school and on verification that increments 2.4 and 2.6b write."; the
   notice, 91 FR 73601 to 73602, read 2026-12-01, not stored, gives the match as a way to verify enrollment.) (Added
-  2026-11-13; the Federal Register's public inspection copy, read 2026-11-13, not stored.)
+  2026-11-13; the Federal Register's public inspection copy, read 2026-11-13, not stored.) (Corrected 2026-12-14: said
+  "the rows on verification that increment 2.6b writes"; decision record 0025, which gives the preamble's section
+  II.I.6 on verifying each activity, school among them, to increment 2.6c.)
 - A final rule or a further correction notice for the interim final rule. Rows: every row citing a section the
   interim final rule adds or amends, 42 CFR 435.550 through 435.563 among them, and every row whose Tier is
   preamble, all of which rest on the interim final rule's preamble. (Corrected 2026-11-14: said "Every row citing
@@ -583,6 +618,47 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   ineligible for failing to show community engagement have coverage for the months before the month of application?".
   (Added 2026-12-09; decision record 0022; read in docs/domain/sources/cms/cib-2026-11-18.txt:482, :484, :485 and :516,
   and in the rows' Recheck in docs/domain/community-engagement-extract.md.)
+- An amendment of 42 CFR 435.952 on eCFR, stored as of 2026-12-10 in
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml, which eCFR gave as last amended 2024-06-03. Event: eCFR shows
+  an amendment of the section. Rows: the rows of the topic on how the state verifies whose Notes quote the stored
+  section, `state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible`,
+  `before-2028-state-may-require-documentation-or-accept-other-information`,
+  `person-must-have-chance-to-furnish-information-before-denial-on-reliable-information` and
+  `person-not-required-to-send-documentation-unless-reliable-information-could-not-verify`, the second and third of
+  which name the amendment in their Recheck; and increment 2.6c's rows on the section when they land (decision record
+  0025). (Added 2026-12-14; read in the rows' Notes and Recheck in docs/domain/community-engagement-extract.md and in
+  the manifest entry of the stored section.)
+- 2028-01-01: 42 CFR 435.557(b)(2)(ii) applies from this date, and (b)(2)(i), which applies before it, no longer does.
+  No row changes on the date: each states its paragraph's date, and a session answering on or after it applies
+  (b)(2)(ii). Rows: `before-2028-state-may-require-documentation-or-accept-other-information`,
+  `from-2028-state-must-require-documentation-whenever-reasonably-available`,
+  `from-2028-documentation-generally-required-unless-none-exists-or-is-reasonably-available`,
+  `through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available`,
+  `cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028` and
+  `cms-deck-verification-hierarchy-data-then-documentation-then-other-information`, each of whose Recheck names the
+  date. Open questions: "Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State that
+  requires documentation under 42 CFR 435.557(b)(2)(i)?" and "Until when may a State accept other information to
+  verify a dependent's relationship for the travel hardship when documentation is reasonably available?". (Added
+  2026-12-14; read in docs/domain/sources/federal-register/C1-2026-11094.xml:50 and :51, and in the rows' Recheck in
+  docs/domain/community-engagement-extract.md.)
+- CMS guidance on verifying compliance under 42 CFR 435.557, such as an FAQ, a community engagement verification plan
+  template or its instructions, or a model request for information; and CMS's informational bulletin of 2025-12-08 on
+  section 71119, https://www.medicaid.gov/federal-policy-guidance/downloads/cib12082025.pdf, which research L2 lists as
+  read in part and the corpus has not stored; whether it speaks to verification was not read for this topic. Event: such
+  guidance published, or the bulletin read. Rows: the 45 rows of the topic on how the state verifies, from
+  `period-of-enrollment-defined` to
+  `burden-estimate-56-percent-due-for-renewal-verified-ex-parte-and-8-8-million-provide-information`, 37 of which name
+  CMS guidance in their Recheck. (Added 2026-12-14; read in docs/domain/research/2026-10-16-policy/L2-cms-guidance.md:46
+  and in the rows' Recheck in docs/domain/community-engagement-extract.md.)
+  On 2026-12-14 a document that may be such guidance was found: "Key Functional Requirements for Community Engagement
+  Implementation", its footer "Updated Aug. 2026", at
+  https://enterprise-cmcs.github.io/wftca/documents/Post-IFC_MVP_Refresh_Final.pdf, fetched at 2026-12-14T17:18:55Z,
+  SHA-256 8b55ed12fdf70afcefe2349b4f15153a9a9ffbce300c17f6e8291f79692d6078, and not stored. Its author is not named on
+  its face; that it is CMS's is an inference from its address, in the enterprise-cmcs GitHub organization. Read against
+  the 45 rows on 2026-12-14, it changes none of them and narrows no open question further than CMS's overview slide deck
+  of 2026-07-27 does; whether to store it is for increment 2.6c's inventory, under decision records 0015 and 0022.
+  (Added 2026-12-14; full review 2026-12-14, corpus R3-8; read in the copy fetched at 2026-12-14T17:18:55Z, lines 2, 6
+  to 8 and 28.)
 - A published text, from CMS, a court or a state, that speaks to an open question holding a working answer or an
   understanding (decision record 0023). Event: such a text on any of these: "Are the 5 days after which a notice of
   noncompliance or a notice of action counts as received counted as calendar days?", "Is the date a notice of

@@ -11,10 +11,10 @@ from urllib.parse import quote
 from corpus_check.constants import STATE_ELECTION
 
 from .constants import (
-    CCR_DRAFT_PART, CCR_DRAFT_SOURCE, CCR_PART, CCR_SOURCE, CFR_LISTED, CFR_PARAGRAPH, CFR_PART, CFR_SECTION_SIGN,
-    CFR_TITLE, CFR_TITLE_42, CFR_URL, COURT_CASES, DOCKET_ENTRY_PART, EMAIL, FR_PART, FR_URL, GOOGLE_FORM_FOR,
-    ISSUE_FORM, NOT_RECORDED, PUBLIC_LAW_PART, PUBLIC_LAW_URL, SMD_PART, SMD_SOURCE, SSA_PART, SSA_URL, USC_PART,
-    USC_SOURCE,
+    CCR_DRAFT_PART, CCR_DRAFT_SOURCE, CCR_PART, CCR_SOURCE, CFR_DEFINITIONS, CFR_LISTED, CFR_PARAGRAPH, CFR_PART,
+    CFR_SECTION_SIGN, CFR_TITLE, CFR_TITLE_42, CFR_URL, COURT_CASES, DOCKET_ENTRY_PART, EMAIL, FR_PART, FR_URL,
+    GOOGLE_FORM_FOR, ISSUE_FORM, NOT_RECORDED, PUBLIC_LAW_PART, PUBLIC_LAW_URL, SMD_PART, SMD_SOURCE, SSA_PART, SSA_URL,
+    USC_PART, USC_SOURCE,
 )
 
 IF_WRONG = {
@@ -64,7 +64,11 @@ def heading_anchor(heading: str) -> str:
 
 
 def section_address(title: str, section: str, paragraph: str) -> str:
-    """The eCFR's current page for a section of the title, at the paragraph, such as (c)(2), if one is given."""
+    """The eCFR's current page for a section of the title, at the paragraph, such as (c)(2), if one is given. An item
+    of a definitions paragraph in CFR_DEFINITIONS is at the definitions paragraph."""
+    definitions = CFR_DEFINITIONS.get((title, section))
+    if definitions is not None and paragraph.startswith(definitions + "("):
+        paragraph = definitions
     address = CFR_URL.format(title, section)
     return address + CFR_PARAGRAPH.format(quote(section + paragraph, safe="")) if paragraph else address
 

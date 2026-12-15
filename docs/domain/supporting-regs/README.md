@@ -44,7 +44,7 @@ where the individual:
 > decide whether a person is required to file for a taxable year beginning in 2026 is the open question "Which test
 > and which amounts decide whether a person is required to file a tax return under 26 U.S.C. 6012(a)(1) for a taxable
 > year beginning in 2026, as 42 CFR 435.603(d)(2) uses it?" in docs/domain/open-questions.md; read in
-> docs/domain/open-questions.md:2150.)
+> docs/domain/open-questions.md:2159.) (Corrected 2026-12-14: said ":2150"; full review 2026-12-14, red team R4-7.)
 
 **(d)(3) — STATE OPTION.** Household income **may, at State option, also include actually available cash
 support, exceeding nominal amounts,** provided by the person claiming the individual as a tax dependent. (Added
@@ -64,30 +64,31 @@ income under IRC § 36B(d)(2)(B)**, with three exceptions:
 1. **Lump sums** are counted as income **only in the month received**.
 2. **Scholarships, awards, and fellowship grants used for education** and not for living expenses are
    **excluded**.
-3. **Six categories of American Indian / Alaska Native income are excluded**: Alaska Native Corporation and
-   Settlement Trust distributions; distributions from restricted trust property; rents, leases, rights of
-   way, royalties, usage rights, and natural-resource extraction from such lands or federally protected
-   off-reservation rights; distributions from real property ownership interests related to natural resources
-   near a reservation; payments from ownership or usage rights in items of religious, spiritual, traditional,
-   or cultural significance, or rights supporting subsistence or a traditional lifestyle; and BIA student
-   financial assistance. (Added 2026-12-13: the list is a summary, and the rows on (e)(3), such as
-   federally-restricted-trust-property-distributions-excluded and
+3. **Six categories of American Indian / Alaska Native income are excluded**: Alaska Native Corporation and Settlement
+   Trust distributions; distributions from restricted trust property; rents, leases, rights of way, royalties, usage
+   rights, and natural-resource extraction from such lands or federally protected off-reservation rights; distributions
+   from real property ownership interests related to natural resources near a reservation; payments from ownership or
+   usage rights in items of religious, spiritual, traditional, or cultural significance, or rights supporting
+   subsistence or a traditional lifestyle; and BIA student financial assistance. (Added 2026-12-13: the list is a
+   summary, and the rows on (e)(3), such as federally-restricted-trust-property-distributions-excluded and
    natural-resource-property-distributions-on-or-near-reservation-excluded, give each category in the rule's words;
    whether the exceptions leave income out for anyone who receives it, or only for American Indians and Alaska Natives,
    is the open question "Do the American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3) leave income out
    for anyone who receives it, or only for American Indians and Alaska Natives?" in docs/domain/open-questions.md, which
    CMS's 2012 preamble narrows; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 to :33,
-   docs/domain/sources/federal-register/2012-6560.xml:2382 and docs/domain/open-questions.md:2370.)
+   docs/domain/sources/federal-register/2012-6560.xml:2382 and docs/domain/open-questions.md:2381.) (Corrected
+   2026-12-14: said ":2370", two lines before its question's heading on main; full review 2026-12-14, red team R4-7.)
 
-> **§ 36B(d)(2)(B) is the ACA premium-tax-credit MAGI definition:** adjusted gross income increased by
-> excluded foreign earned income, tax-exempt interest, and **the portion of Social Security benefits not
-> included in gross income.** That last clause is why **SSDI generally counts** — including the non-taxable
-> portion. **SSI is Title XVI, is not a Social Security benefit under Title II, and is not counted.**
-> (Added 2026-12-13: CMS's guidance on MAGI lists SSI as not taxable,
-> cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi; that it is paid under title XVI is
-> an inference in social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit; they answer
-> the question "Does supplemental security income count in the MAGI-based income tested for community engagement?"; read
-> in docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2242.)
+> **§ 36B(d)(2)(B) is the ACA premium-tax-credit MAGI definition:** adjusted gross income increased by excluded foreign
+> earned income, tax-exempt interest, and **the portion of Social Security benefits not included in gross income.** That
+> last clause is why **SSDI generally counts** — including the non-taxable portion. **SSI is Title XVI, is not a Social
+> Security benefit under Title II, and is not counted.** (Added 2026-12-13: CMS's guidance on MAGI lists SSI as not
+> taxable, cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi; that it is paid under
+> title XVI is an inference in
+> social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit; they answer the question
+> "Does supplemental security income count in the MAGI-based income tested for community engagement?"; read in
+> docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2251.) (Corrected 2026-12-14:
+> said ":2242"; full review 2026-12-14, red team R4-7.)
 
 ### 1.3 Household composition — (f) · asymmetric and per-person
 
@@ -125,16 +126,15 @@ docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:49.)
 
 ### 1.4 No asset test — (g)
 
-The agency **must not** apply any assets or resources test, and **must not** apply income or expense
-disregards under sections 1902(r)(2) or 1931(b)(2)(C), or otherwise under title XIX of the Act, except as provided in
-paragraph (d)(1) of § 435.603, as printed. (Corrected 2026-12-13: said "disregards except the 5% FPL disregard."; read
-in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:52.) (Added 2026-12-13: the subtraction of 5 percentage
-points of the Federal poverty level is in (d)(4),
-five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group; whether it applies to the monthly income
-tested for community engagement is the open question "Does the subtraction of 5 percentage points of the federal
-poverty level in 42 CFR 435.603(d)(4) apply to the monthly income tested for community engagement?" in
-docs/domain/open-questions.md; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:19 and
-docs/domain/open-questions.md:2119.)
+The agency **must not** apply any assets or resources test, and **must not** apply income or expense disregards under
+sections 1902(r)(2) or 1931(b)(2)(C), or otherwise under title XIX of the Act, except as provided in paragraph (d)(1) of
+§ 435.603, as printed. (Corrected 2026-12-13: said "disregards except the 5% FPL disregard."; read in
+docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:52.) (Added 2026-12-13: the subtraction of 5 percentage points of
+the Federal poverty level is in (d)(4), five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group;
+whether it applies to the monthly income tested for community engagement is the open question "Does the subtraction of 5
+percentage points of the federal poverty level in 42 CFR 435.603(d)(4) apply to the monthly income tested for community
+engagement?" in docs/domain/open-questions.md; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:19 and
+docs/domain/open-questions.md:2128.) (Corrected 2026-12-14: said ":2119"; full review 2026-12-14, red team R4-7.)
 
 > **Product constraint: HourKeep should never ask about assets or savings.** It is not part of this
 > determination and collecting it would be both useless and invasive.

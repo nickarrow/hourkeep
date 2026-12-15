@@ -546,6 +546,19 @@ class CitationLinkTest(unittest.TestCase):
             with self.subTest(citation=citation):
                 self.assertLinks(citation, citation)
 
+    def test_an_item_of_the_definitions_of_42_cfr_435557_links_to_paragraph_a(self):
+        # eCFR's page for the section gives (a)'s items ids by the defined term, and none by the item's number.
+        section = "https://www.ecfr.gov/current/title-42/section-435.557"
+        self.assertLinks("42 CFR 435.557(a)(vii); 91 FR 39028",
+                         "[42 CFR 435.557(a)(vii)](" + section + "#p-435.557%28a%29); "
+                         "[91 FR 39028](https://www.federalregister.gov/citation/91-FR-39028)")
+        self.assertLinks("42 CFR 435.557(a)", "[42 CFR 435.557(a)](" + section + "#p-435.557%28a%29)")
+        self.assertLinks("42 CFR 435.557(b)(2)(i)",
+                         "[42 CFR 435.557(b)(2)(i)](" + section + "#p-435.557%28b%29%282%29%28i%29)")
+        self.assertEqual(
+            load_generator().links.cite_in_text("The 12 months of 42 CFR 435.557(a)(viii) count back."),
+            "The 12 months of [42 CFR 435.557(a)(viii)](" + section + "#p-435.557%28a%29) count back.")
+
     def test_a_28_cfr_reference_in_text_links_to_title_28_and_no_bare_section_after_it_links(self):
         self.assertEqual(
             load_generator().links.cite_in_text("28 CFR 35.108(b) and 435.554 apply."),

@@ -85,6 +85,10 @@ CFR_PART = re.compile(r"\b(42|28|44|29) CFR (\d+\.\d+)((?:\([A-Za-z0-9]+\))*)[^\
 CFR_TITLE_42 = "42"
 CFR_URL = "https://www.ecfr.gov/current/title-{}/section-{}"
 CFR_PARAGRAPH = "#p-{}"  # eCFR's id for a paragraph, the section and paragraph percent-encoded
+# eCFR gives the items of 42 CFR 435.557(a), its definitions, ids by the defined term, such as
+# p-435.557(a)(Reliable%20information%20available%20to%20the%20State)(vii), and none by the item's number, so a
+# citation of an item, such as 42 CFR 435.557(a)(vii), links to the definitions paragraph itself.
+CFR_DEFINITIONS = {(CFR_TITLE_42, "435.557"): "(a)"}
 # In an open question's text, a 42 CFR reference, and not a 28 CFR one, may be followed by a list of bare sections,
 # as in "42 CFR 431.211, 431.221 and 431.231", and may be shortened to a section sign, as in "§ 431.206(c)(2)". Both
 # link to title 42 only for a section in parts 400 to 499, which hold the Medicare and Medicaid rules the corpus
@@ -819,6 +823,152 @@ ORIENTATION = {
         "whether a household member is expected to be required to file a tax return, and whether the income is enough "
         "to meet the requirement are the agency's determination."
     ),
+    "how-the-state-verifies": (
+        "This page holds how the State verifies three things for the Medicaid work requirements, also called "
+        "community engagement. The first is that an applicable individual has demonstrated community engagement. "
+        "An applicable individual is an individual who is not a specified excluded individual as defined at § "
+        "435.554 and who is described in paragraph (a) or paragraph (b) of § 435.551, in "
+        "applicable-individual-defined. The second is that an applicable individual is deemed to have "
+        "demonstrated it. A State must deem an applicable individual to have demonstrated community engagement "
+        "for a month in which one of the mandatory exceptions of § 435.553 applies to them, in "
+        "mandatory-exception-deemed-to-have-met-the-requirement-for-the-month. At State option, it may also do so "
+        "for a month in which, for all or part of it, they experience one of the hardship events of § 435.555(d), "
+        "in state-may-elect-the-short-term-hardship-exception. The third is that an individual is a specified "
+        "excluded individual. An individual is a specified excluded individual if he or she meets one of the "
+        "categories listed in § 435.554(c), in specified-excluded-individual-meets-one-category. Community "
+        "engagement is not a condition of eligibility for specified excluded individuals, in "
+        "specified-excluded-individual-not-subject-to-community-engagement.\n\n"
+        "The rules are in 42 CFR 435.557(a), (b) and (c), as the correction of June 29, 2026 prints them. "
+        "Paragraph (a) defines period of enrollment and reliable information available to the State. Paragraph "
+        "(b) has the State check that information before asking the person, identify its data sources and "
+        "document them in its verification plan. It also says when the State must seek more from the person, what "
+        "it may require, what it must accept, and from whom and how. Paragraph (c) sets the order of checks at "
+        "application and renewal. The page also holds the preamble's reading of those paragraphs and slides 32 to "
+        "34 of CMS's overview slide deck of July 27, 2026 on the interim final rule. It also holds the preamble's "
+        "estimate of how many people due for renewal will need to provide information.\n\n"
+        "The agency must establish processes to use reliable information available to the State to verify these "
+        "things before requesting additional information from the individual, in "
+        "state-must-verify-from-reliable-information-before-asking-the-person. Reliable information available to "
+        "the State means information necessary for determining eligibility to which the agency has access or "
+        "should have access, in reliable-information-available-to-the-state-defined. It includes, but is not "
+        "limited to, information from other State or local agencies, information in the State's eligibility "
+        "system, information in the individual's case record and payroll data. It also includes information from "
+        "electronic data sources the agency has determined to be effective, as documented in its verification "
+        "plan. It includes information from Federal agencies and other data sources provided through the "
+        "electronic service established by the Secretary. It includes claims relevant to the individual that have "
+        "been adjudicated in the preceding 12 months, including those that have been paid, pended or denied. And "
+        "it includes encounter data, as relevant to the individual, for the preceding 12 months. These four are "
+        "in the rows after it. The agency must identify data sources that provide reliable information and "
+        "document its policies and procedures for verifying compliance in its verification plan under 42 CFR "
+        "435.945(j). It must request and use information from the data sources it identifies and documents. Both "
+        "are in state-must-identify-data-sources-of-reliable-information and the rows after it.\n\n"
+        "At application and renewal, the State may not limit the reliable information it checks to specific "
+        "activities, exceptions or exclusions. It must continue to check until it verifies whether an individual "
+        "who appears to be an applicable individual has demonstrated community engagement, is deemed to have "
+        "demonstrated it, or is a specified excluded individual, in "
+        "state-must-not-limit-reliable-information-checked-and-must-check-until-verified. At application and "
+        "renewal, where the State must verify compliance or deemed compliance for the period specified at § 435.556, "
+        "the agency must attempt to verify using all reliable "
+        "information available to the State for all relevant months before requesting additional information from "
+        "the individual, in state-must-try-all-reliable-information-for-all-relevant-months-before-asking. Only "
+        "after checking all of it without successfully verifying compliance, deemed compliance or specified "
+        "excluded individual status may the agency request additional information from the individual and "
+        "initiate the noncompliance procedures under § 435.558, as appropriate, in "
+        "state-may-ask-and-start-noncompliance-procedures-only-after-checking-all-reliable-information. An "
+        "individual must not be required to provide documentation or other additional information unless "
+        "information needed by the agency could not be verified using reliable information available to the "
+        "State, in person-not-required-to-send-documentation-unless-reliable-information-could-not-verify. That "
+        "includes when there is no reliable information available to the State or the reliable information is not "
+        "reasonably compatible with the information provided by or on behalf of the individual. The agency must "
+        "determine that an individual is a specified excluded individual whenever it has sufficient information "
+        "to determine they qualify as such, in "
+        "state-must-apply-an-exclusion-whenever-it-has-sufficient-information. It must do so regardless of "
+        "whether they also demonstrate community engagement or meet the criteria for an exception.\n\n"
+        "In Massachusetts v. Oz, D. Mass. 1:26-cv-12962, the court's memorandum upheld (a)(vii) and (a)(viii), on "
+        "claims and encounter data for the preceding 12 months, against the States' objections. A ruling that "
+        "upholds a provision changes no row. The memorandum describes them as limits for verifying medical "
+        "frailty. But the definition's opening words reach every verification under §§ 435.550 through 435.563, "
+        "and the rows pick no side on that description. Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges "
+        "the 12 months. The rows' Notes say where each suit stood at the docket check of December 14, 2026. Which "
+        "date the 12 months count back from is an open question.\n\n"
+        "When there is no reliable information available to the State, or that information is not reasonably "
+        "compatible with the information provided by or on behalf of the individual, the agency must seek "
+        "additional information from the individual, in "
+        "state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible. That "
+        "paragraph excepts verifying that an individual is medically frail or otherwise has special medical "
+        "needs, as defined at § 435.554(c)(5), and is subject to § 435.557(g)(1). Its exception, its condition "
+        "and the two circumstances it names apply to each rule of paragraph (b)(2) that follows. What makes the "
+        "State's information reasonably compatible with what a person says, and whether the rule for income in § "
+        "435.952(c)(1) reaches hours, is an open question. Before January 1, 2028, the agency may require "
+        "documentation or accept other information as provided in § 435.952(c), in "
+        "before-2028-state-may-require-documentation-or-accept-other-information. The preamble says States may do "
+        "so even if documentation is reasonably available, through December 31, 2027, in "
+        "through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available. "
+        "Whether, before 2028, the limit on documentation in § 435.952(c)(2)(ii) reaches a State that requires "
+        "documentation under § 435.557(b)(2)(i) is an open question. Beginning on January 1, 2028, the agency "
+        "must require documentation whenever documentation is reasonably available, in "
+        "from-2028-state-must-require-documentation-whenever-reasonably-available. What makes documentation "
+        "reasonably available is an open question. The preamble's examples of reasonably available documentation "
+        "include paystubs, a document from a community service organization that shows the hours an individual "
+        "volunteered, and transcripts or class schedules. They also include a document from the Department of "
+        "Veterans Affairs showing disability status and approval notices from SNAP or TANF, in "
+        "documentation-generally-reasonably-available-such-as-paystubs. The agency must accept information other "
+        "than documentation when there is no reasonably available documentation, in "
+        "state-must-accept-other-information-when-no-documentation-is-reasonably-available. It may not deny or "
+        "terminate eligibility solely because the individual is unable to produce documentation where none exists "
+        "or is reasonably available, in "
+        "no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available. Read as "
+        "printed, the word none is the subject of both verbs, so those words say where none exists or none is "
+        "reasonably available. That is a reading, and the row keeps the printed words. Whether a person's own "
+        "statement is information other than documentation, and whether it must be made under penalty of perjury, "
+        "is an open question.\n\n"
+        "The rows before-2028-state-may-require-documentation-or-accept-other-information, "
+        "through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available "
+        "and cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028 give that latitude "
+        "until 2028. The preamble's passage on verifying the relationship to a dependent for the travel hardship "
+        "of § 435.555(d)(4) describes it as running through January 31, 2027. Until when a State may accept other "
+        "information to verify a dependent's relationship for the travel hardship when documentation is "
+        "reasonably available is an open question, and this page picks no side.\n\n"
+        "Before terminating or denying eligibility based on reliable information available to the State, the "
+        "agency must comply with §§ 435.558 and 435.952(d), in "
+        "person-must-have-chance-to-furnish-information-before-denial-on-reliable-information. It must also give "
+        "individuals the opportunity to furnish the information and documentation required to verify their "
+        "compliance, deemed compliance or specified excluded individual status. It must accept information and "
+        "documentation from the individuals and via the modalities specified at § 435.907(a), in "
+        "state-must-accept-information-from-the-individuals-and-by-the-modalities-of-the-application. The "
+        "preamble says the State must allow these people to submit any required information, in "
+        "who-may-submit-information-and-how. They are the individual, and an adult who is in the individual's "
+        "household, as defined in § 435.603(f), or family, as defined in section 36B(d)(1) of the Internal "
+        "Revenue Code. They are also an authorized representative, or, if the individual is incapacitated, "
+        "someone acting responsibly for the individual. They may use any of the modalities through which States "
+        "must accept applications, including online, by phone, by mail, in person or via other commonly available "
+        "electronic means.\n\n"
+        "The preamble estimates, from State-reported renewal data from calendar year 2025, that approximately 56% "
+        "of the approximately 20 million applicable individuals due for renewal will have their compliance with, "
+        "or exception or exclusion from, the requirement verified ex parte, in "
+        "burden-estimate-56-percent-due-for-renewal-verified-ex-parte-and-8-8-million-provide-information. It "
+        "estimates that the remaining 44%, or 8.8 million beneficiaries, will need to provide information to the "
+        "State. The estimate is for applicable individuals due for renewal, not for applicants. It is a count "
+        "across States, not a statement about any one person.\n\n"
+        "The rest of § 435.557 is on other pages. Paragraph (d), on checks between renewals, is on the page on "
+        "which months are checked, starting at state-may-check-more-often-than-each-renewal. Paragraph (f), on "
+        "verifying medical frailty, is on the page on people who are medically frail, starting at "
+        "frailty-verified-first-from-reliable-information. Paragraph (g), on verifying exceptions, is on the page "
+        "on exceptions for a month, starting at mandatory-exception-verified-as-paragraph-b2-says. Paragraph (e), "
+        "on the electronic data service established by the Secretary, has no rows yet. A later update to this "
+        "page will add rows on it, on the State's data sources under §§ 435.945 and 435.949 and on its "
+        "verification plan. That update is increment 2.6b. A later page, on what a person may be asked for, and "
+        "how each activity and exclusion is verified, will hold the rules of 42 CFR 435.952 on what a person may "
+        "be asked for. It will also hold the preamble on verifying each activity and each exclusion. That page is "
+        "increment 2.6c's. Until it lands, the rows here name § 435.952 in their rules only where their "
+        "paragraphs do, quote it in their notes, and state no rule of it.\n\n"
+        "Whether the State's information shows that a person met the requirement, was deemed to have met it or is "
+        "a specified excluded individual is the agency's determination. So are whether that information is "
+        "reasonably compatible with what the person said, whether documentation is reasonably available to them "
+        "and whether what they send is enough. Where a rule turns on a choice the State makes, such as which data "
+        "sources it finds effective or whether it requires documentation or accepts other information before "
+        "2028, the row's State election says so."
+    ),
 }
 # The open questions an orientation names, keyed by topic file, each by its title, in the order the words "open
 # question" stand in the orientation; each of those links to its question's heading on the open questions page. An
@@ -941,6 +1091,19 @@ ORIENTATION_QUESTIONS = {
         "income tested for community engagement?",
         "Which test and which amounts decide whether a person is required to file a tax return under 26 U.S.C. "
         "6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses it?",
+    ),
+    "how-the-state-verifies": (
+        "Which date do the 12 months of claims and encounter data in 42 CFR 435.557(a)(vii) and (a)(viii) count back "
+        "from?",
+        "What makes the State's reliable information reasonably compatible with what a person says under 42 CFR "
+        "435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?",
+        "Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State that requires "
+        "documentation under 42 CFR 435.557(b)(2)(i)?",
+        "What makes documentation reasonably available under 42 CFR 435.557(b)(2)?",
+        "Is a person's own statement information other than documentation under 42 CFR 435.557(b)(2), and must it be "
+        "made under penalty of perjury?",
+        "Until when may a State accept other information to verify a dependent's relationship for the travel hardship "
+        "when documentation is reasonably available?",
     ),
 }
 
@@ -1088,5 +1251,8 @@ START_HERE = {
         "gross-income-is-all-income-from-whatever-source-derived",
         "unemployment-compensation-is-in-gross-income",
         "social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit",
+    ),
+    "how-the-state-verifies": (
+        "burden-estimate-56-percent-due-for-renewal-verified-ex-parte-and-8-8-million-provide-information",
     ),
 }

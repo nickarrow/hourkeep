@@ -48,27 +48,25 @@ folded in and for content this extract still omits.
 
 ## 0. The three-tier status model
 
+Now rows specified-excluded-individual-not-subject-to-community-engagement,
+assessment-not-applied-to-specified-excluded-individuals,
+mandatory-exception-deemed-to-have-met-the-requirement-for-the-month,
+inmate-in-the-3-months-before-the-month-is-a-mandatory-exception,
+specified-excluded-individuals-are-not-deemed-compliant, state-may-elect-the-short-term-hardship-exception,
+hardship-exception-not-applied-to-specified-excluded-individuals,
+state-must-apply-an-exclusion-whenever-it-has-sufficient-information,
+specified-excluded-individual-is-a-mandatory-exception,
+mandatory-exception-covers-a-reviewed-month-after-an-exclusion-ends in docs/domain/community-engagement-extract.md
+(2026-12-14).
+
 This is the single most important structural fact. HourKeep currently has one flat `isExempt`
-boolean. The rule has **three legally distinct statuses** with different effects.
+boolean. (Unverified 2026-12-14: no stored source holds this; searched the repository with git grep for "isExempt",
+found only in this file and a research record.)
 
-| Tier | CFR | Term | Legal effect | Key consequence |
-|---|---|---|---|---|
-| 1 | § 435.554 | **Specified excluded individual** | **Not an applicable individual at all.** Community engagement is not a condition of eligibility | State is **prohibited** from assessing compliance (§ 435.556(c)). Takes precedence over everything |
-| 2 | § 435.553 | **Mandatory exception** | Still an applicable individual, but **deemed to have demonstrated** community engagement for a month | Applies per-month: under (a), for **part or all** of a month; under (b), for a month if the individual was an inmate of a public institution at any point in the 3-month period ending on its first day (Corrected 2026-11-13: said "Applies per-month, for **part or all** of a month"; read in docs/domain/cms-2454-ifc/2026-11094.xml:3624 and :3629.) |
-| 3 | § 435.555 | **Optional short-term hardship exception** | Deemed to have demonstrated, **at State option only** | Must not be applied to specified excluded individuals (§ 435.555(f)) |
-
-Ordering rule (§ 435.557(c)(2)): the agency **must** determine specified excluded status whenever it
-has sufficient information, **regardless of whether the individual also demonstrates community
-engagement** or meets an exception. Exclusion always wins.
-
-Interaction (§ 435.553(a)(4)): having been a specified excluded individual for part or all of a month
-**is itself** a mandatory exception for that month, for an applicable individual; the State must not deem compliant
-a person who is a specified excluded individual in the month of application, when it processes the renewal or, if
-elected by the State, at the time of a more frequent verification of compliance.
-(Corrected 2026-11-13: said "being a specified excluded individual **is itself** a mandatory exception."; read in
-docs/domain/cms-2454-ifc/2026-11094.xml:3628, :1329, :737 and :739.) So when someone loses exclusion status, they are
-deemed compliant for every month in the review period during which they were excluded. This is the rule's main
-transition protection.
+So when someone loses exclusion status, they are deemed compliant for every month in the review period during which
+they were excluded. This is the rule's main transition protection. (Unverified 2026-12-14: the first sentence is
+mandatory-exception-covers-a-reviewed-month-after-an-exclusion-ends, and no stored source holds the second; searched
+docs/domain/cms-2454-ifc/2026-11094.xml for "transition protection" and for "transition" near "protect".)
 
 ---
 
@@ -259,7 +257,8 @@ outside agriculture and holiday retail whose work comes only at certain seasons 
 docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:68.)
 
 The IFC provides no verification rule for seasonal-worker status anywhere. (Added 2026-12-08: no row covers this yet;
-the rows on verification are increments 2.6a's and 2.6b's.)
+the rows on verification are increments 2.6a's and 2.6b's.) (Added 2026-12-14: the preamble on verifying each
+activity, its section II.I.6, is increment 2.6c's, not 2.6a's; decision record 0025.)
 
 ---
 
@@ -342,6 +341,8 @@ docs/domain/community-engagement-extract.md (2026-10-29).
   accept** an attestation of pregnancy or postpartum entitlement unless it holds information that is not reasonably
   compatible with it. No document needed. The preamble says so at 91 FR 33408; how a State verifies an exclusion is
   § 435.557, which increment 2.6 rows. (Added 2026-10-29; read in docs/domain/cms-2454-ifc/2026-11094.xml:1988.)
+  (Added 2026-12-14: § 435.956(e), and the preamble on verifying each exclusion, its section II.I.7, are increment
+  2.6c's, and § 435.557(a) to (c) are increment 2.6a's; decision record 0025.)
 
 ---
 
@@ -435,89 +436,75 @@ period." This is the cleanest statement of why Tier 1 differs categorically from
 
 ### 7.1 Reliable information available to the State — § 435.557(a)
 
-Information the agency has or **should have** access to, including but not limited to:
-(i) approved electronic data sources documented in the verification plan; (ii) other State or local
-agencies; (iii) federal data via the electronic service under § 435.949; (iv) the State eligibility
-system; (v) the individual's case record; (vi) **payroll data**; (vii) **adjudicated claims from the
-preceding 12 months — paid, pended, or denied**; (viii) **encounter data for the preceding 12 months**.
-
-**Period of enrollment** — a continuous period of enrollment without disenrollment, regardless of the
-number of eligibility periods, redeterminations, renewals, or transitions between eligibility groups.
+Now rows period-of-enrollment-defined, reliable-information-available-to-the-state-defined,
+reliable-information-includes-effective-electronic-data-sources-in-verification-plan,
+reliable-information-includes-federal-data-through-the-secretarys-electronic-service,
+reliable-information-includes-claims-adjudicated-in-preceding-12-months,
+reliable-information-includes-encounter-data-for-preceding-12-months in docs/domain/community-engagement-extract.md
+(2026-12-14).
 
 ### 7.2 Ex parte first — § 435.557(b)
 
-The agency **must** use reliable information available to the State **before requesting anything from
-the individual**.
+Now rows state-must-verify-from-reliable-information-before-asking-the-person,
+ex-parte-verification-applies-every-time-the-state-verifies,
+state-must-use-existing-sources-and-other-agencies-data-such-as-snap-tanf-jail-and-school,
+reliable-information-available-to-the-state-defined,
+reliable-information-includes-claims-adjudicated-in-preceding-12-months,
+reliable-information-includes-encounter-data-for-preceding-12-months,
+state-must-use-payroll-claims-and-encounter-data-even-if-systems-must-be-built,
+burden-estimate-56-percent-due-for-renewal-verified-ex-parte-and-8-8-million-provide-information,
+state-must-identify-data-sources-of-reliable-information,
+state-may-find-a-data-source-not-effective-after-weighing-costs-and-program-integrity,
+state-must-document-community-engagement-verification-in-its-verification-plan,
+state-must-request-and-use-the-data-sources-in-its-verification-plan in docs/domain/community-engagement-extract.md
+(2026-12-14).
 
-> **This is the single largest driver of a user needing to do nothing, and it should be explained to them.**
-> States **must** require SNAP and TANF information, **incarceration data** from correctional facilities,
-> and **education information** from State colleges, community colleges, high school equivalency programs,
-> and high schools. Combined with payroll data, 12 months of adjudicated claims, and encounter data, these let the
-> State verify many people without asking them for anything. CMS estimates that about 56 percent of the roughly 20
-> million applicable individuals due for renewal will have their compliance with, or exception or exclusion from, the
-> requirement verified ex parte, and that the other 44 percent, 8.8 million people, will need to provide information
-> to the State (91 FR 33434). The estimate is for people due for renewal, not for applicants. (Corrected 2026-10-23:
-> said "a large share of users will never be asked for anything."; L8-9; read in
-> docs/domain/cms-2454-ifc/2026-11094.xml:2592 to :2594.)
->
-> Corollary from § II.I.6.e: the State **must not request** documentation when the hours already visible in
-> its own data are sufficient.
->
-> **Reasonable modifications (§ 504, § 1557, ADA).** For applicable individuals who meet the definition of
-> a person with a disability but do **not** qualify for an exclusion or exception, the IFC reminds States
-> they **are required to provide reasonable modifications** to comply with the requirement. This is the
-> fallback for every user who screens out of both Tier 1 and Tier 2, and it belongs in the UI. It must identify data sources, may deem a connection ineffective only after weighing
-administrative cost against program integrity and the risk of eligible people being denied, must
-document all of this in its **verification plan** under § 435.945(j), and must actually request and
-use the documented sources.
+**This is the single largest driver of a user needing to do nothing, and it should be explained to them.**
+(Unverified 2026-12-14: no stored source holds this; searched docs/domain/cms-2454-ifc/2026-11094.xml,
+docs/domain/sources/federal-register/C1-2026-11094.xml and
+docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt for "largest".)
+
+Corollary from § II.I.6.e: the State **must not request** documentation when the hours already visible in
+its own data are sufficient. (Added 2026-12-14: the preamble's section II.I.6 is increment 2.6c's, whose rows will
+carry this; what § 435.557(c)(1)(i)(B) says is
+person-not-required-to-send-documentation-unless-reliable-information-could-not-verify; decision record 0025; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:1844.)
+
+**Reasonable modifications (§ 504, § 1557, ADA).** For applicable individuals who meet the definition of a person with a
+disability but do **not** qualify for an exclusion or exception, the IFC reminds States they **are required to provide
+reasonable modifications** to comply with the requirement. This is the fallback for every user who screens out of both
+Tier 1 and Tier 2, and it belongs in the UI. (Unverified 2026-12-14: no stored source holds this; searched
+docs/domain/cms-2454-ifc/2026-11094.xml for "fallback".) (Added 2026-12-14: the preamble's reminder on reasonable
+modifications is in its section II.I.7.e, at 91 FR 33407, which is increment 2.6c's, whose rows will carry it; decision
+record 0025; read in docs/domain/cms-2454-ifc/2026-11094.xml:1960.)
 
 ### 7.3 The January 1, 2028 hardening date — § 435.557(b)(2)
 
-| Period | Rule |
-|---|---|
-| **Through December 31, 2027** | The agency **may** require documentation **or** accept other information, even if documentation is reasonably available |
-| **Beginning January 1, 2028** | The agency **must require documentation whenever documentation is reasonably available** |
-
-Always, per § 435.557(b)(2)(iii):
-- (A) the agency **must accept information other than documentation** when no documentation is
-  reasonably available; and
-- (B) the agency **may not deny or terminate eligibility solely because the individual cannot produce
-  documentation that does not exist or is not reasonably available**, though it may specify what
-  information it considers sufficient instead.
-
-CMS's own examples of "reasonably available documentation": **paystubs** (work hours or income); a
-**document from a community service organization** showing hours volunteered; **transcripts or class
-schedules** (half-time enrollment); a **VA document** showing disability status; **SNAP or TANF
-approval notices**.
-
-CMS's examples of when documentation does **not** exist: family caregiving, which "often occurs
-outside of an employer/employee or other contractual relationship"; and loss of documents to a house
-fire or flood.
+Now rows before-2028-state-may-require-documentation-or-accept-other-information,
+through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available,
+from-2028-state-must-require-documentation-whenever-reasonably-available,
+state-must-accept-other-information-when-no-documentation-is-reasonably-available,
+no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available,
+state-may-set-criteria-for-information-sufficient-without-documentation,
+documentation-generally-reasonably-available-such-as-paystubs,
+from-2028-documentation-generally-required-unless-none-exists-or-is-reasonably-available in
+docs/domain/community-engagement-extract.md (2026-12-14).
 
 ### 7.4 Submission — § 435.557(b)(4) · **this defines HourKeep's output target**
 
-The State must accept information and documentation via **all** the modalities through which it must
-accept applications under § 435.907(a): **online, by telephone, by mail, in person, and via other
-commonly available electronic means**.
-
-**Who may submit:** the individual; **an adult in the individual's household** (§ 435.603(f)) **or
-family** (IRC § 36B(d)(1)); an **authorized representative**; or, if the individual is incapacitated,
-someone acting responsibly for them.
+Now rows state-must-accept-information-from-the-individuals-and-by-the-modalities-of-the-application,
+who-may-submit-information-and-how in docs/domain/community-engagement-extract.md (2026-12-14).
 
 ### 7.5 Sequencing rules — § 435.557(c)
 
-- **(c)(1)** The State **may not limit** which activities or statuses it checks. It must keep checking
-  until it verifies compliance, deemed compliance, or exclusion. Only after exhausting all reliable
-  information may it request information from the individual or start noncompliance procedures.
-- **(c)(1)(ii)** Once verified, the State need not keep checking — **unless** it has information
-  suggesting the person may qualify for an exclusion.
-- **(c)(2)** The State **must** apply an exclusion whenever it has sufficient information, even if
-  compliance is already verified.
-- **(c)(3)** If compliance is verified but exclusion needs more information, the State **must enroll
-  promptly** and verify the exclusion **post-enrollment**. It may not delay enrollment.
-
-CMS guidance on ordering: prefer longer-lasting exclusions. If someone is both an American Indian and
-a parent of a dependent child, apply the American Indian exclusion, because it never needs reverifying.
+Now rows state-must-not-limit-reliable-information-checked-and-must-check-until-verified,
+state-must-try-all-reliable-information-for-all-relevant-months-before-asking,
+state-may-ask-and-start-noncompliance-procedures-only-after-checking-all-reliable-information,
+state-need-not-keep-checking-once-verified-unless-an-exclusion-may-apply,
+state-must-apply-an-exclusion-whenever-it-has-sufficient-information,
+state-must-enroll-promptly-and-verify-a-possible-exclusion-after-enrollment,
+state-encouraged-to-apply-the-longer-lasting-exclusion-such-as-american-indian-over-parent in
+docs/domain/community-engagement-extract.md (2026-12-14).
 
 ### 7.6 More frequent verification — § 435.557(d) · State option
 
@@ -742,9 +729,13 @@ These are the axes for HourKeep's policy-profile module.
 
 > **Two corrections to how this table reads.** First, **the rule states no defaults** — the final column is
 > *our assumption pending State data*, not law. Two assumptions are affirmatively counter-indicated: CMS
-> says documentation "will generally be available" and **encourages** States to require it, and the
-> income-to-hours proxy default is a guess. Second, **not every row is a State election** — the federal
-> minimum wage is statutory, and the 90-day reconsideration period is a **federal floor** where the only
+> says that, for the new community engagement criteria, there "will generally be documentation reasonably available"
+> (91 FR 33395), and, on verifying a mandatory exception, that States may require documentation (if it is reasonably
+> available) in the absence of reliable information available to the State and "are encouraged to do so in the
+> interest of program integrity" (91 FR 33409), and the income-to-hours proxy default is a guess. (Corrected
+> 2026-12-14: said "says documentation "will generally be available" and **encourages** States to require it,"; read
+> in docs/domain/cms-2454-ifc/2026-11094.xml:1757 and :1997.) Second, **not every row is a State election** — the
+> federal minimum wage is statutory, and the 90-day reconsideration period is a **federal floor** where the only
 > election is to elect *longer*.
 >
 > **Eight further State options were missing from this table** and are listed after it.
@@ -764,7 +755,7 @@ These are the axes for HourKeep's policy-profile module.
 | Rehab program minimum time commitment | § 435.554(c)(8) | may establish | **none** |
 | Implementation date | § 435.559(b) | Jan 1 2027 or earlier | **Jan 1, 2027** |
 | Good faith effort exemption | § 435.560 | request / not; ≤ Dec 31 2028 | **not exempt** |
-| Documentation posture | § 435.557(b)(2)(i) | through 2027: may require docs or accept other info | **accept other info**, but prepare for the 2028 hardening |
+| Documentation posture | § 435.557(b)(2)(i) | through 2027: may require docs or accept other info | **accept other info**, but prepare for the 2028 hardening (Added 2026-12-14: the State election of before-2028-state-may-require-documentation-or-accept-other-information, which names no default, the sources giving none; read in docs/domain/sources/federal-register/C1-2026-11094.xml:50.) |
 | Reconsideration period | § 435.916(a)(3)(iii) | ≥ 90 days | **90 days** |
 | Federal minimum wage *(statutory, not an election)* | § 435.552(f) | currently $7.25 | **$7.25 → threshold $580** (Added 2026-12-08: federal-minimum-wage-7-25-an-hour; full review 2026-12-08, red team R4-13.) |
 
@@ -776,7 +767,7 @@ These are the axes for HourKeep's policy-profile module.
 | **"Unable to verify" at more frequent verification** | § 435.558(b)(3) | two options, "similar to" those at renewal (91 FR 33412), with no renewal form: unable to verify after a data check alone, or after a data check and a request for information that is not returned or not sufficient (Corrected 2026-10-19: said "same binary"; read in docs/domain/cms-2454-ifc/2026-11094.xml:2068 and docs/domain/sources/federal-register/C1-2026-11094.xml:153 to :155.) | |
 | **Election not to seek further information on an attested mandatory exception** | § 435.557(g)(1) | may / may not | CMS **encourages States not to use it**. Does not apply where reliable information is *inconsistent* with what the individual reported |
 | **Which activities qualify as community service** | § 435.552(b) | State determines | Material per-State variable for a volunteering tracker |
-| **What non-documentary information is "sufficient"** | § 435.557(b)(2)(iii)(B) | State determines | |
+| **What non-documentary information is "sufficient"** | § 435.557(b)(2)(iii)(B) | State determines | (Added 2026-12-14: the State election of state-may-set-criteria-for-information-sufficient-without-documentation; read in docs/domain/sources/federal-register/C1-2026-11094.xml:54.) |
 | **Reconsideration period for non-MAGI enrollees** | § 435.916 | State option | The 90-day figure is a MAGI floor, not universal |
 | **Presumptive eligibility for the adult group / HPE for § 1115** | §§ 435.1103(b), 435.1110(c)(2) | elect / decline | PE determinations **must** rest on attested information |
 | **Medical-frailty reverification frequency** | § 435.557(f) | ≥ every 12 months; State may go more often | e.g. at each renewal. Between regularly scheduled redeterminations, § 435.557(d)(4) bars reverifying the specified excluded status of a person found to be a specified excluded individual at their last determination or redetermination, or during a more frequent verification, unless the agency has information indicating the status has changed (Added 2026-12-01; L2-20; read in docs/domain/sources/federal-register/C1-2026-11094.xml:91.) |
@@ -872,7 +863,10 @@ These are the axes for HourKeep's policy-profile module.
 - **What States will already have:** existing SNAP/TANF (31 States), quarterly wage data (25), Equifax Work
   Number (25), State unemployment (23), BENDEX/SDX (22), plus newer connections to the National Student
   Clearinghouse (10), VA (11), and corrections data (10). State focus groups estimated matching resolves
-  only **60–80%** of enrollees. **W-2 payroll income is largely solved. Community service, family
+  only **60–80%** of enrollees. (Unverified 2026-12-14: no stored source holds this; searched
+  docs/domain/cms-2454-ifc/2026-11094.xml, docs/domain/sources/federal-register/C1-2026-11094.xml and
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt for "focus group", "60 to 80", "60-80" (with a hyphen
+  and with an en dash) and "80 percent".) **W-2 payroll income is largely solved. Community service, family
   caregiving, in-kind work, unpaid work, and self-employment are not.**
 - About **20 million people** were in the expansion group as of June 2025 — roughly 30% of enrollment
   in expansion States. (KFF)

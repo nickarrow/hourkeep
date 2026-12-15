@@ -137,8 +137,12 @@ export interface PolicyProfile {
    */
   renewalInitiationLeadDays: { min: number; max: number };
   /**
-   * PER-STATE, not a constant. Federally 2028-01-01 (§ 435.557(b)(2)(ii)), but some States will require
-   * medical-frailty documentation from January 2027, and no single source settles which. A list of eight, AR, ID,
+   * PER-STATE, not a constant. Federally 2028-01-01 (§ 435.557(b)(2)(ii); for medical frailty, which
+   * § 435.557(b)(2) excepts, from that date § 435.557(f)(1)(ii) lets the State accept a statement under penalty of
+   * perjury only once during the period of enrollment). (Corrected 2026-12-14: said "Federally 2028-01-01
+   * (§ 435.557(b)(2)(ii)), but"; read in docs/domain/sources/federal-register/C1-2026-11094.xml:49 and :109.) But
+   * some States will require medical-frailty documentation from January 2027, and no single source settles which. A
+   * list of eight, AR, ID,
    * IN, IA, NC, ND, OH and UT, rests on one press report, Politico's of 2026-08-09, which the research of 2026-10-16
    * did not open. AP, in September 2026, names a different six as barring self-attestation from next year: AR, ID,
    * IN, NH, NC and OH. New Hampshire's statute, RSA 126-AA:6, accepts medical frailty only on a clinician's
@@ -298,7 +302,7 @@ The least-restrictive statutory floor. Safe to show any user, and honest as long
 | `unemploymentHardshipEffectuated` | false | requires State request + CMS approval |
 | `implementationDate` | 2027-01-01 | § 435.559(a) — 91 FR 33478. (b) is the election to go earlier |
 | `renewalInitiationLeadDays` | `{ min: 60, max: 90 }` | **Preamble, 91 FR 33416.** Note which way it cuts: CMS rejected an end-date trigger *because* a 60–90 day process would have pulled January 2027 renewals into review by November 2026. Choosing initiation instead pushes a user's first assessment **later** |
-| `documentationRequiredFrom` | 2028-01-01 | § 435.557(b)(2)(ii), **but 2027-01-01 in some States, and no single source settles which.** A list of eight rests on one press report; AP names a different six; New Hampshire's RSA 126-AA:6 accepts medical frailty only on a clinician's certification; the tracker gives 2027-01 to nine. See the schema note on `documentationRequiredFrom`. (Corrected 2026-10-23: said "— **but 2027-01-01 in eight States**"; L4-13, L8-6.) |
+| `documentationRequiredFrom` | 2028-01-01 | § 435.557(b)(2)(ii); for medical frailty, which § 435.557(b)(2) excepts, § 435.557(f)(1)(ii), which from that date lets the State accept a statement under penalty of perjury only once during the period of enrollment (Corrected 2026-12-14: said "§ 435.557(b)(2)(ii), **but"; read in docs/domain/sources/federal-register/C1-2026-11094.xml:49 and :109.), **but 2027-01-01 in some States, and no single source settles which.** A list of eight rests on one press report; AP names a different six; New Hampshire's RSA 126-AA:6 accepts medical frailty only on a clinician's certification; the tracker gives 2027-01 to nine. See the schema note on `documentationRequiredFrom`. (Corrected 2026-10-23: said "— **but 2027-01-01 in eight States**"; L4-13, L8-6.) |
 | `goodFaithEffortExemptionThrough` | null | § 435.560. CMS expects ~10 States to request one |
 | `noncomplianceResponseDays` | 30 | § 435.558(a)(2) |
 | `noticeReceiptPresumptionDays` | 5 | § 435.558(c)(4) |

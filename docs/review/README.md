@@ -24,6 +24,7 @@ One row helps. If you have a few minutes, start with these rows:
 - [Renewals every 6 months, from 2027: start here](renewals-every-6-months.md#start-here)
 - [Monthly income, income counted as work hours, and seasonal workers: start here](income-and-seasonal-work.md#start-here)
 - [Household income: whose income counts, and what counts as income: start here](household-income.md#start-here)
+- [How the state verifies: reliable information first, then what a person sends: start here](how-the-state-verifies.md#start-here)
 
 For each row, check three things:
 
@@ -90,5 +91,6 @@ HourKeep is not part of any government. It cannot see or change anyone's Medicai
 - [Renewals every 6 months, from 2027](renewals-every-6-months.md)
 - [Monthly income, income counted as work hours, and seasonal workers](income-and-seasonal-work.md)
 - [Household income: whose income counts, and what counts as income](household-income.md)
+- [How the state verifies: reliable information first, then what a person sends](how-the-state-verifies.md)
 - [Open questions](open-questions.md)
 - [State facts](state-facts.md)
