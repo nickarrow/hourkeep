@@ -64,7 +64,7 @@ class RuleItemTopicTest(CorpusTestCase):
 # Where the working-answer item stands when with_working_answer puts it at the end of the topic file, and where the
 # Working answer line stands in the open questions.
 ITEM_AT = (TOPIC_TEXT + WORKING_ANSWER_GROUP).count("\n") + 1
-WORKING_AT = 15
+WORKING_AT = 20
 NAMES_NO_QUESTION = "names no open question holding a working answer"
 
 
@@ -162,7 +162,7 @@ class WorkingAnswerItemTest(CorpusTestCase):
         # The open questions' own lines are still checked.
         corpus = with_working_answer(UNDERSTOOD_LINE.replace("2026-12-10", "2026-02-30"), item=None)
         corpus.files[SKILL] = None
-        self.assertFails(run_checker(corpus), OPEN_QUESTIONS, 13, "Understood's date '2026-02-30'")
+        self.assertFails(run_checker(corpus), OPEN_QUESTIONS, 16, "Understood's date '2026-02-30'")
 
 
 if __name__ == "__main__":

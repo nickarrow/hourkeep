@@ -111,7 +111,7 @@ Where this section leaves a detail open, increment 1 settles it and writes it he
 | `.kiro/skills/medicaid-community-engagement/watch-list.md` | The domain skill's watch list: each date or event that could change a row or a state fact, with the rows it could change (Added 2026-12-09; decision record 0021.) |
 | `.kiro/skills/medicaid-community-engagement/references/` | One file of rule items for each topic of the corpus |
 | `scripts/check-corpus.py` | The checker's entry point: its command line, output and exit codes |
-| `scripts/corpus_check/` | The checker, one module for each part of the corpus it reads, with the constants, file listing and report they share |
+| `scripts/corpus_check/` | The checker, one module for each part of the corpus it reads, with the constants, file listing and report they share (Added 2026-12-16: `reading_level.py` holds the measure of the open questions' plain fields, and `plain_fields.py` the checks of them; decision record 0028.) |
 | `scripts/build-review-pages.py` | The generator that makes the review pages in `docs/review/` |
 | `tests/test_*.py` | The tests, using Python's built-in `unittest`: the checker's, written before the checker, one file for each part of the corpus, and the generator's and the issue form's |
 | `tests/corpus_fixture.py` | The small valid corpus the tests build in a temporary git repository, and the helpers they share |
@@ -131,10 +131,14 @@ number as the publisher writes it, and carries the version or date where the pub
 `cms/smd-26-001.pdf`. A web page's name ends with the date it was fetched. A PDF's text extraction sits beside the PDF
 under the same name, with `.txt` in place of `.pdf`.
 
-In `open-questions.md` each question is a `###` heading in plain words, followed by a list. It starts with
-`- Why it is open:` and one or more of `the sources conflict`, `the sources are silent`, `it turns on a choice the state
-has not published` and `the answer may be in a provision the corpus has not stored`, separated by semicolons, then one
-or two plain sentences saying which sources and how. Then come `- Who can answer:` CMS, Colorado's HCPF or another
+In `open-questions.md` each question is a `###` heading, its record title, followed by a list. (Corrected 2026-12-16:
+said "a `###` heading in plain words"; full review 2026-12-16, corpus R3-19.) In a question in the open
+form it starts with `- Plain question:` and `- Summary:`, and `- Plain working answer:` where the question holds a
+working answer, as set out below, and then comes `- Why it is open:` (Corrected 2026-12-16: said "It starts with
+`- Why it is open:`"; decision record 0028.) and one or more of `the sources conflict`, `the sources are silent`, `it
+turns on a choice the state has not published` and `the answer may be in a provision the corpus has not stored`,
+separated by semicolons, then one or two plain sentences saying which sources and how.
+Then come `- Who can answer:` CMS, Colorado's HCPF or another
 Colorado office, or a policy person; `- Raised:` the date and the rows that depend on the answer; and `- Source:` once
 for each source the question rests on, one for each side where two conflict, in the form of a row's Source. A
 `- Note:` may come last, for context that is neither a source nor who can answer.
@@ -180,6 +184,62 @@ question's Note gains `(Withdrawn YYYY-MM-DD: the working answer said "<its word
 changes in place, its date becoming the day the owner approved the new words, and where the main branch held the old
 words, the question's Note gains `(Corrected YYYY-MM-DD: the working answer said "<its old words>"; <why>.)`. The
 checker checks neither. (Added 2026-12-10; decision record 0023.)
+
+A question in the open form, a narrowed one included, also holds three fields, as decision record 0028 sets out,
+straight after its `###` heading and before `Why it is open`, in this order, each one item of its list:
+`- Plain question:` the question in plain words, one sentence ending in a question mark; `- Summary:` what is unclear,
+what it changes for a person, and who could settle it; and, where and only where the question holds a `Working
+answer`, `- Plain working answer:` that field in plain words, then the label sentence. A question holding `Moved` or
+`Answered` holds none of the three and keeps its old title as its heading. The three restate the title and the fields
+and are not the record. The title and the fields stay the authority, and the three rank below them and below every
+row, as a working answer ranks below every published source. Where they differ, the fields win and the plain field is
+corrected. No row, rule item, state fact or working answer rests on a plain field, and a session answering a person
+names an open question by its title and relies on its fields. A change to a question's title or fields revises its
+plain fields in the same change, or says why they still hold. (Added 2026-12-16; decision record 0028.)
+
+The plain question is one sentence, ending in a question mark and holding no other, of about 22 words and at most 24. It
+holds no section sign, no CFR, U.S.C. or Federal Register citation, no letter number such as SMD 26-006, and no line
+number, path or row identifier. Every number in it is in the title or the fields, and a date, a count of days or a
+deadline is in digits. It asks what the title asks. It keeps every limit the title carries, such as a state using the
+hold harmless period, applications and renewals, or both kinds of notice, and where the title asks two things it asks
+both. It leans toward no answer, in its choice of words too: the pilot left out "still send" because it leaned. It names
+no source as settling the question. A term of the rule may stand alone where the summary explains it; otherwise the
+plain words come first. It may be the title word for word where the title already meets every one of these limits.
+(Added 2026-12-16; decision record 0028.)
+
+The summary has 2 to 5 sentences, none of more than 22 words. It says, in this order, what is unclear; what it changes
+for a person, such as when their 30 days start or whether they keep coverage; and who could settle it, such as CMS, a
+court or the person's state. It explains each term of the rule once, in plain words, and keeps every limit, condition
+and "may" the fields carry. Every number in it is in the title, the fields or the Rule of a row the question's Raised
+names. It names a provision, by section or letter number, only where the fields do, and holds no line number, path or
+row identifier. It neither restates nor draws on an `Understood` line or the `Working answer`, and it says nothing of
+what anyone said on a call. (Added 2026-12-16; decision record 0028.)
+
+The plain working answer has 2 or 3 sentences, none of more than 22 words. It restates the question's `Working answer`
+field and nothing else: what HourKeep does until a published source settles the question, with every condition and next
+step that field gives, a state's choice the field turns on kept as a condition, and nothing added. It neither restates
+nor draws on an `Understood` line, never says what CMS said on a call, and leaves out a working answer's words on how
+CMS was understood on one. It does not say what the working answer rests on. (The pilot allowed 1 to 3 sentences; every
+approved part has 3, so the minimum of 2 is new and all of them meet it. Its numbers may come from the title and the
+fields, where the pilot's list said the `Working answer` field alone, since the approved part on the date of receipt
+says "day 1" from Why it is open.) Its last sentence is, word for word: "This answer is HourKeep's own, not published by
+CMS, and gives way when CMS or another source publishes an answer." (Added 2026-12-16; decision record 0028.)
+
+Each of the three, measured alone, comes to at most grade 12.0, and aims at about grade 10. The measure is the
+Flesch-Kincaid grade level: 0.39 times the words a sentence, plus 11.8 times the syllables a word, less 15.59, rounded
+to one decimal. It counts as the pilot's script did. A word is a token between spaces that holds a letter or a digit.
+A syllable is a run of the letters a, e, i, o, u and y, with at least one to a word and no rule for a silent e. A
+sentence ends at a token ending in a full stop, a question mark or an exclamation mark, a closing quotation mark or
+bracket allowed after it, except for a short list of abbreviations such as "U.S.C." and "v.", and at the last token.
+The script's functions move into the checker unchanged in their arithmetic, as a module of their own using Python's
+standard library only. The measure has two known biases. A citation such as 435.558(a)(2) counts as one word of one
+syllable, which lowers a grade, and the missing silent-e rule raises every grade a little. A grade is a ceiling, and
+whether a field reads easily is for review. (Added 2026-12-16; decision record 0028.)
+
+Where a field cannot come to grade 12 with every limit kept, the limit stays. The build stops at the lowest grade it
+reaches and puts the field to the owner. If he accepts it as it is, it goes in a list in
+`scripts/corpus_check/constants.py`, by its question's title and its field, with the date he accepted it, and the
+checker warns of it rather than failing. The list started empty. (Added 2026-12-16; decision record 0028.)
 
 ### A rule row
 
@@ -580,6 +640,33 @@ anything git ignores, and fails, naming each problem, when:
   before its last `Source`, after its `Note` or out of the order `Understood`, `Working answer`, `Error direction`,
   `Next step`, or given twice, except `Understood`, which repeats in a run. Any of the four in a question holding
   `Moved` or `Answered` fails as any other field there does (Added 2026-12-10; decision record 0023.)
+- a question in the open form without `Plain question` or `Summary`, or holding `Plain working answer` without a
+  `Working answer` or a `Working answer` without `Plain working answer`; any of the three in a question holding `Moved`
+  or `Answered`; any of them out of its place, out of its order or given twice; or a plain field holding no word (Added
+  2026-12-16; decision record 0028.)
+- a plain question that is not one sentence, by the measure's count, that does not end in a question mark or holds
+  another, or that has more than 24 words (Added 2026-12-16; decision record 0028.)
+- a plain question holding a section sign, a CFR, U.S.C. or Federal Register citation, a letter number of CMS, a path,
+  a line number or a word that is a row's identifier; a summary or plain working answer holding a path, a line number
+  or a row's identifier (Added 2026-12-16; decision record 0028.)
+- a number, compared as a whole number, in a plain question that is not in the title or the fields, or in a summary or
+  plain working answer that is not in the title, the fields or the Rule of a row the question's Raised names, the paths,
+  line numbers and dates of its fields left out; a section or letter number in a summary or plain working answer that
+  its fields do not name (Added 2026-12-16; decision record 0028.)
+- a summary of fewer than 2 or more than 5 sentences, or a plain working answer of fewer than 2 or more than 3; a
+  sentence of either with more than 22 words; any of the three over grade 12.0, unless the list above names it; and an
+  entry of the list above naming a field not one of the three, a date that is no day that exists, or an open question
+  the corpus holds whose field is not over grade 12.0; one naming no question it holds is passed over (Added 2026-12-16;
+  decision record 0028.)
+- a plain question or a summary sharing a run of 6 words with an `Understood` line, unless the same run also stands in
+  the question's own title or in a field decision record 0023 did not add, that is any but `Understood`, `Working
+  answer`, `Error direction`, `Next step` and the three plain fields; a summary sharing one with the `Working answer`;
+  a plain working answer sharing a run of 6 words with an `Understood` line, or holding the word call, calls, understood
+  or heard; and a plain question or a summary holding "understood" or "heard", or "call" or "calls" after "a", "the",
+  "its", "their" or "on" (Added 2026-12-16; decision record 0028.)
+- a plain working answer whose last sentence is not the label sentence, word for word (Added 2026-12-16; decision
+  record 0028.)
+- an em dash or an en dash in any of the three (Added 2026-12-16; decision record 0028.)
 - a state fact named as `the state fact <state>: <row>`, in a `Moved` line or in Why it is open, does not exist, with
   "the" or "The" before it and the name bare or in backticks. The names are built from each state file's `state` and
   each fact's `row`, so `co: <row>` exists only where `co.json` has a fact on that row
@@ -625,6 +712,20 @@ It does not check whether an understanding says what CMS said, adds or drops a c
 a working answer's words carry its scope and rest on the question's Sources; review does those. (Added 2026-12-10;
 decision record 0023.)
 
+Only review can judge:
+
+- whether a plain question asks what its title asks, keeps every limit, leans no way, and gives each date, count of days
+  and deadline in digits;
+- whether a summary says what the fields mean, adds no reading, drops no limit, and says rightly what the question
+  changes for a person, the same way the Error direction points;
+- whether a summary of a conflict leans to one side;
+- whether a plain word keeps its meaning, as "setting aside" for vacated;
+- whether a plain working answer says what its field says, keeps every condition and adds nothing, and leans on no
+  understanding in any word it chooses;
+- whether a plain question or summary carries an understanding's words through a field that repeats them;
+- whether a field has gone stale after its title or fields changed;
+- and whether a policy reader gets it on one read. (Added 2026-12-16; decision record 0028.)
+
 It finds the repository root from its own path, so it runs from any working directory. It lists files with
 `git ls-files -z --cached --others --exclude-standard`, which leaves out what git ignores, and asks
 `git check-attr -z text` about each manifest path, which must answer `unset`. A missing extract, manifest,
@@ -651,9 +752,11 @@ A topic page may open with an orientation, one paragraph held for its topic file
 `scripts/review_pages/constants.py`, as `START_HERE` there holds its start-here rows, and every word in it shaped like
 an identifier, as an open question's Raised is read, must be a row's, and links to that row. Each "open question" in it,
 the words in lowercase, links to the question `ORIENTATION_QUESTIONS` there names for it, by title and in the order they
-stand, at that question's heading on the open questions page, whose anchor is the one GitHub gives the heading: its
-words in lowercase, with every character taken out but letters, digits, hyphens, underscores and spaces, and each space
-made a hyphen. An orientation that names no questions may hold one "open question", which links to the page. A word that
+stand, at that question's heading on the open questions page, whose anchor is the one GitHub gives the question's
+title, which a heading that shows the plain question carries in an empty anchor: the title's words in lowercase, with
+every character taken out but letters, digits, hyphens, underscores and spaces, and each space made a hyphen.
+(Corrected 2026-12-16: said "the one GitHub gives the heading: its words"; decision record 0028.)
+An orientation that names no questions may hold one "open question", which links to the page. A word that
 names no row, a title that is not a question still open on the page, which a question moved to the state facts is not,
 nor is one a published source answers (Added 2026-12-09; decision record 0022.),
 more or fewer titles than the paragraph has "open question", or more than one with none named stops the build. A key of
@@ -737,8 +840,10 @@ The open questions page groups the questions by why each is open, with conflicts
 sources that say different things (Added 2026-12-10: apart from the questions holding a working answer, which have a
 group of their own whatever their reasons; full review 2026-12-10, corpus R3-2.); the owner decided that order on
 2026-10-22. Its opening paragraph says so. Each
-group is a `##` heading with one sentence under it, and each question a `###` heading with its title unchanged, so
-its anchor and the name it is commented under stay the same. A question goes in the first of these groups that fits
+group is a `##` heading with one sentence under it, and each question a `###` heading: a question holding a plain
+question shows it, with its title's anchor inside the heading, as set out below, and any other its title unchanged, so
+its anchor and the name it is commented under, its title, stay the same. (Corrected 2026-12-16: said "each question a
+`###` heading with its title unchanged"; decision record 0028.) A question goes in the first of these groups that fits
 it, and so in exactly one: "Moved to the state facts" if it holds `Moved`; "Answered by a published source" if it holds
 `Answered` (Added 2026-12-09; decision record 0022.); "Open, with a working answer HourKeep acts on" if it holds a
 `Working answer`, whatever its reasons (Added 2026-12-10; decision record 0023.); "Where the sources conflict" if its
@@ -777,8 +882,9 @@ value as it stands where it names no row, such as `none`; its Note, its CFR and 
 Why it is open; and three comment links that carry its title, so a comment filed under the title still matches. (Added
 2026-12-09; decision record 0022.)
 
-A question holding an understanding or a working answer shows its title, Why it is open, Who can answer and Rows it
-holds up as any open question does, and after them, each on a line of its own: each understanding, in the order it
+A question holding an understanding or a working answer shows its heading, its plain fields, Why it is open, Who can
+answer and Rows it holds up as any open question does (Corrected 2026-12-16: said "shows its title, Why it is open";
+decision record 0028.), and after them, each on a line of its own: each understanding, in the order it
 stands, after "What HourKeep's maintainer understood CMS to say, not published by CMS (YYYY-MM-DD, from <event>):"; the
 working answer after "HourKeep's working answer, not published by CMS (YYYY-MM-DD):"; "If this working answer were
 wrong:" and a row's sentence for its Error direction word, as "If this row were wrong:" gives it; and the next step
@@ -786,6 +892,34 @@ after "What HourKeep tells a person to do:". Their CFR and Federal Register cita
 and a value not in the checker's form is shown as it is after its label. Then come three comment links that carry its
 title. An understanding with no working answer is shown, so labeled, in its question's own group. (Added 2026-12-10;
 decision record 0023.)
+
+On `docs/review/open-questions.md` a question holding a plain question shows it as its `###` heading, the words a reader
+sees. Inside the heading, before its words, stands an empty HTML anchor whose id is the anchor GitHub gives the record's
+title: its words in lowercase, every character taken out but letters, digits, hyphens, underscores and spaces, and each
+space made a hyphen, as `heading_anchor` in `scripts/review_pages/links.py` makes it today. So every link to the title's
+anchor, the orientations' among them, is meant to keep finding the question, as the browser test checks. The section
+then shows, each a paragraph: "In the record: " and the title, word for word; the summary; and, where the question holds
+one, "HourKeep's working answer: " and the plain working answer. Then come the line "The record:" and the fields as the
+page shows them now, through the comment links, which carry the title as before. Where a plain question is the title
+word for word, the page shows the title as the heading, with no anchor and no "In the record:" line. The build stops
+when a plain question's own anchor equals another question's title anchor or plain question anchor. The page's opening
+paragraph says what the plain question, the summary and the plain working answer are, that they rank below the record,
+and that a comment names the question by its record title; the landing page's sentence on an open question's name says
+the same. (Added 2026-12-16; decision record 0028.)
+
+```
+### <a id="<the anchor GitHub gives the record's title>"></a><the plain question>
+
+In the record: <the record's title>
+
+<the summary>
+
+HourKeep's working answer: <the plain working answer>
+
+The record:
+
+- Why it is open: ...
+```
 
 The checker fails when `docs/review/` is not what the generator makes. If `docs/review/` is absent, the checker says so
 and checks the rest, as it does for an absent skill.

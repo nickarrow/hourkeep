@@ -9,7 +9,8 @@ from typing import Dict, List, Sequence, Set
 
 from corpus_check.constants import (
     ANSWERED_FIELD, CHOICE_KEY, CHOICE_PAIRS, DOMAIN, IDENTIFIER_SHAPED, MOVED, MOVED_FIELD, NEXT_STEP_FIELD,
-    ROWS_FIELD, SOURCE, UNDERSTOOD, WORKING_ANSWER, WORKING_ANSWER_FIELD,
+    PLAIN_FIELDS, PLAIN_QUESTION_FIELD, PLAIN_WORKING_ANSWER_FIELD, ROWS_FIELD, SOURCE, SUMMARY_FIELD, UNDERSTOOD,
+    WORKING_ANSWER, WORKING_ANSWER_FIELD,
 )
 from corpus_check.questions import open_reasons
 from corpus_check.rows import Row
@@ -17,9 +18,10 @@ from corpus_check.rows import Row
 from . import links
 from .constants import (
     ANSWERED_GROUP, ANSWERED_OPENING, CONFLICT_GROUP, CONFLICT_REASON, DOMAIN_FROM_REVIEW, EXTRACT_FROM_REVIEW,
-    FEDERAL_GROUP, IF_WORKING_ANSWER_WRONG, LANDING_PAGE, MOVED_GROUP, MOVED_OPENING, NEXT_STEP_LABEL,
-    NOT_STORED_ADDRESS, OPEN_QUESTIONS_PAGE, QUESTION_GROUPS, STATE_CHOICE_GROUP, STATE_CHOICE_REASON,
-    STATE_RULES_GROUP, UNDERSTOOD_LABEL, WORKING_ANSWER_GROUP, WORKING_ANSWER_LABEL, WORKING_ANSWER_OPENING,
+    FEDERAL_GROUP, IF_WORKING_ANSWER_WRONG, IN_THE_RECORD_LABEL, LANDING_PAGE, MOVED_GROUP, MOVED_OPENING,
+    NEXT_STEP_LABEL, NOT_STORED_ADDRESS, OPEN_QUESTIONS_PAGE, PLAIN_ANSWER_LABEL, PLAIN_OPENING, QUESTION_GROUPS,
+    STATE_CHOICE_GROUP, STATE_CHOICE_REASON, STATE_RULES_GROUP, THE_RECORD_LABEL, UNDERSTOOD_LABEL,
+    WORKING_ANSWER_GROUP, WORKING_ANSWER_LABEL, WORKING_ANSWER_OPENING,
 )
 from .corpus import Question, Topic
 
@@ -173,16 +175,37 @@ def question_group(question: Question) -> str:
     return STATE_RULES_GROUP
 
 
+def plain_lines(question: Question) -> List[str]:
+    """The plain layer of decision record 0028 for an open question holding any of its fields, each a paragraph: the
+    plain question as the heading, with an empty anchor inside it carrying the anchor GitHub gives the title, then
+    IN_THE_RECORD_LABEL and the title as text, unless the plain question is the title word for word, when the title
+    is the heading alone; the summary; PLAIN_ANSWER_LABEL and the plain working answer where it holds one, each CFR
+    and Federal Register citation in those two linked; then THE_RECORD_LABEL. A question holding none of them has
+    its title as its heading, as before."""
+    if not any(name in question.fields for name in PLAIN_FIELDS):
+        return ["### " + question.heading, ""]
+    plain = question.fields.get(PLAIN_QUESTION_FIELD, question.heading)
+    if plain == question.heading:
+        lines = ["### " + question.heading, ""]
+    else:
+        lines = ['### <a id="{}"></a>{}'.format(links.heading_anchor(question.heading), plain), "",
+                 IN_THE_RECORD_LABEL + question.heading, ""]
+    if SUMMARY_FIELD in question.fields:
+        lines += [links.cite_in_text(question.fields[SUMMARY_FIELD]), ""]
+    if PLAIN_WORKING_ANSWER_FIELD in question.fields:
+        lines += [PLAIN_ANSWER_LABEL + links.cite_in_text(question.fields[PLAIN_WORKING_ANSWER_FIELD]), ""]
+    return lines + [THE_RECORD_LABEL, ""]
+
+
 def question_section(question: Question, rows: Dict[str, Row], pages: Dict[str, str]) -> List[str]:
-    """An open question: its title, why it is open, who can answer it, the rows it holds up, each linked, then any
-    understandings and working answer it holds, labeled, and the comment links carrying its title."""
+    """An open question: its heading and the plain layer it holds, as plain_lines gives them, then why it is open,
+    who can answer it, the rows it holds up, each linked, then any understandings and working answer it holds,
+    labeled, and the comment links carrying its title."""
     held_up: List[str] = []
     for word in IDENTIFIER_WORD.findall(question.fields.get("Raised", "")):
         if word in rows and word not in held_up:
             held_up.append(word)
-    return [
-        "### " + question.heading,
-        "",
+    return plain_lines(question) + [
         "- Why it is open: " + links.cite_in_text(question.fields.get("Why it is open", "")),
         "- Who can answer: " + links.cite_in_text(question.fields.get("Who can answer", "")),
         "- Rows it holds up: " + ", ".join(row_link(identifier, pages) for identifier in held_up),
@@ -260,14 +283,45 @@ def working_answer_lines(question: Question) -> List[str]:
     return lines
 
 
+def still_open(question: Question) -> bool:
+    return question_group(question) not in (ANSWERED_GROUP, MOVED_GROUP)
+
+
+def check_plain_anchors(questions: List[Question]) -> None:
+    """Raises ValueError, naming both titles, when the anchor GitHub gives a plain question shown as a heading, one
+    of a question still open that differs from its title, equals another question's title anchor or another such
+    plain question's anchor, since a link to either would then find the wrong question (decision record 0028)."""
+    titles: Dict[str, List[str]] = {}
+    for question in questions:
+        titles.setdefault(links.heading_anchor(question.heading), []).append(question.heading)
+    plains: Dict[str, str] = {}
+    for question in filter(still_open, questions):
+        plain = question.fields.get(PLAIN_QUESTION_FIELD)
+        if plain is None or plain == question.heading:
+            continue
+        anchor = links.heading_anchor(plain)
+        others = [title for title in titles.get(anchor, []) if title != question.heading]
+        if others:
+            raise ValueError('the plain question of "{}" has the anchor {}, which the title of "{}" has too'.format(
+                question.heading, anchor, others[0]))
+        if anchor in plains:
+            raise ValueError('the plain questions of "{}" and "{}" have the same anchor, {}'.format(
+                plains[anchor], question.heading, anchor))
+        plains[anchor] = question.heading
+
+
 def questions_page(questions: List[Question], rows: Dict[str, Row], pages: Dict[str, str]) -> str:
     """The open questions under the groups of QUESTION_GROUPS, in its order, each group in the file's order; a group
-    with no question is left out. The opening paragraph says what the labels of decision record 0023 mean when any
-    question holds an understanding or a working answer, and names the answered group and the moved group when each
-    is there."""
+    with no question is left out. The opening paragraph says what the plain layer of decision record 0028 is when any
+    question still open holds a plain question, what the labels of decision record 0023 mean when any question holds
+    an understanding or a working answer, and names the answered group and the moved group when each is there.
+    Raises ValueError when a plain question's anchor clashes, as check_plain_anchors says."""
+    check_plain_anchors(questions)
     opening = ("Each open question is a policy question only CMS, a state or a policy person can answer, and the rows "
                "it names wait on the answer. They are grouped by why they are open, with conflicts first, since each "
                "of those has two sources that say different things.")
+    if any(PLAIN_QUESTION_FIELD in question.fields for question in filter(still_open, questions)):
+        opening += " " + PLAIN_OPENING
     if any(question.understood or WORKING_ANSWER_FIELD in question.fields for question in questions):
         opening += " " + WORKING_ANSWER_OPENING
     if any(question_group(question) == ANSWERED_GROUP for question in questions):

@@ -51,9 +51,9 @@ easiest.
 - Email [{email}](mailto:{email}).
 
 Every row has a short name, such as `notice-response-period`, shown as its heading. A state fact's name adds its
-state, such as `co: hearing-request-window-at-most-90-days`. An open question's name is its title. The links on each
-of them fill in its name for you. If you comment by email, or on the comment form opened from this page, give that
-name.
+state, such as `co: hearing-request-window-at-most-90-days`. An open question's name is its record title, shown under
+its plain question on the open questions page where the two differ. The links on each of them fill in its name for you.
+If you comment by email, or on the comment form opened from this page, give that name.
 
 Never post or send anything about a real person's case. That means no names, case numbers, dates of birth, addresses
 or other details that could identify someone.

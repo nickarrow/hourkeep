@@ -67,30 +67,30 @@ class OpenQuestionsTest(CorpusTestCase):
         self.assertPasses(self.check_questions(questions_with(NOTE, "")))
 
     def test_an_empty_field_fails_naming_its_line(self):
-        for line, old, new in ((9, WHO, "- Who can answer:\n"), (10, RAISED, "- Raised: \n"),
-                               (11, SOURCES, "- Source:\n" + SOURCES.split("\n", 1)[1]), (13, NOTE, "- Note:\n")):
+        for line, old, new in ((12, WHO, "- Who can answer:\n"), (13, RAISED, "- Raised: \n"),
+                               (14, SOURCES, "- Source:\n" + SOURCES.split("\n", 1)[1]), (16, NOTE, "- Note:\n")):
             with self.subTest(line=line):
                 self.assertFails(self.check_questions(questions_with(old, new)), OPEN_QUESTIONS, line,
                                  "is empty, which counts as missing")
-        self.assertFails(self.check_questions(questions_with(WHY, "- Why it is open:\n")), OPEN_QUESTIONS, 7,
+        self.assertFails(self.check_questions(questions_with(WHY, "- Why it is open:\n")), OPEN_QUESTIONS, 10,
                          "is empty, which counts as missing")
 
     def test_fields_out_of_order_fail_naming_the_line(self):
-        for line, name, old, new in ((10, "Who can answer", WHO + RAISED, RAISED + WHO),
-                                     (12, "Raised", RAISED + SOURCES, SOURCES + RAISED),
-                                     (8, "Why it is open", WHY + WHO, WHO + WHY),
-                                     (13, "Source", SOURCES + NOTE, SOURCES.split("\n", 1)[0] + "\n" + NOTE
+        for line, name, old, new in ((13, "Who can answer", WHO + RAISED, RAISED + WHO),
+                                     (15, "Raised", RAISED + SOURCES, SOURCES + RAISED),
+                                     (11, "Why it is open", WHY + WHO, WHO + WHY),
+                                     (16, "Source", SOURCES + NOTE, SOURCES.split("\n", 1)[0] + "\n" + NOTE
                                       + SOURCES.split("\n", 1)[1])):
             with self.subTest(name=name):
                 self.assertFails(self.check_questions(questions_with(old, new)), OPEN_QUESTIONS, line,
                                  "{} is out of order".format(name))
 
     def test_a_field_given_twice_fails(self):
-        self.assertFails(self.check_questions(questions_with(WHO, WHO + WHO)), OPEN_QUESTIONS, 10,
+        self.assertFails(self.check_questions(questions_with(WHO, WHO + WHO)), OPEN_QUESTIONS, 13,
                          "Who can answer appears more than once")
 
     def test_a_field_not_listed_fails(self):
-        self.assertFails(self.check_questions(questions_with(NOTE, NOTE + "- Answer: yes\n")), OPEN_QUESTIONS, 14,
+        self.assertFails(self.check_questions(questions_with(NOTE, NOTE + "- Answer: yes\n")), OPEN_QUESTIONS, 17,
                          "Answer is not a field of an open question")
 
     def test_why_it_is_open_starting_with_anything_but_the_reasons_fails(self):
@@ -100,7 +100,7 @@ class OpenQuestionsTest(CorpusTestCase):
             with self.subTest(why=bad):
                 text = questions_with("the sources are silent; it turns on a choice the state has not published. "
                                       "The rule says", bad)
-                self.assertFails(self.check_questions(text), OPEN_QUESTIONS, 7, "Why it is open starts with")
+                self.assertFails(self.check_questions(text), OPEN_QUESTIONS, 10, "Why it is open starts with")
 
     def test_each_of_the_four_reasons_passes_alone_or_with_others(self):
         for reasons in [[reason] for reason in REASONS] + [list(REASONS)]:
@@ -113,11 +113,11 @@ class OpenQuestionsTest(CorpusTestCase):
         self.assertPasses(self.check_questions(questions_with("Synthetic fixture text.\n",
                                                               "Synthetic fixture text.\n\nMore prose.\n")))
         self.assertFails(self.check_questions(questions_with(NOTE, NOTE + "\nA stray paragraph.\n")),
-                         OPEN_QUESTIONS, 15, "only blank lines and headings come between questions")
+                         OPEN_QUESTIONS, 18, "only blank lines and headings come between questions")
 
 
-# A question whose part moved to the state facts, after the valid one: its heading is line 15 and its Moved line 17.
-MOVED_HEADING, MOVED_LINE = 15, 17
+# A question whose part moved to the state facts, after the valid one: its heading is line 18 and its Moved line 20.
+MOVED_HEADING, MOVED_LINE = 18, 20
 MOVED = "- Moved: 2026-10-23, to the state fact co: notice-response-period.\n"
 MOVED_FORM = "Moved is 'YYYY-MM-DD, to the state fact <state>: <row>.'"
 # The valid corpus's two state facts, by their names `<state>: <row>`.
@@ -209,7 +209,7 @@ class MovedQuestionTest(CorpusTestCase):
     def test_why_it_is_open_naming_no_fact_fails(self):
         for name in MISSING_FACT_NAMES:
             with self.subTest(fact=name):
-                self.assertFails(self.check_questions(why_naming(name)), OPEN_QUESTIONS, 7,
+                self.assertFails(self.check_questions(why_naming(name)), OPEN_QUESTIONS, 10,
                                  "the state fact {!r} does not exist".format(name))
 
     def test_a_fact_named_after_the_with_a_capital_or_in_backticks_is_looked_for(self):
@@ -222,14 +222,14 @@ class MovedQuestionTest(CorpusTestCase):
                     self.assertPasses(self.check_questions(why_with(sentence.format(name))))
             for name in MISSING_FACT_NAMES:
                 with self.subTest(sentence=sentence, fact=name):
-                    self.assertFails(self.check_questions(why_with(sentence.format(name))), OPEN_QUESTIONS, 7,
+                    self.assertFails(self.check_questions(why_with(sentence.format(name))), OPEN_QUESTIONS, 10,
                                      "the state fact {!r} does not exist".format(name))
 
 
-# A question a stored source answers, after the valid one: its heading is line 15, Answered line 17, Rows line 18, its
-# Source line 19 and its Note line 20. Its Source is the fixture's stored eCFR section, whose line 3 holds the words.
+# A question a stored source answers, after the valid one: its heading is line 18, Answered line 20, Rows line 21, its
+# Source line 22 and its Note line 23. Its Source is the fixture's stored eCFR section, whose line 3 holds the words.
 ANSWERED_TITLE = "Is the time to ask for a hearing at most 90 days?"
-ANSWERED_HEADING, ANSWERED_LINE, ROWS_LINE, SOURCE_LINE, ANSWER_NOTE_LINE = 15, 17, 18, 19, 20
+ANSWERED_HEADING, ANSWERED_LINE, ROWS_LINE, SOURCE_LINE, ANSWER_NOTE_LINE = 18, 20, 21, 22, 23
 ANSWERED = "- Answered: 2026-12-09\n"
 ROWS = "- Rows: hearing-request-period\n"
 STORED_SOURCE = '- Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3 "not to exceed 90 days"\n'
@@ -347,7 +347,7 @@ class AnsweredQuestionTest(CorpusTestCase):
                          "Source: an answered question rests on a stored source")
 
     def test_rows_in_a_question_that_is_not_answered_fails(self):
-        self.assertFails(self.check_questions(questions_with(NOTE, ROWS)), OPEN_QUESTIONS, 13,
+        self.assertFails(self.check_questions(questions_with(NOTE, ROWS)), OPEN_QUESTIONS, 16,
                          "Rows is a field of an answered question only")
 
 
@@ -375,23 +375,24 @@ class NarrowedSentenceTest(CorpusTestCase):
         for date in ("2026-02-30", "2026-12-9"):
             with self.subTest(date=date):
                 self.assertFails(self.check_questions(why_with(NARROWED.replace("2026-12-09", date))),
-                                 OPEN_QUESTIONS, 7, "the narrowed sentence's date {!r} is not".format(date))
+                                 OPEN_QUESTIONS, 10, "the narrowed sentence's date {!r} is not".format(date))
 
     def test_a_narrowed_sentence_whose_path_is_not_in_the_manifest_fails(self):
         path = "docs/domain/sources/ecfr/2026-10-14/42-cfr-431.222.xml"
         self.assertFails(self.check_questions(why_with(NARROWED.replace("431.221.xml", "431.222.xml"))),
-                         OPEN_QUESTIONS, 7, "the narrowed sentence's path {} has no manifest entry".format(path))
+                         OPEN_QUESTIONS, 10, "the narrowed sentence's path {} has no manifest entry".format(path))
 
     def test_a_narrowed_sentence_not_in_its_form_fails(self):
         for bad in ("Narrowed on 2026-12-09 by CMS's bulletin: the ceiling is 90 days.",
                     "Narrowed on 2026-12-09 by docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml: the ceiling."):
             with self.subTest(sentence=bad):
-                self.assertFails(self.check_questions(why_with(bad)), OPEN_QUESTIONS, 7, NARROWED_FORM)
+                self.assertFails(self.check_questions(why_with(bad)), OPEN_QUESTIONS, 10, NARROWED_FORM)
 
 
-# The lines of decision record 0023 in the valid question, from corpus_fixture.py: Understood lines 13 and 14, Working
-# answer 15, Error direction 16, Next step 17, Note 18.
-UNDERSTOOD_AT, WORKING_AT, ERROR_AT, NEXT_AT = 13, 15, 16, 17
+# The lines of decision record 0023 in the valid question, from corpus_fixture.py: with a Working answer, and so a
+# Plain working answer, Understood lines 18 and 19, Working answer 20, Error direction 21, Next step 22, Note 23;
+# with none, an Understood line starts at 16, which UNDERSTOOD_AT gives.
+UNDERSTOOD_AT, WORKING_AT, ERROR_AT, NEXT_AT = 16, 20, 21, 22
 UNDERSTOOD_FORM = "Understood is 'YYYY-MM-DD, from <event>, <Month> <YYYY>: <what the owner understood CMS to say>'"
 WORKING_FORM = "Working answer is 'YYYY-MM-DD: <what HourKeep does, and what that rests on>'"
 
@@ -474,7 +475,7 @@ class WorkingAnswerLinesTest(CorpusTestCase):
                     "2026-12-10, from a call: HourKeep counts calendar days."):
             with self.subTest(working=bad):
                 lines = working(bad) + ERROR_DIRECTION_LINE + NEXT_STEP_LINE
-                self.assertFails(self.check(lines, item=None), OPEN_QUESTIONS, 13, WORKING_FORM)
+                self.assertFails(self.check(lines, item=None), OPEN_QUESTIONS, 18, WORKING_FORM)
 
     def test_a_working_answer_whose_date_does_not_exist_fails_naming_the_date(self):
         for date in ("2026-02-30", "2026-13-01"):
@@ -482,7 +483,7 @@ class WorkingAnswerLinesTest(CorpusTestCase):
                 lines = working("{}: HourKeep counts calendar days.".format(date)) + ERROR_DIRECTION_LINE \
                     + NEXT_STEP_LINE
                 result = self.check(lines, item=None)
-                self.assertFails(result, OPEN_QUESTIONS, 13,
+                self.assertFails(result, OPEN_QUESTIONS, 18,
                                  "Working answer's date {!r} is not a day that exists".format(date))
                 self.assertNotIn(WORKING_FORM, result.stdout)
 
@@ -503,9 +504,9 @@ class WorkingAnswerLinesTest(CorpusTestCase):
                                  "Error direction {!r} is not one of dangerous, burdensome, neither".format(bad))
 
     def test_an_error_direction_or_next_step_with_no_working_answer_fails(self):
-        for lines, line, name in ((UNDERSTOOD_LINE + ERROR_DIRECTION_LINE + NEXT_STEP_LINE, 15, "Error direction"),
-                                  (UNDERSTOOD_LINE + NEXT_STEP_LINE, 15, "Next step"),
-                                  (ERROR_DIRECTION_LINE, 13, "Error direction")):
+        for lines, line, name in ((UNDERSTOOD_LINE + ERROR_DIRECTION_LINE + NEXT_STEP_LINE, 18, "Error direction"),
+                                  (UNDERSTOOD_LINE + NEXT_STEP_LINE, 18, "Next step"),
+                                  (ERROR_DIRECTION_LINE, 16, "Error direction")):
             with self.subTest(lines=lines):
                 self.assertFails(self.check(lines, item=None), OPEN_QUESTIONS, line,
                                  "{} needs a Working answer before it".format(name))
@@ -513,26 +514,26 @@ class WorkingAnswerLinesTest(CorpusTestCase):
     def test_a_line_out_of_its_place_fails_naming_the_line(self):
         source = SOURCES.split("\n", 1)[1]
         cases = (
-            (WORKING_ANSWER_LINE + UNDERSTOOD_LINE + ERROR_DIRECTION_LINE + NEXT_STEP_LINE, 14, "Understood"),
-            (UNDERSTOOD_LINE + WORKING_ANSWER_LINE + NEXT_STEP_LINE + ERROR_DIRECTION_LINE, 17, "Error direction"),
-            (ERROR_DIRECTION_LINE + WORKING_ANSWER_LINE + NEXT_STEP_LINE, 14, "Working answer"),
+            (WORKING_ANSWER_LINE + UNDERSTOOD_LINE + ERROR_DIRECTION_LINE + NEXT_STEP_LINE, 19, "Understood"),
+            (UNDERSTOOD_LINE + WORKING_ANSWER_LINE + NEXT_STEP_LINE + ERROR_DIRECTION_LINE, 22, "Error direction"),
+            (ERROR_DIRECTION_LINE + WORKING_ANSWER_LINE + NEXT_STEP_LINE, 19, "Working answer"),
         )
         for lines, line, name in cases:
             with self.subTest(name=name):
                 self.assertFails(self.check(lines), OPEN_QUESTIONS, line, "{} is out of order".format(name))
         # Before the last Source, the Source is out of order; after the Note, the line is.
         text = questions_with(source, UNDERSTOOD_LINE + source)
-        self.assertFails(run_checker_on(text), OPEN_QUESTIONS, 14, "Source is out of order")
+        self.assertFails(run_checker_on(text), OPEN_QUESTIONS, 17, "Source is out of order")
         text = questions_with(NOTE, NOTE + UNDERSTOOD_LINE)
-        self.assertFails(run_checker_on(text), OPEN_QUESTIONS, 14, "Understood is out of order")
+        self.assertFails(run_checker_on(text), OPEN_QUESTIONS, 17, "Understood is out of order")
 
     def test_a_working_answer_error_direction_or_next_step_given_twice_fails(self):
         for lines, line, name in (
-                (WORKING_ANSWER_LINE + WORKING_ANSWER_LINE + ERROR_DIRECTION_LINE + NEXT_STEP_LINE, 14,
+                (WORKING_ANSWER_LINE + WORKING_ANSWER_LINE + ERROR_DIRECTION_LINE + NEXT_STEP_LINE, 19,
                  "Working answer"),
-                (WORKING_ANSWER_LINE + ERROR_DIRECTION_LINE + ERROR_DIRECTION_LINE + NEXT_STEP_LINE, 15,
+                (WORKING_ANSWER_LINE + ERROR_DIRECTION_LINE + ERROR_DIRECTION_LINE + NEXT_STEP_LINE, 20,
                  "Error direction"),
-                (WORKING_ANSWER_LINE + ERROR_DIRECTION_LINE + NEXT_STEP_LINE + NEXT_STEP_LINE, 16, "Next step")):
+                (WORKING_ANSWER_LINE + ERROR_DIRECTION_LINE + NEXT_STEP_LINE + NEXT_STEP_LINE, 21, "Next step")):
             with self.subTest(name=name):
                 self.assertFails(self.check(lines), OPEN_QUESTIONS, line,
                                  "{} appears more than once in {!r}".format(name, OPEN_TITLE))
@@ -542,8 +543,8 @@ class WorkingAnswerLinesTest(CorpusTestCase):
                          "Understood is empty, which counts as missing")
 
     def test_an_empty_working_answer_or_next_step_fails(self):
-        for lines, line, name in (("- Working answer:\n" + ERROR_DIRECTION_LINE + NEXT_STEP_LINE, 13, "Working answer"),
-                                  (WORKING_ANSWER_LINE + ERROR_DIRECTION_LINE + "- Next step:\n", 15, "Next step")):
+        for lines, line, name in (("- Working answer:\n" + ERROR_DIRECTION_LINE + NEXT_STEP_LINE, 18, "Working answer"),
+                                  (WORKING_ANSWER_LINE + ERROR_DIRECTION_LINE + "- Next step:\n", 20, "Next step")):
             with self.subTest(name=name):
                 self.assertFails(self.check(lines, item=None), OPEN_QUESTIONS, line,
                                  "{} is empty, which counts as missing".format(name))

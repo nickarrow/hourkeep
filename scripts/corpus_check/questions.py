@@ -1,14 +1,17 @@
 """The open questions, docs/domain/open-questions.md: each question is a ### heading followed by a list holding, in
-order, Why it is open, Who can answer, Raised, one or more Sources, and optionally a Note last. Why it is open starts
-with one or more of the four reasons, separated by semicolons, and a narrowed sentence in it has a day that exists and
-a path in the manifest. A question whose part moved to the state facts holds one field, Moved, and none of the
-others, its date a day that exists. A question a stored source answers holds Answered, Rows, one or more Sources and
+order, Why it is open, Who can answer, Raised, one or more Sources, and optionally a Note last. A question in the open
+form holds, straight after its heading and before Why it is open, a Plain question and a Summary, and a Plain working
+answer where and only where it holds a Working answer, each once and in that order; they restate the title and the
+fields, rank below them, and are held to the limits decision record 0028 sets, which plain_fields.py checks. Why it is
+open starts with one or more of the four reasons, separated by semicolons, and a narrowed sentence in it has a day that
+exists and a path in the manifest. A question whose part moved to the state facts holds one field, Moved, and none of
+the others, its date a day that exists. A question a stored source answers holds Answered, Rows, one or more Sources and
 a Note, in that order, and none of the others, its date a day that exists and each Source checked as a row's is
 (decision record 0022). A question in the open form may hold, after its last Source and before its Note, one or more
-Understood lines and a Working answer with its Error direction and Next step, each in its form (decision record
-0023). A state fact named in a Moved line or in Why it is open exists. Each word in Raised or Rows
-shaped like an identifier names a row, and each row whose Rule or Note says open question is named in some question's
-Raised. Whether an open question's Source quotes words on its line is not checked here."""
+Understood lines and a Working answer with its Error direction and Next step, each in its form (decision record 0023). A
+state fact named in a Moved line or in Why it is open exists. Each word in Raised or Rows shaped like an identifier
+names a row, and each row whose Rule or Note says open question is named in some question's Raised. Whether an open
+question's Source quotes words on its line is not checked here."""
 
 from __future__ import annotations
 
@@ -16,15 +19,16 @@ from pathlib import Path
 from typing import Dict, List, Optional, Set, Tuple
 
 from .constants import (
-    ANSWERED_FIELD, ANSWERED_FIELDS, ANSWERED_FORM, DATE, ERROR_DIRECTIONS, EXTRACT, FIELD, HEADING,
-    IDENTIFIER_SHAPED, MOVED, MOVED_FIELD, MOVED_FORM, NARROWED, NARROWED_FORM, NARROWED_START, NEXT_STEP_FIELD,
-    NOT_STORED, OPEN_FORM_FIELDS, OPEN_QUESTION_WORDS, OPEN_QUESTIONS, OPEN_REASONS, QUESTION_FIELDS,
-    QUESTION_REQUIRED_FIELDS, QUOTATION_MARKS, REPEATING_QUESTION_FIELDS, ROWS_FIELD, STATE_FACT_NAME, UNDERSTOOD,
-    UNDERSTOOD_FIELD, UNDERSTOOD_FORM, WORKING_ANSWER, WORKING_ANSWER_FIELD, WORKING_ANSWER_FIELDS,
-    WORKING_ANSWER_FORM,
+    ANSWERED_FIELD, ANSWERED_FIELDS, ANSWERED_FORM, DATE, ERROR_DIRECTIONS, EXTRACT, FIELD, HEADING, IDENTIFIER_SHAPED,
+    MOVED, MOVED_FIELD, MOVED_FORM, NARROWED, NARROWED_FORM, NARROWED_START, NEXT_STEP_FIELD, NOT_STORED,
+    OPEN_FORM_FIELDS, OPEN_QUESTION_WORDS, OPEN_QUESTIONS, OPEN_REASONS, PLAIN_FIELDS, PLAIN_FIELDS_REQUIRED,
+    PLAIN_QUESTION_FIELD, PLAIN_WORKING_ANSWER_FIELD, QUESTION_FIELDS, QUESTION_REQUIRED_FIELDS, QUOTATION_MARKS,
+    REPEATING_QUESTION_FIELDS, ROWS_FIELD, STATE_FACT_NAME, SUMMARY_FIELD, UNDERSTOOD, UNDERSTOOD_FIELD,
+    UNDERSTOOD_FORM, WORKING_ANSWER, WORKING_ANSWER_FIELD, WORKING_ANSWER_FIELDS, WORKING_ANSWER_FORM,
 )
 from .dates import is_date
 from .files import read_listed, split_lines
+from .plain_fields import check_plain_fields
 from .report import Problem
 from .rows import Field, Row
 from .sources import source_problem
@@ -193,15 +197,18 @@ def read_field(question: Question, line: str, number: int, problems: List[Proble
 def check_question_fields(question: Question, problems: List[Problem], listed: Optional[Set[str]] = None) -> None:
     """The fields in the listed order, each once except Source and Understood, which repeat in a run; Note, if any,
     last; and no field of another form. A Working answer has an Error direction and a Next step after it, and neither
-    stands without one before it. Each narrowed sentence in Why it is open is checked against `listed`, the
-    manifest's paths, where it is given."""
-    order = "the fields go {}, then any of {}, then an optional Note".format(", ".join(QUESTION_REQUIRED_FIELDS),
-                                                                          ", ".join(WORKING_ANSWER_FIELDS))
+    stands without one before it. A Plain question and a Summary are needed where PLAIN_FIELDS_REQUIRED is True or
+    the question holds any of PLAIN_FIELDS, a Plain working answer then where it holds a Working answer, and a Plain
+    working answer is never held without a Working answer (decision record 0028). Each narrowed sentence in Why it is
+    open is checked against `listed`, the manifest's paths, where it is given."""
+    order = "the fields go {}, then {}, then any of {}, then an optional Note".format(
+        ", ".join(PLAIN_FIELDS), ", ".join(QUESTION_REQUIRED_FIELDS), ", ".join(WORKING_ANSWER_FIELDS))
     position = -1
     previous = ""
     present = set()
     seen = set()  # every field name met so far, empty or not
     working: Optional[Field] = None
+    plain_working: Optional[Field] = None
     for field in question.fields:
         if field.name not in OPEN_FORM_FIELDS:
             problem(problems, field.line, "{} is a field of an answered question only; {!r} holds no {}".format(
@@ -221,6 +228,8 @@ def check_question_fields(question: Question, problems: List[Problem], listed: O
                 field.name, question.title))
         if field.name == WORKING_ANSWER_FIELD and working is None:
             working = field
+        if field.name == PLAIN_WORKING_ANSWER_FIELD and plain_working is None:
+            plain_working = field
         if field.value != "" and field.name in WORKING_ANSWER_FIELDS:
             check_working_answer_value(field, problems)
         if field.name == "Why it is open" and field.value != "":
@@ -232,6 +241,16 @@ def check_question_fields(question: Question, problems: List[Problem], listed: O
             present.add(field.name)
         seen.add(field.name)
         previous = field.name
+    if PLAIN_FIELDS_REQUIRED or any(name in seen for name in PLAIN_FIELDS):
+        for name in (PLAIN_QUESTION_FIELD, SUMMARY_FIELD):
+            if name not in present:
+                problem(problems, question.line, "{!r} lacks the {} field".format(question.title, name))
+        if working is not None and PLAIN_WORKING_ANSWER_FIELD not in present:
+            problem(problems, working.line, "a Working answer needs a Plain working answer before Why it is open; "
+                    "{!r} has none".format(question.title))
+    if plain_working is not None and working is None:
+        problem(problems, plain_working.line, "a Plain working answer needs a Working answer; {!r} has none".format(
+            question.title))
     for name in QUESTION_REQUIRED_FIELDS:
         if name not in present:
             problem(problems, question.line, "{!r} lacks the {} field".format(question.title, name))
@@ -342,14 +361,16 @@ def working_answers(questions: List[Question]) -> Dict[str, Tuple[str, int]]:
 
 
 def check_open_questions(root: Path, files: Optional[List[str]], problems: List[Problem], facts: Set[str],
-                         rows: List[Row], listed: Set[str]) -> Dict[str, Tuple[str, int]]:
+                         rows: List[Row], listed: Set[str], warnings: List[Problem]) -> Dict[str, Tuple[str, int]]:
     """The open questions, against `facts`, the state facts' names that check_state_facts returns, `rows`, the rows
-    of the extract, which their Raised and Rows name and which name them, and `listed`, the manifest's paths. Returns
-    the working answers, as working_answers gives them, for the skill's cross-check (decision record 0023)."""
+    of the extract, which their Raised and Rows name and which name them and their plain fields, and `listed`, the
+    manifest's paths; a plain field the owner accepted over grade 12.0 goes in `warnings`. Returns the working
+    answers, as working_answers gives them, for the skill's cross-check (decision record 0023)."""
     data = read_listed(root, OPEN_QUESTIONS, files)
     if data is None:
         problem(problems, 0, "the open questions are missing")
         return {}
     questions = parse_questions(split_lines(data), problems, facts, root, listed)
     check_raised_rows(questions, rows, problems)
+    check_plain_fields(questions, rows, problems, warnings)
     return working_answers(questions)

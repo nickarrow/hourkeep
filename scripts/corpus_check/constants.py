@@ -178,8 +178,12 @@ CITATION_PARAGRAPH = re.compile(r"(?<=[A-Za-z0-9)])\(\d+\)")
 # item.
 FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,})")
 
-# An open question's fields: the required ones in the order they must come, Source repeating, then an optional Note
-# last. Why it is open starts with one or more of OPEN_REASONS, separated by semicolons, before its first full stop.
+# An open question's fields: PLAIN_FIELDS first, as decision record 0028 sets out, then the required ones in the
+# order they must come, Source repeating, then an optional Note last. PLAIN_FIELDS stand straight after the heading
+# and before Why it is open, in their order, each once: a Plain question and a Summary, and a Plain working answer
+# where and only where the question holds a Working answer. They restate the title and the other fields in plainer
+# words and rank below them and below every row, so nothing rests on them; each is held to the PLAIN_ limits below.
+# Why it is open starts with one or more of OPEN_REASONS, separated by semicolons, before its first full stop.
 # A question whose part moved to the state facts holds MOVED_FIELD alone, in MOVED's form, and none of the others.
 # A question a stored source answers, as decision record 0022 sets out, holds ANSWERED_FIELDS in their order,
 # Answered, Rows and Note once at most and Source at least once, and none of the others; Rows is its field alone.
@@ -193,11 +197,78 @@ ROWS_FIELD = "Rows"
 UNDERSTOOD_FIELD = "Understood"
 WORKING_ANSWER_FIELD = "Working answer"
 NEXT_STEP_FIELD = "Next step"
-QUESTION_FIELDS = ("Why it is open", "Who can answer", "Raised", "Source", UNDERSTOOD_FIELD, WORKING_ANSWER_FIELD,
-                   "Error direction", NEXT_STEP_FIELD, "Note", MOVED_FIELD, ANSWERED_FIELD, ROWS_FIELD)
-QUESTION_REQUIRED_FIELDS = QUESTION_FIELDS[:4]
-WORKING_ANSWER_FIELDS = QUESTION_FIELDS[4:8]
-OPEN_FORM_FIELDS = QUESTION_FIELDS[:9]
+PLAIN_QUESTION_FIELD = "Plain question"
+SUMMARY_FIELD = "Summary"
+PLAIN_WORKING_ANSWER_FIELD = "Plain working answer"
+QUESTION_FIELDS = (PLAIN_QUESTION_FIELD, SUMMARY_FIELD, PLAIN_WORKING_ANSWER_FIELD, "Why it is open", "Who can answer",
+                   "Raised", "Source", UNDERSTOOD_FIELD, WORKING_ANSWER_FIELD, "Error direction", NEXT_STEP_FIELD,
+                   "Note", MOVED_FIELD, ANSWERED_FIELD, ROWS_FIELD)
+PLAIN_FIELDS = QUESTION_FIELDS[:3]
+QUESTION_REQUIRED_FIELDS = QUESTION_FIELDS[3:7]
+WORKING_ANSWER_FIELDS = QUESTION_FIELDS[7:11]
+OPEN_FORM_FIELDS = QUESTION_FIELDS[:12]
+# Whether a question in the open form must hold PLAIN_FIELDS; True, as decision record 0028 sets out. A test may set it
+# False to check a question holding none.
+PLAIN_FIELDS_REQUIRED = True
+# The limits on PLAIN_FIELDS (decision record 0028), each measured by scripts/corpus_check/reading_level.py: a plain
+# question of one sentence and at most PLAIN_QUESTION_MAX_WORDS words; a summary of SUMMARY_SENTENCES and a plain
+# working answer of PLAIN_WORKING_ANSWER_SENTENCES sentences, at least and at most, none longer than
+# PLAIN_SENTENCE_MAX_WORDS words; each at most PLAIN_GRADE_CEILING by the Flesch-Kincaid grade; none sharing a run of
+# PLAIN_RUN_WORDS words with a field it must not draw on. A run a plain question or a summary shares with an
+# Understood line does not count where it also stands in the question's own title, or in one of its fields but
+# WORKING_ANSWER_FIELDS, which decision record 0023 added, and PLAIN_FIELDS, since the words then come from the
+# record; a plain working answer has no such exception. A plain working answer ends with
+# PLAIN_WORKING_ANSWER_LABEL, word for word, and holds none of PLAIN_BARRED_WORDS. A plain question and a summary hold
+# no PLAIN_CALL_WORDS: understood, heard, or call or calls after a, the, its, their or on, so called passes.
+PLAIN_QUESTION_MAX_WORDS = 24
+SUMMARY_SENTENCES = (2, 5)
+PLAIN_WORKING_ANSWER_SENTENCES = (2, 3)
+PLAIN_SENTENCE_MAX_WORDS = 22
+PLAIN_GRADE_CEILING = 12.0
+PLAIN_RUN_WORDS = 6
+PLAIN_WORKING_ANSWER_LABEL = ("This answer is HourKeep's own, not published by CMS, and gives way when CMS or another "
+                              "source publishes an answer.")
+PLAIN_BARRED_WORDS = re.compile(r"\b(?:call|calls|understood|heard)\b", re.IGNORECASE)
+PLAIN_CALL_WORDS = re.compile(r"\b(?:understood|heard)\b|\b(?:a|the|its|their|on)\s+calls?\b", re.IGNORECASE)
+# What a plain field may not hold. A plain question holds no SECTION_SIGN, PLAIN_CITATION or LETTER_NUMBER, a letter
+# number being SMD, SHO, CIB or CMCS and a number, "#" allowed between. No plain field holds a path, a token holding
+# "/" that ends in a file extension or starts with one of PLAIN_PATH_PREFIXES, once any line number after it is taken
+# off; a LINE_NUMBER, a colon and digits with no digit before the colon, or "line" or "lines" and a number; or a word
+# of IDENTIFIER_SHAPED that names a row. A number in one is compared, as a whole string of digits by NUMBER, commas
+# dropped and CITATION_PARAGRAPH taken out, with the title's and the other fields', each Source's path and line number
+# and every PLAIN_NOT_NUMBERS match, a line number or a YYYY-MM-DD date, left out of the fields, and in a summary or a
+# plain working answer with the Rules of the rows its Raised names too; a section number, one of those numbers with a
+# full stop inside, and a letter number there must be in the other fields, the letter numbers read with nothing left
+# out. PLAIN_DASHES go in none.
+SECTION_SIGN = "\u00a7"
+PLAIN_CITATION = re.compile(r"\bCFR\b|\bU\.S\.C\.|\bFederal Register\b|\b\d+\s+FR\s+\d+")
+LETTER_NUMBER = re.compile(r"\b(SMD|SHO|CIB|CMCS)\s*#?\s*(\d+(?:-\d+)*)")
+PLAIN_PATH_PREFIXES = ("docs/", "scripts/", "tests/", ".kiro/", ".agents/", ".github/")
+FILE_EXTENSION = re.compile(r"\.[A-Za-z][A-Za-z0-9]*$")
+PATH_LINE_SUFFIX = re.compile(r":\d+$")  # a line number after a path, taken off before its extension is looked for
+# The characters taken off both ends of a word before runs of PLAIN_RUN_WORDS words are compared, in lowercase, once
+# CURLY_APOSTROPHES has made each curly apostrophe straight.
+WORD_EDGE = re.compile(r"^[^A-Za-z0-9]+|[^A-Za-z0-9]+$")
+CURLY_APOSTROPHES = str.maketrans({"\u2018": "'", "\u2019": "'"})
+LINE_NUMBER = re.compile(r"(?<!\d):\d+|\blines?\s+\d+", re.IGNORECASE)
+PLAIN_NOT_NUMBERS = re.compile(r"\d{4}-\d{2}-\d{2}|(?<!\d):\d+")
+PLAIN_DASHES = (("\u2014", "an em dash"), ("\u2013", "an en dash"))
+# The fields the owner accepted over PLAIN_GRADE_CEILING, each (its question's title, its field, the date he accepted
+# it, YYYY-MM-DD), which warn rather than fail (decision record 0028). In any corpus, an entry naming a field not one
+# of PLAIN_FIELDS or a date that is no day that exists fails. An entry naming an open question the checked corpus
+# holds fails unless that field is over PLAIN_GRADE_CEILING; one naming no open question it holds is passed over,
+# since it changes no field's result, and a field over the ceiling that no entry covers still fails. Each failure is
+# reported at PLAIN_FIELDS_OVER_GRADE_FILE on the file as a whole.
+PLAIN_FIELDS_OVER_GRADE: tuple = (
+    ("Do the relationships a state adds to the caretaker relative definition count for a family caregiver who lives "
+     "apart?", "Plain question", "2026-12-17"),
+    ("What do the words of the household rules in 42 CFR 435.603(f) that the section does not define mean: living "
+     "with, living together, married, spouse, non-custodial parent, most nights and full-time student?",
+     "Plain question", "2026-12-17"),
+    ("At application and renewal, do the 30 days of 42 CFR 435.558 give the reasonable period of 42 CFR "
+     "435.952(c)(2)(iii)?", "Plain question", "2026-12-17"),
+)
+PLAIN_FIELDS_OVER_GRADE_FILE = "scripts/corpus_check/constants.py"
 # read_questions in scripts/review_pages/corpus.py keeps each of REPEATING_QUESTION_FIELDS in a list of its own, so a
 # field added here needs a list there.
 REPEATING_QUESTION_FIELDS = ("Source", UNDERSTOOD_FIELD)  # each may repeat, in a run

@@ -143,8 +143,9 @@ The row in the extract wins wherever the two differ.
   [notice-response-period] 42 CFR 435.558(a)(2); 91 FR 39030
 """
 
-# The open questions, one question: its heading is line 5, Why it is open lines 7 and 8, Who can answer line 9,
-# Raised line 10, its two Sources lines 11 and 12, and its Note line 13.
+# The open questions, one question: its heading is line 5, Plain question line 7, Summary lines 8 and 9, Why it is
+# open lines 10 and 11, Who can answer line 12, Raised line 13, its two Sources lines 14 and 15, and its Note line 16.
+# Its plain question is its title, word for word, as decision record 0028 allows.
 OPEN_QUESTIONS = "docs/domain/open-questions.md"
 OPEN_QUESTIONS_TEXT = """# Open questions
 
@@ -152,6 +153,9 @@ Questions only CMS, a state or a policy person can answer. Synthetic fixture tex
 
 ### Are the 30 days calendar days?
 
+- Plain question: Are the 30 days calendar days?
+- Summary: The rule says calendar days for one period and not for the other. CMS could settle whether both periods
+  are calendar days.
 - Why it is open: the sources are silent; it turns on a choice the state has not published. The rule says
   calendar days for one period and not for the other.
 - Who can answer: CMS
@@ -451,9 +455,17 @@ def topic_with(old: str, new: str) -> str:
 
 
 # The lines decision record 0023 lets an open question hold after its last Source and before its Note, for the valid
-# question, whose title is OPEN_TITLE. Put between its Sources and its Note, the Understood line is lines 13 and 14,
-# Working answer line 15, Error direction line 16, Next step line 17 and the Note line 18. The words are synthetic.
+# question, whose title is OPEN_TITLE. Put between its Sources and its Note by with_working_answer, which also puts
+# PLAIN_WORKING_ANSWER_LINES after the Summary where the lines hold a Working answer, the Plain working answer is
+# lines 10 and 11, the Understood line lines 18 and 19, Working answer line 20, Error direction line 21, Next step
+# line 22 and the Note line 23. Lines holding no Working answer get no Plain working answer, so an Understood line
+# among them starts at line 16. The words are synthetic.
 OPEN_TITLE = "Are the 30 days calendar days?"
+SUMMARY_LINES = ("- Summary: The rule says calendar days for one period and not for the other. CMS could settle "
+                 "whether both periods\n  are calendar days.\n")
+PLAIN_WORKING_ANSWER_LINES = ("- Plain working answer: HourKeep counts the 30 days as calendar days. This answer is "
+                              "HourKeep's own, not published\n  by CMS, and gives way when CMS or another source "
+                              "publishes an answer.\n")
 UNDERSTOOD_LINE = ("- Understood: 2026-12-10, from a synthetic call with vendors, November 2026: CMS said the 30 days "
                    "are\n  calendar days, as a person's notice says.\n")
 WORKING_ANSWER_LINE = ("- Working answer: 2026-12-10: HourKeep counts the 30 days as calendar days, resting on the "
@@ -477,10 +489,14 @@ def questions_holding(lines: str) -> str:
 
 
 def with_working_answer(lines: str = WORKING_ANSWER_LINES, item: Optional[str] = WORKING_ANSWER_ITEM) -> Corpus:
-    """The valid corpus with `lines` in its open question and, unless `item` is None, `item` in a ## group of its own
-    at the end of the topic file. By default it passes, with 2 skill items."""
+    """The valid corpus with `lines` in its open question, PLAIN_WORKING_ANSWER_LINES after its Summary where `lines`
+    hold a Working answer field, and, unless `item` is None, `item` in a ## group of its own at the end of the topic
+    file. By default it passes, with 2 skill items."""
     corpus = Corpus()
-    corpus.files[OPEN_QUESTIONS] = questions_holding(lines)
+    text = questions_holding(lines)
+    if "- Working answer:" in lines:
+        text = text.replace(SUMMARY_LINES, SUMMARY_LINES + PLAIN_WORKING_ANSWER_LINES, 1)
+    corpus.files[OPEN_QUESTIONS] = text
     if item is not None:
         corpus.files[TOPIC] = TOPIC_TEXT + WORKING_ANSWER_GROUP + item
     return corpus

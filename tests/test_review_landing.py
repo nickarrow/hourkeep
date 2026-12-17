@@ -50,7 +50,8 @@ class LandingPageTest(GeneratorTestCase):
     def test_says_what_name_to_give_in_a_comment(self):
         for sentence in ("Every row has a short name, such as `notice-response-period`, shown as its heading.",
                          "A state fact's name adds its state, such as `co: hearing-request-window-at-most-90-days`.",
-                         "An open question's name is its title.",
+                         "An open question's name is its record title, shown under its plain question on the open "
+                         "questions page where the two differ.",
                          "If you comment by email, or on the comment form opened from this page, give that name."):
             with self.subTest(sentence=sentence):
                 self.assertIn(sentence, self.prose)

@@ -170,7 +170,8 @@ CMS calls community engagement. What it relies on lives here:
   `docs/domain/sources/MANIFEST.json` lists with its hash. State facts are in `states/`, policy questions nobody has
   answered yet are in `open-questions.md`, which also keeps, under their old titles, the questions since answered by a
   published source or moved, and holds the working answers HourKeep acts on until a published source settles a
-  question, and the research is in `research/`.
+  question; each question still open also holds a plain question and a summary, ranked below its record, and the
+  research is in `research/`.
 - `.kiro/skills/medicaid-community-engagement/` restates the rows for agents. Its `SKILL.md` lists the topics, and
   `references/` holds one file of rule items per topic. The row wins wherever the two differ.
 - `scripts/check-corpus.py`, with the package `scripts/corpus_check/`, checks the corpus, and `tests/` holds its tests.

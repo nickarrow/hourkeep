@@ -123,6 +123,10 @@ When two sources disagree, this is the order. It comes from the epic design,
   soon as it does. A working answer on a question open because two sources conflict says what HourKeep does until the
   conflict is settled and settles nothing, so the rows and the topic file's prose still pick no side. (Added
   2026-12-10; decision record 0023.)
+- The plain question, summary and plain working answer an open question in `docs/domain/open-questions.md` holds, as
+  decision record 0028 sets out, restate its title and fields and rank below them and below every row; no row, rule
+  item, state fact or working answer rests on one, and a session names the question by its title and relies on its
+  fields. (Added 2026-12-16; decision record 0028.)
 
 ## Watch list
 

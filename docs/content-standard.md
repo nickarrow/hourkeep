@@ -16,6 +16,8 @@ We also write for:
 (`docs/design.md`, "Who it is for"; for the policy experts, decision record 0005)
 
 When these readers need different words, write for the person on Medicaid.
+(Added 2026-12-16: on the open questions page, the plain questions, summaries and plain working answers are written
+for policy readers, as "The site and the review pages" says; decision record 0028.)
 
 This standard covers every word in HourKeep: the screens, the printed package, the site at hourkeep.app and the review
 pages. It adds to "How to write it down" in `AGENTS.md`. Where it differs from the four rules in `AGENTS.md`, under
@@ -273,6 +275,9 @@ HourKeep will have Spanish at launch. Write every string so it can be translated
 - A script builds the review pages from the rows. Their own wording is in `scripts/review_pages/`. A row's text changes
   only through the corpus, against its source. Policy experts read these pages, so use the rule's own terms, in plain
   sentences.
+- On the open questions page, each plain question, summary and plain working answer aims at grade 10 and comes to at
+  most grade 12 by the checker's measure, for policy readers. HourKeep's screens still aim at the sixth to eighth grade
+  that "Voice and tone" sets. (Added 2026-12-16; decision record 0028.)
 
 ## Check your copy
 

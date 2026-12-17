@@ -42,6 +42,20 @@ WORKING_ANSWER_OPENING = (
     "answer is what HourKeep does meanwhile, and an understanding is what HourKeep's maintainer understood CMS to say "
     "where CMS did not publish it. The date beside each is the day the maintainer approved its words. CMS has "
     "published neither, neither answers the question, and anyone who can confirm or correct one can comment on it.")
+# An open question holding the plain layer of decision record 0028 shows its Plain question as its heading, with an
+# empty anchor inside it carrying the anchor GitHub gives the record's title, then IN_THE_RECORD_LABEL and the title,
+# its Summary, PLAIN_ANSWER_LABEL and its Plain working answer where it holds one, then THE_RECORD_LABEL and its
+# fields. A plain question that is its title word for word is shown as the title, with no anchor and no
+# IN_THE_RECORD_LABEL line. The opening paragraph gains PLAIN_OPENING, before WORKING_ANSWER_OPENING, when any question
+# still open holds a plain question.
+IN_THE_RECORD_LABEL = "In the record: "
+PLAIN_ANSWER_LABEL = "HourKeep's working answer: "
+THE_RECORD_LABEL = "The record:"
+PLAIN_OPENING = (
+    "Each question still open is shown under a plain question, with its record title under it where the two differ. "
+    "The plain question, the summary and HourKeep's working answer in plain words restate the record in plainer words "
+    "and rank below it, so where they differ, the record is right. A comment names the question by its record title, "
+    "which the comment links fill in.")
 UNDERSTOOD_LABEL = "What HourKeep's maintainer understood CMS to say, not published by CMS"
 WORKING_ANSWER_LABEL = "HourKeep's working answer, not published by CMS"
 IF_WORKING_ANSWER_WRONG = "If this working answer were wrong:"

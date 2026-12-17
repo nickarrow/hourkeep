@@ -11,9 +11,19 @@ be in a provision the corpus has not stored. A question whose part moved to the 
 A question still open may also hold, after its sources, what HourKeep's maintainer understood CMS to say where CMS did
 not publish it, and the working answer HourKeep acts on until a published source settles it; neither answers the
 question. (Added 2026-12-10; decision record 0023.)
+Each question still open also holds, straight after its heading, a plain question and a summary, and a plain working
+answer where it holds a working answer; they restate its title and fields for policy readers and rank below them. (Added
+2026-12-16; decision record 0028.)
 
 ### Which renewal option applies where a state's plan records no choice?
 
+- Plain question: At renewal, which of the two options for sending a notice applies when a state's plan records no
+  choice?
+- Summary: A notice of noncompliance says a state could not confirm that a person met the work requirement. At renewal,
+  the rule lets the state send it with the renewal form, or after the time to return the form. Under the second, it
+  comes sooner if the form comes back without enough information. The state must record its choice in its state plan,
+  and no source HourKeep holds says which option applies before it does. The answer decides whether a person's notice
+  comes with their renewal form or later, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.558(b)(2) gives the state two options and the preamble has it
   record its choice in its State plan, but no stored source says which option applies before a state records one.
   Colorado's part moved on 2026-10-23 to the state fact co: renewal-notice-with-renewal-form.
@@ -35,6 +45,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Which option applies to checks between renewals where a state's plan records no choice?
 
+- Plain question: For checks between renewals, which of the two options for sending a notice applies when a state's plan
+  records no choice?
+- Summary: Between renewals, a state may check whether a person meets the work requirement, and has two options for
+  those checks. Under one, it sends a notice of noncompliance, saying it could not confirm this, when the information it
+  holds is not enough. Under the other, it first asks the person, and sends the notice if no answer comes or the answer
+  is not enough. No source HourKeep holds says which option applies where a state's plan records no choice. The answer
+  decides whether a person is asked for more before any notice, and CMS could settle it.
 - Why it is open: the sources are silent. In a state that verifies compliance more often than at renewal under
   42 CFR 435.557(d), 42 CFR 435.558(b)(3) gives two options, and no stored source sets a default between them.
   Colorado's part moved on 2026-10-23 to the state fact co: more-frequent-check-notice-after-data-check.
@@ -55,6 +72,15 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Are the 5 days after which a notice of noncompliance or a notice of action counts as received counted as calendar days?
 
+- Plain question: Do the 5 days until a notice of noncompliance or of action counts as received mean calendar days?
+- Summary: A notice of noncompliance says a state could not verify that a person met the work requirement. It counts as
+  received 5 days after its date, unless the person shows it did not reach them in that time. A notice of action, a
+  letter about an action on a person's case, counts as received the same way. Neither rule says whether those are
+  calendar days, and the answer can move when the 30 days to answer begin. In some cases it can also move the 10 days in
+  which a hearing request restores coverage, and CMS could settle it.
+- Plain working answer: HourKeep's cross-check counts the 5 days as calendar days, as the rule counts the 30, which
+  gives the earlier date. The date printed on the letter still comes first. This answer is HourKeep's own, not published
+  by CMS, and gives way when CMS or another source publishes an answer.
 - Why it is open: the sources are silent. 42 CFR 435.558(a)(2) says calendar days for the 30 days to answer, but
   neither 42 CFR 435.558(c)(4) nor 42 CFR 431.231(c)(2) says calendar days for the 5 days before a notice counts as
   received.
@@ -80,6 +106,16 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Is the date a notice of noncompliance is received the first of the 30 calendar days to answer it?
 
+- Plain question: Do the 30 calendar days to answer a notice of noncompliance start on the day it counts as received, or
+  the next day?
+- Summary: A notice of noncompliance says a state could not verify that a person met the work requirement. The person
+  has 30 calendar days to answer it, starting on the day it counts as received. That day is 5 days after the letter's
+  date, unless the person shows it did not reach them in that time. The rules do not say whether that day is day 1 of
+  the 30. So the last day is 34 or 35 days after the letter's date, and CMS could settle which.
+- Plain working answer: HourKeep's cross-check takes the day the notice counts as received as day 1, and the 5 days as
+  calendar days. That puts the last day 34 days after the letter's date, but the deadline printed on the letter still
+  comes first. This answer is HourKeep's own, not published by CMS, and gives way when CMS or another source publishes
+  an answer.
 - Why it is open: the sources are silent. 42 CFR 435.558(a)(2) has the 30 calendar days begin on the date of receipt
   and (c)(4) presumes receipt 5 days after the date on the notice, but neither says whether the date of receipt is
   day 1 of the 30.
@@ -107,6 +143,17 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Are the 10 days of advance notice and of reinstatement, and the 90 days to ask for a hearing, calendar days?
 
+- Plain question: Are the 10 days of advance notice, 10 days to restore coverage, and 90 days to ask for a hearing
+  calendar days?
+- Summary: A state must send advance notice at least 10 days before it acts on a person's case, with some exceptions. It
+  may restore coverage on a hearing request within 10 days after the action, and must in some cases, counted from
+  receipt. The time to ask for a hearing can be at most 90 days from the date the notice is mailed. None of the rules
+  HourKeep has read says calendar days, and one it has not read might settle it. The answer can move the last day a
+  person has for each, and CMS could settle it.
+- Plain working answer: HourKeep counts the 10 days to restore coverage and the 90 days to ask for a hearing as calendar
+  days. A state's shorter time, such as Colorado's 60 calendar days, and the date a notice gives to ask still come
+  first. This answer is HourKeep's own, not published by CMS, and gives way when CMS or another source publishes an
+  answer.
 - Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. None of the
   four stored paragraphs of 42 CFR 431.211, 431.221 and 431.231 says calendar days, and 42 CFR 431.201, which
   § 431.206(c)(2) cites for what an action is, is not stored and was not read.
@@ -134,6 +181,16 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Is a notice of noncompliance itself a notice of action under 42 CFR 431.210?
 
+- Plain question: Is a notice of noncompliance also a notice of action, the kind of notice that must explain the right
+  to a hearing?
+- Summary: A notice of noncompliance says a state could not verify that a person met the work requirement. Nothing
+  HourKeep has read says whether it is also a notice of action, a letter about an action on a person's case. If it is,
+  it must explain the right to a fair hearing. The time to ask for one, at most 90 days, would also run from the day it
+  is mailed. CMS could settle it, and so might the rule that defines an action, which HourKeep has not stored or read.
+- Plain working answer: HourKeep treats a notice of noncompliance as a request to answer, and shows any date it gives to
+  ask for a hearing. To HourKeep, the time to ask for a hearing starts with the later notice that denies or ends
+  coverage. This answer is HourKeep's own, not published by CMS, and gives way when CMS or another source publishes an
+  answer.
 - Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. 42 CFR 431.210
   covers notices required under § 431.206(c)(2), (c)(3) or (c)(4), and nothing read says whether the notice of
   noncompliance is one of them. 42 CFR 431.201, which § 431.206 cites for what an action is, is not stored and was
@@ -162,6 +219,14 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### May an Exchange appeals entity hear a community engagement denial where a state has delegated its hearings?
 
+- Plain question: May an Exchange appeals entity hear a work requirement denial where a state has handed its hearings to
+  it?
+- Summary: A state's Medicaid agency may hand hearings on some denials to an Exchange, where people get health plans, or
+  its appeals entity. It may do so for people whose income is tested under tax-based rules, if they may choose the
+  agency instead. Where it does, it must tell the person in writing they may have their hearing before the agency. The
+  rule names denials, not endings of coverage, and nothing HourKeep has read says if it reaches a work requirement
+  denial. The answer decides who hears a person's appeal, and CMS, or Colorado's Medicaid agency for Colorado, could
+  settle it.
 - Why it is open: the sources are silent. (Corrected 2026-12-09: said "the sources are silent; the answer may be in
   a provision the corpus has not stored."; decision record 0022.) 42 CFR 431.206(d) says what the agency must tell a
   person where it has delegated the hearing, but nothing read says whether an Exchange or Exchange appeals entity
@@ -186,6 +251,11 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Must a state publish which SMD 26-001 transition path it took?
 
+- Plain question: Must a state make public which of CMS's two paths it took for the 2027 renewals it had already set?
+- Summary: CMS's letter gives a state two paths for adult expansion group members in a 12-month period with a 2027
+  renewal set. One moves the renewal earlier, as near to 6 months from the last finding as it can; the other keeps the
+  date. The letter does not say whether a state must publish its path, or whether the plan change it describes records
+  it. So the answer decides if a person can learn when their renewal may come, and CMS could settle it.
 - Why it is open: the sources are silent. SMD 26-001 does not say whether a state must publish its path, and it does
   not say that the state plan amendment it describes records the path.
 - Who can answer: CMS
@@ -210,6 +280,16 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Does CMS publish which states elected the hold harmless period, and where does a person learn their state's choice?
 
+- Plain question: Does CMS publish which states chose the hold harmless period, and where can a person learn their own
+  state's choice?
+- Summary: Under a CMS letter, a state may ask for the hold harmless period, and needs CMS's approval to use it. In that
+  period the state may suspend denials and disenrollments, meaning loss of coverage, for the work requirement. The
+  letter does not say that anyone publishes the request, the state's notice to CMS, the approval or the length approved.
+  An outside tracker lists only states seeking the period, so a person may find nothing published on whether their state
+  uses it. CMS could settle this, or for Colorado, the state's Medicaid agency.
+- Plain working answer: HourKeep says it does not know whether a person's state uses the period, or until when. That
+  changes once the state or CMS publishes CMS's approval, but not for a list of states seeking the period. This answer
+  is HourKeep's own, not published by CMS, and gives way when CMS or another source publishes an answer.
 - Why it is open: the sources are silent. SMD 26-006 has a state request the hold harmless period in its mitigation
   plan, CMS approve its use as part of that plan, and a state that intends to use it from January 1, 2027 notify CMS by
   December 11, 2026; it does not say that CMS or the state publishes the request, the notice, the approval or the
@@ -243,6 +323,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### In Colorado, do the 10 days for keeping coverage on appeal run to the member's request or to the Office of Administrative Courts' receipt of it?
 
+- Plain question: In Colorado, to keep coverage on appeal, must the request be made within 10 days, or reach the appeals
+  office by then?
+- Summary: Colorado gives a member 10 days after an action, such as ending coverage, to ask for a hearing and keep
+  coverage. Its rule, like the federal rule, counts the 10 days to the day the member makes the request. Its Medicaid
+  agency's appeals page counts them to the day the appeals office, the Office of Administrative Courts, gets it. A
+  request sent late in the 10 days could be on time by the rule but late by the page. Colorado's Medicaid agency or that
+  office could settle it.
 - Why it is open: the sources conflict. 10 CCR 2505-10 § 8.057.5.D, like 42 CFR 431.231(a), counts the 10 days to
   the member's request, and HCPF's appeals page counts them to the Office of Administrative Courts' receipt of it.
 - Who can answer: Colorado's HCPF, or the Office of Administrative Courts
@@ -264,6 +351,12 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Is the date of the Notice of Action that starts Colorado's 60 days the date it is mailed?
 
+- Plain question: Do Colorado's 60 days to ask for a hearing start on the date the Notice of Action is mailed?
+- Summary: In Colorado, a person may ask for a hearing up to 60 calendar days after the date of the Notice of Action. A
+  Notice of Action is the letter about an action on a person's case. A federal rule allows a reasonable time, up to 90
+  days from the date the notice of action is mailed. The 60 days fit within 90, but no source HourKeep holds says if the
+  notice's date is the day it is mailed. The answer decides the last day a person can ask for a hearing, and Colorado's
+  HCPF could settle it.
 - Why it is open: the sources are silent. The federal ceiling counts from the date the notice of action is mailed and
   Colorado's rule from the date of the Notice of Action, and no stored source says whether those are the same day.
 - Who can answer: Colorado's HCPF
@@ -276,6 +369,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### What do the at least 30 days in Colorado's draft renewal paragraph count from, and could they give fewer than 30 days from receipt, or more than the 30 days the preamble says cannot be extended?
 
+- Plain question: In Colorado's draft renewal rule, what starts the at least 30 days, and could that time be under 30
+  from receipt, or over 30?
+- Summary: Colorado's draft renewal rule, not yet adopted, gives a person at least 30 days, and does not say when they
+  start. Whether that could give fewer than 30 from receipt is now kept with Colorado's state facts. The draft also
+  matches its work reporting form's due date to the renewal's, which could run past 30 days. CMS's explanation of the
+  rule says the federal 30 days cannot be stretched to match a longer time to return the form. A person going by the
+  renewal date may miss a 30-day deadline; CMS, or Colorado's HCPF for its draft, could settle it.
 - Why it is open: the sources are silent. By aligning the self-reporting form's due date with the redetermination
   due date, Colorado's draft 8.100 could give a period that runs past the 30 days the preamble says cannot be
   extended. The draft is not adopted, and the adopted rule may settle this. The question keeps whether aligning the
@@ -308,6 +408,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Does an applicant whose own declaration of noncompliance is accepted still get a notice of noncompliance?
 
+- Plain question: Does an applicant get a notice of noncompliance if the state takes their own word that they do not
+  meet the requirement?
+- Summary: On an application, a person may state, under penalty of perjury, that they do not meet the work requirement.
+  CMS's explanation of the rule lets a state accept that statement without more checks, and count the noncompliance as
+  confirmed. The rule requires a notice of noncompliance when a state cannot confirm that a person met the requirement.
+  No source HourKeep has read says whether a state that accepts the statement counts as unable to confirm, in the rule's
+  sense. The answer decides whether the applicant gets that notice, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.558(a)(1) requires the notice when the State is unable to
   verify that a person met the requirement, and the preamble lets a State accept an applicant's declaration of
   noncompliance as verified, but nothing read says whether a State that accepts it is unable to verify in that sense.
@@ -321,6 +428,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### For the adult expansion group from 2027, which governs how often eligibility is renewed: the regulation's 12 months or the statute's 6?
 
+- Plain question: From 2027, is the adult expansion group renewed every 12 months, as the rule says, or every 6, as the
+  law says?
+- Summary: CMS's adult expansion group means the adults, under the state plan or a demonstration, that the law's 6-month
+  renewals cover. The rule says eligibility tested on MAGI-based income, counted by tax rules, is renewed once every 12
+  months, and no more often. The law Congress passed, the statute, has a state renew that group once every 6 months.
+  CMS's letter and slides say the group's renewals change to every 6 months, but none says how the rule keeps its 12.
+  The answer sets how often a person must renew, and CMS could settle it.
 - Why it is open: the sources conflict. 42 CFR 435.916(a)(1), as the interim final rule reprints it, has eligibility
   determined on MAGI-based income renewed once every 12 months, while SSA 1902(e)(14)(L)(i), added by Pub. L.
   119-21, has a State redetermine it once every 6 months for the adult expansion group, and no stored source says
@@ -412,6 +526,16 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Which criteria must a family caregiver meet under 42 CFR 435.554(c)(3), which cites paragraphs that do not exist?
 
+- Plain question: Which criteria must a family caregiver meet, when the rule that excludes them points to parts that do
+  not exist?
+- Summary: A family caregiver who meets one of a set of criteria is excluded, meaning the work requirement does not
+  apply to them. As printed, the rule cites those criteria in a paragraph that has no parts. The explanation CMS
+  published with the rule points to another paragraph, which holds three criteria. A later correction did not reach this
+  part, and no source HourKeep holds says which governs. The answer decides which criteria a caregiver must meet, and
+  CMS could settle it.
+- Plain working answer: HourKeep reads the criteria a family caregiver must meet as the three that CMS's explanation of
+  the rule names. The paragraph the printed rule cites has no parts to hold them. This answer is HourKeep's own, not
+  published by CMS, and gives way when CMS or another source publishes an answer.
 - Why it is open: the sources conflict. 42 CFR 435.554(c)(3), as the June 3 printing gives it, has a family caregiver
   meet one of the criteria at paragraphs (c)(1)(i)(A) through (C), and paragraph (c)(1) is one sentence with no
   subparagraphs, while the preamble says those criteria are specified at § 435.554(c)(3)(i).
@@ -435,6 +559,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### How does the regarded as prong of 28 CFR 35.108 apply to the disabled individual of the caregiver exclusion?
 
+- Plain question: For the caregiver exclusion, how does the ADA's test of being seen as having an impairment apply to
+  the person cared for?
+- Summary: A family caregiver of a disabled individual may be excluded from the work requirement. Disabled has the
+  meaning of the Americans with Disabilities Act, where any one of three tests is enough. The regarded as test counts a
+  person treated in a way the Act bars due to a real or perceived impairment. It does not count an impairment the public
+  body shows is, objectively, both minor and expected to last six months or less. Nothing HourKeep has read says how it
+  applies here, which decides if a caregiver must meet the requirement; CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.554(a) defines a disabled individual by the ADA definition of
   disability at 28 CFR 35.108, whose regarded as prong turns on the individual being subjected to an action the ADA
   prohibits because of an actual or perceived impairment, and neither 28 CFR 35.108 nor the preamble lines read for
@@ -453,6 +584,12 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Do the relationships a state adds to the caretaker relative definition count for a family caregiver who lives apart?
 
+- Plain question: Do the ties a state adds to its caretaker relative list count for a family caregiver who lives apart?
+- Summary: A family caregiver who lives apart from a dependent child or disabled person may be excluded from the work
+  requirement. A relative must give regular help that is more than incidental; anyone else, at least 80 hours of it a
+  month. Relative means one that the caretaker relative rule names, and a state may add others, such as a parent's
+  domestic partner. No source HourKeep has read says whether those a state adds count for a caregiver who lives apart.
+  Where a state added them, the answer decides if such a caregiver needs 80 hours a month, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.554(c)(3)(i)(B) and (C) turn on whether the family caregiver is
   a relative as the caretaker relative definition specifies, without regard to its requirements to live with and to
   assume primary responsibility, and neither paragraph nor the preamble lines read for these rows say whether the
@@ -469,6 +606,15 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### What does household mean in the SNAP exclusion of 42 CFR 435.554(c)(7)?
 
+- Plain question: In the exclusion for a member of a household that gets SNAP food benefits, what does household mean?
+- Summary: A member of a household getting SNAP food benefits, if not exempt from SNAP's work rules, is excluded from
+  the work requirement. No source HourKeep holds defines household for this exclusion, though the explanation CMS
+  published with the rule suggests the SNAP household. SNAP's rule defines a household as, among others, people who live
+  together and usually buy food and make meals together at home. The answer decides whether someone living with a person
+  on SNAP, but not on their case, is excluded. CMS could settle it.
+- Plain working answer: HourKeep reads the household in the SNAP exclusion as the SNAP household. Where a person lives
+  with someone who gets SNAP and is not on that SNAP case, HourKeep says the agency decides. This answer is HourKeep's
+  own, not published by CMS, and gives way when CMS or another source publishes an answer.
 - Why it is open: the sources are silent. 42 CFR 435.554(c)(7) excludes a member of a household that receives SNAP
   benefits, and no stored source defines household for it; the preamble describes the SNAP household and has States
   use SNAP household eligibility from the SNAP agency, which points to the SNAP household without saying so.
@@ -498,6 +644,16 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Does the vacatur of the impairment words in the definition of medically frail reach the states that did not sue, in CMS's practice?
 
+- Plain question: Does CMS apply the court's ruling striking the medically frail impairment words in states that did not
+  sue?
+- Summary: People who are medically frail are excluded from the work requirement. In October 2026 a federal court set
+  aside the words that also require their condition to significantly impair their ability to comply. The order names no
+  state, and the court's bar on CMS using those words covers only the states that sued, including Colorado. CMS's
+  published letter says only that a state using its hold harmless period need not put that part in place. Elsewhere, CMS
+  could settle whether a person with a listed condition must also show that impairment.
+- Plain working answer: HourKeep treats the words the court set aside as gone in every state. Where a state that did not
+  sue uses the hold harmless period, HourKeep also gives the letter's words on that part. This answer is HourKeep's own,
+  not published by CMS, and gives way when CMS or another source publishes an answer.
 - Why it is open: the sources are silent. On 2026-10-29, in Massachusetts v. Oz, docket entry 148 vacated and set
   aside the words of 42 CFR 435.554(c)(5)(i) that require a condition to significantly impair a person's ability to
   comply, naming no party, while its injunctions name only the plaintiff states, and no stored source says how CMS
@@ -567,6 +723,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Which describes the six months in Massachusetts v. Oz: the order's bar on penalties for errors or delays in implementing the rule, or the memorandum's stay of enforcement for decisions on medical frailty?
 
+- Plain question: In Massachusetts v. Oz, do the six months bar penalties for errors or delays in applying the rule, or
+  hold off enforcing frailty findings?
+- Summary: In Massachusetts v. Oz, a federal court gave the states that sued, Colorado among them, six months of relief.
+  Its order bars CMS and HHS from penalizing those states for errors or delays in putting the whole rule in place. Its
+  memorandum, the court's reasons, describes a stay, or pause, of enforcement on any finding of whether a person is
+  medically frail. Neither gives an end date, and in neither does a person's own requirement pause. The answer decides
+  what CMS may not penalize those states for, and CMS or a policy expert could settle it.
 - Why it is open: the sources conflict. Docket entry 148, paragraph (c), enjoins CMS from penalizing the plaintiff
   states for any errors or delays in implementing the interim final rule for six months following the order, and
   docket entry 147, at pages 15 and 16, describes a 6-month stay of enforcement as to any determination that an
@@ -588,6 +751,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Which paragraphs must a state's list of frailty conditions match under 42 CFR 435.554(c)(5)(ii), which cites paragraphs that do not exist?
 
+- Plain question: Which parts of the rule must a state's list of frailty conditions match, when the rule points to parts
+  that do not exist?
+- Summary: A state must list the conditions that mark the five groups of people who are medically frail or have special
+  medical needs. As printed, the rule says the list must fit, and be consistent with, criteria in paragraphs that do not
+  exist. The explanation CMS published with the rule, and a CMS slide deck, name another paragraph, which defines the
+  five groups. A later correction did not reach this part, and no source HourKeep holds says which governs. The answer
+  decides what the list must match, and so which conditions belong on it, and CMS could settle it.
 - Why it is open: the sources conflict. 42 CFR 435.554(c)(5)(ii) and (ii)(A), as the June 3 printing gives them,
   tie the State's list of conditions to paragraphs (a)(5)(i)(A) through (E), and § 435.554(a) holds definitions and
   has no paragraph (a)(5), while the preamble names § 435.554(c)(5)(i)(A) through (E).
@@ -611,6 +781,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Which places are not public institutions for the inmate exclusion and the post-release exception: those 42 CFR 435.1010 lists, or those the preamble names?
 
+- Plain question: For people held in custody or just released, which places count as not public institutions: the rule's
+  list, or the preamble's?
+- Summary: A person held in custody in a public institution, such as a jail, is excluded from the work requirement.
+  After release, a state must count some months as met. The rule's meaning of public institution leaves out medical
+  ones, public group homes of up to 16, some child-care ones and others. The preamble, CMS's explanation of the rule,
+  leaves out schools, all child-care ones, and those for mental diseases, among others. The answer can decide whether a
+  person living in such a place is excluded or excepted, and CMS could settle it.
 - Why it is open: the sources conflict. 42 CFR 435.1010 leaves out of public institution a medical institution, an
   intermediate care facility, a publicly operated community residence that serves no more than 16 residents, and a
   child-care institution only with respect to children for whom foster care maintenance payments are made under
@@ -656,6 +833,14 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### What defines the publicly operated community residence that 42 CFR 435.1010 leaves out of public institution, which cites a section eCFR holds no version of?
 
+- Plain question: What is a public group home, kept out of public institution, when the section the rule cites for it
+  has no version online?
+- Summary: A public institution, one a government runs or controls, does not include a public group home of up to 16
+  residents. The rule says another section defines that home, and repeats a summary of it only for readers' information.
+  The government's online code lists no version of that section, and no source HourKeep holds says which text now holds
+  the definition. The SSI rules, for a federal benefit, define such a home elsewhere, but no source HourKeep holds says
+  the rule points there. The answer can decide whether months after leaving such a place count as met, and CMS could
+  settle it.
 - Why it is open: the sources are silent. 42 CFR 435.1010 says the publicly operated community residence that
   serves no more than 16 residents is defined in 20 CFR 416.231(b)(6)(i), and repeats a summary of it only for the
   information of readers, while eCFR's versioner lists no version of 20 CFR 416.231, and no stored source says
@@ -684,6 +869,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Is a person enrolled in part B solely for coverage of immunosuppressive drugs enrolled for benefits under part B for the Medicare exception?
 
+- Plain question: For the Medicare exception, does a person in part B only for transplant drugs count as enrolled for
+  benefits under part B?
+- Summary: A state must count a month as met if, for any of it, a person was enrolled for Medicare part B benefits.
+  Someone whose part A ends after a kidney transplant may enroll, or be deemed enrolled, in part B only for transplant
+  drugs. No source HourKeep holds says whether that counts as enrolled for benefits under part B for the exception. That
+  enrollment is barred while a person has Medicaid that covers the drugs, so it matters mostly for months checked at
+  application. The answer decides whether those months count as met for such a person, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.553(a)(2) makes being enrolled for benefits under part B of
   title XVIII a mandatory exception for a month, and 42 U.S.C. 1395o(b)(1) lets a person whose entitlement to part A
   ends after a kidney transplant enroll or be deemed enrolled in part B solely for coverage of immunosuppressive
@@ -706,6 +898,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Do the readings of CMCS SHO letter #16-007, written for the Medicaid payment exclusion, decide who is an inmate for the inmate exclusion and the post-release exception where they go beyond 42 CFR 435.1010?
 
+- Plain question: Does CMS's 2016 letter decide who is an inmate for the exclusion and the months after release, where
+  it goes past the rule?
+- Summary: An inmate is excluded from the work requirement, and after release a state must count some months as met. The
+  rule's inmate is a person living in a public institution, one a government runs or controls. CMS's 2016 letter, on
+  Medicaid paying for an inmate's care, goes further, such as on places run under a government contract. No source
+  HourKeep holds says whether the letter's readings decide who is an inmate for the exclusion or the months after
+  release. The answer can decide if a person in such a place is excluded or has months counted, and CMS could settle it.
 - Why it is open: the sources are silent. The preamble cites the letter, in its footnote 80, only for the reading
   that an inmate is in custody and held involuntarily through operation of law enforcement, and adopts the
   definition of 42 CFR 435.1010 for § 435.554(c)(9); § 435.553(b) reaches that definition through the preamble's
@@ -755,6 +954,12 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### While the personal exemption amount is zero, is a person someone's tax dependent under 42 CFR 435.4?
 
+- Plain question: While the personal exemption is set at zero, is a person a tax dependent under the Medicaid rule?
+- Summary: The Medicaid rule defines tax dependent by the tax code's dependent, a qualifying child or relative. It adds
+  a second part: a person for whom someone claims a deduction for a personal exemption. Tax law makes that exemption
+  zero from 2018, and, for tax purposes, the zero does not decide whether a deduction is allowed. No source HourKeep
+  holds says whether, for Medicaid, the second part adds a condition while the exemption is zero. The answer can decide
+  who counts as a dependent for the travel exception and for household income, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.4 gives tax dependent two clauses: the same meaning as the term
   "dependent" under section 152 of the Internal Revenue Code, whose subsection (a) defines a dependent as a
   qualifying child or a qualifying relative, and "as an individual for whom another individual claims a deduction
@@ -791,6 +996,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Is a minor child away from home to receive medical care still living with the applicable individual under 42 CFR 435.555(b)(1)(i)?
 
+- Plain question: For the travel hardship, does a minor child away from home for medical care count as living with their
+  parent?
+- Summary: A state may count a month as met when a person or their dependent must travel for medical care. The travel
+  must take them outside their community for a long time. A minor child of the person, as state law defines minor, is a
+  dependent if living with them. The rule does not say what living with means, and nothing HourKeep holds says whether a
+  child away for care still is. The answer decides whether a parent may ask for the exception while their child is away,
+  and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.555(b)(1)(i) makes a dependent, for the travel hardship of
   § 435.555(d)(4), the minor child of an applicable individual who is living with the applicable individual, and
   the preamble's discussion of (b)(1) and (d)(4) repeats those words without saying what living with means; no
@@ -816,6 +1028,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Is the test of an emergency's effect in 42 CFR 435.555(d)(2)(i) within the statute's event?
 
+- Plain question: Does the law allow the rule's test that a national emergency must affect whether people can meet the
+  requirement?
+- Summary: The law counts living in a county under a national emergency or disaster as a short-term hardship. The
+  President must have declared it under the National Emergencies Act, and the law says nothing of its effect. The rule
+  says the exception exists when the emergency affects whether people in the area can meet the requirement. CMS's
+  explanation of the rule says a whole state could otherwise be excepted with no end, citing its power to set standards.
+  The answer decides whether the declaration alone excepts a month for a person in that county, and CMS could settle it.
 - Why it is open: the sources conflict. Section 1902(xx)(3)(B)(ii)(II)(aa) of the Act, added by Pub. L. 119-21,
   makes it a short-term hardship event that an applicable individual resides in a county in which there exists an
   emergency or disaster declared by the President pursuant to the National Emergencies Act, with no words on the
@@ -848,6 +1067,12 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Must CMS approve a State's short-term hardship exception for a national emergency before the State applies it?
 
+- Plain question: Must CMS say yes before a state uses a short-term hardship exception for a national emergency?
+- Summary: A state that offers short-term hardship exceptions must count a month as met for people in an area a national
+  emergency affects. The rule has the state tell CMS of its plan in good time, and has CMS review the state's use of it.
+  Neither part says CMS approves it, though CMS's explanation of the rule speaks of areas where CMS has approved the
+  hardship. CMS's slide deck has a state get approval for the exception for high unemployment, and tell CMS its plan for
+  an emergency. The answer decides whether the month waits on CMS's approval, and CMS could settle it.
 - Why it is open: the sources conflict. 42 CFR 435.555(d)(2)(ii) has the State timely notify CMS of its plan to
   effectuate an exception for an emergency under the National Emergencies Act, and (d)(2)(iii) has CMS review the
   State's use of it; neither says CMS approves. The preamble speaks of areas in which, for a national emergency,
@@ -873,6 +1098,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### What becomes of deemed months if CMS finds a national emergency exception did not meet 42 CFR 435.555(d)(2)(i)?
 
+- Plain question: If CMS finds that a state's national emergency exception did not meet the rule's terms, what becomes
+  of the months it counted as met?
+- Summary: A state may count a month as met under an exception for an emergency declared under the National Emergencies
+  Act. CMS reviews the state's use of that exception to make sure it meets the rule's terms. Nothing HourKeep holds says
+  what follows if CMS finds it did not, for the state or the months already counted as met. For the unemployment
+  exception only, CMS's explanation of the rule says exceptions based on early data it approved need not be revised. The
+  answer decides whether a person needs a record of their hours for such a month, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.555(d)(2)(iii) has CMS review a State's use of an exception for
   an emergency under the National Emergencies Act to ensure compliance with (d)(2)(i), and no stored source says
   what follows a finding that the State's use did not comply, for the State or for the months it has deemed met.
@@ -887,6 +1119,14 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Until when may a State accept other information to verify a dependent's relationship for the travel hardship when documentation is reasonably available?
 
+- Plain question: For the travel hardship, until when may a state accept other proof of a tie to a dependent where
+  papers can reasonably be had?
+- Summary: For the travel hardship, a short-term hardship exception, a state must check a person's tie to a dependent
+  who got care. Before January 1, 2028, the corrected rule lets a state require papers or accept other proof where its
+  own information falls short. CMS's explanation of the rule says a state may do so, even when papers can reasonably be
+  had, through December 31, 2027. Its passage on the travel hardship gives January 31, 2027, and a guardian always needs
+  a court order or other legal paper. The answer decides when a person may have to send papers, such as a birth
+  certificate, and CMS could settle it.
 - Why it is open: the sources conflict. 42 CFR 435.557(b)(2)(i), in the correction, lets the agency require
   documentation or accept other information before January 1, 2028, and the preamble's section II.I.3 says States
   may do so even if documentation is reasonably available through December 31, 2027. The preamble's passage on
@@ -911,6 +1151,12 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Does a work program for veterans need the approval of the Secretary of Agriculture?
 
+- Plain question: Does a work program for veterans need the approval of the Secretary of Agriculture?
+- Summary: The law takes its meaning of work program from the Food and Nutrition Act of 2008. That meaning includes job
+  training for veterans run by the Labor or Veterans Affairs departments and approved by the Secretary of Agriculture.
+  The rule leaves out that approval, and adds that any such program serving veterans must be an approved work program.
+  No source HourKeep holds says whether that sentence, or the Secretary of Agriculture's own rule for SNAP, supplies the
+  approval. The answer decides whether hours in such a program count for a veteran, and CMS could settle it.
 - Why it is open: the sources conflict. Section 1902(xx)(9)(D) of the Act, added by Pub. L. 119-21, gives work
   program the meaning of section 6(o)(1) of the Food and Nutrition Act of 2008, whose fourth kind is a program of
   employment and training for veterans operated by the Department of Labor or the Department of Veterans Affairs,
@@ -952,6 +1198,15 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Does community service required by a mandate other than a court order count?
 
+- Plain question: Does community service count when it is required by a mandate other than a court order?
+- Summary: The rule defines community service as unpaid work done by choice or under a court order. The work is in a
+  structured program of public or nonprofit groups, for the community's direct benefit. The explanation CMS published
+  with the rule counts service done to meet a court order or other mandate. Service a school or other body requires is
+  not court-ordered, and the sources do not say if it is done by choice. The answer decides whether those hours count
+  toward a person's 80 hours a month, and CMS could settle it.
+- Plain working answer: HourKeep adds community service done by choice or because a court ordered it to a month's logged
+  total. Service a school or other body required, it logs and puts in the package as hours the agency decides. This
+  answer is HourKeep's own, not published by CMS, and gives way when CMS or another source publishes an answer.
 - Why it is open: the sources conflict. 42 CFR 435.552(b) defines community service as unpaid work "completed
   voluntarily or because of a mandate by court order", with a structured program under the auspices of public or
   nonprofit organizations. The preamble reads community service "completed to fulfill a court order or other
@@ -976,6 +1231,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Does unpaid help given to a specific individual outside any organization, or through a group that is neither public nor nonprofit, count as unpaid work?
 
+- Plain question: Does unpaid help to one person, not through any group or through one that is neither public nor
+  nonprofit, count as unpaid work?
+- Summary: Unpaid work, other than community service, counts as work toward the work requirement. CMS's explanation of
+  the rule says it can help a person or private body, as an internship at a private office does. Community service must
+  be done under a public or nonprofit organization, and helping a friend move is not community service. Nothing HourKeep
+  holds says whether such help, or help through a group that is neither public nor nonprofit, is unpaid work instead.
+  The answer decides whether a person may count those hours, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.552(b) makes unpaid work other than community service a kind of
   work, and the preamble says unpaid work, unlike community service, "can benefit an individual or private entity and
   does not need to benefit the community". So the preamble settles that unpaid work can benefit an individual or
@@ -1010,6 +1272,15 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Does the month in which a student's enrollment status begins partway count as a month of enrollment?
 
+- Plain question: If a student's enrollment begins partway through a month, does that month count as a month of
+  enrollment?
+- Summary: A student enrolled at least half-time meets the requirement for a month, and enrollment starts on the term's
+  first day. The rules do not say whether a month in which a term starts partway counts for a student not enrolled
+  before. An example is a term that starts on August 21. The answer decides whether the student must find other hours
+  for that month. CMS could settle it, though whether a person was enrolled in a month is the agency's to decide.
+- Plain working answer: HourKeep does not show a month in which a half-time term starts partway as covered by enrollment
+  alone. It shows that month as one the agency decides, and asks for any hours or pay the person has for it. This answer
+  is HourKeep's own, not published by CMS, and gives way when CMS or another source publishes an answer.
 - Why it is open: the sources are silent. 42 CFR 435.552(a) has a person demonstrate community engagement "for a
   month" if they are enrolled in an educational program at least half-time, and (c)(1) has enrollment status begin on
   the first day of the school term; neither says whether a month in which the term begins partway, such as a term
@@ -1039,6 +1310,14 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Does a student enrolled less than half-time before a school break count their credit hours in a break month?
 
+- Plain question: Does a student enrolled less than half-time before a school break count their credit hours in a break
+  month?
+- Summary: A student keeps their enrollment status through school breaks, based on their status just before the break.
+  For a student enrolled less than half-time, as the school decides, each credit hour counts as 3 hours of school a
+  week. CMS's explanation of the rule counts those hours during enrollment, and explains the break rule with the case of
+  a full-time student. Nothing HourKeep holds says if credit hours from the term before count in a break month, when
+  there may be no classes. The answer can decide how many hours of other activities such a student needs, and CMS could
+  settle it.
 - Why it is open: the sources are silent. 42 CFR 435.552(c)(2) keeps a student's enrollment status through vacation
   and recess, based on their status just before the break, and (d)(1)(i) counts "each one credit hour of instruction"
   for a student enrolled less than half-time; the preamble counts 1 credit hour as 3 education hours a week "during
@@ -1063,6 +1342,12 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### By when must a student be registered for the next school term for their enrollment status to continue?
 
+- Plain question: By when must a student be registered for the next school term for their enrollment status to continue?
+- Summary: A student's enrollment status ends at the end of the month they finish a term and are not registered for the
+  next. Optional terms, such as winter or summer sessions, do not count as the next term. The rule does not say by when
+  the student must be registered. CMS's example of a high school graduate already enrolled in a community college does
+  not say when they enrolled. The answer decides whether a student who registers for the fall during the summer keeps
+  their status, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.552(c)(3) ends enrollment status at the end of the month a
   student "completes the school term and is not registered for the next school term", optional terms such as winter
   or summer sessions excluded, and does not say by when the student must be registered. The preamble's example, a
@@ -1083,6 +1368,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### When a State starts a renewal before the date it is due, which months of the review period does it assess?
 
+- Plain question: When a state starts a renewal before the date it is due, which months of the review period does it
+  assess?
+- Summary: At renewal, the review period, the months a state reviews for the work requirement, runs up to the renewal's
+  due date. A renewal starts when the state begins checking the information it holds, which can be months before that
+  date. No source HourKeep holds says whether the months between the start and the due date are assessed. Nor does any
+  say whether a state may find it cannot confirm months that have not yet passed. The answer decides which months a
+  person's activities must fall in, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.556(a)(2)(i) runs the review period at renewal to "the date the
   individual's renewal is due", and the statute, SSA 1902(xx)(1)(B)(i), to the next regularly scheduled redetermination,
   "as verified by the State as part of" it. The preamble says a renewal is initiated when the State begins reviewing
@@ -1122,6 +1414,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Does the review period after a change in circumstances end before the month the person becomes an applicable individual or before the month they enroll in the new group?
 
+- Plain question: After a change in circumstances, do the months checked end before the month a person comes under the
+  rule, or joins the new group?
+- Summary: When a change in circumstances brings a person under the work requirement, the state checks months from their
+  last eligibility decision. The rule ends that period before the month they become an applicable individual, one
+  eligible for or in the group it covers. CMS's explanation of the rule, for a person moving from another group, ends it
+  before the month they join the new group. No source HourKeep holds says whether those two months can differ, or which
+  ends the period where they do. The answer decides whether a month between them is checked, and CMS could settle it.
 - Why it is open: the sources are silent. Their words differ, and no stored source says whether the two months are the
   same. 42 CFR 435.556(a)(2)(iii) ends the review period for an enrollee who becomes an applicable individual through a
   redetermination on a change in circumstances with "the end of the month prior to the month in which the individual
@@ -1150,6 +1449,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Where does the review period start after a redetermination on a change in circumstances that begins a new renewal period?
 
+- Plain question: Where does the review period start when a recheck after a change in circumstances begins a new renewal
+  period?
+- Summary: A state that learns of a change that may affect a person's eligibility must check it again between renewals.
+  If it has enough information to renew on every point, it may begin a new 12-month renewal period. CMS reads the
+  decision the review period starts from as the regular renewal, and explains leaving out rechecks of only what changed.
+  Nothing HourKeep holds says if, after a recheck begins a new renewal period, it starts there or at the last regular
+  renewal. The answer decides which months a person's activities must fall in, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.916(d)(1), as the interim final rule reprints it, has the agency
   promptly redetermine eligibility between regular renewals whenever it receives information about a change in a
   beneficiary's circumstances that may affect eligibility, and its (d)(1)(ii) says that if the agency has enough
@@ -1183,6 +1489,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### For an applicant from 2027, which governs how far back eligibility reaches: the regulation's third month before the month of application, or the statute's month before for the adult expansion group and second month before for everyone else?
 
+- Plain question: From 2027, is an applicant's back coverage the rule's three months, or the law's one for the adult
+  expansion group and two for others?
+- Summary: Back coverage, or retroactive coverage, pays for care in months before a person applies, if they would have
+  been eligible then. The federal rule reaches back to the third month before the month of application. For applications
+  from 2027, the law reaches back one month for the adult expansion group, and two months for everyone else. CMS's
+  bulletin of November 18, 2026 says states must apply the law's months before CMS changes the rule. The answer decides
+  which months of care before applying a person's coverage can pay for, and CMS could settle it.
 - Why it is open: the sources conflict. 42 CFR 435.915(a), in eCFR's text as of 2026-11-30, has the agency make
   eligibility effective "no later than the third month before the month of application" where the individual received
   covered Medicaid services in that period and would have been eligible then. SSA 1902(a)(34), as Public Law 119-21
@@ -1288,6 +1601,14 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Does an applicant found ineligible for failing to show community engagement have coverage for the months before the month of application?
 
+- Plain question: Is an applicant denied for not showing they met the work requirement covered in the months before the
+  month they applied?
+- Summary: Medicaid can cover care from some months before the month a person applies, called retroactive coverage.
+  CMS's bulletin bars it for a month a person applied and was found ineligible for any reason, failing the work
+  requirement included. It also reads the law's up to 2 earlier months as open to people not eligible in the month they
+  apply. Nothing HourKeep holds says whether an applicant denied for failing the requirement has coverage for the months
+  before the month they applied. The answer decides whether such an applicant has coverage for a bill from those months,
+  and CMS could settle it.
 - Why it is open: the sources are silent. CMS's bulletin of 2026-11-18 prohibits retroactive coverage for a month in
   which an applicant filed an application and was found ineligible for any reason, noncompliance with community
   engagement included, and reads SSA 1902(a)(34)(B), which reaches the second month before the month of application,
@@ -1322,6 +1643,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Does a person found eligible on applying again after a denial for noncompliance get retroactive coverage for the month of the denied application?
 
+- Plain question: If a person denied for noncompliance applies again and gets coverage, can it reach back to the month
+  they applied and were denied?
+- Summary: A person denied for noncompliance, meaning they did not show they met the work requirement, may apply again
+  later. If found eligible, the months before the new application that back coverage covers can include the denied
+  month. A CMS bulletin bars back coverage for any month in which a person applied and was found ineligible for any
+  reason. The corrected rule bars any limit, based on that denial, on coverage for a person found eligible when they
+  apply again. The answer decides whether care in the denied month can be paid for, and CMS could settle it.
 - Why it is open: the sources conflict. CMS's bulletin of 2026-11-18 prohibits retroactive eligibility for any month in
   which an applicant filed an application and was found ineligible for any reason, noncompliance with community
   engagement included, and 42 CFR 435.558(e), as the June 29, 2026 correction prints it, bars any restriction on a
@@ -1352,6 +1680,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Must the number of months a State requires at a check between renewals equal the number it requires at renewal?
 
+- Plain question: Must the number of months a state asks for at a check between renewals be the same as the number at
+  renewal?
+- Summary: A state has an enrolled person show they met the work requirement for 1 or more months, as its state plan
+  says. The months need not be in a row, and a state may not ask for more than the review period holds. CMS's
+  explanation of the rule gives one example, 1 month at each check, whether between renewals or at renewal. Nothing
+  HourKeep holds says if checks between renewals may ask for a different number, or must use the same one as renewal.
+  The answer decides how many months a person must show at each check, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.556(a)(2) has an enrollee who is an applicable individual
   demonstrate community engagement for 1 or more months, as specified in the State plan and subject to its paragraph
   (b), whether or not consecutive, during the period its (a)(2)(i) gives where the State has not opted to conduct more
@@ -1389,6 +1724,14 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### During a state's hold harmless period, which governs a person who has not shown compliance: the denial and disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's suspension?
 
+- Plain question: In a state's hold harmless period, which governs a person who has not shown compliance: the rule, or
+  the suspension CMS's letter allows?
+- Summary: From January 1, 2027 the federal rule makes the work requirement a condition of eligibility, unless CMS
+  grants the state an exemption. A person who after 30 days has not shown they meet it, and qualifies no other way, is
+  denied or loses coverage. CMS's later letter says a state that elects its hold harmless period may suspend those
+  denials and disenrollments. Nothing HourKeep holds says how the two fit, though they agree for applications and
+  renewals after the period. The answer decides whether such a person keeps coverage while the period lasts, and CMS
+  could settle it.
 - Why it is open: the sources conflict. 42 CFR 435.558(d)(2), as the June 29, 2026 correction prints it, has the State
   deny the application of, or disenroll, a person determined ineligible after making no satisfactory showing, and
   § 435.559(a) makes community engagement a condition of eligibility from January 1, 2027 unless the State is granted
@@ -1467,6 +1810,17 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Does a state using the hold harmless period send the notice of noncompliance of 42 CFR 435.558 and give its 30 days?
 
+- Plain question: Does a state using the hold harmless period send the notice of noncompliance and give its 30 days to
+  answer it?
+- Summary: The hold harmless period lets a state suspend denials and disenrollments, meaning loss of coverage, for the
+  work requirement. Such a state must still assess every relevant application and renewal, to see if people meet the
+  requirement or are excluded. CMS's letter names the rule's steps for noncompliance only for applications and renewals
+  after the period ends. It does not say whether a notice of noncompliance, a letter giving 30 days to answer, goes out
+  during the period. CMS could settle whether a person in such a state gets a letter with a deadline while the period
+  lasts.
+- Plain working answer: HourKeep treats a notice of noncompliance sent during the period as one to answer, as for any
+  other notice. It shows the printed deadline first, with its own count of the 30 days as a cross-check. This answer is
+  HourKeep's own, not published by CMS, and gives way when CMS or another source publishes an answer.
 - Why it is open: the sources are silent. SMD 26-006 has a state using the hold harmless period assess whether
   individuals meet the requirement or are excluded from it, for all relevant applications received or renewals
   initiated in the period, and names the noncompliance procedures of 42 CFR 435.558 only for applications submitted and
@@ -1516,6 +1870,17 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### How long does a person whose denial or disenrollment was suspended in the hold harmless period stay enrolled?
 
+- Plain question: How long does a person stay enrolled if a state suspends their denial or loss of coverage in the hold
+  harmless period?
+- Summary: A state may use the hold harmless period until June 30, 2027 at the latest. In it, the state may suspend a
+  denial, or a disenrollment, which ends a person's coverage, for the work requirement. No source HourKeep holds says
+  when a suspended case is taken up again. That could be when the period ends, at the person's next renewal, or at
+  another time. This decides how long the person keeps coverage, and CMS could settle it, though each case is the state
+  agency's to decide.
+- Plain working answer: Where a state suspended a person's disenrollment in the period, HourKeep says the state reviews
+  them again at their following renewal. It does not say the state will not check sooner, and says nothing of an
+  applicant whose denial was suspended. This answer is HourKeep's own, not published by CMS, and gives way when CMS or
+  another source publishes an answer.
 - Why it is open: the sources are silent. SMD 26-006 says a state that elects the hold harmless period may suspend
   denials of eligibility and disenrollments, and that for applications submitted and renewals initiated after the
   period ends the state must deny or terminate eligibility. No stored source says when a denial or disenrollment
@@ -1561,6 +1926,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Which date places an application in or after the hold harmless period: the date it is received, submitted or filed?
 
+- Plain question: Which date puts an application in or after a state's hold harmless period: the day it is received,
+  submitted or filed?
+- Summary: CMS's letter lets a state that chooses the hold harmless period suspend denials for applications received
+  through its last day. For applications submitted after the period ends, the state must deny them where the requirement
+  is not met. In a passage on CMS's audits, the letter speaks of applications filed during the period. No source
+  HourKeep holds says which date governs an application submitted by the last day and received after it. The answer
+  decides whether such an applicant's denial may be suspended, and CMS could settle it.
 - Why it is open: the sources are silent. SMD 26-006 says the hold harmless period applies to applications received
   through the last day of a state's period, and has the state deny eligibility for applications submitted after the
   period ends; in its passage on CMS's audits it speaks of applications filed during the period. No stored source says
@@ -1585,6 +1957,14 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### When may a state using the hold harmless period enroll an applicant who has not shown compliance while the notice of noncompliance runs?
 
+- Plain question: When may a state using the hold harmless period enroll an applicant who has not shown compliance and
+  still has time to answer?
+- Summary: A state using the hold harmless period, which ends by June 30, 2027, may suspend denials of applications
+  received in it. The rule keeps Medicaid going for an enrolled person until they are found ineligible, but names no
+  applicant. It has the state deny an applicant who makes no satisfactory showing that they met the work requirement. No
+  source HourKeep holds says whether, or from when, such a state enrolls an applicant whose showing is still due. The
+  answer decides whether such an applicant has coverage while their notice of noncompliance runs, and CMS could settle
+  it.
 - Why it is open: the sources are silent. 42 CFR 435.558(a)(3) has the State continue to furnish Medicaid for an
   enrolled beneficiary until the individual is determined ineligible and names no applicant, and § 435.558(d)(2)(i)
   has the State deny the application of an applicant who makes no satisfactory showing; SMD 26-006 says a state that
@@ -1615,6 +1995,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Does a check between renewals under 42 CFR 435.557(d) that a state starts during the hold harmless period fall under it?
 
+- Plain question: Does a check between renewals that a state starts during its hold harmless period fall under that
+  period?
+- Summary: A state may choose to check between renewals whether a person meets the work requirement. Under CMS's letter,
+  a state that chooses the hold harmless period may suspend denials and disenrollments, meaning loss of coverage. The
+  letter says the period covers applications received and renewals started in it, and names no check between renewals.
+  No source HourKeep holds says whether a disenrollment after such a check, started in the period, may be suspended. The
+  answer decides whether a person may lose coverage after such a check, and CMS could settle it.
 - Why it is open: the sources are silent. SMD 26-006 says the hold harmless period applies to applications received
   and renewals initiated in it, and names no check between renewals, while 42 CFR 435.558(b)(3) has the State unable to
   verify compliance, and so give the notice of noncompliance, as part of the more frequent verification it elects
@@ -1641,6 +2028,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### What does a notice say to a person whose denial or disenrollment is suspended in the hold harmless period?
 
+- Plain question: What does a notice tell a person whose denial or loss of coverage is suspended in the hold harmless
+  period?
+- Summary: A notice of noncompliance must say what follows from not meeting the work requirement, or from not answering
+  the notice. It must say this for Medicaid and for the premium tax credit, which lowers the cost of a health plan. A
+  state that chooses the hold harmless period may suspend denials and disenrollments, meaning loss of coverage. No
+  source HourKeep holds says what a notice tells a person whose denial or disenrollment the state suspends. This decides
+  if a notice's results hold for such a person; CMS, or Colorado's Medicaid agency for its notices, could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.558(c)(1)(v) has a notice of noncompliance describe the
   consequences of noncompliance and of failure to respond to it, for Medicaid eligibility and for the premium tax
   credit, and SMD 26-006 says a state that elects the hold harmless period may suspend denials and disenrollments. No
@@ -1663,6 +2057,14 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### When a State's good faith effort exemption expires or CMS ends it early, from what date is the requirement a condition of eligibility, and at which renewal is an enrollee first checked?
 
+- Plain question: When a state's good faith effort exemption ends, early or not, from when does the requirement apply
+  and which renewal first checks an enrollee?
+- Summary: From January 1, 2027, meeting the work requirement is a condition of eligibility, unless the state has a good
+  faith effort exemption. It ends by December 31, 2028, and CMS may end it sooner on finding the state missed reports or
+  stopped that effort. A person enrolled on the state's start date is first checked at their first renewal started on or
+  after it. Nothing HourKeep holds says from what date the requirement applies, or which renewal first checks an
+  enrollee, once an exemption ends. The answer decides when a person must first show they meet the requirement, and CMS
+  could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.559(a) makes community engagement a condition of eligibility from
   January 1, 2027 unless the State is granted an exemption under § 435.560, § 435.559(c) has an enrolled beneficiary
   first checked at their first renewal initiated on or after the State's implementation date, and § 435.560(c) and
@@ -1709,6 +2111,12 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### When does a state's hold harmless period begin, if CMS approves it after January 1, 2027?
 
+- Plain question: When does a state's hold harmless period begin, if CMS approves it after January 1, 2027?
+- Summary: CMS offers states an optional hold harmless period through June 30, 2027. In it, a state may pause denying
+  coverage, or ending it, when people do not show they meet the work requirement. A state may use it for a shorter time,
+  and must get CMS's approval before using it. Nothing HourKeep holds says when a period CMS approves after January 1,
+  2027 begins, or gives a date by which CMS approves. The answer decides whether a person's renewal started before
+  approval falls in the period, and CMS could settle it.
 - Why it is open: the sources are silent. SMD 26-006 offers the hold harmless period through June 30, 2027, lets a
   state use it for less than the whole of that period, asks states that intend to use it beginning January 1, 2027 to
   notify CMS by December 11, 2026, and has a state obtain CMS approval before implementing it. No stored source says
@@ -1737,6 +2145,17 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Must a state that elects the hold harmless period suspend every denial and disenrollment the period covers?
 
+- Plain question: If a state chooses the hold harmless period, must it suspend every denial and loss of coverage that
+  the period covers?
+- Summary: A CMS letter says a state that chooses the hold harmless period may suspend denials and disenrollments,
+  meaning loss of coverage. They cover people who do not show they meet the requirement or are excluded; CMS will not
+  penalize a state for them. The letter does not say whether such a state must suspend every one, or may suspend some
+  and not others. The answer decides whether a person in such a state may still be denied or lose coverage, and CMS
+  could settle it. Whether a person's own denial or disenrollment is suspended is the state agency's to decide.
+- Plain working answer: HourKeep says a state suspends all work requirement denials and disenrollments on applications
+  received and renewals started in its hold harmless period. Whether a state uses the period, and until when, is the
+  state's choice, which HourKeep names and does not guess. This answer is HourKeep's own, not published by CMS, and
+  gives way when CMS or another source publishes an answer.
 - Why it is open: the sources are silent. SMD 26-006 says states that elect the hold harmless period may suspend
   denials of eligibility and disenrollments when applicable individuals do not demonstrate compliance, and that CMS
   will not take enforcement action if a state suspends them. No stored source says whether a state that elects the
@@ -1773,6 +2192,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Under SMD 26-001's first transition path, on what date does the new 6-month eligibility period begin for a person whose 12-month period began more than 6 months before January 1, 2027?
 
+- Plain question: On CMS's first path, when does the new 6-month period begin if the old 12-month one began over 6
+  months before January 1, 2027?
+- Summary: On CMS's first path, a state reschedules renewals to move enrollees in the adult expansion group to 6-month
+  periods at once. In CMS's example, a person's period began more than 6 months before January 1, 2027, and their
+  renewal starts January 4, 2027. If still eligible for the group on every point, they would get 6 months based on the
+  date their eligibility is renewed. No source HourKeep holds gives a rule for that date or the new period's first day,
+  and CMS's slides work one case. The answer decides when a person's next renewal comes, and CMS could settle it.
 - Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. CMS's letter
   SMD 26-001, in its Example 2, has a State on its first transition path grant such a person a 6-month eligibility
   period based on the date on which their eligibility is renewed, and neither the letter nor any other stored source
@@ -1833,6 +2259,14 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### From 2027, how far back does Medicaid reach for a person described in SSA 1902(a)(10)(A)(i)(VIII) who is enrolled under a section 1115 demonstration: the month before the month of application, or the second month before?
 
+- Plain question: From 2027, does Medicaid reach back one month or two for a person who fits the adult group and is
+  enrolled under a demonstration?
+- Summary: From 2027, for a person enrolled in the adult expansion group, Medicaid reaches back to the month before they
+  applied. For anyone else it reaches the second month before, in each case if they were eligible when they got the
+  care. CMS reads the second month back as reaching people eligible only through a demonstration, unless the
+  demonstration rules it out. No source HourKeep holds says which reaches a person who fits the adult group but is
+  enrolled in it under a waiver. The answer decides whether Medicaid can pay for care in the second month back, and CMS
+  could settle it.
 - Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. SSA 1902(a)(34),
   as Public Law 119-21 section 71112(a) amends it, reaches the month before the month of application for an individual
   who is enrolled under paragraph (10)(A)(i)(VIII), and the second month before for an individual not described in
@@ -1889,6 +2323,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### For a person in the adult expansion group whose renewal is initiated before January 1, 2027 and completed on or after it, is the new eligibility period 6 months or 12?
 
+- Plain question: Does an adult expansion group renewal begun before January 1, 2027 and done on or after it give 6
+  months or 12?
+- Summary: A renewal is the state's check that a person is still eligible, and one that succeeds starts a new
+  eligibility period. CMS's letter says people found eligible in the adult expansion group from January 1, 2027 are
+  renewed every 6 months, unless exempt. The same letter dates a renewal from its start, so the 6-month rule does not
+  reach one started before then. For a renewal started before January 1, 2027 and finished on or after it, the two
+  passages differ. The answer decides whether a person's next renewal comes in 6 months or 12, and CMS could settle it.
 - Why it is open: the sources conflict. CMS's letter SMD 26-001 says that persons determined or redetermined eligible
   in either of the two groups it calls the adult expansion group on or after January 1, 2027 will have their
   eligibility renewed every 6 months, and also reads "scheduled" in SSA 1902(e)(14)(L)(i) as the date the State
@@ -1941,6 +2382,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### In a State that bases a current beneficiary's eligibility on projected annual household income, which income is used for a month assessed for community engagement?
 
+- Plain question: If a state judges enrollees by the household's expected income for the rest of the year, which income
+  counts for a month it checks?
+- Summary: A state may choose to base an enrollee's financial eligibility on projected household income for the rest of
+  the calendar year. For the work requirement, the state finds a person's monthly income, figured as for Medicaid, for a
+  month it checks. CMS's explanation of the rule applies current monthly income to that month, and its examples include
+  no enrollee in such a state. No source HourKeep holds says which income a state that made that choice uses for the
+  month checked. The answer can change whether an enrollee's income is enough for a month, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.603(h)(2) lets a State elect in its State plan to base the
   financial eligibility of current beneficiaries on projected annual household income for the remainder of the
   calendar year, and 42 CFR 435.552(f)(2) and (g)(2) have the agency determine monthly income from MAGI-based income as
@@ -1975,6 +2423,16 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Are the hours for work calculated from income under 42 CFR 435.552(e)(2)(ii) rounded, and how?
 
+- Plain question: When a state counts a person's monthly income as hours of work, are those hours rounded, and how?
+- Summary: A state may count a person's monthly income as hours of work by dividing it by the federal minimum wage. The
+  rule says nothing of part of an hour, and CMS's example credits 52 hours for $380 at $7.25. The division gives 52.41,
+  so the example fits rounding down and rounding to the nearest hour alike. Whether hours are rounded down, to the
+  nearest hour or kept with their fraction can decide whether a person reaches 80 hours. CMS could settle it, though how
+  many hours a person is credited with is the agency's to decide.
+- Plain working answer: HourKeep shows hours from income to two decimal places, but adds only whole hours, rounded down,
+  to a month's logged total. Where part of an hour would decide whether a total reaches 80, HourKeep labels the total
+  Conditional and says why. This answer is HourKeep's own, not published by CMS, and gives way when CMS or another
+  source publishes an answer.
 - Why it is open: the sources are silent. 42 CFR 435.552(e)(2)(ii) has the agency calculate the hours for work by
   dividing the monthly income by the applicable Federal minimum wage and says nothing of a part of an hour; the
   preamble's example divides $380 by $7.25, credits 52 hours and asks for 28 more, where the division gives 52.41
@@ -2004,6 +2462,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### May a State calculate work hours from income when it has information on the hours a person worked but no documentation of them?
 
+- Plain question: May a state count income as work hours when it has information on a person's hours but no documents
+  showing them?
+- Summary: The rule lets a state count monthly income below the federal minimum wage times 80 hours as work hours. It
+  may do so if it has no documentation of the hours, using a reasonable method to split them among the household. CMS's
+  explanation of the rule allows it only with no information on hours, and a person's word is such information. The same
+  passage later speaks of documentation, and no source HourKeep holds says whether the two words mean the same. The
+  answer decides if income counts as hours for someone who gave their hours but has no documents; CMS could settle it.
 - Why it is open: the sources conflict; the sources are silent. For a State that holds information on a person's
   hours, such as their own statement, but no documentation of them, 42 CFR 435.552(e)(2)(i) lets the agency calculate
   the hours for work from monthly income, since it "does not have documentation regarding the number of hours worked",
@@ -2059,6 +2524,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Is a worker outside agriculture and holiday retail whose work comes only at certain seasons a seasonal worker under 26 U.S.C. 45R(d)(5)(B)?
 
+- Plain question: Is a worker not in farm work or holiday retail, whose work comes only at certain seasons, a seasonal
+  worker for the rule?
+- Summary: The rule's seasonal worker, from a tax law, works on a seasonal basis as the Secretary of Labor defines it.
+  That includes holiday-only retail workers and those covered by a labor rule whose second sentence speaks of farm work.
+  No other definition by the Secretary has been found, and nothing HourKeep holds says if a worker outside both is.
+  Treasury lets employers read the term in reasonable good faith, and nothing HourKeep holds says if a Medicaid agency
+  does. The answer decides whether such a worker's income is averaged, and CMS or a policy person could settle it.
 - Why it is open: the answer may be in a provision the corpus has not stored; the sources are silent. 26 U.S.C.
   45R(d)(5)(B), which 42 CFR 435.552(a)(7) and (g)(1) name, defines a seasonal worker as one who performs labor or
   services on a seasonal basis "as defined by the Secretary of Labor", including workers covered by 29 CFR
@@ -2105,6 +2577,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### In a State with a reasonably predictable changes methodology, which income is a seasonal worker's for a month assessed, where the prorated income of that month and the average of the prorated incomes of the 6 months before it differ, or where the methodology does not reach their income?
 
+- Plain question: For a seasonal worker, which income counts for a month where the month's share and the 6-month average
+  differ, or no share is set?
+- Summary: A seasonal worker meets the requirement for a month if their average income over the 6 months before it is
+  high enough. A state may adopt a method that counts a share of expected future income in each month. CMS's explanation
+  of the rule says that, in such a state, this share is in effect a seasonal worker's monthly income. Nothing HourKeep
+  holds says which counts where the share and the 6-month average differ, or the method does not reach their income. The
+  answer decides whether a seasonal worker may need hours for a month, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.552(g) has a seasonal worker demonstrate community engagement for
   a month by an average monthly income over the preceding six months, determined from MAGI-based income as defined at
   § 435.603, whose (h)(3) lets a State include a prorated portion of reasonably predictable future income, and the
@@ -2146,6 +2625,14 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Does the subtraction of 5 percentage points of the federal poverty level in 42 CFR 435.603(d)(4) apply to the monthly income tested for community engagement?
 
+- Plain question: When a state tests a month's income for the work requirement, does it take 5 percentage points of the
+  poverty level off it?
+- Summary: A state takes an amount equal to 5 percentage points of the federal poverty level for the family's size off
+  income. It does so only to test eligibility for the group with the highest income limit, not for a particular group.
+  For the work requirement, the state tests a person's monthly income, figured as for Medicaid, against the minimum wage
+  times 80 hours. No source HourKeep holds says whether the subtraction reaches that test, and CMS's explanation of the
+  rule does not speak to it. The answer can change whether a person's income is enough for a month, and CMS could settle
+  it.
 - Why it is open: the sources are silent. 42 CFR 435.603(d)(4) has a state subtract an amount equivalent to 5 percentage
   points of the federal poverty level only to determine eligibility under the eligibility group with the highest income
   standard, and § 435.552(f)(2) and (g)(2) take the individual's MAGI-based income for their MAGI-based household as
@@ -2177,6 +2664,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Which test and which amounts decide whether a person is required to file a tax return under 26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses it?
 
+- Plain question: Which test and amounts decide if a person must file a tax return for tax year 2026, as Medicaid's
+  household rule uses it?
+- Summary: Household income leaves out some children's and tax dependents' income if they are not expected to have to
+  file a tax return. The tax law set aside its usual filing test for tax years beginning after December 31, 2017 and
+  before January 1, 2026. Nothing HourKeep holds states the test for 2026, and the IRS gives that year's standard
+  deduction amounts without saying which test applies. The answer decides whose income counts in a household, and CMS
+  could settle it.
 - Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. 42 CFR
   435.603(d)(2) leaves out of household income the MAGI-based income of a child or tax dependent not expected to be
   required to file under section 6012(a)(1), and section 6012(f), which displaces (a)(1), reaches only taxable years
@@ -2231,6 +2725,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### For a month assessed for community engagement that falls in an earlier taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?
 
+- Plain question: If a month checked falls in an earlier tax year than the decision, which tax year do Medicaid's
+  household and income rules use?
+- Summary: Medicaid's rules on who is in a household, and on some members' income, look to the tax year of the
+  eligibility decision. For the work requirement, CMS's explanation of the rule applies current monthly income and
+  family size to the month being checked. That month can fall in an earlier tax year than the decision, such as a
+  December checked at a decision in January. No source HourKeep holds says which tax year those rules use in that case.
+  The answer can change who is in the household and whose income counts for the month, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.603(d)(2) asks whether a child or tax dependent is expected to be
   required to file for the taxable year in which eligibility for Medicaid is being determined, and (f)(1) to (f)(3) ask
   what an individual expects for the taxable year in which an initial determination or renewal of eligibility is being
@@ -2312,6 +2813,12 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Is pay a person elects to put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?
 
+- Plain question: Does pay a person chooses to put pretax into a retirement or cafeteria plan count in the income the
+  work rule tests?
+- Summary: The income tested for the work requirement starts from federal tax law's adjusted gross income. That is gross
+  income less some deductions, and gross income is all income from whatever source. A person may choose to put some pay,
+  before tax, into a retirement plan or a cafeteria plan. Whether that pay is gross income turns on tax laws HourKeep
+  has not stored. The answer decides whether such pay counts in a person's income, and a policy person could settle it.
 - Why it is open: the answer may be in a provision the corpus has not stored. 26 U.S.C. 61(a) makes gross income all
   income from whatever source derived, and 62(a) makes adjusted gross income gross income minus the deductions it lists;
   whether pay a person elects to put before tax into a retirement plan or a cafeteria plan is in gross income turns on
@@ -2331,6 +2838,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Is income counted for a month assessed for community engagement in the month it is earned or in the month it is received?
 
+- Plain question: For a month checked for the work requirement, is income counted in the month it is earned or the month
+  it is received?
+- Summary: For the work requirement, a state looks at current monthly household income for each month it checks.
+  Medicaid's income rule counts a lump sum only in the month it is received, and says nothing of other income. CMS's
+  examples place pay in the months a person works without saying when it is paid. Nothing HourKeep holds says whether
+  pay for one month's work that arrives the next month counts in the month worked or paid. The answer decides which
+  month such income counts for, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.603(e)(1) counts an amount received as a lump sum only in the month
   received and says nothing of other income, and the preamble applies current monthly household income to the month the
   State is evaluating, its examples placing income in the months a person works without saying when it is paid; no
@@ -2367,6 +2881,14 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Do SSA 1902(e)(14)(J) and (K), on parent mentor compensation and on lottery and gambling winnings, govern the MAGI-based income tested for community engagement where 42 CFR 435.603(e) says otherwise?
 
+- Plain question: Does the law or the rule set how parent mentor pay and lottery and gambling winnings count in the work
+  requirement's income test?
+- Summary: The work requirement tests MAGI-based income, which follows tax rules with exceptions, like counting a lump
+  sum only in the month received. None of those exceptions names parent mentor pay, but the law has a state leave out a
+  small amount of it. The law also has a state spread lottery and gambling winnings at or above a set amount in equal
+  parts over months. Those parts of the law speak of income eligibility, and nothing HourKeep holds says if they reach
+  income the work requirement tests. The answer decides which months winnings count in, and whether parent mentor pay
+  counts, and CMS could settle it.
 - Why it is open: the sources conflict; the sources are silent. 42 CFR 435.603(e) counts income by the methodologies of
   modified adjusted gross income and its exceptions do not name parent mentor compensation, while SSA 1902(e)(14)(J)
   disregards a nominal amount of parent mentor compensation; (e)(1) counts an amount received as a lump sum only in the
@@ -2399,6 +2921,12 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Do the American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3) leave income out for anyone who receives it, or only for American Indians and Alaska Natives?
 
+- Plain question: Is income in the American Indian and Alaska Native list left out for all who get it, or just for them?
+- Summary: Medicaid's income rule leaves some kinds of income out, under a heading naming American Indians and Alaska
+  Natives. Its words leave that income out without naming who gets it, and it does not define either term. When this
+  part was written in 2012, its explanation called these types of income received by American Indians and Alaska
+  Natives. No source HourKeep holds says if they are left out for a person who gets them and is not one. The answer
+  decides whether such income counts in a household's income, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.603(e)(3) is headed American Indian/Alaska Native exceptions and
   its lead-in excludes the income its items list without naming a person; § 435.603 defines neither American Indian nor
   Alaska Native and cites no definition, and the 2026 preamble says nothing of (e)(3). Narrowed on 2026-12-13 by
@@ -2426,6 +2954,12 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### How is a scholarship, award or fellowship grant used partly for education and partly for living expenses counted under 42 CFR 435.603(e)(2)?
 
+- Plain question: How does Medicaid count a scholarship, award or fellowship grant used partly for school and partly for
+  living costs?
+- Summary: Medicaid leaves out of income a scholarship, award or fellowship grant used for education and not for living
+  expenses. The rule says nothing of one used for both, and does not say what counts as either purpose. CMS's
+  explanation of the new rule does not speak to it. The answer decides how much of such a grant counts as income, and
+  CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.603(e)(2) excludes scholarships, awards and fellowship grants used
   for education purposes and not for living expenses, says nothing of one used for both, and defines neither purpose;
   the preamble says nothing of (e)(2).
@@ -2440,6 +2974,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Which conditions must property meet for distributions from it to be excluded under 42 CFR 435.603(e)(3)(ii)?
 
+- Plain question: Which conditions must property meet for payments from it to be left out of a household's Medicaid
+  income?
+- Summary: Under a heading naming American Indians and Alaska Natives, Medicaid's income rule leaves out payments from
+  property that fits a list. The list is: held in trust, under federal limits, inside a former reservation's latest
+  borders, or otherwise overseen by the Interior Secretary. The rule does not say which must each be true, or which ones
+  the words "or otherwise" are an alternative to. A part on rents, royalties and the like from such lands turns on the
+  same reading. The answer decides whether such payments count in a household's income, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.603(e)(3)(ii) excludes distributions from property held in trust,
   subject to Federal restrictions, located within the most recent boundaries of a prior Federal reservation, or
   otherwise under the supervision of the Secretary of the Interior, and does not say which of these must each be true or
@@ -2456,6 +2997,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### In a State that includes a tax dependent's cash support under 42 CFR 435.603(d)(3), what amount of support is nominal?
 
+- Plain question: In a state that counts cash support from the person who claims someone as a tax dependent, what amount
+  is too small to count?
+- Summary: A state may choose to count, in household income, cash support from the person who claims someone as a tax
+  dependent. This reaches a person, other than a spouse or child, who expects someone else to claim them. It counts only
+  support that is actually available and above nominal, or token, amounts, and nothing HourKeep holds says what is
+  nominal. The answer decides whether small amounts of support count in a person's income in such a state. CMS, or
+  Colorado's HCPF for Colorado, could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.603(d)(3) lets a State include in household income actually
   available cash support, exceeding nominal amounts, provided by the person claiming the individual as a tax dependent,
   and no stored source says what amount is nominal; the preamble does not use the word.
@@ -2469,6 +3017,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### What do the words of the household rules in 42 CFR 435.603(f) that the section does not define mean: living with, living together, married, spouse, non-custodial parent, most nights and full-time student?
 
+- Plain question: What do living with, living together, married, spouse, non-custodial parent, most nights and full-time
+  student mean for who is in the household?
+- Summary: Medicaid's income rule sets who is in a person's household, and so whose income counts. Its household rules
+  use the words living with, living together, married, spouse, non-custodial parent, most nights and full-time student.
+  The rule defines none of them, and does not say over what period most nights are counted. Federal tax law defines
+  custodial parent, non-custodial parent and student for its own use, and so does not settle this. The answer decides
+  who is in a person's household, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.603(b) defines child, parent, sibling, tax dependent and family
   size and none of these words, (f) cites no definition of them, and (f)(2)(iii)(B) does not say over what period most
   nights are counted; the preamble does not read (f)'s paragraphs.
@@ -2511,6 +3066,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Is a spouse on a joint tax return who does not live with the individual in the individual's household under 42 CFR 435.603(f)(1)?
 
+- Plain question: Is a spouse who files a joint tax return with a person, but does not live with them, in that person's
+  household?
+- Summary: When a person expects to file a tax return and not be claimed as a tax dependent, one rule sets their
+  household. It is the taxpayer and, subject to a further rule, all those the person expects to claim as a tax
+  dependent. Another rule puts each spouse of a married couple living together in the other's household, whatever return
+  they expect to file. Nothing HourKeep holds says if a spouse on a joint return who lives apart is in it, or both are
+  the taxpayer. The answer decides whether that spouse's income counts, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.603(f)(1) puts in the household of an individual who expects to
   file a tax return and not to be claimed as a tax dependent the taxpayer and all persons the individual expects to
   claim as a tax dependent, and (f)(4) puts each spouse of a married couple living together in the household of the
@@ -2547,6 +3109,12 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### What are a lump sum under 42 CFR 435.603(e)(1), and a reservation and near under (e)(3)(iv)(A)?
 
+- Plain question: For Medicaid income, what counts as a lump sum, and what do reservation and near a reservation mean?
+- Summary: Medicaid's income rule counts an amount received as a lump sum only in the month it is received. Under a
+  heading naming American Indians and Alaska Natives, it leaves out payments from land rights tied to natural resources
+  and improvements. Those must be on or near a reservation, or inside the latest borders of a former federal
+  reservation. The rule defines none of lump sum, reservation or near. The answer decides in which month some payments
+  count, and whether others count at all, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.603(e)(1) counts an amount received as a lump sum only in the month
   received, and (e)(3)(iv)(A) excludes distributions from real property ownership interests related to natural resources
   and improvements located on or near a reservation, and § 435.603 defines neither lump sum, reservation nor near; the
@@ -2565,6 +3133,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Which date do the 12 months of claims and encounter data in 42 CFR 435.557(a)(vii) and (a)(viii) count back from?
 
+- Plain question: Which date do the 12 months of claims and encounter data that a state counts as reliable information
+  count back from?
+- Summary: A state checks its own records first, and its reliable information includes claims decided for a person in
+  the preceding 12 months. It also includes encounter data, records of care a person got, for the preceding 12 months.
+  The rule does not say what date the 12 months count back from. A court's written ruling describes them as the 12
+  months before an application is filed, which the rule does not say. The answer decides which claims count, or whether
+  a person must send other proof, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.557(a)(vii) and (a)(viii) make claims adjudicated in, and
   encounter data for, the preceding 12 months reliable information available to the State without saying what date
   the 12 months precede, and the preamble says from the last 12 months; the court's memorandum in Massachusetts v. Oz
@@ -2599,6 +3174,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### What makes the State's reliable information reasonably compatible with what a person says under 42 CFR 435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?
 
+- Plain question: When is a state's reliable information a reasonable match for what a person says, and does the rule
+  for income reach hours too?
+- Summary: When a state's reliable information does not reasonably match what a person says, the state must ask the
+  person for more. The rule's term is reasonably compatible, and it does not say what makes the two match. A general
+  Medicaid rule says income or resource data reasonably match when both fall on the same side of the relevant limit. It
+  gives none for hours, and points to the state's verification plan, which no source HourKeep holds. The answer decides
+  when a person is asked for proof, and CMS, or Colorado's HCPF for Colorado, could settle it.
 - Why it is open: the sources are silent; it turns on a choice the state has not published. 42 CFR 435.557(b)(2) has the
   agency seek more from a person when the State's reliable information is not reasonably compatible with what was
   provided by or on behalf of them, and § 435.557 does not say what makes the two reasonably compatible; § 435.952(c)(1)
@@ -2637,6 +3219,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State that requires documentation under 42 CFR 435.557(b)(2)(i)?
 
+- Plain question: Before 2028, does Medicaid's limit on when a state may ask for papers reach a state that requires them
+  for the work requirement?
+- Summary: Before 2028, where a state's own information falls short, it may require papers or accept other information.
+  It does so as a general Medicaid rule provides. That rule allows papers only where electronic data are not available
+  and a data match would not work. Its words do not say whether that limit reaches requiring papers, or only accepting
+  other information. The answer decides whether a state may require papers from a person before 2028, and CMS could
+  settle it.
 - Why it is open: the sources are silent. 42 CFR 435.557(b)(2)(i) lets the agency require documentation or accept other
   information "as provided in § 435.952(c)", whose paragraph (c)(2)(ii) permits documentation only to the extent
   electronic data are not available and a data match would not be effective, and its words, which put the phrase after
@@ -2683,6 +3272,12 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### What makes documentation reasonably available under 42 CFR 435.557(b)(2)?
 
+- Plain question: What makes papers reasonably available to a person, when a state checks them for the work requirement?
+- Summary: From 2028, where a state's own information falls short, it must require papers whenever they are reasonably
+  available. When no papers are reasonably available, it must accept other information. The rule does not say what makes
+  papers reasonably available. CMS's explanation of the rule gives examples, such as paystubs, and cases with none, such
+  as a housefire, but no test. The answer decides whether a person must get papers or may give other information, and
+  CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.557(b)(2)(ii) and (iii) turn on whether documentation is
   reasonably available and do not say what makes it so, and the preamble gives examples, such as paystubs, and
   circumstances in which there is none, such as a family caregiver's help to a parent or a housefire, and no standard.
@@ -2713,6 +3308,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Is a person's own statement information other than documentation under 42 CFR 435.557(b)(2), and must it be made under penalty of perjury?
 
+- Plain question: Does a person's own word count as proof other than papers for the work requirement, and must it be
+  given under penalty of perjury?
+- Summary: Before 2028 a state may accept other proof, and it must accept proof other than papers when none are
+  reasonably available. It may set what a person must give for that proof to be enough. The rule does not say if a
+  person's own statement is either kind, or must be made under penalty of perjury. For the years before 2028, CMS's
+  slides give a statement under penalty of perjury as an example a state may accept. The answer decides if someone with
+  no papers can use their word, and CMS, or Colorado's HCPF for Colorado, could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.557(b)(2)(i) and (b)(2)(iii)(A) name other information and
   information other than documentation without saying whether a person's own statement is either, and
   (b)(2)(iii)(B) lets the agency set criteria for what is sufficient. Narrowed on 2026-12-14 by
@@ -2760,6 +3362,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### From 2028, do 42 CFR 435.952(c)(2) and (c)(3) govern what a State may ask for under 42 CFR 435.557(b)(2)(ii) and (iii)?
 
+- Plain question: From 2028, do the general rules on asking a person for more govern what a state may ask them for under
+  the work requirement?
+- Summary: Before 2028, a state may require papers or accept other information as a general Medicaid rule provides. From
+  2028, it must require papers whenever they are reasonably available, and the rule for 2028 names no general rule. The
+  general rule sets how a state asks for more, limits asking for papers, and allows a person's word in special cases.
+  Another work requirement rule points to it, but no source HourKeep holds says if it then governs requests from 2028.
+  The answer decides what a state may ask a person for, and CMS could settle it.
 - Why it is open: the sources are silent. Before January 1, 2028, 42 CFR 435.557(b)(2)(i) lets the agency require
   documentation or accept other information as provided in § 435.952(c), and from that date (b)(2)(ii) has it require
   documentation whenever documentation is reasonably available and names no § 435.952. Paragraph (b)(3) brings in §
@@ -2813,6 +3422,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### At application and renewal, do the 30 days of 42 CFR 435.558 give the reasonable period of 42 CFR 435.952(c)(2)(iii)?
 
+- Plain question: When a person applies or renews and is asked for more, is the reasonable time they get the 30 days of
+  a noncompliance notice?
+- Summary: A general Medicaid rule has a state give a reasonable period to send information it asks for, and sets no
+  length. The work requirement gives 30 calendar days to show it is met, from the day a person receives a notice of
+  noncompliance. CMS's explanation of the rule says these meet a duty to ask for more, for one kind of check between
+  renewals. No source HourKeep holds says whether they are the reasonable period at application or at renewal. The
+  answer decides how long a person has to answer a request, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.952(c)(2)(iii) has the agency give a person a reasonable period to
   furnish additional information and sets no length, and § 435.558(a)(2) gives 30 calendar days from the day a notice of
   noncompliance is received to make a satisfactory showing. The interim final rule's preamble says those 30 days fulfill
@@ -2845,6 +3461,13 @@ question. (Added 2026-12-10; decision record 0023.)
 
 ### Which rule of 42 CFR 435.557(b)(2) governs a request for information made before January 1, 2028 and answered on or after it?
 
+- Plain question: If a state asks for proof before January 1, 2028 and a person answers on or after that date, which
+  rule on papers applies?
+- Summary: Before January 1, 2028, a state may require papers or accept other information, as a general Medicaid rule
+  provides. From that date, where its own information falls short, it must require papers whenever they are reasonably
+  available. No source HourKeep holds says which rule governs a request made before the date and answered on or after
+  it. The answer decides if a person answering such a request may give other information or must send papers. CMS could
+  settle it.
 - Why it is open: the sources are silent. 42 CFR 435.557(b)(2)(i) says that before January 1, 2028 the agency may
   require documentation or accept other information as provided in § 435.952(c), and (b)(2)(ii) that beginning on that
   date the agency must require documentation whenever documentation is reasonably available, so each ties the date to

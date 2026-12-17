@@ -14,7 +14,7 @@ from corpus_fixture import (
     EXTRACT, EXTRACT_TEXT, OPEN_QUESTIONS, OPEN_QUESTIONS_TEXT, Corpus, CorpusTestCase, extract_with, run_checker,
 )
 
-RAISED_LINE = 10  # the valid question's Raised line, as corpus_fixture.py gives it
+RAISED_LINE = 13  # the valid question's Raised line, as corpus_fixture.py gives it
 RAISED = "- Raised: 2026-10-17, by rows notice-response-period and hearing-request-period\n"
 FIRST_ROW_LINE = EXTRACT_TEXT.split("\n").index("### hearing-request-period") + 1
 SECOND_ROW_LINE = EXTRACT_TEXT.split("\n").index("### notice-response-period") + 1
@@ -88,8 +88,8 @@ class RowsWaitingOnAQuestionTest(CorpusTestCase):
         self.assertNotIn("says open question", result.stdout)
 
 
-# A question a stored source answers, after the valid one, as decision record 0022 sets out: its Rows line is 18.
-ANSWERED_ROWS_LINE = 18
+# A question a stored source answers, after the valid one, as decision record 0022 sets out: its Rows line is 21.
+ANSWERED_ROWS_LINE = 21
 
 
 def with_answered(rows: str) -> str:

@@ -1,6 +1,6 @@
 """The policy corpus checker, run as scripts/check-corpus.py. One module per part of the corpus:
-constants, report, files, dates, rows, sources, manifest_entries, manifest, states, questions, skill, review, and
-run, which runs them in order.
+constants, report, files, dates, rows, sources, manifest_entries, manifest, states, questions, plain_fields,
+reading_level, skill, review, and run, which runs them in order.
 
 What it reads:
 - the extract, docs/domain/community-engagement-extract.md: its rows, each row's fields, each field's value, and
@@ -23,9 +23,9 @@ What it reads:
   the federal file's name, which must be Federal default; each state fact's keys and values, its row, its checked
   value, which takes a row's Verified vocabulary less `no`, its citation as its first source's tier reads it, and
   each of its sources, checked as a row's Source is, with a url that is an http:// or https:// address;
-- the open questions, docs/domain/open-questions.md: each ### question's list of fields, which must be Why it is
-  open, starting with one or more of the four reasons separated by semicolons, Who can answer, Raised and one or
-  more Sources, in that order, none empty, with an optional Note last; every word in Raised shaped like an
+- the open questions, docs/domain/open-questions.md: each ### question's list of fields, in the forms and order
+  questions.py's docstring sets out, among them the three plain fields of decision record 0028, which plain_fields.py
+  holds to their limits, measured by reading_level.py; every word in Raised shaped like an
   identifier, which must name a row; and every row whose Rule or Note says open question, which some question's
   Raised must name. Whether a Source quotes words on its line is not checked yet;
 - the skill, .kiro/skills/medicaid-community-engagement/: its main file, SKILL.md, with its frontmatter, its length, its

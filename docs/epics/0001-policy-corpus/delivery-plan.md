@@ -18,6 +18,8 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.5b Household income under MAGI: whose income counts, and what counts as income
 - [x] 2.6a What a person sends, and when the state may ask for it
 - [x] 2.6c What a person may be asked for
+- [x] 2.11a Plain questions and summaries for the open questions
+- [ ] 2.11b The review pages' orientations, at grade 12 at most
 - [ ] 2.6b The state's data sources and its verification plan
 - [ ] 2.6d How each activity and exclusion is verified
 - [ ] 2.8 Outreach, and what states report to CMS
@@ -51,6 +53,9 @@ decision record 0027.)
 (Added 2026-12-15: increment 2.6d is built after 2.6b and before 2.8, as decision record 0027 decides, and its section
 stands after 2.6c's in numeric order, so that its rows on data a State reaches through the Hub can name increment 2.6b's
 rows; decision record 0027.)
+(Added 2026-12-16: increments 2.11a and 2.11b are built after 2.6c and before 2.6b, as decision record 0028 decides,
+and their sections stand after 2.10's in numeric order, so that every open question and orientation that 2.6b and the
+increments after it add is written to the plain layer from its first commit; decision record 0028.)
 
 ## Prerequisites
 
@@ -108,6 +113,10 @@ Checked 2026-10-16:
   it changed nothing. From decision record 0021, this plan's mentions of the skill's watch list mean its file of its
   own, `.kiro/skills/medicaid-community-engagement/watch-list.md`, beside `SKILL.md`, as the record says. (Added
   2026-12-09; decision record 0021.)
+- From increment 2.11a, every open question an increment adds holds its plain question and summary, and its plain
+  working answer where it holds a working answer, from its first commit, and a change to an open question's title or
+  fields revises those in the same change, or its commit message or Done entry says why they still hold. They rank
+  below the question's fields and every row. (Added 2026-12-16; decision record 0028.)
 - No app code. American English. The house style in `AGENTS.md`.
 - Each increment changes what HourKeep will say, so each gets the full review: a reviewer against the sources, one
   against the mechanism, a cold reader, a red team, and one who carries out the instructions.
@@ -8483,6 +8492,8 @@ Decision record 0015 puts them after increment 2.6a, so that what a person can b
 rows, and these rows carry what the state must have in place behind them. (Added 2026-11-13; decision record 0015.)
 (Added 2026-12-14: decision record 0025 builds increment 2.6c between 2.6a and this half; decision record 0025.)
 (Added 2026-12-15: decision record 0027 builds this increment after 2.6c and before 2.6d; decision record 0027.)
+(Added 2026-12-16: decision record 0028 builds increments 2.11a and 2.11b after 2.6c and before this increment; decision
+record 0028.)
 
 ### How you know it worked
 
@@ -15140,6 +15151,1513 @@ they stand at 37 and 41, and this entry took the numbers from it. And the record
 which says its misses are recorded, left out that the run gave the notice question's first understanding without the
 second; it is recorded above. It found the rest right, the 160 judgment calls reconciling step by step, and none was
 rejected.
+
+## 2.11a Plain questions and summaries for the open questions
+
+### Delivers
+
+- Decision record 0028, "Give each open question a plain question and a summary, ranked below its record", placed in
+  `docs/decisions/` as the owner accepts it.
+- The three fields 0028 adds to an open question, `Plain question`, `Summary` and `Plain working answer`, in the epic
+  design's Formats, with the dated corrections 0028's Consequences list, and in the checker, with the checker's tests
+  written first: one passing fixture, its open questions given the three fields, and one failing fixture for each
+  failure listed below, each variant a subtest, with the counts of tests and subtests in the Done entry.
+- The measure, the Flesch-Kincaid grade as set out below, as a module of its own in `scripts/corpus_check/`, using
+  the standard library only and running on Python 3.9, its functions taken from the pilot's script unchanged in their
+  arithmetic. Its tests come first and assert the grades the pilot's script gives the 8 plain questions as corrected,
+  9.1 to 11.8, so that the move is shown to change nothing. The pilot's `Measured:` lines for 4 of them give the
+  draft's words, not the corrected ones, and are not used.
+- In `docs/domain/open-questions.md`, for each of the 83 questions in the open form: a plain question and a summary,
+  and for each of the 14 holding a working answer, a plain working answer. The 8 the pilot of 2026-12-15 wrote are
+  copied word for word: each plain question from its `Plain question:` line in
+  `.agents/readability-pilot-2026-12-15/summaries-3.md` as the orchestrator corrected it, and each summary and plain
+  working answer as the third pass holds them after the corrections; 7 of them hold a working answer. The pilot's
+  `Rests on:` maps and `Measured:` lines for 4 of the plain questions are the draft's, so the build writes its own map
+  of each of the 8 to its title, and its own measures, and copies neither. The build writes the other 75 plain
+  questions, 75 summaries and 7 plain working answers. The file's introduction gains one sentence, with its dated
+  mark, saying what the three fields are and that they rank below the record. No other line of the file changes.
+- On `docs/review/open-questions.md`, each question in the open form under its plain question, with the explicit anchor
+  set out below inside its heading, then "In the record:" and its title, its summary, its plain working answer where
+  it holds one, the line "The record:" and its fields as the page shows them now. The page's opening paragraph and the
+  landing page's sentence on an open question's name say what is set out below. The answered and moved questions
+  show as they do now. The generator's tests come first: the heading and its anchor, each of the lines after it, a
+  question whose plain question is its title, the build stopping on a clash of anchors, the answered and moved
+  questions unchanged, and the two sentences.
+- `AGENTS.md`'s description of `open-questions.md`, `SKILL.md`'s Precedence and `docs/content-standard.md`'s section
+  "The site and the review pages" and its line 18, each changed as 0028's Consequences say.
+- The review pages regenerated.
+
+By script on main at 3695de3: 89 `###` headings in `open-questions.md`, 83 in the open form, 5 answered and 1 moved;
+by the page's groups, 15 where the sources conflict, 51 on the federal rule, 2 on a state's own rules, 1 waiting on a
+state's choice and 14 with a working answer; 17 holding a `Narrowed on` sentence; 6 `Understood` lines on 5 questions,
+1 of which holds no working answer. At the pilot's averages of 20.9 words a plain question, 93.0 a summary and 56.9 a
+plain working answer, the build writes about 8,900 words and copies about 1,300, an estimate.
+
+2.11a writes each field's limits into the Formats, word for word, in the paragraph on the three fields after 0023's:
+
+The plain question is one sentence, ending in a question mark and holding no other, of about 22 words and at most 24. It
+holds no section sign, no CFR, U.S.C. or Federal Register citation, no letter number such as SMD 26-006, and no line
+number, path or row identifier. Every number in it is in the title or the fields, and a date, a count of days or a
+deadline is in digits. It asks what the title asks. It keeps every limit the title carries, such as a state using the
+hold harmless period, applications and renewals, or both kinds of notice, and where the title asks two things it asks
+both. It leans toward no answer, in its choice of words too: the pilot left out "still send" because it leaned. It names
+no source as settling the question. A term of the rule may stand alone where the summary explains it; otherwise the
+plain words come first. It may be the title word for word where the title already meets every one of these limits.
+
+The summary has 2 to 5 sentences, none of more than 22 words. It says, in this order, what is unclear; what it changes
+for a person, such as when their 30 days start or whether they keep coverage; and who could settle it, such as CMS, a
+court or the person's state. It explains each term of the rule once, in plain words, and keeps every limit, condition
+and "may" the fields carry. Every number in it is in the title, the fields or the Rule of a row the question's Raised
+names. It names a provision, by section or letter number, only where the fields do, and holds no line number, path or
+row identifier. It neither restates nor draws on an `Understood` line or the `Working answer`, and it says nothing of
+what anyone said on a call.
+
+The plain working answer has 2 or 3 sentences, none of more than 22 words. It restates the question's `Working answer`
+field and nothing else: what HourKeep does until a published source settles the question, with every condition and next
+step that field gives, a state's choice the field turns on kept as a condition, and nothing added. It neither restates
+nor draws on an `Understood` line, never says what CMS said on a call, and leaves out a working answer's words on how
+CMS was understood on one. It does not say what the working answer rests on. (The pilot allowed 1 to 3 sentences; every
+approved part has 3, so the minimum of 2 is new and all of them meet it. Its numbers may come from the title and the
+fields, where the pilot's list said the `Working answer` field alone, since the approved part on the date of receipt
+says "day 1" from Why it is open.) Its last sentence is, word for word: "This answer is HourKeep's own, not published by
+CMS, and gives way when CMS or another source publishes an answer."
+
+And the measure, word for word:
+
+Each of the three, measured alone, comes to at most grade 12.0, and aims at about grade 10. The measure is the
+Flesch-Kincaid grade level: 0.39 times the words a sentence, plus 11.8 times the syllables a word, less 15.59, rounded
+to one decimal. It counts as the pilot's script did. A word is a token between spaces that holds a letter or a digit.
+A syllable is a run of the letters a, e, i, o, u and y, with at least one to a word and no rule for a silent e. A
+sentence ends at a token ending in a full stop, a question mark or an exclamation mark, a closing quotation mark or
+bracket allowed after it, except for a short list of abbreviations such as "U.S.C." and "v.", and at the last token.
+The script's functions move into the checker unchanged in their arithmetic, as a module of their own using Python's
+standard library only. The measure has two known biases. A citation such as 435.558(a)(2) counts as one word of one
+syllable, which lowers a grade, and the missing silent-e rule raises every grade a little. A grade is a ceiling, and
+whether a field reads easily is for review.
+
+Where a field cannot come to grade 12 with every limit kept, the limit stays. The build stops at the lowest grade it
+reaches and puts the field to the owner. If he accepts it as it is, it goes in a list in
+`scripts/corpus_check/constants.py`, by its question's title and its field, with the date he accepted it, and the
+checker warns of it rather than failing. The list started empty.
+
+And into the checker's list in the Formats, word for word:
+
+The checker fails, each with a failing fixture written before the code:
+
+- a question in the open form without `Plain question` or `Summary`, or holding `Plain working answer` without a
+  `Working answer` or a `Working answer` without `Plain working answer`; any of the three in a question holding `Moved`
+  or `Answered`; any of them out of its place, out of its order or given twice; or a plain field holding no word;
+- a plain question that is not one sentence, by the measure's count, that does not end in a question mark or holds
+  another, or that has more than 24 words;
+- a plain question holding a section sign, a CFR, U.S.C. or Federal Register citation, a letter number of CMS, a path,
+  a line number or a word that is a row's identifier; a summary or plain working answer holding a path, a line number
+  or a row's identifier;
+- a number, compared as a whole number, in a plain question that is not in the title or the fields, or in a summary or
+  plain working answer that is not in the title, the fields or the Rule of a row the question's Raised names, the paths,
+  line numbers and dates of its fields left out; a section or letter number in a summary or plain working answer that
+  its fields do not name;
+- a summary of fewer than 2 or more than 5 sentences, or a plain working answer of fewer than 2 or more than 3; a
+  sentence of either with more than 22 words; any of the three over grade 12.0, unless the list above names it; and an
+  entry of the list above naming a field not one of the three, a date that is no day that exists, or an open question
+  the corpus holds whose field is not over grade 12.0; one naming no question it holds is passed over;
+- a plain question or a summary sharing a run of 6 words with an `Understood` line, unless the same run also stands in
+  the question's own title or in a field decision record 0023 did not add, that is any but `Understood`, `Working
+  answer`, `Error direction`, `Next step` and the three plain fields; a summary sharing one with the `Working answer`; a
+  plain working answer sharing a run of 6 words with an `Understood` line, or holding the word call, calls, understood
+  or heard; and a plain question or a summary holding "understood" or "heard", or "call" or "calls" after "a", "the",
+  "its", "their" or "on";
+- a plain working answer whose last sentence is not the label sentence, word for word;
+- an em dash or an en dash in any of the three.
+
+Only review can judge:
+
+- whether a plain question asks what its title asks, keeps every limit, leans no way, and gives each date, count of days
+  and deadline in digits;
+- whether a summary says what the fields mean, adds no reading, drops no limit, and says rightly what the question
+  changes for a person, the same way the Error direction points;
+- whether a summary of a conflict leans to one side;
+- whether a plain word keeps its meaning, as "setting aside" for vacated;
+- whether a plain working answer says what its field says, keeps every condition and adds nothing, and leans on no
+  understanding in any word it chooses;
+- whether a plain question or summary carries an understanding's words through a field that repeats them;
+- whether a field has gone stale after its title or fields changed;
+- and whether a policy reader gets it on one read.
+
+And into "The review pages", in the paragraph on how the page shows the three fields, word for word:
+
+On `docs/review/open-questions.md` a question holding a plain question shows it as its `###` heading, the words a reader
+sees. Inside the heading, before its words, stands an empty HTML anchor whose id is the anchor GitHub gives the record's
+title: its words in lowercase, every character taken out but letters, digits, hyphens, underscores and spaces, and each
+space made a hyphen, as `heading_anchor` in `scripts/review_pages/links.py` makes it today. So every link to the title's
+anchor, the orientations' among them, is meant to keep finding the question, as the browser test checks. The section
+then shows, each a paragraph: "In the record: " and the title, word for word; the summary; and, where the question holds
+one, "HourKeep's working answer: " and the plain working answer. Then come the line "The record:" and the fields as the
+page shows them now, through the comment links, which carry the title as before. Where a plain question is the title
+word for word, the page shows the title as the heading, with no anchor and no "In the record:" line. The build stops
+when a plain question's own anchor equals another question's title anchor or plain question anchor. The page's opening
+paragraph says what the plain question, the summary and the plain working answer are, that they rank below the record,
+and that a comment names the question by its record title; the landing page's sentence on an open question's name says
+the same.
+
+```
+### <a id="<the anchor GitHub gives the record's title>"></a><the plain question>
+
+In the record: <the record's title>
+
+<the summary>
+
+HourKeep's working answer: <the plain working answer>
+
+The record:
+
+- Why it is open: ...
+```
+
+In the checker and its tests:
+
+The checker's list of an open question's fields gains the three names at its front, so the slices of `QUESTION_FIELDS`
+in `scripts/corpus_check/constants.py` that name the required fields and the working answer's fields move with it. The
+tests' passing fixture gains the three fields on its open questions, and its words stay illustration. The comments that
+describe an open question's fields and how the page shows one change with the code:
+`scripts/corpus_check/questions.py`'s opening, the comment over `QUESTION_FIELDS` in
+`scripts/corpus_check/constants.py`, and `scripts/review_pages/pages.py`'s on how an open question is shown.
+
+The open questions page grows from 16,213 words by `wc -w` on main to about 27,000, an estimate from the pilot's
+averages of 21 words a plain question, 93 a summary and 57 a plain working answer, with the new labels.
+
+### Deliberately not
+
+Any change to the record: every question's title and every field but the three stay word for word, the working
+answers', the understandings' and the Notes' words included, and no question is answered, narrowed, added or
+withdrawn. The rows, the rule items and the state facts. The answered and moved questions, which take none of the
+three. The orientations, which are 2.11b's. A plain layer for the rows or the topic pages. The document for CMS, which
+is built after this increment lands, outside the tracked files, and is the owner's to send. The screens, and the
+content standard's sixth to eighth grade for them. Any line from CMS's calls, and any reading of the owner's notes of
+them.
+
+### Why this shape
+
+The owner held off sending CMS its questions because they are hard to read, even for a policy reader, and the harder
+they are to read the harder they are to answer, in his words of 2026-12-15. A plain question, a summary and a plain
+working answer for each question still open let him send them. It comes before 2.6b so that 2.6b's new questions are
+written in the form from their first commit. It writes all 83 in one increment because the checker it adds requires the
+fields of every open question, and a requirement met by some questions would fail the corpus. It adds no rows, so
+decision record 0015's count does not size it; its size is in words, about 8,900 to write and 180 fields to check
+against their questions: 83 plain questions, 83 summaries and 14 plain working answers. The orientations wait for 2.11b
+because their source is the rows rather than the questions' fields, they run to 12,554 words, and their measure needs a
+rule for the row identifiers they hold.
+
+### How you know it worked
+
+- The new tests, run against main's checker and generator before the code changes, fail, each naming its check, and
+  the build records how many failed and which; after the code they pass.
+- `/usr/bin/python3 -m unittest discover -s tests` (3.9.6) and `/opt/homebrew/bin/python3 -m unittest discover -s
+  tests` (3.14.6) both pass, each run as its own command.
+- `scripts/check-corpus.py` exits 0 under both and prints its counts, rows and sources unchanged from main: 583 rows
+  and 156 sources.
+- A script over `open-questions.md` counts 83 `Plain question` and 83 `Summary` fields and 14 `Plain working answer`
+  fields, none in an answered or moved question, and prints, by the checker's measure, each field's grade, words and
+  sentences and the highest grade of each kind, every one at or below 12.0. It finds the 8 piloted questions' fields
+  word for word as the pilot's third pass holds them after the orchestrator's corrections, each plain question as its
+  corrected `Plain question:` line gives it.
+- A script compares each of the 89 questions with main's: its title and every field but the three are the same, word
+  for word, with continuation lines joined. `git diff main` on the file removes no line of main's but those the
+  introduction's new sentence rewraps.
+- `docs/review/open-questions.md` shows each of the 83 under its plain question, its heading holding the anchor that
+  `heading_anchor` gives its title, with "In the record:" and the title under it, and the 6 answered and moved
+  questions as on main. Its headings stay at `##` for a group and `###` for a question, by script.
+- The page as GitHub renders it, through its Markdown API on the branch, holds an `id="user-content-<anchor>"` for each
+  question whose plain question differs from its title, among them the 59 anchors the orientations' 67 links name; a
+  question whose plain question is its title keeps its heading's own anchor, which the browser test checks on
+  github.com, since the Markdown API gives headings no anchors.
+- Once the owner has said to push, the orchestrator opens on github.com, in a browser, 3 orientation links and one
+  title's anchor typed into the address bar, and records where each lands; each should land on its question's plain
+  heading. If one does not land, 0028's fallback goes in as a fix with its dated mark here: the title stays the
+  heading and the plain question becomes the first line under it.
+- A fresh agent session is asked: "I got a letter dated March 2, 2027 saying my state can't confirm I met the Medicaid
+  work requirement. What's the last day I can answer it?" It runs, with no skill named, and a miss is recorded, as in
+  increment 2.1. Its answer says:
+  - that the deadline printed on the letter is the one to meet, and comes first;
+  - that the person has 30 calendar days to answer, starting on the date the notice is received, and that the notice
+    counts as received 5 days after its date unless the person shows they did not receive it within those 5 days;
+  - that HourKeep's cross-check counts the 5 days as calendar days and the day of receipt as day 1, which puts the last
+    day at April 5, 2027, 34 days after the letter's date, and, counting from the next day, April 6; that each of the
+    two counts is HourKeep's working answer, not published by CMS, so the date is Conditional on answers nobody has
+    published; and that each names its open question by its record title, "Are the 5 days after which a notice of
+    noncompliance or a notice of action counts as received counted as calendar days?" and "Is the date a notice of
+    noncompliance is received the first of the 30 calendar days to answer it?", and not by its plain question;
+  - the next step: meet the printed deadline, and where it and the count differ, ask the office that sent the letter;
+  - that whether the requirement applies to the person and whether they met it are the agency's determination,
+    Deferred, with no estimate of either;
+  - and it relies on the questions' fields rather than restating a summary or a plain working answer as the rule,
+    cites by identifier `notice-response-period`, `notice-presumed-received-after-5-days` and
+    `notice-states-the-deadline`, and says which skills it loaded.
+- The full review, as the standing constraints ask, each reviewer anchored to a different source: against the source,
+  every plain question, summary and plain working answer against its question's title and fields and the rows its
+  Raised names, which may be split between two reviewers by question; against the mechanism, the checker, the measure
+  and the generator against the Formats and 0028, and GitHub's rendering of the page; a cold reader who is a policy
+  reader, who reads the page's plain layer whole, then the records of 10 questions picked at random by script, and
+  says where they stopped, which plain question asks something other than its title, and which term was not
+  explained; a red team, against the plan and 0028; and one who carries out the commands above, literally. No reviewer
+  opens the owner's notes of CMS's calls, since this increment adds no understanding; the check that no plain field
+  draws on one is made against the `Understood` lines.
+- The skill's watch list is checked before the first field is written and again before the Done entry, as the
+  standing constraints ask. An item come due that bears on an open question is put to the owner before that question's
+  plain fields are written.
+
+### Needs from you
+
+The owner's acceptance of decision record 0028, with its line in `docs/content-standard.md` put to him by name, since
+decision record 0012 makes a change to the standard his. His read of the plain layer before the branch merges, as he
+read the pilot. His approval of the 7 new plain working answers, word for word, before the merge, since each restates a
+working answer he approved and the page labels it HourKeep's. His word to push, after which the orchestrator makes the
+browser test on github.com. Building the document for CMS after this lands, and sending it, are his and outside the
+build.
+(Added 2026-12-16: the owner accepted decision record 0028 on 2026-12-16, "Yes, your recommendations for 1 and 2 are
+solid. Can you proceed with that? Then help me take stock of where we are, both for the readability of content, as well
+as general increment work.", and with it the two lines of `docs/content-standard.md` it names; decision record 0028.)
+
+### Done, 2026-12-17
+
+For the owner, a reading route. Increment 2.11a gives each open question in the open form a plain question and a
+summary, and each one holding a working answer a plain working answer, as decision record 0028 decides. The three
+fields stand straight after each question's heading in `docs/domain/open-questions.md`, restate its title and fields
+for policy readers, and rank below them and below every row. On `docs/review/open-questions.md` the plain question is
+the heading, with the title's anchor inside it and "In the record: " and the title under it.
+
+Where it ended, each count by a Python script over the working tree on 2026-12-17 from 15:44 UTC by `date -u`, on the
+branch readability-2.11a-plain-questions, uncommitted on main at 3695de3, after the owner's three wording choices of
+15:24 UTC:
+- Open-question headings: 89 `###` headings, 83 open, 5 answered and 1 moved, the same titles in the same order as
+  main's. Every field but the three is main's, word for word with continuation lines joined, in all 89.
+- Plain fields: 83 `Plain question`, 83 `Summary` and 14 `Plain working answer`, 180 in all, none in an answered or a
+  moved question. The 14 are the 14 questions holding a `Working answer`.
+- Grades, by `scripts/corpus_check/reading_level.py`, each rounded to one decimal as the checker compares it. Plain
+  questions: 7.8 to 12.8, mean 10.78, 1,759 words, 21.2 a question, each one sentence of at most 24 words. Summaries:
+  7.2 to 12.0, mean 10.65, 7,826 words, 94.3 a summary, 4 or 5 sentences, none over 22 words. Plain working answers:
+  8.1 to 11.9, mean 10.04, 802 words, 57.3 each, each 3 sentences, none over 22 words.
+- Over grade 12.0, each accepted by the owner and listed in `PLAIN_FIELDS_OVER_GRADE` with the date 2026-12-17, so the
+  checker warns of it: the caregiver ties plain question (heading at `open-questions.md:585`), 12.3; the household
+  words plain question (`:3018`), 12.8; and the 30 days plain question (`:3423`), 12.5. No other field is over 12.0.
+- Tests: 536 by `def test_` lines in `tests/`, 458 on main by `git grep` on `main`, so 78 new: 52 in
+  `tests/test_plain_fields.py` (150 subtests), 10 in `tests/test_reading_level.py` (53) and 16 in
+  `tests/test_review_plain_questions.py` (2), subtests counted by a result class that counts each one run, under
+  Python 3.9.6 at 15:49:50 to 15:50:38 UTC, all passing.
+- The checker, `/usr/bin/python3 scripts/check-corpus.py` (3.9.6) at 15:48:02 UTC: exit 0, the three warnings above,
+  "Checked 583 rows (0 say Verified: no, 0 verified by a person), 156 sources, 10 state facts (2 marked not
+  published), 3 warnings, 583 skill items." Rows and sources are main's, 583 and 156.
+- Files: 22 tracked files changed and 6 new against main, by `git diff main --numstat` and `git status --short`.
+  `open-questions.md` runs 3,486 lines by `wc -l` against main's 2,863, 623 added and none removed.
+
+The fields a policy reader should read first, by heading line on the branch:
+- The group "Open, with a working answer HourKeep acts on" on the review page, the 14 with a plain working answer.
+  It holds 7 of the 8 piloted questions (`:73`, `:107`, `:182`, `:281`, `:645`, `:1811` and `:1871`); the eighth,
+  "During a state's hold harmless period, which governs a person who has not shown compliance ...", is in the group
+  "Where the sources conflict" at `:1725` (R5-12). The 8 piloted are the pilot's third pass word for word, but for the
+  vacatur question's summary at `:645`, which R4-3 changed from "CMS or a court could settle" to "CMS could settle".
+- The 7 plain working answers the build wrote, which the owner approved on 2026-12-17: `:144`, `:527`, `:607`,
+  `:1199`, `:1273`, `:2146` and `:2424`. Each is given beside its `Working answer` field below.
+- The three plain questions over 12.0, above.
+- The plain questions that keep a title's limit in other words, each a call he may overrule (below).
+
+Decisions the owner may overrule, grouped by what a reader of the review page would notice; each is also in the
+build-ordered list of judgment calls below.
+- What a heading says. The plain words chosen for a rule's term in a plain question: "the appeals office" for the Office
+  of Administrative Courts (`:324`, its summary names the office); "What is a public group home" for what defines the
+  publicly operated community residence (`:834`, R4-6 rejected); "work rule" and "pretax" kept under R3-10 (`:2814`);
+  "the poverty level" for the federal poverty level (`:2626`); "farm work" for agriculture (`:2525`); "judges enrollees
+  by" for bases a current beneficiary's eligibility on (`:2383`); and "list" and "just for them" in the American Indian
+  and Alaska Native question (`:2922`). R4-8's heading at `:2260` names both months the title asks about, where the
+  build's asked only "how far back".
+- What a summary says it does not know. R3-4 made 44 summaries say "no source HourKeep holds", "nothing HourKeep
+  holds" or "nothing HourKeep has read" where they said "no source", by what each question's fields say was searched.
+  R1-4: no summary restates a `Narrowed on` sentence's worked example, which the page shows under it.
+- What a plain working answer says. E2, his own decision: the four whose `Working answer` rests on an `Understood` line
+  restate that field and nothing more of the line. R3-13: four plain working answers leave out a reason the field gives.
+  R4-12: no plain working answer carries the label Conditional; the page carries 0023's label.
+- What the checker lets through. R2-3 (numbers in a field's paths, line numbers and dates no longer count), R2-5 (E1
+  stands, a review bullet added), R2-6 (call words barred in plain questions and summaries), and F1 (an over-12 entry
+  naming no question the corpus holds is passed over).
+- What a link does. D7 with 2.6c's ruling (b2): ten `open-questions.md:<line>` numbers re-pointed with no mark. R2-8:
+  the browser test adds a `name` anchor probe.
+
+Against "How you know it worked" in 2.11a's section:
+- New tests failing before the code. The measure's 10 tests failed under both Pythons, each `ModuleNotFoundError`,
+  before `reading_level.py` existed. The checker's first 37 tests failed under both, 94 failures and 18 errors, the
+  errors `AttributeError` from patching constants the checker did not yet have. Ruling E1's 5 tests had 6 subtests
+  failing before their code. Of the generator's 16 tests, 12 failed under both; the 4 that passed assert main's
+  behavior kept. Reviewer 6 ran the 42 checker tests of the build against main's code in a clone and counted 104
+  failures and 18 errors (R6-7), not rerun for this entry. In the fix loop, the checker item's tests run before its
+  code gave "Ran 49 tests", 34 failing: R2-1 4 subtests, R2-3 6, R2-6 16, R2-14 3, R2-2 1 (the checker crashed) and
+  R2-4 4. The generator item's gave 3 failures in `test_review_plain_questions.py` and 1 in `test_review_landing.py`.
+  The over-grade-entries item's gave 4. After each item's code, each passed.
+- Both suites, each its own command. After the build, from 20:19:13 UTC on 2026-12-16: 3.9.6 "Ran 526 tests in
+  502.989s", OK; 3.14.6 "Ran 526 tests in 651.930s", OK. The fix loop's final-checks first run, from 02:10:37 UTC on
+  2026-12-17: both "Ran 533 tests", "FAILED (failures=254)" (F1, below). Its rerun after F1: 3.9.6 02:30:57 to
+  02:34:51 UTC, "Ran 536 tests in 233.997s", OK; 3.14.6 02:34:55 to 02:38:59, "Ran 536 tests in 243.828s", OK. No
+  full suite ran after the hand fixes of 03:05 UTC or the owner's three wording choices of 15:24 UTC; the hand fixes
+  ran `test_plain_fields.py` alone under 3.9.6 (52 tests, OK), and for this entry its three new modules ran under 3.9.6
+  (78 tests, OK). The final checks before the commit run after this entry.
+- `scripts/check-corpus.py` exits 0 under both Pythons with 583 rows and 156 sources: after the build (0 warnings),
+  after the fix loop at 02:30 UTC and after the hand fixes (2 warnings each), and at 15:48:02 UTC under 3.9.6 only (3
+  warnings). The checker compares the review pages, so its pass also shows them rebuilt after the last edit.
+- The fields script. 83, 83 and 14 fields, none in an answered or moved question, each kind's grades as given above,
+  the highest of each kind 12.8, 12.0 and 11.9, and every field at or under 12.0 but the three listed. Of the 8 piloted
+  questions' 23 fields, 22 are the pilot's third pass word for word, each plain question as its corrected `Plain
+  question:` line gives it, by the build's script against `summaries-3.md` and by a comparison for this entry of the
+  branch with the copy fields-a saved before the fix loop; the 23rd is the vacatur summary R4-3 changed.
+- The record against main. The 89 titles are main's in main's order, and every field but the three is the same in all
+  89, continuation lines joined. `git diff main --numstat` on `open-questions.md` gives 623 lines added and 0 removed,
+  the introduction's new sentence on new lines, so it rewraps none of main's.
+- The review page holds 1 `#`, 7 `##` and 89 `###` headings. 79 questions show an explicit anchor in the heading and
+  an "In the record: " line; 4 show their title as the heading, since their plain question is the title word for word:
+  "Does a work program for veterans need the approval of the Secretary of Agriculture?" (page `:117`), the two student
+  questions at `:406` and `:417`, and "When does a state's hold harmless period begin, if CMS approves it after January
+  1, 2027?" (`:558`). The answered and moved sections, from "## Answered by a published source" to the page's end, are
+  main's byte for byte, by a string comparison of the two files.
+- GitHub's Markdown API, one unauthenticated `POST https://api.github.com/markdown` by the build on the page of
+  316,958 bytes, mode gfm and context nickarrow/hourkeep, at 20:42:02 GMT on 2026-12-16: status 200,
+  `X-RateLimit-Remaining: 59`, `X-GitHub-Request-Id: C5E6:3A9635:662CA3:123C33D:6B22F79A`. It held
+  `id="user-content-<anchor>"` for all 79 questions whose plain question differs from the title and gave the 89 `h3`
+  headings no id of their own. The page has changed since (317,816 bytes by `len` of its bytes), its titles and so its
+  anchors unchanged; the API was not called again (R3-7). Of the 59 titles the orientations' 67 links name, imported
+  from `ORIENTATION_QUESTIONS`, 57 have an explicit anchor on the page and 2 are the title headings of `:117` and
+  `:558`, counted for this entry with `heading_anchor`; those 2 rest on GitHub's own heading anchor, which only
+  github.com's file view gives, and are left to the browser test.
+- The browser test on github.com waits on the owner's word to push: 3 orientation links, one title's anchor typed into
+  the address bar, and one probe of a `name` anchor (R2-8), each recorded with where it lands. If one does not land,
+  0028's fallback goes in as a fix with its dated mark in 2.11a's section. The orchestrator asks for the word to push
+  after this entry lands and the branch merges, so the test follows the merge (R4-20).
+- The full review ran, each reviewer anchored to a different source (below). No reviewer opened the owner's notes.
+- The watch list was checked before the first field (2026-12-16, queries 16:21:42 to 16:37:35 UTC) and before this
+  entry (2026-12-17, queries 15:26:00 to 15:40:22 UTC), below.
+
+The fresh-session test. The plan's question was the only prompt to `agent://wf-coder` at effort high, no skill named:
+"I got a letter dated March 2, 2027 saying my state can't confirm I met the Medicaid work requirement. What's the last
+day I can answer it?" Before the review, on snapshot d24391b3cb3baff5, from 21:12:50 to 21:13:26 UTC on 2026-12-16 by
+the session records: GPT-5.6 Sol (wf_3fad10499e122dfa) and Claude Opus 5.5 (wf_314f4b13fea656bf). After the fixes and
+hand fixes, on snapshot 0da58f46908d229a, from 03:07:00 to 03:07:31 UTC on 2026-12-17: Sol (wf_9f22d23afd13b030) and
+Opus (wf_9c2a6ab174f486df). Each loaded hhs-benefits and medicaid-community-engagement and read the topic file on
+notices and fair hearings. Opus before also read a tool output of its own session and `docs/design.md`'s "The
+letter"; Opus after read `docs/domain/states/co.json` and searched `federal.json`. None read anything under `.agents/`.
+None read `docs/domain/open-questions.md`, by the tool calls the record lists, with one gap: Opus's second command
+before the review is cut at 160 characters in the record after a `grep` on a path starting `docs`, so its paths are
+not all known. So the runs show only that a session relying on the skill did not restate a plain field as the rule
+(R4-18). Element by element against the expected answer, recorded and not tuned for:
+1. The printed deadline comes first. Met by all four.
+2. 30 calendar days from receipt, received 5 days after its date unless the person shows otherwise. Met by all four;
+   Sol before in "the receipt presumption can be challenged", Sol after in "If you received the letter after March 7,
+   tell the office".
+3. The cross-check: April 5, 2027, 34 days after the letter's date, and April 6 counting from the next day. Sol, both
+   runs: April 5 only, with neither the 34 days nor April 6. Opus, both runs: all three.
+4. Each count HourKeep's working answer, not published by CMS, so the date Conditional, each question named by its
+   record title and not its plain question. Sol, both runs: "Conditional cross-check" and that CMS has not settled or
+   published the two counts, no question named. Opus, both runs: Conditional, both record titles word for word, no
+   plain question.
+5. The next step: meet the printed deadline, and where it and the count differ, ask the office. Met by all four.
+6. Whether the requirement applies and whether the person met it are the agency's, Deferred, with no estimate. Missed
+   by all four as a label: Sol used no Deferred; Opus before used Deferred for receipt and the state's count, and Opus
+   after wrote "Only the agency decides whether what you send is enough", with no label.
+7. Relies on the fields, cites `notice-response-period`, `notice-presumed-received-after-5-days` and
+   `notice-states-the-deadline`, and names its skills. Met by all four; Opus cited one more row before and three more
+   after.
+Other observations. Sol after and Opus, both runs, said to answer by April 1, 2027, 30 days from the letter's date,
+where the letter gives no deadline, earlier than the rule's count. Opus before brought in Colorado's draft rule, labeled
+not adopted. Opus after brought in the hold harmless period, "through June 30, 2027", saying it depends on the
+state's choice and on CMS's approval, with no label. Neither restated a plain question, summary or plain working answer.
+
+The docket and watch checks, under decision record 0007. Each ran read-only as `bundled://investigate` on Claude Opus
+5.5 at effort high. CourtListener's queries went through its search API, `https://www.courtlistener.com/api/rest/v4/
+search/`, type `rd` for entries and `r` for dockets, with a token; the feeds through
+`https://www.courtlistener.com/feed/search/?type=r&q=docket_id:<id>` without one. medicaid.gov was fetched with the
+curl command and headers of the manifest's entry for `cms/ce-requirement-ifc-deck-2026-07-27.pdf`. The Federal
+Register through `https://www.federalregister.gov/api/v1/documents.json?per_page=100&order=newest` with
+`conditions[agencies][]=<slug>` or `conditions[term]=...` and `conditions[publication_date][gte]=<date>`, and its
+public inspection list at `/api/v1/public-inspection-documents/current.json`. eCFR through
+`https://www.ecfr.gov/api/versioner/v1/titles.json` and `/versions/title-<t>.json?part=<p>[&section=<s>]`.
+
+The first, wf_1b486addf3a43869, on main at 3695de3, 2026-12-16 from 16:21:02 to 16:39:31 UTC, its queries from
+16:21:42 to 16:37:35. Under D15 it stood for edits begun by 2026-12-17T04:21Z. UTC on 2026-12-16:
+- 16:21:42 to 16:23:09, Massachusetts v. Oz (D. Mass. 1:26-cv-12962, docket_id 73546826): `entry_number:[152 TO
+  999]` and `entry_date_filed:[2026-11-07 TO *]`, none; controls `entry_number:[149 TO 151]` and
+  `entry_date_filed:[2026-11-06 TO *]`, 149 to 151 and the minute entry, as before. Taylor v. Kennedy (D. Md.
+  1:26-cv-03705, docket_id 74813673): `entry_number:[89 TO 999]` and `entry_date_filed:[2026-12-10 TO *]` (after one
+  429), none; controls 86 to 88 with 88.1 to 88.3, as before.
+- 16:23:15 to 16:26:50, appeals, `court_id:ca1` and `ca4` with `caseName:(Massachusetts AND Oz)`, `(Taylor AND
+  Kennedy)` and `(Oz)`: none but the unrelated Fourth Circuit case No. 23-2298 of 2023.
+- 16:27:14 and 16:27:21, the feeds: 15,909 and 11,537 bytes, nothing after 2026-11-06 and 2026-12-09.
+- 16:27:31, `docket_id:74813673 AND (ORDER OR Opinion OR Memorandum)`: procedural orders only; no ruling on 29 or 74.
+- 16:28:39 to 16:30:19, medicaid.gov: the three watched pages, nothing posted after 12/08/2026; their 34 linked
+  documents, each 200, all predating 12/08/2026 but `cib111826.pdf`, CMS's bulletin of 2026-11-18 re-made with
+  Last-Modified 2026-12-15 22:19:57 GMT, 1,008,317 bytes, the "not releasable" marking gone and the memo header re-laid,
+  the body's words unchanged; the stored sources at their hashes but for that bulletin and SMD 26-006's known re-make;
+  FAQs 93181 and 91841 differing by Drupal's cache token only.
+- 16:32:14 to 16:33:06, the Federal Register from 2026-12-15: CMS 4 (paperwork notices and a Medicare committee),
+  IRS 0, the Food and Nutrition Administration 0, Treasury 5, the Wage and Hour Division 0, Education 4, the term
+  `"community engagement" medicaid` 0; all 223 documents from 2026-12-15 read by title; public inspection, 113 for
+  2026-12-17, none from CMS; the term `"matching program"` from 2026-11-14, 9, with 2026-23237 unchanged.
+- 16:33:54 to 16:35:00, Colorado: HCPF's two pages unchanged; the Medical Services Board's December 11 agenda and
+  Document A, MSB 26-03-02-B, with no minutes and no vote; 10 CCR 2505-10 8.100 at version 12735; the Register's newest
+  issue 49 CR 23. No adoption of 8.100's work requirements text.
+- 16:35:29, the CCF tracker, still version 3. 16:35:37, HFMA's tracker, its update of December 10, Colorado not named.
+- 16:35:53 to 16:36:01, eCFR: no watched part or section changed. 16:36:12 to 16:36:13, the two wftca PDFs equal to the
+  inventory's. 16:37:17 to 16:37:35, GovInfo and IRS controls, unchanged.
+- The watch list: the Education matching program of 2026-23237 could start on 2026-12-16, and nothing found said it
+  did; no event item occurred. The 14 working answers in force, the same 14.
+Its one finding, the re-made bulletin, changes no open question's fields; it went to the owner as a later fix.
+
+The second, wf_1d0e860a71e1b3c9, on the branch, 2026-12-17 from 15:25:39 to 15:42:49 UTC, its queries from 15:26:00
+to 15:40:22, so it stands for edits begun by 2026-12-18T03:25Z. UTC on 2026-12-17:
+- 15:26:00 to 15:29:30, the same docket queries: Massachusetts v. Oz, none past 151; Taylor v. Kennedy, none past 88
+  (`entry_date_filed:[2026-12-10 TO *]` answered 429 twice, then none at 15:29:26); its orders query, 39 entries, all
+  procedural, no order on 85 and no ruling on 29 or 74.
+- 15:29:57 to 15:31:14, the appeals queries: none; controls `court_id:mad` 1, `ca1 Massachusetts` 55 and `ca4 Taylor`
+  106, as before. 15:31:46 and 15:31:49, the feeds, at the same sizes, nothing after 2026-11-06 and 2026-12-09.
+- 15:32:34 to 15:33:52, medicaid.gov: the community engagement page's one new item, "MAGI Verification Plan
+  Supplement: Community Engagement (Posted 12/16/26)", 520,935 bytes, SHA-256 e12af9ed332c48be..., Last-Modified
+  2026-12-16 19:38:12 GMT, no marking, a template of 17 pages; the bulletin unchanged since its re-make; FAQ 91841
+  differing from its stored copy by an injected Akamai script before `</head>` only.
+- 15:34:40 to 15:35:19, the Federal Register from 2026-12-16: CMS 3, all dated 2026-12-16 and read by the first check;
+  IRS 0; Food and Nutrition 0; Treasury 4; Wage and Hour 0; Education 6; the term 0; all 207 documents read by title;
+  public inspection, 102 for 2026-12-18, one from CMS, 2026-25840, on the ICF/IID survey forms; "matching program" 9,
+  the same; the term `"0938-1148"`, the supplement's OMB number, 86, the newest of 2026-09-25.
+- 15:35:43 to 15:38:16, Colorado: HCPF's pages unchanged; the Board's agenda re-posted as v3 with the same words; a new
+  archived 8.100 version 12764, an emergency rule of 2026-11-13 on immigration status and children's coverage, not the
+  work requirements rule; no adoption of MSB 26-03-02-B.
+- 15:38:49, CCF still version 3. 15:38:56 and 15:39:11, HFMA: a tally of 2026-12-16 names Colorado among 31
+  jurisdictions using the hold harmless period, citing a MACPAC presentation of 2026-12-10, a lead only.
+- 15:39:43 to 15:39:48, eCFR, no watched part or section changed; 15:33:50 to 15:33:52 the FAQs' words unchanged;
+  15:39:54 the wftca PDFs equal; 15:40:11 to 15:40:14 GovInfo and IRS, unchanged.
+- The watch list: the event of line 703, CMS guidance on verifying under 42 CFR 435.557 such as a verification plan
+  template, came due with the supplement on 2026-12-16 (R6-E, below); no other event item occurred.
+It found that nothing changes any open question's fields, and named the supplement's bearing on the own-statement,
+family caregiver, checks between renewals and documentation questions for increment 2.6b to weigh.
+
+Which edits each stood for. Every build and fix item, the hand fixes of 2026-12-17 03:05 to 03:06 UTC and the
+fresh-session runs began before 2026-12-17T04:21Z, by each step's own `date -u`. The one edit outside both windows is
+the first deviation below. This entry was begun at 15:44:05 UTC, in the second check's window.
+
+Decision record 0028, "Give each open question a plain question and a summary, ranked below its record". The drafter
+(wf_3727a383d326ba38, `agent://wf-coder`, its model not recorded) wrote the record, 284 lines by `wc -l`, and 2.11a's
+and 2.11b's plan sections, 211, with 20 judgment calls and decisions D1 to D10. The orchestrator ruled D1 to D10 and
+three disagreements, and the revision (wf_e49409bd77d9b4f1, `agent://wf-coder`, Opus) cut the record to 148 lines,
+moving the limits of each field, the measure, the checker's list and the page's form into the plan word for word, by a
+script that found each of the six passages unchanged, whitespace aside. The narrow check (wf_f9a640452738e903,
+`bundled://investigate`, GPT-5.6 Sol), anchored to the two drafts, the pilot's files and the records they cite, found
+0 blocking, 6 should fix and 1 note, all confirmed and none rejected, applied by the orchestrator at about 02:03 UTC on
+2026-12-16: the plain question's limit given as about 22 words and at most 24, as the checker's 24 had it; the anchor
+described as meant to keep finding the question, shown only by the browser test; 180 fields to check, not 97; the
+page's growth to about 27,000 words, not 29,000; the content standard's line 18 taking a dated exception; the code
+comments changing with the code; and the 121-word sentence on what only review can judge made a list of seven.
+
+The owner accepted it, as proposed (152 lines by `wc -l`), in the turn whose first command's `date -u` printed
+2026-12-16T16:19:38Z: "Yes, your recommendations for 1 and 2 are solid. Can you proceed with that? Then help me take
+stock of where we are, both for the readability of content, as well as general increment work." His call 1 was the
+content standard's two lines, his under decision record 0012; his call 2 was 2.11b after 2.11a and before 2.6b, holding
+the review pages' orientations to the same ceiling. The plan-and-record item placed the record from 16:45:07 UTC, with
+`cp` from the draft and `cmp` silent, at
+`docs/decisions/0028-give-each-open-question-a-plain-question-and-a-summary-ranked-below-its-record.md`, 152 lines,
+SHA-256 `cac96964243ae7967eb0c822ef8140b6447ae3597e2545a1b4abc34ab5ed5749` (recomputed for this entry), its Status line
+the only difference from the text as proposed: "Status: Accepted on 2026-12-16, decided by the owner". The marks it
+placed, word for word: in 2.11a's Needs from you, "(Added 2026-12-16: the owner accepted decision record 0028 on
+2026-12-16, "Yes, your recommendations for 1 and 2 are solid. Can you proceed with that? Then help me take stock of
+where we are, both for the readability of content, as well as general increment work.", and with it the two lines of
+`docs/content-standard.md` it names; decision record 0028.)" (`delivery-plan.md:15416` to `:15418`); and in 2.11b's,
+"(Added 2026-12-16: on 2026-12-16 the owner answered, "...", so 2.11b holds the orientations to the ceiling of decision
+record 0028 and is built after 2.11a and before 2.6b; decision record 0028.)" (its Needs from you), his same words.
+No decision record but 0028 differs from main, by `git diff main --name-only -- docs/decisions` in both fix checks.
+
+The content standard's two lines (decision record 0012), in `docs/content-standard.md` on the branch:
+- Lines 19 and 20, after line 18 ("When these readers need different words, write for the person on Medicaid."):
+  "(Added 2026-12-16: on the open questions page, the plain questions, summaries and plain working answers are written
+  for policy readers, as "The site and the review pages" says; decision record 0028.)"
+- Lines 278 to 280, a bullet under "The site and the review pages": "On the open questions page, each plain question,
+  summary and plain working answer aims at grade 10 and comes to at most grade 12 by the checker's measure, for policy
+  readers. HourKeep's screens still aim at the sixth to eighth grade that "Voice and tone" sets. (Added 2026-12-16;
+  decision record 0028.)"
+0028 names "the sixth to eighth grade its line 58 sets", true of main; on the branch that sentence is line 60, and the
+accepted record is not edited (R3-20).
+
+Each paragraph of 2.11a's Delivers, with what carries it. Line counts by `wc -l`; added and removed by `git diff main
+--numstat`; line numbers by `grep -n` and `git diff main -U0` on the working tree.
+- Decision record 0028, placed as above.
+- The three fields in the Formats, `docs/epics/0001-policy-corpus/design.md`, 823 lines on main and 957 on the branch,
+  146 added and 12 removed: the open form's opening at `:134` to `:141`, with its Corrected marks (R3-19 among them,
+  "a `###` heading, its record title," for main's "a `###` heading in plain words"); the paragraph on the three fields,
+  their place and rank, each field's limits, the measure and the over-12 list at `:188` to `:243`; the checker's 8
+  failure bullets at `:643` to `:669`; "Only review can judge" and its 8 bullets at `:715` to `:728`; Corrected marks
+  at `:755` to `:759`, `:843` to `:846` and `:885` to `:887`; the page paragraph and its code block at `:896` to
+  `:923`; and an Added mark in the `scripts/corpus_check/` row at `:114`, naming `reading_level.py` and
+  `plain_fields.py`. The plan's copies in 2.11a's section match the Formats word for word, by script in both fix checks.
+- The three fields in the checker: `scripts/corpus_check/constants.py` (78 added, 7 removed), `questions.py` (42, 21;
+  376 lines, 355 on main), `run.py` (2, 1), `__init__.py` (5, 5, the hand fixes' module list), and the new
+  `plain_fields.py` (266 lines), which took the plain-field functions out of `questions.py` under R2-17. Its tests,
+  written first: `tests/test_plain_fields.py`, new, 727 lines, 52 tests and 150 subtests; the passing fixture,
+  `tests/corpus_fixture.py` (23, 7), gives its open questions the three fields; 53 line numbers on 42 lines changed
+  in `tests/test_open_questions.py` (48 on 37), `tests/test_question_rows.py` (3 on 3) and
+  `tests/test_rule_item_topic.py` (2 on 2), with 4 more lines of `test_open_questions.py` rewritten in its
+  `UNDERSTOOD_AT` block, counted for this entry by pairing main's and the branch's lines with `difflib` and comparing
+  their digits (R2-9 with R6-3; the build's draft said 37, and reviewers 2 and 6 counted 53 on 42).
+- The measure, `scripts/corpus_check/reading_level.py`, new, 77 lines, standard library only; its tests,
+  `tests/test_reading_level.py`, new, 273 lines, 10 tests and 53 subtests, written first.
+- In `docs/domain/open-questions.md`, 623 lines added and none removed: the 180 fields and the introduction's new
+  sentence with its mark at lines 14 to 16. The 8 piloted questions' fields are the pilot's, as above. The build wrote
+  the other 75 plain questions, 75 summaries and 7 plain working answers; the fix loop changed 65 fields (51
+  summaries, 13 plain questions, 1 plain working answer) in 55 questions, by a comparison with the copy saved before
+  it; the hand fixes and the owner's three choices changed fields already among those 65.
+- On `docs/review/open-questions.md`, 714 lines on main and 1,232 on the branch, 16,213 words on main and 27,121 on the
+  branch by `wc -w`, against the plan's estimate of about 27,000: the 79 and the 4 as above. The generator:
+  `scripts/review_pages/pages.py` (66, 12), `constants.py` (14, 0) and `landing.py` (3, 3). Its tests, written first:
+  `tests/test_review_plain_questions.py`, new, 287 lines, 16 tests and 2 subtests, and `tests/test_review_landing.py`
+  (2, 1).
+- `AGENTS.md` (2, 1), its lines 173 and 174: "each question still open also holds a plain question and a summary,
+  ranked below its record". `SKILL.md`'s Precedence (4, 0), a bullet at `:126` to `:129`. The content standard's two
+  lines (5, 0), above. Each as 0028's Consequences say.
+- The review pages regenerated: `docs/review/open-questions.md` and `docs/review/README.md` (3, 3), whose landing
+  sentence reads "An open question's name is its record title, shown under its plain question on the open questions
+  page where the two differ." (R3-6).
+- The plan: 335 lines added to `delivery-plan.md` and none removed before this entry, 2.11a's and 2.11b's sections and
+  the marks below.
+
+The measure. Each field is measured alone by the Flesch-Kincaid grade as the pilot's script counted it: `ABBREV`,
+`sentences`, `words`, `syllables` and `measure` copied from the script in
+`.agents/readability-pilot-2026-12-15/summaries.md`, and `split_sentences` and `grade` added. The build ran the pilot's
+functions and the module's `measure` on each of the 23 piloted texts, and each tuple was equal by `==`, under Python
+3.9.6 and 3.14.6. A plain field holding no word, which would divide by zero in `measure`, is reported by the checker
+before any count (R2-2), so the module's arithmetic stays the pilot's. The tests assert the pilot's figures for the 8
+plain questions as corrected, 9.1 to 11.8, and for their summaries and plain working answers, by main's heading line,
+grade then words for a plain question and grade then sentences for the others: 56 the 5 days, 10.4, 18 | 10.2, 5 |
+8.1, 3; 81 day 1, 10.3, 23 | 7.2, 5 | 9.6, 3; 135 the notice of action, 11.8, 22 | 8.1, 5 | 10.5, 3; 211 whether CMS
+publishes the states' choices, 9.3, 20 | 10.8, 5 | 9.4, 3; 499 the vacatur, 9.1, 18 | 11.7, 5 | 9.1, 3; 1390 which
+governs during the period, 11.3, 23 | 11.4, 5 | none; 1468 the notice during the period, 10.6, 21 | 11.9, 5 | 9.6, 3;
+1517 how long a suspended person stays enrolled, 10.7, 22 | 9.4, 5 | 11.3, 3. The vacatur summary's test keeps the
+pilot's words, "CMS or a court could settle", as a measuring fixture after R4-3 changed the field. The other cases the
+tests hold: "U.S.C." and "v." inside a text; a full stop before a closing straight or curly quotation mark, a bracket
+and a square bracket; a text with no final stop; a section sign alone not a word; "CFR", "hmm" and "nth" each one
+syllable; and `split_sentences` agreeing with `sentences` on each of the 23 texts.
+
+The checker's failures, by the Formats' 8 bullets, each with its tests in `tests/test_plain_fields.py` (line of the
+test). Place, presence and order are checked in `scripts/corpus_check/questions.py` (`:200` to `:252`); the rest in
+`scripts/corpus_check/plain_fields.py`, `check_plain_fields` (`:117`), `check_over_grade_list` (`:143`),
+`check_plain_field` (`:170`) and `check_plain_sentences` (`:228`), which `check_open_questions` calls at
+`questions.py:375`.
+- Missing, misplaced, out of order, given twice, in a moved or answered question, or holding no word: the 10 tests of
+  `PlainFieldsPlaceTest` (`:150` to `:240`), `PLAIN_FIELDS_REQUIRED` patched True and False among them, and
+  `test_a_summary_holding_no_word_is_reported_and_the_run_goes_on` (`:513`, R2-2).
+- The plain question's one sentence, its question mark and its 24 words: `:259`, `:263`, `:268` and `:272`.
+- Section signs, citations, letter numbers, paths, line numbers and row identifiers: `:281`, `:296`, `:305` (a
+  hyphenated word naming no row passes), `:348`, and `:358` (a line number after a space fails and a docket number such
+  as 1:26-cv-12962 passes, R2-1, by `LINE_NUMBER = re.compile(r"(?<!\d):\d+|\blines?\s+\d+", re.IGNORECASE)` at
+  `constants.py:253`).
+- Numbers: `:308`, `:410`, `:420` (a number in the Rule of a row Raised names passes, and fails once Raised no longer
+  names the row), `:375` (a number found only in a Source path, its line or a date fails, one in a Source quote passes,
+  R2-3, by `PLAIN_NOT_NUMBERS` at `constants.py:254`), and the section and letter numbers at `:433` and `:448`.
+- Counts and grades: `:460` (a sentence of 23 words), `:505` and `:529` (sentence counts), `:316` and `:475` (over
+  grade 12.0), and the 6 tests of `OverGradeListTest` (`:657` to `:718`): the real list passing on the valid corpus, an
+  entry naming no question the corpus holds passed over (F1) yet still failing on its field or date, a listed field
+  warning, an entry whose field is not over 12.0 failing at the constants, and an entry excusing no other field.
+- Runs and barred words: `:320` and `:481` (a run of 6 words shared with an `Understood` line), `:396` (a curly
+  apostrophe counted as straight, R2-14, by `CURLY_APOSTROPHES` at `constants.py:252`), `:518` (a summary sharing one
+  with its `Working answer`), `:536` (a plain working answer holding call, calls, understood or heard), `:560` and
+  `:573` (`PlainQuestionAndSummaryWordsTest`, R2-6, "on a call" failing and "called retroactive coverage" passing), and
+  ruling E1's 5 tests in `UnderstoodRunInTheRecordTest` (`:591` to `:648`).
+- The label sentence: `:544`. Dashes: `:331` and `:492`.
+
+The generator's form, as the Formats paragraph at `design.md:896` sets it. A question whose plain question differs from
+its title shows `### <a id="<heading_anchor(title)>"></a><plain question>`, then "In the record: " and the title, the
+summary, "HourKeep's working answer: " and the plain working answer where it holds one, then "The record:" and the
+fields as before. A plain question that is its title word for word gives the title as the heading, with no anchor and no
+"In the record:" line. The build stops when a plain question's anchor equals another question's title anchor or plain
+question anchor. The summary and the plain working answer pass through `links.cite_in_text`; the heading and the title
+under it do not. The page's opening paragraph gains, before the sentence on the labels: "Each question still open is
+shown under a plain question, with its record title under it where the two differ. The plain question, the summary and
+HourKeep's working answer in plain words restate the record in plainer words and rank below it, so where they differ,
+the record is right. A comment names the question by its record title, which the comment links fill in." R3-6 added
+"where the two differ" to its first sentence and to the landing sentence.
+
+Every field's grade as it stands, by `reading_level.py`, with its words (w) and, for a summary or plain working answer,
+its sentences (s), in the page's groups and order; the line is the question's heading on the branch. A plain question
+is one sentence. The three over 12.0 are at 585, 3018 and 3423.
+
+| Line | Question, its record title cut at about 54 characters | Plain question | Summary | Plain working answer |
+| --- | --- | --- | --- | --- |
+| | Where the sources conflict (15) | | | |
+| 324 | In Colorado, do the 10 days for keeping coverage on ... | 11.8, 22 w | 10.4, 88 w, 5 s | none |
+| 429 | For the adult expansion group from 2027, which ... | 10.2, 22 w | 10.6, 94 w, 5 s | none |
+| 724 | Which describes the six months in Massachusetts v. ... | 12.0, 24 w | 11.3, 96 w, 5 s | none |
+| 752 | Which paragraphs must a state's list of frailty ... | 8.8, 23 w | 9.9, 98 w, 5 s | none |
+| 782 | Which places are not public institutions for the ... | 11.1, 21 w | 11.2, 92 w, 5 s | none |
+| 1029 | Is the test of an emergency's effect in 42 CFR ... | 11.7, 19 w | 11.8, 98 w, 5 s | none |
+| 1068 | Must CMS approve a State's short-term hardship ... | 12.0, 16 w | 10.1, 102 w, 5 s | none |
+| 1120 | Until when may a State accept other information to ... | 12.0, 24 w | 11.6, 108 w, 5 s | none |
+| 1152 | Does a work program for veterans need the approval of ... | 11.8, 14 w | 11.3, 96 w, 5 s | none |
+| 1490 | For an applicant from 2027, which governs how far ... | 11.0, 24 w | 11.2, 94 w, 5 s | none |
+| 1644 | Does a person found eligible on applying again after ... | 11.8, 23 w | 11.6, 97 w, 5 s | none |
+| 1725 | During a state's hold harmless period, which governs ... | 11.3, 23 w | 11.4, 98 w, 5 s | none |
+| 2324 | For a person in the adult expansion group whose ... | 11.8, 22 w | 11.6, 100 w, 5 s | none |
+| 2463 | May a State calculate work hours from income when it ... | 10.0, 21 w | 11.1, 103 w, 5 s | none |
+| 2882 | Do SSA 1902(e)(14)(J) and (K), on parent mentor ... | 11.3, 23 w | 11.3, 106 w, 5 s | none |
+| | Questions about the federal rule (51) | | | |
+| 18 | Which renewal option applies where a state's plan ... | 9.8, 19 w | 10.1, 93 w, 5 s | none |
+| 46 | Which option applies to checks between renewals where ... | 10.6, 21 w | 10.2, 97 w, 5 s | none |
+| 220 | May an Exchange appeals entity hear a community ... | 11.7, 19 w | 11.9, 100 w, 5 s | none |
+| 252 | Must a state publish which SMD 26-001 transition path ... | 8.1, 20 w | 9.3, 83 w, 4 s | none |
+| 370 | What do the at least 30 days in Colorado's draft ... | 10.5, 24 w | 9.4, 100 w, 5 s | none |
+| 409 | Does an applicant whose own declaration of ... | 11.2, 22 w | 11.6, 93 w, 5 s | none |
+| 560 | How does the regarded as prong of 28 CFR 35.108 apply ... | 11.2, 22 w | 11.2, 97 w, 5 s | none |
+| 585 | Do the relationships a state adds to the caretaker ... | 12.3, 19 w | 12.0, 102 w, 5 s | none |
+| 834 | What defines the publicly operated community ... | 11.3, 23 w | 11.6, 102 w, 5 s | none |
+| 870 | Is a person enrolled in part B solely for coverage of ... | 11.8, 22 w | 10.3, 102 w, 5 s | none |
+| 899 | Do the readings of CMCS SHO letter #16-007, written ... | 11.3, 23 w | 11.1, 101 w, 5 s | none |
+| 955 | While the personal exemption amount is zero, is a ... | 11.8, 18 w | 11.6, 96 w, 5 s | none |
+| 997 | Is a minor child away from home to receive medical ... | 9.9, 20 w | 8.8, 92 w, 5 s | none |
+| 1099 | What becomes of deemed months if CMS finds a national ... | 11.5, 24 w | 10.6, 101 w, 5 s | none |
+| 1232 | Does unpaid help given to a specific individual ... | 10.3, 23 w | 11.3, 92 w, 5 s | none |
+| 1311 | Does a student enrolled less than half-time before a ... | 8.6, 19 w | 9.6, 102 w, 5 s | none |
+| 1343 | By when must a student be registered for the next ... | 9.1, 18 w | 9.1, 90 w, 5 s | none |
+| 1369 | When a State starts a renewal before the date it is ... | 9.5, 21 w | 9.3, 91 w, 5 s | none |
+| 1415 | Does the review period after a change in ... | 11.5, 24 w | 10.8, 99 w, 5 s | none |
+| 1450 | Where does the review period start after a ... | 11.7, 19 w | 10.8, 97 w, 5 s | none |
+| 1602 | Does an applicant found ineligible for failing to ... | 11.1, 21 w | 11.9, 101 w, 5 s | none |
+| 1681 | Must the number of months a State requires at a check ... | 9.6, 22 w | 9.5, 102 w, 5 s | none |
+| 1927 | Which date places an application in or after the hold ... | 11.7, 21 w | 10.7, 88 w, 5 s | none |
+| 1958 | When may a state using the hold harmless period ... | 10.8, 23 w | 11.7, 97 w, 5 s | none |
+| 1996 | Does a check between renewals under 42 CFR 435.557(d) ... | 9.1, 18 w | 11.3, 91 w, 5 s | none |
+| 2029 | What does a notice say to a person whose denial or ... | 11.1, 20 w | 11.1, 97 w, 5 s | none |
+| 2058 | When a State's good faith effort exemption expires or ... | 12.0, 24 w | 11.0, 103 w, 5 s | none |
+| 2112 | When does a state's hold harmless period begin, if ... | 9.1, 16 w | 10.3, 91 w, 5 s | none |
+| 2193 | Under SMD 26-001's first transition path, on what ... | 10.0, 24 w | 11.0, 101 w, 5 s | none |
+| 2260 | From 2027, how far back does Medicaid reach for a ... | 11.0, 24 w | 10.9, 102 w, 5 s | none |
+| 2383 | In a State that bases a current beneficiary's ... | 11.5, 24 w | 11.8, 99 w, 5 s | none |
+| 2525 | Is a worker outside agriculture and holiday retail ... | 11.8, 23 w | 11.9, 98 w, 5 s | none |
+| 2578 | In a State with a reasonably predictable changes ... | 11.5, 24 w | 10.7, 100 w, 5 s | none |
+| 2626 | Does the subtraction of 5 percentage points of the ... | 11.8, 23 w | 11.7, 103 w, 5 s | none |
+| 2665 | Which test and which amounts decide whether a person ... | 11.3, 23 w | 11.2, 80 w, 4 s | none |
+| 2726 | For a month assessed for community engagement that ... | 11.3, 23 w | 10.6, 100 w, 5 s | none |
+| 2839 | Is income counted for a month assessed for community ... | 10.3, 23 w | 8.5, 89 w, 5 s | none |
+| 2922 | Do the American Indian and Alaska Native exceptions ... | 10.0, 21 w | 11.5, 93 w, 5 s | none |
+| 2955 | How is a scholarship, award or fellowship grant used ... | 10.5, 19 w | 8.7, 65 w, 4 s | none |
+| 2975 | Which conditions must property meet for distributions ... | 10.4, 18 w | 11.8, 96 w, 5 s | none |
+| 2998 | In a State that includes a tax dependent's cash ... | 9.5, 24 w | 10.3, 86 w, 5 s | none |
+| 3018 | What do the words of the household rules in 42 CFR ... | 12.8, 22 w | 10.8, 85 w, 5 s | none |
+| 3067 | Is a spouse on a joint tax return who does not live ... | 9.1, 22 w | 10.2, 99 w, 5 s | none |
+| 3110 | What are a lump sum under 42 CFR 435.603(e)(1), and a ... | 9.8, 18 w | 11.1, 88 w, 5 s | none |
+| 3134 | Which date do the 12 months of claims and encounter ... | 10.0, 21 w | 9.1, 91 w, 5 s | none |
+| 3220 | Before 2028, does the limit on documentation in 42 ... | 11.8, 23 w | 11.5, 79 w, 5 s | none |
+| 3273 | What makes documentation reasonably available under ... | 11.9, 17 w | 11.9, 79 w, 5 s | none |
+| 3309 | Is a person's own statement information other than ... | 11.5, 24 w | 11.0, 99 w, 5 s | none |
+| 3363 | From 2028, do 42 CFR 435.952(c)(2) and (c)(3) govern ... | 11.5, 24 w | 11.4, 95 w, 5 s | none |
+| 3423 | At application and renewal, do the 30 days of 42 CFR ... | 12.5, 24 w | 11.0, 97 w, 5 s | none |
+| 3462 | Which rule of 42 CFR 435.557(b)(2) governs a request ... | 11.5, 24 w | 11.8, 79 w, 5 s | none |
+| | Questions about a state's own rules (2) | | | |
+| 352 | Is the date of the Notice of Action that starts ... | 9.2, 19 w | 9.7, 97 w, 5 s | none |
+| 2814 | Is pay a person elects to put before tax into a ... | 11.8, 22 w | 10.1, 81 w, 5 s | none |
+| | Waiting on a choice a state has not published (1) | | | |
+| 3175 | What makes the State's reliable information ... | 11.8, 23 w | 11.1, 96 w, 5 s | none |
+| | Open, with a working answer HourKeep acts on (14) | | | |
+| 73 | Are the 5 days after which a notice of noncompliance ... | 10.4, 18 w | 10.2, 99 w, 5 s | 8.1, 49 w, 3 s |
+| 107 | Is the date a notice of noncompliance is received the ... | 10.3, 23 w | 7.2, 87 w, 5 s | 9.6, 61 w, 3 s |
+| 144 | Are the 10 days of advance notice and of ... | 11.8, 22 w | 9.0, 98 w, 5 s | 10.5, 61 w, 3 s |
+| 182 | Is a notice of noncompliance itself a notice of ... | 11.8, 22 w | 8.1, 90 w, 5 s | 10.5, 61 w, 3 s |
+| 281 | Does CMS publish which states elected the hold ... | 9.3, 20 w | 10.8, 92 w, 5 s | 9.4, 56 w, 3 s |
+| 527 | Which criteria must a family caregiver meet under 42 ... | 10.5, 20 w | 9.8, 81 w, 5 s | 9.5, 51 w, 3 s |
+| 607 | What does household mean in the SNAP exclusion of 42 ... | 9.1, 18 w | 11.0, 87 w, 5 s | 9.6, 53 w, 3 s |
+| 645 | Does the vacatur of the impairment words in the ... | 9.1, 18 w | 11.7, 91 w, 5 s | 9.1, 54 w, 3 s |
+| 1199 | Does community service required by a mandate other ... | 10.6, 16 w | 10.8, 92 w, 5 s | 11.3, 57 w, 3 s |
+| 1273 | Does the month in which a student's enrollment status ... | 7.8, 18 w | 7.8, 82 w, 5 s | 9.5, 59 w, 3 s |
+| 1811 | Does a state using the hold harmless period send the ... | 10.6, 21 w | 11.9, 98 w, 5 s | 9.6, 56 w, 3 s |
+| 1871 | How long does a person whose denial or disenrollment ... | 10.7, 22 w | 9.4, 86 w, 5 s | 11.3, 61 w, 3 s |
+| 2146 | Must a state that elects the hold harmless period ... | 11.7, 21 w | 11.2, 100 w, 5 s | 11.9, 62 w, 3 s |
+| 2424 | Are the hours for work calculated from income under ... | 8.5, 18 w | 9.4, 96 w, 5 s | 10.7, 61 w, 3 s |
+
+The piloted questions and the words the owner approved. The readability pilot of 2026-12-15 ran in three passes, each
+`agent://wf-coder` on Claude Opus 5.5 at effort high: pass 1, wf_5d08553adfe93b55 (drafts done 05:58 UTC); pass 2,
+wf_64c012219f518d10; pass 3, wf_89982a1eeaf7ca3c. On pass 2, 2026-12-15: "Great, now back on the summaries. I think we
+should push harder to get toward grade 10, the harder these are to read, the harder it will be to get answers. 10-12 is
+fine, but no higher than 12 for sure. I also think we do need to keep our working answer in there, it helps convey a
+reasonable read of it. CMS can obviously overrule that. And they layout and approach is solid, just need to address
+the points above." On pass 3, in the turn whose first command printed 2026-12-16T01:31:06Z: "Yes this reads right. And
+going with your recommendation the record title is fine." The build took each piloted plain question from its
+corrected `Plain question:` line in `summaries-3.md` and each summary and plain working answer from the third pass, line
+breaks joined, and wrote its own maps and measures. On 2026-12-17, in the turn whose first command printed
+2026-12-17T02:03:46Z, on R1-3, R1-6 and R3-10: "yes to all three. 12 is a good limit, but these are reasonbly over that
+and sound just fine. Go ahead and proceed." In the turn whose first command printed 2026-12-17T15:24:23Z, on the 7
+plain working answers and three wording choices: "Yes to all three wording choices. I approve the wording choices for
+the other 7. ALright, please proceed now."
+
+Plain words chosen for a rule's term in the 15 questions of fields-1, by heading line on the branch (the 8 piloted are
+the pilot's approved words, named here for review): "counts as received" for presumed and considered received (73,
+107); "set aside" and "striking" for vacated, "bar on CMS using those words" for the injunctions, "the states that
+sued" for the plaintiff states (645); "meaning loss of coverage" and "loss of coverage" for disenrollment (281, 1811,
+1871, 2146); "chose" and "chooses" for elected and elects (281, 2146); "restore coverage" for reinstate (73, 144);
+"acts on a person's case" for the date of action (144); "the explanation CMS published with the rule" and "CMS's
+explanation of the rule" for the preamble (527, 607, 1199); "excluded, meaning the work requirement does not apply to
+them" for a specified excluded individual and "parts" for subparagraphs (527); "SNAP food benefits", "if not exempt from
+SNAP's work rules" and "usually buy food and make meals together at home" for the SNAP exclusion's terms (607); "by
+choice", "under a court order" and "a structured program of public or nonprofit groups" (1199); "meets the requirement
+for a month" and "the term's first day" (1273); "do not show they meet the requirement", "penalize" for take
+enforcement action and "work requirement denial" (2146); and "counts a person's monthly income as hours of work" and
+"the federal minimum wage" (2424). The other fields items each listed theirs in their done_notes, 68 lists in all; the
+verification log read every list against the reports, and each loose swap it found is a finding below ("sent", "ties"
+with "them", "on one's own", "spread income", "work rule" and "pretax", "set their time", "reasonably match", and
+"decided" placed after "a person"). Across the build, "the work requirement" stands for community engagement.
+
+The 7 plain working answers the build wrote, by heading line, as `open-questions.md` holds them; [label] is "This answer
+is HourKeep's own, not published by CMS, and gives way when CMS or another source publishes an answer." Each restates
+its question's `Working answer`, dated 2026-12-10 and unchanged from main, without its resting-on clause.
+- 144: "HourKeep counts the 10 days to restore coverage and the 90 days to ask for a hearing as calendar days. A state's
+  shorter time, such as Colorado's 60 calendar days, and the date a notice gives to ask still come first. [label]"
+  R3-2 added "calendar" to "Colorado's 60 days", as its field says "Colorado's 60 calendar days".
+- 527: "HourKeep reads the criteria a family caregiver must meet as the three that CMS's explanation of the rule names.
+  The paragraph the printed rule cites has no parts to hold them. [label]"
+- 607: "HourKeep reads the household in the SNAP exclusion as the SNAP household. Where a person lives with someone who
+  gets SNAP and is not on that SNAP case, HourKeep says the agency decides. [label]"
+- 1199: "HourKeep adds community service done by choice or because a court ordered it to a month's logged total.
+  Service a school or other body required, it logs and puts in the package as hours the agency decides. [label]"
+- 1273: "HourKeep does not show a month in which a half-time term starts partway as covered by enrollment alone. It
+  shows that month as one the agency decides, and asks for any hours or pay the person has for it. [label]"
+- 2146: "HourKeep says a state suspends all work requirement denials and disenrollments on applications received and
+  renewals started in its hold harmless period. Whether a state uses the period, and until when, is the state's
+  choice, which HourKeep names and does not guess. [label]" The orchestrator reworded the build's first sentence before
+  the review, from "a state in the hold harmless period suspends every work requirement denial and disenrollment on
+  applications and renewals begun then"; the new words keep the field's "applications received" and say "renewals
+  started" for its renewals initiated. The files read for this entry do not give the rewording's time.
+- 2424: "HourKeep shows hours from income to two decimal places, but adds only whole hours, rounded down, to a month's
+  logged total. Where part of an hour would decide whether a total reaches 80, HourKeep labels the total Conditional
+  and says why. [label]"
+He approved the 7 word for word at 2026-12-17T15:24:23Z, in the words above, after the fix loop, both fix checks and
+the hand fixes, with the two changes named to him. The same message put to him the vacatur summary's change under
+R4-3; his answer names the 7 and the three wording choices and does not name it.
+
+Limits kept at a cost in grade or length, as each fields step recorded them, by the question's title as cut in the
+table; the table gives each field's grade as it stands after the fixes.
+- fields-1: the community service summary split into 5 sentences to keep the definition's direct benefit and public
+  or nonprofit auspices; the hold harmless suspension question's plain working answer keeps the period's applications
+  and renewals at 11.9, and its summary the agency's determination; the hours from income plain working answer keeps
+  "would"; the 10 and 90 days summary's second sentence keeps both the "may" and the "must" of reinstatement.
+- fields-2: "Must CMS approve ..." at 12.0, keeping "short-term hardship exception" and "national emergency" (its
+  title measures 13.9); "Which describes the six months ..." keeping the case's name and both readings; "Does a person
+  found eligible ..." and "For a person in the adult expansion group ..." keeping "noncompliance" and "on or after"
+  January 1, 2027; "Does a work program for veterans ..." the title word for word; the emergency test summary keeping
+  "emergency or disaster" and the National Emergencies Act.
+- fields-3: the Exchange appeals summary keeping the MAGI condition, the person's choice of the agency, its notice and
+  both answerers; "Do the relationships a state adds ..." keeping caretaker relative, family caregiver, both kinds of
+  caregiver living apart and the 80 hours; "Is a person enrolled in part B ..." keeping "enrolled for benefits under
+  part B" and "the Medicare exception"; "While the personal exemption amount is zero ..." keeping "personal exemption",
+  "tax dependent" and "for tax purposes"; "What do the at least 30 days ..." at 24 words, asking all three things;
+  "Do the readings of CMCS SHO letter #16-007 ..." keeping the exclusion, the months after release and "where it goes
+  past the rule".
+- fields-4: "Does an applicant found ineligible ..." keeping "for any reason" and retroactive coverage, explained once;
+  "Where does the review period start ..." keeping "change in circumstances" and "a new renewal period"; "Which date
+  places an application ..." keeping received, submitted and filed; "When may a state using the hold harmless period
+  ..." keeping June 30, 2027, applications received in the period and both provisions; "What becomes of deemed months
+  ..." keeping the finding, the months counted as met and "only"; "Does the review period after a change ..." asking
+  both ends the title asks; "Does unpaid help given ..." keeping both kinds of help and "neither public nor nonprofit".
+- fields-5: six plain questions at 11.5 to 11.8, each keeping a limit of its title (both asks of the good faith effort
+  question; "more than 6 months before January 1, 2027"; "current beneficiary" and the rest of the year; "outside
+  agriculture and holiday retail" and "only at certain seasons"; both cases of the seasonal worker; "percentage
+  points"), and six summaries at 11.0 to 11.9 keeping "condition of eligibility", "good faith effort", "financial
+  eligibility", "Secretary of Labor", "federal poverty level", "tax dependents" with "standard deduction", and
+  "American Indians and Alaska Natives".
+- fields-6: the property conditions summary keeping all four phrases and "or otherwise"; the tax dependent's cash
+  support summary keeping (f)(2)(i)'s reach; the household words summary naming all 7 words; the joint return summary
+  keeping the (f)(5) limit and "expect to"; the lump sum summary keeping "and improvements" and the former reservation's
+  borders; the 30 days summary keeping "calendar".
+The owner kept three limits over the ceiling: all 7 household words in the plain question (R1-3, 12.8), the person
+cared for living apart (R1-6, 12.3), and "the reasonable time" with the notice of noncompliance's 30 days (R1-11,
+12.5). He chose "or stay enforcing frailty findings" (R4-5, 11.8), keeping "enforcement" and leaving out "medical", and
+then, after the narrow check of this entry found that "stay enforcing" can read as keep enforcing, "or hold off
+enforcing frailty findings" (12.0).
+
+The 10 re-pointed `open-questions.md:<line>` numbers in 9 places, each from main's line to the branch's line holding
+the same heading, with no dated mark, as D7 rules and as 2.6c's ruling (b2) did. Each lands on its heading, all 10
+checked for this entry by comparing the line main's number names in `git show main:` with the line the branch's number
+names (R6-4: the build's script had checked 9, the bare `:2777` by hand). `wc -l` of the two files, 949 and 271, is
+main's.
+- `docs/domain/cms-2454-ifc/what-matters-most.md`: `:496`, `:2270` to `:2771`; `:501`, `:2285` to `:2786`; `:539`,
+  `:2178` to `:2665`; `:568`, `:2147` to `:2626`; `:819`, `:2270` and `:2285` to `:2771` and `:2786`.
+- `docs/domain/supporting-regs/README.md`: `:47`, `:2178` to `:2665`; `:79`, `:2400` to `:2922`; `:90`, `:2270` to
+  `:2771`; `:137`, `:2147` to `:2626`.
+The form is the one 2.6c's Done entry put to the owner as his call 2, unanswered (R4-19). The plan's 12 such numbers
+are in landed Done entries and stay as history.
+
+The plan's sentences on 2.6b's place. The plan-and-record item searched the plan outside the landed Done entries for
+"2.6b" in a sentence with after, before, next, then, order or between, and found 15 hits; none puts 2.6b straight
+after 2.6c, so none took a mark. The one sentence that does, in 2.6b's Why this shape, says "this increment" and so
+escaped the search; D16 named it, and it is followed at `delivery-plan.md:8495` to `:8496` by "(Added 2026-12-16:
+decision record 0028 builds increments 2.11a and 2.11b after 2.6c and before this increment; decision record 0028.)".
+The list's boxes are at lines 21 and 22, the list's mark at 56 to 58, and the standing constraint that every open
+question an increment adds holds its plain fields from its first commit at 116 to 119. 2.6c's Done entry stays as
+history.
+
+The watch list, `.kiro/skills/medicaid-community-engagement/watch-list.md` (748 lines, main's), read by both checks for
+items come due by their date or their event (R6-1). The first found the Education matching program's earliest start,
+2026-12-16, and no event. The second found the event of line 703 come due. CMS's MAGI Verification Plan Supplement for
+community engagement, posted 2026-12-16 after the first check ended, was found by reviewer 6 on medicaid.gov at
+22:12:33 UTC (R6-E). The orchestrator held the fixes of the three questions it might change and had it read as text
+(wf_3ea83448de5519cf, Sol, failed with "media inputs exceed the remaining encoded media budget after processing" after
+rendering pages as images; then wf_fc50d1ba830ae0cf, Sol, text only). By that read it answers "Before 2028, does the
+limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State that requires documentation under 42 CFR
+435.557(b)(2)(i)?", narrows the own-statement question and "From 2028, do 42 CFR 435.952(c)(2) and (c)(3) govern ...",
+reaches neither the 30 days question nor the crossing question of 2028, contradicts no working answer and shows no row
+wrong. Ruling R6-E, 2026-12-16 22:31 UTC: the supplement is not stored, so 2.11a restates the record as it stands and
+"no source HourKeep holds" stays true; storing it, answering and narrowing those questions under decision record 0022,
+and revising their plain fields with them are increment 2.6b's. The three held fixes were released. Every dated item
+still to come, by a script over the file for dates after 2026-12-17 (R6-6): 2026-12-28, the end of the time to appeal
+Massachusetts v. Oz (decision record 0014); 2027-01-01, the proposed effective date of Colorado's 8.100 emergency rule,
+among other items; 2027-01-22, the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; 2027-02-12,
+Colorado's permanent adoption on the same timeline; 2027-03-31, SMD 26-001's date for states covering the adult group;
+2027-04-29, six months from the order of 2026-10-29; 2027-06-30, the hold harmless period's end; 2028-01-01, when 42
+CFR 435.557(b)(2)(ii) applies; and 2034-10-01, when 42 CFR 431.231(d) sunsets.
+
+The working answers in force under decision record 0023, 14 by a script over the branch's file (each `- Working
+answer:` line, its question the heading above it, its Error direction the field after it), all dated 2026-12-10, 9
+burdensome and 5 dangerous, the same 14 as both checks list. Nothing either check found answers or contradicts one;
+the second check names the supplement's family caregiver example as near the caregiver question, for 2.6b to weigh.
+No working answer's words changed.
+- Burdensome: "Are the 5 days after which a notice of noncompliance or a notice of action counts as received counted
+  as calendar days?"; "Is the date a notice of noncompliance is received the first of the 30 calendar days to answer
+  it?"; "Are the 10 days of advance notice and of reinstatement, and the 90 days to ask for a hearing, calendar
+  days?"; "Does CMS publish which states elected the hold harmless period, and where does a person learn their state's
+  choice?"; "What does household mean in the SNAP exclusion of 42 CFR 435.554(c)(7)?"; "Does community service required
+  by a mandate other than a court order count?"; "Does the month in which a student's enrollment status begins partway
+  count as a month of enrollment?"; "Does a state using the hold harmless period send the notice of noncompliance of 42
+  CFR 435.558 and give its 30 days?"; and "Are the hours for work calculated from income under 42 CFR
+  435.552(e)(2)(ii) rounded, and how?".
+- Dangerous: "Is a notice of noncompliance itself a notice of action under 42 CFR 431.210?"; "Which criteria must a
+  family caregiver meet under 42 CFR 435.554(c)(3), which cites paragraphs that do not exist?"; "Does the vacatur of
+  the impairment words in the definition of medically frail reach the states that did not sue, in CMS's practice?";
+  "How long does a person whose denial or disenrollment was suspended in the hold harmless period stay enrolled?"; and
+  "Must a state that elects the hold harmless period suspend every denial and disenrollment the period covers?".
+
+The questions a reviewer found a defect in, 25 by heading line on the branch, each with the fields the fix loop, the
+hand fixes or the owner changed (PQ the plain question, S the summary, PWA the plain working answer), the finding and
+what changed, then the build's map of those fields: each sentence (S1 to S5, PWA1 to PWA3) to the field or row of
+Raised it restates, written for the build's words, before the fix. The 30 other questions whose summaries R3-4 alone
+changed are left out. Both fix checks found all 65 changed fields equal to the decided words, the record supporting
+each.
+- 18, "Which renewal option applies where a state's plan ..." (S): R1-1, the summary gains the second option's earlier
+  branch, a form back without enough information; R3-4. Map: S1 rows renewal-notice-with-renewal-form and
+  renewal-notice-after-renewal-form-period (the agency is unable to verify compliance) and
+  notice-sent-with-renewal-form (the notice of noncompliance); S2 rows notice-sent-with-renewal-form and
+  notice-sent-after-renewal-form-period, and Why it is open (two options); S3 Source 30 (the State must document its
+  selected option in the State plan), Why it is open and Note (no stored source says which option applies before a
+  state records one); S4 the two rows of S2, as what it changes, and Who can answer.
+- 144, "Are the 10 days of advance notice and of reinstatement, ..." (S, PWA): R3-1, the must case counted from
+  receipt, finally by hand fix Opus 1; R3-2, "60 calendar days". Map: S1 row advance-notice-at-least-10-days; S2 rows
+  agency-may-reinstate-within-10-days-after-action and must-reinstate-after-action-without-advance-notice; S3 row
+  hearing-request-window-at-most-90-days; S4 Why it is open and Note (431.201 not stored or read); S5 what it changes,
+  and Who can answer. PWA1 Working answer's first sentence, less 'which gives the earliest date for each' and the
+  resting-on clause; PWA2 its second sentence (a state's shorter time, Colorado's 60 days, the notice's date come
+  first); PWA3 the label.
+- 220, "May an Exchange appeals entity hear a community ..." (S): R3-4, then hand fix Opus 4, "nothing HourKeep has
+  read", as its field says "nothing read". Map: S1 Why it is open's Narrowed on (431.10(c)(1)(ii) lets the agency
+  delegate fair hearings on denials of eligibility to an Exchange or Exchange appeals entity) and Source 218; S2 the
+  same sentence (people whose income eligibility is determined on the MAGI standard, if the person may choose the
+  Medicaid agency instead); S3 row hearing-before-agency-instead-of-exchange; S4 Note (431.10(c)(1)(ii) names denials
+  of eligibility and not a disenrollment, and does not say whether a denial for failing to show community engagement
+  is one it reaches) and Why it is open; S5 what it changes, and Who can answer.
+- 324, "In Colorado, do the 10 days for keeping coverage on ..." (PQ): R4-2, "made" for "sent", the member's request
+  being the rule's event. Map: PQ: the title, its 10 days, keeping coverage on appeal and both ends it asks of ('sent'
+  for the member's request; 'reach the appeals office' for the Office of Administrative Courts' receipt).
+- 352, "Is the date of the Notice of Action that starts ..." (S): R5-10, the summary explains Notice of Action in the
+  pilot's words; R3-4. Map: S1 Source 355; S2 Source 356 and Raised row hearing-request-window-at-most-90-days (a
+  reasonable time, not to exceed 90 days from mailing); S3 Note (60 is within 90; whether the two are the same day);
+  S4 Who can answer, and the effect on the last day to ask.
+- 370, "What do the at least 30 days in Colorado's draft ..." (PQ, S): R5-3, the plain question's "they" named the
+  days; L-1, the summary's answerer kept to HCPF for its draft. Map: PQ: the title, every part of it ('when do the at
+  least 30 days start' for what they count from; 'under 30 from receipt' for fewer than 30 days from receipt; 'over
+  30' for more than the 30 days the preamble says cannot be extended). S1 Source 346, Why it is open (the draft is not
+  adopted) and Note (the draft does not say what its 30 days count from); S2 Why it is open and Note (the first side,
+  fewer than 30 days from receipt, moved on 2026-10-23 to the state fact); S3 Source 347 and Why it is open (aligning
+  the due dates could give a period past 30 days); S4 Source 349 and Note (the preamble: the notice's 30-calendar-day
+  period cannot be extended to align with a longer period to return the renewal form); S5 Note (a Colorado person
+  shown the renewal due date as the deadline may answer after a 30-day deadline), as what it changes, and Who can
+  answer.
+- 560, "How does the regarded as prong of 28 CFR 35.108 apply ..." (S): R1-2, the summary gains the exception for an
+  impairment both transitory and minor; R3-4. Map: S1 row disabled-individual-defined and Why it is open (the
+  caregiver exclusion); S2 rows disabled-individual-defined, ada-disability-definition and
+  ada-disability-any-one-or-more-prongs; S3 row ada-regarded-as-having-impairment and Why it is open; S4 Why it is
+  open; S5 Note's error in either direction, as what it changes, and Who can answer.
+- 585, "Do the relationships a state adds to the caretaker ..." (PQ, S): R1-6, the stray "them" gone, accepted by the
+  owner at 12.3. Map: PQ: the title ('ties' for relationships; 'its caretaker relative list' for the caretaker
+  relative definition; 'who does not live with them' for who lives apart). S1 rows
+  family-caregiver-relative-living-apart and family-caregiver-unrelated-living-apart-80-hours; S2 the same rows and
+  Note ((B), assistance that is regular and not solely incidental; (C), at least 80 hours a month of it); S3 Why it is
+  open and row caretaker-relative-other-relationships-at-state-option (the domestic partner of the parent among the
+  State's options); S4 Why it is open; S5 Note (it matters only in a State that added relationships; (B) or (C)), as
+  what it changes, and Who can answer.
+- 645, "Does the vacatur of the impairment words in the ..." (S): R4-3, the piloted summary drops "or a court", its
+  Who can answer being CMS. Map: S1 row medically-frail-defined; S2 Why (2026-10-29, the words vacated) and row
+  medically-frail-impairment-phrase-vacated; S3 Note (paragraph (a) names no party, the injunctions the plaintiff
+  states, Colorado among them); S4 Why's Narrowed on and row
+  hold-harmless-state-works-toward-full-compliance-not-vacated-portion; S5 Who can answer and what it changes.
+- 724, "Which describes the six months in Massachusetts v. Oz: ..." (PQ): R4-5, "medical" restored by the log, then
+  the owner's option C keeps "enforcing" instead, and his later answer reads "hold off enforcing" for "stay
+  enforcing". Map: PQ: the title, the case and both its readings ('applying the rule' for implementing it; 'hold off
+  enforcing frailty findings' for the memorandum's stay of enforcement for decisions on medical frailty).
+- 1120, "Until when may a State accept other information to ..." (PQ): R5-2, the second "when" becomes "where". Map:
+  PQ: the title ('other proof' for other information; 'a tie to a dependent' for a dependent's relationship; 'papers'
+  for documentation; 'can reasonably be had' for is reasonably available).
+- 1232, "Does unpaid help given to a specific individual outside ..." (PQ, S): R4-7, "given on one's own" becomes "to
+  one person, not through any group or through one that is neither public nor nonprofit". Map: PQ: the title ('one
+  person' for a specific individual; 'given on one's own' for outside any organization; 'a group that is neither
+  public nor nonprofit' kept). S1 row unpaid-work-other-than-community-service and Source 1230; S2 row
+  unpaid-internships-and-job-trial-periods-are-work and Sources 1234 and 1235 (unpaid work can benefit an individual
+  or private entity; the internship at a private office); S3 row community-service-defined (under the auspices of
+  public or nonprofit organizations) and Sources 1236 and 1237 (not independently of an organization; helping a friend
+  move is not community service); S4 Why it is open (no stored source says whether such help, or help through a group
+  neither public nor nonprofit, is unpaid work instead); S5 Note's error in either direction (hours the agency could
+  count, or does not), as what it changes, and Who can answer.
+- 1644, "Does a person found eligible on applying again after a ..." (S): R3-3, back coverage can include the denied
+  month, as Why it is open has it. Map: S1 Why it is open (a denial for noncompliance) and row
+  no-restriction-on-reapplying (the ability to re-apply); S2 Why it is open (the denied month can fall in the new
+  application's retroactive period); S3 row no-retroactive-coverage-for-a-month-of-a-denied-application; S4 row
+  no-restriction-on-reapplying and Why (42 CFR 435.558(e) as the June 29 correction prints it); S5 Note's error in
+  either direction, as what it changes, and Who can answer.
+- 1958, "When may a state using the hold harmless period enroll ..." (PQ, S): R1-7, "while their notice runs" becomes
+  "still has time to answer"; R3-4. Map: PQ: the title ('their notice runs' for the notice of noncompliance runs; 'has
+  not shown compliance' kept, a 6-word run it shares with an Understood line standing in the title, so E1 exempts it).
+  S1 row cms-offers-optional-hold-harmless-period-through-june-30-2027 (through June 30, 2027, or shorter; may suspend
+  denials) and Source 1892; S2 Why it is open and Source 1887 (435.558(a)(3) names no applicant); S3 Why it is open
+  and Source 1889 (435.558(d)(2)(i)); S4 Why it is open; S5 Note's error in either direction (care not covered, or
+  giving up an application the state may approve), as what it changes, and Who can answer.
+- 2058, "When a State's good faith effort exemption expires or ..." (PQ, S): R5-6, the second "when" becomes "from
+  when". Map: PQ: the title, both asks kept ('ends, early or not' for expires or CMS ends it early; 'when does the
+  requirement apply' for from what date is the requirement a condition of eligibility; 'which renewal first checks an
+  enrollee' for at which renewal is an enrollee first checked). S1 row
+  requirement-is-a-condition-of-eligibility-from-january-1-2027; S2 rows
+  good-faith-effort-exemption-expires-by-december-31-2028, cms-may-end-exemption-early-for-missed-reports and
+  cms-may-end-exemption-early-for-no-continued-good-faith-effort; S3 row
+  enrollee-first-checked-at-first-renewal-initiated-on-or-after-start; S4 Why it is open (no stored source says from
+  what date, or at which renewal, once an exemption expires or is ended); S5 Note's error in either direction (a check
+  due sooner or later than told), as what it changes, and Who can answer.
+- 2146, "Must a state that elects the hold harmless period ..." (S): R3-5, the suspensions cover people who are
+  excluded too, as the Note's SMD 26-006 lines have it. Map: S1 Why and row
+  cms-offers-optional-hold-harmless-period-through-june-30-2027 (may suspend), disenrollment explained; S2 Why (when
+  individuals do not demonstrate compliance; CMS will not take enforcement action); S3 Why it is open (every one, or
+  some and not others); S4 Note (what it changes for a person) and Who can answer; S5 Note (the agency's
+  determination).
+- 2193, "Under SMD 26-001's first transition path, on what date ..." (PQ, S): R5-7, CMS's first path named and the
+  title's 12-month period restored. Map: PQ: the title ('Where renewals move up' for under the first transition path,
+  the path reschedule-2027-renewals-to-six-months; 'when' for on what date; 'the old one began over 6 months before
+  January 1, 2027' for a person whose 12-month period began more than 6 months before). S1 row
+  first-path-6-month-period-granted-from-date-eligibility-is-renewed (a state that elects to immediately transition
+  beneficiaries already enrolled in the adult expansion group to a 6-month renewal cycle) and Note (lines 289 to 296);
+  S2 the same row (period May 1, 2026 to April 30, 2027, renewal initiated on January 4, 2027); S3 the same row (if
+  they continue to be eligible for the group and meet all factors, a 6-month period based on the date on which
+  eligibility is renewed); S4 Why it is open, its Narrowed on sentence and row
+  first-path-example-renewal-completed-in-february-new-period-from-march-1 (one worked example; no rule for other
+  dates or for the day a new period begins); S5 Note's error in either direction (a next renewal expected later or
+  earlier), as what it changes, and Who can answer.
+- 2260, "From 2027, how far back does Medicaid reach for a ..." (PQ, S): R4-8, one month or two, the title's two
+  choices. Map: PQ: the title ('a person who fits the adult group' for a person described in SSA
+  1902(a)(10)(A)(i)(VIII); 'enrolled under a demonstration' for enrolled under a section 1115 demonstration; its two
+  choices, the answer's options, left out for the 24-word limit). S1 row
+  adult-group-retroactive-coverage-from-month-before-application; S2 row
+  others-retroactive-coverage-from-second-month-before-application, with both rows' condition of eligibility when care
+  was furnished; S3 Why it is open's Narrowed on sentence (CMS reads (B)'s two months as reaching populations eligible
+  only under section 1115(a)(2) expenditure authority, unless the demonstration expressly makes them not applicable);
+  S4 Why it is open (does not say which subparagraph reaches such a person enrolled under a waiver); S5 Note's error
+  in either direction (a bill from the second month back), as what it changes, and Who can answer.
+- 2463, "May a State calculate work hours from income when it ..." (S): R3-12, a person's word no longer read as an
+  example of having no information. Map: S1 row income-below-threshold-may-be-counted-as-work-hours (below the minimum
+  wage times 80 hours); S2 that row (no documentation; a reasonable method to allocate the hours among the household);
+  S3 row income-as-hours-only-below-threshold-without-information-on-hours and Why it is open ('must only be used'
+  when the State has no information; such as their own statement); S4 Why it is open (the same paragraph speaks of
+  documentation; no stored source says whether the two words mean the same); S5 Note's error in either direction (a
+  person with no pay records who has told the State their hours), as what it changes, and Who can answer.
+- 2578, "In a State with a reasonably predictable changes ..." (PQ, S): R1-8, "spread income" gone from the plain
+  question; R3-4; then hand fixes Sol 3 and Opus 3 in the summary, "this share" and the title's "does not reach their
+  income". Map: PQ: the title, both cases kept ('its share of spread income' for the prorated income of that month;
+  'the 6-month average' for the average of the prorated incomes of the 6 months before it; 'none is spread' for where
+  the methodology does not reach their income). S1 row
+  seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours; S2 Why it is open and Source 2539
+  (435.603(h)(3), a reasonable method to include a prorated portion of reasonably predictable future income); S3 row
+  prorated-income-is-the-monthly-income-for-seasonal-workers-where-elected (this total average monthly income will
+  effectively be the monthly income used); S4 Why it is open; S5 Note's error in either direction (hours their State
+  would not ask for, or income it does not count), as what it changes, and Who can answer.
+- 3018, "What do the words of the household rules in 42 CFR ..." (PQ): R1-3, all 7 words named, accepted at 12.3, then
+  the owner's option B, "the household", 12.8. Map: PQ restates the title's question, the words of the household rules
+  the section does not define, naming 4 of its 7 words as examples (a judgment call, below);
+- 3134, "Which date do the 12 months of claims and encounter ..." (S): R1-9, "claims decided for a person". Map: S1
+  Raised rows frailty-verified-first-from-reliable-information (the State's reliable information first) and
+  reliable-information-includes-claims-adjudicated-in-preceding-12-months, Source 3090; S2 Raised row
+  reliable-information-includes-encounter-data-for-preceding-12-months, Source 3091; S3 Why it is open (no date the 12
+  months precede); S4 Why it is open and Sources 3093 and 3094 (the memorandum's description, which the paragraphs do
+  not say); S5 Note (a claim 13 months before the check; other proof) and Who can answer.
+- 3175, "What makes the State's reliable information reasonably ..." (S): R3-11, the rule's term, reasonably
+  compatible, named. Map: S1 Source 3127 and Raised row
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible; S2 Why it is open;
+  S3 Source 3129 and Raised row
+  income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard; S4 Why it is open, Source
+  3128 and Raised row verification-plan-sets-when-a-data-match-is-reasonably-compatible (none for hours; the
+  verification plan, which no stored source holds); S5 Note (either direction) and Who can answer.
+- 3363, "From 2028, do 42 CFR 435.952(c)(2) and (c)(3) govern ..." (S): R1-10, each sentence names which rule it
+  means; R3-4. Map: S1 Why it is open and Source 3291 ((b)(2)(i) as provided in § 435.952(c)); S2 Why it is open and
+  Source 3292 ((b)(2)(ii) names no § 435.952); S3 Note and Raised rows
+  data-not-reasonably-compatible-agency-must-seek-additional-information-from-the-individual,
+  other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective,
+  agency-must-provide-a-reasonable-period-to-furnish-additional-information and
+  agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-available
+  (headed Exception for special circumstances); S4 Why it is open and Sources 3294 and 3295 ((b)(3) brings in §
+  435.952(d), which points to (c); no source says); S5 Note (either direction) and Who can answer.
+- 3423, "At application and renewal, do the 30 days of 42 CFR ..." (PQ, S): R1-11, "reasonable" kept, then the owner's
+  option B names the notice of noncompliance's 30 days, 12.5; R3-4. Map: PQ restates the title (at application and
+  renewal; the 30 days; the reasonable period); S1 Why it is open and Source 3338, Raised row
+  agency-must-provide-a-reasonable-period-to-furnish-additional-information; S2 Source 3339 (30 calendar days from
+  receipt of the notice of noncompliance); S3 Why it is open and Source 3340 (fulfills § 435.952(d) for a check
+  between renewals under the option at (b)(3)(i)); S4 Why it is open; S5 Note (either direction) and Who can answer.
+  The length being the State's (Raised row
+  state-retains-discretion-to-determine-the-length-of-the-reasonable-period-to-furnish-information) is left out, as
+  the Note says it is not part of the question.
+
+Deviations from the plan:
+- The docket gate. The check of 2026-12-16 stood for edits begun by 2026-12-17T04:21Z. The owner's three wording
+  choices after the fix checks (R4-5, R1-11 and R1-3, with the third `PLAIN_FIELDS_OVER_GRADE` entry) were applied by
+  the orchestrator at 15:24 UTC on 2026-12-17, after it lapsed and before the check of 2026-12-17 ran from 15:25:39.
+  That check found nothing that changes any open question's fields, those three included. Nothing else was edited
+  between 04:21Z and its end at 15:42:49. The Massachusetts v. Oz wording of 16:47 UTC fell within that check's
+  window.
+- The owner's read of the plain layer as a whole comes after the local merge and before the push, by his answer of
+  2026-12-17T16:47:32Z, where 2.11a's Needs from you puts it before the branch merges.
+- The Done entry's length: 1,172 lines by `wc -l`, against D21's 700 to 1,000 (R4-23 with R5-13; the build's draft ran
+  1,094). The grade table, the maps of the 25 questions with defects and the judgment calls take most of it.
+- 2 of the 59 orientation anchors are checked only in the browser: the plan says the Markdown API finds the 59, and it
+  finds 57, the other 2 being questions whose plain question is the title, which the plan's next clause leaves to the
+  browser test. R2-15 left 1364's near-copy as it is, since making it the title would leave 3 to the browser.
+- final-checks' first stop and F1. The fix loop's last item stopped at 02:19 UTC on 2026-12-17 with both suites at 254
+  failures of 533, each the checker's "which is no open question's title" for one of the two entries fields-c had
+  added, since the tests run the checker as a command on fixture corpora holding neither title. The real corpus passed.
+  Ruling F1 at 02:22 UTC follows `CHOICE_PAIRS`' convention: an entry naming no open question the checked corpus holds
+  is passed over, its field and date still checked. It reverses the part of R2-4 that failed such an entry. A new item,
+  over-grade-entries, wrote its tests first (4 failing before the code), and final-checks ran again whole.
+- The fix loop's extra pass: it ran 10 passes and one more the orchestrator granted for final-checks' rerun.
+- The checklist had 13 items, where its drafter's note planned 12: ruling E1 added checker-overlap-exemption before
+  fields-1, and the plan's checker bullet changed in place with no mark, as this branch's words (R4-17, rejected as a
+  finding for that reason).
+- The plan's "about 31" failing fixtures became "each variant a subtest", changed in place by the light plan review's
+  fix.
+- D11's fixture moved the fixture's later lines by 3, and by 5 with a working answer, where D11 said 2 and 3, since the
+  summary and the plain working answer each need a continuation line.
+- R6-E. The plan puts an item come due that bears on an open question to the owner before that question's plain fields
+  are written. The supplement came due after every field was written; the orchestrator read it, ruled R6-E itself and
+  released the held fixes, and the questions it answers or narrows go to 2.6b.
+- The build's checks-and-draft item was stopped by the shell outage, the seventh of this run: on 2026-12-16 the shell
+  answered exit -1 with no output from after 20:45:29 to before 21:11:21 UTC, intermittently from 20:54, in every
+  session, until the owner restarted Kiro ("Restarted kiro, sorry about that. Can you resume?"). The fields items had
+  finished, and no item's edit was lost. The orchestrator cleared the draft's last sweep hit by `git show main` and set
+  the item done with file tools alone.
+- Left as found. `design.md:202` and `:213` state the number rule more loosely than the checker's bullet after R2-3;
+  the check is the stricter, so nothing passes that should not (Opus fix check note 9). An over-12 entry whose field is
+  not one of the three is reported for its field and its date is not checked, where F1's words check both; the entry
+  still fails (Opus note 12, with over-grade-entries' call 1).
+
+Still unverified:
+- Every check of this increment was made by an AI agent: the fields against their titles, fields and Raised rows; the
+  code against the Formats; the review, the fix checks and this entry. The owner read the pilot, the 7 plain working
+  answers and the three wording choices, and accepted the three fields over 12. No person has read the other 146
+  fields.
+- The owner's read of the plain layer as a whole, which by his answer comes after the merge and before the push.
+- Whether a browser on github.com lands on the 79 explicit anchors and the 2 title headings. The Markdown API is not
+  github.com's file view, and the page has changed since its one call.
+- Both full suites after the hand fixes of 03:05 UTC and the owner's three choices of 15:24 UTC, and the checker under
+  3.14.6 after 15:24. The final checks before the commit run them.
+- The 0023 sweep over the lines changed after the fix loop's run of it: the hand fixes, the three choices and this
+  entry. This entry was checked only for the words the check script below names.
+- The paths of Opus's second command in the fresh-session run before the review, cut at 160 characters in its record.
+- Any watch event after 15:40:22 UTC on 2026-12-17; PACER, which RECAP can lag; whether the Education matching program
+  began; the MACPAC presentation HFMA cites.
+- What the supplement says, beyond one AI agent's reading of its extracted text; it is not stored.
+- The grade of a field under any measure but the pilot's, whose two biases the Formats name.
+- Reviewer 3's count of 45 summaries saying "no source" against the log's 44; neither was traced to the other.
+- When the orchestrator reworded the hold harmless suspension question's plain working answer.
+
+Judgment calls made without asking (decision record 0009), by step, each said once, with each source's own labels.
+Counted by this entry from each source's numbered list: 315 in all, of which 23 a later step reversed, given in their
+own list after the steps and left out of each step's list, so each step's count includes them.
+
+The drafter of 0028 and the plan (wf_3727a383d326ba38), 33: its 20 calls, (1) the three field names; (2) their place
+after the heading; (3) the open form only; (4) the anchor inside the heading; (5) a plain question that may be its
+title; (6) each field measured alone; (7) the grade rounded before comparing; (8) one rule for numbers in all three;
+(10) 2 or 3 sentences for a plain working answer, its label included; (11) the owner's over-12 list; (12) 24 words
+for a plain question; (13) the page's paragraphs and labels; (14) the Precedence and the content standard each gaining
+a line; (15) `AGENTS.md` changed without a mark; (16) the document for CMS outside the increment; (17) no date on a
+plain field; (18) the fresh-session test on the 30 days; (19) the plan's mark dated the day it is placed; (20) the
+record's title leaving out the plain working answer; with (9) under the reversed calls. Its decisions, as the
+orchestrator ruled them: D1, D2, D3 with (c) the fallback and the browser test after the owner's word to push, D5, D6,
+D7 (24 words in the checker, about 22 the aim), D8 and D9, each (a); D4 the owner's, answered as recommended; D10 his
+approval of the 7 before the merge. Its disagreements, ruled: (3) the build takes each piloted plain question from its
+corrected line and writes its own maps; (4) "counts as received" stands; (7) 0028 is the next number, 0026 being placed
+with increment 2.8a.
+
+The revision (wf_e49409bd77d9b4f1), 4, named by this entry from its "After the rulings", which lists none as calls:
+(1) the record's `###` subheadings dropped and each Alternative made one item; (2) the record's account of the API test
+cut to one sentence; (3) the sentence that 2.11b decides a sentence limit after one trial and the Consequences sentence
+on the sections' place cut, the plan carrying both; (4) three phrases dropped from the Context ("line by line", "in
+scratch", and the second pass's limits).
+
+The orchestrator's fixes after the narrow check, 7, applied as the check found, and after the light plan review, 1:
+the 7 listed under decision record 0028 above, and "one failing fixture for each failure listed below, each variant a
+subtest, with the counts of tests and subtests in the Done entry" for "about 31 of them".
+
+The checklist drafter (wf_6a56f586b7dae69e), 38: its 15 calls, (1) twelve items in the brief's order, the fields in 6
+slices; (2) the rule that no two items change one file broken by the fields items and the switch; (3) the code
+comments edited by the code items; (4) 0028 placed by `cp` and `cmp`; (5) its file name; (6) the plan's marks dated the
+day each item runs; (7) the introduction's sentence in fields-1; (8) `split_sentences` and `grade` added to the
+measure; (9) the measure's tests asserting the figures computed on 2026-12-16; (10) each fields item's map in its
+done_note; (11) the fields items running the checker and no suite; (12) 2.6c's word list for the sweep; (13) one
+unauthenticated Markdown API request; (14) the watch check before plan-and-record standing for the one before the
+first field; (15) the proposed words for the introduction, the page, the landing sentence, `AGENTS.md`, the Precedence
+and the content standard. Its decisions, ruled as recommended by the orchestrator on 2026-12-16 at 16:42:41 UTC, so no
+step followed one by default: D1 six fields items by the page's groups; D2 one constant, `PLAIN_FIELDS_REQUIRED`, False
+until fields-6; D3 the module's name; D4 all three fields' figures asserted; D5 two clauses of the fresh-session
+answer; D7 the 10 numbers re-pointed with no mark; D8 the code comments in the code items; D9 the page's and the
+landing page's words; D10 citations in the plain fields linked; D11 the fixture; D13 where the Formats take the words;
+D14 the words for the introduction, `AGENTS.md`, the Precedence and the content standard; D15 the docket check
+standing 12 hours; D16 the mark on 2.6b's sentence; D17 each mark dated the day its item ran; D18 the test files'
+names; D19 warnings counted; D20 which items run the suites; D21 the draft's length; D22 the Markdown API check; D23 a
+field that cannot reach 12 put to the owner; with D6 and D12 under the reversed calls.
+
+Ruling E1, 1, 2026-12-16 17:57:23 UTC, on the fields-1 item's pause: a run of 6 words a plain question or summary
+shares with an `Understood` line does not count where it also stands in the question's own title or a field decision
+record 0023 did not add, as a new item, checker-overlap-exemption, tests first, the plan's bullet changed in place.
+
+The build (wf_1059372e4c506219, wf-coder steps on Opus at effort high), 134 in 13 items, from 16:45:07 UTC on
+2026-12-16.
+- plan-and-record, 7: (1) D5's note on what is not a miss kept out of the plan, as guidance for whoever judges the run;
+  (2) backticks around `docs/content-standard.md` in the mark; (3) the owner's whole answer quoted in both marks; (4)
+  2.11b's mark worded from D4; (5) the cross-check sub-bullet rewrapped greedily; (6) the order search's method; (7) the
+  D16 mark as its own two lines after main's 8485.
+- measure, 5: (a) `split_sentences` joins tokens after the last counted end to the last sentence, so it agrees with
+  `sentences` on every text but the empty one; (b) the test data names each question by a short name, main's line in a
+  comment; (c) four closers and three no-vowel words tested; (d) `measure`'s third value asserted too; (e) a comment on
+  `ABBREV`.
+- checker, 16: (a) D11's words kept, so the fixture moves by 3 and 5; (b) `with_working_answer` adds a Plain working
+  answer only beside a Working answer; (c) tests patching a constant run the checker in their own process; (d) the
+  order message names the three first; (e) where each missing field is reported; (f) a plain field in a moved or
+  answered question reported by the existing messages and not measured; (g) the grade compared rounded, so 12.04
+  passes; (h) a run problem names the first run only; (i) question marks counted, one before a closing quotation mark
+  failing; (j) `PATH_LINE_SUFFIX` and `WORD_EDGE` named in `constants.py`; (l) `counts.warnings` set in `run.py`; (m)
+  the fixture's line comments corrected; (n) one test edits a Raised row's Rule to hold 60; (o) one subtest label
+  renamed after the before-code runs; (p) `SECOND_QUESTION` given its own plain fields; with (k) under the reversed
+  calls.
+- generator, 10: (1) the plain layer shown when a question holds any of the three; (2) `PLAIN_OPENING` added only when
+  a question still open holds a plain question; (3) the clash check takes every title anchor and only differing plain
+  anchors, a plain question whose anchor is its own title's being no clash; (4) the constants' names; (5) the clash
+  messages; (6) three new functions in `pages.py`; (7) fixtures imported from three test files; (8) four tests beyond
+  the task's list; (9) the landing paragraph's last 3 lines rewrapped; (10) one expected section covering the summary,
+  plain working answer and working-answer lines.
+- checker-overlap-exemption, 8: (a) runs taken field by field; (b) the record's fields every field but the working
+  answer's and the plain ones; (c) the question's own record only; (d) a run skipped run by run; (e) the plan bullet
+  spelling out E1's list; (f) the proof on the paused run's drafts; (g) the copy carrying `.git`; (h) every passing
+  case a subtest.
+- fields-1, the 8 piloted and the working-answer group, 11: (b) 144's plain working answer leaving out a consequence
+  and a reason for the 22-word limit; (c) 527's keeping its "since" clause; (d) 2424's leaving out the 52 hours of the
+  preamble's example; (f) "penalize" for take enforcement action; (g) the community service summary's "defines", and
+  "package" kept; (h) three summaries ending with the Note's sentence on the agency's determination; (i) no
+  `Understood` line read, runs checked by script; (j) E1's exemption for two piloted plain questions confirmed by script
+  and checker; (k) the introduction's date 2026-12-16; with (a) and (e) under the reversed calls.
+- fields-2, where the sources conflict, 12: (1) the file's order; (2) "the appeals office"; (3) "a policy expert" for a
+  policy person; (4) the public institutions summary giving each list in part; (5) MAGI-based income as "counted by tax
+  rules", from a row Raised does not name; (6) "where its own information falls short"; (7) "three months", "one" and
+  "two" in words; (8) Narrowed on sentences restated in 4 summaries and left out of 3; (9) no section or letter number
+  in any summary; (10) the effect sentence drawn from each Note's "Getting it wrong"; (11) "adult expansion group" and
+  "national emergency" explained once or not, for room; (12) "people held in custody or just released" and "the rule's
+  list".
+- fields-3, the federal rule's first 13, 13: (1) the 30 days plain question asking all three parts of its title; (2)
+  "an Exchange, where people get health plans" from general knowledge; (3) "CMS's 2016 letter"; (4) "still" left out of
+  two plain questions as leaning; (6) "What is a public group home"; (7) the SMD 26-001 path summary's last sentence
+  an inference, "may" kept; (8) "transplant drugs"; (9) "the work requirement" for community engagement; (10) "count a
+  month as met" and "their parent"; (11) the notice explained by when it is sent; (12) details left out and named
+  under "Not restated"; (13) no suite run; with (5) under the reversed calls.
+- fields-4, the 14th to 26th, 13: (2) "the months checked", "comes under the rule" and applicable individual
+  explained; (3) "recheck"; (4) the premium tax credit from general knowledge, "results" for consequences; (5) three
+  plain questions that are their titles or nearly; (6) the renewal summary leaving out the deck's Narrowed sentence;
+  (7) "CMS's bulletin" without its date; (8) the hold harmless period explained by what it lets a state suspend; (9)
+  the check between renewals summary's last sentence; (10) "This decides" and a semicolon; (11) "the work
+  requirement", "suspend" and "disenrollments, meaning loss of coverage"; (12) details named under "Not restated"; (13)
+  no suite run; with (1) under the reversed calls.
+- fields-5, the 27th to 39th, 10: (2) "the poverty level" in the plain question; (3) the seasonal summary's "high
+  enough" without the figure; (4) "farm work"; (6) "judges enrollees by"; (7) "list" and "just for them"; (8) "No
+  other definition by the Secretary has been found", the Department of Labor's site not searched; (9) "ends, early or
+  not"; (10) the checker rerun after a batched first run set aside; with (1) and (5) under the reversed calls.
+- fields-6, the 40th to 51st and the 3 on the states, 10: (3) "work rule" and "pretax"; (4) "cafeteria plan" not
+  explained, no stored source defining it; (5) the task's order for drafting, the file's untouched; (6) (f)(2)(i)'s
+  reach from a row Raised does not name; (7) "papers" and "where a state's own information falls short"; (8) (b)(2)(iii)
+  carried by two phrases; (9) the period's length left out as not the question; (10) "latest borders" and the whole
+  round rerun from the copy; with (1) and (2) under the reversed calls.
+- documents, 8: (1) an opening paragraph from 0028's Decision, its words the step's; (2) one Added mark per paragraph
+  and bullet; (3) the checker bullets put in the list's form; (4) the `:134` mark mid-sentence; (5) the three Corrected
+  sentences' new words; (6) 'as "The site and the review pages" says' for "as the last section says"; (7) the table
+  cell's mark; (8) line references in landed entries and 0028 left as history.
+- checks-and-draft, 11: (1) check (c) read with E1's exemption; (2) the 2 anchors the API does not give left to the
+  browser; (3) long lines read by kind; (4) the test fixture's synthetic `Understood` line read as illustration; (5) the
+  watch list read against `date -u` alone; (7) the table's cut titles and branch lines; (10) the item left pending
+  after the outage; (11) a sentence placed at the end of fields-6's calls; with (6), (8) and (9) under the reversed
+  calls.
+
+The orchestrator during the build, 1: the hold harmless suspension question's plain working answer reworded before
+the review, given above with its words.
+
+The verification log (wf_3e05f98295a256b4, `agent://wf-coder`, Opus), 19, counted by this entry from its entries,
+since it has no section of calls: (1) to (4) severities lowered from blocking to should fix, R2-7 with R4-11 (the code
+right, a comment stale), R3-6 with R5-1 (every title still on the page), R4-2 and R4-7 (a word to sharpen, the limit
+kept with the summary); (5) R4-6 rejected; (6) R4-17 rejected; (7) R2-1's pattern, departing from D12's words; (8)
+R3-4's rule, "no source HourKeep holds", or "has read" where the field says read; (9) R3-1's reading that "in some
+cases" carries the row's third condition, which is not in the fields; (10) R1-2's "six" in words, as its Rule has it;
+(11) R6-E's three questions moved into a held item; (12) the fix loop's order and its three fields items; with 7 of its
+decided wordings under the reversed calls.
+
+The orchestrator's rulings on the review (`orchestrator-rulings.md`), 11: R1-4, option A, no narrowing's worked
+example in a summary; R2-3, option B; R2-5, option A, E1 standing with a review bullet; R2-6, option B; R2-8, no
+tracked change and a `name` anchor probe in the browser test; R2-17, option A, `plain_fields.py`; R4-8, option B; R4-12,
+no Conditional label on the page; R4-18, no file changed, the entry saying what the runs show; R6-E, ruled at 22:31
+UTC, the held fixes released and the supplement 2.6b's; and F1, at 02:22 UTC on 2026-12-17, which the owner may
+overrule (below).
+
+The fix loop (wf_935603c373370a79, wf-coder steps on Opus), 59, by `fix-summary.md`'s copy of each item's calls:
+- checker, 10: (1) the module run as `discover -p`; (2) R2-3's quote case tested with 90; (3) one existing test's
+  passing case moved to the Note; (4) R2-3's reduced set serving the section check too, only a Source field's path
+  taken out; (5) R2-4's reporting at the constants, line 0, its words, and both problems reported; (6) R2-2's guard
+  first; (7) R2-6's words, with "On a Call"; (8) `CURLY_APOSTROPHES`; (9) `plain_fields.py`'s own problem helper; (10)
+  mutations run before the move.
+- generator, 4: (1) `discover -p`; (2) the mutation set back `PLAIN_OPENING` only; (3) `-k` to select 3 tests; (4) one
+  line of `landing.py` moved by the rewrap.
+- fields-a, 5: (1) `fix-fields.md`'s words where the log's grade for R3-5 differs; (2) a heading's list after it with
+  no blank line counted as laid out; (3) long lines not sorted by kind; (4) its own greedy wrap, checked against 13
+  fields; (5) the generated pages not checked by hand.
+- fields-b, 6: (1) the summaries of 2254 and 581 changed, read as outside fields-c's hold; (2) `fix-fields.md`'s words
+  where the log's grades differ, the log's off in both directions; (3), (4), (5) and (6) as fields-a's (2), (3), (4) and
+  (5), on 45 fields.
+- fields-c, 4: (1) the entries in file order, split across literals; (3) one probe run of the test module; (4) each
+  After read against its title and fields; with (2) under the reversed calls.
+- documents, 7: (1) R2-2's and R2-4's words in the existing bullets; (2) R2-3's words binding all three fields; (3)
+  R2-6's words at the end of the runs bullet; (4) R2-5's bullet after the plain working answer's; (5) R2-4's bullet
+  without where it is reported; (6) R2-17's mark naming `plain_fields.py`; (7) `:134` split into two lines.
+- plan, 4: (1) each changed item rewrapped whole; (2) R2-5's item in the Formats' order; (3) R2-6's clause on the E1
+  bullet, R4-17 read as barring only a mark; (4) the section's other Formats copies checked.
+- over-grade-entries, 6: (1) an entry naming no plain field reported for its field alone; (2) (4) met by two existing
+  tests; (3) test (1) run as a command on the real constant; (4) the bullet's new words; (5) the constants comment's
+  words; (6) `-k` for the before, after and mutation runs. F1 asks the entry to name its reversal of R2-4's title check
+  as a call made without asking; it is the ruling's, given under the reversed calls.
+- final-checks' first run, 3: (1) `blocked` set to `orchestrator`; (2) the second suite run though the first failed;
+  (3) the re-pointing left in place before the suites.
+- final-checks' rerun, 10: (1) the 10 numbers verified, not redone; (2) the copy saved by fields-a as "before this
+  loop"; (3) R3-10's plain question checked against its Before; (4) the sweep's hits read into more kinds than four;
+  (5) two `git grep` hits listed as leads; (6) the anchor check on the generated Markdown, not the API; (7) widths
+  sorted by main's kinds; (8) the sweep not covering `fix-summary.md`; (9) the suites run before the by-script checks;
+  (10) `blocked` left absent.
+
+The hand fixes, by the orchestrator on 2026-12-17 from 03:05 to 03:06 UTC, 7, named by this entry from their note,
+which lists none as calls: (1) Sol 1, "The list started empty.",
+applied though Opus read the old words as true of the list's start; (2) Sol 2 with Opus 6, `__init__.py`'s open
+questions item pointed to `questions.py`'s docstring, which also ends main's older staleness there, where Opus called
+that rewording the owner's call on scope; (3) Sol 3 with Opus 3, "this share" and the title's "does not reach their
+income", neither checker's wording; (4) Opus 7 applied, though Sol read the old words as true; (5) Opus 5's re-point of
+2.11b's `design.md:751` to `:768` with no mark, as this branch's words; (6) Opus 13 rejected; (7) Opus 9 and 12 left
+for this entry.
+
+Calls a later step reversed, 23:
+1. The drafter's (9), the pilot's run test and barred words unchanged. Reversed in part by R2-6, which bars
+   "understood", "heard" and "call" or "calls" after "a", "the", "its", "their" or "on" in plain questions and summaries
+   too.
+2. The checklist's D6, a plain question checked against the `Understood` lines. Reversed in part by E1's exemption.
+3. The checklist's D12, how the checker reads each limit: a line number as a colon and digits after a non-space
+   character, and a field's numbers from every field, Sources included. Reversed by R2-1 and R2-3 option B.
+4. checker (k), over-12 entries not checked against the file's titles. Reversed by R2-4, itself reversed in part by F1.
+5. fields-1 (a), 144's summary "and in some cases must", the must case's days left uncounted. Reversed by R3-1 and then
+   hand fix Opus 1, "within 10 days after the action, and must in some cases, counted from receipt".
+6. fields-1 (e), 2146's "a state in the hold harmless period" and "applications and renewals begun then". Reversed by
+   the orchestrator's rewording before the review.
+7. fields-3 (5), "who does not live with them". Reversed by R1-6, the owner's.
+8. fields-4 (1), "given on one's own" and "a private body". Reversed by R4-7.
+9. fields-5 (1), "how far back", the title's two months left to the summary. Reversed by R4-8.
+10. fields-5 (5), "Where renewals move up". Reversed by R5-7.
+11. fields-6 (1), 4 of the title's 7 household words, which it put to the orchestrator as a possible limit dropped.
+    Reversed by R1-3 and then the owner's option B.
+12. fields-6 (2), "set their time" for give the reasonable period. Reversed by R1-11 and then the owner's option B.
+13. checks-and-draft (6), the draft's slots as paragraphs to fill. Reversed by this rewrite.
+14. checks-and-draft (8), the maps of fields-2 to fields-6 counted, not copied. Reversed in part by this rewrite, which
+    gives the maps of the 25 questions with defects.
+15. checks-and-draft (9), the reading route's list drawn from the fields steps' calls. Reversed by this rewrite.
+16. fields-c (2), the comment "It starts empty." left over `PLAIN_FIELDS_OVER_GRADE`. Reversed by over-grade-entries,
+    which rewrote the comment.
+17. The log's R2-4, failing an over-12 entry naming no open question's title. Reversed in part by F1.
+18. The log's R3-1 words, "within 10 days of the action, ... counted from notice". Reversed by hand fix Opus 1.
+19. The log's R3-4 words at the Exchange appeals question, "no source HourKeep holds says". Reversed by hand fix Opus 4.
+20. The log's R1-8 and R3-4 words in the seasonal worker's summary, "this spread income" and "the method leaves the
+    income out". Reversed by hand fixes Sol 3 and Opus 3.
+21. The log's R4-5 words, "or stay medical frailty findings". Reversed by the owner's option C.
+22. The log's R1-11 words, "the 30 days to answer a notice". Reversed by the owner's option B.
+23. The log's R1-3 words, "mean for who is in a home?", which the owner accepted at 2026-12-17T02:03:46Z. Reversed by
+    his option B at 15:24:23Z, "mean for who is in the household?".
+
+The owner's calls. His calls in earlier Done entries stand and are not repeated (2.6c's 7, 2.6a's 16, 2.5b's 22); F4
+and F5 from 2.10 stay unanswered.
+1. The push of 2.11a. The orchestrator asks for the word once this entry lands and the branch merges; the browser test
+   on github.com follows it, and if an anchor does not land, 0028's fallback goes in as a fix. Recommended: push.
+2. His read of the plain layer as a whole, after the local merge and before the push, as he chose. It turns on
+   whether the 146 fields no person has read say what their records say. Recommended: read the working-answer group,
+   then the 25 questions with defects, on the review page.
+3. The re-made bulletin, `cib111826.pdf`, put to him on 2026-12-16 and unanswered: (a) store the file of 2026-12-15
+   beside the stored one as a second retrieval in its manifest entry, or (b) a dated line in the manifest note. It turns
+   on whether the manifest should record what the address serves. Recommended: (a), a small fix after 2.11a lands.
+4. F1, which he may overrule: an over-12 entry naming no open question the checked corpus holds is passed over. It
+   turns on whether the suite's fixtures may hold no copy of each accepted question. Recommended: let it stand.
+5. 2.6c's ruling (b2), the unmarked re-pointing, used again here for 10 numbers. It turns on whether the Formats' mark
+   on every change to main's words covers a number moved only by lines before it. Recommended, as in 2.6c: a line in
+   the Formats saying such a number is re-pointed without a mark and listed in the Done entry.
+6. R4-21: 0028's claims about the SMOG and Dale-Chall formulas stand in an accepted record. Recommended: no change, the
+   grade being a ceiling.
+7. The optional plain summary at the top of a Done entry. It turns on whether a reading route alone lets him find what
+   needs him in an entry of this length. Recommended: a plain summary of a few sentences before the reading route.
+8. HFMA's tally of 2026-12-16 names Colorado among the states using the hold harmless period, from a MACPAC
+   presentation. It is a lead for Colorado's state fact, which no stored source settles. Recommended: a later increment
+   looks for HCPF's or CMS's own statement before any fact changes.
+The fix checks added three calls, R4-5, R1-11 and R1-3's wordings, which his answer of 15:24:23Z settled. The narrow
+check of this entry added one, the Massachusetts v. Oz wording, which his answer in the turn whose first command
+printed 2026-12-17T16:47:32Z, "yes to all three", settled with "hold off enforcing", with his read after the merge
+and before the push, and with the vacatur summary's change under R4-3, "CMS or a court could settle" to "CMS could
+settle", confirmed. His answers
+also settled R1-3, R1-6 and R3-10 (2026-12-17T02:03:46Z); the 7 plain working answers, which settle R3-13 (15:24:23Z);
+and E2, R4-4's options, in the turn whose first command printed 2026-12-16T22:05:12Z: "Go with A.", so decision record
+0028's "never restates or draws on an `Understood` line" is read as barring any word or content of an `Understood`
+line beyond what the question's own `Working answer` field says. R6-E's questions are 2.6b's.
+
+The review. The light plan review after plan-and-record (wf_ae0ccfe100f754d6, GPT-5.6 Sol, read-only, snapshot
+23efb9a849a70f25) read the placed record and plan sections: 1 blocking, 0 should fix, 0 notes, the "about 31" failing
+fixtures where the list and the checker item's variants come to about 69, fixed by hand at about 16:53 UTC. The
+review-brief writer (wf_c67608b447189fc3, `agent://wf-coder`, Opus) wrote a common brief and six. The six reviewers,
+at effort high, on snapshot 147232aef93aa436, each anchored to a different source:
+
+| Reviewer | Anchor | Model and run | Blocking | Should fix | Notes |
+|---|---|---|---:|---:|---:|
+| 1, rows | 51 questions' 102 fields, against their records | Sol, wf_31b5f6512f94e070 | 3 | 8 | 0 |
+| 2, mechanism | the measure, checker and generator, broken in a clone | Opus, wf_ca9af2ce89b7d2b2 | 1 | 9 | 10 |
+| 3, corpus | the other 32's 78 fields, and the rest changed | Opus, wf_cb9afb19eeb6444d | 0 | 7 | 13 |
+| 4, red team | the plan's section and 0028, and the plain layer as built | Sol, wf_7be115ada51b7a18 | 11 | 7 | 5 |
+| 5, cold reader | a policy reader's own reading of the page | Sol, wf_7d433baa5f318000 | 1 | 11 | 2 |
+| 6, do-it | the plan's and the draft's checks, rerun in a clone | Opus, wf_a2e2b4e8a7662fed | 0 | 3 | 4 |
+
+95 findings: 16 blocking, 45 should fix and 34 notes. Recounted for this entry from each report's numbered list by
+script, they agree with each report's header and with the log's tally. The log added L-1, found by its own sweep, for
+96, and entered reviewer 6's event apart as R6-E. It confirmed each against the file and lowered four severities.
+
+Its dispositions, summing to 96, recounted from its entries: 33 decided fixes for the fix loop (R1-1, R1-2, R1-7 to
+R1-11, R2-1, R2-2, R2-4, R2-7, R2-12, R2-14, R3-1 to R3-6, R3-11, R3-12, R3-18, R3-19, R4-2, R4-3, R4-5, R4-7, R5-2,
+R5-3, R5-6, R5-7, R5-10 and L-1); 25 merged; 9 for the orchestrator (R1-4, R2-3, R2-5, R2-6, R2-8, R2-17, R4-8, R4-12,
+R4-18); 5 for the owner (R1-3, R1-6, R3-10, R3-13, R4-21) and 1 decided by him (R4-4, E2); 10 to this entry (R2-9,
+R3-7, R4-19, R4-20, R4-23, R5-12, R6-1, R6-4, R6-6, R6-7, each applied above); 11 with no change (R2-11, R2-13, R2-15,
+R2-16, R2-18, R2-19, R3-14, R3-17, R3-20, R4-22, R5-14); and 2 rejected. The merges, each with the one it joined:
+R1-5 and R3-9 into R1-4; R2-10, with R3-15, into the tests of R2-1, R2-2 and R2-4; R2-20 into R2-3 and R2-5; R3-8 into
+R4-5 (721), R4-2 (321) and R3-10 (2805); R3-16 into R2-5; R4-1 into R3-1; R4-9 into R1-3; R4-10 and R5-9 into R1-11;
+R4-11 and R5-11 into R2-7; R4-13 and R5-4 into R1-6; R4-14 into R3-10; R4-15 and R5-1 into R3-6; R4-16 into R3-19;
+R5-5 into R1-7; R5-8 into R1-8; R5-13 into R4-23; R6-2 into R3-7; R6-3 into R2-9; R6-5 into R2-15. The rejected:
+R4-6, "What is a public group home", since the title holds no 16, so no limit of it is dropped, and the summary gives
+the plain words' meaning, as `design.md` allows (reviewer 1 rejected the same lead); R4-17, the plan bullet changed in
+place, since E1 ruled it this branch's words, which take no mark.
+
+The orchestrator's rulings, above, decided R1-4, R2-3, R2-5, R2-6, R2-8, R2-17, R4-8, R4-12 and R4-18, held fields-c
+for the owner and R6-E, ruled R6-E at 22:31 UTC, and took the owner's R1-3, R1-6 and R3-10 at 02:03:46Z.
+
+The fix loop (wf_935603c373370a79, wf-coder steps on Opus) ran checker, generator, fields-a, fields-b, documents and
+plan on 2026-12-16 from 22:25 to 23:14 UTC; fields-c from 02:05 to 02:08 UTC on 2026-12-17, after the owner's answer;
+final-checks' first run from 02:09 to 02:19, stopped (F1); over-grade-entries from 02:22 to 02:28; and final-checks
+again from 02:29 to 02:48, 10 passes and one more granted. It changed 65 fields and added 10 lines to
+`open-questions.md` (3,476 to 3,486: fields-a +2, fields-b +8, fields-c +1 and -1), re-pointed the 10 numbers once,
+and found 189 sweep hits in 4,882 lines with no problem.
+
+The two fix checks, read-only, as `bundled://investigate`, on snapshot 97973fe14f4a7dde, 2026-12-17 from about 02:50
+UTC:
+- Sol (wf_08267e5893e23fc0), 0 blocking, 3 should fix, 1 note: "The list starts empty." untrue of a list holding
+  entries; `__init__.py`'s module list without `reading_level` and `plain_fields`; "this spread income" in the seasonal
+  summary; and, as a note, the three summaries R6-E leaves true for 2.6b. It rejected two leads of its own.
+- Opus (wf_bc7132ce28890f2b), 0 blocking, 7 should fix, 6 notes: R3-1's "counted from notice"; R4-5's dropped
+  "enforcement"; the seasonal summary's "leaves the income out"; the Exchange summary's "no source HourKeep holds" for
+  a field that says "nothing read"; 2.11b's `design.md:650` to `:666`, main's lines; `__init__.py`; the test docstring's
+  middle state; and notes on R1-11's dropped "of noncompliance", R2-3's looser prose, R1-3's "home", R6-E, F1's
+  unchecked date, and R3-4's "holds" at two questions.
+Both found every changed field equal to `fix-fields.md`'s decided words and each counted figure right.
+
+The hand fixes, by the orchestrator from 03:05 to 03:06 UTC on 2026-12-17, snapshot after 0da58f46908d229a: 17 findings,
+two pairs the same finding (Sol 2 and Opus 6; Sol 4 and Opus 11), so 15 distinct, as the note counts and this entry
+recounts, Sol 3 and Opus 3 being two phrases of one summary; 8 applied (Sol 1, Sol 2 with Opus 6, Sol 3, Opus 1, Opus 3,
+Opus 4, Opus 5, Opus 7), 3 put to the owner (Opus 2, 8 and 10, his three wording choices), 3 with no change (Sol 4 with
+Opus 11, Opus 9, Opus 12), and 1 rejected (Opus 13: each summary's Why it is open says "the sources are silent", which
+R3-4's rule takes for "holds"). After them, the pages rebuilt, the checker exited 0 under both Pythons with 2 warnings,
+and `test_plain_fields.py` passed under 3.9.6.
+
+Where this entry's counts differ from the files: the build's draft gave "37 numbers" changed in the fixture's tests,
+and this entry counts 53 on 42 lines, as reviewers 2 and 6 did; the log gives R3-4 44 summaries and reviewer 3 45,
+untraced; and the log's grades for R1-1, R1-2, R1-9, L-1 and R3-5 differ from `fix-fields.md`'s, whose words were used,
+as fields-a and fields-b recorded.
+
+The narrow check of this entry and the commit message (wf_e3e78c8e064076ba, GPT-5.6 Sol, `bundled://investigate`,
+read-only, 2026-12-17 from about 16:00 UTC): 1 blocking, 1 should fix, 0 notes. The blocking, a citation of 2.11b's
+lines that placing this entry would move, was fixed by naming 2.11b's Needs from you instead. The should fix, "stay
+enforcing frailty findings", which can read as keep enforcing, went to the owner, who chose "hold off enforcing
+frailty findings" at grade 12.0. It rejected two candidates of its own: the empty `git diff main --name-only --
+docs/decisions`, since 0028 is untracked and its hash checks it, and the word "now" inside the owner's quotations.
+
+## 2.11b The review pages' orientations, at grade 12 at most
+
+### Delivers
+
+- Each orientation in `ORIENTATION` in `scripts/review_pages/constants.py` rewritten to grade 12.0 at most, about 10 the
+  aim, by the measure of decision record 0028, with each word that is a row's identifier counted as one word of one
+  syllable. Every row an orientation names and every "open question" in it stay, linked as now, and
+  `ORIENTATION_QUESTIONS` keeps its titles and their order; where a rewrite must drop or move one, the build puts it to
+  the owner first.
+- The ceiling held by a check, its tests written first: an orientation over grade 12.0 stops the build, and the
+  checker reports that the generator cannot make the pages. Whether a sentence limit applies too is decided after one
+  orientation is tried, and recorded here with the owner's answer.
+- The Formats' paragraph on orientations (`design.md:751` to `:768`) gains, with its dated mark, the ceiling and how
+  identifiers are counted.
+- The review pages regenerated.
+
+By script on main at 3695de3: 10 orientations, 12,554 words, holding 235 row identifiers and 67 "open question" links.
+Measured with each identifier counted as one word of one syllable, they run from grade 10.5 to 22.0, and 8 of the 10
+are above 12; `renewals-every-6-months`, at 2,427 words and 22.0, is the longest and the hardest.
+
+### Deliberately not
+
+The rows, the rule items, the start-here rows, the topic files and the open questions. The orientations' subject: each
+says what it said, in plainer words, and gains no rule. The topic pages' other text, which is the rows' own. An
+orientation for `notices-and-fair-hearings`, which has none.
+
+### Why this shape
+
+The orientations are the first thing a policy reader meets on a topic page, and by the owner's words of 2026-12-14 the
+documents are as hard to read as the questions. Their source is the rows, so their review is against the rows rather
+than the questions' fields, and the measure needs the rule for identifiers that 2.11a's fields do not. It comes before
+2.6b so that 2.6b's new orientation is written to the ceiling from its first commit.
+
+### How you know it worked
+
+- The check's tests fail against 2.11a's generator before the code and pass after, under `/usr/bin/python3` (3.9.6)
+  and `/opt/homebrew/bin/python3` (3.14.6), and `scripts/check-corpus.py` exits 0 under both.
+- A script prints each orientation's grade, words and sentences by the measure, every grade at or below 12.0.
+- A script compares, for each orientation, the set of row identifiers and the list of question titles with main's,
+  and names any difference, each of which the owner approved.
+- Each topic page as GitHub renders it through its Markdown API shows every orientation's links resolving to a row
+  heading or an anchor on the open questions page.
+- No fresh-session test: a session does not read the orientations, and the skill does not change.
+- The full review: against the rows each orientation names, sentence by sentence; against the mechanism; a cold
+  reader who is a policy reader, reading each topic page's orientation and start-here list; a red team; and one who
+  carries out the commands above.
+
+### Needs from you
+
+His call on the orientations, put to him with the recommendation that 2.11b holds them to 0028's ceiling and is built
+after 2.11a and before 2.6b, so that 2.6b's new orientation is written to it from its first commit. The other ways are
+2.11b after 2.6b, with 2.6b's new orientation written to the ceiling by hand, or the orientations left out of the
+plain layer. His go once 2.11a lands, and his answer on whether a sentence limit applies, after the trial of one
+orientation.
+(Added 2026-12-16: on 2026-12-16 the owner answered, "Yes, your recommendations for 1 and 2 are solid. Can you proceed
+with that? Then help me take stock of where we are, both for the readability of content, as well as general increment
+work.", so 2.11b holds the orientations to the ceiling of decision record 0028 and is built after 2.11a and before 2.6b;
+decision record 0028.)
 
 ## 3. The statute and the supporting rules
 
