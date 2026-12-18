@@ -34,8 +34,10 @@ def build(root: Path, start_here: Optional[Mapping[str, Sequence[str]]] = None,
     and `orientation_questions` default to START_HERE, ORIENTATION and ORIENTATION_QUESTIONS, and a key that names no
     topic file is passed over, since the tests' corpora have topic files of their own. Raises ValueError when the
     extract cannot be read, a start-here row is not in its topic file, or an orientation names a row that does not
-    exist or a question that is not still open, names more or fewer questions than it holds, or holds more than one
-    and names none."""
+    exist or a question that is not still open, names more or fewer questions than it holds, holds more than one and
+    names none, has a paragraph with no words, is over grade 12.0, ORIENTATION_GRADE_CEILING, with each row
+    identifier counted as one word of one syllable, has a paragraph over that ceiling too, a paragraph being a part
+    between blank lines, or has a sentence of more than 30 words, ORIENTATION_SENTENCE_MAX_WORDS."""
     start_here = START_HERE if start_here is None else start_here
     orientation = ORIENTATION if orientation is None else orientation
     orientation_questions = ORIENTATION_QUESTIONS if orientation_questions is None else orientation_questions

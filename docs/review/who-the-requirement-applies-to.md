@@ -4,7 +4,7 @@ This page is generated from HourKeep's policy rows and is not edited by hand. [H
 
 Never post or send anything about a real person's case.
 
-Two terms run through this page. A person the requirement applies to is what the rule calls an applicable individual, as [applicable-individual-defined](who-the-requirement-applies-to.md#applicable-individual-defined) sets out, and a person the rule excludes from it is a specified excluded individual, as [specified-excluded-individual-not-subject-to-community-engagement](who-the-requirement-applies-to.md#specified-excluded-individual-not-subject-to-community-engagement) and [specified-excluded-individual-meets-one-category](who-the-requirement-applies-to.md#specified-excluded-individual-meets-one-category) set out. Whether a person is either is the agency's determination.
+Two terms run through this page. A person the requirement applies to is what the rule calls an applicable individual, as [applicable-individual-defined](who-the-requirement-applies-to.md#applicable-individual-defined) sets out. A person the rule excludes from it is a specified excluded individual, as [specified-excluded-individual-not-subject-to-community-engagement](who-the-requirement-applies-to.md#specified-excluded-individual-not-subject-to-community-engagement) and [specified-excluded-individual-meets-one-category](who-the-requirement-applies-to.md#specified-excluded-individual-meets-one-category) set out. Whether a person is either is the agency's determination.
 
 ## Start here
 

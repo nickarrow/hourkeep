@@ -234,8 +234,8 @@ class TopicPageTest(GeneratorTestCase):
         self.assertIn(REAL_CASE + orientation, page)
 
     def test_an_orientation_comes_before_the_first_group_when_the_topic_has_no_start_here_rows(self):
-        page = self.page("fair-hearings.md", orientation={"fair-hearings": "A synthetic orientation."})
-        self.assertIn(REAL_CASE + "\n\nA synthetic orientation.\n\n## Answering a notice\n", page)
+        page = self.page("fair-hearings.md", orientation={"fair-hearings": "A short orientation."})
+        self.assertIn(REAL_CASE + "\n\nA short orientation.\n\n## Answering a notice\n", page)
 
     def test_has_no_orientation_when_its_topic_has_none(self):
         self.assertIn(REAL_CASE + "\n\n## Answering a notice\n",

@@ -12,6 +12,7 @@ from corpus_check.constants import (
     PLAIN_FIELDS, PLAIN_QUESTION_FIELD, PLAIN_WORKING_ANSWER_FIELD, ROWS_FIELD, SOURCE, SUMMARY_FIELD, UNDERSTOOD,
     WORKING_ANSWER, WORKING_ANSWER_FIELD,
 )
+from corpus_check import reading_level
 from corpus_check.questions import open_reasons
 from corpus_check.rows import Row
 
@@ -19,9 +20,9 @@ from . import links
 from .constants import (
     ANSWERED_GROUP, ANSWERED_OPENING, CONFLICT_GROUP, CONFLICT_REASON, DOMAIN_FROM_REVIEW, EXTRACT_FROM_REVIEW,
     FEDERAL_GROUP, IF_WORKING_ANSWER_WRONG, IN_THE_RECORD_LABEL, LANDING_PAGE, MOVED_GROUP, MOVED_OPENING,
-    NEXT_STEP_LABEL, NOT_STORED_ADDRESS, OPEN_QUESTIONS_PAGE, PLAIN_ANSWER_LABEL, PLAIN_OPENING, QUESTION_GROUPS,
-    STATE_CHOICE_GROUP, STATE_CHOICE_REASON, STATE_RULES_GROUP, THE_RECORD_LABEL, UNDERSTOOD_LABEL,
-    WORKING_ANSWER_GROUP, WORKING_ANSWER_LABEL, WORKING_ANSWER_OPENING,
+    NEXT_STEP_LABEL, NOT_STORED_ADDRESS, OPEN_QUESTIONS_PAGE, ORIENTATION_GRADE_CEILING, ORIENTATION_SENTENCE_MAX_WORDS,
+    PLAIN_ANSWER_LABEL, PLAIN_OPENING, QUESTION_GROUPS, STATE_CHOICE_GROUP, STATE_CHOICE_REASON, STATE_RULES_GROUP,
+    THE_RECORD_LABEL, UNDERSTOOD_LABEL, WORKING_ANSWER_GROUP, WORKING_ANSWER_LABEL, WORKING_ANSWER_OPENING,
 )
 from .corpus import Question, Topic
 
@@ -74,7 +75,12 @@ def check_orientation(name: str, orientation: str, rows: Dict[str, Row], questio
                       headings: Set[str]) -> None:
     """Raises ValueError when the orientation of the topic file `name` holds a word shaped like an identifier that is
     no row's; names questions, by title, other than those in `headings`, the open questions still open on the page;
-    names more or fewer questions than it holds words 'open question'; or holds more than one and names none."""
+    names more or fewer questions than it holds words 'open question'; or holds more than one and names none. Then
+    it raises ValueError when a paragraph of it, a part between blank lines, has no words, before anything is
+    measured. Then, with each word shaped like an identifier that is a row's counted as one word of one syllable, it
+    raises ValueError when the orientation's grade, rounded to one decimal place, is over ORIENTATION_GRADE_CEILING,
+    when the grade of a paragraph of it, rounded the same way, is over that ceiling too, or when a sentence of it has
+    more than ORIENTATION_SENTENCE_MAX_WORDS words."""
     unknown = [word for word in IDENTIFIER_SHAPED.findall(orientation) if word not in rows]
     if unknown:
         raise ValueError("the orientation of {}.md holds {}, which names no row".format(name, ", ".join(unknown)))
@@ -86,6 +92,24 @@ def check_orientation(name: str, orientation: str, rows: Dict[str, Row], questio
     if missing:
         raise ValueError("the orientation of {}.md names questions that are not open questions on the open questions "
                          "page: {}".format(name, "; ".join(missing)))
+    paragraphs = orientation.split("\n\n")
+    for number, paragraph in enumerate(paragraphs, 1):
+        if not reading_level.words(paragraph):
+            raise ValueError("the orientation of {}.md has paragraph {} with no words".format(name, number))
+    grade = reading_level.grade_counting_identifiers(orientation, rows)
+    if grade > ORIENTATION_GRADE_CEILING:
+        raise ValueError("the orientation of {}.md is at grade {:.1f}, over the ceiling of {:.1f}".format(
+            name, grade, ORIENTATION_GRADE_CEILING))
+    for number, paragraph in enumerate(paragraphs, 1):
+        grade = reading_level.grade_counting_identifiers(paragraph, rows)
+        if grade > ORIENTATION_GRADE_CEILING:
+            raise ValueError("the orientation of {}.md has paragraph {} at grade {:.1f}, over the ceiling of {:.1f}"
+                             .format(name, number, grade, ORIENTATION_GRADE_CEILING))
+    for sentence in reading_level.split_sentences(orientation):
+        count = len(reading_level.words(sentence))
+        if count > ORIENTATION_SENTENCE_MAX_WORDS:
+            raise ValueError("the orientation of {}.md has a sentence of {} words, over the limit of {}: {}".format(
+                name, count, ORIENTATION_SENTENCE_MAX_WORDS, sentence))
 
 
 def not_stored_lines(row: Row) -> List[str]:

@@ -269,5 +269,95 @@ class CountingTest(unittest.TestCase):
                 self.assertEqual(self.reading_level.syllables(word), 1)
 
 
+class CountingIdentifiersTest(unittest.TestCase):
+    """The measure of a review page's orientation, which increment 2.11b adds: each word shaped like a row's
+    identifier, by IDENTIFIER_SHAPED, that is one of the identifiers given counts as one word of one syllable, and the
+    rest is measured as `measure` measures it. A syllable below is a run of the vowels a, e, i, o, u and y, as
+    `syllables` counts it, and the grade is 0.39 times the words a sentence, plus 11.8 times the syllables a word, less
+    15.59."""
+
+    IDENTIFIERS = {"notice-response-period"}
+
+    def setUp(self):
+        self.reading_level = load_reading_level()
+
+    def test_a_text_with_no_identifier_measures_as_measure_gives(self):
+        # The cat sat. The dog ran.: 6 words of 1 syllable each, 2 sentences, 3 words a sentence;
+        # 0.39 * 3 + 11.8 * 6 / 6 - 15.59 = -2.62, rounded -2.6.
+        text = "The cat sat. The dog ran."
+        found = self.reading_level.measure_counting_identifiers(text, self.IDENTIFIERS)
+        self.assertEqual(found, self.reading_level.measure(text))
+        self.assertAlmostEqual(found[0], -2.62)
+        self.assertEqual(found[1:], (3.0, 2))
+        self.assertEqual(self.reading_level.grade_counting_identifiers(text, self.IDENTIFIERS), -2.6)
+
+    def test_an_identifier_measures_as_a_word_of_one_syllable_in_its_place(self):
+        # With "cat" in its place: The, cat, runs., The, dog, ran.: 6 words of 1 syllable each, 2 sentences, 3 words
+        # a sentence; 0.39 * 3 + 11.8 * 6 / 6 - 15.59 = -2.62, rounded -2.6.
+        text = "The notice-response-period runs. The dog ran."
+        found = self.reading_level.measure_counting_identifiers(text, self.IDENTIFIERS)
+        self.assertEqual(found, self.reading_level.measure("The cat runs. The dog ran."))
+        self.assertAlmostEqual(found[0], -2.62)
+        self.assertEqual(found[1:], (3.0, 2))
+        self.assertEqual(self.reading_level.grade_counting_identifiers(text, self.IDENTIFIERS), -2.6)
+        # Its word count is the one `words` gives: 6.
+        self.assertEqual(len(self.reading_level.words(text)), 6)
+        # Read by its letters, noticeresponseperiod has 8 vowel runs (o, i, e, e, o, e, e, io), so the text has 13
+        # syllables in 6 words; 0.39 * 3 + 11.8 * 13 / 6 - 15.59 = 11.1467, rounded 11.1.
+        self.assertAlmostEqual(self.reading_level.measure(text)[0], 11.1467, places=4)
+        self.assertEqual(self.reading_level.grade(text), 11.1)
+
+    def test_an_identifier_before_a_full_stop_still_ends_its_sentence(self):
+        # It, is, cat., The, dog, ran.: 6 words of 1 syllable each, 2 sentences, 3 words a sentence;
+        # 0.39 * 3 + 11.8 * 6 / 6 - 15.59 = -2.62.
+        text = "It is notice-response-period. The dog ran."
+        found = self.reading_level.measure_counting_identifiers(text, self.IDENTIFIERS)
+        self.assertEqual(found, self.reading_level.measure("It is cat. The dog ran."))
+        self.assertAlmostEqual(found[0], -2.62)
+        self.assertEqual(found[1:], (3.0, 2))
+
+    def test_an_identifier_before_a_comma_or_inside_brackets_is_counted_alike(self):
+        # It, is, cat, and, it, ran.: 6 words of 1 syllable each, 1 sentence, 6 words a sentence;
+        # 0.39 * 6 + 11.8 * 6 / 6 - 15.59 = -1.45.
+        for text, alike in (("It is notice-response-period, and it ran.", "It is cat, and it ran."),
+                            ("It is (notice-response-period) and it ran.", "It is (cat) and it ran."),
+                            ("It is [notice-response-period] and it ran.", "It is [cat] and it ran.")):
+            with self.subTest(text):
+                found = self.reading_level.measure_counting_identifiers(text, self.IDENTIFIERS)
+                self.assertEqual(found, self.reading_level.measure(alike))
+                self.assertAlmostEqual(found[0], -1.45)
+                self.assertEqual(found[1:], (6.0, 1))
+
+    def test_a_hyphenated_word_not_among_the_identifiers_is_measured_by_its_letters(self):
+        # It (1), is (1), self-attestation. (selfattestation: e, a, e, a, io, 5): 3 words, 7 syllables, 1 sentence;
+        # 0.39 * 3 + 11.8 * 7 / 3 - 15.59 = 13.1133, rounded 13.1.
+        text = "It is self-attestation."
+        found = self.reading_level.measure_counting_identifiers(text, self.IDENTIFIERS)
+        self.assertEqual(found, self.reading_level.measure(text))
+        self.assertAlmostEqual(found[0], 13.1133, places=4)
+        self.assertEqual(self.reading_level.grade_counting_identifiers(text, self.IDENTIFIERS), 13.1)
+
+    def test_a_date_a_docket_number_and_a_number_word_are_no_identifiers(self):
+        # Even given among the identifiers, none of the three is shaped as one, since none starts with a letter, so
+        # each is measured by its letters: On (1), 2026-10-29 (no letter, 1), the (1), court (ou, 1), in (1),
+        # 1:26-cv-12962 (cv, no vowel, 1), set (1), a (1), 12-month (o, 1), rule. (u, e, 2): 10 words, 11 syllables,
+        # 1 sentence; 0.39 * 10 + 11.8 * 11 / 10 - 15.59 = 1.29, rounded 1.3.
+        text = "On 2026-10-29 the court in 1:26-cv-12962 set a 12-month rule."
+        identifiers = {"2026-10-29", "1:26-cv-12962", "26-cv-12962", "cv-12962", "12-month"}
+        found = self.reading_level.measure_counting_identifiers(text, identifiers)
+        self.assertEqual(found, self.reading_level.measure(text))
+        self.assertAlmostEqual(found[0], 1.29)
+        self.assertEqual(found[1:], (10.0, 1))
+        self.assertEqual(self.reading_level.grade_counting_identifiers(text, identifiers), 1.3)
+
+    def test_each_sentences_words_count_an_identifier_as_one_word(self):
+        # By split_sentences: "The notice-response-period runs." (3 words) and "It ends." (2 words), so 5 words in
+        # 2 sentences, 2.5 words a sentence.
+        text = "The notice-response-period runs. It ends."
+        found = [len(self.reading_level.words(sentence)) for sentence in self.reading_level.split_sentences(text)]
+        self.assertEqual(found, [3, 2])
+        self.assertEqual(self.reading_level.measure_counting_identifiers(text, self.IDENTIFIERS)[1:], (2.5, 2))
+
+
 if __name__ == "__main__":
     unittest.main()

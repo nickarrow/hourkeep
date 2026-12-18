@@ -1,12 +1,16 @@
 """The reading level of a plain field, as decision record 0028 sets it: the Flesch-Kincaid grade, counted as the
 readability pilot of 2026-12-15 counted it. ABBREV, sentences, words, syllables and measure are the pilot's own
 functions, moved here with their arithmetic unchanged; only type hints and docstrings were added. split_sentences and
-grade are new. Nothing here reads a file."""
+grade are new. Increment 2.11b measures the review pages' orientations with measure_counting_identifiers and
+grade_counting_identifiers, which count each row identifier as one word of one syllable and call measure
+unchanged. Nothing here reads a file."""
 
 from __future__ import annotations
 
 import re
-from typing import List, Tuple
+from typing import Container, List, Tuple
+
+from .constants import IDENTIFIER_SHAPED
 
 # Tokens ending in a full stop that do not end a sentence.
 ABBREV = {'v.', 'U.S.C.', 'U.S.', 'No.', 'Oct.', 'p.', 'Pub.', 'L.', 'D.', 'Mass.', 'e.g.', 'i.e.'}
@@ -75,3 +79,22 @@ def split_sentences(text: str) -> List[str]:
 def grade(text: str) -> float:
     """The Flesch-Kincaid grade of `text`, rounded to one decimal place."""
     return round(measure(text)[0], 1)
+
+
+# The word of one syllable that stands in for a row identifier when an orientation is measured.
+IDENTIFIER_STAND_IN = "x"
+
+
+def measure_counting_identifiers(text: str, identifiers: Container[str]) -> Tuple[float, float, int]:
+    """What `measure` gives for `text` once each word shaped like a row identifier, by IDENTIFIER_SHAPED, that is in
+    `identifiers` is replaced by a word of one syllable. The punctuation around it stays, so it ends a sentence or
+    not as before, and it counts as one word as before. Any other word, a hyphenated one included, is measured by its
+    letters."""
+    counted = IDENTIFIER_SHAPED.sub(
+        lambda match: IDENTIFIER_STAND_IN if match.group(0) in identifiers else match.group(0), text)
+    return measure(counted)
+
+
+def grade_counting_identifiers(text: str, identifiers: Container[str]) -> float:
+    """The grade `measure_counting_identifiers` gives for `text`, rounded to one decimal place."""
+    return round(measure_counting_identifiers(text, identifiers)[0], 1)

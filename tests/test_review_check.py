@@ -4,12 +4,16 @@ make fails, and an absent docs/review/ is reported and the rest checked, as an a
 in memory and writes nothing. The fixture is corpus_fixture.py's valid corpus, with its pages built by the generator.
 """
 from __future__ import annotations
+import contextlib
 import importlib
+import io
+import os
 import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 from corpus_fixture import (
     CHECKER, Corpus, CorpusTestCase, EXTRACT, SKILL, SKILL_TEXT, TOPIC, TOPIC_TEXT, extract_with, git_environment,
     run_checker,
@@ -104,6 +108,41 @@ class ReviewPagesCheckTest(CorpusTestCase):
         result = run_checker(corpus)
         self.assertFails(result, REVIEW, 0, "the review pages cannot be made")
         self.assertIn("state-facts.md", result.stdout)
+    def check_with_orientation(self, orientation: str) -> subprocess.CompletedProcess:
+        # The checker runs in this process, as test_plain_fields.py's check runs it, with the generator's
+        # ORIENTATION patched to give the fixture's topic `orientation`.
+        corpus = with_pages()
+        load_generator()  # puts scripts/ on the path
+        run = importlib.import_module("corpus_check.run")
+        printed = io.StringIO()
+        with tempfile.TemporaryDirectory() as repo, contextlib.ExitStack() as stack:
+            stack.enter_context(mock.patch("review_pages.ORIENTATION", {"fair-hearings": orientation}))
+            stack.enter_context(mock.patch.dict(os.environ, git_environment()))
+            root = Path(repo).resolve()
+            corpus.write(root)
+            with contextlib.redirect_stdout(printed):
+                problems, warnings, counts = run.check(root)
+        lines = [str(problem) for problem in problems + warnings] + [str(counts)]
+        return subprocess.CompletedProcess([], 1 if problems else 0, printed.getvalue() + "\n".join(lines) + "\n", "")
+    def test_an_orientation_over_grade_12_is_reported_as_pages_that_cannot_be_made(self):
+        # Grade 17.0: 3 words of 1, 3 and 4 syllables in 1 sentence, 0.39 * 3 + 11.8 * 8 / 3 - 15.59 = 17.0467.
+        result = self.check_with_orientation("A synthetic orientation.")
+        self.assertFails(result, REVIEW, 0, "the review pages cannot be made: the orientation of fair-hearings.md is "
+                                            "at grade 17.0, over the ceiling of 12.0")
+    def test_a_paragraph_over_grade_12_is_reported_as_pages_that_cannot_be_made(self):
+        # The whole is at 5.3124: 23 words, 32 syllables, 2 sentences, 0.39 * 11.5 + 11.8 * 32 / 23 - 15.59. Its
+        # paragraph 2 is at 17.0467, as above.
+        result = self.check_with_orientation("The state sends a letter, and the person reads it and asks the state for "
+                                             "help with what it says.\n\nA synthetic orientation.")
+        self.assertFails(result, REVIEW, 0, "the review pages cannot be made: the orientation of fair-hearings.md has "
+                                            "paragraph 2 at grade 17.0, over the ceiling of 12.0")
+    def test_a_sentence_over_30_words_is_reported_as_pages_that_cannot_be_made(self):
+        # 31 words, 38 syllables, 1 sentence, naming no row: 0.39 * 31 + 11.8 * 38 / 31 - 15.59 = 10.9645.
+        sentence = ("The time to answer runs for 30 days from the day the notice is sent, and in that time a person "
+                    "may send to the state what it asks them for.")
+        result = self.check_with_orientation(sentence)
+        self.assertFails(result, REVIEW, 0, "the review pages cannot be made: the orientation of fair-hearings.md has "
+                                            "a sentence of 31 words, over the limit of 30: " + sentence)
 class WritesNothingTest(unittest.TestCase):
     """The checker compares in memory: it neither makes docs/review/ nor changes a page in it."""
     def test_an_absent_docs_review_is_left_absent(self):

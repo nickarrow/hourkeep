@@ -19,7 +19,7 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.6a What a person sends, and when the state may ask for it
 - [x] 2.6c What a person may be asked for
 - [x] 2.11a Plain questions and summaries for the open questions
-- [ ] 2.11b The review pages' orientations, at grade 12 at most
+- [x] 2.11b The review pages' orientations, at grade 12 at most
 - [ ] 2.6b The state's data sources and its verification plan
 - [ ] 2.6d How each activity and exclusion is verified
 - [ ] 2.8 Outreach, and what states report to CMS
@@ -16259,8 +16259,20 @@ Still unverified:
   answers and the three wording choices, and accepted the three fields over 12. No person has read the other 146
   fields.
 - The owner's read of the plain layer as a whole, which by his answer comes after the merge and before the push.
+  (Added 2026-12-17: after the merge as ea32ff1 and before the push, the orchestrator asked the owner to read
+  docs/review/open-questions.md, and he answered, in the turn whose first clock reading was 22:56:24 UTC on 2026-12-17,
+  "I have scanned the open questions doc and these are now good. I'll be personally going through them in more depth to
+  see if I can actually answer these, but they are now written well. THe commit message is good to. Proceed. Ping me if
+  you need me." (his spelling); decided by the owner.)
 - Whether a browser on github.com lands on the 79 explicit anchors and the 2 title headings. The Markdown API is not
   github.com's file view, and the page has changed since its one call.
+  (Added 2026-12-17: after the push of 3695de3..ea32ff1 at 23:00:45 UTC on 2026-12-17, the orchestrator tested 4
+  targets on github.com in Chromium, not signed in, from 23:02:49 to 23:04:28 UTC: an orientation link to each of the
+  2 title headings, an orientation link to an explicit anchor, and a title's explicit anchor typed as an address. Each
+  landed on its question's heading, so the fallback of decision record 0028 is not needed. A `name` anchor on another
+  public README, probed for that fallback, landed too. Not tested: the other 77 of the 79 explicit anchors, the other
+  64 of the 67 orientation links, a signed-in view, Safari or Firefox, and the repository's landing page, where
+  relative links resolve differently.)
 - Both full suites after the hand fixes of 03:05 UTC and the owner's three choices of 15:24 UTC, and the checker under
   3.14.6 after 15:24. The final checks before the commit run them.
 - The 0023 sweep over the lines changed after the fix loop's run of it: the hand fixes, the three choices and this
@@ -16612,7 +16624,20 @@ docs/decisions`, since 0028 is untracked and its hash checks it, and the word "n
 - The ceiling held by a check, its tests written first: an orientation over grade 12.0 stops the build, and the
   checker reports that the generator cannot make the pages. Whether a sentence limit applies too is decided after one
   orientation is tried, and recorded here with the owner's answer.
-- The Formats' paragraph on orientations (`design.md:751` to `:768`) gains, with its dated mark, the ceiling and how
+  (Added 2026-12-17: the trial was mandatory-exceptions-and-short-term-hardship, taken from grade 17.0, 859 words and
+  26 sentences, the longest 108 words, to grade 10.5, 997 words and 59 sentences, the longest 29 words. Four options
+  were put to the owner: no limit, 22 words, 30 words, or an aim in the Formats judged by review. The orchestrator
+  recommended 30 words, and the owner answered, in the turn whose first clock reading was 23:40:31 UTC on 2026-12-17,
+  "go with your recommendation, that is good. keep going". So the limit is 30 words a sentence, by the measure's
+  count with each identifier counted as one word, in every orientation, and a sentence of more than 30 words stops the
+  generator, as a grade over 12.0 does; decided by the owner.)
+  (Added 2026-12-18: the review found 20 paragraphs in 6 orientations over grade 12.0 while each orientation passed as a
+  whole. Two ways were put to the owner: keep the whole orientation as the unit, or hold each paragraph to the ceiling
+  as well; the orchestrator recommended each paragraph. The owner answered, in the turn whose first clock reading was
+  18:30:50 UTC on 2026-12-18, "go with B." So every paragraph of every orientation is held to grade 12.0 as well as the
+  whole, by the same measure, a paragraph over it stops the generator as an orientation over it does, and the script of
+  How you know it worked prints each paragraph's grade; decided by the owner.)
+- The Formats' paragraph on orientations (`design.md:753` to `:780`) gains, with its dated mark, the ceiling and how
   identifiers are counted.
 - The review pages regenerated.
 
@@ -16658,6 +16683,873 @@ orientation.
 with that? Then help me take stock of where we are, both for the readability of content, as well as general increment
 work.", so 2.11b holds the orientations to the ceiling of decision record 0028 and is built after 2.11a and before 2.6b;
 decision record 0028.)
+(Added 2026-12-17: after 2.11a merged as ea32ff1, the owner ended his read of its plain layer, in the turn whose first
+clock reading was 22:56:24 UTC on 2026-12-17, with "Proceed. Ping me if you need me.", which the orchestrator read as
+his go for 2.11b and not as the word to push. In his next turn, whose first clock reading was 23:00:38 UTC, he wrote
+"sorry, you can push. And then keep going though, ping me if you need me.", and 2.11a was pushed at 23:00:45 UTC;
+decided by the owner.)
+
+### Done, 2026-12-18
+
+In plain words. Increment 2.11b rewrote the opening paragraphs of the 10 review pages that have them, the
+orientations, so that each one, and each of its paragraphs, reads at grade 12.0 or below by the measure decision record
+0028 gives the open questions' plain fields, with each row identifier counted as one word of one syllable. All 10
+run from grade 8.8 to 11.4, where main's ran from 10.5 to 22.0, and no sentence in them is over 30 words. Each
+orientation names the same rows and the same open questions as on main, in the same order. Whether each sentence says
+only what its rows say was read by the review, sentence by sentence against the rows, and its fixes are listed below.
+The generator refuses to build a page whose orientation or any of its paragraphs is over grade 12.0, or that holds
+a paragraph with no words or a sentence of more than 30 words. The owner chose the 30 words after the trial and the
+paragraph ceiling after the review. This summary follows 2.11a's owner's call 7, which he has not answered; he may have
+it taken out.
+
+For the owner, a reading route:
+- His calls first, under "The owner's calls" near the end: the push, then the others.
+- Then the pages, each topic page's orientation at its top in `docs/review/`, in the order the start-here list and the
+  plan name them: `who-the-requirement-applies-to.md`, `medically-frail-or-special-medical-needs.md`,
+  `mandatory-exceptions-and-short-term-hardship.md`, `work-service-programs-and-school.md`,
+  `which-months-and-when-it-starts.md`, `renewals-every-6-months.md`, `income-and-seasonal-work.md`,
+  `household-income.md`, `how-the-state-verifies.md` and `what-a-person-may-be-asked-for.md`. The first two changed
+  only where a sentence ran over 30 words. The longest are renewals (2,713 words) and household income (2,250).
+- Then "Plain words chosen for a rule's term", which is where 2.11a's review found meaning drift.
+- The trial and his two answers are under "What carries each of the Delivers"; both are settled.
+
+Where it ended, each count by script over the working tree on 2026-12-18 at 20:08 UTC by `date -u`, on the branch
+readability-2.11b-orientations, uncommitted on main at ea32ff1. The figures come from an inline Python script that
+imports `measure_counting_identifiers`, `words` and `split_sentences` from `scripts/corpus_check/reading_level.py`,
+splits paragraphs on a blank line as the generator does (`scripts/review_pages/pages.py:95`), and reads main's
+`ORIENTATION` from `git show main:scripts/review_pages/constants.py`:
+- Orientations: 10, as on main. Words 13,787 (main's 12,554); sentences 871 (main's 458); paragraphs 72 (main's 69,
+  renewals going from 11 to 14).
+- Grades whole: 8.8 to 11.4 (main's 10.5 to 22.0, 8 of 10 above 12.0). By paragraph: 6.7 to 12.0 rounded, 6.7262 to
+  12.0413 unrounded, 0 over 12.0 as the check rounds (main's paragraphs 8.3 to 42.7, 57 of 69 over).
+- Sentences over 22 words: 117 (main's 270); over 25: 38 (main's 215); over 30: 0 (main's 146). The longest is 30 words
+  (main's 108).
+- Kept: 235 row identifiers, 231 distinct within their orientations, and 67 "open question", each orientation's equal to
+  main's. `measure-orientations.py --compare` (scratch, run at 20:08:30 UTC under `/usr/bin/python3`) printed "No
+  difference: identifier sets, 'open question' counts, ORIENTATION_QUESTIONS and START_HERE are main's." and exited 0.
+- Tests: 555 by `grep -c "def test_"` over `tests/*.py`, main's 536, so 19 new: `tests/test_reading_level.py` 10 to 17,
+  `tests/test_review_orientation.py` 10 to 19, `tests/test_review_check.py` 11 to 14. The full suites last ran in the
+  fix loop, before the hand fixes; the final checks before the commit run them again.
+- Files: 20 tracked files changed against main and none added, by `git diff main --numstat` and `git status --short`:
+  `scripts/review_pages/constants.py` (903 added, 844 removed), `scripts/review_pages/pages.py` (28, 4),
+  `scripts/review_pages/__init__.py` (4, 2), `scripts/corpus_check/reading_level.py` (25, 2),
+  `tests/test_reading_level.py` (90, 0), `tests/test_review_orientation.py` (80, 4), `tests/test_review_check.py` (39,
+  0), `tests/test_review_pages.py` (2, 2), `docs/epics/0001-policy-corpus/design.md` (19, 7), this plan (31, 1 before
+  this entry), and the 10 topic pages, each changed in its orientation alone: household-income (8, 8),
+  how-the-state-verifies (11, 11), income-and-seasonal-work (6, 6), mandatory-exceptions-and-short-term-hardship (4, 4),
+  medically-frail-or-special-medical-needs (1, 1), renewals-every-6-months (17, 11), what-a-person-may-be-asked-for
+  (13, 13), which-months-and-when-it-starts (10, 10), who-the-requirement-applies-to (1, 1) and
+  work-service-programs-and-school (4, 4). Nothing under `docs/domain/`, `.kiro/` or `docs/decisions/` changed, nor
+  `docs/content-standard.md`.
+
+Each orientation on main and on the branch, by the same script. "Highest paragraph" is the paragraph with the highest
+grade, unrounded, by its number on the branch:
+
+| Orientation | Grade | Highest paragraph | Words | Sentences | Longest | Paragraphs |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| who-the-requirement-applies-to | 10.5 to 8.8 | p1 8.8178 | 52 to 51 | 3 to 4 | 37 to 18 | 1 |
+| medically-frail-or-special-medical-needs | 11.3 to 9.3 | p1 9.2658 | 197 to 208 | 10 to 14 | 38 to 22 | 1 |
+| mandatory-exceptions-and-short-term-hardship | 17.0 to 10.5 | p4 12.0413 | 859 to 1,000 | 26 to 59 | 108 to 29 | 4 |
+| work-service-programs-and-school | 15.4 to 10.4 | p4 11.8007 | 693 to 751 | 23 to 43 | 59 to 26 | 4 |
+| which-months-and-when-it-starts | 16.2 to 11.2 | p7 11.9243 | 1,820 to 1,991 | 63 to 120 | 76 to 30 | 10 |
+| renewals-every-6-months | 22.0 to 11.4 | p3 12.0371 | 2,427 to 2,713 | 56 to 165 | 99 to 30 | 11 to 14 |
+| income-and-seasonal-work | 15.5 to 10.3 | p5 11.9022 | 1,056 to 1,169 | 37 to 74 | 60 to 30 | 6 |
+| household-income | 13.9 to 11.0 | p7 11.9798 | 2,114 to 2,250 | 89 to 140 | 39 to 30 | 8 |
+| how-the-state-verifies | 14.7 to 11.1 | p4 11.9928 | 1,825 to 1,986 | 87 to 134 | 46 to 29 | 11 |
+| what-a-person-may-be-asked-for | 15.6 to 11.0 | p9 12.0132 | 1,511 to 1,668 | 64 to 118 | 40 to 29 | 13 |
+
+Three paragraphs pass only by rounding, since the check rounds to one decimal as the plain fields' does (D7 (a)):
+mandatory exceptions p4 (12.0413), renewals p3 (12.0371) and what a person may be asked for p9 (12.0132). A later edit
+to any of them needs measuring. Main's highest paragraph was renewals p1 at 42.6867; its lowest, how the state verifies
+p5 at 8.2636. The branch's lowest is mandatory exceptions p1 at 6.7262.
+
+Against "How you know it worked" in 2.11b's section, item by item:
+- The check's tests fail before the code and pass after, and the checker exits 0 under both Pythons. Observed in three
+  rounds. The measure item's 7 tests, against 2.11a's `reading_level.py`: `-p test_reading_level.py` ran 17 tests with
+  9 errors under each Python, every one an AttributeError for `measure_counting_identifiers`; after the code, 17, OK.
+  The check item's 7 tests, against 2.11a's generator: `-p test_review_orientation.py` ran 16 with failures=2 (the
+  over-ceiling and over-limit tests, "ValueError not raised") and `-p test_review_check.py` 12 with failures=1 (the
+  checker printed "the page differs" with no "cannot be made"), the same under `/usr/bin/python3` (3.9.6) and
+  `/opt/homebrew/bin/python3` (3.14.6). So 3 of the 7 failed first and 4 passed, as they assert a pass or the old
+  messages; reviewer 2's reruns found that each of the 4 catches a wrong check by mutation (`>=` against the ceiling,
+  an unrounded grade, measuring by letters, `>=` against the limit). The generator item of the fix loop wrote 5 tests
+  for the paragraph ceiling and the empty paragraph, and before its code `test_review_orientation test_review_check`
+  ran 33 under 3.9.6 with failures=3 and errors=1: the paragraph-over test, the no-words test's two subtests (one
+  "ValueError not raised", one ZeroDivisionError) and the checker's paragraph test. The 2 that passed assert a pass or a
+  check that already existed. After the code, 50 tests in the three modules, OK, under each Python; two mutations, the
+  paragraph loop and the no-words loop removed, each failed the tests that name them. Before code was run under 3.9.6
+  only in that round. The full suites, in the fix loop's final-checks: `Ran 555 tests`, `OK`, under 3.9.6 from 19:28:03
+  to 19:34:12 UTC and under 3.14.6 from 19:34:16 to 19:45:05 UTC. After the hand fixes, the three changed modules ran
+  50 tests, OK, under each Python, and `scripts/check-corpus.py` exited 0 under each: "Checked 583 rows (0 say
+  Verified: no, 0 verified by a person), 156 sources, 10 state facts (2 marked not published), 3 warnings, 583 skill
+  items." The 3 warnings are main's, the plain questions the owner accepted on 2026-12-17 (`open-questions.md:587`
+  grade 12.3, `:3020` 12.8, `:3425` 12.5).
+- A script prints each orientation's grade, words and sentences, every grade at or below 12.0. `measure-orientations.py`
+  prints each orientation whole and does not print paragraphs (Opus fix check 9, red team 14). The paragraph grades
+  were printed by the fix loop's `final_checks.py` under 3.9.6, by the hand fixes' run of `reading_level.py`, and for
+  this entry by the inline script described above; the table gives its figures. The generator measures every
+  paragraph on every build, and `/usr/bin/python3 scripts/build-review-pages.py` after the hand fixes printed "Wrote 14
+  review pages in docs/review/.", so no paragraph is over the ceiling.
+- A script compares each orientation's identifiers and question titles with main's and names any difference. "No
+  difference", above, at 20:08:30 UTC, and at 17:07:24 UTC under both Pythons with identical output, before the review.
+  Each orientation's titles in order equal main's by `diff`. Reviewer 4 found the identifier sequences and each
+  identifier's count equal too, and the fix loop's final-checks read the k-th "open question" against the k-th title
+  for all 67, the 5 sentences the loop changed by hand. No difference needed the owner's approval.
+- GitHub's Markdown API shows every orientation's links resolving. Run once, on 2026-12-18 from 17:09:07 to 17:09:17
+  UTC, before the review: one unauthenticated `POST https://api.github.com/markdown` per page, mode gfm, context
+  nickarrow/hourkeep, 12 pages, each `HTTP/2 200`, `X-RateLimit-Remaining` 59 down to 48. The `X-GitHub-Request-Id`s:
+  household-income E974:FF9F9:28BA30F:74F331E:6B2568B4, how-the-state-verifies E976:19A94B:1CA05:512C7:6B2568B5,
+  income-and-seasonal-work E979:365845:2A30682:790E1B9:6B2568B5, mandatory-exceptions-and-short-term-hardship
+  E97A:28205A:2BB65F8:7D3F58F:6B2568B6, medically-frail-or-special-medical-needs E97B:1640FB:2F57CC4:884855F:6B2568B7,
+  renewals-every-6-months E97E:6308:2C21838:7F23715:6B2568B8, what-a-person-may-be-asked-for
+  E981:19A94B:1DB4C:54389:6B2568B8, which-months-and-when-it-starts E982:3DB768:2BD2586:7DF2036:6B2568B9,
+  who-the-requirement-applies-to E985:84DBB:29F526B:788D01E:6B2568BA, work-service-programs-and-school
+  E986:21C581:2825A71:7355F11:6B2568BB, open-questions E987:184F00:286F7:7369C:6B2568BC and notices-and-fair-hearings
+  E989:27B95B:2AA9DEA:7A9DC51:6B2568BD. The orientations held 302 links: 235 to rows, 25 of them on another topic page,
+  and 67 to open questions. A row link counted as resolved when the target page's rendered HTML held an `h3` whose text
+  `heading_anchor` (`scripts/review_pages/links.py`) makes into the identifier, since the API gives headings no id:
+  235 of 235. A question link counted as resolved by `id="user-content-<anchor>"`: 65 of 67, the other 2 by an `h3`
+  whose text makes the anchor, the hold harmless begin question (from which months) and the veterans work program
+  question (from work), both of which landed in the browser test of 2026-12-17. The fix loop changed words and no link:
+  its final-checks compared every built orientation's links with main's, target for target and in order, 0 missing,
+  and the hand fixes changed no link. The API was not run again after the fix loop.
+- No fresh-session test. None was run, as planned. Red team 15 notes that a session maintaining the corpus can read
+  the orientations, since the skill's watch list names them as a place a ruling could change, though no answer to a
+  person is routed through them. Its proposed test is among the owner's calls.
+- The full review: under "The review", below.
+
+The three docket and watch checks, under decision record 0007 and the orchestrator's rulings G1 and G2. The dockets
+were read through CourtListener's search API v4 by the helper `.agents/docket-check/recap.py`, Massachusetts v. Oz as
+docket_id 73546826 and Taylor v. Kennedy as 74813673; the Federal Register through
+`https://www.federalregister.gov/api/v1/documents.json?per_page=100&order=newest`. Times are UTC.
+- The first, wf_1d0e860a71e1b3c9, run before 2.11a's commit, 2026-12-17 from 15:25:39 to 15:42:49, its queries from
+  15:26:00 to 15:40:22; it stood for edits begun by 2026-12-18T03:25Z. 15:26:00 to 15:29:30, Massachusetts v. Oz none
+  past entry 151 and Taylor v. Kennedy none past 88 (`entry_date_filed:[2026-12-10 TO *]` answered 429 twice, then none
+  at 15:29:26), the orders query 39 entries, all procedural. 15:29:57 to 15:31:14, appeals none; controls `court_id:mad`
+  1, `ca1 Massachusetts` 55, `ca4 Taylor` 106. 15:31:46 and 15:31:49, the feeds unchanged. 15:32:34 to 15:33:52,
+  medicaid.gov: one new item, the MAGI verification plan supplement, 2.6b's. 15:34:40 to 15:35:19, the Federal Register
+  from 2026-12-16, nothing a watch item names. 15:35:43 to 15:38:16, Colorado, no adoption of MSB 26-03-02-B.
+  15:38:49 to 15:40:14, CCF version 3, HFMA's tally a lead only, eCFR, the FAQs, the wftca PDFs, GovInfo and IRS
+  unchanged.
+- The second, wf_045b004ac622ef1d, 2026-12-18 from 01:30:56, its queries from 01:31:12 to 01:46:07; under G1 (01:48:15)
+  it stood for edits begun by 13:30Z. 01:31:12 to 01:31:30, Massachusetts v. Oz `entry_number:[152 TO 999]` and
+  `entry_date_filed:[2026-11-07 TO *]` none, controls 149 to 151 as before. 01:31:35 to 01:34:10, Taylor v. Kennedy
+  `entry_number:[89 TO 999]` none, `entry_date_filed:[2026-12-10 TO *]` 429 twice then none (again at 01:34:04, none),
+  controls 86 to 88.3, `(ORDER OR Opinion OR Memorandum)` 37 entries, all procedural. 01:34:18 to 01:37:34, appeals:
+  `court_id:ca1 AND caseName:(Massachusetts AND Oz)` 0, ca1 and ca4 Taylor and Kennedy 0 and 1 unrelated (No. 23-2298),
+  controls as before. 01:38:48 and 01:38:49, the feeds at their sizes. 01:39:17 to 01:41:09, medicaid.gov's three
+  pages, its 34 linked documents and the 12 stored sources: nothing new. 01:41:49 to 01:42:31, the Federal Register
+  from 2026-12-17 by agency and term, 113 documents read by title, public inspection: no watched rule. 01:42:52 to
+  01:43:58, Colorado: no adoption of 8.100's work requirements text. 01:44:39 to 01:46:03, CCF, eCFR, the wftca
+  documents, GovInfo and IRS unchanged. It found nothing new since 15:42:49 the day before.
+- The third, wf_88f814d45a369884, 2026-12-18 from 15:56:21, its queries from 15:56:43 to 16:12:52; under G2 (16:14:42)
+  it stands for edits begun by 2026-12-19T03:56Z. 15:56:43 to 16:00:09, Massachusetts v. Oz the same two queries none
+  (the date query timed out twice and answered none at 16:00:09), controls as before. 16:00:18 to 16:02:37, Taylor v.
+  Kennedy the same queries none, controls as before, the orders query 37. 16:03:07 to 16:04:33, appeals 0 and the
+  unrelated 1, controls as before. 16:05:47, the feeds unchanged. 16:06:29 to 16:07:31, medicaid.gov: nothing new.
+  16:08:11 to 16:08:37, the Federal Register from 2026-12-18: CMS 1, 2026-25840, an information collection notice on
+  survey forms; 104 documents read by title; no watched rule. 16:09:18 to 16:10:30, Colorado, no adoption. 16:11:05 to
+  16:12:52, CCF, eCFR, the wftca documents, GovInfo and IRS unchanged. It found nothing new since 01:46:07.
+
+Which items each stood for, by each item's begun time. The first stood for every build item through rewrite-5's edits:
+the measure (begun 2026-12-17 23:15:49), the trial (23:28:37), the record (23:41:13), rewrite-1 (23:44:16), rewrite-2
+(23:55:39), rewrite-3 (2026-12-18 00:08:30), rewrite-4 (01:30:34, after a first attempt at 00:17:35 that the eighth
+outage stopped with nothing changed) and rewrite-5 (01:50:12). The second, begun 22 seconds after rewrite-4, stood for
+no item that began after it: none began between 03:25Z and 13:30Z. rewrite-5's resumed part began at 15:56:23, after
+13:30Z, and ran on the orchestrator's instruction while the third check ran, making no tracked edit; G2 accepted it
+after the fact. The check item's first run blocked "docket" at 16:01:33 and changed nothing. G2 then covered the rest:
+the check item (16:15:43), the documents item (16:43:25), the final item (16:47:54), the review, the fix loop (18:54:35
+to 19:51:10), the hand fixes (about 20:04 to 20:05) and this entry. The fix loop's final-checks read `date -u` at
+19:27:02 before its edits, inside G2.
+
+The watch list, `.kiro/skills/medicaid-community-engagement/watch-list.md`, as the third check read it from main (748
+lines): no dated item came due since the first check, and no event item occurred. The next date is 2026-12-28, when the
+time to appeal Massachusetts v. Oz ends for any party unless a motion or another notice of appeal gives more (decision
+record 0014); it could change every row citing docket entry 148 or 147, the rows whose Notes say the court upheld §
+435.557(f)(1), (a)(vii) or (a)(viii), and the medically frail orientation. Then 2027-01-01, 2027-01-22, 2027-02-12,
+2027-03-31, 2027-04-29, 2027-06-30, 2028-01-01 and 2034-10-01. RECAP can lag the court's own docket, which none of the
+three checks read.
+
+What carries each of the Delivers:
+- Each orientation rewritten to grade 12.0 at most, about 10 the aim, each row identifier counted as one word of one
+  syllable. Carried by the values of `ORIENTATION` in `scripts/review_pages/constants.py`: the trial item took
+  mandatory-exceptions-and-short-term-hardship; rewrite-1 renewals-every-6-months; rewrite-2
+  work-service-programs-and-school and which-months-and-when-it-starts; rewrite-3 household-income; rewrite-4
+  how-the-state-verifies, and who-the-requirement-applies-to and medically-frail-or-special-medical-needs only where a
+  sentence ran over 30 words (D3); rewrite-5 what-a-person-may-be-asked-for and income-and-seasonal-work. The fix loop's
+  three orientation items then applied the review's fixes and reworded the 20 paragraphs over 12.0 under the owner's
+  (b), and the hand fixes changed 6 paragraphs after the fix checks. Every row an orientation names and every "open
+  question" in it stay, linked as on main, and `ORIENTATION_QUESTIONS` is unchanged, so nothing had to be put to the
+  owner for a dropped or moved one. The grades are in the table above.
+- The ceiling held by a check, its tests written first. `check_orientation` in `scripts/review_pages/pages.py:74` to
+  `:113`, after its 3 old checks, raises ValueError for a paragraph with no words, then for the whole orientation over
+  `ORIENTATION_GRADE_CEILING` (12.0, set from `PLAIN_GRADE_CEILING` so the two cannot drift, D6 (a)), then for each
+  paragraph over it, then for a sentence over `ORIENTATION_SENTENCE_MAX_WORDS` (30), each grade rounded to one decimal
+  as the plain fields' is (D7 (a)). The checker, with no change to its code, reports "the review pages cannot be made"
+  and the generator's message (`scripts/corpus_check/review.py:27` to `:29`). The sentence limit is recorded with the
+  owner's answer at `delivery-plan.md:16627` to `:16633`, and the paragraph ceiling with his second answer at `:16634`
+  to `:16639`, both "decided by the owner".
+- The Formats' paragraph on orientations, `design.md:753` to `:780`, gains the ceiling, the paragraph ceiling, the stop
+  on a paragraph with no word, the aim, the sentence limit and how identifiers are counted, with its dated mark at
+  `:772` to `:774`. Its "one paragraph held for its topic file", untrue on main where 8 of the 10 hold 4 to 13
+  paragraphs, reads "one or more paragraphs parted by blank lines", with a dated Corrected mark at `:756`, and its
+  "than the paragraph has" reads "than the orientation has", with one at `:767` (review R2-2, option A). The checker's
+  bullet (`:698` to `:702`, mark at `:701`) and the "Where things live" row for `scripts/corpus_check/` (`:114`) say
+  the same, each with a dated mark.
+- The review pages regenerated: the 10 topic pages, each changed in its orientation's lines and nowhere else, and
+  `notices-and-fair-hearings.md`, with no orientation, equal to main's, by the fix loop's final-checks against `git show
+  main:`.
+
+The measure, by the measure item. `scripts/corpus_check/reading_level.py` gains `measure_counting_identifiers(text,
+identifiers)`, which puts the one-syllable word "x" (`IDENTIFIER_STAND_IN`) in place of each `IDENTIFIER_SHAPED` match
+that is in `identifiers` and returns what `measure` returns for the result, and `grade_counting_identifiers`, that grade
+rounded to one decimal (D4 (a), D5 (a)). `measure`, `words`, `syllables`, `sentences`, `split_sentences`, `grade` and
+`ABBREV` are 2.11a's, unchanged. `CountingIdentifiersTest` in `tests/test_reading_level.py` holds the 7 tests, each
+figure worked by hand in a comment: no identifier measures as `measure` gives ("The cat sat. The dog ran.", -2.62);
+an identifier measures as "cat" in its place (-2.62 against 11.1467 by its letters); an identifier before a full stop
+ends its sentence, and one before a comma or in brackets counts alike (-1.45); a hyphenated word not among the
+identifiers, "self-attestation", is measured by its letters (13.1); a date, a docket number and 12-month count by
+their letters even when passed as identifiers, since the shape keeps them out (1.29); and the words of each sentence
+([3, 2]). The scratch script `measure-orientations.py` reproduced every figure of the plan and the brief on main's tree
+before any rewrite.
+
+The check, by the check item, and the paragraph checks, by the fix loop's generator item. The check item's 7 tests,
+6 in `tests/test_review_orientation.py` and 1 in `tests/test_review_check.py`: over the ceiling ("A synthetic
+orientation.", 17.0467, stops the build); at the ceiling (12.0375, rounded 12.0, passes); an identifier counted as one
+word (22.15 by letters, -1.45 counted, passes); one word over the limit (31 words, stops); at the limit (30, passes);
+the old checks first (3 subtests, each with its old message); and the checker's report, in process with
+`review_pages.ORIENTATION` patched ("docs/review/:0: the review pages cannot be made: the orientation of
+fair-hearings.md is at grade 17.0, over the ceiling of 12.0", exit 1). The fixture "A synthetic orientation." in
+`tests/test_review_pages.py`, at 17.0, became "A short orientation.", 9.2. The generator item's 5 tests: a paragraph
+over 12.0 stops the build though the whole is under; a paragraph with no words stops it, naming the paragraph (2
+subtests); paragraphs each under 12.0 pass; and through the checker, a paragraph over 12.0 and a sentence over 30
+words are each reported as pages that cannot be made (review R2-7, R2-9, R4-7). The failing runs before each code are
+under "How you know it worked".
+
+The trial, by the trial item. It rewrote mandatory-exceptions-and-short-term-hardship first (D1 (a)), with no sentence
+limit, and set the checklist to wait for the owner. Main's orientation, at grade 17.0, 859 words and 26 sentences, the
+longest 108 words, 16 over 22, 15 over 25 and 10 over 30:
+
+> This page holds the mandatory exceptions of 42 CFR 435.553 and the optional hardship exceptions for a short time of
+> 42 CFR 435.555. The page also holds the definitions the exceptions bring in, among them
+> inmate-of-a-public-institution-defined and public-institution-defined, and what CMS letter SHO 16-007 says about who
+> is an inmate.
+>
+> A mandatory exception covers a month at a time: the State must treat a person as having met the requirement for that
+> month, as mandatory-exception-deemed-to-have-met-the-requirement-for-the-month sets out. A person who meets one is
+> still an applicable individual, which is not the same as being excluded. The exceptions reach a month in which a
+> person was, for part or all of it, under 19, entitled to or enrolled for Medicare part A or enrolled for part B,
+> described in a mandatory coverage group, or a specified excluded individual, and a month in which, at any point in
+> the 3 months ending on its first day, they were an inmate of a public institution.
+>
+> The hardship exceptions apply only in a State that elects them, as state-may-elect-the-short-term-hardship-exception
+> sets out. The preamble reads the statute as not letting an electing State make one or only some of the events the
+> exclusive basis for the exception, in electing-state-offers-every-hardship-event, though some events need a request
+> from the State to CMS, and the preamble says an electing State need not request the unemployment event, as
+> high-unemployment-county-is-a-hardship-event sets out. A State must not apply them to a specified excluded
+> individual. The events reach part or all of a month. They are care such as a stay in a hospital, a nursing facility,
+> an intermediate care facility for individuals with intellectual disabilities or a psychiatric hospital, or services
+> that prevent such a stay; living in a county with an emergency or disaster the President declared under the National
+> Emergencies Act or the Stafford Act, or with an unemployment rate at or above the lesser of 8 percent or 1.5 times
+> the national rate, as CMS determines on the State's request; and travel by the person or their dependent outside
+> their community for an extended period, for medical care, not available there, for a serious or complex medical
+> condition. A dependent here may be a minor child living with the person, a tax dependent of any age, or a person for
+> whom a court appointed them guardian, as hardship-dependent-minor-child-living-with-the-individual and the two rows
+> after it set out. For a stay or travel, the person or someone acting for them asks for the exception, and the State
+> must say how and by when to ask, decide in a timely way, give notice of its decision and the anticipated date a
+> granted exception ends, and allow an appeal of an adverse decision. Before asking the person for more, the State
+> must try the reliable information available to it. For a county event, the State applies the exception without a
+> request, as county-hardship-exception-applied-automatically sets out.
+>
+> Whether enrolling in part B only for coverage of immunosuppressive drugs counts for the Medicare exception is an
+> open question. Which places are not public institutions is another open question, since the rule, its preamble and
+> the letter name different places. Whether the letter's readings, written for the Medicaid payment exclusion, decide
+> who is an inmate where they go beyond the rule is a third open question. What defines the publicly operated
+> community residence that the rule leaves out of public institution is a fourth open question. The statute's event is
+> living in a county with an emergency the President declared under the National Emergencies Act, and the rule adds
+> that the exception exists when the emergency affects people's ability to meet the requirement in the area. The
+> preamble reads the statute's events as describing circumstances that affect a person's ability to meet the
+> requirement, and rests the test on CMS's authority to set standards for the States' procedures, so whether that
+> test, as the preamble reads the statute, is within the statute's event is an open question. The rule has the State
+> notify CMS of an exception for a national emergency and CMS review its use, and the preamble speaks of areas where
+> CMS has approved one, so whether CMS must approve it before the State applies it is another open question. What
+> becomes of the months a State has deemed met, if CMS finds its use of that exception did not comply, is an open
+> question too. The rule defines a tax dependent by section 152 of the Internal Revenue Code and by a deduction for a
+> personal exemption, and whether the clause on the deduction adds a condition while the exemption amount is zero is
+> another open question. Whether a minor child away from home for medical care is still living with the person, for
+> the travel hardship, is an open question as well. Until when a State may accept other information on a dependent's
+> relationship, when documentation is reasonably available, is a last open question here, since the rule allows it
+> before January 1, 2028 and the preamble's passage on the travel hardship says through January 31, 2027. Whether a
+> person met an exception, and for which months, is the agency's determination.
+
+The trial's, as it stands after the review, at grade 10.5, 1,000 words and 59 sentences, the longest 29 words, 6 over
+22, 5 over 25 and 0 over 30. Sentences 21 and 29 are the fix loop's (R1b-16, R1b-5); the rest are as the trial placed
+them:
+
+> This page holds the mandatory exceptions of 42 CFR 435.553. It also holds the optional hardship exceptions for a
+> short time of 42 CFR 435.555. It holds the definitions the exceptions bring in, among them
+> inmate-of-a-public-institution-defined and public-institution-defined. And it gives what CMS letter SHO 16-007 says
+> about who is an inmate.
+>
+> A mandatory exception covers a month at a time. For that month, the State must treat a person as having met the
+> requirement, as mandatory-exception-deemed-to-have-met-the-requirement-for-the-month sets out. A person who meets
+> one is still an applicable individual, which is not the same as being excluded. The exceptions reach a month in
+> which, for part or all of it, a person was in one of four groups. Two groups are being under 19 and being entitled
+> to or enrolled for Medicare part A, or enrolled for part B. The other two are being described in a mandatory
+> coverage group and being a specified excluded individual. The exceptions also reach a month if, at any point in the
+> 3 months ending on its first day, a person was an inmate of a public institution.
+>
+> The hardship exceptions apply only in a State that elects them, as state-may-elect-the-short-term-hardship-exception
+> sets out. The preamble reads the statute on the events, as electing-state-offers-every-hardship-event sets out. By
+> that reading, an electing State may not make one or only some of the events the exclusive basis for the exception.
+> Some events, though, need a request from the State to CMS. The preamble says an electing State need not request the
+> unemployment event, as high-unemployment-county-is-a-hardship-event sets out. A State must not apply the hardship
+> exceptions to a specified excluded individual. The events reach part or all of a month. One is care such as a stay
+> in a hospital or a nursing facility. A stay in an intermediate care facility for individuals with intellectual
+> disabilities or a psychiatric hospital is such care too. Services without which such a stay would likely follow also
+> count as this event. Another is living in a county with an emergency or disaster the President declared. It must
+> have been declared under the National Emergencies Act or the Stafford Act. Another is living in a county with high
+> unemployment, as CMS determines on the State's request. The county's unemployment rate must be at or above the
+> lesser of 8 percent or 1.5 times the national rate. The last is travel by the person or their dependent outside
+> their community for an extended period. The travel is for medical care, not available there, for a serious or
+> complex medical condition. A dependent here may be a minor child living with the person, or a tax dependent of any
+> age. A dependent may also be someone for whom a court appointed the person guardian. The rows on dependents are
+> hardship-dependent-minor-child-living-with-the-individual and the two after it. For a stay or travel, the person or
+> someone acting for them asks for the exception. For those two events, the State must say how and by when to ask, and
+> must decide in a timely way. For those two events, the State must also give notice of its decision and the
+> anticipated date a granted exception ends. For those two events, it must allow an appeal of an adverse decision too.
+> For a stay or travel, before asking the person for more, the State must try the reliable information available to
+> it. For a county event, the State applies the exception without a request, as
+> county-hardship-exception-applied-automatically sets out.
+>
+> Whether a person enrolled in part B only for coverage of immunosuppressive drugs is enrolled for benefits under part
+> B, for the Medicare exception, is an open question. Which places are not public institutions, for the inmate
+> exclusion and the exception for the months after release, is another open question. The rule, its preamble and the
+> letter name different places. The letter's readings were written for the Medicaid payment exclusion. Whether they
+> decide who is an inmate for the inmate exclusion and that exception, where they go beyond the rule, is a third open
+> question. What defines the publicly operated community residence that the rule leaves out of public institution is a
+> fourth open question. The rule cites a section for it that eCFR holds no version of. The statute's event is living
+> in a county with an emergency the President declared under the National Emergencies Act. The rule adds that the
+> exception exists when the emergency affects people's ability to meet the requirement in the area. The preamble reads
+> the statute's events as describing circumstances that affect a person's ability to meet the requirement. The
+> preamble rests the test on CMS's authority to set standards for the States' procedures. Whether that test, as the
+> preamble reads the statute, is within the statute's event is an open question. The rule has the State notify CMS of
+> an exception for a national emergency, and has CMS review its use. The preamble speaks of areas where CMS has
+> approved one. Whether CMS must approve it before the State applies it is another open question. What becomes of the
+> months a State has deemed met, if CMS finds that exception did not meet the test of the emergency's effect, is an
+> open question too. The rule defines a tax dependent by section 152 of the Internal Revenue Code and by a deduction
+> for a personal exemption. Whether the clause on the deduction adds a condition while the exemption amount is zero is
+> another open question. Whether a minor child away from home for medical care is still living with the person, for
+> the travel hardship, is an open question as well. Until when a State may accept other information to verify a
+> dependent's relationship for the travel hardship, when documentation is reasonably available, is a last open
+> question here. The rule allows it before January 1, 2028. The preamble's passage on the travel hardship says through
+> January 31, 2027. Whether a person met an exception, and for which months, is the agency's determination.
+
+The trial's map, as its done_note gives it, read again only where a finding turned on a sentence. Main's sentences, M1
+to M26 by `split_sentences`, to the new sentences, 1 to 59, that carry them: M1 to 1 and 2; M2 to 3 and 4; M3 to 5 and
+6; M4 to 7; M5 to 8 to 11; M6 to 12; M7 to 13 to 16; M8 to 17; M9 to 18; M10 to 19 to 27; M11 to 28 to 30; M12 to 31 to
+34; M13 to 35; M14 to 36; M15 to 37; M16 to 38 and 39; M17 to 40 and 41; M18 to 42 and 43; M19 to 44 and 45; M20 to 46
+to 48; M21 to 49 to 51; M22 to 52; M23 to 53 and 54; M24 to 55; M25 to 56 to 58; M26 to 59. None is unmapped, and main's
+4 paragraphs stand: 1 to 4, 5 to 11, 12 to 36 and 37 to 59. Each new sentence to what it restates, titles numbered as
+`ORIENTATION_QUESTIONS` orders them: 1, the topic file's opening and
+mandatory-exception-deemed-to-have-met-the-requirement-for-the-month; 2 and 12, state-may-elect-the-short-term-hardship-
+exception; 3, inmate-of-a-public-institution-defined and public-institution-defined; 4, the CMS SHO 16-007 rows; 5,
+the deemed row and deemed-only-for-the-months-an-exception-is-met; 6 and 8, the deemed row; 7,
+specified-excluded-individuals-are-not-deemed-compliant; 9, the under-19 and Medicare part A or B rows; 10, the
+mandatory coverage group and specified excluded individual rows; 11, inmate-in-the-3-months-before-the-month-is-a-
+mandatory-exception; 13 to 15, electing-state-offers-every-hardship-event, with 15 also the high-unemployment row and
+stafford-act-exception-extended-where-barriers-persist; 16, the high-unemployment row's Note; 17,
+hardship-exception-not-applied-to-specified-excluded-individuals; 18 and 31, hardship-event-for-part-of-a-month-subject-
+to-request, with 31 also individual-acting-on-behalf-defined; 19 and 20, the hospital, nursing facility, ICF or
+psychiatric stay row; 21, noninstitutional-services-that-prevent-a-stay-are-a-hardship-event; 22 and 23, the declared
+emergency row; 24 and 25, the high-unemployment row; 26 and 27, travel-for-medical-care-is-a-hardship-event; 28 to 30,
+the three hardship-dependent rows; 32, the notice of how and by when to ask and the timely process rows; 33,
+notice-of-the-hardship-determination-and-end-date; 34, appeal-of-an-adverse-hardship-determination; 35,
+hardship-stay-or-travel-verified-first-from-reliable-information; 36, county-hardship-exception-applied-automatically
+and no-request-needed-for-county-hardship-events; 37, title 1 and the Medicare row; 38 and 39, title 2, its Why it is
+open and Sources, and public-institution-defined's Note; 40 and 41, title 3; 42 and 43, title 4 and
+publicly-operated-community-residence-defined; 44 to 48, title 5, its Summary and fields, the declared emergency row,
+national-emergency-must-affect-ability-to-meet-the-requirement and the topic file's conflict prose; 49, the two rows on
+notifying CMS and CMS's review; 50 and 51, title 6 and county-hardship-exception-applied-automatically's Note; 52, title
+7 and cms-reviews-national-emergency-exceptions; 53 and 54, tax-dependent-defined and title 8; 55, title 9 and the
+minor child row; 56 to 58, title 10, its Summary and Source, and the two rows on verifying a dependent's relationship;
+59, the deemed row's Note and the topic file's opening.
+
+What the trial added at a cost in grade, 138 words more than main's before the review: title limits main's question
+sentences lacked, so each sentence naming a question keeps every limit of its title (title 1, "is enrolled for
+benefits under part B", where main said "counts"; titles 2 and 3, "for the inmate exclusion and the exception for the
+months after release"; title 4, the section "eCFR holds no version of"; title 7, "did not meet the test of the
+emergency's effect"; title 10, "to verify" and "for the travel hardship"); "For those two events" or "For a stay or
+travel" opening each of 31 to 35, so main's M12 condition reaches every short sentence; and 11 kept whole at 28 words.
+It tried 6 wordings, from 9.9 to 11.1. W6 kept every sentence at 22 words or fewer, at 9.9, only by moving a title's
+subject or limit into the sentence before the one naming the question, 5 times, and by splitting 11 so that its first
+half, read alone, reaches any month after time as an inmate. It was not placed.
+
+The owner's answer on the sentence limit. Put to him on 2026-12-17 at about 23:40 UTC, at the top of a message, with
+the figures above, a paragraph before and after, and four options: (a) no sentence limit; (b) 22 words, with 250 of
+the 7 later orientations' 419 sentences over it; (c) 30 words, just over the trial's longest sentence, with 132 of the
+419 over it and 4 sentences in the 2 orientations D3 leaves; (d) an aim in the Formats judged by review. The
+orchestrator recommended (c). He answered, in the turn whose first command's `date -u` printed 2026-12-17T23:40:31Z, "go
+with your recommendation, that is good. keep going". So the limit is 30 words a sentence in every orientation, and the
+trial's words stood as placed; decided by the owner.
+
+The owner's answer on the unit of the ceiling. Red team 7 and reviewer 2's note 10 found 20 paragraphs in 6
+orientations over grade 12.0 while each orientation passed whole. Put to him on 2026-12-18 at about 18:10 UTC: (a) keep
+the whole orientation as the unit, as the Formats said, and list the 20 here; (b) hold each paragraph to 12.0 as well,
+with about 20 more rewrites and the check measuring each paragraph. The orchestrator recommended (b). He answered, in
+the turn whose first command's `date -u` printed 2026-12-18T18:30:50Z, "go with B."; decided by the owner. The 20,
+each before the fix loop and after it, by the inline script against the fix loop's saved copy of the branch before it:
+which months p6 12.2 to 10.5, p7 13.4 to 11.9, p9 13.0 to 11.7, p10 12.3 to 11.9; renewals p2 12.2 to 12.0, p3 12.5 to
+12.0, p4 12.2 to 11.9, p5 13.6 to 11.9, p13 14.2 to 11.3; income p5 13.4 to 11.9; household p7 12.7 to 12.0; how the
+state verifies p3 12.7 to 11.8, p4 13.6 to 12.0, p6 13.5 to 11.8, p8 13.5 to 11.8; what a person may be asked for p4
+13.8 to 11.9, p5 13.7 to 11.8, p7 13.8 to 11.7, p8 13.0 to 11.9, p9 13.4 to 12.0. The whole grades fell with them:
+which months 11.8 to 11.2, renewals 11.6 to 11.4, income 10.5 to 10.3, household 11.1 to 11.0, how the state verifies
+11.8 to 11.1, what a person may be asked for 11.8 to 11.0.
+
+The other rewrites' maps, counted here and not copied (D12 (a)). Each item's done_note gave every new sentence, quoted
+in full, with the rows or the open question it restates, and every one of main's sentences with the new sentences
+that carry it. Those maps are of the build, before the review; the review's changes to each orientation follow its
+count, as blocks of the fix loop's words, each a run of whole sentences replaced, 72 in all, 51 of them carrying a (b)
+paragraph and 32 a finding.
+- renewals-every-6-months (rewrite-1): 156 sentences from main's 56, all 56 carried; 4 rest on a row's Note or the
+  topic file's prose rather than a Rule (M1, M9, M16 and the second half of M39). Main's paragraph 9 split into 2 and 10
+  into 3, so 11 became 14 (D9 (b)). The review: 15 blocks, for L-2, L-3, L-6, R1a-1, R3-3, R4-3, R4-6 and (b) p2 to p5
+  and p13; then hand fixes in p3 and p5. 165 sentences.
+- which-months-and-when-it-starts (rewrite-2): 108 from 63, all carried; M1 to M3, M25 and M41 rest on the topic file's
+  prose, and M24, M27 and M28 on its prose at the head of "The date eligibility takes effect", whose rows are on the
+  renewals page. The review: 12 blocks, for L-1, L-5, R4-4, R4-12 and (b) p4, p6, p7, p9 and p10; then a hand fix in
+  p7. 120 sentences.
+- work-service-programs-and-school (rewrite-2): 43 from 23, all carried; M4 rests on the topic file's opening and M8's
+  tail on a row's Note. No change in the review.
+- household-income (rewrite-3): 135 from 89, all carried; M1 to M3, M7 and M8 describe the page or point to another,
+  and M89, the agency's determination, rests on the topic file's opening and `AGENTS.md`. The review: 9 blocks, for
+  L-4, R1b-13, R1b-14, R1b-15, R3-3 and (b) p7 and p8. 140 sentences.
+- how-the-state-verifies (rewrite-4): 117 from 87, all carried; those that describe the page or point elsewhere rest on
+  the topic file's prose and the rows' Notes, as on main. The review: 14 blocks, for R4-1 with R1b-2, R1b-17, R1b-18,
+  R3-3 and (b) p3, p4, p6 and p8; then hand fixes in p4 and p8. 134 sentences.
+- who-the-requirement-applies-to and medically-frail-or-special-medical-needs (rewrite-4): 4 from 3 and 14 from 10,
+  only the 4 sentences over 30 words split; none unmapped; no change in the review.
+- what-a-person-may-be-asked-for (rewrite-5): 110 from 64, all carried. Main's m16, "Section 435.4, which defines the
+  terms used in part 435, does not define it.", has no row; R1b-7 read the stored
+  `docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml` ("§ 435.4 Definitions and use of terms." and "As used in this
+  part", with no "compatib") and the fix loop made W24 "Section 435.4 defines terms as used in part 435.". The review:
+  15 blocks, for R1b-1, R1b-3, R1b-6, R1b-7, R1b-8 with R3-2, R1b-9 and (b) p4, p5, p7, p8 and p9. 118 sentences.
+- income-and-seasonal-work (rewrite-5): 71 from 37, all carried; none unmapped. The review: 5 blocks, for R1b-4, R3-3,
+  R4-5 and (b) p5; then a hand fix in p5. 74 sentences.
+- mandatory-exceptions-and-short-term-hardship, the trial: 2 blocks, R1b-5 and R1b-16, sentences 29 and 21.
+
+Plain words chosen for a rule's term, each read by its item against the row's own term, as 2.11a's four drifts ("home"
+for household, "a notice" for the notice of noncompliance, "counted from notice", "stay enforcing") taught. rewrite-4
+and rewrite-5 report that none of the four recurs, and rewrite-3 that "home" appears 0 times in its rewrite and in
+main's by `grep -o -w`. The items gave sentence numbers, which the review's splits moved, so none is given here. Each
+word below stands on the branch unless it is named as replaced, by a search of `ORIENTATION` for it.
+- mandatory exceptions, the trial: "the exception for the months after release" for the titles' "post-release
+  exception", forced, since "post-release" has an identifier's shape, names no row and would stop the build (R1b-11,
+  no change); "high unemployment" for the rate at or above the threshold, which the next sentence gives in full; "the
+  test of the emergency's effect" for 42 CFR 435.555(d)(2)(i), from title 5; "is such care too". Kept from main:
+  "hardship exceptions for a short time", "someone acting for them", "decide in a timely way", "the person" for the
+  applicable individual, "a county event". Rejected: the plain question's "transplant drugs" for immunosuppressive
+  drugs, wider than the title. Replaced in the review: "Services that prevent such a stay also count as this event"
+  became "Services without which such a stay would likely follow also count as this event." (R1b-16), the row's "but
+  for" kept; "a person for whom a court appointed them guardian" became "someone for whom a court appointed the person
+  guardian" (R1b-5).
+- renewals: "It covers redeterminations scheduled"; "It dates this from January 1, 2027"; "one day ... That day is the
+  first day of the first quarter"; "decide from the month of application ... The State uses"; "coverage going forward"
+  for prospective coverage, main's words; "two points ... One is at application. The other is between"; "The reasons
+  include noncompliance with community engagement"; "The election is to cover them through the state plan or a section
+  1115 demonstration that provides them with MEC"; "The letter also speaks of a state that ... If that state covers";
+  "When it cannot renew that way"; "in a manner inconsistent with what the letter lists ... It lists", its "and" kept;
+  "The letter asks for both because CMS considers"; "The amendment attests"; "The March 31, 2027 date"; "MAGI-based
+  income is income based on modified adjusted gross income (MAGI)", main's gloss as a sentence. "speaks of" and
+  "describes" frame a source and stand for no rule's term. Replaced in the review: "The state first evaluates", for
+  "must also evaluate", became "At a renewal initiated March 1, 2027, the state first evaluates all factors of
+  eligibility", the order of the row restored (R1a-1); "It is not a condition of coverage in those months" became "It is
+  not, in its reading, a condition of coverage", the bulletin's reading kept as its own (hand fix, Opus 2).
+- work: "The ways are ... is a way too" for the conditions of 42 CFR 435.552(a)(1) to (a)(5); "is not one of this kind"
+  for "other than"; "to determine" for "is determined by the school or institution"; "The rows are" for main's "as ...
+  set out".
+- which months: "checks only at renewal" for "has not opted to conduct more frequent verifications", the row's own
+  Note's words; "found to be" and "That finding" for "determined to be"; "check that status again" for "reverify"; "to
+  try to renew the person" for "in an effort to complete a beneficiary's renewal"; "two points"; "the most recent
+  determination or redetermination", the row's, where main said "one"; "treats that showing as"; "applied" for "filed
+  an application"; "Among the criteria ... The rest are", keeping the 4 of 435.560(b)(1) to (b)(4) a closed list; "is
+  separate from"; "may use the period only if it assesses" for "will not be permitted to use ... unless they assess";
+  "for reasons other than community engagement"; "speaks to", no rule's term. "available to it" was kept after a draft
+  had "it has", which would narrow 435.557(a)'s "should have access". Replaced in the review: "only if it has
+  information indicating the status has changed" became "The condition is that it has information indicating the
+  status has changed" (L-1); "the month they applied", from the plain question under D17, became "the month of
+  application", the title's words (R4-4); "It is not a condition of coverage in those months" became "The bulletin says
+  it is not a condition of coverage in those months." (hand fix, Opus 3).
+- household: "either 1 or 2 persons or as herself plus" and "The State chooses which" for "at State option", where main
+  had "chooses whether"; "meets two conditions ... And they are not" for "Both conditions bind"; "It may include only
+  support that is actually available and exceeds nominal amounts"; "The State does so only"; "makes exceptions to those
+  methodologies"; "by contrast" for "while"; "reach qualified lottery winnings ... They have a State count that income
+  in equal monthly installments"; "The first leaves out" and "The last leaves out" for "excluded from income"; "Take an
+  individual who expects to be claimed"; "or there is a shared custody agreement", the row's words and narrower than
+  main's "custody is shared"; "those three cases"; "By that reading", carrying "(an inference)" into the split;
+  "Unemployment compensation means"; "So is whether"; "It covers" for main's "That means", describing the page.
+  Replaced in the review: "That rule does not reach amounts attributable to" became "with one exception ... The
+  exception is amounts attributable to" (L-4); "It is also any amount received by reason of entitlement to a tier 1
+  railroad retirement benefit" became "The other is a tier 1 railroad retirement benefit" ((b) p7).
+- how the state verifies: "person" for the rows' generic "individual", the terms applicable individual and specified
+  excluded individual kept; "set up" for "establish"; "found to be effective"; "ask for and use" for "request and use";
+  "keep checking" for "continue to check"; "try to verify" for "attempt to verify"; "start" for "initiate"; "enough
+  information" for "sufficient information"; "whether or not they also meet the requirement" for "regardless of whether
+  they also demonstrate community engagement"; "what was provided by or on behalf of the person"; "ends or denies" for
+  "terminating or denying"; "the chance" for "the opportunity"; "send" for "submit"; "ways" for "modalities" in the
+  preamble's list, another sentence keeping "modalities"; "whether paid, pended or denied"; "two cases" for main's "two
+  circumstances", no row's word; "someone described in § 435.551(a) or (b)"; "the State's reliable information" only
+  where the title has it. Replaced in the review: "says it runs through" became "says that latitude runs through"
+  (R1b-18); "ask the person for more information" and "did not verify" no longer appear, the sentences that held them
+  replaced by the (b) blocks of p3 to p8, which the log read against their rows.
+- who and medically frail: only the joining words their splits needed: "A person the rule excludes", "some words of
+  the definition of medically frail", "They are the words that require", "It is also", "The rows on the definition
+  are", "Of these rows".
+- what a person may be asked for: "Say information is provided by or on behalf of an individual. If it is ...";
+  "factors to weigh in whether a match would be effective" for "considering such factors as"; "case by case" and "own
+  attestation", main's words for "case-by-case basis" and "self-attestation"; "are an example" for "such as"; "on the
+  basis of it", as main abridged it; "Its sources include" and "They also include" for "among other sources"; "The same
+  goes for"; "Some of this information may be available ... To that extent", a "may" that sets no rule; "The exceptions
+  it names are" for "except as required by law (i.e. citizenship and immigration status)"; "It must have provided them
+  in accordance with"; "speaks of information obtained through data matches" and "based on it ... dispute it"; "That is
+  subject to"; "speaks of eligibility requirements that are not financial" for "non-financial eligibility
+  requirements"; "They may also accept it for". Replaced in the review: "That is, not reasonably compatible ...", "It
+  shall be considered" and "That holds if both are" became "If one condition holds, it shall be considered reasonably
+  compatible with income information provided by or on behalf of a person" (R1b-1); "This rule is on information
+  received under" became "The rule of § 435.952(d) is on information received under" (R1b-8); "It may then follow up"
+  became "It says the State may then follow up" (R1b-9).
+- income: "must determine" for main's "determines", the Rule's word; "It uses" and "It applies that income to a month
+  in the review period" for "based on" and "applied to a month in the period under § 435.556(a)"; "two bases"; "It is
+  under", "It also holds", "It includes" for "including", and "then"; "must be determined separately" and "Each is
+  based on"; "on two conditions"; "If it does calculate them" for "provided that"; "when two things are true".
+  Replaced in the review: "can differ", "might not reach" and "In either case" became one sentence, "In such a State,
+  where the two differ or the methodology does not reach a seasonal worker's income, which income is theirs for the
+  month assessed is an open question.", the title's "differ" and "does not reach" (R1b-4, R4-5, hand fix Opus 4).
+- The (b) rewrites, as the verification log lists them and the orchestrator accepted: "the person" for "the
+  individual" where the rule means any individual (what a person paragraphs 4, 5, 8 and 9); "people who are homeless";
+  "set up under § 435.949" and "set under § 435.912" for "established in accordance with"; "information on wages" and
+  "information on eligibility" for "information related to"; "the agency finds such information useful" for "the
+  agency determines such information is useful"; "From January 1, 2028" for "Beginning on January 1, 2028"; "when the
+  State considers a data match reasonably compatible"; "it verified none of the three", the three named two sentences
+  before; "The rules for verifying" for "The requirements for verifying". The log's "That includes when there is none"
+  was replaced by the hand fixes with "That includes when no reliable information is available to the State.", the
+  row's words (Sol 1).
+
+Deviations from the plan:
+- The per-paragraph ceiling. The plan held each orientation whole to grade 12.0. After the review found 20 paragraphs
+  over it, the owner chose (b), and every paragraph is held to 12.0 too, with a stop on a paragraph with no word that
+  the paragraph check needed (R2-7). Recorded at `delivery-plan.md:16634` to `:16639` and in the Formats.
+- The docket gate across the outages. The plan's gate was the check of 2026-12-17, standing to 2026-12-18T03:25Z. The
+  ninth outage ran past it and past G1's 13:30Z, so rewrite-5's resumed part began at 15:56:23 with no check standing
+  and ran on the orchestrator's instruction, making no tracked edit, until G2 accepted it at 16:14:42.
+- The Formats' "one paragraph". Main's `design.md` said an orientation was "one paragraph held for its topic file",
+  untrue on main, and "than the paragraph has". The build left both and flagged them; the review (R2-2, with R3-5, R4-8
+  and R5-2) had them corrected in place with dated Corrected marks (option A, ruled by the orchestrator), and the hand
+  fixes swept the same words out of `tests/test_review_orientation.py`'s docstring and one test's name (Opus 7).
+- D3's two orientations. Delivers says each orientation is "rewritten to grade 12.0 at most";
+  who-the-requirement-applies-to (10.5) and medically-frail-or-special-medical-needs (11.3) already were, and changed
+  only where the owner's limit caught a sentence: 1 of 37 words and 3 of 33, 32 and 38, each split with only the
+  joining words a split needs. Their grades fell to 8.8 and 9.3 as a side effect.
+- The rows reviewers' split. D13 split the rows review in two at about 6,000 of main's words each; the review-brief
+  writer gave 1a about 4,940 (renewals, which months, work) and 1b about 7,365 and the 4 splits, and the orchestrator
+  kept it.
+- The trial's words changed after the owner saw them. He was told they stand as placed; the fix loop then reworded 2
+  of its 59 sentences, 21 and 29 (R1b-16, R1b-5), each to its row, and the trial went from 997 words to 1,000.
+- The aim of about 10. Five orientations stop between 11.0 and 11.4 (which months, renewals, household, how the state
+  verifies, what a person may be asked for), within the ceiling. Each item put the rest of the load on the rows' own
+  terms and the questions' limits, which `docs/content-standard.md` keeps ("use the rule's own terms, in plain
+  sentences").
+- renewals-every-6-months went from 11 paragraphs to 14, by splitting main's paragraphs 9 and 10 in their order (D9
+  (b)). Every other orientation keeps main's paragraphs, and no fix added or removed one.
+- The Markdown API check made 12 requests where the task named 11: 3 orientation links name rows on
+  `notices-and-fair-hearings.md`, which holds no orientation, so it was rendered as a target.
+- Delivers' citation of the Formats' paragraph, `design.md:751` to `:768` on main's numbering, was re-pointed to the
+  branch's `:753` to `:780` with no mark (R2-1, with R3-6, R4-18 and R5-3), as 2.11a re-pointed the same citation.
+- The record item wrote a fourth mark the task's three do not name, on the browser test, as a continuation of 2.11a's
+  "Still unverified" bullet on the browser (`delivery-plan.md:16269` to `:16275`), and the fix loop reworded the mark
+  above it (`:16262` to `:16266`) to the owner's own words, "scanned", where it had said he read the page (R4-16).
+- Three shell outages, the eighth to tenth of this run. From about 00:19 UTC on 2026-12-18 to a Kiro restart, the shell
+  answering at 01:29:53: rewrite-4's first attempt, which changed nothing. From 01:51:17 to a reboot of the Mac, the
+  shell answering at 15:55:30: rewrite-5, whose edits were in place and verified after. From 19:02:43 to a Kiro
+  restart, the shell answering at 19:07:41: the fix loop's orientations-b, whose pending restore had run, so it wrote
+  again from a saved copy. After the reboot no keep-awake process ran until the orchestrator started one. No edit was
+  lost.
+- The full suites were not run after the hand fixes; the three changed test modules and both checkers were.
+
+Still unverified:
+- No person has read the rewrites. The owner read only the trial, as far as the brief records, and of it one paragraph
+  before and after; the fix loop's (b) rewrites and the hand fixes were read by AI agents alone, the log against the
+  rows and the two fix checks after it. Every check here was made by an AI agent, and the checker counts 0 rows
+  verified by a person.
+- That the grade means a policy reader can use the longest orientations (R3-7). Renewals is 2,713 words; grade
+  measures sentence and word length, not length or order.
+- The measure's citation bias. The Formats count a citation token as one word of one syllable and "§" as no word
+  (`design.md:235`). By reviewer 2's own approximation, before the fix loop, counting citations by their spoken
+  syllables with "§" as "section", 6 of the 10 would go over 12.0 (which months 11.84 to 13.1, renewals 11.64 to 12.9,
+  income 10.52 to 12.4, household 11.12 to 13.0, how the state verifies 11.81 to 14.2, what a person 11.79 to 15.4).
+  Those figures are an approximation and were not recomputed after the fix loop. `ABBREV` also lacks "Md.", so "D. Md."
+  splits a sentence in how the state verifies (R2-3); adding it moves that orientation from 11.8054 to 11.8609 by
+  reviewer 2's run, before the fix loop.
+- How github.com shows the branch's pages. The Markdown API is not github.com's page view, and relative links resolve
+  differently on the repository's landing page. A browser has opened 4 targets on main's pages only, 2 of the 79
+  explicit anchors and 3 of the 67 orientation links. Under D18 the orchestrator opens 2 rewritten orientations' links
+  on github.com after the push.
+- That the rewrites' sentence maps and plain words are right where no finding touched them: they are each item's own
+  reading. Rows' Notes were read in part: rewrite-1 read 9 of its 47 rows' Notes whole and searched the other 38;
+  rewrite-2 read 4 whole and 4 to their first 1,800 characters, of 43; rewrite-3 read 4 to their first 2,200 characters
+  and 1 to its first 2,000, of 60; the trial read 17 whole and 11 to their first 600 characters. rewrite-4 and
+  rewrite-5 read every named row's Note whole. No step reread a row's stored source but § 435.4's.
+- The hand arithmetic in the new tests' comments, checked only by the tests passing against `measure`.
+- Python 3.9 only as `/usr/bin/python3` 3.9.6.
+
+Judgment calls made without asking (decision record 0009), each said once, by step. Counted by each source's own
+numbering: the drafter's "Calls made without asking" in its note, 21; D1 to D20, 20, and the orchestrator's readings of
+D3, D12, D15, D17 and D18, 5; its rulings G1 and G2, 2; each build item's done_note section, 138 (measure 11, trial 11,
+record 9, rewrite-1 12, rewrite-2 13, rewrite-3 23, rewrite-4 14, rewrite-5 14, check 13, documents 9, final 9), and
+1 in the check item's blocked first run; the verification log, 11; the orchestrator's review rulings and the reviewers'
+split, 7; the fix loop, 28 (orientations-a 3, b 3, c 3, generator 6, documents 4, plan 4, final-checks 5); the hand
+fixes, 5. That is 238. The log and the hand fixes number none of theirs; their counts are this entry's reading of each
+choice they name. The owner's two answers are his, not calls. Those a later step reversed are in an item of their
+own after the list.
+- The drafter's 21: (1) eleven items in this order; (2) `constants.py` changed by 7 items, each held to the values it
+  names; (3) the record item after the trial, writing all three marks; (4) the trial writes into the tracked file; (5)
+  the trial imposes no limit and offers four options, costed against main's sentences over 22, 25 and 30 words; (6) the
+  trial ends done with "blocked" set to "owner" when it reaches 12.0; (7) rewrite-1 revises the trial if his answer
+  asks; (8) the measure replaces each identifier with a one-syllable word and calls `measure`; (9) the measuring script
+  stays scratch; (10) a rewrite may restate a row it does not name and adds no identifier; (11) a sentence of main's no
+  row supports is listed as unmapped, its meaning kept; (12) the comparison is by identifier set; (13) the rewrites run
+  the checker and no suite, the measure, check and final items both suites; (14) the check after the old checks, and
+  the checker test in process with `ORIENTATION` patched; (15) the fixture "A synthetic orientation." reworded in the
+  check item; (16) the Formats' new sentences after main's `design.md:762`, with the checker's bullet and the "Where
+  things live" row; (17) 11 pages through the Markdown API; (18) the final sweep cut to 5 words; (19)
+  `.agents/handoff.md` added to the files never opened; (20) the Done entry counts each rewrite's map and copies only
+  the trial's; (21) the words of the marks, the Formats' sentences and the options left to the items.
+- D1 to D20, ruled on 2026-12-17 at about 23:16 UTC as the note recommends: D1 (a) the trial on mandatory exceptions;
+  D2 (a) measure, trial, record, rewrites, check, documents, final; D3 (a) the two under 12.0 left unless a limit
+  catches them; D4 (a) the measure in `reading_level.py` under its two names; D5 (a) an identifier is an
+  `IDENTIFIER_SHAPED` match that names a row; D6 (a) `ORIENTATION_GRADE_CEILING` from `PLAIN_GRADE_CEILING`, and a
+  sentence constant if a limit is set; D7 (a) the rounded grade; D8 (a) the record's marks where the record item put
+  them; D9 (b) a paragraph may be split, never merged or reordered; D10 (a) the five slices; D11 (a) `design.md` only,
+  and a content standard line offered to the owner; D12 (a) about 500 to 800 lines, a plain summary first; D13 the five
+  review mandates, the first split in two; D14 (a) no list of orientations accepted over 12.0; D15 no ruling before the
+  trial; D16 (a) the Markdown API check; D17 (a) a sentence may borrow a plain question's words only where every limit
+  of the title stays; D18 (a) no browser test before the merge; D19 (a) every citation stays; D20 the measure, check
+  and final items run the suites. The readings: D3 is a call this entry names; D12's summary follows 2.11a's call 7,
+  which he may have taken out; D15's options go to the owner after the trial; D17's record title governs, as decision
+  record 0028 ranks them; D18's 2 links are opened on github.com after the push.
+- G1, 2026-12-18 01:48:15 UTC, the check from 01:30:56 UTC to stand for edits begun by 13:30Z; G2, 16:14:42 UTC, the
+  check from 15:56:21 UTC to stand for edits begun by 2026-12-19T03:56Z, accepting rewrite-5's resumed part after the
+  fact.
+- The measure item's 11: (1) a module constant, `IDENTIFIER_STAND_IN = "x"`; (2) `identifiers` typed
+  `Container[str]`; (3) the tests in one new class after `CountingTest`; (4) the date test passes the date, the docket
+  number, its pieces and 12-month among the identifiers; (5) the identifier test also asserts the raw grade, and the
+  no-identifier test `grade_counting_identifiers`; (6) the script adds paragraphs, the unrounded grade, counts over 22,
+  25 and 30 words, `--main`, `--only` and exit 1 on a difference; (7) main's constants executed in a fresh namespace;
+  (8) `ORIENTATION_QUESTIONS` and `START_HERE` compared whole; (9) the comparison's set by `IDENTIFIER_SHAPED`, naming
+  an orientation present on one side only; (10) the `--compare` output kept as scratch; (11) the docstring's new words.
+- The trial's 11: (1) title limits main's question sentences lacked put back; (2) "post-release exception" became "the
+  exception for the months after release"; (3) main's one county item became two events, as the rows are (d)(2) and
+  (d)(3); (4) 35 gained "For a stay or travel" from its row; (5) "in electing-state-offers-every-hardship-event" became
+  "as ... sets out"; (6) the four groups as "Two groups are ... and ..." and "The other two are ..."; (7) title 3's
+  "written for the Medicaid payment exclusion" moved to the sentence before the question's; (8) W5 placed rather than
+  W6 at 22 words; (9) main's 4 paragraphs kept; (10) the recommendation of 30 words; (11) its scratch scripts.
+- The record item's 9: (1) the browser test written as a fourth mark, on 2.11a's browser bullet; (2) 77 and 64
+  untested, by its own count, where the browser file then said 75 and 63; (3) mark (b) quotes only "Proceed. Ping me if
+  you need me.", mark (a) having the whole; (4) "his spelling" kept; (5) no "decided by the owner" on the browser mark;
+  (6) mark (b) unindented, the others indented as continuations; (7) each time given as "the turn whose first clock
+  reading was"; (8) option (d) and the limit in the brief's words; (9) the "Still unverified" bullets left unreworded.
+- rewrite-1's 12: (1) main's paragraphs 9 and 10 split, 11 becoming 14; (2) title limits put back in 4 sentences; (3)
+  the third question carried over three sentences; (4) "Except for those exempt" repeated; (5) "Both rows" and
+  "Neither the period nor the exemption" for main's referents; (6) "The March 31, 2027 date"; (7) a sentence names the
+  provision for main's "it describes"; (8) stopped at 11.6; (9) one sentence at 30 words; (10) the trial left as
+  placed; (11) 9 of 47 rows' Notes read whole and the rest searched; (12) its scratch kept.
+- rewrite-2's 13: (1) no paragraph split; (2) the title limits put back; (3) each plain word it lists; (4) which months
+  stopped at 11.8; (5) main's M15 and M17 rebuilt as "A person may have been found to be ..."; (6) the bulletin's two
+  points as "One is ... The other is ..."; (7) the good faith effort criteria split as "Among the criteria ... The rest
+  are"; (8) one "open question" for the exemption's end, its second limit in "The same question asks ..."; (9) "In
+  that state" for "there"; (10) the hold harmless assessment recast as "may use the period only if it assesses ...";
+  (11) "The statute's rows" for "Its rows"; (12) "so it takes programs by what they are and not by name" kept as its own
+  sentence; (13) its scratch scripts copied from rewrite-1's and the note composed by script.
+- rewrite-3's 23: (1) 11.1 kept, paragraph 7 at 12.7; (2) no paragraph split; (3) one sentence at 30 words, kept
+  whole; (4) "It covers" for "That means"; (5) "Under (b)," added; (6) § 435.603(d)(2)(i)'s two conditions recast as
+  "meets two conditions. They are ... And they are not ..."; (7) "only" added from the row; (8) "The State" for "It";
+  (9) M25 split at the Code's definition; (10) the title's "partly for education and partly for living expenses"
+  spelled out; (11) "by contrast" and "reach"; (12) the first and last of the 8 rows named; (13) "Take an individual
+  who expects to be claimed"; (14) "a shared custody agreement"; (15) "those three cases"; (16) "(an inference)" and "By
+  that reading"; (17) the tax year in a sentence of its own; (18) main's 4 of the 7 undefined words kept, since
+  "non-custodial" and "full-time" would stop the build; (19) the plain words of 6 sentences as its list gives them;
+  (20) the agency's determination split with "So is"; (21) main's second clauses kept as sentences in 2 places; (22)
+  its placement script fixed to count a paragraph's `\n\n`; (23) the note composed by script.
+- rewrite-4's 14: (1) who and medically frail changed only by splitting their 4 long sentences; (2) V42 carries "At
+  application and renewal", the row's scope; (3) V36 states (c)'s lead-in on its own; (4) main's m31 recast as three
+  sentences; (5) title limits added in 4 sentences; (6) "Paragraph (b)(2) names two cases." and "cases" for
+  "circumstances"; (7) the hardship sentence split at "certain months"; (8) V91 moves the burden row's identifier to a
+  short opening sentence; (9) V49, V81 and V17 split from main's with its words; (10) a gloss of ex parte tried and
+  taken out; (11) the 11 paragraphs kept; (12) stopped at 11.8; (13) the who and medically frail topic files read in
+  part; (14) its scratch kept.
+- rewrite-5's 14: (1) the 13 and 6 paragraphs kept; (2) title limits added in 2 sentences, the title's words in a
+  third, and the third income title carried across 3 sentences; (3) W31 names "Paragraph (c)(1)" and takes main's
+  identifier from m21; (4) W24 and W25 keep main's unmapped sentence on § 435.4; (5) "for special circumstances", the
+  Rule's heading; (6) the two "only to the extent" limits split; (7) "may be available"; (8) two sentences take the
+  rows' "must"; (9) "So must"; (10) what a person may be asked for stopped at 11.8; (11) its splice script cuts a long
+  identifier at a hyphen across two literals, after a first run that the comparison caught and undid; (12) five drafts
+  tried; (13) the Python 3.9 checker run twice, across the outage; (14) its scratch kept. Its done_note's numbering
+  runs on past (14) into a sentence list, which is not calls.
+- The check item's 13: (1) the two messages' words, the sentence given single-spaced; (2) the grade checked before the
+  sentence; (3) the grade and the ceiling to one decimal; (4) `reading_level` imported as a module; (5) the new
+  constants above `ORIENTATION`'s comment, and `PLAIN_GRADE_CEILING` imported after `import re`; (6) the tests' places;
+  (7) "A synthetic orientation." as the over-ceiling text, the reworded fixture "A short orientation."; (8) the
+  rounding test at 12.0375, and an identifier in the limit test; (9) 3 subtests for the old checks coming first; (10)
+  the test module's docstring dates the limit 2026-12-17; (11) `tests/test_review_check.py` keeps its layout; (12)
+  `docs/content-standard.md` not reread; (13) its scratch outputs kept. In its blocked first run, (1) the third check's
+  file read, though no ruling yet covered it, to report it.
+- The documents item's 9: (1) the Formats' new words, naming the measure by the paragraph at `design.md:228`; (2) the
+  mark dated 2026-12-18, saying "which the owner set on 2026-12-17", citing decision record 0028 alone; (3) the
+  checker's bullet extended in its own form; (4) the table row at `:114` kept as one line; (5) the wrap keeps "grade
+  10." from opening a line; (6) "one paragraph", untrue on main, left and flagged; (7) the plan's citation of main's
+  line numbers left; (8) `scripts/corpus_check/__init__.py:45` left; (9) its search kept as scratch.
+- The final item's 9: (1) a 12th Markdown API request, for `notices-and-fair-hearings.md`; (2) its check outputs,
+  scripts and the draft's parts kept in a scratch folder beside the one the task named for rendered pages; (3) the
+  draft headed with the day of the draft, for the orchestrator to set; (4) the search for words about CMS's calls run as
+  substrings, as the task words it, and as whole words, both reported; (5) "headings the branch adds" read as Markdown
+  headings, Python comment lines set aside; (6) the watch list read by script for ISO and month-name dates, each undated
+  item taken as an event the third check covered; (7) the trial's map taken from its done_note as written; (8) the
+  trial's words quoted as block quotes wrapped at 118 characters, never at a hyphen; (9) each rewrite's plain words
+  condensed into one list per orientation. Its done_note is in the checklist; its scratch copy of it is 0 bytes (R4-22).
+- The verification log's 11: (1) to (10) the plain words of its (b) rewrites, each named under "Plain words chosen for
+  a rule's term" and left to the orchestrator; (11) R1a-1's fix in its own words, where reviewer 1a's suggested words
+  had no antecedent and dropped the date March 1, 2027.
+- The orchestrator's 7 in the review: (1) the brief writer's split of the rows reviewers kept over D13's; (2) R2-2 by
+  option A, main's words corrected in place with dated marks; (3) R3-1 with R5-1 rejected, the error named as the
+  orchestrator's own; (4) R4-22 with no tracked change; (5) the log's plain words for the (b) rewrites accepted; (6) the
+  log's items for the owner sent to his calls, none holding a fix item; (7) the fix loop released in the order
+  documents, plan, final-checks.
+- The fix loop's 28. orientations-a: (1) literals a block touches rewrapped greedily to 120, adjacent runs as one, and
+  a run ending under 40 characters taking in the next literal; (2) the log's finding IDs used where `fix-words.md` gives
+  other L numbers; (3) the k-th "open question" read against the k-th title by eye. orientations-b: (1) a's rewrap,
+  with runs merged where a short last literal runs into the next block's run; (2) and (3) as a's. orientations-c: (1)
+  the same rewrap, with a 116-character identifier broken after its last hyphen that fits; (2) line counts by
+  `split('\n')` and changed lines by difflib, 117; (3) as a's. generator: (1) a shared test helper,
+  `check_with_orientation`; (2) the no-words check before the whole grade; (3) the test module's docstring names the
+  paragraph ceiling and the no-words stop; (4) `check_orientation`'s and `build`'s docstrings name the no-words stop;
+  (5) paragraphs split on `"\n\n"` exactly; (6) the three test modules run together. documents: (1) R2-2's `:767` mark
+  placed after the sentence it corrects; (2) the ruled quotation of main's words kept to "topic file"; (3) only the
+  changed lines rewrapped; (4) the paragraph's range recorded as `:753` to `:780`. plan: (1) the R4-7 mark on a new
+  line, indented 2; (2) R4-16's mark rewrapped whole, still 5 lines; (3) "and he answered," as given; (4)
+  `delivery-plan.md:16470`, 2.11a's history, left. final-checks: (1) the 6 hits of "the month they applied" recorded as
+  the one problem found and the item set done; (2) 60 of the 67 question pairs left to the overlap test and the earlier
+  items' reading; (3) the three orientations with no block checked against the branch before the loop; (4) the
+  generated paragraphs and `design.md:114` excepted from the width rule as main's kinds; (5) an orientation's lines on
+  a topic page taken from the 7th to the line before its first `## ` heading.
+- The hand fixes' 5: (1) Opus's measured wording taken for Sol 2 with Opus 5; (2) Opus 6, "that information" for "it"
+  in what a person may be asked for paragraph 4, left, since it lifts the paragraph to 12.0254; (3) Opus 9 left to this
+  entry; (4) Sol 3 with Opus 10 left to a later fix; (5) the full suites not rerun after the fixes.
+
+Calls a later step reversed, each with what reversed it:
+- The documents item's (6) and (7): "one paragraph" left, and the plan's citation of main's lines left. Reversed by the
+  orchestrator's ruling on R2-2 (option A) and by the log's R2-1, carried out by the fix loop's documents and plan
+  items.
+- rewrite-3's (1), household at 11.1 with paragraph 7 at 12.7, and the stops at a whole grade, rewrite-1's (8) at 11.6,
+  rewrite-2's (4), rewrite-4's (12) and rewrite-5's (10) at 11.8. Superseded by the owner's (b): every paragraph is
+  at 12.0 or below and those wholes are 11.0 to 11.4.
+- rewrite-2's (3), in part: "the month they applied" and "only if it has information indicating the status has
+  changed", replaced by R4-4 and L-1.
+- rewrite-5's (4): main's sentence on § 435.4 kept, reworded by R1b-7 to "defines terms as used in part 435".
+- The log's (b) words in 6 paragraphs, among them its plain word "That includes when there is none": amended by the
+  hand fixes (Opus 1 to 5, Sol 1).
+- The final item's (3): the draft's dated heading, replaced by a placeholder the orchestrator sets.
+
+The owner's calls. His calls in earlier entries stand and are not repeated here, and 2.11a's open calls stay open.
+1. The push. The orchestrator asks for his word to push once this entry lands and the branch merges; on the push turns
+   whether the orientations reach github.com, and the 2 links D18 opens after it. Recommended: push.
+2. The plain summary at the top of a Done entry. This entry follows 2.11a's call 7 again, which he has not answered;
+   on it turns whether later entries open the same way. Recommended: keep it.
+3. A line in `docs/content-standard.md`'s "The site and the review pages" holding the orientations to grade 12.0, each
+   paragraph too, and 30 words a sentence, as its bullet on the open questions page holds the plain fields. A change to
+   the standard is his under decision record 0012, so 2.11b changed none of it (D11 (a)); without it the rule lives in
+   the Formats alone. Recommended: add it.
+4. Citation tokens counted as one syllable and "§" as no word, the Formats' rule (R2-4, with R4-10). On it turns how
+   much of the 11.0 to 11.4 grades rests on citations being cheap. The log recommends no change to the measure and a
+   note in 2.6b's Formats.
+5. A writer can lower a grade by naming rows, since each identifier counts as one short word (R2-5, with R4-11); 2.11b
+   added no identifier. The log recommends a Formats sentence for 2.6b: "an identifier names its row and stands for no
+   other word".
+6. Grade does not show that the longest orientations are usable (R3-7); renewals is 2,713 words. The log recommends no
+   change in 2.11b and leaves length and progressive disclosure to a later increment, his to schedule.
+7. Two start-here lists do not orient a cold reader (R3-8). 2.11b keeps `START_HERE` as main's, as it must. The log
+   recommends no change here; a later increment could revise them if he wants.
+8. A fresh-session test of the orientations (R4-15): give a session one orientation, ask it to state each rule with its
+   conditions, and diff that against the rows' Rules. The log recommends no change to the plan's words and offers him
+   the test, which would have caught R4-1.
+9. The sentence maps live only in the done_notes, which go when the scratch folder is deleted (R4-20); the trial's
+    is kept in this entry. On it turns whether a later reviewer can trace a sentence to its rows without redoing the
+    work. The log makes no recommendation; this entry's is to let the others go, since the review read every
+    orientation against its rows.
+10. A later fix to "the month they applied", in 3 places of the open question on retroactive months for an applicant
+    found ineligible (its Plain question at `docs/domain/open-questions.md:1604` to `:1605`, its Summary at `:1610` and
+    its Why it is open at `:1616`) and their copies on the generated page, 6 lines in all. It is loose, not untrue: the
+    title says "the month of application". Recommended, by both fix checks and the hand fixes: "the month of
+    application" in Why it is open, the plain fields left as written, outside 2.11b.
+11. "Md." in the measure's `ABBREV`, so "D. Md." no longer splits a sentence (R2-3, with R4-13), with the citation bias
+    of call 4, for 2.6b's Formats. Adding it re-measures 2.11a's plain fields too, and no sentence over 30 words hides
+    behind it. Recommended: add it in 2.6b or later, with both counted again.
+
+The review. Six reviewers ran two at a time on 2026-12-18, each from `review/brief-common.md` and its own brief, written
+by the review-brief writer (wf_c842c202a3044a1c, `agent://wf-coder`, Opus), every model at effort high:
+- 1a, the rows, sentence by sentence, of renewals, which months and work, about 4,940 of main's words:
+  wf_c815b0eec71ac9c3, GPT-5.6 Sol, `bundled://investigate`. 0 blocking, 1 should fix, 0 notes.
+- 1b, the rows of the other five rewritten orientations and the 4 splits, about 7,365 words: wf_94a07315483fd317,
+  Claude Opus 5.5, `bundled://investigate`. 0, 5, 13.
+- 2, the mechanism, in a clone: wf_72d2da2a53a1cee4, Opus, `agent://wf-coder`. 0, 2, 10.
+- 3, a cold reader who is a policy reader: wf_9a37cc41f047c086, Sol. 1, 5, 2.
+- 4, the red team: wf_72a204c00f6713b5, Opus. 2, 7, 13.
+- 5, do-it, carrying out How you know it worked in a clone: wf_57811e663a271b4e, Sol, `agent://wf-coder`. 2, 1, 0.
+That is 64 findings, 5 blocking, 21 should fix and 38 notes, recounted from each report's numbered list; each equals
+its report's first line and the log's tally. The verification log (wf_77990b38bb07ed84, `agent://wf-coder`, Opus)
+opened each at its place and added 6 of its own, L-1 to L-6 (4 should fix, 2 notes), 70 in all. Of the 64: 43
+confirmed, 6 confirmed in part (R1a-1, R1b-16, R3-3, R4-4, R4-12, R4-16), 13 merged and 2 rejected. The merges, each
+into the one it joined: R1b-2 into R4-1; R2-10 into R4-7; R3-2 into R1b-8; R3-5, R4-8 and R5-2 into R2-2; R3-6, R4-18
+and R5-3 into R2-1; R4-10 into R2-4; R4-11 into R2-5; R4-13 into R2-3; R4-21 into R1b-7. Rejected, as one claim: R3-1
+and R5-1, both blocking, which said the plan's "the other 77 of the 79 explicit anchors, the other 64 of the 67
+orientation links" should read 75 and 63. Of the browser test's 4 targets, 2 were explicit anchors and 3 were
+orientation links, so the plan's numbers are right. The error was the orchestrator's: its record of 2.11a's browser
+test said "the other 75 explicit anchors and the other 63 orientation links", subtracting all 4 targets from each
+count, and its ledger brief repeated it; reviewers 3 and 5 checked the plan against that record. The record carries
+a dated correction. The error understated what remained untested, by 2 anchors and 1 link. The merge count and the
+rejections are this entry's count from the log's entries; the 43 and the 6 are the log's, and 64 less 6, 13 and 2 is
+43.
+
+The blocking findings that stood: R4-1, how the state verifies, where "At application and renewal, the agency must
+not ..." widened a row's scope, fixed with R1b-2; R4-2, the draft's plain summary claiming the rewrites "say nothing
+their rows do not", which this entry's summary replaces with what was checked; and R2-2's merged R5-2, the Formats'
+"one paragraph". The draft's other findings are answered here: R3-4 by the reading route, R4-9 by the docket account,
+R4-14 under How you know it worked, R4-17 by naming the command or the review's check for each claim, and R2-8 by the
+4 tests and the mutations they catch. No change, by the log: R1b-10, R1b-11, R1b-12, R2-6 (rounding at exactly 12.05
+turns on float error, D7 (a)), R2-11, R4-19, and the parts left of R3-3 (what a person paragraph 13) and R4-12.
+
+The orchestrator ruled on 2026-12-18 at 18:53:35 UTC, after reading the log whole: its 7 calls above. The fix loop,
+wf_1b1cf3ec5cbfcb8c, wf-coder steps on Opus, ran 7 items from 18:54:35 to 19:51:10 UTC: orientations-a (which months,
+renewals), b (income, household, mandatory exceptions) and c (how the state verifies, what a person may be asked for),
+applying the 72 blocks; the generator, the paragraph checks and their 5 tests; the documents, the Formats' corrections
+and words; the plan, the re-pointed citation and the marks; and final-checks, which found one problem, "the month they
+applied" in an open question's own fields, call 10 above. It had the tenth outage, in orientations-b. The two fix
+checks then read the loop's work: wf_aea8bb5d9c48f9fd, GPT-5.6 Sol, 0 blocking, 2 should fix, 1 note; and
+wf_5302a0313a8581ae, Opus, 0 blocking, 5 should fix, 5 notes; both `bundled://investigate`. Of the 13, 2 pairs were the
+same defect (Sol 2 with Opus 5, Sol 3 with Opus 10), so 11 distinct. The orchestrator opened each at its line and made
+the hand fixes from about 20:04 to 20:05 UTC: 8 applied (Opus 1 to 5, 7 and 8, and Sol 1), 3 left by reason (Opus 6,
+Opus 9, and Sol 3 with Opus 10), none rejected. Every figure above is after them.
+
+The narrow check of this entry and the commit message (wf_3e44018d471dd677, GPT-5.6 Sol, `bundled://investigate`,
+read-only, 2026-12-18 from about 20:21 UTC): 2 blocking, 3 should fix, 0 notes. Blocking: two line citations of the
+working tree, the R2-2 mark at `design.md:767` and the open question's Plain question at `open-questions.md:1604` to
+`:1605`, each fixed; and the commit message's claim that two reviewers each read every rewritten sentence, when they
+split the rows mandate between them, reworded. Should fix: a call on the 30-word limit, which the owner had decided,
+taken out of the owner's calls; "They may use any of the ways" after the hand fix in how the state verifies paragraph 8,
+which could mean only the incapacitated person's helper, made "All these people may use any of the ways" by the
+orchestrator at 20:26 UTC (paragraph 8 at 11.8, its longest sentence 21 words; the orientation 11.0 to 11.1, 1,984 to
+1,986 words); and "now" in both texts, taken out. The orchestrator also corrected this entry's "ran in parallel" to
+"ran two at a time". It rejected none of its own leads. After those edits the pages were rebuilt, the checker exited 0
+under both Pythons with 3 warnings, and `measure-orientations.py --compare` printed no difference from main.
 
 ## 3. The statute and the supporting rules
 

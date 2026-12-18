@@ -111,7 +111,7 @@ Where this section leaves a detail open, increment 1 settles it and writes it he
 | `.kiro/skills/medicaid-community-engagement/watch-list.md` | The domain skill's watch list: each date or event that could change a row or a state fact, with the rows it could change (Added 2026-12-09; decision record 0021.) |
 | `.kiro/skills/medicaid-community-engagement/references/` | One file of rule items for each topic of the corpus |
 | `scripts/check-corpus.py` | The checker's entry point: its command line, output and exit codes |
-| `scripts/corpus_check/` | The checker, one module for each part of the corpus it reads, with the constants, file listing and report they share (Added 2026-12-16: `reading_level.py` holds the measure of the open questions' plain fields, and `plain_fields.py` the checks of them; decision record 0028.) |
+| `scripts/corpus_check/` | The checker, one module for each part of the corpus it reads, with the constants, file listing and report they share (Added 2026-12-16: `reading_level.py` holds the measure of the open questions' plain fields, and `plain_fields.py` the checks of them; decision record 0028.) (Added 2026-12-18: `reading_level.py` measures the review pages' orientations too, each whole and each of its paragraphs, each row identifier counted as one word of one syllable; decision record 0028.) |
 | `scripts/build-review-pages.py` | The generator that makes the review pages in `docs/review/` |
 | `tests/test_*.py` | The tests, using Python's built-in `unittest`: the checker's, written before the checker, one file for each part of the corpus, and the generator's and the issue form's |
 | `tests/corpus_fixture.py` | The small valid corpus the tests build in a temporary git repository, and the helpers they share |
@@ -697,7 +697,9 @@ anything git ignores, and fails, naming each problem, when:
   2026-12-10; decision record 0023.)
 - a review page differs from what the generator makes or is missing, or a file in `docs/review/` is one the generator
   does not make, or the generator cannot make the pages, as when a start-here row is not in its topic file or an
-  orientation names a row or an open question that does not exist
+  orientation names a row or an open question that does not exist, or an orientation or a paragraph of it is over grade
+  12.0, a paragraph of it holds no word, or it has a sentence of more than 30 words (Added 2026-12-18: an orientation or
+  its paragraph over the ceiling, an empty paragraph, or a sentence over the limit; decision record 0028.)
 
 It prints how many rows it checked, how many of them say `Verified: no` and how many a person verified, and how many
 sources, state facts, facts marked `not published`, warnings and skill items it matched. If the skill is absent it
@@ -748,10 +750,12 @@ which the landing page holds too. The landing page's "How to comment" ends by sa
 any of the three ways, follows HourKeep's code of conduct, `CODE_OF_CONDUCT.md`, which it links, and that a breach is
 reported to conduct@hourkeep.app, as decision record 0011 sets out.
 
-A topic page may open with an orientation, one paragraph held for its topic file in `ORIENTATION` in
-`scripts/review_pages/constants.py`, as `START_HERE` there holds its start-here rows, and every word in it shaped like
-an identifier, as an open question's Raised is read, must be a row's, and links to that row. Each "open question" in it,
-the words in lowercase, links to the question `ORIENTATION_QUESTIONS` there names for it, by title and in the order they
+A topic page may open with an orientation, one or more paragraphs parted by blank lines and held for its topic file as
+one value of `ORIENTATION` in `scripts/review_pages/constants.py`, as `START_HERE` there holds its start-here rows, and
+every word in it shaped like an identifier, as an open question's Raised is read, must be a row's, and links to that
+row. (Corrected 2026-12-18: said "an orientation, one paragraph held for its topic file"; full review 2026-12-18,
+mechanism R2-2.) Each "open question" in it, the words in lowercase, links to the question `ORIENTATION_QUESTIONS` there
+names for it, by title and in the order they
 stand, at that question's heading on the open questions page, whose anchor is the one GitHub gives the question's
 title, which a heading that shows the plain question carries in an empty anchor: the title's words in lowercase, with
 every character taken out but letters, digits, hyphens, underscores and spaces, and each space made a hyphen.
@@ -759,7 +763,15 @@ every character taken out but letters, digits, hyphens, underscores and spaces, 
 An orientation that names no questions may hold one "open question", which links to the page. A word that
 names no row, a title that is not a question still open on the page, which a question moved to the state facts is not,
 nor is one a published source answers (Added 2026-12-09; decision record 0022.),
-more or fewer titles than the paragraph has "open question", or more than one with none named stops the build. A key of
+more or fewer titles than the orientation has "open question", or more than one with none named stops the build.
+(Corrected 2026-12-18: said "than the paragraph has"; full review 2026-12-18, mechanism R2-2.) Each orientation,
+measured alone by the measure of the open questions' plain fields, with each word shaped like an identifier that is a
+row's counted as one word of one syllable, comes to at most grade 12.0, and so does each of its paragraphs, the parts of
+it that a blank line separates, each measured alone the same way; each aims at about grade 10. A paragraph with no word
+stops the build. No sentence of an orientation has more than 30 words by the measure's count, each such word counting as
+one. An orientation over any of these stops the build. (Added 2026-12-18: the ceiling, the aim and how an identifier is
+counted, the limit of 30 words a sentence, which the owner set on 2026-12-17, the ceiling for each paragraph, which he
+set on 2026-12-18, and the stop on a paragraph with no word, review R2-7; decision record 0028.) A key of
 `START_HERE`, `ORIENTATION` or `ORIENTATION_QUESTIONS` that names no topic file is passed over, since the tests' corpora
 have topic files of their own, and a test that reads this repository's skill fails it. For
 who-the-requirement-applies-to it names the page's two terms, applicable individual and specified excluded individual,
