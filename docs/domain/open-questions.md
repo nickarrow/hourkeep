@@ -1611,9 +1611,10 @@ answer where it holds a working answer; they restate its title and fields for po
   and CMS could settle it.
 - Why it is open: the sources are silent. CMS's bulletin of 2026-11-18 prohibits retroactive coverage for a month in
   which an applicant filed an application and was found ineligible for any reason, noncompliance with community
-  engagement included, and reads SSA 1902(a)(34)(B), which reaches the second month before the month of application,
-  as reaching people who are not eligible for prospective coverage in the month of application; no stored source says
-  whether an applicant found ineligible for noncompliance has coverage for the months before the month they applied.
+  engagement included, and reads SSA 1902(a)(34)(B), which reaches the second month before the month of application, as
+  reaching people who are not eligible for prospective coverage in the month of application; no stored source says
+  whether an applicant found ineligible for noncompliance has coverage for the months before the month of application.
+  (Corrected 2026-12-19: said "the month they applied"; read in docs/domain/sources/cms/cib-2026-11-18.txt:453.)
 - Who can answer: CMS
 - Raised: 2026-12-09, by rows applicant-shows-one-to-three-consecutive-months-before-application,
   eligibility-effective-up-to-third-month-before-application,

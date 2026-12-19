@@ -493,12 +493,12 @@ docs/domain/sources/ecfr/2026-12-10/26-cfr-1.61-2.xml:4.)
   § 435.603(j)(1) is on the Medicaid eligibility of individuals whose eligibility does not require a determination of
   income, such as SSI recipients eligible under § 435.120, and does not say whether SSI counts in another person's
   household income; no row covers § 435.603(j); read in docs/domain/sources/cms/faq-92581-2026-12-13.html:1866,
-  docs/domain/open-questions.md:2776 and docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:57 and :58.) (Corrected
+  docs/domain/open-questions.md:2777 and docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:57 and :58.) (Corrected
   2026-12-14: said ":2242"; full review 2026-12-14, red team R4-7.)
 - **Child support received** (Added 2026-12-13: CMS's guidance on MAGI says child support is not counted as income under
   MAGI-based methodologies, cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi, answering
   the question "Does child support received count in the MAGI-based income tested for community engagement?"; read in
-  docs/domain/sources/cms/faq-93156-2026-12-13.html:1866 and docs/domain/open-questions.md:2791.) (Corrected 2026-12-14:
+  docs/domain/sources/cms/faq-93156-2026-12-13.html:1866 and docs/domain/open-questions.md:2792.) (Corrected 2026-12-14:
   said ":2257"; full review 2026-12-14, red team R4-7.)
 - **Gifts and loans**, generally — but see the narrow election below
   (Added 2026-12-13: gifts-and-inheritances-not-in-gross-income-but-income-from-them-is and
@@ -536,7 +536,7 @@ parent, and no row states them; which test and which amounts decide whether a pe
 taxable year beginning in 2026 is the open question "Which test and which amounts decide whether a person is required
 to file a tax return under 26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses
 it?" in docs/domain/open-questions.md; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 and
-docs/domain/open-questions.md:2670.) (Corrected 2026-12-14: said ":2150"; full review 2026-12-14, red team R4-7.)
+docs/domain/open-questions.md:2671.) (Corrected 2026-12-14: said ":2150"; full review 2026-12-14, red team R4-7.)
 
 **§ 435.603(f)** composition follows **tax filing relationships**, and who lives with the individual where (f)(3)
 and (f)(4) ask it, and is **asymmetric and
@@ -565,7 +565,7 @@ and not for a particular eligibility group; whether they apply to the monthly in
 is the open question "Does the subtraction of 5 percentage points of the federal poverty level in 42 CFR 435.603(d)(4)
 apply to the monthly income tested for community engagement?" in docs/domain/open-questions.md; read in
 docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:10, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:19 and
-docs/domain/open-questions.md:2631.) (Corrected 2026-12-14: said ":2119"; full review 2026-12-14, red team R4-7.)
+docs/domain/open-questions.md:2632.) (Corrected 2026-12-14: said ":2119"; full review 2026-12-14, red team R4-7.)
 
 ### The threshold
 
@@ -819,7 +819,7 @@ that are not taxable, and so excluded from MAGI,
 cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi, which answers the questions "Does
 supplemental security income count in the MAGI-based income tested for community engagement?" and "Does child support
 received count in the MAGI-based income tested for community engagement?" in docs/domain/open-questions.md; read in
-docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2776 and :2791.) (Corrected
+docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2777 and :2792.) (Corrected
 2026-12-14: said ":2242" and ":2257"; full review 2026-12-14, red team R4-7.)
 
 The correction of the error "Seasonal work means ≤ 6 months a year" says there is no verification rule. (Added
