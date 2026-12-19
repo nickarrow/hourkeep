@@ -433,6 +433,18 @@ MANIFEST = {"sources": [
      "cited_url": "https://example.gov/sec5000A.htm", "retrievals": [{"served_url": "https://example.gov/5000A.htm"}]},
     {"path": "docs/domain/sources/cms/faq-93181-2026-12-15.html", "cited_url": "https://example.gov/faq93181",
      "retrievals": [{"served_url": "https://example.gov/served-faq93181"}]},
+    {"path": "docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.pdf",
+     "cited_url": "https://example.gov/supplement.pdf",
+     "retrievals": [{"served_url": "https://example.gov/served-supplement.pdf"}]},
+    {"path": "docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.pdf",
+     "cited_url": "https://example.gov/ferpa.pdf",
+     "retrievals": [{"served_url": "https://example.gov/served-ferpa.pdf"}]},
+    {"path": "docs/domain/sources/cms/cib-2026-11-18.pdf", "cited_url": "https://example.gov/cib11182026.pdf",
+     "retrievals": [{"served_url": "https://example.gov/served-cib11182026.pdf"}]},
+    {"path": "docs/domain/sources/cms/cib-2025-12-08.pdf", "cited_url": "https://example.gov/cib12082025.pdf",
+     "retrievals": [{"served_url": "https://example.gov/served-cib12082025.pdf"}]},
+    {"path": "docs/domain/sources/cms/cib-2026-12-18.pdf", "cited_url": "https://example.gov/cib12182026.pdf",
+     "retrievals": [{"served_url": "https://example.gov/served-cib12182026.pdf"}]},
 ]}
 
 
@@ -459,7 +471,13 @@ class CitationLinkTest(unittest.TestCase):
              "[44 CFR 206.32(f)](https://www.ecfr.gov/current/title-44/section-206.32#p-206.32%28f%29)"),
             ("29 CFR 500.20(s)(1)",
              "[29 CFR 500.20(s)(1)](https://www.ecfr.gov/current/title-29/section-500.20#p-500.20%28s%29%281%29)"),
-            ("34 CFR 668.2(b)", "34 CFR 668.2(b)"),
+            ("34 CFR 668.2(b)",
+             "[34 CFR 668.2(b)](https://www.ecfr.gov/current/title-34/section-668.2#p-668.2%28b%29)"),
+            ("34 CFR 99.30(a)",
+             "[34 CFR 99.30(a)](https://www.ecfr.gov/current/title-34/section-99.30#p-99.30%28a%29)"),
+            ("34 CFR 99.3", "[34 CFR 99.3](https://www.ecfr.gov/current/title-34/section-99.3)"),
+            ("26 CFR 1.61-2(a)(1)", "26 CFR 1.61-2(a)(1)"),
+            ("134 CFR 99.30(a)", "134 CFR 99.30(a)"),
             ("144 CFR 206.32(f)", "144 CFR 206.32(f)"),
             ("129 CFR 500.20(s)(1)", "129 CFR 500.20(s)(1)"),
             ("91 FR 39030-39031", "[91 FR 39030-39031](https://www.federalregister.gov/citation/91-FR-39030)"),
@@ -567,6 +585,12 @@ class CitationLinkTest(unittest.TestCase):
             "[28 CFR 35.108(b)](https://www.ecfr.gov/current/title-28/section-35.108#p-35.108%28b%29) and 435.554 "
             "apply.")
 
+    def test_a_34_cfr_reference_in_text_links_to_title_34_and_a_bare_section_sign_after_it_stays_text(self):
+        self.assertEqual(
+            load_generator().links.cite_in_text("34 CFR 99.30(a) and § 99.30 apply."),
+            "[34 CFR 99.30(a)](https://www.ecfr.gov/current/title-34/section-99.30#p-99.30%28a%29) and § 99.30 "
+            "apply.")
+
     def test_a_part_whose_source_the_manifest_does_not_give_is_left_as_text(self):
         self.assertLinks("CMS SMD 26-001, p. 9", "CMS SMD 26-001, p. 9", manifest={"sources": []})
         self.assertLinks("CMS SMD 26-006, p. 2", "CMS SMD 26-006, p. 2", manifest={"sources": []})
@@ -594,6 +618,25 @@ class CitationLinkTest(unittest.TestCase):
         self.assertLinks("CMS SMD 26-006, p. 2", "CMS SMD 26-006, p. 2", manifest=manifest)
         self.assertLinks("CMS SMD 26-001, p. 9", "[CMS SMD 26-001](https://example.gov/smd26001.pdf), p. 9",
                          manifest=manifest)
+
+    def test_a_cms_guidance_document_links_to_the_address_the_manifest_cites_for_its_stored_copy(self):
+        cases = [
+            ("CMS MAGI Verification Plan Supplement for community engagement, posted 2026-12-16, p. 2",
+             "[CMS MAGI Verification Plan Supplement for community engagement](https://example.gov/supplement.pdf), "
+             "posted 2026-12-16, p. 2"),
+            ("CMS Sample FERPA Consent Form and FAQs, p. 3",
+             "[CMS Sample FERPA Consent Form and FAQs](https://example.gov/ferpa.pdf), p. 3"),
+            ("CMS CIB of 2026-11-18, slide 26",
+             "[CMS CIB of 2026-11-18](https://example.gov/cib11182026.pdf), slide 26"),
+            ("CMS CIB of 2026-12-18, slide 24",
+             "[CMS CIB of 2026-12-18](https://example.gov/cib12182026.pdf), slide 24"),
+            ("CMS CIB of 2025-12-08, p. 10", "CMS CIB of 2025-12-08, p. 10"),
+            ("CMS CIB of 2026-11-180, slide 26", "CMS CIB of 2026-11-180, slide 26"),
+        ]
+        for citation, expected in cases:
+            with self.subTest(citation=citation):
+                self.assertLinks(citation, expected)
+        self.assertLinks("CMS CIB of 2026-11-18, slide 26", "CMS CIB of 2026-11-18, slide 26", manifest={"sources": []})
 
 
 class RowWordsTest(unittest.TestCase):

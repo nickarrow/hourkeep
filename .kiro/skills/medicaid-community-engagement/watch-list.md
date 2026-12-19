@@ -375,6 +375,20 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   "the rows on verification that increment 2.6b writes"; decision record 0025, which gives the preamble's section
   II.I.6 on verifying each activity, school among them, to increment 2.6c.) (Corrected 2026-12-15: said "increments 2.6b
   and 2.6c"; decision record 0027, which gives the preamble's section II.I.6 to increment 2.6d.)
+  Rows from 2026-12-19, so that the item no longer has none: increment 2.6b's rows, in the topic on the state's data
+  sources and its verification plan, on § 435.557(e)(1),
+  `state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months`, whose Recheck names the
+  program's start; on the Hub, `hub-operated-by-cms-is-expected-to-carry-community-engagement-data-sources`, which names
+  the National Student Clearinghouse among the sources CMS expects to connect; and on a student's consent before a
+  school-enrollment check, the 10 rows from `rights-and-consent-of-parents-transfer-to-an-eligible-student` to
+  `directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn`. Open
+  questions also: "May the National Student Clearinghouse check of a student's enrollment be a disclosure of directory
+  information under 34 CFR 99.31(a)(11) and 99.37, without the student's consent?" and "When did federal education
+  enrollment information and VA disability data first become available through the Federal Data Services Hub, which
+  starts the 12 months of 42 CFR 435.557(e)(1)?". The notice, not stored, names Federal Student Aid, and the FERPA
+  document names the National Student Clearinghouse; whether the program's start changes the rows on consent is not
+  known, and that it could is an inference. (Added 2026-12-19; increment 2.6b's rows; read in the rows' Recheck and
+  Notes in docs/domain/community-engagement-extract.md.)
 - A final rule or a further correction notice for the interim final rule. Rows: every row citing a section the
   interim final rule adds or amends, 42 CFR 435.550 through 435.563 among them, and every row whose Tier is
   preamble, all of which rest on the interim final rule's preamble. (Corrected 2026-11-14: said "Every row citing
@@ -681,7 +695,15 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   requires documentation under 42 CFR 435.557(b)(2)(i)?" and "Until when may a State accept other information to
   verify a dependent's relationship for the travel hardship when documentation is reasonably available?". (Added
   2026-12-14; read in docs/domain/sources/federal-register/C1-2026-11094.xml:50 and :51, and in the rows' Recheck in
-  docs/domain/community-engagement-extract.md.) Rows also: the 7 rows of the topic on what a person may be asked for
+  docs/domain/community-engagement-extract.md.) The first of these two questions was narrowed on 2026-12-19, under
+  decision record 0022, by CMS's verification plan supplement, posted 2026-12-16 and stored by increment 2.6b, in the
+  row `verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective`,
+  and it stays an open question of this item. That row's Recheck names the date, and so does the Recheck of increment
+  2.6b's `agency-may-accept-attestation-except-where-the-law-requires-other-procedures` and
+  `cms-cib-says-agencies-may-accept-a-self-declaration-of-indian-status-under-section-435-945`; the three are rows of
+  this item. (Added 2026-12-19; decision record 0022; read in docs/domain/open-questions.md and in the rows' Recheck and
+  Note in docs/domain/community-engagement-extract.md.)
+  Rows also: the 7 rows of the topic on what a person may be asked for
   whose Notes say the stored sources read there do not say whether § 435.952 governs what the agency may ask for from
   this date, `no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible`,
   `data-not-reasonably-compatible-agency-must-seek-additional-information-from-the-individual`,
@@ -725,6 +747,140 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   2.6d; the owner's decision of 2026-12-15, to store it as agency guidance, is recorded in that increment's section of
   the delivery plan. (Added 2026-12-15; decision record 0027; read in
   docs/decisions/0027-give-2.6cs-preamble-sections-an-increment-of-their-own-and-2.6b-a-topic-of-its-own.md:69 to :70.)
+  Such guidance was published, which brought this item due: CMS's "MAGI Verification Plan Supplement: Community
+  Engagement Guidance & Template", OMB control number 0938-1148, posted on 2026-12-16 by medicaid.gov's community
+  engagement page. Increment 2.6b stores it as served, as agency guidance, in
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.pdf, with its text extraction. It narrows the
+  open question "Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State that requires
+  documentation under 42 CFR 435.557(b)(2)(i)?", and narrows "Is a person's own statement information other than
+  documentation under 42 CFR 435.557(b)(2), and must it be made under penalty of perjury?". Read against
+  "From 2028, do 42 CFR 435.952(c)(2) and (c)(3) govern what a State may ask for under 42 CFR 435.557(b)(2)(ii) and
+  (iii)?", no stored line of it states what that question settles, and it is not narrowed. (Added 2026-12-19; decision
+  record 0022; read in docs/domain/open-questions.md and in the manifest entry of the stored supplement.)
+  The bulletin of 2025-12-08 was read and stored by increment 2.6b, as agency guidance, in
+  docs/domain/sources/cms/cib-2025-12-08.pdf, with its text extraction. Its section IX, on the managed care plan role,
+  is quoted in the Note of
+  `cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans`. Its section VI,
+  under Using Reliable Information, restates section 1902(xx)(5) of the Act and says CMS expects to provide additional
+  guidance on it, including on the use of reliable data sources and instructions on documenting such policies and
+  procedures; increment 2.6b did not weigh section VI against the rows this item names. (Added 2026-12-19; read in
+  docs/domain/sources/cms/cib-2025-12-08.txt:270 to :287 and :355 to :363.)
+  On 2026-12-18 CMS posted its CMCS Informational Bulletin of that date, on American Indian and Alaska Native Medicaid
+  and CHIP protections and Public Law 119-21's exclusions and exemptions, which cites 42 CFR 435.557(a) and (b) and §
+  435.945 on verifying the American Indian and Alaska Native exclusion. Increment 2.6b stores it as served, as agency
+  guidance, in docs/domain/sources/cms/cib-2026-12-18.pdf, with its text extraction, on the owner's yes of 2026-12-18.
+  Its slide 24 is the Rule of
+  `cms-cib-says-agencies-may-accept-a-self-declaration-of-indian-status-under-section-435-945`; its words on verifying
+  that exclusion are increment 2.6d's; and its slide 22 narrows the open question "Do the American Indian and Alaska
+  Native exceptions of 42 CFR 435.603(e)(3) leave income out for anyone who receives it, or only for American Indians
+  and Alaska Natives?". (Added 2026-12-19; read in the manifest entry of the stored bulletin and in
+  docs/domain/open-questions.md.)
+  Rows also: the 23 rows of the topic on the state's data sources and its verification plan from
+  `state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service` to
+  `directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn` but
+  `state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months`,
+  `secretary-may-find-no-waiver-needed-for-a-direct-connection-to-a-federal-data-source`,
+  `hub-operated-by-cms-is-expected-to-carry-community-engagement-data-sources`,
+  `cms-cib-says-agencies-may-accept-a-self-declaration-of-indian-status-under-section-435-945` and
+  `rights-and-consent-of-parents-transfer-to-an-eligible-student`. Of the 23, 18 name CMS guidance on verifying
+  compliance under § 435.557 in their Recheck, 7 name a revision of the supplement there, 4 of them among the 18,
+  `cms-faq-says-verification-plans-will-be-public-and-available-upon-request-with-no-federal-approval-process` quotes
+  the supplement in its Note, and
+  `consent-to-disclose-education-records-must-be-signed-dated-written-and-name-records-purpose-and-recipient` quotes
+  CMS's Sample FERPA Consent Form and FAQs in its Note. Rows also:
+  `cms-faq-states-have-broad-flexibility-under-435-956-and-may-accept-self-attestation-of-former-foster-care-status`, in
+  the topic on what a person may be asked for, to whose Note increment 2.6b added a sentence quoting the supplement.
+  (Added 2026-12-19; read in the rows' Recheck and Note in docs/domain/community-engagement-extract.md.)
+- An amendment of 42 CFR 435.945, 435.949 or 438.2, or of 34 CFR 99.3, 99.5, 99.30, 99.31 or 99.37, on eCFR, stored as
+  of 2026-12-10 in docs/domain/sources/ecfr/2026-12-10/, which eCFR gave as last amended 2026-07-31 for § 435.945,
+  2017-01-01 for § 435.949, 2024-10-23 for § 438.2 and 2016-12-08 for each section of 34 CFR part 99. Event: eCFR shows
+  an amendment of any of them. Rows: the 23 rows whose Recheck names an amendment of one of them: every row of the topic
+  on the state's data sources and its verification plan from
+  `state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service` to
+  `directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn` but
+  `hub-operated-by-cms-is-expected-to-carry-community-engagement-data-sources`,
+  `preamble-says-verification-plan-supplement-describes-how-the-state-verifies-and-when-it-asks-the-person`,
+  `verification-plan-supplement-has-the-state-mark-when-each-data-source-is-used-and-how-often-after-enrollment`,
+  `verification-plan-supplement-has-the-state-enter-yes-for-a-required-data-source-unless-not-yet-connected`,
+  `verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective`,
+  `only-the-eligible-student-may-consent-to-a-national-student-clearinghouse-check` and
+  `cms-ferpa-faq-says-consent-must-say-records-pass-through-the-hub-and-be-the-students-own`; and, in
+  the topic on what a person may be asked for,
+  `states-may-but-are-not-mandated-to-accept-self-attestation-unless-the-statute-requires-other-procedures` and
+  `financial-information-available-through-the-section-435-949-electronic-service-must-be-obtained-through-it`. Rows
+  also: the 15 rows whose Notes quote one of the stored copies and whose Recheck names no amendment of them, in the
+  topic on how the state verifies
+  `reliable-information-includes-effective-electronic-data-sources-in-verification-plan`,
+  `reliable-information-includes-federal-data-through-the-secretarys-electronic-service`,
+  `reliable-information-includes-encounter-data-for-preceding-12-months`,
+  `state-must-document-community-engagement-verification-in-its-verification-plan` and
+  `verification-plan-supplement-names-other-sources-and-when-they-are-used`; in the topic on what a person may be asked
+  for `state-must-determine-or-renew-eligibility-on-reasonably-compatible-information`,
+  `no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible`,
+  `verification-plan-sets-when-a-data-match-is-reasonably-compatible`,
+  `agency-must-request-financial-information-from-other-agencies-and-programs-to-the-extent-it-is-useful`,
+  `financial-information-on-wages-earnings-unearned-income-and-resources-from-swica-irs-ssa-and-named-programs`,
+  `financial-information-on-eligibility-or-enrollment-from-snap-tanf-and-other-insurance-affordability-programs`,
+  `state-may-approve-on-self-attested-financial-information-and-match-after-enrollment-or-match-first`,
+  `agency-may-verify-date-of-birth-and-household-under-section-435-945a-or-other-reasonable-procedures` and
+  `cms-faq-self-attestation-permitted-for-all-factors-of-eligibility-except-as-required-by-law`; and
+  `state-may-not-use-an-mco-pihp-pahp-or-other-contractor-to-determine-compliance-unless-not-one-and-not-tied-to-one`,
+  whose Note quotes § 438.2. Open question also: "May the National Student Clearinghouse check of a student's
+  enrollment be a disclosure of directory information under 34 CFR 99.31(a)(11) and 99.37, without the student's
+  consent?", whose Sources quote 34 CFR 99.3, 99.31 and 99.37. (Added 2026-12-19; increment 2.6b's eCFR copies; read in
+  the manifest entries of the stored sections and in the rows' Recheck and Notes in
+  docs/domain/community-engagement-extract.md.)
+- A revision or withdrawal of CMS's verification plan supplement on medicaid.gov, stored as served on 2026-12-18 in
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.pdf; of the Sample FERPA Consent Form and FAQs
+  on the wftca site, https://enterprise-cmcs.github.io/wftca/documents/Sample_FERPA_Consent_Form_and_FAQs.pdf, stored as
+  served on 2026-12-18 in docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.pdf; of CMS's FAQ 93176
+  or 94396 on medicaid.gov, stored as served on 2026-12-18 in docs/domain/sources/cms/faq-93176-2026-12-18.html and
+  faq-94396-2026-12-18.html; or of CMS's bulletin of 2026-12-18, stored as served on 2026-12-18 in
+  docs/domain/sources/cms/cib-2026-12-18.pdf. Event: the publisher revises or withdraws any of them. Rows, for the
+  supplement: the 7 rows whose Recheck names a revision of it,
+  `agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval`,
+  `states-may-seek-approval-for-alternative-sources-across-the-board-or-in-specific-circumstances`,
+  `agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement`,
+  `preamble-says-verification-plan-supplement-describes-how-the-state-verifies-and-when-it-asks-the-person`,
+  `verification-plan-supplement-has-the-state-mark-when-each-data-source-is-used-and-how-often-after-enrollment`,
+  `verification-plan-supplement-has-the-state-enter-yes-for-a-required-data-source-unless-not-yet-connected` and
+  `verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective`, and the
+  7 whose Note quotes it, `before-2028-state-may-require-documentation-or-accept-other-information`,
+  `through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available`,
+  `verification-plan-sets-when-a-data-match-is-reasonably-compatible`,
+  `other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective`,
+  `documentation-requests-limited-to-where-an-electronic-data-match-would-not-be-effective`,
+  `cms-faq-states-have-broad-flexibility-under-435-956-and-may-accept-self-attestation-of-former-foster-care-status` and
+  `cms-faq-says-verification-plans-will-be-public-and-available-upon-request-with-no-federal-approval-process`, with the
+  question it narrowed, "Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State that
+  requires documentation under 42 CFR 435.557(b)(2)(i)?", and the other it narrowed, "Is a person's own statement
+  information other than documentation under 42 CFR 435.557(b)(2), and must it be made under penalty of perjury?". For
+  the FERPA document: the 9 rows of the topic on the state's data sources and its verification plan from
+  `only-the-eligible-student-may-consent-to-a-national-student-clearinghouse-check` to
+  `directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn`, each of which
+  names it in its Recheck but
+  `consent-to-disclose-education-records-must-be-signed-dated-written-and-name-records-purpose-and-recipient`, whose
+  Note quotes it; and the open question "May the National Student Clearinghouse check of a student's enrollment be a
+  disclosure of directory information under 34 CFR 99.31(a)(11) and 99.37, without the student's consent?". For FAQ
+  93176: `cms-faq-says-verification-plans-will-be-public-and-available-upon-request-with-no-federal-approval-process`,
+  whose Recheck names it. For FAQ 94396:
+  `preamble-says-states-may-use-managed-care-plans-to-educate-enrollees-share-data-and-refer-to-work-programs`, whose
+  Note quotes it. For the bulletin of 2026-12-18:
+  `cms-cib-says-agencies-may-accept-a-self-declaration-of-indian-status-under-section-435-945`, whose Recheck names it,
+  and the open question it narrowed, "Do the American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3) leave
+  income out for anyone who receives it, or only for American Indians and Alaska Natives?". (Added 2026-12-19; increment
+  2.6b's stored guidance; read in the manifest entries of the stored sources and in the rows' Recheck and Notes in
+  docs/domain/community-engagement-extract.md.)
+- CMS's further guidance on the role managed care plans can play, which CMS's bulletin of 2025-12-08 says CMS expects to
+  issue "on the potential role that managed care plans can appropriately play in activities that are not related to
+  determining beneficiary compliance". Event: such guidance published. Rows: the 4 rows whose Recheck names it,
+  `state-may-not-use-an-mco-pihp-pahp-or-other-contractor-to-determine-compliance-unless-not-one-and-not-tied-to-one`,
+  `preamble-says-states-may-use-managed-care-plans-to-educate-enrollees-share-data-and-refer-to-work-programs`,
+  `preamble-says-states-cannot-delegate-to-plans-tracking-unrelated-to-covered-services-or-formal-notifications` and
+  `cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans`. Open question:
+  "What makes a contractor's financial relationship with an MCO, PIHP or PAHP indirect under 42 CFR 438.58(b)?".
+  (Added 2026-12-19; read in docs/domain/sources/cms/cib-2025-12-08.txt:361 to :363 and in the
+  rows' Recheck in docs/domain/community-engagement-extract.md.)
 - A published text, from CMS, a court or a state, that speaks to an open question holding a working answer or an
   understanding (decision record 0023). Event: such a text on any of these: "Are the 5 days after which a notice of
   noncompliance or a notice of action counts as received counted as calendar days?", "Is the date a notice of
@@ -746,3 +902,11 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   answer matched them; when one narrows a question or contradicts its working answer, the working answer is corrected
   with its date or withdrawn. Rows: those each question's Raised names. Each docket and watch check lists the working
   answers in force, by title. (Added 2026-12-10; decision record 0023.)
+  CMS's verification plan supplement, posted 2026-12-16 and stored by increment 2.6b, was read against the 14 working
+  answers and confirms or contradicts none of them. The only one it comes near is the family caregiver question's: to
+  verify an exclusion as a family caregiver, it says the State may require a statement provided under penalty of perjury
+  with the relationship, the type and frequency of assistance and an affirmation that the person cared for is disabled,
+  and it does not cite 42 CFR 435.554 or name the criteria a family caregiver must meet, so that working answer stands
+  unchanged. (Added 2026-12-19; decision record 0023; read in
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:35 to :39 and in the working answers in
+  docs/domain/open-questions.md.)

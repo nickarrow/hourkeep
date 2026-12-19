@@ -82,6 +82,10 @@ cross-check.
 - [What a person may be asked for](references/what-a-person-may-be-asked-for.md): when a state may ask for more, the
   explanation or documents it may seek, the time to send them, no denial before asking, financial data from other
   agencies, pregnancy, date of birth and household, and self-attestation. Read it before answering those.
+- [The state's data sources and its verification plan](references/state-data-sources-and-verification-plan.md): the
+  federal data service, other data sources and attestation, the verification plan, a student's consent before a
+  school-enrollment check, and whom a state may not use to decide compliance, such as managed care plans. Read it before
+  answering those.
 
 ## Precedence
 

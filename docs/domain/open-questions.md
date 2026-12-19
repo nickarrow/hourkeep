@@ -2494,7 +2494,12 @@ answer where it holds a working answer; they restate its title and fields for po
   a State verifies a person's statement of their hours is the verification of § 435.557, in
   state-must-verify-from-reliable-information-before-asking-the-person,
   state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible and the rows after it,
-  and of §§ 435.940 to 435.965, among them §§ 435.945 and 435.949, increment 2.6b's, and §§ 435.948, 435.952 and
+  and of §§ 435.940 to 435.965, among them §§ 435.945 and 435.949, increment 2.6b's, which rows § 435.945(a), (b), (f),
+  (j) and (k), from agency-may-accept-attestation-except-where-the-law-requires-other-procedures on, and § 435.949 as
+  states-must-obtain-eligibility-information-through-the-secretarys-electronic-service, in the topic on the state's data
+  sources and its verification plan, and leaves out § 435.945(c), (d), (e), (g), (h) and (i) and §§ 435.940, 435.960 and
+  435.965 under decision record 0015's first exception (Corrected 2026-12-19: said "among them §§ 435.945 and 435.949,
+  increment 2.6b's,"; increment 2.6b's rows, and the delivery plan, 2.6b's Delivers), and §§ 435.948, 435.952 and
   435.956(e) and (f), increment 2.6c's, in rows
   state-must-determine-or-renew-eligibility-on-reasonably-compatible-information,
   no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible,
@@ -2922,17 +2927,21 @@ answer where it holds a working answer; they restate its title and fields for po
 ### Do the American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3) leave income out for anyone who receives it, or only for American Indians and Alaska Natives?
 
 - Plain question: Is income in the American Indian and Alaska Native list left out for all who get it, or just for them?
-- Summary: Medicaid's income rule leaves some kinds of income out, under a heading naming American Indians and Alaska
-  Natives. Its words leave that income out without naming who gets it, and it does not define either term. When this
-  part was written in 2012, its explanation called these types of income received by American Indians and Alaska
-  Natives. No source HourKeep holds says if they are left out for a person who gets them and is not one. The answer
+- Summary: Medicaid's income rule leaves out some income under a heading on American Indians and Alaska Natives, without
+  saying who must get it. When this part was written in 2012, its explanation called these types of income received by
+  American Indians and Alaska Natives. A 2026 CMS bulletin has applications ask each household member if they are one,
+  to work out this income. Neither says if the income is left out for a person who gets it and is not one. The answer
   decides whether such income counts in a household's income, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.603(e)(3) is headed American Indian/Alaska Native exceptions and
   its lead-in excludes the income its items list without naming a person; § 435.603 defines neither American Indian nor
   Alaska Native and cites no definition, and the 2026 preamble says nothing of (e)(3). Narrowed on 2026-12-13 by
   docs/domain/sources/federal-register/2012-6560.xml:2382: the preamble of the 2012 final rule that wrote (e)(3) calls
   its items types of income received by American Indians and Alaska Natives, and does not say whether they are excluded
-  for a person who receives them and is not one.
+  for a person who receives them and is not one. Narrowed on 2026-12-19 by
+  docs/domain/sources/cms/cib-2026-12-18.txt:471: CMS's bulletin of 2026-12-18 says the application must ask each
+  household member, applicants and non-applying household members, if they are an American Indian or an Alaska Native to
+  determine MAGI-based income at § 435.603(e)(3), and does not say whether the items are excluded for a person who
+  receives them and is not one.
 - Who can answer: CMS
 - Raised: 2026-12-13, by rows alaska-native-corporation-and-settlement-trust-distributions-excluded,
   federally-restricted-trust-property-distributions-excluded,
@@ -2945,6 +2954,9 @@ answer where it holds a working answer; they restate its title and fields for po
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "American Indian/Alaska Native exceptions."
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 "The following are excluded from income:"
 - Source: docs/domain/sources/federal-register/2012-6560.xml:2382 "to clarify the types of income received by American Indians and Alaska Natives excluded from MAGI-based income."
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:470 "The application must ask each household member (applicants and non-applying household"
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:471 "members) if they are an American Indian (AI) or an Alaska Native (AN) to determine MAGI-based"
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:472 "income at 42 CFR § 435.603(e)(3)"
 - Note: A case-insensitive search of the June 3 printing for "Alaska Native Corporation", "Settlement Trust", "Secretary
   of the Interior", "Tribal Law" and "Bureau of Indian Affairs" finds nothing. Whether a person is excluded from the
   requirement as an American Indian or Alaska Native is the topic on who the requirement applies to; this question is on
@@ -3179,13 +3191,16 @@ answer where it holds a working answer; they restate its title and fields for po
 - Summary: When a state's reliable information does not reasonably match what a person says, the state must ask the
   person for more. The rule's term is reasonably compatible, and it does not say what makes the two match. A general
   Medicaid rule says income or resource data reasonably match when both fall on the same side of the relevant limit. It
-  gives none for hours, and points to the state's verification plan, which no source HourKeep holds. The answer decides
-  when a person is asked for proof, and CMS, or Colorado's HCPF for Colorado, could settle it.
+  gives none for hours, and points to the state's verification plan; HourKeep holds CMS's form, not a state's plan. The
+  answer decides when a person is asked for proof, and CMS, or Colorado's HCPF for Colorado, could settle it.
 - Why it is open: the sources are silent; it turns on a choice the state has not published. 42 CFR 435.557(b)(2) has the
   agency seek more from a person when the State's reliable information is not reasonably compatible with what was
   provided by or on behalf of them, and § 435.557 does not say what makes the two reasonably compatible; § 435.952(c)(1)
   gives a rule for income and resource information from an electronic data match and none for hours, and § 435.952(c)
-  points to the State's verification plan, which no stored source holds.
+  points to the State's verification plan; no stored source holds a State's own plan, and CMS's template for the plan's
+  community engagement supplement, which is stored, gives no test of when information is reasonably compatible.
+  (Corrected 2026-12-19: said "which no stored source holds"; read in
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt, a grep of it for "compatib".)
 - Who can answer: CMS, or Colorado's HCPF for Colorado
 - Raised: 2026-12-14, by rows
   state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible and
@@ -3221,26 +3236,34 @@ answer where it holds a working answer; they restate its title and fields for po
 
 - Plain question: Before 2028, does Medicaid's limit on when a state may ask for papers reach a state that requires them
   for the work requirement?
-- Summary: Before 2028, where a state's own information falls short, it may require papers or accept other information.
-  It does so as a general Medicaid rule provides. That rule allows papers only where electronic data are not available
-  and a data match would not work. Its words do not say whether that limit reaches requiring papers, or only accepting
-  other information. The answer decides whether a state may require papers from a person before 2028, and CMS could
-  settle it.
+- Summary: Before 2028, where a state's own information falls short, it may require papers or accept other information
+  under a general rule. That rule allows papers only where electronic data are not available and a data match would not
+  work. Its words do not say whether that limit reaches requiring papers, or only accepting other information. CMS's
+  plan form asks a state that requires papers why data would not work, but that question names no year. The answer
+  decides whether a state may require papers from a person before 2028, and CMS could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.557(b)(2)(i) lets the agency require documentation or accept other
   information "as provided in § 435.952(c)", whose paragraph (c)(2)(ii) permits documentation only to the extent
   electronic data are not available and a data match would not be effective, and its words, which put the phrase after
   accepting other information, do not say whether it qualifies requiring documentation as well. Neither the preamble nor
-  CMS's overview deck says, and each restates (b)(2)(i) without the phrase.
+  CMS's overview deck says, and each restates (b)(2)(i) without the phrase. Narrowed on 2026-12-19 by
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:748: CMS's verification plan supplement
+  for community engagement has a State that indicates paper documentation is required, when a data source is not
+  available or the information obtained from it is not reasonably compatible, describe how it determined that using an
+  electronic data source was not effective, considering such factors as cost and program integrity, in accordance with
+  42 CFR 435.952(c); its lines name no year, no paragraph of § 435.952(c) and no § 435.557(b)(2)(i).
 - Who can answer: CMS
 - Raised: 2026-12-14, by rows before-2028-state-may-require-documentation-or-accept-other-information and
   through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available; 2026-12-15, by
   rows other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective,
   documentation-requests-limited-to-where-an-electronic-data-match-would-not-be-effective and
-  cms-faq-states-have-broad-flexibility-under-435-956-and-may-accept-self-attestation-of-former-foster-care-status
+  cms-faq-states-have-broad-flexibility-under-435-956-and-may-accept-self-attestation-of-former-foster-care-status;
+  2026-12-19, by row
+  verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:50 "(i) Before January 1, 2028, the agency may require documentation or accept other information as provided in"
 - Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:10 "provided that documentation from the individual is permitted only to the extent electronic data are not available and establishing a data match would not be effective"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1760 "States may require documentation or accept other information (even if documentation is reasonably available) to verify an individual's compliance or deemed compliance"
 - Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:535 "Prior to January 1, 2028, States may require documentation or accept other information (e.g.,"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:748 "integrity in accordance with 42 CFR 435.952(c):"
 - Note: § 435.952 is increment 2.6c's under decision record 0025, which rows its paragraphs, and this question states no
   rule of it. Increment 2.6c rows § 435.952(c)(2)(ii) as
   other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective. (Added
@@ -3312,26 +3335,33 @@ answer where it holds a working answer; they restate its title and fields for po
   given under penalty of perjury?
 - Summary: Before 2028 a state may accept other proof, and it must accept proof other than papers when none are
   reasonably available. It may set what a person must give for that proof to be enough. The rule does not say if a
-  person's own statement is either kind, or must be made under penalty of perjury. For the years before 2028, CMS's
-  slides give a statement under penalty of perjury as an example a state may accept. The answer decides if someone with
-  no papers can use their word, and CMS, or Colorado's HCPF for Colorado, could settle it.
+  person's own statement is either kind, or must be made under penalty of perjury. CMS gives such statements as
+  examples: its slides before 2028, and its verification template for family caregivers. The answer decides if someone
+  with no papers can use their word, and CMS, or Colorado's HCPF for Colorado, could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.557(b)(2)(i) and (b)(2)(iii)(A) name other information and
   information other than documentation without saying whether a person's own statement is either, and
   (b)(2)(iii)(B) lets the agency set criteria for what is sufficient. Narrowed on 2026-12-14 by
   docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:536: before January 1, 2028, CMS's overview deck
-  gives a self declaration under penalty of perjury as an example of the other information a State may accept.
+  gives a self declaration under penalty of perjury as an example of the other information a State may accept. Narrowed
+  on 2026-12-19 by docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:38: CMS's verification
+  plan supplement for community engagement, in the column where a State summarizes the information it accepts if there
+  is no documentation reasonably available and the information cannot be verified using data or the data returned is not
+  reasonably compatible, gives as an example that, to verify that an individual qualifies for an exclusion as a family
+  caregiver, the State may require a statement provided under penalty of perjury.
 - Who can answer: CMS, or Colorado's HCPF for Colorado
 - Raised: 2026-12-14, by rows state-must-accept-other-information-when-no-documentation-is-reasonably-available and
   cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028; 2026-12-15, by rows
   agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-available,
   additional-information-may-be-a-statement-which-reasonably-explains-the-discrepancy,
   states-may-but-are-not-mandated-to-accept-self-attestation-unless-the-statute-requires-other-procedures and
-  cms-faq-self-attestation-permitted-for-all-factors-of-eligibility-except-as-required-by-law
+  cms-faq-self-attestation-permitted-for-all-factors-of-eligibility-except-as-required-by-law; 2026-12-19, by row
+  agency-may-accept-attestation-except-where-the-law-requires-other-procedures
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:53 "(A) Accept information other than documentation to verify an individual's eligibility when there is no reasonably available documentation; and"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:54 "but may establish criteria for requiring the individual to provide specific information considered sufficient to verify the individual's eligibility in the absence of reasonably available documentation."
 - Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:535 "Prior to January 1, 2028, States may require documentation or accept other information (e.g.,"
 - Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:536 "self declaration under penalty of perjury) when there is no reliable information available to the"
 - Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:557 "Prior to 2028, states may accept self declaration under penalty of perjury in"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:38 "the State may require a statement provided under penalty of perjury that includes the relationship to the person to whom assistance"
 - Note: The deck is agency guidance. Its slides 33 and 34 give the example for the years before 2028, and of the third
   step of its hierarchy slide 34 says docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:559 "States must
   accept other information when no" :560 "documentation is reasonably available (regardless of the year)." with no
@@ -3412,9 +3442,14 @@ answer where it holds a working answer; they restate its title and fields for po
   § 435.557(b)(3) specifies that the State must comply with the requirements at §§ 435.558 and 435.952(d)"; of the lines
   on which it names § 435.952, 1764, 2070, 2073, 3843, 3851, 3945 and 4269 (a grep), none says whether paragraph (c)
   governs a request from 2028, and CMS's overview deck, docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt,
-  names no § 435.952 (a grep). Getting it wrong could go either way: a person in 2028 whose State's data do not match
-  what they said, told the State may ask for documents only where electronic data are not available, may send only a
-  statement where their State requires documents, and may not meet a requirement that applies to them, and one told §
+  names no § 435.952 (a grep). (Added 2026-12-19: CMS's verification plan supplement for community engagement names
+  § 435.952 once, docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:748 "integrity in
+  accordance with 42 CFR 435.952(c):", in its question to a State that requires paper documentation, which names no year
+  and no paragraph of § 435.952(c), and its lines :30 and :31, on January 1, 2028, name no § 435.952, so it does not say
+  whether (c)(2) and (c)(3) govern a request under § 435.557(b)(2)(ii) and (iii), and this question is not narrowed by
+  it; a grep of it for "435.952".) Getting it wrong could go either way: a person in 2028 whose State's data do not
+  match what they said, told the State may ask for documents only where electronic data are not available, may send only
+  a statement where their State requires documents, and may not meet a requirement that applies to them, and one told §
   435.952(c) does not reach the requirement from 2028 may not offer a statement explaining the discrepancy that their
   State would take. Lines 50, 51, 53 and 55 are on 91 FR 39028, and lines 1760 and 1764 on 91 FR 33395. Whether
   documentation is reasonably available, and whether what a person sends verifies their eligibility, is the agency's
@@ -3483,4 +3518,132 @@ answer where it holds a working answer; they restate its title and fields for po
   State may still accept other information, and one told the rule before 2028 governs may send other information where
   their State must require documentation that is reasonably available, and may not meet a requirement that applies to
   them. Whether documentation is reasonably available to a person, and whether what they send is enough, is the
+  agency's determination.
+
+### May a State use a contractor that is not, and has no direct or indirect financial relationship with, an MCO, PIHP or PAHP to determine compliance with the community engagement requirement, given 42 CFR 431.10(c)(2)?
+
+- Plain question: May a contractor that is not a managed care plan, and has no financial tie to one, decide who meets
+  the work requirement?
+- Summary: A state may not use a managed care plan, or a contractor tied to one, to decide who meets the work
+  requirement. That bar does not reach a contractor that is not such a plan and has no financial tie to one. A separate
+  rule lets a state hand eligibility decisions only to a government agency whose staff standards are merit based. No
+  source HourKeep holds says if deciding who meets the work requirement is an eligibility decision, or how the two rules
+  fit. The answer decides whether a contractor's finding can be the state's, and CMS could settle it.
+- Why it is open: the sources are silent. 42 CFR 438.58(b) bars a State from using an MCO, PIHP, PAHP or other
+  contractor to determine beneficiary compliance unless the entity is not, and has no direct or indirect financial
+  relationship with, an MCO, PIHP or PAHP responsible for covered services under its contract with the State, and
+  § 431.10(c)(2) lets the Medicaid agency delegate eligibility determinations only to a government agency with merit
+  personnel standards; the preamble names both in one paragraph without saying how they sit together, and no stored
+  source says whether determining compliance is making an eligibility determination.
+- Who can answer: CMS
+- Raised: 2026-12-19, by rows
+  state-may-not-use-an-mco-pihp-pahp-or-other-contractor-to-determine-compliance-unless-not-one-and-not-tied-to-one and
+  medicaid-agency-may-delegate-eligibility-determinations-only-to-a-government-agency-with-merit-personnel-standards
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4339 "(b) A State may not use an MCO, PIHP, PAHP, or other contractor to determine beneficiary compliance with the community engagement requirement in part 435, subpart F of this subchapter, unless the entity is not, and has no direct or indirect financial relationship with, an MCO, PIHP, or PAHP that is responsible for providing or arranging for covered services for individuals enrolled with it under its contract with the State."
+- Source: docs/domain/sources/ecfr/2026-12-07/42-cfr-431.10.xml:25 "(2) The Medicaid agency may delegate authority to make eligibility determinations or to conduct fair hearings under this section only to a government agency which maintains personnel standards on a merit basis."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2353 "determining Medicaid eligibility may be delegated only to governmental agencies that maintain personnel standards on a merit basis."
+- Note: The preamble sets its reminder of § 431.10 at the end of its paragraph on § 438.58(b),
+  docs/domain/cms-2454-ifc/2026-11094.xml:2353 "Additionally, we remind States that under sections 1902(a)(4) and (a)(5)
+  of the Act and implementing regulations in" § 431.10. Public Law 119-21 § 71119(c), which § 438.58(b) implements,
+  reads docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15939 "section unless the contractor has no direct or
+  indirect financial". Getting it wrong could go either way: a person told any contractor may decide whether they met
+  the requirement may take a private company's finding for the agency's and not ask the agency for a hearing, and lose
+  coverage, and one told no contractor may take part may ignore a request or a letter from one their State may lawfully
+  use, and lose coverage. Line 4339 is on 91 FR 33482 and line 2353 on 91 FR 33423. Whom a State uses, and its
+  contracts, are facts the State holds, and whether a person complies is the agency's determination.
+
+### May the National Student Clearinghouse check of a student's enrollment be a disclosure of directory information under 34 CFR 99.31(a)(11) and 99.37, without the student's consent?
+
+- Plain question: If a student does not say yes, can the Clearinghouse check of their enrollment still run as a share of
+  directory information?
+- Summary: Federal school privacy rules let a school share facts it named directory information, such as enrollment
+  status, without consent. It must give public notice and a chance to refuse first, and other limits apply. CMS's sample
+  consent form says a state needs the student's permission before checking enrollment with the National Student
+  Clearinghouse. No source HourKeep holds says if that check can be a sharing of directory information. The answer
+  decides whether a student must consent for the check to run, and CMS could settle it.
+- Why it is open: the sources are silent. 34 CFR 99.31(a)(11) lets a school disclose information it has designated as
+  directory information without the consent of § 99.30, under the conditions of § 99.37, and § 99.3 puts enrollment
+  status and dates of attendance in directory information, while CMS's Sample FERPA Consent Form and FAQs says the State
+  must have the eligible student's permission before the National Student Clearinghouse check and says nothing of
+  directory information; no stored source says whether that check can be a disclosure of directory information.
+- Who can answer: CMS
+- Raised: 2026-12-19, by rows only-the-eligible-student-may-consent-to-a-national-student-clearinghouse-check,
+  consent-to-disclose-education-records-must-be-signed-dated-written-and-name-records-purpose-and-recipient,
+  cms-ferpa-faq-says-consent-must-say-records-pass-through-the-hub-and-be-the-students-own,
+  eligible-student-may-request-a-copy-of-education-records-disclosed-with-consent,
+  cms-ferpa-faq-says-a-recorded-phone-attestation-alone-is-not-consent,
+  cms-ferpa-faq-says-a-student-may-cancel-consent-for-future-checks-only,
+  cms-ferpa-faq-says-school-information-goes-in-notices-to-other-household-members-only-with-permission,
+  school-may-disclose-designated-directory-information-including-enrollment-status-without-consent and
+  directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.31.xml:59 "under the conditions described in § 99.37."
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.3.xml:24 "undergraduate or graduate, full-time or part-time); dates of attendance;"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.37.xml:4 "(a) An educational agency or institution may disclose directory information if it has given public notice to parents of students in attendance and eligible students in attendance at the agency or institution of:"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.37.xml:13 "may not disclose or confirm directory information without meeting the written consent requirements in § 99.30 if a student's social security number or other non-directory information is used alone or combined with other data elements to identify or help identify the student"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:108 "The state must receive permission from the eligible student to access their education"
+- Note: The FERPA document is CMS's "Sample FERPA Consent Form and FAQs". The document's face names no author or date
+  and calls itself a sample; its file's metadata names "CMCS DSG NSC/VBA Program Manager" as its creator; and the site
+  that hosts it says it is maintained by the CMCS Data and Systems Group. Whether a given check needs the student's
+  consent turns on facts no stored source states: whether each school designated enrollment status as directory
+  information and limited its notice to specific parties or purposes, under § 99.37(a) and (d), whether the student
+  opted out, under (a)(2), and whether the request identifies the student by a social security number or other
+  non-directory information, under § 99.37(e); what a State's request through the Hub to the Clearinghouse carries to
+  identify a student no stored source says. Getting it wrong could go either way: a student told no check runs without
+  their consent may refuse a check their State could run and may not send the proof of enrollment they are then asked
+  for, and one told a check may run without it may sign nothing their State needs and may not meet a requirement that
+  applies to them. Whether a school designates enrollment status as directory information is the school's, and whether
+  to opt out is the student's; whether a consent given is valid, and whether a check ran, is the agency's determination.
+
+### What makes a contractor's financial relationship with an MCO, PIHP or PAHP indirect under 42 CFR 438.58(b)?
+
+- Plain question: When is a contractor's money tie to a managed care plan indirect, so that it may not decide who meets
+  the work requirement?
+- Summary: A state may not use a contractor with a direct or indirect financial tie to a managed care plan to decide
+  compliance. Compliance means meeting the work requirement. No source HourKeep holds defines an indirect tie, or says
+  what makes a tie indirect. The answer decides whether a contractor's finding about a person can stand as the state's,
+  and CMS could settle it.
+- Why it is open: the sources are silent. 42 CFR 438.58(b) bars a State from using a contractor that has a direct or
+  indirect financial relationship with an MCO, PIHP or PAHP responsible for covered services under its contract with the
+  State to determine beneficiary compliance, and no stored source defines a direct or indirect financial relationship or
+  says what makes one indirect.
+- Who can answer: CMS
+- Raised: 2026-12-19, by row
+  state-may-not-use-an-mco-pihp-pahp-or-other-contractor-to-determine-compliance-unless-not-one-and-not-tied-to-one
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4339 "unless the entity is not, and has no direct or indirect financial relationship with, an MCO, PIHP, or PAHP"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15939 "section unless the contractor has no direct or indirect financial"
+- Note: 42 CFR 440.170(a)(4)(ii)(A)(2), on transportation brokers, uses the same words,
+  docs/domain/sources/ecfr/2026-11-12/42-cfr-440.170.xml:19 "that has a direct or indirect financial relationship with
+  the transportation provider", and its (A)(1) gives a broker's financial relationship as defined at § 411.354(a), not
+  stored; § 438.58(b) looks to neither. Getting it wrong could go either way: a person told a contractor's tie to a plan
+  is not indirect may take its finding for the agency's and not ask the agency for a hearing, and lose coverage, and one
+  told any tie at all bars a contractor may ignore a letter from one their State may lawfully use, and lose coverage.
+  Line 4339 is on 91 FR 33482. Whether a contractor has such a relationship is the agency's determination.
+
+### When did federal education enrollment information and VA disability data first become available through the Federal Data Services Hub, which starts the 12 months of 42 CFR 435.557(e)(1)?
+
+- Plain question: When did education and VA disability data first come through CMS's data hub, starting the 12 months a
+  state has to connect?
+- Summary: When a new source with data on the work requirement comes through CMS's data hub, a state must connect within
+  12 months. The rule's preamble says CMS is looking at adding education and VA data. A CMS web page speaks of new hub
+  sources for education enrollment and VA disability data. No source HourKeep holds gives the date either first came
+  through. The answer decides when a person can expect the state to find this data itself, and CMS could settle it.
+- Why it is open: the sources are silent. 42 CFR 435.557(e)(1) has a State connect to a new data source as soon as
+  practicable, but no later than 12 months after information from it first becomes available through the service
+  established by the Secretary; the preamble says CMS is exploring and assessing making education and VA data available
+  through the Hub, CMS's Eligibility Made Easy page speaks of new Hub data sources for them, and no stored source gives
+  the date either first became available.
+- Who can answer: CMS
+- Raised: 2026-12-19, by rows state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months and
+  hub-operated-by-cms-is-expected-to-carry-community-engagement-data-sources
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:97 "no later than 12 months after information from the data source first becomes available through the service established by the Secretary"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1834 "We are exploring options to make educational data available through the Hub."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1925 "We are assessing the availability of data from VA and whether we can make it available through the Hub"
+- Source: docs/domain/sources/cms/eligibility-made-easy-2026-12-18.html:2641 "Hook up to new Federal Data Services Hub data sources for federal education enrollment information and VA disability data"
+- Note: The page's Page Last Modified, docs/domain/sources/cms/eligibility-made-easy-2026-12-18.html:2763 "09/30/2026
+  04:20 PM", dates the page and not either source; reading it as a bound on first availability is an inference. The
+  notice of the matching program between CMS and the Department of Education's Federal Student Aid, 91 FR 73601, is not
+  stored. Getting it wrong could go either way: a person told the State must already have connected may wait for a match
+  the State has up to 12 months to set up, and send nothing, and one told the State need never use a new source may
+  gather proof the State must obtain through it once connected. Line 1834 is on 91 FR 33400 and line 1925 on 91 FR
+  33405. When a State connected to a source is a State fact, and whether a source holds information on a person is the
   agency's determination.

@@ -13,8 +13,8 @@ from corpus_check.constants import STATE_ELECTION
 from .constants import (
     CCR_DRAFT_PART, CCR_DRAFT_SOURCE, CCR_PART, CCR_SOURCE, CFR_DEFINITIONS, CFR_LISTED, CFR_PARAGRAPH, CFR_PART,
     CFR_SECTION_SIGN, CFR_TITLE, CFR_TITLE_42, CFR_URL, COURT_CASES, DOCKET_ENTRY_PART, EMAIL, FAQ_PART, FAQ_SOURCE,
-    FR_PART, FR_URL, GOOGLE_FORM_FOR, ISSUE_FORM, NOT_RECORDED, PUBLIC_LAW_PART, PUBLIC_LAW_URL, SMD_PART, SMD_SOURCE,
-    SSA_PART, SSA_URL, USC_PART, USC_SOURCE,
+    FR_PART, FR_URL, GOOGLE_FORM_FOR, GUIDANCE_PART, GUIDANCE_SOURCE, ISSUE_FORM, NOT_RECORDED, PUBLIC_LAW_PART,
+    PUBLIC_LAW_URL, SMD_PART, SMD_SOURCE, SSA_PART, SSA_URL, USC_PART, USC_SOURCE,
 )
 
 IF_WRONG = {
@@ -87,6 +87,8 @@ def cite_part(part: str, manifest: dict, entries: Optional[str] = None) -> str:
         (CFR_PART, cfr_address),
         (FR_PART, lambda match: FR_URL.format(match.group(1), match.group(2))),
         (SMD_PART, lambda match: source_address(manifest, lambda path: path == SMD_SOURCE[match.group(1)])),
+        (GUIDANCE_PART,
+         lambda match: source_address(manifest, lambda path: path == GUIDANCE_SOURCE[match.group(1)])),
         (FAQ_PART, lambda match: source_address(manifest, re.compile(FAQ_SOURCE.format(match.group(1))).match)),
         (CCR_PART, lambda match: source_address(manifest, lambda path: CCR_SOURCE.match(path) is not None)),
         (CCR_DRAFT_PART,
@@ -117,7 +119,7 @@ def cite(citation: str, manifest: dict) -> str:
 
 
 def cite_in_text(text: str) -> str:
-    """Prose with every 42, 28, 44 or 29 CFR and Federal Register citation in it linked to the official text, as a
+    """Prose with every 42, 28, 44, 29 or 34 CFR and Federal Register citation in it linked to the official text, as a
     Citation's are. The bare sections listed straight after a 42 CFR reference link to title 42 too, and so does a
     section-sign reference where the text names 42 CFR and no other title. A full stop that ends the sentence stays
     outside the link."""

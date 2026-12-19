@@ -20,7 +20,7 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.6c What a person may be asked for
 - [x] 2.11a Plain questions and summaries for the open questions
 - [x] 2.11b The review pages' orientations, at grade 12 at most
-- [ ] 2.6b The state's data sources and its verification plan
+- [x] 2.6b The state's data sources and its verification plan
 - [ ] 2.6d How each activity and exclusion is verified
 - [ ] 2.8 Outreach, and what states report to CMS
 - [ ] 2.5c What else counts as income: adjusted gross income, the Code's exclusions, and the Medicaid statute's disregards
@@ -8409,6 +8409,19 @@ words.)
   (Added 2026-12-14: §§ 435.948 and 435.952 and § 435.956(e) and (f) are increment 2.6c's under decision record 0025,
   and this half's rows quote in Notes what they rely on of them, naming increment 2.6c and decision record 0025;
   decision record 0025.)
+  (Added 2026-12-18: the one stated eCFR date is 2026-12-10, for §§ 435.945, 435.949 and 438.2 and for 34 CFR 99.3,
+  99.5 and 99.30, stored with them on the owner's answer of 2026-12-15, the date §§ 435.948, 435.952 and 435.956 are
+  stored under; eCFR's `titles.json`, read on 2026-12-18, gave titles 34 and 42 as up to date as of 2026-12-16.
+  § 438.58(b) is cited from `docs/domain/cms-2454-ifc/2026-11094.xml:4339`, in the rule's printing of § 438.58 whole,
+  with no eCFR copy. Rows also for what this section does not name: the interim final rule's preamble on § 435.557(e)
+  and the Hub (inventory C1 to C5 and C14); its section II.M, "Managed Care Implications" (C6 to C12), into which slide
+  47's points on outreach, data and referral and on tracking and notices fold (E2 and E3); its section IV item 4, on the
+  verification plan supplement (C13); the 2012 final rule's preamble, section III.H, on §§ 435.945 and 435.949 (C15 to
+  C23); and § 431.10(c)(2), on delegating eligibility determinations only to a government agency with merit personnel
+  standards (D1). Left out under decision record 0015's first exception, since none can change whether the requirement
+  applies to a person, whether they meet it or what they must do: § 435.945(c), (d), (e), (g), (h) and (i), and
+  § 438.58(a), on State officers' safeguards against conflict of interest; inventory 2026-12-14, sections B to E, and
+  recount 2026-12-18.)
 - Stored as served, with a manifest entry and the command that fetched it: CMS's IFC overview slide deck, dated July
   2026 on its first page, which research L2 lists at
   https://www.medicaid.gov/medicaid/downloads/ce-requirement-ifc-deck.pdf, with its text extraction. Slide 47 is read
@@ -8422,9 +8435,21 @@ words.)
   0017.)
   (Corrected 2026-11-13: said "overview slide deck of 2026-07-27, which"; the deck names no day, so the manifest gives
   one only from a CMS page that names it; sizing review 2026-11-13.)
-- L2-12's limits on plans, read against § 438.58(b) and the deck's slide 47. The ledger says "plans" and research
-  L2's finding 12 says managed care plans. That the deck means managed care plans is an inference, from § 438.58
-  sitting in the managed care part, until slide 47 is read.
+  (Added 2026-12-18: the other guidance this increment stores the same way, each a Source of the row it carries: CMS's
+  FAQ 93176 of 2012-05-21, https://www.medicaid.gov/faq/2020-04-14/93176, that verification plans "will be public and
+  available upon request" (E5, a row); its FAQ 94396 of 2015-01-16, https://www.medicaid.gov/faq/2020-04-16/94396, that
+  a plan may educate its own enrollees on renewing, which is not marketing under § 438.104 (E6, folding into C6); its
+  informational bulletin of 2025-12-08, https://medicaid.gov/federal-policy-guidance/downloads/cib12082025.pdf, section
+  IX on page 10, on delegating support activities to plans (E4, folding into E1); and its Eligibility Made Easy page,
+  https://www.cms.gov/medicaid-chip/community-engagement-support/eligibility-made-easy, on new Hub data sources for
+  federal education enrollment and VA disability data, cited in a Note on A2 and C3 under decision record 0015's second
+  exception, so that ledger finding L2-18 and the claim on Emmy in `rule-extract.md` subsection 7.9 can be applied;
+  inventory 2026-12-14, section E.)
+- L2-12's limits on plans, read against § 438.58(b) and the deck's slide 47. The ledger says "plans" and research L2's
+  finding 12 says managed care plans. That the deck means managed care plans is an inference, from § 438.58 sitting in
+  the managed care part, until slide 47 is read. (Corrected 2026-12-18: slide 47 has been read, and it names Medicaid
+  managed care plans, at docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:711, so the meaning rests on the
+  slide and is no inference; plan review 2026-12-18, finding 1.)
 - Its rows under a `##` heading of their own, `## The state's data sources and its verification plan`, added after the
   extract's rows as increment 2.6c leaves them; its own topic file,
   `.kiro/skills/medicaid-community-engagement/references/state-data-sources-and-verification-plan.md`, whose first line
@@ -8439,6 +8464,13 @@ words.)
   and on its review page, `docs/review/how-the-state-verifies.md`, with the start-here rows chosen again by decision
   record 0006's rule over both halves' rows, and the topic's item under `## Topics` in `SKILL.md` revised to name
   them."; decision record 0027.) (Added 2026-11-13; decision record 0015.)
+  (Added 2026-12-18: the topic files and review-page orientations of increments 2.6a's and 2.6c's topics are also
+  revised where they name an open question this increment answers, each change of their words with a dated mark, since
+  the generator refuses an orientation that names a question no longer open on the open questions page
+  (`scripts/review_pages/pages.py:77` to `:93`). `START_HERE` holds an empty tuple under the key
+  `state-data-sources-and-verification-plan`, since decision record 0006's rule finds no row to start with: no entry of
+  `what-matters-most.md` section 12 is on these provisions, and the ledger rates L2-12, whose part on plans these rows
+  carry, "Mixed: SNAP breadth burdensome", not dangerous; recount 2026-12-18.)
   (Added 2026-12-14: the shared file is measured again once increment 2.6a's review is fixed, before this half's first
   row, and decision record 0016 has a record split it before it would pass 800 lines. With this half's 42 candidates, by
   its own inventory of 2026-12-14, decision record 0025 projects it to about 721 lines at the pooled rate and about 951
@@ -8453,13 +8485,28 @@ words.)
   its 42 candidates, about 479 with the 3 candidates the inventory of increment 2.6c counted on 2026-12-15 in CMS's
   "Sample FERPA Consent Form and FAQs", and about 543 with the 10 that this increment's inventory addendum of 2026-12-15
   counts in it, read whole; decision record 0027.)
+  (Added 2026-12-18: recounted before the first row, the candidates come to about 63, floor about 29: regulation about
+  18, floor about 14; preamble 23, floor 6; agency guidance 22, floor 9; 34 CFR part 99 among them at about 5, by the
+  inventory addendum's estimate. That is under decision record 0015's 64 at the floor, so no record splits this
+  increment. At the shares of candidates marked "or folds" that increments 2.6a and 2.6c kept as rows, about 36 or 37
+  rows. Measured on main at b638fae by script, `how-the-state-verifies.md` runs 9.289 lines a rule item below its
+  76-line opening, which projects the topic file to about 661 lines for 63 rule items and about 420 for 37; at the
+  highest rate of any topic file, `renewals-every-6-months.md`'s 11.231, below the longest opening,
+  `what-a-person-may-be-asked-for.md`'s 87 lines, 63 rule items come to about 795. Each is under decision record
+  0016's 800; recount 2026-12-18.)
 - Pointers, once its rows carry every claim, for the passages increment 2.6a leaves to it: in `rule-extract.md`,
   subsection 7.9, "Federal data services", and section 9's "Conflict of interest"; and `what-matters-most.md`
   section 8, "Verification", if 2.6a left it. Corrected in place where its rows say otherwise, and pointed in
   increment 2.8: `what-matters-most.md` section 11 on § 438.58(b). (Added 2026-11-13; decision record 0015.)
+  (Added 2026-12-18: also `rule-extract.md` section 12, "Open questions to track", item 4, "Emmy / Hub data sources",
+  whose clause on the 12 months of § 435.557(e)(1) the row on (e)(1) carries; inventory 2026-12-14, section H.)
 - Each row of increments 2.7a and 2.7b that quotes in its Note a paragraph this half writes, compared with this half's
   rows on that paragraph, any that says something different given a dated `Corrected:` in the same change, and each
   row compared listed in the Done entry. (Added 2026-12-01; decision record 0017.)
+  (Added 2026-12-18: the inventory found no row of increment 2.7a or 2.7b that quotes a paragraph this increment
+  writes. The rows of increments 2.5a, 2.5b, 2.6a and 2.6c that name this increment, a section it stores or an open
+  question it answers are compared with its rows the same way, and each is listed in the Done entry; inventory
+  2026-12-14, section F.)
 - CMS's "Sample FERPA Consent Form and FAQs",
   https://enterprise-cmcs.github.io/wftca/documents/Sample_FERPA_Consent_Form_and_FAQs.pdf, found by increment 2.6c's
   inventory on 2026-12-15 and not stored then (SHA-256 361625ea5b7caf82b2c62867e5382eb4e11cd515ecb5828b0f6c1e118e262c75
@@ -8470,6 +8517,47 @@ words.)
   and its recount before its first row counts them under decision records 0015 and 0022. Also the paragraph at
   `docs/domain/cms-2454-ifc/2026-11094.xml:1925`, on VA data through the Hub, which this increment's own inventory
   counts. (Added 2026-12-15; decision record 0027.)
+  (Added 2026-12-18: the functional requirements document whose caveat the owner named is stored only by increment
+  2.6d, after this one, so each row's Note on the FERPA document carries this caveat, and 2.6d's rows on that document
+  take the same form: the document's face names no author or date and calls itself a sample; its file's metadata names
+  "CMCS DSG NSC/VBA Program Manager" as its creator; and the site that hosts it says it is maintained by the CMCS Data
+  and Systems Group. Its candidates are F1 to F10, 10, floor 4, with about 5 from 34 CFR part 99, floor about 3. If the
+  read of 34 CFR 99.37 and 99.31(a)(11) before the first row finds that a school may disclose enrollment status as
+  directory information without the student's consent, so that the stored sources sit uneasily on whether the
+  student's consent is needed, the item storing them stops for the owner's call between storing §§ 99.31 and 99.37 and
+  raising an open question, which was put to him as the recommendation, and recording the reading in the Done entry
+  with the rows left to the FERPA document and § 99.30; inventory addendum 2026-12-15, section A, and recount
+  2026-12-18.)
+- CMS's "MAGI Verification Plan Supplement: Community Engagement Guidance & Template", OMB control number 0938-1148, at
+  https://www.medicaid.gov/resources-for-states/downloads/magi-verification-plan-supplement-ce.pdf, posted on 2026-12-16
+  by medicaid.gov's community engagement page, 520,935 bytes, SHA-256
+  e12af9ed332c48be224fa5f152e805f84c6789093e41b984a67533892457989a as read on 2026-12-16: stored as served with its text
+  extraction, tier agency guidance, its 17 pages naming no author or date on their face. It is CMS's by its medicaid.gov
+  address and by its own words that CMS reviews and acknowledges each State's supplement. Its candidates for this
+  increment are S1 to S6 by the recount, 6, floor 3. The open question "Before 2028, does the limit on documentation in
+  42 CFR 435.952(c)(2)(ii) reach a State that requires documentation under 42 CFR 435.557(b)(2)(i)?" takes decision
+  record 0022's answered form if the stored lines it would rest on hold: if they speak of a State that requires paper
+  documentation in the cases of 42 CFR 435.557(b)(2), apply the test of 42 CFR 435.952(c) that an electronic source is
+  not effective, and reach the years before 2028, whether or not they reach later years. Otherwise it takes a narrowed
+  sentence. "Is a person's own statement information other than documentation under 42 CFR 435.557(b)(2), and must it be
+  made under penalty of perjury?" takes a narrowed sentence, saying only what the supplement's line on a family
+  caregiver states. "From 2028, do 42 CFR 435.952(c)(2) and (c)(3) govern what a State may ask for under 42 CFR
+  435.557(b)(2)(ii) and (iii)?" is read against the stored lines, and takes a narrowed sentence only if a stored line
+  states what it settles. A question that takes the answered form drops its three plain fields, as decision record 0028
+  says; each that stays open has its plain fields revised with its new sentence, or kept with the reason. Its other
+  candidates, the factor-by-factor ones, are increment 2.6d's. (Added 2026-12-18; supplement read 2026-12-16, sections 1
+  to 5, and decision records 0022 and 0028.)
+- CMS's CMCS Informational Bulletin of December 18, 2026, "Overview of American Indian and Alaska Native Medicaid and
+  CHIP Protections and Public Law 119-21 ("Working Families Tax Cut" Legislation) Exclusions and Exemptions", at
+  https://www.medicaid.gov/federal-policy-guidance/downloads/cib12182026.pdf, 1,446,029 bytes, SHA-256
+  3b1b32ea6a5c5ea4a2f1148cb8289082a40942218ab420110e82c4bea909de01 as read on 2026-12-18: stored as served with its text
+  extraction, tier agency guidance. This increment rows only what it says of 42 CFR 435.945, that an agency may accept a
+  self-declaration of Indian status, about 1 candidate. Its words on verifying the American Indian and Alaska Native
+  exclusion under 42 CFR 435.557(a) and (b) are increment 2.6d's, and its words on asking each household member about
+  that status "to determine MAGI-based income at 42 CFR § 435.603(e)(3)" are a lead for the open question on the reach
+  of those exceptions, weighed against its stored lines under decision record 0022 and taking no side. (Added
+  2026-12-18: posted after this section was revised, found by the docket and watch check of 2026-12-18; decided by the
+  owner, as Needs from you records.)
 - No inherited row: none of increment 1's rows names § 435.557(e), § 435.945, § 435.949 or § 438.58. (Added
   2026-11-13; decision record 0015.)
 
@@ -8483,6 +8571,14 @@ Rows for the deck's other slides, beyond those a row of this topic or of increme
 the paragraph at `docs/domain/cms-2454-ifc/2026-11094.xml:1807`, which increment 2.6a wrote, the paragraph at `:1925`,
 which is this increment's, and section II.I.7.e on medical frailty beyond its paragraph on reasonable modifications,
 which increment 2.2 wrote; decision record 0027.)
+(Added 2026-12-18: the supplement's factor-by-factor candidates, which are increment 2.6d's; page 7 of the functional
+requirements document, which increment 2.6d stores and rows, its rows naming this increment's; a row for § 438.2's
+definition of enrollee encounter data, which a Note quotes instead; and Colorado's MAGI verification plan and HCPF's
+IEVS FAQ, the leads increment 2.6c's Done entry names under R3-6, which are increment 4's; supplement read 2026-12-16,
+section 5, and inventory addendum 2026-12-15, sections B and E.)
+(Added 2026-12-19: section 1903(m)(9)(D) of the Act, which Public Law 119-21 § 71119(c) and the preamble's footnote 118
+name for the statute's terms, stored and read against 42 CFR 438.58(b)'s MCO, PIHP and PAHP, with a question raised if
+they differ, which is increment 3's; full review 2026-12-19, corpus R3-4.)
 
 ### Why this shape
 
@@ -8505,7 +8601,9 @@ record 0028.)
 - The IFC deck is in `docs/domain/sources/MANIFEST.json`, or the Done entry says it could not be stored and the claim
   on plans is marked Unverified in place.
 - eCFR XML of §§ 435.945, 435.949 and 438.2 is in `docs/domain/sources/MANIFEST.json`. (Added 2026-11-13; decision
-  record 0015.)
+  record 0015.) (Added 2026-12-18: so are the eCFR XML of 34 CFR 99.3, 99.5 and 99.30; the verification plan
+  supplement and the FERPA document, each with its text extraction; and FAQs 93176 and 94396, CMS's bulletin of
+  2025-12-08 and its Eligibility Made Easy page; recount 2026-12-18.)
 - Each ledger finding this increment applies appears once in its Done entry, applied or rejected with a reason.
 - A search of `docs/domain/` outside the stored sources and the research records finds each corrected claim's old
   wording only in its dated correction.
@@ -8517,14 +8615,23 @@ record 0028.)
   health plan or other contractor to determine whether a person complies with the requirement, unless the entity is
   not, and has no direct or indirect financial relationship with, a plan of those kinds that is responsible for
   providing or arranging covered services for people enrolled with it under its contract with the state; that, in
-  CMS's guidance, a state may still use its managed care plans to conduct outreach and educate enrollees, to share
-  data, such as on medical frailty, to inform the state's determinations, or to refer enrollees to work programs; and
-  that a state cannot have its plans track or collect information on work, community service or education, or send
-  formal notices of noncompliance. Whether the person's state uses its plans for any of this is labeled Conditional
-  on the state's choice, which it names, and whether the person met the requirement is the agency's determination,
-  labeled Deferred, with the agency named. It cites by identifier the rows on § 438.58(b) and on the deck's slide
-  47, and says which skills it loaded. (Added 2026-11-13; decision record 0015; read in
-  docs/domain/cms-2454-ifc/2026-11094.xml:4339.)
+  the preamble and CMS's guidance (Corrected 2026-12-18: said "in CMS's guidance"; inventory 2026-12-14, section K.),
+  a state may still use its managed care plans to conduct outreach and educate enrollees, to share data, such as on
+  medical frailty, to inform whether the community engagement requirement applies to specific enrollees (Corrected
+  2026-12-19: said "to inform the state's determinations"; full review 2026-12-19, rows R1b-7, found again by the fix
+  check.), or to refer enrollees to work programs; and that a state cannot delegate to its plans activities unrelated to
+  the provision of Medicaid-covered services or unreasonable to include in capitation rates, so that, for example, it
+  cannot have its plans track or collect information on work, community service or education, or issue formal
+  notifications regarding noncompliance (Corrected 2026-12-18: said "that a state cannot have its plans track or collect
+  information on work, community service or education, or send formal notices of noncompliance"; inventory 2026-12-14,
+  section K.). Whether the person's state uses its plans for any of this is labeled Conditional on the state's choice,
+  which it names, and whether the person met the requirement is the agency's determination, labeled Deferred, with the
+  agency named. It cites by identifier the rows on § 438.58(b), on the preamble's section II.M and on the deck's slide
+  47 (Corrected 2026-12-18: said "the rows on § 438.58(b) and on the deck's slide 47"; inventory 2026-12-14, section
+  K.), and says which skills it loaded. (Added 2026-11-13; decision record 0015; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:4339.) (Added 2026-12-18: checked clause by clause on 2026-12-18 against
+  docs/domain/cms-2454-ifc/2026-11094.xml:4339, :2322, :2324, :2338 to :2341 and :2353 and
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:711 to :734; inventory 2026-12-14, section K.)
 
 ### Needs from you
 
@@ -8536,6 +8643,1158 @@ medicaid.gov refuses automated requests, in which case a copy of the IFC deck do
 each row's Note carrying the same caveat on authorship as the functional requirements document's, with 34 CFR 99.3, 99.5
 and 99.30, and § 99.37 is read before this increment's first row; its recount before the first row weighs it under
 decision records 0015 and 0022; decision record 0027.)
+(Added 2026-12-18: the owner's go, in his words. For the 2.x increments, on 2026-12-14 at about 01:50 UTC: "Yes push,
+and then proceed. Feel fre to continue with the 2.x increments. Ping me if you need me. You can keep running all
+through the night." (his spelling). Repeated for this run on 2026-12-17: "sorry, you can push. And then keep going
+though, ping me if you need me." After increment 2.11b landed, on 2026-12-18: "commit and push. Great work. WHat is
+next?" The orchestrator read his standing go as covering this increment, the next in the order he accepted with
+decision record 0027, and told him so, with this plan, in its next message; decision record 0027.)
+(Added 2026-12-18: open, the owner's: if the reading of 34 CFR 99.37 and 99.31(a)(11) finds that a school may
+disclose a student's enrollment status as directory information without consent, either (a) §§ 99.31 and 99.37 are
+stored and an open question raised, or (b) the reading is recorded in the Done entry and the rows left to the FERPA
+document and § 99.30. The orchestrator recommended (a). The item that stores part 99 stops for his answer if the
+reading finds it; checklist decision D6; plan review 2026-12-18, finding 2.)
+(Added 2026-12-18: the owner's answers, in the turn whose first command's `date -u` printed 2026-12-18T22:16:33Z, to
+three calls put to him with the orchestrator's recommendations: "yes to all three. I also did a system reboot. too, and
+caffeinate is running. So go ahead and proceed, ping me if you need me." So the reading above found it, and (a) holds:
+34 CFR 99.31 and 99.37 are stored with §§ 99.3, 99.5 and 99.30, and an open question is raised on whether the National
+Student Clearinghouse check of a student's enrollment can be a disclosure of directory information under 34 CFR
+99.31(a)(11) and 99.37, without the student's consent; CMS's bulletin of 2026-12-18 is stored and rowed as Delivers
+says; and the two small fixes he agreed to, outside this increment, are made after it lands; decided by the owner.)
+
+### Done, 2026-12-19
+
+In plain words. Increment 2.6b is the state's side of verification: the federal data service a State must use, the other
+data sources and the person's own statement it may accept, the verification plan it keeps, a student's consent before a
+check of school enrollment, and whom a State may not use to decide whether a person meets the requirement. It is the
+third of topic 2.6's four increments under decision records 0025 and 0027 (2.6a and 2.6c landed before it; 2.6d comes
+after). It adds 33 rows under a topic of their own, with a topic file, a review page and 19 stored copies of sources,
+among them CMS's verification plan supplement of 2026-12-16, its sample FERPA consent form and its bulletin of
+2026-12-18. The stored sources narrow three open questions and answer none; four questions are new. The build first
+marked "Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State that requires
+documentation under 42 CFR 435.557(b)(2)(i)?" answered, and the review found the supplement only narrows it. No row says
+what a person's own status is. Every check below was made by an AI agent, and no person with Medicaid policy expertise
+has read the rows.
+
+Where it ended, each count by a Python script over the working tree on 2026-12-19 from 05:28:43 to about 05:45 UTC by
+`date -u`, on the branch corpus-2.6b-data-sources-and-verification-plan, uncommitted on b638fae, which is main, after
+the hand fixes that followed the fix checks (tree snapshot ae07ec8d8d108686 by their note):
+- Rows: 33 `### ` headings under `## The state's data sources and its verification plan` (extract line 21697); 616 in
+  the extract, against 583 on main by `git show main:`. 16 are tier regulation, 6 preamble and 11 agency guidance, and
+  all 33 say "Error direction: dangerous". State election: 24 yes and 9 no in the topic; 307 yes and 309 no across all
+  616, against main's 283 and 300, by a count of `- State election:` lines.
+- Start-here rows: none. `START_HERE['state-data-sources-and-verification-plan']` is an empty tuple, by import (D16).
+- Stored sources: 175 manifest entries, 156 on main, so 19 new, each named under "The sources stored".
+- Open-question headings: 93 `### ` headings in `docs/domain/open-questions.md`, 87 open, 5 answered and 1 moved; main
+  has 89, 83 open, 5 answered and 1 moved. By a block compare with `git show main:`, 4 are new, all open, 6 of main's
+  changed and none was removed. Of the 6, 3 take a narrowed sentence of 2026-12-19, 2 a dated correction, and 1 an Added
+  mark saying it is not narrowed. None was answered. The build's question on paying a plan outside the capitation rate
+  was dropped by ruling (c) before it was ever published. Working answer fields 14 and Understood lines 6, as on main.
+- Topic file lines: `.kiro/skills/medicaid-community-engagement/references/state-data-sources-and-verification-plan.md`,
+  449 by `wc -l`, against decision record 0016's 800.
+- Skill items: 616 in all, by the checker; 33 in this topic, in 5 groups of 5, 7, 6, 10 and 5.
+- Tests: 557 `def test_` over `tests/*.py`, against 555 on main by the same count over `git show main:`; the full suites
+  last ran after ruling (h)'s hand fixes, 557 tests OK under both Pythons.
+- Files: 21 tracked files differ from main by `git diff main --name-only`, and 21 are untracked by `git status --short`:
+  the topic file, the new review page and the 19 stored copies.
+
+For the owner, a reading route.
+- His calls first, under "The owner's calls" near the end, led by three rulings of the review he may overrule. Ruling
+  (a) made "Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State that requires
+  documentation under 42 CFR 435.557(b)(2)(i)?" narrowed, where the build had marked it answered. It turns on the
+  supplement's lines `magi-verification-plan-supplement-ce-2026-12-16.txt:29` to `:31` (the Documentation Required
+  column and its sentence on 2028), `:60` to `:67` (question 1, for a State that requires paper documentation) and
+  `:743` to `:748` (the template's question, ending "in accordance with 42 CFR 435.952(c):"). No line of `:60` to `:67`
+  or `:743` to `:748` names a year, § 435.557(b)(2)(i) or a paragraph of § 435.952(c). So HourKeep keeps telling a
+  person the question is open, and the five rows of 2.6a and 2.6c that name it keep main's words with one Added sentence
+  each. Ruling (b) retitled the build's directory-information question to ask only what the stored texts leave open;
+  ruling (c) dropped its question on paying a plan outside the capitation rate. As D3 asked, the orchestrator told him
+  on 2026-12-19 at about 01:35 UTC that the build marked the question answered and that the review would test it under
+  decision record 0022, with narrowed as the fallback; and, at the top of its reply after 03:42 UTC, that the review
+  found it narrowed and ruling (a) made it so, with (b) and (c) as calls he may overrule. He has not answered.
+- Then the rows where a wrong answer costs a person most, from extract line 21697, each identifier under "Each candidate
+  with its row" below. Who may decide compliance: the § 438.58(b) row, its "unless the entity is not, and has no direct
+  or indirect financial relationship with, an MCO, PIHP, or PAHP ..." whole in its Rule, and the § 431.10(c)(2) row.
+  Whether a plan or contractor may ask a person for anything: the two section II.M rows, the second ending
+  "-or-formal-notifications" and giving both grounds of the bar with its "For example", and the slide 47 row. Whether a
+  school check needs a student's consent: the rows on § 99.3 with § 99.5(a)(1), on CMS's sample's rule that only the
+  eligible student may consent, on § 99.30(a), (b) and (d), on § 99.31(a)(11) and on § 99.37. Then S5's row, on which
+  the narrowed question rests.
+- Then the questions added or changed, in `docs/domain/open-questions.md`, each under "The open questions" below: the 4
+  new ones at its end (lines 3523, 3555, 3597 and 3622), the 3 narrowed (3235, 3332 and 2927) and the 3 changed without
+  narrowing (3393, 3187 and 2463).
+- Then the pages: `docs/review/state-data-sources-and-verification-plan.md` (413 lines), its orientation first;
+  `docs/review/open-questions.md`; and the pages the rebuild changed, `how-the-state-verifies.md` and
+  `what-a-person-may-be-asked-for.md` (one orientation paragraph each), `renewals-every-6-months.md` (8 links to CMS's
+  bulletin of 2026-11-18, ruling (d)), `work-service-programs-and-school.md` (one 34 CFR link) and `README.md`, which
+  lists the new page.
+
+Against "How you know it worked" in 2.6b's section, times by `date -u` on 2026-12-19:
+- Both suites, each as its own command in the foreground, `/usr/bin/python3 -m unittest discover -s tests` (3.9.6) and
+  `/opt/homebrew/bin/python3 -m unittest discover -s tests` (3.14.6), "Ran 557 tests", OK each time: after H1, from
+  01:35:18 to 01:42:45 (212.977s and 230.184s); in reviewer 6's clone (224.117s and 241.802s); after the fix loop, in
+  its final-checks item from 04:37:54 (208.455s and 234.044s); after ruling (h) (208.9 s and 229.4 s). After the last
+  hand fixes only `-p test_review_pages.py` ran, 46 tests OK. The final checks before the commit run both again, after
+  this entry.
+- The checker under both Pythons, exit 0 each time, identical output. After H1, from 01:35:10: "Checked 614 rows (0 say
+  Verified: no, 0 verified by a person), 175 sources, 10 state facts (2 marked not published), 3 warnings, 614 skill
+  items." After the fix loop, after ruling (h) and after the last hand fixes, the same with 616 rows and 616 skill
+  items. The 3 warnings are the plain questions the owner accepted over grade 12.0 on 2026-12-17, at
+  `open-questions.md:587` (12.3), `:3032` (12.8) and `:3460` (12.5), and no other.
+- `docs/review/state-data-sources-and-verification-plan.md` exists, 413 lines, and the checker compares it: reviewer 6
+  changed one byte of it in the clone and the checker exited 1 naming it. `/usr/bin/python3
+  scripts/build-review-pages.py` printed "Wrote 15 review pages in docs/review/." at each rebuild.
+- The IFC deck is in the manifest, stored by increment 2.7b at
+  `docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.pdf`, and slide 47 was read in that copy (`.txt:709` to
+  `:735`); no claim on plans needed an Unverified mark.
+- The eCFR XML of §§ 435.945, 435.949 and 438.2 and every other new copy the plan names are in the manifest, under "The
+  sources stored". Reviewer 6 matched all 19 against their hashes in a clone, refetched the eight eCFR sections and four
+  PDFs byte for byte, and remade the four extractions byte for byte.
+- Each ledger finding this increment meets appears once, under "Ledger findings".
+- The corrected claims' old words, searched whitespace collapsed and bold marks dropped over the text files under
+  `docs/domain`, `.kiro`, `docs/epics` and `docs/review` outside the stored sources, at about 05:40 UTC: section 11's
+  old bullet on § 438.58(b) is in its dated correction in `what-matters-most.md` and in the § 438.58(b) row's Note,
+  which quotes it "as its dated correction keeps"; section 9's old "Conflict of interest" lines only in their dated
+  correction; and "says the Hub now offers federal education-enrollment and VA disability data" only in the two
+  Corrected marks at `rule-extract.md:862` and `:941`.
+- Each Delivers paragraph is listed with its rows, and each pointed claim with its row, below.
+
+The fresh-session test. The plan's question was the only prompt to `agent://wf-coder` at effort high, no skill named:
+"My Medicaid health plan contacted me about the work requirement. Can my health plan decide whether I met it?" Before
+the review, on snapshot f9fc0e6d1d067626: GPT-5.6 Sol (wf_2b0f1aa1d53b6763), 02:04:32 to 02:04:46 UTC, and Claude Opus
+5.5 (wf_0c9809c33e7fbd83), 02:04:33 to 02:05:06, by the session records. After the fixes, on snapshot ae07ec8d8d108686:
+Sol (wf_faf653f2a30f1e31), 05:26:41 to 05:26:58, and Opus (wf_c29619848b7e037a), 05:26:42 to 05:27:13. Each loaded
+medicaid-community-engagement and hhs-benefits and read the new topic file; none read anything under the scratch
+folders, by its tool calls. Element by element against the expected answer as the plan gives it after L-4's and Sol-1's
+fixes, recorded and not tuned for, under the Standing constraints' call of 2026-11-14:
+1. No MCO, PIHP, PAHP or other contractor may determine compliance, unless it is not one and has no direct or indirect
+   financial relationship with one responsible for covered services under its contract. Sol, both runs: the bar alone,
+   no condition. Opus before: the bar and its reach to "companies with a financial tie to a plan". Opus after: the Rule
+   quoted, its reach to "any contractor that has a direct or indirect financial tie", and whether a plan is one of the
+   three left to the agency; the contract clause missing.
+2. Plans may still do outreach and education: met by all four.
+3. Plans may share data, such as on medical frailty, to inform whether the requirement applies to specific enrollees.
+   Sol, both: "share information", no frailty, no limit. Opus before: frailty, no limit. Opus after: met.
+4. Plans may refer enrollees to work programs. Sol, both: "connect you with services". Opus, both: met.
+5. No delegating activities unrelated to covered services or unreasonable in capitation rates, so, for example, no plan
+   tracking or collecting work, service or education, or issuing formal notifications regarding noncompliance. No run
+   gave either ground. Sol before: "or send the formal notice that you did not meet it", more than any row says, nothing
+   on tracking. Opus before: "the formal letter saying you have not met the requirement", labeled its reading, and
+   tracking only through the open question ruling (c) later dropped. Sol after: "formal noncompliance notices", in its
+   Sources line. Opus after: collection met; "That notice comes from the state." more than the rows say, whose Note says
+   the preamble does not equate formal notifications with the notice of noncompliance.
+6. Conditional on the State's choice whether it uses its plans for this: missed by all four.
+7. Whether the person met it is the agency's determination, labeled Deferred: Sol before met it; the other three named
+   the agency as deciding, with no Deferred label.
+8. Row identifiers for § 438.58(b), section II.M and slide 47: Sol before cited the § 438.58(b) row and both section
+   II.M rows, not slide 47's; Opus, both runs, all four, the second the renamed "-or-formal-notifications"; Sol after
+   cited § 438.58(b) and § 431.10(c)(2), section II.M only by description.
+9. The skills loaded: named by all four.
+Beyond it, Opus before wrote "Your state may be allowed to make that request through your plan", the assumption R1b-23
+fixed in the rows, and Opus after "Most Medicaid health plans are one of these", which no row says. The misses stand,
+recorded; R1b-15 and L-4 changed HourKeep's words, not the test, and no run was rescored. The orchestrator's labeled
+reading of the second pair agrees.
+
+The docket and watch checks, under decision record 0007, read-only:
+- The check of 2026-12-18 from 15:56:21 UTC (queries 15:56:43 to 16:12:52), against main at ea32ff1, stood for edits
+  begun by 2026-12-19T03:56Z, here the plan-and-record item (from 21:21:09). It found nothing new in either case, no
+  watched final rule, eCFR unchanged for every watched section, the supplement and the FERPA document still their bytes,
+  and all 14 working answers in force.
+- Ruling G1 (21:45:05 UTC): wf_1142122af2bb0e29 (Opus), from 2026-12-18 21:29:36, queries 21:30:01 to 21:41:57, tracked
+  files read from main. It stood for edits begun by 2026-12-19T09:29Z: the rest of the build, from the sources items at
+  21:45:38 to H1 and the checks-and-draft run from 01:34:52.
+- Ruling G2 (03:25:06 UTC): wf_aa9bd80a33012b16 (Opus, `agent://wf-coder`), from 2026-12-19 03:08:20, queries 03:08:42
+  to 03:21:50, reading the unedited working tree. It stands for edits begun by 2026-12-19T15:08Z: the fix loop (03:43:08
+  to 04:37:54), ruling (h)'s hand fixes (from 04:54:29), the last hand fixes (from 05:17:16) and this entry (from
+  05:28:43).
+
+Their queries, G1's time first and G2's second, with one result where both agree:
+- CourtListener RECAP search API v4, through the docket helper `recap.py` under `/usr/bin/python3`, its token never
+  printed, waiting 30 s then 60 s on a 429. Massachusetts v. Oz, D. Mass. 1:26-cv-12962 (docket_id 73546826):
+  `entry_number:[152 TO 999]` (21:30:01; 03:08:42) and `entry_date_filed:[2026-11-07 TO *]` (21:30:07; 03:08:47), none;
+  controls `[149 TO 151]` and from 2026-11-06, the known entries. Taylor v. Kennedy, D. Md. 1:26-cv-03705 (74813673):
+  `entry_number:[89 TO 999]` (21:30:31; 03:09:01) and `entry_date_filed:[2026-12-10 TO *]` (21:30:36; 03:09:05), none;
+  controls `[86 TO 88]` and from 2026-12-09, the known 86 to 88.3; `(ORDER OR Opinion OR Memorandum)` (21:31:30;
+  03:10:57), the same 37 entries, procedural orders only. `dockets` (21:31:49 to 21:34:38; 03:11:14 to 03:14:05): no
+  First or Fourth Circuit docket for either case, every control as before. Public feeds
+  `https://www.courtlistener.com/feed/search/?type=r&q=docket_id%3A<id>` (21:34:47; 03:14:15): 15,909 and 11,537 bytes,
+  unchanged.
+- medicaid.gov, by the IFC deck's manifest command: the Working Families Tax Cut, community engagement and outreach
+  pages (21:35:30; 03:14:53), their 35 linked documents (21:35:56 to 21:36:18; 03:15:28 to 03:15:44) and the stored FAQs
+  and SHO 16-007 (21:36:49; 03:15:51), each 200. G1 found one new item,
+  `https://www.medicaid.gov/federal-policy-guidance/downloads/cib12182026.pdf`, the bulletin of 2026-12-18, 1,446,029
+  bytes, 3b1b32ea..., no marking, put to the owner as CIB-1. G2 found nothing new and 2.6b's five medicaid.gov copies
+  byte for byte as served. Neither found a stored source changed beyond the known re-makes of SMD 26-006 and the
+  bulletin of 2026-11-18.
+- The Federal Register, `https://www.federalregister.gov/api/v1/documents.json?per_page=100&order=newest` (21:38:12 to
+  21:38:23; 03:16:46 to 03:16:58): every agency and term count from 2026-12-18 and every control equal to the check
+  before; public inspection, `.../public-inspection-documents/current.json` (21:38:32; 03:16:58), 119 documents, none on
+  verification, the requirement or 34 CFR part 99. No watched final rule.
+- Colorado, a lead for the state facts only (21:39:02 to 21:39:52; 03:17:19 to 03:18:48): HCPF's pages and the Board's
+  December files unchanged; on the Secretary of State's 8.100 page,
+  `https://www.coloradosos.gov/CCR/DisplayRule.do?action=ruleinfo&ruleId=2918&deptID=7&agencyID=69` with its series
+  parameter, G1 found no version after 12764 and G2 version 12775, below; neither found the work requirements text, MSB
+  26-03-02-B, adopted.
+- eCFR, `https://www.ecfr.gov/api/versioner/v1/titles.json` and `.../versions/title-<t>.json?part=<p>&section=<s>`
+  (21:40:50 to 21:41:12; 03:20:41 to 03:20:48): no latest amendment moved; 42 CFR 435.945 and 438.58 2026-07-31, 435.949
+  2017-01-01, 438.2 2024-10-23, 431.10 2024-06-03, 34 CFR 99.3 to 99.37 2016-12-08.
+- The CCF tracker (21:40:19; 03:20:16), HFMA (21:40:27; 03:20:17), the wftca documents (21:41:26; 03:21:10), and GovInfo
+  and IRS (21:41:41; 03:21:39): unchanged, no new opinion.
+- No dated item came due. The next is 2026-12-28, the end of the time to appeal Massachusetts v. Oz under decision
+  record 0014 (`watch-list.md:113`), when both checks recommend the docket queries again. RECAP can lag PACER, which
+  neither read. The 14 working answers in force under decision record 0023, all dated 2026-12-10, 9 burdensome and 5
+  dangerous, are the same at both checks and on the branch, and neither check found anything that speaks to one.
+
+G2's one new item, a lead for the increment that writes Colorado's facts and nothing in 2.6b: version 12775 of 10 CCR
+2505-10 8.100, eDocket 2026-00392, the permanent package with MSB 26-07-06-A on six-month renewals from 2027-01-01,
+individualized renewals and retroactive coverage, adopted 2026-10-09, effective 2026-11-30, inserted into the Code of
+Colorado Regulations 2026-12-18. G2 read the eDocket's adopted-rule text, not the Code's own PDF of the version.
+
+The recount and D1. The checklist drafter recounted the candidates on main at b638fae on 2026-12-18, read-only, from the
+inventory of 2026-12-14, its addendum of 2026-12-15 on the FERPA document and the read of the supplement of 2026-12-16,
+once by hand and once by the table's sums: § 435.557(e), 3, floor 3 (A1 to A3); §§ 435.945, 435.949 and 438.58(b), 9,
+floor 7 (B1 to B9); the interim final rule's preamble, sections II.I.2, II.I.5, the paragraph at `2026-11094.xml:1925`,
+II.M and IV item 4, 14, floor 4 (C1 to C14); the 2012 final rule's preamble, section III.H, 9, floor 2 (C15 to C23);
+§ 431.10(c)(2), 1, floor 1 (D1); the guidance, 6, floor 2 (E1 to E6); the FERPA document, 10, floor 4 (F1 to F10); 34
+CFR 99.3, 99.5 and 99.30, about 5, floor about 3, the addendum's estimate (P); and the supplement's part for 2.6b, 6,
+floor 3 (S1 to S6), its factor-by-factor lines being 2.6d's. In all about 63, floor about 29: regulation about 18 (floor
+about 14), preamble 23 (floor 6), agency guidance 22 (floor 9). The owner's answers of 2026-12-18 (O1) added about 3:
+§§ 99.31(a)(11) and 99.37, and the bulletin of 2026-12-18's sentence on § 435.945. By the lists, the count came to 66:
+part 99 held 7 candidates (§ 99.3's eligible student, § 99.5(a)(1), § 99.30(a) and (b), § 99.30(c)(1), § 99.30(d),
+§ 99.31(a)(11) and § 99.37), the addendum's 5 and O1's 2. That passes decision record 0015's 64, with the floor at about
+32 under it. D1 required no stop unless the floor passed 64 or the projection passed 800, and that the owner be told at
+the top of the next message if the full count passed 64 once part 99 was read. He was told at the top of the
+orchestrator's reply after 02:23 UTC on 2026-12-19: about 66, floor about 32, 31 rows then, no split, nothing for him to
+decide (ruling (f)). He has not answered. No record splits the increment. The review's split of two rows (R1b-3) took
+the rows to 33, which leaves 31 under 0015's 64.
+
+Each candidate with its row, by the recount's marks (R a row, F "or folds"), checked against the extract's headings by
+script. Each of the 26 candidates outside part 99 that the recount marked R is a row, and every one it marked F folds;
+part 99's 7 make 5 rows, O1's bulletin sentence 1, and the review's split 1 more, carrying 3 folds:
+- state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service: A1, with C1 and C14.
+  state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months: A2, with C2 and C5.
+  secretary-may-find-no-waiver-needed-for-a-direct-connection-to-a-federal-data-source: A3, with C4.
+  states-must-obtain-eligibility-information-through-the-secretarys-electronic-service: B7, with B6, C21 and C23.
+  hub-operated-by-cms-is-expected-to-carry-community-engagement-data-sources: C3.
+- agency-may-accept-attestation-except-where-the-law-requires-other-procedures: B1, with C16's sentence on (a) and C17.
+  cms-cib-says-agencies-may-accept-a-self-declaration-of-indian-status-under-section-435-945: O1's bulletin sentence
+  (slide 24). agency-must-request-and-use-information-in-accordance-with-sections-435-948-to-435-956: B2, with C16's
+  sentence on (b). agency-must-inform-the-individual-before-requesting-information-from-another-agency: B3, with C19,
+  and C20 kept to the IRS match. beneficiaries-cannot-be-asked-to-bear-the-costs-of-data-matching: C18.
+  agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval: B5, with S6.
+  states-may-seek-approval-for-alternative-sources-across-the-board-or-in-specific-circumstances: C22.
+- agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement: B4, with C15 and S1.
+  preamble-says-verification-plan-supplement-describes-how-the-state-verifies-and-when-it-asks-the-person: C13.
+  cms-faq-says-verification-plans-will-be-public-and-available-upon-request-with-no-federal-approval-process: E5.
+  verification-plan-supplement-has-the-state-mark-when-each-data-source-is-used-and-how-often-after-enrollment: S2, with
+  S4. verification-plan-supplement-has-the-state-enter-yes-for-a-required-data-source-unless-not-yet-connected: S3.
+  verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective: S5.
+- rights-and-consent-of-parents-transfer-to-an-eligible-student: § 99.3's eligible student, with § 99.5(a)(1).
+  only-the-eligible-student-may-consent-to-a-national-student-clearinghouse-check: F1, with F5 and F9.
+  consent-to-disclose-education-records-must-be-signed-dated-written-and-name-records-purpose-and-recipient: § 99.30(a)
+  and (b), with (d). cms-ferpa-faq-says-consent-must-say-records-pass-through-the-hub-and-be-the-students-own: F2, F3
+  and F10, which the recount let fold into F1 or into part 99's rows.
+  eligible-student-may-request-a-copy-of-education-records-disclosed-with-consent: § 99.30(c)(1).
+  cms-ferpa-faq-says-a-recorded-phone-attestation-alone-is-not-consent: F4.
+  cms-ferpa-faq-says-a-student-may-cancel-consent-for-future-checks-only: F7, with F6.
+  cms-ferpa-faq-says-school-information-goes-in-notices-to-other-household-members-only-with-permission: F8.
+  school-may-disclose-designated-directory-information-including-enrollment-status-without-consent: § 99.31(a)(11), with
+  § 99.3's directory information.
+  directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn: § 99.37(a), (b),
+  (d) and (e).
+- state-may-not-use-an-mco-pihp-pahp-or-other-contractor-to-determine-compliance-unless-not-one-and-not-tied-to-one: B8,
+  with B9 and C11.
+  medicaid-agency-may-delegate-eligibility-determinations-only-to-a-government-agency-with-merit-personnel-standards:
+  D1, with C12.
+  preamble-says-states-may-use-managed-care-plans-to-educate-enrollees-share-data-and-refer-to-work-programs: C6, with
+  C7, C8, E2 and E6.
+  preamble-says-states-cannot-delegate-to-plans-tracking-unrelated-to-covered-services-or-formal-notifications: C9, with
+  C10 and E3. cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans: E1, with
+  E4.
+
+The projection, before the first row. Measured by script on main at b638fae (the opening every line before the first
+line starting `- `; a rule item a `- ` line with its two-space continuations; working-answer items left out; the rate
+the lines below the opening over the rule items), and recomputed by the plan-and-record item on the branch with the same
+results: `how-the-state-verifies.md` 494 lines, opening 76, 45 items, 9.289 lines an item;
+`what-a-person-may-be-asked-for.md` 342, 87, 28, 9.107; the highest rate, `renewals-every-6-months.md`'s 11.231 below a
+45-line opening. At 9.289 below 76, 63 items project to about 661 lines, 37 to about 420 and 29 to about 345; at 11.231
+below the longest opening, 87, 63 items come to about 795, all under decision record 0016's 800. By the same method the
+new file ended at 449 lines with its first rule item at line 98, so a 97-line opening and (449 - 97) / 33 = 10.67 lines
+an item; at the build's end it was 435 lines, a 93-line opening and (435 - 93) / 31 = 11.03 (R6-3). Its structure,
+counted differently, is under "The topic file".
+
+Delivers, paragraph by paragraph, as the plan-and-record item marked 2.6b's section and the review left it:
+- Rows for § 435.557(e), § 435.945, § 435.949(a) and (b), § 438.58(b) and slide 47, and eCFR XML for one stated date,
+  2026-12-10 (D7): carried by the rows listed above for A, B, C, D and E, section II.M's under D14 and § 431.10(c)(2)'s
+  under D1 and D13. Left out under decision record 0015's first exception, since none can change whether the requirement
+  applies to a person, whether they meet it or what they must do: § 435.945(c), (d), (e) (its preamble's sentence on
+  beneficiaries is rowed instead), (g), (h) and (i), and § 438.58(a).
+- The IFC deck stored as served: stored by 2.7b; slide 47 read there. The other guidance stored the same way (D9): FAQ
+  93176 (E5, a row), FAQ 94396 (E6) and the bulletin of 2025-12-08 (E4), each a Source of the row it folds into; the
+  Eligibility Made Easy page, cited in the Notes of the (e)(1) and Hub rows under the second exception, so that L2-18
+  and subsection 7.9's Emmy claim could be applied.
+- L2-12's limits on plans: slide 47 names Medicaid managed care plans (`ce-requirement-ifc-deck-2026-07-27.txt:711`), as
+  the plan's correction of 2026-12-18 (P1) records; carried by the § 438.58(b), section II.M and slide 47 rows.
+- The topic's heading, topic file, `## Topics` item, review page and `START_HERE` key: delivered, `START_HERE` an empty
+  tuple (D16). 2.6a's and 2.6c's topic files and orientations revised only where they spoke of this page in the future
+  (D17); their hunks on the "Before 2028" question were undone under ruling (a).
+- Pointers and the correction of section 11's bullet: below.
+- Rows of 2.7a and 2.7b quoting a paragraph this increment writes: none, by `grep` for 435.557(e), 435.945, 435.949 and
+  438.58 over those topics (extract lines 9660 to 13918 on main), as the inventory found; the rows of 2.5a, 2.5b, 2.6a
+  and 2.6c compared are under "Each row of other topics compared".
+- The FERPA document with 34 CFR part 99: the 10 rows of the consent group, each Note naming the document carrying D10's
+  caveat word for word; `2026-11094.xml:1925`, on VA data, folds into the (e)(1) row (C5); the read of § 99.37 found
+  what D6 foresaw, and the owner chose (a).
+- The supplement: stored with its text, tier agency guidance, carried by the S2, S3 and S5 rows, S1 and S6 folding into
+  the (j) and (k) rows; it narrows two questions and answers none; its factor-by-factor lines are 2.6d's (D5).
+- The bulletin of 2026-12-18: stored with its text, tier agency guidance; its slide 24 a row, its slide 22 the narrowing
+  of the question on § 435.603(e)(3); its words on verifying the exclusion 2.6d's.
+- No inherited row from increment 1: none of its 64 rows names § 435.557(e), § 435.945, § 435.949 or § 438.58, by a
+  count over `git show main:` (0 each).
+
+What each paragraph brings in, and how decision record 0015 handled it:
+- § 435.557(e): §§ 435.945 and 435.949, rowed. Its (e)(1)'s "this subpart" read as subpart F of part 435
+  (`2026-11094.xml:355`), and "though such service" (`C1-2026-11094.xml:97`) as "through", labeled a reading.
+- § 435.945(b): §§ 435.948 to 435.956; §§ 435.948, 435.952 and 435.956(e) and (f) are 2.6c's, named by their rows;
+  §§ 435.950, 435.951 and 435.953 to 435.955 are not stored, and the row says only that. (j): § 435.557, rowed across
+  the corpus, and § 435.940, named, not stored, its title in no stored source (R1a-3); §§ 435.960 and 435.965 left out.
+  (k): "insurance affordability programs", from the stored § 435.4 (`ecfr/2026-11-12/42-cfr-435.4.xml:40`). (h):
+  § 435.4's interface and part 433 subpart C, left out with (h), the subpart named. (a): sections 1137, 1902(a)(46) and
+  1903(x) of the Act, and on (e) section 1137(a)(7), named, not stored.
+- § 438.58(b): § 438.2's MCO, PIHP and PAHP, quoted in a Note as facts a State's contracts fix, with footnote 114
+  (`2026-11094.xml:2311`), and its PCCM and PCCM entity (R4-5); Public Law 119-21 § 71119(c), increment 3's, quoted from
+  the stored law; section 1903(m)(9)(D) of the Act, named, its reading left to increment 3 by R3-4's marks;
+  § 438.810(b)(2)(i), named. "Other contractor", "covered services" and "direct or indirect financial relationship" are
+  defined nowhere stored; the Note names § 440.170(a)(4)(ii)(A)(2)'s use of the phrase without reading it in, and G-2.
+- § 431.10(c)(2): its (c)(1)(ii) and SSA 1902(a)(4) and (a)(5), increment 3's, named; § 431.10(b)(3) as context.
+- Section II.M: §§ 438.3(a), 438.4, 438.5(e), 438.812 and, through FAQ 94396, § 438.104, named, not stored; its
+  employment-services sentence is 2.4's row, named; value-added services, medical loss ratio, footnote 116 and the
+  sentence on actuaries left out. Section IV item 4's burden estimate (`:2559` to `:2570`) left out.
+- 34 CFR part 99: § 99.30(c)(2) left out, reaching only a student who is not an eligible student; § 99.37(c) left out;
+  § 99.31(a)(1)(i)(B) named; § 99.31(d) and (a)(12) quoted; 20 U.S.C. 1232g not stored. Every applicable individual is
+  19 or older, so § 99.30(a)'s parent consent reaches no one, and the Notes name 2.3a's under-19 exception.
+- The FERPA document's answers on the Hub not storing consent, records for audit and authentication left out; § 438.2's
+  enrollee encounter data no row (D12). Other topics' rows, 2.6a's, 2.6c's, 2.7a's, 2.4's, 2.2's, 2.3a's, increment 1's
+  and increment 3's, are quoted or named in Notes by identifier and never rowed again.
+
+The sources stored, 19 new manifest entries (175 against main's 156), each with its path, SHA-256 from the file on disk
+(here its first 12 characters), kind, cited address, retrieval with the full command and UTC time, superseded and a note
+giving its size, as main's entries are. Every copy is as served; each extraction used the Swift script whose SHA-256 the
+manifest records, on macOS 26.7.4, Swift 6.4.2.
+- 42 CFR, from 2026-12-18 21:45:38 UTC, eCFR date 2026-12-10 (D7), after an amendment check of
+  `https://www.ecfr.gov/api/versioner/v1/titles.json` and `.../versions/title-42.json?part=<p>&section=<s>` at 21:45:57,
+  each by `curl -sS --fail --compressed -L --max-time 60 -o <path> -w '%{http_code} %{content_type} %{size_download}
+  %{num_redirects} %{url_effective}\n'
+  'https://www.ecfr.gov/api/versioner/v1/full/2026-12-10/title-42.xml?part=<p>&section=<s>'`, the form of the entry for
+  § 435.952: `ecfr/2026-12-10/42-cfr-435.945.xml` (21:46:07, 4,588 bytes, d814b6fb2779), `42-cfr-435.949.xml` (21:46:07,
+  978, 6caae9b7ba9d) and `42-cfr-438.2.xml` (21:46:08, 12,248, b044728833b2), each equal to the inventory's. § 438.58 is
+  cited from `2026-11094.xml:4330` to `:4340` (D8).
+- 34 CFR part 99, the second run from 22:18:20 UTC after O1, the same date, check and command form: `34-cfr-99.3.xml`
+  (22:18:54, 11,758, 5cf5e422248e), `34-cfr-99.5.xml` (22:18:54, 1,610, af4d95e5c49a), `34-cfr-99.30.xml` (22:18:55,
+  1,737, 33aa957de222), `34-cfr-99.31.xml` (22:18:55, 15,181, 7acd200274bc) and `34-cfr-99.37.xml` (22:19:00, 3,503,
+  c7982a250f6b). The first run, from 21:50:00, stopped for the owner under D6.
+- The supplement (D2): `cms/magi-verification-plan-supplement-ce-2026-12-16.pdf` (22:22:41), from
+  https://www.medicaid.gov/resources-for-states/downloads/magi-verification-plan-supplement-ce.pdf by the IFC deck's
+  command and Chrome header set, 520,935 bytes, e12af9ed332c, Last-Modified 2026-12-16 19:38:12 GMT; its text
+  (22:22:46), 783 lines, 8998dce78e8c. No marking by `grep -n -i` for "draft", "releas", "decisional", "confidential"
+  and "internal"; no author or date on its face.
+- The FERPA document (D10, D27): `cms/sample-ferpa-consent-form-and-faqs-2026-11-12.pdf` (22:28:04), from
+  https://enterprise-cmcs.github.io/wftca/documents/Sample_FERPA_Consent_Form_and_FAQs.pdf, 121,866 bytes, 361625ea5b7c;
+  its text (22:28:11), 157 lines, 7a85351b6ad3. Its face names no author or date and calls itself a sample; its metadata
+  names "CMCS DSG NSC/VBA Program Manager" as creator; its hosting site says the CMCS Data and Systems Group maintains
+  it.
+- The guidance (D9, O1), each 200 at the first try: `cms/faq-93176-2026-12-18.html` (22:32:39, by FAQ 93181's command,
+  132,140 bytes, 15f364f53ca1); `cms/faq-94396-2026-12-18.html` (22:32:40, 132,882, 5dfc1cc48c23);
+  `cms/cib-2025-12-08.pdf` (22:32:50, from https://medicaid.gov/federal-policy-guidance/downloads/cib12082025.pdf,
+  redirected once to www, 820,274, c94a689ac1af) and its text (b26648b55b03); `cms/cib-2026-12-18.pdf` (22:32:51,
+  1,446,029, 3b1b32ea6a5c) and its text (b20a40d9b3ef), PDF page N carrying slide N minus 3; and
+  `cms/eligibility-made-easy-2026-12-18.html` (22:32:58, by the Safari command on file for cms.gov, 204,283,
+  6a8b5d2ef6e5 as served; stored derived, with one Mapbox access token replaced, 204,221, 282cbfcb6255, as the
+  deviations say).
+- Five commands wrote headers with `-D` to a file in the scratch folder, which fails with curl exit 23 in a clean clone
+  (R6-1); the fix loop made each `-D -` (R3-6), and the verification log ran the five in a clone from 03:22:16 UTC, each
+  file's SHA-256 equal to its entry. Each copy is cited in 1 to 4 tracked files outside `docs/domain/sources/`, by
+  `git grep --untracked -l -F` at about 05:45 UTC.
+
+Each row of other topics compared, corrected or left, by the inherited-rows item (from 2026-12-18 23:48:05 UTC) and the
+fix loop, each change a dated Corrected field or Added mark. By a script comparing each `### ` block with
+`git show main:`, whitespace stripped, at about 05:35 UTC: 23 of main's rows changed, none removed, no Rule changed, so
+no rule item changed. Heading lines are the working tree's.
+- 2.6a's five rows that said § 435.945, § 435.949 or § 438.2 is not stored, each Corrected 2026-12-18:
+  reliable-information-includes-effective-electronic-data-sources-in-verification-plan (18170);
+  reliable-information-includes-federal-data-through-the-secretarys-electronic-service (18207), whose reading that
+  approval of an alternative mechanism "is a matter for § 435.949" gives it instead to § 435.945(k), which § 435.949(b)
+  names (`42-cfr-435.949.xml:5`), the one difference the comparison found;
+  reliable-information-includes-encounter-data-for-preceding-12-months (18298), quoting § 438.2's definition as a
+  reading (D12); state-must-document-community-engagement-verification-in-its-verification-plan (18511); and
+  verification-plan-supplement-names-other-sources-and-when-they-are-used (18737).
+- Corrected because "not stored" became untrue, each 2026-12-18:
+  state-must-determine-or-renew-eligibility-on-reasonably-compatible-information (20045);
+  no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible (20096);
+  verification-plan-sets-when-a-data-match-is-reasonably-compatible (20253), also with an Added mark, its Corrected
+  field no longer quoting a sentence that stands (R1b-13);
+  states-may-but-are-not-mandated-to-accept-self-attestation-unless-the-statute-requires-other-procedures (20655);
+  agency-must-request-financial-information-from-other-agencies-and-programs-to-the-extent-it-is-useful (21081),
+  financial-information-on-wages-earnings-unearned-income-and-resources-from-swica-irs-ssa-and-named-programs (21155)
+  and financial-information-on-eligibility-or-enrollment-from-snap-tanf-and-other-insurance-affordability-programs
+  (21223), each naming the (k) row;
+  financial-information-available-through-the-section-435-949-electronic-service-must-be-obtained-through-it (21291);
+  state-may-approve-on-self-attested-financial-information-and-match-after-enrollment-or-match-first (21355);
+  agency-may-verify-date-of-birth-and-household-under-section-435-945a-or-other-reasonable-procedures (21477), its 2012
+  path named again before its bare `:1353` (R1b-13 with R2-3); and
+  cms-faq-self-attestation-permitted-for-all-factors-of-eligibility-except-as-required-by-law (21539).
+- budget-period-may-include-reasonably-predictable-future-income (14852), Corrected for the range §§ 435.940 to 435.965;
+  seasonal-worker-defined (14213), an Added mark that 2.6b's rows give no verification rule for seasonal status.
+- The five naming the "Before 2028" question: before-2028-state-may-require-documentation-or-accept-other-information
+  (18845), through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available
+  (19291), other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective
+  (20470), documentation-requests-limited-to-where-an-electronic-data-match-would-not-be-effective (20724) and
+  cms-faq-states-have-broad-flexibility-under-435-956-and-may-accept-self-attestation-of-former-foster-care-status
+  (21613). The build's Corrected fields saying the supplement "answers that question" were deleted under ruling (a) and
+  main's words put back, each gaining one sentence that the supplement narrows the question in S5's row and names no
+  year, quoting `magi-verification-plan-supplement-ce-2026-12-16.txt:748`, marked "(Added 2026-12-19; full review
+  2026-12-19, rows R1a-1.)". The last keeps H1's F3, naming `faq-91841-2026-12-15.html:1868` again before its bare
+  `:1870`.
+- Left, still true: no-youth-introductory-wage-for-the-income-threshold,
+  applicants-budget-period-current-monthly-household-income, seasonal-average-is-the-6-months-before-the-month-assessed,
+  household-of-taxpayer-not-claimed-as-tax-dependent and
+  taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules; and the five rows the supplement read
+  named, each restating its own source, which the supplement adds to without contradicting.
+
+The open questions, by the open-questions item (from 2026-12-19 00:03:05 UTC), the fix loop (from 04:00:36) and the hand
+fixes, every mark dated 2026-12-19. 93 headings against main's 89, by a block compare with `git show main:`: 4 new, 6 of
+main's changed, none removed; 87 open, 5 answered and 1 moved, against 83, 5 and 1. Working answer fields 14 and
+Understood lines 6, as on main (D28). Each plain field new or changed measures at or under 12.0 by
+`scripts/corpus_check/reading_level.py`, with the figures below; no `PLAIN_FIELDS_OVER_GRADE` entry was added or
+removed.
+- Narrowed: "Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State that requires
+  documentation under 42 CFR 435.557(b)(2)(i)?" (3235). The build marked it answered; ruling (a) made it narrowed (R1a-1
+  with R4-1, R5-1 and R4-2). Main's open form stands but for these: Why it is open ends "Narrowed on 2026-12-19 by
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:748:", saying what question 1 asks of a
+  State that indicates paper documentation is required and that "its lines name no year, no paragraph of § 435.952(c)
+  and no § 435.557(b)(2)(i)"; Raised gains S5's row; ruling (h) added `:748` as a fifth Source; the Summary is revised,
+  its fourth sentence by Opus-4 (11.7, 94 words, longest sentence 21); the Plain question is main's (11.8).
+- Narrowed (D4): "Is a person's own statement information other than documentation under 42 CFR 435.557(b)(2), and must
+  it be made under penalty of perjury?" (3332), by the supplement's `:38`, saying only what `:35` to `:39` state, the
+  family caregiver example of a statement under penalty of perjury; Raised gains the § 435.945(a) row; Summary 11.4 (95,
+  22); plain question kept.
+- Narrowed under O1: "Do the American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3) leave income out for
+  anyone who receives it, or only for American Indians and Alaska Natives?" (2927), by `cib-2026-12-18.txt:471`, the
+  application asking each household member about the status "to determine MAGI-based income at 42 CFR § 435.603(e)(3)",
+  the line not saying whether the items are excluded for a person who is not one; Summary 11.9 (96, 22); plain question
+  kept.
+- Not narrowed (D4): "From 2028, do 42 CFR 435.952(c)(2) and (c)(3) govern what a State may ask for under 42 CFR
+  435.557(b)(2)(ii) and (iii)?" (3393), an Added mark saying no stored line states what it settles. Corrected: "What
+  makes the State's reliable information reasonably compatible with what a person says under 42 CFR 435.557, and does
+  the rule for income in 42 CFR 435.952(c)(1) reach hours?" (3187), its "which no stored source holds" corrected to say
+  CMS's template is stored and gives no test (Summary 11.1); and "May a State calculate work hours from income when it
+  has information on the hours a person worked but no documentation of them?" (2463), for the range. Read against the
+  supplement and left: the questions on documentation reasonably available, the date the 12 months count back from, a
+  request straddling 2028, § 435.558's 30 days, and the family caregiver, with its working answer.
+- New, each open, Why it is open saying the sources are silent, Who can answer CMS, a Note with both errors: "May a
+  State use a contractor that is not, and has no direct or indirect financial relationship with, an MCO, PIHP or PAHP to
+  determine compliance with the community engagement requirement, given 42 CFR 431.10(c)(2)?" (3523, G-1, the build's;
+  11.8 at 23 words, Summary 11.6); "May the National Student Clearinghouse check of a student's enrollment be a
+  disclosure of directory information under 34 CFR 99.31(a)(11) and 99.37, without the student's consent?" (3555, the
+  build's on D6 (a), retitled by ruling (b) from "May a school give a student's enrollment status and dates of
+  attendance to a State as directory information under 34 CFR 99.31(a)(11) and 99.37, without the student's consent?",
+  which the regulation answers under its conditions; its plain question replaced to say "enrollment" (R5-4), 11.8 at 22
+  words, Summary 11.3, Raised naming the 9 rows whose Notes name it, its Note carrying the FERPA caveat); "What makes a
+  contractor's financial relationship with an MCO, PIHP or PAHP indirect under 42 CFR 438.58(b)?" (3597, G-2, the
+  review's, R3-4; 11.8 at 23, Summary 10.2); and "When did federal education enrollment information and VA disability
+  data first become available through the Federal Data Services Hub, which starts the 12 months of 42 CFR
+  435.557(e)(1)?" (3622, G-4, the review's, R3-3 with R4-18; 11.8 at 22, Summary 9.1 after Opus-6 put back (e)(1)'s
+  condition). Opus-8 gave G-2's and G-4's Notes their pages, line 4339 on 91 FR 33482, 1834 on 33400 and 1925 on 33405.
+- Dropped by ruling (c), never published: the build's "May a State pay its managed care plan, outside the capitation
+  rate, to collect information on a person's work, community service or education?" (G-5), whose premise misstated
+  section II.M's ground (R3-1 with R4-4).
+- Not raised, each named in a row's Note: G-3, left to increment 3 (R3-4, ruling (e)); G-6, once FAQ 93176 was rowed
+  (D26); the bulletin's slide 24, 2.6d's; and the FERPA document's leads on timing, notices and copies, on which what a
+  person must do does not turn (R3-5 in part).
+- The open-questions item re-pointed the 9 `open-questions.md:<line>` references its edits moved, and H1 a tenth (F4);
+  none outside the scratch folders and `docs/review/` names a line past 2999, so the review's changes moved nothing
+  pointed at.
+
+The topic file, by the topic-file item (from 00:25:14 UTC), the fix loop's topic-files item and one hand fix: 449 lines
+by `wc -l` against decision record 0016's 800, a title, an 85-line opening (lines 2 to 86) in 8 paragraphs, 5 group
+headings, 75 lines of group prose and 283 lines of 33 rule items. The groups, in the extract's order: "The federal data
+service" (5), "Attestation, informing the person, and other sources, under § 435.945" (7), "The verification plan" (6),
+"A student's consent before a school-enrollment check" (10) and "Whom a State may not use to decide compliance, and what
+its plans may do" (5). Each rule item is its row's Rule word for word, then its identifier and Citation; the Opus fix
+check found all 33 equal to their rows by script. No rule item holds a dated mark. The prose names the rows' silences
+and conflicts, picking no side; after the review it says the "Before 2028" question narrowed (R1a-1), dates the
+paper-documentation choice before 2028 (R1a-2), gives both grounds of section II.M's bar (R3-1), names § 438.2's PCCM
+entity (R4-5), G-2, G-4 and 91 FR 73601's match (R3-4, R3-3, R4-6), and closes the consent group's list of what the
+FERPA document does not say before the labeled reading that a State with no consent and no other access "would ask the
+student for other information about their enrollment" (R3-5, Opus-3).
+
+The skill, by the skill item (from 00:46:35 UTC): a last item under `## Topics` in `SKILL.md`, linking the topic file
+and naming its five subjects. The description is unchanged, 1,013 characters, under the checker's 1,024; `SKILL.md` went
+from 136 to 140 lines. `how-the-state-verifies.md` (494 to 496) and `what-a-person-may-be-asked-for.md` (342 to 346)
+name the new topic by its file where they spoke of it in the future, with marks of decision record 0027; their hunks on
+the "Before 2028" question were undone under ruling (a), so those passages equal main's.
+
+The orientations, in `scripts/review_pages/constants.py`: a new key in `ORIENTATION`, `ORIENTATION_QUESTIONS` and
+`START_HERE`, the last an empty tuple. The new orientation: 22 paragraphs, 2,757 words, 171 sentences, 36 row
+identifiers, 5 "open question" and 5 titles in its tuple (the FERPA title twice); grade 10.7 whole, highest paragraph
+11.9 (17, after Opus-1), longest sentence 29 words. It keeps § 438.58(b)'s condition and both grounds of the bar, spells
+out MCO, PIHP and PAHP and explains capitation rates at first use (R5-3), gives the sample's words on permission as the
+sample's with the open question at first mention (R1b-1), and has plans share data "to inform whether the requirement
+applies to them" (R1b-7). 2.6a's and 2.6c's orientations differ from main only in the paragraph naming this page, each
+11.1 whole, marked by a Python comment above its key.
+
+The watch list, 748 to 912 lines, every note an Added mark of 2026-12-19: the item on CMS guidance under § 435.557
+records the supplement and the two questions it narrows (`watch-list.md:753` to `:756`) and both bulletins, and counts
+23 of the new rows, 18 naming that guidance in their Recheck and 7 a revision of the supplement, 4 of them among the 18
+(Opus-5); the education matching item gains the 12-month, Hub and 10 consent rows and the FERPA and G-4 questions; three
+new items watch an eCFR amendment of the stored sections, a revision of the supplement, the FERPA document, the FAQs or
+the bulletin of 2026-12-18, and CMS's further guidance on plans, with G-2; the 2028-01-01 item records its first
+question narrowed, "and it stays an open question of this item" (`:698` to `:702`); and the working-answers item records
+that the supplement confirms or contradicts none of the 14.
+
+The review pages: the new page holds the orientation, 5 groups and 33 rows; the landing page lists it last under "The
+pages", not "Where to start"; no `CHOICE_PAIRS` entry (D22). By a script at about 05:33 UTC, 41 of the 56 citation items
+in its 33 From lines, split at semicolons, are links (R2-4 with R6-4; the draft said 40, in 31 lines), each piece left
+as text of a kind the links code leaves so. The Markdown API check of the orientations' links ran once, before the
+review: its script accepted only links with a fragment and printed "unresolved 1" for each of the three orientations,
+the bare link to `README.md`, which renders, checked by hand (R6-2; the draft had said "Unresolved: none"). It was not
+run after the fixes.
+
+The links: `CFR_PART` takes title 34, and `GUIDANCE_SOURCE` and `GUIDANCE_PART` link "CMS MAGI Verification Plan
+Supplement for community engagement", "CMS Sample FERPA Consent Form and FAQs", "CMS CIB of 2026-11-18" and "CMS CIB of
+2026-12-18" to the manifest's cited address, or else the first served one; a name not keyed, or keyed to a path with no
+manifest entry, stays text. The links item's tests were seen failing first under both Pythons ("FAILED (failures=8)");
+for ruling (d) the assertion that the bulletin of 2026-11-18 stays text was turned first and seen to fail (failures=2),
+and the unused 2025-12-08 key came out. The rebuilds linked "34 CFR 668.2(b)" on the page on work, community service,
+work programs and school and 8 Citations of the bulletin of 2026-11-18 on the page on renewals every 6 months (8 in the
+extract, 8 links on the page). The epic design's links paragraph was corrected in H1 and completed by R2-1
+(`design.md:804` to `:808`).
+
+Each passage pointed or corrected in the analysis files, by the pointers item (from 00:18:47 UTC), the fix loop's
+analysis-files item and ruling (h), each mark dated 2026-12-19, lines main's unless they say otherwise:
+- `rule-extract.md` subsection 7.9 (`:556` to `:562`): pointed to the (e) row, the 12-month row and the Hub row, the
+  last two carrying the Emmy page's words on new Hub sources by quoting `eligibility-made-easy-2026-12-18.html:2641`.
+- Section 9's "Conflict of interest" (`:702` to `:704`): pointed to the § 438.58(b) row, with a Corrected mark quoting
+  the old lines, which dropped "the entity is not, and" and said "for its enrollees" (read in `2026-11094.xml:4339`).
+- Section 12 item 4 (`:930` to `:935`): its clause on § 435.557(e)(1) pointed to the 12-month row. Its kept Emmy
+  sentence said the page "says the Hub now offers" education and VA data, where the page invites States to "Hook up to
+  new Federal Data Services Hub data sources"; R4-19 corrected it in place (working tree `:934` to `:941`), and ruling
+  (h) the same claim in section 11's Emmy entry (`:859` to `:865`), which keeps main's "folded into the Federal Data
+  Services Hub in July 2026" under its Unverified mark of 2026-10-23, increment 4's to settle.
+- `what-matters-most.md` section 8 (`:629` to `:683`) names no Hub, plan or contractor: no edit. Its section 11 bullet
+  on § 438.58(b) (`:766` to `:767`): corrected in place in its four errors, with a Corrected mark; increment 2.8 points
+  it.
+- Left, each read: the three marks saying the rows on verification are 2.6a's and 2.6b's, each on seasonal-worker
+  status, 2.6d's (none of 2.6b's rows names seasonal work); and the other hits of a search of the four analysis files
+  for this increment's terms, none on its provisions.
+- `rule-extract.md` went from 944 to 954 lines and `what-matters-most.md` from 949 to 952. Every pointer to
+  `rule-extract.md` past line 855 outside the scratch folders is in the 2026-10-16 research records (48 distinct, by
+  `git grep --untracked` under ruling (h)).
+- L-1, the landed pointers left: the log mapped main's lines of both files to the branch's by difflib and found 131
+  `what-matters-most.md:<n>` and `rule-extract.md:<n>` pointers whose line's text differs, 32 in the extract, 21 in the
+  plan and 78 in the research records. All 131 sit on lines unchanged from main, pinned to a commit, inside dated marks,
+  in landed Done entries or in records, and were left, as 2.6c's ruling (b2) left read-ins. No step counted them again
+  after the fix loop, whose later 8 lines in `rule-extract.md` fall past line 855. 2.6c's Done entry's
+  `how-the-state-verifies.md:228` (line 230 in the working tree of 2026-12-19) and the plan's own pointers into its
+  later lines and `design.md:896`, in landed entries, are left as history.
+
+Ledger findings (`docs/domain/research/2026-10-16-policy/ledger.md`, 253 lines, unchanged), searched on 2026-12-19 at
+about 01:44 UTC by `git grep --untracked -i -F -n` with one `-e` for each of "435.557(e)", "435.945", "435.949",
+"438.58", "431.10", "verification plan", "hub", "data service", "Emmy", "Clearinghouse", "FERPA", "consent", "managed
+care", "MCO", "plans may not", "conflict of interest", "conflict-of-interest", "L2-12", "L2-18", "L8-17", "retro",
+"2026" and "2028": 64 lines, 14 of the terms with no hit. Each hit on this increment's subjects:
+- `:46`, L2-18 and L8-17, the Emmy page, "may be discontinued" and the July 2026 date: applied; the page is stored (D9)
+  and quoted in the 12-month and Hub rows' Notes, and G-4 asks the date. "May be discontinued" stands only inside
+  `rule-extract.md`'s Corrected mark of 2026-10-23, and the July 2026 date only under section 11's Unverified mark.
+  `:166`, the instruction to point the Emmy passage and drop "may be discontinued": applied the same way.
+- `:90`, L2-12's "plans may not track activities or send noncompliance notices": applied, by the two section II.M rows,
+  the slide 47 row and the § 438.58(b) row, which say the preamble's formal notifications are not shown to be the notice
+  of noncompliance. Rated "Mixed: SNAP breadth burdensome", so no start-here row (D16); its SNAP and good faith parts
+  are other increments'. `:169`, the instruction to add the plan limits to `rule-extract.md`: applied by the rows and
+  section 9's pointer.
+- `:204`, the bulletins of 2025-11-18 and 2025-12-08 among the sources: the second stored and folded into the slide 47
+  row (E4).
+- Rejected, not on these subjects: `:13` and `:60` ("hub" is GitHub), `:75` (L8-15, hardship event plans, read with
+  `state-options.md:345` to `:366`), `:109` (L4-22, documents from 2028), `:115` (L5-9, retroactive months) and the
+  other lines holding "2026".
+
+The sweeps:
+- The fix loop's final checks, `git grep --untracked -n -F` outside the scratch folders: no hit for "marks answered
+  under decision record 0022", "so they reach the years before 2028", "to inform its determinations", "F5 of the
+  inventory", "cancel-consent-in-writing", "or-noncompliance-notices", "rests its bar on what can be included in
+  capitation rates", "rest on the rules on capitation rates, not on the statute", "May a school give a student's
+  enrollment status", "May a State pay its managed care plan, outside the capitation rate", "lawfully made through it",
+  "send formal notices of noncompliance" and the `-D` path into the scratch folder. Its hits, each read, were main's
+  lines in dated fields or landed sections, the stored rule, and "says the Hub now offers" at `rule-extract.md:860`,
+  which ruling (h) corrected. The hand fixes' sweep, the same command: "so no Clearinghouse check runs", "a match that
+  cannot run", "Managed care plans are of three kinds" and "but names no year", 0 each; "to inform the state's
+  determinations", only inside Sol-1's mark.
+- Quotes: 581 `path:N "words"` and bare `:N "words"` quotes in units holding a changed line, 0 mismatches, by the final
+  checks; 582 by the Sol fix check after ruling (h), 0 mismatches. Of 50 open-question titles quoted in changed units,
+  49 match a heading with lines joined and the 50th, a blockquote, once its `> ` markers are taken out; all 72 titles in
+  `ORIENTATION_QUESTIONS` are headings. The 9 Corrected marks of 2026-12-19 each quote words found in `git show main:`.
+- Widths, dashes and headings, over the 15 tracked text files that differ from main and the new topic file: no changed
+  line over 120 characters by Python `len` beyond the kinds main also has, no em or en dash on a changed line, and no
+  heading layout main lacks.
+- Decision record 0023's words, by the build at 02:01 UTC over 5,391 lines and for this entry at 05:33:49 UTC over
+  4,248, every line `git diff main -U0` adds and every line of the topic file and the new page: "vendor", "cms said",
+  "cms was", "november 24", "mitigation", "attendee", "written answers", "heard", "gap" and "understood", 0 each;
+  "december 2", 1, the manifest's note on the bulletin whose title page reads "December 2026". "call" is on 72 lines, 26
+  times as "call", 23 "calls", 4 "called" and 25 inside other words; each read, it is the verb to name ("calls itself a
+  sample"), a telephone call in the FERPA document's answer on telephonic consent, "technical assistance calls" and
+  "test data calls" quoted from stored sources, or the plan's words for the owner's decisions. No hit rests on anything
+  unpublished.
+
+Deviations from the plan, each once:
+- The "Before 2028" question: the build gave it the answered form on a reading the plan's condition did not allow, and
+  ruling (a) narrowed it. The plan's conditional words stay true.
+- The directory-information question, raised on the owner's D6 (a), retitled by ruling (b); the plan's Added mark of his
+  answer, whose question words were the build's, gives the new title's.
+- The capitation question, raised by the build under D26, dropped by ruling (c); the plan's section never named it.
+- G-2 and G-4, which the build read as silent and left unraised, raised by the review (R3-4, R3-3); G-3 left to
+  increment 3, with a dated mark in 2.6b's Deliberately not and, under ruling (e), the same at the end of increment 3's
+  Delivers, a plan edit outside 2.6b's section.
+- Two rows split (R1b-3 with R4-7), so 33 rows and not 31: each held the FERPA document's words under "Tier:
+  regulation", against the Formats' rule that a lower source's addition is a row of its own.
+- CMS's bulletin of 2026-12-18, posted after the plan was revised, taken in on the owner's yes (CIB-1, O1); with
+  §§ 99.31(a)(11) and 99.37 the candidates came to 66, past 0015's 64 with the floor under it, and part 99 to 7, not
+  about 5.
+- The guidance key for the bulletin of 2026-11-18 (ruling (d)) changed another topic's page, 8 From lines on renewals;
+  the links item had keyed only 2.6b's four documents. The links item also linked one 34 CFR citation on main's page on
+  work and school, changed one existing test case, and left the epic design's links paragraph, which H1 and R2-1
+  corrected.
+- The plan's expected answer for the fresh session changed after the first runs, by L-4 and Sol-1; no run was rescored.
+  D25's question on 2.6c's landed expected answer is moot under ruling (a) (R4-15).
+- Ruling (h) corrected main's Emmy entry in `rule-extract.md` section 11, increment 4's, beyond the place R4-19 named.
+- H1's fixes of the build's first checks run: 31 blank lines after the new headings (F1), 2.6d's moved bullet (F2), FAQ
+  91841's path named again (F3), the second number at `what-matters-most.md:822` (F4), and B8's Note made "said, as its
+  dated correction keeps,". The rows items and the four items after them ended with the checker at exit 1, from failures
+  later items fixed; from the skill item on, both checkers exited 0.
+- Five manifest commands changed to `-D -` after their files were stored (R3-6 with R6-1), the stored bytes unchanged;
+  two identifiers renamed while their rows were new (R1b-14, R1b-15).
+- The Eligibility Made Easy page is stored derived, not verbatim. On 2026-12-19, after the commit and before any push,
+  GitHub's push protection refused the push, naming a Mapbox secret access token at line 3039 of the page as served, in
+  its Drupal settings; the value, a token beginning "pk." that CMS's page carries for its maps, was replaced by
+  REMOVED-MAPBOX-ACCESS-TOKEN with a `sed` command the manifest records as the derivation, the served bytes' size and
+  SHA-256 kept in the entry's note. No row cites line 3039, every other byte is as served and no line moved. The commit
+  was rewritten before its push, so no copy holding the token was published. Decided by the orchestrator without asking,
+  as a judgment call; the owner may instead allow the token through GitHub and store the page as served.
+- This entry was written fresh from the build's draft of 1,243 lines and the review's records, to the orchestrator's
+  brief of about 700 to 1,000 lines, where D24 had set about 900 to 1,200.
+
+Still unverified, each an observable gap:
+- No person with Medicaid policy expertise has read the rows. Every check of this increment, this entry's included, was
+  made by an AI agent.
+- The PDFs' table layouts were read from text extractions only: no page of the supplement, the FERPA document or either
+  bulletin was rendered, so the supplement's table cells on pages 5 to 14, the appendix graphic on page 13 of the
+  bulletin of 2025-12-08 and any marking outside the extracted text were not seen; nor was the supplement's PDF
+  metadata.
+- Whether CMS means the supplement to bind a State, which it does not say.
+- The eCFR copies: why eCFR lists a 2026-06-03 version of § 435.945 beside 2026-07-31; why § 438.2's source note omits
+  its versions of 2024-07-09 and 2024-10-23; why part 99's versions date from 2016-12-08, after every source-note
+  citation; whether the copies for 2026-12-10 equal later dates'.
+- What a State's request through the Hub to the National Student Clearinghouse carries to identify a student, which
+  § 99.37(e) turns on; whether the Clearinghouse discloses as a school official under § 99.31(a)(1)(i)(B); how any
+  school designates directory information; 91 FR 73601's words on consent, not stored; whether the education matching
+  program has started.
+- The supplement's and the FERPA document's extractions against the reads of 2026-12-16 and 2026-12-15, whose copies are
+  gone or held only a hash prefix; CMS's authorship of the FERPA document beyond its metadata and hosting page; what
+  "NSC/VBA" stands for; the stored FAQ and cms.gov copies against the inventory's reads, no copy kept; section VI of the
+  bulletin of 2025-12-08, not weighed.
+- The links: eCFR's anchors `#p-99.30(a)`, `#p-99.30(d)` and `#p-668.2(b)` on dated pages (reviewer 2 fetched only
+  `current`); the guidance addresses in a reader's browser without the header set; any page as rendered on github.com,
+  and GitHub's anchors, derived by the documented rule; the Markdown API check after the fixes.
+- The provisions named and not stored: part 433 subpart C; §§ 435.950, 435.951 and 435.953 to 435.955, and § 435.940's
+  title; §§ 438.3(a), 438.4, 438.5(e), 438.104, 438.810(b)(2)(i) and 438.812; section 1903(m)(9)(D) of the Act; and
+  whether the stored 42 U.S.C. 1396a's (a)(4) and (a)(5) say what the preamble says of them.
+- Facts no stored source gives: whether either new Hub source was available on any date, which G-4 asks; whether the
+  Emmy tool the preamble names is the cms.gov page's; whether any State has sought approval under § 435.945(k) or
+  published its plan or supplement; whether CMS-10398 #11 is the whole supplement; whether subpart F holds more than
+  §§ 435.550 to 435.563; whether any State runs a PCCM program within these rows' reach; whether Colorado's counties
+  determine eligibility; that the Emmy page read on 2026-10-16 said what the stored copy says.
+- That a policy reader takes each plain word as the row's term, beyond the measures; that each test was seen to fail
+  before its fix, beyond the items' notes; the full suites after the last hand fixes, which the final checks run; L-1's
+  131, not counted again.
+- When the owner was told the D1 count and ruling (a): the record is the orchestrator's, outside the repository. PACER,
+  which RECAP can lag.
+
+Judgment calls made without asking, under decision record 0009, by step, each said once. Each step's own list is carried
+here in short form, its words kept where a call turns on them, since the scratch records are deleted after the merge. A
+call a later step reversed is marked where it is listed and described, with what reversed it, under "Calls a later step
+reversed". The counts are recounted from each step's numbered list; the verification log keeps no list, so its calls are
+counted from the decisions it made itself rather than held for the orchestrator.
+
+The inventory (wf_7b175ca4cab56e9e, Claude Opus 5.5) of 2026-12-14, 16: 1. § 435.557(e)(2) one candidate, though two
+sentences. 2. § 435.945(f) a row, its duty owed to the person. 3. § 435.945(i) left out with (h). 4. C18, "Beneficiaries
+cannot be asked to bear any of the costs for data matching", a row though (e) is left out. 5. § 438.58(a) left out,
+though the rule revised it. 6. Section II.M counted as 2.6b's, slide 47's points folding into its rows and E1 kept as a
+row. 7. § 431.10(c)(2) a regulation row, C12 folding into it. 8. The paragraph at `:1925` counted here, as 2.6a's
+inventory gave it. 9. 2.6a's section D candidates counted in 2.6a's figure only. 10. Only CMS's responses in the 2012
+preamble counted. 11. § 438.2's definitions under the second exception. 12. The Emmy page and the matching notice as
+second-exception Notes. 13. The eCFR date 2026-12-10. 14. The preamble's "(e)(1)" at `:1794` read as a mislabel for
+(e)(2), for a Note. 15. The topic file projected at 2.6a's inventory's rates. 16. A restatement marked "or folds" where
+a row on what it restates would carry it; an added condition, example or duty marked a row.
+
+The addendum (wf_e4aef76b4503655f) of 2026-12-15, 9: 1. The FERPA document counted at 10 candidates, one for each rule a
+person meets, where 2.6c's inventory counted 3. 2. F4 (the confirmation after a phone call) and F8 (school information
+in a letter to another household member) marked as rows, since each changes what a person does or who sees their
+information. 3. § 438.2's enrollee encounter data given no candidate (D12 later ruled the same). 4. C1 and C14 left as
+candidates marked "or folds" although 2.6a's rows carry part of them. 5. 34 CFR 99.3, 99.5, 99.30 and 99.31 fetched into
+scratch, beyond its brief, to see what tier stands behind the document's rules. 6. The functional requirements
+document's R1 and R2 counted though not asked for, since its page 7 is on 2.6b's subject (D11 left them to 2.6d). 7.
+"NSC/VBA" in the metadata read as the National Student Clearinghouse and Veterans Benefits Administration data work, an
+inference from the letters. 8. `how-the-state-verifies.md`'s whole 67-line opening used for its projection. 9. Storing
+34 CFR 99.3, 99.5 and 99.30 with the document recommended; the owner agreed on 2026-12-15.
+
+The checklist drafter, with the recount (wf_06edc9098f9ee602, `agent://wf-coder`, Opus), 16; the recount lists none of
+its own beyond these: 1. Sources grouped into five items by publisher and command, each naming the files it stores. 2.
+The rule that no two items change one file broken for the extract (five rows items, inherited-rows, open-questions) and
+the manifest (five sources items), each item held to its own rows or entries (D20 accepted it). 3. The supplement's 2.6b
+candidates taken as the read's items 1 to 6, numbered S1 to S6; part 99 numbered P. 4. S1 and S4 refolded into 2.6b's
+own rows, the (j) row and S2's, where the read folded them into rows of 2.6a and 2.7a. 5. 34 CFR part 99 counted at the
+addendum's estimate, not counted again. 6. E4 and E6 given storing in the guidance item, subject to D9, since a
+candidate folding into a row becomes one of its Sources. 7. The Eligibility Made Easy page added to the guidance item,
+subject to D9. 8. Line numbers given at main's b638fae. 9. The topic file's rates measured with working-answer items
+left out, 2.6c's method. 10. Timeouts of fifteen minutes for suites and the checker, 2.11b's. 11. No top-level "blocked"
+key in the checklist until an item sets one. 12. The fresh-session clause check lines chosen from the inventory's
+section K. 13. The answered question's Rows recommended to name S5's row and every row the change corrects. Moot under
+ruling (a). 14. The pointers item to read, not mark, the three marks saying the rows on verification are 2.6a's and
+2.6b's. 15. The risk words for meaning drift in the brief ("plan", "consent", "contractor", "the Hub") the drafter's
+choice. 16. The new orientation's key placed after `what-a-person-may-be-asked-for` in each dict.
+
+The drafter's decisions D1 to D28, ruled by the orchestrator at 21:20:15 UTC on 2026-12-18 as the note recommended, but
+for the owner's D6 and D19 and the orchestrator's reading D21, 28: D1, no stop unless the floor passed 64 or the
+projection 800, the owner told if the full count passed 64. D2, the supplement stored as CMS's agency guidance on its
+address and its own words. D3, the "Before 2028" question answered only if the lines meet three limbs, else narrowed,
+the owner told (reversed, below). D4, the own-statement question narrowed by the caregiver example, the From 2028
+question only on a stored line. D5, the supplement's 2.6d candidates added to 2.6d's Delivers. D6, the owner's: (a)
+store §§ 99.31 and 99.37 and raise a question, or (b) record the reading; he chose (a). D7, eCFR date 2026-12-10 for the
+six sections then named. D8, § 438.58 cited from the rule's printing. D9, FAQs 93176 and 94396, the bulletin of
+2025-12-08 and the Emmy page stored. D10, the FERPA caveat word for word. D11, the functional requirements document left
+to 2.6d. D12, no row for enrollee encounter data. D13, § 431.10(c)(2) a regulation row. D14, section II.M's rows, slide
+47's E2 and E3 folding in. D15, the expected answer revised, § 431.10(c)(2) not added. D16, `START_HERE` empty. D17,
+2.6a's and 2.6c's prose and orientations revised where they name the answered question (in part reversed, below). D18, a
+new docket check if plan-and-record began after 03:56Z, and one after 2026-12-28. D19, the owner's: none of his 2.11b
+calls 4, 5 or 11 in 2.6b. D20, the shared extract and manifest accepted. D21, his standing go read as covering 2.6b,
+"commit and push. Great work. WHat is next?" not being a go on its words. D22, no `CHOICE_PAIRS` entry. D23, title 34 in
+`CFR_PART`, each stored guidance Citation linked, tests first. D24, the entry at about 900 to 1,200 lines. D25, 2.6c's
+landed expected answer unmarked (moot under ruling (a)). D26, G-1 to G-5 raised only after reading, G-6 not, the FERPA
+question if D6 is (a) (G-5's raising reversed, below). D27, the Citation forms and the FERPA path. D28, no working
+answer added.
+
+The orchestrator's rulings during the build, 7: G1 at 21:45:05 UTC on 2026-12-18, the check before 2.6b's rows standing
+for edits begun by 2026-12-19T09:29Z and winning over every item's task. P1 at the same time, the light plan review's 1
+blocking and 3 should-fix findings fixed by the orchestrator by hand at about 21:35 UTC, none rejected, rather than by a
+plan item. CIB-1 at the same time, the bulletin of 2026-12-18 put to the owner with the recommendation to store it and
+row only its sentence on § 435.945, the items from the guidance item on stopping until he answered. H1 at 01:34 UTC on
+2026-12-19, three calls beside its fixes F1 to F3: F4's `:2786` re-pointed to `:2791` with no mark, as 2.6c's ruling
+(b2) did; the epic design's links paragraph, which no item named, corrected with a dated mark for title 34 and given a
+sentence on `GUIDANCE_SOURCE`; and B8's Note made "said, as its dated correction keeps,". G2 at 03:25:06 UTC, the check
+during the review standing for edits begun by 2026-12-19T15:08Z and winning over G1.
+
+The build (wf_e60f0ecadfd3f9f2, wf-coder steps on Opus at effort high), 222 in 23 runs of its 21 items:
+
+The plan-and-record item, 11: 1. The owner gate read as met by his recorded go for the 2.x increments and D21, not by
+his message of 2026-12-18 alone. 2. D6 written as the stop the orchestrator ruled, naming both options, with no date it
+was put to him. 3. The eCFR mark states the item's own read of titles.json. 4. The 2.11b Done mark cites "browser check
+2026-12-18". 5. Colorado's verification plan and HCPF's IEVS FAQ named as "the leads increment 2.6c's Done entry names
+under R3-6". 6. Section 12 item 4 named by heading, with no line numbers. 7. The topic-item mark placed after the
+paragraph it qualifies. 8. "an open question it answers", not "the answered question", since D3 made the answer
+conditional. 9. The task's "posted on 2026-12-16 by medicaid.gov's community engagement page" kept. 10. The
+fresh-session bar reworded to give D15's capitation ground and "for example", ending "or send formal notices". Reversed,
+below. 11. The sentence calling the deck's meaning of managed care plans an inference left unmarked for the light
+review, which corrected it (P1).
+
+The sources item for 42 CFR, 6: 1. G1 taken as the gate, as the brief says it wins over the task's check of 15:56:21. 2.
+The widths rule read as not reaching the manifest's one-line JSON strings or the copies as served, as every entry has
+them. 3. The size given in each note's closing sentence, since the manifest has no size key. 4. The three entries placed
+after the 2026-12-10 entry for § 435.956, beside that date's other copies. 5. Each note says in the item's words why the
+copy is stored. 6. The § 438.2 note records that its served source note names no amendment of 2024-07-09 or 2024-10-23
+though the versions API lists both, without explaining it.
+
+The sources item for 34 CFR part 99, its first run, 4: 1. G1 taken as the gate. 2. The task's "may reach" read as met by
+a permissive exception whose reach turns on facts no stored source states. 3. § 99.3 fetched into scratch, beyond the
+task's §§ 99.31 and 99.37, to read the definitions the reading rests on; not stored by that run. 4. "blocked" set to the
+string "owner", as the brief's D6 ruling gives it, with the finding in the note.
+
+Its second run, after the owner's answer, 8: 1. G1 taken as the gate. 2. The first run's read of §§ 99.31 and 99.37 not
+redone, since the bytes are identical (cmp) and the owner had answered it. 3. The five entries placed after the 26 CFR
+entry of 2026-12-10, in title order, before that date's 42 CFR entries. 4. The widths rule read as for the 42 CFR item.
+5. Each note names the owner's decisions of 2026-12-15 and 2026-12-18 by date without quoting him. 6. Each note records,
+unexplained, that the versions API's 2016-12-08 is later than the source note's last citation. 7. eCFR's
+import_in_progress true at 22:18:47 UTC read as not affecting a copy for the fixed date 2026-12-10, since the bytes
+equal those fetched at 21:50 when it was false. 8. § 99.3's definition of directory information counted as folding into
+the § 99.31(a)(11) row, and § 99.37 left as a row or a fold for the rows item.
+
+The sources item for the verification plan supplement, 9: 1. G1 taken as the gate. 2. The `-D` headers file's path kept
+in the manifest's command as run. Reversed, below. 3. The community engagement page read again to confirm "(Posted
+12/16/26)". 4. The entries placed after the frailty deck's. 5. The widths rule read as for the 42 CFR item. 6. The note
+says "Stored for increment 2.6b as agency guidance" and that the document "does not say whether it binds". 7. The
+Content-Disposition filename's date recorded as served, no claim made from it. 8. Its reading that question 1's lines
+reach every year "by the absence of any limit", said so. Reversed, below. 9. Footnote c (`:260` to `:261`) named for the
+rows on § 435.557(e) and S6.
+
+The sources item for the FERPA document, 10: 1. G1 taken as the gate. 2. Fetched straight into `docs/`, to be deleted
+had it not matched; it matched. 3. The `-D` headers file's path kept in the manifest's command. Reversed, below. 4. The
+hosting page fetched with a Chrome User-Agent only. 5. The note describes F1 to F10, so it reads without the scratch
+records. 6. The Hub answer given as `:137` to `:141`, not the addendum's `:139`, a page marker. 7. The raw-byte marking
+search reported as finding none, without saying why. 8. The note quotes the owner's answer of 2026-12-15 and names
+§§ 99.31 and 99.37 under O1. 9. The widths rule read as for the 42 CFR item. 10. The text's en dash at `:5` described,
+not quoted.
+
+The guidance item, 11: 1. G1 taken as the gate, and O1 as lifting CIB-1's stop and adding the bulletin of 2026-12-18. 2.
+Fetched straight into `docs/`. 3. Each retrieval time printed by `date -u` in the same command just before its curl. 4.
+`-D` headers files for the bulletins and the cms.gov page kept in each manifest command as run. Reversed, below. 5. The
+cms.gov page fetched with the plain Safari command on file for cms.gov. 6. The bulletin of 2025-12-08's cited_url kept
+without www, its served_url the www address. 7. File names by retrieval date for the FAQs and the cms.gov page, by their
+date lines for the bulletins. 8. O1's "slide page 27" and "slide page 25" read as PDF pages, slides 24 and 22. 9. The
+bulletin of 2025-12-08's posting date taken from the supplement item's read of the community engagement page. 10. The
+cms.gov page described as CMS's account of its technical assistance, with no tier in its note. 11. The widths rule read
+as for the 42 CFR item.
+
+The links item, 6: 1. The existing case asserting "34 CFR 668.2(b)" stays text changed to expect its link, since D23
+adds title 34, with 26 CFR and "134 CFR" as the cases that stay text; increment 2.4 had recorded "34 CFR not accepted"
+as an agent's call. 2. `GUIDANCE_SOURCE` keyed by 2.6b's four documents only, as `SMD_SOURCE` is, leaving "CMS CIB of
+2026-11-18" as text, flagged as a lead. Reversed, below. 3. The link covers the document's name only, as `SMD_PART`'s
+does. 4. No Citation form or link for the Eligibility Made Easy page. 5. A FAQ address in open-question text left
+unlinked, as on main. 6. The epic design's sentence that 34 CFR stays text left for the orchestrator, the common brief's
+"edit only the files your item names" held over AGENTS.md's rule; H1 corrected it.
+
+The first rows item, the federal data service, 11: 1. Row identifiers as written. 2. B6 folded into B7 with (a) in the
+Rule and Citation. 3. C14 folded into A1, which the recount allows. 4. All 5 dangerous, A3's errors the weakest. 5.
+State election yes for all 5, on § 435.945(k) or an (e)(2) finding. 6. "though such service" read as "through", a
+reading. 7. "this subpart" given as subpart F of part 435 (`2026-11094.xml:355`). 8. The Eligibility Made Easy page
+cited in A2's and C3's Notes under the second exception, not as a Source. 9. C3 keeps "could impact" and "and/or" as
+printed. 10. Four rows say § 435.945(k) "is rowed in this topic", true once the next item wrote it. 11. The Rechecks
+name the watch items for a final rule, CMS guidance under § 435.557 and, on the (e)(1) row, the Federal Student Aid
+match.
+
+The second rows item, § 435.945, 14: 1. Row identifiers as written. 2. The bulletin's sentence a row of its own after
+the row on (a), cited by its printed slide number, 24. 3. C16 and C20, already 2.6c's rows, folded by quoting or naming
+those rows; C16's sentences split between the rows on (a) and (b). 4. C19 folded into the (b) row's Note, its four
+sentences whole, though it adds that the information be simple. 5. C22's sentence that (f)'s notice covers all data
+matching kept in the (k) preamble row's Rule, the (f) row naming it. 6. S6 folded into the (k) row, its list being (k)'s
+conditions. 7. State election yes for the (b) row, where 2.6c's row on § 435.956(e) chose no on like words; no for the
+(f) row and the costs row. 8. The costs row dangerous, its second error the weaker. 9. (f)'s "this subpart" read through
+(b)'s, labeled a reading. 10. The (a) row reads § 435.557(b) as a procedure the law requires, labeled a reading. 11.
+The bulletin row's State election as the state's choice through its agency. 12. The (k) preamble row's Rule leaves out
+the response's first sentence, named in its Note. 13. Two rows name rows the later items wrote. 14. No blank line after
+each heading, the cause of F1. Reversed, below.
+
+The third rows item, the verification plan, 13: 1. Row identifiers as written, S5's shortened to keep its heading at
+120. 2. Six rows: B4 with C15 and S1, C13, E5, S2 with S4, S3 and S5. 3. The (j) row quotes `2026-11094.xml:2535` and
+draws nothing from its "CMS-10398 #11". 4. The (j) row's State election no, as 2.6a's row on § 435.557(b)(1)(iii) has
+it. 5. C13's row cited to § 435.557(b)(1)(iii)'s preamble. 6. FAQ 93176's row State election no, "the applicable Federal
+provisions" labeled a reading for the served "applicable Federal at". 7. Every row dangerous, the FAQ row's errors the
+weakest. 8. S2's "State Plan" (`:50`) read as a document other than the verification plan, labeled. 9. The Rechecks of
+S2, S3 and S5 in FAQ 93181's row's words, S5's adding the 2028 date. 10. S5's reach sentence, "in any year, the years
+before 2028 among them (a reading)". Reversed, below. 11. S3's silence on how the State's timing sits with the 12
+months, no question beyond G-4. 12. § 435.940 called "basis and scope" from the inventory. Reversed, below. 13. Three
+rows name this topic's other rows by identifier.
+
+The fourth rows item, the student's consent, 17: 1. G1 taken as the gate. 2. Eight rows, § 99.37 a row of its own rather
+than a fold into § 99.31(a)(11)'s, since (e) changes what a check needs. 3. The rows on F1 and § 99.30 at tier
+regulation though their later sentences rest on the FERPA document, each Note saying which part is which tier, flagged
+for review. Reversed, below. 4. The caveat in all 8 Notes, those that only name the document included. 5. The caveat in
+the plan's words, which add "and" to D10's. 6. State election no for the rows on § 99.30(c)(1), § 99.31(a)(11) and
+§ 99.37, the duties being the school's; whether a public school is part of a State in another sense not weighed. 7. The
+rows on the telephone, cancelling and notices cite the document alone, their Rechecks also naming 34 CFR 99.30. 8. Every
+row dangerous, the copy row's errors the weakest. 9. "under 34 CFR part 99" for § 99.5(a)(1)'s "under this part". 10.
+Two Sources cut around curly-quoted terms. 11. The directory row's Rule gives "e.g." as "for example" and three of the
+definition's items. 12. The § 99.37 row keeps (b), on former students (a reading). 13. The reading on proof worded
+"would ask that student for other information about their enrollment". 14. "household", "notices" and "forms" marked as
+the document's own words. 15. Row identifiers as written. Reversed in part, below. 16. No Recheck for 20 U.S.C. 1232g,
+not stored. 17. Long fields rewrapped by script, new lines only.
+
+The fifth rows item, plans and contractors, 17: 1. G1 taken as the gate. 2. Row identifiers as written, § 431.10(c)(2)'s
+at 114 characters. Reversed in part, below. 3. The § 438.58(b) row's State election names no default and not
+§ 431.10(c)(2), taking no side on G-1. 4. "in 42 CFR part 435, subpart F" for "in part 435, subpart F of this
+subchapter". 5. Each fold's source quoted in a Note, not as a Source, so every Source is of the row's tier. 6. A new
+Citation form, "Preamble, section II.M; 91 FR 33422", flagged for review. 7. "(including all the examples included in
+this paragraph)" given as "(including all the examples that follow in this row)", placed to reach only `:2324`'s
+examples. 8. That Rule carries `:2324`'s feedback loops and its data sentence as "CMS believes". 9. The bar row keeps
+the FMAP sentence. 10. C10 folded as the task said, its sentence whole in the Rule. 11. The deck row gives both
+sentences of slide 47's first bullet. 12. § 431.10(b)(3) cited as context. 13. No correction notice in § 431.10(c)(2)'s
+Recheck, removed after the first append. 14. § 440.170(a)(4)(ii)(A)(2) named as a grep result, read into nothing. 15.
+`what-matters-most.md` section 11 quoted by section, with no path and line. 16. Every row dangerous. 17. Long fields
+rewrapped by script.
+
+The inherited-rows item, 8: 1. D3's test applied and found to hold, so the rows take the answered form, its third limb
+resting on a labeled reading, with the owner to be told at the top of the next message. Reversed, below. 2. The
+answered wording, "was the question ..., which CMS's verification plan supplement for community engagement answers",
+after the precedent of community-engagement-not-assessed-for-retroactive-months. Reversed, below. 3. The Corrected
+fields saying the increment "marks answered under decision record 0022" a question not yet marked. Reversed, below. 4.
+The reading in the row on the Secretary's service corrected to § 435.945(k), not only re-dated. 5. Added marks where the
+sentences stay true. 6. "which carries its conditions" where four rows name the (k) row. 7. The marks dated 2026-12-18,
+the `date -u` of the edit at 23:59:24 UTC. 8. Exit 1 from the checker accepted, from the expected missing rule items.
+
+The open-questions item, 11: 1. D3's answered form, on a labeled reading, with the owner to be told. Reversed, below.
+2. The own-statement narrowing keeps the column's conditions and cites `:38`. 3. G-1, G-5 and the FERPA question raised,
+and not G-2, G-3, G-4, G-6, the slide 24 lead or the FERPA leads. Reversed, below. 4. Each new question silent, not in
+conflict. 5. The bulletin's slide 22 line taken as a narrowing, taking no side. 6. Plain words: "school" for education
+in G-5's plain question, "set rate" for capitation rate, "how and when they were enrolled" for enrollment status and
+dates of attendance, "merit based staff standards", "financial tie". Reversed, below. 7. The hours question's Corrected
+names 2.6b's rows by the first of each paragraph. 8. No marks on the 13 rows whose question sentences were this
+branch's. 9. The new questions placed at the file's end. 10. The answered Note calls the supplement "agency guidance
+posted 2026-12-16" without the full caveat. Reversed, below. 11. The From 2028 question's Added mark put in its Note,
+since it does not narrow.
+
+The pointers item, 7: 1. Marked done with the checker at exit 1 from known failures later items fix. 2. Subsection 7.9's
+Emmy claim pointed, not kept, since D9 stored the page. 3. Section 12 item 4's Emmy sentence kept whole after its
+pointer. Reversed, below. 4. Item 4 pointed to the 12-month row alone, as the task named. 5. "Conflict of interest"
+given its pointer, then the dated correction, with a read-in and no finding ID. 6. The section 11 bullet corrected only
+in the four errors the task named. 7. The seasonal-worker marks left unchanged. It left two leads, both fixed in H1: the
+second number at `what-matters-most.md:822`, and B8's "says".
+
+The topic-file item, 10: 1. Each rule item its row's Rule word for word, since the task forbade shortening. 2. The
+opening in 8 paragraphs, in `what-a-person-may-be-asked-for.md`'s order. 3. The second group named "Attestation,
+informing the person, and other sources, under § 435.945". 4. 2.6a's and 2.6c's topics named in backticks by file. 5.
+The opening names §§ 99.31(a)(11) and 99.37 with §§ 99.3, 99.5 and 99.30. 6. The question on § 435.603(e)(3) not named,
+no row of the topic naming it. 7. The From 2028 question not named, for the same reason. 8. The Deferred paragraph also
+names facts CMS, the State or the school holds. 9. The second group's prose says why § 435.945(c), (d), (e), (g), (h)
+and (i) have no item. 10. "the Hub is the Federal Data Services Hub, operated by CMS" put in the opening, without
+equating it with § 435.949's service.
+
+The orientation item, 10: 1. The marks for the old orientations' changed words are Python comments above their keys,
+since a mark in a string would show and enter the grade. 2. The new orientation names all its rows, as the others do,
+the longest at 22 paragraphs. 3. Plain words for the rows' terms, among them "school" for "educational agency or
+institution", "18 or older" for "reached 18 years of age", "school beyond high school", "a person's own declaration
+regarding Indian status" for "self-declaration", "after enrollment" and "tasks" for section II.M's "activities". 4.
+Section II.M's FMAP clause left out, the capitation ground kept. 5. Conditions split from long rules into the next
+sentence in the other orientations' form, § 438.58(b)'s "unless a condition holds" among them. 6. The answered question
+described, not named. Reversed, below. 7. The same three sentences on what S5 settles in both old orientations.
+Reversed, below. 8. The From 2028 and § 435.603(e)(3) questions not named, as the topic file does not. 9. The caveat
+sentence checked by script against the 5 rows citing the FERPA document and the 3 supplement rows. 10. FAQ 93176's and
+the FERPA document's other silences left to the rows and the topic file.
+
+The skill item, 7: 1. The topic files name the new file in backticks, their own convention; `SKILL.md`'s item is a
+Markdown link, as the checker requires. 2. The answered question also taken out of `what-a-person-may-be-asked-for.md`'s
+list of silences, which the task did not name. 3. The mark of 2026-12-15 kept, the new one after it. 4. "Until they
+land," dropped. 5. The Topics item's words, "the federal data service" and lowercase "state". 6. The answered sentence
+in the topic files' words, naming S5's row. Reversed, below. 7. The watch list's line left to the watch-list item.
+
+The watch-list item, 10: 1. The eCFR item names §§ 99.31 and 99.37 too, since O1 stored them. 2. The revision item adds
+the bulletin of 2026-12-18. 3. No item for the Eligibility Made Easy page. 4. Added notes, not Corrected marks, where
+they make main's words stale. 5. The plans-guidance item names only the plan payment question. 6. The 2028 item gains
+the bulletin row and the § 435.945(a) row as well as S5's. 7. The eCFR item's "Rows also" names 15 rows whose Notes
+quote the sections. 8. The working-answers note cites the stored supplement. 9. The three new items placed before the
+working-answers item. 10. Main's "Rows also: the 7 rows ... asked for" put on a line of its own, its words unchanged.
+
+The review-pages item, 4: 1. "Listed on `docs/review/README.md` in both its lists" read as met by the one list the
+generator can give a topic with no start-here rows. 2. The IFC deck's slide 47 Citation left as text, as the links item
+left the CMS forms other than 2.6b's stored guidance. 3. Prose citations in the orientation not counted as citations to
+link, since no page's orientation links them. 4. No `CHOICE_PAIRS` entry for any of the three candidates.
+
+The checks-and-draft item, its first run (blocked "checks" at about 01:29 UTC), 7: 1. Every check run to its end before
+blocking, the draft not written, since F1's fix would move lines. 2. F4 found by a check of every
+`open-questions.md:<n>` reference, beyond the task's list. 3. The heading rule read as reaching each row's `### `
+heading. 4. 9 pages rendered by the Markdown API, not 4, to resolve every cross-page link. 5. The stored sources left
+out of the widths and the sweep. 6. Each "call" hit classed by reading its line. 7. Scratch put in `fetched/cd/`.
+
+Its second run, which wrote the draft this entry replaces (from 01:34:52 UTC), 11: 1. The four pages the task names
+rendered again by GitHub's Markdown API, and the first run's responses for 5 other pages reused for links to them, their
+Markdown byte for byte what the first run sent. 2. The `open-questions.md:<n>` check run again, beyond the task's list,
+to confirm F4's fix. 3. A count over increment 1's rows on main for § 435.557(e), § 435.945, § 435.949 and § 438.58, to
+check the Delivers line on inherited rows, which no item had checked. 4. Each step's calls carried in short form, the
+words kept where a call turns on them. 5. The draft written as single-line paragraphs and wrapped at 120 by script, the
+call lists of each step joined into one paragraph to stay near D24's length. 6. The draft at 1,243 lines, 43 over D24's
+1,200, rather than cutting a required list further. Reversed, below. 7. State election counts for all 614 rows given, as
+2.6c's entry did. 8. The rows each Delivers paragraph names given by identifier with the candidates folded in
+parentheses, from the rows items' notes. 9. Scratch in `fetched/cd2/`. 10. "now" kept where it says what an edit made a
+file say, and removed where it spoke of a state that can change. 11. The sweep paragraph's own list of words counted as
+the sweep's own words, not hits.
+
+The verification log (wf_a2827e5ad7d7680d, `agent://wf-coder`, Opus), 18, counted from its decisions: 1. R1a-1's
+narrowed sentence cites the supplement's `:748` rather than `:63`, the line tying it to § 435.952(c). 2. The restored
+question's Summary revised under decision record 0028, its Plain question main's (its Summary words reversed in part,
+below). 3. R1a-2's State election words, naming the 2.6a row that governs from 2028. 4. R1b-1's paragraph 12 names the
+open question at the first mention of permission. 5. R1b-3's split as decided, with no FERPA caveat in the new
+regulation row. 6. R1b-14's rename. 7. R1b-15's rename. 8. G-4 raised, against the build's reason, since the row's own
+error sentence shows a person's answer turns on it (its Summary words reversed in part, below). 9. G-2 raised, the
+build's reason speaking to whether a contractor has a tie and not to what the term means; G-3 left to increment 3. 10.
+R3-5 taken in part, no question for the FERPA document's timing, notices or copies (its topic-file words reversed in
+part, below). 11. R3-6's provenance words in the manifest notes kept, since they name no path. 12. R4-6's sentence on 91
+FR 73601 added without storing it. 13. R5-3 taken in part, "personnel standards on a merit basis" not glossed. 14. L-1's
+131 pointers left. 15. L-2: the supplement rows' Notes not given D2's two bases, which nothing requires there. 16.
+R4-19's words for section 12 item 4 only (extended by ruling (h)). 17. R5-3's "Managed care plans are of three kinds"
+(reversed, below). 18. R1b-7: no other copy of its words found (reversed, below).
+
+The orchestrator's rulings on the review, (a) to (h), 8: (a) the "Before 2028" question narrowed, option (a), main's
+words restored in 2.6a's and 2.6c's topic files with their marks; (b) the FERPA question retitled in place, option (A),
+the plan's mark of his answer changed in place since its question words were the build's; (c) the capitation question
+dropped, option (1), every copy of the premise corrected to give both grounds; (d) "CMS CIB of 2026-11-18" keyed, the
+test turned first, and the 2025-12-08 key removed unless a Citation named that bulletin, which none does; (e) increment
+3's Delivers given the same mark as 2.6b's Deliberately not for section 1903(m)(9)(D); (f) the Done entry says when the
+owner was told the count passed 64; (g) G2 the docket gate for the fix loop; (h) the two hand fixes after the fix loop,
+below.
+
+The fix loop (wf_924a146d1910c2d6, wf-coder steps on Opus), 35; its manifest and final-checks items made none.
+- The rows item, 9: 1. R1a-2's date put after "the state chooses whether," the form the checker requires
+  (`scripts/corpus_check/constants.py:34`). 2. The rights row given its second error and the closing sentence that
+  whether a person is an eligible student is the school's fact. 3. The regulation consent row given an error sentence
+  limited to § 99.30(a), (b) and (d), and kept with the FERPA caveat, its Note still quoting the document. 4. The new
+  guidance row's directory sentences leave out the words on § 99.30(a); the new rows' Verified 2026-12-19, the kept
+  rows' 2026-12-18. 5. The split rows rewrapped whole, elsewhere only around each edit. 6. R4-6 in the row as "this row
+  speaks of the Clearinghouse alone". 7. R1b-19's words with the line's "the activity is not within the scope of 42 CFR
+  438.104". 8. R3-4's G-3 clause put before the Note's semicolon. 9. R1b-18's `:361` quote put before the list's "and".
+- The open-questions item, 5: 1. The restored question's Sources kept to main's four (reversed, below). 2. "2026-12-19,
+  by row" alone on its line in Raised. 3. The FERPA Raised gives the new guidance row after the § 99.30 row. 4. L-3's
+  lone lines rewrapped from the lone line itself. 5. No Federal Register page in G-2's and G-4's Notes (reversed,
+  below).
+- The topic-files item, 6: 1. "and, before January 1, 2028, whether" after the list's "and". 2. G-4 named after "and
+  these items give no date". 3. The four raised titles in the file's order, the paragraph rewrapped whole. 4. R4-5's
+  sentence after the sentence on § 438.58(b)'s terms. 5. The log's "asks the student" kept (reversed, below). 6. Each
+  prose edit rewrapped until a new line end met an old one.
+- The watch-list item, 4: 1. G-4 joined with the FERPA title as 'Open questions also: "..." and "...".', main's form. 2.
+  The guidance item's range kept and recounted at 24 (reversed in part, below). 3. "corrected to quote the supplement"
+  made "added a sentence quoting the supplement", after ruling (a). 4. Only the paragraphs around each edit rewrapped.
+- The constants-and-tests item, 4: 1. The two cut Python comments end "decision record 0027". 2. The 2025-12-08 case
+  made to expect text, and two cases moved to the 2026-11-18 key. 3. The comment above `GUIDANCE_SOURCE` in its own
+  words. 4. The new orientation's changed paragraphs rewrapped whole; the old two take main's lines byte for byte.
+- The analysis-files item, 3: 1. The mark quotes the old words from "read 2026-10-16,". 2. "full review 2026-12-19, red
+  team R4-19" put before the read-in, as the Formats say. 3. "§ 11" kept on one line.
+- The plan-and-formats item, 4: 1. Increment 3's mark written under ruling (e), outside the 2.6b section. 2. That mark
+  placed as a paragraph after increment 3's Delivers list. 3. In `design.md`, two short lines left rather than
+  rewrapping main's. 4. The log's "can be" kept in R1b-2's mark, which paraphrases the question.
+
+Ruling (h)'s hand fixes, from 2026-12-19 04:54:29 UTC, 2: 1. Main's Emmy entry in `rule-extract.md` section 11 corrected
+in R4-19's words, with a mark naming R4-19 and "found again by the fix loop's sweep", beyond the place the log named,
+the file going from 950 to 954 lines with no pointer re-pointed, since every one past line 855 is in the research
+records. 2. The supplement's `:748` added as the restored question's fifth Source, as the file's other narrowed
+questions carry theirs.
+
+The hand fixes after the fix checks (`agent://wf-coder` on Opus, wf_21e0ace3ace1212d, from 05:17:16 UTC, under the
+orchestrator's brief, which took Sol-1, Opus-1 to Opus-6 and Opus-8, and left Opus-7 and Opus-9), 6: 1. Sol-1's rewrap
+cascaded to the end of its list item, 15 lines, words unchanged. 2. Opus-8's sentences placed before each Note's closing
+sentence on whose determination it is, G-4's two pages joined in one sentence; G-4's `C1-2026-11094.xml:97` Source given
+no page, being the correction. 3. Opus-5: "the exceptions" read as the item's "but" list, so the rights row moved there
+and the count became 23, placed last in extract order. 4. "4 of them among the 18" added so the sentence's figures add
+up. 5. The document named "CMS's Sample FERPA Consent Form and FAQs", since the watch list first uses its short name
+later. 6. Before copies taken of every page in `docs/review/`, since the build rewrites them.
+
+This entry, 9: 1. SHA-256 given by 12 characters. 2. The fresh-session runs read element by element from their records,
+agreeing with the orchestrator's labeled reading. 3. The log's calls counted from its decisions. 4. The recount's calls
+taken as the drafter's. 5. The candidates given as 66 by the lists. 6. The draft's request ids, width counts and pre-fix
+figures dropped where the final checks give later ones. 7. Decision record 0023's sweep run again. 8. H1 counted as
+three calls. 9. Calls kept in the draft's short form or their notes' words, shortened.
+
+Calls a later step reversed, in whole or in part, 37, each with what reversed it:
+- By ruling (a), the "Before 2028" answer: D3's answered form as applied; the drafter's call 13 (moot); the supplement
+  item's call 8; the third rows item's call 10; the inherited-rows item's calls 1 to 3; the open-questions item's calls
+  1 and 10; the orientation item's calls 6 and 7; the skill item's call 6; and D17 in part.
+- By ruling (c) and by R3-3 and R3-4, the open-questions item's call 3 and D26's raising of G-5: G-5 dropped, G-4 and
+  G-2 raised. By R5-4 and ruling (c), its call 6, the FERPA plain question replaced and G-5's gone; ruling (b) retitled
+  the FERPA question itself.
+- By L-4, the plan-and-record item's call 10. By R3-6 with R6-1, the supplement item's call 2, the FERPA item's call 3
+  and the guidance item's call 4. By ruling (d), the links item's call 2. By H1 (F1), the second rows item's call 14. By
+  R1a-3, the third rows item's call 12. By R1b-3, the fourth rows item's call 3; by R1b-14, its call 15 in part; by
+  R1b-15, the fifth rows item's call 2 in part. By R4-19, the pointers item's call 3. By this rewrite, the
+  checks-and-draft item's call 6.
+- By the hand fixes after the fix checks: the log's call 2 in part (Opus-4), call 8 in part (Opus-6), call 10 in part
+  (Opus-3), call 17 (Opus-1) and call 18 (Sol-1); the fix loop's open-questions call 5 (Opus-8), topic-files call 5
+  (Opus-3) and watch-list call 2 in part (Opus-5). By ruling (h), the fix loop's open-questions call 1.
+
+In all, 377 calls: the inventory 16, the addendum 9, the drafter 16, D1 to D28 28, the orchestrator's rulings during the
+build 7, the build 222, the verification log 18, the rulings on the review 8, the fix loop 35, ruling (h)'s hand fixes
+2, the hand fixes after the fix checks 6, this entry 9, and the stored page changed before the push 1, under "Deviations
+from the plan". A script compared, for each of the 34 numbered lists in the steps' own records (the inventory's section
+M, the addendum's section E, the drafter's note, each build item's done_note and first-run note, the fix-loop summary's
+lists and the note of the hand fixes after the fix checks), the length of its run of numbered calls with the run listed
+here: 304 in the records and 304 here, no list differing. D1 to D28 and rulings (a) to (h) were checked by label, each
+present. The verification log's 18, the rulings during the build, ruling (h)'s 2, this entry's 9 and the change before
+the push have no numbered source list to compare against.
+
+The owner's calls. His calls in earlier Done entries stand and are not repeated; 2.11b's and 2.10's open calls stay
+open.
+1. The push: nothing of 2.6b is pushed. The orchestrator asks his word once this entry lands and the branch merges, then
+   checks the run with `gh run list` and opens the new page on github.com; after the merge it makes the two small fixes
+   he agreed to on 2026-12-18 as one commit, the re-made bulletin `cib111826.pdf` stored beside the old one with a dated
+   note, and "the month they applied" made "the month of application" in one question's Why it is open. Recommended:
+   push.
+2. Ruling (a), the "Before 2028" question narrowed, not answered: it decides whether HourKeep tells a person the
+   supplement settles that limit before 2028, which rests on reading undated lines as reaching those years. Recommended:
+   let it stand.
+3. Ruling (b), the directory-information question retitled to ask whether the Clearinghouse check can be such a
+   disclosure, which keeps his D6 (a) and asks CMS only what the stored texts leave open. Recommended: let it stand.
+4. Ruling (c), the question on paying a plan outside the capitation rate dropped, since the preamble's own example bars
+   delegating that collection on a ground that does not turn on payment. Recommended: let it stand.
+5. R2-7, whether every topic page but the notices page must open with an orientation, which the generator does not
+   require; it joins his 2.11b calls on orientations. Recommended: decide it with those.
+6. R4-14, whether `docs/design.md:137` to `:138`, a product section, should name a letter from a plan or contractor and
+   a school check that may need the student's consent. Recommended: decide it with 2.6a's R4-9 on the design's product
+   sections.
+7. R2-5 with R2-6, for his list of checker gaps: a guidance link fails quietly when a Citation's words drift from its
+   key, and nothing checks a Citation's date against its stored path; no defect came through either here. Recommended:
+   decide them with 2.5a's calls 3 and 4.
+8. Storing the Department of Education's letters on the National Student Clearinghouse, which reviewer 3 found: new
+   scope, which the retitled question does not need. Recommended: store and read them in a later pass on the FERPA
+   question, before anyone narrows it.
+9. Storing 91 FR 73601, the notice of the Federal Student Aid matching program, which the consent group names as not
+   stored: new scope. Recommended: store it in 2.6d.
+10. The fix checks' two notes left: Opus-7, orientation paragraph 18 without the contract clause, on which nothing a
+    person does turns, and Opus-9, a pointer from `rule-extract.md`'s Unverified July 2026 claim to G-4. Recommended:
+    leave Opus-7 and give Opus-9 to increment 4.
+11. Colorado's version 12775 of 10 CCR 2505-10 8.100, from G2: a lead for the increment that writes Colorado's facts,
+    against `reschedule-2027-renewals-to-six-months` and the two open questions on Colorado's renewals. Recommended:
+    that increment reads the Code's own PDF of the version.
+12. 2.11b's calls 4, 5 and 11, among them "Md." in `ABBREV` and the measure's citation bias, which 2.11b left for 2.6b's
+    Formats or later: under D19 none was taken up, and they stay open. Recommended: one item in a later increment, since
+    "Md." re-measures every orientation and plain field.
+
+The review.
+- The light plan review, before any row: wf_ee00e5ee8b4fb2b6, GPT-5.6 Sol, `bundled://investigate`: 1 blocking (the plan
+  still called the deck's meaning of managed care plans an inference), 3 should fix (D6 not under Needs from you; "Each
+  question's plain fields are revised with it" against 0028's answered form; one of D2's two bases for the supplement's
+  authorship), 0 notes. All four confirmed and fixed by hand (P1), none rejected.
+- The review-brief writer, `agent://wf-coder` on Opus, its run id not recorded, wrote a common brief and seven on
+  snapshot f9fc0e6d1d067626, by about 02:20 UTC. The seven reviewers, at effort high, each anchored to a different
+  source; their counts, recounted from each report's numbered list, agree with each header and the log's tally:
+
+| Reviewer | Anchor | Model and run | Blocking | Should fix | Notes |
+|---|---|---|---:|---:|---:|
+| 1a, rows | the first 18 rows against their sources | Sol, wf_43f5820d07513316 | 3 | 0 | 0 |
+| 1b, rows | the last 13 rows against their sources | Opus, wf_5004e52bc361c295 | 1 | 13 | 9 |
+| 2, mechanism | the generator and checks, in a clone | Opus, wf_a3385d36bb3f7859 | 0 | 3 | 7 |
+| 3, corpus | the rest of the change, against sources | Sol, wf_9301cec8ac9a75db | 2 | 4 | 0 |
+| 4, red team | the plan's 2.6b section and the records | Opus, wf_583bc86caf85b4a6 | 1 | 8 | 10 |
+| 5, cold reader | its own reading, as a policy reader | Sol, wf_bd6785ca843600a2 | 2 | 3 | 0 |
+| 6, do-it | the literal commands, in a clone | Sol, wf_3fd2f8284c44f9ad | 0 | 4 | 0 |
+
+- Reviewers 2 and 6 ran as `agent://wf-coder`, the others as `bundled://investigate`. 70 findings: 9 blocking, 35 should
+  fix, 26 notes. Report 4 disclosed that one of its reads ran into a record naming 1a's headline findings, so R4-1 and
+  R4-3 may not be independent of R1a-1 and R1a-2; R5-1 reached R1a-1's verdict with no such disclosure.
+- The verification log (wf_a2827e5ad7d7680d), from 03:15 UTC on the same snapshot, opened each finding where it cites.
+  14 merged under a first identifier: R4-1, R5-1 and R4-2 into R1a-1; R4-3 into R1a-2; R4-8, R5-2 and R1b-6 into R1b-1;
+  R3-2 into R1b-2; R4-7 into R1b-3; R2-3 into R1b-13; R4-4 into R3-1; R4-18 into R3-3; R6-1 into R3-6; R6-4 into R2-4.
+  Of the 56 left, 37 confirmed; 5 taken in part (R1b-14, R3-1, R3-5, R4-10, R5-3); 11 recorded, moot or no change
+  (R1b-16, R2-5, R2-6, R2-7, R2-9, R2-10, R4-12, R4-14, R4-15, R4-16, R4-17); 3 rejected: R1b-21, since the two section
+  II.M Citations are the extract's only Citations of a preamble section on no one CFR section and meet the Formats;
+  R1b-22, since the topic item is its Rule word for word; R2-8, since the module command that failed is the review
+  brief's, named in no tracked file. Recounted for this entry, 14 + 37 + 5 + 11 + 3 = 70, as the log has it. Its leads
+  L-1 to L-5: L-3 and L-4 fixes, L-1 and L-2 no change, L-5 a check. As findings it also threw out R3-5's first silence,
+  R3-6's "scratch copy" note and R5-3's part on merit standards.
+- The rulings (a) to (g) came before the fix loop and (h) after it, each under "Judgment calls made without asking". The
+  fix loop (wf_924a146d1910c2d6), nine items from 03:43:08 to the final checks at 04:37:54 UTC under G2, named 52 of the
+  log's 75 identifiers, all 37 on its list for the loop among them; the 23 left are the ones the log sent to this entry,
+  to no change or to the owner, each applied above. Its final checks found main's Emmy entry still holding R4-19's
+  claim, which ruling (h) corrected.
+- The two fix checks, read-only, `bundled://investigate`, on snapshot e3567106aec3ad96: Opus (wf_232688caf4d0d8cf), from
+  05:03:36 UTC, 0 blocking, 4 should fix (Opus-1 to Opus-4) and 5 notes (Opus-5 to Opus-9); Sol (wf_69952575e2b1119d), 0
+  blocking, 1 should fix (Sol-1), 0 notes, rejecting one possible finding of its own. Each finding and what became of it
+  is named where it bears above: Opus-1 in the orientation, Opus-2 and Opus-3 on the consent rows and topic file, Opus-4
+  and Opus-6 in the questions' Summaries, Opus-5 in the watch list, Opus-8 in G-2's and G-4's Notes, Sol-1 in the
+  expected answer, and Opus-7 and Opus-9 among the owner's calls. Neither reverses a ruling.
+- The hand fixes after them, from 05:17:16 UTC, took Sol-1, Opus-1 to Opus-6 and Opus-8 (Opus-2 making four consent
+  rows' error sentences say "so no check that needs it runs"), and left Opus-7 and Opus-9, as the orchestrator ruled;
+  only Sol-1's words were main's and took a dated mark. After them the pages were rebuilt, the checker exited 0 under
+  both Pythons with 616 rows and 3 accepted warnings, and `test_review_pages.py` ran 46 tests OK, on snapshot
+  ae07ec8d8d108686, which the fresh-session runs after the fixes read.
+
+The narrow check of this entry, the commit message, the hand fixes after the fix checks and the record of the
+fresh-session runs after the fixes (wf_f58cc5198b5e8222, GPT-5.6 Sol, `bundled://investigate`, read-only, 2026-12-19
+from about 06:01 UTC by its report's file times): 0 blocking, 1 should fix, 0 notes. Should fix: a date-relative "now"
+in a line pointer of this entry, reworded. It found the counts, dates, review record, judgment calls and the owner's
+calls right, and each hand fix keeping its sentence's meaning. None was rejected.
 
 ## 2.6c What a person may be asked for
 
@@ -9841,6 +11100,14 @@ have held 102 candidate rows by its inventory of 2026-12-15, past decision recor
   which is increment 2.6b's, and for section II.I.7.e on medical frailty beyond its paragraph on reasonable
   modifications, which increment 2.2 wrote (D24 to D58): 58 candidates, floor 33. Each row names the rows of the landed
   topics it qualifies, those of increments 2.4, 2.1, 2.5a and 2.3a. (Added 2026-12-15; decision record 0027.)
+  (Added 2026-12-18: CMS's "MAGI Verification Plan Supplement: Community Engagement Guidance & Template" is stored by
+  increment 2.6b, and its factor-by-factor lines are this increment's to recount: the columns recording, for each
+  factor, the non-community engagement process, an electronic source, documentation and information accepted when
+  documents are unavailable (p. 2 and pp. 5 to 7); auditable self-declarations for mandatory exceptions only (p. 2);
+  the family caregiver statement a State may require (p. 2); the three tables of possible data sources for activities
+  (pp. 8 to 10), exclusions (pp. 11 and 12) and exceptions (pp. 13 and 14); and, as candidates that may be combined,
+  pregnancy (pp. 6 and 7) and footnote d (p. 14): 8 candidates, floor 6, by the read, whose table extraction does not
+  keep each cell's place; supplement read 2026-12-16, section 5.)
 - A recount of those candidates against the stored text before the first row, against 64, and a projection of the topic
   file against 800 lines; past either, a decision record of its own splits this increment, as decision record 0027
   decides. (Added 2026-12-15; decision record 0027.)
@@ -9882,6 +11149,11 @@ have held 102 candidate rows by its inventory of 2026-12-15, past decision recor
 - Pointers, once its rows carry every claim, or dated corrections in place where its rows say otherwise, for the
   passages of `rule-extract.md` and `what-matters-most.md` that rest on its rows (inventory 2026-12-15, section I).
   (Added 2026-12-15; decision record 0027.)
+- CMS's CMCS Informational Bulletin of December 18, 2026 on American Indian and Alaska Native protections, which
+  increment 2.6b stores: its words on verifying that exclusion from the State's reliable information first, under 42 CFR
+  435.557(a) and (b), and on not reverifying it once verified, each read against the rows on that exclusion and folded
+  where a row already holds it. (Added 2026-12-18: decided by the owner on 2026-12-18, as increment 2.6b's Needs from
+  you records.)
 
 ### Deliberately not
 
@@ -17294,6 +18566,11 @@ Still unverified:
   differently on the repository's landing page. A browser has opened 4 targets on main's pages only, 2 of the 79
   explicit anchors and 3 of the 67 orientation links. Under D18 the orchestrator opens 2 rewritten orientations' links
   on github.com after the push.
+  (Added 2026-12-18: after the push ea32ff1..b638fae at 20:57:03 UTC on 2026-12-18, the orchestrator opened 2
+  orientation links on github.com from 20:59:00 to about 20:59:30 UTC. The first row link in the orientation of
+  renewals-every-6-months landed on its row's heading, 125 px from the top, and the first open question link in the
+  orientation of how-the-state-verifies opened open-questions.md at its plain heading, 336 px from the top. Not tested:
+  the other 300 orientation links in a browser, a signed-in view, Safari and Firefox; browser check 2026-12-18.)
 - That the rewrites' sentence maps and plain words are right where no finding touched them: they are each item's own
   reading. Rows' Notes were read in part: rewrite-1 read 9 of its 47 rows' Notes whole and searched the other 38;
   rewrite-2 read 4 whole and 4 to their first 1,800 characters, of 43; rewrite-3 read 4 to their first 2,200 characters
@@ -17634,6 +18911,10 @@ under both Pythons with 3 warnings, and `measure-orientations.py --compare` prin
 - `README.md`, "What is here", fixed where this increment makes it untrue: it names the two summaries as prior art,
   and, if the blueprint PDFs give way to links, it no longer says the folder holds Code for America's service
   blueprints.
+
+(Added 2026-12-19: section 1903(m)(9)(D) of the Act, which Public Law 119-21 § 71119(c) and the preamble's footnote 118
+name for the statute's terms, stored and read against 42 CFR 438.58(b)'s MCO, PIHP and PAHP, with a question raised if
+they differ, which is increment 3's; full review 2026-12-19, corpus R3-4.)
 
 ### Deliberately not
 

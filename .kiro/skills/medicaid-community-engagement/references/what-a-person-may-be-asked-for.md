@@ -20,12 +20,14 @@ neither § 435.948 nor § 435.956 (a grep). The stored sources read here do not 
 is elsewhere. Increment 2.6a's topic, how the state verifies, `how-the-state-verifies.md`, holds § 435.557(a) to (c):
 reliable information available to the State, verifying from it before asking the person, when the State must seek more
 from the person, what it may require and what it must accept, and the order of checks, with the interim final rule's
-preamble on them. Increment 2.6b's topic, "The state's data sources and its verification plan", will hold § 435.557(e)
-and §§ 435.945 and 435.949, among other provisions, and increment 2.6d's topic, "How each activity and exclusion is
-verified", will hold the interim final rule's preamble on verifying each activity and each exclusion, both under
-decision record 0027. Until they land, the items here name §§ 435.945 and 435.949 only as their rows' Rules do, and
-where a row's Note quotes the interim final rule's preamble on verifying an exclusion, such as pregnancy or former
-foster care status, its item states no rule of it. Each item restates one row of
+preamble on them. The topic on the state's data sources and its verification plan,
+`state-data-sources-and-verification-plan.md`, holds § 435.557(e) and §§ 435.945 and 435.949, among other provisions,
+and increment 2.6d's topic, "How each activity and exclusion is verified", will hold the interim final rule's preamble
+on verifying each activity and each exclusion, both under decision record 0027. The items here name §§ 435.945 and
+435.949 only as their rows' Rules do, and where a row's Note quotes the interim final rule's preamble on verifying an
+exclusion, such as pregnancy or former foster care status, its item states no rule of it. (Corrected 2026-12-19: said
+"Increment 2.6b's topic, "The state's data sources and its verification plan", will hold" and "Until they land, the
+items here"; decision record 0027.) Each item restates one row of
 `docs/domain/community-engagement-extract.md` in short form, and where an item and its row differ, the row wins. Paths
 that begin with docs/ are from the repository root, not from this skill's folder. Each item ends with its row's
 identifier in square brackets and the row's citation. In these items, the requirement is the community engagement
@@ -259,8 +261,10 @@ with § 435.952(d) on wage data, reaches the requirement, and these items pick n
   435.952(d); 77 FR 17179
 ## Financial information from other agencies and programs
 The stored sources read here do not say how far § 435.948 reaches the community engagement requirement beyond what
-§ 435.952(c) brings in, and these items pick no side. §§ 435.945 and 435.949 are increment 2.6b's under decision record
-0027, and these items state no rule of them. The interim final rule's preamble on how a State learns whether a person
+§ 435.952(c) brings in, and these items pick no side. §§ 435.945 and 435.949 are in the topic on the state's data
+sources and its verification plan, `state-data-sources-and-verification-plan.md`, under decision record 0027 (Corrected
+2026-12-19: said "are increment 2.6b's under decision record 0027"; decision record 0027.), and these items state no
+rule of them. The interim final rule's preamble on how a State learns whether a person
 meets the SNAP or TANF exclusion is increment 2.6d's under the same record, quoted in the Note of
 financial-information-on-eligibility-or-enrollment-from-snap-tanf-and-other-insurance-affordability-programs and not
 rowed here.

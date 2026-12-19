@@ -502,7 +502,7 @@ Two sources conflict on community service. The rule defines it, in [community-se
 ### half-time-student-as-the-institution-determines
 
 - The rule: For the title IV programs of the Higher Education Act, a half-time student is, except as the definition's paragraph (2) provides, an enrolled student carrying a half-time academic workload, as determined by the institution, that amounts to at least half of the workload of the applicable minimum requirement in the definition of a full-time student. Under paragraph (2), a student enrolled solely in a program of study by correspondence is a half-time student if carrying a workload of at least 12 hours of work a week, or earning at least six credit hours per semester, trimester or quarter, and no such student is more than a half-time student. For an undergraduate in a program that measures progress in credit hours and uses standard terms, the full-time minimum is 12 semester hours or 12 quarter hours per academic term.
-- From: 34 CFR 668.2(b); eCFR 2026-11-27
+- From: [34 CFR 668.2(b)](https://www.ecfr.gov/current/title-34/section-668.2#p-668.2%28b%29); eCFR 2026-11-27
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-01 by an AI agent reading the stored text.

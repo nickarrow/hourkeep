@@ -1,0 +1,157 @@
+[[page 1]]
+SAMPLE CONSENT FORM
+AUTHORIZATION TO OBTAIN EDUCATION RECORDS FROM THE
+NATIONAL STUDENT CLEARINGHOUSE
+Sample Consent Form – National Student Clearinghouse
+Please read this before you sign. [State Medicaid Agency] is asking for your
+permission to obtain information from your education records, including your enrollment
+status, the start and end dates of your enrollment, and the educational institution(s) you
+attend, from the National Student Clearinghouse on behalf of your educational
+institution(s). This information will be used to verify whether you meet the Medicaid work
+requirement based on your enrollment in an educational program and to determine your
+Medicaid eligibility. [State Medicaid Agency] may also need to include information
+obtained from your education records in notices to you about your Medicaid eligibility. In
+some instances, notices containing this information may be sent to another member of
+your household (for example, if other members of your household applied for or are
+enrolled in Medicaid, such as a spouse or parent, or if someone else submitted your
+application for Medicaid for you).
+Your permission to access your enrollment records stays in effect until you cancel it,
+and covers future academic terms and any schools you attend. If you wish to cancel
+your permission, you can do so at any time by writing to [State Medicaid Agency] at
+[address, portal, or other written method]. Please note that cancelling your permissions
+stops any future checks of your student status, but it does not undo checks that have
+already happened.
+Authorization. By signing below, I authorize the National Student Clearinghouse (on
+behalf of my educational institution(s)) to disclose personally identifiable information
+from my education records to [State Medicaid Agency] via the Centers for Medicare &
+Medicaid Services (CMS) Federal Data Services Hub for the purpose of determining my
+Medicaid eligibility. I also authorize [State Medicaid Agency] to include enrollment
+information that was obtained from my education records in notices about my Medicaid
+eligibility. I understand these notices may be sent to another person in my household.
+Student’s Printed Name: ________________________________________________
+Student’s Signature: _________________________________ Date: ____________
+[[page 2]]
+FREQUENTLY ASKED QUESTIONS
+Who can grant permission to access a student’s records?
+For the purpose of verifying compliance with the community engagement (work)
+requirement based on enrollment in an educational program, only the eligible student
+can grant permission to access their education records. Under the Family Educational
+Rights and Privacy Act (FERPA), an “eligible student” is a student who is 18 years of
+age or older, or who is attending a postsecondary institution regardless of age. Other
+members of the household cannot authorize access to an eligible student’s enrollment
+records, even if they are permitted to sign and submit the application or renewal form on
+the eligible student’s behalf.
+What are the consent requirements for releasing student records?
+For consent to meet the requirements under FERPA, the eligible student must provide a
+signed and dated written consent, which must:
+• Specify the records that may be disclosed;
+• State the purpose of the disclosure; and,
+• Identify to whom the disclosure is being made.
+States using the Hub must include language informing the student that their education
+records will pass through the Hub to ensure that the state is compliant with rules
+regarding redisclosure of information. The state must also obtain permission to include
+enrollment information obtained from the National Student Clearinghouse in forms or
+notices (e.g., a pre-populated renewal form) before that information can be included in
+any form or notice that is sent to another member of the student’s household, such as
+the individual who submitted the application (if different from the student).
+Can consent be provided electronically?
+Electronic consent is acceptable if it identifies and authenticates the individual providing
+consent and indicates the individual’s approval. Generally, when capturing consent
+electronically, states may use their existing electronic application and case
+management systems, provided each consenting individual is authenticated as the
+source of their own consent. A shared household account does not satisfy this
+requirement when more than one eligible student must consent.
+Example: An eligible student applies through the state’s online portal. The student logs
+in to their own account, reads the consent statement contained in the application, and
+selects “I agree.” The student then signs the application under penalty of perjury. The
+[[page 3]]
+system retains a record of the eligible student’s consent, including the date on which
+consent was provided.
+Can consent be provided telephonically?
+A recorded telephonic attestation, standing alone, does not satisfy the signed and dated
+consent requirement under 34 CFR § 99.30(d). For applications submitted by phone,
+consent that begins during the call must be completed through an electronic
+confirmation from the eligible student after the call. The electronic confirmation, not the
+call recording or the telephonic attestation, is the signed and dated consent required
+under FERPA. The electronic confirmation must identify and authenticate the eligible
+student as the source of the consent and indicate the student’s approval of the
+information contained in the consent. States select the confirmation method consistent
+with their applicable privacy and security standards and must retain records for audit or
+other purposes showing that the state obtained the necessary consent and such
+consent was compliant with FERPA requirements.
+Example: A student applies by phone. The eligibility worker reads the consent
+statement and the student agrees on the recorded call. The state then sends the
+student a secure link, text message, or portal task tied to the student’s own account.
+The student signs in and confirms the consent. That electronic confirmation, not the call
+recording, is the signed and dated consent. The state keeps the call recording, the
+identity proofing record, and the confirmation together as the consent record.
+For how long is an individual’s consent valid?
+A single consent can support recurring checks of an individual’s education records from
+the NSC until the student revokes it, provided that the consent does not include
+language limiting the duration and is not limited to a specific school or institution.
+Instead, the consent should authorize the National Student Clearinghouse to disclose
+the individual’s enrollment records on behalf of the school(s) or institution(s) attended.
+The consent must also meet the general requirements described above to be valid (i.e.,
+must specify the records being disclosed, the purpose of the disclosure and to whom
+the disclosure will be made).
+Can states require individuals to opt-out of data checks using the National
+Student Clearinghouse?
+No. FERPA requires signed and dated consent that specifies the records being
+disclosed, the purpose of the disclosure and to whom the disclosure will be made,
+meaning that states must obtain affirmative permission to access an individual’s
+education records. As such, states cannot automatically opt all applicants and
+[[page 4]]
+beneficiaries into data checks using the National Student Clearinghouse and require the
+applicants or beneficiaries to take action to opt-out.
+For already enrolled beneficiaries, can states check their education records using
+the National Student Clearinghouse at their next renewal?
+The state must receive permission from the eligible student to access their education
+records prior to attempting to verify compliance with the community engagement
+requirement based on enrollment in an educational program using data obtained from
+the National Student Clearinghouse. States may attempt to collect consent prior to the
+individual’s next renewal so the state can check the National Student Clearinghouse
+during the ex parte process, or can seek consent via the renewal form if the state is
+unable to verify compliance with the community engagement requirement on another
+basis.
+Do states have to use the sample consent form?
+No. States have flexibility to design their own processes for obtaining consent to access
+an individual’s education records including whether the consent is embedded into their
+application, or renewal form or is a separate form, and how the state affirms the
+individual agrees to the disclosure of their education records. States must ensure that
+consent is compliant with FERPA requirements, including that it:
+• Is signed by the eligible student and dated;
+• Specifies the records being disclosed;
+• States the purpose of the disclosure; and,
+• Identifies to whom the disclosure is being made, including that the information
+will pass through the Hub (if applicable) and may be included in notices or forms
+sent to other members of the household.
+States that elect to incorporate the consent into their existing application or renewal
+forms must ensure that the application or form includes a field for the eligible student to
+sign if they are not the individual completing and signing the application or form and that
+the eligible student is authenticated if the application or renewal form is being completed
+and signed electronically. States that capture this consent electronically, whether or not
+the application started by phone, do not need the signature and date lines on the
+sample form. The state’s authenticated electronic signature or attestation, and the date
+it was recorded, take their place.
+What must a state do if a student cancels their consent?
+The Hub does not track or store consent. The state’s eligibility system must record that
+the eligible student gave consent and, if the student later cancels it, must stop sending
+[[page 5]]
+requests to the National Student Clearinghouse for that student. Cancellation applies to
+future checks only. It does not affect checks completed while the consent was in effect.
+Do states need to keep a record of the consent?
+Yes. If a complaint is filed, the National Student Clearinghouse, as the disclosing party,
+must be able to show that valid consent existed. Because the Hub does not retain
+individual records, the state must retain the signed consent, or the electronic consent
+record and its audit trail, for as long as it relies on that consent and consistent with
+applicable state and federal record retention requirements. For consent that begins
+during a telephone call, the record should include the call recording, the identity proofing
+record, and the electronic confirmation that completes the consent.
+What are the authentication requirements under FERPA?
+Generally, FERPA requires the disclosing educational agency or institution to use
+“reasonable methods” to identify and authenticate the identity of an eligible student
+before disclosing the records, consistent with 34 CFR § 99.31(c). States should apply
+the same standard when authenticating the eligible student who provides electronic
+consent. For further guidance, refer to the Department of Education’s “Identity
+Authentication Best Practices,” available at the following link:
+https://studentprivacy.ed.gov/resources/identity-authentication-best-practices.

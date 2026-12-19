@@ -553,11 +553,10 @@ docs/domain/community-engagement-extract.md (2026-11-13).
 
 ### 7.9 Federal data services — § 435.557(e)
 
-Must obtain information through the Secretary's electronic service (the **Federal Data Services Hub**) where available.
-New data sources must be connected **as soon as practicable, no later than 12 months** after first becoming available.
-The preamble gives the **National Student Clearinghouse** and the **VA** as examples of the additional data sources CMS
-expects to connect, and the **Eligibility Made Easy (Emmy)** tool as another federal service it is establishing; CMS's
-Emmy page, read 2026-10-16, says the Hub now offers federal education-enrollment and VA disability data (§ 11).
+Now rows state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service,
+state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months,
+hub-operated-by-cms-is-expected-to-carry-community-engagement-data-sources in
+docs/domain/community-engagement-extract.md (2026-12-19).
 (Corrected 2026-10-23: said "Named forthcoming sources: **National Student Clearinghouse**, **VA**, and the
 **Eligibility Made Easy (Emmy)** tool/API."; L2-18, L8-17; read in docs/domain/cms-2454-ifc/2026-11094.xml:1792.)
 
@@ -699,9 +698,12 @@ docs/domain/community-engagement-extract.md (2026-10-23).
 
 ### Conflict of interest — § 438.58(b)
 
-A State **may not use** an MCO, PIHP, PAHP, or other contractor to determine beneficiary compliance
-**unless** that entity has no direct or indirect financial relationship with an MCO/PIHP/PAHP
-responsible for providing or arranging covered services for its enrollees.
+Now rows
+state-may-not-use-an-mco-pihp-pahp-or-other-contractor-to-determine-compliance-unless-not-one-and-not-tied-to-one in
+docs/domain/community-engagement-extract.md (2026-12-19). (Corrected 2026-12-19: said "A State **may not use** an
+MCO, PIHP, PAHP, or other contractor to determine beneficiary compliance **unless** that entity has no direct or
+indirect financial relationship with an MCO/PIHP/PAHP responsible for providing or arranging covered services for its
+enrollees."; read in docs/domain/cms-2454-ifc/2026-11094.xml:4339.)
 
 ### Renewal frequency — a cross-cutting caution
 
@@ -854,9 +856,13 @@ These are the axes for HourKeep's policy-profile module.
   generates a standardized evidence package for the State. **Emmy API** (`CMSgov/emmy-api`) connects States
   to VA Lighthouse and the National Student Clearinghouse; folded into the Federal Data Services Hub in July
   2026. (Unverified 2026-10-23: no stored source holds this; searched docs/domain/sources/ for "Emmy" and "Data
-  Services Hub", and the research of 2026-10-16 found no source for the July 2026 date; L8-17.) CMS's Emmy page
-  says the Hub now offers federal education-enrollment and VA disability data for eligibility and ex parte
-  renewals. (Added 2026-10-23; L2-18, L8-17.)
+  Services Hub", and the research of 2026-10-16 found no source for the July 2026 date; L8-17.) CMS's Emmy page, stored
+  as of 2026-12-18, invites States to hook up to new Hub data sources for federal education enrollment information and
+  VA disability data to optimize eligibility decisions and enhance ex-parte renewals, and gives no date they became
+  available. (Added 2026-10-23; L2-18, L8-17.) (Corrected 2026-12-19: said "says the Hub now offers federal
+  education-enrollment and VA disability data for eligibility and ex parte renewals"; full review 2026-12-19, red team
+  R4-19, found again by the fix loop's sweep; read in
+  docs/domain/sources/cms/eligibility-made-easy-2026-12-18.html:2641.)
 
   **Verified directly 2026-08-16.** CMS's own repo description calls Emmy App **"a prototype… currently being
   piloted for testing and validation purposes"** — weaker than the "numerous States have successfully
@@ -927,12 +933,16 @@ These are the axes for HourKeep's policy-profile module.
    said "Each State must publish an auditable condition list."; L8-4; read in
    docs/domain/cms-2454-ifc/2026-11094.xml:3684 to :3687.) None are catalogued here yet; they materially affect who
    qualifies.
-4. **Emmy / Hub data sources.** CMS's Emmy page, read 2026-10-16, says the Hub now offers federal
-   education-enrollment and VA disability data for eligibility and ex parte renewals (§ 11). When each State
-   connects to them is unknown: § 435.557(e)(1) has a State connect to a new source as soon as practicable, and no
-   later than 12 months after it first becomes available through the Hub (§ 7.9). (Corrected 2026-10-23: said
-   "National Student Clearinghouse and VA connections are described as forthcoming. Availability dates unknown.";
-   L2-18, L8-17; read in docs/domain/sources/federal-register/C1-2026-11094.xml:97.)
+4. **Emmy / Hub data sources.** Now rows
+   state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months in
+   docs/domain/community-engagement-extract.md (2026-12-19). CMS's Emmy page, stored as of 2026-12-18, invites States to
+   hook up to new Hub data sources for federal education enrollment information and VA disability data to optimize
+   eligibility decisions and enhance ex-parte renewals (§ 11), and gives no date they became available. (Corrected
+   2026-12-19: said "read 2026-10-16, says the Hub now offers federal education-enrollment and VA disability data for
+   eligibility and ex parte renewals"; full review 2026-12-19, red team R4-19; read in
+   docs/domain/sources/cms/eligibility-made-easy-2026-12-18.html:2641.) (Corrected 2026-10-23: said "National Student
+   Clearinghouse and VA connections are described as forthcoming. Availability dates unknown."; L2-18, L8-17; read in
+   docs/domain/sources/federal-register/C1-2026-11094.xml:97.)
 5. **State plan / SPA templates.** CMS has published the MACPro implementation guide for the "Community Engagement
    for Certain Adults" State plan page (PDF created 2026-08-04,
    https://www.medicaid.gov/resources-for-states/downloads/macpro-ig-community-engagement-certain-adults.pdf). It

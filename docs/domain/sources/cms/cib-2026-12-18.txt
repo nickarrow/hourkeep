@@ -1,0 +1,652 @@
+[[page 1]]
+DEPARTMENT OF HEALTH & HUMAN SERVICES
+Centers for Medicare & Medicaid Services
+7500 Security Boulevard, Mail Stop S2-26-12
+Baltimore, Maryland 21244-1850
+CMCS Informational Bulletin
+DATE:
+December 18, 2026
+FROM:
+Dan Brillman
+Deputy Administrator, CMS
+Director, Center for Medicaid and CHIP Services
+SUBJECT: Overview of American Indian and Alaska Native Medicaid and CHIP
+Protections and Public Law 119-21 (“Working Families Tax Cut”
+Legislation) Exclusions and Exemptions
+The Center for Medicaid and CHIP Services (CMCS) is issuing this CMCS Informational
+Bulletin (CIB) to accompany the attached slide deck, Overview of American Indian and Alaska
+Native Medicaid and CHIP Protections and Public Law 119-21 (“Working Families Tax Cut”
+Legislation) Exclusions and Exemptions.
+Public Law 119-21, which CMS refers to as the Working Families Tax Cut (WFTC) legislation,
+established significant eligibility and financing reforms in Medicaid and the Children’s Health
+Insurance Program (CHIP). Several provisions in the WFTC legislation exclude or exempt
+certain American Indian and Alaska Natives (AI/AN).
+To help states appropriately apply these exclusions and exemptions, this slide deck is intended to
+• Remind state Medicaid and CHIP programs of the protections that AI/AN applicants and
+beneficiaries are entitled to, including premium, cost sharing, and managed care
+protections;
+• Provide an overview of the AI/AN exclusions and exemptions under the WFTC
+legislation; and
+• Explain the Tribal consultation requirement, while offering best practices and operational
+considerations for improving State administration of these existing protections and
+implementing the exclusions and exemptions.
+Additionally, this slide deck is intended to provide general information on the Medicaid
+provisions of the WFTC legislation that exclude or exempt AI/ANs from compliance,
+specifically:
+[[page 2]]
+CMCS Informational Bulletin – Page 2
+• Section 71107. Eligibility Redeterminations,
+1
+• Section 71119. Requirement for States to Establish Medicaid Community Engagement
+Requirements for Certain Individuals,
+2
+and
+• Section 71120. Modifying Cost Sharing Requirements for Certain Expansion Individuals
+under the Medicaid Program.3
+As discussed in the slide deck, the following exemptions and exclusions apply to certain AI/ANs
+under the WFTC legislation:
+• Certain AI/ANs enrolled in Medicaid under the state plan adult group, or under a section
+1115 demonstration that provides coverage equivalent to minimum essential coverage
+(MEC) to all individuals described in the Medicaid adult group, are exempt from the six-
+month renewal requirement added by section 71107 of the WFTC legislation. States must
+continue to conduct renewals once every 12 months for such AI/ANs in accordance with
+42 C.F.R. § 435.916 and need to ensure that their eligibility systems support accurate
+eligibility determinations for AI/AN Medicaid applicants and beneficiaries.4
+• Certain AI/ANs are excluded from the new community engagement requirement in
+Medicaid added by section 71119 of the WFTC legislation. States must first access and
+use reliable and available information to verify an individual’s exclusion before seeking
+additional information or documentation from the AI/AN Medicaid applicant or
+beneficiary.
+• Existing cost sharing exemptions for certain AI/ANs remain unchanged under the
+modifications to cost sharing requirements added by section 71120 of the WFTC
+legislation. States should consider reviewing and updating their Medicaid applications to
+help ensure appropriate implementation of this provision and to help ensure that the new
+cost-sharing requirements are not imposed on these AI/AN Medicaid beneficiaries.
+States must comply with applicable Tribal consultation requirements when developing Medicaid
+policies or program changes likely to have a direct effect on Indians, tribes, Indian Health
+Programs, or Urban Indian Organizations. These obligations include, as applicable, the
+requirements of section 1902(a)(73) of the Act, 42 C.F.R. § 431.408(b), the State’s CMS-
+approved Medicaid State Plan Tribal consultation provisions, and applicable section 1115
+demonstration Special Terms and Conditions (STCs). Tribal consultation required under these
+authorities is not discretionary and should not be treated as general stakeholder engagement;
+States must follow the applicable consultation process and timing requirements, including
+1 Section 1902(e)(14)(L) of the Act.
+2 Section 1902(xx) of the Act.
+3 Section 1916(k) of the Act.
+4 42 C.F.R. § 433.112(b)(14)
+[[page 3]]
+CMCS Informational Bulletin – Page 3
+consultation before submission of affected State Plan Amendments (SPAs), waivers, or
+demonstration proposals.
+CMS has determined that the AI/AN-related exclusions or exemptions in the WFTC legislation
+provisions reflect a program change that has a direct effect on Indians because states must
+correctly identify AI/AN Medicaid applicants and beneficiaries to appropriately implement and
+apply the relevant AI/AN-related exclusion or exemption. Therefore, states must conduct Tribal
+consultations, consistent with section 1902(a)(73) of the Act, prior to the SPA submissions for
+sections 71107, 71119, and 71120 of the WFTC legislation.
+If you have any questions or need additional information, please email
+tribalaffairs@cms.hhs.gov.
+[[page 4]]
+Centers for Medicare & Medicaid Services
+Overview of American Indian and
+Alaska Native Medicaid and CHIP
+Protections and Public Law 119-21
+(“Working Families Tax Cut”
+Legislation) Exclusions and
+Exemptions
+December 2026
+This communication was printed, published, or produced and disseminated at U.S. taxpayer expense. The information provided in this document is intended only to be a general informal summary of technical legal standards. It is not
+intended to take the place of the statutes, regulations, or formal policy guidance that it is based upon. This document summarizes current policy and operations as of the date it was presented. We encourage readers to refer to the
+TRIBAL AFFAIRS
+applicable statutes, regulations, and other interpretive materials for complete and current information. 1
+[[page 5]]
+Purpose
+• Public Law 119-211 (which the Centers for Medicare & Medicaid Services (CMS) refers to as the Working
+Families Tax Cut (WFTC) legislation) established significant eligibility and financing reforms in Medicaid
+and the Children’s Health Insurance Program (CHIP). Several provisions in the WFTC legislation exclude or
+exempt American Indians and Alaska Natives (AI/AN).
+• To help states appropriately apply these exclusions and exemptions, this slide deck is intended to:
+I. Remind state Medicaid and CHIP programs of the protections that AI/AN applicants and beneficiaries
+are entitled to, including premium, cost sharing, and managed care protections;
+II. Provide an overview of the AI/AN exclusions and exemptions under the WFTC legislation; and
+III. Explain the Tribal consultation requirement, while offering best practices and operational
+considerations for improving State administration of these existing protections and implementing the
+exclusions and exemptions.
+1. https://www.govinfo.gov/link/plaw/119/public/21 2
+[[page 6]]
+Overview
+I. Background
+II. IV. WFTC Legislation: AI/AN-Related Exclusions and Exemptions
+III. Verifying Indian Status for Purposes of Medicaid Eligibility
+Best Practices for Improving Implementation of AI/AN Protections and WFTC
+Legislation Related Exclusions and Exemptions
+V. Appendices:
+a) Resources
+b) Additional Indian Definitions
+TRIBAL AFFAIRS
+3
+[[page 7]]
+Background
+[[page 8]]
+Medicaid-Specific Indian Definitions
+Indian1 is defined for purposes of Medicaid premiums and cost sharing at 42 CFR § 447.51 and for purposes of
+Medicaid managed care at 42 CFR § 438.14 to mean any individual defined at 25 U.S.C. 1603(13), 1603(28), or
+1679(a), or who has been determined eligible as an Indian, under 42 CFR § 136.12. This means the individual:
+(1) Is a member of a Federally-recognized Indian tribe;
+(2) Resides in an urban center and meets one or more of the following four criteria:
+(i) Is a member of a tribe, band, or other organized group of Indians, including those tribes, bands, or groups terminated since
+1940 and those recognized now or in the future by the State in which they reside, or who is a descendant, in the first or second
+degree, of any such member;
+(ii) Is an Eskimo or Aleut or other Alaska Native;
+(iii) Is considered by the Secretary of the Interior to be an Indian for any purpose; or
+(iv) Is determined to be an Indian under regulations promulgated by the Secretary;
+(3) Is considered by the Secretary of the Interior to be an Indian for any purpose; or
+(4) Is considered by the Secretary of Health and Human Services to be an Indian for purposes of eligibility for Indian
+health care services, including as a California Indian, Eskimo, Aleut, or other Alaska Native.
+1. In this guidance, we refer to this population as American Indians or Alaska Natives (AI/ANs).
+TRIBAL AFFAIRS
+5
+[[page 9]]
+Medicaid-Specific Indian Definitions (cont.)
+Indian Health Care Provider (IHCP) is defined for purposes of Medicaid premiums and cost sharing at
+42 CFR § 447.51 and for purposes of Medicaid managed care at 42 CFR § 438.14 to mean a health care
+program operated by the Indian Health Service (IHS) or by an Indian Tribe, Tribal Organization, or Urban
+Indian Organization (otherwise known as an I/T/U) as those terms are defined in section 4 of the Indian
+Health Care Improvement Act (25 U.S.C. 1603).
+Indian Managed Care Entity (IMCE) is defined for purposes of Medicaid managed care at section
+1932(h)(4)(B) of the Social Security Act (the Act) and 42 CFR § 438.14(a) as a managed care entity that is
+controlled (within the meaning of the last sentence of section 1903(m)(1)(C) of the Act) by the IHS, a
+Tribe or Tribal organization, or Urban Indian Organization (UIO), or a consortium of one or more of these
+entities. IMCEs can be a managed care organization (MCO), Prepaid Inpatient Health Plan (PIHP),
+Prepaid Ambulatory Health Plan (PAHP), Primary Care Case Management (PCCM) program, or PCCM
+entity. IMCEs may restrict enrollment to AI/ANs in the same manner as IHCPs may restrict the delivery of
+services to AI/ANs.
+TRIBAL AFFAIRS
+6
+[[page 10]]
+CMS Tribal Consultation Policy
+• The purpose of the CMS Tribal Consultation Policy1 is to build meaningful relationships
+with Indian tribes and to establish a clear, concise, and mutually acceptable process
+through which consultation can take place between CMS and Tribes.
+• Each CMS office, center, operating unit, and regional office shares in the responsibility to
+consult with Indian Tribes and to comply with this policy.
+• In keeping with the CMS Tribal Consultation policy, the Center for Medicaid and CHIP
+Services (CMCS) Division of Tribal Affairs (DTA) met regularly with the CMS Tribal
+Technical Advisory Group (TTAG) throughout the development of this guidance.
+1. CMS, Tribal Consultation Policy (December 10, 2015), available at
+TRIBAL AFFAIRS
+https://www.cms.gov/outreach-and-education/american-indian-alaska-native/aian/downloads/cmstribalconsultationpolicy2015.pdf. 7
+[[page 11]]
+State Medicaid and CHIP Tribal Consultation
+Requirements Overview
+Authority Applicability Consultation Requirement
+American Recovery &
+Reinvestment Act of
+2009 (P.L. 111-5, ARRA),1
+Section 5006(e)
+Protections for Indians
+under Medicaid and
+CHIP2
+Medicaid and CHIP state plan
+amendments (SPAs); proposals
+for section 1115 Medicaid
+demonstrations; and section
+1915(b) and 1915(c) waiver
+requests.
+Requires any state with one or more Indian
+Health Program or Urban Indian Organization
+(UIO) to obtain advice and input on a regular
+and ongoing basis prior to submission of any
+Medicaid or CHIP SPAs, waiver request, or
+proposal for a demonstration project that is
+likely to have a direct effect on Indians, Indian
+Health Programs or UIOs. This requirement
+applies even if no federally recognized tribes are
+located within the state. States are required to
+submit a Medicaid SPA to document their
+process for such consultation.
+1. 2. Section 1902(a)(73) of the Act; 42 U.S.C. 1396a(a)(73)
+TRIBAL AFFAIRS
+Section 2107(e)(1)(F) of the Act; 42 U.S.C. 1397gg(e)(1)(C) 8
+[[page 12]]
+State Medicaid and CHIP Tribal Consultation
+Requirements Overview (cont.)
+Authority Applicability Consultation Requirement
+Section
+1115 Transparency
+Regulation1
+New Medicaid section 1115(a)
+applications and Medicaid section
+1115 renewal applications.
+Requires states to consult with federally recognized Indians
+and seek advice from Indian Health Programs and UIOs in
+the state prior to submission of an application to CMS for a
+new demonstration project or extension of a demonstration
+project that has or would have a direct effect on Indian tribes,
+Indian Health Programs or UIOs.
+Under these regulations, the state must conduct consultation
+consistent with the process outlined in the State Medicaid
+Director Letter (SMDL) #01-024 or the state's approved
+Medicaid state plan. The state must document its
+consultation activities as part of its demonstration
+application and must demonstrate that it has consulted with
+tribes and has sought advice from Indian health providers
+prior to submitting the demonstration project or extension.
+1. 42 CFR § 431.408(b)
+TRIBAL AFFAIRS
+9
+[[page 13]]
+Premium and Cost Sharing Indian Protections
+• The Social Security Act allows states to impose enrollment fees, premiums, cost sharing, and similar charges, subject to certain
+conditions, on individuals eligible for Medicaid under title XIX and CHIP under title XXI of the Act.1
+• Section 5006(a) of ARRA amended sections 1916 and 1916A of the Act to preclude states from imposing Medicaid premiums or any
+other Medicaid cost sharing on Indian applicants and beneficiaries served by IHCPs or through a referral to other providers under the
+Purchased/Referred Care (PRC) program and to assure that IHCPs, and providers of PRC, will receive full payment. These provisions
+apply to the Medicaid program. Premiums and cost-sharing exemptions for Indians under CHIP are not affected (42 CFR § 457.535).
+• Additionally, 42 CFR 447.56(a)(1)(x) provides that Indians who are eligible to receive or have received services by IHCP are exempt
+from premiums, and Indians who are currently receiving or have ever received an item or service by an IHCP are exempt from all cost
+sharing.
+• Specifically, sections 1916(j) and 1916A(b)(3)(A)(vii) and (B)(x) of the Act (42 CFR § 447.56(a)(1)(x))
+o Exempt Indians from payment of enrollment fees, premiums, or similar charges if they are an item furnished or service received
+through an IHCP or through referral under PRC.
+o Exempt Indians from payment of a deductible, coinsurance, copayment, or similar charge for any item or service covered by
+Medicaid if the Indian is furnished the item or service directly by an IHCP or through PRC.
+o Prohibit any reduction in payment that is due under Medicaid to the IHCPs or to a health care provider through referral under
+PRC for furnishing an item or service to an Indian. The State must pay these providers the full Medicaid payment rate for
+furnishing the item or service. Their payments may not be reduced by the amount of any enrollment fee, premium, deduction,
+copayment, or similar charge that otherwise would be due from the Indian.
+1. See Sections 1916, 1916A, and 2103(e)(e) of the Act for the authority to impose cost sharing generally. TRIBAL AFFAIRS
+10
+[[page 14]]
+Medicaid and CHIP Managed Care Indian Protections
+• In 2016, at 42 CFR Part 438, CMS published regulations that implemented the Indian managed care
+protections enacted in section 5006(d) of ARRA, which are found at section 1932(a)(2)(C) and (h) of
+the Act. 1
+• The Indian managed care regulations apply to all contracts between state Medicaid and CHIP agencies
+and MCOs, PIHPs, PAHPs, PCCMs, and PCCM entities which enroll Indians.
+• These protections accomplish three things:
+1. Protect AI/AN from mandatory enrollment into Medicaid and CHIP managed care unless the managed care entity is
+participating under the state plan and is the IHS, an IHCP operated by an Indian tribe or tribal organization pursuant to the
+Indian Self–Determination Act, or an Urban Indian health program operated pursuant to title V of the Indian Health Care
+Improvement Act.2
+2. Allow AI/ANs enrolled in Medicaid and CHIP managed care entities to continue to receive coverage for services from an
+IHCP, even if the IHCP does not participate in the managed care plan’s network.3
+3. Ensure that IHCPs are appropriately paid by the state and/or managed care plans for services provided to AI/ANs enrolled
+in Medicaid or CHIP.4,5
+1. 81 FR 27498. Applicable to CHIP through cross references at section 2107(e)(1)(U) of the Act and 42 CFR § 457.1209.
+2. See section 1932(a)(2)(c) of the Act.
+3. See section 1932(h)(1) of the Act. See also implementing regulations at 42 CFR § 438.14, made applicable to CHIP at 42 CFR § 457.1209.
+4. See section 1932(h)(2) of the Act.
+5. CMS, CMCS Informational Bulletin, “Indian Provisions in the Final Medicaid and Children’s Health Insurance Program Managed Care Regulations” (December 14, 2016), available at
+https://www.medicaid.gov/federal-policy-guidance/downloads/cib121416.pdf.
+TRIBAL AFFAIRS
+11
+[[page 15]]
+WFTC Legislation
+AI/AN-Related Exclusions
+[[page 16]]
+Summary: WFTC Legislation AI/AN-Related Exclusions
+Provision Applicability to American Indians and Alaska
+Natives
+Six-Month Eligibility
+Redeterminations
+(Section 71107)
+Does not apply to AI/ANs described in section
+1902(xx)(9)(A)(ii)(II) of the Act1
+Community Engagement
+Requirements (Section
+71119)
+Does not apply to AI/ANs described in section
+1902(xx)(9)(A)(ii)(II) of the Act1
+Modifying Cost Sharing
+Reductions (Section 71120)
+Does not apply because existing cost sharing
+exemptions for certain AI/ANs are not changed by this
+section.2
+1. Specifically, the exemption applies to: an Indian or Urban Indian (as such terms are defined in paragraphs (13) and (28) of section 4 of the Indian Health Care Improvement Act (25
+U.S.C. 1603(23) & (28)); a California Indian described in section 809(a) of such Act (25 U.S.C. 1679(a)); or those who have otherwise been determined eligible as an Indian for the Indian
+Health Service under regulations promulgated by the Secretary.
+TRIBAL AFFAIRS
+2. See section 1916(j) of the Act. 13
+[[page 17]]
+Section 71107. Six-Month
+Starts
+1/1/27
+Eligibility Redeterminations
+• Section 71107 of the WFTC legislation amends section 1902(e)(14) of the Act to add a new
+subparagraph (L) that requires the 50 states and the District of Columbia to conduct
+renewals of eligibility once every 6 months, instead of once every 12 months, for two
+groups of beneficiaries whose financial eligibility is determined using MAGI
+methodologies, beginning with renewals scheduled on or after January 1, 2027:
+o Almost all individuals enrolled under the state plan in the Medicaid adult group,1
+and
+o Individuals enrolled in coverage only through a section 1115 demonstration that
+provides coverage equivalent to minimum essential coverage (MEC)2 to all
+individuals described in the Medicaid adult group.
+1. 2. Section 1902(a)(10)(A)(i)(VIII) of the Act; 42 CFR § 435.119.
+This refers to MEC as described in section 5000A(f)(1)(A) of the Internal Revenue Code of 1986 (26 U.S.C. 5000A(f)(1)(A)) and determined in accordance with standards prescribed
+TRIBAL AFFAIRS
+by the Secretary in regulations. 14
+[[page 18]]
+Section 71107. Six-Month Eligibility Redeterminations
+AI/AN-Related Exemptions
+• The 6-month renewal requirement in section 1902(e)(14)(L) of the Act does not1 apply to:
+o Certain AI/AN who are enrolled under the state plan in the Medicaid adult group;
+o Certain AI/AN who are enrolled “under a waiver” of the state plan (i.e., a section 1115 demonstration) that provides
+coverage equivalent to MEC to all individuals described at section 1902(a)(10)(A)(i)(VIII) of the Act;
+o Individuals enrolled in other MAGI-based eligibility groups; and
+o Individuals enrolled in non-MAGI-based eligibility groups.
+• Therefore, States must continue to conduct renewals once every 12 months, in accordance with 42 CFR § 435.916, for
+certain AI/ANs enrolled in Medicaid under the state plan adult group or under a section 1115 demonstration that
+provides coverage equivalent to MEC to all individuals described in the Medicaid adult group, and need to ensure their
+eligibility systems support accurate eligibility determinations for AI/AN Medicaid applicants and beneficiaries.2
+• For more information:
+o State Medicaid Director Letter (SMDL) #26-001 - Implementation of “Eligibility Redeterminations,” Section 71107
+of the “Working Families Tax Cut” Legislation (Public Law 119-21)
+o April 2026 Companion Slides
+1. AI/ANs exempt from the six-month renewal requirement are Indians or Urban Indians (as such terms are defined in paragraphs (13) and (28) of section 4 of the Indian Health Care Improvement
+Act); a California Indian described in section 809(a) of such Act (25 U.S.C. 1679(a)); or those who have otherwise been determined eligible as an Indian for the Indian Health Service under
+regulations promulgated by the Secretary. 42 CFR § 435.916.
+TRIBAL AFFAIRS
+2. 2. 42 CFR. § 433.112(b)(14) 15
+[[page 19]]
+Section 71119. Requirement for States to Establish Medicaid
+Community Engagement Requirements for Certain Individuals
+Starts
+1/1/27
+• On June 3, 2026, CMS published an interim final rule with comment period (IFC) which interprets and
+implements the community engagement requirement in Medicaid under section 1902(xx) of the Act (added by
+section 71119 of WFTC legislation).
+o Requires states to condition Medicaid eligibility for applicable individuals on their demonstration of community
+engagement:
+ Unless an exclusion applies, applicable individuals are those eligible or enrolled in the Medicaid adult group
+under section 1902(a)(10)(A)(i)(VIII) of the Act or individuals who are eligible for or enrolled under a waiver
+of the state plan (including a section 1115 demonstration) that provides coverage that is equivalent to MEC
+and who are aged 19 – 64 years of age, are not pregnant, are not entitled to or enrolled for Medicare, and are
+not otherwise eligible to enroll under the state plan.1
+ Applicable to all states and DC that provide coverage to the individuals noted above; does not apply to the
+territories.2
+• Applicable individuals can demonstrate community engagement in a month through a combined minimum of 80 hours
+of work, community service, and/or participation in a work program, or enrollment in an educational program at least
+half-time, among other ways.
+1. 2. MEC is described in section 5000A(f)(1)(A) of the Internal Revenue Code of 1986 and determined in accordance with standards prescribed by the Secretary in regulations.
+States must implement the community engagement requirement by January 1, 2027, or, at state option, earlier via amendment to the state plan or section 1115 authority. TRIBAL AFFAIRS
+16
+[[page 20]]
+Section 71119. Specified Excluded Individuals
+1. 2. 3. 4. 5. • Under section 1902(xx) of the Act, as implemented at 42 CFR § 435.554 “specified excluded individuals” are
+excluded from the definition of “applicable individual” and are not subject to the community engagement
+requirement.
+• Status as a specified excluded individual is based on the individual’s status at the time of application or
+renewal1 and does not require a review of prior months.
+Former foster care children described at section
+1902(a)(10)(A)(i)(IX) of the Act as amended by Public Law 115-271,
+regardless of whether the individual turned age 18 on or after January
+1, 2023;
+6. Individuals who are already compliant with Temporary
+Assistance for Needy Families (TANF) work requirements;
+7. Members of households that receive Supplemental Nutrition
+Assistance Program (SNAP) benefits who are subject to SNAP
+work requirements (general or time limit work requirements);
+8. Participants in certain drug addiction or alcoholic treatment and
+rehabilitation programs (i.e., substance use disorder (SUD)
+treatment programs);
+9. Inmates of a public institution; and
+10. Pregnant women or individuals entitled to postpartum medical
+assistance.
+Most American Indians and Alaska Natives;
+A parent, guardian, caretaker relative, or family caregiver of a
+dependent child 13 years of age and under or a disabled individual;
+Veterans with a total (100 percent) disability rating as defined under
+38 U.S.C. 1155;
+Individuals who are medically frail or otherwise have special medical
+needs (as defined by the Secretary in 42 CFR § 435.554(c)(5));
+1. If a State identifies that an applicable individual meets an exclusion, the person becomes a specified excluded individual and is no longer subject to the community engagement requirement.
+The individual could be identified during the renewal process, as part of a more frequent verification of community engagement (if elected by the State), through information that becomes
+available to the State, or due to the individual reporting a change in their status to the Medicaid agency. 17
+[[page 21]]
+Section 71119. Specified Excluded Individuals:
+WFTC Legislation “Indian” Definition
+Section 1902(xx)(9)(A)(ii)(II) of the Act establishes a broad exclusion for certain American Indians;
+specifically, an individual who:
+(aa) is an Indian or an Urban Indian (as such terms are defined in paragraphs (13) and (28) of section 4 of the
+Indian Health Care Improvement Act);
+(bb) is a California Indian described in section 809(a) of such Act; or
+(cc) has otherwise been determined eligible as an Indian for the Indian Health Service under regulations
+promulgated by the Secretary…”
+Because CMS’ existing definition of “Indian” at 42 CFR § 447.51 is inclusive of the same population
+described in the WFTC legislation, the IFC adopts the existing definition of “Indian” at § 447.51 for this
+specified excluded individual category.
+Notably, unlike some other exclusions which may be time limited or based on conditions that are
+subject to change, once verified, states do not need to (and may not) reverify someone's status
+as AI/AN or qualification as a specified excluded individual on this basis.
+TRIBAL AFFAIRS
+42 CFR § 435.554(c)(2) 18
+[[page 22]]
+Section 71120. Modifying Cost Sharing Requirements for
+Certain Expansion Individuals under the Medicaid Program 10/1/28
+Starts
+• Section 71120 requires1 states to impose cost sharing on certain care, items, or services as determined by the state, provided to
+individuals whose family income exceeds 100 percent of the FPL and are enrolled in the Medicaid adult group,2 or who are
+enrolled in certain waivers of the state plan (including through a section 1115 demonstration) that provides coverage equivalent
+to MEC to all individuals described in section 1902(a)(10)(A)(i)(VIII) of the Act.
+• Cost sharing imposed under this section generally cannot exceed $35 for any care, item, or service.3
+o Exempts primary care, behavioral health, federally qualified heath center (FQHC), rural health clinic, and certified
+community behavioral health clinic services (CCBHC) from cost sharing.
+o States are prohibited from imposing premiums or enrollment fees on the population subject to cost sharing under this
+provision.
+• The requirement that aggregate out-of-pocket costs for all individuals in the family cannot exceed 5 percent of the
+income of the family continues to apply.
+• Applicable to all states and DC that provide coverage to the individuals noted above; does not apply to the territories.
+Existing cost sharing exemptions for AI/AN are not changed by this section and still apply.
+1. 2. 3. Amends section 1916 of the Act by adding subsection (k).
+Under section 1902(a)(10)(A)(i)(VIII) of the Act; 42 CFR § 435.119.
+Cost sharing amounts for prescription drugs remain subject to the rules and limitations established by section 1916A of the Act.
+TRIBAL AFFAIRS
+19
+[[page 23]]
+State Plan Amendment (SPA) Tribal Consultation
+Requirements for WFTC Legislation Provisions
+• States must comply with applicable Tribal consultation requirements when developing Medicaid policies or program changes
+likely to have a direct effect on Indians, tribes, Indian Health Programs, or Urban Indian Organizations. These obligations
+include, as applicable, the requirements of section 1902(a)(73) of the Act, 42 CFR § 431.408(b), the State’s CMS-approved
+Medicaid State Plan Tribal consultation provisions, and applicable section 1115 demonstration Special Terms and Conditions
+(STCs).
+o Tribal consultation required under these authorities is not discretionary and should not be treated as general stakeholder
+engagement.
+o States must follow the applicable consultation process and timing requirements, including consultation before
+submission of affected SPAs, waivers, or demonstration proposals.
+• CMS has determined that the AI/AN related exclusions or exemptions in the WFTC legislation provisions reflect a program
+change that has a direct effect on Indians because states must correctly identify AI/AN Medicaid applicants and beneficiaries
+to appropriately implement and apply the relevant exclusion or exemption.
+Therefore, states must conduct Tribal consultations, consistent with section 1902(a)(73) of the Act, as part of
+the SPA submissions for sections 71107, 71119, and 71120 of the WFTC legislation.
+TRIBAL AFFAIRS
+20
+[[page 24]]
+Verifying Indian Status
+[[page 25]]
+Current Verification Processes for Indian Status
+• The application must ask each household member (applicants and non-applying household
+members) if they are an American Indian (AI) or an Alaska Native (AN) to determine MAGI-based
+income at 42 CFR § 435.603(e)(3), eligibility for Medicaid cost sharing and premium exemptions at
+42 CFR § 447.56(a)(x), and eligibility for CHIP cost sharing and premium exemptions at 42 CFR §
+457.535.
+o Typically, this is a single question with yes and no response options. This question must be its own question,
+separate from the question asking about an applicant’s race.
+o While AI/AN status is also collected in response to a question about race, applicants may not be required to answer
+this question as a condition of determining eligibility, in accordance with 42 CFR § 435.907(e)(1).
+• Only applicants who indicate they are AI/AN should be asked additional questions to determine if they are
+exempt from cost sharing and/or premiums in Medicaid and CHIP or eligible for special enrollment periods
+and for reductions in cost sharing through the Health Insurance Exchanges.
+• States may consider adding help text to the application to encourage all household members to answer the
+AI/AN question to ensure appropriate implementation of the WFTC legislation provisions addressed in this
+deck.
+TRIBAL AFFAIRS
+22
+[[page 26]]
+Current Verification Processes for Indian Status (cont.)
+In accordance with section 1902(xx)(5) of the Act and 42 CFR § 435.557(a) and (b), when
+possible, states must use reliable information available to the state, including
+information collected and stored in an individual's record, or other information available in
+the state's eligibility system, to verify an individual demonstrated or was deemed to
+demonstrate community engagement, or their status as a specified excluded individual,
+without seeking additional information or documentation from the AI/AN Medicaid
+applicant or beneficiary.
+Once an individual’s Indian status is verified, states do not
+need to (and may not) reverify someone’s status, as this
+status is not subject to change.
+TRIBAL AFFAIRS
+23
+[[page 27]]
+Verifying Indian Status: Documentation at Application
+• Medicaid and CHIP agencies may accept an individual’s self-declaration regarding Indian status at 42 CFR § 435.945.
+• If the Medicaid or CHIP agency requires documentation, the list of documents at 42 CFR § 435.407(a)(5) or any of the
+following documents could be used to verify Indian status or eligibility for services from an Indian health provider:
+o Evidence the individual has ever received or is eligible to receive services from an Indian health provider or through referral from an
+Indian health provider.
+o If the individual is a California Indian, a document from the Bureau of Indian Affairs (BIA) or an Indian tribe, showing a person who is
+listed on the plans for distribution of the assets of Rancherias and reservations located within the state of California under the Act of
+August 18, 1958, and any descendant of such an Indian; or document showing trust interests in public domain, national forest, or
+reservation allotments in California; or document showing a person is a descendant of an Indian who was residing in California on June 1,
+1852, if such descendant is a member of the Indian community served by a local program of the Indian Health Service and is regarded as
+an Indian by the community in which such descendant lives.
+o Marriage certificate, if non-Indian spouses are made eligible for services through an IHCP, as a class, by an appropriate resolution of the
+governing body of the Indian tribe or tribal organization, AND a document from the list at 42 CFR § 435.407(a)(5) for your eligible Indian
+spouse.
+o If the individual is eligible for services through Indian Health Services only because they are pregnant with the child of a member of an
+Indian tribe or a shareholder of an Alaska Native corporation, a document from the list above for the member or shareholder.
+o If the individual is an urban Indian, a document showing residency in an urban Indian center, such as a rent statement, mortgage, utility
+bill, or voter registration card, AND an enrollment or membership card/ID or document establishing that the individual meets the
+definition of “Indian”.
+TRIBAL AFFAIRS
+24
+[[page 28]]
+Best Practices for Improving
+Implementation of AI/AN
+Protections and WFTC Legislation
+Exclusions and Exemptions
+[[page 29]]
+Best Practices for Ensuring AI/AN Protections
+Outreach and Education
+Eligibility Data Collection
+• Engage Tribes, IHCPs, and other Tribal partners early to
+support Tribal consultation, outreach and eligibility material
+development, including but not limited to, Medicaid
+educational campaigns, eligibility notices, screeners, and call
+center scripts.
+• Use existing communication channels including IHCPs,
+IMCEs, Tribal events, community meetings, local radio,
+newspapers, text, phone, email, and mail to reach AI/AN
+Medicaid applicants and beneficiaries.
+• Collaborate with IHCPs and IMCEs on outreach to AI/AN
+patients to assist with Medicaid applications, completing
+renewal forms, and reminders about their coverage and any
+upcoming changes.
+• To the extent possible under applicable law, standardize "Indian"
+and other tribal terminology across the state Medicaid agency
+website, applications, screeners, renewal and other eligibility notices,
+and call center guidance. States should consider reviewing and
+updating their Medicaid applications to help ensure appropriate
+implementation of the provisions outlined in this guidance and to help
+ensure that the new cost sharing requirements are not imposed on
+AI/AN Medicaid beneficiaries.
+• Include language in the state’s Medicaid application that
+encourages AI/AN applicants to answer the question about their
+Indian status.
+• Train state eligibility workers, call centers, and enrollment
+brokers on the AI/AN exclusions and exemptions outlined in this
+guidance.
+• When accessing and using existing AI/AN indicators and affiliations in
+the state’s Medicaid eligibility system, collaborate with other state
+and local agencies, IHCPs, or other Tribal entities before
+requesting additional information from applicants or
+beneficiaries.
+TRIBAL AFFAIRS
+26
+[[page 30]]
+Best Practices for Identifying AI/AN Medicaid Applicants and Beneficiaries
+• States need to ensure that they collect information necessary to correctly identify AI/AN Medicaid applicants and
+beneficiaries included in the definition of Indian at 42 CFR § 447.51 to determine eligibility consistent with 42 CFR
+§§ 435.907(e)(1) and 435.916(e).
+• States can achieve this by standardizing "Indian" and other tribal terminology across the state Medicaid agency
+website, applications, screeners, renewal and other eligibility notices, call center guidance, and other communication
+materials, in circumstances where a single definition applies for multiple purposes.
+• State can also use language on their notices and forms related to premium, cost sharing, and managed care
+protections, and the WFTC legislation exemptions and exclusions that encompasses all eligible individuals that meet
+the definition of Indian at 42 CFR § 447.51 and is understood by applicants and beneficiaries.
+Example Form Language to Correctly Identify AI/AN:
+“American Indians and Alaska Natives and persons eligible to receive care
+from the Indian Health Service (IHS)”
+TRIBAL AFFAIRS
+27
+[[page 31]]
+State-Tribe Data Sharing
+• States may share AI/AN Medicaid eligibility and claims data files with Medicaid and CHIP-
+enrolled IHCPs and tribes to support eligibility determinations, consistent with section 1902(a)(7) of
+the Act and implementing regulations at 42 CFR part 431, subpart F, 42 CFR § 457.1110, and applicable
+privacy laws.
+o Any enrolled IHCP or tribe receiving information concerning Medicaid and CHIP applicants and beneficiaries is subject
+to standards of confidentiality that are comparable to those of the state agency, per 42 CFR §§ 431.306(b) and 457.1110.
+o States should review current agreements with enrolled providers and tribes to evaluate if they authorize the provider or
+tribe to use applicant and beneficiary data from the state to support individuals in obtaining and maintaining Medicaid
+or CHIP coverage (e.g., assisting with applications, verifications related to eligibility determinations).
+• States may request that IHCPs voluntarily share AI/AN data with the state or delegated eligibility
+agency.
+o IHCPs may share Medicaid and CHIP claims data and patient information, subject to applicable law, including privacy
+laws (e.g., HIPAA). Additionally, both parties to a Care Coordination Agreement (as described in SHO Letter #16-002)
+may share claims data and patient information with states, subject to applicable law. This data and information may
+be shared to support accurate eligibility determinations, coordination of services for beneficiaries, and proper
+claiming.
+TRIBAL AFFAIRS
+28
+[[page 32]]
+Questions
+If you have any questions about this guidance, please contact:
+tribalaffairs@cms.hhs.gov.
+TRIBAL AFFAIRS
+29
+[[page 33]]
+Appendices: Resources &
+Additional Definitions
+[[page 34]]
+Appendix A: Resources
+• Working Families Tax Cut Legislation Medicaid.gov webpage - https://www.medicaid.gov/resources-for-
+states/working-families-tax-cut-legislation
+• State Medicaid Director Letter (SMDL) #26-001 - Implementation of “Eligibility Redeterminations,” Section 71107 of
+the “Working Families Tax Cut” Legislation (Public Law 119-21) https://www.medicaid.gov/federal-policy-
+guidance/downloads/smd26001.pdf
+o April 2026 Companion Slides - https://www.medicaid.gov/medicaid/downloads/elig-redet-section-71107-
+deck.pdf
+• Medicaid Program; Community Engagement Requirement for Certain Individuals interim final rule with
+comment (CMS-2454-IFC), available at https://www.federalregister.gov/documents/2026/06/03/2026-
+11094/medicaid-program-community-engagement-requirement-for-certain-individuals.
+o July 2026 Companion Slides - https://www.medicaid.gov/medicaid/downloads/ce-requirement-ifc-deck.pdf
+TRIBAL AFFAIRS
+31
+[[page 35]]
+Appendix B: Additional Federal Indian-Related Definitions
+Indian tribe is defined at 25 U.S.C. 1603 as any Indian tribe, band, nation, or other organized group or community, including any Alaska Native village or group or regional or village
+corporation as defined in or established pursuant to the Alaska Native Claims Settlement Act (85 Stat. 688) [43 U.S.C. 1601 et seq.], which is recognized as eligible for the special programs and
+services provided by the United States to Indians because of their status as Indians.
+Tribal Organization is defined at 25 U.S.C. 1603 and 5304 to mean the recognized governing body of any Indian tribe; any legally established organization of Indians which is controlled,
+sanctioned, or chartered by such governing body or which is democratically elected by the adult members of the Indian community to be served by such organization and which includes the
+maximum participation of Indians in all phases of its activities: Provided, That in any case where a contract is let or grant made to an organization to perform services benefiting more than one
+Indian tribe, the approval of each such Indian tribe shall be a prerequisite to the letting or making of such contract or grant.
+Tribal health program is defined at 25 U.S.C. 1603 to mean an Indian tribe or tribal organization that operates any health program, service, function, activity, or facility funded, in whole or
+part, by the Indian Health Service through, or provided for in, a contract or compact with the Indian Health Service under the Indian Self-Determination and Education Assistance Act (25
+U.S.C. 5301 et seq.
+Tribal Technical Advisory Group (TTAG) was established in 2004 to provide advice and input to CMS on policy and program issues impacting AI/ANs served by CMS programs. Although not
+a substitute for formal consultation with Tribal leaders, TTAG enhances the government-to-government relationship and improves increased understanding between CMS and Tribes. The
+TTAG is composed of 17 representatives: an elected Tribal leader, or an appointed representative from each of the twelve geographic Areas of the Indian Health Service (IHS) delivery system,
+and a representative from each of the national Indian organizations headquartered in Washington DC: the National Indian Health Board (NIHB), the National Congress of American Indians
+(NCAI), and the Tribal Self-Governance Advisory Group (TSGAC). https://www.cms.gov/training-education/partner-outreach-resources/american-indian-alaska-native/tribal-technical-
+advisory-group
+Urban Indian is defined in 25 U.S.C. 1603 to mean any individual who resides in an urban center, as defined in 25 U.S.C. 1603 and who meets one or more of the four criteria in the 25 U.S.C 1603
+definition of “Indians or Indian.”
+Urban Indian Organization (UIO) is defined at 25 U.S.C. 1603 as nonprofit corporate body situated in an urban center, governed by an urban Indian controlled board of directors, and
+providing for the maximum participation of all interested Indian groups and individuals, which body is capable of legally cooperating with other public and private entities for the purpose of
+performing the activities described in section 1653(a) of this title. UIOs provide AI/ANs people in their service areas with a range of health and social services, from outreach and referral to full
+ambulatory care. UIOs are funded in part under Subtitle IV of the Indian Health Care Improvement Act and receive limited grants and contracts from the IHS.
+TRIBAL AFFAIRS
+32

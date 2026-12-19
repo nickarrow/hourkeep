@@ -14234,7 +14234,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   verification rule. The stored definitions, 26 U.S.C. 45R(d)(5)(B) and 29 CFR 500.20(s)(1), set no count of months, and
   "including" makes the two named groups examples within it, not the whole of it; whether there is a verification rule
   for seasonal status is for increments 2.6b and 2.6d to check, the preamble's section II.I.6 being 2.6d's under
-  decision record 0027, and this row picks no side. The definition opens "For
+  decision record 0027, and this row picks no side. (Added 2026-12-18: increment 2.6b's rows give no verification rule
+  for seasonal status, by a search of them for "seasonal"; delivery plan, 2.6b's Delivers.) The definition opens "For
   purposes of this subsection" (26-usc-45r-2024-edition-2026-12-08.html:64), and § 435.552 takes it by naming it.
   Subparagraph (A), docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:66 "unless the worker works for
   the employer on more than 120 days during the taxable year.", is a rule for the employer's credit and not part of the
@@ -14871,8 +14872,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   income covers. A decrease alone can lower the income counted, which the preamble says may leave some seasonal workers
   short of $580 (2026-11094.xml:693). Each condition binds: a reasonable method, a prorated portion, a reasonably
   predictable increase or decrease, or both, and one of the three kinds of evidence. The paragraph's next sentence is on
-  verification, increment 2.6b's under §§ 435.940 to 435.965 but for § 435.948, § 435.952(b) to (d) and
-  § 435.956(e) and (f), which are increment 2.6c's under decision record 0025, quoted and not rowed here:
+  verification, under §§ 435.940 to 435.965, of which § 435.948, § 435.952(b) to (d) and § 435.956(e) and (f) are
+  increment 2.6c's under decision record 0025, and increment 2.6b rows §§ 435.945 and 435.949 and leaves §§ 435.940,
+  435.960 and 435.965 out under decision record 0015's first exception; it is quoted and not rowed here:
   docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:55 "Such future increase or decrease in income or family size
   must be verified in the same manner as other income and eligibility factors, in accordance with the income and
   eligibility verification requirements at § 435.940 through § 435.965, including by self-attestation if reasonably
@@ -14886,6 +14888,10 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-14: the Note said "verification, increment 2.6b's under §§ 435.940 to 435.965, quoted and not
   rowed here:"; decision record 0025, which gives § 435.948, § 435.952(b) to (d) and § 435.956(e) and (f) to
   increment 2.6c; the rest of the range is left for increment 2.6b.
+- Corrected: 2026-12-18: the Note said "verification, increment 2.6b's under §§ 435.940 to 435.965 but for § 435.948,
+  § 435.952(b) to (d) and § 435.956(e) and (f), which are increment 2.6c's under decision record 0025, quoted and not
+  rowed here:"; increment 2.6b rows §§ 435.945 and 435.949 and leaves §§ 435.940, 435.960 and 435.965 out under decision
+  record 0015's first exception.
 
 ### reasonably-predictable-changes-option-for-monthly-income
 
@@ -18185,10 +18191,18 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/federal-register/C1-2026-11094.xml:46 "May determine that establishing a connection to or process
   to obtain information from a data source would not be effective", and (b)(1)(iii), :47 "Must document in its
   verification plan under" § 435.945(j), are rowed in this topic. The verification plan is § 435.945(j)'s, increment
-  2.6b's; § 435.945 is not stored, and the interim final rule amends its paragraph (j),
-  docs/domain/cms-2454-ifc/2026-11094.xml:4310 "is amended in paragraph (j) by removing the phrase", adding words that
-  name § 435.557. Line 31 is on 91 FR 39028. Which data sources a State has determined to be effective, and what its
+  2.6b's; § 435.945 is stored as of 2026-12-10 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml and its
+  paragraph (j) is rowed as agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement;
+  the interim final rule amends that paragraph, docs/domain/cms-2454-ifc/2026-11094.xml:4310 "is amended in paragraph
+  (j) by removing the phrase", adding words that name § 435.557, and the stored copy holds them. Compared with that row
+  and with this increment's rows on CMS's verification plan supplement, this row says nothing they contradict. Line 31
+  is on 91 FR 39028. Which data sources a State has determined to be effective, and what its
   plan documents, are the State's to say, and whether a source is effective is the agency's determination.
+- Corrected: 2026-12-18: the Note said "§ 435.945 is not stored, and the interim final rule amends its paragraph (j),
+  docs/domain/cms-2454-ifc/2026-11094.xml:4310 "is amended in paragraph (j) by removing the phrase", adding words that
+  name § 435.557."; increment 2.6b stored § 435.945 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, whose
+  paragraph (j) holds the words the interim final rule adds, and rowed that paragraph in
+  agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement.
 
 ### reliable-information-includes-federal-data-through-the-secretarys-electronic-service
 
@@ -18208,16 +18222,30 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a person told the State will find federal information on them through the
   electronic service may wait for a match the service does not yet provide, and send nothing, and a person told no
   federal information counts may gather proof the State must first look for. The definition's opening words bind this
-  paragraph, as reliable-information-available-to-the-state-defined says. § 435.949 is increment 2.6b's and is not
-  stored. The preamble calls the service the Hub, docs/domain/cms-2454-ifc/2026-11094.xml:1740 "The Federal Data
+  paragraph, as reliable-information-available-to-the-state-defined says. § 435.949 is increment 2.6b's, stored as of
+  2026-12-10 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.949.xml and rowed as
+  states-must-obtain-eligibility-information-through-the-secretarys-electronic-service, and § 435.557(e) has the agency
+  obtain information on community engagement through the service, to the extent it is available through it,
+  state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service. The preamble calls the
+  service the Hub, docs/domain/cms-2454-ifc/2026-11094.xml:1740 "The Federal Data
   Services Hub", and says, docs/domain/cms-2454-ifc/2026-11094.xml:1745 "we expect to provide States information related
   to community engagement through the Hub and/or another Federally operated electronic service" and "Once those data
   sources are established, States will be required to access that information through the Hub or another Federal
   service, unless the State has approval to use an alternative mechanism." State election is no: this row reads the
-  paragraph as naming no State choice, and the approval of an alternative mechanism the preamble names is a matter for §
-  435.949, increment 2.6b's; this is a reading of the words. Line 33 is on 91 FR 39028, and line 1745 on 91 FR 33394,
+  paragraph as naming no State choice, and the approval of an alternative mechanism the preamble names is a matter for
+  § 435.945(k), which § 435.949(b) and § 435.557(e) name as their exception,
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.949.xml:5 "except as provided for in § 435.945(k) of this subpart.",
+  and whose row, agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval, holds the State's
+  choice; this is a reading of the words. Line 33 is on 91 FR 39028, and line 1745 on 91 FR 33394,
   after the page marker on line 1744. Whether the service holds information on a person, and what it shows, are the
   agency's determination.
+- Corrected: 2026-12-18: the Note said "§ 435.949 is increment 2.6b's and is not stored." and "and the approval of an
+  alternative mechanism the preamble names is a matter for § 435.949, increment 2.6b's; this is a reading of the
+  words."; increment 2.6b stored § 435.949 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.949.xml and rowed it in
+  states-must-obtain-eligibility-information-through-the-secretarys-electronic-service, and compared with its row on
+  § 435.945(k), agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval, the approval of an
+  alternative mechanism is a matter for § 435.945(k), which § 435.949(b) names; read in
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.949.xml:5.
 
 ### reliable-information-includes-claims-adjudicated-in-preceding-12-months
 
@@ -18284,8 +18312,12 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a person told encounter data older than 12 months count may rely on them and
   send nothing newer, and not meet a requirement that applies to them, and a person told encounter data do not count may
   gather proof of care the State's records may already show. The definition's opening words bind this paragraph, as
-  reliable-information-available-to-the-state-defined says. § 435.557 does not define encounter data; § 438.2's
-  definition of enrollee encounter data is increment 2.6b's, and § 438.2 is not stored. Massachusetts v. Oz, D. Mass.
+  reliable-information-available-to-the-state-defined says. § 435.557 does not define encounter data; § 438.2, stored as
+  of 2026-12-10, defines enrollee encounter data for part 438, docs/domain/sources/ecfr/2026-12-10/42-cfr-438.2.xml:4
+  "As used in this part" and :20 "means the information relating to the receipt of any item(s) or service(s) by an
+  enrollee under a contract between a State and a MCO, PIHP, or PAHP that is subject to the requirements of §§ 438.242
+  and 438.818."; § 435.557 does not name § 438.2 (a grep of the correction), so that the encounter data of (a)(viii) are
+  those of that definition is a reading, and the definition gets no row. Massachusetts v. Oz, D. Mass.
   No. 1:26-cv-12962: the States challenged the twelve-month lookback period, and the court's memorandum, docket entry
   147, describes (a)(vii) and (a)(viii) this way,
   docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:108 "Only claims and encounter data from the
@@ -18312,6 +18344,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   frailty-verified-first-from-reliable-information, in the topic on people who are medically frail, restates encounter
   data for § 435.557(f)(1). Line 38 is on 91 FR 39028. Whether encounter data are relevant to a person, and what they
   show, are the agency's determination.
+- Corrected: 2026-12-18: the Note said "§ 438.2's definition of enrollee encounter data is increment 2.6b's, and § 438.2
+  is not stored."; increment 2.6b stored § 438.2 at docs/domain/sources/ecfr/2026-12-10/42-cfr-438.2.xml and, as its
+  section of the delivery plan says under Deliberately not, quotes the definition in this Note and gives it no row.
 
 ### state-must-have-a-process-to-get-reliable-information-without-asking-the-person
 
@@ -18491,13 +18526,22 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a person told the plan binds the State to check a given source for them may
   wait for a match from a source it does not use at that point, and send nothing, and a person told the State keeps no
   record of the sources it uses may gather proof a documented source already holds. The words of the lead-in, line 44,
-  bind this paragraph, as state-must-identify-data-sources-of-reliable-information says. The verification plan is §
-  435.945(j)'s, increment 2.6b's; § 435.945 is not stored. The interim final rule amends its paragraph (j),
+  bind this paragraph, as state-must-identify-data-sources-of-reliable-information says. The verification plan is
+  § 435.945(j)'s, increment 2.6b's, stored as of 2026-12-10 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml
+  and rowed as agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement, whose Rule
+  holds the phrase the amendment adds; compared with that row, this row says nothing it contradicts. CMS's verification
+  plan supplement for community engagement is rowed with it, as
+  verification-plan-supplement-has-the-state-mark-when-each-data-source-is-used-and-how-often-after-enrollment and
+  verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective. The
+  interim final rule amends its paragraph (j),
   docs/domain/cms-2454-ifc/2026-11094.xml:4310 "13. Section 435.945 is amended in paragraph (j) by removing the phrase"
   and :4310 "“provisions set forth in §§ 435.940 through 435.956 of this subpart” and adding in its place “provisions
   set forth in § 435.557 and §§ 435.940 through 435.956”". The preamble's account of the plan's community engagement
   supplement is verification-plan-supplement-names-other-sources-and-when-they-are-used. Line 47 is on 91 FR 39028. What
   a State's plan documents is the State's to say.
+- Corrected: 2026-12-18: the Note said "The verification plan is § 435.945(j)'s, increment 2.6b's; § 435.945 is not
+  stored."; increment 2.6b stored § 435.945 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml and rowed its
+  paragraph (j) in agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement.
 
 ### state-must-request-and-use-the-data-sources-in-its-verification-plan
 
@@ -18718,13 +18762,25 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a person told the State checks every source at every verification may wait at
   application for a match from a source its plan uses at renewal, and send nothing, and a person told the State checks a
   source only at renewal may gather proof at application that the State's plan has it look for then. § 435.945(j) is
-  increment 2.6b's and is not stored; the preamble quotes it, docs/domain/cms-2454-ifc/2026-11094.xml:1750 "develop, and
+  increment 2.6b's, stored as of 2026-12-10 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml and rowed as
+  agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement; the preamble quotes it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:1750 "develop, and
   update as modified, and submit to the Secretary, upon request, a verification plan describing the verification
   policies and procedures adopted by the State agency to implement the provisions set forth in", and names its
   amendment, :1750 "we are also making a technical amendment to", which
   state-must-document-community-engagement-verification-in-its-verification-plan quotes from the amendatory text. The
-  regulation's paragraph is that row. Line 1750 is on 91 FR 33394, after the page marker on line 1744. What a State's
+  regulation's paragraph is that row. CMS's verification plan supplement for community engagement, stored by increment
+  2.6b, also has the State say whether each data source is used post-enrollment and how often,
+  verification-plan-supplement-has-the-state-mark-when-each-data-source-is-used-and-how-often-after-enrollment, which
+  this row's source does not name, and says nothing this row contradicts. Line 1750 is on 91 FR 33394, after the page
+  marker on line 1744. What a State's
   plan supplement documents is the State's to say.
+- Corrected: 2026-12-18: the Note said "§ 435.945(j) is increment 2.6b's and is not stored; the preamble quotes it," and
+  "The regulation's paragraph is that row."; increment 2.6b stored § 435.945 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, rowed its paragraph (j) in
+  agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement and rowed CMS's
+  verification plan supplement for community engagement, compared with this row, in
+  verification-plan-supplement-has-the-state-mark-when-each-data-source-is-used-and-how-often-after-enrollment.
 
 ### state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible
 
@@ -18838,8 +18894,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available, says States may
   require documentation or accept other information and does not name § 435.952(c)(2)(ii); that is the open question
   "Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State that requires documentation
-  under 42 CFR 435.557(b)(2)(i)?", and this row picks no reading. This row states one side of a conflict on the travel
-  hardship: the preamble's passage on verifying the relationship to a dependent,
+  under 42 CFR 435.557(b)(2)(i)?", and this row picks no reading. CMS's verification plan supplement for community
+  engagement narrows that question, in
+  verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective, and names
+  no year, docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:748 "integrity in accordance with
+  42 CFR 435.952(c):". (Added 2026-12-19; full review 2026-12-19, rows R1a-1.) This row states one side of a conflict on
+  the travel hardship: the preamble's passage on verifying the relationship to a dependent,
   docs/domain/cms-2454-ifc/2026-11094.xml:2008 "allowing States to accept other information even if documentation is
   reasonably available through January 31, 2027, does not apply to verifying guardianship status.", gives the latitude
   an end of January 31, 2027, where this paragraph says before January 1, 2028; the row on it is
@@ -19258,15 +19318,19 @@ that person met it, is the agency's decision, and nothing here decides it.
   § 435.952(c)(2)(ii), which (b)(2)(i) brings in, and the regulation's row,
   before-2028-state-may-require-documentation-or-accept-other-information, quotes it; whether its limit reaches this
   choice is the open question "Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State
-  that requires documentation under 42 CFR 435.557(b)(2)(i)?". (Added 2026-12-15: § 435.952(c)(2)(ii) is rowed in
-  other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective; decision
-  record 0027.) This row states the same side as
-  that row of the conflict on the travel hardship: through December 31, 2027 here, and through January 31, 2027 in the
-  travel hardship passage at :2008, whose row is state-verifies-the-relationship-to-a-dependent, and the conflict is the
-  open question "Until when may a State accept other information to verify a dependent's relationship for the travel
-  hardship when documentation is reasonably available?"; it picks no side. Line
-  1760 is on 91 FR 33395. Whether a State requires documentation or accepts other information is the State's to say, and
-  whether documentation is reasonably available to a person is the agency's determination.
+  that requires documentation under 42 CFR 435.557(b)(2)(i)?". CMS's verification plan supplement for community
+  engagement narrows that question, in
+  verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective, and names
+  no year, docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:748 "integrity in accordance with
+  42 CFR 435.952(c):". (Added 2026-12-19; full review 2026-12-19, rows R1a-1.) (Added 2026-12-15: § 435.952(c)(2)(ii) is
+  rowed in other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective;
+  decision record 0027.) This row states the same side as that row of the conflict on the travel hardship: through
+  December 31, 2027 here, and through January 31, 2027 in the travel hardship passage at :2008, whose row is
+  state-verifies-the-relationship-to-a-dependent, and the conflict is the open question "Until when may a State accept
+  other information to verify a dependent's relationship for the travel hardship when documentation is reasonably
+  available?"; it picks no side. Line 1760 is on 91 FR 33395. Whether a State requires documentation or accepts other
+  information is the State's to say, and whether documentation is reasonably available to a person is the agency's
+  determination.
 
 ### who-may-submit-information-and-how
 
@@ -20007,7 +20071,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   reading). The stored sources do not show which later amendment wrote the present words. § 435.948 and § 435.956 are
   stored as of 2026-12-10, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml and 42-cfr-435.956.xml, and this
   topic's rows on § 435.948 and on § 435.956(e) and (f) carry them. § 435.949 is increment 2.6b's under decision record
-  0027, not stored, and this row states no rule of it. Its State election is yes because what makes information
+  0027, stored as of 2026-12-10 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.949.xml and rowed as
+  states-must-obtain-eligibility-information-through-the-secretarys-electronic-service, and this row states no rule of
+  it. Its State election is yes because what makes information
   reasonably compatible, beyond the rule of (c)(1), is set in the State's verification plan, as paragraph (c) and the
   2012 preamble say. § 435.952 speaks of Medicaid eligibility in general, as written in 2012 and later amended.
   § 435.557 brings in two of its paragraphs: before January 1, 2028, (b)(2)(i),
@@ -20023,6 +20089,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, and § 435.557 does not
   define reasonably compatible: a grep of the correction finds the words at lines 49, 50, 51, 71 and 108 and no
   definition. Whether information is reasonably compatible is the agency's determination.
+- Corrected: 2026-12-18: the Note said "§ 435.949 is increment 2.6b's under decision record 0027, not stored, and this
+  row states no rule of it."; increment 2.6b stored § 435.949 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.949.xml
+  and rowed it in states-must-obtain-eligibility-information-through-the-secretarys-electronic-service.
 
 ### no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible
 
@@ -20055,13 +20124,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   final rule printed the same comma placement, docs/domain/sources/federal-register/2012-6560.xml:3746 "is not
   reasonably compatible, as provided in the verification plan described in". It named the three sections without the
   misprint, and "§ or 435.956" is quoted here as eCFR prints it. § 435.945 is increment 2.6b's under decision record
-  0027, not stored, and this row states no rule of it; the interim final rule amends its paragraph (j),
+  0027, stored as of 2026-12-10 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, its paragraph (j) rowed as
+  agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement, and this row states no
+  rule of it; the interim final rule amends its paragraph (j),
   docs/domain/cms-2454-ifc/2026-11094.xml:4310 "Section 435.945 is amended in paragraph (j) by removing the phrase
   “provisions set forth in §§ 435.940 through 435.956 of this subpart” and adding in its place “provisions set forth in
   § 435.557 and §§ 435.940 through 435.956”." The row on the plan's community engagement policies is
   state-must-document-community-engagement-verification-in-its-verification-plan. § 435.948 and § 435.956 are stored as
   of 2026-12-10 and this topic's rows on § 435.948 and on § 435.956(e) and (f) carry them; § 435.949 is increment 2.6b's
-  under decision record 0027, not stored. The paragraph's subparagraphs are
+  under decision record 0027, stored as of 2026-12-10 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.949.xml and
+  rowed as states-must-obtain-eligibility-information-through-the-secretarys-electronic-service. The paragraph's
+  subparagraphs are
   income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard and this topic's rows on (c)(2)
   and (c)(3). § 435.952 speaks of Medicaid eligibility in general, as written in 2012 and later amended. § 435.557
   brings in two of its paragraphs: before January 1, 2028, (b)(2)(i),
@@ -20087,6 +20160,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   runs data matches between renewals, are on § 435.916, and its last sentence, on § 435.916(d), is increment 3's;
   § 435.916(d) is not stored. Line 1402 is on 77 FR 17174, after the page marker on line 1390. Whether information can
   be obtained electronically, and whether it is reasonably compatible, is the agency's determination.
+- Corrected: 2026-12-18: the Note said "§ 435.945 is increment 2.6b's under decision record 0027, not stored, and this
+  row states no rule of it; the interim final rule amends its paragraph (j)," and "§ 435.949 is increment 2.6b's under
+  decision record 0027, not stored."; increment 2.6b stored § 435.945 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml and § 435.949 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.949.xml, and rowed them in
+  agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement and
+  states-must-obtain-eligibility-information-through-the-secretarys-electronic-service.
 
 ### income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard
 
@@ -20204,13 +20284,21 @@ that person met it, is the agency's decision, and nothing here decides it.
   applied." It describes the rule as written in 2012, for household income; the paragraph now reads otherwise, for
   income and resource information, and its present words govern,
   income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard. § 435.945(j) is increment
-  2.6b's under decision record 0027, not stored, and this row states no rule of it; the interim final rule's amendment
+  2.6b's under decision record 0027, stored as of 2026-12-10 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml
+  and rowed as agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement, and this row
+  states no rule of it; the interim final rule's amendment
   of it is quoted in
   no-request-for-more-unless-information-cannot-be-obtained-electronically-or-is-not-reasonably-compatible. For
   community engagement, § 435.557(b)(1)(iii) has the agency document in that plan its policies for verifying compliance,
   docs/domain/sources/federal-register/C1-2026-11094.xml:47 "its policies and procedures for verifying compliance with
   the community engagement requirement under this subpart", rowed as
-  state-must-document-community-engagement-verification-in-its-verification-plan. The template is not stored. No stored
+  state-must-document-community-engagement-verification-in-its-verification-plan. The template is not stored. (Added
+  2026-12-18: CMS's supplement to the MAGI-based eligibility verification plan for community engagement, its template
+  and instructions, is stored, docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.pdf, and rowed by
+  increment 2.6b, as
+  verification-plan-supplement-has-the-state-mark-when-each-data-source-is-used-and-how-often-after-enrollment; the
+  template for the plans themselves is not; read in
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:7.) No stored
   source holds a State's verification plan; Colorado's draft rule names its own,
   docs/domain/sources/colorado/10-ccr-2505-10-8.100-draft-2026-09-28.txt:292 "The active interfaces are identified in
   the Department", and a draft rule chooses nothing until it is adopted. § 435.952 speaks of Medicaid eligibility in
@@ -20225,6 +20313,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?", and this row picks no side. Line 1652 is
   on 77 FR 17179, after the page marker on line 1643. Whether information is reasonably compatible is
   the agency's determination, under its plan.
+- Corrected: 2026-12-18: the Note said "§ 435.945(j) is increment 2.6b's under decision record 0027, not stored, and
+  this row states no rule of it;"; increment 2.6b stored § 435.945 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml and rowed its paragraph (j) in
+  agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement.
 
 ### data-over-90-days-old-may-be-used-and-state-may-accept-an-explanation-or-ask-for-more
 
@@ -20428,9 +20520,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   § 435.952(c); the stored sources read here do not say whether this paragraph's limit on documentation reaches a State
   that requires documentation under (b)(2)(i), which is the open question "Before 2028, does the limit on documentation
   in 42 CFR 435.952(c)(2)(ii) reach a State that requires documentation under 42 CFR 435.557(b)(2)(i)?", and this row
-  picks no side. The interim final rule's preamble restates
-  (b)(2)(i) without the limit, docs/domain/cms-2454-ifc/2026-11094.xml:1760 "States may require documentation or accept
-  other information (even if documentation is reasonably available)", rowed as
+  picks no side. CMS's verification plan supplement for community engagement narrows that question, in
+  verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective, and names
+  no year, docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:748 "integrity in accordance with
+  42 CFR 435.952(c):". (Added 2026-12-19; full review 2026-12-19, rows R1a-1.) The interim final rule's preamble
+  restates (b)(2)(i) without the limit, docs/domain/cms-2454-ifc/2026-11094.xml:1760 "States may require documentation
+  or accept other information (even if documentation is reasonably available)", rowed as
   through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available. From January 1,
   2028, § 435.557(b)(2)(ii), docs/domain/sources/federal-register/C1-2026-11094.xml:51 "the agency must require
   documentation whenever documentation is reasonably available.", does not name § 435.952, and the stored sources read
@@ -20591,7 +20686,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/federal-register/2012-6560.xml:3689 "(a) Except where the law requires other procedures (such as
   for citizenship and immigration status information), the agency may accept attestation of information needed to
   determine the eligibility of an individual for Medicaid" (a reading of which regulation it modified); § 435.945 is
-  increment 2.6b's under decision record 0027, its present text not stored, and this row states no rule of it. Its
+  increment 2.6b's under decision record 0027, its present text stored as of 2026-12-10 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, whose paragraph (a) reads as the 2012 final rule printed it
+  and is rowed as agency-may-accept-attestation-except-where-the-law-requires-other-procedures, and this row states no
+  rule of it. Its
   answer to comments seeking protections for people without documents,
   docs/domain/sources/federal-register/2012-6560.xml:1317 "Under the regulations, States may accept self-attestation,
   except for where the law would require a separate set of procedures (such as in the case of citizenship and
@@ -20617,6 +20715,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   penalty of perjury?", and this row picks no side. Lines 1303 to
   1317 are on 77 FR 17172, after the page marker on line 1298. Whether a State accepts self-attestation is the State's
   to say, and whether what a person says verifies their eligibility is the agency's determination.
+- Corrected: 2026-12-18: the Note said "§ 435.945 is increment 2.6b's under decision record 0027, its present text not
+  stored, and this row states no rule of it."; increment 2.6b stored § 435.945 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, whose paragraph (a) has the words of the 2012 printing
+  (compared by script, tags stripped), and rowed it in
+  agency-may-accept-attestation-except-where-the-law-requires-other-procedures.
 
 ### documentation-requests-limited-to-where-an-electronic-data-match-would-not-be-effective
 
@@ -20662,8 +20765,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   verifies, under decision record 0015's third exception. The stored sources read here do not say whether this limit on
   documentation reaches a State that requires documentation under § 435.557(b)(2)(i) before 2028, which is the open
   question "Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State that requires
-  documentation under 42 CFR 435.557(b)(2)(i)?", and this row picks no side. From January 1, 2028, § 435.557(b)(2)(ii),
-  docs/domain/sources/federal-register/C1-2026-11094.xml:51 "the agency
+  documentation under 42 CFR 435.557(b)(2)(i)?", and this row picks no side. CMS's verification plan supplement for
+  community engagement narrows that question, in
+  verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective, and names
+  no year, docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:748 "integrity in accordance with
+  42 CFR 435.952(c):". (Added 2026-12-19; full review 2026-12-19, rows R1a-1.) From January 1, 2028,
+  § 435.557(b)(2)(ii), docs/domain/sources/federal-register/C1-2026-11094.xml:51 "the agency
   must require documentation whenever documentation is reasonably available.", does not name § 435.952, and the stored
   sources read here do not say whether this paragraph governs what the agency may ask for from that date, which is the
   open question "From 2028, do 42 CFR 435.952(c)(2) and (c)(3) govern what a State may ask for under 42 CFR
@@ -21018,7 +21125,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   information by SSN, or if an SSN is not available, using other personally identifying information in the individual's
   account, if possible.", gets no row under decision record 0015's first exception: it sets the identifier the agency's
   request uses and cannot change whether the requirement applies to a person, whether they meet it or what they must do.
-  § 435.945, paragraph (k) among its paragraphs, is increment 2.6b's under decision record 0027, not stored, and this
+  § 435.945, paragraph (k) among its paragraphs, is increment 2.6b's under decision record 0027, stored as of 2026-12-10
+  at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, with (k) rowed as
+  agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval, which carries its conditions, and this
   row states no rule of it; the 2012 preamble describes paragraph (k),
   docs/domain/sources/federal-register/2012-6560.xml:1544 "in the final rule, which allows, subject to Secretarial
   approval, States to adopt alternative data sources to those listed in" § 435.948(a). § 435.948 speaks of Medicaid
@@ -21038,6 +21147,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   requirement beyond what § 435.952(c) brings in, and this row picks no side. Whether information is useful to verifying
   a person's financial eligibility is the State's to decide, and whether it verifies that eligibility is the agency's
   determination.
+- Corrected: 2026-12-18: the Note said "§ 435.945, paragraph (k) among its paragraphs, is increment 2.6b's under
+  decision record 0027, not stored, and this row states no rule of it;"; increment 2.6b stored § 435.945 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml and rowed its paragraph (k) in
+  agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval.
 
 ### financial-information-on-wages-earnings-unearned-income-and-resources-from-swica-irs-ssa-and-named-programs
 
@@ -21080,7 +21193,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   second exception. Increment 2.5a's applicants-budget-period-current-monthly-household-income and
   budget-period-may-include-reasonably-predictable-future-income name § 435.948 in their Notes, and how monthly income
   is determined for the requirement is in the topic on monthly income. § 435.945, paragraph (k) among its paragraphs, is
-  increment 2.6b's under decision record 0027, not stored, and this row states no rule of it; the 2012 preamble
+  increment 2.6b's under decision record 0027, stored as of 2026-12-10 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, with (k) rowed as
+  agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval, which carries its conditions, and this
+  row states no rule of it; the 2012 preamble
   describes paragraph (k), docs/domain/sources/federal-register/2012-6560.xml:1544 "in the final rule, which allows,
   subject to Secretarial approval, States to adopt alternative data sources to those listed in" § 435.948(a). § 435.948
   speaks of Medicaid eligibility in general, as written in 2012: its source note,
@@ -21099,6 +21215,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   requirement beyond what § 435.952(c) brings in, and this row picks no side. Whether information from any of these
   bodies is useful is the State's to decide, and what a person's wages, earnings, income or resources are is the
   agency's determination.
+- Corrected: 2026-12-18: the Note said "§ 435.945, paragraph (k) among its paragraphs, is increment 2.6b's under
+  decision record 0027, not stored, and this row states no rule of it;"; increment 2.6b stored § 435.945 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml and rowed its paragraph (k) in
+  agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval.
 
 ### financial-information-on-eligibility-or-enrollment-from-snap-tanf-and-other-insurance-affordability-programs
 
@@ -21141,7 +21261,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   obtain information from the TANF agency and from the SNAP agency to determine whether an individual meets either of
   these criteria.", on 91 FR 33407, after the page marker on line 1945, is in its section II.I.7, increment 2.6d's under
   decision record 0027, quoted and not rowed here, and this row states no rule of it. § 435.945, paragraph (k) among its
-  paragraphs, is increment 2.6b's under decision record 0027, not stored, and this row states no rule of it; the 2012
+  paragraphs, is increment 2.6b's under decision record 0027, stored as of 2026-12-10 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, with (k) rowed as
+  agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval, which carries its conditions, and this
+  row states no rule of it; the 2012
   preamble describes paragraph (k), docs/domain/sources/federal-register/2012-6560.xml:1544 "in the final rule, which
   allows, subject to Secretarial approval, States to adopt alternative data sources to those listed in" § 435.948(a).
   § 435.948 speaks of Medicaid eligibility in general, as written in 2012: its source note,
@@ -21160,6 +21283,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   requirement beyond what § 435.952(c) brings in, and this row picks no side. Whether SNAP, TANF or other program
   information is useful is the State's to decide, and whether a person is excluded, or what their financial eligibility
   is, is the agency's determination.
+- Corrected: 2026-12-18: the Note said "§ 435.945, paragraph (k) among its paragraphs, is increment 2.6b's under
+  decision record 0027, not stored, and this row states no rule of it;"; increment 2.6b stored § 435.945 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml and rowed its paragraph (k) in
+  agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval.
 
 ### financial-information-available-through-the-section-435-949-electronic-service-must-be-obtained-through-it
 
@@ -21180,7 +21307,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   not answer a request for information the service does not hold, and may lose coverage, and a person told the State has
   no such service may gather and send proof the State obtains through it. The paragraph reaches the information
   paragraph (a) identifies, to the extent that it is available through the service. § 435.949 is increment 2.6b's under
-  decision record 0027, not stored, and this row states no rule of it. The 2012 preamble's response on the service is
+  decision record 0027, stored as of 2026-12-10 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.949.xml and rowed as
+  states-must-obtain-eligibility-information-through-the-secretarys-electronic-service, and this row states no rule of
+  it. The 2012 preamble's response on the service is
   folded into this row and gets none, docs/domain/sources/federal-register/2012-6560.xml:1544 "Information needed to
   verify eligibility which is available through the Federal data services hub described in" § 435.949, :1544 "must be
   obtained through that service.", :1544 "If needed information is not available through that service but can be
@@ -21194,8 +21323,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   what a person may be asked for. The response's last sentence ends, :1544 "to ensure that the goals of maximizing
   administrative accuracy and efficiency, minimizing consumer burden, meeting confidentiality requirements, and
   promoting coordination.", as printed. Line 1544 is on 77 FR 17176, after the page marker on line 1499. § 435.945,
-  paragraph (k) among its paragraphs, is increment 2.6b's under decision record 0027, not stored, and this row states no
-  rule of it; the 2012 preamble describes paragraph (k), docs/domain/sources/federal-register/2012-6560.xml:1544 "in the
+  paragraph (k) among its paragraphs, is increment 2.6b's under decision record 0027, stored as of 2026-12-10 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, with (k) rowed as
+  agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval, which carries its conditions, and this
+  row states no rule of it; the 2012 preamble describes paragraph (k),
+  docs/domain/sources/federal-register/2012-6560.xml:1544 "in the
   final rule, which allows, subject to Secretarial approval, States to adopt alternative data sources to those listed
   in" § 435.948(a). The State election rests on that account. § 435.948 speaks of Medicaid eligibility in general, as
   written in 2012: its source note, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml:9 "[77 FR 17211, Mar. 23,
@@ -21212,6 +21344,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   finds no § 435.948 in it. The stored sources read here do not say how far § 435.948 reaches the community engagement
   requirement beyond what § 435.952(c) brings in, and this row picks no side. Whether information is available through
   the service is the agency's determination.
+- Corrected: 2026-12-18: the Note said "§ 435.949 is increment 2.6b's under decision record 0027, not stored, and this
+  row states no rule of it." and "§ 435.945, paragraph (k) among its paragraphs, is increment 2.6b's under decision
+  record 0027, not stored, and this row states no rule of it;"; increment 2.6b stored § 435.949 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.949.xml and § 435.945 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, and rowed them in
+  states-must-obtain-eligibility-information-through-the-secretarys-electronic-service and, for § 435.945(k),
+  agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval.
 
 ### state-may-approve-on-self-attested-financial-information-and-match-after-enrollment-or-match-first
 
@@ -21244,7 +21383,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   § 435.912 are kept; § 435.912 is increment 3's, not stored. The response goes on, :1353 "permits States to accept
   self-attestation of most elements of Medicaid eligibility", of § 435.945(a), and :1353 "provides that States must
   request and use information relevant to determining eligibility in accordance with" §§ 435.948 through 435.956, of
-  § 435.945(b); § 435.945 is increment 2.6b's under decision record 0027, not stored, and this row states no rule of it.
+  § 435.945(b); § 435.945 is increment 2.6b's under decision record 0027, stored as of 2026-12-10 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, with (a) and (b) rowed as
+  agency-may-accept-attestation-except-where-the-law-requires-other-procedures and
+  agency-must-request-and-use-information-in-accordance-with-sections-435-948-to-435-956, and this row states no rule of
+  it.
   The usefulness the response names is the State's choice in
   agency-must-request-financial-information-from-other-agencies-and-programs-to-the-extent-it-is-useful and
   states-decide-when-financial-data-are-useful-and-no-denial-simply-because-wage-data-may-not-be-up-to-date. The
@@ -21268,6 +21411,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   requirement beyond what § 435.952(c) brings in, and this row picks no side. Line 1353 is on 77 FR 17173, after the
   page marker on line 1337. Whether the State approves a person before or after a data match is the State's to decide,
   and whether the person is eligible is the agency's determination.
+- Corrected: 2026-12-18: the Note said "§ 435.945 is increment 2.6b's under decision record 0027, not stored, and this
+  row states no rule of it."; increment 2.6b stored § 435.945 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml
+  and rowed its paragraphs (a) and (b) in agency-may-accept-attestation-except-where-the-law-requires-other-procedures
+  and agency-must-request-and-use-information-in-accordance-with-sections-435-948-to-435-956.
 
 ### agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible
 
@@ -21354,11 +21501,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   one without the procedures the sentence gives both. The 2012 final rule printed it in the same words,
   docs/domain/sources/federal-register/2012-6560.xml:3797 "The agency may verify date of birth and the individuals that
   comprise an individual's household, as defined in" (compared by script with the stored copy, tags stripped).
-  § 435.945(a) is increment 2.6b's under decision record 0027, not stored, and this row states no rule of it; the 2012
-  preamble says of it, :1353 "permits States to accept self-attestation of most elements of Medicaid eligibility". The
-  household is § 435.603(f), stored as of 2026-12-04, rowed in the topic on household income from
-  household-of-taxpayer-not-claimed-as-tax-dependent on, under decision record 0015's third exception; its paragraph
-  (f)(5) names this paragraph, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:49 "consistent with the procedures
+  § 435.945(a) is increment 2.6b's under decision record 0027, stored as of 2026-12-10 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml and rowed as
+  agency-may-accept-attestation-except-where-the-law-requires-other-procedures, and this row states no rule of it; the
+  2012 preamble says of it, docs/domain/sources/federal-register/2012-6560.xml:1353 "permits States to accept
+  self-attestation of most elements of Medicaid eligibility". The household is § 435.603(f), stored as of 2026-12-04,
+  rowed in the topic on household income from household-of-taxpayer-not-claimed-as-tax-dependent on, under decision
+  record 0015's third exception; its paragraph (f)(5) names this paragraph,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:49 "consistent with the procedures
   adopted by the State in accordance with" § 435.956(f), rowed as
   taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules, and the rows on monthly income, among them
   monthly-income-counts-income-of-everyone-in-the-household, name the same procedures. The 2012 preamble's response on
@@ -21381,6 +21531,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   verifies, under decision record 0015's third exception. The stored sources read here do not say how far this paragraph
   reaches the community engagement requirement beyond what § 435.952(c) brings in, and this row picks no side. Whether
   the State verifies a person's date of birth or household, and who is in the household, is the agency's determination.
+- Corrected: 2026-12-18: the Note said "§ 435.945(a) is increment 2.6b's under decision record 0027, not stored, and
+  this row states no rule of it;"; increment 2.6b stored § 435.945 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml and rowed its paragraph (a) in
+  agency-may-accept-attestation-except-where-the-law-requires-other-procedures.
 
 ### cms-faq-self-attestation-permitted-for-all-factors-of-eligibility-except-as-required-by-law
 
@@ -21416,7 +21570,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   2012 final rule printed as § 435.945(a), docs/domain/sources/federal-register/2012-6560.xml:3689 "(a) Except where the
   law requires other procedures (such as for citizenship and immigration status information), the agency may accept
   attestation of information needed to determine the eligibility of an individual for Medicaid" (a reading); § 435.945
-  is increment 2.6b's under decision record 0027, its present text not stored, and this row states no rule of it. The
+  is increment 2.6b's under decision record 0027, its present text stored as of 2026-12-10 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, whose paragraph (a) reads as the 2012 final rule printed it
+  and is rowed as agency-may-accept-attestation-except-where-the-law-requires-other-procedures, and this row states no
+  rule of it. The
   answer's second sentence is folded into this row and gets none, docs/domain/sources/cms/faq-93181-2026-12-15.html:1866
   "States must accept self-attestation of pregnancy, unless information provided is not reasonably compatible with other
   information in the State's files.": it restates § 435.956(e),
@@ -21447,6 +21604,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   penalty of perjury?", and this row picks no side. Whether a
   State accepts self-attestation for a factor is the State's to say, and whether what a person says verifies their
   eligibility is the agency's determination.
+- Corrected: 2026-12-18: the Note said "§ 435.945 is increment 2.6b's under decision record 0027, its present text not
+  stored, and this row states no rule of it."; increment 2.6b stored § 435.945 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, whose paragraph (a) has the words of the 2012 printing
+  (compared by script, tags stripped), and rowed it in
+  agency-may-accept-attestation-except-where-the-law-requires-other-procedures.
 
 ### cms-faq-states-have-broad-flexibility-under-435-956-and-may-accept-self-attestation-of-former-foster-care-status
 
@@ -21493,13 +21655,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   It adds no condition, and the paragraph's words govern; whether that limit reaches a State that requires documentation
   under § 435.557(b)(2)(i) before 2028 is the open question "Before 2028, does the limit on documentation in 42 CFR
   435.952(c)(2)(ii) reach a State that requires documentation under 42 CFR 435.557(b)(2)(i)?", and this row picks no
-  side. The rest of that paragraph and the next get no row: that
-  States without such a data base should consider developing it is advice on a State's systems, and its federal match,
-  :1868 "through Dec. 2015", ended in 2015 by its own words; the transition planning of the next paragraph, :1870 "Title
-  IV-E/B agencies are required to assist and support a foster youth in developing a transition plan", is a duty of child
-  welfare agencies; neither can change whether the requirement applies to a person, whether they meet it or what they
-  must do. The exclusion of an individual described in the group for former foster care children is
-  former-foster-care-child-excluded, with the group's criteria in
+  side. CMS's verification plan supplement for community engagement narrows that question, in
+  verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective, and names
+  no year, docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:748 "integrity in accordance with
+  42 CFR 435.952(c):". (Added 2026-12-19; full review 2026-12-19, rows R1a-1.) The rest of that paragraph and the next
+  get no row: that States without such a data base should consider developing it is advice on a State's systems, and its
+  federal match, docs/domain/sources/cms/faq-91841-2026-12-15.html:1868 "through Dec. 2015", ended in 2015 by its own
+  words; the transition planning of the next paragraph, :1870 "Title IV-E/B agencies are required to assist and support
+  a foster youth in developing a transition plan", is a duty of child welfare agencies; neither can change whether the
+  requirement applies to a person, whether they meet it or what they must do. The exclusion of an individual described
+  in the group for former foster care children is former-foster-care-child-excluded, with the group's criteria in
   former-foster-care-criteria-apply-whatever-the-age-18-date, in the topic on who the requirement applies to; the FAQ
   speaks of eligibility under the group and not of the exclusion. The interim final rule's preamble on verifying that
   exclusion, docs/domain/cms-2454-ifc/2026-11094.xml:1861 "States should use these existing data in the State's
@@ -21528,3 +21693,1925 @@ that person met it, is the agency's decision, and nothing here decides it.
   finds no § 435.956 in it. The stored sources read here do not say how far § 435.956 reaches the community engagement
   requirement beyond what § 435.952(c) brings in, and this row picks no side. Whether a person was in foster care,
   whether they are excluded and whether documentation is reasonably available is the agency's determination.
+
+## The state's data sources and its verification plan
+
+### state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service
+
+- Rule: The agency must obtain information regarding compliance with, or exception or exclusion from, the community
+  engagement requirement through the electronic data service established by the Secretary, to the extent the information
+  is available through that service, consistent with §§ 435.945 and 435.949, except as provided for in § 435.945(k) and
+  § 435.557(e)(2).
+- Citation: 42 CFR 435.557(e); 91 FR 39029
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:94 "Requirement to use the electronic service established by the Secretary."
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:95 "The agency must obtain information regarding compliance with or exception or exclusion from the community engagement requirement through the electronic data service established by the Secretary to the extent the information is available through such service, consistent with"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:95 "except as provided for in"
+- Tier: regulation
+- State election: yes; the state chooses whether to seek the Secretary's approval under § 435.945(k) to use an
+  alternative source or mechanism, or to use a direct connection or alternative mechanism for which the Secretary
+  determines under § 435.557(e)(2) that no waiver is required; where it has not chosen, the agency must obtain the
+  information through the electronic data service established by the Secretary, to the extent it is available through
+  that service
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment: an amendment of 42 CFR 435.945 or 435.949; CMS guidance:
+  guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State obtains everything through the federal service may
+  not answer a request for information the service does not hold, and may lose coverage, and a person told the State has
+  no such service may gather and send proof the State must obtain through it. By its own words the paragraph reaches
+  information on compliance, exception or exclusion to the extent that it is available through the service. The interim
+  final rule's preamble on this duty is folded into this row and gets none, docs/domain/cms-2454-ifc/2026-11094.xml:1745
+  "Once those data sources are established, States will be required to access that information through the Hub or
+  another Federal service, unless the State has approval to use an alternative mechanism.": it restates this paragraph,
+  the approval being the one § 435.945(k) names, and adds no condition. The same paragraph's first sentence, :1743 "We
+  additionally specify that reliable information available to the State includes information from Federal" and :1745
+  "agencies and other data sources related to community engagement provided through the Federal Data Services Hub (the
+  Hub).", is the Rule of increment 2.6a's row
+  reliable-information-includes-federal-data-through-the-secretarys-electronic-service, on § 435.557(a)(iii), whose Note
+  quotes line 1745: that row carries that information through the service is reliable information available to the
+  State, and this row carries the agency's duty to obtain information through the service. Lines 1743 and 1745 are on 91
+  FR 33393 and 33394, either side of the page marker on line 1744. The preamble's section IV is folded into this row
+  too, :2557 "States must use reliable information available to the State to verify compliance with the community
+  engagement requirement, which includes, but is not limited to, their existing data sources, the Federal Data Services
+  Hub, or other data sources to determine income and other eligibility criteria.": it restates section 1902(xx)(5) of
+  the Act, :2555 "Section 1902(xx)(5) of the Act requires States to conduct", and § 435.557(a), naming the Hub among
+  reliable information available to the State, and adds no condition. Line 2557 is on 91 FR 33432, after the page marker
+  on line 2540. Reliable information available to the State is defined in § 435.557(a), increment 2.6a's, as
+  reliable-information-available-to-the-state-defined says. § 435.949 is rowed in
+  states-must-obtain-eligibility-information-through-the-secretarys-electronic-service, and § 435.945, paragraph (k)
+  among its paragraphs, is rowed in this topic; the paragraph brings both in with "consistent with". State election is
+  yes: each of the paragraph's exceptions, § 435.945(k) and (e)(2), turns on a State's choice to use another source,
+  connection or mechanism, with the Secretary's approval or finding. Lines 94 and 95 are on 91 FR 39029. Whether
+  information on a person is available through the service, and what it shows, are the agency's determination.
+
+### state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months
+
+- Rule: If information from a new data source becomes available through the electronic data service established by the
+  Secretary, and the source contains reliable information relevant to verifying the community engagement requirement in
+  subpart F of part 435, the State must establish a connection through that service, or establish a direct connection to
+  or implement an alternative data source or mechanism if approved for flexibility under § 435.945(k), to obtain that
+  information from the data source as soon as practicable, but no later than 12 months after information from the data
+  source first becomes available through the service established by the Secretary.
+- Citation: 42 CFR 435.557(e)(1); 91 FR 39029
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:97 "(1) If information from a new data source becomes available through the electronic data service established by the Secretary that contains reliable information relevant to verifying the community engagement requirement in this subpart, the State must establish a connection though such service"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:97 "or establish a direct connection to or implement an alternative data source or mechanism if approved for flexibility under"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:97 "to obtain such information from that data source as soon as practicable, but no later than 12 months after information from the data source first becomes available through the service established by the Secretary."
+- Tier: regulation
+- State election: yes; the state chooses whether to seek approval for flexibility under § 435.945(k) to establish a
+  direct connection to or implement an alternative data source or mechanism; where it has not chosen, the State must
+  establish a connection through the electronic data service established by the Secretary, in the same time
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment: an amendment of 42 CFR 435.945; CMS guidance: CMS's notice
+  that a new data source is available through the Hub, such as the start of the matching program between CMS and the
+  Department of Education's Federal Student Aid, 91 FR 73601
+- Note: Could go either way, so dangerous: a person told the State must already have connected to a new source may wait
+  for a match the State has up to 12 months to set up, and send nothing, and a person told the State need never use a
+  new source may gather proof the State must obtain through it once connected. The 12 months run from when information
+  from the source first becomes available through the service, and no stored source gives that date for any source: the
+  preamble says, docs/domain/cms-2454-ifc/2026-11094.xml:1925 "We are assessing the availability of data from VA and
+  whether we can make it available through the Hub", and of education data, :1834 "We are exploring options to make
+  educational data available through the Hub."; CMS's Eligibility Made Easy page,
+  docs/domain/sources/cms/eligibility-made-easy-2026-12-18.html:2641 "Hook up to new Federal Data Services Hub data
+  sources for federal education enrollment information and VA disability data", calls those sources new and gives no
+  date of their first availability; and the notice of the matching program between CMS and the Department of Education's
+  Federal Student Aid, 91 FR 73601, is not stored. The stored sources are silent on that date, the open question "When
+  did federal education enrollment information and VA disability data first become available through the Federal Data
+  Services Hub, which starts the 12 months of 42 CFR 435.557(e)(1)?", and this row gives none.
+  The page is agency guidance, cited here under decision record 0015's second exception as a public body's statement of
+  what the service carries, and this row rests on the regulation. When a State connected to a source is a State fact,
+  increment 4's. The preamble's paragraph on VA data is folded into this row and gets none,
+  docs/domain/cms-2454-ifc/2026-11094.xml:1925 "If this data source becomes available to States, we will require States
+  to establish a connection to the Hub to verify this information or request a waiver requesting authority to establish
+  connections to data sources or mechanisms as provided at": it applies this paragraph to one source, VA data on a
+  veteran's total disability rating, :1925 "to verify a veteran's total disability rating (100 percent and/or TDIU)",
+  and adds no condition. It sits in section II.I.7.d, on veterans, and is this increment's under decision record 0027.
+  Line 1925 is on 91 FR 33405, after the page marker on line 1884. Line 1834, in section II.I.6, is increment 2.6d's
+  under decision record 0027, quoted and not rowed here; it is on 91 FR 33400, after the page marker on line 1828. The
+  preamble's paragraph on later sources is folded too, :1752 "we may require States to use additional data sources in
+  the future." and :1752 "any other new requirement to connect to additional electronic data sources would be proposed
+  through notice and comment rulemaking.": it restates the 12 months of this paragraph and says how CMS would propose
+  any other duty to connect, so it adds no condition. Line 1752 is on 91 FR 33394, after the page marker on line 1744.
+  "this subpart" is subpart F of part 435, :355 "we are adding regulations to Subpart F of part 435". The stored text
+  prints "establish a connection though such service", "though" as printed, and the Rule reads it as "through"; that is
+  a reading. Reliable information is defined in § 435.557(a), increment 2.6a's, as
+  reliable-information-available-to-the-state-defined says. § 435.945(k) is rowed in this topic. Line 97 is on 91 FR
+  39029. Whether a source holds information on a person, and whether a State's connection is in place, are the agency's
+  determination.
+
+### secretary-may-find-no-waiver-needed-for-a-direct-connection-to-a-federal-data-source
+
+- Rule: For the purposes of verifying compliance or deemed compliance with, or exclusion from, the community engagement
+  requirement, the Secretary may determine that a waiver as described in § 435.945(k) is not required for the State to
+  establish a direct connection or use an alternative mechanism to access information available from a Federal data
+  source that is accessible through the service established by the Secretary, if the Secretary determines that the
+  direct connection or alternative mechanism is likely to satisfy the criteria in § 435.945(k). If the State does not
+  access the Federal data source through the service established by the Secretary and the Secretary determines that such
+  a waiver is not necessary, the State must establish a direct connection or alternative mechanism within the timeframe
+  specified in § 435.557(e)(1).
+- Citation: 42 CFR 435.557(e)(2); 91 FR 39029-39030
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:99 "(2) For the purposes of verifying compliance or deemed compliance with, or exclusion from, the community engagement requirement, the Secretary may determine a waiver as described in"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:99 "is not required for the State to establish a direct connection or use an alternative mechanism to access information available from a Federal data source that is accessible through the service established by the Secretary, if the Secretary determines that such direct connection or alternative mechanism is likely to satisfy the criteria in"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:99 "In the event the State does not access the Federal data source through the service established by the Secretary and the Secretary determines that a waiver as described in"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:99 "is not necessary, the State must establish a direct connection or alternative mechanism within the"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:101 "timeframe specified in paragraph (e)(1) of this section."
+- Tier: regulation
+- State election: yes; the state chooses whether to establish a direct connection or use an alternative mechanism to
+  access information from a Federal data source accessible through the service established by the Secretary, rather than
+  access it through the service; where it has not chosen, the State accesses the information through the service, under
+  § 435.557(e) and (e)(1)
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment: an amendment of 42 CFR 435.945; CMS guidance: a determination
+  by the Secretary that a waiver is not required, such as for the Emmy API
+- Note: Could go either way, so dangerous: a person told a State using a direct connection has no deadline for it may
+  gather proof the State must obtain through that connection within the timeframe of (e)(1), and a person told the State
+  must already reach every Federal data source, by whatever route, may not answer a request for information it has not
+  yet connected to, and may lose coverage. The timeframe of (e)(1) is as soon as practicable, but no later than 12
+  months after information from the data source first becomes available through the service, as
+  state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months says; this row states (e)(2)'s
+  rule. The interim final rule's preamble on these approvals is folded into this row and gets none,
+  docs/domain/cms-2454-ifc/2026-11094.xml:1794 "A State may obtain approval under" § 435.945(k) :1794 "to establish a
+  direct connection to access information available through the Hub through an alternative source or mechanism as soon
+  as practicable, but no later than 12 months after the information relevant to verifying compliance with the community
+  engagement requirement becomes available through the Hub.", :1794 "The 12-month period allows States time for planning
+  and implementation" and :1796 "We would make such a determination that a waiver is not required in circumstances where
+  it is likely that a direct connection to or alternative mechanism for accessing information from the new data source
+  would be likely to satisfy the criteria in" § 435.945(k): it restates (e)(1)'s and (e)(2)'s rules, gives the reason
+  for the 12 months, names an example, :1794 "such as the Emmy API", and adds no condition. The preamble cites another
+  paragraph for this rule, :1794 "Section 435.557(e)(1) provides that we may determine a Hub waiver as described at"
+  § 435.945(k) :1794 "is not required if the State establishes a connection to access information available through the
+  Hub from certain alternative Federal electronic services", while the stored text puts the rule in (e)(2), and so does
+  the June 3 printing, docs/domain/cms-2454-ifc/2026-11094.xml:3894 "(2) For the purposes of verifying compliance or
+  deemed compliance with, or exclusion from, the community engagement requirement, the Secretary may determine a waiver
+  as described in"; the regulation's text governs over its preamble (the skill's Precedence), and this row follows it.
+  Lines 1794 and 1796 are on 91 FR 33397, after the page marker on line 1781; line 99 is on 91 FR 39029 and line 101 on
+  39030, after the page marker on line 100. § 435.945(k), whose criteria the Secretary's finding applies, is rowed in
+  this topic. "a Federal data source" is defined in no stored source and is read in its plain meaning. Whether the
+  Secretary has made such a determination for a State is a fact CMS or the State holds, and whether information on a
+  person is available through any route is the agency's determination.
+
+### states-must-obtain-eligibility-information-through-the-secretarys-electronic-service
+
+- Rule: The Secretary will establish an electronic service through which States may verify certain information with, or
+  obtain such information from, Federal agencies and other data sources, including SSA, the Department of Treasury and
+  the Department of Homeland Security. To the extent that information related to eligibility for Medicaid is available
+  through the electronic service established by the Secretary, States must obtain the information through such service,
+  subject to the requirements in subpart C of part 433, except as provided for in § 435.945(k).
+- Citation: 42 CFR 435.949(a), (b); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.949.xml:4 "(a) The Secretary will establish an electronic service through which States may verify certain information with, or obtain such information from, Federal agencies and other data sources, including SSA, the Department of Treasury, and the Department of Homeland Security."
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.949.xml:5 "(b) To the extent that information related to eligibility for Medicaid is available through the electronic service established by the Secretary, States must obtain the information through such service, subject to the requirements in subpart C of part 433 of this chapter, except as provided for in"
+- Tier: regulation
+- State election: yes; the state chooses whether to seek the Secretary's approval under § 435.945(k) to obtain
+  information through a mechanism other than the electronic service described in § 435.949(a); where it has not chosen,
+  States must obtain information related to eligibility for Medicaid through the electronic service, to the extent it is
+  available through it
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.945 or 435.949; final rule; CMS guidance: guidance on verifying
+  compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State obtains everything through the federal service may
+  not answer a request for information the service does not hold, and may lose coverage, and a person told the State has
+  no such service may gather and send proof the State must obtain through it. Paragraph (a) is folded into this row and
+  gets none: it establishes the service paragraph (b) uses and names bodies whose data a State obtains through it, facts
+  a public body holds under decision record 0015's second exception, and sets no duty of its own on a State or a person.
+  For community engagement, § 435.557(e) brings this section in with "consistent with", in
+  state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service, and the service it names
+  is this one. Subpart C of part 433 is not stored, and this row states no rule of it. § 435.945(k) is rowed in this
+  topic. The 2012 final rule's preamble on the service is folded into this row and gets none,
+  docs/domain/sources/federal-register/2012-6560.xml:1544 "Information needed to verify eligibility which is available
+  through the Federal data services hub described in" § 435.949 :1544 "must be obtained through that service.", which
+  restates paragraph (b) and which increment 2.6c's row
+  financial-information-available-through-the-section-435-949-electronic-service-must-be-obtained-through-it, on
+  § 435.948(b), also quotes and folds; and :1589 "In many cases, Federal agencies other than CMS will be providing
+  information through the hub.", :1591 "if verification of particular information is not available through the Federal
+  data services hub, States may continue to utilize existing electronic interfaces." and :1591 "should the data services
+  hub establish a secure interface with other Federal, State or other data bases, States would then use such interface
+  to access such additional data sources when needed.", which restate paragraph (b)'s "To the extent" in each direction
+  and add no condition. Line 1544 is on 77 FR 17176, after the page marker on line 1499; line 1589 is on 77 FR 17177,
+  after the page marker on line 1565, and line 1591 on 17178, after the page marker on line 1590. § 435.949 speaks of
+  Medicaid eligibility in general, as written in 2012: its source note,
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.949.xml:6 "[77 FR 17212, Mar. 23, 2012]", names no later amendment.
+  Whether information on a person is available through the service is the agency's determination.
+
+### hub-operated-by-cms-is-expected-to-carry-community-engagement-data-sources
+
+- Rule: The Federal Data Services Hub, operated by CMS, is an electronic service through which States can access a
+  number of data sources for use in verifying Medicaid eligibility. CMS expects to establish connections to additional
+  data sources and provide States information through the Hub and/or another Federally operated electronic service to
+  verify certain factors that could impact whether someone is subject to the community engagement requirement, and if
+  so, whether they demonstrate or are deemed to have demonstrated community engagement, including additional sources
+  related to qualifying activities under § 435.552, mandatory exceptions under § 435.553, optional short-term hardship
+  exceptions under § 435.555 and specified excluded individual criteria under § 435.554; examples of these additional
+  data sources include the National Student Clearinghouse and the VA. CMS is also establishing other Federal services,
+  such as the Eligibility Made Easy (Emmy) tool, through which States can access information specific to community
+  engagement. Once those data sources are established and reliable information relevant to verifying compliance with the
+  community engagement requirement becomes available through the Hub, § 435.557(e) requires States to access the data
+  available via connection to the Hub as soon as practicable, but no later than 12 months after their initial
+  availability through the Hub.
+- Citation: Preamble to 42 CFR 435.557(e); 91 FR 33397
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1792 "The Federal Data Services Hub, operated by CMS, is an electronic service through which States can access a number of data sources for use in verifying Medicaid eligibility."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1792 "We expect to establish connections to additional data sources and provide States information through the Hub and/or another Federally operated electronic service to verify certain factors that could impact whether someone is subject to the community engagement requirement, and if so, whether they demonstrate or are deemed to have demonstrated community engagement"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1792 "Examples of these additional data sources include the National Student Clearinghouse and the VA."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1792 "We are also establishing other Federal services, such as the Eligibility Made Easy (Emmy) tool, through which States can access information specific to community engagement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1792 "requires States to access the data available via connection to the Hub as soon as practicable, but no later than 12 months after their initial availability through the Hub."
+- Tier: preamble
+- State election: yes; the state chooses whether to seek approval under § 435.945(k) to obtain the information other
+  than through the Hub, as the paragraph's account of § 435.949 allows; where it has not chosen, States must access the
+  information through the Hub, to the extent it is available through it
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance: CMS's notice that a new data source is available through the Hub or another Federal
+  service, such as the Emmy tool
+- Note: Could go either way, so dangerous: a person told the Hub already carries National Student Clearinghouse or VA
+  data may wait for a match their State cannot yet run, and send nothing, and a person told no federal service will
+  carry them may gather proof the State may come to obtain itself. The paragraph says what CMS expects to provide and is
+  establishing, and names no date by which any source is available; when a source first became available through the
+  service is what state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months says the stored
+  sources are silent on, the open question "When did federal education enrollment information and VA disability data
+  first become available through the Federal Data Services Hub, which starts the 12 months of 42 CFR 435.557(e)(1)?".
+  The paragraph does not say that every source it names will become available. Its second
+  sentence, docs/domain/cms-2454-ifc/2026-11094.xml:1792 "Existing regulations in" § 435.949 :1792 "require that to the
+  extent that information related to eligibility for Medicaid is available through the Hub, States must access the
+  information through that service", restates § 435.949(b),
+  states-must-obtain-eligibility-information-through-the-secretarys-electronic-service, and adds no condition. The
+  sentence on Emmy is printed twice, as the paragraph's fifth and seventh sentences, and the Rule gives it once. Its
+  next to last sentence restates § 435.557(e)(1),
+  state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months, without the alternatives that
+  paragraph allows with approval under § 435.945(k), and the regulation's text governs over its preamble (the skill's
+  Precedence). CMS's Eligibility Made Easy page, docs/domain/sources/cms/eligibility-made-easy-2026-12-18.html:2641
+  "Hook up to new Federal Data Services Hub data sources for federal education enrollment information and VA disability
+  data", speaks of new Hub sources for education enrollment and VA disability data; it does not name the National
+  Student Clearinghouse (a grep of the page), and whether its education source is the Clearinghouse it does not say. The
+  page is agency guidance, cited here under decision record 0015's second exception as a public body's statement of what
+  the service carries, and this row rests on the preamble. The section is II.I.5,
+  docs/domain/cms-2454-ifc/2026-11094.xml:1791 "5. The Federal Data Services Hub or Other Electronic Service". Line 1792
+  is on 91 FR 33397, after the page marker on line 1781. The qualifying activities, exceptions and exclusions of
+  §§ 435.552 to 435.555 are rowed in their own topics. Whether a source holds information on a person, and whether a
+  State has connected to it, are the agency's determination.
+
+### agency-may-accept-attestation-except-where-the-law-requires-other-procedures
+
+- Rule: Except where the law requires other procedures (such as for citizenship and immigration status information), the
+  agency may accept attestation of information needed to determine the eligibility of an individual for Medicaid (either
+  self-attestation by the individual or attestation by an adult who is in the applicant's household, as defined in
+  § 435.603(f), or family, as defined in section 36B(d)(1) of the Internal Revenue Code, an authorized representative,
+  or, if the individual is a minor or incapacitated, someone acting responsibly for the individual) without requiring
+  further information (including documentation) from the individual.
+- Citation: 42 CFR 435.945(a); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml:4 "(a) Except where the law requires other procedures (such as for citizenship and immigration status information), the agency may accept attestation of information needed to determine the eligibility of an individual for Medicaid (either self-attestation by the individual or attestation by an adult who is in the applicant's household, as defined in"
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml:4 "or family, as defined in section 36B(d)(1) of the Internal Revenue Code, an authorized representative, or, if the individual is a minor or incapacitated, someone acting responsibly for the individual) without requiring further information (including documentation) from the individual."
+- Tier: regulation
+- State election: yes; the state chooses whether to accept attestation of information needed to determine eligibility,
+  except where the law requires other procedures, without requiring further information from the individual; where it
+  has not chosen, this row names no default, and
+  agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-available
+  gives the exception the agency must establish
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.945; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a person told the State must take their word may send nothing more where
+  their State does not accept attestation, or where the law requires other procedures, and may lose coverage, and a
+  person told the State may never take their word may spend time and money on documents their State would accept their
+  word for. The paragraph says "may accept", an option, and both parentheticals, "(such as for citizenship and
+  immigration status information)" and "(including documentation)", the list of who may attest and its "if the
+  individual is a minor or incapacitated" are kept. The household is § 435.603(f), rowed in the topic on household
+  income from household-of-taxpayer-not-claimed-as-tax-dependent on, under decision record 0015's third exception; the
+  stored section 36B(d)(1) is headed docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:206 "(1) Family
+  size", and this row states no rule of it. The paragraph reads as the 2012 final rule printed it,
+  docs/domain/sources/federal-register/2012-6560.xml:3689 (compared by script, tags stripped). The 2012 preamble on it
+  is folded into this row and gets none: docs/domain/sources/federal-register/2012-6560.xml:1353 "permits States to
+  accept self-attestation of most elements of Medicaid eligibility", which increment 2.6c's row
+  state-may-approve-on-self-attested-financial-information-and-match-after-enrollment-or-match-first also quotes,
+  restates the paragraph with its exception in fewer words; and :1394 "Section 435.945(a), as redesignated in this final
+  rule states that self-attestation alone can never be used for citizenship or immigration status, verification of which
+  are governed by sections 1137, 1902(a)(46) and 1903(x) of the Act which require either electronic verification or
+  other documentation (not paper documentation exclusively).", which reads the paragraph's parenthetical for the two
+  factors it names, neither of them community engagement, so it adds no condition to this row; those sections of the Act
+  are named and not stored. Line 1353 is on 77 FR 17173, after the page marker on line 1337, and line 1394 on 17174,
+  after the page marker on line 1390. Increment 2.6c's rows
+  states-may-but-are-not-mandated-to-accept-self-attestation-unless-the-statute-requires-other-procedures and
+  cms-faq-self-attestation-permitted-for-all-factors-of-eligibility-except-as-required-by-law carry the 2012 preamble's
+  and CMS's FAQ's accounts of this option. For community engagement, § 435.557(b) sets the procedures: the agency
+  verifies from reliable information first, state-must-verify-from-reliable-information-before-asking-the-person, and
+  where there is none or it is not reasonably compatible, (b)(2) has it seek additional information from the individual,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:49 "in accordance with the following rules:"; before January 1,
+  2028, :50 "the agency may require documentation or accept other information as provided in" § 435.952(c),
+  before-2028-state-may-require-documentation-or-accept-other-information, and from that date, :51 "the agency must
+  require documentation whenever documentation is reasonably available.",
+  from-2028-state-must-require-documentation-whenever-reasonably-available, both in the topic on how the state verifies,
+  under decision record 0015's third exception. Read with this paragraph's "Except where the law requires other
+  procedures", § 435.557(b) is such a procedure for community engagement, so the attestation this paragraph allows
+  reaches community engagement only as far as § 435.557(b) lets it (a reading). The stored sources read here do not say
+  whether a State may accept attestation under this paragraph as the other information of § 435.557(b)(2), part of the
+  open question "Is a person's own statement information other than documentation under 42 CFR 435.557(b)(2), and must
+  it be made under penalty of perjury?", and this row picks no side. § 435.945 speaks of Medicaid eligibility in
+  general, as written in 2012 and later amended, by its
+  source note, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml:19 "as amended at 81 FR 86459, Nov. 30, 2016; 91
+  FR 33481, June 3, 2026]". § 435.557 names it in (b)(1)(iii) and (e),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:47 and :95 (a grep), for the verification plan and the
+  electronic service, and not this paragraph. Whether a State accepts attestation is the State's to say, and whether
+  what a person says verifies their eligibility is the agency's determination.
+
+### cms-cib-says-agencies-may-accept-a-self-declaration-of-indian-status-under-section-435-945
+
+- Rule: CMS's bulletin of 2026-12-18 says, under the heading on documentation at application for verifying Indian
+  status, that Medicaid and CHIP agencies may accept an individual's self-declaration regarding Indian status at
+  § 435.945.
+- Citation: CMS CIB of 2026-12-18, slide 24
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:502 "Verifying Indian Status: Documentation at Application"
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:503 "Medicaid and CHIP agencies may accept an individual’s self-declaration regarding Indian status at 42 CFR"
+- Tier: agency guidance
+- State election: yes; the state chooses whether its agency accepts an individual's self-declaration regarding Indian
+  status or requires documentation; where it has not chosen, this row names no default
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision or withdrawal of CMS's bulletin of 2026-12-18; eCFR amendment: an amendment of 42
+  CFR 435.945; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a person told every agency takes their word on Indian status may send no
+  document their agency asks for, and may lose coverage, and a person told their word is never enough may spend time
+  gathering documents their agency would not ask for. The sentence says "may accept" and names § 435.945, whose
+  paragraph (a) is agency-may-accept-attestation-except-where-the-law-requires-other-procedures; the slide does not name
+  a paragraph. Its next bullet, docs/domain/sources/cms/cib-2026-12-18.txt:504 "If the Medicaid or CHIP agency requires
+  documentation, the list of documents at", on the documents that could be used, and slide 23 before it, :489 "In
+  accordance with section 1902(xx)(5) of the Act and 42 CFR" § 435.557(a) and (b), on verifying the exclusion, are
+  increment 2.6d's under the owner's answer of 2026-12-18, quoted and not rowed here. The interim final rule's preamble
+  on verifying the exclusion, docs/domain/cms-2454-ifc/2026-11094.xml:1867 "States should use these existing data
+  collected on the application and follow their existing verification policies to verify that an individual qualifies as
+  a specified excluded individual in this category.", is in section II.I.7, increment 2.6d's under decision record 0027,
+  quoted and not rowed here. The slide does not say how its sentence sits with § 435.557(b)(2), which from January 1,
+  2028 has the agency require documentation whenever documentation is reasonably available,
+  from-2028-state-must-require-documentation-whenever-reasonably-available, and this row picks no side. The exclusion is
+  american-indian-excluded. The bulletin calls its deck docs/domain/sources/cms/cib-2026-12-18.txt:98 "a general
+  informal summary of technical legal standards." Lines 502 to 521 are the PDF's page 27, which closes with the slide
+  number 24 on line 523. Whether a person meets the definition of Indian, and whether a self-declaration verifies it, is
+  the agency's determination.
+
+### agency-must-request-and-use-information-in-accordance-with-sections-435-948-to-435-956
+
+- Rule: The agency must request and use information relevant to verifying an individual's eligibility for Medicaid in
+  accordance with §§ 435.948 through 435.956.
+- Citation: 42 CFR 435.945(b); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml:5 "(b) The agency must request and use information relevant to verifying an individual's eligibility for Medicaid in accordance with"
+- Tier: regulation
+- State election: yes; the state chooses what §§ 435.948 through 435.956 leave to it, such as whether information from
+  the sources § 435.948(a) names is useful to verifying financial eligibility, and whether to seek the Secretary's
+  approval under § 435.945(k) for an alternative source or mechanism; where it has not chosen, the agency must request
+  and use information relevant to verifying eligibility in accordance with those sections
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.945, 435.948, 435.949, 435.952 or 435.956; final rule; CMS
+  guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person told the State never checks other agencies' information may gather
+  and send proof the State must request itself, and a person told the State checks every source there is may not answer
+  a request the State sends when its sources do not verify their information, and may lose coverage. The sections the
+  paragraph names are stored as of 2026-12-10 under docs/domain/sources/ecfr/2026-12-10/, and are rowed this way:
+  § 435.948 and §§ 435.952 and 435.956 are increment 2.6c's under decision record 0025, from
+  agency-must-request-financial-information-from-other-agencies-and-programs-to-the-extent-it-is-useful,
+  state-must-determine-or-renew-eligibility-on-reasonably-compatible-information,
+  agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible and
+  agency-may-verify-date-of-birth-and-household-under-section-435-945a-or-other-reasonable-procedures on, in the topic
+  on what a person may be asked for, quoted and not rowed here; § 435.949 is
+  states-must-obtain-eligibility-information-through-the-secretarys-electronic-service, in this topic. The stored
+  sources read here hold no §§ 435.950, 435.951, 435.953, 435.954 or 435.955, and this row states nothing of them. The
+  paragraph reads as the 2012 final rule printed it, docs/domain/sources/federal-register/2012-6560.xml:3690, but for
+  "§ 435.948 through § 435.956" where eCFR prints "§§ 435.948 through 435.956" (compared by script, tags stripped). The
+  2012 preamble on it is folded into this row and gets none, docs/domain/sources/federal-register/2012-6560.xml:1353
+  "provides that States must request and use information relevant to determining eligibility in accordance with"
+  §§ 435.948 through 435.956, which increment 2.6c's row
+  state-may-approve-on-self-attested-financial-information-and-match-after-enrollment-or-match-first also quotes: it
+  restates the paragraph, saying "determining" where the paragraph says "verifying", and adds no condition; the
+  paragraph's words govern. Line 1353 is on 77 FR 17173, after the page marker on line 1337. The usefulness the State
+  decides is its choice in
+  agency-must-request-financial-information-from-other-agencies-and-programs-to-the-extent-it-is-useful,
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.948.xml:4 "to the extent the agency determines such information is
+  useful to verifying the financial eligibility of an individual:". For community engagement, § 435.557 brings in
+  § 435.952(c) and (d), before-2028-state-may-require-documentation-or-accept-other-information and
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, and §§ 435.945 and 435.949 in
+  its (e), docs/domain/sources/federal-register/C1-2026-11094.xml:95 "consistent with", rowed as
+  state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service. § 435.945 speaks of
+  Medicaid eligibility in general, as written in 2012 and later amended. Whether information verifies a person's
+  eligibility is the agency's determination.
+
+### agency-must-inform-the-individual-before-requesting-information-from-another-agency
+
+- Rule: Prior to requesting information for an applicant or beneficiary from another agency or program under this
+  subpart, the agency must inform the individual that the agency will obtain and use information available to it under
+  this subpart to verify income and eligibility or for other purposes directly connected to the administration of the
+  State plan.
+- Citation: 42 CFR 435.945(f); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml:13 "(f) Prior to requesting information for an applicant or beneficiary from another agency or program under this subpart, the agency must inform the individual that the agency will obtain and use information available to it under this subpart to verify income and eligibility or for other purposes directly connected to the administration of the State plan."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.945; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557
+- Note: Could go either way, so dangerous: a person told the State must tell them before every data match may take a
+  match the State runs without a fresh notice for no match at all, and not answer what the State then asks, and a person
+  told they may refuse any check the State tells them of may withhold what the application requires, and may lose
+  coverage. The paragraph says "Prior to requesting information", and its "this subpart" is read as the subpart that
+  holds §§ 435.948 through 435.956, by paragraph (b)'s docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml:5 "of this
+  subpart." (a reading); agency-must-request-and-use-information-in-accordance-with-sections-435-948-to-435-956. The
+  paragraph reads as the 2012 final rule printed it, docs/domain/sources/federal-register/2012-6560.xml:3698 (compared
+  by script, tags stripped). The 2012 preamble on it is folded into this row and gets none,
+  docs/domain/sources/federal-register/2012-6560.xml:1434 "The regulation requires that individuals be informed of the
+  ways and circumstance in which the agency may be requesting information, as is the case under current regulations.",
+  :1434 "This information must be provided in a manner that is simple and accessible.", :1434 "States are not required
+  under the regulation to provide the required information to individuals every time the State wants to initiate a data
+  match." and :1434 "A State could, for example, provide the required information at application and regular renewals of
+  eligibility.": it reads "Prior to" as met by information given before the agency's requests rather than before each
+  one, with application and renewal as an example, and asks that the information be simple and accessible, which says
+  how the agency informs and sets nothing a person must do (a reading). Its answer to the comment that asked whether an
+  individual can decline to have States check IRS data, :1442, is increment 2.6c's row
+  applicants-cannot-decline-the-irs-match-but-may-present-alternative-documentation: it speaks of the IRS match under
+  section 1137 of the Act and of no other source, and this row says nothing of whether a person may decline any other
+  check. A student's consent to a National Student Clearinghouse check is in this topic's rows on student consent. The
+  2012 preamble's words that this notice applies to all data matching the agency conducts are in
+  states-may-seek-approval-for-alternative-sources-across-the-board-or-in-specific-circumstances. Line 1434 is on 77 FR
+  17174, after the page marker on line 1390. For community engagement, § 435.557(e) has the agency obtain information
+  through the Secretary's service, docs/domain/sources/federal-register/C1-2026-11094.xml:95 "consistent with"
+  §§ 435.945 and 435.949, state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service.
+  § 435.945 speaks of Medicaid eligibility in general, as written in 2012 and later amended. Whether the agency has
+  informed a person as this paragraph requires is the agency's determination.
+
+### beneficiaries-cannot-be-asked-to-bear-the-costs-of-data-matching
+
+- Rule: The preamble to the 2012 final rule says that § 435.945(e) relates to the financial responsibility of different
+  agencies to bear the cost of data matching requested by them, and that beneficiaries cannot be asked to bear any of
+  the costs for data matching; this is an administrative cost.
+- Citation: Preamble to 42 CFR 435.945(e); 77 FR 17174
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1418 "relates to the financial responsibility of different agencies to bear the cost of data matching requested by them."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1418 "Beneficiaries cannot be asked to bear any of the costs for data matching; this is an administrative cost."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.945; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557
+- Note: Could go either way, so dangerous: a person told they must pay for the State's data matching may pay a charge
+  they cannot be asked to bear, or stop applying, and a person told no part of verifying their information can cost them
+  anything may not obtain a document the State asks them for, which this row says nothing of, and may lose coverage. The
+  response answers a comment, docs/domain/sources/federal-register/2012-6560.xml:1414 "One commenter questioned
+  whether", of § 435.945(e), :1414 "ensures that beneficiaries will not bear the costs of any information matching
+  conducted by the State Medicaid agency." It speaks of data matching, and says nothing of the cost of a document a
+  person obtains. § 435.945(e) itself, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml:12 "upon request,
+  reimburse another agency listed in", is left out under decision record 0015's first exception: it sets what the agency
+  pays another agency for furnishing information and cannot change whether the requirement applies to a person, whether
+  they meet it or what they must do; the preamble's sentence on beneficiaries is a row because a person can act on it.
+  Section 1137(a)(7) of the Act, which paragraph (e) names, is not stored. The preamble speaks of Medicaid eligibility
+  in general in 2012 and does not name community engagement; for community engagement, § 435.557(e) brings in § 435.945
+  with docs/domain/sources/federal-register/C1-2026-11094.xml:95 "consistent with",
+  state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service. Line 1418 is on 77 FR
+  17174, after the page marker on line 1390. Whether a charge is a cost of data matching is the agency's determination.
+
+### agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval
+
+- Rule: Subject to approval by the Secretary, the agency may request and use information from a source or sources
+  alternative to those listed in § 435.948(a), or through a mechanism other than the electronic service described in
+  § 435.949(a), provided that such alternative source or mechanism will reduce the administrative costs and burdens on
+  individuals and States while maximizing accuracy, minimizing delay, meeting applicable requirements relating to the
+  confidentiality, disclosure, maintenance, or use of information, and promoting coordination with other insurance
+  affordability programs.
+- Citation: 42 CFR 435.945(k); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml:18 "Subject to approval by the Secretary, the agency may request and use information from a source or sources alternative to those listed in"
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml:18 "or through a mechanism other than the electronic service described in"
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml:18 "provided that such alternative source or mechanism will reduce the administrative costs and burdens on individuals and States while maximizing accuracy, minimizing delay, meeting applicable requirements relating to the confidentiality, disclosure, maintenance, or use of information, and promoting coordination with other insurance affordability programs."
+- Tier: regulation
+- State election: yes; the state chooses whether to seek the Secretary's approval to request and use information from a
+  source or sources alternative to those listed in § 435.948(a), or through a mechanism other than the electronic
+  service described in § 435.949(a); where it has not chosen, the agency requests the information § 435.948(a) lists
+  from the sources it names, to the extent it determines such information is useful, and obtains information available
+  through the electronic service through that service, as § 435.949(b) requires
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.945; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557, such as a revision of CMS's verification plan supplement
+- Note: Could go either way, so dangerous: a person told their State may use only the federal service and the sources
+  the regulation lists may not answer a request that rests on information from a source the Secretary approved, and may
+  lose coverage, and a person told a State may use any source it likes may gather proof to answer information from a
+  source their State may not use without approval. The paragraph's heading,
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml:18 "Flexibility in information collection and verification.",
+  names its subject, and "Subject to approval by the Secretary", "provided that" and each of its conditions, joined by
+  "while" and "and", are kept. Insurance affordability programs are defined in the stored § 435.4,
+  docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml:40 "means a program that is one of the following:", lines 41 to
+  45: a State Medicaid program, a State children's health insurance program, a State basic health program, and the
+  programs that make coverage in a qualified health plan through the Exchange available with advance payments of the
+  premium tax credit or with cost-sharing reductions. The paragraph reads as the 2012 final rule printed it,
+  docs/domain/sources/federal-register/2012-6560.xml:3708 to :3710 (compared by script, tags stripped). The sources
+  § 435.948(a) lists are increment 2.6c's,
+  financial-information-on-wages-earnings-unearned-income-and-resources-from-swica-irs-ssa-and-named-programs and
+  financial-information-on-eligibility-or-enrollment-from-snap-tanf-and-other-insurance-affordability-programs, under
+  decision record 0025; the service of § 435.949(a) is
+  states-must-obtain-eligibility-information-through-the-secretarys-electronic-service. For community engagement,
+  § 435.557(e) names this paragraph in its exception,
+  state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service, its (e)(1) names an
+  alternative data source or mechanism approved under it,
+  state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months, and its (e)(2) calls the approval
+  a waiver, docs/domain/sources/federal-register/C1-2026-11094.xml:99 "the Secretary may determine a waiver as described
+  in", secretary-may-find-no-waiver-needed-for-a-direct-connection-to-a-federal-data-source. CMS's verification plan
+  supplement is folded into this row and gets none,
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:68 "If the state wants to use a mechanism
+  other than the hub or other Federal service to verify information related to community engagement that is available
+  through the hub or other Federal", :69 "the state must request Secretarial approval by submitting a letter to CMS
+  describing how using an alternative mechanism meets the following requirements:", :70 "Reduces administrative costs
+  and burdens on both individuals and the state,", :71 "Maximizes accuracy and minimizes delay, and" and :72 "Meets the
+  requirements related to confidentiality, disclosure, maintenance and use of information.", on its page 3, with the
+  same question in its template, :751 "approval to use a mechanism other than the federal data services hub or", on its
+  page 15: it says how a State asks for this paragraph's approval of a mechanism, by a letter to CMS, which a person
+  does not act on, and so adds nothing a person does. Its list leaves out this paragraph's "promoting coordination with
+  other insurance affordability programs", says "and use" where the paragraph says "or use", and speaks of a mechanism
+  and not of an alternative source; the regulation's words govern over the supplement (the skill's Precedence). The
+  supplement's page 3 is lines 52 to 78 and its page 15 lines 739 to 765, by its page markers. § 435.945 speaks of
+  Medicaid eligibility in general, as written in 2012 and later amended. Whether the Secretary approved a State's
+  alternative is a fact the State or CMS holds, and whether information from it verifies a person's eligibility is the
+  agency's determination.
+
+### states-may-seek-approval-for-alternative-sources-across-the-board-or-in-specific-circumstances
+
+- Rule: The preamble to the 2012 final rule says that States may utilize alternative sources in lieu of those listed in
+  § 435.948(a) or an alternative mechanism other than the Federal data services hub described in § 435.949(a) if such
+  alternative source or mechanism will reduce the administrative costs and burdens on individuals and States while
+  maximizing accuracy, minimizing delay, meeting applicable requirements relating to the confidentiality, disclosure,
+  maintenance, and use of information, and promoting coordination with other insurance affordability programs; that
+  States may seek approval to use such alternative sources either across-the-board or in specific circumstances; that,
+  under § 435.945(j), States would describe the circumstances for using alternative sources or mechanisms in their
+  verification plans; that States are not required to seek approval from the Secretary to access data sources in
+  addition to those identified in § 435.948; and that the notice required under § 435.945(f) applies to the entire
+  subpart, that is, to all data matching conducted by the agency.
+- Citation: Preamble to 42 CFR 435.945(k); 77 FR 17177
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1580 "States may utilize alternative sources in lieu of those listed in"
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1580 "or an alternative mechanism other than the Federal data services hub described in"
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1580 "if such alternative source or mechanism will reduce the administrative costs and burdens on individuals and States while maximizing accuracy, minimizing delay, meeting applicable requirements relating to the confidentiality, disclosure, maintenance, and use of information, and promoting coordination with other insurance affordability programs."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1582 "States may seek approval to use such alternative sources either across-the-board or in specific circumstances."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1582 "States would describe the circumstances for using alternative sources or mechanisms in their verification plans."
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1582 "States are not required to seek approval from the Secretary to access data sources in addition to those identified in"
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1582 "applies to the entire subpart"
+- Source: docs/domain/sources/federal-register/2012-6560.xml:1582 "to all data matching conducted by the agency."
+- Tier: preamble
+- State election: yes; the state chooses whether to seek approval to use alternative sources or an alternative
+  mechanism, either across-the-board or in specific circumstances, describing the circumstances in its verification
+  plan, and whether to access data sources in addition to those identified in § 435.948; where it has not chosen, the
+  agency uses the sources § 435.948(a) lists and the Federal data services hub, as §§ 435.948 and 435.949 require
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.945; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557, such as a revision of CMS's verification plan supplement
+- Note: Could go either way, so dangerous: a person told a State needs the Secretary's approval for every source it
+  checks may not answer a request that rests on a source the State may use without it, and may lose coverage, and a
+  person told a State may use any alternative it likes may gather proof to answer information from a source their State
+  may not use without approval. The response answers comments, docs/domain/sources/federal-register/2012-6560.xml:1575
+  "it is unclear whether agencies would be approved to use alternative data sources under", and :1577 "Many commenters
+  recommended that the regulation at proposed". Its first sentence, :1580 "we have moved the proposed regulations at",
+  gives where the paragraph came from and sets no rule. Its sentence on what States may utilize does not repeat the
+  paragraph's "Subject to approval by the Secretary", and its next sentence speaks of seeking approval; it says "and
+  use" where the paragraph says "or use". The regulation's words govern,
+  agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval. "would describe" is kept;
+  § 435.945(j), the verification plan, is rowed in this topic. That States need no approval to access data sources in
+  addition to those identified in § 435.948 speaks of additional sources and does not lift § 435.949(b)'s duty to obtain
+  information available through the Federal data services hub through it,
+  states-must-obtain-eligibility-information-through-the-secretarys-electronic-service. The sentence on § 435.945(f) is
+  printed with an em dash before "that is", written here as a comma; its row is
+  agency-must-inform-the-individual-before-requesting-information-from-another-agency. Lines 1575 to 1582 are on 77 FR
+  17177, after the page marker on line 1565. The preamble speaks of Medicaid eligibility in general in 2012 and does not
+  name community engagement; for community engagement, § 435.557(e) names § 435.945(k),
+  state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service. Whether a State sought
+  or received approval, and what its verification plan says, are facts the State holds, and whether information verifies
+  a person's eligibility is the agency's determination.
+
+### agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement
+
+- Rule: The agency must develop, and update as modified, and submit to the Secretary, upon request, a verification plan
+  describing the verification policies and procedures adopted by the State agency to implement the provisions set forth
+  in § 435.557 and §§ 435.940 through 435.956 in a format and manner prescribed by the Secretary.
+- Citation: 42 CFR 435.945(j); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml:17 "The agency must develop, and update as modified, and submit to the Secretary, upon request, a verification plan describing the verification policies and procedures adopted by the State agency to implement the provisions set forth in § 435.557 and §§ 435.940 through 435.956 in a format and manner prescribed by the Secretary."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 435.945; final rule; CMS guidance: guidance on verifying compliance
+  under § 435.557, such as a revision of CMS's verification plan supplement
+- Note: Could go either way, so dangerous: a person told their State keeps no written account of how it verifies may
+  never learn which sources it checks, and may wait for a match it does not run and send nothing, and a person told the
+  plan binds the State to check a given source for them may not answer a request for information that source does not
+  hold. The paragraph's heading, docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml:17 "Verification plan.", names
+  its subject, and "upon request" is kept: the plan is submitted to the Secretary when the Secretary asks for it. eCFR
+  serves the paragraph as the interim final rule amends it, from the rule's effective date,
+  docs/domain/cms-2454-ifc/2026-11094.xml:27 "These regulations are effective on July 31, 2026.", with § 435.557 added
+  to the provisions the plan implements; the 2012 final rule printed it with only the range,
+  docs/domain/sources/federal-register/2012-6560.xml:3705 "to implement the provisions set forth in", on 77 FR 17211.
+  2.6a's row state-must-document-community-engagement-verification-in-its-verification-plan quotes the amendatory item
+  at docs/domain/cms-2454-ifc/2026-11094.xml:4310, whose added phrase is the one this paragraph holds, and 2.6a's row
+  verification-plan-supplement-names-other-sources-and-when-they-are-used quotes the preamble's statement of the
+  paragraph at :1750, which gives the range without § 435.557; compared on 2026-12-18, neither row's Rule says anything
+  this paragraph contradicts, and the amended paragraph's words govern over the preamble's quotation of the old ones.
+  The 2012 preamble's account of the paragraph is folded into this row and gets none,
+  docs/domain/sources/federal-register/2012-6560.xml:1329 "We also are adding a new paragraph", "under which State
+  Medicaid agencies will develop, and update as appropriate, a verification plan describing the agency's verification
+  policies and procedures, including the standards applied by the State in determining the usefulness of the financial
+  information described in" and "The verification plans must be available to the Secretary upon request, thereby
+  enabling appropriate oversight of State implementation of the standards established in the regulations and assuring
+  policies adopted by the State will serve as the basis of PERM reviews.", on 77 FR 17172, after the page marker on line
+  1298: it restates the paragraph as printed in 2012, saying "as appropriate" where the paragraph says "as modified",
+  and adds the standards for the financial information of § 435.948(a), increment 2.6c's under decision record 0025, and
+  the use of the plan in PERM reviews, neither of which changes what a person does; the regulation's words govern. CMS's
+  verification plan supplement for community engagement is folded into this row for what it says of submission,
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:7 "The Centers for Medicare and Medicaid
+  Services (CMS) is requesting States complete this supplement to their MAGI- based eligibility verification plan to
+  document the data sources", :8 "and procedures the State shall implement to verify compliance with or exception or
+  exclusion from the community engagement requirement.", :8 "States should email their verification" and :9 "plan
+  supplement to their state lead.", :10 "CMS will review it and provide feedback to the state and schedule additional
+  technical assistance calls as necessary.", :10 "If revisions" and :11 "are required, states will resubmit the
+  supplement to CMS.", and :12 "CMS will acknowledge receipt and assessment of the state’s community engagement
+  supplement in accordance with the regulations.", on its page 1, lines 1 to 17 by its page markers: it says how a State
+  sends its supplement and how CMS reviews it, which a person does not act on, and does not call CMS's review an
+  approval. CMS's FAQ on what the plan includes says CMS is not establishing a Federal approval process,
+  cms-faq-says-verification-plans-will-be-public-and-available-upon-request-with-no-federal-approval-process. The
+  supplement is CMS's template and instructions for the plan a State submits; it names no author or date on its face,
+  and no stored source holds a State's completed plan, Colorado's among them (increment 4). Two identifiers are printed
+  for the plan's paperwork: the supplement's page 1, :2 "OMB # 0938-1148", and CMS's IFC overview slide deck's slide 48,
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:743 "MAGI-Based Eligibility Verification Plan:
+  CMS-10398 #11", among implementation materials it says are available through Paperwork Reduction Act packages, :738
+  "CMS has released additional implementation materials available through Paperwork Reduction". The interim final rule's
+  preamble prints the two together for the changes its information collection on verification plans lists,
+  docs/domain/cms-2454-ifc/2026-11094.xml:2535 "The following changes will be submitted to OMB for approval under
+  control number 0938-1148 (CMS-10398 #11).", and this row draws nothing from the numbers. The format and manner the
+  Secretary prescribes is named here and not stored beyond the supplement. The provisions the plan implements are rowed
+  elsewhere: § 435.557 by increments 2.2, 2.3a, 2.3b, 2.6a and 2.7a and by this topic's rows on its (e); §§ 435.945 and
+  435.949 in this topic; §§ 435.948 and 435.952 and § 435.956(e) and (f) by increment 2.6c, under decision record 0025;
+  § 435.940 is named here and not stored. What a State's plan says is the State's to say, and whether
+  information verifies a person's eligibility is the agency's determination.
+
+### preamble-says-verification-plan-supplement-describes-how-the-state-verifies-and-when-it-asks-the-person
+
+- Rule: The preamble's account of the information collection for verification plan submission and updates says that, as
+  CMS has updated the MAGI verification plan to include a supplement specific to community engagement, States will be
+  required to document and submit to CMS their verification plans describing how, consistent with Federal standards, the
+  State will determine and verify: demonstration of compliance with the community engagement requirement; mandatory
+  exceptions for deemed compliance; status as a specified excluded individual; optional exceptions for short-term
+  hardship events for deemed compliance; use of ex parte processes and use of reliable data sources at both application
+  and renewal, and more frequently at State option, including when the State will request information from individuals;
+  and controls to ensure consistency, timeliness, and proper documentation of determinations.
+- Citation: Preamble to 42 CFR 435.557(b)(1)(iii); 91 FR 33432
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2543 "CMS has updated the MAGI verification plan to include a supplement specific to community engagement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2543 "States will be required to document and submit to CMS their verification plans describing how, consistent with Federal standards, the State will determine and verify:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2544 "Demonstration of compliance with the community engagement requirement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2545 "Mandatory exceptions for deemed compliance."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2546 "Status as a specified excluded individual."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2547 "Optional exceptions for short-term hardship events for deemed compliance."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2549 "Use of"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2551 "processes and use of reliable data sources at both application and renewal, and more frequently at State option, including when the State will request information from individuals."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2553 "Controls to ensure consistency, timeliness, and proper documentation of determinations."
+- Tier: preamble
+- State election: yes; the state chooses whether to use ex parte processes and reliable data sources more frequently
+  than at application and renewal, at State option; where it has not chosen, the plan describes their use at both
+  application and renewal
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: final rule; CMS guidance: guidance on verifying compliance under § 435.557, such as a revision of CMS's
+  verification plan supplement
+- Note: Could go either way, so dangerous: a person told the State's plan says nothing of when it asks people for
+  information may not expect a request and miss one, and may lose coverage, and a person told the plan fixes the only
+  times the State may ask may treat a request at another time as one they need not answer. The passage is the preamble's
+  section IV.C.4, under the heading docs/domain/cms-2454-ifc/2026-11094.xml:2534 "4. ICRs Regarding Verification Plan
+  Submission and Updates", with the control number on :2535, named in
+  agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement. Its first paragraph,
+  :2537, on 91 FR 33431, restates what States must verify and that they conduct :2538 "ex parte" verifications, and runs
+  onto 91 FR 33432 at the page marker on line 2540 with :2541 "what circumstances States may require individuals to
+  provide additional information."; lines 2543 to 2553 are on 91 FR 33432. Line 2543 quotes § 435.945(j) as it read
+  before the interim final rule amended it, with the range alone, and says :2543 "In this IFC, we incorporate this
+  requirement for the purpose of verifying that an individual has met or is excluded from the community engagement
+  requirement.", where the preamble at :1750 adds "is deemed to have met"; the amended paragraph is
+  agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement, and § 435.557(b)(1)(iii)
+  has the agency document there its policies and procedures for verifying compliance,
+  state-must-document-community-engagement-verification-in-its-verification-plan, 2.6a's. 2.6a's
+  verification-plan-supplement-names-other-sources-and-when-they-are-used carries, from :1750, when each data source is
+  used, at application, renewal or both; this row adds the list the plans describe, among it when the State will request
+  information from individuals. "more frequently at State option" is the option of § 435.557(d),
+  state-may-check-more-often-than-each-renewal, in the topic on which months are checked. The list says what a plan
+  describes and sets no rule of when the agency may or must ask: § 435.557(b)(2) is 2.6a's
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, and § 435.952 is
+  increment 2.6c's under decision record 0025. The supplement the passage names is stored,
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt, CMS's template and instructions, and its
+  rows are in this topic. The burden estimate that follows, :2559 to :2570, is the State's cost of writing the plan and
+  is left out under decision record 0015's first exception. No stored source holds a State's completed plan, Colorado's
+  among them (increment 4); what a State's plan says is the State's to say.
+
+### cms-faq-says-verification-plans-will-be-public-and-available-upon-request-with-no-federal-approval-process
+
+- Rule: CMS's FAQ on what the required verification plan will include says that the final rule specifies that Medicaid
+  and CHIP agencies will establish their verification policies and procedures in a verification plan; that this plan is
+  not a required element of the Medicaid State plan; that States' verification plans will be public and available upon
+  request, but CMS is not establishing a Federal approval process; that State verification policies must always be
+  consistent with the applicable Federal provisions at sections 435.940 to 435.956 of the eligibility final rule; that
+  the verification plans will include information about the data sources the State will use to verify applicant
+  information, define reasonable compatibility standards, and determine when self attestation will be accepted; and that
+  CMS will provide a verification plan template for States to use.
+- Citation: CMS, Medicaid and CHIP FAQ, 2012-05-21, medicaid.gov/faq/2020-04-14/93176
+- Source: docs/domain/sources/cms/faq-93176-2026-12-18.html:1910 "What information will be included in the required verification plan?"
+- Source: docs/domain/sources/cms/faq-93176-2026-12-18.html:1866 "The final rule specifies that Medicaid and CHIP agencies will establish their verification policies and procedures in a verification plan."
+- Source: docs/domain/sources/cms/faq-93176-2026-12-18.html:1866 "This plan is not a required element of the Medicaid State plan"
+- Source: docs/domain/sources/cms/faq-93176-2026-12-18.html:1866 "verification plans will be public and available upon request, but we are not establishing a Federal approval process."
+- Source: docs/domain/sources/cms/faq-93176-2026-12-18.html:1866 "State verification policies must of course always be consistent with applicable Federal at section 435.940"
+- Source: docs/domain/sources/cms/faq-93176-2026-12-18.html:1868 "The verification plans will include information about the data sources the State will use to verify applicant information, define reasonable compatibility standards, and determine when self attestation will be accepted."
+- Source: docs/domain/sources/cms/faq-93176-2026-12-18.html:1868 "CMS will provide a verification plan template for States to use."
+- Tier: agency guidance
+- State election: no
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision or withdrawal of FAQ 93176; eCFR amendment: an amendment of 42 CFR 435.945; final
+  rule
+- Note: Could go either way, so dangerous: a person told their State's plan is not available may never ask for it, never
+  learn which sources the State checks, and wait for a match it does not run, sending nothing, and a person told CMS
+  approves each plan may take a plan's words for a federal rule and treat a request the plan does not describe as one
+  they need not answer. The FAQ answers for Medicaid eligibility verification plans in general, in 2012 by the date the
+  page gives itself, docs/domain/sources/cms/faq-93176-2026-12-18.html:1880 "2012-05-21T12:00:00Z", before the community
+  engagement requirement and before CMS added the supplement for it, docs/domain/cms-2454-ifc/2026-11094.xml:1750 "we
+  have updated the MAGI verification plan to include a supplement specific to community engagement."; the date in its
+  address is the site's path. Its answer does not name the community engagement requirement, and those words appear on
+  the page only in the site's menu, on line 292 (a grep). The stored sources do not say whether the FAQ's "public and
+  available upon request" reaches a State's community engagement supplement, and this row picks no side. "applicable
+  Federal at" is as served, a word missing; "provisions" in the Rule is a reading. The range it gives is § 435.945(j)'s
+  as printed in 2012; the paragraph now names § 435.557 too,
+  agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement, and the regulation's
+  words govern. The Medicaid State plan the FAQ names is a document other than the verification plan. On review, CMS's
+  verification plan supplement for community engagement says CMS will review each supplement, give feedback, have it
+  resubmitted if revisions are required and acknowledge receipt and assessment,
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:10 "CMS will review it and provide
+  feedback to the state" and :12 "CMS will acknowledge receipt and assessment of the state’s community engagement
+  supplement in accordance with the regulations.", and does not call this an approval; both are quoted and this row
+  picks no side on whether the two describe one process. The template the FAQ says CMS will provide for 2012's plans is
+  not stored; the community engagement supplement is CMS's template for the supplement, stored and rowed in this topic.
+  No stored source holds a State's completed plan, Colorado's among them (increment 4), and whether a State makes its
+  plan available is a fact the State holds.
+
+### verification-plan-supplement-has-the-state-mark-when-each-data-source-is-used-and-how-often-after-enrollment
+
+- Rule: CMS's verification plan supplement for community engagement instructs that, for each data source listed, the
+  State first indicates whether it intends to use the data source and, if so, to which categories the data source will
+  apply; that when a data source is required to verify a factor of eligibility, the cell is prepopulated with "YES";
+  that if the State indicates a data source will be used, it indicates whether the data source is used at application,
+  at renewal and post-enrollment; that if it enters "YES" for use post-enrollment, the State must also indicate the
+  frequency, which should be consistent with the verification frequency documented in the State Plan; and that States
+  must not indicate that data sources are used "more frequently" post-enrollment to verify exclusions, which the
+  supplement says is not permitted in statute.
+- Citation: CMS MAGI Verification Plan Supplement for community engagement, posted 2026-12-16, pp. 2-3
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:46 "For each data source listed, first indicate whether the State intends to use the data source listed by entering"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:46 "in the first column and, if so, document to which"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:47 "categories listed in the top row the data source will apply by entering"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:47 "Note that when a data source is required to verify a factor of eligibility, the"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:48 "cell is prepopulated with “YES.”"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:48 "If the State indicates a data source will be used, indicate when the data source is used by entering"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:49 "Data Source Used at Application, Data Source Used at Renewal and Data Source Used Post-Enrollment."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:49 "is entered for Data Source Used Post-Enrollment, the State must"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:50 "also indicate the frequency, which should be consistent with the verification frequency documented in the State Plan."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:50 "States must not indicate that data sources are used “more"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:53 "frequently” post-enrollment to verify exclusions since this is not permitted in statute."
+- Tier: agency guidance
+- State election: yes; the state chooses which listed data sources it intends to use, for which categories, whether it
+  uses each at application, at renewal and post-enrollment, and how often post-enrollment; where it has not chosen, a
+  data source required to verify a factor of eligibility is prepopulated "YES", and this row names no default for the
+  others
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision of CMS's verification plan supplement; eCFR amendment: an amendment of 42 CFR
+  435.557; final rule
+- Note: Could go either way, so dangerous: a person told the State checks every source at every point may wait for a
+  match from a source its plan does not use then, and send nothing, and a person told the State checks only at renewal
+  may ignore a request made after enrollment from a source its plan uses then. The supplement is CMS's template and
+  instructions for the plan a State submits; it names no author or date on its face, and no stored source holds a
+  State's completed plan, Colorado's among them (increment 4). Lines 46 to 50 are on its page 2 and line 53 on its page
+  3, by its page markers on lines 18 and 52; line 50's "more" is joined in the extraction to page 2's footer and the
+  sentence goes on at line 53. Section B's description, :41 to :45, gives the categories as qualifying activities,
+  exclusions and exceptions. The extraction does not keep the tables' cells in their places, so this row says nothing of
+  which data sources the template prepopulates. The State Plan on line 50 is a document other than the verification
+  plan, as CMS's FAQ says the verification plan is not a required element of the Medicaid State plan,
+  cms-faq-says-verification-plans-will-be-public-and-available-upon-request-with-no-federal-approval-process (a
+  reading). The supplement's bar on more frequent use for exclusions is folded into this row and gets none: it says, for
+  how a State fills in its template, what § 435.557(d)(4) says of reverifying,
+  excluded-status-not-rechecked-between-renewals-without-new-information, 2.7a's,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:91 "(4) The agency may not reverify the specified excluded
+  status of an individual between regularly scheduled redeterminations", and adds no rule a person acts on beyond that
+  row. It does not repeat (d)(4)'s condition that the individual was determined to be a specified excluded individual at
+  their last determination or redetermination or during a more frequent verification, nor its :91 "unless the agency has
+  information indicating the individual's specified excluded individual status has changed.", and it names no statute;
+  the regulation's words govern over the supplement (the skill's Precedence). The option to verify more often than each
+  renewal is state-may-check-more-often-than-each-renewal. 2.6a's
+  verification-plan-supplement-names-other-sources-and-when-they-are-used carries the preamble's words on when each
+  source is used. Which sources a State uses, and when, are facts the State holds, and whether information verifies a
+  person's eligibility is the agency's determination.
+
+### verification-plan-supplement-has-the-state-enter-yes-for-a-required-data-source-unless-not-yet-connected
+
+- Rule: CMS's verification plan supplement for community engagement instructs that, in the column for whether an
+  electronic data source is used, the State enters YES or NO to indicate whether it shall verify the information using
+  an electronic data source, and that, where States are required to use specific data sources as defined as reliable
+  information available to the State at 42 CFR 435.557(a), the State should enter "YES" unless the State has not yet
+  established a connection to the data source, which should be noted in the comments.
+- Citation: CMS MAGI Verification Plan Supplement for community engagement, posted 2026-12-16, p. 2
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:26 "Electronic Data Source Used: Enter YES or NO to indicate whether the State shall verify the information using an electronic data source."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:26 "Where States are required to use specific data"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:27 "sources as defined as reliable information available to the State at 42 CFR 435.557(a), the State should enter “YES” unless the State has not yet established a connection to the data source,"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:28 "which should be noted in the comments."
+- Tier: agency guidance
+- State election: yes; the state chooses whether to verify each factor using an electronic data source; where it has not
+  chosen, the supplement has it enter "YES" for a data source it is required to use as reliable information available to
+  the State under § 435.557(a), unless it has not yet established a connection, noted in the comments
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision of CMS's verification plan supplement; eCFR amendment: an amendment of 42 CFR
+  435.557; final rule
+- Note: Could go either way, so dangerous: a person told their State checks every required source may wait for a match
+  from one it has not yet connected to, and send nothing, and a person told a State may leave out a required source at
+  will may gather proof the State's records already hold. The supplement is CMS's template and instructions for the plan
+  a State submits; it names no author or date on its face, and no stored source holds a State's completed plan,
+  Colorado's among them (increment 4). Lines 26 to 28 are on its page 2, by its page markers on lines 18 and 52. "should
+  enter" and "not yet established" are kept. The reliable information available to the State is defined in § 435.557(a),
+  2.6a's reliable-information-available-to-the-state-defined, and includes information through the Secretary's
+  electronic service, reliable-information-includes-federal-data-through-the-secretarys-electronic-service. For a new
+  data source on that service, § 435.557(e)(1) has the State connect no later than 12 months after information from it
+  first becomes available, state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months; the
+  supplement's line sets no time by which a State must connect, does not say how it sits with that limit, and asks only
+  that a missing connection be noted, and the regulation's words govern over the supplement (the skill's Precedence).
+  Whether a State has connected to a source is a fact the State holds, and whether information verifies a person's
+  eligibility is the agency's determination.
+
+### verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective
+
+- Rule: CMS's verification plan supplement for community engagement says that a State that indicated paper documentation
+  will be required must answer its question 1: for any factor of eligibility, if the State indicates that paper
+  documentation is required when a data source is not available or the information obtained from a data source is not
+  reasonably compatible with the information provided by or on behalf of the individual, it must describe how the State
+  determined that using an electronic data source was not effective, considering such factors as administrative costs
+  associated with establishing and using the data match versus relying on paper documentation, and the impact on program
+  integrity in terms of the potential for ineligible individuals to be approved as well as for eligible individuals to
+  be denied coverage; and its template asks the State to briefly describe how it determined that establishing and using
+  an electronic data source was not effective, considering such factors as cost and program integrity in accordance with
+  42 CFR 435.952(c).
+- Citation: CMS MAGI Verification Plan Supplement for community engagement, posted 2026-12-16, pp. 3 and 15
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:60 "If the State indicated paper documentation will be required, the"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:61 "State must answer question 1."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:63 "For any factor of eligibility, if the state indicates that paper documentation is required when a data source is not available or the information obtained from a data source is not reasonably"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:64 "compatible with the information provided by or on behalf of the individual, it must describe how the state determined that using an electronic data source was not effective, considering such"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:65 "factors as:"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:66 "Administrative costs associated with establishing and using the data match versus relying on paper documentation, and"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:67 "The impact on program integrity in terms of the potential for ineligible individuals to be approved as well as for eligible individuals to be denied coverage."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:746 "how the state determined that establishing and using an electronic data"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:747 "source was not effective, considering such factors as cost and program"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:748 "integrity in accordance with 42 CFR 435.952(c):"
+- Tier: agency guidance
+- State election: yes; the state chooses whether, before January 1, 2028, to require paper documentation for a factor of
+  eligibility when a data source is not available or the information obtained from it is not reasonably compatible with
+  the information provided by or on behalf of the individual; where it has not chosen, the supplement asks it no
+  description under question 1, and this row names no default for what the agency may ask for. From January 1, 2028 the
+  supplement says States must require documentation when the State cannot verify the information provided by the
+  individual using data, with limited exceptions it does not name, and
+  from-2028-state-must-require-documentation-whenever-reasonably-available gives the rule that governs then.
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision of CMS's verification plan supplement; eCFR amendment: an amendment of 42 CFR
+  435.952; final rule; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a person told their State may ask for paper documents whenever it likes may
+  send documents the State's data could have verified, and a person told a State may never ask for paper documents may
+  not answer a request for them, and may lose coverage. The supplement is CMS's template and instructions for the plan a
+  State submits; it names no author or date on its face, and no stored source holds a State's completed plan, Colorado's
+  among them (increment 4). Lines 60 to 67 are on its page 3 and lines 743 to 748 on its page 15, by its page markers on
+  lines 52, 79, 739 and 766; the words "in accordance with 42 CFR 435.952(c)" are on line 748, in the template, and not
+  in the instructions on page 3. The template's question opens
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:743 "If paper documentation is required
+  when a data source is not available or the", gives its condition on :744 and :745, and asks the State to :745 "briefly
+  describe". No line from 60 to 67 or 743 to 748 names a year, a date or § 435.557(b)(2); their only condition is that
+  the State indicates paper documentation is required, which is the Documentation Required column of the supplement's
+  Section A, :29 "Documentation Required: Enter YES or NO to indicate whether the State shall require documentation to
+  verify the community engagement factor of eligibility when there is no data", and they set no date limit on it.
+  Whether they reach the years before 2028, or the years from it, they do not say. The lines that do speak of years say
+  only :30 "Beginning January 1, 2028, with limited exceptions, States must require" and :31 "documentation when the
+  State cannot verify the information provided by the individual using data.". Line 748 names § 435.952(c) and no
+  paragraph of it. Lines 66 and 67 give the factors of § 435.952(c)(2)(ii) without citing it,
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:10 "considering such factors as the
+  administrative costs associated with establishing and using the data match compared with the administrative costs
+  associated with relying on paper documentation": line 66 says "versus" where the regulation says "compared with the
+  administrative costs associated with", line 67 has the regulation's words, and both say "such factors as", so the two
+  factors are examples. § 435.952(c)(2)(ii) is increment 2.6c's
+  other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective, under
+  decision record 0025, and documentation before 2028 under § 435.557(b)(2)(i) is 2.6a's
+  before-2028-state-may-require-documentation-or-accept-other-information; this row states no rule of either. These
+  lines narrow the open question "Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State
+  that requires documentation under 42 CFR 435.557(b)(2)(i)?" and do not answer it, since they name no year, no
+  § 435.557(b)(2)(i) and no paragraph of § 435.952(c); this row picks no side. How a State determined that an electronic
+  source was not effective is the State's to describe, and whether a person's documents or information verify their
+  eligibility is the agency's determination.
+
+### rights-and-consent-of-parents-transfer-to-an-eligible-student
+
+- Rule: When a student becomes an eligible student, meaning a student who has reached 18 years of age or is attending an
+  institution of postsecondary education, the rights accorded to, and consent required of, parents under 34 CFR part 99
+  transfer from the parents to the student.
+- Citation: 34 CFR 99.3, definition of eligible student, and 99.5(a)(1); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.3.xml:71 "means a student who has reached 18 years of age or is attending an institution of postsecondary education."
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.5.xml:4 "When a student becomes an eligible student, the rights accorded to, and consent required of, parents under this part transfer from the parents to the student."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 34 CFR 99.3 or 99.5
+- Note: Could go either way, so dangerous: a student told that the household member who signs their application gives
+  the permission may sign nothing, so no check that needs it runs and their enrollment may go unverified, and a student
+  told their parent must consent for them may wait for a parent's signature, where the consent is the student's to give.
+  Every applicable individual is 19 or older, docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:6 "Are age 19 or
+  older and under age 65" for the State plan, applicable-individual-under-the-state-plan, and
+  docs/domain/cms-2454-ifc/2026-11094.xml:3512 "At least 19 and under 65 years of age" for a demonstration,
+  applicable-individual-under-a-demonstration, so the consent of a parent under § 99.30(a), for a student under 18 who
+  is not attending an institution of postsecondary education, reaches no one the requirement applies to; a month in
+  which a person was under 19 is increment 2.3a's under-19-for-part-of-the-month-is-a-mandatory-exception. CMS's sample
+  applies this rule to the Clearinghouse check in
+  only-the-eligible-student-may-consent-to-a-national-student-clearinghouse-check. Whether a person is an eligible
+  student is a fact the school holds.
+
+### only-the-eligible-student-may-consent-to-a-national-student-clearinghouse-check
+
+- Rule: CMS's sample FERPA consent document says that, for the purpose of verifying compliance with the community
+  engagement (work) requirement based on enrollment in an educational program, only the eligible student can grant
+  permission to access their education records, and other members of the household cannot authorize access to an
+  eligible student's enrollment records, even if they are permitted to sign and submit the application or renewal form
+  on the eligible student's behalf; that states must obtain affirmative permission to access an individual's education
+  records, and cannot automatically opt all applicants and beneficiaries into data checks using the National Student
+  Clearinghouse and require them to take action to opt out; and that the state must receive permission from the eligible
+  student before attempting to verify compliance based on enrollment using data obtained from the National Student
+  Clearinghouse, and, for beneficiaries already enrolled, may attempt to collect consent before the individual's next
+  renewal so it can check the Clearinghouse during the ex parte process, or can seek consent via the renewal form if it
+  is unable to verify compliance with the community engagement requirement on another basis.
+- Citation: CMS Sample FERPA Consent Form and FAQs, pp. 2-4
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:36 "For the purpose of verifying compliance with the community engagement (work)"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:37 "requirement based on enrollment in an educational program, only the eligible student"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:38 "can grant permission to access their education records."
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:41 "members of the household cannot authorize access to an eligible student’s enrollment"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:42 "records, even if they are permitted to sign and submit the application or renewal form on"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:101 "meaning that states must obtain affirmative permission to access an individual’s"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:102 "states cannot automatically opt all applicants and"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:104 "beneficiaries into data checks using the National Student Clearinghouse and require the"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:105 "applicants or beneficiaries to take action to opt-out."
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:108 "The state must receive permission from the eligible student to access their education"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:109 "records prior to attempting to verify compliance with the community engagement"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:111 "States may attempt to collect consent prior to the"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:113 "during the ex parte process, or can seek consent via the renewal form if the state is"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:114 "unable to verify compliance with the community engagement requirement on another"
+- Tier: agency guidance
+- State election: yes; the state chooses whether to verify compliance based on enrollment using data from the National
+  Student Clearinghouse, and whether to collect a beneficiary's consent before their next renewal or seek it via the
+  renewal form if it cannot verify compliance on another basis; where it has not chosen, this row names no default, and
+  the document has it receive the eligible student's permission before any such check
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision or withdrawal of CMS's Sample FERPA Consent Form and FAQs, or other guidance on
+  verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a student told that the household member who signs their application gives
+  the permission may sign nothing, so no check that needs it runs and their enrollment may go unverified, and a student
+  told a check runs unless they opt out may wait for a match that may not run; a student told that no check of their
+  schooling can run without their consent may refuse a check their school's directory information might have let run,
+  and gather proof that check would have made needless. The rule it applies, that consent passes to the eligible
+  student, is rights-and-consent-of-parents-transfer-to-an-eligible-student. The FERPA document,
+  docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt, is CMS's "Sample FERPA Consent Form and
+  FAQs". The document's face names no author or date and calls itself a sample; its file's metadata names "CMCS DSG
+  NSC/VBA Program Manager" as its creator; and the site that hosts it says it is maintained by the CMCS Data and Systems
+  Group. Lines 36 to 42 are on its page 2, line 101 on page 3 and lines 104 to 114 on page 4, by its page markers on
+  lines 33, 67 and 103. The sample form says what the check obtains and what for:
+  docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:7 "permission to obtain information from
+  your education records, including your enrollment" :8 "status, the start and end dates of your enrollment, and the
+  educational institution(s) you" and :10 "This information will be used to verify whether you meet the Medicaid work".
+  The document's own definition, docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:39 "an
+  “eligible student” is a student who is 18 years of" and :40 "age or older, or who is attending a postsecondary
+  institution regardless of age.", restates § 99.3's. Its words on the opt-out default fold into this row, since they
+  rest on the same rule, that the State must have the student's own permission (:101); so do its words on people already
+  enrolled (:106 to :115), which say when the State may seek that permission. "household" is the document's word; it
+  cites no definition, and this row does not read it as the household of § 435.603(f). Every applicable individual is 19
+  or older, docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:6 "Are age 19 or older and under age 65" for the
+  State plan, applicable-individual-under-the-state-plan, and docs/domain/cms-2454-ifc/2026-11094.xml:3512 "At least 19
+  and under 65 years of age" for a demonstration, applicable-individual-under-a-demonstration, so the consent of a
+  parent under § 99.30(a), for a student under 18 who is not attending an institution of postsecondary education,
+  reaches no one the requirement applies to; a month in which a person was under 19 is increment 2.3a's
+  under-19-for-part-of-the-month-is-a-mandatory-exception. The document does not say whether a student who does not
+  consent may be asked for proof of enrollment instead. Reliable information available to the State is information
+  docs/domain/sources/federal-register/C1-2026-11094.xml:29 "to which the agency has access or should have access",
+  reliable-information-available-to-the-state-defined, and where there is none the agency must seek additional
+  information from the individual,
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, both increment 2.6a's;
+  read with them, a State with no consent and no other access to the Clearinghouse's data for a student would ask that
+  student for other information about their enrollment (a reading of 2.6a's rows, which the document does not state).
+  The stored texts do not settle whether the Clearinghouse check needs the student's consent in every case, the open
+  question "May the National Student Clearinghouse check of a student's enrollment be a disclosure of directory
+  information under 34 CFR 99.31(a)(11) and 99.37, without the student's consent?": 34 CFR 99.31(a)(11) lets a school
+  disclose information it has designated as directory information without the consent of § 99.30, under the conditions
+  of § 99.37, school-may-disclose-designated-directory-information-including-enrollment-status-without-consent, and
+  § 99.3 puts enrollment status and dates of attendance in directory information, while the document says the State must
+  have the eligible student's permission before the Clearinghouse check and says nothing of directory information.
+  Whether a given check needs the student's consent turns on facts no stored source states: whether each school
+  designated enrollment status as directory information and limited its notice to specific parties or purposes, whether
+  the student opted out, and whether the request identifies the student by a social security number or other
+  non-directory information,
+  directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn. Whether a school
+  designates enrollment status as directory information is the school's, and whether to opt out is the student's; this
+  row picks no side. Whether a person is an eligible student is a fact the school holds, and whether a consent given is
+  valid, and whether a check ran, is the agency's determination. CMS's notice of a matching program with the Department
+  of Education's Federal Student Aid, 91 FR 73601, not stored, gives another way to verify enrollment for the
+  requirement; this row speaks of the Clearinghouse alone, and the stored sources do not say what consent, if any, that
+  match needs.
+
+### consent-to-disclose-education-records-must-be-signed-dated-written-and-name-records-purpose-and-recipient
+
+- Rule: The parent or eligible student shall provide a signed and dated written consent before an educational agency or
+  institution discloses personally identifiable information from the student's education records, except as provided in
+  § 99.31. The written consent must specify the records that may be disclosed, state the purpose of the disclosure, and
+  identify the party or class of parties to whom the disclosure may be made. "Signed and dated written consent" may
+  include a record and signature in electronic form that identifies and authenticates a particular person as the source
+  of the electronic consent and indicates such person's approval of the information contained in the electronic consent.
+- Citation: 34 CFR 99.30(a), (b), (d); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.30.xml:4 "(a) The parent or eligible student shall provide a signed and dated written consent before an educational agency or institution discloses personally identifiable information from the student's education records, except as provided in § 99.31."
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.30.xml:5 "(b) The written consent must:"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.30.xml:6 "(1) Specify the records that may be disclosed;"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.30.xml:7 "(2) State the purpose of the disclosure; and"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.30.xml:8 "(3) Identify the party or class of parties to whom the disclosure may be made."
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.30.xml:12 "under this part may include a record and signature in electronic form that"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.30.xml:13 "(1) Identifies and authenticates a particular person as the source of the electronic consent; and"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.30.xml:14 "(2) Indicates such person's approval of the information contained in the electronic consent."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 34 CFR 99.30
+- Note: Could go either way, so dangerous: a student told that a household member's signature gives their consent may
+  give none of their own, so no check that needs it runs and their enrollment may go unverified, and a student told any
+  yes, however given, is enough may give one that is not signed, dated and written; a student told only a signature on
+  paper counts may not give the electronic consent their State offers. The FERPA document,
+  docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt, is CMS's "Sample FERPA Consent Form and
+  FAQs". The document's face names no author or date and calls itself a sample; its file's metadata names "CMCS DSG
+  NSC/VBA Program Manager" as its creator; and the site that hosts it says it is maintained by the CMCS Data and Systems
+  Group. The document's restatement of (a) and (b), :45 to :49, says the eligible student must give the consent and that
+  it must docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:49 "Identify to whom the disclosure
+  is being made", where (b)(3) says "the party or class of parties to whom the disclosure may be made"; the regulation's
+  words govern. Every applicable individual is 19 or older, docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:6
+  "Are age 19 or older and under age 65" for the State plan, applicable-individual-under-the-state-plan, and
+  docs/domain/cms-2454-ifc/2026-11094.xml:3512 "At least 19 and under 65 years of age" for a demonstration,
+  applicable-individual-under-a-demonstration, so the consent of a parent under § 99.30(a), for a student under 18 who
+  is not attending an institution of postsecondary education, reaches no one the requirement applies to; a month in
+  which a person was under 19 is increment 2.3a's under-19-for-part-of-the-month-is-a-mandatory-exception. The document
+  does not say whether a student who does not consent may be asked for proof of enrollment instead. Reliable information
+  available to the State is information docs/domain/sources/federal-register/C1-2026-11094.xml:29 "to which the agency
+  has access or should have access", reliable-information-available-to-the-state-defined, and where there is none the
+  agency must seek additional information from the individual,
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, both increment 2.6a's;
+  read with them, a State with no consent and no other access to the Clearinghouse's data for a student would ask that
+  student for other information about their enrollment (a reading of 2.6a's rows, which the document does not state).
+  The stored texts do not settle whether the Clearinghouse check needs the student's consent in every case, the open
+  question "May the National Student Clearinghouse check of a student's enrollment be a disclosure of directory
+  information under 34 CFR 99.31(a)(11) and 99.37, without the student's consent?": (a) itself says "except as provided
+  in § 99.31", and 34 CFR 99.31(a)(11) lets a school disclose information it has designated as directory information
+  without the consent of § 99.30, under the conditions of § 99.37,
+  school-may-disclose-designated-directory-information-including-enrollment-status-without-consent, and § 99.3 puts
+  enrollment status and dates of attendance in directory information, while the document says the State must have the
+  eligible student's permission before the Clearinghouse check and says nothing of directory information. Whether a
+  given check needs the student's consent turns on facts no stored source states: whether each school designated
+  enrollment status as directory information and limited its notice to specific parties or purposes, whether the student
+  opted out, and whether the request identifies the student by a social security number or other non-directory
+  information, directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn.
+  Whether a school designates enrollment status as directory information is the school's, and whether to opt out is the
+  student's; this row picks no side. CMS's sample adds to this rule in
+  cms-ferpa-faq-says-consent-must-say-records-pass-through-the-hub-and-be-the-students-own. Whether a consent given is
+  valid, and whether a check ran, is the agency's determination.
+
+### cms-ferpa-faq-says-consent-must-say-records-pass-through-the-hub-and-be-the-students-own
+
+- Rule: CMS's sample FERPA consent document adds that states using the Hub must include language informing the student
+  that their education records will pass through the Hub; that, generally, when capturing consent electronically, states
+  may use their existing electronic application and case management systems, provided each consenting individual is
+  authenticated as the source of their own consent, and a shared household account does not satisfy this requirement
+  when more than one eligible student must consent; that states do not have to use the sample form and may design their
+  own processes, but must ensure that consent is compliant with FERPA requirements, including that it is signed by the
+  eligible student and dated, specifies the records being disclosed, states the purpose of the disclosure, and
+  identifies to whom the disclosure is being made, including that the information will pass through the Hub (if
+  applicable) and may be included in notices or forms sent to other members of the household; and that a state
+  incorporating the consent into its application or renewal forms must include a field for the eligible student to sign
+  if they are not the individual completing and signing the form, and authenticate the eligible student if the form is
+  completed and signed electronically.
+- Citation: CMS Sample FERPA Consent Form and FAQs, pp. 2 and 4
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:50 "States using the Hub must include language informing the student that their education"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:51 "records will pass through the Hub"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:59 "Generally, when capturing consent"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:60 "electronically, states may use their existing electronic application and case"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:61 "management systems, provided each consenting individual is authenticated as the"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:62 "source of their own consent. A shared household account does not satisfy this"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:63 "requirement when more than one eligible student must consent."
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:117 "No. States have flexibility to design their own processes for obtaining consent to access"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:120 "States must ensure that"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:121 "consent is compliant with FERPA requirements, including that it:"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:122 "Is signed by the eligible student and dated;"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:125 "Identifies to whom the disclosure is being made, including that the information"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:126 "will pass through the Hub (if applicable) and may be included in notices or forms"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:129 "forms must ensure that the application or form includes a field for the eligible student to"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:130 "sign if they are not the individual completing and signing the application or form and that"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:131 "the eligible student is authenticated if the application or renewal form is being completed"
+- Tier: agency guidance
+- State election: yes; the state chooses its own process for obtaining consent, such as embedding it in its application
+  or renewal form or using a separate form, and how it affirms the individual agrees; where it has not chosen, this row
+  names no default, and the document offers its sample form, which it says the state does not have to use
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision or withdrawal of CMS's Sample FERPA Consent Form and FAQs, or other guidance on
+  verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a student told that a household member's signature, or a shared household
+  account, gives their consent may give none of their own, so no check that needs it runs and their enrollment may go
+  unverified, and a student told any yes, however given, is enough may not complete a consent their State's form needs;
+  a student told they must use one federal form may look for a form their State does not use. The FERPA document,
+  docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt, is CMS's "Sample FERPA Consent Form and
+  FAQs". The document's face names no author or date and calls itself a sample; its file's metadata names "CMCS DSG
+  NSC/VBA Program Manager" as its creator; and the site that hosts it says it is maintained by the CMCS Data and Systems
+  Group. Lines 50 to 63 are on its page 2 and lines 117 to 131 on page 4, by its page markers on lines 33, 67 and 103.
+  Folded into this row, since each restates or applies § 99.30(a), (b) or (d) for the Clearinghouse check: (:44 to :56,
+  :121 to :127), what the consent must name, its words on notices sent to other household members being
+  cms-ferpa-faq-says-school-information-goes-in-notices-to-other-household-members-only-with-permission; (:57 to :69),
+  electronic consent, which applies (d); and (:116 to :135), the sample optional and the signature field. The document's
+  example of a consent given in a state's portal, :64 to :69, has the student select "I agree" and then sign the
+  application under penalty of perjury, and :133 to :135 say a state capturing consent electronically does not need the
+  sample's signature and date lines, its authenticated electronic signature or attestation and the date recorded taking
+  their place. The document's authentication answer, :150 to :157, names 34 CFR 99.31(c), stored, on the reasonable
+  methods a disclosing school uses, and is left out as how a State's system authenticates, under decision record 0015's
+  first exception. "household" is the document's word; it cites no definition, and this row does not read it as the
+  household of § 435.603(f). The stored texts do not settle whether the Clearinghouse check needs the student's consent
+  in every case, the open question "May the National Student Clearinghouse check of a student's enrollment be a
+  disclosure of directory information under 34 CFR 99.31(a)(11) and 99.37, without the student's consent?": 34 CFR
+  99.31(a)(11) lets a school disclose information it has designated as directory information without the consent of
+  § 99.30, under the conditions of § 99.37,
+  school-may-disclose-designated-directory-information-including-enrollment-status-without-consent, and § 99.3 puts
+  enrollment status and dates of attendance in directory information, while the document says the State must have the
+  eligible student's permission before the Clearinghouse check and says nothing of directory information. Whether a
+  given check needs the student's consent turns on facts no stored source states: whether each school designated
+  enrollment status as directory information and limited its notice to specific parties or purposes, whether the student
+  opted out, and whether the request identifies the student by a social security number or other non-directory
+  information, directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn.
+  Whether a school designates enrollment status as directory information is the school's, and whether to opt out is the
+  student's; this row picks no side. Whether a consent given is valid, and whether a check ran, is the agency's
+  determination.
+
+### eligible-student-may-request-a-copy-of-education-records-disclosed-with-consent
+
+- Rule: When a disclosure is made under 34 CFR 99.30(a), with the signed and dated written consent of the parent or
+  eligible student, then if a parent or eligible student so requests, the educational agency or institution shall
+  provide him or her with a copy of the records disclosed.
+- Citation: 34 CFR 99.30(c)(1); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.30.xml:9 "(c) When a disclosure is made under paragraph (a) of this section:"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.30.xml:10 "(1) If a parent or eligible student so requests, the educational agency or institution shall provide him or her with a copy of the records disclosed; and"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 34 CFR 99.30; CMS guidance: a revision or withdrawal of CMS's Sample FERPA
+  Consent Form and FAQs, or other guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a student told they have no right to see what was disclosed may not ask for
+  it, and so may not find a wrong enrollment record before it counts against them, and a student told every disclosure
+  comes with a copy may wait for one the school need not send, such as for directory information disclosed without
+  consent under § 99.31. The right reaches a disclosure made under (a), with consent, and not one made without it under
+  § 99.31, school-may-disclose-designated-directory-information-including-enrollment-status-without-consent. (c)(2),
+  docs/domain/sources/ecfr/2026-12-10/34-cfr-99.30.xml:11 "If the parent of a student who is not an eligible student so
+  requests", is left out: it reaches only a student who is not an eligible student. The FERPA document,
+  docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt, is CMS's "Sample FERPA Consent Form and
+  FAQs". The document's face names no author or date and calls itself a sample; its file's metadata names "CMCS DSG
+  NSC/VBA Program Manager" as its creator; and the site that hosts it says it is maintained by the CMCS Data and Systems
+  Group. The document does not mention this right (a grep of it for "copy" finds nothing). It says the National Student
+  Clearinghouse discloses docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:25 "personally
+  identifiable information" on behalf of the student's educational institution(s) (:24 to :27) and calls the
+  Clearinghouse :143 "the disclosing party"; the stored sources do not say whether a student asks the school or the
+  Clearinghouse for the copy, and this row picks no side. Every applicable individual is 19 or older,
+  docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:6 "Are age 19 or older and under age 65" for the State plan,
+  applicable-individual-under-the-state-plan, and docs/domain/cms-2454-ifc/2026-11094.xml:3512 "At least 19 and under 65
+  years of age" for a demonstration, applicable-individual-under-a-demonstration, so the consent of a parent under
+  § 99.30(a), for a student under 18 who is not attending an institution of postsecondary education, reaches no one the
+  requirement applies to; a month in which a person was under 19 is increment 2.3a's
+  under-19-for-part-of-the-month-is-a-mandatory-exception. The document does not say whether a student who does not
+  consent may be asked for proof of enrollment instead. Reliable information available to the State is information
+  docs/domain/sources/federal-register/C1-2026-11094.xml:29 "to which the agency has access or should have access",
+  reliable-information-available-to-the-state-defined, and where there is none the agency must seek additional
+  information from the individual,
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, both increment 2.6a's;
+  read with them, a State with no consent and no other access to the Clearinghouse's data for a student would ask that
+  student for other information about their enrollment (a reading of 2.6a's rows, which the document does not state).
+  The stored texts do not settle whether the Clearinghouse check needs the student's consent in every case, the open
+  question "May the National Student Clearinghouse check of a student's enrollment be a disclosure of directory
+  information under 34 CFR 99.31(a)(11) and 99.37, without the student's consent?": 34 CFR
+  99.31(a)(11) lets a school disclose information it has designated as directory information without the consent of
+  § 99.30, under the conditions of § 99.37, and § 99.3 puts enrollment status and dates of attendance in directory
+  information, while the document says the State must have the eligible student's permission before the Clearinghouse
+  check and says nothing of directory information. Whether a given check needs the student's consent turns on facts no
+  stored source states: whether each school designated enrollment status as directory information and limited its notice
+  to specific parties or purposes, whether the student opted out, and whether the request identifies the student by a
+  social security number or other non-directory information,
+  directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn. Whether a school
+  designates enrollment status as directory information is the school's, and whether to opt out is the student's; this
+  row picks no side. Whether a disclosure was made with consent is a fact the school holds, and whether a consent given
+  is valid, and whether a check ran, is the agency's determination.
+
+### cms-ferpa-faq-says-a-recorded-phone-attestation-alone-is-not-consent
+
+- Rule: CMS's sample FERPA consent document says that a recorded telephonic attestation, standing alone, does not
+  satisfy the signed and dated consent requirement under 34 CFR 99.30(d); that, for applications submitted by phone,
+  consent that begins during the call must be completed through an electronic confirmation from the eligible student
+  after the call; that the electronic confirmation, not the call recording or the telephonic attestation, is the signed
+  and dated consent required under FERPA, and must identify and authenticate the eligible student as the source of the
+  consent and indicate the student's approval of the information contained in the consent; and that states select the
+  confirmation method consistent with their applicable privacy and security standards.
+- Citation: CMS Sample FERPA Consent Form and FAQs, p. 3
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:71 "A recorded telephonic attestation, standing alone, does not satisfy the signed and dated"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:72 "consent requirement under 34 CFR § 99.30(d). For applications submitted by phone,"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:73 "consent that begins during the call must be completed through an electronic"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:74 "confirmation from the eligible student after the call. The electronic confirmation, not the"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:75 "call recording or the telephonic attestation, is the signed and dated consent required"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:76 "under FERPA. The electronic confirmation must identify and authenticate the eligible"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:77 "student as the source of the consent and indicate the student’s approval of the"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:78 "States select the confirmation method consistent"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:79 "with their applicable privacy and security standards"
+- Tier: agency guidance
+- State election: yes; the state chooses the confirmation method, consistent with its applicable privacy and security
+  standards; where it has not chosen, this row names no default, and the document's example names a secure link, text
+  message, or portal task tied to the student's own account
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision or withdrawal of CMS's Sample FERPA Consent Form and FAQs, or other guidance on
+  verifying compliance under § 435.557; eCFR amendment: an amendment of 34 CFR 99.30
+- Note: Could go either way, so dangerous: a student who applied by phone, told that agreeing on the call is their
+  consent, may not complete the confirmation that follows, so no check that needs it runs and their enrollment may go
+  unverified, and a student told a phone application can never carry consent may send proof of enrollment the check
+  would have given. The FERPA document, docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt, is
+  CMS's "Sample FERPA Consent Form and FAQs". The document's face names no author or date and calls itself a sample; its
+  file's metadata names "CMCS DSG NSC/VBA Program Manager" as its creator; and the site that hosts it says it is
+  maintained by the CMCS Data and Systems Group. Lines 71 to 79 are on its page 3, by its page markers on lines 67 and
+  103. The document cites § 99.30(d), which says a signed and dated written consent
+  docs/domain/sources/ecfr/2026-12-10/34-cfr-99.30.xml:12 "may include a record and signature in electronic form that"
+  identifies and authenticates a particular person and indicates their approval (:13 and :14),
+  consent-to-disclose-education-records-must-be-signed-dated-written-and-name-records-purpose-and-recipient; (d) says
+  nothing of a telephone, so that a recorded attestation standing alone does not meet it is the document's reading, and
+  this row rests on the document alone. Its example, :82 to :87, has the state send
+  docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:84 "a secure link, text message, or portal
+  task tied to the student’s own account", the student :85 "signs in and confirms the consent", and the state keep the
+  call recording, the identity proofing record and the confirmation together as the consent record. The State's keeping
+  of records for audit, :79 to :81 and :142 to :149, is left out under decision record 0015's first exception, since it
+  cannot change whether the requirement applies to a person, whether they meet it, or what they must do. The document
+  does not say how long a student has to confirm after the call. Every applicable individual is 19 or older,
+  docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:6 "Are age 19 or older and under age 65" for the State plan,
+  applicable-individual-under-the-state-plan, and docs/domain/cms-2454-ifc/2026-11094.xml:3512 "At least 19 and under 65
+  years of age" for a demonstration, applicable-individual-under-a-demonstration, so the consent of a parent under
+  § 99.30(a), for a student under 18 who is not attending an institution of postsecondary education, reaches no one the
+  requirement applies to; a month in which a person was under 19 is increment 2.3a's
+  under-19-for-part-of-the-month-is-a-mandatory-exception. The document does not say whether a student who does not
+  consent may be asked for proof of enrollment instead. Reliable information available to the State is information
+  docs/domain/sources/federal-register/C1-2026-11094.xml:29 "to which the agency has access or should have access",
+  reliable-information-available-to-the-state-defined, and where there is none the agency must seek additional
+  information from the individual,
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, both increment 2.6a's;
+  read with them, a State with no consent and no other access to the Clearinghouse's data for a student would ask that
+  student for other information about their enrollment (a reading of 2.6a's rows, which the document does not state).
+  The stored texts do not settle whether the Clearinghouse check needs the student's consent in every case, the open
+  question "May the National Student Clearinghouse check of a student's enrollment be a disclosure of directory
+  information under 34 CFR 99.31(a)(11) and 99.37, without the student's consent?": 34 CFR
+  99.31(a)(11) lets a school disclose information it has designated as directory information without the consent of
+  § 99.30, under the conditions of § 99.37,
+  school-may-disclose-designated-directory-information-including-enrollment-status-without-consent, and § 99.3 puts
+  enrollment status and dates of attendance in directory information, while the document says the State must have the
+  eligible student's permission before the Clearinghouse check and says nothing of directory information. Whether a
+  given check needs the student's consent turns on facts no stored source states: whether each school designated
+  enrollment status as directory information and limited its notice to specific parties or purposes, whether the student
+  opted out, and whether the request identifies the student by a social security number or other non-directory
+  information, directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn.
+  Whether a school designates enrollment status as directory information is the school's, and whether to opt out is the
+  student's; this row picks no side. Whether a consent given is valid, and whether a check ran, is the agency's
+  determination.
+
+### cms-ferpa-faq-says-a-student-may-cancel-consent-for-future-checks-only
+
+- Rule: CMS's sample FERPA consent form tells the student that their permission to access their enrollment records stays
+  in effect until they cancel it, and covers future academic terms and any schools they attend; that they can cancel it
+  at any time by writing to the State Medicaid agency at an address, portal or other written method; and that cancelling
+  stops any future checks of their student status but does not undo checks that have already happened. Its FAQs say that
+  a single consent can support recurring checks of an individual's education records from the NSC until the student
+  revokes it, provided that the consent does not include language limiting the duration and is not limited to a specific
+  school or institution; that if the student later cancels it, the state's eligibility system must stop sending requests
+  to the National Student Clearinghouse for that student; and that cancellation applies to future checks only and does
+  not affect checks completed while the consent was in effect.
+- Citation: CMS Sample FERPA Consent Form and FAQs, pp. 1 and 3-5
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:18 "Your permission to access your enrollment records stays in effect until you cancel it,"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:19 "and covers future academic terms and any schools you attend. If you wish to cancel"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:20 "your permission, you can do so at any time by writing to [State Medicaid Agency] at"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:21 "[address, portal, or other written method]"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:22 "stops any future checks of your student status, but it does not undo checks that have"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:89 "A single consent can support recurring checks of an individual’s education records from"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:90 "the NSC until the student revokes it, provided that the consent does not include"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:91 "language limiting the duration and is not limited to a specific school or institution."
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:138 "if the student later cancels it, must stop sending"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:140 "requests to the National Student Clearinghouse for that student. Cancellation applies to"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:141 "future checks only. It does not affect checks completed while the consent was in effect."
+- Tier: agency guidance
+- State election: yes; the state chooses how a student cancels, which the sample form gives as writing to the State
+  Medicaid agency at an address, portal or other written method it leaves blank, and the wording of its own consent
+  form; where it has not chosen, this row names no default
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision or withdrawal of CMS's Sample FERPA Consent Form and FAQs, or other guidance on
+  verifying compliance under § 435.557; eCFR amendment: an amendment of 34 CFR 99.30
+- Note: Could go either way, so dangerous: a student who cancels, told it undoes the checks already made, may send proof
+  again for months a check already verified, and a student told their consent ends each term or at a new school may
+  consent again for nothing, or not know the State is still checking; a student told they cannot cancel may keep a
+  consent they wanted to end. The FERPA document,
+  docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt, is CMS's "Sample FERPA Consent Form and
+  FAQs". The document's face names no author or date and calls itself a sample; its file's metadata names "CMCS DSG
+  NSC/VBA Program Manager" as its creator; and the site that hosts it says it is maintained by the CMCS Data and Systems
+  Group. Lines 18 to 22 are on its page 1, lines 89 to 91 on page 3, line 138 on page 4 and lines 140 and 141 on page 5,
+  by its page markers on lines 1, 33, 67, 103 and 139. "in writing" comes from the sample form alone (:20 and :21); the
+  FAQ answer at :136 to :141 does not say how a student cancels, and a State that writes its own form (:117) may word it
+  otherwise. The form's "until you cancel it" and the FAQs' "until the student revokes it" are kept with the FAQs'
+  condition that the consent not limit its duration or name a single school. One consent for recurring checks (:18 and
+  :19, :88 to :96), folds into this row, since how long a consent lasts is what cancelling ends. The
+  FAQ's first sentence on cancelling, docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:137 "The
+  Hub does not track or store consent.", and the State's recording of the consent, :137 and :138, are left out under
+  decision record 0015's first exception, since neither can change whether the requirement applies to a person, whether
+  they meet it, or what they must do. 34 CFR 99.30 as stored says nothing of cancelling a consent (a grep for cancel,
+  revoke and rescind finds none). Every applicable individual is 19 or older,
+  docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:6 "Are age 19 or older and under age 65" for the State plan,
+  applicable-individual-under-the-state-plan, and docs/domain/cms-2454-ifc/2026-11094.xml:3512 "At least 19 and under 65
+  years of age" for a demonstration, applicable-individual-under-a-demonstration, so the consent of a parent under
+  § 99.30(a), for a student under 18 who is not attending an institution of postsecondary education, reaches no one the
+  requirement applies to; a month in which a person was under 19 is increment 2.3a's
+  under-19-for-part-of-the-month-is-a-mandatory-exception. The document does not say whether a student who does not
+  consent, or who cancels, may be asked for proof of enrollment instead. Reliable information available to the State is
+  information docs/domain/sources/federal-register/C1-2026-11094.xml:29 "to which the agency has access or should have
+  access", reliable-information-available-to-the-state-defined, and where there is none the agency must seek additional
+  information from the individual,
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, both increment 2.6a's;
+  read with them, a State with no consent and no other access to the Clearinghouse's data for a student would ask that
+  student for other information about their enrollment (a reading of 2.6a's rows, which the document does not state).
+  The stored texts do not settle whether the Clearinghouse check needs the student's consent in every case, the open
+  question "May the National Student Clearinghouse check of a student's enrollment be a disclosure of directory
+  information under 34 CFR 99.31(a)(11) and 99.37, without the student's consent?": 34 CFR
+  99.31(a)(11) lets a school disclose information it has designated as directory information without the consent of
+  § 99.30, under the conditions of § 99.37,
+  school-may-disclose-designated-directory-information-including-enrollment-status-without-consent, and § 99.3 puts
+  enrollment status and dates of attendance in directory information, while the document says the State must have the
+  eligible student's permission before the Clearinghouse check and says nothing of directory information. Whether a
+  given check needs the student's consent turns on facts no stored source states: whether each school designated
+  enrollment status as directory information and limited its notice to specific parties or purposes, whether the student
+  opted out, and whether the request identifies the student by a social security number or other non-directory
+  information, directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn.
+  Whether a school designates enrollment status as directory information is the school's, and whether to opt out is the
+  student's; this row picks no side. Whether a consent given is valid, whether it was cancelled, and whether a check
+  ran, is the agency's determination.
+
+### cms-ferpa-faq-says-school-information-goes-in-notices-to-other-household-members-only-with-permission
+
+- Rule: CMS's sample FERPA consent document says that the state must also obtain permission to include enrollment
+  information obtained from the National Student Clearinghouse in forms or notices (for example, a pre-populated renewal
+  form) before that information can be included in any form or notice that is sent to another member of the student's
+  household, such as the individual who submitted the application (if different from the student). Its sample form tells
+  the student that the State Medicaid agency may also need to include information obtained from their education records
+  in notices to them about their Medicaid eligibility, and that in some instances notices containing this information
+  may be sent to another member of their household (for example, if other members of the household applied for or are
+  enrolled in Medicaid, such as a spouse or parent, or if someone else submitted the student's application), and has the
+  student authorize the agency to include enrollment information obtained from their education records in notices about
+  their Medicaid eligibility, which they understand may be sent to another person in their household.
+- Citation: CMS Sample FERPA Consent Form and FAQs, pp. 1-2
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:52 "The state must also obtain permission to include"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:53 "enrollment information obtained from the National Student Clearinghouse in forms or"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:54 "notices (e.g., a pre-populated renewal form) before that information can be included in"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:55 "any form or notice that is sent to another member of the student’s household, such as"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:56 "the individual who submitted the application (if different from the student)."
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:12 "may also need to include information"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:13 "obtained from your education records in notices to you about your Medicaid eligibility. In"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:14 "some instances, notices containing this information may be sent to another member of"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:15 "your household (for example, if other members of your household applied for or are"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:16 "enrolled in Medicaid, such as a spouse or parent, or if someone else submitted your"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:28 "I also authorize [State Medicaid Agency] to include enrollment"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:29 "information that was obtained from my education records in notices about my Medicaid"
+- Source: docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:30 "I understand these notices may be sent to another person in my household."
+- Tier: agency guidance
+- State election: yes; the state chooses whether to include enrollment information from the National Student
+  Clearinghouse in forms or notices sent to another member of the student's household, and the document has it obtain
+  the student's permission first; where it has not chosen, this row names no default
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision or withdrawal of CMS's Sample FERPA Consent Form and FAQs, or other guidance on
+  verifying compliance under § 435.557; eCFR amendment: an amendment of 34 CFR 99.30
+- Note: Could go either way, so dangerous: a student told their school information never reaches anyone else in their
+  household may sign a consent that lets it, and a student told it always does may refuse the check, and send proof of
+  enrollment instead, to keep it from a parent or spouse. The FERPA document,
+  docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt, is CMS's "Sample FERPA Consent Form and
+  FAQs". The document's face names no author or date and calls itself a sample; its file's metadata names "CMCS DSG
+  NSC/VBA Program Manager" as its creator; and the site that hosts it says it is maintained by the CMCS Data and Systems
+  Group. Lines 12 to 30 are on its page 1 and lines 52 to 56 on page 2, by its page markers on lines 1, 33 and 67. The
+  sample form puts this authorization in the same signed paragraph as the authorization of the check (:24 to :30), and
+  the document says a State may design its own process and form (:117 to :120), whose consent identifies to whom the
+  disclosure is made, including that the information
+  docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:126 "will pass through the Hub (if
+  applicable) and may be included in notices or forms" sent to other household members (:127),
+  consent-to-disclose-education-records-must-be-signed-dated-written-and-name-records-purpose-and-recipient. The
+  document does not say what a State does where a student consents to the check and not to these notices, and this row
+  picks no side. "notices" and "forms" are the document's words; it names no notice of noncompliance, and this row does
+  not say which notices they reach. "household" is the document's word; it cites no definition, and this row does not
+  read it as the household of § 435.603(f). Every applicable individual is 19 or older,
+  docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:6 "Are age 19 or older and under age 65" for the State plan,
+  applicable-individual-under-the-state-plan, and docs/domain/cms-2454-ifc/2026-11094.xml:3512 "At least 19 and under 65
+  years of age" for a demonstration, applicable-individual-under-a-demonstration, so the consent of a parent under
+  § 99.30(a), for a student under 18 who is not attending an institution of postsecondary education, reaches no one the
+  requirement applies to; a month in which a person was under 19 is increment 2.3a's
+  under-19-for-part-of-the-month-is-a-mandatory-exception. The document does not say whether a student who does not
+  consent may be asked for proof of enrollment instead. Reliable information available to the State is information
+  docs/domain/sources/federal-register/C1-2026-11094.xml:29 "to which the agency has access or should have access",
+  reliable-information-available-to-the-state-defined, and where there is none the agency must seek additional
+  information from the individual,
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, both increment 2.6a's;
+  read with them, a State with no consent and no other access to the Clearinghouse's data for a student would ask that
+  student for other information about their enrollment (a reading of 2.6a's rows, which the document does not state).
+  The stored texts do not settle whether the Clearinghouse check needs the student's consent in every case, the open
+  question "May the National Student Clearinghouse check of a student's enrollment be a disclosure of directory
+  information under 34 CFR 99.31(a)(11) and 99.37, without the student's consent?": 34 CFR
+  99.31(a)(11) lets a school disclose information it has designated as directory information without the consent of
+  § 99.30, under the conditions of § 99.37,
+  school-may-disclose-designated-directory-information-including-enrollment-status-without-consent, and § 99.3 puts
+  enrollment status and dates of attendance in directory information, while the document says the State must have the
+  eligible student's permission before the Clearinghouse check and says nothing of directory information. Whether a
+  given check needs the student's consent turns on facts no stored source states: whether each school designated
+  enrollment status as directory information and limited its notice to specific parties or purposes, whether the student
+  opted out, and whether the request identifies the student by a social security number or other non-directory
+  information, directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn.
+  Whether a school designates enrollment status as directory information is the school's, and whether to opt out is the
+  student's; this row picks no side. Who is in a person's household for a notice, and whether a consent given is valid,
+  and whether a check ran, is the agency's determination.
+
+### school-may-disclose-designated-directory-information-including-enrollment-status-without-consent
+
+- Rule: An educational agency or institution may disclose personally identifiable information from an education record
+  of a student without the consent required by § 99.30 if the disclosure is information the educational agency or
+  institution has designated as directory information, under the conditions described in § 99.37. Directory information
+  means information contained in an education record of a student that would not generally be considered harmful or an
+  invasion of privacy if disclosed; it includes, but is not limited to, the student's name, enrollment status (for
+  example, undergraduate or graduate, full-time or part-time) and dates of attendance, among the other items the
+  definition lists, and does not include a student's social security number or, except as the definition provides,
+  student identification (ID) number.
+- Citation: 34 CFR 99.31(a)(11); 34 CFR 99.3, definition of directory information; eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.31.xml:4 "(a) An educational agency or institution may disclose personally identifiable information from an education record of a student without the consent required by § 99.30 if the disclosure meets one or more of the following conditions:"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.31.xml:59 "(11) The disclosure is information the educational agency or institution has designated as"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.31.xml:59 "under the conditions described in § 99.37."
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.3.xml:23 "means information contained in an education record of a student that would not generally be considered harmful or an invasion of privacy if disclosed."
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.3.xml:24 "(a) Directory information includes, but is not limited to, the student's name;"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.3.xml:24 "full-time or part-time); dates of attendance;"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.3.xml:25 "(b) Directory information does not include a student's"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.3.xml:26 "(1) Social security number; or"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.3.xml:27 "(2) Student identification (ID) number, except as provided in paragraph (c) of this definition."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 34 CFR 99.3, 99.31 or 99.37; CMS guidance: a revision or withdrawal of CMS's
+  Sample FERPA Consent Form and FAQs, or other guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a student told their enrollment status can always be disclosed without them
+  may give no consent the Clearinghouse check needs, so it does not run and their enrollment may go unverified, and a
+  student told no school record of theirs can be disclosed without their consent may refuse a check their school's
+  directory information might have let run, and gather proof that check would have made needless. Line 24 prints
+  "enrollment status (" with "e.g.," in italic markup before "undergraduate or graduate, full-time or part-time)";
+  "e.g." is given as "for example". Dates of attendance means docs/domain/sources/ecfr/2026-12-10/34-cfr-99.3.xml:19
+  "the period of time during which a student attends or attended an educational agency or institution", and (b) of that
+  definition, :20, leaves out specific daily records of attendance. The directory information definition's (c), :28 to
+  :30, puts in it a student ID number, user ID or other unique identifier only if it cannot be used to gain access to
+  education records except with one or more factors that authenticate the user's identity, and is named for (b)(2)'s
+  exception and not rowed. The paragraph says "may disclose", and
+  docs/domain/sources/ecfr/2026-12-10/34-cfr-99.31.xml:78 "Paragraphs (a) and (b) of this section do
+  not require an educational agency or institution or any other party to disclose education records or information from
+  education records to any party except for parties under paragraph (a)(12) of this section."; (a)(12), :60, is a
+  disclosure "to the parent of a student who is not an eligible student or to the student", neither of them the State.
+  The conditions of § 99.37 are
+  directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn. The FERPA
+  document, docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt, is CMS's "Sample FERPA Consent
+  Form and FAQs". The document's face names no author or date and calls itself a sample; its file's metadata names "CMCS
+  DSG NSC/VBA Program Manager" as its creator; and the site that hosts it says it is maintained by the CMCS Data and
+  Systems Group. The document says the State must have the eligible student's permission before the Clearinghouse check,
+  docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt:108 "The state must receive permission from
+  the eligible student to access their education",
+  only-the-eligible-student-may-consent-to-a-national-student-clearinghouse-check, and it does not speak of directory
+  information (a grep of it for "directory" finds nothing). The stored texts do not settle whether the Clearinghouse
+  check needs the student's consent in every case, the open question "May the National Student Clearinghouse check of a
+  student's enrollment be a disclosure of directory information under 34 CFR 99.31(a)(11) and 99.37, without the
+  student's consent?": whether a given check needs it turns on facts no stored source
+  states: whether each school designated enrollment status as directory information and limited its notice to specific
+  parties or purposes, whether the student opted out, and whether the request identifies the student by a social
+  security number or other non-directory information. Whether a school designates enrollment status as directory
+  information is the school's, and whether to opt out is the student's; this row picks no side. State election is no:
+  the designation is the school's, under § 99.37, and not a choice of the State's Medicaid agency. Every applicable
+  individual is 19 or older, docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:6 "Are age 19 or older and under age
+  65" for the State plan, applicable-individual-under-the-state-plan, and docs/domain/cms-2454-ifc/2026-11094.xml:3512
+  "At least 19 and under 65 years of age" for a demonstration, applicable-individual-under-a-demonstration, so the
+  consent of a parent under § 99.30(a), for a student under 18 who is not attending an institution of postsecondary
+  education, reaches no one the requirement applies to; a month in which a person was under 19 is increment 2.3a's
+  under-19-for-part-of-the-month-is-a-mandatory-exception. The document does not say whether a student who does not
+  consent may be asked for proof of enrollment instead. Reliable information available to the State is information
+  docs/domain/sources/federal-register/C1-2026-11094.xml:29 "to which the agency has access or should have access",
+  reliable-information-available-to-the-state-defined, and where there is none the agency must seek additional
+  information from the individual,
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, both increment 2.6a's;
+  read with them, a State with no consent and no other access to the Clearinghouse's data for a student would ask that
+  student for other information about their enrollment (a reading of 2.6a's rows, which the document does not state).
+  What a school designated, and whether a student opted out, are facts the school holds, and whether a consent given is
+  valid, and whether a check ran, is the agency's determination.
+
+### directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn
+
+- Rule: An educational agency or institution may disclose directory information if it has given public notice to parents
+  of students in attendance and eligible students in attendance at the agency or institution of the types of personally
+  identifiable information it has designated as directory information; of a parent's or eligible student's right to
+  refuse to let it designate any or all of those types of information about the student as directory information; and of
+  the period of time within which a parent or eligible student has to notify it in writing that he or she does not want
+  any or all of those types of information designated as directory information. It may disclose directory information
+  about former students without complying with those notice and opt out conditions, but must continue to honor any valid
+  request to opt out made while a student was in attendance unless the student rescinds the opt out request. In its
+  public notice it may specify that disclosure of directory information will be limited to specific parties, for
+  specific purposes, or both, and if it does, it must limit its directory information disclosures to those specified in
+  the notice. It may not disclose or confirm directory information without meeting the written consent requirements in
+  § 99.30 if a student's social security number or other non-directory information is used alone or combined with other
+  data elements to identify or help identify the student or the student's records.
+- Citation: 34 CFR 99.37(a), (b), (d), (e); eCFR 2026-12-10
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.37.xml:4 "(a) An educational agency or institution may disclose directory information if it has given public notice to parents of students in attendance and eligible students in attendance at the agency or institution of:"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.37.xml:5 "(1) The types of personally identifiable information that the agency or institution has designated as directory information;"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.37.xml:6 "(2) A parent's or eligible student's right to refuse to let the agency or institution designate any or all of those types of information about the student as directory information; and"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.37.xml:7 "(3) The period of time within which a parent or eligible student has to notify the agency or institution in writing that he or she does not want any or all of those types of information about the student designated as directory information."
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.37.xml:8 "(b) An educational agency or institution may disclose directory information about former students without complying with the notice and opt out conditions in paragraph (a) of this section."
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.37.xml:8 "However, the agency or institution must continue to honor any valid request to opt out of the disclosure of directory information made while a student was in attendance unless the student rescinds the opt out request."
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.37.xml:12 "may specify that disclosure of directory information will be limited to specific parties, for specific purposes, or both."
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.37.xml:12 "the educational agency or institution must limit its directory information disclosures to those specified in its public notice"
+- Source: docs/domain/sources/ecfr/2026-12-10/34-cfr-99.37.xml:13 "(e) An educational agency or institution may not disclose or confirm directory information without meeting the written consent requirements in § 99.30 if a student's social security number or other non-directory information is used alone or combined with other data elements to identify or help identify the student or the student's records."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 34 CFR 99.3, 99.31 or 99.37; CMS guidance: a revision or withdrawal of CMS's
+  Sample FERPA Consent Form and FAQs, or other guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a student told their enrollment can be confirmed to the State whatever they
+  did may give no consent a check needs, so their enrollment may go unverified, and a student told an opt-out they made
+  at school keeps every check from running may refuse to send proof, or a consent, the State then needs; a student told
+  no school may ever confirm their enrollment without them may gather proof the check would have given. (c),
+  docs/domain/sources/ecfr/2026-12-10/34-cfr-99.37.xml:9 to :11, under which the right to opt out does not prevent a
+  school's disclosure of a student's name, identifier or institutional email address in a class, or a student ID card or
+  badge, is left out under decision record 0015's first exception, since it cannot change whether the requirement
+  applies to a person, whether they meet it, or what they must do. Directory information, and the paragraph of
+  § 99.31(a)(11) that these conditions govern, are
+  school-may-disclose-designated-directory-information-including-enrollment-status-without-consent. (b) reaches a former
+  student, such as one who has left school and is checked for a month they were enrolled (a reading). The FERPA
+  document, docs/domain/sources/cms/sample-ferpa-consent-form-and-faqs-2026-11-12.txt, is CMS's "Sample FERPA Consent
+  Form and FAQs". The document's face names no author or date and calls itself a sample; its file's metadata names "CMCS
+  DSG NSC/VBA Program Manager" as its creator; and the site that hosts it says it is maintained by the CMCS Data and
+  Systems Group. The document says the State must have the eligible student's permission before the Clearinghouse check,
+  only-the-eligible-student-may-consent-to-a-national-student-clearinghouse-check, and it does not speak of directory
+  information, of a school's public notice or of an opt-out at school. The stored texts do not settle whether the
+  Clearinghouse check needs the student's consent in every case, the open question "May the National Student
+  Clearinghouse check of a student's enrollment be a disclosure of directory information under 34 CFR 99.31(a)(11) and
+  99.37, without the student's consent?": whether a given check needs it turns on facts no stored
+  source states: whether each school designated enrollment status as directory information and limited its notice to
+  specific parties or purposes, under (a) and (d), whether the student opted out, under (a)(2), and whether the request
+  identifies the student by a social security number or other non-directory information, under (e). What a State's
+  request through the Hub to the Clearinghouse carries to identify a student no stored source says. Whether a school
+  designates enrollment status as directory information is the school's, and whether to opt out is the student's; this
+  row picks no side. State election is no: the notice and its limits are the school's, and not a choice of the State's
+  Medicaid agency. Every applicable individual is 19 or older, docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:6
+  "Are age 19 or older and under age 65" for the State plan, applicable-individual-under-the-state-plan, and
+  docs/domain/cms-2454-ifc/2026-11094.xml:3512 "At least 19 and under 65 years of age" for a demonstration,
+  applicable-individual-under-a-demonstration, so the consent of a parent under § 99.30(a), for a student under 18 who
+  is not attending an institution of postsecondary education, reaches no one the requirement applies to; a month in
+  which a person was under 19 is increment 2.3a's under-19-for-part-of-the-month-is-a-mandatory-exception. The document
+  does not say whether a student who does not consent may be asked for proof of enrollment instead. Reliable information
+  available to the State is information docs/domain/sources/federal-register/C1-2026-11094.xml:29 "to which the agency
+  has access or should have access", reliable-information-available-to-the-state-defined, and where there is none the
+  agency must seek additional information from the individual,
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, both increment 2.6a's;
+  read with them, a State with no consent and no other access to the Clearinghouse's data for a student would ask that
+  student for other information about their enrollment (a reading of 2.6a's rows, which the document does not state).
+  What a school's notice said, and whether a student opted out, are facts the school holds, and whether a consent given
+  is valid, and whether a check ran, is the agency's determination.
+
+### state-may-not-use-an-mco-pihp-pahp-or-other-contractor-to-determine-compliance-unless-not-one-and-not-tied-to-one
+
+- Rule: A State may not use an MCO, PIHP, PAHP, or other contractor to determine beneficiary compliance with the
+  community engagement requirement in 42 CFR part 435, subpart F, unless the entity is not, and has no direct or
+  indirect financial relationship with, an MCO, PIHP, or PAHP that is responsible for providing or arranging for covered
+  services for individuals enrolled with it under its contract with the State.
+- Citation: 42 CFR 438.58(b); 91 FR 33482
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4339 "(b) A State may not use an MCO, PIHP, PAHP, or other contractor to determine beneficiary compliance with the community engagement requirement in part 435, subpart F of this subchapter, unless the entity is not, and has no direct or indirect financial relationship with, an MCO, PIHP, or PAHP that is responsible for providing or arranging for covered services for individuals enrolled with it under its contract with the State."
+- Tier: regulation
+- State election: yes; the state chooses whom it uses to determine beneficiary compliance, within this paragraph's bar;
+  where it has not chosen, this row names no default
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment: an amendment of 42 CFR 438.58; statute amendment: an amendment
+  of Public Law 119-21 section 71119(c); CMS guidance: further guidance on the role managed care plans can play, which
+  CMS's bulletin of 2025-12-08 says CMS expects to issue
+- Note: Could go either way, so dangerous: a person told their managed care plan may decide whether they met the
+  requirement may take the plan's word for the agency's, and not answer the agency or ask it for a hearing, and lose
+  coverage, and a person told that no contractor of any kind may take part may ignore a request or a letter from one
+  their State may lawfully use, and lose coverage. The "unless" clause is kept whole, in the sentence of the bar it
+  limits: an entity that is itself an MCO, PIHP or PAHP responsible for providing or arranging for covered services for
+  individuals enrolled with it under its contract with the State does not come within the exception whatever its
+  relationships, and an entity that is not one comes within it only if it also has no direct or indirect financial
+  relationship with one (a reading of "is not, and has no"). § 438.58 is cited from the rule's printing of the section
+  whole, docs/domain/cms-2454-ifc/2026-11094.xml:4330 "16. Section 438.58 is revised to read as follows:", with no eCFR
+  copy; its paragraph (a), :4335, on safeguards for State officers and employees who handle the contracts, is left out
+  under decision record 0015's first exception. "Part 435, subpart F" is where §§ 435.550 to 435.563 sit,
+  docs/domain/cms-2454-ifc/2026-11094.xml:355 "we are adding regulations to Subpart F of part 435", rowed in this
+  corpus's other topics. The paragraph uses MCO, PIHP and PAHP without "as defined in"; the preamble's footnote 114 says
+  :2311 "means a managed care organization (MCO), prepaid inpatient health plan (PIHP), or prepaid ambulatory health
+  plan (PAHP), as defined in" § 438.2. The stored § 438.2 defines an MCO as an entity that
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-438.2.xml:31 "has, or is seeking to qualify for, a comprehensive risk
+  contract under this part", and a PIHP and a PAHP each as an entity that :49 "Provides services to enrollees under
+  contract with the State, and on the basis of capitation payments, or other payment arrangements that do not use State
+  plan payment rates." and :51 "Does not have a comprehensive risk contract.", the PIHP one that :50 "Provides, arranges
+  for, or otherwise has responsibility for the provision of any inpatient hospital or institutional services for its
+  enrollees; and" and the PAHP one that :46 "Does not provide or arrange for, and is not otherwise responsible for the
+  provision of any inpatient hospital or institutional services for its enrollees; and", with :45 the same words as :49;
+  they are cited under decision record 0015's second exception, since whether an entity is one of the three is the
+  agency's determination, made on the State's contract with it. § 438.2 also defines a primary care case manager (PCCM)
+  and a primary care case management entity (PCCM entity), docs/domain/sources/ecfr/2026-12-10/42-cfr-438.2.xml:56
+  "means an organization that provides any of the following functions, in addition to primary care case management
+  services, for the State", and names an enrollee of either, :19 "is currently enrolled in an MCO, PIHP, PAHP, PCCM, or
+  PCCM entity"; § 438.58(b) names only an MCO, PIHP or PAHP, so a PCCM entity comes within its words as an other
+  contractor (a reading), and whether a person's plan is one of the three is the agency's determination. "Other
+  contractor", "covered services" and "direct or indirect financial relationship" are defined nowhere stored, and the
+  stored sources do not say what makes a financial relationship indirect, the open question "What makes a contractor's
+  financial relationship with an MCO, PIHP or PAHP indirect under 42 CFR 438.58(b)?". A grep of the stored sources and
+  the rule for "indirect financial" finds the phrase where the bar is restated and once more, in
+  § 440.170(a)(4)(ii)(A)(2) on transportation brokers, docs/domain/sources/ecfr/2026-11-12/42-cfr-440.170.xml:19 "that
+  has a direct or indirect financial relationship with the transportation provider", whose (A)(1) gives a broker's
+  financial relationship :18 "as defined at" § 411.354(a), not stored; § 438.58(b) looks to neither, and this row gives
+  its words no meaning beyond their own. The paragraph implements Public Law 119-21 § 71119(c),
+  docs/domain/cms-2454-ifc/2026-11094.xml:2353 "To implement this prohibition, we are amending" § 438.58. The stored
+  statute, increment 3's, reads docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15936 "Interest.--A State shall
+  not use a Medicaid managed care entity or other" :15937 "specified entity (as such terms are defined in section
+  1903(m)(9)(D))," :15938 "or other contractor to determine beneficiary compliance under such" :15939 "section unless
+  the contractor has no direct or indirect financial" :15940 "relationship with any Medicaid managed care entity or
+  other specified" :15941 "entity that is responsible for providing or arranging for coverage of" :15942 "medical
+  assistance for individuals enrolled with the entity pursuant to" :15943 "a contract with such State.", quoted under
+  decision record 0015's third exception and not rowed here. Section 1903(m)(9)(D) of the Act, on which the statute's
+  terms rest and which the preamble's footnote 118 names, docs/domain/cms-2454-ifc/2026-11094.xml:2358 "Section
+  1903(m)(9)(D) of the Act.", is not stored. The stored sources do not say whether the regulation's MCO, PIHP and PAHP
+  reach every entity the statute's Medicaid managed care entity or other specified entity reaches, and this row picks no
+  side; storing section 1903(m)(9)(D) and reading it against the regulation's terms is left to increment 3, which stores
+  the statute, as the plan's 2.6b section says; the Rule gives the regulation's words, whose exception says "the entity
+  is not, and" where the statute's says "the contractor". The preamble's paragraph on the amendment, :2350 to :2353,
+  folds into this row: it restates the paragraph, with :2353 "of this title" for its "of this subchapter", and adds
+  :2353 "This provision is consistent with conflict-of-interest protections applied to enrollment brokers and their
+  subcontractors as specified at" § 438.810(b)(2)(i), not stored and named under decision record 0015's first exception,
+  and that CMS believes the prohibition :2353 "an important safeguard to prevent program integrity concerns in the
+  implementation of the community engagement requirement."; none of it adds a condition. Its last sentence, on § 431.10,
+  is medicaid-agency-may-delegate-eligibility-determinations-only-to-a-government-agency-with-merit-personnel-standards;
+  the preamble does not say how that paragraph and this one's "unless" sit together, the open question "May a State use
+  a contractor that is not, and has no direct or indirect financial relationship with, an MCO, PIHP or PAHP to determine
+  compliance with the community engagement requirement, given 42 CFR 431.10(c)(2)?", and this row picks no side. CMS's
+  IFC overview deck and its bulletin of 2025-12-08 restate the bar in fewer words,
+  cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans, and the regulation's
+  words govern (the skill's Precedence). docs/domain/cms-2454-ifc/what-matters-most.md section 11, "Scope, and hard
+  limits on States", said, as its dated correction keeps, "a State may not use an MCO or contractor to determine
+  compliance unless that entity has no
+  financial relationship with an MCO serving its enrollees.", which leaves out PIHPs and PAHPs, "direct or indirect",
+  "the entity is not, and" and "responsible for providing or arranging for covered services for individuals enrolled
+  with it under its contract with the State". Line 4339 is on 91 FR 33482, after the page marker on line 4336, and lines
+  2350 to 2353 on 33423, after the marker on line 2337. Whether an entity is an MCO, PIHP or PAHP, whether a contractor
+  has a direct or indirect financial relationship with one, and whether a person complies with the requirement, are the
+  agency's determination.
+
+### medicaid-agency-may-delegate-eligibility-determinations-only-to-a-government-agency-with-merit-personnel-standards
+
+- Rule: The Medicaid agency may delegate authority to make eligibility determinations or to conduct fair hearings under
+  42 CFR 431.10 only to a government agency which maintains personnel standards on a merit basis.
+- Citation: 42 CFR 431.10(c)(2); eCFR 2026-12-07
+- Source: docs/domain/sources/ecfr/2026-12-07/42-cfr-431.10.xml:25 "(2) The Medicaid agency may delegate authority to make eligibility determinations or to conduct fair hearings under this section only to a government agency which maintains personnel standards on a merit basis."
+- Tier: regulation
+- State election: yes; the state chooses whether to delegate authority to make eligibility determinations or to conduct
+  fair hearings, and to which government agency that maintains personnel standards on a merit basis; where it has not
+  chosen, this row names no default, and 42 CFR 431.10(b)(3) makes the single State agency responsible for determining
+  eligibility and for fair hearings
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment: an amendment of 42 CFR 431.10; final rule
+- Note: Could go either way, so dangerous: a person told any contractor may decide their eligibility may take a private
+  company's finding for the agency's and not ask the agency for a hearing, and lose coverage, and a person told only the
+  Medicaid agency itself may ever decide it may ignore a determination by a government agency the State lawfully
+  delegated to, and lose coverage. Paragraph (c)(1) opens docs/domain/sources/ecfr/2026-12-07/42-cfr-431.10.xml:16 "(1)
+  Subject to the requirement in paragraph (c)(2) of this section, the Medicaid agency" and lists at :17 to :22 the
+  agencies to which the approved state plan may delegate authority to determine eligibility, among them :22 "The
+  Exchange."; its (c)(1)(ii), on fair hearings delegated to an Exchange, is increment 3's and is named in
+  hearing-before-agency-instead-of-exchange, in the topic on notices and fair hearings. (b)(3), :15 "The single State
+  agency is responsible for determining eligibility for all individuals applying for or receiving benefits in accordance
+  with regulations in part 435 of this chapter", is cited for the State election and not rowed here. The preamble's
+  reminder folds into this row: docs/domain/cms-2454-ifc/2026-11094.xml:2353 "Additionally, we remind States that under
+  sections 1902(a)(4) and (a)(5) of the Act and implementing regulations in" § 431.10 :2353 "determining Medicaid
+  eligibility may be delegated only to governmental agencies that maintain personnel standards on a merit basis."
+  restates this paragraph for eligibility, leaving out fair hearings, and adds no condition. Sections 1902(a)(4) and
+  (a)(5) of the Act, which the section says it implements, docs/domain/sources/ecfr/2026-12-07/42-cfr-431.10.xml:4 "This
+  section implements section 1902(a)(4) and (5) of the Act.", are increment 3's statute, named and not rowed here. The
+  preamble sets the reminder at the end of its paragraph on § 438.58(b),
+  state-may-not-use-an-mco-pihp-pahp-or-other-contractor-to-determine-compliance-unless-not-one-and-not-tied-to-one,
+  whose "unless" clause, read alone, does not bar an entity that is not, and has no direct or indirect financial
+  relationship with, an MCO, PIHP or PAHP from determining compliance, while this paragraph lets eligibility
+  determinations be delegated only to a government agency with merit personnel standards. The preamble does not say how
+  the two sit together, and the stored sources do not say whether determining a person's compliance with the community
+  engagement requirement is making an eligibility determination under this paragraph, the open question "May a State use
+  a contractor that is not, and has no direct or indirect financial relationship with, an MCO, PIHP or PAHP to determine
+  compliance with the community engagement requirement, given 42 CFR 431.10(c)(2)?"; this row picks no side. The
+  section is stored as eCFR served it for 2026-12-07, its source note :38 "[44 FR 17930, Mar. 23, 1979, as amended at 77
+  FR 17202, Mar. 23, 2012; 78 FR 42300, July 15, 2013; 89 FR 22865, Apr. 2, 2024]". Whether a body is a government
+  agency that maintains personnel standards on a merit basis, and whether the Medicaid agency has delegated to it, are
+  facts the State holds, and whether a person is eligible is the agency's determination.
+
+### preamble-says-states-may-use-managed-care-plans-to-educate-enrollees-share-data-and-refer-to-work-programs
+
+- Rule: The preamble says States may elect to utilize their managed care plans to provide or enhance certain activities
+  that leverage their plans' relationship with their enrollees. For example, States could use their managed care plans
+  to conduct outreach and educate Medicaid managed care enrollees on the community engagement requirement, or to share
+  data they possess about enrollees with the State to inform States' determination of the applicability of the community
+  engagement requirement to specific enrollees; CMS believes data sharing will be particularly critical for ensuring
+  that States have the most current information on enrollees' circumstances, such as medically frail status or drug
+  addiction or alcoholic treatment and rehabilitation program participation. States can also allow managed care plans to
+  refer or provide Medicaid managed care enrollees with additional services and assistance, although many such services
+  and assistance (including all the examples that follow in this row) cannot be considered in the development of
+  capitation rates: for example, managed care plans could refer managed care enrollees to work programs sponsored by
+  States or Federal government agencies that are administered at American Job Centers, and could provide education on
+  work program appointment preparation and document collection and establish feedback loops with work programs to enable
+  managed care plans to follow up with enrollees.
+- Citation: Preamble, section II.M; 91 FR 33422
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2322 "States may elect to utilize their managed care plans to provide or enhance certain activities that leverage their plans"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2322 "For example, States could use their managed care plans to conduct outreach and educate Medicaid managed care enrollees on the community engagement requirement or to share data they possess about enrollees with the State to inform States"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2322 "determination of the applicability of the community engagement requirement to specific enrollees."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2322 "We believe data sharing will be particularly critical for ensuring that States have the most current information on enrollees"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2322 "circumstances such as medically frail status or drug addiction or alcoholic treatment and rehabilitation program participation."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2324 "States can also allow managed care plans to refer or provide Medicaid managed care enrollees with additional services and assistance, although many such services and assistance (including all the examples included in this paragraph) cannot be considered in the development of capitation rates."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2324 "For example, managed care plans could refer managed care enrollees to work programs sponsored by States or Federal government agencies that are administered at American Job Centers."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2324 "For example, managed care plans could provide education on work program appointment preparation and document collection, establish feedback loops with work programs to enable managed care plans to follow up with enrollees."
+- Tier: preamble
+- State election: yes; the state chooses whether to use its managed care plans for any of these activities, under its
+  contracts with them; where it has not chosen, this row names no default
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: further guidance on the role managed care plans can play, which
+  CMS's bulletin of 2025-12-08 says CMS expects to issue
+- Note: Could go either way, so dangerous: a person told their plan will pass what it holds on their medical frailty or
+  treatment to the State may send their agency nothing on it, where their State does not use its plans so or the plan
+  holds nothing, and lose coverage, and a person who takes a plan's outreach for the agency's request may answer the
+  plan and not the agency; a person told their plan has no part may gather records the State would have had from the
+  plan. The paragraph says "may elect" and "For example", and names no activity a State must use its plans for. "Managed
+  care plan" is the preamble's term for an MCO, PIHP or PAHP, footnote 114, docs/domain/cms-2454-ifc/2026-11094.xml:2311
+  "means a managed care organization (MCO), prepaid inpatient health plan (PIHP), or prepaid ambulatory health plan
+  (PAHP), as defined in" § 438.2, and it is not the State's verification plan. "(including all the examples included in
+  this paragraph)" is given as "(including all the examples that follow in this row)", since the examples after it in
+  the Rule are that paragraph's, at :2324, and the outreach and data sharing before it are the paragraph at :2322. The
+  paragraph opens :2322 "As discussed in section II.L. of this IFC", whose outreach through plans under § 435.561(e)(2)
+  is increment 2.8's. Folded into this row, each since it rests on the same election and adds no rule a person meets:
+  the next paragraph, :2324, whose referral and help with documents the Rule carries, and whose :2324 "Generally,
+  Medicaid-covered employment services are not work programs that meet this definition." is carried from line 482 by
+  provider-run-programs-and-medicaid-supported-employment-are-not-work-programs, named and not rowed again; its words on
+  value-added services and the medical loss ratio and footnote 116, :2331 "42 CFR 438.8(e)(2)(i)(A).", not stored, are
+  plan finance, left out under decision record 0015's first exception. The paragraph after it, :2334 "We encourage
+  managed care plans to collaborate with States to determine what role they could play to support States" and :2334 "At
+  a minimum, managed care plans should ensure that any activities or services that they implement related to community
+  engagement are consistent with and promote work programs that comply with our definition at" § 435.552(b), a "should"
+  addressed to plans; the work programs it names are rowed in the topic on work, from work-program-at-least-80-hours on.
+  CMS's IFC overview deck, slide 47, docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:717 "States may
+  elect to utilize their managed care plans" :720 "For example, States may use managed care plans to:" :721 "Conduct
+  outreach and educate enrollees," :722 "Share data (e.g., related to medical frailty status)" :723 "to inform States’
+  determinations, or" :724 "Refer enrollees to work programs.", says the same in fewer words, at a lower tier. CMS's FAQ
+  94396, docs/domain/sources/cms/faq-94396-2026-12-18.html:1900 "May Medicaid managed care plans conduct outreach to
+  their enrollees regarding the Medicaid eligibility renewal process?", dated :1870 "2015-01-16T12:00:00Z", before the
+  requirement, answers that :1866 "it depends on the Medicaid managed care plan's contract with the state Medicaid
+  agency", that :1866 "So long as information and outreach about the eligibility renewal process is neither directed to
+  beneficiaries who are not enrolled with that Medicaid managed care plan", nor intended to influence the beneficiary's
+  choice of plan, the activity is not within the scope of § 438.104, that :1866 "Materials and information that purely
+  educate an enrollee of that Medicaid managed care plan on the importance of completing the State's Medicaid
+  eligibility renewal process in a timely fashion would not meet the federal definition of marketing." and that plans
+  :1866 "should consult their contracts and the state Medicaid agency to ascertain if other provisions exist that may
+  prohibit or limit such activity."; it speaks of renewal, not of the requirement, and says such outreach to a plan's
+  own enrollees turns on the contract, as this row's State election does; § 438.104, on marketing, is not stored and is
+  named under decision record 0015's first exception. Increment 2.2's documents-state-may-seek-for-frailty names managed
+  care plan care management information among the documents a State may seek, which is consistent with this row. Lines
+  2322, 2324 and 2334 are on 91 FR 33422, after the page marker on line 2294. Whether a State uses its plans for any of
+  this, and what its contracts with them allow, are facts the State holds; whether data a plan shares are reliable
+  information, and whether a person is medically frail or otherwise excluded, are the agency's determination.
+
+### preamble-says-states-cannot-delegate-to-plans-tracking-unrelated-to-covered-services-or-formal-notifications
+
+- Rule: The preamble says that, while partnering with managed care plans to enhance a State's implementation of the
+  community engagement requirement may be an effective mechanism, certain Federal requirements (including § 438.5(e))
+  limit what can be included in the non-benefit component of capitation rates; when costs for administrative activities
+  are included within a capitation payment, expenditures are matched at the Federal Medical Assistance Percentage
+  (FMAP), which is typically higher than the Federal match rate for State administrative activities in support of the
+  State plan. States cannot delegate activities to managed care plans that are unrelated to the provision of
+  Medicaid-covered services, in accordance with the contract established between the State and managed care plan that is
+  reviewed and approved by CMS under § 438.3(a), or other activities that would be unreasonable to include in capitation
+  rates that are eligible for FMAP. For example, States cannot delegate activities to conduct tracking or information
+  gathering that are not related to the provision of Medicaid-covered services, such as the collection of information on
+  work, community service, or education activities. States would also not be able to use their managed care plans to
+  issue formal notifications to Medicaid beneficiaries regarding noncompliance with the community engagement
+  requirement.
+- Citation: Preamble, section II.M; 91 FR 33422-33423
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2336 "While partnering with managed care plans to enhance a State"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2338 "implementation of the community engagement requirement may be an effective mechanism, certain Federal requirements (including"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2338 "limit what can be included in the non-benefit component of capitation rates. When costs for administrative activities are included within a capitation payment, expenditures are matched at the Federal Medical Assistance Percentage (FMAP),"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2341 "which is typically higher than the Federal match rate for State administrative activities in support of the State plan."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2341 "States cannot delegate activities to managed care plans that are unrelated to the provision of Medicaid-covered services, in accordance with the contract established between the State and managed care plan that is reviewed and approved by CMS under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2341 "or other activities that would be unreasonable to include in capitation rates that are eligible for FMAP."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2341 "For example, States cannot delegate activities to conduct tracking or information gathering that are not related to the provision of Medicaid-covered services, such as the collection of information on work, community service, or education activities."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2341 "States would also not be able to use their managed care plans to issue formal notifications to Medicaid beneficiaries regarding noncompliance with the community engagement requirement."
+- Tier: preamble
+- State election: yes; the state chooses which activities, if any, it delegates to its managed care plans, within these
+  limits; where it has not chosen, this row names no default
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: further guidance on the role managed care plans can play, which
+  CMS's bulletin of 2025-12-08 says CMS expects to issue
+- Note: Could go either way, so dangerous: a person told their plan can never ask them anything about the requirement
+  may ignore outreach or help their State lawfully gives through it, and lose coverage, and a person told their plan may
+  collect their hours may send them to the plan and not the agency, which then has nothing from them, and lose coverage.
+  The bar is kept with its ground and its words of scope: it reaches activities unrelated to the provision of
+  Medicaid-covered services, under the contract § 438.3(a) has CMS review, or that would be unreasonable to include in
+  capitation rates eligible for FMAP, and its tracking sentence is an example, "For example", of activities "not related
+  to the provision of Medicaid-covered services". It speaks of managed care plans, the preamble's term for an MCO, PIHP
+  or PAHP, docs/domain/cms-2454-ifc/2026-11094.xml:2311 "means a managed care organization (MCO), prepaid inpatient
+  health plan (PIHP), or prepaid ambulatory health plan (PAHP), as defined in" § 438.2, and not of every contractor.
+  §§ 438.3(a), 438.4 and 438.5(e) and footnote 117's :2346 "42 CFR 438.812." are capitation rules, not stored, named
+  under decision record 0015's first exception; the paragraph's last sentence, :2341 "States and their actuaries must
+  ensure that any costs associated with the non-benefit component of a capitation rate complies with all Federal
+  requirements, including" §§ 438.4 and 438.5, is left out with them. The sentence on formal notifications folds into
+  this row: it comes after the example, in the same paragraph, with "also", and the paragraph gives it no ground of its
+  own (a reading). The paragraph does not name § 435.558, and whether its formal notifications regarding noncompliance
+  are the notice of noncompliance of send-notice-of-noncompliance it does not say. CMS's IFC overview deck, slide 47,
+  folds into this row at a lower tier: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:725 "States cannot
+  delegate activities to managed care" :726 "plans that are unrelated to the provision of" :727 "Medicaid-covered
+  services in accordance with the" :728 "contract or that would be unreasonable to include in" :729 "capitation rates."
+  and :730 "For example, States cannot delegate activities to:" :731 "Conduct tracking or collect information on work,"
+  :732 "community service, or education activities, or" :733 "Issue formal notifications to Medicaid" :734
+  "beneficiaries regarding noncompliance."; its example does not repeat "that are not related to the provision of
+  Medicaid-covered services", and read under its lead it says what the preamble's does (a reading). Its lines :715 and
+  :716, on capitation costs under §§ 438.4 and 438.5, are left out with the paragraph's last sentence. The same slide
+  says :713 "There is no prohibition on States delegating some" :714 "support activities to plans.",
+  cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans. § 438.58(b),
+  state-may-not-use-an-mco-pihp-pahp-or-other-contractor-to-determine-compliance-unless-not-one-and-not-tied-to-one,
+  bars using a plan to determine compliance, and this paragraph bars delegating the collection of information on work,
+  community service or education, giving it as an example of the first ground, activities not related to the provision
+  of Medicaid-covered services, whose words do not turn on how the plan is paid; it does not say whether that ground
+  reaches an arrangement outside the contract § 438.3(a) has CMS review, and this row picks no side. Line 2336 is on 91
+  FR 33422, and lines 2338 and 2341 on 33423, after the page marker on line 2337. Which activities a State delegates to
+  its plans, and what its contracts with them allow, are facts the State holds; whether a person complies with the
+  requirement is the agency's determination.
+
+### cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans
+
+- Rule: CMS's IFC overview deck says, on its slide on the role of managed care plans, that States are prohibited from
+  using their Medicaid managed care plans or other contractors that have direct or indirect financial relationships with
+  plans to determine beneficiary compliance with the community engagement requirement, and that there is no prohibition
+  on States delegating some support activities to plans.
+- Citation: CMS IFC overview slide deck of 2026-07-27, slide 47
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:710 "Role of Managed Care Plans"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:711 "States are prohibited from using their Medicaid managed care plans or other contractors that"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:712 "have direct or indirect financial relationships with plans to determine beneficiary compliance"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:713 "with the community engagement requirement. There is no prohibition on States delegating some"
+- Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:714 "support activities to plans."
+- Tier: agency guidance
+- State election: yes; the state chooses whether to delegate support activities to its managed care plans, and which;
+  where it has not chosen, this row names no default
+- Verified: 2026-12-18, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision or withdrawal of CMS's IFC overview slide deck, or further guidance on the role
+  managed care plans can play, which CMS's bulletin of 2025-12-08 says CMS expects to issue; eCFR amendment: an
+  amendment of 42 CFR 438.58; final rule
+- Note: Could go either way, so dangerous: a person told their State may delegate nothing to their plan may ignore
+  outreach or help their State lawfully gives through it, and lose coverage, and a person told their State may delegate
+  anything short of the decision may send their hours to the plan and not the agency, where the same slide says a State
+  cannot have its plans collect information on work, community service or education, and lose coverage. The slide's
+  first sentence restates § 438.58(b),
+  state-may-not-use-an-mco-pihp-pahp-or-other-contractor-to-determine-compliance-unless-not-one-and-not-tied-to-one, in
+  fewer words: it does not say "the entity is not, and", nor that the plan the relationship is with is one responsible
+  for providing or arranging for covered services for individuals enrolled with it under its contract with the State,
+  and the regulation's words govern (the skill's Precedence). Neither the slide nor any other stored source defines
+  support activities. The slide's later lines give examples of what States may and cannot delegate, which fold into
+  preamble-says-states-may-use-managed-care-plans-to-educate-enrollees-share-data-and-refer-to-work-programs and
+  preamble-says-states-cannot-delegate-to-plans-tracking-unrelated-to-covered-services-or-formal-notifications, and
+  read with them its "no prohibition" sits beside those limits (a reading); its lines :715 and :716, on capitation costs
+  under §§ 438.4 and 438.5, not stored, are left out under decision record 0015's first exception. CMS's bulletin of
+  2025-12-08 folds into this row, since it says the same and adds only that CMS expects further guidance, which the
+  Recheck carries: docs/domain/sources/cms/cib-2025-12-08.txt:355 "IX. Managed Care Plan Role (WFTC legislation Section
+  71119(c))", :356 "States are prohibited from using Medicaid managed care organizations (MCOs), prepaid" :357
+  "inpatient health plans (PIHPs), prepaid ambulatory health plans (PAHPs), or other contractors" :358 "with direct or
+  indirect financial relationships to MCOs, PIHPs, or PAHPs to determine" :359 "beneficiary compliance with community
+  engagement requirements. There is no other prohibition" :360 "in the statute on states choosing to delegate some
+  support activities to managed care plans to" :361 "support states’ successful implementation of community engagement
+  requirements." and :361 "CMS expects" :362 "to issue further guidance on the potential
+  role that managed care plans can appropriately play in" :363 "activities that are not related to determining
+  beneficiary compliance.". The bulletin is dated :7 "DATE: December 8, 2025", before the interim final rule,
+  docs/domain/cms-2454-ifc/2026-11094.xml:27 "These regulations are effective on July 31, 2026.", and its "no other
+  prohibition in the statute" speaks of the statute alone; the preamble's limits on what States may delegate rest on the
+  provision of Medicaid-covered services under the plan's contract and on the rules on capitation rates, not on the
+  statute, so the two do not conflict on their words (a reading). Its section IX
+  is on page 10, whose marker is docs/domain/sources/cms/cib-2025-12-08.txt:333 "[[page 10]]". Slide 47 runs from the
+  page marker docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:709 "[[page 47]]" to its number at :735
+  "§ 438.58 47". Which support activities a State delegates to its plans is a fact the State holds, and whether a person
+  complies with the requirement is the agency's determination.

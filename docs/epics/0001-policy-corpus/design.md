@@ -791,15 +791,22 @@ them." for `burdensome`, and "only a citation, a date or context would be off." 
 Verified value in words, such as "2026-10-19 by an AI agent reading the stored text.", and a state fact's `checked`
 value in the same words.
 
-A CFR citation of title 42, 28, 44 or 29 links to its section on eCFR's current section page for that title, so
-`28 CFR 35.108`, which 42 CFR 435.554(a) incorporates, links as a 42 CFR citation does, and so does
-`29 CFR 500.20(s)(1)`; a citation of any other title, such as 34 CFR, stays text. (Corrected 2026-12-08: said "title
-42, 28 or 44" and "such as 29 CFR, stays text"; delivery plan, 2.5a's item on the citation links.) One that names a
+A CFR citation of title 42, 28, 44, 29 or 34 links to its section on eCFR's current section page for that title, so `28
+CFR 35.108`, which 42 CFR 435.554(a) incorporates, links as a 42 CFR citation does, and so do `29 CFR 500.20(s)(1)` and
+`34 CFR 99.30(a)`; a citation of any other title, such as 26 CFR, stays text. (Corrected 2026-12-08: said "title 42, 28
+or 44" and "such as 29 CFR, stays text"; delivery plan, 2.5a's item on the citation links.) (Corrected 2026-12-19: said
+"title 42, 28, 44 or 29", "and so does" and "such as 34 CFR, stays text"; delivery plan, 2.6b's item
+on the links.) One that names a
 paragraph, such as `42 CFR 435.558(a)(1)`, links to that paragraph, at the fragment `#p-` followed by the section and
 paragraph percent-encoded: `#p-435.558%28a%29%281%29`. A range links to its first paragraph. (Added 2026-12-14: an item
 of the definitions in 42 CFR 435.557(a), such as `42 CFR 435.557(a)(vii)`, links to (a) itself, `#p-435.557%28a%29`,
 since eCFR gives those items ids by the defined term and none by the item's number; full review 2026-12-14, mechanism
-R2-1.) Every CFR and Federal Register citation in an open question's text is linked the same way. So is a
+R2-1.) A Citation naming stored CMS guidance by the words `GUIDANCE_SOURCE` in `scripts/review_pages/constants.py` keys,
+such as "CMS MAGI Verification Plan Supplement for community engagement", links, as a CMS letter does, to the address
+the manifest cites for its stored copy, or, where it cites none, to the first address it records the copy as served
+from; a document not keyed there, or keyed to a path with no manifest entry, stays text. (Added 2026-12-19; delivery
+plan, 2.6b's item on the links.)
+Every CFR and Federal Register citation in an open question's text is linked the same way. So is a
 section of title 42's parts 400 to 499 listed bare straight after a 42 CFR reference, and not after a 28 CFR one, as
 431.221 and 431.231 are in "42 CFR 431.211, 431.221 and 431.231", and a section-sign reference to such a section, such
 as `§ 431.206(c)(2)`, where the question's text names 42 CFR and no other title. A paragraph alone, such as the (c)(3)

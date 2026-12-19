@@ -152,7 +152,7 @@ The letter says states should make every effort now to keep application and rene
 ### states-must-apply-shortened-retroactive-months-before-section-435-915-changes
 
 - The rule: CMS's bulletin of 2026-11-18 says that section 71112 of Public Law 119-21 amends SSA 1902(a)(34) to change the retroactive eligibility period in Medicaid for applications made on or after January 1, 2027; that states must implement the changes made to SSA 1902(a)(34); that CMS intends to propose changes to 42 CFR 435.915 to align the regulations with SSA 1902(a)(34); that if a final rule on this topic is not effective before January 1, 2027, CMS anticipates that it would not take enforcement action against a state that applied the implementing policies discussed in the bulletin's deck; and that these changes apply to all 50 states, D.C., and the territories.
-- From: CMS CIB of 2026-11-18, slide 26
+- From: [CMS CIB of 2026-11-18](https://www.medicaid.gov/federal-policy-guidance/downloads/cib111826.pdf), slide 26
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-09 by an AI agent reading the stored text.
@@ -162,7 +162,7 @@ The letter says states should make every effort now to keep application and rene
 ### section-1115-only-populations-get-two-retroactive-months
 
 - The rule: CMS's bulletin of 2026-11-18 says that, under longstanding section 1115 demonstration special terms and conditions, all requirements of the Medicaid program expressed in federal laws, regulations, and policy statements that are not waived or identified as not applicable apply to the demonstration, so CMS has long interpreted SSA 1902(a)(34) to apply to populations eligible only under section 1115(a)(2) expenditure authority unless it is expressly made not applicable to that population in the demonstration authorities; that CMS will continue to interpret SSA 1902(a)(34) as applying to such populations unless made non-applicable in the demonstration authorities; and that, because such populations are not eligible under the state plan in the adult group, CMS will consider the two-month retroactive eligibility period in SSA 1902(a)(34)(B) to apply to them unless it is expressly made not applicable.
-- From: CMS CIB of 2026-11-18, slide 28
+- From: [CMS CIB of 2026-11-18](https://www.medicaid.gov/federal-policy-guidance/downloads/cib111826.pdf), slide 28
 - Can a state choose differently? Yes. The state chooses whether to seek a section 1115 demonstration whose authorities make SSA 1902(a)(34) not applicable to a population eligible only under section 1115(a)(2) expenditure authority.
 - If the state has not chosen: CMS reads the two months of SSA 1902(a)(34)(B) as applying to such a population.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
@@ -173,7 +173,7 @@ The letter says states should make every effort now to keep application and rene
 ### demonstration-waiving-retroactive-coverage-need-not-start-it
 
 - The rule: CMS's bulletin of 2026-11-18 says that some states are authorized through a section 1115 demonstration to waive the requirement to provide retroactive eligibility or to limit the length of the statutory retroactive eligibility period for a state plan population, and that the changes made by section 71112 of the WFTC legislation, Public Law 119-21, do not newly require states that waive retroactive eligibility to begin providing retroactive coverage or end existing demonstration authority.
-- From: CMS CIB of 2026-11-18, slide 28
+- From: [CMS CIB of 2026-11-18](https://www.medicaid.gov/federal-policy-guidance/downloads/cib111826.pdf), slide 28
 - Can a state choose differently? Yes. The state chooses whether to seek, or keep, section 1115 demonstration authority, which CMS grants, to waive or limit retroactive eligibility for a state plan population.
 - If the state has not chosen: or no approved demonstration authority waives or limits it, the months that SSA 1902(a)(34) as section 71112 amends it or 42 CFR 435.915(a) gives apply, whichever governs, an [open question](open-questions.md) this row's Note names.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
@@ -184,7 +184,7 @@ The letter says states should make every effort now to keep application and rene
 ### one-or-two-retroactive-months-set-by-status-in-month-of-application
 
 - The rule: CMS's bulletin of 2026-11-18 says that states must rely on the individual's eligibility status and, if applicable, eligibility group for the month in which the application is made to determine whether an individual could receive one or two months of retroactive eligibility, and that in either case medical assistance is available for care and services furnished during the retroactive eligibility period only if the individual was (or upon application would have been) eligible for such assistance when the care and services were furnished.
-- From: CMS CIB of 2026-11-18, slide 29
+- From: [CMS CIB of 2026-11-18](https://www.medicaid.gov/federal-policy-guidance/downloads/cib111826.pdf), slide 29
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-09 by an AI agent reading the stored text.
@@ -194,7 +194,7 @@ The letter says states should make every effort now to keep application and rene
 ### enrolled-in-adult-group-means-granted-a-prospective-eligibility-period
 
 - The rule: CMS's bulletin of 2026-11-18 says that SSA 1902(a)(34)(A) applies to individuals who are enrolled in the adult group under the state plan; that CMS interprets enrolled in SSA 1902(a)(34)(A) to mean that the individual has been granted an eligibility period for prospective coverage that is consistent with the renewal time frames in SSA 1902(e)(14)(L) or 42 CFR 435.916, based on eligibility in the month in which the application is made; and that therefore individuals enrolled, as that term is interpreted, in the adult group under the state plan may receive up to 1 month of retroactive eligibility prior to the month of application if the individual was eligible for medical assistance when the care or services were furnished.
-- From: CMS CIB of 2026-11-18, slide 29
+- From: [CMS CIB of 2026-11-18](https://www.medicaid.gov/federal-policy-guidance/downloads/cib111826.pdf), slide 29
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-09 by an AI agent reading the stored text.
@@ -204,7 +204,7 @@ The letter says states should make every effort now to keep application and rene
 ### two-retroactive-months-for-applicants-not-eligible-prospectively
 
 - The rule: CMS's bulletin of 2026-11-18 says that SSA 1902(a)(34)(B) applies to individuals not described in SSA 1902(a)(34)(A), that is, individuals not enrolled in the adult group under the state plan for whom retroactive eligibility applies, who may receive up to 2 months of retroactive eligibility prior to the month of application if the individual was eligible for medical assistance when the care or services were furnished; that because SSA 1902(a)(34)(B) does not specify that an individual must be eligible or enrolled in the month of application to receive retroactive coverage, it applies to any individuals for whom retroactive eligibility applies, but who are not eligible for prospective coverage based on their eligibility in the month of application; and that this includes individuals who are not eligible for prospective coverage but received Medicaid-covered services and were eligible in the adult group during one or both months of the retroactive eligibility period, who are not considered enrolled in the adult group for purposes of retroactive eligibility because they were not enrolled based on eligibility in the month of application and granted an eligibility period.
-- From: CMS CIB of 2026-11-18, slide 30
+- From: [CMS CIB of 2026-11-18](https://www.medicaid.gov/federal-policy-guidance/downloads/cib111826.pdf), slide 30
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-09 by an AI agent reading the stored text.
@@ -214,7 +214,7 @@ The letter says states should make every effort now to keep application and rene
 ### community-engagement-not-assessed-for-retroactive-months
 
 - The rule: CMS's bulletin of 2026-11-18 says that, under SSA 1902(xx)(1)(A), an applicable individual who has filed an application must, as a condition of eligibility, demonstrate community engagement for at least 1 but not more than 3 consecutive months, as specified by the state, immediately preceding the month of application; that, under SSA 1902(xx)(1)(B), an applicable individual must, as a condition of eligibility, demonstrate community engagement for one or more months, as specified by the state, during the period between the individual's most recent determination or redetermination of eligibility and the next regularly scheduled redetermination of eligibility, or, if the state has elected to verify compliance with community engagement more frequently, between the most recent and next such verification; that SSA 1902(xx) requires a demonstration of community engagement only at these two moments, and does not directly require an applicable individual to demonstrate community engagement as a condition of eligibility for coverage in the retroactive eligibility period or provide clear direction regarding the application of a community engagement requirement in the retroactive eligibility period; that because the community engagement statute applies at those two distinct points, CMS does not interpret SSA 1902(xx)(1)(A) or (B) to apply when determining whether an individual is eligible for coverage during the retroactive eligibility period; and, in a footnote, that the requirements established at section 1902(a)(xx)(1) to establish a community engagement requirement for applicable individuals do not apply to the retroactive eligibility requirements established at SSA 1902(a)(34).
-- From: CMS CIB of 2026-11-18, slides 33-35
+- From: [CMS CIB of 2026-11-18](https://www.medicaid.gov/federal-policy-guidance/downloads/cib111826.pdf), slides 33-35
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-09 by an AI agent reading the stored text.
@@ -224,7 +224,7 @@ The letter says states should make every effort now to keep application and rene
 ### no-retroactive-coverage-for-a-month-of-a-denied-application
 
 - The rule: CMS's bulletin of 2026-11-18 says that retroactive eligibility would be prohibited for any month in which an applicant filed an application but was found ineligible for any reason, including due to noncompliance with community engagement, and, in a footnote, that this prohibition would ensure the proper and efficient operation of the state plan under SSA 1902(a)(4) and assure that eligibility for care and services will be determined in a manner consistent with simplicity of administration under SSA 1902(a)(19).
-- From: CMS CIB of 2026-11-18, slide 34
+- From: [CMS CIB of 2026-11-18](https://www.medicaid.gov/federal-policy-guidance/downloads/cib111826.pdf), slide 34
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-09 by an AI agent reading the stored text.

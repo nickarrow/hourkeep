@@ -10,8 +10,10 @@ the paragraph of section II.I.6 that restates (c)(1)(i)(B); slides 32 to 34 of C
 on the interim final rule; and the preamble's estimate of the burden of the information collection at 91 FR 33434.
 
 The rest of § 435.557 is elsewhere: (d), checks between renewals, in the topic on which months are checked,
-`which-months-and-when-it-starts.md`; (e) in increment 2.6b's topic, "The state's data sources and its verification
-plan" (Corrected 2026-12-15: said "(e) in rows increment 2.6b will add to this file"; decision record 0027.); (f),
+`which-months-and-when-it-starts.md`; (e) in the topic on the state's data sources and its verification plan,
+`state-data-sources-and-verification-plan.md` (Corrected 2026-12-15: said "(e) in rows increment 2.6b will add to this
+file"; decision record 0027.) (Corrected 2026-12-19: said "(e) in increment 2.6b's topic, "The state's data sources and
+its verification plan""; decision record 0027.); (f),
 medical frailty, in the topic on people who are medically frail, `medically-frail-or-special-medical-needs.md`; and (g),
 the exceptions, in the topic on exceptions for a month, `mandatory-exceptions-and-short-term-hardship.md`. The topic on
 what a person may be asked for, `what-a-person-may-be-asked-for.md`, holds the rules of 42 CFR 435.952 on what a person
