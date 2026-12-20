@@ -1,7 +1,12 @@
 # Who the requirement applies to, and who is excluded from it
 
 This file holds the skill's rule items for one topic of the corpus: who the community engagement requirement applies
-to, who is excluded from it, and the prohibition of waivers of it in 42 CFR 435.563. Each item restates one row of
+to, who is excluded from it, and the prohibition of waivers of it in 42 CFR 435.563 (Added 2026-12-20: how the State
+verifies that a person is a specified excluded individual is in other topics: most of the interim final rule's preamble
+on it, its section II.I.7, in the topic on how each activity and exclusion is verified,
+`how-each-activity-and-exclusion-is-verified.md`, starting at
+state-may-hold-records-to-verify-many-exclusions-and-may-hold-none-for-some, and 42 CFR 435.557(a) to (c) in the topic
+on how the state verifies, `how-the-state-verifies.md`; decision record 0027.). Each item restates one row of
 `docs/domain/community-engagement-extract.md` in short form, and where an item and its row differ, the row wins.
 Paths that begin with docs/ are from the repository root, not from this skill's folder. Each item ends with its
 row's identifier in square brackets and the row's citation. In these items, the requirement is the community

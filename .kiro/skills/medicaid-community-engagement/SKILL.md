@@ -86,6 +86,10 @@ cross-check.
   federal data service, other data sources and attestation, the verification plan, a student's consent before a
   school-enrollment check, and whom a state may not use to decide compliance, such as managed care plans. Read it before
   answering those.
+- [How each activity and exclusion is verified](references/how-each-activity-and-exclusion-is-verified.md): how a state
+  checks work, community service, work programs, school and income, and exclusions such as former foster youth, American
+  Indians, caregivers, veterans, TANF, SNAP, treatment, jail and pregnancy, and CMS's guidance for states. Read it
+  before answering those.
 
 ## Precedence
 

@@ -152,10 +152,12 @@ enrollment-continues-through-vacation-and-recess, enrollment-ends-at-end-of-mont
 school-break-keeps-the-status-before-the-break, six-semester-hours-can-be-half-time-if-the-institution-says-so,
 half-time-student-as-the-institution-determines in docs/domain/community-engagement-extract.md (2026-12-01).
 
-Verification data source: the **National Student Clearinghouse** (states may connect or purchase). The preamble says the
-enrollment status the institution determines is reported to the National Student Clearinghouse, a data source States
-can use to verify enrollment, at 91 FR 33358, and that a State may purchase data from it or establish a direct
-connection with it at 91 FR 33400. (Added 2026-12-01; read in docs/domain/cms-2454-ifc/2026-11094.xml:523 and :1834.)
+Now rows
+state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person,
+school-determines-enrollment-status,
+state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service,
+secretary-may-find-no-waiver-needed-for-a-direct-connection-to-a-federal-data-source in
+docs/domain/community-engagement-extract.md (2026-12-20).
 
 ### 2.4 Less-than-half-time education hours — § 435.552(d)
 
@@ -259,7 +261,23 @@ docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:68.)
 The IFC provides no verification rule for seasonal-worker status anywhere. (Added 2026-12-08: no row covers this yet;
 the rows on verification are increments 2.6a's and 2.6b's.) (Added 2026-12-14: the preamble on verifying each activity,
 its section II.I.6, is increment 2.6c's, not 2.6a's; decision record 0025.) (Added 2026-12-15: section II.I.6 is
-increment 2.6d's, not 2.6c's; decision record 0027.)
+increment 2.6d's, not 2.6c's; decision record 0027.) (Added 2026-12-20: no row of the topic on how each activity and
+exclusion is verified gives one, by a search of its 43 rows for "seasonal".
+state-should-verify-monthly-income-with-the-data-sources-it-uses-for-financial-eligibility has the State use the data
+sources it uses for financial eligibility for the income routes, a seasonal worker's 6-month average among them;
+verification-plan-supplement-has-the-state-say-for-each-factor-its-process-and-whether-it-requires-documentation and
+verification-plan-supplement-lists-data-sources-a-state-may-or-must-use-for-qualifying-activities name "Seasonal Worker
+Status" as a factor in CMS's template for a State's verification plan;
+cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration gives the 6-month average
+for seasonal income; and
+state-must-add-each-activitys-verified-hours-and-not-ask-when-reliable-information-already-shows-enough names seasonal
+workers only in a topic's name. As the Note of
+state-should-verify-monthly-income-with-the-data-sources-it-uses-for-financial-eligibility says, § 435.557(b) has the
+agency verify that an applicable individual has demonstrated community engagement in accordance with § 435.552, which
+holds the seasonal route, in state-must-verify-from-reliable-information-before-asking-the-person; read in
+docs/domain/cms-2454-ifc/2026-11094.xml:1848,
+docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:138 and :276 and
+docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:271.)
 
 ---
 
@@ -307,25 +325,45 @@ treatment-program-defined-by-food-and-nutrition-act, inmate-of-public-institutio
 inmate-means-held-involuntarily-in-custody, pregnant-or-postpartum-excluded in
 docs/domain/community-engagement-extract.md (2026-10-29).
 
-- **(2) American Indians.** **States must not reverify this status** — it is not subject to change. The preamble
-  says so at 91 FR 33366, and at 91 FR 33396 and 33403 says States do not need to reverify it. (Added 2026-10-29;
-  read in docs/domain/cms-2454-ifc/2026-11094.xml:771, :1777 and :1867.)
+- **(2) American Indians.** Now rows american-indian-excluded,
+  state-encouraged-to-apply-the-longer-lasting-exclusion-such-as-american-indian-over-parent in
+  docs/domain/community-engagement-extract.md (2026-12-20).
 - **(3) Paid caregivers qualify.** The criteria apply "regardless of whether the individual is a paid or an
   unpaid family caregiver," because the exclusion recognizes the time and responsibility, not the
   compensation. The preamble says so of family caregivers at 91 FR 33370. (Added 2026-10-29; read in
   docs/domain/cms-2454-ifc/2026-11094.xml:936.)
-- **Guardianship is the one basis where a document is mandatory now.** The pre-2028 latitude to accept
-  non-documentary information **does not apply** to verifying guardianship status — a court order or other
-  legal instrument is required. (Unverified 2026-10-29: no stored source holds that guardianship is the only such
-  basis or that the pre-2028 latitude does not apply to it; searched docs/domain/cms-2454-ifc/2026-11094.xml and
-  docs/domain/sources/federal-register/C1-2026-11094.xml for "guardian" with "document", "2028" and "legal
-  instrument". The one hit, 2026-11094.xml:1877 (91 FR 33404), says the State must require a court order or other
-  legal instrument in accordance with applicable State law to verify an individual's status as a guardian.)
-- **(4) Veterans.** **A screener asking only "is your rating 100%?" wrongly excludes them.** Ask about 100%
-  *compensation*, not the combined rating alone. Reverification differs by type: a **permanent and total** rating
-  **may not be reverified**; a **temporary** total rating **must be reverified at least every 12 months**. The
-  preamble gives the reverification rule at 91 FR 33372. (Added 2026-10-29; read in
-  docs/domain/cms-2454-ifc/2026-11094.xml:992.)
+- **The preamble says the State must require a court order or other legal instrument to verify a guardian, and that a
+  State with no established data connection to VA must request documentation of a veteran's total disability rating;
+  neither sentence names a date.** (Corrected 2026-12-20: said "Guardianship is the one basis where a document is
+  mandatory now."; read in docs/domain/cms-2454-ifc/2026-11094.xml:1877 and :1921.) The second is
+  state-with-no-data-connection-to-va-must-request-documentation-of-a-veterans-total-disability-rating, and the first
+  is quoted in the Note of
+  state-must-verify-a-caregivers-relationship-and-should-use-household-data-for-a-parent-or-caretaker-relative.
+  Whether the first holds before January 1, 2028, when 42 CFR 435.557(b)(2)(i) lets the agency require documentation or
+  accept other information, is the open question "Before 2028, must a State require a court order or other legal
+  instrument to verify a guardian for the caregiver exclusion, or may it accept other information under 42 CFR
+  435.557(b)(2)(i)?", in docs/domain/open-questions.md. The preamble says docs/domain/cms-2454-ifc/2026-11094.xml:1921
+  "the State must request documentation from the individual", and 42 CFR 435.557(b)(2)(i) says
+  docs/domain/sources/federal-register/C1-2026-11094.xml:50 "(i) Before January 1, 2028, the agency may require
+  documentation or accept other information"; a State that requests documentation of the rating acts within 42 CFR
+  435.557(b)(2)(i), and the preamble does not say the State may not accept other information (a reading). (Added
+  2026-12-20; read in docs/domain/sources/federal-register/C1-2026-11094.xml:50.) The pre-2028 latitude to accept
+  non-documentary information **does not apply** to verifying guardianship status — a court order or other legal
+  instrument is required. (Unverified 2026-10-29: no stored source holds that guardianship is the only such basis or
+  that the pre-2028 latitude does not apply to it; searched docs/domain/cms-2454-ifc/2026-11094.xml and
+  docs/domain/sources/federal-register/C1-2026-11094.xml for "guardian" with "document", "2028" and "legal instrument".
+  The one hit, 2026-11094.xml:1877 (91 FR 33404), says the State must require a court order or other legal instrument in
+  accordance with applicable State law to verify an individual's status as a guardian.) (Added 2026-12-20: a second line
+  of the preamble holds "guardian" and "legal instrument": its paragraph on the hardship exception for travel to medical
+  care, on 91 FR 33410, says the latitude described in its section II.I.3 does not apply to verifying guardianship
+  status, and that a court order or other legal instrument is required to verify the relationship where the applicable
+  individual is the dependent's legal guardian; no stored line says the latitude does not apply to the guardian of the
+  caregiver exclusion, as the open question above sets out; read in docs/domain/cms-2454-ifc/2026-11094.xml:2008.)
+- **(4) Veterans.** Now rows veteran-paid-at-total-rate-for-unemployability-excluded,
+  temporary-total-disability-rating-reverified-at-least-every-12-months-and-at-most-at-each-renewal,
+  permanent-total-disability-rating-relied-on-and-not-reverified-once-verified in
+  docs/domain/community-engagement-extract.md (2026-12-20). **A screener asking only "is your rating 100%?" wrongly
+  excludes them.** Ask about 100% *compensation*, not the combined rating alone.
 - **(5)(B) Substance use disorder.** Applies **regardless of whether in active treatment**, and includes early
   recovery (< 12 months) and sustained recovery (1 to < 5 years). States must have reasonable processes for people
   to self-identify, **including after a relapse**. The preamble says so at 91 FR 33374. (Added 2026-10-29; read in
@@ -354,6 +392,11 @@ docs/domain/community-engagement-extract.md (2026-10-29).
   agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible, and the
   preamble's section II.I.7, whose words on entitlement to postpartum medical assistance are its own and not §
   435.956(e)'s, is increment 2.6d's; decision record 0027; read in docs/domain/cms-2454-ifc/2026-11094.xml:1988.)
+  (Added 2026-12-20: those words of the preamble are rowed in
+  state-must-accept-an-attestation-of-pregnancy-or-postpartum-entitlement-unless-not-reasonably-compatible, in the topic
+  on how each activity and exclusion is verified, whose Note sets them beside § 435.956(e)'s, which speak of pregnancy
+  only, in agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible; read
+  in docs/domain/cms-2454-ifc/2026-11094.xml:1988 and docs/domain/sources/ecfr/2026-12-10/42-cfr-435.956.xml:33.)
 
 ---
 
@@ -475,21 +518,15 @@ state-must-request-and-use-the-data-sources-in-its-verification-plan in docs/dom
 docs/domain/sources/federal-register/C1-2026-11094.xml and
 docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt for "largest".)
 
-Corollary from § II.I.6.e: the State **must not request** documentation when the hours already visible in
-its own data are sufficient. (Added 2026-12-14: the preamble's section II.I.6 is increment 2.6c's, whose rows will
-carry this; what § 435.557(c)(1)(i)(B) says is
-person-not-required-to-send-documentation-unless-reliable-information-could-not-verify; decision record 0025; read in
-docs/domain/cms-2454-ifc/2026-11094.xml:1844.) (Added 2026-12-15: section II.I.6 is increment 2.6d's, not 2.6c's;
-decision record 0027.)
+Corollary from § II.I.6.e: Now rows
+state-must-add-each-activitys-verified-hours-and-not-ask-when-reliable-information-already-shows-enough in
+docs/domain/community-engagement-extract.md (2026-12-20).
 
-**Reasonable modifications (§ 504, § 1557, ADA).** For applicable individuals who meet the definition of a person with a
-disability but do **not** qualify for an exclusion or exception, the IFC reminds States they **are required to provide
-reasonable modifications** to comply with the requirement. This is the fallback for every user who screens out of both
+**Reasonable modifications (§ 504, § 1557, ADA).** Now rows
+state-must-provide-reasonable-modifications-where-necessary-to-avoid-discrimination-on-the-basis-of-disability in
+docs/domain/community-engagement-extract.md (2026-12-20). This is the fallback for every user who screens out of both
 Tier 1 and Tier 2, and it belongs in the UI. (Unverified 2026-12-14: no stored source holds this; searched
-docs/domain/cms-2454-ifc/2026-11094.xml for "fallback".) (Added 2026-12-14: the preamble's reminder on reasonable
-modifications is in its section II.I.7.e, at 91 FR 33407, which is increment 2.6c's, whose rows will carry it; decision
-record 0025; read in docs/domain/cms-2454-ifc/2026-11094.xml:1960.) (Added 2026-12-15: the paragraph on reasonable
-modifications in section II.I.7.e is increment 2.6d's, not 2.6c's; decision record 0027.)
+docs/domain/cms-2454-ifc/2026-11094.xml for "fallback".)
 
 ### 7.3 The January 1, 2028 hardening date — § 435.557(b)(2)
 
@@ -886,7 +923,14 @@ These are the axes for HourKeep's policy-profile module.
   docs/domain/cms-2454-ifc/2026-11094.xml, docs/domain/sources/federal-register/C1-2026-11094.xml and
   docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt for "focus group", "60 to 80", "60-80" (with a hyphen
   and with an en dash) and "80 percent".) **W-2 payroll income is largely solved. Community service, family
-  caregiving, in-kind work, unpaid work, and self-employment are not.**
+  caregiving, in-kind work, unpaid work, and self-employment are not.** (Unverified 2026-12-20: no stored source or row
+  holds that W-2 payroll income is largely solved;
+  state-should-verify-monthly-income-with-the-data-sources-it-uses-for-financial-eligibility and
+  state-must-try-income-data-sources-for-work-hours-before-asking-the-person hold that States should use their
+  financial-eligibility data for monthly income and that income data may not give hours; searched docs/domain/sources/,
+  docs/domain/cms-2454-ifc/2026-11094.xml, docs/domain/cms-2454-ifc/2026-11094.txt and
+  docs/domain/community-engagement-extract.md for "W-2" and "largely solved", whose one hit, in Public Law 119-21, is on
+  overtime compensation on a W-2; full review 2026-12-19, corpus R3-8.)
 - About **20 million people** were in the expansion group as of June 2025 — roughly 30% of enrollment
   in expansion States. (KFF)
 - **Nebraska, Montana and Arkansas** went live before January 1, 2027, and **Iowa** starts 2026-12-01 (Iowa HHS),

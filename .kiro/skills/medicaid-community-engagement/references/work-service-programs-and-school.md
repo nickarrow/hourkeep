@@ -10,7 +10,11 @@ under (d); how activities are added together, under (e); and how the preamble re
 and (e)(2), on income and on how hours are determined, have no rule items here (Added 2026-12-08: they are in the topic
 on monthly income, income counted as work hours, and seasonal workers, `income-and-seasonal-work.md`; full review
 2026-12-08, red team R4-12.), and neither does how a State verifies
-hours. Each item restates one row of `docs/domain/community-engagement-extract.md` in short form, and where an item and
+hours (Added 2026-12-20: most of the interim final rule's preamble on verifying each activity, its section II.I.6, is in
+the topic on how each activity and exclusion is verified, `how-each-activity-and-exclusion-is-verified.md`, starting at
+state-must-try-income-data-sources-for-work-hours-before-asking-the-person, and 42 CFR 435.557(a) to (c) in the topic on
+how the state verifies, `how-the-state-verifies.md`; decision record 0027.). Each item restates one row of
+`docs/domain/community-engagement-extract.md` in short form, and where an item and
 its row differ, the row wins. Paths that begin with docs/ are from the repository root, not from this skill's folder.
 Each item ends with its row's identifier in square brackets and the row's citation. In these items, the requirement is
 the community engagement requirement, and a person it applies to is what the rule calls an applicable individual. A

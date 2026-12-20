@@ -445,6 +445,8 @@ MANIFEST = {"sources": [
      "retrievals": [{"served_url": "https://example.gov/served-cib12082025.pdf"}]},
     {"path": "docs/domain/sources/cms/cib-2026-12-18.pdf", "cited_url": "https://example.gov/cib12182026.pdf",
      "retrievals": [{"served_url": "https://example.gov/served-cib12182026.pdf"}]},
+    {"path": "docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.pdf",
+     "cited_url": "https://example.gov/kfr.pdf", "retrievals": [{"served_url": "https://example.gov/served-kfr.pdf"}]},
 ]}
 
 
@@ -476,8 +478,13 @@ class CitationLinkTest(unittest.TestCase):
             ("34 CFR 99.30(a)",
              "[34 CFR 99.30(a)](https://www.ecfr.gov/current/title-34/section-99.30#p-99.30%28a%29)"),
             ("34 CFR 99.3", "[34 CFR 99.3](https://www.ecfr.gov/current/title-34/section-99.3)"),
+            ("45 CFR 84.68(b)(7)(i)",
+             "[45 CFR 84.68(b)(7)(i)](https://www.ecfr.gov/current/title-45/section-84.68"
+             "#p-84.68%28b%29%287%29%28i%29)"),
+            ("45 CFR 92.205", "[45 CFR 92.205](https://www.ecfr.gov/current/title-45/section-92.205)"),
             ("26 CFR 1.61-2(a)(1)", "26 CFR 1.61-2(a)(1)"),
             ("134 CFR 99.30(a)", "134 CFR 99.30(a)"),
+            ("145 CFR 92.205", "145 CFR 92.205"),
             ("144 CFR 206.32(f)", "144 CFR 206.32(f)"),
             ("129 CFR 500.20(s)(1)", "129 CFR 500.20(s)(1)"),
             ("91 FR 39030-39031", "[91 FR 39030-39031](https://www.federalregister.gov/citation/91-FR-39030)"),
@@ -591,6 +598,12 @@ class CitationLinkTest(unittest.TestCase):
             "[34 CFR 99.30(a)](https://www.ecfr.gov/current/title-34/section-99.30#p-99.30%28a%29) and § 99.30 "
             "apply.")
 
+    def test_a_45_cfr_reference_in_text_links_to_title_45_and_a_bare_section_sign_after_it_stays_text(self):
+        self.assertEqual(
+            load_generator().links.cite_in_text("45 CFR 84.68(b)(7)(i) and § 92.205 apply."),
+            "[45 CFR 84.68(b)(7)(i)](https://www.ecfr.gov/current/title-45/section-84.68#p-84.68%28b%29%287%29%28i%29) "
+            "and § 92.205 apply.")
+
     def test_a_part_whose_source_the_manifest_does_not_give_is_left_as_text(self):
         self.assertLinks("CMS SMD 26-001, p. 9", "CMS SMD 26-001, p. 9", manifest={"sources": []})
         self.assertLinks("CMS SMD 26-006, p. 2", "CMS SMD 26-006, p. 2", manifest={"sources": []})
@@ -630,6 +643,9 @@ class CitationLinkTest(unittest.TestCase):
              "[CMS CIB of 2026-11-18](https://example.gov/cib11182026.pdf), slide 26"),
             ("CMS CIB of 2026-12-18, slide 24",
              "[CMS CIB of 2026-12-18](https://example.gov/cib12182026.pdf), slide 24"),
+            ("CMS Key Functional Requirements for Community Engagement Implementation, updated August 2026, p. 8",
+             "[CMS Key Functional Requirements for Community Engagement Implementation](https://example.gov/kfr.pdf), "
+             "updated August 2026, p. 8"),
             ("CMS CIB of 2025-12-08, p. 10", "CMS CIB of 2025-12-08, p. 10"),
             ("CMS CIB of 2026-11-180, slide 26", "CMS CIB of 2026-11-180, slide 26"),
         ]

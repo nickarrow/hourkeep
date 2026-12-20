@@ -37,10 +37,17 @@ The rest of verification is elsewhere. Increment 2.6a's topic, how the state ver
 holds § 435.557(a) to (c): reliable information available to the State, the data sources the State identifies and its
 verification plan under (b)(1)(iii), when the State must seek more from the person, and what it may require and must
 accept. Increment 2.6c's topic, what a person may be asked for, `what-a-person-may-be-asked-for.md`, holds § 435.952(b),
-(c) and (d), § 435.948 and § 435.956(e) and (f), which § 435.945(b), (j) and (k) name. Increment 2.6d's topic, "How each
-activity and exclusion is verified", will hold the interim final rule's preamble on verifying each activity and each
-exclusion, the supplement's lines factor by factor, CMS's functional requirements document, and the words of CMS's
-bulletin of 2026-12-18 on verifying the American Indian and Alaska Native exclusion, under decision record 0027. Where a
+(c) and (d), § 435.948 and § 435.956(e) and (f), which § 435.945(b), (j) and (k) name. The topic on how each activity
+and exclusion is verified, `how-each-activity-and-exclusion-is-verified.md`, holds most of the interim final rule's
+preamble on verifying each activity and each exclusion, starting at
+state-must-try-income-data-sources-for-work-hours-before-asking-the-person, the supplement's lines factor by factor,
+pages 7 and 8 of CMS's functional requirements document, and slide 24 of CMS's bulletin of 2026-12-18, on documents that
+could verify Indian status, under decision record 0027; the bulletin's other words on verifying the American Indian and
+Alaska Native exclusion are in the Notes of state-must-verify-from-reliable-information-before-asking-the-person and
+american-indian-excluded. (Corrected 2026-12-20: said "Increment 2.6d's topic, "How each activity and exclusion is
+verified", will hold the interim final rule's preamble on verifying each activity and each exclusion, the supplement's
+lines factor by factor, CMS's functional requirements document, and the words of CMS's bulletin of 2026-12-18 on
+verifying the American Indian and Alaska Native exclusion"; decision record 0027.) Where a
 row here quotes in its Note a row of those topics, its item states no rule of it.
 
 Each item restates one row of `docs/domain/community-engagement-extract.md` at full length, and where an item and its

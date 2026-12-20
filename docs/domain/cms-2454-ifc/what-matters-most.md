@@ -222,11 +222,13 @@ inmate-means-held-involuntarily-in-custody, inmate-of-a-public-institution-defin
 pregnant-or-postpartum-excluded, postpartum-period-runs-from-the-end-of-pregnancy in
 docs/domain/community-engagement-extract.md (2026-11-13).
 
-- **(c)(1) Former foster care children.** Frequently has no screening question at all. (Unverified 2026-11-13: no
-  stored source holds this; searched docs/domain/cms-2454-ifc/2026-11094.xml for "screening question", whose hits
-  are on family caregivers and children with disabilities.)
-- **(c)(2) American Indians.** **States must not, and may not, reverify this status** (91 FR 33366). Say so once.
-  The preamble says so on 91 FR 33366. (Added 2026-11-13; read in docs/domain/cms-2454-ifc/2026-11094.xml:771.)
+- **(c)(1) Former foster care children.** State Medicaid applications include questions on former foster care status,
+  and States should use these existing data to verify it, the preamble says on 91 FR 33402, in
+  state-should-verify-former-foster-care-status-from-the-applications-questions-and-need-not-reverify-before-age-26.
+  (Corrected 2026-12-20: said "Frequently has no screening question at all.", marked Unverified on 2026-11-13; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:1861.)
+- **(c)(2) American Indians.** Now rows american-indian-excluded in docs/domain/community-engagement-extract.md
+  (2026-12-20). Say once that States may not reverify the status.
 - **(c)(3) Parent, guardian, caretaker relative, or family caregiver.** The largest and most misunderstood
   category. See § 3 below. (Unverified 2026-11-13: no stored source holds that it is the largest category;
   searched docs/domain/cms-2454-ifc/2026-11094.xml for "largest" and "most misunderstood", which found neither.)
@@ -234,15 +236,20 @@ docs/domain/community-engagement-extract.md (2026-11-13).
   excludes them. The preamble's reading of veterans paid at the 100 percent rate for individual unemployability is
   on 91 FR 33372. (Added 2026-11-13; read in docs/domain/cms-2454-ifc/2026-11094.xml:991.)
 - **(c)(5) Medically frail or otherwise has special medical needs.** See § 4 below.
-- **(c)(6) Compliant with TANF work requirements.** States define compliance differently; CMS says States *should
-  not rely on or require reporting from the individual* (91 FR 33377) (Corrected 2026-10-23: said
-  "(91 FR 33385)"; read in docs/domain/cms-2454-ifc/2026-11094.xml:1236.)
+- **(c)(6) Compliant with TANF work requirements.** States define compliance differently; CMS says States *should not
+  rely on or require reporting from the individual* (91 FR 33377) (Corrected 2026-10-23: said "(91 FR 33385)"; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:1236.) (Added 2026-12-20: the same paragraph says :1236 "Consistent with
+  section II.I.7.f. of this IFC", and that section says :1976 "the State must seek information from the individual" when
+  the State has no reliable information or it is not reasonably compatible, as 42 CFR 435.557(b)(2) says
+  docs/domain/sources/federal-register/C1-2026-11094.xml:49 "the agency must seek additional information from the
+  individual", in
+  state-must-seek-information-from-the-person-when-tanf-or-snap-returns-nothing-or-is-not-reasonably-compatible; read
+  so, line 1236 does not bar what 42 CFR 435.557(b)(2) requires (a reading); full review 2026-12-19, corpus R3-5.)
 - **(c)(7) Member of a household receiving SNAP who is not exempt from a SNAP work requirement.** **Read the
   construction.**
-- **(c)(9) Inmate of a public institution.** States are expected to use correctional data they already receive. The
-  preamble says States should use existing connections with other State agencies and local governments to access
-  these data, including from jails and prisons, on 91 FR 33408. (Added 2026-11-13; read in
-  docs/domain/cms-2454-ifc/2026-11094.xml:1986.)
+- **(c)(9) Inmate of a public institution.** Now rows
+  state-must-have-procedures-to-obtain-data-on-inmates-and-should-use-connections-built-under-the-caa-2024 in
+  docs/domain/community-engagement-extract.md (2026-12-20).
 - **(c)(10) Pregnant or entitled to postpartum coverage.** Most States now run **12-month** postpartum coverage
   under (e)(16), so "60 days" understates it badly. The preamble says that as of May 2026, 48 States, the District
   of Columbia and the U.S. Virgin Islands had elected 12-month extended postpartum coverage, on 91 FR 33378.
@@ -306,8 +313,7 @@ docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23.)
 
 - (B), substance use disorder, applies whether or not the person is in active treatment, and covers early (< 1 yr)
   and sustained (1–5 yr) recovery. States must allow self-identification **including after a relapse**. The preamble
-  says so at 91 FR 33374. (Added 2026-10-29; read in docs/domain/cms-2454-ifc/2026-11094.xml:1059, :1087 and
-  :1090.)
+  says so at 91 FR 33374. (Added 2026-10-29; read in docs/domain/cms-2454-ifc/2026-11094.xml:1059, :1087 and :1090.)
 - **Ask for the list, and ask how to request consideration.**
 - **Do not conflate** with the Alternative Benefit Plan medically-frail definition at **42 CFR 440.315(f)**. The
   preamble compares the two at 91 FR 33372 and keeps them separate at 91 FR 33373. (Added 2026-10-29; read in
@@ -343,12 +349,11 @@ docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23.)
 > *Taylor v. Kennedy, Jr.*, No. 1:26-cv-03705 (D. Md.), filed 2026-09-18 by
 > 12 plaintiffs, challenges the gate, the "stable recovery" carve-out for substance use disorder, the 12-month claims
 > window and the attestation limit. On 2026-10-14 (ECF 28) that court set a summary judgment schedule and declined to
-> commit to a ruling before 2027-01-01. (Added 2026-10-23; L3-6, L1-12, L3-5.) On 2026-10-23, CourtListener's
-> RECAP copy of the Massachusetts docket page, read at about 00:37 UTC, and RECAP's search index, queried then and
-> at about 03:09 UTC, showed no entry after 144, a notice of appearance filed 2026-10-21, and no entry recording the
-> October 22 hearing as held, no order on the motions and no termination. RECAP updates a docket only when one of
-> its users downloads it from PACER, so it can lag, and PACER was not checked. (Added 2026-10-23; decision record
-> 0006.) *(outside the IFC.)*
+> commit to a ruling before 2027-01-01. (Added 2026-10-23; L3-6, L1-12, L3-5.) On 2026-10-23, CourtListener's RECAP copy
+> of the Massachusetts docket page, read at about 00:37 UTC, and RECAP's search index, queried then and at about 03:09
+> UTC, showed no entry after 144, a notice of appearance filed 2026-10-21, and no entry recording the October 22 hearing
+> as held, no order on the motions and no termination. RECAP updates a docket only when one of its users downloads it
+> from PACER, so it can lag, and PACER was not checked. (Added 2026-10-23; decision record 0006.) *(outside the IFC.)*
 
 ---
 
@@ -388,15 +393,10 @@ community-service-organization-tracks-type-dates-hours-and-contact, community-se
 state-decides-which-activities-are-community-service, state-may-not-limit-community-service-to-501c3-organizations,
 court-ordered-or-other-mandated-service-counts in docs/domain/community-engagement-extract.md (2026-12-01).
 
-**That is the capture schema.** If documentation of community service is not reasonably available, the preamble
-says the State must have a process to accept other information sufficient, as the State determines, to verify
-community service participation, at 91 FR 33400.
-(Corrected 2026-12-01: said "Without a contact who can confirm the hours, the evidence may not be accepted."; full
-review 2026-12-01, red team R4-10; read in docs/domain/cms-2454-ifc/2026-11094.xml:1829.) The interim final rule's
-preamble, on 91 FR 33400, names among the examples of information that may
-support a determination the organization's name and address and the contact's phone number or email address.
-(Corrected 2026-12-01: said "CMS's verification guidance adds the organization's name and address and the
-contact's phone or email."; L2-19; read in docs/domain/cms-2454-ifc/2026-11094.xml:1829.)
+**That is the capture schema.** Now rows
+state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner,
+information-supporting-community-service-hours-may-include-program-dates-hours-organization-and-contact in
+docs/domain/community-engagement-extract.md (2026-12-20).
 
 ### Work program is one of five kinds — § 435.552(b)
 
@@ -493,12 +493,12 @@ docs/domain/sources/ecfr/2026-12-10/26-cfr-1.61-2.xml:4.)
   § 435.603(j)(1) is on the Medicaid eligibility of individuals whose eligibility does not require a determination of
   income, such as SSI recipients eligible under § 435.120, and does not say whether SSI counts in another person's
   household income; no row covers § 435.603(j); read in docs/domain/sources/cms/faq-92581-2026-12-13.html:1866,
-  docs/domain/open-questions.md:2777 and docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:57 and :58.) (Corrected
+  docs/domain/open-questions.md:2792 and docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:57 and :58.) (Corrected
   2026-12-14: said ":2242"; full review 2026-12-14, red team R4-7.)
 - **Child support received** (Added 2026-12-13: CMS's guidance on MAGI says child support is not counted as income under
   MAGI-based methodologies, cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi, answering
   the question "Does child support received count in the MAGI-based income tested for community engagement?"; read in
-  docs/domain/sources/cms/faq-93156-2026-12-13.html:1866 and docs/domain/open-questions.md:2792.) (Corrected 2026-12-14:
+  docs/domain/sources/cms/faq-93156-2026-12-13.html:1866 and docs/domain/open-questions.md:2807.) (Corrected 2026-12-14:
   said ":2257"; full review 2026-12-14, red team R4-7.)
 - **Gifts and loans**, generally — but see the narrow election below
   (Added 2026-12-13: gifts-and-inheritances-not-in-gross-income-but-income-from-them-is and
@@ -536,12 +536,11 @@ parent, and no row states them; which test and which amounts decide whether a pe
 taxable year beginning in 2026 is the open question "Which test and which amounts decide whether a person is required
 to file a tax return under 26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses
 it?" in docs/domain/open-questions.md; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 and
-docs/domain/open-questions.md:2671.) (Corrected 2026-12-14: said ":2150"; full review 2026-12-14, red team R4-7.)
+docs/domain/open-questions.md:2686.) (Corrected 2026-12-14: said ":2150"; full review 2026-12-14, red team R4-7.)
 
-**§ 435.603(f)** composition follows **tax filing relationships**, and who lives with the individual where (f)(3)
-and (f)(4) ask it, and is **asymmetric and
-per-person** — there is no single "the household", only *the applicant's* household. Two adults in one
-dwelling can have different MAGI households.
+**§ 435.603(f)** composition follows **tax filing relationships**, and who lives with the individual where (f)(3) and
+(f)(4) ask it, and is **asymmetric and per-person** — there is no single "the household", only *the applicant's*
+household. Two adults in one dwelling can have different MAGI households.
 (Corrected 2026-12-13: said "composition follows **tax filing relationships**, not residence, and is"; read in
 docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:41 and :48.) (Added 2026-12-13: "asymmetric and
 per-person" is an inference from § 435.603(f) that no row states; read in
@@ -551,8 +550,7 @@ docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:34 to :49.)
 
 Now rows married-couple-living-together-each-in-other-spouses-household,
 household-income-is-sum-of-magi-based-income-of-household-members,
-monthly-income-determined-from-magi-based-household-income in docs/domain/community-engagement-extract.md
-(2026-12-13).
+monthly-income-determined-from-magi-based-household-income in docs/domain/community-engagement-extract.md (2026-12-13).
 
 **And the message is two-sided.** More household income helps this pathway. Separately, enough household
 income ends eligibility for the adult group entirely — 133% FPL plus the 5 percentage point disregard at
@@ -565,7 +563,7 @@ and not for a particular eligibility group; whether they apply to the monthly in
 is the open question "Does the subtraction of 5 percentage points of the federal poverty level in 42 CFR 435.603(d)(4)
 apply to the monthly income tested for community engagement?" in docs/domain/open-questions.md; read in
 docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:10, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:19 and
-docs/domain/open-questions.md:2632.) (Corrected 2026-12-14: said ":2119"; full review 2026-12-14, red team R4-7.)
+docs/domain/open-questions.md:2647.) (Corrected 2026-12-14: said ":2119"; full review 2026-12-14, red team R4-7.)
 
 ### The threshold
 
@@ -591,6 +589,8 @@ in docs/domain/community-engagement-extract.md (2026-12-13).
 > against the person. (Added 2026-12-13: no row covers the first sentence yet; the rows on verification are increments
 > 2.6a's and 2.6b's.) (Added 2026-12-14: the preamble on verifying each activity, its section II.I.6, is increment
 > 2.6c's, not 2.6a's; decision record 0025.) (Added 2026-12-15: II.I.6 is increment 2.6d's; decision record 0027.)
+> (Added 2026-12-20: no row of the topic on how each activity and exclusion is verified gives one, as
+> docs/domain/cms-2454-ifc/rule-extract.md section 2.7 sets out, naming the rows read.)
 
 1. **State elects a "reasonably predictable changes" methodology** (§ 435.603(h)(3)). The path goes unmentioned almost
    everywhere. (Unverified 2026-12-08: no stored source holds this; no source was searched for how often the path is
@@ -610,19 +610,17 @@ enrollee-review-period-with-more-frequent-checks, review-period-runs-between-ver
 review-period-on-becoming-applicable-after-change-in-circumstances,
 change-review-period-counts-the-lesser-number-of-months, no-more-months-than-the-review-period,
 renewal-initiated-when-ex-parte-review-begins, enrollee-meets-it-in-any-months-of-the-review-period,
-state-may-not-require-consecutive-or-specific-months in
-docs/domain/community-engagement-extract.md (2026-12-03).
+state-may-not-require-consecutive-or-specific-months in docs/domain/community-engagement-extract.md (2026-12-03).
 Which months of the review period a State assesses when it starts a renewal before the date it is due is the open
 question "When a State starts a renewal before the date it is due, which months of the review period does it
 assess?" in docs/domain/open-questions.md. (Added 2026-12-02; full review 2026-12-01, corpus R3-1; read in
 docs/domain/cms-2454-ifc/2026-11094.xml:3798, :2149 and :1680, and
 docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15450 to :15453.)
 Whether the review period after a change in circumstances ends before the month the person becomes an applicable
-individual, as 42 CFR 435.556(a)(2)(iii) has it, or before the month they enroll in the new group, as the preamble
-has it, is the open question "Does the review period after a change in circumstances end before the month the person
-becomes an applicable individual or before the month they enroll in the new group?" in docs/domain/open-questions.md.
-(Added 2026-12-02; full review 2026-12-01, corpus R3-1; read in docs/domain/cms-2454-ifc/2026-11094.xml:1699 and
-:3800.)
+individual, as 42 CFR 435.556(a)(2)(iii) has it, or before the month they enroll in the new group, as the preamble has
+it, is the open question "Does the review period after a change in circumstances end before the month the person becomes
+an applicable individual or before the month they enroll in the new group?" in docs/domain/open-questions.md. (Added
+2026-12-02; full review 2026-12-01, corpus R3-1; read in docs/domain/cms-2454-ifc/2026-11094.xml:1699 and :3800.)
 
 ---
 
@@ -647,17 +645,21 @@ They are defined by what payroll data misses: unpaid and in-kind work, family ca
 gig income, less-than-half-time school. (Added 2026-12-14: "they" are the 8.8 million of
 burden-estimate-56-percent-due-for-renewal-verified-ex-parte-and-8-8-million-provide-information, which does not say
 what defines them; the preamble on verifying each activity, its section II.I.6, is increment 2.6c's, and this claim
-waits for its rows; decision record 0025.) (Added 2026-12-15: II.I.6 is increment 2.6d's; decision record 0027.) **State
+waits for its rows; decision record 0025.) (Added 2026-12-15: II.I.6 is increment 2.6d's; decision record 0027.) (Added
+2026-12-20: state-must-try-income-data-sources-for-work-hours-before-asking-the-person,
+state-must-try-reliable-information-for-caregiving-hours-then-seek-them-from-the-person,
+state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner and
+state-must-seek-credit-or-instruction-hours-from-a-student-enrolled-less-than-half-time-when-no-data-source-has-them say
+the State's data may not show some work, caregiving, community service or school hours; none says what defines the 8.8
+million, so it stays a reading; read in docs/domain/cms-2454-ifc/2026-11094.xml:1812, :1823, :1827 and :1835.) **State
 focus groups estimated matching resolves only 60–80% of enrollees.** (Unverified 2026-12-14: no stored source holds
 this; searched docs/domain/cms-2454-ifc/2026-11094.xml, docs/domain/sources/federal-register/C1-2026-11094.xml and
 docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt for "focus group", "60 to 80", "60-80" (with a hyphen and
 with an en dash) and "80 percent".)
 
-**A corollary worth quoting:** the State **must not request** documentation when the hours already visible in
-its own data are sufficient. (Added 2026-12-14: the preamble says this in its section II.I.6.e, at 91 FR 33401, which
-is increment 2.6c's, whose rows will carry it; what § 435.557(c)(1)(i)(B) says is
-person-not-required-to-send-documentation-unless-reliable-information-could-not-verify; decision record 0025; read in
-docs/domain/cms-2454-ifc/2026-11094.xml:1844.) (Added 2026-12-15: II.I.6.e is increment 2.6d's; decision record 0027.)
+**A corollary worth quoting:** Now rows
+state-must-add-each-activitys-verified-hours-and-not-ask-when-reliable-information-already-shows-enough in
+docs/domain/community-engagement-extract.md (2026-12-20).
 
 ### Documentation posture
 
@@ -673,11 +675,9 @@ who-may-submit-information-and-how, frailty-verified-first-from-reliable-informa
 frailty-documentation-or-sworn-statement-before-2028, one-sworn-statement-per-period-of-enrollment-from-2028,
 frailty-reverified-at-least-every-12-months in docs/domain/community-engagement-extract.md (2026-12-14).
 
-**Reasonable modifications.** For applicable individuals who meet the definition of a person with a
-disability but do **not** qualify for an exclusion or exception, the IFC reminds States they **are required**
-to provide reasonable modifications under § 504, § 1557, and the ADA. (Added 2026-12-14: the preamble says this in
-its section II.I.7.e, at 91 FR 33407, which is increment 2.6c's, whose rows will carry it; decision record 0025; read
-in docs/domain/cms-2454-ifc/2026-11094.xml:1960.) (Added 2026-12-15: it is increment 2.6d's; decision record 0027.)
+**Reasonable modifications.** Now rows
+state-must-provide-reasonable-modifications-where-necessary-to-avoid-discrimination-on-the-basis-of-disability in
+docs/domain/community-engagement-extract.md (2026-12-20).
 
 ---
 
@@ -819,13 +819,17 @@ that are not taxable, and so excluded from MAGI,
 cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi, which answers the questions "Does
 supplemental security income count in the MAGI-based income tested for community engagement?" and "Does child support
 received count in the MAGI-based income tested for community engagement?" in docs/domain/open-questions.md; read in
-docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2777 and :2792.) (Corrected
+docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2792 and :2807.) (Corrected
 2026-12-14: said ":2242" and ":2257"; full review 2026-12-14, red team R4-7.)
 
 The correction of the error "Seasonal work means ≤ 6 months a year" says there is no verification rule. (Added
 2026-12-13: no row covers this yet; the rows on verification are increments 2.6a's and 2.6b's.) (Added 2026-12-14:
 the preamble on verifying each activity, its section II.I.6, is increment 2.6c's, not 2.6a's; decision record 0025.)
 (Added 2026-12-15: section II.I.6 is increment 2.6d's, not 2.6c's; decision record 0027.)
+(Added 2026-12-20: the rows of the topic on how each activity and exclusion is verified give none for seasonal status
+either, as docs/domain/cms-2454-ifc/rule-extract.md section 2.7 sets out, and the correction stays;
+state-should-verify-monthly-income-with-the-data-sources-it-uses-for-financial-eligibility gives the data sources for
+the income routes; read in docs/domain/cms-2454-ifc/2026-11094.xml:1848.)
 
 ---
 

@@ -25,6 +25,7 @@ One row helps. If you have a few minutes, start with these rows:
 - [Monthly income, income counted as work hours, and seasonal workers: start here](income-and-seasonal-work.md#start-here)
 - [Household income: whose income counts, and what counts as income: start here](household-income.md#start-here)
 - [How the state verifies: reliable information first, then what a person sends: start here](how-the-state-verifies.md#start-here)
+- [How each activity and exclusion is verified: start here](how-each-activity-and-exclusion-is-verified.md#start-here)
 
 For each row, check three things:
 
@@ -94,5 +95,6 @@ HourKeep is not part of any government. It cannot see or change anyone's Medicai
 - [How the state verifies: reliable information first, then what a person sends](how-the-state-verifies.md)
 - [What a person may be asked for](what-a-person-may-be-asked-for.md)
 - [The state's data sources and its verification plan](state-data-sources-and-verification-plan.md)
+- [How each activity and exclusion is verified](how-each-activity-and-exclusion-is-verified.md)
 - [Open questions](open-questions.md)
 - [State facts](state-facts.md)

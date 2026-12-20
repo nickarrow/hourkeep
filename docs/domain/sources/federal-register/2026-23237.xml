@@ -1,0 +1,91 @@
+<NOTICE>
+            <PREAMB>
+                <AGENCY TYPE="S">DEPARTMENT OF HEALTH AND HUMAN SERVICES</AGENCY>
+                <SUBAGY>Centers for Medicare &amp; Medicaid Services.</SUBAGY>
+                <SUBJECT>Privacy Act of 1974; Matching Program</SUBJECT>
+                <AGY>
+                    <HD SOURCE="HED">AGENCY:</HD>
+                    <P>The Department of Health and Human Services, Centers for Medicare and Medicaid Services.</P>
+                </AGY>
+                <ACT>
+                    <HD SOURCE="HED">ACTION:</HD>
+                    <P>Notice of a new matching program.</P>
+                </ACT>
+                <SUM>
+                    <HD SOURCE="HED">SUMMARY:</HD>
+                    <P>
+                        In accordance with subsection (e)(12) of the Privacy Act of 1974, as amended, the U.S. Department of Health and Human Services, Centers for Medicare &amp; Medicaid Services (CMS), is providing notice of a new matching program between CMS and the U.S. Department of Education (ED), Federal Student Aid. The matching program supports eligibility determinations for enrollment in applicable State health subsidy programs under the Patient Protection and Affordable Care Act (PPACA), including Qualified Health Plans (QHPs), Medicaid, the Children's Health Insurance Program (CHIP), and Basic Health Programs (BHPs). The matching program also supports implementation of statutory requirements concerning Medicaid community engagement and the prevention of concurrent Medicaid 
+                        <PRTPAGE P="73602"/>
+                        enrollment in more than one State through the Multi-State Enrollment Prevention (MSEP) system.
+                    </P>
+                </SUM>
+                <DATES>
+                    <HD SOURCE="HED">DATES:</HD>
+                    <P>The deadline for comments on this notice is December 16, 2026. The new matching program will commence not sooner than 30 days after publication of this notice, provided no comments are received that warrant a change to this notice and the advance reporting requirements applicable to the matching program have been satisfied. The matching program will be conducted for an initial term of 18 months and, within 3 months prior to expiration, may be renewed for a period not to exceed one year if the parties certify that the matching program will be conducted without change and has been conducted in compliance with the matching agreement.</P>
+                </DATES>
+                <ADD>
+                    <HD SOURCE="HED">ADDRESSES:</HD>
+                    <P>
+                        Interested parties may submit written comments on this notice to the CMS Privacy Act Officer by mail at: Division of Security, Privacy Policy and Governance, Information Security and Privacy Group, Office of Information Technology, Centers for Medicare &amp; Medicaid Services, Location: N1-14-56, 7500 Security Boulevard, Baltimore, MD 21244-1849, or by email at 
+                        <E T="03">Barbara.Demopulos@cms.hhs.gov.</E>
+                    </P>
+                </ADD>
+                <FURINF>
+                    <HD SOURCE="HED">FOR FURTHER INFORMATION CONTACT:</HD>
+                    <P>
+                        If you have questions about the matching program, you may contact Terence Kane, Director, Division of Automated Verifications and SEP Policy, Marketplace Eligibility and Enrollment Group, Center for Consumer Information &amp; Insurance Oversight, Centers for Medicare &amp; Medicaid Services, at (301) 492-4449, by email at 
+                        <E T="03">Terence.Kane@cms.hhs.gov,</E>
+                         or by mail at 7501 Wisconsin Avenue, Bethesda, MD 20814.
+                    </P>
+                </FURINF>
+            </PREAMB>
+            <SUPLINF>
+                <HD SOURCE="HED">SUPPLEMENTARY INFORMATION:</HD>
+                <P>The Privacy Act of 1974, as amended (5 U.S.C. 552a), provides certain protections for individuals applying for and receiving federal benefits. The law governs the use of computer matching by federal agencies when records in a system of records (meaning, federal agency records about individuals retrieved by name or other personal identifier) are matched with records of other federal or non-federal agencies. The Privacy Act requires agencies involved in a matching program to:</P>
+                <P>1. Enter into a written agreement, which must be prepared in accordance with the Privacy Act, approved by the Data Integrity Board of each source and recipient federal agency, provided to Congress and the Office of Management and Budget (OMB), and made available to the public, as required by 5 U.S.C. 552a(o), (u)(3)(A), and (u)(4).</P>
+                <P>2. Notify the individuals whose information will be used in the matching program that the information they provide is subject to verification through matching, as required by 5 U.S.C. 552a(o)(1)(D).</P>
+                <P>3. Verify match findings before suspending, terminating, reducing, or making a final denial of an individual's benefits or payments or taking other adverse action against the individual, as required by 5 U.S.C. 552a(p).</P>
+                <P>4. Report the matching program to Congress and the OMB, in advance and annually, as required by 5 U.S.C. 552a(o)(2)(A)(i), (r), and (u)(3)(D).</P>
+                <P>
+                    5. Publish advance notice of the matching program in the 
+                    <E T="04">Federal Register</E>
+                     as required by 5 U.S.C. 552a(e)(12).
+                </P>
+                <P>This matching program meets these requirements and establishes a new matching program through which ED will provide student enrollment match results to CMS for eligibility verification purposes described below.</P>
+                <SIG>
+                    <NAME>Barbara Demopulos,</NAME>
+                    <TITLE>CMS Privacy Act Officer, Division of Security, Privacy Policy and Governance, Information Security and Privacy Group, Office of Information Technology, Centers for Medicare &amp; Medicaid Services.</TITLE>
+                </SIG>
+                <P>
+                    <E T="03">Participating Agencies:</E>
+                     The agencies participating in the matching program are the Department of Health and Human Services, Centers for Medicare &amp; Medicaid Services (CMS), and the U.S. Department of Education (ED), Federal Student Aid.
+                </P>
+                <P>
+                    <E T="03">Authority for Conducting the Matching Program:</E>
+                     Authorities governing the eligibility determinations and uses of data under the matching agreement include section 1902(xx) of the Social Security Act, as added by section 71119 of Public Law 119-21; sections 1331, 1401, 1402, 1411, and 1412 of the Patient Protection and Affordable Care Act, as applicable; 26 U.S.C. 36B and 5000A(f); and implementing regulations, including 45 CFR 155.302 and 155.305. Section 1902(xx) requires applicable individuals to demonstrate community engagement as a condition of Medicaid eligibility and requires States to use reliable information available to determine whether individuals have fulfilled community engagement requirements.
+                </P>
+                <P>
+                    <E T="03">Purpose(s):</E>
+                     The purpose of the matching program is to assist CMS and State-based Administering Entities (AEs) in determining eligibility for Insurance Affordability Programs, specifically Medicaid, by verifying whether an applicant or enrollee is enrolled in a postsecondary educational institution. CMS and State AEs will use ED match results to verify educational enrollment for purposes of determining Medicaid eligibility based on satisfaction of community engagement requirements, if applicable. CMS may make ED match results available to State-based AEs through the CMS Federal Data Services Hub or a similar platform.
+                </P>
+                <P>
+                    <E T="03">Categories of Individuals:</E>
+                     The individuals whose information will be used in the matching program are individuals who apply for eligibility determinations for Medicaid or another Insurance Affordability Program for whom CMS or a State-based AE needs to verify enrollment in a postsecondary educational institution.
+                </P>
+                <P>
+                    <E T="03">Categories of Records:</E>
+                     The categories of records that will be used in the matching program are identifying records which includes: Social Security number (required); first name (required); middle name or initial, if provided; surname/last name (required); date of birth (required); and transaction ID (required).
+                </P>
+                <P>When ED is authorized to disclose information and a matching request is made, ED will provide a response to the Hub containing current and historical enrollment data for the two years prior to the request date, including: OPEID; school name; enrollment status (including, but not limited to, full-time, half-time, less than half-time, graduated, and withdrawn); enrollment start date; enrollment end date; certification date; anticipated graduation date; and transaction ID. An error or coded response will be returned when there is no match on the student or no enrollment record for the relevant period.</P>
+                <P>
+                    <E T="03">System(s) of Records:</E>
+                     The records used in this matching program will be disclosed from the following systems of records, as authorized by routine uses published in the System of Records Notices (SORNs) cited below:
+                </P>
+                <HD SOURCE="HD1">A. System of Records Maintained by CMS</HD>
+                <P>The Health Insurance Exchanges (HIX) Program, System No. 09-70-0560, last published in full at 78 FR 63211 (Oct. 23, 2013), and partially amended at 83 FR 6591 (Feb. 14, 2018).</P>
+                <HD SOURCE="HD1">B. System of Records Maintained by ED</HD>
+                <P>The National Student Loan Data System (NSLDS), System No. 18-11-06, last fully published at 91 FR 21480 (Apr. 22, 2026).</P>
+            </SUPLINF>
+            <FRDOC>[FR Doc. 2026-23237 Filed 11-13-26; 8:45 am]</FRDOC>
+            <BILCOD>BILLING CODE 4120-03-P</BILCOD>
+        </NOTICE>

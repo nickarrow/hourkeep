@@ -541,7 +541,10 @@ answer where it holds a working answer; they restate its title and fields for po
   subparagraphs, while the preamble says those criteria are specified at § 435.554(c)(3)(i).
 - Who can answer: CMS
 - Raised: 2026-10-23, by rows parent-guardian-caretaker-relative-or-family-caregiver-excluded and
-  family-caregiver-excluded-on-one-criterion
+  family-caregiver-excluded-on-one-criterion; 2026-12-19, by rows
+  state-must-verify-hours-of-a-family-caregiver-who-neither-lives-with-nor-is-related-to-the-person,
+  state-must-identify-parents-and-caregivers-promptly-from-reliable-information-then-seek-information-from-the-person
+  and state-must-verify-a-resident-or-related-family-caregivers-assistance-is-regular-and-not-solely-incidental
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3670 "meets one of the criteria identified at paragraphs (c)(1)(i)(A) through (C) of this section"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3668 "The individual meets the definition of the eligibility group serving former foster care children"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:781 "must also meet certain criteria specified at new"
@@ -573,7 +576,10 @@ answer where it holds a working answer; they restate its title and fields for po
 - Who can answer: CMS
 - Raised: 2026-10-23, by rows disabled-individual-defined, ada-disability-definition,
   ada-disability-any-one-or-more-prongs, ada-regarded-as-having-impairment and
-  ada-regarded-as-excludes-transitory-and-minor
+  ada-regarded-as-excludes-transitory-and-minor; 2026-12-19, by rows
+  state-must-try-reliable-information-for-the-disability-of-the-person-cared-for-to-the-extent-it-has-their-consent,
+  state-may-not-require-the-cared-for-persons-name-and-without-consent-takes-a-statement-or-screening-tool and
+  state-must-provide-reasonable-modifications-where-necessary-to-avoid-discrimination-on-the-basis-of-disability
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3649 "means an individual who meets the Americans with Disabilities Act definition of disability at 28 CFR 35.108"
 - Source: docs/domain/sources/ecfr/2026-10-21/28-cfr-35.108.xml:7 "Being regarded as having such an impairment as described in paragraph (f) of this section"
 - Source: docs/domain/sources/ecfr/2026-10-21/28-cfr-35.108.xml:59 "if the individual is subjected to a prohibited action because of an actual or perceived physical or mental impairment"
@@ -596,13 +602,20 @@ answer where it holds a working answer; they restate its title and fields for po
   relationships a State may add under paragraph (iv) of that definition count.
 - Who can answer: CMS
 - Raised: 2026-10-23, by rows family-caregiver-relative-living-apart,
-  family-caregiver-unrelated-living-apart-80-hours and caretaker-relative-other-relationships-at-state-option
+  family-caregiver-unrelated-living-apart-80-hours and caretaker-relative-other-relationships-at-state-option;
+  2026-12-19, by rows state-must-verify-hours-of-a-family-caregiver-who-neither-lives-with-nor-is-related-to-the-person
+  and state-should-verify-a-caregivers-shared-residence-or-relationship-from-its-system-and-ask-only-if-it-lacks-them
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3673 "without regard to the requirements to live with and to assume primary responsibility"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3674 "The individual does not reside with and is not a relative"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3642 "At State option, another relative of the dependent child or disabled individual based on blood (including those of half-blood), adoption, or marriage"
 - Note: The answer decides whether a caregiver who lives apart from the person, in a relationship a State added,
   needs only assistance that is regular and not solely incidental, under (B), or at least 80 hours a month of it,
-  under (C). It matters only in a State that added relationships, and no state fact records whether Colorado did.
+  under (C). It matters only in a State that added relationships, and no state fact records whether Colorado did. CMS's
+  functional requirements document, agency guidance, says
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:130 "relative uses the caretaker-relative
+  relationships at §435.4, plus husband, wife, son, daughter," :131 "grandson, and granddaughter)"; it cites § 435.4,
+  not § 435.554(a), names no stepson or stepdaughter, and does not say whether the relationships a State adds count, and
+  this question picks no side.
 
 ### What does household mean in the SNAP exclusion of 42 CFR 435.554(c)(7)?
 
@@ -624,7 +637,8 @@ answer where it holds a working answer; they restate its title and fields for po
   unsaid.
 - Who can answer: CMS
 - Raised: 2026-10-23, by rows snap-household-member-not-exempt-from-work-requirement-excluded and
-  snap-exclusion-covers-general-and-time-limit-work-requirements
+  snap-exclusion-covers-general-and-time-limit-work-requirements; 2026-12-19, by row
+  state-must-have-a-process-to-obtain-information-from-the-tanf-and-snap-agencies
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3689 "The individual is a member of a household that receives Supplemental Nutrition Assistance Program (SNAP) benefits"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:915 "In SNAP, a household is defined as everyone who lives together and purchases and prepares meals together."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1972 "SNAP household eligibility and work requirement exemption and exception status"
@@ -2480,7 +2494,8 @@ answer where it holds a working answer; they restate its title and fields for po
   condition in the regulation's word, documentation, and not the preamble's information.
 - Who can answer: CMS
 - Raised: 2026-12-08, by rows income-as-hours-only-below-threshold-without-information-on-hours and
-  income-below-threshold-may-be-counted-as-work-hours
+  income-below-threshold-may-be-counted-as-work-hours; 2026-12-19, by row
+  state-must-add-each-activitys-verified-hours-and-not-ask-when-reliable-information-already-shows-enough
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3603 "and the agency does not have documentation regarding the number of hours worked"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:700 "and if the State does not have information regarding the number of hours worked"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:701 "this option must only be used when the monthly income is less than the applicable Federal minimum wage multiplied by 80 hours and the State does not have information regarding the number of hours worked."
@@ -3160,7 +3175,10 @@ answer where it holds a working answer; they restate its title and fields for po
 - Who can answer: CMS
 - Raised: 2026-12-14, by rows reliable-information-includes-claims-adjudicated-in-preceding-12-months,
   reliable-information-includes-encounter-data-for-preceding-12-months, frailty-verified-first-from-reliable-information
-  and frailty-verification-uses-no-information-older-than-12-months
+  and frailty-verification-uses-no-information-older-than-12-months; 2026-12-19, by rows
+  state-may-hold-records-to-verify-many-exclusions-and-may-hold-none-for-some,
+  state-must-try-claims-payment-and-encounter-data-for-treatment-program-participation-then-obtain-it-from-the-person
+  and state-must-use-reliable-information-for-pregnancy-or-postpartum-without-requiring-information
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:37 "(vii) Claim(s) relevant to the individual that have been adjudicated in the preceding 12 months, including those that have been paid, pended or denied; and"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:38 "(viii) Encounter data, as relevant to the individual, for the preceding 12 months."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1748 "Additionally, States must use adjudicated claims data relevant to an individual's medical condition from the last 12 months."
@@ -3207,7 +3225,18 @@ answer where it holds a working answer; they restate its title and fields for po
   state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible and
   person-not-required-to-send-documentation-unless-reliable-information-could-not-verify; 2026-12-15, by rows
   income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard and
-  verification-plan-sets-when-a-data-match-is-reasonably-compatible
+  verification-plan-sets-when-a-data-match-is-reasonably-compatible; 2026-12-19, by rows
+  state-must-try-income-data-sources-for-work-hours-before-asking-the-person,
+  state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner,
+  state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person,
+  state-must-identify-parents-and-caregivers-promptly-from-reliable-information-then-seek-information-from-the-person,
+  state-must-have-a-process-to-obtain-information-from-the-tanf-and-snap-agencies,
+  state-must-seek-information-from-the-person-when-tanf-or-snap-returns-nothing-or-is-not-reasonably-compatible,
+  state-must-try-claims-payment-and-encounter-data-for-treatment-program-participation-then-obtain-it-from-the-person,
+  state-must-have-procedures-to-obtain-data-on-inmates-and-should-use-connections-built-under-the-caa-2024,
+  state-must-accept-an-attestation-of-pregnancy-or-postpartum-entitlement-unless-not-reasonably-compatible,
+  verification-plan-supplement-has-the-state-say-for-each-factor-its-process-and-whether-it-requires-documentation and
+  verification-plan-supplement-has-the-state-summarize-what-it-accepts-without-reasonably-available-documentation
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:49 "the reliable information available to the State is not reasonably compatible with the information provided by or on behalf of the individual, the agency must seek additional information from the individual"
 - Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:6 "information obtained electronically is not reasonably compatible, as provided in the verification plan described in § 435.945(j) with information provided by or on behalf of the individual."
 - Source: docs/domain/sources/ecfr/2026-12-10/42-cfr-435.952.xml:7 "if both the information obtained electronically and the information provided by or on behalf of the individual are either above or at or below the applicable standard or other relevant threshold."
@@ -3307,7 +3336,20 @@ answer where it holds a working answer; they restate its title and fields for po
   circumstances in which there is none, such as a family caregiver's help to a parent or a housefire, and no standard.
 - Who can answer: CMS
 - Raised: 2026-12-14, by rows from-2028-state-must-require-documentation-whenever-reasonably-available and
-  documentation-generally-reasonably-available-such-as-paystubs
+  documentation-generally-reasonably-available-such-as-paystubs; 2026-12-19, by rows
+  state-must-try-reliable-information-for-caregiving-hours-then-seek-them-from-the-person,
+  state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner,
+  state-encouraged-to-use-snap-data-sources-for-work-program-hours-then-must-seek-them-from-the-person,
+  state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person,
+  state-must-identify-parents-and-caregivers-promptly-from-reliable-information-then-seek-information-from-the-person,
+  state-may-not-require-the-cared-for-persons-name-and-without-consent-takes-a-statement-or-screening-tool,
+  state-should-seek-all-caregiver-information-in-a-single-request-and-may-use-plain-language-screening-questions,
+  state-with-no-data-connection-to-va-must-request-documentation-of-a-veterans-total-disability-rating,
+  state-must-seek-information-from-the-person-when-tanf-or-snap-returns-nothing-or-is-not-reasonably-compatible,
+  state-must-try-claims-payment-and-encounter-data-for-treatment-program-participation-then-obtain-it-from-the-person,
+  state-must-have-procedures-to-obtain-data-on-inmates-and-should-use-connections-built-under-the-caa-2024,
+  verification-plan-supplement-has-the-state-say-for-each-factor-its-process-and-whether-it-requires-documentation and
+  verification-plan-supplement-has-the-state-summarize-what-it-accepts-without-reasonably-available-documentation
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:51 "the agency must require documentation whenever documentation is reasonably available."
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:53 "(A) Accept information other than documentation to verify an individual's eligibility when there is no reasonably available documentation; and"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1757 "Examples of reasonably available documentation include paystubs to verify work hours or income"
@@ -3355,8 +3397,11 @@ answer where it holds a working answer; they restate its title and fields for po
   agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-available,
   additional-information-may-be-a-statement-which-reasonably-explains-the-discrepancy,
   states-may-but-are-not-mandated-to-accept-self-attestation-unless-the-statute-requires-other-procedures and
-  cms-faq-self-attestation-permitted-for-all-factors-of-eligibility-except-as-required-by-law; 2026-12-19, by row
-  agency-may-accept-attestation-except-where-the-law-requires-other-procedures
+  cms-faq-self-attestation-permitted-for-all-factors-of-eligibility-except-as-required-by-law; 2026-12-19, by rows
+  agency-may-accept-attestation-except-where-the-law-requires-other-procedures,
+  state-may-not-require-the-cared-for-persons-name-and-without-consent-takes-a-statement-or-screening-tool,
+  verification-plan-supplement-has-the-state-summarize-what-it-accepts-without-reasonably-available-documentation and
+  cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:53 "(A) Accept information other than documentation to verify an individual's eligibility when there is no reasonably available documentation; and"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:54 "but may establish criteria for requiring the individual to provide specific information considered sufficient to verify the individual's eligibility in the absence of reasonably available documentation."
 - Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:535 "Prior to January 1, 2028, States may require documentation or accept other information (e.g.,"
@@ -3634,17 +3679,59 @@ answer where it holds a working answer; they restate its title and fields for po
   through the Hub, CMS's Eligibility Made Easy page speaks of new Hub data sources for them, and no stored source gives
   the date either first became available.
 - Who can answer: CMS
-- Raised: 2026-12-19, by rows state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months and
-  hub-operated-by-cms-is-expected-to-carry-community-engagement-data-sources
+- Raised: 2026-12-19, by rows state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months,
+  hub-operated-by-cms-is-expected-to-carry-community-engagement-data-sources,
+  state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person
+  and cms-functional-requirements-say-obtain-data-through-the-hub-where-available-including-clearinghouse-education-data
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:97 "no later than 12 months after information from the data source first becomes available through the service established by the Secretary"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1834 "We are exploring options to make educational data available through the Hub."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1925 "We are assessing the availability of data from VA and whether we can make it available through the Hub"
 - Source: docs/domain/sources/cms/eligibility-made-easy-2026-12-18.html:2641 "Hook up to new Federal Data Services Hub data sources for federal education enrollment information and VA disability data"
 - Note: The page's Page Last Modified, docs/domain/sources/cms/eligibility-made-easy-2026-12-18.html:2763 "09/30/2026
   04:20 PM", dates the page and not either source; reading it as a bound on first availability is an inference. The
-  notice of the matching program between CMS and the Department of Education's Federal Student Aid, 91 FR 73601, is not
-  stored. Getting it wrong could go either way: a person told the State must already have connected may wait for a match
+  notice of the matching program between CMS and the Department of Education's Federal Student Aid, 91 FR 73601, stored
+  by increment 2.6d, says docs/domain/sources/federal-register/2026-23237.xml:24 "The new matching program will commence
+  not sooner than 30 days after publication of this notice" and :69 "CMS may make ED match results available to
+  State-based AEs through the CMS Federal Data Services Hub or a similar platform.", and gives no date on which the
+  match began or its results became available through the service. (Corrected 2026-12-19: said "91 FR 73601, is not
+  stored."; increment 2.6d stored the notice, docs/domain/sources/federal-register/2026-23237.xml.) Getting it wrong
+  could go either way: a
+  person told the State must already have connected may wait for a match
   the State has up to 12 months to set up, and send nothing, and one told the State need never use a new source may
   gather proof the State must obtain through it once connected. Line 1834 is on 91 FR 33400 and line 1925 on 91 FR
   33405. When a State connected to a source is a State fact, and whether a source holds information on a person is the
   agency's determination.
+
+### Before 2028, must a State require a court order or other legal instrument to verify a guardian for the caregiver exclusion, or may it accept other information under 42 CFR 435.557(b)(2)(i)?
+
+- Plain question: For the caregiver exclusion before 2028, must a state get a guardian's court order or legal paper, or
+  can other proof do?
+- Summary: A guardian who cares for a dependent child or a disabled person may be excluded from the work requirement.
+  Before 2028, the rule lets a state require papers or accept other information when its own information falls short.
+  CMS's explanation of the rule says a state must require a court order or other legal paper to verify a guardian. It
+  names no date, and no source HourKeep holds says how the two fit together. The answer decides whether a state may take
+  other proof from a guardian before 2028, and CMS could settle it.
+- Why it is open: the sources conflict. 42 CFR 435.557(b)(2)(i), in the correction, lets the agency require
+  documentation or accept other information before January 1, 2028 when there is no reliable information available to
+  the State or it is not reasonably compatible, and the preamble says that, because the definition of guardian depends
+  on legal status as determined by a court, the State must require a court order or other legal instrument in accordance
+  with applicable State law to verify an individual's status as a guardian, naming no date. No stored line reconciles
+  the two for the caregiver exclusion.
+- Who can answer: CMS
+- Raised: 2026-12-20, by row
+  state-must-verify-a-caregivers-relationship-and-should-use-household-data-for-a-parent-or-caretaker-relative
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:50 "(i) Before January 1, 2028, the agency may require documentation or accept other information as provided in"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1877 "Because the definition is dependent on the legal status as determined by a court, the State must require a court order or other legal instrument in accordance with applicable State law to verify an individual's status as a guardian."
+- Note: For the travel hardship, the preamble says the latitude to accept other information
+  docs/domain/cms-2454-ifc/2026-11094.xml:2008 "does not apply to verifying guardianship status." and :2008 "If the
+  applicable individual is the dependent's legal guardian, a court order or other legal instrument is required to verify
+  the relationship.", lines the open question "Until when may a State accept other information to verify a dependent's
+  relationship for the travel hardship when documentation is reasonably available?" quotes in part; no stored line says
+  the same, or the opposite, for the caregiver exclusion. CMS's functional requirements document, agency guidance, has a
+  system docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40 "Through 2027, accept a
+  self-declaration to verify CE compliance, exceptions, and exclusions when reliable information is" :41 "unavailable";
+  it ranks below both sides, and this question picks no side. What counts as a legal instrument is for applicable State
+  law, which is not stored. Getting it wrong could go either way: a guardian told a statement will do in 2027 may not
+  send the court order their State requires and lose the exclusion, and a guardian told only a court order will do may
+  spend time and money getting a copy where their State would take other information. Line 1877 is on 91 FR 33404, line
+  2008 on 91 FR 33410 and line 50 on 91 FR 39028. Whether a person is a guardian is the agency's determination.

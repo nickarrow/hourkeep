@@ -21,7 +21,7 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.11a Plain questions and summaries for the open questions
 - [x] 2.11b The review pages' orientations, at grade 12 at most
 - [x] 2.6b The state's data sources and its verification plan
-- [ ] 2.6d How each activity and exclusion is verified
+- [x] 2.6d How each activity and exclusion is verified
 - [ ] 2.8 Outreach, and what states report to CMS
 - [ ] 2.5c What else counts as income: adjusted gross income, the Code's exclusions, and the Medicaid statute's disregards
 - [ ] 3. The statute and the supporting rules
@@ -8528,6 +8528,12 @@ words.)
   raising an open question, which was put to him as the recommendation, and recording the reading in the Done entry
   with the rows left to the FERPA document and § 99.30; inventory addendum 2026-12-15, section A, and recount
   2026-12-18.)
+  (Added 2026-12-19: the words after "take the same form:" describe the FERPA document. The functional requirements
+  document's face carries "Updated Aug. 2026" and calls itself "an optional tool" (page 1, lines 28 and 25 of
+  `docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt`, the text of a copy fetched on 2026-12-19), so
+  2.6d's rows on it give that document's own caveat, as 2.6d's section says: each row's Note says that the PDF names no
+  author, what its hosting page says, and the PDF's own words that it is an optional tool that does not guarantee policy
+  compliance; 2.6d's plan-and-record item and light plan review.)
 - CMS's "MAGI Verification Plan Supplement: Community Engagement Guidance & Template", OMB control number 0938-1148, at
   https://www.medicaid.gov/resources-for-states/downloads/magi-verification-plan-supplement-ce.pdf, posted on 2026-12-16
   by medicaid.gov's community engagement page, 520,935 bytes, SHA-256
@@ -11100,6 +11106,10 @@ have held 102 candidate rows by its inventory of 2026-12-15, past decision recor
   which is increment 2.6b's, and for section II.I.7.e on medical frailty beyond its paragraph on reasonable
   modifications, which increment 2.2 wrote (D24 to D58): 58 candidates, floor 33. Each row names the rows of the landed
   topics it qualifies, those of increments 2.4, 2.1, 2.5a and 2.3a. (Added 2026-12-15; decision record 0027.)
+  (Added 2026-12-19: recounted against the stored text before the first row, sections II.I.6 and II.I.7 hold the 58
+  candidates, floor 33: section II.I.6 23, floor 12 (D1 to D23), and section II.I.7 35, floor 21 (D24 to D58).
+  Increment 2.6b has landed since the inventory, so D15's part on the Hub and the paragraph at `:1925` now name
+  increment 2.6b's rows in Notes, which changes no candidate's mark; recount 2026-12-19, section A.)
   (Added 2026-12-18: CMS's "MAGI Verification Plan Supplement: Community Engagement Guidance & Template" is stored by
   increment 2.6b, and its factor-by-factor lines are this increment's to recount: the columns recording, for each
   factor, the non-community engagement process, an electronic source, documentation and information accepted when
@@ -11108,21 +11118,77 @@ have held 102 candidate rows by its inventory of 2026-12-15, past decision recor
   (pp. 8 to 10), exclusions (pp. 11 and 12) and exceptions (pp. 13 and 14); and, as candidates that may be combined,
   pregnancy (pp. 6 and 7) and footnote d (p. 14): 8 candidates, floor 6, by the read, whose table extraction does not
   keep each cell's place; supplement read 2026-12-16, section 5.)
+  (Added 2026-12-19: recounted, the supplement's candidates are 9, floor 6, S7 to S15, continuing increment 2.6b's S1 to
+  S6. The ninth, S15, is footnote c on page 7, on verifying a veteran
+  (`docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:260` to `:261`, where the recount gave
+  `:258` to `:259`), that States "are required to access information from Federal agencies and other data sources
+  specific to verifying community engagement if provided through the Hub or other Federal service or obtain a waiver to
+  establish a direct connection". It is read against 42 CFR 435.557(e)(2), under which the Secretary "may determine a
+  waiver as described in § 435.945(k) is not required" (`docs/domain/sources/federal-register/C1-2026-11094.xml:99`),
+  and against increment 2.6b's rows on § 435.557(e), before it folds into D44's Note and those rows; where they differ,
+  it is a row of its own, its Note naming both and picking no side; recount 2026-12-19, section C.)
 - A recount of those candidates against the stored text before the first row, against 64, and a projection of the topic
-  file against 800 lines; past either, a decision record of its own splits this increment, as decision record 0027
-  decides. (Added 2026-12-15; decision record 0027.)
+  file against 800 lines; a decision record of its own splits this increment only if its rows would pass 64 or its
+  topic file 800 lines, as decision record 0029 decides. (Added 2026-12-15; decision record 0027.) (Corrected
+  2026-12-19: said "past either, a decision record of its own splits this increment, as decision record 0027 decides";
+  under decision record 0029 the increment is built whole, and a rows item that would take its topic past 64 rows, or
+  the topic-file item that would take its file past 800 lines, stops for the owner, a record of its own splitting the
+  increment before that edit; decision record 0029.)
+  (Added 2026-12-19: the recount comes to 77 candidates, floor 42, with 91 FR 73601, which the owner decided to store
+  (D2, Needs from you): preamble 58, floor 33; agency guidance 18, floor 9, being the functional requirements
+  document's 5, floor 2, the supplement's 9, floor 6, and CMS's bulletin of 2026-12-18's 4, floor 1; and 91 FR 73601,
+  about 1, floor 0. Before D2 the count was 76, floor 42. The full count of 77 passes decision record 0015's 64 by 13,
+  and the floor is under it. At the shares of candidates marked "or folds" that increments 2.6a and
+  2.6c kept as rows, about 20 and 24 percent, about 49 or 50 rows are expected. Measured by script on this branch, the
+  opening being the lines before a file's first `- ` line and the rate the lines below it over its rule items, with
+  line counts by `wc -l`: `how-the-state-verifies.md`, 496 lines, opening 78, 45 rule items, 9.289 lines a rule item;
+  `what-a-person-may-be-asked-for.md`, 346, opening 89, 28 items, 9.179; and
+  `state-data-sources-and-verification-plan.md`, 449, opening 97, 33 items, 10.667. Below a 97-line opening, the
+  longest of the three, the topic file projects at 2.6b's rate to about 545 lines at the floor of 42, 630 at 50 rule
+  items, 780 at 64 and 918 at the full count of 77; at 2.6a's rate to 487, 561, 691 and 812; and at 2.6c's to 483, 556,
+  684 and 804. Below each file's own opening, 2.6a's rate gives 468, 542, 672 and 793, and 2.6c's 475, 548, 676 and
+  796. So every count of 64 rule items or fewer stays under decision record 0016's 800 at every rate, and 800 lines hold
+  65 rule items at 2.6b's rate, 75 at 2.6a's and 76 at 2.6c's below 97 lines. The recount's section H read each opening
+  2 lines shorter, `what-a-person-may-be-asked-for.md` at 342 lines and 9.107, and 2.6b's rate as 10.727, taking the
+  first two files from increment 2.6b's measures on main at b638fae and reading the third by hand, so its figures at
+  42, 50 and 64 rule items differ from these by 1 to 6 lines, the most at 2.6c's rate, and it gave its full count as 76,
+  before D2.
+  On D1, the owner accepted the recommendation, in the turn whose first command's `date -u` printed
+  2026-12-19T19:46:03Z (Needs from you): a build of this increment whole, with two early stops, a rows item that would
+  take this topic past 64 rows and the topic-file item that would take its file past 800 lines each stopping for him
+  before the row or rule item that passes it. The recommendation put to him was no decision record, but decision record
+  0027 has a record of its own split this increment if the recount passes 64, and the recount does, so his decision
+  changes an accepted record and is recorded as decision record 0029, which supersedes 0027 in part. Under 0029, at
+  either stop a record of its own splits the increment before the edit, and if review's fixes would pass 64 rows, a
+  record gives the rest to a later increment, as decision record 0024 did for increment 2.5b; recount 2026-12-19,
+  sections G to I, decision record 0029, and the light plan review of 2026-12-19, findings 1 and 2.)
 - CMS's "Key Functional Requirements for Community Engagement Implementation",
   https://enterprise-cmcs.github.io/wftca/documents/Post-IFC_MVP_Refresh_Final.pdf, stored as served with its text
   extraction, a manifest entry and the command that fetched it, as the owner decided on 2026-12-15 (Needs from you),
   tier agency guidance, each row's Note saying that the PDF names no author, what its hosting page says, and the PDF's
   own words that it is an optional tool that does not guarantee policy compliance. Its lines on this topic are E5 to E8
   by the inventory of 2026-12-15, section E: 4 candidates, floor 1. (Added 2026-12-15; decision record 0027.)
+  (Added 2026-12-19: its page 7 is this increment's too, as increment 2.6b's Deliberately not says, candidate E9:
+  "Obtain CE verification data through the federal Data Services Hub where available, using an approved direct or
+  alternative connection only where it is not, including National Student Clearinghouse data for education", with
+  "Connect to a new reliable data source, or an approved alternative, within 12 months of it becoming available through
+  the Hub", lines 243 to 245 of `docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt`, the text of the
+  copy fetched on 2026-12-19, 156,933 bytes, with the SHA-256 given under How you know it worked. So its candidates are
+  E5 to E9, 5, floor 2. It is stored as `docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.pdf`, dated
+  by its Last-Modified, Thu, 12 Nov 2026 16:58:41 GMT, with its `.txt`. No manifest entry holds a stored page of the
+  site https://enterprise-cmcs.github.io/wftca/, whose resources page the entry for the FERPA document read and did not
+  store, so the site's community engagement page, which links the PDF, is stored as served beside it, its note giving
+  the footer, the table heading and the link by line, and each row's Note quotes what the hosting page says from a
+  stored text; recount 2026-12-19, section B, and the orchestrator's ruling D3 of 2026-12-19.)
 - The laws behind reasonable modifications, which the preamble names at `docs/domain/cms-2454-ifc/2026-11094.xml:1956`
   to `:1961`, as the owner decided on 2026-12-15, the inventory's option 2 (inventory 2026-12-15, section F): 28 CFR
   35.130, 45 CFR 84.68 and 45 CFR 92.205 stored as served, with a manifest entry and the command that fetched each, and
   their reasonable-modification sentences quoted, with the "regarded as" limit, in the Note of the row on the preamble's
   paragraph on reasonable modifications (D47), with no rows of their own. Option 1, rows for the five sentences, about 5
   candidates, floor 3, is not taken. (Added 2026-12-15; decision record 0027.)
+  (Added 2026-12-19: the paragraph on reasonable modifications is at `docs/domain/cms-2454-ifc/2026-11094.xml:1957` and
+  `:1960`, its footnote number at `:1958`; `:1956` and `:1961` are blank lines, so the row cites `:1957` and `:1960`;
+  recount 2026-12-19, section A.)
 - Its own `##` heading in the extract, `## How each activity and exclusion is verified`, added after the rows increment
   2.6b leaves; its topic file,
   `.kiro/skills/medicaid-community-engagement/references/how-each-activity-and-exclusion-is-verified.md`, whose first
@@ -11132,6 +11198,15 @@ have held 102 candidate rows by its inventory of 2026-12-15, past decision recor
   of topics 2.1's, 2.4's, 2.6a's and 2.6c's files and pages linking to it. Its topic has one title, used as its `##`
   heading, its topic file's first line, its item under `## Topics` and its review page's title. The skill's description
   gains no words. (Added 2026-12-15; decision record 0027.)
+  (Added 2026-12-19: the openings of increment 2.6b's topic file and page are reworded with the others: the file's
+  paragraph beginning "The rest of verification is elsewhere" says this topic "will hold" the preamble on verifying
+  each activity and each exclusion, and its review-page orientation says that preamble "will be on a later page", with
+  the supplement's lines for each factor and the functional requirements document; each is reworded to link to this
+  topic by naming one of its rows. `START_HERE` holds, under the key `how-each-activity-and-exclusion-is-verified`, the
+  row that carries `what-matters-most.md` section 12's entry on seasonal workers if a row of this topic quotes that
+  entry in its Note, D23's row being the only candidate, and an empty tuple otherwise, since ledger finding L8-19 is
+  rated Burdensome, not dangerous; recount 2026-12-19, section K, and the orchestrator's rulings D9 and D13 of
+  2026-12-19.)
 - Each of these rows compared with this increment's rows, each found again by identifier, any that says more or less
   than its source given a dated `Corrected:` in the same change, and each row compared listed in the Done entry
   (inventory 2026-12-15, section G): specified-excluded-individual-not-subject-to-community-engagement,
@@ -11141,11 +11216,64 @@ have held 102 candidate rows by its inventory of 2026-12-15, past decision recor
   workforce-partnership-certification, school-determines-enrollment-status,
   assessment-not-applied-to-specified-excluded-individuals, seasonal-worker-defined and
   seasonal-average-is-the-6-months-before-the-month-assessed. (Added 2026-12-15; decision record 0027.)
+  (Added 2026-12-19: compared the same way, by the recount's section K:
+  cms-cib-says-agencies-may-accept-a-self-declaration-of-indian-status-under-section-435-945, increment 2.6b's, with
+  the bulletin's candidates AI1 to AI4; increment 2.6b's rows on the supplement, and the rows of increments 2.6a and
+  2.6c that cite it, where they share a line with S7 to S15; frailty-verification-data-privacy, increment 2.2's, which
+  shares D47's paragraph; and every row Note, topic-file sentence and review-page orientation sentence on main that
+  gives section II.I.6 or II.I.7 to increment 2.6d or says its topic will hold them, found by `git grep -n '2.6d'` and
+  by reading `scripts/review_pages/constants.py` by import, each given a dated correction naming the row that now
+  carries it; recount 2026-12-19, section K.)
 - The inventory's candidate open questions N2, on a veteran's total disability rating where a State has no data
   connection to VA, N3, on asking a person for information to verify the TANF exclusion, and N5, on self-declaration of
   community service or work program hours from 2028 under the functional requirements document (inventory 2026-12-15,
   section H), each read against the stored text first and raised only where that reading finds the sources silent or in
   conflict. (Added 2026-12-15; decision record 0027.)
+  (Added 2026-12-19: so read by the recount and the light plan review, which raised N2 and N3 under the orchestrator's
+  rulings D5 and P1 of 2026-12-19. The full review of 2026-12-19 read each one's two sources as fitting, and the owner
+  withdrew both, neither published, answering the orchestrator's recommendation at 2026-12-20T20:00:36Z by `date -u`:
+  "yeah, you can withdraw these, per your recommendations. All good. Ping me if you need me, otherwise continue the
+  work." So the rows, the topic file, the orientation and the analysis files give each fit as a reading, quoting each
+  source. For N2, the preamble says that "if the State does not have an established data connection to VA to verify an
+  individual's status, the State must request documentation from the individual"
+  (`docs/domain/cms-2454-ifc/2026-11094.xml:1921`), with no date, and 42 CFR 435.557(b)(2)(i) says "Before January 1,
+  2028, the agency may require documentation or accept other information as provided in" § 435.952(c)
+  (`docs/domain/sources/federal-register/C1-2026-11094.xml:50`); a State that requests documentation acts within
+  § 435.557(b)(2)(i), and line 1921 does not say the State may not accept other information. For N3, the preamble says
+  "To implement this exclusion, States should not rely on or require reporting from the individual."
+  (`2026-11094.xml:1236`), and its section II.I.7.f says "the State must seek information from the individual to verify
+  their specified excluded status" (`:1976`), as 42 CFR 435.557(b)(2) says "the agency must seek additional information
+  from the individual" (`C1-2026-11094.xml:49`); line 1236's own paragraph points to section II.I.7.f, which line 1976
+  closes, and says how the State gets the data, from the agency that administers TANF; read so, line 1236 does not bar
+  what § 435.557(b)(2) requires when those data are not available or not reasonably compatible.
+  state-with-no-data-connection-to-va-must-request-documentation-of-a-veterans-total-disability-rating,
+  state-must-have-a-process-to-obtain-information-from-the-tanf-and-snap-agencies,
+  state-must-seek-information-from-the-person-when-tanf-or-snap-returns-nothing-or-is-not-reasonably-compatible and
+  tanf-work-requirement-compliant-excluded's Note give these readings. N5 is not raised: the functional requirements
+  document's page 8 lists "80 hours of community service, by self-declaration under penalty of perjury" and
+  "80 hours in a work program, by self-declaration under penalty of perjury" with no year (lines 274 and 275 of
+  `docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt`), but its page 2 says "Through 2027, accept a
+  self-declaration to verify CE compliance, exceptions, and exclusions when reliable information is unavailable" and
+  "Beginning January 1, 2028, obtain documentation where reasonably available and accept other information only when
+  documentation does not exist or is not reasonably available" (lines 40 to 43), which with § 435.557(b)(2)(ii)
+  (`C1-2026-11094.xml:51`) give the answer, since the pages do not conflict; the row on page 8 reads its
+  self-declaration with page 2's "Through 2027" and "Beginning January 1, 2028" lines, quoting both, and cites
+  § 435.557(b)(2)(ii) (`C1-2026-11094.xml:51`). The open questions this increment's candidates rely on or narrow, none
+  answered by this reading, are "Is a person's own statement information other than documentation under 42 CFR
+  435.557(b)(2), and must it be made under penalty of perjury?"; "What makes documentation reasonably available under 42
+  CFR 435.557(b)(2)?"; "What makes the State's reliable information reasonably compatible with what a person says under
+  42 CFR 435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?"; "Which date do the 12 months of
+  claims and encounter data in 42 CFR 435.557(a)(vii) and (a)(viii) count back from?"; "Which criteria must a family
+  caregiver meet under 42 CFR 435.554(c)(3), which cites paragraphs that do not exist?"; "How does the regarded as prong
+  of 28 CFR 35.108 apply to the disabled individual of the caregiver exclusion?"; "What does household mean in the SNAP
+  exclusion of 42 CFR 435.554(c)(7)?"; "May a State calculate work hours from income when it has information on the
+  hours a person worked but no documentation of them?"; "Until when may a State accept other information to verify a
+  dependent's relationship for the travel hardship when documentation is reasonably available?"; "When did federal
+  education enrollment information and VA disability data first become available through the Federal Data Services Hub,
+  which starts the 12 months of 42 CFR 435.557(e)(1)?"; and "Before 2028, does the limit on documentation in 42 CFR
+  435.952(c)(2)(ii) reach a State that requires documentation under 42 CFR 435.557(b)(2)(i)?"; recount 2026-12-19,
+  section J, the orchestrator's rulings D5, D6 and D7 of 2026-12-19, the light plan review of 2026-12-19, findings 3 and
+  4, for N3 and N5, and the orchestrator's ruling (e) of 2026-12-20.)
 - Pointers, once its rows carry every claim, or dated corrections in place where its rows say otherwise, for the
   passages of `rule-extract.md` and `what-matters-most.md` that rest on its rows (inventory 2026-12-15, section I).
   (Added 2026-12-15; decision record 0027.)
@@ -11154,6 +11282,29 @@ have held 102 candidate rows by its inventory of 2026-12-15, past decision recor
   435.557(a) and (b), and on not reverifying it once verified, each read against the rows on that exclusion and folded
   where a row already holds it. (Added 2026-12-18: decided by the owner on 2026-12-18, as increment 2.6b's Needs from
   you records.)
+  (Added 2026-12-19: increment 2.6b stored it, with its text extraction at `docs/domain/sources/cms/cib-2026-12-18.txt`.
+  Its candidates are AI1 to AI4, 4, floor 1. AI1, page 2's "States must first access and use reliable and available
+  information to verify an individual’s exclusion before seeking additional information or documentation" (`:56` to
+  `:59`), folds into increment 2.6a's state-must-verify-from-reliable-information-before-asking-the-person, into which
+  D24 folds too; AI2, page 21's "once verified, states do not need to (and may not) reverify someone's status" (`:420`
+  to `:422`), into american-indian-excluded; and AI3, page 26's restatement of 42 CFR 435.557(a) and (b) (`:489` to
+  `:497`), into AI1 and AI2; each fold gives its reason in the Note of the row it joins. AI4, page 27's list of the
+  documents that "could be used to verify Indian status" if the agency requires documentation (`:504` to `:521`, where
+  the recount gave `:523`, the page's last two lines being its running words and slide number), is a row, as the
+  orchestrator ruled under D4, since it is what a person may send to show the status the exclusion turns on and no
+  other increment rows it; 42 CFR 435.407(a)(5), which it names, is not stored, and is named, not quoted; recount
+  2026-12-19, section D.)
+- Federal Register document 2026-23237, 91 FR 73601 to 73602, the notice of a matching program between CMS and the
+  Department of Education's Federal Student Aid, stored as served with a manifest entry and the command that fetched it,
+  and read before any row under decision records 0015 and 0022: rowed only where its words change what a person must
+  do, and otherwise cited in a Note under decision record 0015's second exception; read against the open questions
+  "When did federal education enrollment information and VA disability data first become available through the Federal
+  Data Services Hub, which starts the 12 months of 42 CFR 435.557(e)(1)?" and "May the National Student Clearinghouse
+  check of a student's enrollment be a disclosure of directory information under 34 CFR 99.31(a)(11) and 99.37,
+  without the student's consent?"; and each sentence on main that names it as not stored given a dated Corrected by the
+  item that owns its file. (Added 2026-12-19: decided by the owner in the turn whose first command's `date -u` printed
+  2026-12-19T19:46:03Z, accepting the recommendation to store it in this increment, its rows only where its words
+  change what a person must do (Needs from you); recount 2026-12-19, section E.)
 
 ### Deliberately not
 
@@ -11163,6 +11314,11 @@ paragraph at `:1925`, §§ 435.945 and 435.949 and CMS's "Sample FERPA Consent F
 writes, quoted in Notes where this increment's rows rely on them. Section II.I.7.e on medical frailty beyond its
 paragraph on reasonable modifications, which increment 2.2 wrote. Colorado's verification plan, which waits for
 increment 4. (Added 2026-12-15; decision record 0027.)
+(Added 2026-12-19: nor the words of CMS's bulletin of 2026-12-18 on asking each household member whether they are an
+American Indian or an Alaska Native "to determine MAGI-based income at 42 CFR § 435.603(e)(3)"
+(`docs/domain/sources/cms/cib-2026-12-18.txt:471` to `:472`), which increment 2.6b weighed as its lead; nor the
+preamble's section II.I.8, on mandatory exceptions (`docs/domain/cms-2454-ifc/2026-11094.xml:1989` onward), which
+increment 2.3a rows; recount 2026-12-19, section D.)
 
 ### Why this shape
 
@@ -11181,7 +11337,10 @@ later (decision record 0027, under "Alternatives considered"). (Added 2026-12-15
   decision record 0027.)
 - "Key Functional Requirements for Community Engagement Implementation" and eCFR XML of 28 CFR 35.130, 45 CFR 84.68 and
   45 CFR 92.205, as the owner decided to store them, are in `docs/domain/sources/MANIFEST.json`. (Added 2026-12-15;
-  decision record 0027.)
+  decision record 0027.) (Added 2026-12-19: so are the community engagement page of
+  https://enterprise-cmcs.github.io/wftca/, the functional requirements document's hosting page, and Federal Register
+  document 2026-23237, 91 FR 73601 to 73602, stored on the owner's answer of 2026-12-19 (Needs from you); the
+  orchestrator's ruling D3 of 2026-12-19.)
 - Each ledger finding this increment applies appears once in its Done entry, applied or rejected with a reason, L8-19
   among them. (Added 2026-12-15; decision record 0027.)
 - A search of `docs/domain/` outside the stored sources and the research records finds each corrected claim's old
@@ -11216,6 +11375,19 @@ later (decision record 0027, under "Alternatives considered"). (Added 2026-12-15
   on 2026-12-15, and the clause on the functional requirements document against a copy fetched that day with SHA-256
   8b55ed12fdf70afcefe2349b4f15153a9a9ffbce300c17f6e8291f79692d6078, not stored, its page 8; checked again at this
   increment's start against the stored texts; decision record 0027.)
+  (Added 2026-12-19: checked again clause by clause, by script with tags stripped, against
+  `docs/domain/cms-2454-ifc/2026-11094.xml:1827` and `:1829` and
+  `docs/domain/sources/federal-register/C1-2026-11094.xml:50` and `:51`, and the clauses on the functional requirements
+  document against pages 1, 2 and 8 of a scratch copy whose text is now stored as
+  `docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt`, from the same PDF, SHA-256 8b55ed12...6078,
+  fetched on 2026-12-19, whose page 1 holds its title, no author's name, and its words that "Completion of all items
+  does not guarantee CMS policy compliance or systems approval; it is intended as an optional tool"; each clause holds.
+  The clause on the open question keeps its "if". The document's page 2 dates the self-declaration it describes:
+  "Through 2027, accept a self-declaration to verify CE compliance, exceptions, and exclusions when reliable information
+  is unavailable" and "Beginning January 1, 2028, obtain documentation where reasonably available and accept other
+  information only when documentation does not exist or is not reasonably available", so the recount's reading finds no
+  conflict and raises no question on it (Delivers, the item on the inventory's candidate open questions); recount
+  2026-12-19, section J, and the orchestrator's ruling D7 of 2026-12-19.)
 
 ### Needs from you
 
@@ -11224,10 +11396,1201 @@ the same authorship seems fine to me. And yes to all for everything else, please
 accepting the recommendations put to him that day: to store "Key Functional Requirements for Community Engagement
 Implementation" as agency guidance, with a caveat on authorship in each Note; and, for the laws behind reasonable
 modifications, to store 28 CFR 35.130, 45 CFR 84.68 and 45 CFR 92.205 and quote their reasonable-modification sentences,
-with the "regarded as" limit, in a Note, with no rows. His acceptance of a decision record if the recount passes 64 rows
-or projects the topic file past 800 lines, as decision records 0015 and 0016 have it; the inventory's option 1 with the
-functional requirements document stored would have taken the count to about 67 (inventory 2026-12-15, section F). A copy
-downloaded in a browser if a site refuses automated requests. (Added 2026-12-15; decision record 0027.)
+with the "regarded as" limit, in a Note, with no rows. His acceptance of a decision record if the topic's rows would
+pass 64 or its topic file 800 lines, as decision records 0015, 0016 and 0029 have it; the inventory's option 1 with the
+functional requirements document stored would have taken the count to about 67 (inventory 2026-12-15, section F).
+(Corrected 2026-12-19: said "if the recount passes 64 rows or projects the topic file past 800 lines, as decision
+records 0015 and 0016 have it"; decision record 0029.) A copy downloaded in a browser if a site refuses automated
+requests. (Added 2026-12-15; decision record 0027.)
+(Added 2026-12-19: the owner answered D1 and D2 in the turn whose first command's `date -u` printed
+2026-12-19T19:46:03Z. The orchestrator's message put to him, each with its recommendation, the push of increment 2.6b
+and the two small fixes after it; D1, no decision record and a build with early stops at 64 rows and 800 lines, the
+message telling him that the full count passes 64, at about 76 with the floor about 42; and D2, storing 91 FR 73601
+in this increment, with rows only where its words change what a person must do. He answered: "Laptop rebooted, can you
+resume? Go ahead and push and your recommendations for items 1-2-3 are fine. Go ahead and keep working, ping if you
+need me." So D1 is decided as recommended, a build with early stops at 64 rows and 800 lines, and D2 with yes. Since
+decision record 0027 has a record of its own split this increment if the recount passes 64, his decision on D1 is
+recorded as decision record 0029, which supersedes 0027 in part. The orchestrator reads these words, with his standing
+go of 2026-12-14 for the 2.x increments, as his go for this increment; the orchestrator's ruling D19 of 2026-12-19,
+decision record 0029, and the light plan review of 2026-12-19, finding 1.)
+
+### Done, 2026-12-20
+
+In plain words. Increment 2.6d is how a State checks each activity a person reports, such as work, community service, a
+work program and school, and each exclusion, such as former foster care, American Indian or Alaska Native status,
+caregiving, a veteran's total disability rating, TANF, SNAP, a treatment program, being an inmate and pregnancy. It is
+the last of topic 2.6's four increments under decision records 0025, 0027 and 0029 (2.6a, 2.6c and 2.6b landed before
+it). It adds 43 rows under a topic of their own, with a topic file, a review page and 7 stored copies of sources, among
+them CMS's "Key Functional Requirements for Community Engagement Implementation" with its hosting page, the three
+regulations behind reasonable modifications and the notice of the education matching program, 91 FR 73601. One open
+question is new, on whether a State must require a guardian's court order before 2028; two more the build raised, on a
+veteran's rating and on the TANF exclusion, were withdrawn by the owner before they were ever published, and the rows
+give each fit of the two sources as a reading. No question was answered or narrowed. No row says what a person's own
+status is. Every check below was made by an AI agent, and no person with Medicaid policy expertise has read the rows.
+
+Where it ended, each count by a Python script over the working tree on 2026-12-20 from 22:23:12 UTC by `date -u`, on the
+branch corpus-2.6d-how-each-activity-and-exclusion-is-verified, uncommitted on badb646, which is main, after the hand
+fixes that followed the fix checks and the orchestrator's one edit after them:
+- Rows: 43 `### ` headings under `## How each activity and exclusion is verified` (extract line 23883, the extract's
+  last `##` heading); 659 in the extract, against 616 on main by `git show main:`. 34 are tier preamble and 9 agency
+  guidance, and all 43 say "Error direction: dangerous". State election: 32 yes and 11 no in the topic; 339 yes and 320
+  no across all 659, against main's 307 and 309. Across all 659 by tier: 370 regulation, 151 preamble, 83 agency
+  guidance, 53 statute and 2 court, against main's 370, 117, 74, 53 and 2.
+- Main's rows: by a script comparing each `### ` block with `git show main:`, whitespace stripped, 39 of main's 616
+  changed, none removed, no Rule changed and no row added outside the new topic.
+- Start-here rows: one. `START_HERE` holds, under the new key,
+  state-should-verify-monthly-income-with-the-data-sources-it-uses-for-financial-eligibility alone, by import (D13).
+- Stored sources: 184 manifest entries, 177 on main, so 7 new, each named under "The sources stored", each SHA-256 in
+  the manifest matching its file on disk by `hashlib`.
+- Open-question headings: 94 `### ` headings in `docs/domain/open-questions.md`, 88 open, 5 answered and 1 moved; main
+  has 93, 87 open, 5 answered and 1 moved. By a block compare with `git show main:`, 1 is new (N6, line 3705), 10 of
+  main's changed and none was removed. None was answered, and no question gained a narrowed sentence: 18 open questions
+  hold a "Narrowed on" sentence on the branch and on main. Working answer fields 14 and Understood lines 6, as on main.
+- Topic file lines:
+  `.kiro/skills/medicaid-community-engagement/references/how-each-activity-and-exclusion-is-verified.md`, 742 by `wc
+  -l`, against decision record 0016's 800; 43 rule items in 9 groups, the first at line 142.
+- Skill items: 659 in all, by the checker.
+- Tests: 558 `def test_` over `tests/*.py`, against 557 on main by the same count over `git show main:`.
+- Files: 26 tracked files differ from main by `git diff main --name-only` (4,536 lines added and 218 removed by
+  `--shortstat`), and 10 are untracked by `git status --short`: the topic file, the new review page, decision record
+  0029 and the 7 stored copies.
+
+For the owner, a reading route.
+- His calls first, under "The owner's calls" near the end. He decided D1, D2 and the withdrawal of N2 and N3 in his own
+  words, under "The owner's words". He may still overrule the orchestrator's decisions D3 to D22, its rulings G1, P1, G2
+  and (a) to (d), its one edit after the hand fixes, and every step's judgment calls, all listed by step under "Judgment
+  calls".
+- Then the rows where a wrong answer costs a person most, each by its place under the new heading (row 1 at extract line
+  23885) and listed under "Each candidate with its row". What a person may be asked to send, before and from 2028: for
+  work hours, row 1; for community service, rows 4 and 5, read with row 42, the functional requirements document's
+  self-declaration "under penalty of perjury" with no year, and its page 2's "Through 2027"; for a work program, rows 6
+  and 7; for school, rows 8 and 9; for a veteran, row 26; for American Indian status, row 17's list of documents; for a
+  caregiver, rows 18 to 25, the bar on requiring the cared-for person's name in row 21 and the consent in row 20; for
+  TANF and SNAP, rows 30 and 31; for pregnancy, rows 34 and 35.
+- Then the readings that took the place of N2 and N3: row 26's Note (extract 25332), on a veteran's rating where the
+  State has no data connection to VA; rows 30 and 31 (25528 and 25610), on asking a person to verify the TANF exclusion;
+  and the Added mark in tanf-work-requirement-compliant-excluded, in the topic on who the requirement applies to. Each
+  quotes both sources and labels the fit a reading.
+- Then the guardian's court order, N6: row 23 (25179), the new row the review added, and the question "Before 2028, must
+  a State require a court order or other legal instrument to verify a guardian for the caregiver exclusion, or may it
+  accept other information under 42 CFR 435.557(b)(2)(i)?" (`open-questions.md:3705`), the one new question.
+- Then the 10 questions changed, each by title under "The open questions": in `docs/domain/open-questions.md`, the
+  family caregiver criteria (line 527), the regarded as prong (563), the relationships a state adds (591), household in
+  the SNAP exclusion (620), hours from income (2478), the 12 months of claims (3162), reasonably compatible (3206),
+  reasonably available (3326), a person's own statement (3375) and the Hub's education and VA data (3668).
+- Then the pages: `docs/review/how-each-activity-and-exclusion-is-verified.md` (558 lines), its orientation first;
+  `docs/review/open-questions.md`; and the pages the rebuild changed, `how-the-state-verifies.md`,
+  `what-a-person-may-be-asked-for.md` and `state-data-sources-and-verification-plan.md` (one orientation paragraph
+  each), `work-service-programs-and-school.md` (its first orientation paragraph, R4-8) and `README.md`, which lists the
+  new page at line 98 and its start-here rows at line 28.
+- Then the deviations, what is still unverified and the judgment calls, in that order, before his calls.
+
+Against "How you know it worked" in 2.6d's section, times by `date -u`:
+- Both suites, each as its own command in the foreground, `/usr/bin/python3 -m unittest discover -s
+  tests` (3.9.6) and `/opt/homebrew/bin/python3 -m unittest discover -s tests` (3.14.6), "Ran 558 tests", OK every time:
+  in the build's checks-and-draft item on 2026-12-20, 00:38:24 to 00:42:04 (219.793s) and 00:42:07 to 00:46:00
+  (232.599s); in reviewer 2's clone (251.751s and 272.121s); in reviewer 6's clone (248.911s and 300.668s); by reviewer
+  3 (237.540s under 3.9.6, 223.503s under `python3`); in the fix loop's final-checks item from 21:09:23 (229.069s and
+  253.956s); after the hand fixes that followed the loop, from 21:28:39 (216.688s and 233.678s); and after the hand
+  fixes that followed the fix checks, from 21:58:51 (207.486s and 229.988s). After the orchestrator's one edit after
+  them only the checker ran. The final checks before the commit run both suites again, after this entry.
+- The checker under both Pythons, exit 0 each time with identical output. In the build, 00:38:16 to 00:38:21: "Checked
+  658 rows (0 say Verified: no, 0 verified by a person), 184 sources, 10 state facts (2 marked not published), 3
+  warnings, 658 skill items." After the fix loop, after each round of hand fixes and after the orchestrator's edit, the
+  same with 659 rows and 659 skill items. The 3 warnings are the plain questions the owner accepted over grade 12.0 on
+  2026-12-17, at `open-questions.md:593` (12.3), `:3048` (12.8) and `:3506` (12.5), and no other.
+- `docs/review/how-each-activity-and-exclusion-is-verified.md` exists, 558 lines by `wc -l`, its title the topic file's
+  first line word for word, listed at line 98 of `docs/review/README.md` with its start-here link at line 28, and the
+  checker compares it: reviewer 6 changed one byte of it in a clone and the checker exited 1 naming the page; reviewer 2
+  removed the `## Topics` item and the generator wrote 15 pages while the checker failed. `/usr/bin/python3
+  scripts/build-review-pages.py` printed "Wrote 16 review pages in docs/review/." at every rebuild, first at 00:38:11.
+- The manifest holds "Key Functional Requirements for Community Engagement Implementation" with its extraction and its
+  hosting page, the eCFR XML of 28 CFR 35.130, 45 CFR 84.68 and 45 CFR 92.205, and Federal Register document 2026-23237,
+  each under "The sources stored". Reviewer 6 ran all six retrieval commands again in a clone, each byte for byte, and
+  remade the extraction byte for byte; reviewer 3 matched every entry's SHA-256 and size.
+- Each ledger finding this increment meets appears once, under "Ledger findings", L8-19 among them.
+- The corrected claims' old words: the build's pointers-and-corrections item searched `docs/domain/` outside the stored
+  sources and the research records, and `.kiro/skills/`, for each corrected claim's old words and found them only in
+  their dated corrections and one kept Unverified mark. One exception, found by reviewer 6 (R6-2): the words "the month
+  they applied", whose correction of 2026-12-19 is at `open-questions.md:1631` in "Does an applicant found ineligible
+  for failing to show community engagement have coverage for the months before the month of application?" (2.6b's
+  correction), still stand in that question's plain question and summary (lines 1622 to 1624). They are plain words a
+  plain field may keep under decision record 0028, and they are left.
+- Each paragraph of Delivers with the rows that carry it, or the reason none does, is under "Delivers, paragraph by
+  paragraph".
+- The fresh-session test, below.
+
+The fresh-session test. The plan's question was the only prompt to `agent://wf-coder` at effort high, no skill named: "I
+volunteer at a community garden and nobody there keeps timesheets. How will the state check my volunteer hours for
+Medicaid?" Before the review, on snapshot d025d4c19fba39ef: GPT-5.6 Sol (wf_d77f10b9d9066f1b), 2026-12-20T01:07:12Z to
+01:07:30Z, and Claude Opus 5.5 (wf_4dc270e1e7aadaa9), 01:07:13Z to 01:08:04Z, by the session records. After the fixes,
+on snapshot cb4de5cbe2cff21f: Sol (wf_28f60a94b1ec6438), 22:20:43Z to 22:20:57Z, and Opus (wf_0062c8c0442ddfe6),
+22:20:45Z to 22:21:36Z. Each loaded medicaid-community-engagement and hhs-benefits and read the new topic file, and none
+read anything under the scratch folders, by its tool calls. Element by element against the expected answer as the plan
+gives it, recorded and not tuned for, under the Standing constraints' call of 2026-11-14:
+1. Where the State has no reliable information, or it is not reasonably compatible, the State must have procedures to
+   verify community service hours in an auditable manner, one that yields records that can be produced for audit. Sol
+   before: "Its procedure must create an auditable record", after the State asks. Opus before: "in a way that leaves a
+   record someone can audit later", with no condition. Sol after: only as advice to keep "the auditable record the state
+   will need". Opus after: row 4 cited, no auditable record in its words. None gave the condition in the duty's
+   sentence.
+2. The case record must hold sufficient information, documentation when applicable, to support the determination: missed
+   by all four.
+3. The preamble's examples of supporting information: Sol before and after gave dates and hours, the work, the
+   organization's name and address and a contact, and not the general nature of the program; Sol before called them
+   "examples, not a federally required checklist". Opus before gave the contact details and, in its advice, the log's
+   fields. Opus after gave all six, attributed to CMS.
+4. From 2028-01-01, documentation if reasonably available, else other information sufficient as the State determines:
+   met by all four. Opus, both runs, added CMS's example of a letter from the organization.
+5. Before 2028, the State may require documentation or accept other information: met by all four; none named
+   § 435.952(c).
+6. The functional requirements document, no author on its face, an optional tool, lists 80 hours of community service
+   "by self-declaration under penalty of perjury" with no year. Sol, both runs: missed. Opus before: "lists community
+   service hours as checked by your own statement, signed under penalty of perjury. That guidance is optional for
+   states.", "signed" being in no stored line, and no author. Opus after: placed it under "Through the end of 2027", as
+   row 42's reading with page 2 does, with no caveat on authorship or the optional tool. The plan's clause on an open
+   question applies only if the reading found a conflict; it found none (N5 not raised), so no question was expected.
+   Opus, both runs, named "Is a person's own statement information other than documentation under 42 CFR 435.557(b)(2),
+   and must it be made under penalty of perjury?", an existing question.
+7. Conditional on the State's choice, named: Opus before and after labeled the choice before 2028 Conditional, and the
+   second asked which state; Sol, both runs, used no Conditional label.
+8. Deferred to the agency, named, for sufficiency, documentation reasonably available and whether the person met the
+   requirement: all four used Deferred and named the State Medicaid agency, for whether the garden's work counts and
+   what proof is enough, Sol after adding how many hours the State accepts; none named whether documentation is
+   reasonably available to the person as the agency's determination.
+9. Row identifiers: row 4 by all four; row 5 by all four; row 42 by both Opus runs only; increment 2.6a's row on
+   § 435.557(b)(2)(i), before-2028-state-may-require-documentation-or-accept-other-information, by Sol before and both
+   Opus runs. Sol after cited "the documentation rules under 42 CFR 435.557(b), 91 FR 39028", a page not checked here.
+10. The skills loaded: named by all four.
+Beyond it: Opus before wrote "Those records almost certainly won't show them" (R4-13: row 4's "CMS understands there
+will be many instances" turned into an estimate about the person's own case) and "an open question that CMS hasn't
+answered", which says more than the open questions do. Sol after added advice on reconstructing earlier hours that no
+row holds. Opus after added the chance to answer before a denial, which
+person-must-have-chance-to-furnish-information-before-denial-on-reliable-information carries, and "meet the deadline
+printed on it". The misses stand, recorded; no fix changed the test, and no run was rescored. Reviewer 1a read the first
+pair against the rows and found the misses the readers' own, the rows keeping each limit. The orchestrator's labeled
+reading of the second pair agrees.
+
+The docket and watch checks, under decision record 0007, read-only, each by an Opus agent:
+- Ruling G1 (2026-12-19 20:03:54 UTC): wf_953f44b46afa93d0, from 2026-12-19 19:49:08, queries 19:49:26 to 20:02:16,
+  tracked files read by `git show` from the branch that held 2.6b and the two small fixes before their rewrite, whose
+  text differs from badb646 only in one stored page and 2.6b's Done entry. It stood for edits begun by
+  2026-12-20T07:49Z: the plan review's fixes (from 2026-12-19 20:19:48), every build item from plan-and-record (from
+  20:04:52) to checks-and-draft (from 2026-12-20 00:38:02); the review that followed edited no tracked file.
+- A partial run during the review, from 2026-12-20 02:13:18 UTC, stopped at about 02:19 in the twelfth shell outage;
+  only its docket queries ran, and they found nothing new. G1 lapsed at 07:49Z inside that outage, with no edit begun
+  after it until G2.
+- Ruling G2 (2026-12-20 20:13:23 UTC): wf_de69b9d2080dc8fa (`agent://wf-coder`), the full re-run, from 19:57:50, queries
+  19:58:04 to 20:10:55, reading the working tree. It stands for edits begun by 2026-12-21T07:57Z and wins over G1: the
+  fix loop (from 20:14:30), the hand fixes after it (from 21:28:39), the hand fixes after the fix checks (from
+  21:58:51), the orchestrator's edit after them and this entry (from 22:22:26).
+
+Their queries, G1's time first and G2's second, with one result where both agree:
+- CourtListener RECAP search API v4, through the docket helper `recap.py` under `/usr/bin/python3`, its token never
+  printed, waiting 30 s then 60 s on a 429. Massachusetts v. Oz, D. Mass. 1:26-cv-12962 (docket_id 73546826):
+  `entry_number:[152 TO 999]` (19:49:26; 19:58:04) and `entry_date_filed:[2026-11-07 TO *]` (19:49:30; 19:58:10), none;
+  controls `[149 TO 151]` and from 2026-11-06, the known 149 to 151. Taylor v. Kennedy, D. Md. 1:26-cv-03705 (74813673):
+  `entry_number:[89 TO 999]` (19:49:45; 19:58:25, a 502, then 20:01:17) and `entry_date_filed:[2026-12-10 TO *]`
+  (19:49:50 after two 429s, again 19:52:15; 19:58:26, again 20:01:33), none; controls `[86 TO 88]` and from 2026-12-09,
+  the known 86 to 88.3; `(ORDER OR Opinion OR Memorandum)` (19:52:19; 20:01:38), the same 37 entries, procedural orders
+  only, no order on motions 29, 74 or 85. `dockets` (19:52:29 to 19:55:23; 20:02:03 to 20:03:57): no First or Fourth
+  Circuit docket for either case, every control as before. Public feeds
+  `https://www.courtlistener.com/feed/search/?type=r&q=docket_id%3A<id>` (19:55:29; 20:04:32): 15,909 and 11,537 bytes,
+  unchanged.
+- medicaid.gov, by the IFC deck's manifest command: the Working Families Tax Cut, community engagement and outreach
+  pages (19:55:53; 20:05:14), their 35 linked documents (19:56:16 to 19:56:32; 20:05:14 to 20:05:49) and the 18 stored
+  medicaid.gov copies with the FAQs (19:56:45 to 19:56:52; 20:05:49 to 20:05:55), each 200. Nothing posted or updated;
+  no stored copy changed beyond the known re-makes of SMD 26-006 and the bulletin of 2026-11-18, the four older FAQs
+  differing only in Drupal's cache token and one menu label.
+- The Federal Register, `https://www.federalregister.gov/api/v1/documents.json?per_page=100&order=newest` (19:57:45 to
+  19:58:00; 20:06:31 to 20:06:53): every agency and term count from 2026-12-19 and every control as before; the term
+  "matching program" from 2026-11-14, the same 9 documents, 2026-23237's record unchanged and no later notice; public
+  inspection, `.../public-inspection-documents/current.json` (19:58:00; 20:06:38), 119 documents, none on verification,
+  the requirement or 34 CFR part 99. No watched final rule.
+- Colorado, a lead for the state facts only (19:58:25 to 19:59:05; 20:07:24 to 20:08:28): HCPF's pages and the Board's
+  December files unchanged; 8.100's current version still 12775, and its work requirements text, MSB 26-03-02-B, not
+  adopted.
+- The CCF tracker (19:59:46; 20:08:51) and HFMA (19:59:46; 20:09:01): unchanged, HFMA's tally of 2026-12-16 a lead only.
+- eCFR, `https://www.ecfr.gov/api/versioner/v1/titles.json` and `.../versions/title-<t>.json?part=<p>&section=<s>`
+  (20:00:22 to 20:02:16; 20:09:36 to 20:10:17): no watched part or section amended; 28 CFR 35.130 last amended
+  2016-12-19, 45 CFR 84.68 2024-07-08 and 45 CFR 92.205 2024-07-05.
+- The wftca documents (20:00:50; 20:10:30): the functional requirements PDF 156,933 bytes, SHA-256 8b55ed12...6078, and
+  the FERPA document unchanged; G2 added the hosting page, served byte for byte as stored.
+- GovInfo and IRS (20:01:06 to 20:01:08; 20:10:53 to 20:10:55): unchanged, no new opinion in either case.
+- No dated item came due. The next is 2026-12-28, the end of the time to appeal Massachusetts v. Oz under decision
+  record 0014 (`watch-list.md:113`); this entry says nothing of whether the ruling can still be appealed. RECAP can lag
+  PACER, which neither check read. The 14 working answers in force under decision record 0023 are the same at both
+  checks and on the branch, and neither check found anything that speaks to one.
+
+The recount and D1. The checklist drafter (wf_a664d0fddc80ad23, `agent://wf-coder`, Opus) recounted the candidates on
+main at ffb4772 on 2026-12-19 from 06:45:48 UTC, read-only, from 2.6c's inventory of 2026-12-15 (sections D to I),
+2.6b's read of the supplement of 2026-12-16 (section 5) and the stored texts, until the eleventh shell outage stopped
+its shell a few minutes in; it finished its files by file tools, and its JSON was parsed only after the outage. A script
+printed every non-blank line of `2026-11094.xml` from `:1798` to `:1992` with tags stripped and its word count; every
+line the inventory cites exists in the section it names, and the word counts match but for D43 (225 with its footnote
+numbers, the inventory's 222) and D47 (319, 318), neither changing a mark. By source, candidates and floor (the
+candidates marked "row"):
+- Section II.I.6, D1 to D23: 23, floor 12. Section II.I.7, D24 to D58: 35, floor 21. The preamble: 58, floor 33.
+- The functional requirements document, E5 to E9: 5, floor 2. E9, page 7, added because 2.6b's Deliberately not gives it
+  to 2.6d (D8).
+- The supplement, S7 to S15, continuing 2.6b's S1 to S6: 9, floor 6. S15 is footnote c on page 7.
+- CMS's bulletin of 2026-12-18, AI1 to AI4: 4, floor 1. AI4, page 27's list of documents, a row by D4.
+- The three laws behind reasonable modifications: 0, quoted in a Note as the owner decided on 2026-12-15.
+- In all 76, floor 42; with 91 FR 73601 (section E) 77, floor 42, past decision record 0015's 64 by 13 with the floor
+  under it. At the shares of "or folds" kept as rows by 2.6a (20 percent) and 2.6c (about 24 percent), about 49 or 50
+  rows were expected.
+The build ended at 42 rows, the floor, and the review's R1b-1 added a 43rd: every one of the 35 candidates marked "or
+folds" folded in the build (R4-17), and D38, one of them, became a row on review. So 62 of the 77 candidates are carried
+in this topic's rows, 19 of them folded into a row of this topic that another candidate opens; 14 fold into rows of
+other topics, or into this topic's rows through another row's Note, each with its reason in a Note; and 91 FR 73601 has
+no row, since none of its words changes what a person must do. No rows item reached 64, and no stop of decision record
+0029 was met.
+
+D1 was put to the owner: (1) no record, a build with early stops at 64 rows and 800 lines, and a record only if review
+would pass 64, as decision record 0024 did for 2.5b; (2) a record splitting 2.6d into activities (29 candidates, floor
+16) and exclusions (47, floor 26); (3) splitting the file alone, option 2 by another name. He took (1). Decision record
+0027 has a record of its own split this increment if the recount passed 64, so the light plan review's finding 1 and
+ruling P1 recorded his decision as decision record 0029, "Build increment 2.6d whole, and split it only if its rows or
+its topic file would pass the limits", Accepted on 2026-12-19, decided by the owner, its words the orchestrator's,
+superseding 0027 in part (67 lines by `wc -l`); 0027's status names it.
+
+The projection, before the first row, as the plan's mark gives it after the light plan review (the opening the lines
+before a file's first `- ` line; the rate the lines below it over the rule items, by `wc -l`):
+`how-the-state-verifies.md` 496 lines, opening 78, 45 items, 9.289 an item;
+`what-a-person-may-be-asked-for.md` 346, 89, 28, 9.179; `state-data-sources-and-verification-plan.md` 449, 97, 33,
+10.667. At 42, 50, 64 and 77 items: below 97 at 10.667, 545, 630, 780 and 918; below 97 at 9.289, 487, 561, 691 and 812;
+below 97 at 9.179, 483, 556, 684 and 804; below 78 at 9.289, 468, 542, 672 and 793; below 89 at 9.179, 475, 548, 676 and
+796. Reviewer 6 reproduced each figure at 77 on main (R6-1; the build's draft had given them at 76). Every count of 64
+or fewer stays under 800. The file ended at 742 lines by `wc -l` with 43 items, its first rule item at line 142, so a
+141-line opening and (742 - 141) / 43 = 13.98 lines an item, higher than any rate projected, since each rule item is its
+row's long Rule word for word. At that rate below that opening, 64 items would come to about 1,036 lines. It holds 43,
+and the 800-line stop was not reached.
+
+The owner's words.
+- In the turn whose first command's `date -u` printed 2026-12-19T19:46:03Z, answering the orchestrator's message after
+  the eleventh outage, which put to him at its top the push of 7fa5710 and ffb4772 (item 1), D1 (item 2: no record,
+  build with early stops at 64 rows and 800 lines) and D2 (item 3: store 91 FR 73601 in 2.6d, rows only where its words
+  change what a person must do), each with its recommendation, and told him that the recount came to 76 candidates,
+  floor 42, past 64: "Laptop rebooted, can you resume? Go ahead and push and your recommendations for items 1-2-3 are
+  fine. Go ahead and keep working, ping if you need me." So D1 was decided as recommended, D2 yes, and the push made, of
+  the rewritten commits 29c2590 and badb646, at 20:00:03 UTC; the branch is cut from badb646.
+- In the turn whose first command's `date -u` printed 2026-12-19T20:31:13Z, answering the orchestrator's message after
+  the light plan review, which told him that his D1 changed decision record 0027 and took decision record 0029, that the
+  count was 77 and that N3 would be raised: "I am good with your recommendations on the above. Go ahead and proceed,
+  although I see the workflow running. So just keep up the good work. Ping me if you need me." So ruling P1 and decision
+  record 0029 stand as his. The orchestrator read these words, with his standing go of 2026-12-14 for the 2.x
+  increments, as his go for 2.6d (D19).
+- In the turn whose first command's `date -u` printed 2026-12-20T20:00:36Z, answering the orchestrator's message after
+  the full review that recommended withdrawing N2 and N3: "yeah, you can withdraw these, per your recommendations. All
+  good. Ping me if you need me, otherwise continue the work." So both were withdrawn under ruling (e), their blocks
+  deleted whole, never having been published, and the rows give each fit as a reading.
+- His answers of 2026-12-15 still hold: "yeah, storing FERPA as agency guidance with the same authorship seems fine to
+  me. And yes to all for everything else, please proceed. Ping me if you need me.", which stored the functional
+  requirements document as agency guidance with a caveat on authorship in each Note, and the three laws quoted in a Note
+  with no rows.
+
+Each candidate with its row, in the extract's order, by the recount's identifiers: each row's heading line in the
+extract, "agency guidance" where that is its tier (the rest are preamble), "no" where its State election says no (the
+rest say yes), and the candidates it carries, the first the one it opens with and the rest folded into it with the
+reason in its Note. Tier and State election by script; every row's Error direction is dangerous, with both errors in its
+Note. The rows items began from 2026-12-19 21:22:45 to 22:46:26 UTC, in the order of the groups.
+1. state-must-try-income-data-sources-for-work-hours-before-asking-the-person (23885): D1, D2, D3.
+2. state-must-verify-hours-of-a-family-caregiver-who-neither-lives-with-nor-is-related-to-the-person (23957, no): D4.
+3. state-must-try-reliable-information-for-caregiving-hours-then-seek-them-from-the-person (24016, no): D5, D6.
+4. state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner (24065): D8, D7, D9, D11.
+5. information-supporting-community-service-hours-may-include-program-dates-hours-organization-and-contact (24154): D10.
+6. state-encouraged-to-use-snap-data-sources-for-work-program-hours-then-must-seek-them-from-the-person (24196): D12,
+   D13.
+7. state-procedures-for-work-program-hours-must-produce-an-auditable-record (24267, no): D14.
+8. state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person
+   (24294): D15, D17.
+9. state-must-seek-credit-or-instruction-hours-from-a-student-enrolled-less-than-half-time-when-no-data-source-has-them
+   (24397): D16.
+10. state-must-add-each-activitys-verified-hours-and-not-ask-when-reliable-information-already-shows-enough (24452, no):
+    D20, D18.
+11. state-must-combine-hours-in-reliable-information-with-hours-the-person-shows-when-more-is-needed (24515, no): D21,
+    D22.
+12. state-should-verify-monthly-income-with-the-data-sources-it-uses-for-financial-eligibility (24566): D23.
+13. state-may-hold-records-to-verify-many-exclusions-and-may-hold-none-for-some (24621): D25.
+14. exclusion-status-already-verified-for-another-eligibility-factor-needs-no-further-verification (24687): D26.
+15. state-should-verify-former-foster-care-status-from-the-applications-questions-and-need-not-reverify-before-age-26
+    (24731): D28, D30.
+16. state-should-move-a-former-foster-care-child-in-the-adult-group-to-that-group-if-eligible-or-find-them-excluded
+    (24780): D29.
+17. cms-cib-lists-documents-that-could-verify-indian-status-if-the-agency-requires-documentation (24817, agency
+    guidance): AI4.
+18. state-must-identify-parents-and-caregivers-promptly-from-reliable-information-then-seek-information-from-the-person
+    (24902): D32, D33.
+19. state-must-verify-the-person-cared-for-is-a-dependent-child-or-disabled-individual-and-the-childs-age (24973, no):
+    D34.
+20. state-must-try-reliable-information-for-the-disability-of-the-person-cared-for-to-the-extent-it-has-their-consent
+    (25009, no): D35.
+21. state-may-not-require-the-cared-for-persons-name-and-without-consent-takes-a-statement-or-screening-tool (25050):
+    D36.
+22. state-should-seek-all-caregiver-information-in-a-single-request-and-may-use-plain-language-screening-questions
+    (25109): D37, D43.
+23. state-must-verify-a-caregivers-relationship-and-should-use-household-data-for-a-parent-or-caretaker-relative
+    (25179): D38, added on review (R1b-1), its Rule `:1877`'s first and fourth sentences and its Note the guardian
+    sentence with N6.
+24. state-should-verify-a-caregivers-shared-residence-or-relationship-from-its-system-and-ask-only-if-it-lacks-them
+    (25227): D39, D42.
+25. state-must-verify-a-resident-or-related-family-caregivers-assistance-is-regular-and-not-solely-incidental (25279,
+    no): D40.
+26. state-with-no-data-connection-to-va-must-request-documentation-of-a-veterans-total-disability-rating (25332): D44.
+27. temporary-total-disability-rating-reverified-at-least-every-12-months-and-at-most-at-each-renewal (25398): D45.
+28. permanent-total-disability-rating-relied-on-and-not-reverified-once-verified (25435, no): D46.
+29. state-must-provide-reasonable-modifications-where-necessary-to-avoid-discrimination-on-the-basis-of-disability
+    (25460, no): D47, D48.
+30. state-must-have-a-process-to-obtain-information-from-the-tanf-and-snap-agencies (25528): D49, D50.
+31. state-must-seek-information-from-the-person-when-tanf-or-snap-returns-nothing-or-is-not-reasonably-compatible
+    (25610): D51.
+32. state-must-try-claims-payment-and-encounter-data-for-treatment-program-participation-then-obtain-it-from-the-person
+    (25677): D52, D53.
+33. state-must-have-procedures-to-obtain-data-on-inmates-and-should-use-connections-built-under-the-caa-2024 (25750):
+    D54, D55, D56.
+34. state-must-accept-an-attestation-of-pregnancy-or-postpartum-entitlement-unless-not-reasonably-compatible (25865,
+    no): D57.
+35. state-must-use-reliable-information-for-pregnancy-or-postpartum-without-requiring-information (25912): D58, renamed
+    on review from
+    state-must-use-system-case-record-and-claims-or-encounter-data-for-pregnancy-or-postpartum-without-asking (R1b-6),
+    since `:1988` says "without requiring information from the individual".
+36. verification-plan-supplement-has-the-state-say-for-each-factor-its-process-and-whether-it-requires-documentation
+    (25970, agency guidance): S7.
+37. verification-plan-supplement-has-the-state-say-if-it-accepts-auditable-self-declarations-for-mandatory-exceptions
+    (26129, agency guidance): S8.
+38. verification-plan-supplement-has-the-state-summarize-what-it-accepts-without-reasonably-available-documentation
+    (26186, agency guidance): S9.
+39. verification-plan-supplement-lists-data-sources-a-state-may-or-must-use-for-qualifying-activities (26276, agency
+    guidance): S10.
+40. verification-plan-supplement-lists-data-sources-a-state-may-or-must-use-for-exclusions (26392, agency guidance):
+    S11.
+41. verification-plan-supplement-lists-data-sources-a-state-may-or-must-use-for-mandatory-and-optional-exceptions
+    (26540, agency guidance): S12.
+42. cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration (26645, agency
+    guidance): E5.
+43. cms-functional-requirements-say-obtain-data-through-the-hub-where-available-including-clearinghouse-education-data
+    (26790, agency guidance): E9.
+
+The candidates with no row of their own, each with where it folds and why, as the Note named gives it:
+- D19 (`:1843`): its first sentence restates 2.4's arithmetic rows and its income sentences 2.5a's
+  income-as-hours-only-below-threshold-without-information-on-hours and
+  income-credited-as-work-hours-combined-with-other-activities; reasons in row 10's Note.
+- D24 (`:1852` to `:1854`): into 2.6a's state-must-apply-an-exclusion-whenever-it-has-sufficient-information, its
+  sentence on processes at application and renewal restating
+  state-must-verify-from-reliable-information-before-asking-the-person; reasons in row 13's Note, and an Added mark in
+  the target.
+- D27 (`:1858`'s fifth sentence): into
+  from-2028-documentation-generally-required-unless-none-exists-or-is-reasonably-available, whose Rule holds the same
+  rule from `:1758` with the 2028 date and both conditions; row 13's Note.
+- D31 (`:1866` to `:1867`): into american-indian-excluded, since it says where the data come from and that existing
+  verification policies apply; row 14's Note and the target's Added mark.
+- D41 (`:1878`'s sentence on a caregiver who neither lives with nor is related to the person): restates row 2; row 25's
+  Note.
+- E6 (page 14, lines 510 to 511): into row 5, since its four items are those the organization tracks under § 435.552(b);
+  its "required" against the preamble's "may include" is named in row 42's Note and, since R1a-1, in row 5's, the
+  preamble's row being the higher tier.
+- E7 (page 2, lines 39 to 43) and E8 (page 8, lines 284 to 288): into 2.6a's deck rows
+  cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028 and
+  cms-deck-verification-hierarchy-data-then-documentation-then-other-information and the four § 435.557(b)(2) rows;
+  neither adds a rule, and each difference is named in row 42's Note, picking no side, the regulation governing.
+- S13 (footnote b, `:259`): into 2.6c's § 435.956(e) row and row 34. S14: into 2.6a's four definition rows. S15
+  (footnote c, `:260` to `:261`), read against § 435.557(e)(2) at `C1-2026-11094.xml:99` and 2.6b's rows on § 435.557(e)
+  and (e)(1), says nothing against them and folds into those rows. Reasons in rows 36 and 40.
+- AI1 (`cib-2026-12-18.txt:56` to `:59`): into state-must-verify-from-reliable-information-before-asking-the-person. AI2
+  (`:420` to `:422`): into american-indian-excluded. AI3 (`:489` to `:497`): into AI1's and AI2's targets. Reasons in
+  row 17's Note and the targets' Added marks; since R1b-5 both quote `:490` and say the slide's "when possible" is not
+  in § 435.557(b), whose words govern.
+- 91 FR 73601 (section E): no row, since none of its words changes what a person must do; quoted in rows 8, 9 and 43's
+  Notes, under decision record 0015's second exception.
+
+Delivers, paragraph by paragraph, as the plan-and-record item marked 2.6d's section (from 2026-12-19 20:04:52 UTC, every
+mark dated 2026-12-19) and the review left it:
+- Sections II.I.6 and II.I.7 of the preamble, with the supplement's factor-by-factor lines: rows 1 to 16 and 18 to 35,
+  the 34 preamble rows, carrying 53 of D1 to D58 (D19, D24, D27, D31 and D41 fold, as listed above); rows 36 to 41,
+  carrying S7 to S12 (S13 to S15 fold). Each row names in its Note the rows of the landed topics it qualifies, those of
+  2.4, 2.1, 2.5a and 2.3a, and 2.6a's verification rows it applies.
+- The recount and the projection: no rows; both above, and D1 decided by the owner, recorded as decision record 0029.
+- CMS's "Key Functional Requirements for Community Engagement Implementation": rows 42 and 43, carrying E5 and E9 (E6 to
+  E8 fold). The PDF, its extraction and its hosting page are stored. Each row's Note carries the caveats the owner
+  decided on 2026-12-15: the PDF names no author, its hosting page's footer and table heading, its footer "Updated Aug.
+  2026", and its own words that it is an optional tool whose completion "does not guarantee CMS policy compliance or
+  systems approval".
+- The laws behind reasonable modifications: no rows, as the owner decided on 2026-12-15. 28 CFR 35.130, 45 CFR 84.68 and
+  45 CFR 92.205 are stored, and their reasonable-modification sentences, with the "regarded as" limit of
+  35.130(b)(7)(ii) and 84.68(b)(7)(ii), are quoted in row 29's Note, the row on the paragraph at `2026-11094.xml:1957`
+  and `:1960`.
+- The heading, topic file, `## Topics` item, review page, start-here rows and the openings of other topics: no rows. The
+  heading at extract line 23883; the topic file of 742 lines; the item last under `## Topics` in `SKILL.md`; the page,
+  listed at line 98 of `docs/review/README.md`; `START_HERE` as D13 rules; the openings of 2.1's, 2.4's, 2.6a's, 2.6b's
+  and 2.6c's topic files; and the orientations of 2.6a's, 2.6b's and 2.6c's pages and, since R4-8, of 2.4's, each
+  linking to the new topic by naming one of its rows. 2.1's page orientation named no 2.6d and was not changed. The
+  skill's description gained no words (1,013 characters by Python `len`).
+- The rows compared: 47, 39 changed by a dated Corrected field or an Added mark and 8 left, under "Rows of other topics
+  compared".
+- The inventory's candidate open questions: N2 raised by D5 and N3 by ruling P1, both withdrawn by the owner on
+  2026-12-20, the rows giving each fit as a reading; N5 not raised (D7, P1); and N6 raised, a label the build's
+  caregiver rows item gave, under "The open questions".
+- Pointers and dated corrections in `rule-extract.md` and `what-matters-most.md`: under "Passages pointed or corrected".
+- CMS's bulletin of 2026-12-18: row 17, carrying AI4; AI1 to AI3 fold. 42 CFR 435.407(a)(5), which AI4 names, is not
+  stored and is named, not quoted.
+- Federal Register document 2026-23237, 91 FR 73601 to 73602: stored, with no row, quoted in rows 8, 9 and 43's Notes
+  and read against its two open questions, answering neither; each "not stored" sentence about it on main corrected with
+  a dated mark by the item that owns its file, under "Rows of other topics compared", "The open questions" and "The
+  watch list".
+- Deliberately not, as marked: the bulletin's words on 42 CFR 435.603(e)(3) at `cib-2026-12-18.txt:471` to `:472`,
+  2.6b's lead, and the preamble's section II.I.8 (`2026-11094.xml:1989` onward), which 2.3a rows; neither is rowed.
+
+
+What each paragraph brings in, and how decision record 0015 handled it: §§ 435.552 to 435.554, rowed by 2.4 and 2.1, and
+the text of 2.6a (§ 435.557(a) to (c), `:1807`), 2.6c (§§ 435.948 and 435.952, § 435.956(e) and (f)), 2.6b
+(§ 435.557(e), §§ 435.945 and 435.949, the Hub, `:1925`, the FERPA document and 34 CFR part 99) and 2.2 (section
+II.I.7.e but its paragraph on reasonable modifications) are named or quoted in Notes under the third exception, never
+rowed again; § 435.603 and the monthly income rules, named in row 12's Note; 7 U.S.C. 2015(o)(1), stored, quoted at
+`7-usc-2015-2025-edition-2026-12-01.html:208` in row 6's Note; the three laws, stored and quoted in row 29's Note; 28
+CFR 35.108, stored and named; section 1115 of the Act, stored at 42 U.S.C. 1315 and not read; and, not stored and named
+only, 45 CFR 84.4, the statutes behind sections 504 and 1557 (by the preamble's own names at `:1737` since R1b-8), the
+CAA, 2024, 42 CFR 435.407(a)(5), 5 U.S.C. 552a and §§ 435.917(a) and 435.908(a), the last increment 3's, `:1960`'s
+sentence naming them folding into row 29. Increment 4's Colorado is reached by no row.
+
+The sources stored, 7 new manifest entries (184 against main's 177), each with its path, SHA-256 from the file on disk
+(here its first 12 characters), kind, cited address, retrieval with the full command and UTC time, superseded and a
+note, as main's entries are. Every copy is as served. Each command writes its headers with `-D -` or `-w`, never to a
+path under the scratch folders; reviewer 3 found none that does.
+- `docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.pdf`, verbatim, 156,933 bytes, 8b55ed12fdf7,
+  fetched 2026-12-19T20:40:27Z from https://enterprise-cmcs.github.io/wftca/documents/Post-IFC_MVP_Refresh_Final.pdf
+  with the IFC deck entry's Chrome header set (`curl -sS --fail -L --http2 --compressed --max-time 120`, a Chrome 141
+  User-Agent, the Accept, Accept-Language, `Accept-Encoding: gzip, deflate`, sec-ch-ua and Sec-Fetch headers, `-D -`,
+  `-o` the path and `-w`; the full command is in the entry). Served HTTP/2 200, application/pdf, no redirect,
+  Last-Modified Thu, 12 Nov 2026 16:58:41 GMT, which dates the file name (D3). Its note gives its title, its footer
+  "Updated Aug. 2026", that its face names no author, its own words on the optional tool, and its document information
+  dictionary.
+- `docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt`, derived, made 2026-12-19T20:40:31Z with
+  `swift scripts/extract-pdf-text.swift` (the script's SHA-256 in the manifest, acc232701cc1, on macOS 26.7.4, Apple
+  Swift 6.4.2): 534 lines, 43,813 bytes, 0b0b8d0cb7f4, 14 page markers, no em or en dash.
+- `docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html`, verbatim, the site's community
+  engagement page, https://enterprise-cmcs.github.io/wftca/policy/Section%2071119%20Community%20Engagement%20(CE)/,
+  fetched 2026-12-19T20:40:54Z with the same command form, served HTTP/2 200, text/html, no redirect: 682 lines, 55,886
+  bytes, 3d40bd155627. No manifest entry held a page of the site before (D3). Its note gives by line its title (14),
+  heading (146), purpose paragraphs (147 to 153), the link "Download the latest PDF Version (Updated August 2026)"
+  (155), the table heading (160 to 162), the sidebar (141) and the footer (656 and 657). It holds a public Google
+  Analytics measurement ID, stored unedited, which is not a credential.
+- `docs/domain/sources/ecfr/2026-12-10/28-cfr-35.130.xml`, verbatim, 7,720 bytes, c5c077181b4c; `45-cfr-84.68.xml`,
+  7,341 bytes, 242dd05e6481; and `45-cfr-92.205.xml`, 864 bytes, e6bec1a495be. Each fetched 2026-12-19T20:45:50Z from
+  the eCFR versioner, for example `curl -sS --fail --compressed -L --max-time 60 -o
+  docs/domain/sources/ecfr/2026-12-10/28-cfr-35.130.xml -w '%{http_code} %{content_type} %{size_download}
+  %{num_redirects} %{url_effective}\n'
+  'https://www.ecfr.gov/api/versioner/v1/full/2026-12-10/title-28.xml?part=35&section=35.130'`, each 200 text/xml, no
+  redirect, dated 2026-12-10 since eCFR serves that date for both titles with no version between it and 2026-12-11
+  (D10); `cited_url` "not recorded", as main's 54 eCFR entries have it.
+- `docs/domain/sources/federal-register/2026-23237.xml`, verbatim, 10,457 bytes, 90 lines by `wc -l` and 91 by `grep -n`
+  (no final newline), c4969a180b7a, fetched 2026-12-19T20:49:24Z with the C1 entry's command form: `curl -sS -L -o
+  docs/domain/sources/federal-register/2026-23237.xml -w '%{http_code} %{content_type} %{size_download}
+  %{url_effective}\n' 'https://www.federalregister.gov/documents/full_text/xml/2026/11/16/2026-23237.xml'`, 200
+  text/xml, no redirect. Its note gives the parties (line 17), the page marker 73602 (line 18), the start in its own
+  words (line 24, "not sooner than 30 days after publication of this notice", on conditions), the data elements (lines
+  77 and 79), and that no line holds "consent". No stored source gives a date on which the match began.
+The marking search, case-insensitive, over the extraction for "draft", "releas", "confidential", "decisional" and
+"internal": 3 hits, none a marking (line 12 describes the December 2025 checklist this document refreshes; lines 205 and
+250 are requirement text). Under his clearance of 2026-12-08 the owner is told of any marking: there is none. The owner
+is told, in the hosting page's words, that it heads the table holding these requirements "Potential Functional
+Requirements (Pending Policy Decisions)" (`:161`), so page 8's self-declaration line may be a pending policy; rows 42
+and 43 quote the heading beside the PDF's own (R4-18).
+
+Rows of other topics compared, corrected or left, by the inherited-rows item (from 2026-12-19 22:57:12 UTC) and the
+review's fixes, each change a dated `Corrected:` field in 2.6b's form with the Note rewritten in place, or an Added mark
+in the Formats' form at the end of the Note. By a script over the working tree against `git show main:`, 39 of main's
+rows differ, none removed, no Rule changed: 21 by a Corrected field of 2026-12-19, 3 of them also by an Added mark, and
+18 by an Added mark alone. The 8 compared and left: frailty-verification-data-privacy, whose "None of the laws the
+paragraph names is stored" stays true; 2.6b's three supplement rows, each saying what its lines say; and the four rows
+of 2.6a and 2.6c citing the supplement's `:748` or `:7`, which no candidate shares. The 21 with a Corrected field, each
+naming the row of this topic that carries the words main gave to 2.6d:
+specified-excluded-individual-not-subject-to-community-engagement, american-indian-excluded (also an Added mark with the
+folds of D31, AI2 and AI3, its "says the same" made "says, as line 771 does" by R1b-14),
+veteran-paid-at-total-rate-for-unemployability-excluded (rows 26 to 28),
+community-service-organization-tracks-type-dates-hours-and-contact (rows 4 and 5), workforce-partnership-certification
+(row 6), school-determines-enrollment-status (row 8), assessment-not-applied-to-specified-excluded-individuals (its
+colon and "as that row says" fixed in place by R1b-7), seasonal-average-is-the-6-months-before-the-month-assessed (row
+12), cms-cib-says-agencies-may-accept-a-self-declaration-of-indian-status-under-section-435-945 (row 17),
+unpaid-work-other-than-community-service, self-employment-and-independent-contracting-are-work,
+no-youth-introductory-wage-for-the-income-threshold, ex-parte-verification-applies-every-time-the-state-verifies,
+person-not-required-to-send-documentation-unless-reliable-information-could-not-verify ("the passages of its parts a to
+f, lines 1808 to 1849", narrower than main's "the other passages"),
+cms-deck-says-ex-parte-first-records-kept-then-seek-more-from-the-person (L8-19's row, which names row 4),
+states-may-but-are-not-mandated-to-accept-self-attestation-unless-the-statute-requires-other-procedures and
+agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible (rows 34 and 35,
+the second also an Added mark for S13),
+financial-information-on-eligibility-or-enrollment-from-snap-tanf-and-other-insurance-affordability-programs (row 30),
+cms-faq-states-have-broad-flexibility-under-435-956-and-may-accept-self-attestation-of-former-foster-care-status (row
+15), state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months (its "is not stored." of 91 FR
+73601 corrected to the stored path, with an Added mark) and
+only-the-eligible-student-may-consent-to-a-national-student-clearinghouse-check (its "not stored," corrected, adding
+that no line of the notice holds "consent"). The 18 with an Added mark alone, each naming the row of this topic that
+holds the fold or the reading: tanf-work-requirement-compliant-excluded (P1's mark, rewritten in place under ruling (e)
+to give the reading of `:1236`, `:1976` and `C1-2026-11094.xml:49`), state-verifies-the-relationship-to-a-dependent
+(D38's fold, rewritten in place by R1b-1 to name row 23), seasonal-worker-defined (no verification rule for seasonal
+status in this topic, by a search of its 43 rows), caregiving-hours-below-80-count-as-unpaid-work (D19),
+state-must-apply-an-exclusion-whenever-it-has-sufficient-information (D24),
+from-2028-documentation-generally-required-unless-none-exists-or-is-reasonably-available (D27),
+state-must-verify-from-reliable-information-before-asking-the-person (AI1 and AI3, `:490` quoted since R1b-5), the four
+definition rows reliable-information-available-to-the-state-defined,
+reliable-information-includes-claims-adjudicated-in-preceding-12-months,
+reliable-information-includes-encounter-data-for-preceding-12-months and
+reliable-information-includes-federal-data-through-the-secretarys-electronic-service (S14), 2.6b's
+state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service (S15), the two deck rows
+cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028 and
+cms-deck-verification-hierarchy-data-then-documentation-then-other-information (E7 and E8), and the four § 435.557(b)(2)
+rows before-2028-state-may-require-documentation-or-accept-other-information,
+from-2028-state-must-require-documentation-whenever-reasonably-available,
+state-must-accept-other-information-when-no-documentation-is-reasonably-available and
+no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available (E7 and E8, the last saying page
+8 places the bar under January 1, 2028 where the paragraph names no date). Left by the build for review: row 5, which
+names row 42 since R1a-1; and rows 2, 26 and 34, which take folds whose reasons sit in rows 25, 36 and 36 and still do
+not name them, which no finding asked for.
+
+The open questions, by the open-questions item (2026-12-19 23:14:56 to 23:28:52 UTC), the fix loop's open-questions item
+(20:27:51 to 20:32:52 UTC on 2026-12-20) and two rounds of hand fixes. 94 headings against main's 93, by a block compare
+with `git show main:`: 1 new, 10 of main's changed, none removed; none answered and none narrowed, since no stored line
+among the new rows states what any question settles. Working answer fields 14 and Understood lines 6, as on main. No
+`PLAIN_FIELDS_OVER_GRADE` entry was added or removed.
+- New, at line 3705, N6, a label the caregiver rows item gave: "Before 2028, must a State require a court order or other
+  legal instrument to verify a guardian for the caregiver exclusion, or may it accept other information under 42 CFR
+  435.557(b)(2)(i)?", in the open form after the file's last question, "the sources conflict", CMS as who can answer.
+  Sources `2026-11094.xml:1877` (the undated "must require a court order or other legal instrument") and
+  `C1-2026-11094.xml:50`; `:2008` says the latitude does not apply to guardianship for the travel hardship, and no
+  stored line says so for this exclusion. Since the review its Note quotes the functional requirements document's page
+  2, `:40` "Through 2027, accept a self-declaration to verify CE compliance, exceptions, and exclusions when reliable
+  information is" (R4-2), ranking below both sides; its plain question keeps the State as the actor (R3-2), "For the
+  caregiver exclusion before 2028, must a state get a guardian's court order or legal paper, or can other proof do?"
+  (grade 11.8, 22 words), and its summary measures 10.8 (94 words); its Raised reads "2026-12-20, by row" row 23.
+- Withdrawn, never published, by the owner's answer of 2026-12-20T20:00:36Z (ruling (e)), each block deleted whole with
+  no answered form: N2, "Before 2028, must a State with no data connection to VA request documentation of a veteran's
+  total disability rating, or may it accept other information under 42 CFR 435.557(b)(2)(i)?", raised by D5; and N3,
+  "Does the preamble's sentence that States should not rely on or require reporting from the individual limit what a
+  State may ask a person under 42 CFR 435.557(b)(2) to verify the TANF exclusion when the TANF agency's information is
+  not available or not reasonably compatible?", raised by ruling P1. In their place rows 26, 30 and 31 and
+  tanf-work-requirement-compliant-excluded's Added mark give each fit as a reading, each source quoted, as the reading
+  route says. A sweep found neither title, nor its first ten words, outside the scratch folders.
+- Not raised, each with its reason: N5 (D7 and P1), since the stored page 2 dates the self-declaration (lines 40 to 43)
+  and § 435.557(b)(2)(ii) (C1 `:51`) governs, which row 42's Note carries as a reading with no conflict language; N7
+  (row 21), folded into "What makes documentation reasonably available under 42 CFR 435.557(b)(2)?"; N8 (row 34), since
+  a regulation's silence on postpartum where the preamble speaks is no conflict; N-seasonal, dropped by the school rows
+  item since § 435.557(b) reaches the seasonal route; `:1984`'s missing noun (row 32), which C1 `:50` answers for the
+  years before 2028; S15, read as no conflict; and line 1923's "may not verify more frequently than each renewal"
+  against § 435.557(d)(4), decided by the verification log as no question (R4-4), row 27's Note naming the (d)(4) row.
+  Reviewer 3 checked each and found it right.
+- Changed, each by rows joining its Raised as "2026-12-19, by row(s) ...", the plain fields still holding since only
+  Raised and Notes changed (row numbers as places under the new heading): "Which criteria must a family caregiver meet
+  under 42 CFR 435.554(c)(3), which cites paragraphs that do not exist?" (rows 2, 18 and 25; `:1821` and `:1878` give
+  the preamble's side again, the working answer left); "How does the regarded as prong of 28 CFR 35.108 apply to the
+  disabled individual of the caregiver exclusion?" (rows 20, 21 and 29; not narrowed, since the stored (b)(7)(ii) limits
+  speak of reasonable modifications, D17); "Do the relationships a state adds to the caretaker relative definition count
+  for a family caregiver who lives apart?" (rows 2 and 24, and since R1b-17 its Note quotes the functional requirements
+  document's `:130` and `:131`, which cite § 435.4, name no stepson or stepdaughter and say nothing of a State's added
+  relationships, so no narrowing); "What does household mean in the SNAP exclusion of 42 CFR 435.554(c)(7)?" (row 30,
+  its working answer left); "May a State calculate work hours from income when it has information on the hours a person
+  worked but no documentation of them?" (row 10); "Which date do the 12 months of claims and encounter data in 42 CFR
+  435.557(a)(vii) and (a)(viii) count back from?" (rows 13, 32 and 35, the last renamed by R1b-6); "What makes the
+  State's reliable information reasonably compatible with what a person says under 42 CFR 435.557, and does the rule for
+  income in 42 CFR 435.952(c)(1) reach hours?" (rows 1, 4, 8, 18, 30 to 34, 36 and 38); "What makes documentation
+  reasonably available under 42 CFR 435.557(b)(2)?" (rows 3, 4, 6, 8, 18, 21, 22, 26, 31, 32, 33, 36 and 38); "Is a
+  person's own statement information other than documentation under 42 CFR 435.557(b)(2), and must it be made under
+  penalty of perjury?" (rows 21, 38 and 42); and "When did federal education enrollment information and VA disability
+  data first become available through the Federal Data Services Hub, which starts the 12 months of 42 CFR
+  435.557(e)(1)?" (rows 8 and 43, its Note's "91 FR 73601, is not stored." given a dated Corrected quoting
+  `2026-23237.xml:24` and `:69`; not narrowed, since neither the notice nor E9 dates the source's availability).
+- Named and left, since no row of this topic depends on them: "Until when may a State accept other information to verify
+  a dependent's relationship for the travel hardship when documentation is reasonably available?" and "Before 2028, does
+  the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State that requires documentation under 42 CFR
+  435.557(b)(2)(i)?". By the build's script, every row naming a question is in its Raised and every row in a Raised
+  names it; reviewer 3 recomputed 46 title mentions in 26 rows across 13 questions before the withdrawal.
+- The working answers in force, under decision record 0023: all 14, none changed. The watch-list item read the sources
+  this increment stored and the bulletin of 2026-12-18 against them, and none confirms or contradicts one; nearest are
+  the functional requirements document's lines 125 to 133 (family caregivers, no citation of § 435.554), 392 (notices
+  "deemed received five days after the notice date unless rebutted", no "calendar") and 468 and 469 (the medically frail
+  definition with, in its own words, the vacated condition, naming no order). This increment added no understanding and
+  no working answer.
+- The `open-questions.md:<line>` references in `what-matters-most.md` and `docs/domain/supporting-regs/README.md` that
+  the edits moved were re-pointed, each landing on its heading by both fix checks.
+
+The topic file, by the topic-file item (from 2026-12-19 23:30:44 UTC), the fix loop's topic-files item and one hand fix:
+`.kiro/skills/medicaid-community-engagement/references/how-each-activity-and-exclusion-is-verified.md`, its first line
+the heading "How each activity and exclusion is verified", 742 lines by `wc -l`: an opening (lines 2 to 132) on what the
+topic holds, how each source reaches the requirement, the authorship caveats in the Notes' words, the functional
+requirements document's page 13 with the medically frail definition (R4-5), where the rest of verification is, the
+questions the rows rely on, the facts the State holds with consent among them (R3-4), that a person still answers a
+request by its printed date (R4-12, ruling (b)), and the labels Deferred and Conditional; then 9 groups of 43 rule items
+in the extract's order, from "Verifying hours of work and caregiving" (line 133) to "The functional requirements
+document" (715), of 3, 4, 5, 5, 8, 6, 4, 6 and 2 items. Each rule item is its row's Rule word for word, then its
+identifier and Citation; the checker counts 659 skill items against 659 rows. The caregiver group opens "The sources
+conflict on verifying a guardian" (R1b-2); the veterans and TANF groups give the readings that replaced N2 and N3, each
+labeled "That is a reading".
+
+The skill, by the skill item (from 2026-12-20 00:03:35 UTC): one item added last under `## Topics` in `SKILL.md`, lines
+89 to 92: "how a state checks work, community service, work programs, school and income, and exclusions such as former
+foster youth, American Indians, caregivers, veterans, TANF, SNAP, treatment, jail and pregnancy, and CMS's guidance for
+states. Read it before answering those." The description is unchanged at 1,013 characters against the checker's 1,024;
+`SKILL.md` is 144 lines.
+
+The orientations, in `scripts/review_pages/constants.py` (2,146 lines, 1,716 on main), by the orientation item (from
+2026-12-19 23:39:20 UTC), the fix loop's constants item and two rounds of hand fixes: a new key in `ORIENTATION`, 34
+paragraphs restating all 43 rows, whole grade 10.5, highest paragraph 12.0 (paragraphs 16 and 18), longest sentence 29
+words; `ORIENTATION_QUESTIONS`, 11 titles after N2's and N3's left, each matched to an "open question" in order; and
+`START_HERE`, row 12, whose Note quotes `what-matters-most.md:825` "Seasonal work means ≤ 6 months a year", the section
+12 entry; no other row's Note names a section 12 entry or a dangerous ledger finding, and L8-19 is rated Burdensome
+(D13). The review fixed the consent sentence (R5-1, the condition moved into the rule's sentence), "without requiring
+information from the person" (R4-1), "That information must back the State's determination either way." (R5-5), the new
+row and the guardian conflict (O4, split into paragraphs 18 and 19), the readings for the veteran (O5, O8) and TANF
+(O6), the temporary rating (O9) and consent among the State's facts (O7). The orientations of 2.6a, 2.6b and 2.6c, which
+said the preamble on verifying each activity and exclusion "will be on a later page", say "Most of" it is on the new
+page, each naming one of its rows, with a Python comment above each key giving main's words in a Corrected mark of
+2026-12-20 (R2-1); 2.4's orientation names the page with an Added comment (R4-8). Measured whole: 2.6a's 11.1, 2.6c's
+11.1, 2.6b's 10.7, 2.4's 10.3, none with a paragraph over 12.0 or a sentence over 30 words. 2.1's orientation named no
+2.6d and was left.
+
+The openings, by the openings item (from 2026-12-19 23:57:25 UTC, every mark dated 2026-12-20), openings and group prose
+only: 2.1's `who-the-requirement-applies-to.md` and 2.4's `work-service-programs-and-school.md` (an Added mark naming
+the new topic, starting at a row), 2.6a's `how-the-state-verifies.md` (its "will hold" reworded, a Corrected mark),
+2.6b's `state-data-sources-and-verification-plan.md` (the paragraph "The rest of verification is elsewhere" reworded,
+naming pages 7 and 8 of the functional requirements document and slide 24 of the bulletin, a Corrected mark) and 2.6c's
+`what-a-person-may-be-asked-for.md` (four places, each a Corrected mark). Every file stays under 800 lines by `wc -l`.
+
+The watch list, by the watch-list item (from 2026-12-20 00:06:42 UTC) and the fix loop's watch-list item, 912 to 1,048
+lines (137 added, 1 removed): the functional requirements document's storing in the item on CMS guidance under
+§ 435.557, with its 2 rows and the 6 rows of 2.6a whose Notes quote it; a new item on a revision or withdrawal of that
+document or its hosting page; the 6 supplement rows and the 34 preamble rows added to that guidance item's Rows (the
+count and the renamed identifier fixed by hand after the loop); a new item on an amendment of 28 CFR 35.130, 45 CFR
+84.68 or 45 CFR 92.205; the matching program's item, its "not stored" sentence corrected; the item on published texts
+speaking to an open question, with the reading of the working answers above and, since R1b-17, lines 130 and 131; Added
+marks naming row 29 in the items on Massachusetts v. Oz and Taylor v. Kennedy (R4-7); and in main's item on CMS's
+response to the ruling, an Added mark that page 13 gives the definition with the vacated condition, a revision of it
+being such a response (R4-5).
+
+Passages pointed or corrected, by the pointers-and-corrections item (from 2026-12-20 00:18:46 UTC), the fix loop's
+analysis-files item and both rounds of hand fixes, in
+`docs/domain/cms-2454-ifc/rule-extract.md` (954 to 998 lines) and `what-matters-most.md` (952 to 956), by section I of
+2.6c's inventory:
+- Pointers to the rows that carry the claim: `rule-extract.md` section 2.3 on the National Student Clearinghouse (row 8,
+  school-determines-enrollment-status and two of 2.6b's rows); (2) American Indians; (4) veterans' reverification (2.1's
+  row and rows 27 and 28, the screener advice staying); the corollary from II.I.6.e (row 10); reasonable modifications
+  (row 29, its "belongs in the UI" staying with its Unverified mark); and in `what-matters-most.md` (c)(2) American
+  Indians, (c)(9) inmates (row 33), community service (rows 4 and 5), the corollary and reasonable modifications.
+- Corrected: `rule-extract.md`'s "Guardianship is the one basis where a document is mandatory now." is corrected to say
+  the preamble has the State require a court order or other legal instrument for a guardian (`:1877`) and request
+  documentation of a veteran's rating where it has no data connection to VA (`:1921`), neither naming a date, with N6
+  named, its quote moved to row 23 by hand (Sol-2), and the veteran's fit given as a reading with both sources quoted
+  (Sol-3); an Added mark records that `:2008` holds the guardian words too. `what-matters-most.md` (c)(1)'s "Frequently
+  has no screening question at all." is corrected to say State applications include questions on former foster care
+  status (row 15, `:1861`).
+- Added marks, the passage kept: the seasonal claim in `rule-extract.md` section 2.7 and `what-matters-most.md`'s block
+  quote and section 12 entry; pregnancy (row 34); the 8.8 million "defined by what payroll data misses" (rows 1, 3, 4
+  and 9); and `what-matters-most.md` (c)(6) TANF, quoting `:1236`'s pointer, `:1976` and C1 `:49`, read so that line
+  1236 does not bar what § 435.557(b)(2) requires, labeled a reading (R3-5, then Sol-3).
+- An Unverified mark of 2026-12-20 on `rule-extract.md:925`'s "W-2 payroll income is largely solved." (R3-8).
+- The sweep for the corrected claims' old words found them only in the Corrected marks and the kept Unverified mark.
+- Every passage of `what-matters-most.md` before line 745 was rewrapped to net zero, words unchanged by `split()`, so
+  the 46 `what-matters-most.md:<line>` references in the extract still point at the same text (reviewers 2 and 6). Lines
+  past main's 828 moved down 4 in the build; every pointer to a moved line is in a research record, a landed Done entry
+  (plan lines 2597, 5334, 8136, 9276, 9553 and 10487) or pinned to a commit, left as history, as are the landed pointers
+  into `open-questions.md` the Opus fix check's note 12 names, each 6 to 14 lines off: plan line 8749, in 2.6b's Done
+  entry, to `:587`, and, in the Done entries of 2.11a and 2.11b, to `:585`, `:587` and `:1604` (twice); and the two
+  `open-questions.md:1985` pointers, at plan line 6323 in 2.5b's Done entry and in 2.10's Done entry (L-1).
+
+The links, by the links item (from 2026-12-19 20:52:49 UTC), tests first, under D11, which no Delivers paragraph named:
+title 45 added to `CFR_PART` and the functional requirements document to `GUIDANCE_SOURCE`, cited as "CMS Key Functional
+Requirements for Community Engagement Implementation, updated August 2026, p. N", the form the hosting page's link text
+gives. Four failures were seen under both Pythons before the code. The full suite then failed 2 subtests of an existing
+test whose cases expected 45 CFR to stay text; the test was changed and renamed, outside the task's files, as the change
+made it untrue. The epic design's links paragraph took a Corrected mark for the new title, citing "delivery plan, 2.6d's
+item on the links", which is this item (R2-9 with R3-7, R4-9 and L-3). Title 45 links nothing on the generated pages,
+since no From line cites 45 CFR, and 42 CFR 435.407(a)(5) sits in no linked field (R2-2). Reviewer 2 took each change
+out in a clone: title 45 out, 3 failures in `test_review_pages.py` and 2 in `test_review_structure.py`; the guidance key
+out, 1, and the checker named the page.
+
+The review pages, by the review-pages item (from 2026-12-20 00:33:43 UTC) and every rebuild after: the new page holds
+the orientation, Start here (one row) and the 9 groups; the open questions page holds each of the 11 questions the
+orientation names once with every new-topic row its record names, N6 under "Where the sources conflict"; no
+`CHOICE_PAIRS` entry (D22). Reviewer 2 found all 1,055 internal links on the 16 pages resolve and every From-line
+citation linked; the build's check by GitHub's Markdown API, 2026-12-20 00:48:30 to 00:48:34 UTC, rendered the new page,
+the three changed topic pages and the open questions page, all 200, and resolved the 177 links in the four changed
+orientations. No page was rendered again after the fixes.
+
+Ledger findings (`docs/domain/research/2026-10-16-policy/ledger.md`, 253 lines, unchanged), searched on 2026-12-20 at
+about 00:49 UTC by `git grep --untracked -i -F -c` with one `-e` for each of "community service", "auditable", "L8-19",
+"L2-19", "caregiver", "Clearinghouse", "veteran", "TDIU", "TANF", "SNAP", "treatment", "inmate", "pregnan", "foster",
+"American Indian", "reasonable modification", "self-attestation", "self-declaration", "attest", "documentation",
+"retro", "2026" and "2028", then `-n` per string. No hit for "caregiver", "Clearinghouse", "treatment", "inmate",
+"foster", "American Indian" or "reasonable modification". Each hit on this increment's subjects:
+- `:127`, L8-19, "community service records auditable", rated Burdensome: applied, by row 4, whose Note carries the
+  finding, and by the Corrected Note of cms-deck-says-ex-parte-first-records-kept-then-seek-more-from-the-person, which
+  names row 4. Not a start-here row, being Burdensome (D13). Its other parts, the automatic county hardship and the
+  notice format, are 2.3a's and increment 3's. `:169`, the instruction to add auditable records: applied the same way.
+- `:47`, L2-19, `what-matters-most.md:277` "CMS's verification guidance adds", from the preamble on 91 FR 33400:
+  applied, by row 5, whose Note names it; `:277` is in section 3, not section 12, so no start-here row. `:172`, the
+  instruction to cite the preamble at `:277`: left, since this increment did not change that line.
+- `:237`, research question 18, on TANF ("the preamble says not to rely on the person's report, yet to ask the person
+  when TANF data is missing"): applied, first as N3 under ruling P1, then, after the owner withdrew N3, as the reading
+  in rows 30 and 31 and tanf-work-requirement-compliant-excluded's Added mark.
+- `:220`, research question 1, whether "household" in § 435.554(c)(7) means the SNAP household: open on main with a
+  working answer; row 30 joined its Raised and the working answer was left.
+- `:90` (L2-12, SNAP breadth) and `:91` (L2-13, CMS pages saying people "already meet" SNAP work requirements): 2.1's
+  and 2.6b's subjects; row 30 restates the preamble and copies none of CMS's page wording. No change.
+- `:70`, L8-10, a blueprint's "Disabled veteran": 2.1's; the veterans rows speak of a total disability rating as 2.1's
+  rows do. No change.
+- Rejected, not on this increment's subjects, each another increment's or a date: `:48`, `:56`, `:60` to `:63`, `:65`,
+  `:73`, `:83`, `:109`, `:112`, `:115`, `:120`, `:126`, `:164`, `:183`, `:216`, `:223`, `:226`, `:236` and `:241` (the
+  suits' attestation limits, States' policies and Nebraska's sample, Colorado's sheets and wording, SNAP waivers,
+  frailty lists, file ages, retroactive months and per-State documentation rules), and the other 43 lines holding
+  "2026".
+
+The sweeps:
+- Decision record 0023's words, by the build at 00:52 UTC on 2026-12-20 over 7,192 lines (every line `git diff main -U0`
+  added and every line of the untracked text files): "understood", "cms said", "cms was", "november 24", "mitigation",
+  "attendee", "written answers" and "heard", 0 each; outside the stored sources, 57 lines with "call" (as "medically",
+  "automatically" and the like), "vendors" (quoting the functional requirements document's line 9), "gap" (a table that
+  "reads nothing into either gap") and "december 2" ("the December 2025 checklist"); in the stored sources, 34 lines as
+  served. Reviewer 6 reproduced the count and reviewer 3 found no account of an unpublished call.
+- The review's fixes, by the fix loop's final-checks item and each round of hand fixes, `git grep --untracked -n -F`
+  outside the scratch folders with a joined-lines search beside it: both withdrawn titles and their first ten words, the
+  old pregnancy identifier, "must a guardian show", "must a veteran send papers", "without asking the person for
+  information", "They do so to the extent", "But it must back their determination", "and so has no such connection",
+  "where the preamble bars both", "says the same on its slide 18", "a scratch extraction", "the rows on D49 and D51" and
+  "It says so in accordance with applicable State law", 0 each after the last hand fixes; "without asking is", one hit
+  at extract line 25964, which the orchestrator's edit after the hand fixes changed to the words of its row's source.
+  `ORIENTATION` was searched by import, its literals joined, for each phrase.
+- Quotations: the fix loop's final-checks item paired 1,344 quotes in the branch's changed or new Markdown units with
+  the nearest citation, byte for byte, and opened each of the 19 not found on any stored line: each was a Rule's own
+  words quoted back, old words of a file or the owner's words, but one, the plan's "may determine a waiver as described
+  in § 435.945(k) is not required", with a plain space where `C1-2026-11094.xml:99` has a thin space after "§", which
+  the hand fixes after the fix checks copied by script (Sol-1), their sweep of every "§" in quotation marks then finding
+  0.
+- Widths, dashes and headings, by the final-checks item and each round of hand fixes: every line the branch adds or
+  changes outside the stored sources and the generated pages is 120 characters or fewer by Python `len` but 195
+  `Source:` lines and 1 open-question heading, kinds main has; the only dashes on changed lines are main's em dashes at
+  `what-matters-most.md:540` and `rule-extract.md:351`, moved by rewrapping, words unchanged; one blank line on each
+  side of every heading in the extract, the open questions and the plan; `git diff --check` silent.
+
+Deviations from the plan, each once:
+- Decision record 0029 in place of 0027's split: the recount passed 64, and the owner chose a build of the whole with
+  early stops at 64 rows and 800 lines, which the light plan review found changes an accepted record (finding 1, ruling
+  P1). Neither stop was met.
+- The count of 77 candidates, floor 42, against the plan's items, which summed to 70, floor 40: E9 (D8), S15, AI1 to AI4
+  (D4) and 91 FR 73601 (D2) added.
+- 43 rows, against about 49 or 50 expected: every candidate marked "or folds" folded in the build, and the review made
+  one of them, D38, a row (R1b-1), the caregiver relationship row 23, which the plan did not name.
+- N3 raised by ruling P1, reversing D6, and then N2 and N3 withdrawn by the owner on the review's recommendation, the
+  rows giving each fit as a reading; the plan's Delivers records both in a mark of 2026-12-19 with his words of
+  2026-12-20.
+- N6 raised, a question the plan did not name, on the reading the caregiver rows item made of `:1877` against C1 `:50`,
+  kept by ruling (a).
+- The light plan review's clarifying mark in 2.6b's section, on the functional requirements document's caveat, which
+  first cited a scratch extraction as not stored and since R3-6 names the stored `.txt`; and its narrow check's one
+  finding, a Corrected mark in 2.6d's Needs from you that quoted no old words, which the plan gives in the Formats' form
+  on the working tree.
+- The topic file came to 742 lines at 13.98 lines a rule item, above every rate projected, since each rule item is its
+  row's long Rule word for word; a topic of 64 such rows would have passed 800.
+- 2.1's review-page orientation, which the plan's Delivers has link to the new topic, was not changed, since it named no
+  2.6d; 2.1's topic file's opening does link to it. 2.4's orientation, left by the build, names it since R4-8.
+- The links item changed and renamed an existing test outside its task's files, because title 45's links made it untrue;
+  title 45 and the guidance key were work no Delivers paragraph named (D11).
+- Marks are dated 2026-12-19 by the items that ran before 00:00 UTC on 2026-12-20, from plan-and-record to orientation,
+  and 2026-12-20 by the later items, the fixes and the hand fixes, each from `date -u`.
+- Two shell outages: the eleventh, from a few minutes after 2026-12-19 06:45:48 UTC to a reboot of the Mac, the shell
+  answering at 19:46:03 UTC, in which the checklist drafter finished by file tools; and the twelfth, from about
+  2026-12-20 02:19 UTC to a Kiro restart, the shell answering at 19:57:20 UTC, about 17.5 hours, in which the docket
+  check stopped partway and the verification log was written by file tools alone, checking no quote by script and
+  measuring no field, which the fix items then did for what they wrote. G1 lapsed in it and G2 followed. No edit was
+  lost.
+- This entry runs to 1,168 lines by `wc -l`, past D16's recommended 800 to 1,100, since it carries every step's judgment
+  calls, which the scratch records deleted after the merge would otherwise take with them.
+
+Still unverified, each an observable gap:
+- No person with Medicaid policy expertise has read the rows. Every check of this increment, this entry's included, was
+  made by an AI agent.
+- The PDFs' table layouts were read from their text extractions only: no page of the functional requirements document,
+  the supplement, the bulletin or the inmates deck was rendered, so no table cell's place (the supplement's YES, NO and
+  N/A cells, the "MVP?" column of pages 7 and 8, the inmates deck's scenario tables on pages 13, 15, 17, 19 and 21) and
+  no marking outside the extracted text was seen.
+- Whether CMS means the functional requirements document or the supplement to bind a State, which neither says; who
+  wrote the functional requirements document, beyond its hosting page's footer and address; and whether "Potential
+  Functional Requirements (Pending Policy Decisions)" makes page 8's self-declaration line a pending policy.
+- Whether the matching program of 91 FR 73601 has begun, and when education enrollment or VA disability data first
+  became available through the Hub; no stored source dates either.
+- The provisions named and not stored: 42 CFR 435.407(a)(5), the CAA, 2024, 45 CFR 84.4, 5 U.S.C. 552a, §§ 435.908(a)
+  and 435.917(a), section 1902(xx)(5) of the Act and the statutes behind sections 504 and 1557. Stored and not read for
+  these rows: 42 U.S.C. 1315 and § 435.4. Preamble sections II.E.3.c, e, f and h, which `:1870`, `:1871` and `:1878`
+  point to, were not read.
+- How the pages read when rendered after the fixes: they were rebuilt and compared by the checker, and GitHub's Markdown
+  API rendered them only before the review; the links on the live sites, among them eCFR's matching of percent-encoded
+  fragments to its ids.
+- PACER, which RECAP can lag; the Medicaid pages that refused reviewer 3's unauthenticated fetches with 403; the
+  Department of Education's own guidance pages.
+- Whether the scratch extraction the plan-and-record item checked on 2026-12-19 is byte for byte the stored `.txt`; the
+  plan's mark says only that its PDF had the stored SHA-256 (Opus fix check, note 9).
+- Whether research records and landed Done entries pointing into the analysis files count as live; both fix checks
+  treated them as history.
+- The grades rest on `reading_level` as imported; whether a policy reader takes each plain word of the orientation as
+  the row's term, and "or can other proof do?" in N6's plain question as the State's choice, beyond the measures.
+- Neither fix check ran a suite; each ran the checker under 3.9.6 only.
+- The owner was told of D1, D2, the light plan review and the withdrawal in the orchestrator's messages, a record
+  outside the repository.
+- From the build items' own lists: other topics' rows beyond the lines each read; the hosting page's table rows beyond
+  those compared; the functional requirements document's pages beyond 1, 2, 7, 8, 13 and 14 read whole; whether 29
+  U.S.C. 794, 42 U.S.C. 18116 or 42 U.S.C. 12131 binds a State Medicaid agency, and whether 45 CFR 92.205 reads as 28
+  CFR 35.130(b)(7); whether `:1848`'s "reasonable predictable changes methodology" and `:1849`'s "reasonably
+  predictable" one are one option; the bulletin's "Indian health provider" against "Indian Health Care Provider"; the
+  supplement's "Inmate" and "Was a Specified Excluded Individual" as one line or two, and its footnotes a and d beyond
+  their printed words; and that 42 U.S.C. 1315 is section 1115, from its manifest address and general knowledge.
+
+Judgment calls made without asking, under decision record 0009, by step, each said once and short, the step's own
+letters or numbers kept so each can be found again. Each count is what its source lists, recounted by script from the
+done_notes and by hand from the notes; the check that each appears here is under the last list.
+
+The checklist drafter (wf_a664d0fddc80ad23, `agent://wf-coder`, Opus), its "Calls made without asking", 16: (1) E9, page
+7, counted as a candidate; (2) S15 counted "or folds"; (3) AI4 counted as a row, put as D4; (4) 2.6c's marks for D24 to
+D43 and D47 to D58 kept after checking lines and word counts, not rereading each whole; (5) 2.6b's 95-line opening taken
+for the projection; (6) 2.6a's and 2.6c's rates taken from 2.6b's plan-and-record, not measured on ffb4772; (7)
+open-questions ordered before topic-file; (8) a links item added; (9) the shared row rules put in the brief; (10) "no
+two items one file" read as no two items editing the same part of a file (D12); (11) the names S7 to S15 and AI1 to AI4;
+(12) N2 recommended raised and N3 not; (13) the PDF's file name dated by its Last-Modified; (14) the stop written as D1
+for the owner, recommending no record; (15) the Done entry's length of 800 to 1,100 lines (D16); (16) every task's line
+numbers kept as main's at ffb4772, each to be found again.
+
+The orchestrator's decisions on the drafter's D3 to D22, ruled on 2026-12-19, 20 (D1 and D2 being the owner's): D3 to
+D13 and D16 to D22 as the note recommends, being (D3) the file name and the hosting page stored; (D4) AI4 a row; (D5) N2
+raised; (D6) N3 not raised; (D7) N5 not raised if page 2 dates the self-declaration; (D8) E9 added; (D9) 2.6b's opening
+and orientation reworded; (D10) the eCFR date 2026-12-10; (D11) title 45 in `CFR_PART` and the document's Citation form;
+(D12) shared files held to their own blocks; (D13) START_HERE from the seasonal row if quoted; (D16) the entry's length;
+(D17) D47's row naming the regarded as question; (D18) the bulletin's rows agency guidance; (D19) the owner's words with
+his standing go read as covering 2.6d; (D20) the fresh-session runs as 2.6b's; (D21) "gap" kept in the 0023 sweep; (D22)
+no `CHOICE_PAIRS`; and its own (D14) a new docket check before plan-and-record and (D15) the push of the rewritten
+commits, the branch cut from badb646.
+
+The orchestrator's rulings during the build and review, 3: (G1) 2026-12-19 20:03:54 UTC, the check before the rows
+standing for edits begun by 2026-12-20T07:49Z; (P1) 20:20:05 UTC, the light plan review's 3 blocking findings and 1
+should fix all taken, decision record 0029 recording D1, the count 77, N3 raised, page 8 read with page 2 with no
+conflict language, and a dated clarification in 2.6b's section; (G2) 2026-12-20 20:13:23 UTC, the check during the
+review standing for edits begun by 2026-12-21T07:57Z and winning over G1.
+
+The plan review's fixes, with decision record 0029 (wf_0cd64963bafa1942, `agent://wf-coder`, Opus), 9: (1) 91 FR 73601's
+candidate placed in neither half of 0029's split alternative, the recount's 29 and 47; (2) 0029's Context giving the
+plan mark's projections, not the recount's section H; (3) 2.5b described as "63 candidates, built whole; 0024 only after
+review's fixes would pass 64"; (4) 0029 saying the owner "was not asked again"; (5) 0029 at 65 lines, over the brief's
+40 to 60; (6) main's Delivers sentence rewritten with its old words in a Corrected mark, and main's Needs from you
+sentence kept with a Corrected mark quoting none (the narrow check's one finding, since put in the Formats' form); (7)
+the scratch extraction's lines 28 and 25 cited, naming no scratch path; (8) "so read by the recount and the light plan
+review"; (9) the recount mark's comparison made at 42, 50 and 64.
+
+The build (wf_6ea2cceca5bb47cb, wf-coder steps on Opus at effort high), 206, from each item's done_note:
+- Plan-and-record, 9: (a) the note's recommendations for D3 to D7, D9 and D13 followed; (b) D-rulings cited as "the
+  orchestrator's ruling Dn of 2026-12-19"; (c) each mark after the existing mark it qualifies, the manifest bullet's
+  joining its last line; (d) the recount's lines corrected where the stored text differs (S15, AI2, AI4, E5); (e) E5's
+  lines as 274 and 275; (f) page 1 checked for the optional tool; (g) the projection's columns as the recount wrote
+  them; (h) N3's stored-text answer worded as the recount reads it; (i) neither the notice's title nor its date quoted.
+- Sources, the functional requirements document, 6: (a) D3's file name; (b) the hosting page dated by the day fetched;
+  (c) the HTML stored unedited with its public Google Analytics ID; (d) the PDF's information dictionary in the note;
+  (e) 7 manifest lines over 120 left as JSON strings; (f) the table heading called out, not treated as a marking.
+- Sources, the three laws, 5: (a) D10's date; (b) the entries at the end of the 2026-12-10 block, in title order; (c)
+  one retrieval time, 20:45:50Z, for the three fetches; (d) the regarded as question not named in the notes; (e) D47's
+  row named by description, not yet written.
+- Sources, 91 FR 73601, 6: (a) the C1 entry's command form kept, with no `--fail` or `--max-time`; (b) the API record
+  not stored; (c) no date of commencement written; (d) the line count given both ways; (e) the officials' names left
+  out; (f) 5 U.S.C. 552a named as not stored.
+- Links, 6: (a) 42 CFR 435.407(a)(5) left linking to eCFR as every 42 CFR citation does; (b) no Citation form for the
+  hosting page; (c) the structure test changed and renamed outside the file list; (d) no mark on the design's
+  `GUIDANCE_SOURCE` sentence; (e) the design mark's source written "2.6d's item on the links"; (f) D11's Citation form,
+  checked against 2.6b's guidance Citations.
+- Rows, work and caregiver hours (rows 1 to 3), 10: (a) identifiers in 2.6a's style, Rules opening "The preamble says";
+  (b) the Citations; (c) the equivalency standard paraphrased, its words quoted in the Note, not as Sources; (d) the
+  2028 sentences of D3 and D6 quoted in Notes, not Rules; (e) row 1's State election reading "at State option"; (f) the
+  scope differences of the 2028 and seek sentences written as wording, not conflicts; (g) the error-direction examples
+  illustrations; (h) the Recheck form; (i) "§" and "91 FR" kept with their numbers on a line; (j) its scratch kept for
+  deletion.
+- Rows, community service and work programs (rows 4 to 7), 11: (a) identifiers, row 6's "encouraged" for "We encourage";
+  (b) the 2028 sentences of D11 and D13 put in the Rules of rows 4 and 6, unlike the previous item; (c) the Citations;
+  (d) D7's and D12's restating sentences kept in the Rules as context; (e) section 6(o)(1) named, not quoted; (f) `:208`
+  of 7 U.S.C. 2015 quoted in row 6's Note; (g) the case-record sentence kept in row 4; (h) the deck row named in rows 4
+  and 7 as related; (i) row 7's State election "no"; (j) the examples illustrations; (k) scratch kept.
+- Rows, school, combined activities and income (rows 8 to 12), 11: (a) identifiers, row 12's "should"; (b) the
+  Citations; (c) restating first sentences kept as context; (d) row 12's seasonal sentence kept in its Rule; (e) row 12
+  quoting `what-matters-most.md:825`, the start-here candidate; (f) D19's reasons in row 10's Note; (g) the Hub sentence
+  of `:1834` quoted only up to "in accordance with"; (h) 91 FR 73601 named with one quotation, no row; (i) row 8's Note
+  taking no side on consent; (j) the examples illustrations; (k) scratch kept.
+- Rows, exclusions, former foster care and American Indians (rows 13 to 17), 11: (a) identifiers, "should" in rows 15
+  and 16; (b) the Citations, none citing § 435.554(c)(1); (c) the folds' reasons in rows 13, 14 and 17; (d) D24's target
+  as the task's, with two rows it restates named; (e) "recently was in a county carceral facility" marked a reading; (f)
+  a section 1115 demonstration read as a State's choice; (g) IHCP spelled out from `:151`, "the eligible Indian spouse"
+  and "card or ID" used; (h) every list line `:504` to `:521` a Source; (i) slide numbers from the printed ones; (j) the
+  examples illustrations; (k) scratch kept and two checker outputs deleted.
+- Rows, caregivers (rows 18 to 22 and 24 to 25 on the working tree), 10: (a) identifiers, "should" in the residence and
+  information rows; (b) the Citations; (c) D33, D42 and D43 folded into its own rows, D38 and D41 into others; (d)
+  state-verifies-the-relationship-to-a-dependent named as in the topic on exceptions for a month; (e) D38's reason in
+  the residence row's Note; (f) the 2028 sentence and the other-information sentence as two clauses, the second with no
+  date; (g) "either of the criteria of shared residence with or familial relationship to the care recipient" for "either
+  of those criteria"; (h) the examples illustrations; (i) the regarded as prong and the State's added relationships
+  named by subject; (j) scratch kept.
+- Rows, veterans, reasonable modifications, TANF and SNAP (rows 26 to 31), 11: (a) identifiers; (b) the Citations, row
+  29 the section only; (c) D45 and D46 two rows; (d) VA, TDIU, TANF, SNAP and ADA spelled out; (e) `:1957`'s civil
+  rights half in row 29's Rule, the privacy half 2.2's; (f) the statutes of sections 504 and 1557 named from a manifest
+  entry and general knowledge; (g) no reading of whether 45 CFR 92.205 carries the (b)(7)(ii) limit; (h) Recheck
+  triggers for TANF and the VA data; (i) N3's sentences in both TANF rows; (j) the examples illustrations; (k) scratch
+  kept.
+- Rows, treatment, inmates and pregnancy (rows 32 to 35), 10: (a) identifiers, "system-case-record" to fit 120; (b) the
+  Citations; (c) D57 and D58 two rows, the reporting sentence in the second; (d) "ex parte" kept as its own Source; (e)
+  the minimum time commitment counted as a State choice; (f) the CAA, 2024 spelled out and its connections a State's
+  choice; (g) "such information" read as the sentence's own words; (h) section 1115 at 42 U.S.C. 1315 named, not read;
+  (i) the examples illustrations; (j) scratch kept.
+- Rows, the supplement (rows 36 to 41), 10: (a) identifiers in 2.6b's style; (b) S7's lines split so no line is rowed
+  twice; (c) every factor and source name line a Source; (d) S15 folded; (e) the folds' reasons in rows 36 and 40; (f) a
+  column read as the place for the (g)(1) election, labeled a reading; (g) row 41's State election on the optional
+  hardship; (h) no correctional or tribal source given as a fact of the extraction; (i) the examples illustrations; (j)
+  scratch kept, each run replacing the item's rows.
+- Rows, the functional requirements document (rows 42 and 43), 14: (a) identifiers; (b) row 42's Rule the whole bullet,
+  `:270` to `:276`; (c) E7 and E8 folded, each difference named; (d) E6 folded into row 5, "required" read as no
+  requirement; (e) the folds' reasons in row 42's Note; (f) P1's reading of page 8 with page 2 labeled a reading; (g)
+  pages 1, 7, 14 and 2's `:44` quoted beyond the task's lines; (h) the hosting page's table heading in each caveat; (i)
+  `:253` in row 43's Note, not its Rule; (j) "including National Student Clearinghouse data for education" read neither
+  way; (k) `2026-23237.xml:69` and `:24` quoted, nothing rested on them; (l) the two State elections; (m) the examples
+  illustrations; (n) scratch kept.
+- Inherited rows, 8: (a) every fold target given a mark, beyond the task's list; (b) each Added mark at the end of its
+  Note; (c) each correction a Corrected field in 2.6b's form; (d) "the passages of its parts a to f, lines 1808 to
+  1849", narrower than main's; (e) eight rows left, each for its reason; (f) ex-parte's reason as the owner's answer of
+  2026-12-15; (g) only row 8 named for the Clearinghouse; (h) this topic's own fold-target rows not edited.
+- Open questions, 10: (a) N6 raised as a question of its own; (b) N7 folded into the reasonably-available question; (c)
+  N8 and N-seasonal not raised; (d) the rows relying on the two reasonably questions chosen by whether the Rule states
+  the condition; (e) rows 3 and 34 left out of the own-statement question, and rows 37, 40 and 41 out of it and the
+  claims question; (f) tanf-work-requirement-compliant-excluded left out of N3's Raised; (g) the new questions at the
+  file's end; (h) generic sentences on the two reasonably questions at the Notes' ends; (i) the titles of N2, N3 and N6
+  worded; (j) N2's Sources `:1921` and C1 `:50`.
+- Topic file, 9: (a) each rule item its row's Rule verbatim; (b) the group headings, the caregiver group widened; (c)
+  the two reasonably questions named once in the opening; (d) 91 FR 73601 named in the opening; (e) the narrowed
+  sentences of three relied-on questions not named; (f) the hosting page's footer and heading in the authorship
+  paragraph; (g) the document's audience paraphrased without "E&E"; (h) 2.6b's holdings in its opening's words; (i) "§ "
+  kept from breaking.
+- Orientation, 10: (a) all 42 rows restated, 5,386 words; (b) "Most of" in the three reworded sentences; (c) "pages 7
+  and 8" and "slide 24" for 2.6b's; (d) plain words for some row terms where the meaning is the same, the rows' terms
+  kept for the rest; (e) the slide's documents summed in one sentence; (f) the supplement's data sources as examples;
+  (g) Deferred and Conditional named in the orientation's own words; (h) § 435.956(e) "speaks of pregnancy only"; (i)
+  the 13 questions named; (j) only the lines each reword touched rewrapped.
+- Openings, 6: (1) every mark dated 2026-12-20; (2) "most of" the preamble; (3) each link by title, file name and
+  "starting at" one row; (4) Added marks in 2.1's and 2.4's openings; (5) "pages 7 and 8" and "slide 24" in 2.6b's
+  paragraph; (6) each Corrected mark after the words it qualifies, rewrapped with `textwrap` at 120.
+- Skill, 3: (a) the item's words, "jail" and "caregivers" from the description; (b) "school" with no "half-time"; (c)
+  wrapped at 120 with two-space continuations.
+- Watch list, 6: (a) the 33 preamble and 2 functional requirements rows added to the guidance item's Rows; (b) rows of
+  other topics whose Notes quote the new sources named; (c) E9's row beside D15's in the matching program's item; (d)
+  only the "not stored" sentence corrected, the older marks left as history; (e) the two new items placed beside their
+  kin; (f) "comes nearest to three" a reading.
+- Pointers and corrections, 11: (a) a passage made a pointer drops its old text and marks; (b) "Say once that States may
+  not reverify the status."; (c) each pointer inside the bullet; (d) N6 named beside N2 in the guardianship correction,
+  `:2008` in an Added mark; (e) the foster care Unverified mark of 2026-11-13 dropped with its claim; (f) an Added mark
+  for pregnancy; (g) person-not-required-... left out of the corollary pointers to keep lines before 745 at net zero;
+  (h) the seasonal marks short; (i) two more rows in the Clearinghouse pointer; (j) the longer-lasting exclusion row in
+  the American Indian pointer; (k) two readings of the rows, each against its lines.
+- Review pages, 3: (a) "every citation" read as the From line and any FR or CFR citation in other text; (b) no
+  `CHOICE_PAIRS` entry; (c) a changed question counted as shown when its In the record line and rows appear.
+- Checks and draft, 10: (a) lines over 120 counted by kind against main; (b) row links resolved by the rendered `h3`
+  text, links to pages not rendered by their headings; (c) `what-matters-most.md:825` counted as matched; (d) each 0023
+  hit read and none called a problem; (e) the items' lists carried by script and a hand list of 6 points; (f) the draft
+  let run to 1,255 lines; (g) the per-row list compressed; (h) the costliest rows from the task's list, D47's added; (i)
+  2.1's and 2.4's orientations and the rows not naming their fold's reason listed as deviations; (j) the draft dated
+  2026-12-20.
+
+The verification log (wf_67eb6f547127c0e1, `agent://wf-coder`, Opus), 14, counted here from its decisions, since it
+gives no list of its own: (1) N2's sources read as fitting, siding with reports 4 and 5 against 3, and withdrawal
+recommended to the owner; (2) N3's read the same way, report 4's and D6's reading against P1's, withdrawal recommended;
+(3) N6 kept as a real conflict, for the orchestrator; (4) R1b-1's new row, its identifier and fields, and N6's Raised
+naming it; (5) R1b-8 taken in part, the topic file and orientation keeping the statutes' fuller names; (6) R4-4's line
+1923 against § 435.557(d)(4) decided no question; (7) R4-12 taken with option (a), though no row is behind it; (8) R4-20
+taken on report 4's reading of the notice's lines, not opened; (9) neither caregiver question narrowed by the functional
+requirements document's lines 125 to 133 (R1b-17 with R4-6); (10) decision record 0013 read as asking nothing of these
+rows on page 13 (R4-5); (11) R1b-16 and R4-21 rejected; (12) 11 ids merged into others; (13) 11 findings sent to the
+owner with no change; (14) each fix classed in place or dated mark by whether the words are the branch's.
+
+The orchestrator's rulings on the review, (a) to (d), 4: (a) N6 kept, with R3-2's plain fields, R1b-2's conflict word
+and R4-2's quote; (b) R4-12's option (a), the sentence that a person still answers a request by its date; (c) N2 and N3
+held for the owner, the orchestrator recommending withdrawal; (d) a new docket check before any fix item, its ruling G2.
+Ruling (e) is the owner's answer and no call.
+
+The fix loop (wf_7752face764d18a8, wf-coder steps on Opus, from 20:14:30 UTC), 56, from its final-checks item's summary
+and its items' done_notes:
+- Rows, 17: (1) the new row's State election yes, on caretaker-relative-other-relationships-at-state-option; (2) R4-4's
+  (d)(4) row placed in the topic on which months are checked, the extract winning; (3) R1b-12's words; (4) R1b-5 not
+  quoting "when possible" across two lines; (5) R4-2 in rows 26, 30 and 31 ranking below both sides, the `:40` quote
+  dropping the bullet; (6) R4-7's Recheck in the extract's form; (7) R1b-10's State election ordered for the checker, in
+  C1 `:97`'s words; (8) R1b-9's semicolon the checker requires; (9) row 24's page sentence on line 1878 only; (10) row
+  26's bare `:51` given its path; (11) R1b-11's "must establish a process" with its path; (12) R4-20's sentence placed
+  after "in that topic."; (13) R1a-1 saying the preamble's examples govern; (14) the new row's Note quoting "should
+  rely" and "whenever possible" lowercase; (15) "Read so, line 1236 does not bar what § 435.557(b)(2) requires."; (16)
+  R1b-4's "names in its extracted text"; (17) the rewrap keeping "§" with its number.
+- Open questions, 6: (1) P3 not written, its grade 13.9; (2) N6's Raised naming the new row in place of row 24; (3)
+  R4-2's sentence after "picks no side", saying it twice; (4) R1b-17's sentence at the Note's end; (5) the 5 added lines
+  not absorbed, the moved pointers left to others; (6) N3's deletion taking the blank line before it.
+- Topic files, 6: (1) the opening's sentence singular; (2) the N3 reading built without quotation marks, line 1976 taken
+  on the rows item's check; (3) R4-12's sentence at the determinations paragraph's end; (4) each changed paragraph
+  rewrapped to rejoin its old lines; (5) "for this exclusion" dropped after "reconciles the two"; (6)
+  `content-standard.md` not read for a skill file.
+- Watch list, 5: (a) the file's mark form; (b) R4-5's "with, in its own words, the condition"; (c) R4-7's marks by what
+  the Recheck names; (d) R1b-17's sentence saying the question holds no working answer; (e) a short last line left.
+- Constants, 5: (1) O3 split, R4-1's merge held; (2) O4 held whole; (3) R2-1's comments below 2.6b's; (4) "increment
+  2.6d, decision record 0027" in them; (5) each paragraph rewrapped from its first changed line.
+- Analysis files, 6: (1) R3-8's Unverified mark with a searched clause; (2) its added lines not absorbed; (3) N2's title
+  taken out of `rule-extract.md` and pointers renumbered, under ruling (e); (4) "acts within 42 CFR 435.557(b)(2)(i)";
+  (5) R3-5's mark with no "That is a reading"; (6) the shortest rewrap spans saving a line.
+- Plan, 6: (1) line 11379's "scratch extraction" left; (2) "at 2026-12-20T20:00:36Z by `date -u`"; (3) the full review
+  of 2026-12-19 named; (4) a sentence cut to save a line; (5) "give these readings", naming "the rows on D49 and D51";
+  (6) the C1 `:50` quote stopping before the thin space.
+- Final checks, 5: (1) quotes checked across the branch and across each item's lines; (2) each of the 19 quotes on no
+  stored line opened and judged; (3) sweep hits on other claims reported, not counted as misses; (4) three new findings
+  sent to the orchestrator; (5) only orientations whose words differ remeasured.
+
+The hand fixes after the loop (wf_ab0207e26963a53b, Opus, from 21:28:39 UTC), 9: (1) N6's plain question with "get" and
+"legal paper" and the old "or can other proof do?", no wording with "require" reaching 12.0 in 24 words, and "Through
+2027" left out; (2) line 1877's first sentence split in three in the caregiver paragraph; (3) "the household data from
+the application"; (4) the guardian sentence reordered; (5) the paragraph split at "Whether a caregiver lives with"; (6)
+the pregnancy paragraph in two sentences; (7) the plan's line 11379 naming the stored text, the scratch copy not
+compared byte for byte; (8) the plan's two `open-questions.md:1985` pointers left as history; (9) the pages backed up as
+a folder.
+
+The hand fixes after the fix checks (wf_4a7d07c602f2cbb1, Opus, from 21:58:51 UTC), 7: (1) "(a reading)" in
+`rule-extract.md`, each quote a short part of its row's; (2) the shorter TANF form in `what-matters-most.md`, its 2
+lines absorbed about 360 lines below; (3) the topic file's readings left, "That is a reading" taken as the label; (4)
+N6's Raised naming the new row alone, dated 2026-12-20; (5) the hash written "8b55ed12...6078"; (6) N6's first "picks no
+side" dropped as a clause; (7) extract line 25964's "without asking is" and `constants.py:1318`'s "It says so in
+accordance" left, the first since changed by the orchestrator.
+
+The orchestrator's edit after the hand fixes, 1: the Note of
+state-must-use-reliable-information-for-pregnancy-or-postpartum-without-requiring-information said "The process to
+obtain reliable information without asking is", and says "without seeking information from the individual", the words of
+`docs/domain/cms-2454-ifc/2026-11094.xml:1740`, the same 29 lines; the checker passed under both Pythons after it.
+
+The orchestrator's rulings on the fix summary and the fix checks, 4: (1) the fix summary's open items 1 to 5, 7 and 8 to
+the hand fixes and item 6 to this entry; (2) its item 9, the thin space in the plan's quote, no change; (3) every
+fix-check finding taken but two; (4) the Opus fix check's notes 5 (N6's plain question's "get") and 12 (the landed
+pointers) left, the second to this entry.
+
+This entry, 4: (1) SHA-256 given by 12 characters; (2) the fresh-session runs read element by element from their answers
+in full; (3) the verification log's calls counted from its decisions; (4) the identifiers row numbers by place under the
+new heading on the working tree, so the build's row numbers from 23 on are one higher here.
+
+Calls a later step reversed, in whole or in part, 25, each with what reversed it: the drafter's (12) and D6, not to
+raise N3, by P1; D5's raising of N2 and P1's raising of N3, by the owner's answer of 2026-12-20 (ruling (e)), which also
+made moot the open-questions item's (f), (i) and (j) and the veterans rows item's (i); the caregiver rows item's (c) and
+(e) on folding D38, by R1b-1; the checks-and-draft item's (i) on 2.4's orientation, by R4-8; the orientation item's (i),
+13 questions, 11 after ruling (e); the pointers item's (d), N2 named in the guardianship correction, by the
+analysis-files item's (3); the inherited-rows item's (h) in part, row 5 naming row 42 since R1a-1; the fix loop's
+constants (1) and (2), by the hand fixes after it (2 to 6); its open-questions (1), by their (1); its plan (1), by their
+(7) and then the hand fixes after the fix checks (5); its analysis-files (5), by Sol-3; its open-questions (2) and (3)
+and rows (5) in part, by Opus-4 and Opus-11; its plan (5), by Opus-7; the hand fixes after the loop's (4), by Opus-3;
+and the orchestrator's ruling (2) on the fix summary's item 9, by Sol-1.
+
+In all, 353 calls: the drafter 16, the orchestrator's decisions 20, its gates 3, the plan review's fixes 9, the build
+206, the verification log 14, the rulings on the review 4, the fix loop 56, the hand fixes after it 9, the rulings on
+the fix summary and the fix checks 4, the hand fixes after the fix checks 7, the orchestrator's edit 1 and this entry 4.
+A script over this entry checked each step's labels against its source: every label of the 262 calls in the build's and
+the fix loop's done_notes appears in its step's list here, and each hand-counted list holds its numbers once, as do D3
+to D22, G1, P1 and G2, and (a) to (d). A label shows a call is listed, not that its words are the source's.
+
+The owner's calls, each with what turns on it and a recommendation. His calls in earlier entries stand and are not
+repeated here; 2.6b's, 2.11b's and 2.10's open calls stay open.
+1. The push. Once this entry lands and the branch merges, main is ahead of GitHub's; nothing reaches the public review
+   pages until it is pushed. Recommended: push; the orchestrator then checks the run with `gh run list` and opens the
+   new review page on github.com.
+2. A working answer for N6, the guardian's court order, which is his under decision record 0023 (reviewer 4, note 11).
+   What turns on it is what HourKeep tells a guardian a State may ask for before 2028. Recommended: a working answer in
+   words he approves, such as that HourKeep tells a guardian the State may ask for the court order or other legal paper,
+   and to send it if asked, without saying whether the State may take other proof.
+3. Four mechanism notes, each joining an earlier call and each decided with it: a guidance link that fails quietly, a
+   Citation naming guidance the generator does not know rendering as text (R2-3, with 2.6b's R2-5 and R2-6);
+   `START_HERE` breaks that pass every check (R2-4, with 2.5a's call 4); `ORIENTATION_QUESTIONS` order and the blank
+   lines around a new `###`, two titles swapped and a heading missing its blank line passing (R2-5 and R2-6, with 2.5a's
+   call 3); and a § 435.557 row's Source pointed at the June 3 printing passing (R2-8, with 2.6a's R2-4). Recommended:
+   decide each with its call.
+4. A Source cut one word short at a line break passes the checker's substring test (R2-7, new), as row 17's
+   `cib-2026-12-18.txt:504` quote showed in a clone. Recommended: a later mechanism increment that checks a Source ends
+   where its line or a sentence ends; reviewers have caught each case so far.
+5. `scripts/review_pages/constants.py` at 2,146 lines, 1,716 on main (R2-10). Recommended: leave it until an
+   orientation's edit is hard to make.
+6. `docs/design.md` lines 143 and 174 (R4-14): the package's "doctor's note" tag would carry the cared-for person's
+   identifying information a State may not require (row 21), and its plain signature line may not be what a State takes
+   where its process asks for a statement under penalty of perjury. Recommended: revise those lines before increment 3
+   builds the package, saying the State's process decides.
+7. Decision record 0029's Consequences say nothing of a review fix that would pass 800 lines (R4-16); decision record
+   0016 already governs it. Recommended: no change.
+8. The reading route and Start here (R5-6), joining D13 and decision record 0006: the landing page links only the one
+   start-here row, on monthly income, which a cold reader would not start from. Recommended: keep D13's row, and let a
+   later review-page increment add links to the page's groups.
+9. N6's plain question (the Opus fix check's note 5): "must a state get a guardian's court order" is looser than the
+   title's "require", since a State can get an order from court records without requiring one; no wording with "require"
+   measured 12.0 or under in 24 words. Recommended: keep it, the plain question ranking below its title under decision
+   record 0028.
+
+The review.
+- The light plan review (wf_7676732ca32032e2, GPT-5.6 Sol, `bundled://investigate`, 2026-12-19): 3 blocking, 1 should
+  fix, 0 notes, all confirmed and taken under ruling P1: D1 changes decision record 0027 (decision record 0029); the
+  count is 77 and passes 64 by 13; N3 raised; page 8 read with page 2 with no conflict language. Its fixes
+  (wf_0cd64963bafa1942, Opus) ran from 20:19:48 to 20:35:15 UTC. The narrow check of decision record 0029
+  (wf_aeb5ef3547d152d5, Sol): 0 blocking, 1 should fix, 0 notes, the Corrected mark in Needs from you that quoted no old
+  words, which the plan gives in the Formats' form on the working tree; it rejected one stale-reference lead.
+- The review-brief writer (wf_5330b2b3210f09cf, `agent://wf-coder`, Opus) wrote a common brief and one brief per
+  reviewer, with leads L-1 to L-4. Each reviewer read the tree at snapshot d025d4c19fba39ef on 2026-12-20, reviewer 2
+  from 01:26:36 UTC, 1b from 01:42 and 4 from 01:56:
+  - 1a, the rows on activities and guidance against their stored sources, rows 1 to 12, 36, 38, 39, 42 and 43 and 24
+    inherited rows (wf_1ad0abbf3569bb20, Sol, `bundled://investigate`): 0 blocking, 1 should fix, 0 notes.
+  - 1b, the rows on exclusions, rows 13 to 22 and 24 to 35, 37, 40 and 41 and 15 inherited rows, 412 quotes checked by
+    script (wf_8b28d0997108eec6, Opus, `bundled://investigate`): 0, 7, 10.
+  - 2, the mechanism, in a clone, breaking each check (wf_f3d8767ede005121, Opus, `agent://wf-coder`): 0, 2, 9.
+  - 3, the rest of the corpus, the questions, the sources and the analysis files (wf_71debaec8cd12c1e, Sol,
+    `bundled://investigate`): 2, 5, 1.
+  - 4, the red team (wf_07522d646fac81fc, Opus, `bundled://investigate`): its header 1, 9, 12, 22 in all; its list holds
+    1 blocking, 8 should fix and 13 notes.
+  - 5, the cold reader of the page (wf_7df73ac31d58027f, Sol, `bundled://investigate`): 3, 2, 1.
+  - 6, the one who carries out the instructions, in a clone (wf_1f15c71bdf75f95a, Sol, `agent://wf-coder`): 0, 2, 0.
+- The verification log (from 02:14:09 UTC, written by file tools alone after the twelfth outage began) counted 6
+  blocking, 26 should fix and 35 notes, 67 findings, by the reports' lists. Recounted here from the same lists: 6
+  blocking, 27 should fix (1, 7, 2, 5, 8, 2 and 2) and 34 notes (0, 10, 9, 1, 13, 1 and 0), 67 findings; the log's
+  per-report table holds these figures, and its sums for should fix and notes are each one off. With the leads, 71 ids,
+  by the log's dispositions: 37 fixed in the loop, decided or held; 11 merged into another id (R3-3 into R1b-2 and
+  R1b-3, R3-7, L-3 and R4-9's design part into R2-9, R4-6 into R1b-17, R4-9's plan part and L-4 into R3-6, R4-19 and
+  R5-4 into R3-1, R4-22 and L-2 into R1b-2, R5-2 into R1b-10); 8 to this entry (R2-2, R2-9, R4-13, R4-17, R4-18, R6-1,
+  R6-2, L-1); 11 to the owner with no change (his calls 2 to 8 above); 1 to the orchestrator (R4-15, ruling (d)); 1
+  whose method the final checks used (R2-11); and 2 rejected: R1b-16, since row 21's Note already names the
+  reasonably-available question for the cared-for person's consent, and R4-21, since it agrees with D2. All 6 blocking
+  findings were confirmed. The log's list for this entry, with the fix summary's item 6 (2.4's page named, R4-8) and the
+  thin space (Sol-1), is applied above.
+- The rulings: (a) N6 kept; (b) R4-12's sentence; (c) N2 and N3 held for the owner; (d) the new docket check; (e) the
+  owner's answer, N2 and N3 withdrawn.
+- The fix loop (wf_7752face764d18a8), 8 items from 2026-12-20 20:14:30 to the final-checks item from 21:09:23 UTC: rows
+  (19 findings applied with N2 and N3's readings), open-questions, topic-files, watch-list, constants, analysis-files,
+  plan and final checks. Its final checks left 9 items for the orchestrator: N6's plain question, O4, O3's second part,
+  four `supporting-regs/README.md` pointers, the plan's "a scratch extraction", this entry's R4-8 line, the watch list's
+  "33 rows" and old identifier, `rule-extract.md`'s "42 rows", and the plan's thin space.
+- The hand fixes after the loop (wf_ab0207e26963a53b, from 21:28:39 UTC) made items 1 to 5, 7 and 8, each in place: N6's
+  plain question, the caregiver paragraph split in two, the pregnancy sentence, the four pointers, the plan's line
+  11379, the watch list's count and identifier and `rule-extract.md:265`; the thin space was left, as ruled.
+- The fix checks, from 21:46:57 UTC on snapshot 85095b287cc80090, each `bundled://investigate`: Sol
+  (wf_f8f95314251b5c2c) 1 blocking, 2 should fix, 0 notes: the plan's quote with a plain space after "§" (Sol-1);
+  `rule-extract.md:341` naming the old row for the guardian quote (Sol-2); and the TANF mark in `what-matters-most.md`
+  not labeled a reading nor quoting its sources (Sol-3). Opus (wf_ac43572944db10a2) 0, 3, 9: the same stale row name
+  (Opus-1); "without asking" before the renamed identifier at extract line 25904 (Opus-2); the guardian sentence's "in
+  accordance with applicable State law" split from its rule (Opus-3); and notes on N6's Raised date (4), N6's plain
+  question (5), the topic file's page 13 words (6), "the rows on D49 and D51" (7), the new row missing from a supplement
+  row's list (8), the plan mark saying more than was checked (9), ruling (e)'s "each source's words quoted" (10), "picks
+  no side" said twice (11) and the landed pointers (12).
+- The hand fixes after the fix checks (wf_4a7d07c602f2cbb1, from 21:58:51 UTC) made 11 edits, each in place: Sol-1;
+  Sol-2 with Opus-1; Sol-3 with Opus-10; and Opus-2, 3, 4, 6, 7, 8, 9 and 11. Opus-5 and Opus-12 were left, as ruled;
+  this entry names Opus-12's pointers and puts Opus-5 to the owner. The fresh-session runs after the fixes then ran on
+  snapshot cb4de5cbe2cff21f.
+
+The narrow check of this entry, the commit message, both rounds of hand fixes, the orchestrator's one edit after them
+and the record of the fresh-session runs after the fixes (wf_67028985bbcf7687, GPT-5.6 Sol, `bundled://investigate`,
+read-only, 2026-12-20 from about 22:47 UTC): 3 blocking, 0 should fix, 1 note. Taken: the commit message gave two of the
+hand fixes after the loop to the loop itself, and said all four fresh-session runs gave the auditable record, which only
+the two runs before the review did; each was corrected, as was the orchestrator's reading of the runs after the fixes.
+Rejected: that `git diff main --name-only -- docs/decisions` must print nothing, a criterion the orchestrator copied
+into its brief from 2.6b's, where no record changed; this increment adds decision record 0029 and changes 0027's status,
+as the owner decided. The note, that its brief named two changed Summaries where one changed, is the brief's. It found
+the counts, dates, the owner's words, the review tally, the hand fixes and this entry's scoring of the fresh-session
+runs right.
 
 ## 2.7a Which months are checked, and when the first check comes
 

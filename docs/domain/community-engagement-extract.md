@@ -2691,11 +2691,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   specifies (docs/domain/hr1/119hr1enr-title7-part3.md:698), and how the State verifies it is § 435.557, which
   increments 2.2 and 2.6 take. (Added 2026-12-14: § 435.557(a) to (c) are rowed in the topic on how the state verifies,
   from state-must-verify-from-reliable-information-before-asking-the-person, and the preamble on verifying each
-  exclusion, its section II.I.7, is increment 2.6d's under decision record 0027; decision record 0025; full review
+  exclusion, its section II.I.7, is rowed in the topic on how each activity and exclusion is verified, from
+  state-may-hold-records-to-verify-many-exclusions-and-may-hold-none-for-some on; decision record 0025; full review
   2026-12-14, corpus R3-9.)
   Whether a person meets a category is the agency's determination.
 - Corrected: 2026-12-15: the Note said "its section II.I.7, is increment 2.6c's;"; decision record 0027, which gives the
   preamble's section II.I.7 to increment 2.6d.
+- Corrected: 2026-12-19: the Note said "its section II.I.7, is increment 2.6d's under decision record 0027;"; increment
+  2.6d rows the preamble's section II.I.7 in the topic on how each activity and exclusion is verified.
 
 ### specified-excluded-individual-meets-one-category
 
@@ -2787,12 +2790,27 @@ that person met it, is the agency's decision, and nothing here decides it.
   (91 FR 33366). How a state verifies an exclusion is § 435.557, which increments 2.2 and 2.6 take. (Added 2026-12-14:
   § 435.557(a) to (c) are rowed in the topic on how the state verifies, from
   state-must-verify-from-reliable-information-before-asking-the-person, and the preamble on verifying each exclusion,
-  its section II.I.7, is increment 2.6d's under decision record 0027; decision record 0025; full review 2026-12-14,
+  its section II.I.7, is rowed in the topic on how each activity and exclusion is verified, from
+  state-may-hold-records-to-verify-many-exclusions-and-may-hold-none-for-some on; decision record 0025; full review
+  2026-12-14,
   corpus R3-9.) The definition is
   in indian-defined-at-447-51 and urban-indian-criteria-at-447-51. Whether a person meets it is the agency's
   determination.
+  (Added 2026-12-19: the preamble's own paragraph on verifying this exclusion, lines 1866 and 1867, gets no row and
+  folds into this Note, as
+  exclusion-status-already-verified-for-another-eligibility-factor-needs-no-further-verification, in the topic on how
+  each activity and exclusion is verified, gives the reason: docs/domain/cms-2454-ifc/2026-11094.xml:1867 "once
+  verified, States do not need to reverify someone's status as an American Indian or qualification as a specified
+  excluded individual on this basis" permits no reverifying that line 771 forbids. CMS's bulletin of 2026-12-18 says, as
+  line 771 does, on its slide 18, lines 420 to 422, docs/domain/sources/cms/cib-2026-12-18.txt:421 "subject to change,
+  once verified, states do not need to (and may not) reverify someone's status", and on its slide 23, lines 496 to 498,
+  :497 "need to (and may not) reverify someone’s status, as this", which fold into this Note, as
+  cms-cib-lists-documents-that-could-verify-indian-status-if-the-agency-requires-documentation, in that topic, says;
+  read in docs/domain/cms-2454-ifc/2026-11094.xml:1867 and docs/domain/sources/cms/cib-2026-12-18.txt:421 and :497.)
 - Corrected: 2026-12-15: the Note said "its section II.I.7, is increment 2.6c's;"; decision record 0027, which gives the
   preamble's section II.I.7 to increment 2.6d.
+- Corrected: 2026-12-19: the Note said "its section II.I.7, is increment 2.6d's under decision record 0027;"; increment
+  2.6d rows the preamble's section II.I.7 in the topic on how each activity and exclusion is verified.
 
 ### indian-defined-at-447-51
 
@@ -2989,6 +3007,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   a family caregiver as defined at" § 435.554(a) (91 FR 33355). § 435.552(b)'s unpaid work is
   unpaid-work-other-than-community-service. Whether hours of assistance count as unpaid work for a person is the
   agency's determination.
+  (Added 2026-12-19: the preamble's section II.I.6.e says of these hours docs/domain/cms-2454-ifc/2026-11094.xml:1843
+  "States must ensure any hours of assistance provided by these applicable individuals are accounted for in the
+  individual's monthly work hour total prior to combining those hours with all hours of other qualifying activities.";
+  that line's two sentences on these caregivers get no row and fold into this row, as
+  state-must-add-each-activitys-verified-hours-and-not-ask-when-reliable-information-already-shows-enough, in the topic
+  on how each activity and exclusion is verified, says; read in docs/domain/cms-2454-ifc/2026-11094.xml:1843.)
 - Corrected: 2026-12-01: the Note said "§ 435.552(b), which defines work, has no row yet; increment 2.4 takes it.";
   read in docs/domain/cms-2454-ifc/2026-11094.xml:3561: increment 2.4 wrote the row on § 435.552(b)'s unpaid work.
 
@@ -3055,11 +3079,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   reverified and a temporary one is reverified at least once every 12 months (:992); how a state verifies an
   exclusion is § 435.557, which increments 2.2 and 2.6 take. (Added 2026-12-14: § 435.557(a) to (c) are rowed in the
   topic on how the state verifies, from state-must-verify-from-reliable-information-before-asking-the-person, and the
-  preamble on verifying each exclusion, its section II.I.7, is increment 2.6d's under decision record 0027; decision
+  preamble on verifying each exclusion, its section II.I.7, is rowed in the topic on how each activity and exclusion is
+  verified, from state-may-hold-records-to-verify-many-exclusions-and-may-hold-none-for-some on, its part d, on
+  veterans, in state-with-no-data-connection-to-va-must-request-documentation-of-a-veterans-total-disability-rating,
+  temporary-total-disability-rating-reverified-at-least-every-12-months-and-at-most-at-each-renewal and
+  permanent-total-disability-rating-relied-on-and-not-reverified-once-verified; decision
   record 0025; full review
   2026-12-14, corpus R3-9.) Whether a person receives compensation at the total rate is the agency's determination.
 - Corrected: 2026-12-15: the Note said "its section II.I.7, is increment 2.6c's;"; decision record 0027, which gives the
   preamble's section II.I.7 to increment 2.6d.
+- Corrected: 2026-12-19: the Note said "its section II.I.7, is increment 2.6d's under decision record 0027;"; increment
+  2.6d rows the preamble's section II.I.7 in the topic on how each activity and exclusion is verified.
 
 ### tanf-work-requirement-compliant-excluded
 
@@ -3083,6 +3113,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   compliant with the specific TANF work requirements established by the State" and "States should not rely on or
   require reporting from the individual" (91 FR 33377). Section 407 is not stored. Whether a person is compliant is
   the agency's determination.
+  (Added 2026-12-19: the preamble's section II.I.7.f also says docs/domain/cms-2454-ifc/2026-11094.xml:1976 "the State
+  must seek information from the individual to verify their specified excluded status" when the State has no reliable
+  information or it is not reasonably compatible, in
+  state-must-seek-information-from-the-person-when-tanf-or-snap-returns-nothing-or-is-not-reasonably-compatible, in the
+  topic on how each activity and exclusion is verified, and 42 CFR 435.557(b)(2) says
+  docs/domain/sources/federal-register/C1-2026-11094.xml:49 "the agency must seek additional information from the
+  individual" in those cases; line 1236's own paragraph points to section II.I.7.f, which line 1976 closes, and read so,
+  line 1236 says how the State gets the data, from the agency that administers TANF, and does not bar what
+  § 435.557(b)(2) requires when those data are not available or not reasonably compatible, a reading that keeps each
+  source's words; read in docs/domain/cms-2454-ifc/2026-11094.xml:1976 and
+  docs/domain/sources/federal-register/C1-2026-11094.xml:49.)
 
 ### snap-household-member-not-exempt-from-work-requirement-excluded
 
@@ -7926,6 +7967,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   caretaker relative or family caregiver exclusion (docs/domain/cms-2454-ifc/2026-11094.xml:1877). Line 2008 is on
   91 FR 33410, after the page marker on line 2005. Whether a person is the individual's dependent is the agency's
   determination.
+  (Added 2026-12-19: line 1877 is rowed in
+  state-must-verify-a-caregivers-relationship-and-should-use-household-data-for-a-parent-or-caretaker-relative, in the
+  topic on how each activity and exclusion is verified, which names this row, quotes the line's sentence on a guardian
+  and keeps its docs/domain/cms-2454-ifc/2026-11094.xml:1877 "States should rely on household composition information
+  collected at application and available in their eligibility system to verify an individual is a parent or a caretaker
+  relative whenever possible." against docs/domain/cms-2454-ifc/2026-11094.xml:2008 "To the extent possible, the State
+  must use"; read in docs/domain/cms-2454-ifc/2026-11094.xml:1877.)
 
 ## Work, community service, work programs and school
 
@@ -8193,13 +8241,19 @@ that person met it, is the agency's decision, and nothing here decides it.
   must keep the organization's records themselves may do more than the rule asks. The preamble ties the tracking
   to the structured program at docs/domain/cms-2454-ifc/2026-11094.xml:471 "the public or nonprofit organization
   must provide oversight of the activity and have a process in place to track the community service completed by
-  individuals" (91 FR 33355). How the State verifies community service hours is increment 2.6d's under decision record
-  0027 (:480, section II.I.6.b of the preamble). Whether an organization's process meets this is the agency's
+  individuals" (91 FR 33355). How the State verifies community service hours is rowed in
+  state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner and
+  information-supporting-community-service-hours-may-include-program-dates-hours-organization-and-contact, in the topic
+  on how each activity and exclusion is verified (:480, section II.I.6.b of the preamble). Whether an organization's
+  process meets this is the agency's
   determination.
 - Corrected: 2026-12-14: the Note said "How the State verifies community service hours is increment 2.6a's"; decision
   record 0025, which gives the preamble's section II.I.6 to increment 2.6c.
 - Corrected: 2026-12-15: the Note said "How the State verifies community service hours is increment 2.6c's under
   decision record 0025"; decision record 0027, which gives the preamble's section II.I.6 to increment 2.6d.
+- Corrected: 2026-12-19: the Note said "How the State verifies community service hours is increment 2.6d's under
+  decision record 0027"; increment 2.6d rows the preamble's section II.I.6.b in the topic on how each activity and
+  exclusion is verified.
 
 ### educational-program-institution-of-higher-education
 
@@ -8651,7 +8705,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   of unpaid work, 7 CFR 273.24(a)(2)(iii) (docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:13), has the work
   verified under standards the State agency sets; the regulation leaves those words out because Medicaid has its own
   verification requirements (docs/domain/cms-2454-ifc/2026-11094.xml:453, footnote 29, 91 FR 33355), which increments
-  2.6a, 2.6c and 2.6d write, the section II.I.6.a the footnote names being 2.6d's under decision record 0027. Line 3561
+  2.6a, 2.6c and 2.6d write, the section II.I.6.a the footnote names being rowed from
+  state-must-try-income-data-sources-for-work-hours-before-asking-the-person, in the topic on how each activity and
+  exclusion is verified. Line 3561
   is on
   91 FR 33470, after the
   page marker on line 3493. Whether a person's unpaid hours are work is the agency's determination.
@@ -8665,6 +8721,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-15: the Note said "which increments 2.6a and 2.6c write, the section II.I.6.a the footnote names
   being 2.6c's under decision record 0025."; decision record 0027, which gives the preamble's section II.I.6 to
   increment 2.6d and keeps § 435.948, § 435.952(b) to (d) and § 435.956(e) and (f) in increment 2.6c.
+- Corrected: 2026-12-19: the Note said "the section II.I.6.a the footnote names being 2.6d's under decision record
+  0027."; increment 2.6d rows section II.I.6.a in the topic on how each activity and exclusion is verified.
 
 ### work-program-wioa-title-i
 
@@ -8939,7 +8997,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   supplement its program; (N)(iii), the State agency's list of certified partnerships and its offer of the list to
   household members, the list a fact the State agency holds, at line 195; (N)(iv), the effect on other workers and
   on selection; and (N)(v), the limits on reporting, whose (IV), information for the State agency to verify a
-  participant's work requirements, is cited for increment 2.6d, under decision record 0027, at line 208. Quoted from
+  participant's work requirements, is quoted, at line 208, in
+  state-encouraged-to-use-snap-data-sources-for-work-program-hours-then-must-seek-them-from-the-person, in the topic on
+  how each activity and exclusion is verified. Quoted from
   govinfo's United States
   Code, 2025 Edition, current through 2026-01-23, whose Amendments note names Public Law 119-21 for subsections (f)
   and (o) and not (d) (its manifest entry). Whether a program is certified is a fact the Secretary and the State
@@ -8948,6 +9008,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   the preamble's section II.I.6, on verifying each activity, to increment 2.6c.
 - Corrected: 2026-12-15: the Note said "is cited for increment 2.6c, under decision record 0025, at line 208."; decision
   record 0027, which gives the preamble's section II.I.6, on verifying each activity, to increment 2.6d.
+- Corrected: 2026-12-19: the Note said "is cited for increment 2.6d, under decision record 0027, at line 208.";
+  increment 2.6d quotes line 208 in that row.
 
 ### school-determines-enrollment-status
 
@@ -8971,8 +9033,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   Its reasons are the Department of Education's half-time student, which defers to the institution,
   half-time-student-as-the-institution-determines, and SNAP's student rule at 7 CFR 273.5(b)(10), not stored,
   https://www.ecfr.gov/current/title-7/section-273.5. The preamble adds that the status is reported to the
-  National Student Clearinghouse, a data source a State can use to verify enrollment (:523), which increment 2.6d writes
-  under decision record 0027. The statute says "at least half-time" and does not say who decides
+  National Student Clearinghouse, a data source a State can use to verify enrollment (:523), which
+  state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person,
+  in the topic on how each activity and exclusion is verified, writes. The statute says "at least half-time" and does
+  not say who decides
   (docs/domain/hr1/119hr1enr-title7-part3.md:582). Line 3578 is on 91 FR 33470, after the page marker on line
   3493. A person's enrollment status is a fact the school or institution holds, and whether their enrollment meets
   the requirement is the agency's determination.
@@ -8980,6 +9044,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   preamble's section II.I.6, on verifying each activity, to increment 2.6c.
 - Corrected: 2026-12-15: the Note said "which increment 2.6c writes under decision record 0025."; decision record 0027,
   which gives the preamble's section II.I.6, on verifying each activity, to increment 2.6d.
+- Corrected: 2026-12-19: the Note said "which increment 2.6d writes under decision record 0027."; increment 2.6d rows
+  the preamble's section II.I.6.d, with the National Student Clearinghouse as a data source, in that row.
 
 ### enrollment-begins-first-day-of-term
 
@@ -9300,7 +9366,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   bureau-of-indian-affairs-student-financial-assistance-excluded and from
   modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts to
   early-delivered-social-security-check-deemed-received-in-next-month (Added 2026-12-13; delivery plan, 2.5b's
-  Delivers.), and how the State verifies the hours is increment 2.6d's under decision record 0027. Line 436 is on 91
+  Delivers.), and how the State verifies the hours is
+  state-must-try-income-data-sources-for-work-hours-before-asking-the-person, in the topic on how each activity and
+  exclusion is verified. Line 436 is on 91
   FR 33354, between the page
   markers on lines 418 and 439. Whether a person's hours are work is the agency's determination.
 - Corrected: 2026-12-08: the Note said "Income from self-employment as its own way to meet the requirement is
@@ -9313,6 +9381,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-15: the Note said "and how the State verifies the hours is increment 2.6c's under decision record
   0025."; decision record 0027, which gives the preamble's section II.I.6, on verifying each activity, to increment
   2.6d.
+- Corrected: 2026-12-19: the Note said "and how the State verifies the hours is increment 2.6d's under decision record
+  0027."; increment 2.6d rows the preamble's section II.I.6.a, on verifying hours of work, in that row.
 
 ### unpaid-internships-and-job-trial-periods-are-work
 
@@ -9956,19 +10026,25 @@ that person met it, is the agency's decision, and nothing here decides it.
   The preamble says the State does not deem a specified excluded individual compliant,
   specified-excluded-individuals-are-not-deemed-compliant, and that a specified excluded individual need not meet the
   definition for the required number of months, the status being verified at application, renewal or on a change in
-  circumstances, which is section II.I.7 on verifying exclusions, increment 2.6d's under decision record 0027:
-  docs/domain/cms-2454-ifc/2026-11094.xml:1854 "there is no requirement that an individual who is a specified excluded
-  individual meet that definition for the required number of months during the review period" (91 FR 33402). The
-  preamble adds that if a State identifies that an applicable individual meets an exclusion, "the person becomes a
-  specified excluded individual and is no longer subject to the requirements at" § 435.556(a), which could be identified
-  during the renewal process, at a more frequent verification, through information that becomes available to the State,
-  or from the person reporting a change in their status (line 1694). Line 3802 is on 91 FR 33474, after the page marker
-  on line 3795, and line 1694 on 91 FR 33391. Whether a person is a specified excluded individual is the agency's
-  determination.
+  circumstances, which is section II.I.7 on verifying exclusions: docs/domain/cms-2454-ifc/2026-11094.xml:1854 "there is
+  no requirement that an individual who is a specified excluded individual meet that definition for the required number
+  of months during the review period" (91 FR 33402). That section's opening paragraph, lines 1852 to 1854, folds into
+  state-must-apply-an-exclusion-whenever-it-has-sufficient-information, as
+  state-may-hold-records-to-verify-many-exclusions-and-may-hold-none-for-some, in the topic on how each activity and
+  exclusion is verified, says. The preamble adds that if a State identifies that an applicable individual meets an
+  exclusion, "the person becomes a specified excluded individual and is no longer subject to the requirements at"
+  § 435.556(a), which could be identified during the renewal process, at a more frequent verification, through
+  information that becomes available to the State, or from the person reporting a change in their status (line 1694).
+  Line 3802 is on 91 FR 33474, after the page marker on line 3795, and line 1694 on 91 FR 33391. Whether a person is a
+  specified excluded individual is the agency's determination.
 - Corrected: 2026-12-14: the Note said "increment 2.6a's under decision record 0017:"; decision record 0025, which
   gives the preamble's section II.I.7 to increment 2.6c.
 - Corrected: 2026-12-15: the Note said "increment 2.6c's under decision record 0025:"; decision record 0027, which gives
   the preamble's section II.I.7 to increment 2.6d.
+- Corrected: 2026-12-19: the Note said "which is section II.I.7 on verifying exclusions, increment 2.6d's under decision
+  record 0027:"; increment 2.6d rows section II.I.7 in the topic on how each activity and exclusion is verified, and
+  folds its opening paragraph, lines 1852 to 1854, as
+  state-may-hold-records-to-verify-many-exclusions-and-may-hold-none-for-some says.
 
 ### eligibility-notice-states-basis-or-intended-action-and-reasons
 
@@ -14094,8 +14170,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   (line 652). Its next sentence is folded here and gets no row: docs/domain/cms-2454-ifc/2026-11094.xml:654 "basis,
   including hours worked, regardless of the existence of a lower introductory wage in a State.", which ends the
   sentence that States must first attempt to verify community engagement on an ex parte basis (lines 652 to 654).
-  Ex parte verification is § 435.557, increments 2.6a's and 2.6b's, and the preamble's section II.I.6, increment 2.6d's
-  under decision record 0027 (decision record 0015's third exception), and the sentence's own point here, that
+  Ex parte verification is § 435.557, increments 2.6a's and 2.6b's, and the preamble's section II.I.6, rowed in the
+  topic on how each activity and exclusion is verified from
+  state-must-try-income-data-sources-for-work-hours-before-asking-the-person on (decision record 0015's third
+  exception), and the sentence's own point here, that
   the lower wage changes nothing, is this row's. The
   rate that is used is federal-minimum-wage-7-25-an-hour. Lines 652 and 654 are on 91 FR 33360, after the page marker
   on line 606.
@@ -14103,6 +14181,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   increments 2.6a's and 2.6b's"; decision record 0025, which gives the preamble's section II.I.6 to increment 2.6c.
 - Corrected: 2026-12-15: the Note said "and the preamble's section II.I.6, increment 2.6c's under decision record 0025";
   decision record 0027, which gives the preamble's section II.I.6 to increment 2.6d.
+- Corrected: 2026-12-19: the Note said "and the preamble's section II.I.6, increment 2.6d's under decision record 0027";
+  increment 2.6d rows section II.I.6 in the topic on how each activity and exclusion is verified.
 
 ### no-state-minimum-wage-for-the-income-threshold
 
@@ -14235,7 +14315,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   "including" makes the two named groups examples within it, not the whole of it; whether there is a verification rule
   for seasonal status is for increments 2.6b and 2.6d to check, the preamble's section II.I.6 being 2.6d's under
   decision record 0027, and this row picks no side. (Added 2026-12-18: increment 2.6b's rows give no verification rule
-  for seasonal status, by a search of them for "seasonal"; delivery plan, 2.6b's Delivers.) The definition opens "For
+  for seasonal status, by a search of them for "seasonal"; delivery plan, 2.6b's Delivers.) (Added 2026-12-19: increment
+  2.6d's rows give none either, by a search of them for "seasonal":
+  state-should-verify-monthly-income-with-the-data-sources-it-uses-for-financial-eligibility rows the preamble's line
+  1848 on the average income, not on the status, and CMS's verification plan supplement lists "Seasonal Worker Status"
+  among the factors for which a State describes its process,
+  verification-plan-supplement-has-the-state-say-for-each-factor-its-process-and-whether-it-requires-documentation, and
+  its data sources, verification-plan-supplement-lists-data-sources-a-state-may-or-must-use-for-qualifying-activities,
+  and says nothing of how the status is verified; read in
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:138.) The definition opens "For
   purposes of this subsection" (26-usc-45r-2024-edition-2026-12-08.html:64), and § 435.552 takes it by naming it.
   Subparagraph (A), docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html:66 "unless the worker works for
   the employer on more than 120 days during the taxable year.", is a rule for the employer's credit and not part of the
@@ -15194,8 +15282,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   to September example, $1,500 a month, in a State that requires 1 month at application (lines 695 and 697), the 2
   months of seasonal work in December to May averaging $500 (line 697). The $580 is the preamble's arithmetic,
   applicable-minimum-wage-is-federal-rate-in-effect-when-applied. The preamble's section on verification restates this
-  reading, increment 2.6d's under § 435.557 and section II.I.6, as decision record 0027 gives it, quoted and not
-  rowed here:
+  reading, in its section II.I.6.f, rowed in
+  state-should-verify-monthly-income-with-the-data-sources-it-uses-for-financial-eligibility, in the topic on how each
+  activity and exclusion is verified, and quoted here:
   docs/domain/cms-2454-ifc/2026-11094.xml:1848 "We note that, for seasonal workers, an average income for the preceding
   6 months must be calculated for each month in which an applicable individual is required to demonstrate community
   engagement, if the State does not elect to use a reasonable predictable changes methodology." The review period, and
@@ -15213,6 +15302,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   decision record 0025, which gives the preamble's section II.I.6 to increment 2.6c.
 - Corrected: 2026-12-15: the Note said "increment 2.6c's under § 435.557 and section II.I.6, as decision record 0025
   gives it,"; decision record 0027, which gives the preamble's section II.I.6 to increment 2.6d.
+- Corrected: 2026-12-19: the Note said "increment 2.6d's under § 435.557 and section II.I.6, as decision record 0027
+  gives it, quoted and not rowed here:"; increment 2.6d rows line 1848 in that row.
 
 ### seasonal-average-at-renewal-taken-for-each-month-assessed
 
@@ -18166,6 +18257,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   (c)(1)(i) state, which this topic rows with them. Lines 17 to 38 are on 91 FR 39028. Whether the State has or should
   have access to a piece of information, and whether it shows a person's compliance or status, are the agency's
   determination.
+  (Added 2026-12-19: CMS's verification plan supplement gives in brief the kinds of information of § 435.557(a) in its
+  footnote d, lines 734 to 736, docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:734 "States
+  are required to use reliable information available to the state, including information from electronic data sources",
+  which gets no row and folds into
+  verification-plan-supplement-lists-data-sources-a-state-may-or-must-use-for-exclusions, in the topic on how each
+  activity and exclusion is verified, as that row says with what the footnote leaves out; read in
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:734 and :735.)
 
 ### reliable-information-includes-effective-electronic-data-sources-in-verification-plan
 
@@ -18239,6 +18337,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   choice; this is a reading of the words. Line 33 is on 91 FR 39028, and line 1745 on 91 FR 33394,
   after the page marker on line 1744. Whether the service holds information on a person, and what it shows, are the
   agency's determination.
+  (Added 2026-12-19: CMS's verification plan supplement gives in brief the kinds of information of § 435.557(a) in its
+  footnote d, lines 734 to 736, docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:735 "other
+  Federal agencies, including the VA", which gets no row and folds into
+  verification-plan-supplement-lists-data-sources-a-state-may-or-must-use-for-exclusions, in the topic on how each
+  activity and exclusion is verified, as that row says with what the footnote leaves out; read in
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:734 and :735.)
 - Corrected: 2026-12-18: the Note said "§ 435.949 is increment 2.6b's and is not stored." and "and the approval of an
   alternative mechanism the preamble names is a matter for § 435.949, increment 2.6b's; this is a reading of the
   words."; increment 2.6b stored § 435.949 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.949.xml and rowed it in
@@ -18294,6 +18398,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   frailty-verified-first-from-reliable-information and frailty-verification-uses-no-information-older-than-12-months, in
   the topic on people who are medically frail, restate the same 12 months for § 435.557(f)(1). Line 37 is on 91 FR
   39028. Whether a claim is relevant to a person, and what it shows, are the agency's determination.
+  (Added 2026-12-19: CMS's verification plan supplement gives in brief the kinds of information of § 435.557(a) in its
+  footnote d, lines 734 to 736, docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:735
+  "Medicaid payment, claim, or encounter data", which gets no row and folds into
+  verification-plan-supplement-lists-data-sources-a-state-may-or-must-use-for-exclusions, in the topic on how each
+  activity and exclusion is verified, as that row says with what the footnote leaves out; read in
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:734 and :735.)
 
 ### reliable-information-includes-encounter-data-for-preceding-12-months
 
@@ -18344,6 +18454,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   frailty-verified-first-from-reliable-information, in the topic on people who are medically frail, restates encounter
   data for § 435.557(f)(1). Line 38 is on 91 FR 39028. Whether encounter data are relevant to a person, and what they
   show, are the agency's determination.
+  (Added 2026-12-19: CMS's verification plan supplement gives in brief the kinds of information of § 435.557(a) in its
+  footnote d, lines 734 to 736, docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:735
+  "Medicaid payment, claim, or encounter data", which gets no row and folds into
+  verification-plan-supplement-lists-data-sources-a-state-may-or-must-use-for-exclusions, in the topic on how each
+  activity and exclusion is verified, as that row says with what the footnote leaves out; read in
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:734 and :735.)
 - Corrected: 2026-12-18: the Note said "§ 438.2's definition of enrollee encounter data is increment 2.6b's, and § 438.2
   is not stored."; increment 2.6b stored § 438.2 at docs/domain/sources/ecfr/2026-12-10/42-cfr-438.2.xml and, as its
   section of the delivery plan says under Deliberately not, quotes the definition in this Note and gives it no row.
@@ -18447,6 +18563,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   1902(xx)(5), is quoted in ex-parte-verification-applies-every-time-the-state-verifies. Lines 39 to 43 are on 91 FR
   39028. Whether reliable information verifies a person's compliance, deemed compliance or exclusion is the agency's
   determination.
+  (Added 2026-12-19: CMS's bulletin of 2026-12-18 restates this paragraph for the American Indian and Alaska Native
+  exclusion, on its page 2, lines 56 to 59, docs/domain/sources/cms/cib-2026-12-18.txt:57 "use reliable and available
+  information to verify an individual’s exclusion before seeking", and on its slide 23, lines 489 to 495, :489 "In
+  accordance with section 1902(xx)(5) of the Act and 42 CFR § 435.557(a) and (b), when" :490 "possible, states must use
+  reliable information available to the state"; the slide adds when possible, words this paragraph does not hold, and
+  this paragraph's words govern; those lines get no row and fold into this row, as
+  cms-cib-lists-documents-that-could-verify-indian-status-if-the-agency-requires-documentation, in the topic on how each
+  activity and exclusion is verified, says; read in docs/domain/sources/cms/cib-2026-12-18.txt:57, :489 and :490.)
 
 ### state-must-identify-data-sources-of-reliable-information
 
@@ -18602,8 +18726,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   all applicable data sharing and privacy laws." and :1737 "States must also ensure they do not violate the civil rights
   protections under the ADA, section 504 of the Rehabilitation Act (section 504), section 1557 of the Affordable Care
   Act (section 1557), or any other applicable Federal or State civil rights laws." It reminds States of duties under
-  other laws and adds no condition to § 435.557; none of the Acts it names is stored, and whether those Acts get rows is
-  for increment 2.6d under decision record 0027, whose plan section records the owner's answer. The regulation's
+  other laws and adds no condition to § 435.557; none of the Acts it names is stored, and whether those Acts get rows
+  was for increment 2.6d under decision record 0027, whose plan section records the owner's answer: they get none, and
+  state-must-provide-reasonable-modifications-where-necessary-to-avoid-discrimination-on-the-basis-of-disability, in the
+  topic on how each activity and exclusion is verified, quotes the sentences on reasonable modifications of the
+  regulations under title II of the ADA, section 504 and section 1557, 28 CFR 35.130, 45 CFR 84.68 and 45 CFR 92.205,
+  which increment 2.6d stored. The regulation's
   paragraph is
   state-must-verify-from-reliable-information-before-asking-the-person. Lines 1720 to 1725 are on 91 FR 33392 and lines
   1727 to 1737 on 91 FR 33393, after the page marker on line 1726. Whether reliable information verifies a person's
@@ -18611,6 +18739,9 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-15: the Note said "and whether those Acts get rows waits for increment 2.6c under decision record
   0025."; decision record 0027, which gives the owner's call on the laws behind reasonable modifications to increment
   2.6d.
+- Corrected: 2026-12-19: the Note said "whether those Acts get rows is for increment 2.6d under decision record 0027,
+  whose plan section records the owner's answer."; the owner answered on 2026-12-15 that the three regulations are
+  stored and quoted with no rows, and increment 2.6d stored them and quotes them in that row.
 
 ### state-checks-excluded-status-first-where-possible-without-a-required-order
 
@@ -18912,6 +19043,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   before January 1, 2028 and answered on or after it is the open question "Which rule of 42 CFR 435.557(b)(2) governs a
   request for information made before January 1, 2028 and answered on or after it?"; full review 2026-12-15, red team
   R4-1.)
+  (Added 2026-12-19: CMS's Key Functional Requirements for Community Engagement Implementation restates this paragraph
+  as a function of a system on its page 8, lines 284 to 288,
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:285 "Through 2027, require documentation or
+  accept other information, including a statement under penalty of perjury, where reliable"; those lines get no row and
+  fold into this row, as cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration,
+  in the topic on how each activity and exclusion is verified, says with the differences it names, and the regulation
+  governs; read in docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:285.)
 
 ### from-2028-state-must-require-documentation-whenever-reasonably-available
 
@@ -18953,6 +19091,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   rules governs a request made before January 1, 2028 and answered on or after it is the open question "Which rule of 42
   CFR 435.557(b)(2) governs a request for information made before January 1, 2028 and answered on or after it?"; full
   review 2026-12-15, red team R4-1.)
+  (Added 2026-12-19: CMS's Key Functional Requirements for Community Engagement Implementation restates this paragraph
+  as a function of a system on its page 8, lines 284 to 288,
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:287 "Beginning January 1, 2028, require
+  documentation where reasonably available, accept other information when documentation"; those lines get no row and
+  fold into this row, as cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration,
+  in the topic on how each activity and exclusion is verified, says with the differences it names, and the regulation
+  governs; read in docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:287.)
 
 ### state-must-accept-other-information-when-no-documentation-is-reasonably-available
 
@@ -18999,6 +19144,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   no-denial-on-reliable-information-without-chance-to-dispute-and-state-decides-what-is-sufficient. Lines 52 and 53 are
   on 91 FR 39028. Whether documentation is reasonably available to a person, and whether what they send verifies their
   eligibility, is the agency's determination.
+  (Added 2026-12-19: CMS's Key Functional Requirements for Community Engagement Implementation restates this paragraph
+  as a function of a system on its page 8, lines 284 to 288,
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:287 "accept other information when
+  documentation" and :288 "does not exist or is not reasonably available"; those lines get no row and fold into this
+  row, as cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration, in the topic on
+  how each activity and exclusion is verified, says with the differences it names, and the regulation governs; read in
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:287 and :288.)
 
 ### no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available
 
@@ -19045,6 +19197,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   must do before any denial is person-must-have-chance-to-furnish-information-before-denial-on-reliable-information.
   Line 54 is on 91 FR 39028. Whether documentation exists or is reasonably available to a person, and whether their
   eligibility is denied or terminated, is the agency's determination.
+  (Added 2026-12-19: CMS's Key Functional Requirements for Community Engagement Implementation restates this paragraph
+  as a function of a system on its page 8, lines 284 to 288,
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:288 "never find an individual ineligible solely
+  for lack of available documentation", under its words for January 1, 2028, where this paragraph names no date; those
+  lines get no row and fold into this row, as
+  cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration, in the topic on how
+  each activity and exclusion is verified, says with the differences it names, and the regulation governs; read in
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:288.)
 
 ### state-may-set-criteria-for-information-sufficient-without-documentation
 
@@ -19247,6 +19407,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available. Line 1758 is on 91 FR 33395.
   Whether documentation exists or is reasonably available to a person, and whether they are a family caregiver, is the
   agency's determination.
+  (Added 2026-12-19: the preamble says the same of exclusions in its section II.I.7,
+  docs/domain/cms-2454-ifc/2026-11094.xml:1858 "Beginning on January 1, 2028, when there is no reliable information
+  available to the State or the reliable information is not reasonably compatible with the information provided by or on
+  behalf of the individual, States must generally require that the individual provide documentation when such
+  documentation is reasonably available to verify that the individual meets the definition of a specified excluded
+  individual under the relevant category.", which gets no row and folds into this row, as
+  state-may-hold-records-to-verify-many-exclusions-and-may-hold-none-for-some, in the topic on how each activity and
+  exclusion is verified, says; read in docs/domain/cms-2454-ifc/2026-11094.xml:1858.)
 
 ### no-denial-on-reliable-information-without-chance-to-dispute-and-state-decides-what-is-sufficient
 
@@ -19542,13 +19710,19 @@ that person met it, is the agency's decision, and nothing here decides it.
   compliance or the reliable information is not reasonably compatible with information provided by or on behalf of the
   individual.", and is folded into this row and gets none: it names § 435.557(b), (b)(2) and § 435.558 and adds no
   condition, and it speaks of compliance where this paragraph speaks of information needed by the agency, which this row
-  keeps. It is counted with increment 2.6a, as decision record 0025's table counts it; the other passages of section
-  II.I.6 are increment 2.6d's under decision record 0027. Line 71 is on 91 FR 39029, lines 59 and 60 on 91 FR 39028,
+  keeps. It is counted with increment 2.6a, as decision record 0025's table counts it; the passages of its parts a to f,
+  lines 1808 to 1849, are rowed in the topic on how each activity and exclusion is verified, from
+  state-must-try-income-data-sources-for-work-hours-before-asking-the-person to
+  state-should-verify-monthly-income-with-the-data-sources-it-uses-for-financial-eligibility, whose Notes say where each
+  passage that gets no row there folds. Line 71 is on 91 FR 39029, lines 59 and 60 on 91 FR 39028,
   line 1782 on
   91 FR 33397 and line 1807 on 91 FR 33398, after the page marker on line 1801. Whether the State's information could
   verify what it needs, and whether it is reasonably compatible with what a person said, is the agency's determination.
 - Corrected: 2026-12-15: the Note said "the other passages of section II.I.6 are increment 2.6c's under that record.";
   decision record 0027, which gives the preamble's section II.I.6 to increment 2.6d.
+- Corrected: 2026-12-19: the Note said "the other passages of section II.I.6 are increment 2.6d's under decision record
+  0027."; increment 2.6d rows the parts a to f of section II.I.6 in the topic on how each activity and exclusion is
+  verified.
 
 ### state-need-not-keep-checking-once-verified-unless-an-exclusion-may-apply
 
@@ -19621,6 +19795,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   frail, under decision record 0015's third exception. Line 76 is on 91 FR 39029, line 59 on 91 FR 39028, and line 1775
   on 91 FR 33396. Whether the State's information is sufficient, and whether a person is a specified excluded
   individual, is the agency's determination.
+  (Added 2026-12-19: the preamble's opening paragraph on verifying exclusions, lines 1852 to 1854, gets no row and folds
+  into this row, as state-may-hold-records-to-verify-many-exclusions-and-may-hold-none-for-some, in the topic on how
+  each activity and exclusion is verified, says: docs/domain/cms-2454-ifc/2026-11094.xml:1854 "States must establish
+  processes and use reliable information available to the State without requiring, where possible, additional
+  information to verify that an individual meets the definition of a specified excluded individual at application and
+  renewal."; read in docs/domain/cms-2454-ifc/2026-11094.xml:1854.)
 
 ### state-must-enroll-promptly-and-verify-a-possible-exclusion-after-enrollment
 
@@ -19830,13 +20010,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/federal-register/C1-2026-11094.xml:47 "policies and procedures for verifying compliance with the
   community engagement requirement under this subpart" and its data sources, and the slide names no provision for them
   beyond its footer; this row gives them as the deck's. They bear on the preamble's account of auditable community
-  service records, the ledger's finding L8-19, whose row is increment 2.6d's under decision record 0027. The slide was
+  service records, the ledger's finding L8-19, whose row is
+  state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner, in the topic on how each activity
+  and exclusion is verified. The slide was
   also read on its rendered page in the stored PDF, docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.pdf.
   Whether the State's information verifies a person's compliance, exception or exclusion, and whether it is reasonably
   compatible with what they reported, is the agency's determination.
 - Corrected: 2026-12-15: the Note said "whose row is increment 2.6c's under decision record 0025."; decision record
   0027, which gives the preamble's section II.I.6, where its account of auditable community service records is, to
   increment 2.6d.
+- Corrected: 2026-12-19: the Note said "whose row is increment 2.6d's under decision record 0027."; increment 2.6d rows
+  the preamble's account of auditable community service records, ledger finding L8-19, in that row.
 
 ### cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028
 
@@ -19909,6 +20093,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   available?", and this row picks no side. Whether there is
   reliable information, whether it is reasonably compatible, whether documentation is reasonably available to a person
   and whether what they send is enough are each the agency's determination.
+  (Added 2026-12-19: CMS's Key Functional Requirements for Community Engagement Implementation gives the same tiers as
+  functions of a system, on its page 2, docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40
+  "Through 2027, accept a self-declaration to verify CE compliance, exceptions, and exclusions when reliable information
+  is" and :42 "Beginning January 1, 2028, obtain documentation where reasonably available and accept other information
+  only when", and on its page 8, :285 "Through 2027, require documentation or accept other information, including a
+  statement under penalty of perjury, where reliable"; those lines get no row and fold into this row, as
+  cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration, in the topic on how
+  each activity and exclusion is verified, says with the differences it names, and the regulation governs; read in
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40, :42 and :285.)
 
 ### cms-deck-verification-hierarchy-data-then-documentation-then-other-information
 
@@ -19975,6 +20168,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   the choice before 2028 in other words, and a fold would lose each. Whether there is sufficient information, whether
   documentation is reasonably available to a person and whether what they send is enough are each the agency's
   determination.
+  (Added 2026-12-19: CMS's Key Functional Requirements for Community Engagement Implementation gives the same tiers as
+  functions of a system on its page 2, docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40 "Through
+  2027, accept a self-declaration to verify CE compliance, exceptions, and exclusions when reliable information is" and
+  :42 "Beginning January 1, 2028, obtain documentation where reasonably available and accept other information only
+  when"; those lines get no row and fold into this row, as
+  cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration, in the topic on how
+  each activity and exclusion is verified, says with the differences it names, and the regulation governs; read in
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40 and :42.)
 
 ### burden-estimate-56-percent-due-for-renewal-verified-ex-parte-and-8-8-million-provide-information
 
@@ -20701,7 +20902,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-available, and
   the regulation's words govern. On pregnancy, this topic's row on § 435.956(e) carries the rule; the exclusion of a
   pregnant or postpartum individual is pregnant-or-postpartum-excluded, and the interim final rule's preamble on
-  verifying it is increment 2.6d's under decision record 0027, of which this row states no rule. The preamble speaks of
+  verifying it is rowed in
+  state-must-accept-an-attestation-of-pregnancy-or-postpartum-entitlement-unless-not-reasonably-compatible and
+  state-must-use-reliable-information-for-pregnancy-or-postpartum-without-requiring-information, in the
+  topic on how each activity and exclusion is verified, of which this row states no rule. The preamble speaks of
   Medicaid eligibility in general in 2012 and does not name community engagement. § 435.952 speaks of Medicaid
   eligibility in general, as written in 2012 and later amended. § 435.557 brings in two of its paragraphs: before
   January 1, 2028, (b)(2)(i), docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require
@@ -20720,6 +20924,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, whose paragraph (a) has the words of the 2012 printing
   (compared by script, tags stripped), and rowed it in
   agency-may-accept-attestation-except-where-the-law-requires-other-procedures.
+- Corrected: 2026-12-19: the Note said "the interim final rule's preamble on verifying it is increment 2.6d's under
+  decision record 0027,"; increment 2.6d rows the preamble's section II.I.7.i in the topic on how each activity and
+  exclusion is verified.
 
 ### documentation-requests-limited-to-where-an-electronic-data-match-would-not-be-effective
 
@@ -21259,8 +21466,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   snap-household-member-not-exempt-from-work-requirement-excluded. The interim final rule's preamble on how a State
   learns whether a person meets either, docs/domain/cms-2454-ifc/2026-11094.xml:1971 "States must have a process to
   obtain information from the TANF agency and from the SNAP agency to determine whether an individual meets either of
-  these criteria.", on 91 FR 33407, after the page marker on line 1945, is in its section II.I.7, increment 2.6d's under
-  decision record 0027, quoted and not rowed here, and this row states no rule of it. § 435.945, paragraph (k) among its
+  these criteria.", on 91 FR 33407, after the page marker on line 1945, is in its section II.I.7, rowed in
+  state-must-have-a-process-to-obtain-information-from-the-tanf-and-snap-agencies, in the topic on how each activity and
+  exclusion is verified, and quoted here, and this row states no rule of it. § 435.945, paragraph (k) among its
   paragraphs, is increment 2.6b's under decision record 0027, stored as of 2026-12-10 at
   docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, with (k) rowed as
   agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval, which carries its conditions, and this
@@ -21287,6 +21495,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   decision record 0027, not stored, and this row states no rule of it;"; increment 2.6b stored § 435.945 at
   docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml and rowed its paragraph (k) in
   agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval.
+- Corrected: 2026-12-19: the Note said "is in its section II.I.7, increment 2.6d's under decision record 0027, quoted
+  and not rowed here,"; increment 2.6d rows line 1971 in that row.
 
 ### financial-information-available-through-the-section-435-949-electronic-service-must-be-obtained-through-it
 
@@ -21462,7 +21672,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   qualifies as a specified excluded individual on the basis of pregnancy or eligibility for postpartum coverage without
   requiring information from the individual.", on 91 FR 33408, after the page marker on line 1975; its words on
   entitlement to postpartum medical assistance are the preamble's and not this paragraph's. That account is in the
-  interim final rule's preamble section II.I.7, increment 2.6d's under decision record 0027, quoted and not rowed here,
+  interim final rule's preamble section II.I.7, rowed in
+  state-must-accept-an-attestation-of-pregnancy-or-postpartum-entitlement-unless-not-reasonably-compatible and
+  state-must-use-reliable-information-for-pregnancy-or-postpartum-without-requiring-information, in the
+  topic on how each activity and exclusion is verified, and quoted here,
   and this row states no rule of it. § 435.952 speaks of Medicaid eligibility in general, as written in 2012 and later
   amended. § 435.557 brings in two of its paragraphs: before January 1, 2028, (b)(2)(i),
   docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require documentation or accept other
@@ -21473,6 +21686,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   stored sources read here do not say how far this paragraph reaches the community engagement requirement, and this row
   picks no side. Whether the State has information that is not reasonably compatible, and whether a person is pregnant,
   is the agency's determination.
+  (Added 2026-12-19: CMS's verification plan supplement says the same of pregnancy in its footnote b,
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:259 "States must accept self-attestation
+  of pregnancy unless they have information that is not reasonably compatible with such attestation.", which gets no row
+  and folds into
+  verification-plan-supplement-has-the-state-say-for-each-factor-its-process-and-whether-it-requires-documentation, in
+  the topic on how each activity and exclusion is verified, as that row says; read in
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:259.)
+- Corrected: 2026-12-19: the Note said "section II.I.7, increment 2.6d's under decision record 0027, quoted and not
+  rowed here,"; increment 2.6d rows line 1988 in those rows.
 
 ### agency-may-verify-date-of-birth-and-household-under-section-435-945a-or-other-reasonable-procedures
 
@@ -21671,7 +21893,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   eligibility system to verify an individual's status as a specified excluded individual under this category." and :1863
   "States do not have to reverify someone's status as an FFCC for exclusion from the community engagement requirement
   until the individual turns age 26", on 91 FR 33402 and 33403, after the page markers on lines 1853 and 1862, is in
-  section II.I.7, increment 2.6d's under decision record 0027, quoted and not rowed here, and this row states no rule of
+  section II.I.7, rowed in
+  state-should-verify-former-foster-care-status-from-the-applications-questions-and-need-not-reverify-before-age-26, in
+  the topic on how each activity and exclusion is verified, and quoted here, and this row states no rule of
   it. The FAQ answers for Medicaid eligibility in general, in 2013 by the date the page gives itself,
   docs/domain/sources/cms/faq-91841-2026-12-15.html:1881 "2013-12-27T12:00:00Z", before the interim final rule; the date
   in its address is the site's path. Its answer does not name the community engagement requirement, and those words
@@ -21693,6 +21917,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   finds no § 435.956 in it. The stored sources read here do not say how far § 435.956 reaches the community engagement
   requirement beyond what § 435.952(c) brings in, and this row picks no side. Whether a person was in foster care,
   whether they are excluded and whether documentation is reasonably available is the agency's determination.
+- Corrected: 2026-12-19: the Note said "is in section II.I.7, increment 2.6d's under decision record 0027, quoted and
+  not rowed here,"; increment 2.6d rows lines 1861 and 1863 in that row.
 
 ## The state's data sources and its verification plan
 
@@ -21743,6 +21969,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   yes: each of the paragraph's exceptions, § 435.945(k) and (e)(2), turns on a State's choice to use another source,
   connection or mechanism, with the Secretary's approval or finding. Lines 94 and 95 are on 91 FR 39029. Whether
   information on a person is available through the service, and what it shows, are the agency's determination.
+  (Added 2026-12-19: CMS's verification plan supplement restates § 435.557(e) and (e)(1) in its footnote c,
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:260 "States are required to access
+  information from Federal agencies and other data sources specific to verifying community engagement if provided
+  through the Hub or other Federal service or obtain a waiver to", which cites 42 CFR 435.557(e)(1); it gets no row and
+  folds into
+  verification-plan-supplement-has-the-state-say-for-each-factor-its-process-and-whether-it-requires-documentation, in
+  the topic on how each activity and exclusion is verified, as that row says; read in
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:260 and :261.)
 
 ### state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months
 
@@ -21775,7 +22009,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/cms/eligibility-made-easy-2026-12-18.html:2641 "Hook up to new Federal Data Services Hub data
   sources for federal education enrollment information and VA disability data", calls those sources new and gives no
   date of their first availability; and the notice of the matching program between CMS and the Department of Education's
-  Federal Student Aid, 91 FR 73601, is not stored. The stored sources are silent on that date, the open question "When
+  Federal Student Aid, 91 FR 73601, stored by increment 2.6d, says
+  docs/domain/sources/federal-register/2026-23237.xml:24 "The new matching program will commence not sooner than 30 days
+  after publication of this notice" and :69 "CMS may make ED match results available to State-based AEs through the CMS
+  Federal Data Services Hub or a similar platform", and gives no date on which the match began or its results became
+  available through the service. The stored sources are silent on that date, the open question "When
   did federal education enrollment information and VA disability data first become available through the Federal Data
   Services Hub, which starts the 12 months of 42 CFR 435.557(e)(1)?", and this row gives none.
   The page is agency guidance, cited here under decision record 0015's second exception as a public body's statement of
@@ -21786,8 +22024,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   connections to data sources or mechanisms as provided at": it applies this paragraph to one source, VA data on a
   veteran's total disability rating, :1925 "to verify a veteran's total disability rating (100 percent and/or TDIU)",
   and adds no condition. It sits in section II.I.7.d, on veterans, and is this increment's under decision record 0027.
-  Line 1925 is on 91 FR 33405, after the page marker on line 1884. Line 1834, in section II.I.6, is increment 2.6d's
-  under decision record 0027, quoted and not rowed here; it is on 91 FR 33400, after the page marker on line 1828. The
+  Line 1925 is on 91 FR 33405, after the page marker on line 1884. Line 1834, in section II.I.6, is rowed in
+  state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person,
+  in the topic on how each activity and exclusion is verified, and quoted here; it is on 91 FR 33400, after the page
+  marker on line 1828. The
   preamble's paragraph on later sources is folded too, :1752 "we may require States to use additional data sources in
   the future." and :1752 "any other new requirement to connect to additional electronic data sources would be proposed
   through notice and comment rulemaking.": it restates the 12 months of this paragraph and says how CMS would propose
@@ -21798,6 +22038,18 @@ that person met it, is the agency's decision, and nothing here decides it.
   reliable-information-available-to-the-state-defined says. § 435.945(k) is rowed in this topic. Line 97 is on 91 FR
   39029. Whether a source holds information on a person, and whether a State's connection is in place, are the agency's
   determination.
+  (Added 2026-12-19: CMS's verification plan supplement restates § 435.557(e) and (e)(1) in its footnote c,
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:260 "States are required to access
+  information from Federal agencies and other data sources specific to verifying community engagement if provided
+  through the Hub or other Federal service or obtain a waiver to", which cites 42 CFR 435.557(e)(1) and names no time to
+  connect; it gets no row and folds into
+  verification-plan-supplement-has-the-state-say-for-each-factor-its-process-and-whether-it-requires-documentation, in
+  the topic on how each activity and exclusion is verified, as that row says; read in
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:260 and :261.)
+- Corrected: 2026-12-19: the Note said "Line 1834, in section II.I.6, is increment 2.6d's under decision record 0027,
+  quoted and not rowed here;" and "Federal Student Aid, 91 FR 73601, is not stored."; increment 2.6d rows line 1834 in
+  state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person
+  and stored the notice at docs/domain/sources/federal-register/2026-23237.xml.
 
 ### secretary-may-find-no-waiver-needed-for-a-direct-connection-to-a-federal-data-source
 
@@ -22036,17 +22288,25 @@ that person met it, is the agency's decision, and nothing here decides it.
   a paragraph. Its next bullet, docs/domain/sources/cms/cib-2026-12-18.txt:504 "If the Medicaid or CHIP agency requires
   documentation, the list of documents at", on the documents that could be used, and slide 23 before it, :489 "In
   accordance with section 1902(xx)(5) of the Act and 42 CFR" § 435.557(a) and (b), on verifying the exclusion, are
-  increment 2.6d's under the owner's answer of 2026-12-18, quoted and not rowed here. The interim final rule's preamble
+  increment 2.6d's under the owner's answer of 2026-12-18: the first is rowed in
+  cms-cib-lists-documents-that-could-verify-indian-status-if-the-agency-requires-documentation, and the second folds
+  into state-must-verify-from-reliable-information-before-asking-the-person, as that row says, both in the topic on how
+  each activity and exclusion is verified, and both are quoted here. The interim final rule's preamble
   on verifying the exclusion, docs/domain/cms-2454-ifc/2026-11094.xml:1867 "States should use these existing data
   collected on the application and follow their existing verification policies to verify that an individual qualifies as
-  a specified excluded individual in this category.", is in section II.I.7, increment 2.6d's under decision record 0027,
-  quoted and not rowed here. The slide does not say how its sentence sits with § 435.557(b)(2), which from January 1,
+  a specified excluded individual in this category.", is in section II.I.7 and folds into american-indian-excluded, as
+  exclusion-status-already-verified-for-another-eligibility-factor-needs-no-further-verification, in that topic, says,
+  and is quoted here. The slide does not say how its sentence sits with § 435.557(b)(2), which from January 1,
   2028 has the agency require documentation whenever documentation is reasonably available,
   from-2028-state-must-require-documentation-whenever-reasonably-available, and this row picks no side. The exclusion is
   american-indian-excluded. The bulletin calls its deck docs/domain/sources/cms/cib-2026-12-18.txt:98 "a general
   informal summary of technical legal standards." Lines 502 to 521 are the PDF's page 27, which closes with the slide
   number 24 on line 523. Whether a person meets the definition of Indian, and whether a self-declaration verifies it, is
   the agency's determination.
+- Corrected: 2026-12-19: the Note said "are increment 2.6d's under the owner's answer of 2026-12-18, quoted and not
+  rowed here." and "is in section II.I.7, increment 2.6d's under decision record 0027, quoted and not rowed here.";
+  increment 2.6d rows line 504 in the topic on how each activity and exclusion is verified and folds lines 489 and 1867
+  as its rows say.
 
 ### agency-must-request-and-use-information-in-accordance-with-sections-435-948-to-435-956
 
@@ -22715,9 +22975,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   designates enrollment status as directory information is the school's, and whether to opt out is the student's; this
   row picks no side. Whether a person is an eligible student is a fact the school holds, and whether a consent given is
   valid, and whether a check ran, is the agency's determination. CMS's notice of a matching program with the Department
-  of Education's Federal Student Aid, 91 FR 73601, not stored, gives another way to verify enrollment for the
+  of Education's Federal Student Aid, 91 FR 73601, stored at docs/domain/sources/federal-register/2026-23237.xml, gives
+  another way to verify enrollment for the
   requirement; this row speaks of the Clearinghouse alone, and the stored sources do not say what consent, if any, that
   match needs.
+- Corrected: 2026-12-19: the Note said "91 FR 73601, not stored, gives another way"; increment 2.6d stored the notice at
+  docs/domain/sources/federal-register/2026-23237.xml, and no line of it holds the word "consent", by a case-insensitive
+  search.
 
 ### consent-to-disclose-education-records-must-be-signed-dated-written-and-name-records-purpose-and-recipient
 
@@ -23615,3 +23879,2996 @@ that person met it, is the agency's decision, and nothing here decides it.
   page marker docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:709 "[[page 47]]" to its number at :735
   "§ 438.58 47". Which support activities a State delegates to its plans is a fact the State holds, and whether a person
   complies with the requirement is the agency's determination.
+
+## How each activity and exclusion is verified
+
+### state-must-try-income-data-sources-for-work-hours-before-asking-the-person
+
+- Rule: The preamble says that, under section 1902(xx)(5) of the Act, States must attempt to verify community engagement
+  compliance on an ex parte basis, and that to comply with this requirement States must, at a minimum, attempt to verify
+  compliance using the reliable information available to the State that the State relies upon to verify income to the
+  extent these data sources provide information about hours worked; that, since not all types of work can be verified
+  using currently available financial data sources and, in some instances, the data returned may not include information
+  regarding the number of hours worked, States should also consider whether there are other available data sources that
+  provide information pertaining to hours worked, including paid, unpaid, or in-kind hours and, if so, establish a
+  connection with said data source(s) (unless doing so is not effective) in accordance with § 435.557(b)(1); and that,
+  if the State cannot verify work hours using reliable information available to the State (including, at State option,
+  using the equivalency standard the preamble describes in the paragraph before, which calculates work hours from
+  monthly income) or the reliable information available to the State is not reasonably compatible with the information
+  provided by an applicable individual, the State must seek information from the individual to verify work hours.
+- Citation: Preamble to 42 CFR 435.557(b)(1) and (b)(2); 91 FR 33398-33399
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1810 "Under the requirement in section 1902(xx)(5) of the Act, States must attempt to verify community engagement compliance on an"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1811 "ex parte"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1812 "To comply with this requirement, States must, at a minimum, attempt to verify compliance using the reliable information available to the State that the State relies upon to verify income to the extent these data sources provide information about hours worked."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1812 "However, not all types of work can be verified using currently available financial data sources and, in some instances, the data returned may not include information regarding the number of hours worked."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1812 "As such, States should also consider whether there are other available data sources that provide information pertaining to hours worked, including paid, unpaid, or in-kind hours and, if so, establish a connection with said data source(s) (unless doing so is not effective) in accordance with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1819 "If the State cannot verify work hours using reliable information available to the State (including, at State option, using the equivalency standard described in the preceding paragraph) or the reliable information available to the State is not reasonably compatible with the information provided by an applicable individual, the State must seek information from the individual to verify work hours."
+- Tier: preamble
+- State election: yes; the state chooses whether to use the equivalency standard, which calculates work hours from
+  monthly income, and whether establishing a connection with another data source on hours worked would not be effective;
+  where it has not chosen, the State does not use the equivalency standard, which the preamble makes a State option, and
+  the preamble says States should establish a connection with any other available data source that provides information
+  pertaining to hours worked unless doing so is not effective
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person who works for goods or services, works unpaid or has a job whose pay
+  records give no hours, told the State will find their hours in the data it uses for income, may not answer when the
+  State asks for them, and lose coverage, and a person told the State checks no data before asking may gather proof of
+  hours the State already holds. Two candidates fold into this row. The sentences of line 1812 beginning "However" and
+  "As such" carry the paragraph's "at a minimum" to data sources beyond those for income, for the same hours worked, so
+  they are in the Rule with their "(unless doing so is not effective)" and their pointer to § 435.557(b)(1). Line 1819's
+  first sentence says what follows when that attempt fails, for the same work hours, so it is in the Rule too; its
+  second sentence, docs/domain/cms-2454-ifc/2026-11094.xml:1819 "Beginning on January 1, 2028, when States are unable to
+  verify work hours using reliable information available to the State, States must require documentation when such
+  documentation is reasonably available, and must establish a process to accept other information when there is no
+  reasonably available documentation, as described in section II.I.3. of this IFC.", restates § 435.557(b)(2)(ii) and
+  (iii) for work hours, and this row states no second rule: those paragraphs are
+  from-2028-state-must-require-documentation-whenever-reasonably-available and
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available, and before January 1, 2028,
+  before-2028-state-may-require-documentation-or-accept-other-information, in the topic on how the state verifies. Their
+  words, the regulation's, also reach reliable information that is not reasonably compatible with the information
+  provided by or on behalf of the individual, which the sentence does not name. Line 1810's first sentence restates
+  § 435.552(a)(1) and (b), which are work-at-least-80-hours, work-for-money, work-for-goods-or-services and
+  unpaid-work-other-than-community-service, in the topic on work, community service, work programs and school; this row
+  adds how the State verifies those hours. It applies, in the topic on how the state verifies,
+  state-must-verify-from-reliable-information-before-asking-the-person (§ 435.557(b)),
+  state-must-identify-data-sources-of-reliable-information (§ 435.557(b)(1)(i)),
+  state-may-find-a-data-source-not-effective-after-weighing-costs-and-program-integrity (§ 435.557(b)(1)(ii)) and
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible (§ 435.557(b)(2)), with
+  the preamble's rows on (b)(1), state-must-use-other-effective-sources-and-weigh-accuracy-timeliness-and-age-of-records
+  and state-must-use-existing-sources-and-other-agencies-data-such-as-snap-tanf-jail-and-school, whose preamble says
+  States must use, wherever possible, the data sources they rely upon to verify other eligibility criteria, for example
+  income data sources. The paragraph of lines 1815 and 1817, on the equivalency standard, is not rowed here:
+  docs/domain/cms-2454-ifc/2026-11094.xml:1815 "apply an equivalency standard that allows the State to calculate the
+  number of work hours for a month by dividing the individual's monthly income by the Federal minimum wage" and :1817
+  "this option must only be used when the monthly income is less than the applicable Federal minimum wage multiplied by
+  80 hours and the State does not have information regarding the number of hours worked by an applicable individual";
+  the topic on monthly income rows the option as income-below-threshold-may-be-counted-as-work-hours,
+  income-as-work-hours-is-income-divided-by-federal-minimum-wage and
+  income-as-hours-only-below-threshold-without-information-on-hours, under decision record 0015's third exception. Lines
+  1810 to 1812 are on 91 FR 33398, and line 1819 on 91 FR 33399, after the page marker on line 1816. Which data sources
+  a State uses for income and for hours worked is a fact the State holds, and whether a person's hours are verified, and
+  whether the reliable information is reasonably compatible with what they gave, is the agency's determination. What
+  makes reliable information reasonably compatible with what a person says is the open question "What makes the State's
+  reliable information reasonably compatible with what a person says under 42 CFR 435.557, and does the rule for income
+  in 42 CFR 435.952(c)(1) reach hours?".
+
+### state-must-verify-hours-of-a-family-caregiver-who-neither-lives-with-nor-is-related-to-the-person
+
+- Rule: The preamble says States will also need to consider how to verify hours for certain caregivers who provide
+  assistance to a dependent child or disabled individual; that a family caregiver as defined at § 435.554(a) is a
+  specified excluded individual if he or she meets one of three criteria, which it gives as established at
+  § 435.554(c)(3)(i)(A) through (C): (1) the individual primarily resides with a dependent child or disabled individual
+  for whom he or she provides assistance that occurs on a regular basis and is not solely incidental in nature, (2) the
+  individual is a relative (as specified in the caretaker relative definition at § 435.554(a), without regard to the
+  requirements to live with or to assume primary responsibility) of a dependent child or disabled individual for whom he
+  or she provides assistance that occurs on a regular basis and is not solely incidental in nature, or (3) the
+  individual does not reside with and is not a relative (as specified in the caretaker relative definition at
+  § 435.554(a), without regard to the requirements to live with and to assume primary responsibility) of a dependent
+  child or disabled individual for whom he or she provides not less than 80 hours of assistance that is not solely
+  incidental in nature per month; and that this means that States must verify the number of hours of care provided if
+  the family caregiver does not reside with and is not related to the dependent child or disabled individual for whom he
+  or she provides assistance, to determine whether that individual is a specified excluded individual under the family
+  caregiver component of section 1902(xx)(9)(A)(ii)(III) of the Act.
+- Citation: Preamble to 42 CFR 435.554(c)(3)(i)(C); 91 FR 33399
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1821 "States will also need to consider how to verify hours for certain caregivers who provide assistance to a dependent child or disabled individual."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1821 "is a specified excluded individual if he or she meets one of the following implementing criteria established at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1821 "(1) the individual primarily resides with a dependent child or disabled individual for whom he or she provides assistance that occurs on a regular basis and is not solely incidental in nature, (2) the individual is a relative (as specified in the"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1821 "without regard to the requirements to live with or to assume primary responsibility) of a dependent child or disabled individual for whom he or she provides assistance that occurs on a regular basis and is not solely incidental in nature, or (3) the individual does not reside with and is not a relative (as specified in the"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1821 "without regard to the requirements to live with and to assume primary responsibility) of a dependent child or disabled individual for whom he or she provides not less than 80 hours of assistance that is not solely incidental in nature per month."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1821 "This means that States must verify the number of hours of care provided if the family caregiver does not reside with and is not related to the dependent child or disabled individual for whom he or she provides assistance to determine whether that individual is a specified excluded individual under the family caregiver component of section 1902(xx)(9)(A)(ii)(III) of the Act."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a friend or neighbor who cares for someone they neither live with nor are
+  related to, told the State need not know their hours, may not give them when asked and lose the exclusion, and a
+  caregiver who lives with or is related to the person they care for, told the State must verify their hours, may keep a
+  record of hours the passage has the State verify only for a caregiver who does neither. The passage restates, in the
+  topic on who the requirement applies to, family-caregiver-excluded-on-one-criterion,
+  family-caregiver-living-with-care-recipient, family-caregiver-relative-living-apart and
+  family-caregiver-unrelated-living-apart-80-hours, and its parenthetical points to the definitions of § 435.554(a),
+  among them family-caregiver-defined, dependent-child-defined and disabled-individual-defined there; this row adds that
+  the State verifies the hours of care for the third criterion. It applies
+  state-must-verify-from-reliable-information-before-asking-the-person, in the topic on how the state verifies, and how
+  the State verifies those hours is
+  state-must-try-reliable-information-for-caregiving-hours-then-seek-them-from-the-person. The passage gives the
+  criteria as docs/domain/cms-2454-ifc/2026-11094.xml:1821 "one of the following implementing criteria established at
+  § 435.554(c)(3)(i)(A) through (C)", the preamble's side, while § 435.554(c)(3) as the June 3 printing gives it has a
+  family caregiver meet docs/domain/cms-2454-ifc/2026-11094.xml:3670 "one of the criteria identified at paragraphs
+  (c)(1)(i)(A) through (C) of this section", and paragraph (c)(1), at line 3668, is one sentence with no subparagraphs;
+  the June 29 correction republished only §§ 435.557 and 435.558, no stored source says which governs, and this row
+  quotes both and picks no side. That is the open question "Which criteria must a family caregiver meet under 42 CFR
+  435.554(c)(3), which cites paragraphs that do not exist?". The paragraph at line 1822, on a caregiver who neither
+  lives with nor is related to the
+  person and gives fewer than 80 hours of care a month, is not rowed here: its
+  docs/domain/cms-2454-ifc/2026-11094.xml:1822 "the hours of assistance by such an individual would count as unpaid work
+  under" § 435.552(b) is caregiving-hours-below-80-count-as-unpaid-work, in the topic on who the requirement applies to,
+  which rests on the preamble's same words at line 983, under decision record 0015's third exception. Line 1821 is on
+  91 FR 33399, after the page marker on line 1816. Whether a person is a family caregiver, lives with or is related to
+  the person they care for, gives assistance on a regular basis that is not solely incidental in nature, or gives not
+  less than 80 hours of it a month, is the agency's determination. Whether the relationships a State adds to the
+  caretaker relative definition count as related, for a family caregiver who lives apart, is the open question "Do the
+  relationships a state adds to the caretaker relative definition count for a family caregiver who lives apart?".
+
+### state-must-try-reliable-information-for-caregiving-hours-then-seek-them-from-the-person
+
+- Rule: The preamble says that, where possible, States must use reliable information available to the State to verify
+  hours of assistance provided by a family caregiver; that CMS recognizes that caregiving of this nature is unique and
+  unlikely to be reflected in reliable information available to the State; and that, in the absence of reliable
+  information available to the State, the State must seek information from the individual to verify caregiving hours,
+  including the number of hours of assistance provided by a family caregiver and any other information needed to
+  substantiate the State's determination regarding the individual's status as a family caregiver, status as a specified
+  excluded individual under the family caregiver exclusion, or number of caregiving hours counted as work.
+- Citation: Preamble to 42 CFR 435.557(b) and (b)(2); 91 FR 33399
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1823 "Where possible, States must use reliable information available to the State to verify hours of assistance provided by a family caregiver."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1823 "However, we recognize that caregiving of this nature is unique and unlikely to be reflected in reliable information available to the State."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1823 "In the absence of reliable information available to the State, the State must seek information from the individual to verify caregiving hours, including the number of hours of assistance provided by a family caregiver and any other information needed to substantiate the State's determination regarding the individual's status as a family caregiver, status as a specified excluded individual under the family caregiver exclusion, or number of caregiving hours counted as work."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a caregiver told the State will find their caregiving hours in its records
+  may not answer when it asks for them, and lose the exclusion or the hours counted as work, and a caregiver told the
+  State never looks at its records first may gather proof the State already holds. One candidate folds into this row:
+  the paragraph's last two sentences, docs/domain/cms-2454-ifc/2026-11094.xml:1823 "Beginning on January 1, 2028, when
+  States are unable to verify family caregiver status or hours using reliable information available to the State, or the
+  reliable information is not reasonably compatible with the information provided by or on behalf of the individual,
+  States must require documentation if documentation is reasonably available." and :1823 "In the absence of reasonably
+  available documentation, the State must accept other information that is sufficient to verify eligibility, as
+  described in section II.I.3. of this IFC.", restate § 435.557(b)(2)(ii) and (iii) for a family caregiver's status or
+  hours, so this row states no second rule: those paragraphs are
+  from-2028-state-must-require-documentation-whenever-reasonably-available and
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available, and before January 1, 2028,
+  before-2028-state-may-require-documentation-or-accept-other-information, in the topic on how the state verifies. The
+  paragraph's sentence on seeking information names only the absence of reliable information, while § 435.557(b)(2),
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible there, also reaches
+  reliable information that is not reasonably compatible with the information provided by or on behalf of the
+  individual. The hours the State verifies are those of
+  state-must-verify-hours-of-a-family-caregiver-who-neither-lives-with-nor-is-related-to-the-person, and the status and
+  the hours counted as work are, in the topic on who the requirement applies to, family-caregiver-defined,
+  family-caregiver-excluded-on-one-criterion, family-caregiver-living-with-care-recipient,
+  family-caregiver-relative-living-apart, family-caregiver-unrelated-living-apart-80-hours and
+  caregiving-hours-below-80-count-as-unpaid-work, with unpaid-work-other-than-community-service in the topic on work,
+  community service, work programs and school; this row adds how the State verifies them. It applies
+  state-must-verify-from-reliable-information-before-asking-the-person, in the topic on how the state verifies. The
+  paragraph points to section II.I.7.c of the preamble, on using reliable information to verify the family caregiver
+  exclusion, whose heading is at line 1868. Line 1823 is on 91 FR 33399, after the page marker on line 1816. Whether
+  reliable information is available, whether documentation is reasonably available, whether other information is
+  sufficient, and whether a person is a family caregiver or excluded, is the agency's determination. The stored sources
+  give no standard for when documentation is reasonably available, the open question "What makes documentation
+  reasonably available under 42 CFR 435.557(b)(2)?".
+
+### state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner
+
+- Rule: The preamble says that, because the types of activities considered qualifying community service may differ
+  between States, States are in the best position to identify sources of reliable information available to the State
+  that will be effective in verifying community service hours, and that, where possible, CMS recommends that States work
+  with organizations through which an individual may participate in qualifying community service to establish data
+  exchanges that will assist with this verification; that CMS understands there will be many instances in which there is
+  no reliable information available to the State, and developing a process to exchange or obtain information
+  electronically from potential data sources would be ineffective or infeasible; that, in the absence of reliable
+  information available to the State, or when the reliable information available to the State is not reasonably
+  compatible with the information provided by or on behalf of an applicable individual, the State must have procedures
+  in place to verify hours of community service in an auditable manner (that is, a manner that yields records that can
+  be produced for audit or other review purposes); that States must ensure the individual's case record contains
+  sufficient information (including documentation when applicable) to support the State's determination of eligibility,
+  including with respect to community engagement; and that, as described in section II.I.3 of the preamble, beginning on
+  January 1, 2028, the State must require documentation if documentation is reasonably available when there is no
+  reliable information available to the State or the reliable information is not reasonably compatible with the
+  information provided by or on behalf of the individual, and, if documentation demonstrating participation in community
+  service is not reasonably available, the State must have a process to accept other information sufficient (as
+  determined by the State) to verify community service participation.
+- Citation: Preamble to 42 CFR 435.557(b)(1) and (b)(2); 91 FR 33399-33400
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1825 "As such, we believe States are in the best position to identify sources of reliable information available to the State that will be effective in verifying community service hours."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1825 "Where possible, we recommend that States work with organizations through which an individual may participate in qualifying community service to establish data exchanges that will assist with this verification."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1827 "We also understand that there will be many instances in which there is no reliable information available to the State, and developing a process to exchange or obtain information electronically from potential data sources would be ineffective or infeasible."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1827 "In the absence of reliable information available to the State, or when the reliable information available to the State is not reasonably compatible with the information provided by or on behalf of an applicable individual, the State must have procedures in place to verify hours of community service in an"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1829 "auditable manner (that is, a manner that yields records that can be produced for audit or other review purposes)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1829 "States must ensure the individual's case record contains sufficient information (including documentation when applicable) to support the State's determination of eligibility, including with respect to community engagement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1829 "As described in section II.I.3. of this IFC, beginning on January 1, 2028, the State must require documentation if documentation is reasonably available when there is no reliable information available to the State or the reliable information is not reasonably compatible with the information provided by or on behalf of the individual."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1829 "If documentation demonstrating participation in community service is not reasonably available, the State must have a process to accept other information sufficient (as determined by the State) to verify community service participation."
+- Tier: preamble
+- State election: yes; the state chooses which sources of reliable information it finds effective in verifying community
+  service hours, whether to work with organizations to establish data exchanges, which the preamble recommends where
+  possible, and, beginning on January 1, 2028, what other information is sufficient to verify community service
+  participation when documentation demonstrating it is not reasonably available; where it has not chosen, the preamble
+  says that in the absence of reliable information available to the State, or when it is not reasonably compatible with
+  the information provided by or on behalf of the individual, the State must have procedures in place to verify hours of
+  community service in an auditable manner
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a volunteer told the State will find their hours in its own records may keep
+  nothing and not answer when the State asks, and lose coverage, and a volunteer told the State accepts only signed
+  timesheets may stop serving with an organization that keeps none, or gather more than the State asks, though from
+  January 1, 2028 the passage requires documentation only if it is reasonably available and otherwise other information.
+  This row carries the research ledger's finding L8-19 on auditable community service records
+  (docs/domain/research/2026-10-16-policy/ledger.md:127), which
+  cms-deck-says-ex-parte-first-records-kept-then-seek-more-from-the-person, in the topic on how the state verifies,
+  names as this increment's; that row gives the deck's words that States must retain and be able to produce all
+  information, data, and documentation used to make an eligibility determination. Three candidates fold into this row.
+  The sentences of line 1825 on who identifies the sources and on data exchanges are the step before the auditable
+  procedures, for the same community service hours, and the second is a recommendation, so they are in the Rule as its
+  opening; the line's first sentence restates § 435.552(a)(2) and (b), which are community-service-at-least-80-hours and
+  community-service-defined, and its pointer to section II.C.2 of the preamble, on community service needs that vary by
+  State and locality, is state-decides-which-activities-are-community-service, all in the topic on work, community
+  service, work programs and school. The sentence on the case record follows the auditable manner in the same paragraph,
+  so it is in the Rule, kept whole: its words reach the State's determination of eligibility, including with respect to
+  community engagement, and are not limited to community service hours. The paragraph's last two sentences, on January
+  1, 2028, are in the Rule because they say what the auditable procedures take in for community service; they restate
+  § 435.557(b)(2)(ii) and (iii), and the regulation's rows govern:
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible (§ 435.557(b)(2)),
+  before-2028-state-may-require-documentation-or-accept-other-information (§ 435.557(b)(2)(i)),
+  from-2028-state-must-require-documentation-whenever-reasonably-available (§ 435.557(b)(2)(ii)),
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available (§ 435.557(b)(2)(iii)(A)), and
+  no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available and
+  state-may-set-criteria-for-information-sufficient-without-documentation (§ 435.557(b)(2)(iii)(B)), in the topic on how
+  the state verifies. The preamble's "if documentation is reasonably available" is the regulation's "whenever
+  documentation is reasonably available" (docs/domain/sources/federal-register/C1-2026-11094.xml:51), and its "(as
+  determined by the State)" sits beside (b)(2)(iii)(B)'s criteria for specific information considered sufficient
+  (C1-2026-11094.xml:54). Before January 1, 2028, § 435.557(b)(2)(i) has the agency require documentation or accept
+  other information as provided in § 435.952(c)
+  (before-2028-state-may-require-documentation-or-accept-other-information). The row applies, in the same topic,
+  state-must-verify-from-reliable-information-before-asking-the-person (§ 435.557(b)),
+  state-must-identify-data-sources-of-reliable-information (§ 435.557(b)(1)(i)) and
+  state-may-find-a-data-source-not-effective-after-weighing-costs-and-program-integrity (§ 435.557(b)(1)(ii)), which the
+  paragraph's "ineffective or infeasible" sits beside. It qualifies
+  community-service-organization-tracks-type-dates-hours-and-contact, whose organization must have a process to track
+  the type of activity, the dates and hours and a point of contact who can confirm them, and
+  community-service-only-through-an-organization, in the topic on work, community service, work programs and school:
+  this row adds that the State must have auditable procedures to verify those hours when its reliable information does
+  not. The preamble's examples of the information that would support a determination are
+  information-supporting-community-service-hours-may-include-program-dates-hours-organization-and-contact. Lines 1825
+  and 1827 are on 91 FR 33399, and line 1829 on 91 FR 33400, after the page marker on line 1828. Which sources a State
+  finds effective, and whether it has data exchanges with organizations, are facts the State holds, and whether a
+  person's hours are verified, whether documentation is reasonably available and whether other information is sufficient
+  is the agency's determination. What makes documentation reasonably available, and what makes reliable information
+  reasonably compatible with what a person says, are the open questions "What makes documentation reasonably available
+  under 42 CFR 435.557(b)(2)?" and "What makes the State's reliable information reasonably compatible with what a person
+  says under 42 CFR 435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?".
+
+### information-supporting-community-service-hours-may-include-program-dates-hours-organization-and-contact
+
+- Rule: The preamble says that, for the purpose of verifying community service hours, examples of the information that
+  would support a determination may include documentation containing details about the general nature of the program;
+  the dates and hours of community service completed; a description of the community service activity; the
+  organization's name and address; and the name and contact information (such as phone number and/or email address) of a
+  point of contact at the organization who can confirm the hours completed.
+- Citation: Preamble to 42 CFR 435.557(b)(2); 91 FR 33400
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1829 "For the purpose of verifying community service hours, examples of the information that would support a determination may include documentation containing details about the general nature of the program; the dates and hours of community service completed; a description of the community service activity; the organization's name and address; and the name and contact information (such as phone number and/or email address) of a point of contact at the organization who can confirm the hours completed."
+- Tier: preamble
+- State election: yes; the state chooses what information supports its determination of community service hours, and the
+  passage gives examples of what that information may include, not a list the State must require or a person must send;
+  where it has not chosen, this row names no default
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a volunteer told they must send every example, or that their hours will not
+  count without a point of contact who can confirm them, may give up or gather more than the State asks, and a volunteer
+  told a note in their own words will always do may send something that does not support the determination. The examples
+  follow, in the same paragraph, the auditable procedures and the case record of
+  state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner, and are a row of their own
+  because they say what the information may contain. The research ledger's finding L2-19
+  (docs/domain/research/2026-10-16-policy/ledger.md:47) placed these words in the preamble on 91 FR 33400;
+  docs/domain/cms-2454-ifc/what-matters-most.md was corrected on 2026-12-01 from saying "Without a contact who can
+  confirm the hours, the evidence may not be accepted." and from giving the organization's name and address and the
+  contact's phone or email as CMS's verification guidance, both read in line 1829 (its lines 394 to 399). The row
+  qualifies community-service-organization-tracks-type-dates-hours-and-contact, in the topic on work, community service,
+  work programs and school, whose organization must track the type of community service activity, the dates and hours it
+  is completed and a point of contact who can confirm the hours completed: the examples add the general nature of the
+  program, a description of the activity, the organization's name and address and the point of contact's contact
+  information, and they are information that may support the State's determination, not the organization's duty. CMS's
+  functional requirements document, agency guidance, lists
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:510 "Capture and retain in the case record the
+  information required to verify community service hours (activity type, dates, hours completed," :511 "and a confirming
+  point of contact)"; cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration, in
+  this topic, quotes those lines, folds them into this row and says why the preamble's examples govern over them.
+  Beginning on January 1, 2028, the information is documentation if documentation is reasonably available, and otherwise
+  other information sufficient as the State determines, as
+  state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner and the rows on § 435.557(b)(2) it
+  names say. Line 1829 is on 91 FR 33400, after the page marker on line 1828. What information supports a determination,
+  and whether a person's information is sufficient, is the agency's determination.
+
+### state-encouraged-to-use-snap-data-sources-for-work-program-hours-then-must-seek-them-from-the-person
+
+- Rule: The preamble says that, as specified in section 1902(xx)(2)(C) of the Act, an applicable individual may
+  demonstrate community engagement for a month by participating in a work program for at least 80 hours in such month,
+  which CMS implements at § 435.552(a)(3); that the definition of work program at § 435.552(b) includes different types
+  of work programs, so the specific qualifying work programs available to applicable individuals will vary by State, and
+  because of this variance States are best positioned to identify available sources of reliable information about work
+  program participation; that section 1902(xx)(9)(D) specifies that "work program" has the same meaning given to such
+  term in section 6(o)(1) of the Food and Nutrition Act of 2008 and therefore aligns with SNAP work program
+  requirements; that CMS encourages State Medicaid agencies to consult the SNAP program in their State to identify any
+  data sources SNAP relies on to verify participation in a work program and leverage those data sources where possible;
+  that, for instances in which the State is unable to verify 80 hours of participation in a work program using reliable
+  information available to the State, the State must seek information from the individual to verify hours that the
+  individual participated in a work program; and that, beginning on January 1, 2028, if States are unable to verify 80
+  hours of participation in a work program using reliable information available to the State, States must require
+  documentation when such documentation is reasonably available and must establish a process to accept other information
+  when documentation is not reasonably available, as described in section II.I.3 of the preamble.
+- Citation: Preamble to 42 CFR 435.557(b)(1) and (b)(2); 91 FR 33400
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1832 "In addition, as specified in section 1902(xx)(2)(C) of the Act, an applicable individual may demonstrate community engagement for a month by participating in a work program for at least 80 hours in such month, which we implement at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1832 "includes different types of work programs, as discussed in section II.C.3. of this IFC; thus, the specific qualifying work programs available to applicable individuals will vary by State."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1832 "Because of this variance, we believe States are best positioned to identify available sources of reliable information about work program participation."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1832 "However, we note that section 1902(xx)(9)(D) specifies that “work program” has the same meaning given to such term in section 6(o)(1) of the Food and Nutrition Act of 2008 and therefore aligns with SNAP work program requirements."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1832 "We encourage State Medicaid agencies to consult the SNAP program in their State to identify any data sources SNAP relies on to verify participation in a work program and leverage those data sources where possible."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1832 "For instances in which the State is unable to verify 80 hours of participation in a work program using reliable information available to the State, the State must seek information from the individual to verify hours that the individual participated in a work program."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1832 "Beginning on January 1, 2028, if States are unable to verify 80 hours of participation in a work program using reliable information available to the State, States must require documentation when such documentation is reasonably available and must establish a process to accept other information when documentation is not reasonably available, as described in section II.I.3. of this IFC."
+- Tier: preamble
+- State election: yes; the state chooses its sources of reliable information about work program participation and
+  whether to use the data sources SNAP relies on to verify participation in a work program, which the preamble
+  encourages where possible; where it has not chosen, the preamble says the State must seek information from the
+  individual to verify the hours they participated in a work program when it is unable to verify 80 hours of
+  participation using reliable information available to the State
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person in a work program told the State will find their hours through
+  SNAP's records may not answer when the State asks for them, and lose coverage, and a person told they must bring proof
+  of every hour first may gather what the State's data already show. One candidate folds into this row: the paragraph's
+  sentence beginning "Beginning on January 1, 2028" says what the State does for the same work program hours when its
+  reliable information cannot verify them, so it is in the Rule with its date; it restates § 435.557(b)(2)(ii) and
+  (iii), and the regulation's rows govern:
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible (§ 435.557(b)(2)),
+  before-2028-state-may-require-documentation-or-accept-other-information (§ 435.557(b)(2)(i)),
+  from-2028-state-must-require-documentation-whenever-reasonably-available (§ 435.557(b)(2)(ii)),
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available (§ 435.557(b)(2)(iii)(A)), and
+  no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available and
+  state-may-set-criteria-for-information-sufficient-without-documentation (§ 435.557(b)(2)(iii)(B)), in the topic on how
+  the state verifies. The paragraph's sentences on seeking information name only the State being unable to verify 80
+  hours using reliable information, while § 435.557(b)(2) also reaches reliable information that is not reasonably
+  compatible with the information provided by or on behalf of the individual
+  (docs/domain/sources/federal-register/C1-2026-11094.xml:49), a difference of wording in a lower tier. Work program has
+  the meaning of section 6(o)(1) of the Food and Nutrition Act of 2008, as the statute says at
+  docs/domain/hr1/119hr1enr-title7-part3.md:746 and as work-program-at-least-80-hours, in the topic on work, community
+  service, work programs and school, cites it; § 435.552(b) defines work program with five kinds of program, which are
+  work-program-wioa-title-i (whose Note quotes the first kind of section 6(o)(1)), work-program-trade-act-section-236,
+  work-program-state-employment-and-training, work-program-for-veterans-dol-or-va and
+  work-program-workforce-partnership, in that topic, and this row adds how the State verifies the hours. For a workforce
+  partnership, workforce-partnership-certification, in that topic, names among the reporting a workforce partnership may
+  be asked for docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:208 "(IV) providing sufficient
+  information, on request by the State agency, for the State agency to verify that a participant is fulfilling any
+  applicable work requirements under this subsection or subsection (o)."; the State agency there is the one that Act
+  names, and this row reads nothing from the line about the Medicaid agency. The row applies, in the topic on how the
+  state verifies, state-must-verify-from-reliable-information-before-asking-the-person (§ 435.557(b)),
+  state-must-identify-data-sources-of-reliable-information (§ 435.557(b)(1)(i)) and
+  state-must-use-existing-sources-and-other-agencies-data-such-as-snap-tanf-jail-and-school. The paragraph's last
+  sentence, on an auditable record, is state-procedures-for-work-program-hours-must-produce-an-auditable-record. Line
+  1832 is on 91 FR 33400, after the page marker on line 1828. Which data sources SNAP relies on, and which a State uses,
+  are facts the State holds, and whether a program is a work program for a person, whether their hours are verified and
+  whether documentation is reasonably available is the agency's determination. The stored sources give no standard for
+  when documentation is reasonably available, the open question "What makes documentation reasonably available under 42
+  CFR 435.557(b)(2)?".
+
+### state-procedures-for-work-program-hours-must-produce-an-auditable-record
+
+- Rule: The preamble says States must also ensure the procedures implemented to verify work program participation hours
+  produce an auditable record supporting the State's eligibility determination.
+- Citation: Preamble to 42 CFR 435.557(b); 91 FR 33400
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1832 "States must also ensure the procedures implemented to verify work program participation hours produce an auditable record supporting the State's eligibility determination."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person in a work program told the State keeps the record of their hours may
+  keep nothing of their own and not answer when the State asks for them, and a person told the auditable record is
+  theirs to make may do more than the rule asks, since the duty the passage names is the State's. The sentence is the
+  last of the paragraph whose other sentences are
+  state-encouraged-to-use-snap-data-sources-for-work-program-hours-then-must-seek-them-from-the-person, and is a row of
+  its own because it says what the State's procedures must produce, whatever the source of the hours. The paragraph does
+  not define an auditable record; the preamble's definition of an auditable manner,
+  docs/domain/cms-2454-ifc/2026-11094.xml:1829 "(that is, a manner that yields records that can be produced for audit or
+  other review purposes)", is said of community service hours, in
+  state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner, and this row reads it into
+  nothing. The row qualifies work-program-at-least-80-hours, in the topic on work, community service, work programs and
+  school, and sits beside cms-deck-says-ex-parte-first-records-kept-then-seek-more-from-the-person, in the topic on how
+  the state verifies, whose deck says States must retain and be able to produce all information, data, and documentation
+  (when applicable) used to make an eligibility determination. Line 1832 is on 91 FR 33400, after the page marker on
+  line 1828. Whether the State's record supports its determination is the agency's determination.
+
+### state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person
+
+- Rule: The preamble says that, as specified in section 1902(xx)(2)(D) of the Act and § 435.552(a)(4), (b) and (c), an
+  applicable individual demonstrates community engagement if the individual is enrolled in an educational program at
+  least half-time, as determined by the school or institution; that States may consider establishing data exchanges with
+  their State university system and/or other educational settings, and/or they may purchase data from a third-party
+  entity such as the National Student Clearinghouse, provided the State complies with all applicable privacy and data
+  sharing laws; that, as with the other activities, States must also identify and establish connections to other sources
+  of reliable information to verify educational status and request and use information from those sources, unless doing
+  so would not be effective, as provided at § 435.557(b)(1)(ii); that the identification of additional sources of
+  reliable information is particularly important for educational programs that might not be reflected in the National
+  Student Clearinghouse data, such as community colleges, high school equivalency programs, high schools, and technical
+  or vocational schools; that States must attempt to verify an applicable individual's half-time enrollment status or,
+  if the individual is enrolled less than half-time, the number of hours or participation in an education program, using
+  reliable information available to the State; that, if there is no reliable information available to the State, or the
+  reliable information is not reasonably compatible with the information provided by or on behalf of the individual, the
+  State must seek information from the individual to verify compliance; and that, beginning on January 1, 2028, when
+  there is no reliable information available to the State or the reliable information is not reasonably compatible with
+  the information provided by or on behalf of the individual, the State must require documentation to verify half-time
+  enrollment status or educational hours if documentation is reasonably available, and, in the absence of reasonably
+  available documentation, the State must comply with the requirement at § 435.557(b)(2)(iii) to accept information
+  other than documentation.
+- Citation: Preamble to 42 CFR 435.557(b)(1) and (b)(2); 91 FR 33400-33401
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1834 "As detailed in sections II.C.4. and II.C.5. of this IFC and specified in section 1902(xx)(2)(D) of the Act and § 435.552(a)(4), (b), and (c), an applicable individual demonstrates community engagement if the individual is enrolled in an educational program at least half-time, as determined by the school or institution."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1834 "States may consider establishing data exchanges with their State university system and/or other educational settings, and/or they may purchase data from a third-party entity such as the National Student Clearinghouse, provided the State complies with all applicable privacy and data sharing laws."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1834 "As with the other activities discussed in this section, States must also identify and establish connections to other sources of reliable information to verify educational status and request and use information from those sources, unless doing so would not be effective, as provided at § 435.557(b)(1)(ii)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1834 "The identification of additional sources of reliable information is particularly important for educational programs that might not be reflected in the National Student Clearinghouse data, such as community colleges, high school equivalency programs, high schools, and technical or vocational schools."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1837 "States must attempt to verify an applicable individual's half-time enrollment status or, if the individual is enrolled less than half-time, the number of hours or participation in an education program, using reliable information available to the State."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1837 "If there is no reliable information available to the State, or the reliable information is not reasonably compatible with the information provided by or on behalf of the individual, the State must seek"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1839 "information from the individual to verify compliance."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1839 "Beginning on January 1, 2028, when there is no reliable information available to the State or the reliable information is not reasonably compatible with the information provided by or on behalf of the individual, the State must require documentation to verify half-time enrollment status or educational hours if documentation is reasonably available."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1839 "In the absence of reasonably available documentation, the State must comply with the requirement at § 435.557(b)(2)(iii) to accept information other than documentation."
+- Tier: preamble
+- State election: yes; the state chooses whether to establish data exchanges with its State university system or other
+  educational settings or to purchase data from a third-party entity such as the National Student Clearinghouse,
+  provided it complies with all applicable privacy and data sharing laws, and which other sources of reliable
+  information to verify educational status would be effective; where it has not chosen, the preamble says the State must
+  attempt to verify half-time enrollment status, or the hours or participation of an individual enrolled less than
+  half-time, using reliable information available to the State, and must seek information from the individual when there
+  is none or it is not reasonably compatible with the information provided by or on behalf of the individual
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557, or CMS's
+  notice that education data are available through the Hub, such as the start of the matching program between CMS and
+  the Department of Education's Federal Student Aid, 91 FR 73601
+- Note: Could go either way, so dangerous: a student at a community college or a high school equivalency program told
+  the State will find their enrollment in the National Student Clearinghouse may not answer when the State asks, and
+  lose coverage, and a student told they must bring proof of enrollment first may gather what the State's data already
+  show. The next paragraph, lines 1837 to 1839, folds into this row: it says how the State verifies the same enrollment
+  status or hours when the sources of line 1834 hold nothing, so it is in the Rule, with "Beginning on January 1, 2028"
+  in the sentence it limits; it restates § 435.557(b) and (b)(2), and the regulation's rows govern:
+  state-must-verify-from-reliable-information-before-asking-the-person (§ 435.557(b)),
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible (§ 435.557(b)(2)),
+  before-2028-state-may-require-documentation-or-accept-other-information (§ 435.557(b)(2)(i)),
+  from-2028-state-must-require-documentation-whenever-reasonably-available (§ 435.557(b)(2)(ii)) and
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available (§ 435.557(b)(2)(iii)(A)), in the
+  topic on how the state verifies. The preamble's "if documentation is reasonably available" is the regulation's
+  "whenever documentation is reasonably available" (docs/domain/sources/federal-register/C1-2026-11094.xml:51). The row
+  applies, in the same topic, state-must-identify-data-sources-of-reliable-information (§ 435.557(b)(1)(i)),
+  state-may-find-a-data-source-not-effective-after-weighing-costs-and-program-integrity (§ 435.557(b)(1)(ii)), which the
+  paragraph's "unless doing so would not be effective" names, and
+  state-must-use-existing-sources-and-other-agencies-data-such-as-snap-tanf-jail-and-school. Its first sentence restates
+  educational-program-at-least-half-time and school-determines-enrollment-status, in the topic on work, community
+  service, work programs and school, and the Note of the second gives the preamble's words that the status is reported
+  to the National Student Clearinghouse; the kinds of educational program the paragraph names are
+  educational-program-institution-of-higher-education, educational-program-career-and-technical-education,
+  educational-program-high-school and educational-program-state-approved-high-school-equivalency, in that topic, and
+  this row adds how the State verifies enrollment in them. The paragraph's sentences on the Federal Data Services Hub,
+  the Hub, are increment 2.6b's and are not rowed here: docs/domain/cms-2454-ifc/2026-11094.xml:1834 "We are exploring
+  options to make educational data available through the Hub." is quoted in
+  state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months, and
+  docs/domain/cms-2454-ifc/2026-11094.xml:1834 "When such data become available through the Hub, States will need to
+  access that information through the relevant service in accordance with" §§ 435.949 and 435.557(e), with its
+  exceptions at §§ 435.945(k) and 435.557(e)(1) and (2), is the rule that
+  state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service,
+  secretary-may-find-no-waiver-needed-for-a-direct-connection-to-a-federal-data-source,
+  states-must-obtain-eligibility-information-through-the-secretarys-electronic-service and
+  agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval carry, in the topic on the state's data
+  sources and its verification plan; hub-operated-by-cms-is-expected-to-carry-community-engagement-data-sources, in that
+  topic, names the National Student Clearinghouse among the sources CMS expects to connect. The paragraph does not list
+  the privacy and data sharing laws it names; the rows of that topic on a student's consent before a Clearinghouse check
+  are only-the-eligible-student-may-consent-to-a-national-student-clearinghouse-check,
+  consent-to-disclose-education-records-must-be-signed-dated-written-and-name-records-purpose-and-recipient,
+  cms-ferpa-faq-says-consent-must-say-records-pass-through-the-hub-and-be-the-students-own,
+  school-may-disclose-designated-directory-information-including-enrollment-status-without-consent and
+  directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn, and this row
+  reads nothing about consent from the paragraph. Federal Register document 2026-23237, 91 FR 73601 to 73602, stored at
+  docs/domain/sources/federal-register/2026-23237.xml, is the notice of a new matching program between CMS and the U.S.
+  Department of Education's Federal Student Aid, whose purpose is,
+  docs/domain/sources/federal-register/2026-23237.xml:69 "verifying whether an applicant or enrollee is enrolled in a
+  postsecondary educational institution"; it names neither the National Student Clearinghouse nor a date on which the
+  match began, and this row rests nothing on it. Line 1834 is on 91 FR 33400, after the page marker on line 1828, and
+  line 1837 on 91 FR 33400 and line 1839 on 91 FR 33401, either side of the page marker on line 1838. Which data
+  exchanges a State has, and whether it buys Clearinghouse data, are facts the State holds, and a person's enrollment
+  status is a fact the school or institution holds; whether it is verified, whether documentation is reasonably
+  available and whether a source would be effective is the agency's determination. What makes documentation reasonably
+  available, and what makes reliable information reasonably compatible with what a person says, are the open questions
+  "What makes documentation reasonably available under 42 CFR 435.557(b)(2)?" and "What makes the State's reliable
+  information reasonably compatible with what a person says under 42 CFR 435.557, and does the rule for income in 42 CFR
+  435.952(c)(1) reach hours?". No stored source gives the date on which education data first became available through
+  the Hub, the open question "When did federal education enrollment information and VA disability data first become
+  available through the Federal Data Services Hub, which starts the 12 months of 42 CFR 435.557(e)(1)?".
+
+### state-must-seek-credit-or-instruction-hours-from-a-student-enrolled-less-than-half-time-when-no-data-source-has-them
+
+- Rule: The preamble says that, as further discussed in section II.C.7 of the preamble, an applicable individual may
+  satisfy the community engagement requirement using hours from a combination of activities; that, accordingly, States
+  must have procedures to calculate the number of hours an applicable individual who is enrolled for less than half-time
+  participates in an educational program, as specified at § 435.552(d); and that, if the State does not have a data
+  source that provides credit hours or participation hours for students enrolled for less than half-time, the State must
+  seek information from the individual to determine the number of hours the individual participated in the educational
+  program based on the number of credit or instruction hours.
+- Citation: Preamble to 42 CFR 435.557(b)(2); 91 FR 33400
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1835 "Additionally, as further discussed in section II.C.7. of this IFC, an applicable individual may satisfy the community engagement requirement using hours from a combination of activities."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1835 "Accordingly, States must have procedures to calculate the number of hours an applicable individual who is enrolled for less than half-time participates in an educational program, as specified at § 435.552(d)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1835 "If the State does not have a data source that provides credit hours or participation hours for students enrolled for less than half-time, the State must seek information from the individual to determine the number of hours the individual participated in the educational program based on the number of credit or instruction hours."
+- Tier: preamble
+- State election: yes; the state chooses its data sources, among them any data source that provides credit hours or
+  participation hours for students enrolled for less than half-time; where it has not chosen, the preamble says that if
+  the State does not have such a data source, it must seek information from the individual to determine the number of
+  hours the individual participated in the educational program based on the number of credit or instruction hours
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a student taking a few credits told the State will work out their hours from
+  its own data may not answer when the State asks for their credit or instruction hours, and lose coverage, and a
+  student told they must count and prove every hour of study may not know the State asks for the number of credit or
+  instruction hours and works out the hours from them. The paragraph's arithmetic is not restated here as a rule: the
+  regulation states it, less-than-half-time-credit-hour-times-3-a-week, weekly-education-hours-times-weeks-in-a-month
+  and less-than-half-time-hours-calculated-under-d, in the topic on work, community service, work programs and school,
+  and the preamble's example of it, there, is six-credit-hours-less-than-half-time-count-as-77-point-94-hours. The
+  paragraph's sentence on programs that do not use credit hours, docs/domain/cms-2454-ifc/2026-11094.xml:1835 "For
+  educational programs that do not use credit hours, if an individual is enrolled less than half-time as defined by the
+  school or institution, then the hours spent attending class and participating in educational activities will count
+  towards meeting the requirement.", restates non-credit-hour-programs-count-class-and-activity-hours, in that topic,
+  and adds no condition. Combining is combination-of-activities-defined, combination-of-activities-at-least-80-hours and
+  school-hours-combined-only-when-less-than-half-time, in that topic, which this row qualifies with how the State gets
+  the hours; whether the enrollment is less than half-time is school-determines-enrollment-status. The paragraph names
+  only the State not having a data source with the hours, while § 435.557(b)(2) also reaches reliable information that
+  is not reasonably compatible with the information provided by or on behalf of the individual
+  (docs/domain/sources/federal-register/C1-2026-11094.xml:49), a difference of wording in a lower tier; the regulation's
+  rows govern, state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible
+  (§ 435.557(b)(2)), before-2028-state-may-require-documentation-or-accept-other-information (§ 435.557(b)(2)(i)),
+  from-2028-state-must-require-documentation-whenever-reasonably-available (§ 435.557(b)(2)(ii)) and
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available (§ 435.557(b)(2)(iii)(A)), in the
+  topic on how the state verifies, and the next paragraph, which gives both, is
+  state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person.
+  The row applies state-must-verify-from-reliable-information-before-asking-the-person and
+  state-must-identify-data-sources-of-reliable-information, in that topic. The notice of the matching program between
+  CMS and the Department of Education's Federal Student Aid, Federal Register document 2026-23237, says the match
+  returns docs/domain/sources/federal-register/2026-23237.xml:79 "current and historical enrollment data for the two
+  years prior to the request date, including: OPEID; school name; enrollment status (including, but not limited to,
+  full-time, half-time, less than half-time, graduated, and withdrawn); enrollment start date; enrollment end date;
+  certification date; anticipated graduation date; and transaction ID", which names no credit or instruction hours;
+  whether a State's data source provides credit hours is a fact the State holds. Line 1835 is on 91 FR 33400, after the
+  page marker on line 1828. Which data sources a State has is a fact the State holds, a program's credit or instruction
+  hours are a fact the school holds, and a person's hours are the agency's determination.
+
+### state-must-add-each-activitys-verified-hours-and-not-ask-when-reliable-information-already-shows-enough
+
+- Rule: The preamble says that, in accordance with section 1902(xx)(2)(E) of the Act, implemented at § 435.552(a)(5), an
+  applicable individual may demonstrate compliance by completing a combination of work, community service, participation
+  in a work program, or participation in an educational program; that, to verify compliance using a combination of
+  activities, States must verify hours for each activity separately, as described in sections II.C.1 through II.C.3 and
+  II.C.6 of the preamble, and then add the number of hours for each of the four activities to calculate the total number
+  of qualifying community engagement hours for the month; and that, after determining the number of hours an individual
+  spent engaging in work, community service, a work program, and/or an educational program in a given month, the State
+  must have procedures in place to aggregate those hours and must not request that the applicable individual provide
+  documentation or other information when the sum of the hours of qualifying activities as reflected in reliable
+  information available to the State is sufficient to verify the individual demonstrated community engagement for the
+  relevant month.
+- Citation: Preamble to 42 CFR 435.557(b) and (c)(1); 91 FR 33401
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1842 "In accordance with section 1902(xx)(2)(E) of the Act, implemented at § 435.552(a)(5), an applicable individual may demonstrate compliance by completing a combination of work, community service, participation in a work program, or participation in an educational program."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1842 "To verify compliance using a combination of activities, States must verify hours for each activity separately, as described in sections II.C.1. through II.C.3. and II.C.6. of this IFC, and then add the number of hours for each of the four activities to calculate the total number of qualifying community engagement hours for the month."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1844 "After determining the number of hours an individual spent engaging in work, community service, a work program, and/or an educational program in a given month, the State must have procedures in place to aggregate those hours and must not request that the applicable individual provide documentation or other information when the sum of the hours of qualifying activities as reflected in reliable information available to the State is sufficient to verify the individual demonstrated community engagement for the relevant month."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person whose work and volunteer hours together reach 80 in the State's
+  data, told each activity must be proved on its own, may send proof the State may not ask for, and a person told the
+  State adds every activity they report may not answer a request for the hours its data do not show, and lose coverage.
+  One candidate folds into this row: line 1842's sentences, that the State verifies each activity's hours separately and
+  then adds them, are the step before the aggregation and the bar on asking in line 1844, so they open the Rule. They
+  restate work-service-and-program-hours-determined-separately, hours-added-together-for-the-total,
+  combination-of-activities-defined and combination-of-activities-at-least-80-hours, in the topic on work, community
+  service, work programs and school, which this row qualifies: it adds that the State must not ask for documentation or
+  other information when the sum in its reliable information is already enough. The preamble's "each of the four
+  activities" sits beside school-hours-combined-only-when-less-than-half-time and
+  no-combining-school-hours-when-at-least-half-time, in that topic: school hours are combined only when the enrollment
+  is less than half-time, and enrollment at least half-time meets the requirement on its own. The bar on asking applies
+  person-not-required-to-send-documentation-unless-reliable-information-could-not-verify (§ 435.557(c)(1)(i)(B)) and
+  state-must-verify-from-reliable-information-before-asking-the-person (§ 435.557(b)), in the topic on how the state
+  verifies, to a combination of activities. Line 1843, between them, gets no row. Its first sentence restates the
+  arithmetic for enrollment less than half-time, less-than-half-time-credit-hour-times-3-a-week and
+  weekly-education-hours-times-weeks-in-a-month. Its sentences on income restate
+  income-as-hours-only-below-threshold-without-information-on-hours and
+  income-credited-as-work-hours-combined-with-other-activities, in the topic on monthly income, income counted as work
+  hours, and seasonal workers, with the same example of $380 and 52 hours; its words
+  docs/domain/cms-2454-ifc/2026-11094.xml:1843 "when the monthly income is less than the applicable Federal minimum wage
+  multiplied by 80 hours and the State does not have information regarding the number of hours worked." are the
+  preamble's "information" again, which income-as-hours-only-below-threshold-without-information-on-hours sets beside
+  the regulation's "documentation" and on which it picks no side, and this row picks none either. Whether the two words
+  mean the same is the open question "May a State calculate work hours from income when it has information on the hours
+  a person worked but no documentation of them?". Its sentences on
+  family caregivers, docs/domain/cms-2454-ifc/2026-11094.xml:1843 "We also remind States that some individuals who meet
+  the definition of a family caregiver will not qualify as a specified excluded individual under the family caregiver
+  component of section 1902(xx)(9)(A)(ii)(III) of the Act, because they are not related to and do not live with the
+  individual for whom they provide assistance, and they provide such assistance for fewer than 80 hours per month." and
+  docs/domain/cms-2454-ifc/2026-11094.xml:1843 "States must ensure any hours of assistance provided by these applicable
+  individuals are accounted for in the individual's monthly work hour total prior to combining those hours with all
+  hours of other qualifying activities.", fold into caregiving-hours-below-80-count-as-unpaid-work, in the topic on who
+  the requirement applies to: that row counts the hours as unpaid work under § 435.552(b), which is work, and work hours
+  are determined separately and then added, as work-service-and-program-hours-determined-separately and
+  hours-added-together-for-the-total say, so the sentence adds no condition. How the State verifies those hours is
+  state-must-verify-hours-of-a-family-caregiver-who-neither-lives-with-nor-is-related-to-the-person and
+  state-must-try-reliable-information-for-caregiving-hours-then-seek-them-from-the-person, in this topic. Lines 1842 to
+  1844 are on 91 FR 33401, after the page marker on line 1838. Whether the hours in the State's reliable information are
+  sufficient for a month is the agency's determination.
+
+### state-must-combine-hours-in-reliable-information-with-hours-the-person-shows-when-more-is-needed
+
+- Rule: The preamble says the State must also make sure that, when additional information is required for one or more
+  categories of qualifying activity hours, the State considers the total number of hours across these activities, as
+  reflected in the reliable information available to the State combined with the hours verified by documentation or
+  other information provided by the applicable individual. In its example, an individual reports on their application
+  that they worked and volunteered for 40 hours each in the prior month, for a total of 80 qualifying hours; the State
+  verifies the individual worked for 40 hours in the prior month using reliable information available to the State but
+  needs more information to verify the community service hours, and sends a request for information seeking
+  documentation regarding the individual's participation in community service; in response, the individual submits
+  documents that demonstrate the individual completed 42 hours of community service in the prior month; and the State
+  must combine the 40 hours of work that was verified using the reliable information available to the State with the 42
+  hours of community service reflected in the documentation for a total of 82 qualifying hours and determine the
+  individual demonstrated community engagement in that month.
+- Citation: Preamble to 42 CFR 435.557(b)(2); 91 FR 33401
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1844 "The State must also make sure that, when additional information is required for one or more categories of qualifying activity hours, the State considers the total number of hours across these activities, as reflected in the reliable information available to the State combined with the hours verified by documentation or other information provided by the applicable individual."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1845 "For example, an individual reports on their application that they worked and volunteered for 40 hours each in the prior month, for a total of 80 qualifying hours."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1845 "The State verifies the individual worked for 40 hours in prior month using reliable information available to the State but needs more information to verify the community service hours."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1845 "The State sends a request for information seeking documentation regarding the individual's participation in community service."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1845 "In response, the individual submits documents that demonstrate the individual completed 42 hours of community service in the prior month."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1845 "The State must combine the 40 hours of work that was verified using the reliable information available to the State with the 42 hours of community service reflected in the documentation for a total of 82 qualifying hours and determine the individual demonstrated community engagement in that month."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person asked for proof of one activity, told the State starts again from
+  nothing, may send proof of every activity or think the hours its data showed no longer count, and a person told the
+  State counts whatever they report may not answer the request for the activity its data do not show, and lose coverage.
+  One candidate folds into this row: the example on line 1845 applies the sentence before it to one case, so it is in
+  the Rule as the preamble's example and adds no condition. The sentence is the second of the paragraph whose first is
+  state-must-add-each-activitys-verified-hours-and-not-ask-when-reliable-information-already-shows-enough, and is a row
+  of its own because it says what the State does once it must ask for more. It qualifies
+  hours-added-together-for-the-total, combination-of-activities-defined and combination-of-activities-at-least-80-hours,
+  in the topic on work, community service, work programs and school. The hours the State asks for are verified as
+  § 435.557(b)(2) provides,
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible (§ 435.557(b)(2)),
+  before-2028-state-may-require-documentation-or-accept-other-information (§ 435.557(b)(2)(i)),
+  from-2028-state-must-require-documentation-whenever-reasonably-available (§ 435.557(b)(2)(ii)) and
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available (§ 435.557(b)(2)(iii)(A)), in the
+  topic on how the state verifies, and, in the example's case of community service, as
+  state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner says, in this topic. The example's
+  request seeks documentation; before January 1, 2028 the regulation has the agency require documentation or accept
+  other information as provided in § 435.952(c)
+  (before-2028-state-may-require-documentation-or-accept-other-information), and the example says nothing on that
+  choice. The example's month is the prior month at application; which months a State checks at application is
+  applicant-shows-one-to-three-consecutive-months-before-application, in the topic on which months are checked, how
+  often, and when the requirement starts. Lines 1844 and 1845 are on 91 FR 33401, after the page marker on line 1838.
+  Whether documentation or other information verifies a person's hours, and whether their combined hours are enough for
+  a month, are the agency's determination.
+
+### state-should-verify-monthly-income-with-the-data-sources-it-uses-for-financial-eligibility
+
+- Rule: The preamble says that, as described in section II.C.8 of the preamble and implemented at § 435.552(f), the
+  determination of "monthly income" for the purpose of demonstrating community engagement refers to the same MAGI-based
+  methodologies used for financial eligibility under § 435.603; that States generally do not need to establish separate
+  data sources to verify that an applicable individual demonstrated community engagement based on their monthly income
+  or average monthly income; that, rather, to verify community engagement on this basis, States should use the same data
+  sources they use to verify financial eligibility; and that, for seasonal workers, an average income for the preceding
+  6 months must be calculated for each month in which an applicable individual is required to demonstrate community
+  engagement, if the State does not elect to use a reasonable predictable changes methodology.
+- Citation: Preamble to 42 CFR 435.557(b)(1); 91 FR 33401
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1848 "As described in section II.C.8. of this IFC and implemented at § 435.552(f), the determination of “monthly income” for the purpose of demonstrating community engagement refers to the same MAGI-based methodologies used for financial eligibility under § 435.603."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1848 "States generally do not need to establish separate data sources to verify that an applicable individual demonstrated community engagement based on their monthly income or average monthly income."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1848 "Rather, to verify community engagement on this basis, States should use the same data sources they use to verify financial eligibility."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1848 "We note that, for seasonal workers, an average income for the preceding 6 months must be calculated for each month in which an applicable individual is required to demonstrate community engagement, if the State does not elect to use a reasonable predictable changes methodology."
+- Tier: preamble
+- State election: yes; the state chooses the data sources it uses to verify financial eligibility and whether to elect a
+  reasonably predictable changes methodology; where it has not chosen, the preamble says the State should use the same
+  data sources it uses to verify financial eligibility, and that for seasonal workers an average income for the
+  preceding 6 months must be calculated for each month in which an applicable individual is required to demonstrate
+  community engagement
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person whose household income meets the threshold, told the State needs a
+  separate proof of income for community engagement, may send what its income data already show, and a person told the
+  State will always find their income in its data may not answer a request for it, and lose coverage. The row gives the
+  data for the income routes and states no verification rule for seasonal status: its last sentence restates
+  seasonal-average-is-the-6-months-before-the-month-assessed, in the topic on monthly income, income counted as work
+  hours, and seasonal workers, whose Note quotes it as this increment's, and no line of the preamble's sections II.I.6
+  and II.I.7 says how the State verifies that a person is a seasonal worker, whom seasonal-worker-defined, in that
+  topic, defines (lines 1802, 1847 and 1848 are the only lines of the two sections that name seasonal workers, by
+  search). `what-matters-most.md` section 12 lists the error docs/domain/cms-2454-ifc/what-matters-most.md:825 "Seasonal
+  work means ≤ 6 months a year", whose correction there "says there is no verification rule"; § 435.557(b) has the
+  agency verify that an applicable individual has demonstrated community engagement in accordance with § 435.552, which
+  holds the seasonal route, as state-must-verify-from-reliable-information-before-asking-the-person says, and this row
+  reads nothing more into either. The row qualifies, in that topic,
+  monthly-income-at-least-federal-minimum-wage-times-80-hours,
+  seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours,
+  monthly-income-determined-from-magi-based-household-income and
+  magi-methods-for-community-engagement-income-no-separate-determination, which its first sentence restates, and
+  predictable-changes-method-must-be-used-for-monthly-income-where-elected and
+  reasonably-predictable-changes-option-for-monthly-income, which its last names; it writes "reasonable predictable
+  changes methodology", and line 1849, the next paragraph, writes "reasonably predictable changes methodology". Rows on
+  the financial information a State requests under 42 CFR 435.948 and on reasonable compatibility under 42 CFR 435.952
+  are in the topic on what a person may be asked for, among them
+  financial-information-on-wages-earnings-unearned-income-and-resources-from-swica-irs-ssa-and-named-programs and
+  income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard; and the row sits beside
+  state-must-use-existing-sources-and-other-agencies-data-such-as-snap-tanf-jail-and-school, whose example is income
+  data sources, and state-must-try-income-data-sources-for-work-hours-before-asking-the-person, in this topic, on hours
+  from the same sources. Line 1847, the paragraph before, restates sections 1902(xx)(2)(F) and (G) of the Act and gets
+  no row. Line 1848 is on 91 FR 33401, after the page marker on line 1838. Which data sources a State uses, and whether
+  it elects the methodology, are facts the State holds, and whether a person's income is verified, and whether they are
+  a seasonal worker, is the agency's determination.
+
+### state-may-hold-records-to-verify-many-exclusions-and-may-hold-none-for-some
+
+- Rule: The preamble says that, for many of the categories of specified excluded individuals, States may have
+  information available to verify the status, for example from the State's own records, claims, payment, and encounter
+  data to verify medical frailty or participation in a drug addiction or alcoholic treatment and rehabilitation program;
+  that States may also have information from the records of another Federal, State, or local agency that can be used,
+  for example, to verify veteran disability status, that an individual is meeting TANF work requirements, or that an
+  individual is or recently was in a county carceral facility; and that there are certain categories of specified
+  excluded individuals for which no reliable information may be available to the State.
+- Citation: Preamble to 42 CFR 435.557(a) and (b)(1); 91 FR 33402
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1858 "For many of the categories of specified excluded individuals, States may have information available to verify the status; for example, from the State's own records, claims, payment, and encounter data to verify medical frailty or participation in a drug addiction or alcoholic treatment and rehabilitation program."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1858 "States may also have information from the records of another Federal, State, or local agency, that can be used, for example, to verify veteran disability status, that an individual is meeting TANF work requirements, or that an individual is or recently was in a county carceral facility."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1858 "There are certain categories of specified excluded individuals for which no reliable information may be available to the State."
+- Tier: preamble
+- State election: yes; the state chooses the data sources it identifies and uses to verify each category; where it has
+  not chosen, this row names no default, and the preamble says some categories may have no reliable information
+  available to the State
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person in a treatment program, or recently released from a county jail,
+  told the State will find their status in its records may not answer when the State asks, and lose coverage, and a
+  person told the State holds nothing on them may gather proof that its own claims data or another agency's records
+  already hold. The paragraph's sources are examples, each "for example", and "may have" is kept: it names no category
+  the State must verify from data. It applies, in the topic on how the state verifies,
+  reliable-information-available-to-the-state-defined (§ 435.557(a): information from other State or local agencies, in
+  the State's eligibility system and in the individual's case record),
+  reliable-information-includes-claims-adjudicated-in-preceding-12-months,
+  reliable-information-includes-encounter-data-for-preceding-12-months,
+  state-must-identify-data-sources-of-reliable-information and
+  state-must-use-existing-sources-and-other-agencies-data-such-as-snap-tanf-jail-and-school, and adds which data a State
+  may hold for which exclusion. The exclusions it names are medically-frail-or-special-medical-needs-excluded, in the
+  topic on people who are medically frail, where frailty-verified-first-from-reliable-information says how frailty is
+  verified, and treatment-program-participant-excluded, veteran-with-total-disability-rating-excluded,
+  tanf-work-requirement-compliant-excluded and inmate-of-public-institution-excluded, in the topic on who the
+  requirement applies to, under specified-excluded-individual-not-subject-to-community-engagement; "recently was" in a
+  county carceral facility reads as the mandatory exception,
+  inmate-in-the-3-months-before-the-month-is-a-mandatory-exception, in the topic on exceptions for a month (a reading).
+  The paragraph before, which lists the nine categories, says the same of some categories,
+  docs/domain/cms-2454-ifc/2026-11094.xml:1857 "there will likely be some categories of specified excluded individuals
+  for which there is no reliable information available to the State for verification." The paragraph's third sentence is
+  exclusion-status-already-verified-for-another-eligibility-factor-needs-no-further-verification, in this topic. Its
+  fifth folds into from-2028-documentation-generally-required-unless-none-exists-or-is-reasonably-available, in the
+  topic on how the state verifies, and gets no row: docs/domain/cms-2454-ifc/2026-11094.xml:1858 "Beginning on January
+  1, 2028, when there is no reliable information available to the State or the reliable information is not reasonably
+  compatible with the information provided by or on behalf of the individual, States must generally require that the
+  individual provide documentation when such documentation is reasonably available to verify that the individual meets
+  the definition of a specified excluded individual under the relevant category." That row's Rule holds the same rule
+  from line 1758, "must generally require" with the date of January 1, 2028 and both conditions in its sentence, writing
+  "if such documentation is reasonably available" where this line writes "when", and this line adds "under the relevant
+  category", which adds no condition. The section's opening paragraph, lines 1852 to 1854, gets no row either: it
+  restates the exclusion, specified-excluded-individual-not-subject-to-community-engagement, and § 435.557(b) and (c)
+  for exclusions, docs/domain/cms-2454-ifc/2026-11094.xml:1854 "States must establish processes and use reliable
+  information available to the State without requiring, where possible, additional information to verify that an
+  individual meets the definition of a specified excluded individual at application and renewal." Its rows are
+  state-must-verify-from-reliable-information-before-asking-the-person (§ 435.557(b)),
+  state-must-apply-an-exclusion-whenever-it-has-sufficient-information (§ 435.557(c)(2)), into which it folds, and, for
+  "where possible", state-checks-excluded-status-first-where-possible-without-a-required-order; its sentences that no
+  number of months applies to a specified excluded individual and that the State verifies the status at application, at
+  renewal or on information indicating a change in circumstances are quoted in
+  assessment-not-applied-to-specified-excluded-individuals, and add no condition. Line 1858 is on 91 FR 33402, after the
+  page marker on line 1853. Which data a State holds is a fact the State holds, and whether its information verifies a
+  person's exclusion is the agency's determination. The stored sources do not say what date the 12 months of claims and
+  encounter data count back from, the open question "Which date do the 12 months of claims and encounter data in 42 CFR
+  435.557(a)(vii) and (a)(viii) count back from?".
+
+### exclusion-status-already-verified-for-another-eligibility-factor-needs-no-further-verification
+
+- Rule: The preamble says that, for certain categories of specified excluded individuals, information needed to verify
+  the individual's status may already have been verified as part of determining other factors of eligibility in
+  Medicaid, and that therefore no additional verification would be needed, such as for pregnancy or American Indian
+  status.
+- Citation: Preamble to 42 CFR 435.557(b); 91 FR 33402
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1858 "Additionally, for certain categories of specified excluded individuals, information needed to verify the individual's status may already have been verified as part of determining other factors of eligibility in Medicaid; therefore, no additional verification would be needed, such as for pregnancy or American Indian status."
+- Tier: preamble
+- State election: yes; the state chooses how it verifies other factors of eligibility in Medicaid where the rules leave
+  it a choice, such as whether its agency accepts an individual's self-declaration regarding Indian status or requires
+  documentation; where it has not chosen, this row names no default
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a pregnant person or an American Indian told they must prove their status
+  again for the exclusion may gather proof of what the State has already verified, and a person told that whatever they
+  said on the application settles the exclusion may not answer when the State has not verified the status for another
+  factor, and lose coverage. "May already have been verified" and "would be" are kept: the sentence does not say every
+  State has verified these statuses for another factor. It names pregnancy and not entitlement to postpartum medical
+  assistance, and this row reads nothing more into it. The exclusions are pregnant-or-postpartum-excluded and
+  american-indian-excluded, in the topic on who the requirement applies to, under
+  specified-excluded-individual-not-subject-to-community-engagement, and this row adds that a status already verified
+  for another factor needs no further verification for the exclusion. For pregnancy, the rule on the other factor is
+  agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible (§ 435.956(e)),
+  in the topic on what a person may be asked for; the preamble's own paragraph on verifying pregnancy is line 1988. For
+  American Indian status, the paragraph on it, lines 1866 and 1867, says docs/domain/cms-2454-ifc/2026-11094.xml:1867
+  "States should use these existing data collected on the application and follow their existing verification policies to
+  verify that an individual qualifies as a specified excluded individual in this category." and that, once verified,
+  States do not need to reverify the status. That paragraph gets no row and folds into american-indian-excluded's Note,
+  which already quotes docs/domain/cms-2454-ifc/2026-11094.xml:771 "States will not be required to (and may not)
+  reverify" (91 FR 33366): its second sentence says where the data come from and that the State's existing verification
+  policies apply, which this row and that Note carry, and its "do not need to reverify" permits no reverifying that line
+  771 forbids, so the two do not conflict, a reading. Line 1866 defines Indian, as indian-defined-at-447-51 and
+  urban-indian-criteria-at-447-51 in the topic on who the requirement applies to have it. CMS's bulletin of 2026-12-18
+  says an agency may accept a self-declaration,
+  cms-cib-says-agencies-may-accept-a-self-declaration-of-indian-status-under-section-435-945, and lists the documents
+  that could be used if it requires documentation,
+  cms-cib-lists-documents-that-could-verify-indian-status-if-the-agency-requires-documentation, in this topic. The
+  preamble's state-encouraged-to-apply-the-longer-lasting-exclusion-such-as-american-indian-over-parent gives American
+  Indian status as one not subject to change. Line 1858 is on 91 FR 33402 and line 1867 on 91 FR 33403, after the page
+  marker on line 1862. Whether a person's status was verified for another factor is a fact the State holds, and whether
+  they are excluded is the agency's determination.
+
+### state-should-verify-former-foster-care-status-from-the-applications-questions-and-need-not-reverify-before-age-26
+
+- Rule: The preamble says that collecting information to determine if an individual is excluded based on eligibility for
+  the group for former foster care children described at § 435.150 is part of a State's eligibility screening and
+  determination process; that this means State Medicaid applications include questions to determine if an individual (1)
+  is under age 26, (2) is not enrolled in an eligibility group described in section 1902(a)(10)(A)(i)(I) through (VII)
+  of the Act, even if they meet the eligibility requirements for such group, (3) was in foster care under the
+  responsibility of any State upon attaining age 18 (or such higher age as the State has elected in its title IV-E
+  plan), and (4) was enrolled in Medicaid in any State while in such foster care; that State Medicaid applications
+  contain questions related to former foster care status to determine eligibility for this group, and States should use
+  these existing data in the State's eligibility system to verify an individual's status as a specified excluded
+  individual under this category; and that, consistent with existing verification policy with respect to information not
+  subject to change, States do not have to reverify someone's status as a former foster care child for exclusion from
+  the community engagement requirement until the individual turns age 26, which is an anticipated change in
+  circumstances known to the State.
+- Citation: Preamble to 42 CFR 435.557(b); 91 FR 33402-33403
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1861 "Collecting information to determine if an individual is excluded based on eligibility for the FFCC group described at § 435.150 is part of a State's eligibility screening and determination process."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1861 "This means that State Medicaid applications include questions to determine if an individual (1) is under age 26; (2) is not enrolled in an eligibility group described in section 1902(a)(10)(A)(i)(I) through (VII) of the Act, even if they meet the eligibility requirements for such group; (3) was in foster care under the responsibility of any State upon attaining age 18 (or such higher age as the State has elected in its title IV-E plan); and (4) was enrolled in Medicaid in any State while in such foster care."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1861 "State Medicaid applications contain questions related to FFCC status to determine eligibility for this group and States should use these existing data in the State's eligibility system to verify an individual's status as a specified excluded individual under this category."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1863 "Consistent with existing verification policy with respect to information not subject to change, States do not have to reverify someone's status as an FFCC for exclusion from the community engagement requirement until the individual turns age 26, which is an anticipated change in circumstances known to the State."
+- Tier: preamble
+- State election: yes; the state chooses an age higher than 18, in its title IV-E plan, at which a person must have been
+  in its foster care; where it has not chosen, age 18
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557; state plan
+  amendment
+- Note: Could go either way, so dangerous: a former foster youth told they must prove their foster care history at each
+  renewal may spend weeks on records the State's eligibility system already holds, and a person told the status is never
+  checked again may not answer when the State checks it as they turn 26, and may not meet a requirement that then
+  applies to them. The preamble writes FFCC for former foster care children, and the Rule spells it out. "Should use" is
+  kept, a recommendation, and "do not have to reverify" leaves the State free to check sooner, which this row reads no
+  further. The last sentence of line 1863 folds into this row: it says when the status verified from those data is
+  checked again, so it is in the Rule. The four questions restate the group's criteria,
+  former-foster-care-criteria-apply-whatever-the-age-18-date (from line 764), and the exclusion is
+  former-foster-care-child-excluded, in the topic on who the requirement applies to, under
+  specified-excluded-individual-not-subject-to-community-engagement; this row adds where the State finds the facts and
+  when it checks them again. The paragraph's first sentence, docs/domain/cms-2454-ifc/2026-11094.xml:1861 "As further
+  described in section II.E.1. of this IFC," restates the exclusion. § 435.150 and section 1902(a)(10)(A)(i)(IX) of the
+  Act are not stored. CMS's FAQ of 2013,
+  cms-faq-states-have-broad-flexibility-under-435-956-and-may-accept-self-attestation-of-former-foster-care-status, in
+  the topic on what a person may be asked for, says States may accept self-attestation of the status for eligibility
+  under the group, and quotes lines 1861 and 1863; this row states the preamble's words and that row the FAQ's. Checks
+  between renewals are excluded-status-not-rechecked-between-renewals-without-new-information, in the topic on which
+  months are checked. The paragraph's sentences on moving people to the group are
+  state-should-move-a-former-foster-care-child-in-the-adult-group-to-that-group-if-eligible-or-find-them-excluded, in
+  this topic. Line 1861 is on 91 FR 33402 and line 1863 on 91 FR 33403, after the page marker on line 1862. Whether a
+  person meets the group's criteria, and whether they are excluded, is the agency's determination.
+
+### state-should-move-a-former-foster-care-child-in-the-adult-group-to-that-group-if-eligible-or-find-them-excluded
+
+- Rule: The preamble says that, because States screen for eligibility in the group for former foster care children as a
+  part of eligibility and enrollment processes, CMS expects States to find only a small number of former foster care
+  children in the adult group, and it is possible that some individuals described in that group will be enrolled in a
+  section 1115 demonstration that provides minimum essential coverage; and that States should identify if individuals in
+  the adult group or in a section 1115 demonstration that provides minimum essential coverage meet the criteria for
+  eligibility in the group for former foster care children, and, if so, move them to that group, if eligible, or
+  determine that they are specified excluded individuals under this category.
+- Citation: Preamble to 42 CFR 435.557(c)(2); 91 FR 33402-33403
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1861 "Because States screen for eligibility in the FFCC group as a part of eligibility and enrollment processes, we expect States to find only a small number of FFCC in the adult group, and it is possible that some individuals described in the FFCC group will be enrolled in a section 1115 demonstration that provides MEC."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1861 "States should identify if individuals in the adult group or in a section 1115 demonstration that provides MEC meet"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1863 "the criteria for eligibility in the FFCC group, and if so, move them to the FFCC group, if eligible, or determine that they are specified excluded individuals under this category."
+- Tier: preamble
+- State election: yes; the state chooses whether to have a section 1115 demonstration that provides minimum essential
+  coverage; where it has not chosen, the preamble's words reach individuals in the adult group
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a former foster youth in the adult group told they stay subject to the
+  requirement may meet a requirement that does not apply to them, or lose coverage for not meeting it, and a person told
+  the State will move them to the group for former foster care children may not answer its requests when the State finds
+  them not eligible for that group. The preamble writes FFCC for former foster care children and MEC for minimum
+  essential coverage, and the Rule spells both out. "Should", "if so" and "if eligible" are kept: the move turns on
+  eligibility for the group, and the preamble gives the other outcome, a determination that the person is a specified
+  excluded individual, without saying more of when each applies; this row picks neither. The expectation of "only a
+  small number" is the preamble's and states no rule. The exclusion is former-foster-care-child-excluded, with the
+  group's criteria in former-foster-care-criteria-apply-whatever-the-age-18-date, in the topic on who the requirement
+  applies to, under specified-excluded-individual-not-subject-to-community-engagement; the people the requirement
+  reaches in the adult group and in a demonstration are applicable-individual-under-the-state-plan and
+  applicable-individual-under-a-demonstration, in the same topic. This row adds what the State should do on finding such
+  a person, and applies state-must-apply-an-exclusion-whenever-it-has-sufficient-information (§ 435.557(c)(2)), in the
+  topic on how the state verifies. How the State verifies the status is
+  state-should-verify-former-foster-care-status-from-the-applications-questions-and-need-not-reverify-before-age-26, in
+  this topic. Line 1861 is on 91 FR 33402 and line 1863 on 91 FR 33403, after the page marker on line 1862. Whether a
+  person meets the group's criteria, is eligible for it, or is excluded is the agency's determination.
+
+### cms-cib-lists-documents-that-could-verify-indian-status-if-the-agency-requires-documentation
+
+- Rule: CMS's bulletin of 2026-12-18 says, under the heading on documentation at application for verifying Indian
+  status, that if the Medicaid or CHIP agency requires documentation, the list of documents at § 435.407(a)(5) or any of
+  the following documents could be used to verify Indian status or eligibility for services from an Indian health
+  provider: evidence the individual has ever received or is eligible to receive services from an Indian health provider
+  or through referral from an Indian health provider; if the individual is a California Indian, a document from the
+  Bureau of Indian Affairs (BIA) or an Indian tribe, showing a person who is listed on the plans for distribution of the
+  assets of Rancherias and reservations located within the state of California under the Act of August 18, 1958, and any
+  descendant of such an Indian, or a document showing trust interests in public domain, national forest, or reservation
+  allotments in California, or a document showing a person is a descendant of an Indian who was residing in California
+  on June 1, 1852, if such descendant is a member of the Indian community served by a local program of the Indian Health
+  Service and is regarded as an Indian by the community in which such descendant lives; a marriage certificate, if
+  non-Indian spouses are made eligible for services through an Indian Health Care Provider (IHCP), as a class, by an
+  appropriate resolution of the governing body of the Indian tribe or tribal organization, and a document from the list
+  at § 435.407(a)(5) for the eligible Indian spouse; if the individual is eligible for services through Indian Health
+  Services only because they are pregnant with the child of a member of an Indian tribe or a shareholder of an Alaska
+  Native corporation, a document from the list above for the member or shareholder; and, if the individual is an urban
+  Indian, a document showing residency in an urban Indian center, such as a rent statement, mortgage, utility bill, or
+  voter registration card, and an enrollment or membership card or ID or document establishing that the individual meets
+  the definition of "Indian".
+- Citation: CMS CIB of 2026-12-18, slide 24
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:502 "Verifying Indian Status: Documentation at Application"
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:504 "If the Medicaid or CHIP agency requires documentation, the list of documents at 42 CFR § 435.407(a)(5) or any of the"
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:505 "following documents could be used to verify Indian status or eligibility for services from an Indian health provider:"
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:506 "Evidence the individual has ever received or is eligible to receive services from an Indian health provider or through referral from an"
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:507 "Indian health provider."
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:508 "If the individual is a California Indian, a document from the Bureau of Indian Affairs (BIA) or an Indian tribe, showing a person who is"
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:509 "listed on the plans for distribution of the assets of Rancherias and reservations located within the state of California under the Act of"
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:510 "August 18, 1958, and any descendant of such an Indian; or document showing trust interests in public domain, national forest, or"
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:511 "reservation allotments in California; or document showing a person is a descendant of an Indian who was residing in California on June 1,"
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:512 "1852, if such descendant is a member of the Indian community served by a local program of the Indian Health Service and is regarded as"
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:513 "an Indian by the community in which such descendant lives."
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:514 "Marriage certificate, if non-Indian spouses are made eligible for services through an IHCP, as a class, by an appropriate resolution of the"
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:515 "governing body of the Indian tribe or tribal organization, AND a document from the list at 42 CFR § 435.407(a)(5) for your eligible Indian"
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:516 "spouse."
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:517 "If the individual is eligible for services through Indian Health Services only because they are pregnant with the child of a member of an"
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:518 "Indian tribe or a shareholder of an Alaska Native corporation, a document from the list above for the member or shareholder."
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:519 "If the individual is an urban Indian, a document showing residency in an urban Indian center, such as a rent statement, mortgage, utility"
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:520 "bill, or voter registration card, AND an enrollment or membership card/ID or document establishing that the individual meets the"
+- Source: docs/domain/sources/cms/cib-2026-12-18.txt:521 "definition of “Indian”."
+- Tier: agency guidance
+- State election: yes; the state chooses whether its agency requires documentation of Indian status or accepts an
+  individual's self-declaration; where it has not chosen, this row names no default
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision or withdrawal of CMS's bulletin of 2026-12-18; eCFR amendment: an amendment of 42
+  CFR 435.407; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: an urban Indian or a California Indian told only a tribal enrollment card
+  will do may not send a document on this list, and lose the exclusion, and a person told any document on the list
+  settles their status may send one their agency does not take as showing it. "Could be used" is kept: the slide lists
+  documents an agency could use and does not say it must accept each. The slide spells out IHCP nowhere; the bulletin
+  does, docs/domain/sources/cms/cib-2026-12-18.txt:151 "Indian Health Care Provider (IHCP)", and the Rule writes it out.
+  The Rule writes "the eligible Indian spouse" for the slide's "your eligible Indian" spouse (lines 515 and 516), and
+  "card or ID" for its "card/ID"; each line is quoted as served. § 435.407(a)(5), the list the slide names first, is not
+  stored and is named, not quoted. The slide speaks of Medicaid and CHIP and of Indian status in general, and does not
+  name the community engagement requirement; the exclusion is american-indian-excluded, with the definition in
+  indian-defined-at-447-51 and urban-indian-criteria-at-447-51, in the topic on who the requirement applies to, under
+  specified-excluded-individual-not-subject-to-community-engagement, and this row adds the documents that could show the
+  status the exclusion turns on. The slide's first bullet is 2.6b's row
+  cms-cib-says-agencies-may-accept-a-self-declaration-of-indian-status-under-section-435-945, in the topic on the
+  state's data sources and its verification plan; a status already verified for another factor needs no further
+  verification, exclusion-status-already-verified-for-another-eligibility-factor-needs-no-further-verification, in this
+  topic. The slide names no year and does not say how its list sits with § 435.557(b)(2), which from January 1, 2028 has
+  the agency require documentation whenever documentation is reasonably available,
+  from-2028-state-must-require-documentation-whenever-reasonably-available, in the topic on how the state verifies; the
+  slide says what could be used if documentation is required, and the regulation when it must be, and this row picks no
+  side. The bulletin's other words on verifying the exclusion get no row. Page 2,
+  docs/domain/sources/cms/cib-2026-12-18.txt:57 "use reliable and available information to verify an individual’s
+  exclusion before seeking", and slide 23, docs/domain/sources/cms/cib-2026-12-18.txt:489 "In accordance with section
+  1902(xx)(5) of the Act and 42 CFR § 435.557(a) and (b), when" :490 "possible, states must use reliable information
+  available to the state", which names the information in an individual's record and the state's eligibility system,
+  restate § 435.557(a) and (b) for this exclusion, as reliable-information-available-to-the-state-defined and
+  state-must-verify-from-reliable-information-before-asking-the-person have them; the slide adds when possible, words
+  § 435.557(b) does not hold, as the preamble adds where possible in
+  state-checks-excluded-status-first-where-possible-without-a-required-order, and the regulation's words govern; they
+  fold into that row. Slide 18, docs/domain/sources/cms/cib-2026-12-18.txt:421 "subject to change, once verified, states
+  do not need to (and may not) reverify someone's status", and slide 23's close, :497 "need to (and may not) reverify
+  someone’s status, as this", say what line 771 of the preamble says in american-indian-excluded's Note, "(and may not)
+  reverify", and fold into that row. Its words at lines 470 to 474 on asking each household member, to determine
+  MAGI-based income, were 2.6b's lead and are not rowed here. The bulletin calls its deck
+  docs/domain/sources/cms/cib-2026-12-18.txt:98 "a general informal summary of technical legal standards." Lines 502 to
+  521 are the PDF's page 27, which closes with the slide number 24 on line 523. Whether a document shows a person's
+  Indian status, and whether documentation is reasonably available, is the agency's determination.
+
+### state-must-identify-parents-and-caregivers-promptly-from-reliable-information-then-seek-information-from-the-person
+
+- Rule: The preamble says that, because each subcategory of the category of specified excluded individuals for parents,
+  guardians, caretaker relatives, and family caregivers of a dependent child 13 years of age and under or a disabled
+  individual, implemented at § 435.554(c)(3), has different definitions and requirements, the information needed to
+  verify an individual's status as a parent, a guardian, a caretaker relative, or a family caregiver for the purpose of
+  this exclusion, and the reliable information available to the State to do so, varies; that, for all subcategories,
+  States must design reasonable procedures and use reliable information available to the State to ensure qualifying
+  parents, guardians, caretaker relatives, and family caregivers are identified promptly and determined to be specified
+  excluded individuals excluded from the community engagement requirement; that if there is no reliable information
+  available to the State, or the reliable information is not reasonably compatible with the information provided by or
+  on behalf of the individual, the State must seek information from the individual to verify their specified excluded
+  status; that beginning on January 1, 2028, when the State is unable to verify the specified excluded status using
+  reliable information available to the State, or the reliable information is not reasonably compatible with the
+  information provided by or on behalf of the individual, the State must require documentation if documentation is
+  reasonably available; and that if there is no reasonably available documentation, the State must accept other
+  information sufficient (as determined by the State) to verify eligibility, consistent with § 435.557(b)(2)(iii).
+- Citation: Preamble to 42 CFR 435.557(b) and (b)(2); 91 FR 33403
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1869 "Because each of these subcategories of individuals has different definitions and requirements, the information needed to verify an individual's status as a parent, a guardian, a caretaker relative, or a family caregiver for the purpose of this exclusion, and the reliable information available to the State to do so, varies."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1869 "For all subcategories, States must design reasonable procedures and use reliable information available to the State to ensure qualifying parents, guardians, caretaker relatives, and family caregivers are identified promptly and determined to be specified excluded individuals excluded from the community engagement requirement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1869 "If there is no reliable information available to the State, or the reliable information is not reasonably compatible with the information provided by or on behalf of the individual, the State must seek information from the individual to verify their specified excluded status."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1869 "Beginning on January 1, 2028, when the State is unable to verify the specified excluded status using reliable information available to the State, or the reliable information is not reasonably compatible with the information provided by or on behalf of the individual, the State must require documentation if documentation is reasonably available."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1869 "If there is no reasonably available documentation, the State must accept other information sufficient (as determined by the State) to verify eligibility, consistent with"
+- Tier: preamble
+- State election: yes; the state chooses the reasonable procedures it designs, the reliable information it uses and what
+  other information is sufficient where there is no reasonably available documentation; where it has not chosen, this
+  row names no default, and the preamble says the State must still seek information from the individual where there is
+  no reliable information or it is not reasonably compatible
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a parent whose child is already on their case, told they must prove they are
+  a parent, may gather proof of what the State's records show, and a family caregiver told the State will find their
+  status in its records may not answer when it asks, and lose coverage. "For all subcategories" and "identified
+  promptly" are kept: the duty reaches parents, guardians and caretaker relatives as well as family caregivers. One
+  candidate folds into this row: the paragraph's last two sentences, on documentation from January 1, 2028 and on other
+  information where none is reasonably available, restate § 435.557(b)(2)(ii) and (iii) for this exclusion, so the Rule
+  carries them in the paragraph's own words, each in the sentence of its condition, and states no second rule. In the
+  correction, docs/domain/sources/federal-register/C1-2026-11094.xml:51 "(ii) Beginning on January 1, 2028, when there
+  is no reliable information available to the State or the reliable information is not reasonably compatible with the
+  information provided by or on behalf of the individual, the agency must require documentation whenever documentation
+  is reasonably available" and :53 "(A) Accept information other than documentation to verify an individual's
+  eligibility when there is no reasonably available documentation"; the paragraph's sentence on other information has no
+  date of its own, as (iii) has none. Before January 1, 2028, § 435.557(b)(2)(i) lets the agency require documentation
+  or accept other information, :50 "(i) Before January 1, 2028, the agency may require documentation or accept other
+  information as provided in" § 435.952(c), which the paragraph does not mention. Those paragraphs are
+  from-2028-state-must-require-documentation-whenever-reasonably-available,
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available and
+  before-2028-state-may-require-documentation-or-accept-other-information, in the topic on how the state verifies, and
+  the paragraph applies state-must-verify-from-reliable-information-before-asking-the-person and
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible there. The exclusion is
+  parent-guardian-caretaker-relative-or-family-caregiver-excluded, in the topic on who the requirement applies to, with
+  the subcategories' definitions, parent-defined, guardian-defined, caretaker-relative-defined and
+  family-caregiver-defined, the care recipients', dependent-child-defined and disabled-individual-defined, and a family
+  caregiver's criteria, family-caregiver-excluded-on-one-criterion, family-caregiver-living-with-care-recipient,
+  family-caregiver-relative-living-apart and family-caregiver-unrelated-living-apart-80-hours; this row adds that the
+  State designs reasonable procedures so that qualifying individuals are identified promptly, and what it does when its
+  information falls short. The paragraph implements the statute's words at § 435.554(c)(3), whose cross reference to
+  paragraphs (c)(1)(i)(A) through (C) is quoted beside the preamble's side in
+  parent-guardian-caretaker-relative-or-family-caregiver-excluded, and this row picks no side. The rows after this one
+  take the paragraphs that follow, on the person cared for, the requests, the residence or relationship and the
+  assistance. Line 1869 is on 91 FR 33403, after the page marker on line 1862. Whether procedures are reasonable,
+  whether reliable information is available or reasonably compatible, whether documentation is reasonably available and
+  whether a person is a parent, guardian, caretaker relative or family caregiver are the agency's determinations. Which
+  criteria a family caregiver must meet, given that cross reference, is the open question "Which criteria must a family
+  caregiver meet under 42 CFR 435.554(c)(3), which cites paragraphs that do not exist?". What makes documentation
+  reasonably available, and what makes reliable information reasonably compatible with what a person says, are the open
+  questions "What makes documentation reasonably available under 42 CFR 435.557(b)(2)?" and "What makes the State's
+  reliable information reasonably compatible with what a person says under 42 CFR 435.557, and does the rule for income
+  in 42 CFR 435.952(c)(1) reach hours?".
+
+### state-must-verify-the-person-cared-for-is-a-dependent-child-or-disabled-individual-and-the-childs-age
+
+- Rule: The preamble says that, in all instances, the State must verify that the individual receiving care is either a
+  dependent child or a disabled individual, as both of these terms are defined at § 435.554(a); that, to verify the
+  child's age, States should rely to the greatest extent possible on the household composition data available in their
+  eligibility system; and that, if the age of the individual receiving care is not available in the case record or
+  eligibility system, the State must obtain that information from the applicant or beneficiary.
+- Citation: Preamble to 42 CFR 435.557(b); 91 FR 33403
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1870 "In all instances, the State must verify that the individual receiving care is either a dependent child or a disabled individual, as both of these terms are defined at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1870 "To verify the child's age, States should rely to the greatest extent possible on the household composition data available in their eligibility system."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1870 "If the age of the individual receiving care is not available in the case record or eligibility system, the State must obtain that information from the applicant or beneficiary."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a parent of a 13-year-old already on their case, told they must prove the
+  child's age, may gather a birth certificate the State's household data make needless, and a caregiver told the State
+  never asks about the person they care for may not answer when it does, and lose the exclusion. "In all instances" is
+  kept: the paragraph reaches every subcategory, parents, guardians and caretaker relatives as well as family
+  caregivers. The terms are dependent-child-defined, disabled-individual-defined and
+  disabled-individual-has-no-age-limit, in the topic on who the requirement applies to, under
+  parent-guardian-caretaker-relative-or-family-caregiver-excluded; this row adds that the State verifies the care
+  recipient's status, and the child's age from household composition data first. The paragraph's parenthetical points to
+  sections II.E.3.e and f of the preamble, and to § 435.554(a), for who is a dependent child or disabled individual,
+  which those rows carry. The paragraph names no source for the age but the household composition data, the case record,
+  the eligibility system and the applicant or beneficiary, and says nothing of documentation; § 435.557(b)(2), in the
+  correction, sets the rules where the agency seeks additional information from the individual, as
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible and the rows after it
+  have them, in the topic on how the state verifies. How the State verifies the disability of the individual receiving
+  care is
+  state-must-try-reliable-information-for-the-disability-of-the-person-cared-for-to-the-extent-it-has-their-consent, in
+  this topic. Line 1870 is on 91 FR 33403, after the page marker on line 1862. The household composition data are a fact
+  the State holds; whether a child relies on another for care, and whether a person cared for is a dependent child or a
+  disabled individual, are the agency's determinations.
+
+### state-must-try-reliable-information-for-the-disability-of-the-person-cared-for-to-the-extent-it-has-their-consent
+
+- Rule: The preamble says that, to verify the disability status of the individual receiving assistance, States must
+  attempt to use reliable information available to the State, to the extent the State has consent to access the
+  information of the individual receiving care; that, where there is no reliable information available to the State,
+  including if the State does not have consent to access the information of the individual receiving care and the
+  information is therefore unavailable, the State must seek information from the applicant or beneficiary to verify the
+  disability status of the individual receiving care; and that the State must collect sufficient information to
+  substantiate that the individual receiving care meets the definition of a disabled individual at § 435.554(a).
+- Citation: Preamble to 42 CFR 435.557(b); 91 FR 33403
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1871 "States must attempt to use reliable information available to the State, to the extent the State has consent to access the information of the individual receiving care."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1871 "Where there is no reliable information available to the State, including if the State does not have consent to access the information of the individual receiving care and the information is therefore unavailable, the State must seek information from the applicant or beneficiary to verify the disability status of the individual receiving care."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1871 "The State must collect sufficient information to substantiate that the individual receiving care meets the definition of a disabled individual at"
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a caregiver told the State will look up the disability of the person they
+  care for in its records may not answer when the State has no consent to see them, and lose the exclusion, and a
+  caregiver told the State must ask them may gather what the State already holds with that person's consent. "To the
+  extent the State has consent" and "including if the State does not have consent" are kept: the paragraph makes consent
+  to access the information of the individual receiving care a limit on the reliable information the State uses, and
+  does not say who gives that consent or how. It applies
+  state-must-verify-from-reliable-information-before-asking-the-person and
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, with
+  reliable-information-available-to-the-state-defined, in the topic on how the state verifies. The definition is
+  disabled-individual-defined, with ada-disability-definition and ada-disability-any-one-or-more-prongs, in the topic on
+  who the requirement applies to, under parent-guardian-caretaker-relative-or-family-caregiver-excluded; this row adds
+  that the State reaches its records on the individual receiving care only to the extent of consent, and must collect
+  enough to substantiate the definition. The paragraph points to section II.E.3.f of the preamble, which
+  disabled-individual-defined cites. How the regarded as prong of 28 CFR 35.108 applies to the disabled individual of
+  the caregiver exclusion, which ada-regarded-as-having-impairment leaves unsaid, is not said here either: the paragraph
+  names the definition and no prong. That is the open question "How does the regarded as prong of 28 CFR 35.108 apply to
+  the disabled individual of the caregiver exclusion?". What the State may and may not require of the applicant or
+  beneficiary is
+  state-may-not-require-the-cared-for-persons-name-and-without-consent-takes-a-statement-or-screening-tool, in this
+  topic. Line 1871 is on 91 FR 33403, after the page marker on line 1862. Whether the State has consent is a fact the
+  State holds, and whether information is sufficient to substantiate that a person cared for is a disabled individual is
+  the agency's determination.
+
+### state-may-not-require-the-cared-for-persons-name-and-without-consent-takes-a-statement-or-screening-tool
+
+- Rule: The preamble says that while the State may require that the applicant or beneficiary provide a minimum amount of
+  information necessary to determine that the individual to whom the applicant or beneficiary provides assistance meets
+  the definition of a disabled individual, the State may not require the name of the individual receiving care or other
+  identifying information, and may not determine that an individual does not qualify for the exclusion only because the
+  applicant or beneficiary declines to identify the disabled individual to whom the applicant or beneficiary is
+  providing assistance; and that, if the applicant or beneficiary does not have the disabled individual's consent to
+  release their identifying information to the State, the State must require information from the applicant or
+  beneficiary in the form of a statement or screening tool sufficient to verify the person receiving care meets the
+  definition of a disabled individual.
+- Citation: Preamble to 42 CFR 435.557(b); 91 FR 33403
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1871 "while the State may require that the applicant or beneficiary provide a minimum amount of information necessary to determine that the individual to whom the applicant or beneficiary provides assistance meets the definition of a disabled individual,"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1871 "the State may not require the name of the individual receiving care or other identifying information,"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1871 "and may not determine that an individual does not qualify for the exclusion only because the applicant or beneficiary declines to identify the disabled individual to whom the applicant or beneficiary is providing assistance."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1871 "If the applicant or beneficiary does not have the disabled individual's consent to release their identifying information to the State, the State must require information from the applicant or beneficiary in the form of a statement or screening tool sufficient to verify the person receiving care meets the definition of a disabled individual."
+- Tier: preamble
+- State election: yes; the state chooses whether to require a minimum amount of information necessary to determine that
+  the individual cared for meets the definition of a disabled individual, and the statement or screening tool it uses;
+  where it has not chosen, this row names no default, and the preamble says the State may not require the name of the
+  individual receiving care or other identifying information
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a caregiver told they must name the person they care for may hold back from
+  claiming the exclusion, or be found not to qualify, where the preamble bars requiring the name and a finding made only
+  because they decline to give it, and a caregiver told the State needs nothing about the person they care for may not
+  give the statement or screening answers the State must require, and lose the exclusion. The bar is kept whole: the
+  State may not require the name or other identifying information, and may not determine that an individual does not
+  qualify only because the applicant or beneficiary declines to identify the disabled individual. "Only because" is
+  kept: the sentence does not bar a finding on other grounds, such as information that falls short of the definition.
+  The paragraph calls the statement or screening tool information, and says nothing of a penalty of perjury, nor of
+  whether a statement is documentation or information other than documentation under § 435.557(b)(2). It qualifies
+  disabled-individual-defined, in the topic on who the requirement applies to, under
+  parent-guardian-caretaker-relative-or-family-caregiver-excluded, and adds what the State may and may not ask of the
+  caregiver about the person cared for. It limits what the State seeks under
+  state-must-try-reliable-information-for-the-disability-of-the-person-cared-for-to-the-extent-it-has-their-consent, in
+  this topic, and the criteria the agency may establish under § 435.557(b)(2)(iii)(B), in the correction,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:54 "may establish criteria for requiring the individual to
+  provide specific information considered sufficient to verify the individual's eligibility in the absence of reasonably
+  available documentation", which is state-may-set-criteria-for-information-sufficient-without-documentation, in the
+  topic on how the state verifies. The paragraph names no date. From January 1, 2028, § 435.557(b)(2)(ii) has the agency
+  require documentation whenever it is reasonably available, :51 "(ii) Beginning on January 1, 2028, when there is no
+  reliable information available to the State or the reliable information is not reasonably compatible with the
+  information provided by or on behalf of the individual, the agency must require documentation whenever documentation
+  is reasonably available", as from-2028-state-must-require-documentation-whenever-reasonably-available has it; the
+  paragraph does not say how that rule meets the bar on requiring identifying information, and this row reads neither
+  into the other. Whether documentation is reasonably available where the person cared for has not consented turns on
+  the open question "What makes documentation reasonably available under 42 CFR 435.557(b)(2)?". How the regarded as
+  prong of 28 CFR 35.108 applies to the disabled individual of the caregiver
+  exclusion is not said here either. That is the open question "How does the regarded as prong of 28 CFR 35.108 apply to
+  the disabled individual of the caregiver exclusion?". Line 1871 is on 91 FR 33403, after the page marker on line 1862.
+  Whether a
+  statement or screening answers are sufficient to verify that a person cared for meets the definition of a disabled
+  individual, and whether documentation is reasonably available, are the agency's determinations. The regulation does
+  not say whether a person's own statement is information other than documentation, or whether it must be made under
+  penalty of perjury, the open question "Is a person's own statement information other than documentation under 42 CFR
+  435.557(b)(2), and must it be made under penalty of perjury?".
+
+### state-should-seek-all-caregiver-information-in-a-single-request-and-may-use-plain-language-screening-questions
+
+- Rule: The preamble says that States may also need to obtain other information to verify an applicant's or
+  beneficiary's specified excluded individual status, such as the number of hours of care provided; that States may use
+  screening questions to identify individuals who may qualify as a specified excluded individual based on their
+  caregiver status and follow up with those who are identified through the screening process to obtain additional
+  information, including documentation (if applicable); and that, however, whenever States have information indicating
+  the individual may qualify for this exclusion, States should attempt to obtain all additional information needed to
+  sufficiently verify an individual's caregiver status in a single request, rather than requiring the individual to fill
+  out numerous forms or respond to multiple requests for additional information; and that, for example, if the State
+  needs information to verify the number of hours of assistance the family caregiver provided in a given month and that
+  the individual to whom the family caregiver provided assistance is disabled, the State should send one request for
+  information seeking documentation (or other needed information in the absence of reasonably available documentation)
+  to verify both criteria whenever possible. It also says that, in addition to using reliable information available to
+  the State to identify family caregivers who could be specified excluded individuals, screening questions and tools can
+  reduce administrative barriers and speed identification and processing for applicants and beneficiaries who may be
+  specified excluded individuals; that States should consider incorporating plain language screening questions in
+  Medicaid applications and other program applications and forms to help identify family caregivers and to help family
+  caregivers identify themselves as being a family caregiver; that, since many family caregivers do not automatically
+  identify themselves as caregivers or recognize themselves in the role of a family caregiver for a variety of reasons,
+  States will need to craft plain language questions that are understandable and help individuals see themselves in that
+  role, as appropriate; and that the questions must be sufficiently detailed for the State to determine eligibility
+  based on an individual's responses.
+- Citation: Preamble to 42 CFR 435.557(b); 91 FR 33403-33405
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1873 "States may also need to obtain other information to verify an applicant's or beneficiary's specified excluded individual status, such as the number of hours of care provided."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1873 "States may use screening questions to identify individuals who may qualify as a specified excluded individual based on their caregiver status and follow up with those who are identified through the screening process to obtain additional information, including documentation (if applicable)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1873 "However, whenever States have information indicating the individual may qualify for this exclusion, States should attempt to obtain all additional information needed to sufficiently verify an individual's caregiver status in a single request, rather than requiring the individual to fill out numerous forms or respond to multiple requests for additional information."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1873 "For example, if the State needs information to verify the number of hours of assistance the family caregiver provided in a given month and that the individual to whom the family caregiver provided assistance is disabled, the State should send one request for information seeking"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1875 "documentation (or other needed information in the absence of reasonably available documentation) to verify both criteria whenever possible."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1880 "In addition to using reliable information available to the State to identify family caregivers who could be specified excluded individuals, screening questions and tools can reduce administrative barriers and speed identification and processing for applicants and beneficiaries who may be specified excluded individuals."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1880 "States should consider incorporating plain language screening questions in Medicaid applications and other program applications and forms to help identify family caregivers and to help family caregivers identify themselves as being a family caregiver."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1880 "States will need to craft plain language questions that are understandable and help individuals see themselves in that role, as appropriate."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1880 "The questions must be sufficiently detailed for the State to determine eligibility based on an individual's responses."
+- Tier: preamble
+- State election: yes; the state chooses whether to use screening questions and tools, and what they ask; where it has
+  not chosen, this row names no default, and the preamble says the State should still attempt to obtain all additional
+  information needed in a single request whenever it has information indicating the individual may qualify
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a caregiver told a screening answer settles their exclusion may not answer
+  the State's follow up for hours or documentation, and lose the exclusion, and a caregiver told the State must ask for
+  everything in one request may not answer a second one, which "should attempt" and "whenever possible" do not bar. "May
+  also need", "(if applicable)" and "as appropriate" are kept, and "must be sufficiently detailed" is the one duty the
+  passage states. One candidate folds into this row: the paragraph at lines 1880 to 1891 says what the screening
+  questions of line 1873 are for and how they are written, with one rule of its own, that the questions must be
+  sufficiently detailed, so the Rule carries it rather than a second row on the same questions. Its three footnotes, 101
+  to 103 at lines 1895 to 1915, point to a 2025 report of AARP and the National Alliance for Caregiving, a toolkit on
+  the Support Caregiving site and a 2019 caregiving module of the Centers for Disease Control and Prevention; none of
+  their sources is stored, and none is quoted here. The example names documentation, with other needed information in
+  its absence, and gives no date; before January 1, 2028, § 435.557(b)(2)(i) lets the agency require documentation or
+  accept other information, as before-2028-state-may-require-documentation-or-accept-other-information has it, in the
+  topic on how the state verifies. The status and hours the requests reach are family-caregiver-defined,
+  family-caregiver-excluded-on-one-criterion, family-caregiver-living-with-care-recipient,
+  family-caregiver-relative-living-apart and family-caregiver-unrelated-living-apart-80-hours, in the topic on who the
+  requirement applies to, under parent-guardian-caretaker-relative-or-family-caregiver-excluded; the hours are verified
+  as state-must-verify-hours-of-a-family-caregiver-who-neither-lives-with-nor-is-related-to-the-person and
+  state-must-try-reliable-information-for-caregiving-hours-then-seek-them-from-the-person say, and the disability of the
+  person cared for as
+  state-must-try-reliable-information-for-the-disability-of-the-person-cared-for-to-the-extent-it-has-their-consent and
+  state-may-not-require-the-cared-for-persons-name-and-without-consent-takes-a-statement-or-screening-tool say, in this
+  topic. This row adds screening with follow up and one request for all the information needed. The preamble asks the
+  same of plain language screening questions for medical frailty, at line 1933, in
+  frailty-checked-in-state-records-before-person-asked, in the topic on people who are medically frail. Line 1873 is on
+  91 FR 33403, after the page marker on line 1862; lines 1875 and 1880 on 91 FR 33404, after the marker on line 1874;
+  and lines 1885 to 1891 on 91 FR 33405, after the marker on line 1884. Whether a person may qualify, whether
+  information is sufficient and whether documentation is reasonably available are the agency's determinations. The
+  stored sources give no standard for when documentation is reasonably available, the open question "What makes
+  documentation reasonably available under 42 CFR 435.557(b)(2)?".
+
+### state-must-verify-a-caregivers-relationship-and-should-use-household-data-for-a-parent-or-caretaker-relative
+
+- Rule: The preamble says that the State must also verify the individual's relationship to the dependent child or
+  disabled individual to confirm the individual is the dependent child's or disabled individual's parent, guardian,
+  caretaker relative, or family caregiver (as defined at § 435.554(a) and implemented at § 435.554(c)(3)); and that
+  States should rely on household composition information collected at application and available in their eligibility
+  system to verify an individual is a parent or a caretaker relative whenever possible.
+- Citation: Preamble to 42 CFR 435.557(b); 91 FR 33404
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1877 "The State must also verify the individual's relationship to the dependent child or disabled individual to confirm the individual is the dependent child's or disabled individual's parent, guardian, caretaker relative, or family caregiver (as defined at § 435.554(a) and implemented at § 435.554(c)(3))."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1877 "States should rely on household composition information collected at application and available in their eligibility system to verify an individual is a parent or a caretaker relative whenever possible."
+- Tier: preamble
+- State election: yes; the state chooses whether to count as caretaker relatives the relationships of
+  caretaker-relative-other-relationships-at-state-option, which the relationship the State verifies turns on; where it
+  has not chosen, a caretaker relative is only one of the relatives in caretaker-relative-defined
+- Verified: 2026-12-20, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a grandparent raising a grandchild, told the State will find the relationship
+  in its records, may not answer when it asks, and lose the exclusion, and a parent told they must prove they are the
+  parent may gather proof the State's household data already hold. The line's "should rely" and "whenever possible" are
+  kept: it writes "must" for verifying the relationship and "should" for relying on household composition information.
+  It qualifies parent-guardian-caretaker-relative-or-family-caregiver-excluded, parent-defined,
+  caretaker-relative-defined and guardian-defined, in the topic on who the requirement applies to, adding how the State
+  verifies the relationship; how it verifies a family caregiver's residence or relationship is
+  state-should-verify-a-caregivers-shared-residence-or-relationship-from-its-system-and-ask-only-if-it-lacks-them, in
+  this topic. The same words for the travel hardship are state-verifies-the-relationship-to-a-dependent, in the topic on
+  exceptions for a month, whose Rule holds a court order or other legal instrument for a guardian and household
+  composition data in the eligibility system first, and whose Note names line 1877 as saying the same of a guardian for
+  this exclusion; its source writes docs/domain/cms-2454-ifc/2026-11094.xml:2008 "To the extent possible, the State must
+  use", where line 1877 says States should rely on household composition information whenever possible, and the
+  difference is kept here rather than read into either. The line's second sentence defines guardian, and its last
+  cautions that the terms :1877 "assume a slightly different meaning" for community engagement; the definition is
+  carried by guardian-defined and the caution by parent-defined and caretaker-relative-defined, in the topic on who the
+  requirement applies to. Its third sentence, :1877 "the State must require a court order or other legal instrument in
+  accordance with applicable State law to verify an individual's status as a guardian.", gets no row of its own and is
+  quoted here. Line 1877 names no date for the court order. Before January 1, 2028, § 435.557(b)(2)(i) lets the agency
+  require documentation or accept other information, as
+  before-2028-state-may-require-documentation-or-accept-other-information has it; for the travel hardship, the latitude
+  to accept other information :2008 "does not apply to verifying guardianship status.", and no stored line says the
+  same, or the opposite, for this exclusion. That is the open question "Before 2028, must a State require a court order
+  or other legal instrument to verify a guardian for the caregiver exclusion, or may it accept other information under
+  42 CFR 435.557(b)(2)(i)?". CMS's functional requirements document, agency guidance, has a system
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40 "Through 2027, accept a self-declaration to
+  verify CE compliance, exceptions, and exclusions when reliable information is" :41 "unavailable"; it ranks below both
+  sides, and this row picks no side. Line 1877 is on 91 FR 33404, after the page marker on line 1874. The household
+  composition information is a fact the State holds; whether a person is the parent, guardian, caretaker relative or
+  family caregiver of a dependent child or disabled individual is the agency's determination.
+
+### state-should-verify-a-caregivers-shared-residence-or-relationship-from-its-system-and-ask-only-if-it-lacks-them
+
+- Rule: The preamble says that verifying whether an individual resides with or is related to the dependent child or
+  disabled individual for whom he or she provides assistance is critical to determining if an individual meets the
+  definition of a family caregiver at § 435.554(a) and qualifies as a specified excluded individual under the family
+  caregiver component of section 1902(xx)(9)(A)(ii)(III) of the Act as implemented at § 435.554(c)(3)(i); that States
+  should rely on household composition and relationship data collected during the application process and stored in the
+  eligibility system to verify the shared residence or familial relationship when possible; that States should only seek
+  additional information from the applicant or beneficiary to verify relationship to or co-residence with the dependent
+  child or disabled individual if the information is not available in the State's system; that, for individuals whose
+  family caregiver status and specified excluded individual status cannot be automatically established through reliable
+  information available to the State, States must obtain sufficient information from the applicant or beneficiary to
+  verify their status as a specified excluded individual under the family caregiver component of the exclusion; and that
+  States must determine what information is sufficient to verify an individual is a family caregiver, but the
+  information must substantiate the State's determination that an individual does or does not satisfy the criteria to be
+  a specified excluded individual on this basis.
+- Citation: Preamble to 42 CFR 435.557(b); 91 FR 33404
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1878 "As such, verifying whether an individual resides with or is related to the dependent child or disabled individual for whom he or she provides assistance is critical to determining if an individual meets the definition of a family caregiver at § 435.554(a) and qualifies as a specified excluded individual under the family caregiver component of section"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1878 "States should rely on household composition and relationship data collected during the application process and stored in the eligibility system to verify the shared residence or familial relationship when possible."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1878 "States should only seek additional information from the applicant or beneficiary to verify relationship to or co-residence with the dependent child or disabled individual if the information is not available in the State's system."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1878 "For individuals whose family caregiver status and specified excluded individual status cannot be automatically established through reliable information available to the State, States must obtain sufficient information from the applicant or beneficiary to verify their status as a specified excluded individual under the family caregiver component of the exclusion"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1878 "States must determine what information is sufficient to verify an individual is a family caregiver, but the information must substantiate the State's determination that an individual does or does not satisfy the criteria to be a specified excluded individual on this basis."
+- Tier: preamble
+- State election: yes; the state chooses what information is sufficient to verify an individual is a family caregiver;
+  where it has not chosen, this row names no default, and the preamble says the information must substantiate the
+  State's determination that an individual does or does not satisfy the criteria
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a grandmother who lives with her grandson, told she must prove it, may gather
+  proof the State's household data already hold, and a neighbor who cares for someone they do not live with, told the
+  State will find the relationship in its system, may not answer when it asks, and lose the exclusion. "When possible"
+  and "should only seek" are kept: the paragraph writes "should" for both, and "must" for the status that cannot be
+  automatically established. One candidate folds into this row: the paragraph's two sentences on status that cannot be
+  automatically established through reliable information say for the whole family caregiver status what the sentences
+  before say for residence and relationship, reliable information first and then the applicant or beneficiary, and add
+  that the State determines what information is sufficient, so the Rule carries them. It qualifies
+  family-caregiver-defined, family-caregiver-living-with-care-recipient, family-caregiver-relative-living-apart and
+  family-caregiver-unrelated-living-apart-80-hours, in the topic on who the requirement applies to, under
+  parent-guardian-caretaker-relative-or-family-caregiver-excluded, and adds how the State verifies residence and
+  relationship. Whether the relationships a State adds under caretaker-relative-other-relationships-at-state-option
+  count for a relative who lives apart, which family-caregiver-relative-living-apart leaves unsaid, the paragraph does
+  not say either. That is the open question "Do the relationships a state adds to the caretaker relative definition
+  count for a family caregiver who lives apart?". It applies
+  state-must-verify-from-reliable-information-before-asking-the-person and
+  state-may-set-criteria-for-information-sufficient-without-documentation, in the topic on how the state verifies. The
+  paragraph before it, line 1877, is
+  state-must-verify-a-caregivers-relationship-and-should-use-household-data-for-a-parent-or-caretaker-relative, in this
+  topic. Line 1878 is on 91 FR 33404, after the page marker on line 1874. The household composition and relationship
+  data are a fact the State holds; whether a person lives with or is related to the person they care for, and whether
+  information is sufficient, are the agency's determinations.
+
+### state-must-verify-a-resident-or-related-family-caregivers-assistance-is-regular-and-not-solely-incidental
+
+- Rule: The preamble says that individuals meeting either of the criteria of shared residence with or familial
+  relationship to the care recipient are not required to demonstrate provision of a minimum number of caregiving hours
+  but are required to demonstrate that they provide assistance that occurs on a regular basis that is not solely
+  incidental in nature (as described in section II.E.3.h. of the preamble); and that, if the applicant or beneficiary
+  meets the definition of a family caregiver at § 435.554(a) and resides with or is related to the dependent child or
+  disabled individual to whom he or she provides assistance, the State must collect information necessary to verify that
+  the assistance provided by the applicant or beneficiary is provided on a regular basis and is not solely incidental in
+  nature.
+- Citation: Preamble to 42 CFR 435.554(c)(3)(i)(A) and (B); 91 FR 33404
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1878 "Thus, individuals meeting either of those criteria are not required to demonstrate provision of a minimum number of caregiving hours but are required to demonstrate that they provide assistance that occurs on a regular basis that is not solely incidental in nature (as described in section II.E.3.h. of this IFC)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1878 "If the applicant or beneficiary meets the definition of a family caregiver at § 435.554(a) and resides with or is related to the dependent child or disabled individual to whom he or she provides assistance, the State must collect information necessary to verify that the assistance provided by the applicant or beneficiary is provided on a regular basis and is not solely incidental in nature."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a daughter who regularly helps a disabled mother she lives apart from, told
+  she must log 80 hours, may keep records of hours the State does not need for her, and a relative who lives with the
+  person cared for, told living together or being related is enough, may not answer when the State asks about the
+  assistance, and lose the exclusion. The paragraph gives the reason before it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:1878 "we view shared residence with or familial relationship to the care
+  recipient as consistent with ongoing caregiving responsibility and as strong evidence of the" significant relationship
+  of the RAISE Family Caregivers Act definition. It qualifies family-caregiver-living-with-care-recipient and
+  family-caregiver-relative-living-apart, in the topic on who the requirement applies to, under
+  parent-guardian-caretaker-relative-or-family-caregiver-excluded, restates what their Notes give from line 967, that no
+  minimum hours apply, and adds that the State collects information to verify that the assistance is regular and not
+  solely incidental. One candidate folds into another row: the paragraph's sentence on a family caregiver who neither
+  lives with nor is related to the person, :1878 "the State is required also to verify the number of hours of assistance
+  provided and may only determine the individual is a specified excluded individual under the family caregiver component
+  of the exclusion at section" 1902(xx)(9)(A)(ii)(III) of the Act :1878 "if the individual provides no less than 80
+  hours of assistance in a month.", restates
+  state-must-verify-hours-of-a-family-caregiver-who-neither-lives-with-nor-is-related-to-the-person, in this topic,
+  which quotes line 1821, :1821 "This means that States must verify the number of hours of care provided if the family
+  caregiver does not reside with and is not related to", with § 435.554(c)(3)(i)(C)'s :3674 "not less than 80 hours of
+  assistance" in family-caregiver-unrelated-living-apart-80-hours, so it folds into the first of those rows and gets no
+  row. The paragraph's first two sentences restate family-caregiver-defined and the three criteria rows, in the topic on
+  who the requirement applies to, and are not rowed here; they give the criteria as :1878 "implementing criteria
+  established at § 435.554(c)(3)(i)(A) through (C)", the preamble's side of the cross reference that
+  parent-guardian-caretaker-relative-or-family-caregiver-excluded quotes beside the regulation's, and this row picks no
+  side. Its last sentence, :1878 "the hours spent providing care are considered unpaid work and must count as such
+  toward the 80 hours required to demonstrate community engagement", restates
+  caregiving-hours-below-80-count-as-unpaid-work, in the topic on who the requirement applies to, and
+  unpaid-work-other-than-community-service, in the topic on work, community service, work programs and school, and is
+  not rowed here; it points to section II.I.6.a, whose rows on caregiving hours are
+  state-must-try-reliable-information-for-caregiving-hours-then-seek-them-from-the-person and the row on line 1821 named
+  above. The parenthetical points to section II.E.3.h of the preamble, not read for this row. Line 1878 is on
+  91 FR 33404, after the page marker on line 1874. Whether a person lives with or is related to the person they care
+  for, and whether assistance is regular and not solely incidental in nature, are the agency's determinations. Which
+  criteria a family caregiver must meet, given that cross reference, is the open question "Which criteria must a family
+  caregiver meet under 42 CFR 435.554(c)(3), which cites paragraphs that do not exist?".
+
+### state-with-no-data-connection-to-va-must-request-documentation-of-a-veterans-total-disability-rating
+
+- Rule: The preamble says that, to verify that an individual qualifies as a specified excluded individual as a veteran
+  with a total disability rating from the Department of Veterans Affairs (VA), if the State does not have an established
+  data connection to VA to verify an individual's status, the State must request documentation from the individual
+  demonstrating the veteran's permanent or temporary disability rating of 100 percent (or the veteran's status as TDIU
+  even if their combined disability rating is below 100 percent); and that CMS understands that documentation of a
+  disabled veteran's disability rating is readily available through the VA and that veterans may access information
+  related to their disability designation through the VA website.
+- Citation: Preamble to 42 CFR 435.554(c)(4) and 435.557(b)(2); 91 FR 33405
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1921 "Accordingly, to verify that an individual qualifies as a specified excluded individual as a veteran with a total disability rating, if the State does not have an established data connection to VA to verify an individual's status, the State must request documentation from the individual demonstrating the veteran's permanent or temporary disability rating of 100 percent (or the veteran's status as TDIU even if their combined disability rating is below 100 percent)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1921 "We understand that documentation of a disabled veteran's disability rating is readily available through the VA and that veterans may access information related to their disability designation through the VA website at"
+- Tier: preamble
+- State election: yes; the state chooses whether to establish a data connection to VA to verify an individual's status
+  until VA data become available through the electronic data service established by the Secretary, the Hub, and once
+  they are, § 435.557(e)(1) has it establish a connection through that service, or a direct connection or an alternative
+  data source or mechanism if approved for flexibility under § 435.945(k), no later than 12 months after the data first
+  become available through it, as state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months has
+  it; where it has not chosen, this row names no default, since whether a State has such a connection is a State fact,
+  and where the State has no such connection, the preamble says the State must request documentation from the
+  individual, and before January 1, 2028 § 435.557(b)(2)(i) says the agency may require documentation or accept other
+  information, so this row names no default for those years
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557, or CMS's
+  notice that VA disability data are available through the Hub
+- Note: Could go either way, so dangerous: a veteran told a statement of their rating will do, in a State that asks for
+  documentation, may not send VA's letter and lose the exclusion, and a veteran told they must always get a letter from
+  VA, in a State with a data connection to VA, may gather proof the State finds itself. TDIU is total disability based
+  on individual unemployability, which veteran-paid-at-total-rate-for-unemployability-excluded rows from line 991; the
+  paragraph before this one restates it, docs/domain/cms-2454-ifc/2026-11094.xml:1919 "We believe it is reasonable to
+  regard these veterans, who receive 100 percent disability compensation, as having a total disability", and is not
+  rowed here. The preamble's sentence names no date. The correction says, for the years before 2028,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:50 "(i) Before January 1, 2028, the agency may require
+  documentation or accept other information as provided in § 435.952(c) when there is no reliable information available
+  to the State", which before-2028-state-may-require-documentation-or-accept-other-information rows. For a State with no
+  data connection to VA before January 1, 2028, the preamble has it request documentation of the rating, and the
+  regulation lets the agency require documentation or accept other information; a State that requests documentation acts
+  within § 435.557(b)(2)(i), and line 1921 does not say the State may not accept other information. That is a reading,
+  and this row keeps each source's words. CMS's functional requirements document, agency guidance, has a system
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40 "Through 2027, accept a self-declaration to
+  verify CE compliance, exceptions, and exclusions when reliable information is" :41 "unavailable"; it ranks below the
+  preamble and the regulation, and this row rests nothing on it. From January 1, 2028,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:51 "(ii) Beginning on January 1, 2028, when there is no
+  reliable information available to the State or the reliable information is not reasonably compatible with the
+  information provided by or on behalf of the individual, the agency must require documentation whenever documentation
+  is reasonably available" (from-2028-state-must-require-documentation-whenever-reasonably-available), and, where there
+  is none, :53 "(A) Accept information other than documentation to verify an individual's eligibility when there is no
+  reasonably available documentation"
+  (state-must-accept-other-information-when-no-documentation-is-reasonably-available, with
+  no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available); the paragraph does not say
+  what the State does if the veteran cannot produce the documentation. It calls VA's documentation
+  docs/domain/cms-2454-ifc/2026-11094.xml:1921 "readily available through the VA", where the regulation's test is
+  whether documentation is reasonably available, and this row reads neither word into the other. The stored sources give
+  no standard for when documentation is reasonably available, the open question "What makes documentation reasonably
+  available under 42 CFR 435.557(b)(2)?". The website it names is
+  :1922 "https://www.va.gov/", which is not stored. VA data through the Hub, the paragraph at line 1925, is folded into
+  state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months, in the topic on the state's data
+  sources and its verification plan, which quotes it, and is not rowed here. This row qualifies
+  veteran-with-total-disability-rating-excluded and veteran-paid-at-total-rate-for-unemployability-excluded, in the
+  topic on who the requirement applies to, adding how the State verifies the rating where it has no data connection to
+  VA, and state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, in the topic
+  on how the state verifies, adding what it seeks for this exclusion. Line 1921 is on 91 FR 33405, after the page marker
+  on line 1884. Whether a State has a data connection to VA is a State fact, increment 4's. Whether documentation is
+  reasonably available and whether a person is a veteran with a total disability rating are the agency's determinations.
+
+### temporary-total-disability-rating-reverified-at-least-every-12-months-and-at-most-at-each-renewal
+
+- Rule: The preamble says that States must reverify a veteran's temporary total disability status at least once every 12
+  months because the VA's determination of temporary conditions indicates they are subject to change and likely to
+  improve; and that States may reverify temporary total disability status as determined by the VA at each renewal, but
+  they may not verify more frequently than each renewal.
+- Citation: Preamble to 42 CFR 435.554(c)(4); 91 FR 33405
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1923 "States must reverify a veteran's temporary total disability status at least once every 12 months because the VA's determination of temporary conditions indicates they are subject to change and likely to improve."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1923 "States may reverify temporary total disability status as determined by the VA at each renewal, but they may not verify more frequently than each renewal."
+- Tier: preamble
+- State election: yes; the state chooses whether to reverify temporary total disability status at each renewal; where it
+  has not chosen, the preamble says the State must reverify it at least once every 12 months, and may not verify it more
+  frequently than each renewal
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a veteran with a temporary total rating, told it is verified once for good,
+  may not answer when the State asks again, and lose the exclusion, and a veteran told the State may check it at any
+  time may gather proof between renewals that the State may not ask for without information that the status changed. It
+  restates and adds to the preamble's line 992, which veteran-paid-at-total-rate-for-unemployability-excluded's Note
+  gives: docs/domain/cms-2454-ifc/2026-11094.xml:992 "temporary disabilities assigned by the VA, which are sometimes
+  time-limited or are expected to improve over time, will require reverification at least once every 12 months" (91 FR
+  33372). This paragraph adds that a State may reverify at each renewal and may not verify more frequently than each
+  renewal, which line 992 does not say. Its first sentence says "reverify" and its last clause "verify", and this row
+  keeps both. § 435.557(d)(4) bars the agency from reverifying, between regularly scheduled redeterminations, the
+  specified excluded status of an individual found excluded at their last determination or redetermination, unless the
+  agency has information indicating the status has changed, in
+  excluded-status-not-rechecked-between-renewals-without-new-information, in the topic on which months are checked; line
+  1923 names no such exception, and this row reads neither into the other. The paragraph names no renewal period; how
+  often renewals come for most people subject to the requirement is in the topic on renewals every 6 months, from
+  most-subject-to-community-engagement-also-renewed-every-6-months. It qualifies
+  veteran-with-total-disability-rating-excluded and veteran-paid-at-total-rate-for-unemployability-excluded, in the
+  topic on who the requirement applies to, adding when a temporary total rating is checked again. A permanent rating is
+  in permanent-total-disability-rating-relied-on-and-not-reverified-once-verified. Line 1923 is on 91 FR 33405, after
+  the page marker on line 1884. The paragraph has the State rely on :1923 "the VA's determination of temporary
+  conditions"; whether a person still holds a total rating is the agency's determination.
+
+### permanent-total-disability-rating-relied-on-and-not-reverified-once-verified
+
+- Rule: The preamble says that, for permanent disability status determinations, States must rely on the VA's
+  determination that the condition is not likely to improve and, once such status has been verified, States must not
+  reverify an individual's permanent disability status.
+- Citation: Preamble to 42 CFR 435.554(c)(4); 91 FR 33405
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1923 "For permanent disability status determinations, States must rely on the VA's determination that the condition is not likely to improve and, once such status has been verified, States must not reverify an individual's permanent disability status."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a veteran with a permanent total rating, told it will be checked again, may
+  gather proof the State may not ask for, and a veteran told a permanent rating is never checked may not answer the
+  State's first request, before the status has been verified, and lose the exclusion. "once such status has been
+  verified" is kept in the sentence of the bar it limits. It restates the preamble's line 992, which
+  veteran-paid-at-total-rate-for-unemployability-excluded's Note gives: docs/domain/cms-2454-ifc/2026-11094.xml:992
+  "States are not permitted to reverify a permanent disability determination" (91 FR 33372). This paragraph adds that
+  States must rely on VA's determination that the condition is not likely to improve. It qualifies
+  veteran-with-total-disability-rating-excluded and veteran-paid-at-total-rate-for-unemployability-excluded, in the
+  topic on who the requirement applies to. A temporary rating is in
+  temporary-total-disability-rating-reverified-at-least-every-12-months-and-at-most-at-each-renewal. Line 1923 is on
+  91 FR 33405, after the page marker on line 1884. Whether a rating is permanent the paragraph leaves to VA's
+  determination; whether a person's status has been verified is the agency's determination.
+
+### state-must-provide-reasonable-modifications-where-necessary-to-avoid-discrimination-on-the-basis-of-disability
+
+- Rule: The preamble says that it is critical that Federal civil rights requirements for individuals with disabilities,
+  as well as Federal privacy protections, be observed in this and all contexts related to the implementation of the
+  community engagement requirement; that applicable individuals who meet the definition of a person with a disability
+  under section 504, section 1557, or the Americans with Disabilities Act (ADA) but do not qualify for an exclusion or
+  exception may require reasonable modifications to comply with the community engagement requirement; and it reminds
+  States that they are required to provide such reasonable modifications in implementing the community engagement
+  requirement where necessary to avoid discrimination on the basis of disability under section 504, section 1557, and
+  the ADA.
+- Citation: Preamble to 42 CFR 435.557; 91 FR 33407
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1957 "It is critical that Federal civil rights requirements for individuals with disabilities, as well as Federal privacy protections, be observed in this and all contexts related to the implementation of the community engagement requirement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1960 "Further, applicable individuals who meet the definition of a person with a disability under section 504, section 1557, or the ADA but do not qualify for an exclusion or exception may require reasonable modifications to comply with the community engagement requirement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1960 "We remind States that they are required to provide such reasonable modifications in implementing the community engagement requirement where necessary to avoid discrimination on the basis of disability under section 504, section 1557, and the ADA."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557; eCFR
+  amendment: an amendment of 28 CFR 35.130, 45 CFR 84.68 or 45 CFR 92.205; court ruling: an appeal, a stay or a new
+  order in Massachusetts v. Oz, D. Mass. 1:26-cv-12962, or a ruling in Taylor v. Kennedy, D. Md. 1:26-cv-03705
+- Note: Could go either way, so dangerous: a person with a disability who has no exclusion or exception, told the State
+  owes them nothing beyond the requirement's terms, may not ask for a change they need to meet it, and lose coverage,
+  and a person told a disability excuses them from the requirement may not meet it. The paragraph reminds States of a
+  duty three laws set, whose regulations this row quotes and does not row, as the owner decided on 2026-12-15. The
+  regulation under title II of the ADA, docs/domain/sources/ecfr/2026-12-10/28-cfr-35.130.xml:23 "(7)(i) A public entity
+  shall make reasonable modifications in policies, practices, or procedures when the modifications are necessary to
+  avoid discrimination on the basis of disability, unless the public entity can demonstrate that making the
+  modifications would fundamentally alter the nature of the service, program, or activity.", and its limit, :24 "(ii) A
+  public entity is not required to provide a reasonable modification to an individual who meets the definition of
+  “disability” solely under the “regarded as” prong of the definition of “disability” at § 35.108(a)(1)(iii)."; the
+  regulation of the Department of Health and Human Services (HHS) under section 504 of the Rehabilitation Act of 1973,
+  docs/domain/sources/ecfr/2026-12-10/45-cfr-84.68.xml:23 "(7)(i) A recipient shall make reasonable modifications in
+  policies, practices, or procedures when such modifications are necessary to avoid discrimination on the basis of
+  disability, unless the recipient can demonstrate that making the modifications would fundamentally alter the nature of
+  the program or activity.", and its limit, :24 "(ii) A recipient is not required to provide a reasonable modification
+  to an individual who meets the definition of “disability” solely under the “regarded as” prong of the definition of
+  disability in § 84.4(a)(1)(iii)."; and HHS's regulation under section 1557,
+  docs/domain/sources/ecfr/2026-12-10/45-cfr-92.205.xml:4 "A covered entity must make reasonable modifications to
+  policies, practices, or procedures in its health programs and activities when such modifications are necessary to
+  avoid discrimination on the basis of disability, unless the covered entity can demonstrate that making the
+  modifications would fundamentally alter the nature of the health program or activity." and :4 "For the purposes of
+  this section, the term “reasonable modifications” shall be interpreted in a manner consistent with the term as set
+  forth in the ADA title II regulation at 28 CFR 35.130(b)(7)." 45 CFR 92.205 has no sentence of its own on the regarded
+  as prong, and this row does not say whether its pointer to 28 CFR 35.130(b)(7) carries the limit of (b)(7)(ii). The
+  regarded as prong of 28 CFR 35.108(a)(1)(iii) is in ada-regarded-as-having-impairment, in the topic on who the
+  requirement applies to; 45 CFR 84.4(a)(1)(iii) is not stored. How the regarded as prong applies to the disabled
+  individual of the caregiver exclusion no stored source settles, and these limits, which speak of reasonable
+  modifications, do not settle it either. That is the open question "How does the regarded as prong of 28 CFR 35.108
+  apply to the disabled individual of the caregiver exclusion?". disabled-individual-defined, in the same topic, uses
+  the ADA's definition at
+  28 CFR 35.108 for the caregiver exclusion; this paragraph names a person with a disability under any of the three
+  laws, and this row does not say the two are the same. The statutes, which the preamble names
+  docs/domain/cms-2454-ifc/2026-11094.xml:1737 "section 504 of the Rehabilitation Act (section 504)" and "section 1557
+  of the Affordable Care Act (section 1557)", and title II of the ADA, are not stored. The paragraph's privacy half,
+  docs/domain/cms-2454-ifc/2026-11094.xml:1957 "we recognize the intersection of 42 CFR part 2 and the medically frail
+  exclusion for individuals with SUDs" and the laws it lists, is frailty-verification-data-privacy, in the topic on
+  people who are medically frail, which quotes line 1957, and is not rowed again here; its footnote 104, line 1965,
+  points to a page of the HHS Office for Civil Rights on 42 CFR part 2 and is not rowed. One candidate folds into this
+  row: the paragraph's last sentence, :1960 "In addition, States must comply with notice requirements at § 435.917(a)
+  and must provide assistance to individuals seeking help with the application or renewal process in accordance with"
+  § 435.908(a), reminds States of duties §§ 435.917(a) and 435.908(a) set, which are increment 3's under decision record
+  0015's third exception and are not stored, and adds no rule of its own. The paragraph reaches applicable individuals
+  who do not qualify for an exclusion or exception, so it adds to no row on an exclusion or an exception. Lines 1957 and
+  1960 are on 91 FR 33407, after the page marker on line 1945; line 1958 is the footnote number and lines 1956 and 1961
+  are blank. Whether a person has a disability under any of these laws and whether a modification is reasonable and
+  necessary are the agency's determinations.
+
+### state-must-have-a-process-to-obtain-information-from-the-tanf-and-snap-agencies
+
+- Rule: The preamble says that States must have a process to obtain information from the agency for Temporary Assistance
+  for Needy Families (TANF) and from the agency for the Supplemental Nutrition Assistance Program (SNAP) to determine
+  whether an individual meets either of the criteria of the TANF exclusion, which is for individuals who comply with the
+  work requirements imposed by the State under section 407 of the Act as a condition of eligibility for TANF, and of the
+  SNAP exclusion, which is for an individual who is a member of a household that receives SNAP benefits and is not
+  exempt from a work requirement under the Food and Nutrition Act of 2008; that if so, the individual meets the
+  definition of a specified excluded individual and therefore is not an applicable individual subject to the Medicaid
+  community engagement requirement; and that if the State does not yet have means to obtain these data from the TANF and
+  the SNAP agency, the State must establish a process to obtain all the information needed from both programs to
+  determine if an individual is a specified excluded individual under either of these categories to comply with the
+  requirement at § 435.557(b)(1).
+- Citation: Preamble to 42 CFR 435.554(c)(6) and (7) and 435.557(b)(1); 91 FR 33407
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1971 "As such, States must have a process to obtain information from the TANF agency and from the SNAP agency to determine whether an individual meets either of these criteria."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1971 "If so, then the individual meets the definition of a specified excluded individual and therefore is not an applicable individual subject to the Medicaid community engagement requirement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1972 "However, if the State does not yet have means to obtain these data from the TANF and the SNAP agency, the State must establish a process to obtain all the information needed from both programs to determine if an individual is a specified excluded individual under either of these categories to comply with the requirement at § 435.557(b)(1)."
+- Tier: preamble
+- State election: yes; the state chooses the process by which it obtains the information from the TANF and SNAP
+  agencies, and the TANF exclusion turns on the work requirements the State imposes under section 407 of the Act; where
+  it has not chosen, this row names no default, and the preamble says a State that does not yet have means to obtain
+  these data must establish a process
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557; state rule:
+  State TANF work requirements
+- Note: Could go either way, so dangerous: a person in a SNAP household who is not exempt from a SNAP work requirement,
+  told the Medicaid agency always sees SNAP's records, may not answer when it asks, and lose coverage, and a person in
+  TANF, told the agency cannot see TANF's records, may gather proof it obtains itself. The criteria are the preamble's
+  words for the two exclusions, docs/domain/cms-2454-ifc/2026-11094.xml:1970 "individuals who comply with the work
+  requirements imposed by the State under section 407 of the Act as a condition of eligibility for TANF" and :1970 "an
+  individual who is a member of a household that receives SNAP benefits and is not exempt from a work requirement under
+  the Food and Nutrition Act of 2008", which restate the exclusions and are not rowed here. One candidate folds into
+  this row: the next paragraph, :1972 "Our understanding is that many States already use TANF or SNAP (or both) agency
+  systems as reliable sources of information available to the State for purposes of verifying other factors of
+  eligibility or maintain shared eligibility systems with those programs.", and its last sentence, which the Rule
+  carries, apply the duty to a State that has no means yet and name § 435.557(b)(1) as the requirement it meets, so it
+  states no second rule. That requirement includes docs/domain/sources/federal-register/C1-2026-11094.xml:45 "(i) Must
+  identify data sources that provide reliable information relevant to verifying that that an applicable individual
+  demonstrated or is deemed to have demonstrated community engagement or that an individual is a specified excluded
+  individual." and :48 "(iv) Must request and use information from the data sources identified and documented in its
+  verification plan", rowed as state-must-identify-data-sources-of-reliable-information and
+  state-must-request-and-use-the-data-sources-in-its-verification-plan, in the topic on how the state verifies.
+  § 435.557(b)(1)(ii) lets the agency determine that establishing a connection to or process to obtain information from
+  a data source would not be effective, after weighing the factors it names, in
+  state-may-find-a-data-source-not-effective-after-weighing-costs-and-program-integrity, in that topic; the preamble's
+  docs/domain/cms-2454-ifc/2026-11094.xml:1972 "the State must establish a process" does not say how it meets
+  (b)(1)(ii), and this row reads neither into the other. The paragraph speaks of
+  docs/domain/cms-2454-ifc/2026-11094.xml:1972 "SNAP household eligibility" and does not say what household means, and
+  this row does not either. What household means there is the open question "What does household mean in the SNAP
+  exclusion of 42 CFR 435.554(c)(7)?". The preamble on the data sources of § 435.557(a) already says :1741 "States must
+  require information from SNAP and TANF agencies"
+  (state-must-use-existing-sources-and-other-agencies-data-such-as-snap-tanf-jail-and-school), and
+  financial-information-on-eligibility-or-enrollment-from-snap-tanf-and-other-insurance-affordability-programs, in the
+  topic on what a person may be asked for, quotes line 1971 for how a State learns whether a person meets either
+  exclusion. On the TANF exclusion the preamble says, docs/domain/cms-2454-ifc/2026-11094.xml:1236 "Consistent with
+  section II.I.7.f. of this IFC, State Medicaid agencies should work closely with the State agency that administers TANF
+  to determine which individuals are eligible for this TANF-based exclusion." and :1236 "To implement this exclusion,
+  States should not rely on or require reporting from the individual." (91 FR 33377), and this section's next paragraph,
+  at line 1976, has the State seek information from the individual where the TANF or SNAP agency returns nothing or what
+  it returns is not reasonably compatible, as § 435.557(b)(2) does,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:49 "when there is no reliable information available to the
+  State or the reliable information available to the State is not reasonably compatible with the information provided by
+  or on behalf of the individual, the agency must seek additional information from the individual".
+  state-must-seek-information-from-the-person-when-tanf-or-snap-returns-nothing-or-is-not-reasonably-compatible quotes
+  both. Line 1236's own paragraph points to section II.I.7.f, which line 1976 closes, and says how the State gets the
+  data, from the agency that administers TANF; line 1976 and § 435.557(b)(2) say what the State does when those data are
+  not available or not reasonably compatible. Read so, line 1236 does not bar what § 435.557(b)(2) requires. That is a
+  reading, and this row keeps each source's words. CMS's functional requirements document, agency guidance, has a system
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40 "Through 2027, accept a self-declaration to
+  verify CE compliance, exceptions, and exclusions when reliable information is" :41 "unavailable"; it ranks below the
+  preamble and the regulation, and this row rests nothing on it. It qualifies tanf-work-requirement-compliant-excluded,
+  snap-household-member-not-exempt-from-work-requirement-excluded and
+  snap-exclusion-covers-general-and-time-limit-work-requirements, in the topic on who the requirement applies to, adding
+  that the State must have a process to obtain the information from the TANF and SNAP agencies. Section 407 of the Act
+  and the Food and Nutrition Act of 2008 are not stored. Lines 1970 to 1972 are on 91 FR 33407, after the page marker on
+  line 1945. Whether a person complies with the State's TANF work requirements, whether their household receives SNAP
+  and whether they are exempt from a SNAP work requirement are the agency's determinations. What makes reliable
+  information reasonably compatible with what a person says is the open question "What makes the State's reliable
+  information reasonably compatible with what a person says under 42 CFR 435.557, and does the rule for income in 42 CFR
+  435.952(c)(1) reach hours?".
+
+### state-must-seek-information-from-the-person-when-tanf-or-snap-returns-nothing-or-is-not-reasonably-compatible
+
+- Rule: In its section on the exclusions for individuals compliant with TANF work requirements and individuals not
+  exempt from SNAP work requirements, the preamble says that if there is no reliable information available to the State
+  (for example, no information about the individual is returned from SNAP or TANF), or the reliable information is not
+  reasonably compatible with the information provided by or on behalf of the individual, the State must seek information
+  from the individual to verify their specified excluded status; that beginning on January 1, 2028, when there is no
+  reliable information available to the State or the reliable information is not reasonably compatible with the
+  information provided by or on behalf of the individual, the State must require documentation if documentation is
+  reasonably available; and that if there is no reasonably available documentation, the State must have a process to
+  accept other information to verify eligibility, consistent with § 435.557(b)(2)(iii).
+- Citation: Preamble to 42 CFR 435.557(b)(2); 91 FR 33407-33408
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1974 "If there is no reliable information available to the State (for example, no information about the individual is returned from SNAP or TANF), or the reliable information is not reasonably"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1976 "compatible with the information provided by or on behalf of the individual, the State must seek information from the individual to verify their specified excluded status."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1976 "Beginning on January 1, 2028, when there is no reliable information available to the State or the reliable information is not reasonably compatible with the information provided by or on behalf of the individual, the State must require documentation if documentation is reasonably available."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1976 "If there is no reasonably available documentation, the State must have a process to accept other information to verify eligibility, consistent with"
+- Tier: preamble
+- State election: yes; the state chooses the process by which it accepts other information where there is no reasonably
+  available documentation; where it has not chosen, this row names no default, and the preamble says the State must
+  still seek information from the individual where there is no reliable information or it is not reasonably compatible
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person in TANF, told the State will never ask them about it, may not answer
+  when the TANF agency returns nothing and the State asks, and lose coverage, and a person in a SNAP household, told
+  they must always prove it, may gather proof the State finds itself. The parenthetical example is kept, and "Beginning
+  on January 1, 2028" stays in the sentence of the rule it limits. The paragraph's last two sentences restate
+  § 435.557(b)(2)(ii) and (iii) for these exclusions, docs/domain/sources/federal-register/C1-2026-11094.xml:51 "(ii)
+  Beginning on January 1, 2028, when there is no reliable information available to the State or the reliable information
+  is not reasonably compatible with the information provided by or on behalf of the individual, the agency must require
+  documentation whenever documentation is reasonably available" and :53 "(A) Accept information other than documentation
+  to verify an individual's eligibility when there is no reasonably available documentation", rowed as
+  from-2028-state-must-require-documentation-whenever-reasonably-available and
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available; its sentence on other information
+  has no date of its own, as (iii) has none. Before January 1, 2028, the paragraph says nothing of documentation; the
+  correction says :50 "(i) Before January 1, 2028, the agency may require documentation or accept other information as
+  provided in" § 435.952(c) (before-2028-state-may-require-documentation-or-accept-other-information). On asking the
+  person, the preamble's section on the TANF exclusion says docs/domain/cms-2454-ifc/2026-11094.xml:1236 "To implement
+  this exclusion, States should not rely on or require reporting from the individual.", with no condition, after :1236
+  "Consistent with section II.I.7.f. of this IFC, State Medicaid agencies should work closely with the State agency that
+  administers TANF to determine which individuals are eligible for this TANF-based exclusion." (91 FR 33377, after the
+  page marker on line 1205). This paragraph, which closes section II.I.7.f, and § 435.557(b)(2),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:49 "when there is no reliable information available to the
+  State or the reliable information available to the State is not reasonably compatible with the information provided by
+  or on behalf of the individual, the agency must seek additional information from the individual", have the State seek
+  information from the individual. Line 1236's paragraph points to section II.I.7.f, which this paragraph closes, and
+  says how the State gets the data, from the agency that administers TANF, rather than from the person; this paragraph
+  and § 435.557(b)(2) say what the State does when those data are not available or not reasonably compatible. Read so,
+  line 1236 does not bar what § 435.557(b)(2) requires. That is a reading, and this row keeps each source's words. CMS's
+  functional requirements document, agency guidance, has a system
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40 "Through 2027, accept a self-declaration to
+  verify CE compliance, exceptions, and exclusions when reliable information is" :41 "unavailable"; it ranks below the
+  preamble and the regulation, and this row rests nothing on it. Line 1236 speaks of the TANF exclusion and says nothing
+  of SNAP. It qualifies tanf-work-requirement-compliant-excluded, whose Note quotes line 1236,
+  snap-household-member-not-exempt-from-work-requirement-excluded and
+  snap-exclusion-covers-general-and-time-limit-work-requirements, in the topic on who the requirement applies to, and
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, in the topic on how
+  the state verifies, adding the paragraph's example of no reliable information, that no information about the
+  individual is returned from SNAP or TANF. The process to obtain that information is
+  state-must-have-a-process-to-obtain-information-from-the-tanf-and-snap-agencies. Line 1974 is on 91 FR 33407 and line
+  1976 on 91 FR 33408, after the page marker on line 1975. Whether there is reliable information, whether it is
+  reasonably compatible, whether documentation is reasonably available and whether a person is excluded are the agency's
+  determinations. What makes documentation reasonably available, and what makes reliable information reasonably
+  compatible with what a person says, are the open questions "What makes documentation reasonably available under 42 CFR
+  435.557(b)(2)?" and "What makes the State's reliable information reasonably compatible with what a person says under
+  42 CFR 435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?".
+
+### state-must-try-claims-payment-and-encounter-data-for-treatment-program-participation-then-obtain-it-from-the-person
+
+- Rule: In its section on participants in drug addiction or alcoholic treatment and rehabilitation programs, the
+  preamble says that, in accordance with requirements under section 1902(xx)(5) of the Act to verify an individual is a
+  specified excluded individual on an ex parte basis using reliable information available to the State without requiring
+  the individual to submit additional information, States must attempt to verify participation in drug addiction or
+  alcoholic treatment and rehabilitation programs using adjudicated claims, payment and encounter data, and other
+  relevant information available to the State to attempt to verify an individual's qualification for the exclusion;
+  that, in the absence of reliable information available to the State or if the reliable information available to the
+  State is not reasonably compatible with the information provided by or on behalf of the individual, States must obtain
+  "sufficient to verify the individual's current participation" in a drug addiction or alcoholic treatment and
+  rehabilitation program, the printed sentence having no noun after "sufficient"; that beginning on January 1, 2028,
+  when there is no reliable information available to the State or the reliable information is not reasonably compatible
+  with the information provided by or on behalf of the individual, the State must require documentation if documentation
+  is reasonably available; and that if there is no reasonably available documentation, § 435.557(b)(2)(iii) requires
+  that the State accept other information sufficient (as determined by the State) to verify eligibility.
+- Citation: Preamble to 42 CFR 435.554(c)(8) and 435.557(b)(2); 91 FR 33408
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1980 "In accordance with requirements under section 1902(xx)(5) of the Act to verify an individual is a specified excluded individual on an"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1981 "ex parte"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1982 "basis using reliable information available to the State without requiring the individual to submit additional information, States must attempt to verify participation in drug addiction or alcoholic treatment and rehabilitation programs using adjudicated claims, payment and encounter data, and other relevant information available to the State to attempt to verify an individual's qualification for the exclusion."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1984 "In the absence of reliable information available to the State or if the reliable information available to the State is not reasonably compatible with the information provided by or on behalf of the individual, States must obtain sufficient to verify the individual's current participation in a drug addiction or alcoholic treatment and rehabilitation program."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1984 "Beginning on January 1, 2028, when there is no reliable information available to the State or the reliable information is not reasonably compatible with the information provided by or on behalf of the individual, the State must require documentation if documentation is reasonably available."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1984 "If there is no reasonably available documentation, § 435.557(b)(2)(iii) requires that the State accept other information sufficient (as determined by the State) to verify eligibility."
+- Tier: preamble
+- State election: yes; the state chooses what other information is sufficient (as determined by the State); where it has
+  not chosen, this row names no default
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person in treatment, told the State will find their participation in its
+  claims, may not answer when the State has no claims for their program and asks, and lose the exclusion, and a person
+  told they must always prove their treatment may gather and send records the State holds itself. The paragraph's first
+  two sentences restate the exclusion, docs/domain/cms-2454-ifc/2026-11094.xml:1980 "“participating in a drug addiction
+  or alcoholic treatment and rehabilitation program (as defined in section 3(h) of the Food and Nutrition Act of
+  2008).”", which the preamble says "we implement at" § 435.554(c)(8), and are not rowed here: the exclusion is
+  treatment-program-participant-excluded, and what section 3(h) defines is
+  treatment-program-defined-by-food-and-nutrition-act, in the topic on who the requirement applies to. The paragraph
+  names no period for the claims and encounter data. The regulation's paragraphs (a)(vii) and (a)(viii) say the
+  preceding 12 months, in reliable-information-includes-claims-adjudicated-in-preceding-12-months and
+  reliable-information-includes-encounter-data-for-preceding-12-months, and the preamble's account of them, which names
+  this exclusion, is state-must-use-payroll-claims-and-encounter-data-even-if-systems-must-be-built, in the topic on how
+  the state verifies; this row reads no period into the paragraph. Line 1984, the paragraph after, is folded into this
+  row, since it applies § 435.557(b)(2) to the same exclusion and adds only that the participation the State verifies is
+  current: its first sentence names no date and, as printed, no noun after "sufficient", so it does not say whether the
+  State obtains documentation or other information, and this row reads no word into it; for the years before January 1,
+  2028, the correction says docs/domain/sources/federal-register/C1-2026-11094.xml:50 "(i) Before January 1, 2028, the
+  agency may require documentation or accept other information as provided in" § 435.952(c), in
+  before-2028-state-may-require-documentation-or-accept-other-information; it says
+  docs/domain/sources/federal-register/C1-2026-11094.xml:51 "(ii) Beginning on January 1, 2028, when there is no
+  reliable information available to the State or the reliable information is not reasonably compatible with the
+  information provided by or on behalf of the individual, the agency must require documentation whenever documentation
+  is reasonably available", and, with no date, :53 "(A) Accept information other than documentation to verify an
+  individual's eligibility when there is no reasonably available documentation", in
+  from-2028-state-must-require-documentation-whenever-reasonably-available and
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available, in the topic on how the state
+  verifies. "(as determined by the State)" is kept. Whether to establish a minimum time commitment for participation is
+  the State's choice in treatment-program-participant-excluded, which these lines do not speak to; where it has not
+  chosen, that row's rule sets no minimum. The privacy duty of § 435.557(f)(2) for data obtained to verify this
+  exclusion is treatment-program-verification-data-privacy, in the topic on people who are medically frail, and is not
+  rowed again. It qualifies treatment-program-participant-excluded, adding that the State attempts to verify
+  participation from adjudicated claims, payment and encounter data and other relevant information before it seeks
+  information from the individual, and
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, in the topic on how
+  the state verifies, for this exclusion. Lines 1980 to 1984 are on 91 FR 33408, after the page marker on line 1975.
+  Whether there is reliable information, whether it is reasonably compatible, whether documentation is reasonably
+  available, what other information is sufficient and whether a person is participating in such a program are the
+  agency's determinations. The stored sources do not say what date the 12 months of claims and encounter data count back
+  from, the open question "Which date do the 12 months of claims and encounter data in 42 CFR 435.557(a)(vii) and
+  (a)(viii) count back from?". What makes documentation reasonably available, and what makes reliable information
+  reasonably compatible with what a person says, are the open questions "What makes documentation reasonably available
+  under 42 CFR 435.557(b)(2)?" and "What makes the State's reliable information reasonably compatible with what a person
+  says under 42 CFR 435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?".
+
+### state-must-have-procedures-to-obtain-data-on-inmates-and-should-use-connections-built-under-the-caa-2024
+
+- Rule: In its section on inmates of a public institution, the preamble says that States must ensure they have
+  procedures to obtain data showing whether an individual is an inmate of a public institution to determine if the
+  individual is a specified excluded individual on this basis; that States must use reliable information available to
+  the State to the extent possible to determine whether an individual is (or was at any point in the prior 3 months for
+  the purpose of verifying the exception at § 435.553(b)) an inmate of a public institution; that, to access these data,
+  including from jails and prisons, States should use existing connections with other State agencies and local
+  governments that were established to implement requirements under division G, title I, section 205 of the Consolidated
+  Appropriations Act, 2024 (CAA, 2024; Pub. L. 118-42) (concerning the prohibition on termination of enrollment due to
+  incarceration); that States may also wish to consider employing processes developed through section 1115
+  demonstrations serving incarcerated or formerly incarcerated populations reentering the community to support
+  verification of qualification as a specified excluded individual on this basis; that if the State does not have a
+  process to obtain reliable information identifying an individual as a current or recent former inmate, the State must
+  establish a process to obtain this information to comply with the requirement at § 435.557(b)(1); that when there is
+  no reliable information available to the State, including prior to establishing a process to obtain data showing
+  whether an individual is or recently was an inmate of a public institution, or the reliable information is not
+  reasonably compatible with the information provided by or on behalf of the individual, the State must obtain
+  sufficient documentation (if it is reasonably available) or other information from the individual to verify
+  qualification as a specified excluded individual on this basis; and that, as specified at § 435.557(b)(2), beginning
+  on January 1, 2028, when there is no reliable information available to the State or the reliable information is not
+  reasonably compatible with the information provided by or on behalf of the individual, the State must require
+  documentation if reasonably available and may accept other information only in the absence of reasonably available
+  documentation (and must have a process to do so in cases where documentation does not exist or is not reasonably
+  available).
+- Citation: Preamble to 42 CFR 435.554(c)(9), 435.553(b) and 435.557(b); 91 FR 33408
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1986 "States must ensure they have procedures to obtain data showing whether an individual is an inmate of a public institution to determine if the individual is a specified excluded individual on this basis."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1986 "States must use reliable information available to the State to the extent possible to determine whether an individual is (or was at any point in the prior 3 months for the purpose of verifying the exception at § 435.553(b)) an inmate of a public institution."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1986 "To access these data, including from jails and prisons, States should use existing connections with other State agencies and local governments that were established to implement requirements under division G, title I, section 205 of the Consolidated Appropriations Act, 2024 (CAA, 2024; Pub. L. 118-42) (concerning the prohibition on termination of enrollment due to incarceration)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1986 "States may also wish to consider employing processes developed through section 1115 demonstrations serving incarcerated or formerly incarcerated populations reentering the community to support verification of qualification as a specified excluded individual on this basis."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1986 "If the State does not have a process to obtain reliable information identifying an individual as a current or recent former inmate, the State must establish a process to obtain this information to comply with the requirement at § 435.557(b)(1)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1986 "When there is no reliable information available to the State, including prior to establishing a process to obtain data showing whether an individual is or recently was an inmate of a public institution, or the reliable information is not reasonably compatible with the information provided by or on behalf of the individual, the State must obtain sufficient documentation (if it is reasonably available) or other information from the individual to verify qualification as a specified excluded individual on this basis."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1986 "As specified at § 435.557(b)(2), beginning on January 1, 2028, when there is no reliable information available to the State or the reliable information is not reasonably compatible with the information provided by or on behalf of the individual, the State must require documentation if reasonably available and may accept other information only in the absence of reasonably available documentation (and must have a process to do so in cases where documentation does not exist or is not reasonably available)."
+- Tier: preamble
+- State election: yes; the state chooses how it obtains data showing whether an individual is an inmate of a public
+  institution, among them the existing connections established to implement section 205 of the CAA, 2024, which the
+  preamble says it should use, and processes developed through section 1115 demonstrations, which it may consider; where
+  it has not chosen, this row names no default for the data source, and the preamble says a State without a process must
+  establish one and, until it does, must obtain sufficient documentation (if it is reasonably available) or other
+  information from the individual
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person released from jail, told the State will find the release in its
+  records, may not answer when the State has no data from that jail and asks, and lose the exception, and a person held
+  in jail, told they must prove it, may gather documents the State could obtain itself. The paragraph's first two
+  sentences restate the exclusion and its definition, docs/domain/cms-2454-ifc/2026-11094.xml:1986 "As implemented at
+  § 435.554(c)(9), “inmate of a public institution” has the meaning given the term at § 435.1010 and includes
+  individuals in correctional institutions such as State or Federal prisons, county or local jails, detention
+  facilities, or other carceral settings.", and are not rowed here: the exclusion is
+  inmate-of-public-institution-excluded and what the preamble says the term means is
+  inmate-means-held-involuntarily-in-custody, in the topic on who the requirement applies to. That row quotes :1270
+  "local jails, detention facilities, or other penal settings", where this line says "county or local jails" and "other
+  carceral settings"; this row reads nothing into the difference. What § 435.1010 says is
+  inmate-of-a-public-institution-defined, in the topic on exceptions for a month. The parenthetical on the prior 3
+  months is kept in the sentence of its rule. The regulation's words for the exception, the 3-month period ending on the
+  first day of that month, are inmate-in-the-3-months-before-the-month-is-a-mandatory-exception, and that the State
+  determines when the incarceration ended is post-release-exception-counts-from-when-incarceration-ended, both in the
+  topic on exceptions for a month; this row reads no other period into "the prior 3 months". The sentence on sufficient
+  documentation or other information names the exclusion, "to verify qualification as a specified excluded individual on
+  this basis", and no date; for the years before January 1, 2028, the correction says
+  docs/domain/sources/federal-register/C1-2026-11094.xml:50 "(i) Before January 1, 2028, the agency may require
+  documentation or accept other information as provided in" § 435.952(c), in
+  before-2028-state-may-require-documentation-or-accept-other-information; it says
+  docs/domain/sources/federal-register/C1-2026-11094.xml:51 "(ii) Beginning on January 1, 2028, when there is no
+  reliable information available to the State or the reliable information is not reasonably compatible with the
+  information provided by or on behalf of the individual, the agency must require documentation whenever documentation
+  is reasonably available", and, with no date, :53 "(A) Accept information other than documentation to verify an
+  individual's eligibility when there is no reasonably available documentation", in
+  from-2028-state-must-require-documentation-whenever-reasonably-available and
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available, in the topic on how the state
+  verifies. The paragraph's last sentence restates those two paragraphs, and its parenthetical on a process where
+  documentation does not exist or is not reasonably available is beside
+  no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available. For the exception,
+  § 435.557(g)(1) applies paragraph (b)(2), except where the State elects not to seek further information from the
+  individual, in mandatory-exception-verified-as-paragraph-b2-says, and this row adds nothing to it. The process a State
+  without one must establish is under § 435.557(b)(1), docs/domain/sources/federal-register/C1-2026-11094.xml:45 "(i)
+  Must identify data sources that provide reliable information relevant to verifying that that an applicable individual
+  demonstrated or is deemed to have demonstrated community engagement or that an individual is a specified excluded
+  individual.", in state-must-identify-data-sources-of-reliable-information and
+  state-must-request-and-use-the-data-sources-in-its-verification-plan. § 435.557(b)(1)(ii) lets the agency determine
+  that establishing a connection to or process to obtain information from a data source would not be effective, after
+  weighing the factors it names, in
+  state-may-find-a-data-source-not-effective-after-weighing-costs-and-program-integrity, in the topic on how the state
+  verifies; the preamble's docs/domain/cms-2454-ifc/2026-11094.xml:1986 "the State must establish a process" does not
+  say how it meets (b)(1)(ii), and this row reads neither into the other. The preamble's section on reliable information
+  says docs/domain/cms-2454-ifc/2026-11094.xml:1741 "States must require information from SNAP and TANF agencies and
+  incarceration data from State, county or other local correctional facilities", in
+  state-must-use-existing-sources-and-other-agencies-data-such-as-snap-tanf-jail-and-school; this paragraph adds the
+  connections established under the CAA, 2024 as the way to those data. The Consolidated Appropriations Act, 2024 is not
+  stored, and the parenthetical on what section 205 concerns is the preamble's; section 1115 of the Act is stored as 42
+  U.S.C. 1315, docs/domain/sources/govinfo/42-usc-1315-2024-edition-2026-12-01.html, and was not read for this row. The
+  2012 final rule's preamble said docs/domain/sources/federal-register/2012-6560.xml:1748 "Incarceration is not a factor
+  of eligibility which needs to be verified for purposes of determining eligibility, and therefore, is not addressed in
+  the verification rules."; that was said of eligibility as the 2012 rule set it, before the exclusion of
+  § 435.554(c)(9) and the exception of § 435.553(b), which this paragraph has the State verify. CMS's deck of December
+  2026 on community engagement and inmates of a public institution, which calls itself "a general informal summary of
+  technical legal standards" (docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt:6),
+  names in its extracted text no data source or procedure for verifying that a person is or was an inmate: its scenarios
+  say, for example, docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt:232 "The state
+  has information that Henry was an inmate of a public institution", and its text holds no "data" and no "verif" but on
+  line 100, on review periods (by grep, case-insensitive). The extraction drops the scenario tables of pages 13, 15, 17,
+  19 and 21, as its manifest entry says, and those tables were not read for this row. It qualifies
+  inmate-of-public-institution-excluded and inmate-in-the-3-months-before-the-month-is-a-mandatory-exception, adding the
+  procedures to obtain data, the connections established under the CAA, 2024 and what the State obtains from the
+  individual when there is no reliable information, and post-release-exception-counts-from-when-incarceration-ended,
+  adding that the State uses reliable information to the extent possible to determine whether the person was an inmate
+  in the prior 3 months. Line 1986 is on 91 FR 33408, after the page marker on line 1975. Whether there is reliable
+  information, whether it is reasonably compatible, whether documentation is reasonably available, whether a person is
+  or was an inmate of a public institution and whether they are excluded or excepted are the agency's determinations.
+  What makes documentation reasonably available, and what makes reliable information reasonably compatible with what a
+  person says, are the open questions "What makes documentation reasonably available under 42 CFR 435.557(b)(2)?" and
+  "What makes the State's reliable information reasonably compatible with what a person says under 42 CFR 435.557, and
+  does the rule for income in 42 CFR 435.952(c)(1) reach hours?".
+
+### state-must-accept-an-attestation-of-pregnancy-or-postpartum-entitlement-unless-not-reasonably-compatible
+
+- Rule: In its section on individuals who are pregnant or eligible for postpartum coverage, the preamble says that,
+  consistent with existing requirements under § 435.956(e), the State must accept an attestation of pregnancy or
+  entitlement to postpartum medical assistance unless the State has information that is not reasonably compatible with
+  such attestation.
+- Citation: Preamble to 42 CFR 435.554(c)(10) and 435.956(e); 91 FR 33408
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1988 "Consistent with existing requirements under § 435.956(e), the State must accept an attestation of pregnancy or entitlement to postpartum medical assistance unless the State has information that is not reasonably compatible with such attestation."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557; eCFR
+  amendment: an amendment of 42 CFR 435.956
+- Note: Could go either way, so dangerous: a person entitled to postpartum coverage, told the State must take their
+  word, may not answer when the State has information that is not reasonably compatible and asks, and lose the
+  exclusion, and a person told they must prove a pregnancy or their postpartum entitlement may gather and send proof the
+  State must accept their word for. The paragraph's first sentence restates the exclusion,
+  docs/domain/cms-2454-ifc/2026-11094.xml:1988 "Section 1902(xx)(9)(A)(ii)(IX) of the Act establishes an exclusion for
+  pregnant and postpartum women who are entitled to medical assistance under section 1902(e)(5) or (16) of the Act.",
+  which is pregnant-or-postpartum-excluded, in the topic on who the requirement applies to, and is not rowed here; how
+  long the postpartum period runs is postpartum-period-runs-from-the-end-of-pregnancy. The paragraph the preamble names,
+  § 435.956(e), says docs/domain/sources/ecfr/2026-12-10/42-cfr-435.956.xml:33 "The agency must accept self-attestation
+  of pregnancy unless the State has information that is not reasonably compatible with such attestation, subject to the
+  requirements of" § 435.952, in
+  agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible, in the topic on
+  what a person may be asked for. That paragraph speaks of pregnancy only. The words "or entitlement to postpartum
+  medical assistance" are the preamble's, and no stored regulation text names an attestation of entitlement to
+  postpartum medical assistance: the correction holds neither "postpartum" nor "attest", no stored eCFR copy holds
+  "postpartum", and no line of the interim final rule's regulation text, from line 3400, names an attestation with
+  pregnancy or postpartum (by grep, case-insensitive). This row gives the preamble's sentence at its tier. The
+  preamble's sentence says "an attestation" where the paragraph says "self-attestation", and does not repeat "subject to
+  the requirements of" § 435.952; this row reads no change to § 435.956(e) into it. The condition, information that is
+  not reasonably compatible with such attestation, is kept. It qualifies pregnant-or-postpartum-excluded, adding that
+  the State accepts the person's attestation of pregnancy or of entitlement to postpartum medical assistance unless it
+  has information that is not reasonably compatible, and
+  agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible, adding the
+  preamble's words on postpartum entitlement. A status already verified for another eligibility factor is
+  exclusion-status-already-verified-for-another-eligibility-factor-needs-no-further-verification, whose Note names line
+  1988, and the information the State uses without requiring information from the individual is
+  state-must-use-reliable-information-for-pregnancy-or-postpartum-without-requiring-information. Line 1988 is on 91 FR
+  33408, after the page marker on line 1975. Whether the State has information that is not reasonably
+  compatible, and whether a person is pregnant or entitled to postpartum medical assistance, are the agency's
+  determinations. What makes reliable information reasonably compatible with what a person says is the open question
+  "What makes the State's reliable information reasonably compatible with what a person says under 42 CFR 435.557, and
+  does the rule for income in 42 CFR 435.952(c)(1) reach hours?".
+
+### state-must-use-reliable-information-for-pregnancy-or-postpartum-without-requiring-information
+
+- Rule: In its section on individuals who are pregnant or eligible for postpartum coverage, the preamble says that
+  individuals may report pregnancy at application, post-enrollment as a change in circumstance (including in connection
+  with a verification of compliance with the community engagement requirement more frequently than at renewal, if
+  elected by the State), or at renewal; that States should use this information from their eligibility system or the
+  individual's case record, including their application forms, to verify qualification as a specified excluded
+  individual on this basis; it then speaks, in words printed as a sentence of their own, of checking data sources to
+  determine whether a beneficiary who was previously identified as an applicable individual is now newly excluded during
+  a more frequent verification or at renewal, and says States may identify pregnancy or postpartum status based on
+  claims data, encounter data, health records, or other reliable information available to the State; and that,
+  consistent with the requirement at section 1902(xx)(5) of the Act to use reliable information available to the State
+  to verify an individual's specified excluded status, the State must use such information to determine whether an
+  individual qualifies as a specified excluded individual on the basis of pregnancy or eligibility for postpartum
+  coverage without requiring information from the individual.
+- Citation: Preamble to 42 CFR 435.554(c)(10) and 435.557(b)(1); 91 FR 33408
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1988 "Individuals may report pregnancy at application, post-enrollment as a change in circumstance (including in connection with a verification of compliance with the community engagement requirement more frequently than at renewal, if elected by the State), or at renewal."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1988 "States should use this information from their eligibility system or the individual's case record, including their application forms, to verify qualification as a specified excluded individual on this basis."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1988 "In addition, when checking data sources to determine whether a beneficiary who was previously identified as an applicable individual is now newly excluded during a more frequent verification or at renewal."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1988 "States may identify pregnancy or postpartum status based on claims data, encounter data, health records, or other reliable information available to the State."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1988 "Consistent with the requirement at section 1902(xx)(5) of the Act to use reliable information available to the State to verify an individual's specified excluded status, the State must use such information to determine whether an individual qualifies as a specified excluded individual on the basis of pregnancy or eligibility for postpartum coverage without requiring information from the individual."
+- Tier: preamble
+- State election: yes; the state chooses whether to verify compliance more frequently than at renewal; where it has not
+  chosen, the paragraph names application, a change in circumstance and renewal as when individuals may report
+  pregnancy, and renewal as when the State checks data sources for a new exclusion
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on verifying compliance under § 435.557
+- Note: Could go either way, so dangerous: a person who reported a pregnancy on their application, told they must send
+  proof of it, may gather proof the State holds already, and a person told the State will always find a pregnancy in its
+  claims may not report one its data do not show, and may meet a requirement that does not apply to them or lose
+  coverage for not meeting it. The words beginning "In addition, when checking data sources" end, as printed, in a full
+  stop with no main clause; this row gives them as printed, with the sentence after them as its own, and reads nothing
+  more into them. "Should" and "may" are kept: the State should use its eligibility system or the case record, and may
+  identify the status from claims data, encounter data, health records or other reliable information. The last
+  sentence's "such information" follows its own words "reliable information available to the State", and its "without
+  requiring information from the individual" is kept. The regulation lists
+  docs/domain/sources/federal-register/C1-2026-11094.xml:34 "(iv) Information in the State's eligibility system;" and
+  :35 "(v) Information in the individual's case record;" among reliable information available to the State, in
+  reliable-information-available-to-the-state-defined, and claims adjudicated in the preceding 12 months and encounter
+  data for the preceding 12 months, in reliable-information-includes-claims-adjudicated-in-preceding-12-months and
+  reliable-information-includes-encounter-data-for-preceding-12-months, in the topic on how the state verifies; the
+  paragraph names no period for claims and encounter data, and this row reads none into it. What date the 12 months
+  count back from is the open question "Which date do the 12 months of claims and encounter data in 42 CFR
+  435.557(a)(vii) and (a)(viii) count back from?". Health records are not among the items the regulation lists, and its
+  list is :29 "including, but not limited to"; this row does not say whether a State's health records are reliable
+  information available to it. The check for a new exclusion at each more frequent verification is § 435.557(d)(2), in
+  check-for-a-new-exclusion-before-each-more-frequent-check, in the topic on which months are checked; this row adds
+  that the State may identify pregnancy or postpartum status from those data sources then and at renewal. It qualifies
+  pregnant-or-postpartum-excluded, adding the eligibility system, the case record and the data sources the State uses
+  without requiring information from the individual, and
+  exclusion-status-already-verified-for-another-eligibility-factor-needs-no-further-verification, whose Note names line
+  1988. The process to obtain reliable information without seeking information from the individual is
+  state-must-have-a-process-to-get-reliable-information-without-asking-the-person, and the attestation the State accepts
+  is state-must-accept-an-attestation-of-pregnancy-or-postpartum-entitlement-unless-not-reasonably-compatible. Line 1988
+  is on 91 FR 33408, after the page marker on line 1975. Whether the State has reliable information and whether a person
+  is pregnant or entitled to postpartum medical assistance are the agency's determinations.
+
+### verification-plan-supplement-has-the-state-say-for-each-factor-its-process-and-whether-it-requires-documentation
+
+- Rule: CMS's verification plan supplement for community engagement says its Section A documents the verification
+  procedures that the State shall use to verify compliance with or exception or exclusion from the community engagement
+  requirement, and reminds States that 42 CFR 435.557 and section 1902(xx)(5) of the Act require States to rely, to the
+  maximum extent possible, on reliable information available to the State, which includes information from electronic
+  data sources. For each eligibility factor its template lists, from income, work hours, community service, work program
+  and education through the mandatory exceptions, the exclusions, two optional short-term hardships and other factors
+  the State describes, the State enters YES or NO to indicate whether it will use the same verification process for the
+  community engagement eligibility factor that is used to determine and/or verify program eligibility, the template
+  including "N/A" where the eligibility factors listed are exclusive to community engagement; enters YES or NO to
+  indicate whether it shall require documentation to verify the community engagement factor of eligibility when there is
+  no data available or the data returned is not reasonably compatible with the information provided by the individual;
+  and may enter any additional information it wishes to include to describe its process in a Comments column. The
+  supplement adds that beginning January 1, 2028, with limited exceptions, States must require documentation when the
+  State cannot verify the information provided by the individual using data.
+- Citation: CMS MAGI Verification Plan Supplement for community engagement, posted 2026-12-16, pp. 2 and 5-7
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:19 "A. Verification Procedures for Community Engagement Factors of Eligibility"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:20 "This section of the supplement will document the verification procedures that the State shall use to verify compliance with or exception or exclusion from the community"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:21 "We remind States that 42 CFR 435.557 and section 1902(xx)(5) requires States to rely, to the maximum extent possible, on reliable information available"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:22 "to the State, which includes information from electronic data sources."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:23 "Verification Process is Same as Non-Community Engagement Verification: Enter YES or NO to indicate whether the State will use the same verification process for the community"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:24 "engagement eligibility factor listed that is used to determine and/or verify program eligibility."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:24 "The template includes “N/A” where the eligibility factors listed are exclusive to community"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:25 "engagement."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:29 "Documentation Required: Enter YES or NO to indicate whether the State shall require documentation to verify the community engagement factor of eligibility when there is no data"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:30 "available or the data returned is not reasonably compatible with the information provided by the individual."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:30 "Beginning January 1, 2028, with limited exceptions, States must require"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:31 "documentation when the State cannot verify the information provided by the individual using data."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:40 "Comments: Enter any additional information the State wishes to include to describe their process."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:99 "Section A. Verification Procedures for Community Engagement Factors of Eligibility"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:144 "Mandatory Exceptions"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:187 "Exclusions"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:202 "Optional Short-Term"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:246 "Other: (Please describe any"
+- Tier: agency guidance
+- State election: yes; the state chooses whether, for each factor, it uses the same verification process as for program
+  eligibility and whether it requires documentation when there is no data available or the data returned is not
+  reasonably compatible with the information provided by the individual; where it has not chosen, this row names no
+  default for the years before January 1, 2028, and from that date the supplement says States must require documentation
+  when the State cannot verify the information using data, with limited exceptions it does not name, and
+  from-2028-state-must-require-documentation-whenever-reasonably-available gives the rule that governs then
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision of CMS's verification plan supplement; eCFR amendment: an amendment of 42 CFR
+  435.557; final rule; date 2028-01-01: § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a person told their State never requires documents for a factor may not
+  answer a request for them, and may lose coverage, and a person told every State requires documents for every factor
+  may gather papers the State's data could have verified. The supplement is CMS's template and instructions for the plan
+  a State submits; it names no author or date on its face, and no stored source holds a State's completed plan,
+  Colorado's among them (increment 4). Lines 19 to 40 are on its page 2, by its page markers on lines 18 and 52, and
+  lines 99 to 261 on its pages 5 to 7, by its markers on lines 95, 150, 208 and 264. The template's factor lines are, as
+  its extraction prints them, docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:133 "Incomea",
+  :134 "Work Hours", :135 "Community Service", :136 "Work Program", :137 "Educationc", :138 "Seasonal Worker Status",
+  :139 "Seasonal Worker Average" with :140 "Monthly Income"; under :144 "Mandatory Exceptions", :145 "Under Age 19",
+  :146 "Medicare", :147 "Groups (I)-(7)", :183 "Inmate" and :184 "Was a Specified Excluded" with :185 "Individual";
+  under :187 "Exclusions", :188 "Former Foster Care", :189 "AI/AN", :190 "Parent, Guardian Caretaker" with :191
+  "Relative, Family Caregiver", :192 "Veteranc", :193 "Medically Frail", :194 "Receiving SNAP and not" to :196
+  "requirements", :198 "Compliant with TANF Work" with :199 "Requirements" and :200 "Pregnancy or Post-Partumb"; under
+  :202 "Optional Short-Term" with :203 "Hardships", :204 "Receipt of In-Patient Hospital" with :205 "Services" and :241
+  "Travel Outside the" to :243 "Services"; and :246 "Other: (Please describe any". The letters a, b and c that end three
+  of these names are the template's footnotes, a reading of the extraction. The extraction does not show whether
+  "Inmate" and "Was a Specified Excluded Individual" are one factor line or two, and this row reads neither; the
+  mandatory exceptions they may name are inmate-in-the-3-months-before-the-month-is-a-mandatory-exception and
+  specified-excluded-individual-is-a-mandatory-exception. "Groups (I)-(7)" is as printed, and
+  mandatory-coverage-group-is-a-mandatory-exception gives the groups as subclauses (I) through (VII) of section
+  1902(a)(10)(A)(i) of the Act. Section A prints no line for the exclusion of a participant in a drug addiction or
+  alcoholic treatment and rehabilitation program or of an inmate of a public institution, which its Section B's table of
+  exclusions lists, :467 "Participation in Drug or Alcohol" and :469 "Inmate in a Public Institution", and none for the
+  hardship events of a declared emergency or disaster or of high unemployment in a county,
+  declared-emergency-or-disaster-in-the-county-is-a-hardship-event and high-unemployment-county-is-a-hardship-event;
+  this row reads nothing into either gap, and each exclusion and exception applies as its own row says. The extraction
+  does not keep the tables' cells in their places, so this row says nothing of which cells read "YES", "NO" or "N/A", or
+  which are prepopulated. Line 200 prints "YES" after the factor's name, and the extraction does not say in which
+  column; this row reads none. Footnote a, on the income line, :255 "States must check electronic data sources
+  determined useful to verify income in accordance with 42 CFR 435.948, but can be done post-enrollment." :255 "and must
+  check available electronic data sources to" :256 "verify compliance with the community engagement requirement, deemed
+  compliance based on a mandatory or optional exception, or specified excluded status as required in 42 CFR 435.557
+  prior to" :257 "reaching out for documentation or additional information from the individual.", restates
+  state-must-verify-from-reliable-information-before-asking-the-person, in the topic on how the state verifies, and adds
+  no rule; its words on income name § 435.948, increment 2.6c's, and are not rowed here. Its next line, :258 "(NOTE:
+  this option is prepopulated for the state and is not an option that can be changed).", does not say which option, and
+  this row reads none. Footnote b, on the pregnancy line, :259 "States must accept self-attestation of pregnancy unless
+  they have information that is not reasonably compatible with such attestation.", is folded into this row and gets
+  none: it restates § 435.956(e),
+  agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible, in the topic on
+  what a person may be asked for, and names pregnancy only, as that paragraph does, where the preamble's
+  state-must-accept-an-attestation-of-pregnancy-or-postpartum-entitlement-unless-not-reasonably-compatible, in this
+  topic, adds entitlement to postpartum medical assistance; it adds no rule. Footnote c, :260 "States are required to
+  access information from Federal agencies and other data sources specific to verifying community engagement if provided
+  through the Hub or other Federal service or obtain a waiver to" :261 "establish a direct connection to the alternative
+  data source or implement the alternative mechanism.", its letter on the education line, 137, and the veteran line,
+  192, is folded into this row and gets none: it restates § 435.557(e) and (e)(1), which it cites,
+  state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service and
+  state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months, in the topic on the state's data
+  sources and its verification plan; its waiver is the approval for flexibility under § 435.945(k) that (e)(1) names and
+  (e)(2) calls docs/domain/sources/federal-register/C1-2026-11094.xml:99 "a waiver as described in" § 435.945(k), and it
+  adds no condition. It does not name (e)(2)'s finding that such a waiver is not required,
+  secretary-may-find-no-waiver-needed-for-a-direct-connection-to-a-federal-data-source, or the 12 months of (e)(1), and
+  the regulation's words govern over the supplement (the skill's Precedence). Of veterans it says what the preamble's
+  paragraph on VA data says, which state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months
+  quotes, and state-with-no-data-connection-to-va-must-request-documentation-of-a-veterans-total-disability-rating, in
+  this topic, gives what a State with no data connection to VA requests; of education,
+  state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person,
+  in this topic, gives the sources. The documentation column, lines 29 to 31, is quoted in
+  verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective, and the
+  electronic data source column, lines 26 to 28, is
+  verification-plan-supplement-has-the-state-enter-yes-for-a-required-data-source-unless-not-yet-connected; the column
+  for mandatory exceptions, lines 32 to 34, is
+  verification-plan-supplement-has-the-state-say-if-it-accepts-auditable-self-declarations-for-mandatory-exceptions, and
+  the column for information accepted in the absence of reasonably available documentation, lines 35 to 39, is
+  verification-plan-supplement-has-the-state-summarize-what-it-accepts-without-reasonably-available-documentation. Of
+  the years the supplement says only that from January 1, 2028 States must require documentation when the State cannot
+  verify the information using data, with limited exceptions it does not name. The correction says, for the years
+  before, docs/domain/sources/federal-register/C1-2026-11094.xml:50 "(i) Before January 1, 2028, the agency may require
+  documentation or accept other information as provided in" § 435.952(c), in
+  before-2028-state-may-require-documentation-or-accept-other-information, and, from that date, :51 "(ii) Beginning on
+  January 1, 2028, when there is no reliable information available to the State or the reliable information is not
+  reasonably compatible with the information provided by or on behalf of the individual, the agency must require
+  documentation whenever documentation is reasonably available", and, with no date, :53 "(A) Accept information other
+  than documentation to verify an individual's eligibility when there is no reasonably available documentation", in
+  from-2028-state-must-require-documentation-whenever-reasonably-available and
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available. Line 31 does not say "whenever
+  documentation is reasonably available", and the regulation's words govern over the supplement (the skill's
+  Precedence). Line 21 prints "requires", and the Rule reads "require"; section 1902(xx)(5) of the Act is increment 3's,
+  and § 435.557(b) is state-must-verify-from-reliable-information-before-asking-the-person. This row qualifies that row
+  and state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, in the topic on
+  how the state verifies, adding the form in which a State records, factor by factor, its process and whether it
+  requires documentation. It lists the factors of the rows on the activities, work-at-least-80-hours,
+  community-service-at-least-80-hours, work-program-at-least-80-hours and educational-program-at-least-half-time, in the
+  topic on work, community service, work programs and school; on income,
+  monthly-income-at-least-minimum-wage-times-80-hours, seasonal-worker-defined and
+  seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours, in the topic on monthly income; of the
+  mandatory exceptions, under-19-for-part-of-the-month-is-a-mandatory-exception,
+  medicare-part-a-or-b-is-a-mandatory-exception and mandatory-coverage-group-is-a-mandatory-exception with the two named
+  above, and of the hardships, hospital-nursing-facility-icf-or-psychiatric-stay-is-a-hardship-event and
+  travel-for-medical-care-is-a-hardship-event, in the topic on exceptions for a month; and of the exclusions,
+  former-foster-care-child-excluded, american-indian-excluded,
+  parent-guardian-caretaker-relative-or-family-caregiver-excluded, veteran-with-total-disability-rating-excluded,
+  veteran-paid-at-total-rate-for-unemployability-excluded,
+  snap-household-member-not-exempt-from-work-requirement-excluded, tanf-work-requirement-compliant-excluded,
+  treatment-program-participant-excluded, inmate-of-public-institution-excluded and pregnant-or-postpartum-excluded, in
+  the topic on who the requirement applies to, and medically-frail-or-special-medical-needs-excluded, in the topic on
+  people who are medically frail, but for the treatment program and inmate exclusions, which Section A does not print;
+  it adds nothing to who qualifies. The supplement's other lines are rowed in the topic on the state's data sources and
+  its verification plan: its submission and CMS's review in
+  agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement, when each source is used
+  in verification-plan-supplement-has-the-state-mark-when-each-data-source-is-used-and-how-often-after-enrollment, a
+  required source in
+  verification-plan-supplement-has-the-state-enter-yes-for-a-required-data-source-unless-not-yet-connected, paper
+  documentation in
+  verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective, and its
+  question 2 in agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval. How a State verifies
+  each factor is the State's to say in its plan, and whether a person's information verifies a factor is the agency's
+  determination. What makes documentation reasonably available, and what makes reliable information reasonably
+  compatible with what a person says, are the open questions "What makes documentation reasonably available under 42 CFR
+  435.557(b)(2)?" and "What makes the State's reliable information reasonably compatible with what a person says under
+  42 CFR 435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?".
+
+### verification-plan-supplement-has-the-state-say-if-it-accepts-auditable-self-declarations-for-mandatory-exceptions
+
+- Rule: CMS's verification plan supplement for community engagement has a column, headed Information Accepted without
+  Additional Verification When No Reliable Information Is Available to the State, which it says applies to mandatory
+  exceptions only, in which the State enters YES or NO to identify whether it accepts information to verify the
+  eligibility factor without further verification when no data source exists, and enters YES if it accepts auditable
+  self-declarations without requiring other information or documentation from the individual.
+- Citation: CMS MAGI Verification Plan Supplement for community engagement, posted 2026-12-16, p. 2
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:32 "Information Accepted without Additional Verification When No Reliable Information Is Available to the State (Applies to Mandatory Exceptions Only): Enter YES or NO to identify whether"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:33 "the State accepts information to verify the eligibility factor without further verification when no data source exists."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:33 "Enter YES if the State accepts auditable self-declarations without requiring"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:34 "other information or documentation from the individual."
+- Tier: agency guidance
+- State election: yes; the state chooses whether it accepts information, such as auditable self-declarations, to verify
+  a mandatory exception without further verification when no data source exists; where it has not chosen, this row names
+  no default, and § 435.557(g)(1) says the agency complies with § 435.557(b)(2) and must seek additional information
+  from the individual
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision of CMS's verification plan supplement; eCFR amendment: an amendment of 42 CFR
+  435.557; final rule; state plan amendment
+- Note: Could go either way, so dangerous: a person in a State that does not accept a self-declaration, told their word
+  on the form is enough, may not answer a request for more and may not meet the requirement, and a person in a State
+  that does, told they must send papers, may gather documents the State will not ask for. The supplement is CMS's
+  template and instructions for the plan a State submits; it names no author or date on its face, and no stored source
+  holds a State's completed plan, Colorado's among them (increment 4). Lines 32 to 34 are on its page 2, by its page
+  markers on lines 18 and 52. The column is the template's place for the election of § 435.557(g)(1),
+  state-may-elect-not-to-seek-more-on-a-mandatory-exception, in the topic on exceptions for a month, which this row
+  qualifies, adding the form in which a State records it; that the column records that election is a reading, since
+  lines 32 to 34 cite no paragraph. The regulation sets conditions the column does not repeat,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:121 "if the individual provided information on an application,
+  renewal or other State form", :121 "or when reporting a change in circumstances" and :121 "there is no reliable
+  information available to the State", and says neither "auditable" nor "self-declarations" (by grep of line 121); the
+  column says docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:33 "when no data source
+  exists" where the regulation says there is no reliable information available to the State. The regulation's words
+  govern over the supplement (the skill's Precedence), and this row reads no condition of the supplement's into the
+  election. Where the State's information is inconsistent with what the person said, the preamble's reading is
+  inconsistent-information-on-a-mandatory-exception-needs-documentation-from-2028, and where the State has not elected
+  the option, mandatory-exception-verified-as-paragraph-b2-says. The column names no year and no penalty of perjury, and
+  lines 32 to 34 hold neither "2028" nor "perjury" (by grep). The mandatory exceptions the template lists are named in
+  verification-plan-supplement-has-the-state-say-for-each-factor-its-process-and-whether-it-requires-documentation:
+  under-19-for-part-of-the-month-is-a-mandatory-exception, medicare-part-a-or-b-is-a-mandatory-exception,
+  mandatory-coverage-group-is-a-mandatory-exception, inmate-in-the-3-months-before-the-month-is-a-mandatory-exception
+  and specified-excluded-individual-is-a-mandatory-exception. The extraction does not keep the tables' cells in their
+  places, so this row says nothing of which cells read "YES", "NO" or "N/A", or which are prepopulated. The supplement's
+  other lines are rowed in the topic on the state's data sources and its verification plan: its submission and CMS's
+  review in agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement, when each
+  source is used in
+  verification-plan-supplement-has-the-state-mark-when-each-data-source-is-used-and-how-often-after-enrollment, a
+  required source in
+  verification-plan-supplement-has-the-state-enter-yes-for-a-required-data-source-unless-not-yet-connected, paper
+  documentation in
+  verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective, and its
+  question 2 in agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval. No state fact records
+  whether Colorado elected the option. Whether a person qualifies for an exception, and whether there is reliable
+  information available to the State, are the agency's determination.
+
+### verification-plan-supplement-has-the-state-summarize-what-it-accepts-without-reasonably-available-documentation
+
+- Rule: CMS's verification plan supplement for community engagement has the State enter, in a column headed Information
+  Accepted in the Absence of Reasonably Available Documentation, a summary of the information the State accepts as
+  verification of the eligibility factor if there is no documentation reasonably available and the information cannot be
+  verified using data or the data returned is not reasonably compatible with the information provided by the individual;
+  says States should describe the format in which the State shall accept the information and include any specific
+  information the individual must provide; and gives as an example that, to verify an individual qualifies for an
+  exclusion on the basis of being a family caregiver, the State may require a statement provided under penalty of
+  perjury that includes the relationship to the person to whom assistance is provided, a summary of the type and
+  frequency of assistance provided, and an affirmation that the individual receiving care is disabled.
+- Citation: CMS MAGI Verification Plan Supplement for community engagement, posted 2026-12-16, p. 2
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:35 "Information Accepted in the Absence of Reasonably Available Documentation: Enter a summary of the information the State accepts as verification of the eligibility factor if there is no"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:36 "documentation reasonably available and the information cannot be verified using data or the data returned is not reasonably compatible with the information provided by the individual."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:37 "States should describe the format in which the State shall accept the information in include any specific information the individual must provide."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:37 "For example, to verify an individual qualifies"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:38 "for an exclusion on the basis of being a family caregiver, the State may require a statement provided under penalty of perjury that includes the relationship to the person to whom assistance"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:39 "is provided, a summary of the type and frequency of assistance provided, and an affirmation that the individual receiving care is disabled."
+- Tier: agency guidance
+- State election: yes; the state chooses what information it accepts as verification of each factor if there is no
+  documentation reasonably available and the information cannot be verified using data or is not reasonably compatible,
+  the format in which it accepts it and any specific information the individual must provide, and, for the family
+  caregiver exclusion, whether to require a statement under penalty of perjury; where it has not chosen, this row names
+  no default, and § 435.557(b)(2)(iii) says the agency must accept information other than documentation when there is no
+  reasonably available documentation
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision of CMS's verification plan supplement; eCFR amendment: an amendment of 42 CFR
+  435.557; final rule
+- Note: Could go either way, so dangerous: a family caregiver told their word is always enough may not give the
+  relationship, the type and frequency of assistance and the affirmation a State requires, and may lose the exclusion,
+  and a family caregiver told every State requires a statement under penalty of perjury, or documents, may hold back an
+  answer the State would accept in another form. The supplement is CMS's template and instructions for the plan a State
+  submits; it names no author or date on its face, and no stored source holds a State's completed plan, Colorado's among
+  them (increment 4). Lines 35 to 39 are on its page 2, by its page markers on lines 18 and 52. The template's column
+  heading on its pages 5 to 7 says the same in brief,
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:114 "(Summarize the information the State
+  accepts as" :120 "verification if there is no documentation reasonably" :126 "available, including format of
+  information (e.g.," :129 "statement under penalty of perjury) and any specific" :130 "details the individual must
+  provide.)", the extraction setting other columns' headings between those lines. Line 37 prints "in include", and the
+  Rule reads "and include", a reading. "may require" is kept: the example is for one exclusion, it does not say a State
+  must require such a statement or that a statement must be made under penalty of perjury, and lines 35 to 39 name no
+  year (by grep, no "2028"). The narrowed sentence on whether a person's own statement is information other than
+  documentation under § 435.557(b)(2), and whether it must be made under penalty of perjury, rests on line 38; these
+  lines do not settle either part, and this row picks no side. The regulation says, with no date,
+  docs/domain/sources/federal-register/C1-2026-11094.xml:53 "(A) Accept information other than documentation to verify
+  an individual's eligibility when there is no reasonably available documentation" and :54 "but may establish criteria
+  for requiring the individual to provide specific information considered sufficient to verify the individual's
+  eligibility in the absence of reasonably available documentation.", in
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available and
+  state-may-set-criteria-for-information-sufficient-without-documentation, in the topic on how the state verifies; this
+  row qualifies both, adding the form in which a State records what it accepts and in what format, and an example of
+  what a State may require for one exclusion. CMS's overview deck gives a self declaration under penalty of perjury as
+  an example of the other information a State may accept before 2028,
+  cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028. The example's three contents are its
+  own. A family caregiver is defined in family-caregiver-defined, and excluded under
+  parent-guardian-caretaker-relative-or-family-caregiver-excluded, in the topic on who the requirement applies to, as
+  one who provides care to a dependent child or a disabled individual; the example names only care of an individual who
+  is disabled and says nothing of a dependent child, of shared residence or relationship as a criterion, or of hours,
+  and this row reads none of the definition's criteria into the example, nor the example into them. "disabled" is read
+  with disabled-individual-defined. The preamble has the State, where the person giving care does not have the consent
+  of the person cared for to release their identifying information, docs/domain/cms-2454-ifc/2026-11094.xml:1871
+  "require information from the applicant or beneficiary in the form of a statement or screening tool sufficient to
+  verify the person", in
+  state-may-not-require-the-cared-for-persons-name-and-without-consent-takes-a-statement-or-screening-tool, in this
+  topic, which says the State may not require the name of the individual receiving care; the example asks for the
+  relationship and does not ask for a name, and this row reads nothing more into it. The other rows of this topic on
+  verifying a family caregiver are
+  state-must-verify-the-person-cared-for-is-a-dependent-child-or-disabled-individual-and-the-childs-age,
+  state-must-verify-a-caregivers-relationship-and-should-use-household-data-for-a-parent-or-caretaker-relative,
+  state-should-verify-a-caregivers-shared-residence-or-relationship-from-its-system-and-ask-only-if-it-lacks-them and
+  state-must-verify-a-resident-or-related-family-caregivers-assistance-is-regular-and-not-solely-incidental. The
+  supplement's other lines are rowed in the topic on the state's data sources and its verification plan: its submission
+  and CMS's review in agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement, when
+  each source is used in
+  verification-plan-supplement-has-the-state-mark-when-each-data-source-is-used-and-how-often-after-enrollment, a
+  required source in
+  verification-plan-supplement-has-the-state-enter-yes-for-a-required-data-source-unless-not-yet-connected, paper
+  documentation in
+  verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective, and its
+  question 2 in agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval. Whether documentation is
+  reasonably available, whether a statement is sufficient and whether a person is a family caregiver are the agency's
+  determinations. The regulation does not say whether a person's own statement is information other than documentation,
+  or whether it must be made under penalty of perjury, the open question "Is a person's own statement information other
+  than documentation under 42 CFR 435.557(b)(2), and must it be made under penalty of perjury?". What makes
+  documentation reasonably available, and what makes reliable information reasonably compatible with what a person says,
+  are the open questions "What makes documentation reasonably available under 42 CFR 435.557(b)(2)?" and "What makes the
+  State's reliable information reasonably compatible with what a person says under 42 CFR 435.557, and does the rule for
+  income in 42 CFR 435.952(c)(1) reach hours?".
+
+### verification-plan-supplement-lists-data-sources-a-state-may-or-must-use-for-qualifying-activities
+
+- Rule: CMS's verification plan supplement for community engagement says its Section B documents the data sources the
+  State shall use to verify compliance with or exception or exclusion from the community engagement requirement, in
+  separate subsections for qualifying activities, exclusions and exceptions, and that the first column of each table
+  lists the data sources States may or must use and the top row the categories under which an individual may demonstrate
+  or be deemed to demonstrate compliance or qualify as a specified excluded individual. Its table for qualifying
+  activities lists as electronic data sources the Internal Revenue Service (IRS); the Social Security Administration
+  (SSA) (SSI, Title II); the State Wage Information Collection Agency (SWICA); a State Administered Supplementary
+  Payment Program; State General Assistance Programs; the National Student Clearinghouse; Temporary Assistance for Needy
+  Families (TANF); the Supplemental Nutrition Assistance Program (SNAP); the State Community College; GED Programs; the
+  State High School; and other data sources the State describes, commercial data sources among them; and it lists as
+  categories monthly income, work hours, community service hours, work program hours, education, seasonal worker status
+  and seasonal worker average monthly income.
+- Citation: CMS MAGI Verification Plan Supplement for community engagement, posted 2026-12-16, pp. 2 and 8-9
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:41 "B. Electronic Data Sources"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:42 "This section of the supplement will document the data sources the State shall use to verify compliance with or exception or exclusion from the community engagement requirement."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:43 "The section is broken into separate subsections for qualifying activities to demonstrate compliance, exclusions from the community engagement requirement and exceptions under"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:44 "which an individual is deemed to demonstrate compliance."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:44 "The first column (“Electronic Data Source”) lists the data sources States may or must use, and the top row lists the"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:45 "categories under which an individual may demonstrate or be deemed to demonstrate compliance or qualify as a specified excluded individual."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:266 "ELIGIBILITY FACTOR: QUALIFYING ACTIVITIES"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:271 "Monthly Income"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:272 "Work Hours"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:273 "Community Service Hours"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:274 "Work Program Hours"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:275 "Education"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:276 "Seasonal Worker Status"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:277 "Seasonal Worker Average"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:279 "Monthly Income"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:304 "1. Internal Revenue Service"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:305 "(IRS)"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:307 "2. Social Security"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:308 "Administration (SSA) (SSI,"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:309 "Title II)"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:312 "3. State Wage Information"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:313 "Collection Agency"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:314 "(SWICA)"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:317 "4. State Administered"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:318 "Supplementary Payment"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:319 "Program"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:322 "5. State General Assistance"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:323 "Programs."
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:325 "6. National Student"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:326 "Clearinghouse"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:332 "7. Temporary Assistance"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:333 "for Needy Families"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:334 "(TANF)"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:373 "8. Supplemental Nutrition"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:374 "Assistance Program"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:375 "(SNAP)"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:378 "9. State Community College"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:381 "10. GED Programs"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:384 "11. State High School"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:387 "12. Other: (Please describe"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:388 "any other data sources,"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:389 "including Commercial"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:390 "data sources used, in the"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:391 "space below)"
+- Tier: agency guidance
+- State election: yes; the state chooses which listed data sources, and which others, it intends to use and for which
+  categories; where it has not chosen, the supplement says a cell is prepopulated with "YES" when a data source is
+  required to verify a factor of eligibility, and this row names no default for the others
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision of CMS's verification plan supplement; eCFR amendment: an amendment of 42 CFR
+  435.557; final rule
+- Note: Could go either way, so dangerous: a person told their State checks the National Student Clearinghouse for every
+  school may wait for a match from a source that holds no record of their community college, GED program or high school,
+  and send nothing, and a person told the State uses no data source for an activity may gather proof the State's wage or
+  tax data could have verified. The supplement is CMS's template and instructions for the plan a State submits; it names
+  no author or date on its face, and no stored source holds a State's completed plan, Colorado's among them (increment
+  4). Lines 41 to 45 are on its page 2, by its page markers on lines 18 and 52, and lines 266 to 391 on its pages 8 and
+  9, by its markers on lines 264, 335 and 397; the TANF source, lines 332 to 334, is printed after page 8's footer and
+  before the marker of page 9, and page 10, lines 398 to 447, repeats the headings and names no source. The category of
+  seasonal worker average monthly income is read across
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:277 "Seasonal Worker Average" and :279
+  "Monthly Income", the extraction setting :278 "If Used for", another column's heading, between them, a reading. The
+  table lists the sources States "may or must use" and does not say which are which, and the extraction does not keep
+  the cells in their places, so this row ties no source to a category, says nothing of which cells are prepopulated
+  "YES", and gives none of the listed sources as one a given State uses. Line 27 speaks of data sources States are
+  required to use as defined as reliable information available to the State at § 435.557(a),
+  verification-plan-supplement-has-the-state-enter-yes-for-a-required-data-source-unless-not-yet-connected, and that
+  information is defined in reliable-information-available-to-the-state-defined, with the preamble's
+  state-must-use-payroll-claims-and-encounter-data-even-if-systems-must-be-built and
+  state-must-use-existing-sources-and-other-agencies-data-such-as-snap-tanf-jail-and-school, in the topic on how the
+  state verifies; the columns on whether and when a source is used are
+  verification-plan-supplement-has-the-state-mark-when-each-data-source-is-used-and-how-often-after-enrollment. The
+  table names the National Student Clearinghouse and says nothing of a student's consent (no "consent" on lines 264 to
+  447, by grep); a check through it is the subject of
+  only-the-eligible-student-may-consent-to-a-national-student-clearinghouse-check, in the topic on the state's data
+  sources and its verification plan. "GED" is as printed and is not spelled out in the supplement. The preamble's rows
+  in this topic on verifying each activity name sources of their own:
+  state-must-try-income-data-sources-for-work-hours-before-asking-the-person,
+  state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner,
+  state-encouraged-to-use-snap-data-sources-for-work-program-hours-then-must-seek-them-from-the-person,
+  state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person,
+  which names community colleges, high school equivalency programs and high schools, and
+  state-should-verify-monthly-income-with-the-data-sources-it-uses-for-financial-eligibility. The table states no
+  procedure, and this row reads none into it; it adds to those rows a list of sources a State may name in its plan. It
+  lists the categories of the rows on the activities, work-at-least-80-hours, community-service-at-least-80-hours,
+  work-program-at-least-80-hours and educational-program-at-least-half-time, in the topic on work, community service,
+  work programs and school; on income, monthly-income-at-least-minimum-wage-times-80-hours, seasonal-worker-defined and
+  seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours, in the topic on monthly income, adding
+  nothing to what counts. The supplement's other lines are rowed in the topic on the state's data sources and its
+  verification plan: its submission and CMS's review in
+  agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement, when each source is used
+  in verification-plan-supplement-has-the-state-mark-when-each-data-source-is-used-and-how-often-after-enrollment, a
+  required source in
+  verification-plan-supplement-has-the-state-enter-yes-for-a-required-data-source-unless-not-yet-connected, paper
+  documentation in
+  verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective, and its
+  question 2 in agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval. Which sources a State
+  uses is a fact the State holds, and whether a source's information verifies a person's activity is the agency's
+  determination.
+
+### verification-plan-supplement-lists-data-sources-a-state-may-or-must-use-for-exclusions
+
+- Rule: CMS's verification plan supplement for community engagement, in its Section B, whose tables' first column lists
+  the data sources States may or must use, has a table for exclusions that lists as electronic data sources the
+  Supplemental Nutrition Assistance Program (SNAP); Temporary Assistance for Needy Families (TANF); the Office of Child
+  Support Enforcement; the Women, Infants and Children Program (WIC); the Department of Veteran’s Affairs; the State
+  Eligibility System or Beneficiary Case Record; Medicaid payment, claim, or encounter data; Electronic Health Records;
+  the State Foster Care Agency; and other data sources the State describes, commercial databases among them; and lists
+  as categories former foster care, American Indian status, parent, guardian caretaker relative, family caregiver,
+  veteran, medically frail, receiving SNAP and not exempt from SNAP work requirements, compliant with TANF work
+  requirements, participation in drug or alcohol treatment program, inmate in a public institution and pregnancy or
+  post-partum.
+- Citation: CMS MAGI Verification Plan Supplement for community engagement, posted 2026-12-16, pp. 2 and 11-12
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:44 "The first column (“Electronic Data Source”) lists the data sources States may or must use"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:449 "ELIGIBILITY FACTOR: EXCLUSIONS"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:455 "Former Foster Care"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:456 "American Indian Status"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:457 "Parent, Guardian Caretaker"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:458 "Relative"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:459 "Family Caregiver"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:460 "Veteran"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:461 "Medically Frail"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:462 "Receiving SNAP and Not"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:463 "Exempt from SNAP Work"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:464 "Requirements"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:465 "Compliant with TANF"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:466 "Work Requirements"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:467 "Participation in Drug or Alcohol"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:468 "Treatment Program"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:469 "Inmate in a Public Institution"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:470 "Pregnancy or Post-Partum"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:490 "1. Supplemental"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:491 "Nutrition Assistance"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:492 "Program"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:493 "(SNAP)"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:498 "2. Temporary"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:499 "Assistance for"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:500 "Needy Families"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:501 "(TANF)"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:505 "3. Office of Child"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:506 "Support"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:507 "Enforcement"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:508 "4. Women, Infants and"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:509 "Children Program"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:510 "(WIC)"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:511 "5. Department of"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:512 "Veteran’s Affairs"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:523 "6. State Eligibility"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:524 "System or"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:525 "Beneficiary Case"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:526 "Record"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:550 "7. Medicaid payment,"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:551 "claim, or encounter"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:552 "data"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:553 "8. Electronic Health"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:554 "Records"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:555 "9. State Foster Care"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:556 "Agency"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:557 "10. Other data"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:558 "source(s): (Please"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:559 "describe any other,"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:560 "including"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:561 "commercial"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:562 "databases in the"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:563 "space below)"
+- Tier: agency guidance
+- State election: yes; the state chooses which listed data sources, and which others, it intends to use and for which
+  exclusions; where it has not chosen, the supplement says a cell is prepopulated with "YES" when a data source is
+  required to verify a factor of eligibility, and this row names no default for the others
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision of CMS's verification plan supplement; eCFR amendment: an amendment of 42 CFR
+  435.557; final rule
+- Note: Could go either way, so dangerous: a person told their State will find an exclusion in its own records or claims
+  may wait for a match the State's sources cannot make, and send nothing, and a person told the State uses no data
+  source for an exclusion may gather proof the State's SNAP, TANF or claims data could have verified. The supplement is
+  CMS's template and instructions for the plan a State submits; it names no author or date on its face, and no stored
+  source holds a State's completed plan, Colorado's among them (increment 4). Line 44 is on its page 2, by its page
+  markers on lines 18 and 52, lines 449 to 526 on its page 11 and lines 550 to 563 on its page 12, by its markers on
+  lines 448, 528 and 615; the State Eligibility System or Beneficiary Case Record, lines 523 to 526, is printed after
+  page 11's footer, and page 12 repeats the categories, lines 534 to 549. The table lists the sources States "may or
+  must use" and does not say which are which, and the extraction does not keep the cells in their places, so this row
+  ties no source to a category, says nothing of which cells are prepopulated "YES", and gives none of the listed sources
+  as one a given State uses. Line 27 speaks of data sources States are required to use as defined as reliable
+  information available to the State at § 435.557(a),
+  verification-plan-supplement-has-the-state-enter-yes-for-a-required-data-source-unless-not-yet-connected, and that
+  information is defined in reliable-information-available-to-the-state-defined, with the preamble's
+  state-must-use-payroll-claims-and-encounter-data-even-if-systems-must-be-built and
+  state-must-use-existing-sources-and-other-agencies-data-such-as-snap-tanf-jail-and-school, in the topic on how the
+  state verifies; the columns on whether and when a source is used are
+  verification-plan-supplement-has-the-state-mark-when-each-data-source-is-used-and-how-often-after-enrollment. After
+  the SNAP source's name the extraction prints
+  docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:494 "YES YES", and it does not say in
+  which cells; this row reads none. The letter d that ends :493 "(SNAP)d", :501 "(TANF)d", :512 "Veteran’s Affairsd" and
+  :552 "datad", and the claims line of the table of exceptions, :668 "datad", is the footnote on its page 14, :734
+  "States are required to use reliable information available to the state, including information from electronic data
+  sources, which is defined as information from other state agencies, including the SNAP and" :735 "TANF agencies, other
+  Federal agencies, including the VA, and Medicaid payment, claim, or encounter data.", with :736 "(NOTE: this option is
+  prepopulated for the state and is not an option that can be changed).". The footnote is folded into this row and gets
+  none: it gives in brief the kinds of information of § 435.557(a)(ii), (a)(iii), (a)(vii) and (a)(viii),
+  reliable-information-available-to-the-state-defined,
+  reliable-information-includes-federal-data-through-the-secretarys-electronic-service,
+  reliable-information-includes-claims-adjudicated-in-preceding-12-months and
+  reliable-information-includes-encounter-data-for-preceding-12-months, in the topic on how the state verifies, and adds
+  no kind of information the definition lacks. It leaves out the definition's
+  docs/domain/sources/federal-register/C1-2026-11094.xml:29 "including, but not limited to:", the State's eligibility
+  system, the case record and payroll data, that Federal agencies' information comes through the electronic service
+  established by the Secretary, and the preceding 12 months of claims and encounter data, and the regulation's words
+  govern over the supplement (the skill's Precedence). The note on line 736 does not say which option it means, and this
+  row reads none. The table lists no correctional facility among its sources for exclusions, where its table of
+  exceptions lists one, line 657, and no tribal source for American Indian status (no "tribal" or "Indian Health" on
+  lines 448 to 614, by grep, case-insensitive); this row reads nothing into either. The preamble's rows in this topic on
+  verifying each exclusion name sources of their own:
+  state-may-hold-records-to-verify-many-exclusions-and-may-hold-none-for-some, which says no reliable information may be
+  available to the State for certain categories,
+  state-should-verify-former-foster-care-status-from-the-applications-questions-and-need-not-reverify-before-age-26,
+  state-must-identify-parents-and-caregivers-promptly-from-reliable-information-then-seek-information-from-the-person,
+  state-with-no-data-connection-to-va-must-request-documentation-of-a-veterans-total-disability-rating,
+  state-must-have-a-process-to-obtain-information-from-the-tanf-and-snap-agencies,
+  state-must-try-claims-payment-and-encounter-data-for-treatment-program-participation-then-obtain-it-from-the-person,
+  state-must-have-procedures-to-obtain-data-on-inmates-and-should-use-connections-built-under-the-caa-2024 and
+  state-must-use-reliable-information-for-pregnancy-or-postpartum-without-requiring-information; of American
+  Indian status, CMS's bulletin of 2026-12-18 in
+  cms-cib-lists-documents-that-could-verify-indian-status-if-the-agency-requires-documentation, in this topic, and
+  cms-cib-says-agencies-may-accept-a-self-declaration-of-indian-status-under-section-435-945, in the topic on the
+  state's data sources and its verification plan; and of medical frailty,
+  frailty-verified-first-from-reliable-information, in the topic on people who are medically frail. The table states no
+  procedure, and this row reads none into it; it adds to those rows a list of sources a State may name in its plan. This
+  row does not say whether electronic health records are reliable information available to the State. It lists the
+  categories of former-foster-care-child-excluded, american-indian-excluded,
+  parent-guardian-caretaker-relative-or-family-caregiver-excluded, veteran-with-total-disability-rating-excluded,
+  veteran-paid-at-total-rate-for-unemployability-excluded,
+  snap-household-member-not-exempt-from-work-requirement-excluded, tanf-work-requirement-compliant-excluded,
+  treatment-program-participant-excluded, inmate-of-public-institution-excluded and pregnant-or-postpartum-excluded, in
+  the topic on who the requirement applies to, and medically-frail-or-special-medical-needs-excluded, in the topic on
+  people who are medically frail, and of family-caregiver-defined, adding nothing to who is excluded. The supplement's
+  other lines are rowed in the topic on the state's data sources and its verification plan: its submission and CMS's
+  review in agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement, when each
+  source is used in
+  verification-plan-supplement-has-the-state-mark-when-each-data-source-is-used-and-how-often-after-enrollment, a
+  required source in
+  verification-plan-supplement-has-the-state-enter-yes-for-a-required-data-source-unless-not-yet-connected, paper
+  documentation in
+  verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective, and its
+  question 2 in agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval. Which sources a State
+  uses is a fact the State holds, and whether a source's information shows a person is excluded is the agency's
+  determination.
+
+### verification-plan-supplement-lists-data-sources-a-state-may-or-must-use-for-mandatory-and-optional-exceptions
+
+- Rule: CMS's verification plan supplement for community engagement, in its Section B, whose tables' first column lists
+  the data sources States may or must use, has a table for mandatory and optional exceptions that lists as electronic
+  data sources the Social Security Administration; Vital Statistics; Correctional Facilities; the State Eligibility
+  System or Beneficiary Case Record; Medicaid payment, claim, or encounter data; Electronic Health Records; and other
+  electronic data sources the State describes; and lists as categories under age 19, Medicare, mandatory eligibility
+  groups in 1902(a)(10) (I)-(VII), inmate during prior 3 months, in-patient hospitalization and travel outside community
+  for medical services.
+- Citation: CMS MAGI Verification Plan Supplement for community engagement, posted 2026-12-16, pp. 2 and 13-14
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:44 "The first column (“Electronic Data Source”) lists the data sources States may or must use"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:616 "ELIGIBILITY FACTOR: MANDATORY AND OPTIONAL EXCEPTIONS"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:622 "Under age 19"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:623 "Medicare"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:624 "Mandatory Eligibility Groups"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:625 "in 1902(a)(10) (I)-(VII)"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:626 "Inmate During Prior"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:627 "3 Months"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:628 "In-Patient Hospitalization"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:629 "Travel Outside Community"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:630 "for Medical services"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:653 "1. Social Security"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:654 "Administration"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:656 "2. Vital Statistics"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:657 "3. Correctional"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:658 "Facilities"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:660 "4. State Eligibility"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:661 "System or"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:662 "Beneficiary Case"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:663 "Record"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:665 "5. Medicaid"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:666 "payment, claim,"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:667 "or encounter"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:668 "data"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:670 "6. Electronic"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:671 "Health Records"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:673 "7. Other data"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:674 "source(s):"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:675 "(Please describe"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:676 "additional"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:677 "electronic data"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:678 "sources in the"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:679 "space provided"
+- Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:680 "below)"
+- Tier: agency guidance
+- State election: yes; the state chooses which listed data sources, and which others, it intends to use and for which
+  exceptions, and whether it offers the optional exception for short-term hardships at all; where it has not chosen, the
+  supplement says a cell is prepopulated with "YES" when a data source is required to verify a factor of eligibility,
+  this row names no default for the others, and a State that has not elected the optional exception offers none
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision of CMS's verification plan supplement; eCFR amendment: an amendment of 42 CFR
+  435.557; final rule
+- Note: Could go either way, so dangerous: a person told their State will find a hospital stay or a trip for medical
+  care in its claims data may wait for a match the State's sources cannot make, and send nothing, and a person told the
+  State uses no data source for an exception may gather proof of age or of Medicare the State's data could have
+  verified. The supplement is CMS's template and instructions for the plan a State submits; it names no author or date
+  on its face, and no stored source holds a State's completed plan, Colorado's among them (increment 4). Line 44 is on
+  its page 2, by its page markers on lines 18 and 52, and lines 616 to 680 on its page 13, by its markers on lines 615
+  and 688; page 14 repeats the categories, lines 694 to 702, and ends with footnote d, lines 734 to 736. The table lists
+  the sources States "may or must use" and does not say which are which, and the extraction does not keep the cells in
+  their places, so this row ties no source to a category, says nothing of which cells are prepopulated "YES", and gives
+  none of the listed sources as one a given State uses. Line 27 speaks of data sources States are required to use as
+  defined as reliable information available to the State at § 435.557(a),
+  verification-plan-supplement-has-the-state-enter-yes-for-a-required-data-source-unless-not-yet-connected, and that
+  information is defined in reliable-information-available-to-the-state-defined, with the preamble's
+  state-must-use-payroll-claims-and-encounter-data-even-if-systems-must-be-built and
+  state-must-use-existing-sources-and-other-agencies-data-such-as-snap-tanf-jail-and-school, in the topic on how the
+  state verifies; the columns on whether and when a source is used are
+  verification-plan-supplement-has-the-state-mark-when-each-data-source-is-used-and-how-often-after-enrollment. The
+  letter d that ends docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:668 "datad" is the
+  footnote folded as verification-plan-supplement-lists-data-sources-a-state-may-or-must-use-for-exclusions says. The
+  categories are as printed: mandatory-coverage-group-is-a-mandatory-exception gives the groups as subclauses (I)
+  through (VII) of section 1902(a)(10)(A)(i) of the Act, and :628 "In-Patient Hospitalization" names one of the stays of
+  hospital-nursing-facility-icf-or-psychiatric-stay-is-a-hardship-event, which also names nursing facility services,
+  services in an intermediate care facility for individuals with intellectual disabilities and inpatient psychiatric
+  hospital services; this row reads no narrowing of that row into the heading, and the regulation's words govern over
+  the supplement (the skill's Precedence). The table has no category for having been a specified excluded individual,
+  specified-excluded-individual-is-a-mandatory-exception, nor for the hardship events of a declared emergency or
+  disaster or of high unemployment in a county, declared-emergency-or-disaster-in-the-county-is-a-hardship-event and
+  high-unemployment-county-is-a-hardship-event, which county-hardship-exception-applied-automatically and
+  no-request-needed-for-county-hardship-events cover; this row reads nothing into either gap. The rows on verifying an
+  exception are mandatory-exception-verified-as-paragraph-b2-says,
+  state-may-elect-not-to-seek-more-on-a-mandatory-exception and
+  hardship-stay-or-travel-verified-first-from-reliable-information, in the topic on exceptions for a month, and, for the
+  months after release, the preamble's
+  state-must-have-procedures-to-obtain-data-on-inmates-and-should-use-connections-built-under-the-caa-2024, in this
+  topic. The table states no procedure, and this row reads none into it; it adds to those rows a list of sources a State
+  may name in its plan. It lists the categories of under-19-for-part-of-the-month-is-a-mandatory-exception,
+  medicare-part-a-or-b-is-a-mandatory-exception, mandatory-coverage-group-is-a-mandatory-exception,
+  inmate-in-the-3-months-before-the-month-is-a-mandatory-exception,
+  hospital-nursing-facility-icf-or-psychiatric-stay-is-a-hardship-event and travel-for-medical-care-is-a-hardship-event,
+  in the topic on exceptions for a month, and the optional exception is a State's to elect,
+  state-may-elect-the-short-term-hardship-exception; it adds nothing to who qualifies. The supplement's other lines are
+  rowed in the topic on the state's data sources and its verification plan: its submission and CMS's review in
+  agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement, when each source is used
+  in verification-plan-supplement-has-the-state-mark-when-each-data-source-is-used-and-how-often-after-enrollment, a
+  required source in
+  verification-plan-supplement-has-the-state-enter-yes-for-a-required-data-source-unless-not-yet-connected, paper
+  documentation in
+  verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective, and its
+  question 2 in agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval. Which sources a State
+  uses is a fact the State holds, and whether a source's information shows a person qualifies for an exception is the
+  agency's determination.
+
+### cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration
+
+- Rule: CMS's "Key Functional Requirements for Community Engagement Implementation" says that the functionality
+  expectations for a system's eligibility determination logic currently include, for applicable individuals, using
+  electronic data to evaluate whether any qualifying condition is met: income meets the $580 monthly minimum or, if
+  seasonal, the 6-month average; 80 hours of work, verified by electronic data or documentation; at least half-time
+  educational enrollment, verified by electronic data or documentation; 80 hours of community service, by
+  self-declaration under penalty of perjury; 80 hours in a work program, by self-declaration under penalty of perjury;
+  and any combination of activities equaling 80 hours.
+- Citation: CMS Key Functional Requirements for Community Engagement Implementation, updated August 2026, p. 8
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:258 "Eligibility"
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:259 "Determination"
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:260 "Logic"
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:266 "These functionality expectations currently include:"
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:270 "For applicable individuals, use electronic data to evaluate whether any qualifying condition is met:"
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:271 "Income meets the $580 monthly minimum or, if seasonal, the 6-month average"
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:272 "80 hours of work, verified by electronic data or documentation"
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:273 "At least half-time educational enrollment, verified by electronic data or documentation"
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:274 "80 hours of community service, by self-declaration under penalty of perjury"
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:275 "80 hours in a work program, by self-declaration under penalty of perjury"
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:276 "Any combination of activities equaling 80 hours"
+- Tier: agency guidance
+- State election: yes; the state chooses how it verifies each activity within § 435.557(b), and before January 1, 2028
+  whether to require documentation or accept other information when there is no reliable information available to the
+  State or it is not reasonably compatible with the information provided by or on behalf of the individual; where it has
+  not chosen, this row names no default, and beginning on January 1, 2028 § 435.557(b)(2)(ii) has the agency require
+  documentation whenever documentation is reasonably available in those cases
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision or withdrawal of CMS's Key Functional Requirements for Community Engagement
+  Implementation, or other guidance on verifying compliance under § 435.557; final rule; date 2028-01-01:
+  § 435.557(b)(2)(ii) applies from this date and (b)(2)(i) no longer does
+- Note: Could go either way, so dangerous: a volunteer told their sworn statement of community service hours will always
+  do may send no documentation a State asks for, where from 2028, when there is no reliable information available to the
+  State or it is not reasonably compatible, the agency must require documentation whenever it is reasonably available,
+  and may lose coverage, and a volunteer or work program participant told they must send documents may give up when they
+  have none, though before 2028 a State may accept other information and in every year it must accept information other
+  than documentation when none is reasonably available. The document, stored as
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.pdf with its text extraction, is CMS's
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:2 "Key Functional Requirements for Community
+  Engagement Implementation". It says :8 "It is intended for State IT staff" :9 "and vendors building or modifying
+  Medicaid eligibility". Its face names no author, and each page's footer gives only :28 "Updated Aug. 2026" and the
+  page's number. It says of itself :24 "Completion of all items does not guarantee CMS policy" :25 "compliance or
+  systems approval; it is intended as an optional tool", and :17 "States retain the flexibility to design workflows,
+  channels, and subsystems that fit their existing" :18 "infrastructure and policy choices. Not every function described
+  will be required or relevant in" :19 "every state." The site that hosts it, whose community engagement page is stored,
+  gives in its footer docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:656 "Centers for
+  Medicare and Medicaid Services" and :657 "This site is maintained by the CMCS Data and Systems Group.", links the PDF
+  as :155 "Download the latest PDF Version (Updated August 2026)", and heads its table of the same requirements :161
+  "Potential Functional Requirements (Pending Policy Decisions)", where the PDF's own table heading is
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:31 "Features Functional Requirements MVP?". That
+  the document is CMS's rests on that page and on its address. It is agency guidance, and the rows on the regulation it
+  restates govern over it. Lines 258 to 276 are on page 8, by the page markers on lines 256 and 304. The lead-in on line
+  270 reaches each line under it, the lines on community service and work programs included, as printed, and the row
+  reads nothing into how electronic data and a self-declaration meet there. Lines 270 to 276 name no year; the page's
+  only years but its footer's are on lines 285 and 287, in its lines on exclusions and exceptions. Page 2 dates the
+  self-declaration the document describes: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40
+  "Through 2027, accept a self-declaration to verify CE compliance, exceptions, and exclusions when reliable information
+  is" :41 "unavailable" and :42 "Beginning January 1, 2028, obtain documentation where reasonably available and accept
+  other information only when" :43 "documentation does not exist or is not reasonably available". Read with page 2's
+  dated lines and with § 435.557(b)(2)(ii), docs/domain/sources/federal-register/C1-2026-11094.xml:51 "Beginning on
+  January 1, 2028, when there is no reliable information available to the State or the reliable information is not
+  reasonably compatible with the information provided by or on behalf of the individual, the agency must require
+  documentation whenever documentation is reasonably available.", which governs, the self-declaration page 8 lists for
+  community service and work program hours is the one page 2 has a system accept through 2027 when reliable information
+  is unavailable, and from January 1, 2028, when there is no reliable information available to the State or it is not
+  reasonably compatible, the agency must require documentation whenever it is reasonably available; that is a reading of
+  the document's two pages with the regulation, which page 8 does not state. Page 14, on data sources for community
+  service and work programs, has systems take a report of those hours and an upload of documentation where there is no
+  electronic verification, docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:503 "In the absence of
+  electronic verification through community service or work" :504 "program related data sources, systems should enable
+  applicants or beneficiaries to report time spent on these activities and enable" :505 "documentation upload to verify
+  this reporting.". The regulation does not say whether a person's own statement, sworn or not, is information other
+  than documentation, the open question "Is a person's own statement information other than documentation under 42 CFR
+  435.557(b)(2), and must it be made under penalty of perjury?", and this row picks no reading: § 435.557(b)(2)(i) says
+  docs/domain/sources/federal-register/C1-2026-11094.xml:50 "Before January 1, 2028, the agency may require
+  documentation or accept other information as provided in" § 435.952(c) and gives no example, and (b)(2)(iii)(A) names
+  no kind, :53 "Accept information other than documentation to verify an individual's eligibility when there is no
+  reasonably available documentation". Page 2's lines on the self-declaration get no row of their own and fold into the
+  rows on CMS's overview slide deck of 2026-07-27, this row giving the reason: under its feature Application, page 2
+  says docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:39 "Structure self-declaration and
+  attestation collection to reflect the tiered use of", then the lines on 2027 and 2028 quoted above. They give, as
+  functions of a system, the tiers of the deck, whose rows are
+  cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028 (slide 33) and
+  cms-deck-verification-hierarchy-data-then-documentation-then-other-information (slide 34): before 2028 a
+  self-declaration under penalty of perjury in the absence of available reliable information, and from 2028
+  documentation wherever it is reasonably available and other information when no documentation is reasonably available.
+  They add no rule to those rows. Page 2 says "accept" where slide 34 says
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:557 "Prior to 2028, states may accept self declaration
+  under penalty of perjury in" and § 435.557(b)(2)(i) says the agency may require documentation or accept other
+  information; page 1's words on the States' flexibility, above, say not every function is required in every state, and
+  the regulation's words govern. Page 2's self-declaration names no penalty of perjury, where page 8's does. Page 2's
+  next line, docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:44 "For medical frailty, accept other
+  information such as a completed medical screener once per enrollment period beginning January 1,", is on medical
+  frailty, which § 435.557(b)(2) excepts and the topic on people who are medically frail covers, and this row reads
+  nothing from it. Page 8's lines on exclusions and exceptions get no row of their own either and fold into the rows on
+  slide 33 and on § 435.557(b)(2) named below, this row giving the reason: :284 "Apply the tiered evidence rules for
+  exclusions and exceptions:" :285 "Through 2027, require documentation or accept other information, including a
+  statement under penalty of perjury, where reliable" :286 "information is unavailable or not reasonably compatible"
+  :287 "Beginning January 1, 2028, require documentation where reasonably available, accept other information when
+  documentation" :288 "does not exist or is not reasonably available, and never find an individual ineligible solely for
+  lack of available documentation". The first restates slide 33's second point, with its example of a statement under
+  penalty of perjury, and § 435.557(b)(2)(i), before-2028-state-may-require-documentation-or-accept-other-information;
+  the second restates (b)(2)(ii), (b)(2)(iii)(A) and (b)(2)(iii)(B),
+  from-2028-state-must-require-documentation-whenever-reasonably-available,
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available and
+  no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available. They add no rule to those
+  rows. Page 8 puts its words on never finding an individual ineligible solely for lack of available documentation under
+  January 1, 2028; (b)(2)(iii)(B), docs/domain/sources/federal-register/C1-2026-11094.xml:54 "May not deny or terminate
+  eligibility solely because the individual is unable to produce documentation where none exists or is reasonably
+  available", names no date, and page 8 says nothing of the time before 2028 on it, so the row reads nothing into the
+  placement and the regulation governs. Page 8's lines do not name the exception for medical frailty that
+  § 435.557(b)(2) makes, :49 "Except with respect to verifying an individual is a specified excluded individual on the
+  basis of being medically frail"; the regulation governs. Page 14's line on the case record folds into
+  information-supporting-community-service-hours-may-include-program-dates-hours-organization-and-contact and gets no
+  row: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:510 "Capture and retain in the case record
+  the information required to verify community service hours (activity type, dates, hours completed," :511 "and a
+  confirming point of contact), with oversight and tracking by the sponsoring organization". Its four items are those
+  the organization must track under § 435.552(b), in community-service-organization-tracks-type-dates-hours-and-contact,
+  and are among the preamble's examples of information that may support a determination; its case record is the one of
+  state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner; so it adds no rule. It calls the
+  items the information "required to verify community service hours", where the preamble gives them as examples of what
+  the information may include and the State chooses what supports its determination; the preamble ranks above this
+  document, and this row reads no requirement into the word. The row bears on the activities of the topic on work,
+  community service, work programs and school, work-at-least-80-hours, community-service-at-least-80-hours,
+  work-program-at-least-80-hours, educational-program-at-least-half-time and
+  combination-of-activities-at-least-80-hours, and on the income of
+  monthly-income-at-least-federal-minimum-wage-times-80-hours and
+  seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours, the $580 being
+  federal-minimum-wage-7-25-an-hour times 80 hours; it adds to them how CMS's systems document expects each verified,
+  and nothing to what counts. It bears on the rows on § 435.557(b) in the topic on how the state verifies,
+  state-must-verify-from-reliable-information-before-asking-the-person,
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible and the rows on (b)(2)
+  named above, which govern; and it sits beside this topic's rows on verifying each activity,
+  state-must-try-income-data-sources-for-work-hours-before-asking-the-person,
+  state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner,
+  state-encouraged-to-use-snap-data-sources-for-work-program-hours-then-must-seek-them-from-the-person,
+  state-procedures-for-work-program-hours-must-produce-an-auditable-record,
+  state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person
+  and state-must-add-each-activitys-verified-hours-and-not-ask-when-reliable-information-already-shows-enough, and the
+  supplement's list of sources,
+  verification-plan-supplement-lists-data-sources-a-state-may-or-must-use-for-qualifying-activities. How a State
+  verifies each activity is a fact the State holds, and whether a person's showing is enough, whether documentation is
+  reasonably available to them and whether they met the requirement are the agency's determination.
+
+### cms-functional-requirements-say-obtain-data-through-the-hub-where-available-including-clearinghouse-education-data
+
+- Rule: CMS's "Key Functional Requirements for Community Engagement Implementation" says that the functionality
+  expectations for a State's data exchange, which it marks as an education data exchange and new, currently include:
+  obtain CE verification data through the federal Data Services Hub where available, using an approved direct or
+  alternative connection only where it is not, including National Student Clearinghouse data for education; and connect
+  to a new reliable data source, or an approved alternative, within 12 months of it becoming available through the Hub.
+- Citation: CMS Key Functional Requirements for Community Engagement Implementation, updated August 2026, p. 7
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:230 "Data Exchange"
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:231 "(education data"
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:232 "exchange - new)"
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:238 "These functionality expectations currently include:"
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:243 "Obtain CE verification data through the federal Data Services Hub where available, using an approved direct or alternative connection"
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:244 "only where it is not, including National Student Clearinghouse data for education"
+- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:245 "Connect to a new reliable data source, or an approved alternative, within 12 months of it becoming available through the Hub"
+- Tier: agency guidance
+- State election: yes; the state chooses whether to seek approval for a direct or alternative connection where data are
+  not available through the Hub, and whether to connect to a new data source through the Hub or an approved alternative;
+  where it has not chosen, the document has the State obtain the data through the Hub where available, and connect to a
+  new reliable data source within 12 months of it becoming available through the Hub
+- Verified: 2026-12-19, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: a revision or withdrawal of CMS's Key Functional Requirements for Community Engagement
+  Implementation, or other guidance on verifying compliance under § 435.557, or CMS's notice that education data are
+  available through the Hub, such as the start of the matching program between CMS and the Department of Education's
+  Federal Student Aid, 91 FR 73601; eCFR amendment: an amendment of 42 CFR 435.557(e) or 435.945; final rule
+- Note: Could go either way, so dangerous: a student told the State will find their enrollment through the Hub may not
+  answer when the State asks, where the Hub carries no such data or the State has not connected to it, and may lose
+  coverage, and a student told the State has no electronic route to school data may gather proof the State must first
+  look for in its reliable information. The document, stored as
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.pdf with its text extraction, is CMS's
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:2 "Key Functional Requirements for Community
+  Engagement Implementation". It says :8 "It is intended for State IT staff" :9 "and vendors building or modifying
+  Medicaid eligibility". Its face names no author, and each page's footer gives only :28 "Updated Aug. 2026" and the
+  page's number. It says of itself :24 "Completion of all items does not guarantee CMS policy" :25 "compliance or
+  systems approval; it is intended as an optional tool", and :17 "States retain the flexibility to design workflows,
+  channels, and subsystems that fit their existing" :18 "infrastructure and policy choices. Not every function described
+  will be required or relevant in" :19 "every state." The site that hosts it, whose community engagement page is stored,
+  gives in its footer docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:656 "Centers for
+  Medicare and Medicaid Services" and :657 "This site is maintained by the CMCS Data and Systems Group.", links the PDF
+  as :155 "Download the latest PDF Version (Updated August 2026)", and heads its table of the same requirements :161
+  "Potential Functional Requirements (Pending Policy Decisions)", where the PDF's own table heading is
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:31 "Features Functional Requirements MVP?". That
+  the document is CMS's rests on that page and on its address. It is agency guidance, and the rows on the regulation it
+  restates govern over it. Lines 230 to 245 are on page 7, by the page markers on lines 227 and 256. The feature's
+  description says docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:236 "These updates must ensure
+  reliable, auditable data integration to automate" :237 "verification where possible". The lines restate § 435.557(e)
+  and (e)(1), whose rows govern:
+  state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service, on (e),
+  docs/domain/sources/federal-register/C1-2026-11094.xml:95 "to the extent the information is available through such
+  service", and state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months, on (e)(1), :97 "as
+  soon as practicable, but no later than 12 months after information from the data source first becomes available"; the
+  approvals they name are in secretary-may-find-no-waiver-needed-for-a-direct-connection-to-a-federal-data-source, on
+  (e)(2), and agency-may-use-an-alternative-source-or-mechanism-with-the-secretarys-approval, on § 435.945(k), in the
+  topic on the state's data sources and its verification plan. Line 245 says within 12 months of a source becoming
+  available and does not carry (e)(1)'s "as soon as practicable" or its "first"; the regulation's words govern. What the
+  lines add to those rows is that CMS's systems document names National Student Clearinghouse data for education among
+  the data. Read as printed, "including National Student Clearinghouse data for education" follows the words on an
+  approved direct or alternative connection, and the line does not say whether the Clearinghouse's data reach the State
+  through the Hub or through such a connection;
+  hub-operated-by-cms-is-expected-to-carry-community-engagement-data-sources names the Clearinghouse among its examples
+  of the data sources CMS expects to connect, and this row reads the line neither way. Lines 243 to 245 give no date on
+  which the Clearinghouse's data, or any data, became available through the Hub, so they give no start for the 12 months
+  of (e)(1). Federal Register document 2026-23237, 91 FR 73601 to 73602, the notice of a matching program between CMS
+  and the Department of Education's Federal Student Aid, says docs/domain/sources/federal-register/2026-23237.xml:69
+  "CMS may make ED match results available to State-based AEs through the CMS Federal Data Services Hub or a similar
+  platform." and :24 "The new matching program will commence not sooner than 30 days after publication of this notice";
+  it does not name the National Student Clearinghouse, and this row rests nothing on it. No stored source gives the date
+  on which education data first became available through the Hub, the open question "When did federal education
+  enrollment information and VA disability data first become available through the Federal Data Services Hub, which
+  starts the 12 months of 42 CFR 435.557(e)(1)?". The lines say nothing of a
+  student's consent, and this row reads nothing about consent from them; the rows on it are
+  only-the-eligible-student-may-consent-to-a-national-student-clearinghouse-check and
+  cms-ferpa-faq-says-consent-must-say-records-pass-through-the-hub-and-be-the-students-own, in the topic on the state's
+  data sources and its verification plan. The same page has
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:253 "Support additional State-level education
+  data sources beyond the National Student Clearinghouse where available", which says, as a function of a system, what
+  the preamble says of other sources of reliable information for educational programs in
+  state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person,
+  in this topic, and adds no rule to it. The row bears on educational-program-at-least-half-time and
+  school-determines-enrollment-status, in the topic on work, community service, work programs and school, adding nothing
+  to what counts, and on reliable-information-includes-federal-data-through-the-secretarys-electronic-service and
+  state-must-verify-from-reliable-information-before-asking-the-person, in the topic on how the state verifies, which
+  govern. Which data sources a State is connected to, and since when, are facts the State holds, and a person's
+  enrollment status is a fact the school or institution holds; whether it is verified is the agency's determination.

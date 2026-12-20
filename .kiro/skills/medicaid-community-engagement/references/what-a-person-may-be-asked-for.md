@@ -22,8 +22,11 @@ reliable information available to the State, verifying from it before asking the
 from the person, what it may require and what it must accept, and the order of checks, with the interim final rule's
 preamble on them. The topic on the state's data sources and its verification plan,
 `state-data-sources-and-verification-plan.md`, holds § 435.557(e) and §§ 435.945 and 435.949, among other provisions,
-and increment 2.6d's topic, "How each activity and exclusion is verified", will hold the interim final rule's preamble
-on verifying each activity and each exclusion, both under decision record 0027. The items here name §§ 435.945 and
+and the topic on how each activity and exclusion is verified, `how-each-activity-and-exclusion-is-verified.md`, holds
+most of the interim final rule's preamble on verifying each activity and each exclusion, starting at
+state-must-try-income-data-sources-for-work-hours-before-asking-the-person, both under decision record 0027 (Corrected
+2026-12-20: said "increment 2.6d's topic, "How each activity and exclusion is verified", will hold"; decision record
+0027.). The items here name §§ 435.945 and
 435.949 only as their rows' Rules do, and where a row's Note quotes the interim final rule's preamble on verifying an
 exclusion, such as pregnancy or former foster care status, its item states no rule of it. (Corrected 2026-12-19: said
 "Increment 2.6b's topic, "The state's data sources and its verification plan", will hold" and "Until they land, the
@@ -264,8 +267,10 @@ The stored sources read here do not say how far § 435.948 reaches the community
 § 435.952(c) brings in, and these items pick no side. §§ 435.945 and 435.949 are in the topic on the state's data
 sources and its verification plan, `state-data-sources-and-verification-plan.md`, under decision record 0027 (Corrected
 2026-12-19: said "are increment 2.6b's under decision record 0027"; decision record 0027.), and these items state no
-rule of them. The interim final rule's preamble on how a State learns whether a person
-meets the SNAP or TANF exclusion is increment 2.6d's under the same record, quoted in the Note of
+rule of them. The interim final rule's preamble on how a State learns whether a person meets the SNAP or TANF exclusion
+is in the topic on how each activity and exclusion is verified, `how-each-activity-and-exclusion-is-verified.md`,
+starting at state-must-have-a-process-to-obtain-information-from-the-tanf-and-snap-agencies, under the same record
+(Corrected 2026-12-20: said "is increment 2.6d's under the same record"; decision record 0027.), quoted in the Note of
 financial-information-on-eligibility-or-enrollment-from-snap-tanf-and-other-insurance-affordability-programs and not
 rowed here.
 - The agency must in accordance with this section request the following information relating to financial eligibility
@@ -305,7 +310,11 @@ rowed here.
 The stored sources read here do not say how far § 435.956 reaches the community engagement requirement beyond what
 § 435.952(c) brings in, and these items pick no side. The exclusion of a pregnant or postpartum individual is
 pregnant-or-postpartum-excluded, in the topic on who the requirement applies to, `who-the-requirement-applies-to.md`,
-and the interim final rule's preamble on verifying it is increment 2.6d's under decision record 0027. The household is
+and the interim final rule's preamble on verifying it is in the topic on how each activity and exclusion is verified,
+`how-each-activity-and-exclusion-is-verified.md`, starting at
+state-must-accept-an-attestation-of-pregnancy-or-postpartum-entitlement-unless-not-reasonably-compatible, under decision
+record 0027 (Corrected 2026-12-20: said "is increment 2.6d's under decision record 0027"; decision record 0027.). The
+household is
 the household of § 435.603(f), in the topic on household income, `household-income.md`, and a date of birth bears on the
 exception for an individual under 19, in the topic on exceptions for a month,
 `mandatory-exceptions-and-short-term-hardship.md`.
@@ -331,8 +340,11 @@ documentation under § 435.557(b)(2)(i) before 2028, the open question "Before 2
 42 CFR 435.952(c)(2)(ii) reach a State that requires documentation under 42 CFR 435.557(b)(2)(i)?"; and on how far
 § 435.956 reaches the requirement beyond what § 435.952(c) brings in. These items pick no side. The exclusion of an
 individual described in the group for former foster care children is former-foster-care-child-excluded, in the topic on
-who the requirement applies to, and the interim final rule's preamble on verifying it is increment 2.6d's under decision
-record 0027.
+who the requirement applies to, and the interim final rule's preamble on verifying it is in the topic on how each
+activity and exclusion is verified, `how-each-activity-and-exclusion-is-verified.md`, starting at
+state-should-verify-former-foster-care-status-from-the-applications-questions-and-need-not-reverify-before-age-26, under
+decision record 0027 (Corrected 2026-12-20: said "is increment 2.6d's under decision record 0027"; decision record
+0027.).
 - CMS's FAQ on the eligibility factors for which States can or cannot accept self-attestation says that self-attestation
   is permitted for all factors of eligibility, except as required by law (i.e. citizenship and immigration status).
   [cms-faq-self-attestation-permitted-for-all-factors-of-eligibility-except-as-required-by-law] CMS, Medicaid and CHIP

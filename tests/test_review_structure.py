@@ -160,7 +160,7 @@ class ShortenedCitationTest(unittest.TestCase):
         self.assertLinksInText("42 CFR 435.558(c)(3) or (c)(4) applies.",
                                ecfr("42 CFR 435.558(c)(3)", "435.558", "(c)(3)") + " or (c)(4) applies.")
 
-    def test_never_links_a_colorado_or_45_cfr_reference_or_a_number_that_is_not_a_42_cfr_section(self):
+    def test_never_links_colorado_a_section_sign_beside_another_title_or_a_number_not_a_42_cfr_section(self):
         cases = [
             ("10 CCR 2505-10 § 8.057.5.D, like 42 CFR 431.231(a), counts the 10 days.",
              "10 CCR 2505-10 § 8.057.5.D, like " + ecfr("42 CFR 431.231(a)", "431.231", "(a)")
@@ -171,9 +171,12 @@ class ShortenedCitationTest(unittest.TestCase):
              ecfr("42 CFR 435.558(b)(2)", "435.558", "(b)(2)") + " and 8.100 differ."),
             ("42 CFR 431.211, 30 days or 5 days.", ecfr("42 CFR 431.211", "431.211") + ", 30 days or 5 days."),
             ("42 CFR 431.211 and 45 CFR 155.505 differ.",
-             ecfr("42 CFR 431.211", "431.211") + " and 45 CFR 155.505 differ."),
+             ecfr("42 CFR 431.211", "431.211")
+             + " and [45 CFR 155.505](https://www.ecfr.gov/current/title-45/section-155.505) differ."),
             ("42 CFR 431.211 and 45 CFR 155.505, which § 431.206 and § 155.510 cite.",
-             ecfr("42 CFR 431.211", "431.211") + " and 45 CFR 155.505, which § 431.206 and § 155.510 cite."),
+             ecfr("42 CFR 431.211", "431.211")
+             + " and [45 CFR 155.505](https://www.ecfr.gov/current/title-45/section-155.505), which § 431.206 and "
+             "§ 155.510 cite."),
             ("§ 431.206(c)(2) is cited, and no title is named.", "§ 431.206(c)(2) is cited, and no title is named."),
         ]
         for text, expected in cases:

@@ -17,8 +17,11 @@ its verification plan""; decision record 0027.); (f),
 medical frailty, in the topic on people who are medically frail, `medically-frail-or-special-medical-needs.md`; and (g),
 the exceptions, in the topic on exceptions for a month, `mandatory-exceptions-and-short-term-hardship.md`. The topic on
 what a person may be asked for, `what-a-person-may-be-asked-for.md`, holds the rules of 42 CFR 435.952 on what a person
-may be asked for, and increment 2.6d's topic, "How each activity and exclusion is verified", will hold the preamble on
-verifying each activity and each exclusion, under decision record 0027; the items here name § 435.952 only as their
+may be asked for, and the topic on how each activity and exclusion is verified,
+`how-each-activity-and-exclusion-is-verified.md`, holds most of the preamble on verifying each activity and each
+exclusion, starting at state-must-try-income-data-sources-for-work-hours-before-asking-the-person, under decision record
+0027 (Corrected 2026-12-20: said "increment 2.6d's topic, "How each activity and exclusion is verified", will hold the
+preamble"; decision record 0027.); the items here name § 435.952 only as their
 rows' Rules do. (Corrected 2026-12-15: said "Increment 2.6c's topic, "What a person may be asked for, and how each
 activity and exclusion is verified", will hold the rules of 42 CFR 435.952 on what a person may be asked for and the
 preamble on verifying each activity and each exclusion, under decision record 0025; until it lands, the items here";

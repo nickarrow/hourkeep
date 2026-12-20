@@ -68,6 +68,10 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   docs/domain/community-engagement-extract.md.)
   At the checks of 2026-12-14, 01:57:30 to 02:09:17 and 13:22:54 to 13:37:26 UTC, RECAP held no entry after 151 and the
   First Circuit no docket. (Added 2026-12-14; RECAP docket checks of 2026-12-14, not stored; decision record 0007.)
+  Rows also:
+  `state-must-provide-reasonable-modifications-where-necessary-to-avoid-discrimination-on-the-basis-of-disability`, the
+  preamble row increment 2.6d adds on reasonable modifications, whose Recheck names an appeal, a stay or a new order in
+  this case, or a ruling in Taylor v. Kennedy. (Added 2026-12-20; full review 2026-12-19, red team R4-7.)
 - Taylor v. Kennedy, Jr., D. Md. 1:26-cv-03705 (ledger L1-12), which challenges the words Massachusetts v. Oz vacated,
   stable recovery in § 435.554(c)(5)(i)(B), and the 12-month limit and the one sworn statement of § 435.557(f)(1). Under
   its order of 2026-10-14, entry 28, the government's cross-motion is due 2026-11-03 and the last brief 2026-12-02, with
@@ -110,6 +114,10 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   brief, a disclosure statement, a response in opposition to that motion and a notice of administrative-record
   materials. None is an order on a challenged provision, and RECAP held no entry after 88. (Added 2026-12-14; RECAP
   docket check of 2026-12-14, entries 85 to 88 by their descriptions, not stored.)
+  Rows also:
+  `state-must-provide-reasonable-modifications-where-necessary-to-avoid-discrimination-on-the-basis-of-disability`, the
+  preamble row increment 2.6d adds on reasonable modifications, whose Recheck names a ruling in this case, or an appeal,
+  a stay or a new order in Massachusetts v. Oz. (Added 2026-12-20; full review 2026-12-19, red team R4-7.)
 - 2026-12-28: the time to appeal Massachusetts v. Oz ends for any party, 60 days after the judgment under Federal
   Rule of Appellate Procedure 4(a)(1)(B), unless another party's notice of appeal, a motion, an extension or a
   reopening gives more, so a check on or after that day records what the docket held and does not say the ruling
@@ -187,6 +195,9 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   vacatur's reach. (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:86 and :87.)
   Such a statement is also an event of the item on the open questions that hold a working answer or an understanding,
   the last on this list, for the open question on the vacatur's reach. (Added 2026-12-10; decision record 0023.)
+  CMS's functional requirements document, docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt, gives
+  at :468 the definition of medically frail with, in its own words, the condition the order of 2026-10-29 vacated, and
+  a revision of it is such a response. (Added 2026-12-20; full review 2026-12-19, red team R4-5.)
 - 2026-12-11: CMS's letter SMD 26-006, dated 2026-11-13, asks the states that intend to use its optional "hold
   harmless" period beginning 2027-01-01 to notify CMS by this date (`docs/domain/sources/cms/smd-26-006.txt`, lines
   105 and 106). The period runs through 2027-06-30, and during it a state that elects it "may suspend denials of
@@ -385,10 +396,28 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   questions also: "May the National Student Clearinghouse check of a student's enrollment be a disclosure of directory
   information under 34 CFR 99.31(a)(11) and 99.37, without the student's consent?" and "When did federal education
   enrollment information and VA disability data first become available through the Federal Data Services Hub, which
-  starts the 12 months of 42 CFR 435.557(e)(1)?". The notice, not stored, names Federal Student Aid, and the FERPA
+  starts the 12 months of 42 CFR 435.557(e)(1)?". The notice, stored at
+  docs/domain/sources/federal-register/2026-23237.xml, names Federal Student Aid (Corrected 2026-12-20: said "The
+  notice, not stored, names"; read in docs/domain/sources/federal-register/2026-23237.xml:17), and the FERPA
   document names the National Student Clearinghouse; whether the program's start changes the rows on consent is not
   known, and that it could is an inference. (Added 2026-12-19; increment 2.6b's rows; read in the rows' Recheck and
   Notes in docs/domain/community-engagement-extract.md.)
+  Increment 2.6d stored the notice as served, fetched at 2026-12-19T20:49:24Z, in
+  docs/domain/sources/federal-register/2026-23237.xml; the marks above that say "not stored" record the reads of its
+  public inspection copy on 2026-11-13 and of the API and the notice on 2026-12-01, made before it was. Its line 24
+  gives the start, :24 "The new matching program will commence not sooner than 30 days after publication of this
+  notice", on the conditions that follow on that line, and it names neither the National Student Clearinghouse nor a
+  date on which the match began. Rows also, from increment 2.6d, in the topic on how each activity and exclusion is
+  verified:
+  `state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person`
+  and
+  `cms-functional-requirements-say-obtain-data-through-the-hub-where-available-including-clearinghouse-education-data`,
+  each of whose Recheck names the program's start and whose Note quotes the notice and rests nothing on it. The Notes
+  of `state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months` and
+  `only-the-eligible-student-may-consent-to-a-national-student-clearinghouse-check`, already rows of this item, cite
+  the stored notice from 2026-12-19. (Added 2026-12-20; increment 2.6d's stored notice; read in the manifest entry of
+  docs/domain/sources/federal-register/2026-23237.xml, in its lines 17, 24 and 69, and in the rows' Recheck and Notes
+  in docs/domain/community-engagement-extract.md.)
 - A final rule or a further correction notice for the interim final rule. Rows: every row citing a section the
   interim final rule adds or amends, 42 CFR 435.550 through 435.563 among them, and every row whose Tier is
   preamble, all of which rest on the interim final rule's preamble. (Corrected 2026-11-14: said "Every row citing
@@ -722,6 +751,21 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   435.557(b)(2)(ii) and (iii)?" and "Which rule of 42 CFR 435.557(b)(2) governs a request for information made before
   January 1, 2028 and answered on or after it?". (Added 2026-12-15; decision record 0027; read in the rows' Note and
   Recheck in docs/domain/community-engagement-extract.md.)
+  Rows also, from increment 2.6d, in the topic on how each activity and exclusion is verified: the 8 rows whose Rule
+  says what applies beginning on January 1, 2028, each in the sentence of the rule it limits,
+  `state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner`,
+  `state-encouraged-to-use-snap-data-sources-for-work-program-hours-then-must-seek-them-from-the-person`,
+  `state-must-identify-parents-and-caregivers-promptly-from-reliable-information-then-seek-information-from-the-person`,
+  `state-must-seek-information-from-the-person-when-tanf-or-snap-returns-nothing-or-is-not-reasonably-compatible`,
+  `state-must-try-claims-payment-and-encounter-data-for-treatment-program-participation-then-obtain-it-from-the-person`,
+  `state-must-have-procedures-to-obtain-data-on-inmates-and-should-use-connections-built-under-the-caa-2024`,
+  `verification-plan-supplement-has-the-state-say-for-each-factor-its-process-and-whether-it-requires-documentation`,
+  which names the date in its Recheck too, and
+  `state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person`
+  together with the 2 more whose Recheck names the date,
+  `cms-cib-lists-documents-that-could-verify-indian-status-if-the-agency-requires-documentation` and
+  `cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration`. (Added 2026-12-20;
+  read in the rows' Rule and Recheck in docs/domain/community-engagement-extract.md.)
 - CMS guidance on verifying compliance under 42 CFR 435.557, such as an FAQ, a community engagement verification plan
   template or its instructions, or a model request for information; and CMS's informational bulletin of 2025-12-08 on
   section 71119, https://www.medicaid.gov/federal-policy-guidance/downloads/cib12082025.pdf, which research L2 lists as
@@ -747,6 +791,24 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   2.6d; the owner's decision of 2026-12-15, to store it as agency guidance, is recorded in that increment's section of
   the delivery plan. (Added 2026-12-15; decision record 0027; read in
   docs/decisions/0027-give-2.6cs-preamble-sections-an-increment-of-their-own-and-2.6b-a-topic-of-its-own.md:69 to :70.)
+  Increment 2.6d stored it as served, as agency guidance, fetched at 2026-12-19T20:40:27Z with the same SHA-256, in
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.pdf, with its text extraction, and its hosting
+  page, the wftca site's Section 71119 Community Engagement (CE) page, fetched at 2026-12-19T20:40:54Z, in
+  docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html, whose footer reads "Centers for
+  Medicare and Medicaid Services" and "This site is maintained by the CMCS Data and Systems Group". Rows also, its
+  rows in the topic on how each activity and exclusion is verified,
+  `cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration` and
+  `cms-functional-requirements-say-obtain-data-through-the-hub-where-available-including-clearinghouse-education-data`,
+  each of whose Recheck names a revision or withdrawal of it or other guidance on verifying compliance under
+  § 435.557. The Notes of 6 rows of the topic on how the state verifies, already rows of this item, quote it from
+  2026-12-19: `before-2028-state-may-require-documentation-or-accept-other-information`,
+  `from-2028-state-must-require-documentation-whenever-reasonably-available`,
+  `state-must-accept-other-information-when-no-documentation-is-reasonably-available`,
+  `no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available`,
+  `cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028` and
+  `cms-deck-verification-hierarchy-data-then-documentation-then-other-information`. (Added 2026-12-20; increment 2.6d's
+  stored guidance; read in the manifest entries of the stored sources and in the rows' Recheck and Notes in
+  docs/domain/community-engagement-extract.md.)
   Such guidance was published, which brought this item due: CMS's "MAGI Verification Plan Supplement: Community
   Engagement Guidance & Template", OMB control number 0938-1148, posted on 2026-12-16 by medicaid.gov's community
   engagement page. Increment 2.6b stores it as served, as agency guidance, in
@@ -791,6 +853,17 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `cms-faq-states-have-broad-flexibility-under-435-956-and-may-accept-self-attestation-of-former-foster-care-status`, in
   the topic on what a person may be asked for, to whose Note increment 2.6b added a sentence quoting the supplement.
   (Added 2026-12-19; read in the rows' Recheck and Note in docs/domain/community-engagement-extract.md.)
+  Rows also, from increment 2.6d, in the topic on how each activity and exclusion is verified: its 6 rows on the
+  supplement, from
+  `verification-plan-supplement-has-the-state-say-for-each-factor-its-process-and-whether-it-requires-documentation`
+  to `verification-plan-supplement-lists-data-sources-a-state-may-or-must-use-for-mandatory-and-optional-exceptions`,
+  and its row on the bulletin of 2026-12-18,
+  `cms-cib-lists-documents-that-could-verify-indian-status-if-the-agency-requires-documentation`, each of whose Recheck
+  names a revision of its guidance; and its 34 rows whose Tier is preamble, from
+  `state-must-try-income-data-sources-for-work-hours-before-asking-the-person` to
+  `state-must-use-reliable-information-for-pregnancy-or-postpartum-without-requiring-information` but the row on the
+  bulletin between them, each of which names CMS guidance on verifying compliance under § 435.557 in its Recheck. (Added
+  2026-12-20; read in the rows' Recheck in docs/domain/community-engagement-extract.md.)
 - An amendment of 42 CFR 435.945, 435.949 or 438.2, or of 34 CFR 99.3, 99.5, 99.30, 99.31 or 99.37, on eCFR, stored as
   of 2026-12-10 in docs/domain/sources/ecfr/2026-12-10/, which eCFR gave as last amended 2026-07-31 for § 435.945,
   2017-01-01 for § 435.949, 2024-10-23 for § 438.2 and 2016-12-08 for each section of 34 CFR part 99. Event: eCFR shows
@@ -829,6 +902,15 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   enrollment be a disclosure of directory information under 34 CFR 99.31(a)(11) and 99.37, without the student's
   consent?", whose Sources quote 34 CFR 99.3, 99.31 and 99.37. (Added 2026-12-19; increment 2.6b's eCFR copies; read in
   the manifest entries of the stored sections and in the rows' Recheck and Notes in
+  docs/domain/community-engagement-extract.md.)
+- An amendment of 28 CFR 35.130, 45 CFR 84.68 or 45 CFR 92.205 on eCFR, stored as of 2026-12-10 in
+  docs/domain/sources/ecfr/2026-12-10/28-cfr-35.130.xml, 45-cfr-84.68.xml and 45-cfr-92.205.xml, which eCFR's versions
+  API gave as last amended 2016-12-19, 2024-07-08 and 2024-07-05. Event: eCFR shows an amendment of any of them. Rows:
+  `state-must-provide-reasonable-modifications-where-necessary-to-avoid-discrimination-on-the-basis-of-disability`, in
+  the topic on how each activity and exclusion is verified, whose Recheck names such an amendment and whose Note quotes
+  each section's sentence on reasonable modifications and the "regarded as" limits of 28 CFR 35.130 and 45 CFR 84.68.
+  (Added 2026-12-20; increment 2.6d's eCFR copies;
+  read in the manifest entries of the stored sections and in the row's Recheck and Note in
   docs/domain/community-engagement-extract.md.)
 - A revision or withdrawal of CMS's verification plan supplement on medicaid.gov, stored as served on 2026-12-18 in
   docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.pdf; of the Sample FERPA Consent Form and FAQs
@@ -871,6 +953,37 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   income out for anyone who receives it, or only for American Indians and Alaska Natives?". (Added 2026-12-19; increment
   2.6b's stored guidance; read in the manifest entries of the stored sources and in the rows' Recheck and Notes in
   docs/domain/community-engagement-extract.md.)
+  Rows also, from increment 2.6d. For the supplement: the 6 rows of the topic on how each activity and exclusion is
+  verified from
+  `verification-plan-supplement-has-the-state-say-for-each-factor-its-process-and-whether-it-requires-documentation`
+  to `verification-plan-supplement-lists-data-sources-a-state-may-or-must-use-for-mandatory-and-optional-exceptions`,
+  each of whose Recheck names a revision of it, and the 8 rows whose Notes quote it from 2026-12-19,
+  `seasonal-worker-defined`, `reliable-information-available-to-the-state-defined`,
+  `reliable-information-includes-federal-data-through-the-secretarys-electronic-service`,
+  `reliable-information-includes-claims-adjudicated-in-preceding-12-months`,
+  `reliable-information-includes-encounter-data-for-preceding-12-months`,
+  `agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible`,
+  `state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service` and
+  `state-must-connect-to-a-new-data-source-on-the-secretarys-service-within-12-months`. For the bulletin of 2026-12-18:
+  `cms-cib-lists-documents-that-could-verify-indian-status-if-the-agency-requires-documentation`, whose Recheck names
+  it, and `american-indian-excluded` and `state-must-verify-from-reliable-information-before-asking-the-person`, whose
+  Notes quote it from 2026-12-19. (Added 2026-12-20; read in the rows' Recheck and Notes in
+  docs/domain/community-engagement-extract.md.)
+- A revision or withdrawal of CMS's Key Functional Requirements for Community Engagement Implementation, stored as
+  served on 2026-12-19 in docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.pdf from
+  https://enterprise-cmcs.github.io/wftca/documents/Post-IFC_MVP_Refresh_Final.pdf, its footer "Updated Aug. 2026"; or
+  of its hosting page, the wftca site's Section 71119 Community Engagement (CE) page,
+  https://enterprise-cmcs.github.io/wftca/policy/Section%2071119%20Community%20Engagement%20(CE)/, stored as served on
+  2026-12-19 in docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html. Event: the publisher
+  revises or withdraws either, such as a new hash at the PDF's address or a hosting page that no longer links it.
+  Rows: the 2 rows of the topic on how each activity and exclusion is verified,
+  `cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration` and
+  `cms-functional-requirements-say-obtain-data-through-the-hub-where-available-including-clearinghouse-education-data`,
+  each of whose Recheck names a revision or withdrawal of it and whose Note says what the hosting page says; and the 6
+  rows of the topic on how the state verifies whose Notes quote it from 2026-12-19, which the item on CMS guidance on
+  verifying compliance under 42 CFR 435.557 names one by one. (Added 2026-12-20; increment 2.6d's stored guidance;
+  read in the manifest entries of the stored sources and in the rows' Recheck and Notes in
+  docs/domain/community-engagement-extract.md.)
 - CMS's further guidance on the role managed care plans can play, which CMS's bulletin of 2025-12-08 says CMS expects to
   issue "on the potential role that managed care plans can appropriately play in activities that are not related to
   determining beneficiary compliance". Event: such guidance published. Rows: the 4 rows whose Recheck names it,
@@ -910,3 +1023,26 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   unchanged. (Added 2026-12-19; decision record 0023; read in
   docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:35 to :39 and in the working answers in
   docs/domain/open-questions.md.)
+  The sources increment 2.6d stored, CMS's Key Functional Requirements for Community Engagement Implementation and its
+  hosting page, 28 CFR 35.130, 45 CFR 84.68, 45 CFR 92.205 and Federal Register document 2026-23237, were read against
+  the 14 working answers, with CMS's bulletin of 2026-12-18, stored by increment 2.6b, whose words on verifying the
+  American Indian and Alaska Native exclusion are increment 2.6d's. They confirm or contradict none of them. The
+  functional requirements document comes nearest to three. For the family caregiver question's, it lists at lines 125
+  to 133 the ways :126 "a family caregiver qualifies as one of:" and cites no paragraph of 42 CFR 435.554, so it does
+  not say which paragraphs the printed cross-reference means, and that working answer stands unchanged. The open
+  question "Do the relationships a state adds to the caretaker relative definition count for a family caregiver who
+  lives apart?" holds no working answer, and the document's :130 "relative uses the caretaker-relative relationships at
+  §435.4, plus husband, wife, son, daughter," and :131 "grandson, and granddaughter)" cite 42 CFR 435.4, not 42 CFR
+  435.554(a), name no stepson or stepdaughter and do not say whether the relationships a State adds count, so they do
+  not answer it under decision record 0022. For the 5
+  days, its :392 "notices deemed received five days after the notice date unless rebutted" does not say whether they
+  are calendar days, and that working answer stands unchanged. For the vacatur's reach, its definition of medical
+  frailty at lines 468 and 469 gives in its own words the condition the court vacated, :468 "whose physical, mental,
+  or behavioral health condition significantly impairs their", under its footer "Updated Aug. 2026", which is before
+  the order of 2026-10-29, though the file's Last-Modified is 2026-11-12; it names no court order and says nothing of
+  the states that did not sue, so it does not speak to the vacatur's reach, and that working answer stands unchanged.
+  None of these sources names the hold harmless period or says what household means in the SNAP exclusion, how hours
+  calculated from income are rounded, whether service required by a mandate other than a court order counts, or
+  whether a month in which enrollment begins partway counts. (Added 2026-12-20; decision record 0023; read in
+  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:126, :130, :131, :392 and :468, its manifest
+  entry, and the working answers in docs/domain/open-questions.md.)
