@@ -477,7 +477,7 @@ Whether the State's information shows that a person met the requirement is the a
 ### cms-deck-says-ex-parte-first-records-kept-then-seek-more-from-the-person
 
 - The rule: CMS's overview slide deck of 2026-07-27 on the interim final rule says that States must first attempt to use reliable information available to the State to verify an individual's compliance with, or exception or exclusion from, the community engagement requirement, without requiring additional information from an applicant or beneficiary, and that the use of ex parte verification for community engagement is required at application, renewal, and more frequent verifications (if adopted by the state); that States must document in their verification plan policies and procedures for verifying compliance with the community engagement requirement, including the data sources the State will use, and must retain and be able to produce all information, data, and documentation (when applicable) used to make an eligibility determination; and that States must seek additional information or documentation from individuals when reliable information is not available to the State, or the information available to the State is not reasonably compatible with the information provided by the applicant or beneficiary on their application or renewal form, to verify an individual's compliance or excluded or excepted status.
-- From: CMS IFC overview slide deck of 2026-07-27, slide 32
+- From: [CMS IFC overview slide deck of 2026-07-27](https://www.medicaid.gov/medicaid/downloads/ce-requirement-ifc-deck.pdf), slide 32
 - Can a state choose differently? Yes. The state chooses whether to conduct more frequent verifications, which the slide names "if adopted by the state".
 - If the state has not chosen: the slide names ex parte verification at application and renewal.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
@@ -488,7 +488,7 @@ Whether the State's information shows that a person met the requirement is the a
 ### cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028
 
 - The rule: CMS's overview slide deck of 2026-07-27 says that States must provide an individual the opportunity to furnish information and documentation needed to verify their compliance or deemed compliance via an exception with the community engagement requirement or that they are a specified excluded individual prior to denying or terminating eligibility; that prior to January 1, 2028, States may require documentation or accept other information (e.g., self declaration under penalty of perjury) when there is no reliable information available to the State or the reliable information is not reasonably compatible with the information provided by or on behalf of the individual; and that beginning on January 1, 2028, States must require documentation, wherever documentation is reasonably available, if there is no reliable information available to the State or reliable information is not reasonably compatible with information provided by or on behalf of the individual.
-- From: CMS IFC overview slide deck of 2026-07-27, slide 33
+- From: [CMS IFC overview slide deck of 2026-07-27](https://www.medicaid.gov/medicaid/downloads/ce-requirement-ifc-deck.pdf), slide 33
 - Can a state choose differently? Yes. The state chooses whether to require documentation or accept other information before January 1, 2028.
 - If the state has not chosen: this row names no default.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
@@ -499,7 +499,7 @@ Whether the State's information shows that a person met the requirement is the a
 ### cms-deck-verification-hierarchy-data-then-documentation-then-other-information
 
 - The rule: CMS's overview slide deck of 2026-07-27, under the heading Verification Hierarchy, gives three steps in order: first, ex parte (available information): States must first attempt to verify information using available data, and if there is sufficient information available through data sources to verify eligibility, the State must use that information to complete a determination and may not require additional information or documentation from the individual; second, documentation: beginning on January 1, 2028, states must require documentation, wherever documentation is reasonably available, if there is no reliable information available to the State or reliable information is not reasonably compatible with information provided by the individual, and prior to 2028, states may accept self declaration under penalty of perjury in the absence of available reliable information; and third, other information: States must accept other information when no documentation is reasonably available (regardless of the year).
-- From: CMS IFC overview slide deck of 2026-07-27, slide 34
+- From: [CMS IFC overview slide deck of 2026-07-27](https://www.medicaid.gov/medicaid/downloads/ce-requirement-ifc-deck.pdf), slide 34
 - Can a state choose differently? Yes. The state chooses whether to accept self declaration under penalty of perjury in the absence of available reliable information before 2028.
 - If the state has not chosen: the slide names no default.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.

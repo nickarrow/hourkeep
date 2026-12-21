@@ -127,8 +127,9 @@ SMD_SOURCE = {
 SMD_PART = re.compile(r"CMS SMD (" + "|".join(re.escape(letter) for letter in SMD_SOURCE) + r")(?!\d)")
 # Other CMS guidance a Citation names links, as a letter does, to the address the manifest cites for its stored copy,
 # keyed by the words the Citation names it by: the verification plan supplement, the sample FERPA consent form and
-# FAQs, the informational bulletins of 2026-11-18 and 2026-12-18, and the key functional requirements for community
-# engagement implementation. A document not keyed, or not in the manifest, stays text.
+# FAQs, the informational bulletins of 2025-12-08, 2026-11-18 and 2026-12-18, the key functional requirements for
+# community engagement implementation, and the slide deck on the interim final rule of 2026-07-27. A document not
+# keyed, or not in the manifest, stays text.
 GUIDANCE_SOURCE = {
     "CMS MAGI Verification Plan Supplement for community engagement":
         "docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.pdf",
@@ -138,6 +139,8 @@ GUIDANCE_SOURCE = {
     "CMS CIB of 2026-12-18": "docs/domain/sources/cms/cib-2026-12-18.pdf",
     "CMS Key Functional Requirements for Community Engagement Implementation":
         "docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.pdf",
+    "CMS CIB of 2025-12-08": "docs/domain/sources/cms/cib-2025-12-08.pdf",
+    "CMS IFC overview slide deck of 2026-07-27": "docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.pdf",
 }
 GUIDANCE_PART = re.compile("(" + "|".join(re.escape(name) for name in GUIDANCE_SOURCE) + r")(?!\d)")
 # A CMS Medicaid and CHIP FAQ's address, medicaid.gov/faq/<path>/<number>, links to the address the manifest cites for
@@ -1807,6 +1810,161 @@ ORIENTATION = {
         "that turns on it is Conditional on that choice, and HourKeep names the choice. What a State's verification "
         "plan says is a fact the State holds."
     ),
+    "outreach-about-the-requirement": (
+        "This page holds outreach about the Medicaid work requirements, also called community engagement. Outreach "
+        "here is the notice of the requirement that the State must send under 42 CFR 435.561. The rule calls it an "
+        "outreach notice. It is not the notice of noncompliance of § 435.558, which is on the page on notices and fair "
+        "hearings. This page has paragraph (a) of § 435.561, on whom the State must notify, and paragraph (b), on "
+        "when. It has section II.L of the preamble of the interim final rule, on outreach. The preamble is the part "
+        "the federal Centers for Medicare and Medicaid Services, CMS, printed before the rule's text, to explain it. "
+        "The page also has passages elsewhere in the preamble that speak of outreach under § 435.561. Slide 44 of "
+        "CMS's overview slide deck of July 27, 2026 on the rule is folded into the rows' notes. So are CMS's "
+        "informational bulletin of December 8, 2025 and pages 11 and 12 of CMS's Key Functional Requirements for "
+        "Community Engagement Implementation, updated August 2026. None of the three has a row of its own. The "
+        "bulletin came before the rule. The Key Functional Requirements name no author and call themselves an optional "
+        "tool. The rows on the rule govern over all three.\n\n"
+        "The State must send the notice to people who are eligible to enroll or are enrolled in the adult group of "
+        "§ 435.119, in state-must-notify-those-eligible-for-or-enrolled-in-the-adult-group-of-the-requirement. It must "
+        "also send it to people who are otherwise eligible to enroll or are enrolled in a demonstration project under "
+        "section 1115(a)(2) of the Social Security Act. The project must provide coverage equivalent to minimum "
+        "essential coverage requirements as defined in § 435.4. Such a person must meet all four tests of "
+        "§ 435.561(a)(2), each in a row of its own. The first test is being at least 19 and under 65 years of age, in "
+        "state-must-notify-demonstration-enrollees-aged-at-least-19-and-under-65-who-meet-the-other-tests. The second "
+        "test is not being pregnant, in "
+        "state-must-notify-demonstration-enrollees-who-are-not-pregnant-and-meet-the-other-tests. The third test is "
+        "not being entitled to or enrolled for benefits under Medicare part A, or enrolled for benefits under part B, "
+        "in "
+        "state-must-notify-demonstration-enrollees-not-entitled-to-or-enrolled-in-medicare-who-meet-the-other-tests. "
+        "The fourth test is not being otherwise eligible to enroll under the State plan, in "
+        "state-must-notify-demonstration-enrollees-not-otherwise-eligible-under-the-state-plan-who-meet-the-other-tests"
+        ".\n\n"
+        "The statute requires States to notify enrolled applicable individuals, the preamble says. An applicable "
+        "individual is what the rule calls a person the requirement applies to. But CMS believes it is necessary and "
+        "appropriate to go further. So it requires the first and periodic notices to go to all individuals enrolled in "
+        "the adult group or an applicable section 1115 demonstration, not only to applicable individuals. That is in "
+        "preamble-says-outreach-goes-to-everyone-in-the-group-not-only-applicable-individuals. The rule's own "
+        "paragraph (a) reaches people eligible to enroll as well as those enrolled. The preamble's reason is that a "
+        "person's status can change and make them subject to the requirement. CMS's slide deck says the same group "
+        "includes specified excluded individuals and those who qualify for an exception. A specified excluded "
+        "individual is a person the rule leaves out of the requirement. The preamble also says not every individual "
+        "who receives an outreach notice will be required to comply, in "
+        "preamble-says-not-everyone-who-gets-an-outreach-notice-must-comply. It does not say which. Getting the notice "
+        "does not by itself mean the requirement applies to a person. Nor does it mean that it does not.\n\n"
+        "CMS reads the outreach requirement of § 435.561(a) to require that notices go to the affected individual, the "
+        "preamble says. That is in "
+        "preamble-says-outreach-notice-goes-to-the-affected-individual-and-a-web-page-does-not-satisfy-it. CMS reads "
+        "the statute to mean that States must direct the notice's content to the people who must get it, not to the "
+        "general public. A general, public notice, such as a web page about the requirement, would not satisfy the "
+        "outreach requirement. The preamble says States must still put program information on their public website. It "
+        "must include information related to community engagement, in "
+        "preamble-says-state-website-must-include-information-on-community-engagement. CMS is not requiring States to "
+        "do more public outreach, but it encourages them to consider it. That is in "
+        "preamble-says-cms-does-not-require-and-encourages-general-public-outreach.\n\n"
+        "Passages elsewhere in the preamble say States must ensure they conduct outreach consistent with § 435.561. "
+        "One is for States implementing the family caregiver part of the exclusion, in "
+        "preamble-says-state-implementing-family-caregiver-exclusion-must-conduct-outreach-under-435-561. Another is "
+        "for States that develop their lists and implement the medically frail exclusion, in "
+        "preamble-says-state-implementing-medically-frail-exclusion-must-conduct-outreach-under-435-561. The preamble "
+        "also says States must give information about work programs that meet the requirements. That information is "
+        "part of the outreach sent to certain individuals about how to comply, in "
+        "preamble-says-states-must-give-information-on-work-programs-in-the-outreach. CMS is not requiring States to "
+        "set up new work programs, and is not prohibiting it either.\n\n"
+        "The first notice comes before the requirement starts, in "
+        "first-outreach-notice-three-months-plus-the-application-months-before-january-1-2027-or-an-earlier-date. The "
+        "rule has the State send it 3 months, plus the number of months it specifies under § 435.556(a)(1), before "
+        "January 1, 2027. If the State elected an earlier implementation date under § 435.559(b), the count runs back "
+        "from that date instead. Under § 435.556(a)(1), the State specifies 1 to 3 consecutive months before the month "
+        "of application, for applicants to show they met the requirement. The preamble says this means sending the "
+        "notices in the fourth, fifth or sixth month before the requirement becomes effective, in "
+        "preamble-says-first-outreach-notices-go-in-the-fourth-fifth-or-sixth-month-before-the-start. In its example, "
+        "a State with an effective date of January 1, 2027 will need to send them in July, August or September 2026, "
+        "for 3, 2 or 1 months. Which month is Conditional on the months the State checks at application, and on its "
+        "date. The statute counts the same months back from December 31, 2026, a day earlier, and the preamble names a "
+        "month rather than a day. The sources conflict on the day, which is an open question.\n\n"
+        "CMS may grant a State a good faith effort exemption under § 435.560, which exempts it for a time from "
+        "implementing § 435.561. Where a State's exemption ends after January 1, 2027, no stored source says whether "
+        "or by when it sends a first notice. That is an open question. For a State that later implements the adult "
+        "group or such a demonstration, the count runs back from the date that expansion takes effect, in "
+        "first-outreach-notice-before-a-later-adult-group-or-demonstration-expansion-takes-effect. Between the first "
+        "notice and the start of the requirement, the State must also send the notice upon enrollment, in "
+        "outreach-notice-upon-enrollment-between-the-first-notice-and-the-start.\n\n"
+        "The State must also send the notice periodically. It must send it on each occasion § 435.561(b)(3) lists. One "
+        "is when a person is determined or redetermined eligible at application, at renewal or based on a change in "
+        "circumstances. That is in "
+        "outreach-notice-when-determined-or-redetermined-eligible-at-application-renewal-or-a-change-in-circumstances. "
+        "Another is when the State elects the hardship exception of § 435.555(a), which is an exception for a short "
+        "time, in outreach-notice-when-the-state-elects-the-short-term-hardship-exception. Another is each time that "
+        "exception becomes available to applicable individuals for an event described in § 435.555(d)(2). "
+        "It is also each time the State effectuates the unemployment event of "
+        "§ 435.555(d)(3). Both are in "
+        "outreach-notice-each-time-a-disaster-hardship-becomes-available-or-an-unemployment-hardship-is-effectuated. "
+        "Whether CMS must approve an exception for a national emergency before the State applies it is an open "
+        "question.\n\n"
+        "Three more occasions come when the State reduces a person's eligibility and sends the advance notice of "
+        "§ 431.211. One is for deselecting the hardship exception, in "
+        "outreach-notice-with-the-advance-notice-on-deselection-of-the-short-term-hardship-exception. One is for the "
+        "anticipated expiration of a hardship event of § 435.555(d)(2) and (3), in "
+        "outreach-notice-with-the-advance-notice-on-the-anticipated-expiration-of-a-short-term-hardship-event. One is "
+        "for the loss of a person's status as a specified excluded individual, in "
+        "outreach-notice-with-the-advance-notice-on-the-loss-of-specified-excluded-status. The last is upon request by "
+        "CMS, if monitoring data the State reports under § 435.562, or other information, indicate a need for "
+        "increased outreach or a potential compliance issue. That is consistent with § 435.562(e)(2), in "
+        "outreach-notice-upon-request-by-cms-on-monitoring-data-or-a-potential-compliance-issue.\n\n"
+        "The preamble says CMS is requiring ongoing, periodic outreach each time a person described in § 435.561(a) is "
+        "provided an eligibility determination notice, in "
+        "preamble-says-periodic-outreach-each-time-an-eligibility-determination-notice-is-provided. The rows read this "
+        "as adding no occasion to the rule's list. The preamble says States may choose to conduct more outreach on an "
+        "ad hoc or routine basis, in "
+        "preamble-says-states-may-conduct-additional-outreach-on-an-ad-hoc-or-routine-basis. CMS believes its "
+        "definition of periodic outreach will let States provide more outreach if CMS requests it, when their "
+        "monitoring data indicate potential problems or concerning trends. That is in "
+        "preamble-says-cms-may-request-more-outreach-when-monitoring-data-show-problems-or-concerning-trends. The "
+        "preamble asked for comment on the periodic occasions, so the final rule may change them.\n\n"
+        "It is possible, the preamble says, that a State electing the hardship exception will also ask CMS to "
+        "effectuate the unemployment event. It says the request would be separate from the State plan amendment that "
+        "elects the exception, and not part of it. It adds that any approval of the request would come only after "
+        "approval of the amendment. It says the State would still be required to conduct outreach upon both occasions, "
+        "in "
+        "preamble-says-electing-the-hardship-exception-and-a-separate-unemployment-request-are-two-outreach-occasions"
+        ".\n\n"
+        "The preamble speaks of changes related to a person's status as a specified excluded individual, or to showing "
+        "or being deemed to show community engagement. Not all such changes will affect their eligibility, it says. "
+        "But States should have procedures for people to report them, since a person may not know whether a change may "
+        "affect their eligibility. That is in "
+        "preamble-says-states-should-have-procedures-for-reporting-changes-a-person-may-not-know-affect-eligibility"
+        ".\n\n"
+        "An outreach notice starts no clock of its own. The deadlines a person meets are the ones printed on their "
+        "letters. One is the time to respond on a notice of noncompliance. Another is the time to ask for a hearing on "
+        "a notice of action, such as the advance notice sent with the outreach notice on losing excluded status. No "
+        "row here makes an outreach notice itself a deadline, or says that getting one means the requirement applies. "
+        "The preamble says the outreach sent to certain individuals about how to comply must include information about "
+        "work programs that meet the requirements. Not getting an outreach notice does not by itself mean the "
+        "requirement does not apply to a person. No row says that a State's failure to send one changes a denial. "
+        "The rows say what the State must send and when, not that a person will get it. Where the sources word a "
+        "rule differently, the rows keep each source's words and pick no side.\n\n"
+        "Paragraphs (c) to (e) of § 435.561, on what the notice says, how it is sent and who may send it, come later. "
+        "Decision record 0026 puts their rows on this page. Decision record 0030 leaves to that later work whether the "
+        "page's topic file would then pass 800 lines and must be split. What States report to CMS, under § 435.562, "
+        "will have a page of its own. Each row here names in its note the rows of other pages it qualifies, and what "
+        "it adds to each.\n\n"
+        "The Medicaid agency determines whether the requirement applies to a person. It also determines whether they "
+        "are a specified excluded individual or excepted for a month. It determines whether they are eligible to "
+        "enroll or are enrolled in the adult group or a demonstration. It determines whether and when they were "
+        "determined or redetermined eligible. It determines whether an event exists in their county. Whether or when "
+        "the State notified them is its determination too. HourKeep labels each of these Deferred, and names the "
+        "agency as the one to ask. CMS decides whether to grant a State a good faith effort exemption. It also "
+        "decides, on a State's request, whether a county meets the unemployment test of § 435.555(d)(3). And it "
+        "decides whether to ask for more outreach.\n\n"
+        "Many rules here turn on a choice the State makes. One is whether it implements the adult group or a section "
+        "1115 demonstration, and when a later expansion takes effect. Another is how many months before the month of "
+        "application it specifies under § 435.556(a)(1). Another is whether it elects an implementation date earlier "
+        "than January 1, 2027 under § 435.559(b). Where it has not, and CMS has not exempted it, its date is January "
+        "1, 2027. Others are whether it elects the hardship exception, whether it later deselects it, and whether it "
+        "asks CMS to effectuate the unemployment event. Still others are whether it engages in general public "
+        "outreach, establishes new work programs or conducts more outreach than the rule requires. Where a rule turns "
+        "on such a choice, the row's State election says so. An answer that turns on it is Conditional on that choice, "
+        "and HourKeep names the choice."
+    ),
 }
 # The open questions an orientation names, keyed by topic file, each by its title, in the order the words "open
 # question" stand in the orientation; each of those links to its question's heading on the open questions page. An
@@ -1988,6 +2146,14 @@ ORIENTATION_QUESTIONS = {
         "435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?",
         "What makes documentation reasonably available under 42 CFR 435.557(b)(2)?",
     ),
+    "outreach-about-the-requirement": (
+        "Does a State starting on January 1, 2027 send its first outreach notice by the date the statute counts back "
+        "from December 31, 2026, or the one the rule counts back from January 1, 2027?",
+        "When a State's good faith effort exemption ends after January 1, 2027, must it send the first outreach "
+        "notice of 42 CFR 435.561(b)(1), and by what date?",
+        "Must CMS approve a State's short-term hardship exception for a national emergency before the State applies "
+        "it?",
+    ),
 }
 
 # The rows a reviewer with little time starts from, keyed by topic file, in the order each topic page lists them.
@@ -2143,4 +2309,5 @@ START_HERE = {
     "how-each-activity-and-exclusion-is-verified": (
         "state-should-verify-monthly-income-with-the-data-sources-it-uses-for-financial-eligibility",
     ),
+    "outreach-about-the-requirement": (),
 }

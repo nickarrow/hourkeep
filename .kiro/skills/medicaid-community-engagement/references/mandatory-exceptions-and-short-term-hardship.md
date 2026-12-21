@@ -324,9 +324,9 @@ holds no version of, and repeats only a summary for the information of readers.
 - The preamble says CMS considers both a State's deselection of the option from its State plan and the expiration of a
   short-term hardship event an action under § 431.201, so whenever a State deselects the option, or upon an anticipated
   expiration of a short-term hardship event, the State must give all impacted beneficiaries a minimum of 10 days advance
-  notice with fair hearing rights consistent with §§ 435.917 to 435.918 and 42 CFR part 431, subpart E, including the
-  outreach content of § 435.561(c). [ending-a-hardship-exception-is-an-action-with-hearing-rights] Preamble to 42 CFR
-  435.555(c); 91 FR 33380
+  notice with fair hearing rights consistent with §§ 435.917 to 435.918 and 42 CFR part 431, subpart E; and, consistent
+  with § 435.561(b)(3)(iv)(A) and (B), in these circumstances the advance notice must include the outreach content of §
+  435.561(c). [ending-a-hardship-exception-is-an-action-with-hearing-rights] Preamble to 42 CFR 435.555(c); 91 FR 33380
 ## A stay in a hospital or similar care, and the definitions it brings in
 - A short-term hardship event exists when the applicable individual receives inpatient hospital services as § 440.10
   defines them; nursing facility services as § 440.155 defines them; services in an intermediate care facility for

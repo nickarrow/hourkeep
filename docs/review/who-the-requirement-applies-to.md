@@ -105,7 +105,7 @@ Two terms run through this page. A person the requirement applies to is what the
 ### cms-identified-13-demonstration-populations-in-8-states
 
 - The rule: CMS's overview slide deck of 2026-07-27 on the interim final rule says that CMS is engaged in a systematic review and analysis of approved demonstration-only populations to determine whether they include individuals who would be subject to the community engagement requirement due to both receiving minimum essential coverage (MEC) through the demonstration and meeting all other applicability criteria, and that, to date, CMS has identified 13 such populations in eight States, which it lists under the heading Demonstrations with Applicable Individual Populations Subject to Community Engagement.
-- From: CMS IFC overview slide deck of 2026-07-27, slide 9
+- From: [CMS IFC overview slide deck of 2026-07-27](https://www.medicaid.gov/medicaid/downloads/ce-requirement-ifc-deck.pdf), slide 9
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-02 by an AI agent reading the stored text.

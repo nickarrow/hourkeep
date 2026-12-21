@@ -705,12 +705,17 @@ state-needing-more-time-must-request-good-faith-effort-exemption in docs/domain/
 
 ### Outreach — § 435.561
 
-**Timing** — § 435.561(b): notice must go out **3 months plus the number of months specified under
-§ 435.556(a)(1)** before implementation. A State with a 3-month application lookback therefore had to
-notify by **July 1, 2026**. Also upon enrollment between initial outreach and implementation; and
-periodically at determination/redetermination/renewal/change in circumstances, when the State elects
-or deselects hardship, when a hardship becomes available or is anticipated to expire, when a
-beneficiary **loses specified excluded individual status**, and upon CMS request.
+Now rows first-outreach-notice-three-months-plus-the-application-months-before-january-1-2027-or-an-earlier-date,
+preamble-says-first-outreach-notices-go-in-the-fourth-fifth-or-sixth-month-before-the-start,
+outreach-notice-upon-enrollment-between-the-first-notice-and-the-start,
+outreach-notice-when-determined-or-redetermined-eligible-at-application-renewal-or-a-change-in-circumstances,
+outreach-notice-when-the-state-elects-the-short-term-hardship-exception,
+outreach-notice-with-the-advance-notice-on-deselection-of-the-short-term-hardship-exception,
+outreach-notice-each-time-a-disaster-hardship-becomes-available-or-an-unemployment-hardship-is-effectuated,
+outreach-notice-with-the-advance-notice-on-the-anticipated-expiration-of-a-short-term-hardship-event,
+outreach-notice-with-the-advance-notice-on-the-loss-of-specified-excluded-status,
+outreach-notice-upon-request-by-cms-on-monitoring-data-or-a-potential-compliance-issue in
+docs/domain/community-engagement-extract.md (2026-12-21).
 
 **Content** — § 435.561(c): how to comply; explanation of exceptions **and** exclusions; who is an
 applicable individual; the number of months required at renewal; how often the State verifies if it
@@ -909,11 +914,13 @@ These are the axes for HourKeep's policy-profile module.
   State, with more pilots possible in 2027, and says nothing of discontinuing Emmy. (Corrected 2026-10-23: said
   "**But there are credible reports it may be discontinued**, and active development right up to cancellation is
   the normal shape of a cancelled pilot."; L2-18, L8-17.) Read its schema; do not build on it. See ADR-0006.
-- **Outreach notices: most States send September 2026.** § 435.561(b) requires 3 months plus the
-  application lookback, so 1-month States (about 36 of them) send in **September**, 2-month in August,
-  3-month in July. Only Idaho and Indiana were on the July schedule. **And the IFC requires notices to all
-  adult-group enrollees, not just those subject** — so receiving one carries almost no signal about whether
-  the requirement applies to you.
+- **Outreach notices: most States send September 2026.** § 435.561(b)(1)(i) counts 3 months plus the application
+  lookback back from January 1, 2027, and the preamble reads that as 1-month States sending in **September**, 2-month in
+  August, 3-month in July; about 36 States check 1 month. (Corrected 2026-12-21: said "§ 435.561(b) requires 3 months
+  plus the application lookback, so 1-month States (about 36 of them) send in **September**, 2-month in August, 3-month
+  in July."; full review 2026-12-21, red team R4-6.) Only Idaho and Indiana were on the July schedule. **And the IFC
+  requires notices to all adult-group enrollees, not just those subject** — so receiving one carries almost no signal
+  about whether the requirement applies to you.
 - **What States accept, and it includes fax.** Missouri: portal upload, mail, **fax**, or in person. No
   State publishes MIME types or size limits. Design the export to survive print and fax.
 - **What States will already have:** existing SNAP/TANF (31 States), quarterly wage data (25), Equifax Work

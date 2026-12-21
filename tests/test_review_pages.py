@@ -447,6 +447,12 @@ MANIFEST = {"sources": [
      "retrievals": [{"served_url": "https://example.gov/served-cib12182026.pdf"}]},
     {"path": "docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.pdf",
      "cited_url": "https://example.gov/kfr.pdf", "retrievals": [{"served_url": "https://example.gov/served-kfr.pdf"}]},
+    {"path": "docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.pdf",
+     "cited_url": "https://example.gov/ifc-deck.pdf",
+     "retrievals": [{"served_url": "https://example.gov/served-ifc-deck.pdf"}]},
+    {"path": "docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.pdf",
+     "cited_url": "https://example.gov/71107-deck.pdf",
+     "retrievals": [{"served_url": "https://example.gov/served-71107-deck.pdf"}]},
 ]}
 
 
@@ -646,13 +652,25 @@ class CitationLinkTest(unittest.TestCase):
             ("CMS Key Functional Requirements for Community Engagement Implementation, updated August 2026, p. 8",
              "[CMS Key Functional Requirements for Community Engagement Implementation](https://example.gov/kfr.pdf), "
              "updated August 2026, p. 8"),
-            ("CMS CIB of 2025-12-08, p. 10", "CMS CIB of 2025-12-08, p. 10"),
+            ("CMS section 71107 overview slide deck of 2026-04-03, slides 17-18",
+             "CMS section 71107 overview slide deck of 2026-04-03, slides 17-18"),
             ("CMS CIB of 2026-11-180, slide 26", "CMS CIB of 2026-11-180, slide 26"),
         ]
         for citation, expected in cases:
             with self.subTest(citation=citation):
                 self.assertLinks(citation, expected)
         self.assertLinks("CMS CIB of 2026-11-18, slide 26", "CMS CIB of 2026-11-18, slide 26", manifest={"sources": []})
+
+    def test_the_ifc_deck_and_the_bulletin_of_2025_12_08_link_to_the_addresses_the_manifest_cites(self):
+        cases = [
+            ("CMS IFC overview slide deck of 2026-07-27, slide 44",
+             "[CMS IFC overview slide deck of 2026-07-27](https://example.gov/ifc-deck.pdf), slide 44"),
+            ("CMS CIB of 2025-12-08, p. 10", "[CMS CIB of 2025-12-08](https://example.gov/cib12082025.pdf), p. 10"),
+            ("CMS CIB of 2025-12-080, p. 10", "CMS CIB of 2025-12-080, p. 10"),
+        ]
+        for citation, expected in cases:
+            with self.subTest(citation=citation):
+                self.assertLinks(citation, expected)
 
 
 class RowWordsTest(unittest.TestCase):

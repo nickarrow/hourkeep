@@ -1086,7 +1086,8 @@ answer where it holds a working answer; they restate its title and fields for po
   emergency affects. The rule has the state tell CMS of its plan in good time, and has CMS review the state's use of it.
   Neither part says CMS approves it, though CMS's explanation of the rule speaks of areas where CMS has approved the
   hardship. CMS's slide deck has a state get approval for the exception for high unemployment, and tell CMS its plan for
-  an emergency. The answer decides whether the month waits on CMS's approval, and CMS could settle it.
+  an emergency. The answer decides whether the month, and the notice sent when the exception opens, wait on approval;
+  CMS could settle it.
 - Why it is open: the sources conflict. 42 CFR 435.555(d)(2)(ii) has the State timely notify CMS of its plan to
   effectuate an exception for an emergency under the National Emergencies Act, and (d)(2)(iii) has CMS review the
   State's use of it; neither says CMS approves. The preamble speaks of areas in which, for a national emergency,
@@ -1097,7 +1098,8 @@ answer where it holds a working answer; they restate its title and fields for po
   notify CMS timely of its plan, in the regulation's words, and does not say that CMS approves it.
 - Who can answer: CMS
 - Raised: 2026-11-14, by rows state-notifies-cms-of-a-national-emergency-exception and
-  county-hardship-exception-applied-automatically
+  county-hardship-exception-applied-automatically; 2026-12-21, by row
+  outreach-notice-each-time-a-disaster-hardship-becomes-available-or-an-unemployment-hardship-is-effectuated
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3761 "(ii) A State must timely notify CMS of its plan to effectuate a short-term hardship exception based on an emergency declared pursuant to the National Emergencies Act."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3762 "CMS will review States' use and implementation of a short-term hardship exception based on an emergency declared pursuant to the National Emergencies Act"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1580 "(and in which, in the latter circumstance, CMS has approved the designation of a short-term hardship, as described previously)"
@@ -3735,3 +3737,65 @@ answer where it holds a working answer; they restate its title and fields for po
   send the court order their State requires and lose the exclusion, and a guardian told only a court order will do may
   spend time and money getting a copy where their State would take other information. Line 1877 is on 91 FR 33404, line
   2008 on 91 FR 33410 and line 50 on 91 FR 39028. Whether a person is a guardian is the agency's determination.
+
+### When a State's good faith effort exemption ends after January 1, 2027, must it send the first outreach notice of 42 CFR 435.561(b)(1), and by what date?
+
+- Plain question: If a state's good faith effort exemption ends after January 1, 2027, must it send a first notice, and
+  by when?
+- Summary: The rule has a state send its first notice about the requirement before January 1, 2027, or an earlier start
+  it chose. CMS may exempt a state that shows a good faith effort from carrying out that rule for a time. Nothing
+  HourKeep holds says whether or when such a state sends a first notice once an exemption ends after that date. The
+  answer decides whether and when such a state must first tell people of the requirement, and CMS could settle it.
+- Why it is open: the sources are silent. 42 CFR 435.561(b)(1) has the first outreach notice go three months plus the
+  State's months under § 435.556(a)(1) before January 1, 2027 or the State's earlier implementation date, or, for a
+  State that later implements the adult group or a demonstration, before that expansion's effective date, and §
+  435.560(a) lets CMS temporarily exempt a State from implementing § 435.561. No stored source says whether, or by what
+  date, a State whose exemption ends after January 1, 2027 sends the first notice.
+- Who can answer: CMS
+- Raised: 2026-12-21, by row
+  first-outreach-notice-three-months-plus-the-application-months-before-january-1-2027-or-an-earlier-date
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4058 "Prior to January 1, 2027, or, if applicable, prior to the State's earlier implementation date as elected by the state under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4062 "demonstration project described in paragraph (a)(2) of this section, prior to the effective date of such eligibility expansion"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4006 "CMS temporarily may exempt a State from the requirement to implement"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4022 "An exemption granted under paragraph (a) of this section shall expire no later than December 31, 2028, and may not be renewed beyond such date."
+- Note: Getting it wrong could go either way: a person in an exempt State, told the first notice comes by a set date,
+  may take its absence for a finding that the requirement does not apply to them, and a person told no notice comes may
+  set aside one that does and miss what it says. The question "When a State's good faith effort exemption expires or CMS
+  ends it early, from what date is the requirement a condition of eligibility, and at which renewal is an enrollee first
+  checked?" asks from what date the requirement is a condition of eligibility once an exemption ends; its answer bears
+  on this one and would not by itself name the notice's date, since § 435.561(b)(1) counts back only from January 1,
+  2027, an earlier implementation date or a later expansion's effective date (a reading).
+
+### Does a State starting on January 1, 2027 send its first outreach notice by the date the statute counts back from December 31, 2026, or the one the rule counts back from January 1, 2027?
+
+- Plain question: Does a state starting on January 1, 2027 count its first notice back from December 31, 2026, or from
+  January 1, 2027?
+- Summary: Before the work requirement starts on January 1, 2027, a state must send a first notice about it. The law
+  counts that notice back from December 31, 2026, and the rule counts it back from January 1, 2027. Each counts back
+  three months plus the months the state checks when a person applies. CMS's explanation of the rule names a month, such
+  as September 2026, not a day. The answer decides whether a state sent its notice in time, not any deadline of a
+  person's, and CMS could settle it.
+- Why it is open: the sources conflict. SSA 1902(xx)(8)(A) has the State begin to notify not later than the date that
+  precedes December 31, 2026 by its months under paragraph (1)(A) plus 3 months, and 42 CFR 435.561(b)(1)(i) has the
+  agency notify three months plus the State's months under § 435.556(a)(1) prior to January 1, 2027, a count that ends a
+  day later. The preamble reads the count as the fourth, fifth or sixth month before the requirement becomes effective,
+  July, August or September 2026 for a January 1, 2027 start, and CMS's informational bulletin of 2025-12-08 has
+  outreach begin no later than September, August or July 2026.
+- Who can answer: CMS
+- Raised: 2026-12-21, by rows
+  first-outreach-notice-three-months-plus-the-application-months-before-january-1-2027-or-an-earlier-date and
+  preamble-says-first-outreach-notices-go-in-the-fourth-fifth-or-sixth-month-before-the-start
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15706 "beginning not later than the date that"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15707 "precedes December 31, 2026"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15710 "State under paragraph (1)(A) plus 3 months, and"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4057 "Three months plus the number of months specified by the State under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4058 "Prior to January 1, 2027, or, if applicable, prior to the State's earlier implementation date as elected by the state under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2276 "This will result in States needing to send outreach notices to beneficiaries in the fourth, fifth, or sixth month prior to the date in which the community engagement requirement becomes effective."
+- Source: docs/domain/sources/cms/cib-2025-12-08.txt:352 "application would be required to begin outreach no later than September, August, or July 2026,"
+- Note: Getting it wrong could go either way: a person told the first notice must come by one set day may take its
+  absence on that day for a finding that the requirement does not apply to them, and a person told it may come any time
+  in a month may set aside one that came earlier and miss what it says. Every date the counts give for a State starting
+  on or before January 1, 2027 fell in 2026, and an outreach notice starts no clock for a person (docs/design.md, "The
+  letter"), so the answer bears on whether a State's notices were on time, not on any person's deadline. The statute
+  ranks above the rule and the preamble, and the skill's Precedence has a conflict raised whatever the tiers; this
+  question picks no side.

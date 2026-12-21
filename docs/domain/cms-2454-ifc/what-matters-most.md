@@ -60,7 +60,7 @@ docs/domain/sources/cms/smd-26-001.txt:318 to :326.)
 | Date | What happens | Cite |
 |---|---|---|
 | **July 31, 2026** | IFC effective. Already in force | 91 FR 33348 |
-| July–Sept 2026 | States send initial outreach notices, 4–6 months before implementation | § 435.561 |
+| July–Sept 2026 | States send initial outreach notices, 4–6 months before implementation (the preamble's reading, for a State CMS has not exempted under § 435.560(a); the statute and the rule count to a day, and the sources conflict on it, as the open question "Does a State starting on January 1, 2027 send its first outreach notice by the date the statute counts back from December 31, 2026, or the one the rule counts back from January 1, 2027?" says) (Added 2026-12-21; full review 2026-12-21, red team R4-6.) | § 435.561 |
 | **January 1, 2027** | **A condition of eligibility**, unless the State is granted an exemption under § 435.560. Some are earlier. Whether the condition governs a person who has not shown compliance during a hold harmless period, which CMS's letter SMD 26-006 offers States through June 30, 2027 and in which a State that elects it "may suspend denials of eligibility and disenrollments when applicable individuals do not demonstrate compliance with community engagement", is the open question "During a state's hold harmless period, which governs a person who has not shown compliance: the denial and disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's suspension?" in docs/domain/open-questions.md. (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:50 to :52.) | § 435.559(a), (b) |
 | **January 1, 2028** | **Documentation hardening.** Outside medical frailty, which § 435.557(b)(2) excepts, when there is no reliable information available to the State or it is not reasonably compatible with what the person provided, States must require documentation whenever it is reasonably available (Corrected 2026-12-14: said "States must require documentation whenever reasonably available"; full review 2026-12-14, corpus R3-6; read in docs/domain/sources/federal-register/C1-2026-11094.xml:49 and :51.) | § 435.557(b)(2)(ii) |
 | **December 31, 2028** | Last possible expiry of a good-faith-effort exemption. **Cannot be renewed beyond it** | § 435.560(c) |
@@ -493,12 +493,12 @@ docs/domain/sources/ecfr/2026-12-10/26-cfr-1.61-2.xml:4.)
   § 435.603(j)(1) is on the Medicaid eligibility of individuals whose eligibility does not require a determination of
   income, such as SSI recipients eligible under § 435.120, and does not say whether SSI counts in another person's
   household income; no row covers § 435.603(j); read in docs/domain/sources/cms/faq-92581-2026-12-13.html:1866,
-  docs/domain/open-questions.md:2792 and docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:57 and :58.) (Corrected
+  docs/domain/open-questions.md:2794 and docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:57 and :58.) (Corrected
   2026-12-14: said ":2242"; full review 2026-12-14, red team R4-7.)
 - **Child support received** (Added 2026-12-13: CMS's guidance on MAGI says child support is not counted as income under
   MAGI-based methodologies, cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi, answering
   the question "Does child support received count in the MAGI-based income tested for community engagement?"; read in
-  docs/domain/sources/cms/faq-93156-2026-12-13.html:1866 and docs/domain/open-questions.md:2807.) (Corrected 2026-12-14:
+  docs/domain/sources/cms/faq-93156-2026-12-13.html:1866 and docs/domain/open-questions.md:2809.) (Corrected 2026-12-14:
   said ":2257"; full review 2026-12-14, red team R4-7.)
 - **Gifts and loans**, generally — but see the narrow election below
   (Added 2026-12-13: gifts-and-inheritances-not-in-gross-income-but-income-from-them-is and
@@ -536,7 +536,7 @@ parent, and no row states them; which test and which amounts decide whether a pe
 taxable year beginning in 2026 is the open question "Which test and which amounts decide whether a person is required
 to file a tax return under 26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses
 it?" in docs/domain/open-questions.md; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 and
-docs/domain/open-questions.md:2686.) (Corrected 2026-12-14: said ":2150"; full review 2026-12-14, red team R4-7.)
+docs/domain/open-questions.md:2688.) (Corrected 2026-12-14: said ":2150"; full review 2026-12-14, red team R4-7.)
 
 **§ 435.603(f)** composition follows **tax filing relationships**, and who lives with the individual where (f)(3) and
 (f)(4) ask it, and is **asymmetric and per-person** — there is no single "the household", only *the applicant's*
@@ -563,7 +563,7 @@ and not for a particular eligibility group; whether they apply to the monthly in
 is the open question "Does the subtraction of 5 percentage points of the federal poverty level in 42 CFR 435.603(d)(4)
 apply to the monthly income tested for community engagement?" in docs/domain/open-questions.md; read in
 docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:10, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:19 and
-docs/domain/open-questions.md:2647.) (Corrected 2026-12-14: said ":2119"; full review 2026-12-14, red team R4-7.)
+docs/domain/open-questions.md:2649.) (Corrected 2026-12-14: said ":2119"; full review 2026-12-14, red team R4-7.)
 
 ### The threshold
 
@@ -819,7 +819,7 @@ that are not taxable, and so excluded from MAGI,
 cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi, which answers the questions "Does
 supplemental security income count in the MAGI-based income tested for community engagement?" and "Does child support
 received count in the MAGI-based income tested for community engagement?" in docs/domain/open-questions.md; read in
-docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2792 and :2807.) (Corrected
+docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2794 and :2809.) (Corrected
 2026-12-14: said ":2242" and ":2257"; full review 2026-12-14, red team R4-7.)
 
 The correction of the error "Seasonal work means ≤ 6 months a year" says there is no verification rule. (Added

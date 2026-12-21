@@ -72,6 +72,11 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `state-must-provide-reasonable-modifications-where-necessary-to-avoid-discrimination-on-the-basis-of-disability`, the
   preamble row increment 2.6d adds on reasonable modifications, whose Recheck names an appeal, a stay or a new order in
   this case, or a ruling in Taylor v. Kennedy. (Added 2026-12-20; full review 2026-12-19, red team R4-7.)
+  Rows also:
+  `preamble-says-state-implementing-medically-frail-exclusion-must-conduct-outreach-under-435-561`, the preamble row
+  increment 2.8a adds in the topic on outreach about the requirement, whose Recheck names an appeal, a stay or a new
+  order in this case, or a ruling in Taylor v. Kennedy, on 42 CFR 435.554(c)(5). (Added 2026-12-21; full review
+  2026-12-21, red team R4-10.)
 - Taylor v. Kennedy, Jr., D. Md. 1:26-cv-03705 (ledger L1-12), which challenges the words Massachusetts v. Oz vacated,
   stable recovery in § 435.554(c)(5)(i)(B), and the 12-month limit and the one sworn statement of § 435.557(f)(1). Under
   its order of 2026-10-14, entry 28, the government's cross-motion is due 2026-11-03 and the last brief 2026-12-02, with
@@ -118,6 +123,11 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `state-must-provide-reasonable-modifications-where-necessary-to-avoid-discrimination-on-the-basis-of-disability`, the
   preamble row increment 2.6d adds on reasonable modifications, whose Recheck names a ruling in this case, or an appeal,
   a stay or a new order in Massachusetts v. Oz. (Added 2026-12-20; full review 2026-12-19, red team R4-7.)
+  Rows also:
+  `preamble-says-state-implementing-medically-frail-exclusion-must-conduct-outreach-under-435-561`, the preamble row
+  increment 2.8a adds in the topic on outreach about the requirement, whose Recheck names a ruling in this case, or an
+  appeal, a stay or a new order in Massachusetts v. Oz, on 42 CFR 435.554(c)(5). (Added 2026-12-21; full review
+  2026-12-21, red team R4-10.)
 - 2026-12-28: the time to appeal Massachusetts v. Oz ends for any party, 60 days after the judgment under Federal
   Rule of Appellate Procedure 4(a)(1)(B), unless another party's notice of appeal, a motion, an extension or a
   reopening gives more, so a check on or after that day records what the docket held and does not say the ruling
@@ -306,6 +316,13 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   A State's published election, CMS's published approval or further CMS guidance is also an event of the item on the
   open questions that hold a working answer or an understanding, the last on this list, where it speaks to one of them.
   (Added 2026-12-10; decision record 0023.)
+  Rows also: `first-outreach-notice-three-months-plus-the-application-months-before-january-1-2027-or-an-earlier-date`,
+  in the topic on outreach about the requirement, whose Recheck names CMS's approval, extension or termination of a
+  State's good faith effort exemption and whose Note quotes § 435.560(a) and names the open question "When a State's
+  good faith effort exemption ends after January 1, 2027, must it send the first outreach notice of 42 CFR
+  435.561(b)(1), and by what date?", since no stored source says whether or by what date a State whose exemption ends
+  after January 1, 2027 sends its first notice. (Added 2026-12-21; read in the row's Recheck and Note in
+  docs/domain/community-engagement-extract.md and in docs/domain/cms-2454-ifc/2026-11094.xml:4006.)
 - CMS's anticipated five-year lookback, to verify that a person is not in recovery from a substance use disorder for
   5 years or more, notwithstanding the 12-month limit; no row carries it
   (`docs/domain/sources/cms/implementing-medical-frailty-deck-2026-09-08.txt`, lines 755 to 758). Event: guidance or
@@ -448,6 +465,23 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   rule's. Each of the 23 names a final rule in its Recheck, and a final rule could change how § 435.552(f)(2) and (g)(2)
   bring § 435.603 and its Code sections in (an inference). (Added 2026-12-13; full review 2026-12-13, corpus R3-8; read
   in the rows' Recheck in docs/domain/community-engagement-extract.md.)
+  Rows also: the 29 rows increment 2.8a adds in the topic on outreach about the requirement, from
+  `state-must-notify-those-eligible-for-or-enrolled-in-the-adult-group-of-the-requirement` to
+  `preamble-says-cms-may-request-more-outreach-when-monitoring-data-show-problems-or-concerning-trends`, the 15 on 42
+  CFR 435.561(a) and (b) and the 14 whose Tier is preamble, each of which names a final rule in its Recheck. The
+  preamble sought comment on how often periodic outreach comes and on letting States define it: CMS seeks public comment
+  "on whether CMS should establish a different frequency for periodic outreach" and "on whether we should allow States
+  to define what it means to conduct outreach on a “periodic basis” in the future"
+  (docs/domain/cms-2454-ifc/2026-11094.xml:2285). So a final rule could change the 7 rows on the occasions of
+  § 435.561(b)(3), from
+  `outreach-notice-when-determined-or-redetermined-eligible-at-application-renewal-or-a-change-in-circumstances` to
+  `outreach-notice-upon-request-by-cms-on-monitoring-data-or-a-potential-compliance-issue`, and the 5 preamble rows on
+  them, from
+  `preamble-says-electing-the-hardship-exception-and-a-separate-unemployment-request-are-two-outreach-occasions` to
+  `preamble-says-cms-may-request-more-outreach-when-monitoring-data-show-problems-or-concerning-trends`, each of whose
+  Recheck names the periodic occasions of § 435.561(b)(3), on which the preamble sought comment. (Added 2026-12-21; read
+  in docs/domain/cms-2454-ifc/2026-11094.xml:2285 and in the rows' Recheck in
+  docs/domain/community-engagement-extract.md.)
   Such a final rule or correction notice is also an event of the item on the open questions that hold a working answer
   or an understanding, the last on this list, for "Are the 5 days after which a notice of noncompliance or a notice of
   action counts as received counted as calendar days?", "Is the date a notice of noncompliance is received the first of
@@ -984,6 +1018,31 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   verifying compliance under 42 CFR 435.557 names one by one. (Added 2026-12-20; increment 2.6d's stored guidance;
   read in the manifest entries of the stored sources and in the rows' Recheck and Notes in
   docs/domain/community-engagement-extract.md.)
+  Rows also: the 10 rows of the topic on outreach about the requirement whose Notes quote its pages 11 and 12,
+  `first-outreach-notice-three-months-plus-the-application-months-before-january-1-2027-or-an-earlier-date`,
+  `preamble-says-first-outreach-notices-go-in-the-fourth-fifth-or-sixth-month-before-the-start`,
+  `outreach-notice-when-determined-or-redetermined-eligible-at-application-renewal-or-a-change-in-circumstances`,
+  `outreach-notice-when-the-state-elects-the-short-term-hardship-exception`,
+  `outreach-notice-each-time-a-disaster-hardship-becomes-available-or-an-unemployment-hardship-is-effectuated`,
+  `outreach-notice-with-the-advance-notice-on-deselection-of-the-short-term-hardship-exception`,
+  `outreach-notice-with-the-advance-notice-on-the-anticipated-expiration-of-a-short-term-hardship-event`,
+  `outreach-notice-with-the-advance-notice-on-the-loss-of-specified-excluded-status`,
+  `outreach-notice-upon-request-by-cms-on-monitoring-data-or-a-potential-compliance-issue` and
+  `preamble-says-states-may-conduct-additional-outreach-on-an-ad-hoc-or-routine-basis`. (Added 2026-12-21; read in the
+  rows' Notes in docs/domain/community-engagement-extract.md and in
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:373 and :405, the markers of pages 11 and 12.)
+- A revision or withdrawal of CMS's informational bulletin of 2025-12-08 on section 71119, stored as served on
+  2026-12-18 in docs/domain/sources/cms/cib-2025-12-08.pdf from
+  https://medicaid.gov/federal-policy-guidance/downloads/cib12082025.pdf, with its text extraction. Event: the publisher
+  revises or withdraws it, such as a new hash at its address. Rows: the 4 rows of the topic on outreach about the
+  requirement whose Notes quote it,
+  `preamble-says-outreach-goes-to-everyone-in-the-group-not-only-applicable-individuals`,
+  `preamble-says-outreach-notice-goes-to-the-affected-individual-and-a-web-page-does-not-satisfy-it`,
+  `first-outreach-notice-three-months-plus-the-application-months-before-january-1-2027-or-an-earlier-date` and
+  `preamble-says-first-outreach-notices-go-in-the-fourth-fifth-or-sixth-month-before-the-start`; and
+  `cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans`, in the topic on the
+  state's data sources and its verification plan, whose Note quotes its section IX. (Added 2026-12-21; read in the
+  manifest entry of the stored bulletin and in the rows' Notes in docs/domain/community-engagement-extract.md.)
 - CMS's further guidance on the role managed care plans can play, which CMS's bulletin of 2025-12-08 says CMS expects to
   issue "on the potential role that managed care plans can appropriately play in activities that are not related to
   determining beneficiary compliance". Event: such guidance published. Rows: the 4 rows whose Recheck names it,
@@ -994,6 +1053,24 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   "What makes a contractor's financial relationship with an MCO, PIHP or PAHP indirect under 42 CFR 438.58(b)?".
   (Added 2026-12-19; read in docs/domain/sources/cms/cib-2025-12-08.txt:361 to :363 and in the
   rows' Recheck in docs/domain/community-engagement-extract.md.)
+- CMS guidance on outreach under 42 CFR 435.561, such as an FAQ, a letter, or a model or template outreach notice; and
+  the two acts of CMS that occasion an outreach notice, a request under § 435.561(b)(3)(v) and CMS's determination of a
+  State's request under § 435.555(d)(3). Event: such guidance published, or such a request or determination made public.
+  Rows: the 14 rows of the topic on outreach about the requirement whose Recheck names guidance on outreach under §
+  435.561, the 8 from `preamble-says-outreach-goes-to-everyone-in-the-group-not-only-applicable-individuals` to
+  `preamble-says-states-must-give-information-on-work-programs-in-the-outreach`,
+  `preamble-says-first-outreach-notices-go-in-the-fourth-fifth-or-sixth-month-before-the-start` and the 5 from
+  `preamble-says-electing-the-hardship-exception-and-a-separate-unemployment-request-are-two-outreach-occasions` to
+  `preamble-says-cms-may-request-more-outreach-when-monitoring-data-show-problems-or-concerning-trends`;
+  `outreach-notice-upon-request-by-cms-on-monitoring-data-or-a-potential-compliance-issue`, whose Recheck names a
+  request by CMS under § 435.561(b)(3)(v); and
+  `outreach-notice-each-time-a-disaster-hardship-becomes-available-or-an-unemployment-hardship-is-effectuated`, whose
+  Recheck names CMS's determination of a request under § 435.555(d)(3). (Added 2026-12-21; read in the rows' Recheck in
+  docs/domain/community-engagement-extract.md.) Open questions: "When a State's good faith effort exemption ends after
+  January 1, 2027, must it send the first outreach notice of 42 CFR 435.561(b)(1), and by what date?" and "Does a State
+  starting on January 1, 2027 send its first outreach notice by the date the statute counts back from December 31, 2026,
+  or the one the rule counts back from January 1, 2027?", which CMS can answer. (Added 2026-12-21; full review
+  2026-12-21, fix check Opus-10.)
 - A published text, from CMS, a court or a state, that speaks to an open question holding a working answer or an
   understanding (decision record 0023). Event: such a text on any of these: "Are the 5 days after which a notice of
   noncompliance or a notice of action counts as received counted as calendar days?", "Is the date a notice of
@@ -1046,3 +1123,23 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   whether a month in which enrollment begins partway counts. (Added 2026-12-20; decision record 0023; read in
   docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:126, :130, :131, :392 and :468, its manifest
   entry, and the working answers in docs/domain/open-questions.md.)
+  The sources increment 2.8a's rows quote, none of them newly stored, were read against the 14 working answers: 42 CFR
+  435.561(a) and (b), the preamble's section II.L, "Outreach", and its passages on outreach elsewhere, in
+  docs/domain/cms-2454-ifc/2026-11094.xml; slide 44 of CMS's overview slide deck of 2026-07-27; the introduction and
+  section VIII of CMS's bulletin of 2025-12-08; and pages 11 and 12 of CMS's Key Functional Requirements for Community
+  Engagement Implementation. They confirm or contradict none of them. They come nearest to three. For the family
+  caregiver question's, the preamble says that as States implement the family caregiver component, "they must ensure
+  that they are conducting outreach consistent with the Medicaid outreach requirements at § 435.561", and names no
+  criteria a family caregiver must meet, so that working answer stands unchanged. For the vacatur's reach, it says the
+  same of States that implement the medically frail exclusion, names no court order and says nothing of the states that
+  did not sue, so that working answer stands unchanged. For whether a notice of noncompliance is itself a notice of
+  action, the functional requirements document's :398 "Generate an event-driven advance notice, separate from the
+  routine noncompliance notice, when the State reduces eligibility because" does not cite 42 CFR 431.210 or say whether
+  a notice of noncompliance is a notice of action, so that working answer stands unchanged; its :392, on the 5 days, was
+  read on 2026-12-20, as above. None of these sources names the hold harmless period or says what household means in the
+  SNAP exclusion, how hours calculated from income are rounded, whether service required by a mandate other than a court
+  order counts, whether a month in which enrollment begins partway counts, whether the 10 days and the 90 days are
+  calendar days, or which day is the first of the 30 days to answer a notice of noncompliance. (Added 2026-12-21;
+  decision record 0023; read in docs/domain/cms-2454-ifc/2026-11094.xml:986 and :1209,
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:392 and :398, and the working answers in
+  docs/domain/open-questions.md.)

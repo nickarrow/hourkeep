@@ -524,15 +524,18 @@ A topic file is `references/<name>.md`, its name lowercase words joined by hyphe
 is `# <title>`, and the title is the `##` heading of one topic in the extract, written exactly as the heading is, so the
 topic's one title, which decision record 0006 sets for eight topics, decision record 0019 for the ninth, on renewals
 every 6 months, decision record 0020 for the tenth, on household income, decision record 0025 for the eleventh, on what
-a person may be asked for, whose present title decision record 0027 sets, and decision record 0027 for two more, on the
-state's data sources and its verification plan and on how each activity and exclusion is verified, cannot drift between
-the two. (Corrected 2026-12-04: said "which decision record 0006 sets"; decision record 0019; fix check 2026-12-04,
+a person may be asked for, whose present title decision record 0027 sets, decision record 0027 for two more, on the
+state's data sources and its verification plan and on how each activity and exclusion is verified, and decision record
+0026 for two more, on outreach about the requirement and on what states report to CMS, cannot drift between the two.
+(Corrected 2026-12-04: said "which decision record 0006 sets"; decision record 0019; fix check 2026-12-04,
 FC-O-6.) (Corrected 2026-12-13: said "which decision record 0006 sets for eight topics and decision record 0019 for the
 ninth, on renewals every 6 months,"; decision record 0020.) (Corrected 2026-12-14: said "which decision record 0006 sets
 for eight topics, decision record 0019 for the ninth, on renewals every 6 months, and decision record 0020 for the
 tenth, on household income,"; decision record 0025.) (Corrected 2026-12-15: said "which decision record 0006 sets for
 eight topics, decision record 0019 for the ninth, on renewals every 6 months, decision record 0020 for the tenth, on
 household income, and decision record 0025 for the eleventh, on what a person may be asked for,"; decision record 0027.)
+(Corrected 2026-12-21: said "and decision record 0027 for two more, on the state's data sources and its verification
+plan and on how each activity and exclusion is verified,"; decision record 0026.)
 No two topic files share a title.
 Every `.md` file directly in `references/` is linked from `## Topics`, and every link there names a file that exists.
 Prose may stand under the title or at the start of a group, and holds no rule; it is left to review. Where two sources

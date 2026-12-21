@@ -404,7 +404,7 @@ Many rules here turn on a choice the State makes. One is whether it seeks the Se
 ### cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans
 
 - The rule: CMS's IFC overview deck says, on its slide on the role of managed care plans, that States are prohibited from using their Medicaid managed care plans or other contractors that have direct or indirect financial relationships with plans to determine beneficiary compliance with the community engagement requirement, and that there is no prohibition on States delegating some support activities to plans.
-- From: CMS IFC overview slide deck of 2026-07-27, slide 47
+- From: [CMS IFC overview slide deck of 2026-07-27](https://www.medicaid.gov/medicaid/downloads/ce-requirement-ifc-deck.pdf), slide 47
 - Can a state choose differently? Yes. The state chooses whether to delegate support activities to its managed care plans, and which.
 - If the state has not chosen: this row names no default.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.

@@ -90,6 +90,9 @@ cross-check.
   checks work, community service, work programs, school and income, and exclusions such as former foster youth, American
   Indians, caregivers, veterans, TANF, SNAP, treatment, jail and pregnancy, and CMS's guidance for states. Read it
   before answering those.
+- [Outreach about the requirement](references/outreach-about-the-requirement.md): whom the state must tell about the
+  requirement, including people who may be excluded, and when, such as before it starts and at renewal. What the notice
+  says and how it is sent are to come. Read it before answering those.
 
 ## Precedence
 

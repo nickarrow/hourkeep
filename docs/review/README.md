@@ -96,5 +96,6 @@ HourKeep is not part of any government. It cannot see or change anyone's Medicai
 - [What a person may be asked for](what-a-person-may-be-asked-for.md)
 - [The state's data sources and its verification plan](state-data-sources-and-verification-plan.md)
 - [How each activity and exclusion is verified](how-each-activity-and-exclusion-is-verified.md)
+- [Outreach about the requirement](outreach-about-the-requirement.md)
 - [Open questions](open-questions.md)
 - [State facts](state-facts.md)
