@@ -445,7 +445,7 @@ MANIFEST = {"sources": [
      "retrievals": [{"served_url": "https://example.gov/served-cib12082025.pdf"}]},
     {"path": "docs/domain/sources/cms/cib-2026-12-18.pdf", "cited_url": "https://example.gov/cib12182026.pdf",
      "retrievals": [{"served_url": "https://example.gov/served-cib12182026.pdf"}]},
-    {"path": "docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.pdf",
+    {"path": "docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.pdf",
      "cited_url": "https://example.gov/kfr.pdf", "retrievals": [{"served_url": "https://example.gov/served-kfr.pdf"}]},
 ]}
 

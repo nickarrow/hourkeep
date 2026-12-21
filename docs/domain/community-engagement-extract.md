@@ -19045,11 +19045,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   R4-1.)
   (Added 2026-12-19: CMS's Key Functional Requirements for Community Engagement Implementation restates this paragraph
   as a function of a system on its page 8, lines 284 to 288,
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:285 "Through 2027, require documentation or
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:285 "Through 2027, require documentation or
   accept other information, including a statement under penalty of perjury, where reliable"; those lines get no row and
   fold into this row, as cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration,
   in the topic on how each activity and exclusion is verified, says with the differences it names, and the regulation
-  governs; read in docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:285.)
+  governs; read in docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:285.)
 
 ### from-2028-state-must-require-documentation-whenever-reasonably-available
 
@@ -19093,11 +19093,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   review 2026-12-15, red team R4-1.)
   (Added 2026-12-19: CMS's Key Functional Requirements for Community Engagement Implementation restates this paragraph
   as a function of a system on its page 8, lines 284 to 288,
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:287 "Beginning January 1, 2028, require
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:287 "Beginning January 1, 2028, require
   documentation where reasonably available, accept other information when documentation"; those lines get no row and
   fold into this row, as cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration,
   in the topic on how each activity and exclusion is verified, says with the differences it names, and the regulation
-  governs; read in docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:287.)
+  governs; read in docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:287.)
 
 ### state-must-accept-other-information-when-no-documentation-is-reasonably-available
 
@@ -19146,11 +19146,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   eligibility, is the agency's determination.
   (Added 2026-12-19: CMS's Key Functional Requirements for Community Engagement Implementation restates this paragraph
   as a function of a system on its page 8, lines 284 to 288,
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:287 "accept other information when
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:287 "accept other information when
   documentation" and :288 "does not exist or is not reasonably available"; those lines get no row and fold into this
   row, as cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration, in the topic on
   how each activity and exclusion is verified, says with the differences it names, and the regulation governs; read in
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:287 and :288.)
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:287 and :288.)
 
 ### no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available
 
@@ -19199,12 +19199,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   eligibility is denied or terminated, is the agency's determination.
   (Added 2026-12-19: CMS's Key Functional Requirements for Community Engagement Implementation restates this paragraph
   as a function of a system on its page 8, lines 284 to 288,
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:288 "never find an individual ineligible solely
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:288 "never find an individual ineligible solely
   for lack of available documentation", under its words for January 1, 2028, where this paragraph names no date; those
   lines get no row and fold into this row, as
   cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration, in the topic on how
   each activity and exclusion is verified, says with the differences it names, and the regulation governs; read in
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:288.)
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:288.)
 
 ### state-may-set-criteria-for-information-sufficient-without-documentation
 
@@ -20094,14 +20094,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   reliable information, whether it is reasonably compatible, whether documentation is reasonably available to a person
   and whether what they send is enough are each the agency's determination.
   (Added 2026-12-19: CMS's Key Functional Requirements for Community Engagement Implementation gives the same tiers as
-  functions of a system, on its page 2, docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40
+  functions of a system, on its page 2, docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:40
   "Through 2027, accept a self-declaration to verify CE compliance, exceptions, and exclusions when reliable information
   is" and :42 "Beginning January 1, 2028, obtain documentation where reasonably available and accept other information
   only when", and on its page 8, :285 "Through 2027, require documentation or accept other information, including a
   statement under penalty of perjury, where reliable"; those lines get no row and fold into this row, as
   cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration, in the topic on how
   each activity and exclusion is verified, says with the differences it names, and the regulation governs; read in
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40, :42 and :285.)
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:40, :42 and :285.)
 
 ### cms-deck-verification-hierarchy-data-then-documentation-then-other-information
 
@@ -20169,13 +20169,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   documentation is reasonably available to a person and whether what they send is enough are each the agency's
   determination.
   (Added 2026-12-19: CMS's Key Functional Requirements for Community Engagement Implementation gives the same tiers as
-  functions of a system on its page 2, docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40 "Through
+  functions of a system on its page 2, docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:40 "Through
   2027, accept a self-declaration to verify CE compliance, exceptions, and exclusions when reliable information is" and
   :42 "Beginning January 1, 2028, obtain documentation where reasonably available and accept other information only
   when"; those lines get no row and fold into this row, as
   cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration, in the topic on how
   each activity and exclusion is verified, says with the differences it names, and the regulation governs; read in
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40 and :42.)
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:40 and :42.)
 
 ### burden-estimate-56-percent-due-for-renewal-verified-ex-parte-and-8-8-million-provide-information
 
@@ -24183,7 +24183,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   program, a description of the activity, the organization's name and address and the point of contact's contact
   information, and they are information that may support the State's determination, not the organization's duty. CMS's
   functional requirements document, agency guidance, lists
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:510 "Capture and retain in the case record the
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:510 "Capture and retain in the case record the
   information required to verify community service hours (activity type, dates, hours completed," :511 "and a confirming
   point of contact)"; cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration, in
   this topic, quotes those lines, folds them into this row and says why the preamble's examples govern over them.
@@ -25218,7 +25218,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   same, or the opposite, for this exclusion. That is the open question "Before 2028, must a State require a court order
   or other legal instrument to verify a guardian for the caregiver exclusion, or may it accept other information under
   42 CFR 435.557(b)(2)(i)?". CMS's functional requirements document, agency guidance, has a system
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40 "Through 2027, accept a self-declaration to
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:40 "Through 2027, accept a self-declaration to
   verify CE compliance, exceptions, and exclusions when reliable information is" :41 "unavailable"; it ranks below both
   sides, and this row picks no side. Line 1877 is on 91 FR 33404, after the page marker on line 1874. The household
   composition information is a fact the State holds; whether a person is the parent, guardian, caretaker relative or
@@ -25369,7 +25369,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   regulation lets the agency require documentation or accept other information; a State that requests documentation acts
   within § 435.557(b)(2)(i), and line 1921 does not say the State may not accept other information. That is a reading,
   and this row keeps each source's words. CMS's functional requirements document, agency guidance, has a system
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40 "Through 2027, accept a self-declaration to
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:40 "Through 2027, accept a self-declaration to
   verify CE compliance, exceptions, and exclusions when reliable information is" :41 "unavailable"; it ranks below the
   preamble and the regulation, and this row rests nothing on it. From January 1, 2028,
   docs/domain/sources/federal-register/C1-2026-11094.xml:51 "(ii) Beginning on January 1, 2028, when there is no
@@ -25594,7 +25594,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   data, from the agency that administers TANF; line 1976 and § 435.557(b)(2) say what the State does when those data are
   not available or not reasonably compatible. Read so, line 1236 does not bar what § 435.557(b)(2) requires. That is a
   reading, and this row keeps each source's words. CMS's functional requirements document, agency guidance, has a system
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40 "Through 2027, accept a self-declaration to
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:40 "Through 2027, accept a self-declaration to
   verify CE compliance, exceptions, and exclusions when reliable information is" :41 "unavailable"; it ranks below the
   preamble and the regulation, and this row rests nothing on it. It qualifies tanf-work-requirement-compliant-excluded,
   snap-household-member-not-exempt-from-work-requirement-excluded and
@@ -25657,7 +25657,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   and § 435.557(b)(2) say what the State does when those data are not available or not reasonably compatible. Read so,
   line 1236 does not bar what § 435.557(b)(2) requires. That is a reading, and this row keeps each source's words. CMS's
   functional requirements document, agency guidance, has a system
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40 "Through 2027, accept a self-declaration to
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:40 "Through 2027, accept a self-declaration to
   verify CE compliance, exceptions, and exclusions when reliable information is" :41 "unavailable"; it ranks below the
   preamble and the regulation, and this row rests nothing on it. Line 1236 speaks of the TANF exclusion and says nothing
   of SNAP. It qualifies tanf-work-requirement-compliant-excluded, whose Note quotes line 1236,
@@ -26652,17 +26652,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   self-declaration under penalty of perjury; 80 hours in a work program, by self-declaration under penalty of perjury;
   and any combination of activities equaling 80 hours.
 - Citation: CMS Key Functional Requirements for Community Engagement Implementation, updated August 2026, p. 8
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:258 "Eligibility"
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:259 "Determination"
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:260 "Logic"
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:266 "These functionality expectations currently include:"
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:270 "For applicable individuals, use electronic data to evaluate whether any qualifying condition is met:"
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:271 "Income meets the $580 monthly minimum or, if seasonal, the 6-month average"
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:272 "80 hours of work, verified by electronic data or documentation"
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:273 "At least half-time educational enrollment, verified by electronic data or documentation"
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:274 "80 hours of community service, by self-declaration under penalty of perjury"
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:275 "80 hours in a work program, by self-declaration under penalty of perjury"
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:276 "Any combination of activities equaling 80 hours"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:258 "Eligibility"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:259 "Determination"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:260 "Logic"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:266 "These functionality expectations currently include:"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:270 "For applicable individuals, use electronic data to evaluate whether any qualifying condition is met:"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:271 "Income meets the $580 monthly minimum or, if seasonal, the 6-month average"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:272 "80 hours of work, verified by electronic data or documentation"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:273 "At least half-time educational enrollment, verified by electronic data or documentation"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:274 "80 hours of community service, by self-declaration under penalty of perjury"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:275 "80 hours in a work program, by self-declaration under penalty of perjury"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:276 "Any combination of activities equaling 80 hours"
 - Tier: agency guidance
 - State election: yes; the state chooses how it verifies each activity within § 435.557(b), and before January 1, 2028
   whether to require documentation or accept other information when there is no reliable information available to the
@@ -26680,8 +26680,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   and may lose coverage, and a volunteer or work program participant told they must send documents may give up when they
   have none, though before 2028 a State may accept other information and in every year it must accept information other
   than documentation when none is reasonably available. The document, stored as
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.pdf with its text extraction, is CMS's
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:2 "Key Functional Requirements for Community
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.pdf with its text extraction, is CMS's
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:2 "Key Functional Requirements for Community
   Engagement Implementation". It says :8 "It is intended for State IT staff" :9 "and vendors building or modifying
   Medicaid eligibility". Its face names no author, and each page's footer gives only :28 "Updated Aug. 2026" and the
   page's number. It says of itself :24 "Completion of all items does not guarantee CMS policy" :25 "compliance or
@@ -26692,13 +26692,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   Medicare and Medicaid Services" and :657 "This site is maintained by the CMCS Data and Systems Group.", links the PDF
   as :155 "Download the latest PDF Version (Updated August 2026)", and heads its table of the same requirements :161
   "Potential Functional Requirements (Pending Policy Decisions)", where the PDF's own table heading is
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:31 "Features Functional Requirements MVP?". That
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:31 "Features Functional Requirements MVP?". That
   the document is CMS's rests on that page and on its address. It is agency guidance, and the rows on the regulation it
   restates govern over it. Lines 258 to 276 are on page 8, by the page markers on lines 256 and 304. The lead-in on line
   270 reaches each line under it, the lines on community service and work programs included, as printed, and the row
   reads nothing into how electronic data and a self-declaration meet there. Lines 270 to 276 name no year; the page's
   only years but its footer's are on lines 285 and 287, in its lines on exclusions and exceptions. Page 2 dates the
-  self-declaration the document describes: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40
+  self-declaration the document describes: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:40
   "Through 2027, accept a self-declaration to verify CE compliance, exceptions, and exclusions when reliable information
   is" :41 "unavailable" and :42 "Beginning January 1, 2028, obtain documentation where reasonably available and accept
   other information only when" :43 "documentation does not exist or is not reasonably available". Read with page 2's
@@ -26711,7 +26711,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   reasonably compatible, the agency must require documentation whenever it is reasonably available; that is a reading of
   the document's two pages with the regulation, which page 8 does not state. Page 14, on data sources for community
   service and work programs, has systems take a report of those hours and an upload of documentation where there is no
-  electronic verification, docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:503 "In the absence of
+  electronic verification, docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:503 "In the absence of
   electronic verification through community service or work" :504 "program related data sources, systems should enable
   applicants or beneficiaries to report time spent on these activities and enable" :505 "documentation upload to verify
   this reporting.". The regulation does not say whether a person's own statement, sworn or not, is information other
@@ -26722,7 +26722,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   no kind, :53 "Accept information other than documentation to verify an individual's eligibility when there is no
   reasonably available documentation". Page 2's lines on the self-declaration get no row of their own and fold into the
   rows on CMS's overview slide deck of 2026-07-27, this row giving the reason: under its feature Application, page 2
-  says docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:39 "Structure self-declaration and
+  says docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:39 "Structure self-declaration and
   attestation collection to reflect the tiered use of", then the lines on 2027 and 2028 quoted above. They give, as
   functions of a system, the tiers of the deck, whose rows are
   cms-deck-says-chance-to-furnish-before-denial-and-self-declaration-before-2028 (slide 33) and
@@ -26734,7 +26734,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   under penalty of perjury in" and § 435.557(b)(2)(i) says the agency may require documentation or accept other
   information; page 1's words on the States' flexibility, above, say not every function is required in every state, and
   the regulation's words govern. Page 2's self-declaration names no penalty of perjury, where page 8's does. Page 2's
-  next line, docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:44 "For medical frailty, accept other
+  next line, docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:44 "For medical frailty, accept other
   information such as a completed medical screener once per enrollment period beginning January 1,", is on medical
   frailty, which § 435.557(b)(2) excepts and the topic on people who are medically frail covers, and this row reads
   nothing from it. Page 8's lines on exclusions and exceptions get no row of their own either and fold into the rows on
@@ -26757,7 +26757,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   § 435.557(b)(2) makes, :49 "Except with respect to verifying an individual is a specified excluded individual on the
   basis of being medically frail"; the regulation governs. Page 14's line on the case record folds into
   information-supporting-community-service-hours-may-include-program-dates-hours-organization-and-contact and gets no
-  row: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:510 "Capture and retain in the case record
+  row: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:510 "Capture and retain in the case record
   the information required to verify community service hours (activity type, dates, hours completed," :511 "and a
   confirming point of contact), with oversight and tracking by the sponsoring organization". Its four items are those
   the organization must track under § 435.552(b), in community-service-organization-tracks-type-dates-hours-and-contact,
@@ -26795,13 +26795,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   alternative connection only where it is not, including National Student Clearinghouse data for education; and connect
   to a new reliable data source, or an approved alternative, within 12 months of it becoming available through the Hub.
 - Citation: CMS Key Functional Requirements for Community Engagement Implementation, updated August 2026, p. 7
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:230 "Data Exchange"
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:231 "(education data"
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:232 "exchange - new)"
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:238 "These functionality expectations currently include:"
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:243 "Obtain CE verification data through the federal Data Services Hub where available, using an approved direct or alternative connection"
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:244 "only where it is not, including National Student Clearinghouse data for education"
-- Source: docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:245 "Connect to a new reliable data source, or an approved alternative, within 12 months of it becoming available through the Hub"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:230 "Data Exchange"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:231 "(education data"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:232 "exchange - new)"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:238 "These functionality expectations currently include:"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:243 "Obtain CE verification data through the federal Data Services Hub where available, using an approved direct or alternative connection"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:244 "only where it is not, including National Student Clearinghouse data for education"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:245 "Connect to a new reliable data source, or an approved alternative, within 12 months of it becoming available through the Hub"
 - Tier: agency guidance
 - State election: yes; the state chooses whether to seek approval for a direct or alternative connection where data are
   not available through the Hub, and whether to connect to a new data source through the Hub or an approved alternative;
@@ -26817,8 +26817,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   answer when the State asks, where the Hub carries no such data or the State has not connected to it, and may lose
   coverage, and a student told the State has no electronic route to school data may gather proof the State must first
   look for in its reliable information. The document, stored as
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.pdf with its text extraction, is CMS's
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:2 "Key Functional Requirements for Community
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.pdf with its text extraction, is CMS's
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:2 "Key Functional Requirements for Community
   Engagement Implementation". It says :8 "It is intended for State IT staff" :9 "and vendors building or modifying
   Medicaid eligibility". Its face names no author, and each page's footer gives only :28 "Updated Aug. 2026" and the
   page's number. It says of itself :24 "Completion of all items does not guarantee CMS policy" :25 "compliance or
@@ -26829,10 +26829,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   Medicare and Medicaid Services" and :657 "This site is maintained by the CMCS Data and Systems Group.", links the PDF
   as :155 "Download the latest PDF Version (Updated August 2026)", and heads its table of the same requirements :161
   "Potential Functional Requirements (Pending Policy Decisions)", where the PDF's own table heading is
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:31 "Features Functional Requirements MVP?". That
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:31 "Features Functional Requirements MVP?". That
   the document is CMS's rests on that page and on its address. It is agency guidance, and the rows on the regulation it
   restates govern over it. Lines 230 to 245 are on page 7, by the page markers on lines 227 and 256. The feature's
-  description says docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:236 "These updates must ensure
+  description says docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:236 "These updates must ensure
   reliable, auditable data integration to automate" :237 "verification where possible". The lines restate § 435.557(e)
   and (e)(1), whose rows govern:
   state-must-obtain-community-engagement-information-through-the-secretarys-electronic-service, on (e),
@@ -26862,7 +26862,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   only-the-eligible-student-may-consent-to-a-national-student-clearinghouse-check and
   cms-ferpa-faq-says-consent-must-say-records-pass-through-the-hub-and-be-the-students-own, in the topic on the state's
   data sources and its verification plan. The same page has
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:253 "Support additional State-level education
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:253 "Support additional State-level education
   data sources beyond the National Student Clearinghouse where available", which says, as a function of a system, what
   the preamble says of other sources of reliable information for educational programs in
   state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person,

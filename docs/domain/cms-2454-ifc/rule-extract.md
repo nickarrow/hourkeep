@@ -277,7 +277,7 @@ agency verify that an applicable individual has demonstrated community engagemen
 holds the seasonal route, in state-must-verify-from-reliable-information-before-asking-the-person; read in
 docs/domain/cms-2454-ifc/2026-11094.xml:1848,
 docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:138 and :276 and
-docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:271.)
+docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:271.)
 
 ---
 

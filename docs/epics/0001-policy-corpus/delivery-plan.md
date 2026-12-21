@@ -8530,7 +8530,7 @@ words.)
   2026-12-18.)
   (Added 2026-12-19: the words after "take the same form:" describe the FERPA document. The functional requirements
   document's face carries "Updated Aug. 2026" and calls itself "an optional tool" (page 1, lines 28 and 25 of
-  `docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt`, the text of a copy fetched on 2026-12-19), so
+  `docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt`, the text of a copy fetched on 2026-12-19), so
   2.6d's rows on it give that document's own caveat, as 2.6d's section says: each row's Note says that the PDF names no
   author, what its hosting page says, and the PDF's own words that it is an optional tool that does not guarantee policy
   compliance; 2.6d's plan-and-record item and light plan review.)
@@ -11172,9 +11172,9 @@ have held 102 candidate rows by its inventory of 2026-12-15, past decision recor
   "Obtain CE verification data through the federal Data Services Hub where available, using an approved direct or
   alternative connection only where it is not, including National Student Clearinghouse data for education", with
   "Connect to a new reliable data source, or an approved alternative, within 12 months of it becoming available through
-  the Hub", lines 243 to 245 of `docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt`, the text of the
+  the Hub", lines 243 to 245 of `docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt`, the text of the
   copy fetched on 2026-12-19, 156,933 bytes, with the SHA-256 given under How you know it worked. So its candidates are
-  E5 to E9, 5, floor 2. It is stored as `docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.pdf`, dated
+  E5 to E9, 5, floor 2. It is stored as `docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.pdf`, dated
   by its Last-Modified, Thu, 12 Nov 2026 16:58:41 GMT, with its `.txt`. No manifest entry holds a stored page of the
   site https://enterprise-cmcs.github.io/wftca/, whose resources page the entry for the FERPA document read and did not
   store, so the site's community engagement page, which links the PDF, is stored as served beside it, its note giving
@@ -11252,7 +11252,7 @@ have held 102 candidate rows by its inventory of 2026-12-15, past decision recor
   tanf-work-requirement-compliant-excluded's Note give these readings. N5 is not raised: the functional requirements
   document's page 8 lists "80 hours of community service, by self-declaration under penalty of perjury" and
   "80 hours in a work program, by self-declaration under penalty of perjury" with no year (lines 274 and 275 of
-  `docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt`), but its page 2 says "Through 2027, accept a
+  `docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt`), but its page 2 says "Through 2027, accept a
   self-declaration to verify CE compliance, exceptions, and exclusions when reliable information is unavailable" and
   "Beginning January 1, 2028, obtain documentation where reasonably available and accept other information only when
   documentation does not exist or is not reasonably available" (lines 40 to 43), which with § 435.557(b)(2)(ii)
@@ -11379,7 +11379,7 @@ later (decision record 0027, under "Alternatives considered"). (Added 2026-12-15
   `docs/domain/cms-2454-ifc/2026-11094.xml:1827` and `:1829` and
   `docs/domain/sources/federal-register/C1-2026-11094.xml:50` and `:51`, and the clauses on the functional requirements
   document against pages 1, 2 and 8 of a scratch copy whose text is now stored as
-  `docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt`, from the same PDF, SHA-256 8b55ed12...6078,
+  `docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt`, from the same PDF, SHA-256 8b55ed12...6078,
   fetched on 2026-12-19, whose page 1 holds its title, no author's name, and its words that "Completion of all items
   does not guarantee CMS policy compliance or systems approval; it is intended as an optional tool"; each clause holds.
   The clause on the open question keeps its "if". The document's page 2 dates the self-declaration it describes:
@@ -11856,7 +11856,7 @@ The sources stored, 7 new manifest entries (184 against main's 177), each with i
 (here its first 12 characters), kind, cited address, retrieval with the full command and UTC time, superseded and a
 note, as main's entries are. Every copy is as served. Each command writes its headers with `-D -` or `-w`, never to a
 path under the scratch folders; reviewer 3 found none that does.
-- `docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.pdf`, verbatim, 156,933 bytes, 8b55ed12fdf7,
+- `docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.pdf`, verbatim, 156,933 bytes, 8b55ed12fdf7,
   fetched 2026-12-19T20:40:27Z from https://enterprise-cmcs.github.io/wftca/documents/Post-IFC_MVP_Refresh_Final.pdf
   with the IFC deck entry's Chrome header set (`curl -sS --fail -L --http2 --compressed --max-time 120`, a Chrome 141
   User-Agent, the Accept, Accept-Language, `Accept-Encoding: gzip, deflate`, sec-ch-ua and Sec-Fetch headers, `-D -`,
@@ -11864,7 +11864,7 @@ path under the scratch folders; reviewer 3 found none that does.
   Last-Modified Thu, 12 Nov 2026 16:58:41 GMT, which dates the file name (D3). Its note gives its title, its footer
   "Updated Aug. 2026", that its face names no author, its own words on the optional tool, and its document information
   dictionary.
-- `docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt`, derived, made 2026-12-19T20:40:31Z with
+- `docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt`, derived, made 2026-12-19T20:40:31Z with
   `swift scripts/extract-pdf-text.swift` (the script's SHA-256 in the manifest, acc232701cc1, on macOS 26.7.4, Apple
   Swift 6.4.2): 534 lines, 43,813 bytes, 0b0b8d0cb7f4, 14 page markers, no em or en dash.
 - `docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html`, verbatim, the site's community

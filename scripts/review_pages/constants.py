@@ -137,7 +137,7 @@ GUIDANCE_SOURCE = {
     "CMS CIB of 2026-11-18": "docs/domain/sources/cms/cib-2026-11-18.pdf",
     "CMS CIB of 2026-12-18": "docs/domain/sources/cms/cib-2026-12-18.pdf",
     "CMS Key Functional Requirements for Community Engagement Implementation":
-        "docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.pdf",
+        "docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.pdf",
 }
 GUIDANCE_PART = re.compile("(" + "|".join(re.escape(name) for name in GUIDANCE_SOURCE) + r")(?!\d)")
 # A CMS Medicaid and CHIP FAQ's address, medicaid.gov/faq/<path>/<number>, links to the address the manifest cites for

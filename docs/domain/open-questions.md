@@ -612,7 +612,7 @@ answer where it holds a working answer; they restate its title and fields for po
   needs only assistance that is regular and not solely incidental, under (B), or at least 80 hours a month of it,
   under (C). It matters only in a State that added relationships, and no state fact records whether Colorado did. CMS's
   functional requirements document, agency guidance, says
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:130 "relative uses the caretaker-relative
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:130 "relative uses the caretaker-relative
   relationships at §435.4, plus husband, wife, son, daughter," :131 "grandson, and granddaughter)"; it cites § 435.4,
   not § 435.554(a), names no stepson or stepdaughter, and does not say whether the relationships a State adds count, and
   this question picks no side.
@@ -3728,7 +3728,7 @@ answer where it holds a working answer; they restate its title and fields for po
   the relationship.", lines the open question "Until when may a State accept other information to verify a dependent's
   relationship for the travel hardship when documentation is reasonably available?" quotes in part; no stored line says
   the same, or the opposite, for the caregiver exclusion. CMS's functional requirements document, agency guidance, has a
-  system docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:40 "Through 2027, accept a
+  system docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:40 "Through 2027, accept a
   self-declaration to verify CE compliance, exceptions, and exclusions when reliable information is" :41 "unavailable";
   it ranks below both sides, and this question picks no side. What counts as a legal instrument is for applicable State
   law, which is not stored. Getting it wrong could go either way: a guardian told a statement will do in 2027 may not

@@ -195,7 +195,7 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   vacatur's reach. (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:86 and :87.)
   Such a statement is also an event of the item on the open questions that hold a working answer or an understanding,
   the last on this list, for the open question on the vacatur's reach. (Added 2026-12-10; decision record 0023.)
-  CMS's functional requirements document, docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt, gives
+  CMS's functional requirements document, docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt, gives
   at :468 the definition of medically frail with, in its own words, the condition the order of 2026-10-29 vacated, and
   a revision of it is such a response. (Added 2026-12-20; full review 2026-12-19, red team R4-5.)
 - 2026-12-11: CMS's letter SMD 26-006, dated 2026-11-13, asks the states that intend to use its optional "hold
@@ -792,7 +792,7 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   the delivery plan. (Added 2026-12-15; decision record 0027; read in
   docs/decisions/0027-give-2.6cs-preamble-sections-an-increment-of-their-own-and-2.6b-a-topic-of-its-own.md:69 to :70.)
   Increment 2.6d stored it as served, as agency guidance, fetched at 2026-12-19T20:40:27Z with the same SHA-256, in
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.pdf, with its text extraction, and its hosting
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.pdf, with its text extraction, and its hosting
   page, the wftca site's Section 71119 Community Engagement (CE) page, fetched at 2026-12-19T20:40:54Z, in
   docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html, whose footer reads "Centers for
   Medicare and Medicaid Services" and "This site is maintained by the CMCS Data and Systems Group". Rows also, its
@@ -970,7 +970,7 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   Notes quote it from 2026-12-19. (Added 2026-12-20; read in the rows' Recheck and Notes in
   docs/domain/community-engagement-extract.md.)
 - A revision or withdrawal of CMS's Key Functional Requirements for Community Engagement Implementation, stored as
-  served on 2026-12-19 in docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.pdf from
+  served on 2026-12-19 in docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.pdf from
   https://enterprise-cmcs.github.io/wftca/documents/Post-IFC_MVP_Refresh_Final.pdf, its footer "Updated Aug. 2026"; or
   of its hosting page, the wftca site's Section 71119 Community Engagement (CE) page,
   https://enterprise-cmcs.github.io/wftca/policy/Section%2071119%20Community%20Engagement%20(CE)/, stored as served on
@@ -1044,5 +1044,5 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   None of these sources names the hold harmless period or says what household means in the SNAP exclusion, how hours
   calculated from income are rounded, whether service required by a mandate other than a court order counts, or
   whether a month in which enrollment begins partway counts. (Added 2026-12-20; decision record 0023; read in
-  docs/domain/sources/cms/key-functional-requirements-ce-2026-11-12.txt:126, :130, :131, :392 and :468, its manifest
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:126, :130, :131, :392 and :468, its manifest
   entry, and the working answers in docs/domain/open-questions.md.)
