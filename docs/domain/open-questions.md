@@ -287,9 +287,10 @@ answer where it holds a working answer; they restate its title and fields for po
   letter does not say that anyone publishes the request, the state's notice to CMS, the approval or the length approved.
   An outside tracker lists only states seeking the period, so a person may find nothing published on whether their state
   uses it. CMS could settle this, or for Colorado, the state's Medicaid agency.
-- Plain working answer: HourKeep says it does not know whether a person's state uses the period, or until when. That
-  changes once the state or CMS publishes CMS's approval, but not for a list of states seeking the period. This answer
-  is HourKeep's own, not published by CMS, and gives way when CMS or another source publishes an answer.
+- Plain working answer: Until CMS's approval, not lists of seekers, is published, HourKeep does not know whether or
+  until when a state uses the period. In Colorado, it gives HCPF's word of preliminary approval through June 30, 2027,
+  as Conditional, and says CMS has published none. This answer is HourKeep's own, not published by CMS, and gives way
+  when CMS or another source publishes an answer.
 - Why it is open: the sources are silent. SMD 26-006 has a state request the hold harmless period in its mitigation
   plan, CMS approve its use as part of that plan, and a state that intends to use it from January 1, 2027 notify CMS by
   December 11, 2026; it does not say that CMS or the state publishes the request, the notice, the approval or the
@@ -303,12 +304,17 @@ answer where it holds a working answer; they restate its title and fields for po
 - Source: docs/domain/sources/cms/smd-26-006.txt:112 "must obtain CMS approval prior to implementing the hold"
 - Source: docs/domain/sources/cms/smd-26-006.txt:118 "States may need to work with CMS to"
 - Source: docs/domain/sources/cms/smd-26-006.txt:119 "update their mitigation plans as their implementation evolves."
-- Working answer: 2026-12-10: HourKeep says it does not know whether a person's state uses the hold harmless period, or
+- Source: docs/domain/sources/colorado/hcpf-work-requirements-faqs-2026-12-22.html:411 "Colorado has received preliminary approval from the Centers for Medicare"
+- Source: docs/domain/sources/colorado/hcpf-work-requirements-faqs-2026-12-22.html:411 "This grace period, also known as a hold harmless period, extends through June 30, 2027."
+- Working answer: 2026-12-22: HourKeep says it does not know whether a person's state uses the hold harmless period, or
   until when, unless the state or CMS has published that CMS approved its use, and it does not treat a list of states
-  seeking the period as that, resting on SMD 26-006 alone.
+  seeking the period as that, resting on SMD 26-006. For Colorado, it gives what HCPF's FAQ page says, labeled
+  Conditional and as HCPF's words and not CMS's: that Colorado "has received preliminary approval from" CMS for a hold
+  harmless period that "extends through June 30, 2027". It says CMS has published no approval and does not treat HCPF's
+  words as CMS's approval, resting on that page and SMD 26-006.
 - Error direction: burdensome
-- Next step: Ask your Medicaid agency whether it uses the hold harmless period and until when, and answer every letter
-  by the date printed on it whatever the answer.
+- Next step: Ask your Medicaid agency, which in Colorado is HCPF, whether it uses the hold harmless period and until
+  when, and answer every letter by the date printed on it whatever the answer.
 - Note: The letter tells apart a state's request (line 100), its notice of intent (lines 105 and 106), CMS's approval
   (lines 102, 103, 112 and 113) and updates to an approved plan (lines 118 and 119), and says CMS will monitor use of
   the period (lines 113 to 115). It does not say any of them is made public. On 2026-12-02 the extraction was searched,
@@ -319,7 +325,21 @@ answer where it holds a working answer; they restate its title and fields for po
   publication of CMS's, and a state seeking the period is not one whose use of it CMS has approved. Getting it wrong
   could go either way: a person told their state uses the period because a list says it is seeking it may not answer a
   notice of noncompliance, and a person told nobody can learn their state's choice may not ask the agency. Whether CMS
-  has approved a State's use of the period is CMS's determination.
+  has approved a State's use of the period is CMS's determination. HCPF's FAQ page, stored on 2026-12-22, says Colorado
+  "has received preliminary approval from" CMS for a hold harmless period that "extends through June 30, 2027". It is a
+  State's statement and not CMS's: "preliminary approval" is HCPF's word, the page names no start date and does not say
+  what a preliminary approval is or whether CMS publishes approvals, and no stored CMS source publishes one. So the
+  question stays open, under decision record 0022, and takes no Narrowed sentence, since the page settles no part of
+  what CMS publishes and a State's page does not govern on CMS's approval; nor does Colorado's part move, since whether
+  CMS approved Colorado's use of the period stays unpublished. The page's words are the state fact co:
+  cms-offers-optional-hold-harmless-period-through-june-30-2027. (Added 2026-12-22; read in
+  docs/domain/sources/colorado/hcpf-work-requirements-faqs-2026-12-22.html:411.) (Corrected 2026-12-22: the working
+  answer said "HourKeep says it does not know whether a person's state uses the hold harmless period, or until when,
+  unless the state or CMS has published that CMS approved its use, and it does not treat a list of states seeking the
+  period as that, resting on SMD 26-006 alone.", dated 2026-12-10, and the next step said "Ask your Medicaid agency
+  whether it uses the hold harmless period and until when, and answer every letter by the date printed on it whatever
+  the answer."; HCPF's FAQ page speaks to the question for Colorado, and the owner approved on 2026-12-22 revising the
+  working answer to give its words, labeled Conditional and as HCPF's; decision record 0023.)
 
 ### In Colorado, do the 10 days for keeping coverage on appeal run to the member's request or to the Office of Administrative Courts' receipt of it?
 

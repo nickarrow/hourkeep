@@ -27,6 +27,11 @@ review 2026-10-19, cold reader a3.) Where an answer turns on a choice the state 
 Label an answer that turns on a state's election, such as its use of the hold harmless period, Conditional on that
 election, name it and do not guess it; whether CMS approved it is Deferred until the state or CMS publishes it, and the
 person asks their Medicaid agency. (Added 2026-12-10; full review 2026-12-10, cold reader R5-1.)
+For Colorado, HCPF's FAQ page says Colorado "has received preliminary approval from" CMS for a hold harmless period that
+"extends through June 30, 2027", the state fact co: cms-offers-optional-hold-harmless-period-through-june-30-2027. That
+is the State's statement and not CMS's approval: give it as HCPF's words, labeled Conditional, say CMS has published no
+approval, so whether CMS approved it stays Deferred, and name HCPF as the agency to ask. (Added 2026-12-22; read in
+docs/domain/sources/colorado/hcpf-work-requirements-faqs-2026-12-22.html:411.)
 A session answering a person may use a working answer in `docs/domain/open-questions.md`, as decision record 0023 sets
 out: it labels it Conditional, says it is HourKeep's working answer and not published by CMS, names its open question
 by title and any state's choice it turns on, and gives its next step. It never uses an understanding by itself. (Added

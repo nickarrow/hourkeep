@@ -455,6 +455,13 @@ group's opening names, and each of their next steps still tells the person to an
 HourKeep also holds a working answer on "Does the vacatur of the impairment words in the definition of medically frail
 reach the states that did not sue, in CMS's practice?", restated in the topic on people who are medically frail, which
 covers every state, whether or not it uses the period. (Added 2026-12-10; decision record 0023.)
+For Colorado, the state fact co: cms-offers-optional-hold-harmless-period-through-june-30-2027 holds the words of HCPF's
+FAQ page, that Colorado "has received preliminary approval from" CMS for a hold harmless period that "extends through
+June 30, 2027". They are the State's statement, CMS has published no approval, and the working answer on "Does CMS
+publish which states elected the hold harmless period, and where does a person learn their state's choice?", restated
+at the end of the next group, says how a session gives them: as HCPF's words, labeled Conditional, saying CMS has
+published no approval, and naming HCPF as the agency to ask. (Added 2026-12-22; read in
+docs/domain/sources/colorado/hcpf-work-requirements-faqs-2026-12-22.html:411.)
 - CMS's letter SMD 26-006 says CMS is offering all states an optional hold harmless period through June 30, 2027, during
   which states that elect the option may suspend denials of eligibility and disenrollments when applicable individuals
   do not demonstrate compliance with community engagement. The period applies to applicants and beneficiaries who are
@@ -563,6 +570,10 @@ covers every state, whether or not it uses the period. (Added 2026-12-10; decisi
   [hold-harmless-requested-in-mitigation-plan-and-approved-by-cms] CMS SMD 26-006, p. 3
 - Working answer, not published: HourKeep says it does not know whether a person's state uses the hold harmless period,
   or until when, unless the state or CMS has published that CMS approved its use, and it does not treat a list of states
-  seeking the period as that, resting on SMD 26-006 alone. Next step: Ask your Medicaid agency whether it uses the hold
-  harmless period and until when, and answer every letter by the date printed on it whatever the answer. Open question:
-  Does CMS publish which states elected the hold harmless period, and where does a person learn their state's choice?
+  seeking the period as that, resting on SMD 26-006. For Colorado, it gives what HCPF's FAQ page says, labeled
+  Conditional and as HCPF's words and not CMS's: that Colorado "has received preliminary approval from" CMS for a hold
+  harmless period that "extends through June 30, 2027". It says CMS has published no approval and does not treat HCPF's
+  words as CMS's approval, resting on that page and SMD 26-006. Next step: Ask your Medicaid agency, which in Colorado
+  is HCPF, whether it uses the hold harmless period and until when, and answer every letter by the date printed on it
+  whatever the answer. Open question: Does CMS publish which states elected the hold harmless period, and where does a
+  person learn their state's choice?

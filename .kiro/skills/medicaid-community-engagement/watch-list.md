@@ -323,6 +323,16 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   435.561(b)(1), and by what date?", since no stored source says whether or by what date a State whose exemption ends
   after January 1, 2027 sends its first notice. (Added 2026-12-21; read in the row's Recheck and Note in
   docs/domain/community-engagement-extract.md and in docs/domain/cms-2454-ifc/2026-11094.xml:4006.)
+  On 2026-12-22 HCPF's FAQ page, "Updated December 21, 2026", was stored as
+  docs/domain/sources/colorado/hcpf-work-requirements-faqs-2026-12-22.html. It says Colorado "has received preliminary
+  approval from" CMS for a hold harmless period that "extends through June 30, 2027", a State's statement and not CMS's
+  approval. The words "preliminary approval" are HCPF's, the page names no start date, and no stored CMS source
+  publishes an approval of a State's use of the period or says what a preliminary one is, so which of the steps above
+  HCPF's words are is not settled, and CMS's approval of Colorado's use of the period, published, stays an event. State
+  fact: `co: cms-offers-optional-hold-harmless-period-through-june-30-2027`, which holds the page's words. The working
+  answer of "Does CMS publish which states elected the hold harmless period, and where does a person learn their
+  state's choice?" was corrected on 2026-12-22 to give them for Colorado, labeled Conditional and as HCPF's. (Added
+  2026-12-22; read in docs/domain/sources/colorado/hcpf-work-requirements-faqs-2026-12-22.html:411.)
 - CMS's anticipated five-year lookback, to verify that a person is not in recovery from a substance use disorder for
   5 years or more, notwithstanding the 12-month limit; no row carries it
   (`docs/domain/sources/cms/implementing-medical-frailty-deck-2026-09-08.txt`, lines 755 to 758). Event: guidance or
@@ -353,6 +363,9 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `medically-frail-impairment-phrase-vacated`. (Added 2026-10-29; read in
   docs/domain/sources/colorado/10-ccr-2505-10-8.100-draft-2026-09-28.txt:1213.) HCPF's two pages on the requirement are
   dated November 18, 2026, and neither names the Board or 8.100. (Added 2026-12-01; read 2026-12-01, not stored.)
+  The FAQ page has since changed: stored on 2026-12-22, it reads "Updated December 21, 2026" and still names neither
+  the Board nor 8.100. (Added 2026-12-22; read in
+  docs/domain/sources/colorado/hcpf-work-requirements-faqs-2026-12-22.html:7 and :411.)
 - Colorado's 10 CCR 2505-10 8.000, version 12612, is an emergency rule effective 2026-07-10, by the stored
   rule-information page (`docs/domain/sources/colorado/10-ccr-2505-10-8.000-rule-information-2026-10-17.html`,
   lines 241 and 248). Event: the emergency rule lapses or a permanent rule is filed, eDocket 2026-00296 and
@@ -365,6 +378,20 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   quotes `co.json` cites from it each appear once, so the three state facts' words stand. What their notes say of the
   version, "Emergency Rule, effective 07/10/2026" and "the current version", is out of date, and increment 4 rechecks
   them. (Added 2026-12-01; the rule-information page and version 12734's PDF, read 2026-12-01, not stored.)
+- A revision or withdrawal of HCPF's FAQ page, https://hcpf.colorado.gov/work-requirements-faqs, which redirects to
+  https://hcpf.colorado.gov/hr1-faqs, stored as served on 2026-12-22 in
+  docs/domain/sources/colorado/hcpf-work-requirements-faqs-2026-12-22.html, "Updated December 21, 2026" (line 411).
+  Event: HCPF revises or withdraws the page, above all its answer on the hold harmless option, which says Colorado "has
+  received preliminary approval from" CMS for a hold harmless period that "extends through June 30, 2027" (line 411).
+  Row: `cms-offers-optional-hold-harmless-period-through-june-30-2027`, through the state fact
+  `co: cms-offers-optional-hold-harmless-period-through-june-30-2027`, which holds those words. State facts also:
+  `co: reschedule-2027-renewals-to-six-months`, whose note quotes the page's answer on coverage approved for 12 months
+  before January 2027, and `co: renewal-notice-with-renewal-form`, whose note quotes its answer on when the work
+  requirements form is mailed. Open question: "Does CMS publish which states elected the hold harmless period, and
+  where does a person learn their state's choice?", whose working answer gives the page's words for Colorado. The
+  page read "Updated November 18, 2026" at 2026-12-21T20:12:59Z and "Updated December 21, 2026" at
+  2026-12-22T05:48:32Z, by the docket and watch checks increment 2.8b's Done entry records. (Added 2026-12-22; read in
+  docs/domain/sources/colorado/hcpf-work-requirements-faqs-2026-12-22.html:411 and its manifest entry.)
 - 2034-10-01: 42 CFR 431.231(d) sunsets, and the paragraph says CMS will follow rulemaking procedures so that
   replacement policies take effect that day.
   Row: `reinstate-when-whereabouts-become-known`.
@@ -1246,3 +1273,15 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   whether the 5 days, the 10 days and the 90 days are calendar days, or which day is the first of the 30 days to answer
   a notice of noncompliance. (Added 2026-12-22; decision record 0023; read in
   docs/domain/cms-2454-ifc/2026-11094.xml:2290 and :4105, and the working answers in docs/domain/open-questions.md.)
+  HCPF's FAQ page, stored on 2026-12-22, a State's text, speaks to "Does CMS publish which states elected the hold
+  harmless period, and where does a person learn their state's choice?" for Colorado: it says Colorado "has received
+  preliminary approval from" CMS for a hold harmless period that "extends through June 30, 2027". It answers no part of
+  what CMS publishes, so the question stays open, and its working answer was corrected on 2026-12-22, the owner having
+  approved the revision, to give the page's words for Colorado, labeled Conditional and as HCPF's. The page contradicts
+  none of the other working answers on the period. Its "Members and applicants must continue to respond to all Medicaid
+  notices and requests for information by the deadlines provided." agrees with the next steps of the working answers on
+  the notice of noncompliance and on how long a suspended person stays enrolled, and names neither the notice of
+  noncompliance nor its 30 days; it does not say whether Colorado suspends every denial and disenrollment the period
+  covers, or how long a suspended person stays enrolled. (Added 2026-12-22; decision record 0023; read in
+  docs/domain/sources/colorado/hcpf-work-requirements-faqs-2026-12-22.html:411 and the working answers in
+  docs/domain/open-questions.md.)

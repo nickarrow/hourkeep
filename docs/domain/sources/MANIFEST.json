@@ -897,6 +897,21 @@
       "note": "HCPF's appeals page, as docs/domain/research/2026-10-16-policy/L5-colorado.md:228 cites it. With a browser User-Agent and -L, the cited address answered 307 to https://www.healthfirstcolorado.com/appeals/, then 301 to https://www.healthfirstcolorado.gov/appeals/, then 301 to https://www.healthfirstcolorado.gov/benefits-services/appeals/, which served these bytes with 200. The page gives datePublished 2025-08-01T20:32:10Z and dateModified 2026-08-10T13:58:24Z (line 28, which writes each with a zero offset in place of the Z)."
     },
     {
+      "path": "docs/domain/sources/colorado/hcpf-work-requirements-faqs-2026-12-22.html",
+      "sha256": "141f1259ec71074110c891ca48a97b17852093af0b5dd400c40a37adab740dd2",
+      "kind": "verbatim",
+      "cited_url": "https://hcpf.colorado.gov/work-requirements-faqs",
+      "retrievals": [
+        {
+          "served_url": "https://hcpf.colorado.gov/hr1-faqs",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -D - -o docs/domain/sources/colorado/hcpf-work-requirements-faqs-2026-12-22.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://hcpf.colorado.gov/work-requirements-faqs'",
+          "retrieved": "2026-12-22T16:17:56Z"
+        }
+      ],
+      "superseded": [],
+      "note": "HCPF's page \"H.R. 1 Medicaid Partner Frequently Asked Questions\" (line 15), a state agency page and not CMS's approval of anything. 83,398 bytes. With a browser User-Agent and -L, the cited address answered 301 to /hr1-faqs, which served these bytes with 200, Last-Modified Tue, 22 Dec 2026 15:30:17 GMT; the command's standard output, the headers and the -w line, went to a scratch file. Research L4 and L7 cite the cited address (docs/domain/research/2026-10-16-policy/L4-states-overview.md:70 and L7-snap-refresh.md:137), and research L5 the served one (L5-colorado.md:57). The page reads \"Updated December 21, 2026\" (lines 7 and 411). Its body is one line, line 411, of 56,641 characters, which holds the question \"What is the hold harmless option, and how does it affect work requirements?\" under the anchor hold-harmless and its answer, quoted in the state fact co: cms-offers-optional-hold-harmless-period-through-june-30-2027. Before it was stored the file was searched for pk.eyJ, sk.eyJ, AKIA, ghp_, gho_, github_pat_, AIza, xox, PRIVATE KEY, eyJhbGci, sk_live, sk_test, api_key, api-key, secret and token; the only hit was Drupal's \"theme_token\":null on line 22, which holds no value. Drupal and CloudFront serve the page, which read \"Updated November 18, 2026\" at 2026-12-21T20:12:59Z by the docket and watch check increment 2.8b's Done entry records, so a re-fetch may not reproduce these bytes."
+    },
+    {
       "path": "docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.pdf",
       "sha256": "f576c15edd7e65cc0edab27497b002fc88e1377bf3d961254b2032b1434de9dd",
       "kind": "verbatim",
