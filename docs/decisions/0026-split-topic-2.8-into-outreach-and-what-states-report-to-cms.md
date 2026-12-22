@@ -3,7 +3,7 @@
 Date: 2026-12-14
 
 Status: Accepted on 2026-12-14, decided by the owner; superseded in part by 0027, for the increments that must land
-before `what-matters-most.md` is retired; and by 0030, for 2.8a's split
+before `what-matters-most.md` is retired; and by 0030, for 2.8a's split; and by 0031, for 2.8b's split
 
 ## Context
 

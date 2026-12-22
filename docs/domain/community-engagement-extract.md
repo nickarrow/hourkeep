@@ -7757,6 +7757,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   outreach-notice-with-the-advance-notice-on-deselection-of-the-short-term-hardship-exception and
   outreach-notice-with-the-advance-notice-on-the-anticipated-expiration-of-a-short-term-hardship-event, in the topic on
   outreach about the requirement, each of which names this row; § 435.561(c) is increment 2.8b's; decision record 0026.)
+  (Added 2026-12-22: § 435.561(c) is rowed in
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state and the rows
+  after it on (c), in the topic on outreach about the requirement, among them
+  outreach-notice-says-how-to-report-a-status-change-for-a-short-term-hardship-exception-if-elected, which names this
+  row; full review 2026-12-21, red team R4-7.)
   The preamble says the
   same of an exception's end once its calendar date is known (:1406, 91 FR 33381), as
   notice-of-the-hardship-determination-and-end-date sets out, and says a State deselects the option through a State
@@ -10481,7 +10486,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   must include the outreach material at" § 435.561(c), consistent with § 435.561(b)(3)(iv)(C) (line 1712), which is
   increment 2.8's. (Added 2026-12-21: § 435.561(b)(3)(iv)(C) is rowed in
   outreach-notice-with-the-advance-notice-on-the-loss-of-specified-excluded-status, in the topic on outreach about the
-  requirement, which names this row; § 435.561(c) is increment 2.8b's; decision record 0026.) Which months are then
+  requirement, which names this row; § 435.561(c) is increment 2.8b's; decision record 0026.) (Added 2026-12-22: §
+  435.561(c) is rowed in
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state and the rows
+  after it on (c), in the topic on outreach about the requirement, among them
+  outreach-notice-says-how-to-report-a-status-change-as-a-specified-excluded-individual and
+  preamble-says-states-must-tell-excluded-individuals-no-additional-actions-are-required-at-that-time, each of which
+  names this row; full review 2026-12-21, red team R4-7.) Which months are then
   assessed is losing-excluded-status-uses-the-change-review-period. Line 1712 is
   on 91 FR 33392, after the page marker on line 1704. Whether and when a person lost the status is the agency's
   determination.
@@ -23767,7 +23778,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   this paragraph)" is given as "(including all the examples that follow in this row)", since the examples after it in
   the Rule are that paragraph's, at :2324, and the outreach and data sharing before it are the paragraph at :2322. The
   paragraph opens :2322 "As discussed in section II.L. of this IFC", whose outreach through plans under § 435.561(e)(2)
-  is increment 2.8's. Folded into this row, each since it rests on the same election and adds no rule a person meets:
+  is increment 2.8's. (Added 2026-12-22: § 435.561(e)(2) is rowed in
+  outreach-notice-through-mcos-pihps-pahps-pccms-and-pccm-entities-to-their-enrollees-in-the-additional-modalities, in
+  the topic on outreach about the requirement, which names this row; decision record 0026.) Folded into this row, each
+  since it rests on the same election and adds no rule a person meets:
   the next paragraph, :2324, whose referral and help with documents the Rule carries, and whose :2324 "Generally,
   Medicaid-covered employment services are not work programs that meet this definition." is carried from line 482 by
   provider-run-programs-and-medicaid-supported-employment-are-not-work-programs, named and not rowed again; its words on
@@ -26934,7 +26948,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   since they name no individuals of their own and end in a dash that (a)(1) and (a)(2) complete; (a)(1) ends "; or"
   (:4046), so a person described in either paragraph is among those the agency must notify. The manner and frequency are
   § 435.561(b) to (e): (b), when the notices are sent, is in the rows after these, and (c) to (e), what the notice says,
-  how it is sent and who may help send it, are increment 2.8b's to row. The group is the one
+  how it is sent and who may help send it, are increment 2.8b's to row. (Added 2026-12-22: § 435.561(c), (d) and (e) are
+  rowed in outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state,
+  outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual and
+  outreach-notice-may-be-provided-with-an-eligibility-determination-notice-or-other-communication, each with the rows
+  after it on its paragraph; full review 2026-12-21, red team R4-7.) The group is the one
   adult-group-eligibility-subject-to-community-engagement makes subject to the requirement, in the topic on who the
   requirement applies to, and (a)(1)'s words are close to those of § 435.551(a),
   applicable-individual-under-the-state-plan, which says "under the State plan under" § 435.119 (:3510). What this row
@@ -26950,7 +26968,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   enrolled in an eligibility group subject to the community engagement requirement must receive outreach about the
   community engagement requirement, including information on how to report changes" (91 FR 33391). Each restates who is
   notified, or names the outreach without saying who or when, so each folds into this row; the words on how to report
-  changes are § 435.561(c)'s and increment 2.8b's. An outreach notice starts no clock (docs/design.md, "The letter"): no
+  changes are § 435.561(c)'s and increment 2.8b's. (Added 2026-12-22: § 435.561(c)(3), on how to report a change in
+  status, is rowed in outreach-notice-says-how-to-report-a-status-change-for-an-exception and the two rows after it;
+  full review 2026-12-21, red team R4-7.) An outreach notice starts no clock (docs/design.md, "The letter"): no
   row of this topic makes it a deadline, and what must come before a denial or a disenrollment for not meeting the
   requirement is the notice of noncompliance of § 435.558, send-notice-of-noncompliance and notice-response-period, in
   the topic on notices of noncompliance and fair hearings. Lines 4042 to 4051 are on 91 FR 33478, after the page marker
@@ -27170,7 +27190,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   who the requirement applies to, is that the notice does not wait on either. A status that changes is in
   review-period-on-becoming-applicable-after-change-in-circumstances and
   losing-excluded-status-is-an-action-with-advance-notice, in the topic on which months are checked. The paragraph's
-  last sentence, on what the notice must explain, is § 435.561(c)'s and increment 2.8b's. Line 2269 is on 91 FR 33419,
+  last sentence, on what the notice must explain, is § 435.561(c)'s and increment 2.8b's. (Added 2026-12-22: that
+  sentence's words fold into
+  preamble-says-outreach-notices-must-help-people-understand-if-they-qualify-for-an-exception-or-are-excluded and
+  preamble-says-states-must-tell-excluded-individuals-no-additional-actions-are-required-at-that-time, the preamble's
+  rows on § 435.561(c)(1), the second of which names this row; full review 2026-12-21, red team R4-7.) Line 2269 is on
+  91 FR 33419,
   after the page marker on line 2260. Whether a person is an applicable individual, a specified excluded individual or
   one who qualifies for an exception is the agency's determination.
 
@@ -27197,7 +27222,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   next sentence, on the notice's content, is § 435.561(c)'s and increment 2.8b's, quoted here under decision record
   0015: docs/domain/cms-2454-ifc/2026-11094.xml:2269 "States will need to include clear, consumer-friendly information
   in the outreach notice to help individuals understand who qualifies for an exception or is a specified excluded
-  individual and that additional actions would not be needed by such individuals to demonstrate compliance." An outreach
+  individual and that additional actions would not be needed by such individuals to demonstrate compliance." (Added
+  2026-12-22: that sentence's words fold into
+  preamble-says-outreach-notices-must-help-people-understand-if-they-qualify-for-an-exception-or-are-excluded and
+  preamble-says-states-must-tell-excluded-individuals-no-additional-actions-are-required-at-that-time, the preamble's
+  rows on § 435.561(c)(1), each of which names this row; full review 2026-12-21, red team R4-7.) An outreach
   notice starts no clock (docs/design.md, "The letter"). Line 2269 is on 91 FR 33419, after the page marker on line
   2260. Whether the requirement applies to a person is the agency's determination.
 
@@ -27243,7 +27272,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   preamble-says-state-website-must-include-information-on-community-engagement; the two fit, since the website informs
   the public and does not take the place of the notice (a reading). Who must be sent the notice is in
   state-must-notify-those-eligible-for-or-enrolled-in-the-adult-group-of-the-requirement and the four rows after it, and
-  how it is sent is § 435.561(d), increment 2.8b's. Line 2271 is on 91 FR 33419 and line 2273 on 91 FR 33420, after the
+  how it is sent is § 435.561(d), increment 2.8b's. (Added 2026-12-22: § 435.561(d) is rowed in
+  outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual and the rows after it on (d), among
+  them outreach-notice-in-an-additional-modality-by-other-commonly-available-electronic-means and
+  preamble-says-the-internet-website-modality-means-the-individuals-electronic-account-not-the-public-website, each of
+  which names this row; full review 2026-12-21, red team R4-7.) Line 2271 is on 91 FR 33419 and line 2273 on 91 FR
+  33420, after the
   page marker on line 2272. Whether and when a State sent a person a notice is a fact the State holds.
 
 ### preamble-says-state-website-must-include-information-on-community-engagement
@@ -27302,7 +27336,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   managed care plan may do in a State's outreach is § 435.561(e)'s and increment 2.8b's, and the preamble's words on
   plans are in
   preamble-says-states-may-use-managed-care-plans-to-educate-enrollees-share-data-and-refer-to-work-programs, in the
-  topic on the state's data sources and its verification plan. The preamble's discussions of two exclusions encourage
+  topic on the state's data sources and its verification plan. (Added 2026-12-22: § 435.561(e)(2), on the agency's use
+  of managed care plans to notify their enrollees, is rowed in
+  outreach-notice-through-mcos-pihps-pahps-pccms-and-pccm-entities-to-their-enrollees-in-the-additional-modalities and
+  preamble-says-states-using-managed-care-plans-are-expected-to-direct-who-gets-the-notice-how-often-and-its-content;
+  full review 2026-12-21, red team R4-7.) The preamble's discussions of two exclusions encourage
   the same, and fold here: :986 "We also encourage States to consider general public outreach efforts to complement the
   required outreach so the public can clearly understand which individuals may qualify as a specified excluded
   individual under the family caregiver component." (91 FR 33371) and :1209 "We also encourage States to consider
@@ -27338,7 +27376,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/cms-2454-ifc/2026-11094.xml:986 "Individuals who are family caregivers may not realize that they qualify
   for an exclusion to the community engagement requirement and will need clear, consumer friendly information to help
   them understand whether they are excluded.", which is on the notice's content, § 435.561(c)(1)'s and increment 2.8b's
-  to come, quoted here under decision record 0015. Line 986 is on 91 FR 33371, after the page marker on line 966.
+  to come, quoted here under decision record 0015. (Added 2026-12-22: § 435.561(c)(1)(ii)'s explanation of exclusions is
+  rowed in outreach-notice-explains-who-is-an-applicable-individual-and-the-exclusions, and line 986's words fold into
+  preamble-says-outreach-notices-must-help-people-understand-if-they-qualify-for-an-exception-or-are-excluded, which
+  names this row; full review 2026-12-21, red team R4-7.) Line 986 is on 91 FR 33371, after the page marker on line 966.
   Whether a person is excluded as a family caregiver is the agency's determination.
 
 ### preamble-says-state-implementing-medically-frail-exclusion-must-conduct-outreach-under-435-561
@@ -27366,7 +27407,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/cms-2454-ifc/2026-11094.xml:1209 "In particular, individuals who are medically frail might not realize
   that they qualify for an exclusion from the community engagement requirement and will need clear, consumer-friendly
   information to help them understand if they are excluded.", which is on the notice's content, § 435.561(c)(1)'s and
-  increment 2.8b's to come, quoted here under decision record 0015. Line 1209 is on 91 FR 33377, after the page marker
+  increment 2.8b's to come, quoted here under decision record 0015. (Added 2026-12-22: § 435.561(c)(1)(ii)'s explanation
+  of exclusions is rowed in outreach-notice-explains-who-is-an-applicable-individual-and-the-exclusions, and line 1209's
+  words fold into
+  preamble-says-outreach-notices-must-help-people-understand-if-they-qualify-for-an-exception-or-are-excluded, which
+  names this row; full review 2026-12-21, red team R4-7.) Line 1209 is on 91 FR 33377, after the page marker
   on line 1205. Whether a person is medically frail is the agency's determination.
 
 ### preamble-says-states-must-give-information-on-work-programs-in-the-outreach
@@ -27397,7 +27442,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   state-must-notify-those-eligible-for-or-enrolled-in-the-adult-group-of-the-requirement and the four rows after it (a
   reading). Section 1902(xx)(8)(A)(i) is the statute's content of the notice, increment 3's, and § 435.561(c)(1), which
   says what the notice must explain of how to comply, is increment 2.8b's to come; the row is here because decision
-  record 0026 counts it with § 435.561(a) and (b). Line 499 is on 91 FR 33357, after the page marker on line 485.
+  record 0026 counts it with § 435.561(a) and (b). (Added 2026-12-22: § 435.561(c)(1) is rowed in
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state and the three
+  rows after it, on (c)(1)(i) to (iv), and the preamble's words on how to comply in
+  preamble-says-how-to-comply-includes-how-to-demonstrate-compliance-and-the-activities-that-count, which names this
+  row; full review 2026-12-21, red team R4-7.) Line 499 is on 91 FR 33357, after the page marker on line 485.
   Whether a program a person takes part in is a work program is the agency's determination.
 
 ### first-outreach-notice-three-months-plus-the-application-months-before-january-1-2027-or-an-earlier-date
@@ -27702,7 +27751,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   2.8b's, and defines "periodic basis thereafter" by a list whose first item is "following a determination or
   redetermination of eligibility at application, at renewal described at section 1902(e)(14)(L) of the Act and"
   § 435.916 "and based on a change in circumstances" (91 FR 33420); the regulatory impact analysis gives the same first
-  item at :3332 (91 FR 33466, after the page marker on line 3311). Both fold here. The list says "and based on" where
+  item at :3332 (91 FR 33466, after the page marker on line 3311). (Added 2026-12-22: § 435.561(d)'s modalities are
+  rowed in outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual and the rows after it on (d),
+  and the preamble's reading of them as at least two different modalities in
+  preamble-says-outreach-notices-go-by-at-least-two-different-modalities; full review 2026-12-21, red team R4-7.) Both
+  fold here. The list says "and based on" where
   the rule says "or based on", and the row reads each as an occasion of its own and keeps the rule's words (a reading).
   The list also says "of eligibility" where the rule says "eligible"; the row reads the list as the rule's occasions, a
   determination or redetermination that a person is eligible, and keeps the rule's words (a reading). The list is
@@ -27714,7 +27767,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   one of these groups based on a change in circumstances." (91 FR 33381, after the page marker on line 1369); the
   explanation of the exceptions is § 435.561(c)(1)'s and increment 2.8b's, and its "when moving into one of these
   groups" names one change in circumstances, where (b)(3)(i) reaches a determination or redetermination on any, so it
-  folds here and the row keeps the rule's words (a reading). The preamble's example of a beneficiary who becomes an
+  folds here and the row keeps the rule's words (a reading). (Added 2026-12-22: the explanation of the exceptions is
+  rowed in outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state, on
+  § 435.561(c)(1)(i); full review 2026-12-21, red team R4-7.) The preamble's example of a beneficiary who becomes an
   applicable individual at renewal, when a dependent child turns 14, says at :711 "this notice would be accompanied by
   the outreach notice content described at new" § 435.561(c) and "consistent with" § 435.561(b) (91 FR 33364, after the
   page marker on line 707), and folds here. CMS's deck on the rule, slide 44, under
@@ -27794,7 +27849,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   guidance, and the rows on the regulation it restates govern over it. The preamble also says, at
   docs/domain/cms-2454-ifc/2026-11094.xml:1408, that an outreach notice in an electing State "would therefore
   necessarily include information on the existence of the short-term hardship exception", which is § 435.561(c)(1)'s and
-  increment 2.8b's. A State that elects the exception and also asks CMS to effectuate the unemployment hardship notifies
+  increment 2.8b's. (Added 2026-12-22: § 435.561(c)(1)(i) is rowed in
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state, which folds
+  that sentence of line 1408; full review 2026-12-21, red team R4-7.) A State that elects the exception and also asks
+  CMS to effectuate the unemployment hardship notifies
   on both occasions, as
   preamble-says-electing-the-hardship-exception-and-a-separate-unemployment-request-are-two-outreach-occasions says. An
   outreach notice starts no clock (docs/design.md, "The letter"). Line 4055 is on 91 FR 33478, after the page marker on
@@ -28131,7 +28189,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   eligibility group subject to the community engagement requirement must receive outreach about the community engagement
   requirement, including information on how to report changes", which folds into
   state-must-notify-those-eligible-for-or-enrolled-in-the-adult-group-of-the-requirement, the words on how to report
-  changes being § 435.561(c)'s and increment 2.8b's. It also says "State decisions on how many months individuals must
+  changes being § 435.561(c)'s and increment 2.8b's. (Added 2026-12-22: § 435.561(c)(3), on how to report a change in
+  status, is rowed in outreach-notice-says-how-to-report-a-status-change-for-an-exception and the two rows after it;
+  outreach-notice-says-how-to-report-a-status-change-for-an-exception and
+  preamble-says-a-reported-change-in-status-is-not-necessarily-a-change-in-circumstances-affecting-eligibility name this
+  row; full review 2026-12-21, red team R4-7.) It also says "State decisions on how many months individuals must
   demonstrate compliance with community engagement in the review period and the individual's circumstances will
   influence whether a change related to community engagement is material to the individual's Medicaid eligibility." The
   redetermination on a change is review-period-on-becoming-applicable-after-change-in-circumstances and the loss of
@@ -28159,7 +28221,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   means the requirement applies to them may gather proof they need not. The preamble's words describe its definition of
   "periodic basis thereafter", which it gives at docs/domain/cms-2454-ifc/2026-11094.xml:2281 (91 FR 33420) and says
   will allow States to align outreach notices with eligibility determination notices under § 435.917, not stored; the
-  alignment and the combining of the two notices are § 435.561(e)(1)'s and increment 2.8b's. The rule's occasions are
+  alignment and the combining of the two notices are § 435.561(e)(1)'s and increment 2.8b's. (Added 2026-12-22: §
+  435.561(e)(1) is rowed in
+  outreach-notice-may-be-provided-with-an-eligibility-determination-notice-or-other-communication, which folds the
+  preamble's words on aligning and combining the two notices, at lines 2281 and 2283, and names this row; full review
+  2026-12-21, red team R4-7.) The rule's occasions are
   outreach-notice-when-determined-or-redetermined-eligible-at-application-renewal-or-a-change-in-circumstances and the
   rows on § 435.561(b)(3)(ii) to (v) after it; this row keeps the preamble's words, "each time" a person "is provided an
   eligibility determination notice", and does not widen the rule's, when such individual is determined or redetermined
@@ -28232,3 +28298,1315 @@ that person met it, is the agency's decision, and nothing here decides it.
   examples are of a State's outcomes, not a person's. An outreach notice starts no clock (docs/design.md, "The letter").
   Line 2283 is on 91 FR 33421, after the page marker on line 2282. Whether CMS asked a State for more outreach is a fact
   CMS and the State hold, and whether or when a State notified a person is the agency's determination.
+
+### outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state
+
+- Rule: The notice required under § 435.561(a) must be provided in a manner consistent with § 435.905(b) and include
+  information on how to comply with the requirement to demonstrate community engagement under 1902(xx) of the Act,
+  including an explanation of the exceptions to such requirement under § 435.553, including short-term hardship
+  exceptions under § 435.555, if elected by the State.
+- Citation: 42 CFR 435.561(c), (c)(1), (c)(1)(i); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4077 "The notice required under paragraph (a) of this section must be provided in a manner consistent with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4077 "and include information on"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4079 "How to comply with the requirement to demonstrate community engagement under 1902(xx) of the Act, including"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4080 "An explanation of the exceptions to such requirement under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4080 "including short-term hardship exceptions under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4080 "if elected by the State;"
+- Tier: regulation
+- State election: yes; the state chooses whether to elect the short-term hardship exception under § 435.555(a); where it
+  has not chosen, the notice explains the exceptions under § 435.553, and the words on short-term hardship exceptions,
+  which apply if elected by the State, do not reach it
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment
+- Note: Could go either way, so dangerous: a person told the outreach notice need not explain the exceptions may not
+  look in it for one that fits them and miss that they may be deemed to have met the requirement for a month, or that a
+  hardship exception is open to them, and a person told that the notice's explanation of an exception means they have
+  one may stop meeting the requirement for a month no exception reaches. Paragraph (c)'s words before (c)(1),
+  docs/domain/cms-2454-ifc/2026-11094.xml:4077, fold into this row and into each row after it on (c)(1)(ii) to (iv),
+  (c)(2) and (c)(3)(i) to (iii), each Rule keeping them whole, since they name no content of their own beyond the manner
+  and end in a dash its paragraphs complete, the manner being kept in each Rule with the content it governs. Paragraph
+  (c)(1)'s words before its subparagraphs, :4079, fold into this row and the rows on (c)(1)(ii) to (iv) after it, each
+  Rule keeping them, for the same reason. Its "including" lists what how to comply includes and not all of it, and
+  preamble-says-how-to-comply-includes-how-to-demonstrate-compliance-and-the-activities-that-count gives the preamble's
+  addition (a reading). Paragraph (c)(1)(iii) ends "; and" (:4082) and (c)(2) ends "; and" (:4084), so the notice
+  includes every item (c) lists. § 435.905(b) is increment 3's and not stored, and this row quotes none of it; the
+  preamble calls it, at :2785, "the plain language and accessibility standards at" § 435.905(b) (91 FR 33441, after the
+  page marker on line 2777), and says at :2286 "we require that outreach notices must be provided in a manner consistent
+  with" § 435.905(b) ", to align with requirements for all other program information and notices." and that the content
+  is to :2286 "ensure that individuals are notified of their rights and responsibilities in accordance with" §
+  435.905(a), also increment 3's and not stored (91 FR 33421); each restates the paragraph or gives its reason, so each
+  folds here. The notice of noncompliance is held to the same manner by notice-follows-section-435-905b, in the topic on
+  notices of noncompliance and fair hearings. The exceptions are § 435.553's,
+  mandatory-exception-deemed-to-have-met-the-requirement-for-the-month and the rows after it on each, in the topic on
+  exceptions for a month, and the short-term hardship exception is state-may-elect-the-short-term-hardship-exception and
+  the rows after it, in the same topic, where notice-that-the-state-offers-a-hardship-exception has an electing State
+  give notice as § 435.561(b)(3)(ii) describes. What this row adds to them is that every outreach notice is given in
+  that manner and explains the exceptions, and, where the State elected them, the short-term hardship exceptions, as
+  part of how to comply. The preamble restates the paragraph at :2287 "(1) an explanation of the exceptions, including
+  short-term hardship exceptions, if elected by the State;" (91 FR 33421), and says at :1408 "In States that have
+  elected the short-term hardship exception, such notices would therefore necessarily include information on the
+  existence of the short-term hardship exception." (91 FR 33381, after the page marker on line 1369); each adds no rule,
+  so each folds here. The statute's words, SSA 1902(xx)(8)(A)(i), are increment 3's, quoted here under decision record
+  0015's third exception: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15716 "how to comply with such
+  requirement," :15717 "including an explanation of the exceptions to such" :15718 "requirement under paragraph (3) and
+  the definition" :15719 "of the term `applicable individual' under" :15720 "paragraph (9)(A);". The rule asks more than
+  the statute's words, naming the short-term hardship exceptions if elected and, in (c)(1)(ii) to (iv), the exclusions,
+  the months at renewal and the frequency of more frequent checks, and the rule's words govern what the notice includes
+  (a reading). CMS's informational bulletin of 2025-12-08, which came before the rule, says
+  docs/domain/sources/cms/cib-2025-12-08.txt:332 "This outreach notice must include" :335 "information on how to comply
+  with the community engagement requirements, including an" :336 "explanation of the definition of an “applicable
+  individual” and the exceptions;" (pages 9 and 10); it names the definition and the exceptions and leaves out the
+  short-term hardship exceptions, the exclusions, the months at renewal and the verification between renewals, which the
+  rule adds, so it folds here and the rule's words govern. CMS's deck on the rule, slide 45, says
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:690 "Outreach must include information on:" :691 "How
+  to comply with the community engagement requirement, including an explanation of" :692 "the exceptions, exclusions,
+  and the definition of an applicable individual;", which leaves out the short-term hardship exceptions and their
+  election here, naming them at :699 to :700 on reporting changes, and folds here and into
+  outreach-notice-explains-who-is-an-applicable-individual-and-the-exclusions. CMS's Key Functional Requirements for
+  Community Engagement Implementation says, on page 3, docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:93
+  "Where the State elects the short-term hardship exception, include information about it in scripts and outreach"; on
+  page 11, :385 "Design outreach and renewal notices with CE language" and :386 "Include CE verification, exception, and
+  exclusion information in standard templates"; and on page 12, under :433 "Include required content in outreach:", :434
+  "How to comply, the exceptions (including short-term hardships where elected), and who is an applicable individual and
+  the" :435 "exclusions", with :413 "support language access requirements" and :424 "Support language access and
+  accessibility requirements per federal standards", which name no section, so no stored line says whether those
+  standards are § 435.905(b)'s. Each restates the rule and adds none, so each folds here. The document is CMS's
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:2 "Key Functional Requirements for Community Engagement
+  Implementation", as the rows of the topic on how each activity and exclusion is verified cite it: its face names no
+  author, each page's footer gives only :28 "Updated Aug. 2026" and the page's number, it says of itself :24 "Completion
+  of all items does not guarantee CMS policy" :25 "compliance or systems approval; it is intended as an optional tool",
+  and that it is CMS's rests on the page that hosts it,
+  docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:657 "This site is maintained by the
+  CMCS Data and Systems Group.", and on its address. It is agency guidance, and the rows on the regulation it restates
+  govern over it. An outreach notice starts no clock (docs/design.md, "The letter"): no row of this topic makes it a
+  deadline, and what must come before a denial or a disenrollment for not meeting the requirement is the notice of
+  noncompliance of § 435.558, send-notice-of-noncompliance and notice-response-period, in the topic on notices of
+  noncompliance and fair hearings. Lines 4077 to 4088 are on 91 FR 33479, after the page marker on line 4061. Whether a
+  State has elected the short-term hardship exception is a fact its State plan sets, and whether a person qualifies for
+  an exception, and whether or when a State notified them, are the agency's determinations.
+
+### outreach-notice-explains-who-is-an-applicable-individual-and-the-exclusions
+
+- Rule: The notice required under § 435.561(a) must be provided in a manner consistent with § 435.905(b) and include
+  information on how to comply with the requirement to demonstrate community engagement under 1902(xx) of the Act,
+  including who is an applicable individual as defined at § 435.551, including an explanation of exclusions from such
+  definition under § 435.554.
+- Citation: 42 CFR 435.561(c), (c)(1), (c)(1)(ii); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4077 "The notice required under paragraph (a) of this section must be provided in a manner consistent with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4077 "and include information on"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4079 "How to comply with the requirement to demonstrate community engagement under 1902(xx) of the Act, including"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4081 "Who is an applicable individual as defined at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4081 "including an explanation of exclusions from such definition under"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told the outreach notice need not explain who the requirement
+  applies to may not look in it for the exclusions and miss one that fits them, and a person told that the notice's
+  explanation of an exclusion means they are excluded may stop what they need to do. Paragraphs (c) and (c)(1) fold into
+  this row as they do into
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state, their words
+  kept in the Rule. The definition is applicable-individual-defined, with applicable-individual-under-the-state-plan and
+  applicable-individual-under-a-demonstration, and the exclusions are
+  specified-excluded-individual-not-subject-to-community-engagement, specified-excluded-individual-meets-one-category
+  and the rows after them on each category of § 435.554(c), all in the topic on who the requirement applies to; what
+  this row adds to them is that every outreach notice explains the definition and the exclusions from it as part of how
+  to comply. The preamble restates the paragraph at docs/domain/cms-2454-ifc/2026-11094.xml:2287 "(2) who is an
+  applicable individual, including an explanation of exclusions from such definition under" § 435.554 (91 FR 33421),
+  which adds no rule and folds here. The statute's SSA 1902(xx)(8)(A)(i), quoted in
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state, names
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15718 "the definition" :15719 "of the term `applicable
+  individual' under" :15720 "paragraph (9)(A);" and does not name the exclusions in its own words, and CMS's
+  informational bulletin of 2025-12-08, before the rule, names docs/domain/sources/cms/cib-2025-12-08.txt:336
+  "explanation of the definition of an “applicable individual” and the exceptions;" and not the exclusions; the rule
+  names both, and its words govern what the notice includes (a reading), so each folds here. CMS's deck on the rule,
+  slide 45, names docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:692 "the exceptions, exclusions, and
+  the definition of an applicable individual;", and CMS's Key Functional Requirements for Community Engagement
+  Implementation, page 12, docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:434 "who is an applicable
+  individual and the" :435 "exclusions"; each restates the rule, so each folds here. The document's authorship and its
+  own words that it is an optional tool are as
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state gives them;
+  it is agency guidance, and the rows on the regulation it restates govern over it. That the notice reaches people who
+  may be excluded, and why, is preamble-says-outreach-goes-to-everyone-in-the-group-not-only-applicable-individuals, and
+  that receiving it does not say whether the requirement applies to a person is
+  preamble-says-not-everyone-who-gets-an-outreach-notice-must-comply. An outreach notice starts no clock
+  (docs/design.md, "The letter"). Line 4081 is on 91 FR 33479, after the page marker on line 4061. Whether a person is
+  an applicable individual or a specified excluded individual is the agency's determination.
+
+### outreach-notice-gives-the-number-of-months-required-at-renewal
+
+- Rule: The notice required under § 435.561(a) must be provided in a manner consistent with § 435.905(b) and include
+  information on how to comply with the requirement to demonstrate community engagement under 1902(xx) of the Act,
+  including the number of months an applicable individual is required to demonstrate community engagement at renewal
+  under § 435.556(a)(2)(i).
+- Citation: 42 CFR 435.561(c), (c)(1), (c)(1)(iii); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4077 "The notice required under paragraph (a) of this section must be provided in a manner consistent with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4077 "and include information on"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4079 "How to comply with the requirement to demonstrate community engagement under 1902(xx) of the Act, including"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4082 "The number of months an applicable individual is required to demonstrate community engagement at renewal under"
+- Tier: regulation
+- State election: yes; the state chooses the number of months, 1 or more, whether or not consecutive, as specified in
+  its State plan under § 435.556(a)(2); where it has not chosen, this row names no default
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment
+- Note: Could go either way, so dangerous: a person told the outreach notice need not say how many months are checked at
+  renewal may show fewer months than their State asks for, and a person told the number in one notice, or in another
+  State's, holds for every State and every time may gather proof for months the State does not ask about. Paragraphs (c)
+  and (c)(1) fold into this row as they do into
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state, their words
+  kept in the Rule. The number is the State's, enrollee-shows-one-or-more-months-whether-or-not-consecutive, and the
+  months at renewal are those of § 435.556(a)(2)(i), enrollee-review-period-at-renewal-without-more-frequent-checks, the
+  period where the State has not opted to verify more often; where it has, the period is
+  enrollee-review-period-with-more-frequent-checks, and what the notice says of how often is
+  outreach-notice-gives-how-often-the-state-verifies-between-renewals-if-it-elects-more-frequent-checks. All three rows
+  are in the topic on which months are checked. What this row adds to them is that every outreach notice gives the
+  number of months as part of how to comply; it gives no number for any State or person. The preamble restates the
+  paragraph at docs/domain/cms-2454-ifc/2026-11094.xml:2287 "(3) the number of months an applicable individual is
+  required to demonstrate community engagement during the review period at renewal;" (91 FR 33421), whose "during the
+  review period" names the months of § 435.556(a)(2)(i) and narrows nothing (a reading), so it folds here. CMS's deck on
+  the rule, slide 45, says docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:693 "The number of months the
+  individual must demonstrate compliance at renewal;", and CMS's Key Functional Requirements for Community Engagement
+  Implementation, page 12, docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:436 "The months required at
+  renewal and any elected more-frequent verification cadence"; each restates the rule and adds none, so each folds here.
+  The document's authorship and its own words that it is an optional tool are as
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state gives them;
+  it is agency guidance, and the rows on the regulation it restates govern over it. The statute's SSA 1902(xx)(8)(A) and
+  CMS's informational bulletin of 2025-12-08 (docs/domain/sources/cms/cib-2025-12-08.txt:335 to :339) name no months
+  among the notice's content; the rule adds them, and its words govern what the notice includes (a reading). An outreach
+  notice starts no clock (docs/design.md, "The letter"). Line 4082 is on 91 FR 33479, after the page marker on line
+  4061. The number of months is a fact the State's plan sets, and whether the months a person shows meet the requirement
+  is the agency's determination.
+
+### outreach-notice-gives-how-often-the-state-verifies-between-renewals-if-it-elects-more-frequent-checks
+
+- Rule: The notice required under § 435.561(a) must be provided in a manner consistent with § 435.905(b) and include
+  information on how to comply with the requirement to demonstrate community engagement under 1902(xx) of the Act,
+  including how often the State will verify compliance with the community engagement requirement between renewals if the
+  State elects to conduct more frequent verifications consistent with § 435.556(a)(2)(ii).
+- Citation: 42 CFR 435.561(c), (c)(1), (c)(1)(iv); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4077 "The notice required under paragraph (a) of this section must be provided in a manner consistent with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4077 "and include information on"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4079 "How to comply with the requirement to demonstrate community engagement under 1902(xx) of the Act, including"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4083 "How often the State will verify compliance with the community engagement requirement between renewals if the State elects to conduct more frequent verifications consistent with"
+- Tier: regulation
+- State election: yes; the state chooses whether to conduct more frequent verifications under § 435.557(d), and how
+  often; where it has not chosen, this paragraph adds nothing to the notice, and the rest of § 435.561(c) still applies
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment
+- Note: Could go either way, so dangerous: a person in a State that checks between renewals, told the outreach notice
+  need not say so, may let the months before a check go by without the activity it looks for, and a person told every
+  State checks between renewals may gather proof for checks their State does not make. Paragraphs (c) and (c)(1) fold
+  into this row as they do into
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state, their words
+  kept in the Rule. The paragraph's "if the State elects to conduct more frequent verifications" limits it: in a State
+  that has not elected them, it asks nothing of the notice. The election is
+  state-may-check-more-often-than-each-renewal, under § 435.557(d), in the topic on which months are checked, and the
+  months it checks are enrollee-review-period-with-more-frequent-checks, under § 435.556(a)(2)(ii), in the same topic;
+  where the State has not elected it, the months at renewal are
+  enrollee-review-period-at-renewal-without-more-frequent-checks, and what the notice says of them is
+  outreach-notice-gives-the-number-of-months-required-at-renewal. What this row adds is that an electing State's
+  outreach notice says how often it will verify between renewals, as part of how to comply. The preamble restates the
+  paragraph at docs/domain/cms-2454-ifc/2026-11094.xml:2287 "and (4) if elected by the State, how frequently the State
+  will periodically verify community engagement in between renewals." (91 FR 33421), which adds no rule and folds here.
+  CMS's deck on the rule, slide 45, says docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:694 "Information
+  on how often the State will verify compliance between renewals, if the State" :695 "elects to conduct more frequent
+  verifications;", and CMS's Key Functional Requirements for Community Engagement Implementation, page 12,
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:436 "any elected more-frequent verification cadence";
+  each restates the rule and keeps its election, so each folds here. The document's authorship and its own words that it
+  is an optional tool are as
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state gives them;
+  it is agency guidance, and the rows on the regulation it restates govern over it. The statute's SSA 1902(xx)(8)(A) and
+  CMS's informational bulletin of 2025-12-08 (docs/domain/sources/cms/cib-2025-12-08.txt:335 to :339) name no
+  verification between renewals among the notice's content; the rule adds it, and its words govern what the notice
+  includes (a reading). An outreach notice starts no clock (docs/design.md, "The letter"). Line 4083 is on 91 FR 33479,
+  after the page marker on line 4061. Whether a State has elected more frequent verifications, and how often, is a fact
+  its State plan sets, and whether a person met the requirement for a month is the agency's determination.
+
+### outreach-notice-gives-the-consequences-for-medicaid-and-the-premium-tax-credit
+
+- Rule: The notice required under § 435.561(a) must be provided in a manner consistent with § 435.905(b) and include
+  information on the consequences of noncompliance with the community engagement requirement on Medicaid eligibility and
+  eligibility for advance payments of the premium tax credit (APTC) and the premium tax credit (PTC) used to pay for
+  coverage through a Health Insurance Exchange.
+- Citation: 42 CFR 435.561(c), (c)(2); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4077 "The notice required under paragraph (a) of this section must be provided in a manner consistent with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4077 "and include information on"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4084 "The consequences of noncompliance with the community engagement requirement on Medicaid eligibility and eligibility for advance payments of the premium tax credit (APTC) and the premium tax credit (PTC) used to pay for coverage through a Health Insurance Exchange; and"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told that not meeting the requirement costs only Medicaid may count
+  on help paying for Exchange coverage, which the consequences the notice must describe also reach, and a person told
+  the notice's description of the consequences means they have been found not to comply, or have lost coverage, may give
+  up coverage or stop what they are doing. Paragraph (c)'s words before (c)(1) fold into this row as they do into
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state, their words
+  kept in the Rule. The notice of noncompliance must describe the same consequences, and of failure to respond to it,
+  notice-says-consequences-including-premium-tax-credit, in the topic on notices of noncompliance and fair hearings;
+  what this row adds is that the outreach notice, which goes to every individual § 435.561(a) describes, describes them
+  too. Paragraph (c)(2) names the premium tax credit and its advance payments with no citation. The preamble restates
+  the paragraph at docs/domain/cms-2454-ifc/2026-11094.xml:2288 "2. The consequences of noncompliance with the community
+  engagement requirement on eligibility for Medicaid and for APTC and PTC used to pay for coverage on a Health Insurance
+  Exchange." (91 FR 33421), whose "on" a Health Insurance Exchange the row reads as the rule's "through" one, the same
+  coverage, and keeps the rule's words (a reading), so it folds here. The statute's SSA 1902(xx)(8)(A)(ii), increment
+  3's, quoted under decision record 0015's third exception, says
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15721 "the consequences of noncompliance with" :15722 "such
+  requirement; and", and CMS's informational bulletin of 2025-12-08, before the rule,
+  docs/domain/sources/cms/cib-2025-12-08.txt:336 "the consequences" :337 "of non-compliance;" (page 10); neither names
+  Medicaid, the APTC or the PTC, the rule adds them, and its words govern what the notice includes (a reading), so each
+  folds here. CMS's deck on the rule, slide 45, says docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:696
+  "The consequences of noncompliance, including information on potential ineligibility for" :697 "Medicaid and the
+  advance payments of the premium tax credit (APTC) and the premium tax" :698 "credit (PTC); and", whose "potential
+  ineligibility" the row reads as the rule's consequences, and which leaves out the Exchange; the row keeps the rule's
+  words (a reading); CMS's Key Functional Requirements for Community Engagement Implementation says, on page 10,
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:367 "Ensure the noncompliance and outreach notices
+  describe the effect of CE noncompliance on eligibility for APTC and PTC for" :368 "Exchange coverage", and on page 12
+  :437 "APTC/PTC consequences and how to report changes"; each restates the rule and adds none, so each folds here. The
+  document's authorship and its own words that it is an optional tool are as
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state gives them;
+  it is agency guidance, and the rows on the regulation it restates govern over it. No stored line says what an outreach
+  notice says of the consequences where a State using the hold harmless period of CMS's letter SMD 26-006 suspends
+  denials and disenrollments: docs/domain/sources/cms/smd-26-006.txt holds no word outreach, by a search that ignored
+  case, and this row picks no reading; that is the open question "What does a notice say to a person whose denial or
+  disenrollment is suspended in the hold harmless period?". The consequences the notice describes are of noncompliance;
+  the notice is not a finding that a person has not complied. An outreach notice starts no clock (docs/design.md, "The
+  letter"): what must come before a denial or a disenrollment for not meeting the requirement is the notice of
+  noncompliance of § 435.558, send-notice-of-noncompliance and notice-response-period. Line 4084 is on 91 FR 33479,
+  after the page marker on line 4061. Whether a person has complied, and what follows for their Medicaid, are the
+  agency's determinations.
+
+### outreach-notice-says-how-to-report-a-status-change-for-an-exception
+
+- Rule: The notice required under § 435.561(a) must be provided in a manner consistent with § 435.905(b) and include
+  information on how to report to the State any change in the individual's status that could result in the individual
+  qualifying or no longer qualifying for an exception under § 435.553.
+- Citation: 42 CFR 435.561(c), (c)(3), (c)(3)(i); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4077 "The notice required under paragraph (a) of this section must be provided in a manner consistent with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4077 "and include information on"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4085 "How to report to the State any change in the individual's status that could result in the individual qualifying or no longer qualifying"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4086 "For an exception under"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told the outreach notice need not say how to report a change may not
+  tell the State of a change that makes an exception apply to them, or that ends one, and a person told the notice's
+  words on reporting mean every change must be reported at once or coverage ends may give up coverage or report what
+  they need not. Paragraph (c)'s words before (c)(1) fold into this row as they do into
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state, their words
+  kept in the Rule. Paragraph (c)(3)'s words before its subparagraphs, docs/domain/cms-2454-ifc/2026-11094.xml:4085,
+  fold into this row and the two after it, each Rule keeping them whole, "qualifying or no longer qualifying" included,
+  since they name no status of their own and end in a dash its subparagraphs complete; (c)(3)(ii) ends "; or" (:4087),
+  joining the statuses a change could bear on, and the row reads the notice as saying how to report a change bearing on
+  any of them (a reading). The exceptions are § 435.553's,
+  mandatory-exception-deemed-to-have-met-the-requirement-for-the-month and the rows after it on each, in the topic on
+  exceptions for a month; the short-term hardship exceptions of § 435.555,
+  state-may-elect-the-short-term-hardship-exception and the rows after it, in the same topic, are
+  outreach-notice-says-how-to-report-a-status-change-for-a-short-term-hardship-exception-if-elected. What this row adds
+  is that every outreach notice says how to report a change bearing on an exception. The row says what the notice must
+  include, not that a person must report a change, or by when. The preamble restates paragraph (c)(3) at :2289 "3. How
+  to report to the State any change in the individual's status that could result in someone qualifying or no longer
+  qualifying for an exception, short-term hardship, or being considered a specified excluded individual described at" §
+  435.554 (91 FR 33421), whose "someone" the row reads as the rule's individual (a reading), so it folds here and into
+  the two rows after this one. The statute's SSA 1902(xx)(8)(A)(iii), increment 3's, quoted under decision record 0015's
+  third exception, says docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15723 "how to report to the State any
+  change" :15724 "in the individual's status that could result in--" :15725 "the applicability of an" :15726 "exception
+  under paragraph (3) (or the" :15727 "end of the applicability of such an" :15728 "exception); or", whose applicability
+  of an exception, or the end of it, the row reads as the rule's qualifying or no longer qualifying (a reading). CMS's
+  informational bulletin of 2025-12-08, before the rule, says docs/domain/sources/cms/cib-2025-12-08.txt:337 "and how to
+  report a change in status that could result in the individual" :338 "qualifying as a specified excluded individual,
+  meeting an exception, or being subject to the" :339 "community engagement requirement after an exclusion or exception
+  ends." (page 10); CMS's deck on the rule, slide 45, docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:699
+  "How to report changes in status relating to exceptions, including short-term hardship" :700 "exceptions, if elected
+  by the state, or exclusions."; and CMS's Key Functional Requirements for Community Engagement Implementation, page 12,
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:437 "how to report changes". Each restates the paragraph
+  and adds none, the bulletin's change after an exclusion or exception ends being the rule's no longer qualifying (a
+  reading), so each folds here and into the two rows after this one. The document's authorship and its own words that it
+  is an optional tool are as
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state gives them;
+  it is agency guidance, and the rows on the regulation it restates govern over it. The preamble's words on a change
+  reported are
+  preamble-says-a-reported-change-in-status-is-not-necessarily-a-change-in-circumstances-affecting-eligibility and
+  preamble-says-states-must-accept-updated-information-the-same-way-even-if-it-does-not-affect-eligibility, and its
+  words that States should have procedures for reporting are
+  preamble-says-states-should-have-procedures-for-reporting-changes-a-person-may-not-know-affect-eligibility. An
+  outreach notice starts no clock (docs/design.md, "The letter"). Line 4085 is on 91 FR 33479, after the page marker on
+  line 4061. Whether a change makes a person qualify, or no longer qualify, for an exception is the agency's
+  determination.
+
+### outreach-notice-says-how-to-report-a-status-change-for-a-short-term-hardship-exception-if-elected
+
+- Rule: The notice required under § 435.561(a) must be provided in a manner consistent with § 435.905(b) and include
+  information on how to report to the State any change in the individual's status that could result in the individual
+  qualifying or no longer qualifying for a short-term hardship exception under § 435.555, if elected by the State.
+- Citation: 42 CFR 435.561(c), (c)(3), (c)(3)(ii); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4077 "The notice required under paragraph (a) of this section must be provided in a manner consistent with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4077 "and include information on"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4085 "How to report to the State any change in the individual's status that could result in the individual qualifying or no longer qualifying"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4087 "For a short-term hardship exception under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4087 "if elected by the State; or"
+- Tier: regulation
+- State election: yes; the state chooses whether to elect the short-term hardship exception under § 435.555(a); where it
+  has not chosen, this paragraph adds nothing to the notice, and the rest of § 435.561(c)(3) still applies
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; state plan amendment
+- Note: Could go either way, so dangerous: a person in an electing State told the outreach notice need not say how to
+  report a change bearing on a hardship exception may not tell the State of a hospital stay or other event that could
+  make one apply, and a person told the notice's words mean a hardship exception applies to them may stop meeting the
+  requirement for a month no exception reaches. Paragraphs (c) and (c)(3) fold into this row as they do into
+  outreach-notice-says-how-to-report-a-status-change-for-an-exception, their words kept in the Rule. The paragraph's "if
+  elected by the State" limits it alone among (c)(3)'s three: in a State that has not elected the exception, it asks
+  nothing of the notice. The election is state-may-elect-the-short-term-hardship-exception and the events are
+  hardship-event-for-part-of-a-month-subject-to-request and the rows after it, in the topic on exceptions for a month,
+  where notice-that-the-state-offers-a-hardship-exception has an electing State give notice as § 435.561(b)(3)(ii)
+  describes, and ending-a-hardship-exception-is-an-action-with-hearing-rights says when ending one takes an advance
+  notice. What this row adds is that an electing State's outreach notice says how to report a change bearing on a
+  hardship exception. The row says what the notice must include, not that a person must report a change, or by when. The
+  preamble's restatement at docs/domain/cms-2454-ifc/2026-11094.xml:2289 names "short-term hardship" without the
+  election, and CMS's deck on the rule, slide 45, keeps it,
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:700 "exceptions, if elected by the state, or
+  exclusions."; each is quoted in outreach-notice-says-how-to-report-a-status-change-for-an-exception, and the row keeps
+  the rule's election, so each folds here (a reading). The statute's SSA 1902(xx)(8)(A)(iii)(I), quoted in that row,
+  names an exception under its paragraph (3). An outreach notice starts no clock (docs/design.md, "The letter"). Line
+  4087 is on 91 FR 33479, after the page marker on line 4061. Whether a State has elected the exception is a fact its
+  State plan sets, and whether a change makes a person qualify, or no longer qualify, for one is the agency's
+  determination.
+
+### outreach-notice-says-how-to-report-a-status-change-as-a-specified-excluded-individual
+
+- Rule: The notice required under § 435.561(a) must be provided in a manner consistent with § 435.905(b) and include
+  information on how to report to the State any change in the individual's status that could result in the individual
+  qualifying or no longer qualifying as a specified excluded individual under § 435.554.
+- Citation: 42 CFR 435.561(c), (c)(3), (c)(3)(iii); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4077 "The notice required under paragraph (a) of this section must be provided in a manner consistent with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4077 "and include information on"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4085 "How to report to the State any change in the individual's status that could result in the individual qualifying or no longer qualifying"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4088 "As a specified excluded individual under"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told the outreach notice need say nothing of reporting a change that
+  ends an exclusion may not tell the State when a status that excluded them ends, and a person told the notice's words
+  on exclusions mean they are excluded may stop what they need to do. Paragraphs (c) and (c)(3) fold into this row as
+  they do into outreach-notice-says-how-to-report-a-status-change-for-an-exception, their words kept in the Rule. The
+  exclusions are specified-excluded-individual-not-subject-to-community-engagement,
+  specified-excluded-individual-meets-one-category and the rows after them on each category of § 435.554(c), and the
+  definition they are excluded from is applicable-individual-defined, all in the topic on who the requirement applies
+  to; losing the status is losing-excluded-status-uses-the-change-review-period and
+  losing-excluded-status-is-an-action-with-advance-notice, in the topic on which months are checked. What this row adds
+  is that every outreach notice says how to report a change bearing on whether a person qualifies, or no longer
+  qualifies, as a specified excluded individual. The row says what the notice must include, not that a person must
+  report a change, or by when. The statute's SSA 1902(xx)(8)(A)(iii)(II), increment 3's, quoted under decision record
+  0015's third exception, says docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15729 "the individual qualifying
+  as" :15730 "a specified excluded individual under" :15731 "paragraph (9)(A)(ii).", without the rule's "or no longer
+  qualifying", which (c)(3)'s words before its subparagraphs give each of (i) to (iii); the rule asks more than the
+  statute's words, and SSA 1902(xx)(8)(A) opens :15705 "In accordance with standards specified by the" :15706
+  "Secretary,", so the row reads the two as fitting, the rule's words governing what the notice includes (a reading).
+  CMS's informational bulletin of 2025-12-08, before the rule, names both,
+  docs/domain/sources/cms/cib-2025-12-08.txt:338 "qualifying as a specified excluded individual, meeting an exception,
+  or being subject to the" :339 "community engagement requirement after an exclusion or exception ends.", and the
+  preamble at docs/domain/cms-2454-ifc/2026-11094.xml:2289 and CMS's deck on the rule, slide 45, at
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:699 to :700 restate the paragraph, each quoted in
+  outreach-notice-says-how-to-report-a-status-change-for-an-exception and folding here. What the preamble says the
+  notice tells a person who qualifies as a specified excluded individual is
+  preamble-says-states-must-tell-excluded-individuals-no-additional-actions-are-required-at-that-time. An outreach
+  notice starts no clock (docs/design.md, "The letter"). Line 4088 is on 91 FR 33479, after the page marker on line
+  4061. Whether a person is a specified excluded individual, and whether a change ends that status, are the agency's
+  determinations.
+
+### preamble-says-how-to-comply-includes-how-to-demonstrate-compliance-and-the-activities-that-count
+
+- Rule: The preamble says that, as part of describing how to comply with the community engagement requirement, States
+  must include information about how an applicable individual may demonstrate compliance with community engagement as
+  required under section 1902(xx)(2) of the Act and described further in section II.C. of the rule's preamble, and that
+  this includes providing information on the types of activities that demonstrate community engagement, such as types of
+  community service activities that count towards the community engagement requirement.
+- Citation: Preamble to 42 CFR 435.561(c)(1); 91 FR 33421
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2290 "As part of describing how to comply with the community engagement requirement, States must include information about how an applicable individual may demonstrate compliance with community engagement as required under Section 1902(xx)(2) of the Act and described further in section II.C. of this IFC."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2290 "This includes providing information on the types of activities that demonstrate community engagement, such as types of community service activities that count towards the community engagement requirement."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on outreach under § 435.561
+- Note: Could go either way, so dangerous: a person told the outreach notice need not say which activities count may not
+  learn that an activity they already do counts, and not show it, and a person told only the activities a notice names
+  count, or only community service, its example, may give up an activity that counts. The paragraph's "As part of
+  describing how to comply" is § 435.561(c)(1)'s how to comply, whose "including" lists what it includes and not all of
+  it, and this row is the preamble's addition to it, at its own tier (a reading); the rows on (c)(1)'s listed items are
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state and the three
+  after it. The community service in the sentence is the preamble's example, "such as", and the types of activities are
+  all those that demonstrate community engagement. Section II.C. of the preamble is headed
+  docs/domain/cms-2454-ifc/2026-11094.xml:424 "C. Demonstrating Community Engagement". The statute's SSA 1902(xx)(2),
+  increment 3's, quoted under decision record 0015's third exception, says
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15462 "an applicable individual demonstrates community
+  engagement under" :15463 "this paragraph for a month if such individual meets 1 or more of" :15464 "the following
+  conditions with respect to such month, as" :15465 "determined in accordance with criteria established by the" :15466
+  "Secretary through regulation:". The activities and income that count are work-at-least-80-hours,
+  community-service-at-least-80-hours, work-program-at-least-80-hours, educational-program-at-least-half-time,
+  combination-of-activities-at-least-80-hours and monthly-income-at-least-minimum-wage-times-80-hours, with the rows
+  near each, in the topics on work, community service, work programs and school and on monthly income; what this row
+  adds to them is that the outreach notice's how to comply gives information on how to demonstrate compliance and on the
+  types of activities that count. The preamble also says, in
+  preamble-says-states-must-give-information-on-work-programs-in-the-outreach, that States must provide information
+  about work programs that meet these requirements as part of the outreach on how to comply; that row's work programs
+  that meet these requirements keep their limit, and this row's types of activities that demonstrate community
+  engagement reach, among the rest, the work programs that row names, so neither widens the other (a reading). An
+  outreach notice starts no clock (docs/design.md, "The letter"). Line 2290 is on 91 FR 33421, after the page marker on
+  line 2282. Whether an activity a person takes part in counts is the agency's determination.
+
+### preamble-says-outreach-notices-must-help-people-understand-if-they-qualify-for-an-exception-or-are-excluded
+
+- Rule: The preamble says the outreach notices must provide clear, consumer-friendly information to help individuals
+  understand if they qualify for an exception to the community engagement requirement (which means they will be deemed
+  compliant) or if they are a specified excluded individual (in which case, they would not be required to demonstrate
+  compliance).
+- Citation: Preamble to 42 CFR 435.561(c)(1); 91 FR 33421
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2290 "The outreach notices must provide clear, consumer-friendly information to help individuals understand if they qualify for an exception to the community engagement requirement (which means they will be deemed compliant) or if they are a specified excluded individual (in which case, they would not be required to demonstrate compliance)."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on outreach under § 435.561
+- Note: Could go either way, so dangerous: a person told an outreach notice says they are excluded, or that they qualify
+  for an exception, may stop what they need to do, since the notice's information is to help a person understand and
+  whether they qualify is the agency's determination, and a person told the notice need not explain the exceptions and
+  exclusions clearly may not see one that fits them. The sentence's parentheses are the preamble's own: an exception
+  means the person is deemed compliant and an exclusion that they would not be required to demonstrate compliance, as
+  mandatory-exception-deemed-to-have-met-the-requirement-for-the-month, in the topic on exceptions for a month, and
+  specified-excluded-individual-not-subject-to-community-engagement, in the topic on who the requirement applies to,
+  give the rules. The rules on what the notice explains are
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state and
+  outreach-notice-explains-who-is-an-applicable-individual-and-the-exclusions; what this row adds is that the
+  information must be clear and consumer-friendly, to help a person understand if either fits them. The next sentence
+  gives the reason and folds here: docs/domain/cms-2454-ifc/2026-11094.xml:2290 "Some individuals, particularly family
+  caregivers or those who are medically frail, may not identify themselves as meeting an exception or exclusion if the
+  State does not provide clear communication about how the exceptions and exclusions are defined." The preamble says the
+  same at :2269 "States will need to include clear, consumer-friendly information in the outreach notice to help
+  individuals understand who qualifies for an exception or is a specified excluded individual" (91 FR 33419, after the
+  page marker on line 2260), which preamble-says-not-everyone-who-gets-an-outreach-notice-must-comply quotes; in its
+  discussion of family caregivers at :986 "Individuals who are family caregivers may not realize that they qualify for
+  an exclusion to the community engagement requirement and will need clear, consumer friendly information to help them
+  understand whether they are excluded." (91 FR 33371, after the page marker on line 966), which
+  preamble-says-state-implementing-family-caregiver-exclusion-must-conduct-outreach-under-435-561 quotes; and in its
+  discussion of medical frailty at :1209 "In particular, individuals who are medically frail might not realize that they
+  qualify for an exclusion from the community engagement requirement and will need clear, consumer-friendly information
+  to help them understand if they are excluded." (91 FR 33377, after the page marker on line 1205), which
+  preamble-says-state-implementing-medically-frail-exclusion-must-conduct-outreach-under-435-561 quotes. Each restates
+  this row's rule for the outreach notice or gives its reason, so each folds here. Who is medically frail is as
+  medically-frail-impairment-phrase-vacated records the court's order in Massachusetts v. Oz, in the topic on people who
+  are medically frail. An outreach notice starts no clock (docs/design.md, "The letter"). Line 2290 is on 91 FR 33421,
+  after the page marker on line 2282. Whether a person qualifies for an exception or is a specified excluded individual
+  is the agency's determination.
+
+### preamble-says-states-must-tell-excluded-individuals-no-additional-actions-are-required-at-that-time
+
+- Rule: The preamble says that, for individuals who qualify as specified excluded individuals, States will also need to
+  clearly communicate that for such individuals, additional actions to demonstrate compliance are not required at that
+  time.
+- Citation: Preamble to 42 CFR 435.561(c)(1); 91 FR 33421
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2290 "For individuals who qualify as specified excluded individuals, States will also need to clearly communicate that for such individuals, additional actions to demonstrate compliance are not required at that time."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on outreach under § 435.561
+- Note: Could go either way, so dangerous: a person told an outreach notice says they are excluded may stop what they
+  need to do, though the sentence speaks to individuals who qualify, and only at that time, and a status can change; and
+  a person who qualifies, told the notice cannot tell them that no additional actions are required, may gather proof or
+  do work they need not. The sentence says "will also need to", and the row keeps it. Its subject is individuals who
+  qualify as specified excluded individuals: it does not say that receiving the notice means the requirement applies to
+  a person, or that it does not, and no row of this topic says either, as
+  preamble-says-not-everyone-who-gets-an-outreach-notice-must-comply gives it. Its "at that time" keeps the words to the
+  time the State communicates them; a status can change, as
+  preamble-says-outreach-goes-to-everyone-in-the-group-not-only-applicable-individuals gives the reason for notifying
+  everyone, and losing it is losing-excluded-status-uses-the-change-review-period and
+  losing-excluded-status-is-an-action-with-advance-notice, in the topic on which months are checked, and how the notice
+  says to report a change in it is
+  outreach-notice-says-how-to-report-a-status-change-as-a-specified-excluded-individual. What this row adds to
+  specified-excluded-individual-not-subject-to-community-engagement, in the topic on who the requirement applies to, is
+  that States will also need to clearly communicate to such individuals that additional actions are not required at that
+  time. The preamble says the same at docs/domain/cms-2454-ifc/2026-11094.xml:2269 "and that additional actions would
+  not be needed by such individuals to demonstrate compliance." (91 FR 33419, after the page marker on line 2260),
+  without "at that time"; the row reads the two as fitting, :2290 saying when, and keeps :2290's words (a reading), so
+  it folds here. An outreach notice starts no clock (docs/design.md, "The letter"). Line 2290 is on 91 FR 33421, after
+  the page marker on line 2282. Whether a person is a specified excluded individual, and whether or when a State told
+  them so, are the agency's determinations.
+
+### preamble-says-a-reported-change-in-status-is-not-necessarily-a-change-in-circumstances-affecting-eligibility
+
+- Rule: The preamble reminds States that, while the outreach notice must inform individuals how to report changes in
+  their status, a change is not necessarily a change in circumstances that may affect the individual's eligibility, as
+  discussed in section II.H.3.d. of the rule's preamble.
+- Citation: Preamble to 42 CFR 435.561(c)(3); 91 FR 33421
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2291 "Additionally, we remind States that while the outreach notice must inform individuals how to report changes in their status, a change is not necessarily a change in circumstances that may affect the individual's eligibility, as discussed in section II.H.3.d. of this IFC."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on outreach under § 435.561
+- Note: Could go either way, so dangerous: a person told every change in status they report is a change in circumstances
+  that may end their coverage may hold back a report the State needs, such as the start of an exception, and a person
+  told a change they report never bears on their eligibility may not answer when the State acts on one. The rules on
+  what the notice says of reporting are outreach-notice-says-how-to-report-a-status-change-for-an-exception and the two
+  rows after it; what this row adds is the preamble's reminder that a change in status a person reports is not
+  necessarily a change in circumstances that may affect their eligibility. Section II.H.3.d. is headed
+  docs/domain/cms-2454-ifc/2026-11094.xml:1695 "d. Processing Certain Changes in Circumstances" (91 FR 33391, after the
+  page marker on line 1689), and its words that States should have procedures for beneficiaries to report such changes
+  are preamble-says-states-should-have-procedures-for-reporting-changes-a-person-may-not-know-affect-eligibility, whose
+  Note quotes its words on § 435.916(c), increment 3's; the redetermination on a change is
+  review-period-on-becoming-applicable-after-change-in-circumstances, in the topic on which months are checked. The row
+  says what the preamble reminds States, not what a person must report. An outreach notice starts no clock
+  (docs/design.md, "The letter"). Line 2291 is on 91 FR 33421, after the page marker on line 2282. Whether a change
+  affects a person's eligibility is the agency's determination.
+
+### preamble-says-states-must-accept-updated-information-the-same-way-even-if-it-does-not-affect-eligibility
+
+- Rule: The preamble says States must accept updated information from beneficiaries the same way they would accept other
+  information reported by the beneficiary even if it does not impact eligibility, such as a change of an in-State
+  address.
+- Citation: Preamble to 42 CFR 435.561(c)(3); 91 FR 33421
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2291 "States must accept updated information from beneficiaries the same way they would accept other information reported by the beneficiary even if it does not impact eligibility, such as a change of an in-State address."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on outreach under § 435.561
+- Note: Could go either way, so dangerous: a person told the State need accept a report only if it changes their
+  eligibility may not report a change in status the State needs, and a person told a report they make will be taken as a
+  change in their eligibility may hold it back. The sentence follows the preamble's reminder that a change in status is
+  not necessarily a change in circumstances that may affect eligibility,
+  preamble-says-a-reported-change-in-status-is-not-necessarily-a-change-in-circumstances-affecting-eligibility, and the
+  change of an in-State address is its own example. The modalities by which a State must accept information related to
+  the requirement are those of § 435.907(a),
+  state-must-accept-information-from-the-individuals-and-by-the-modalities-of-the-application, in the topic on how the
+  state verifies; what this row adds is that the State accepts updated information the same way whether or not it
+  affects eligibility. The rules on what the notice says of reporting are
+  outreach-notice-says-how-to-report-a-status-change-for-an-exception and the two rows after it. The row says how the
+  State accepts what is reported, not what a person must report. An outreach notice starts no clock (docs/design.md,
+  "The letter"). Line 2291 is on 91 FR 33421, after the page marker on line 2282. Whether a change affects a person's
+  eligibility is the agency's determination.
+
+### outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual
+
+- Rule: The notice must be provided to the individual by regular mail, or, if elected by the individual, in an
+  electronic format consistent with § 435.918; the notice is the outreach notice of § 435.561, as the heading of
+  paragraph (d), "Modalities for delivering outreach notice.", names it.
+- Citation: 42 CFR 435.561(d), (d)(1); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4091 "Modalities for delivering outreach notice."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4092 "The notice must be provided to the individual"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4094 "By regular mail, or, if elected by the individual, in an electronic format consistent with"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told the outreach notice need not come by mail may not look in their
+  mail for it and miss what it says, and a person who elected electronic notices and is told it must still come on paper
+  may wait for a letter and not read the one sent in the electronic format they chose. Paragraph (d)'s words before
+  (d)(1), docs/domain/cms-2454-ifc/2026-11094.xml:4092, with its heading at :4091, fold into this row and into each row
+  after it on (d)(2)(i) to (iv), each Rule keeping them whole, since they name no modality of their own and end in a
+  dash its paragraphs complete. Paragraph (d)(1) ends :4094 "; and", so the notice goes by the way (d)(1) sets and also
+  in one or more of the additional modalities of (d)(2), which
+  outreach-notice-in-an-additional-modality-the-individuals-electronic-account and the three rows after it carry. The
+  words "if elected by the individual" give the individual's choice and not the State's: the State does not make it for
+  them, and the row puts no duty on a person to make it; where they have not elected an electronic format, the notice
+  goes by regular mail. § 435.918 is increment 3's and not stored, and this row quotes none of it. A notice of
+  noncompliance provided in electronic format must comply with § 435.918(b) under
+  electronic-notice-follows-section-435-918b, in the topic on notices of noncompliance and fair hearings; what this row
+  adds is that the outreach notice goes by regular mail or, if the individual elected it, in an electronic format
+  consistent with § 435.918, the rule naming the section and not one paragraph of it. The preamble restates the
+  paragraph at :2293 "to provide the outreach notice by regular mail or, if elected by the individual, in an electronic
+  format consistent with" § 435.918 (91 FR 33421, after the page marker on line 2282). Its next sentence, that where an
+  individual has elected electronic notices the State must post the outreach notice via the individual's preferred
+  electronic format, is
+  preamble-says-state-must-post-the-outreach-notice-via-the-individuals-preferred-electronic-format, a row of its own,
+  since its "must" adds to this row's Rule for such an individual (a reading). It says at :2788 "Since mailing paper
+  notices is the default modality under" § 435.561(d) (91 FR 33441, after the page marker on line 2777), and at :2644
+  that paper notices are :2644 "the default modality for agency communications to applicants and beneficiaries unless an
+  individual elects to receive electronic notices as described in" § 435.918 (91 FR 33436, after the page marker on line
+  2637), each in its estimate of what the rule asks of States. Each restates the paragraph and adds no rule, so each
+  folds here. The statute's words, SSA 1902(xx)(8)(B)(i), are increment 3's, quoted here under decision record 0015's
+  third exception: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15733 "outreach notice.--A notice required
+  under subparagraph" :15734 "(A) shall be delivered" :15735 "by regular mail (or, if" :15736 "elected by the
+  individual, in an electronic" :15737 "format); and". The rule adds that the electronic format be consistent with §
+  435.918, and its words govern (a reading). CMS's informational bulletin of 2025-12-08, before the rule, says
+  docs/domain/sources/cms/cib-2025-12-08.txt:340 "States must provide this outreach notice to the beneficiary by mail
+  (or in an electronic format, if" :341 "elected by the individual), and one or more additional formats." (page 10);
+  CMS's deck on the rule, slide 45, says docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:701 "States must
+  send notices by mail or, if elected by the individual, an electronic format, and"; and CMS's Key Functional
+  Requirements for Community Engagement Implementation, page 12, says
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:410 "Notices must be delivered by mail unless" :411
+  "electronic delivery is elected" and :420 "Deliver notices by regular mail unless the individual has opted for
+  electronic communication". Each restates the paragraph, so each folds here. The same page of the document says :412
+  "Where possible, depending on modality, all required outreach should be logged" :413 "for either audit or reporting
+  purposes" and :423 "Log outreach events and delivery methods for audit and compliance tracking", and has systems :413
+  "allow workers to view notice history and confirm delivery" :414 "prior to adverse action." and :425 "Display outreach
+  history and contact preferences in worker portals to confirm notices are issued before adverse action"; each describes
+  what a State's systems record and show its workers and adds no rule on what the State must send, so each folds here.
+  No stored line says that a State's failure to send an outreach notice, or to send it in an additional modality,
+  changes a denial or a disenrollment for not meeting the requirement. The document's :408 "Outreach Enhance outreach
+  and communication functionality" feature has systems let workers confirm delivery prior to adverse action (:413 to
+  :414) and confirm notices are issued before adverse action (:425), which this row reads as the feature's own outreach
+  notices (a reading); each is a system function in an optional tool and says nothing of what follows when a notice was
+  not sent, and this row says neither that such a failure changes a denial nor that it does not; that is the open
+  question "Does a State's failure to send the outreach notice of 42 CFR 435.561 affect a denial or disenrollment for
+  not meeting the requirement?". The document's authorship and its own words that it is an optional tool are as
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state gives them;
+  it is agency guidance, and the rows on the regulation it restates govern over it. The row says what the State must
+  send and how, not that a person will get the notice in any of these ways. An outreach notice starts no clock
+  (docs/design.md, "The letter"). Lines 4091 to 4099 are on 91 FR 33479, after the page marker on line 4061. Whether a
+  person elected electronic notices, and whether and how a State sent them a notice, are facts the State holds.
+
+### outreach-notice-in-an-additional-modality-the-individuals-electronic-account
+
+- Rule: The notice must be provided to the individual, besides the way § 435.561(d)(1) sets, in one or more of the
+  following additional modalities, one of which is the individual's electronic account.
+- Citation: 42 CFR 435.561(d), (d)(2), (d)(2)(i); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4092 "The notice must be provided to the individual"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4095 "In one or more of the following additional modalities:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4096 "The individual's electronic account;"
+- Tier: regulation
+- State election: yes; the state chooses which one or more of the additional modalities of § 435.561(d)(2) it uses, the
+  individual's electronic account being one it may choose; where it has not chosen, the notice still goes in at least
+  one additional modality, since § 435.561(d)(2) requires one or more, and the account is one of them only if the state
+  chose it
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told the outreach notice is never sent through their electronic
+  account may not look there and miss what it says, and a person told it must reach them through their account may wait
+  for it there when the State uses another additional modality, or take the State's public website for the account.
+  Paragraph (d) folds into this row as it does into
+  outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual, its words kept in the Rule. Paragraph
+  (d)(2)'s words before its subparagraphs, docs/domain/cms-2454-ifc/2026-11094.xml:4095, fold into this row and into the
+  three after it, outreach-notice-in-an-additional-modality-by-telephone,
+  outreach-notice-in-an-additional-modality-by-text-message and
+  outreach-notice-in-an-additional-modality-by-other-commonly-available-electronic-means, each Rule keeping them, since
+  they name no modality of their own. Paragraph (d)(2)(iii) ends :4098 "Text message; or", so the State uses one or more
+  of the four, and the preamble says :2295 "nor do we prescribe any additional modalities for States in this IFC." (91
+  FR 33422, after the page marker on line 2294), which this row reads as CMS neither adding a modality to the list, as
+  outreach-notice-in-an-additional-modality-by-other-commonly-available-electronic-means reads it, nor naming one a
+  State must use; so which of them it uses is the State's choice, resting on (d)(2)'s "one or more" and its "; or" (a
+  reading). The preamble reads (d)(1) and (d)(2) together as two different modalities,
+  preamble-says-outreach-notices-go-by-at-least-two-different-modalities; says that for an individual who elected
+  electronic notices the additional modality cannot be that same electronic modality, so that where the notice under
+  (d)(1) is posted to the account the additional one cannot also be the account,
+  preamble-says-the-additional-modality-cannot-be-the-same-electronic-modality-the-individual-elected; and says that for
+  individuals who do not have an electronic account the State must use a different modality,
+  preamble-says-without-an-electronic-account-the-state-must-use-a-different-additional-modality. The statute's SSA
+  1902(xx)(8)(B)(ii), increment 3's, quoted under decision record 0015's third exception, names
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15738 "in 1 or more additional forms, which" :15739 "may
+  include telephone, text message, an internet" :15740 "website, other commonly available electronic" :15741 "means, and
+  such other forms as the Secretary" :15742 "determines appropriate.", and CMS's informational bulletin of 2025-12-08,
+  before the rule, names docs/domain/sources/cms/cib-2025-12-08.txt:342 "telephone, text message, an internet website,
+  other commonly available electronic means, and" (page 10). Where they have an internet website, the rule has the
+  individual's electronic account, and the preamble reads the first as the second,
+  preamble-says-the-internet-website-modality-means-the-individuals-electronic-account-not-the-public-website, so the
+  two fit (a reading) and the rule's words govern. CMS's deck on the rule, slide 45, names
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:702 "through one or more additional modalities
+  (electronic portal, telephone, text message, or other", which this row reads as naming the same account (a reading),
+  so it folds here. CMS's Key Functional Requirements for Community Engagement Implementation, page 12, says notices
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:411 "should be reinforced through at least one
+  additional channel (e.g., text message, telephone, electronic" :412 "accounts, or other commonly available electronic
+  means)." and has systems :421 "Support at least one supplemental outreach channel (e.g., text, telephone, electronic
+  account message, or other commonly available" :422 "electronic means)". Its "should" describes system functions, where
+  the rule's "must" governs what the State must send, so the two fit (a reading), and each folds here and into the three
+  rows after this one. The document's authorship and its own words that it is an optional tool are as
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state gives them;
+  it is agency guidance, and the rows on the regulation it restates govern over it. The preamble says at
+  docs/domain/cms-2454-ifc/2026-11094.xml:2787 that § 435.561(d)(2)(i) :2787 "(delivery through the individual's
+  electronic account) extends State's Medicaid website obligations under" § 435.1200(f) :2787 ", including accessibility
+  consistent with" § 435.905(b) (91 FR 33441, after the page marker on line 2777). § 435.1200(f) and § 435.905(b) are
+  not stored, and this row quotes neither: § 435.905(b) is increment 3's, and § 435.1200(f) is left out under decision
+  record 0015's first exception, as preamble-says-state-website-must-include-information-on-community-engagement leaves
+  it, so the passage folds here. The row says what the State must send and how, not that a person will get the notice in
+  their account. An outreach notice starts no clock (docs/design.md, "The letter"). Line 4096 is on 91 FR 33479, after
+  the page marker on line 4061. Whether a person has an electronic account, and which modalities a State uses, are facts
+  the State holds.
+
+### outreach-notice-in-an-additional-modality-by-telephone
+
+- Rule: The notice must be provided to the individual, besides the way § 435.561(d)(1) sets, in one or more of the
+  following additional modalities, one of which is telephone.
+- Citation: 42 CFR 435.561(d), (d)(2), (d)(2)(ii); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4092 "The notice must be provided to the individual"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4095 "In one or more of the following additional modalities:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4097 "Telephone;"
+- Tier: regulation
+- State election: yes; the state chooses which one or more of the additional modalities of § 435.561(d)(2) it uses,
+  telephone being one it may choose; where it has not chosen, the notice still goes in at least one additional modality,
+  since § 435.561(d)(2) requires one or more, and telephone is one of them only if the state chose it
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told the outreach notice never comes by telephone may not take a
+  call from the State as part of it and miss what it says, and a person told it must come by telephone may wait for a
+  call when the State uses another additional modality. Paragraphs (d) and (d)(2) fold into this row as they do into
+  outreach-notice-in-an-additional-modality-the-individuals-electronic-account, their words kept in the Rule, and the
+  preamble's reading of (d)(2) and the guidance on its modalities are quoted there. The statute's SSA
+  1902(xx)(8)(B)(ii), increment 3's, names docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15739 "may include
+  telephone, text message, an internet"; CMS's informational bulletin of 2025-12-08 names
+  docs/domain/sources/cms/cib-2025-12-08.txt:342 "telephone, text message, an internet website, other commonly available
+  electronic means, and"; and CMS's deck on the rule, slide 45, names
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:702 "through one or more additional modalities
+  (electronic portal, telephone, text message, or other". Each restates the paragraph, so each folds here. CMS's Key
+  Functional Requirements for Community Engagement Implementation, page 3, says
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:89 "and treat the call center" :90 "as an auditable
+  outreach channel", which describes how a State's call center is used and audited and adds no rule on what the State
+  must send, so it folds here; its authorship and its own words that it is an optional tool are as
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state gives them,
+  and the rows on the regulation govern over it. The row says what the State must send and how, not that a person will
+  get a call. An outreach notice starts no clock (docs/design.md, "The letter"). Line 4097 is on 91 FR 33479, after the
+  page marker on line 4061. Which modalities a State uses is a fact the State holds.
+
+### outreach-notice-in-an-additional-modality-by-text-message
+
+- Rule: The notice must be provided to the individual, besides the way § 435.561(d)(1) sets, in one or more of the
+  following additional modalities, one of which is text message.
+- Citation: 42 CFR 435.561(d), (d)(2), (d)(2)(iii); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4092 "The notice must be provided to the individual"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4095 "In one or more of the following additional modalities:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4098 "Text message; or"
+- Tier: regulation
+- State election: yes; the state chooses which one or more of the additional modalities of § 435.561(d)(2) it uses, text
+  message being one it may choose; where it has not chosen, the notice still goes in at least one additional modality,
+  since § 435.561(d)(2) requires one or more, and text message is one of them only if the state chose it
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told the outreach notice never comes by text message may not read a
+  text from the State as part of it and miss what it says, and a person told it must come by text message may wait for
+  one when the State uses another additional modality. Paragraphs (d) and (d)(2) fold into this row as they do into
+  outreach-notice-in-an-additional-modality-the-individuals-electronic-account, their words kept in the Rule, and the
+  preamble's reading of (d)(2) and the guidance on its modalities are quoted there. The paragraph's "; or" makes the
+  list one of alternatives, of which the State uses one or more. The statute's SSA 1902(xx)(8)(B)(ii), increment 3's,
+  names docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15739 "may include telephone, text message, an
+  internet"; CMS's informational bulletin of 2025-12-08 names docs/domain/sources/cms/cib-2025-12-08.txt:342 "telephone,
+  text message, an internet website, other commonly available electronic means, and"; and CMS's deck on the rule, slide
+  45, names docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:702 "through one or more additional
+  modalities (electronic portal, telephone, text message, or other". Each restates the paragraph, so each folds here.
+  The row says what the State must send and how, not that a person will get a text message. An outreach notice starts no
+  clock (docs/design.md, "The letter"). Line 4098 is on 91 FR 33479, after the page marker on line 4061. Which
+  modalities a State uses, and whether it holds a person's number for texts, are facts the State holds.
+
+### outreach-notice-in-an-additional-modality-by-other-commonly-available-electronic-means
+
+- Rule: The notice must be provided to the individual, besides the way § 435.561(d)(1) sets, in one or more of the
+  following additional modalities, one of which is other commonly available electronic means.
+- Citation: 42 CFR 435.561(d), (d)(2), (d)(2)(iv); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4092 "The notice must be provided to the individual"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4095 "In one or more of the following additional modalities:"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4099 "Other commonly available electronic means."
+- Tier: regulation
+- State election: yes; the state chooses which one or more of the additional modalities of § 435.561(d)(2) it uses,
+  other commonly available electronic means being one it may choose; where it has not chosen, the notice still goes in
+  at least one additional modality, since § 435.561(d)(2) requires one or more, and such a means is one of them only if
+  the state chose it
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: guidance on outreach under § 435.561
+- Note: Could go either way, so dangerous: a person told the outreach notice can come only by mail, their electronic
+  account, telephone or text message may not take a notice the State sends by another commonly available electronic
+  means as part of it and miss what it says, and a person told the State may use any means at all may take a general web
+  page for their notice and not look for the one addressed to them. Paragraphs (d) and (d)(2) fold into this row as they
+  do into outreach-notice-in-an-additional-modality-the-individuals-electronic-account, their words kept in the Rule.
+  The preamble says docs/domain/cms-2454-ifc/2026-11094.xml:2293 "At this time, we have not identified any specific
+  commonly available electronic means through which States may send" :2295 "an outreach notice, nor do we prescribe any
+  additional modalities for States in this IFC." (91 FR 33421 to 33422, the paragraph split by the page marker on line
+  2294), which restates that the rule names no particular means and adds no rule, so it folds here; no stored line names
+  a means that counts, and the Recheck names guidance that could. That a general web page does not satisfy the outreach
+  requirement is preamble-says-outreach-notice-goes-to-the-affected-individual-and-a-web-page-does-not-satisfy-it. The
+  statute's SSA 1902(xx)(8)(B)(ii), increment 3's, quoted under decision record 0015's third exception, names
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15740 "website, other commonly available electronic" :15741
+  "means, and such other forms as the Secretary" :15742 "determines appropriate.", and CMS's informational bulletin of
+  2025-12-08, before the rule, docs/domain/sources/cms/cib-2025-12-08.txt:342 "other commonly available electronic
+  means, and" :343 "other formats the Secretary determines appropriate." (page 10). The rule's list closes at
+  (d)(2)(iv), and the preamble prescribes no additional modalities (docs/domain/cms-2454-ifc/2026-11094.xml:2295 above),
+  so the statute's and the bulletin's other forms fit the rule (a reading), no stored line naming one the Secretary has
+  determined appropriate, and the rule's words govern. CMS's deck on the rule, slide 45, says
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:702 "through one or more additional modalities
+  (electronic portal, telephone, text message, or other" :703 "commonly available means).", without the rule's
+  "electronic"; the rule's words govern (a reading), so it folds here. The functional requirements document's words on
+  the additional channel are quoted in outreach-notice-in-an-additional-modality-the-individuals-electronic-account. The
+  row says what the State must send and how, not that a person will get the notice by any such means. An outreach notice
+  starts no clock (docs/design.md, "The letter"). Line 4099 is on 91 FR 33479, after the page marker on line 4061. Which
+  modalities a State uses is a fact the State holds.
+
+### preamble-says-state-must-post-the-outreach-notice-via-the-individuals-preferred-electronic-format
+
+- Rule: The preamble says that, if an individual has elected to receive notices and communications electronically, the
+  State must post the outreach notice described at § 435.561(d)(1) via the individual's preferred electronic format.
+- Citation: Preamble to 42 CFR 435.561(d)(1); 91 FR 33421
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2293 "If an individual has elected to receive notices and communications electronically, the State must post the outreach notice described at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2293 "via the individual's preferred electronic format."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on outreach under § 435.561
+- Note: Could go either way, so dangerous: a person who elected electronic notices and is told the outreach notice still
+  comes only by mail may not look in the electronic format they chose and miss what it says, and a person who has not
+  elected electronic notices and is told it is posted electronically may wait for it there and not read the one sent by
+  mail. The rule's paragraph is outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual, whose
+  "by regular mail, or, if elected by the individual, in an electronic format" this sentence restates, and what this row
+  adds is the preamble's "must post": for an individual who elected electronic notices, the State must post the notice
+  in that format. Its "preferred electronic format" this row reads as the electronic format the individual elected,
+  consistent with § 435.918 (a reading); § 435.918 is increment 3's and not stored, and this row quotes none of it. The
+  election is the individual's and not the State's, and the row puts no duty on a person to make it. The sentence before
+  it, docs/domain/cms-2454-ifc/2026-11094.xml:2293 "to provide the outreach notice by regular mail or, if elected by the
+  individual, in an electronic format consistent with" § 435.918, is quoted in
+  outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual. The additional modality for such an
+  individual is preamble-says-the-additional-modality-cannot-be-the-same-electronic-modality-the-individual-elected. The
+  row says what the State must send and how, not that a person will get the notice in any of these ways. An outreach
+  notice starts no clock (docs/design.md, "The letter"). Line 2293 is on 91 FR 33421, after the page marker on line
+  2282. Whether a person elected electronic notices, and whether and how a State sent them a notice, are facts the State
+  holds.
+
+### preamble-says-outreach-notices-go-by-at-least-two-different-modalities
+
+- Rule: The preamble says that § 435.561(d)(2) specifies that outreach notices must also be provided in at least one or
+  more additional modalities, which means the individual must receive their outreach notification via at least two
+  different modalities, including via the individual's electronic account, by telephone, by text message, or through
+  other commonly available electronic means.
+- Citation: Preamble to 42 CFR 435.561(d)(2); 91 FR 33421
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2293 "We specify at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2293 "that outreach notices must also be provided in at least one or more additional modalities, which means the individual must receive their outreach notification via at least two different modalities, including via the individual's electronic account, by telephone, by text message, or through other commonly available electronic means."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on outreach under § 435.561
+- Note: Could go either way, so dangerous: a person told the outreach notice comes only one way may not look for it in a
+  second place and miss what it says, and a person told it must reach them two ways may wait for a second one before
+  acting on the first, or take a notice that reached them one way for one that does not count. This row reads the
+  preamble's "the individual must receive" as the State's duty to provide the notice in two different modalities in all,
+  the one of (d)(1) and at least one of (d)(2), and not as a promise that a person will get it two ways (a reading); the
+  row says what the State must send. No stored line says that a State's failure to use a second modality changes a
+  denial or a disenrollment for not meeting the requirement, and this row says neither that it does nor that it does
+  not; that is the open question "Does a State's failure to send the outreach notice of 42 CFR 435.561 affect a denial
+  or disenrollment for not meeting the requirement?". The rule's paragraphs are
+  outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual and
+  outreach-notice-in-an-additional-modality-the-individuals-electronic-account with the three rows after it; what this
+  row adds is the preamble's reading that the two together mean two different modalities. The preamble says the same at
+  docs/domain/cms-2454-ifc/2026-11094.xml:2785 "deliver outreach notices through at least two modalities as required by"
+  § 435.561(d) (91 FR 33441, after the page marker on line 2777), which folds here. It says at :2281 "We also require
+  States to notify all individuals described at" § 435.561(a) :2281 "on a periodic basis thereafter and outline when
+  States must provide outreach notices through at least two modalities on an ongoing basis at" § 435.561(d) (91 FR
+  33420, after the page marker on line 2272), and the regulatory impact analysis says the same at :3332 (91 FR 33466,
+  after the page marker on line 3311); this row reads it as the two modalities reaching the periodic notices too (a
+  reading), and it folds here. The preamble also restates the statute at :2266 "The outreach notice must be provided
+  through at least two modalities: regular mail (or, if elected by the individual, in an electronic format) and in one
+  or more additional modalities, which may include telephone, text message, an internet website, other commonly
+  available electronic means, and other forms as the Secretary determines appropriate." (91 FR 33419, after the page
+  marker on line 2260), the statute's words, which the rule's govern, so it folds here. CMS's Key Functional
+  Requirements for Community Engagement Implementation, page 12, says notices
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:411 "should be reinforced through at least one
+  additional channel", where the rule says the notice must be provided in the additional modalities. The document
+  describes system functions; its authorship and its own words that it is an optional tool are as
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state gives them,
+  and the rule's word governs, so the two fit (a reading) and the document folds here, as it does into
+  outreach-notice-in-an-additional-modality-the-individuals-electronic-account. An outreach notice starts no clock
+  (docs/design.md, "The letter"). Line 2293 is on 91 FR 33421, after the page marker on line 2282. Whether and how a
+  State sent a person a notice is a fact the State holds.
+
+### preamble-says-the-additional-modality-cannot-be-the-same-electronic-modality-the-individual-elected
+
+- Rule: The preamble says that, for an individual who elected to receive electronic notices and communications
+  consistent with § 435.918, the State cannot use that same electronic modality as the additional modality to satisfy
+  the requirement at § 435.561(d)(2); for example, if a State posts the outreach notice to an individual's electronic
+  account consistent with § 435.561(d)(1) and as elected by the individual, the additional modality for the additional
+  notice at § 435.561(d)(2) cannot also be the individual's electronic account.
+- Citation: Preamble to 42 CFR 435.561(d)(2); 91 FR 33421
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2293 "For an individual who elected to receive electronic notices and communications consistent with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2293 "the State cannot use that same electronic modality as the additional modality to satisfy the requirement at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2293 "For example, if a State posts the outreach notice to an individual's electronic account consistent with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2293 "and as elected by the individual, the additional modality for the additional notice at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2293 "cannot also be the individual's electronic account."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on outreach under § 435.561
+- Note: Could go either way, so dangerous: a person who elected electronic notices and is told the additional notice may
+  come the same electronic way may take one message for both and not look for the other, and a person told the
+  additional notice can never come through their electronic account may not look there, though the example limits only
+  the case where the notice under (d)(1) is posted to the account as the individual elected. The example is the
+  preamble's own and folds into this Rule. The election of electronic notices is the individual's and not the State's,
+  and the row puts no duty on a person to make it. The rule's (d)(2) says docs/domain/cms-2454-ifc/2026-11094.xml:4095
+  "In one or more of the following additional modalities:", and this row is the preamble's reading of "additional", at
+  its tier; the rule's paragraphs are outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual and
+  outreach-notice-in-an-additional-modality-the-individuals-electronic-account, and what this row adds is that the
+  additional modality must differ from the electronic one the individual elected. § 435.918 is increment 3's and not
+  stored, and this row quotes none of it. The row says what the State must send and how, not that a person will get the
+  notice in any of these ways. An outreach notice starts no clock (docs/design.md, "The letter"). Line 2293 is on 91 FR
+  33421, after the page marker on line 2282. Whether a person elected electronic notices, and which modalities a State
+  used, are facts the State holds.
+
+### preamble-says-the-internet-website-modality-means-the-individuals-electronic-account-not-the-public-website
+
+- Rule: The preamble says CMS interprets the “internet website” modality at section 1902(xx)(8)(B)(ii) of the Act to
+  mean the individual's electronic account available through an internet website, as opposed to the State agency's
+  public facing website.
+- Citation: Preamble to 42 CFR 435.561(d)(2)(i); 91 FR 33422
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2297 "We interpret the “internet website” modality at section 1902(xx)(8)(B)(ii) to mean the individual's electronic account available through an internet website, as opposed to the State agency's public facing website."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on outreach under § 435.561
+- Note: Could go either way, so dangerous: a person told the State's public website is one of the ways the outreach
+  notice reaches them may take a web page for their notice and not look for the one addressed to them, and a person told
+  a website can never carry the notice may not look in their electronic account on it and miss what it says. The
+  statute's SSA 1902(xx)(8)(B)(ii), increment 3's, quoted under decision record 0015's third exception, names
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15739 "may include telephone, text message, an internet"
+  :15740 "website, other commonly available electronic", and CMS's informational bulletin of 2025-12-08, before the
+  rule, names docs/domain/sources/cms/cib-2025-12-08.txt:342 "telephone, text message, an internet website, other
+  commonly available electronic means, and" (page 10), where the rule has docs/domain/cms-2454-ifc/2026-11094.xml:4096
+  "The individual's electronic account;". The preamble, the agency's own account of the rule, reads the statute's
+  website as that account, so the two fit (a reading) and the rule's words govern. The rule's paragraph is
+  outreach-notice-in-an-additional-modality-the-individuals-electronic-account, and what this row adds is the preamble's
+  reading that the statute's website is that account and not the State agency's public facing website. The same
+  paragraph says :2297 "As stated earlier in this section, we interpret that the outreach notices required by section
+  1902(xx)(8) of the Act must be targeted to the individual rather than the general public.", which
+  preamble-says-outreach-notice-goes-to-the-affected-individual-and-a-web-page-does-not-satisfy-it carries, and :2297
+  "States are reminded that general program information, including the community engagement requirement, must be
+  separately posted to the State agency's websites in accordance with" § 435.905(a), which
+  preamble-says-state-website-must-include-information-on-community-engagement carries, both in this topic; § 435.905(a)
+  is increment 3's and not stored, and this row quotes none of it. Each restates a rule another row holds, so each folds
+  here. An outreach notice starts no clock (docs/design.md, "The letter"). Line 2297 is on 91 FR 33422, after the page
+  marker on line 2294. Whether a person has an electronic account is a fact the State holds.
+
+### preamble-says-without-an-electronic-account-the-state-must-use-a-different-additional-modality
+
+- Rule: The preamble says that, for individuals who do not have an electronic account, the State must use a different
+  modality to satisfy the requirement at § 435.561(d)(2), which may include telephone, text message, or other commonly
+  available electronic means.
+- Citation: Preamble to 42 CFR 435.561(d)(2); 91 FR 33422
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2297 "For individuals who do not have an electronic account, the State must use a different modality to satisfy the requirement at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2297 "which may include telephone, text message, or other commonly available electronic means."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on outreach under § 435.561
+- Note: Could go either way, so dangerous: a person with no electronic account told the State need use no additional
+  modality for them may not look for a call or a text and miss what it says, and a person told they must open an
+  electronic account to be sent the notice may wait for it there, or take on a step this row does not ask of them. The
+  row says what the State must do for individuals who do not have an electronic account, not that a person must have or
+  open one. Its "may include" gives examples, and this row reads it as leaving the State to choose among the other
+  modalities of (d)(2) (a reading). The rule's paragraphs are outreach-notice-in-an-additional-modality-by-telephone,
+  outreach-notice-in-an-additional-modality-by-text-message and
+  outreach-notice-in-an-additional-modality-by-other-commonly-available-electronic-means, and what this row adds is
+  that, for an individual with no electronic account, the additional modality is one of them. The row says what the
+  State must send and how, not that a person will get the notice in any of these ways. An outreach notice starts no
+  clock (docs/design.md, "The letter"). Line 2297 is on 91 FR 33422, after the page marker on line 2294. Whether a
+  person has an electronic account, and which modalities a State uses, are facts the State holds.
+
+### outreach-notice-may-be-provided-with-an-eligibility-determination-notice-or-other-communication
+
+- Rule: The agency may provide the outreach notice described in § 435.561 with an eligibility determination notice
+  described in § 435.917 or other communication from the agency to the individual.
+- Citation: 42 CFR 435.561(e), (e)(1); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4103 "The agency may"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4105 "Provide the outreach notice described in this section with an eligibility determination notice described in"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4105 "or other communication from the agency to the individual."
+- Tier: regulation
+- State election: yes; the state chooses whether to provide the outreach notice with an eligibility determination notice
+  described in § 435.917 or other communication from the agency to the individual, and with which; where it has not
+  chosen, the outreach notice is still provided at the times, with the content and by the modalities § 435.561(b) to (d)
+  set
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment
+- Note: Could go either way, so dangerous: a person told the outreach notice always comes as a letter of its own may set
+  aside a renewal notice or another letter from the agency that carries it and miss what it says of the requirement, and
+  a person told it always comes inside their eligibility notice may not look for one the agency sends on its own, or in
+  another modality, and miss what it says. Paragraph (e)'s words before its paragraphs,
+  docs/domain/cms-2454-ifc/2026-11094.xml:4103 "The agency may", under its heading :4102 "Coordination of outreach and
+  other notices.", fold into this row and into
+  outreach-notice-through-mcos-pihps-pahps-pccms-and-pccm-entities-to-their-enrollees-in-the-additional-modalities, each
+  Rule keeping them, since they name nothing the agency may do of their own and end in a dash its paragraphs complete.
+  Paragraph (e)(1) ends :4105 "or other communication from the agency to the individual." with no "and" or "or" before
+  (e)(2), and this row reads each paragraph as a permission of its own, the agency using either, both or neither (a
+  reading). The paragraph says "may": it lets the agency provide the notice with another and does not require it. Its
+  "the outreach notice described in this section" is the notice § 435.561 describes, sent at the times of § 435.561(b),
+  with the content of § 435.561(c) and by the modalities of § 435.561(d); (e)(1) names no time, content or modality of
+  its own, and this row reads a notice provided with another as still that notice, so the content (c) gives it and the
+  two ways (d) sets still reach it, the "must" of (d), :4092 "The notice must be provided to the individual", reaching
+  the outreach notice however it is provided (a reading), and the preamble's :2281, which
+  preamble-says-outreach-notices-go-by-at-least-two-different-modalities quotes, has outreach notices go through at
+  least two modalities on an ongoing basis; no stored line says that a notice provided with another goes by fewer. The
+  rows on what the notice says start at
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state, and the rows
+  on how it is sent at outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual. § 435.917, on
+  eligibility determination notices, is increment 3's and not stored, and this row quotes none of it. The preamble
+  restates the paragraph at :2298 "Section 1902(xx)(8) of the Act does not preclude States from including the outreach
+  notice described in this section or incorporating the content of the outreach notice in another notice or
+  communication that the State provides to the individual." and :2298 "As such, we specify at" § 435.561(e)(1) :2298
+  "that States may include the outreach notice required at" § 435.561(a) :2298 "with an eligibility determination notice
+  described at" § 435.917 :2298 "or with other communication from the State to the individual." (91 FR 33422, after the
+  page marker on line 2294). This row reads its "incorporating the content of the outreach notice" as one way of
+  providing the notice with another, and its "required at" § 435.561(a) as naming the same notice (a reading); the
+  rule's words govern, and it folds here. Its example, of the notice at renewal, is
+  preamble-says-outreach-content-with-the-eligibility-notice-at-renewal-meets-the-periodic-notice-at-renewal. The
+  preamble also says at :2281 "We believe this will allow States to align outreach notices with eligibility
+  determination notices under" § 435.917 :2281 ", since States must already provide information to individuals about
+  their eligibility and rights and responsibilities." and :2281 "For example, States may align such notices by" :2283
+  "combining the content of the outreach notice with the eligibility determination notice or send a separate outreach
+  notice when an eligibility determination notice is issued." (91 FR 33420 and 33421, after the page markers on lines
+  2272 and 2282), and at :2785 "States may also coordinate outreach with other beneficiary communications, such as
+  eligibility determination notices under" § 435.917 (91 FR 33441, after the page marker on line 2777). Each restates
+  the paragraph and adds no rule, the separate notice being the one § 435.561(b) to (d) already set, so each folds here.
+  2.8a's preamble-says-periodic-outreach-each-time-an-eligibility-determination-notice-is-provided gives the preamble's
+  outreach each time an eligibility determination notice is provided, and what this row adds is the regulation's
+  permission to provide the outreach notice with that notice or with other communication from the agency. CMS's deck on
+  the rule, slide 45, says docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:704 "States may combine
+  outreach notices with determination notices or other existing" :705 "communications.", which does not say that the
+  determination notices are the eligibility determination notices of § 435.917 or that the communication is from the
+  agency to the individual, and adds "existing", which this row reads as narrowing nothing (a reading); the rule's words
+  govern, and it folds here. CMS's Key Functional Requirements for Community Engagement Implementation, page 12, says
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:438 "Support bundling outreach with other notices and
+  delivery through an MCO, PIHP, PAHP, or PCCM", which describes what a State's systems support and names no eligibility
+  determination notice; it adds no rule, so it folds here and into the next row. Its authorship and its own words that
+  it is an optional tool are as
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state gives them;
+  it is agency guidance, and the rows on the regulation it restates govern over it. Provided with another notice or on
+  its own, an outreach notice starts no clock of its own (docs/design.md, "The letter"), and the notice it comes with
+  keeps whatever its own rules give it, its deadlines and any hearing rights included, which this row does not change.
+  The row says what the agency may do, not that a person will get the notice in a given letter. Lines 4102 to 4105 are
+  on 91 FR 33479, after the page marker on line 4061. Whether a State provides the notice with another, and with which,
+  are facts the State holds.
+
+### outreach-notice-through-mcos-pihps-pahps-pccms-and-pccm-entities-to-their-enrollees-in-the-additional-modalities
+
+- Rule: The agency may utilize managed care organizations (MCOs), prepaid inpatient health plans (PIHPs), prepaid
+  ambulatory health plans (PAHPs), primary care case managers (PCCMs), and PCCM entities, as defined at § 438.2 of this
+  subchapter, to notify their enrollees of the requirement to demonstrate community engagement consistent with this
+  section through one or more of the modalities described in paragraph (d)(2) of this section, this section being §
+  435.561.
+- Citation: 42 CFR 435.561(e), (e)(2); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4103 "The agency may"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4106 "Utilize managed care organizations (MCOs), prepaid inpatient health plans (PIHPs), prepaid ambulatory health plans (PAHPs), primary care case managers (PCCMs), and PCCM entities, as defined at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4106 "of this subchapter, to notify their enrollees of the requirement to demonstrate community engagement consistent with this section through one or more of the modalities described in paragraph (d)(2) of this section."
+- Tier: regulation
+- State election: yes; the state chooses whether to use its MCOs, PIHPs, PAHPs, PCCMs and PCCM entities to notify their
+  enrollees, which of them, and through which of the modalities of § 435.561(d)(2); where it has not chosen, the
+  outreach notice is still provided as § 435.561(b) to (d) set, which put the duty on the agency
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment: an amendment of 42 CFR 435.561 or 438.2; CMS guidance: further
+  guidance on the role managed care plans can play, which CMS's bulletin of 2025-12-08 says CMS expects to issue
+- Note: Could go either way, so dangerous: a person told their plan never sends anything about the requirement may set
+  aside a call, a text or a message from it that carries the outreach notice and miss what it says, and a person told a
+  plan's message is the agency's notice of noncompliance, or that the plan decides whether they meet the requirement,
+  may answer the plan and not the agency and lose coverage; a person told a plan's message stands in for the notice by
+  regular mail may not look for the mailed one. Paragraph (e) folds into this row as it does into
+  outreach-notice-may-be-provided-with-an-eligibility-determination-notice-or-other-communication, its words kept in the
+  Rule, and each of the two paragraphs is a permission of its own (a reading). The paragraph says "may" and names no
+  entity a State must use. Its "their enrollees" are each entity's own, and the stored § 438.2 defines an enrollee as
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-438.2.xml:19 "a Medicaid beneficiary who is currently enrolled in an MCO,
+  PIHP, PAHP, PCCM, or PCCM entity in a given managed care program." It defines an MCO, :31 "Managed care organization
+  (MCO)", as an entity that :31 "has, or is seeking to qualify for, a comprehensive risk contract under this part" and
+  that is one of the two kinds of entity :32 and :33 name; a PAHP, :44 "Prepaid ambulatory health plan (PAHP)", and a
+  PIHP, :48 "Prepaid inpatient health plan (PIHP)", each as an entity that :45 "Provides services to enrollees under
+  contract with the State, and on the basis of capitation payments, or other payment arrangements that do not use State
+  plan payment rates." and :47 "Does not have a comprehensive risk contract.", the PAHP one that :46 "Does not provide
+  or arrange for, and is not otherwise responsible for the provision of any inpatient hospital or institutional services
+  for its enrollees; and" and the PIHP one that :50 "Provides, arranges for, or otherwise has responsibility for the
+  provision of any inpatient hospital or institutional services for its enrollees; and", with :49 and :51 the same words
+  as :45 and :47; a PCCM, :67 "Primary care case manager (PCCM)", by a definition that reads :67 "means a physician, a
+  physician group practice or, at State option, any of the following:", namely :68 "A physician assistant." :69 "A nurse
+  practitioner." and :70 "A certified nurse-midwife."; and a PCCM entity, :56 "Primary care case management entity (PCCM
+  entity)", by a definition that reads :56 "means an organization that provides any of the following functions, in
+  addition to primary care case management services, for the State:", among them :61 "Provision of enrollee outreach and
+  education activities." and :62 "Operation of a customer service call center." They are quoted under decision record
+  0015's second exception, since whether an entity is one of them is a fact the State's contracts with it fix, as
+  state-may-not-use-an-mco-pihp-pahp-or-other-contractor-to-determine-compliance-unless-not-one-and-not-tied-to-one
+  quotes § 438.2. Its "consistent with this section" this row reads as binding what an entity sends to § 435.561, the
+  content of § 435.561(c) included, with no time or content of its own (a reading). Its "through one or more of the
+  modalities described in paragraph (d)(2) of this section" are the individual's electronic account, telephone, text
+  message and other commonly available electronic means, the rows from
+  outreach-notice-in-an-additional-modality-the-individuals-electronic-account on. The paragraph does not name the
+  regular mail or elected electronic format of § 435.561(d)(1), and this row reads it so that an entity's notice can be
+  the additional modality of (d)(2) and not the notice of (d)(1), which (e)(2) does not name (a reading); the rule's
+  words govern. The preamble says at docs/domain/cms-2454-ifc/2026-11094.xml:2300 "Section 1902(xx)(8) of the Act does
+  not limit State flexibility to use managed care plans" :2303 "to assist in the administrative activity of providing an
+  outreach notice “in one or more additional forms.”", footnote marker 114 between the two lines left out, the statute's
+  words for the additional modalities; at :2306 "we believe that States may find it beneficial to utilize their managed
+  care plans to assist with providing the periodic outreach notices in one or more of the additional modalities
+  specified at" § 435.561(d)(2); and at :2306 "We permit States at" § 435.561(e)(2) :2306 "to utilize managed care plans
+  to provide the outreach notice periodically, consistent with" § 435.561 :2306 ", through one or more of the modalities
+  described in paragraph" § 435.561(d)(2) (91 FR 33422, after the page marker on line 2294). Each restates the
+  paragraph, its "additional modalities" fitting this row's reading, so each folds here. Its "periodically" and
+  "periodic outreach notices" name the notices of § 435.561(b)(3), where (e)(2) names no occasion, and the row keeps the
+  rule's words (a reading). The preamble's managed care plans are, by its footnote 114, :2311 "As used in this document,
+  “managed care plan” means a managed care organization (MCO), prepaid inpatient health plan (PIHP), or prepaid
+  ambulatory health plan (PAHP), as defined in" § 438.2, where (e)(2) also names PCCMs and PCCM entities; this row reads
+  the preamble's term as not narrowing the rule's list (a reading), and the rule's words govern. The paragraph's last
+  sentence, :2306 "Section II.M. of this IFC provides additional information about the roles managed care plans can play
+  in helping States accurately implement and ensure compliance with the community engagement requirement, as well as the
+  activities that managed care plans are prohibited from participating in.", points to section II.M and folds here. The
+  preamble's expectation that States direct their plans is
+  preamble-says-states-using-managed-care-plans-are-expected-to-direct-who-gets-the-notice-how-often-and-its-content.
+  Increment 2.6b's rows on section II.M are in the topic on the state's data sources and its verification plan.
+  preamble-says-states-may-use-managed-care-plans-to-educate-enrollees-share-data-and-refer-to-work-programs gives the
+  preamble's words that States could use their managed care plans to conduct outreach and educate enrollees on the
+  requirement, and what this row adds is the regulation's permission for the agency to use MCOs, PIHPs, PAHPs, PCCMs and
+  PCCM entities to notify their enrollees, consistent with § 435.561, through the modalities of § 435.561(d)(2).
+  preamble-says-states-cannot-delegate-to-plans-tracking-unrelated-to-covered-services-or-formal-notifications holds the
+  preamble's words that States would not be able to use their managed care plans to issue formal notifications to
+  Medicaid beneficiaries regarding noncompliance with the requirement, which stay that row's; what this row adds is that
+  the outreach notice is one the agency may have these entities send, and it says nothing that lets an entity send a
+  notice of noncompliance.
+  cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans gives slide 47's
+  support activities, which no stored source defines, and what this row adds is that notifying enrollees of the
+  requirement through the modalities of § 435.561(d)(2) is one thing the rule lets the agency use these entities for.
+  state-may-not-use-an-mco-pihp-pahp-or-other-contractor-to-determine-compliance-unless-not-one-and-not-tied-to-one bars
+  using one to determine compliance unless its conditions are met, and this row lets an entity notify, not determine.
+  CMS's deck on the rule, slide 44, says docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:686 "States may
+  use managed care plans to assist with periodic outreach.", which names neither PCCMs nor PCCM entities nor the limit
+  to the modalities of § 435.561(d)(2); CMS's Key Functional Requirements for Community Engagement Implementation, page
+  12, says docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:438 "Support bundling outreach with other
+  notices and delivery through an MCO, PIHP, PAHP, or PCCM", which names no PCCM entity and not that limit. Neither
+  restates the limit, and this row reads neither as lifting it (a reading); the rule's words govern, and each folds
+  here. The document's authorship and its own words that it is an optional tool are as
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state gives them;
+  it is agency guidance, and the rows on the regulation govern over it. CMS's bulletin of 2025-12-08, section IX, folds
+  into cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans and is not quoted
+  again. The row says what the agency may do, not that a person's plan will send them a notice. An outreach notice
+  starts no clock (docs/design.md, "The letter"). Line 4106 is on 91 FR 33479, after the page marker on line 4061.
+  Whether a person is enrolled with an MCO, PIHP, PAHP, PCCM or PCCM entity, whether an entity is one of them, and
+  whether a State uses them to notify their enrollees, are facts the State holds.
+
+### preamble-says-outreach-content-with-the-eligibility-notice-at-renewal-meets-the-periodic-notice-at-renewal
+
+- Rule: The preamble says that, for example, States may include the outreach notice content with the eligibility
+  determination notice provided when an individual is redetermined eligible at renewal, and that this would meet the
+  State's requirement for periodically notifying an individual of the community engagement requirement when an
+  individual is redetermined eligible at renewal.
+- Citation: Preamble to 42 CFR 435.561(e)(1); 91 FR 33422
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2298 "For example, States may include the outreach notice content with the eligibility determination notice provided when an individual is redetermined eligible at renewal."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2298 "This would meet the State's requirement for periodically notifying an individual of the community engagement requirement when an individual redetermined eligible at renewal."
+- Tier: preamble
+- State election: yes; the state chooses whether to include the outreach notice content with the eligibility
+  determination notice provided at renewal; where it has not chosen, the outreach notice is still provided when an
+  individual is redetermined eligible at renewal, as § 435.561(b)(3)(i) sets
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule: the periodic occasions of § 435.561(b)(3), on which the preamble sought comment; correction
+  notice; CMS guidance: guidance on outreach under § 435.561
+- Note: Could go either way, so dangerous: a person redetermined eligible at renewal told the outreach comes only as a
+  letter of its own may read their renewal notice for whether they kept coverage and miss what it says of the
+  requirement, and a person told every renewal or determination notice carries the outreach may take a notice that does
+  not for one that does, though the example names only an individual redetermined eligible at renewal. The second
+  sentence reads docs/domain/cms-2454-ifc/2026-11094.xml:2298 "when an individual redetermined eligible at renewal.",
+  given in the Rule as "when an individual is redetermined eligible at renewal" (a reading). The example is the
+  preamble's own and folds into this Rule. Its subject is an individual redetermined eligible at renewal: it does not
+  speak of a determination at application or based on a change in circumstances, the other occasions of
+  outreach-notice-when-determined-or-redetermined-eligible-at-application-renewal-or-a-change-in-circumstances, nor of a
+  notice that finds a person not eligible, and this row does not widen it to them (a reading). Its "outreach notice
+  content" is the content § 435.561(c) gives the notice, the rows from
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state on, and this
+  row reads the notice provided with the renewal notice as still going by the two ways § 435.561(d) sets, as
+  outreach-notice-may-be-provided-with-an-eligibility-determination-notice-or-other-communication reads it, the
+  preamble's :2281, which preamble-says-outreach-notices-go-by-at-least-two-different-modalities quotes, having outreach
+  notices go through at least two modalities on an ongoing basis (a reading). The rule's paragraph is that row, and what
+  this row adds is the preamble's example and its word that the notice so provided meets the State's periodic notice at
+  renewal under § 435.561(b)(3)(i). 2.8a's
+  preamble-says-periodic-outreach-each-time-an-eligibility-determination-notice-is-provided gives the preamble's
+  outreach each time an eligibility determination notice is provided. § 435.917, on eligibility determination notices,
+  is increment 3's and not stored, and this row quotes none of it. The row says what the State may do, not that a
+  person's renewal notice will carry the outreach. An outreach notice starts no clock (docs/design.md, "The letter"),
+  and the renewal notice it comes with keeps whatever its own rules give it. Line 2298 is on 91 FR 33422, after the page
+  marker on line 2294. Whether a person was redetermined eligible at renewal is the agency's determination, and whether
+  a State includes the outreach content with its renewal notices is a fact the State holds.
+
+### preamble-says-states-using-managed-care-plans-are-expected-to-direct-who-gets-the-notice-how-often-and-its-content
+
+- Rule: The preamble says States that elect to utilize their managed care plans to provide the outreach notice
+  periodically under § 435.561(e)(2) are expected to direct their managed care plans on which individuals must receive
+  the outreach notice, how frequently such individuals must receive such notice, and the exact content of such notice as
+  required under § 435.561.
+- Citation: Preamble to 42 CFR 435.561(e)(2); 91 FR 33422
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2306 "States that elect to do this are expected to direct their managed care plans on which individuals must receive the outreach notice, how frequently such individuals must receive such notice, and the exact content of such notice as required under"
+- Tier: preamble
+- State election: yes; the state chooses whether to use its managed care plans under § 435.561(e)(2), and the row
+  reaches only a state that does; where it has not chosen, the row does not reach it, and the outreach notice is still
+  provided as § 435.561(b) to (d) set
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: guidance on outreach under § 435.561, or further guidance on the
+  role managed care plans can play, which CMS's bulletin of 2025-12-08 says CMS expects to issue
+- Note: Could go either way, so dangerous: a person told their plan decides who gets the outreach notice, how often and
+  what it says may ask the plan and not the agency what the requirement asks of them, and a person told a plan's message
+  about the requirement carries nothing the State directed may set it aside and miss what it says. Its "States that
+  elect to do this" are the States the sentence before it names, docs/domain/cms-2454-ifc/2026-11094.xml:2306 "We permit
+  States at" § 435.561(e)(2) :2306 "to utilize managed care plans to provide the outreach notice periodically,
+  consistent with" § 435.561, which
+  outreach-notice-through-mcos-pihps-pahps-pccms-and-pccm-entities-to-their-enrollees-in-the-additional-modalities
+  quotes with the rest of the paragraph. Its "are expected to direct" is the preamble's expectation of the State, and
+  the row says that the State directs its plans, not that a plan chooses on its own who gets the notice, how often or
+  what it says (a reading). The exact content as required under § 435.561 is the content § 435.561(c) gives the notice,
+  the rows from outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state
+  on, and how frequently names the occasions of § 435.561(b)(3), the rows from
+  outreach-notice-when-determined-or-redetermined-eligible-at-application-renewal-or-a-change-in-circumstances on (a
+  reading). The preamble's managed care plans are the MCOs, PIHPs and PAHPs of its footnote 114, which
+  outreach-notice-through-mcos-pihps-pahps-pccms-and-pccm-entities-to-their-enrollees-in-the-additional-modalities
+  quotes; (e)(2) also names PCCMs and PCCM entities, and the paragraph does not say whether its expectation reaches a
+  State that uses them. This row keeps the preamble's words and picks no side. The rule's paragraph is that row, and
+  what this row adds is that a State using its managed care plans is expected to direct them on who receives the notice,
+  how often and its exact content. The row says what the State is expected to do, not that a person's plan will send
+  them a notice. An outreach notice starts no clock (docs/design.md, "The letter"). Line 2306 is on 91 FR 33422, after
+  the page marker on line 2294. Whether a State uses its plans to send the notice, and how it directs them, are facts
+  the State holds.
+
+### preamble-says-cms-will-not-provide-states-with-templates-for-outreach-notices
+
+- Rule: The preamble says CMS will not be providing States with templates for these notices, the outreach notices States
+  must provide under § 435.561.
+- Citation: Preamble to 42 CFR 435.561; 91 FR 33441
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2785 "While CMS will not be providing States with templates for these notices"
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: CMS guidance: guidance on outreach under § 435.561, such as a model or template outreach notice; final rule;
+  correction notice
+- Note: Written both ways, so neither: a person told CMS gives States a template outreach notice may expect their
+  State's letter to follow one, and a person told no outreach notice has a form CMS set may expect less of it than §
+  435.561(c) asks; each changes what a person expects a letter to look like, not what the State must send or what a
+  person must do, which the rows on § 435.561(b) to (d) give. A third error, a person told CMS gives States a template
+  setting aside their State's letter as unofficial because it does not match one, is too remote to rate the row
+  dangerous, since the preamble says docs/domain/cms-2454-ifc/2026-11094.xml:2788 "States will need to develop or update
+  outreach and noncompliance notice templates" (91 FR 33441, after the page marker on line 2777), so each State's letter
+  is its own (a reading). The ledger's finding L2-17, no CMS model notice, was rated "Neither" (ledger L2-17), and this
+  row applies it with the preamble's own words. Its "these notices" are the outreach notices of the sentence before it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:2785 "Among the communications, under new" § 435.561 :2785 ", States must
+  provide outreach notices to individuals eligible for or enrolled under" § 435.119 :2785 "and to certain individuals
+  covered through specified section 1115 demonstrations." The same sentence goes on :2785 "States must send outreach at
+  the times specified at" § 435.561(b) :2785 ", include the content required by" § 435.561(c) :2785 ", and deliver
+  outreach notices through at least two modalities as required by" § 435.561(d), consistent with the plain language and
+  accessibility standards at § 435.905(b), increment 3's and not stored; its words on the times, the content and the two
+  modalities restate the rows on § 435.561(b), (c) and (d), its closing words are quoted in
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state and its two
+  modalities in preamble-says-outreach-notices-go-by-at-least-two-different-modalities, so they fold there; its next
+  sentence, on coordinating outreach with other communications, folds into
+  outreach-notice-may-be-provided-with-an-eligibility-determination-notice-or-other-communication. The information
+  collection requirements list, among what CMS and States will use the collected information for, :2467 "Conduct
+  required outreach and periodic notifications to inform enrolled individuals about requirements, exceptions,
+  exclusions, consequences of noncompliance, and how to report changes, consistent with section 1902(xx)(8) of the Act."
+  (91 FR 33427, after the page marker on line 2454); it restates the paragraphs of § 435.561 and adds no rule, so it
+  folds here. The row says nothing of a State's own templates: Colorado's outreach letters and templates are increment
+  4's, and no model or template outreach notice is stored. A model or template notice from CMS would be CMS guidance on
+  outreach, which the Recheck names. Line 2785 is on 91 FR 33441, after the page marker on line 2777. Whether a State
+  uses a template of its own is a fact the State holds.

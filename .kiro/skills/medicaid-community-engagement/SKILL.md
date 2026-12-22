@@ -91,8 +91,10 @@ cross-check.
   Indians, caregivers, veterans, TANF, SNAP, treatment, jail and pregnancy, and CMS's guidance for states. Read it
   before answering those.
 - [Outreach about the requirement](references/outreach-about-the-requirement.md): whom the state must tell about the
-  requirement, including people who may be excluded, and when, such as before it starts and at renewal. What the notice
-  says and how it is sent are to come. Read it before answering those.
+  requirement, including people who may be excluded, and when, such as before it starts and at renewal. Also, what the
+  notice says, how it is sent, and sending it with other notices or through managed care plans. Read it before answering
+  those. (Corrected 2026-12-22: said "What the notice says and how it is sent are to come."; full review 2026-12-21, red
+  team R4-7.)
 
 ## Precedence
 

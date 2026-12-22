@@ -2047,18 +2047,25 @@ answer where it holds a working answer; they restate its title and fields for po
 
 - Plain question: What does a notice tell a person whose denial or loss of coverage is suspended in the hold harmless
   period?
-- Summary: A notice of noncompliance must say what follows from not meeting the work requirement, or from not answering
-  the notice. It must say this for Medicaid and for the premium tax credit, which lowers the cost of a health plan. A
-  state that chooses the hold harmless period may suspend denials and disenrollments, meaning loss of coverage. No
-  source HourKeep holds says what a notice tells a person whose denial or disenrollment the state suspends. This decides
-  if a notice's results hold for such a person; CMS, or Colorado's Medicaid agency for its notices, could settle it.
+- Summary: An outreach notice and a notice of noncompliance must each say what follows from not meeting the work
+  requirement. Both cover Medicaid and the premium tax credit, which lowers health plan costs; the notice of
+  noncompliance also covers not answering it. A state that chooses the hold harmless period may suspend denials and loss
+  of coverage. No source HourKeep holds says what either notice tells a person whose denial or loss of coverage the
+  state suspends. This decides if a notice's results hold for such a person; CMS, or Colorado's Medicaid agency for its
+  notices, could settle it.
 - Why it is open: the sources are silent. 42 CFR 435.558(c)(1)(v) has a notice of noncompliance describe the
   consequences of noncompliance and of failure to respond to it, for Medicaid eligibility and for the premium tax
-  credit, and SMD 26-006 says a state that elects the hold harmless period may suspend denials and disenrollments. No
-  stored source says what a notice tells a person whose denial or disenrollment the state suspends.
+  credit, 42 CFR 435.561(c)(2) has the outreach notice include information on the consequences of noncompliance on
+  Medicaid eligibility and on eligibility for the premium tax credit and its advance payments used to pay for coverage
+  through a Health Insurance Exchange, and SMD 26-006 says a state that elects the hold harmless period may suspend
+  denials and disenrollments. No stored source says what a notice tells a person whose denial or disenrollment the
+  state suspends. (Added 2026-12-22, the words on the outreach notice; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:4084.)
 - Who can answer: CMS, or Colorado's HCPF for Colorado's notices
-- Raised: 2026-12-02, by row hold-harmless-state-must-still-assess-every-application-and-renewal
+- Raised: 2026-12-02, by row hold-harmless-state-must-still-assess-every-application-and-renewal; 2026-12-22, by row
+  outreach-notice-gives-the-consequences-for-medicaid-and-the-premium-tax-credit
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:169 "(v) A description of the consequences of noncompliance with the community engagement requirement and failure to respond to the notice of noncompliance for Medicaid eligibility"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4084 "The consequences of noncompliance with the community engagement requirement on Medicaid eligibility and eligibility for advance payments of the premium tax credit (APTC) and the premium tax credit (PTC) used to pay for coverage through a Health Insurance Exchange; and"
 - Source: docs/domain/sources/cms/smd-26-006.txt:51 "during which states that elect the option may suspend denials of eligibility and disenrollments"
 - Source: docs/domain/sources/cms/smd-26-006.txt:34 "system-generated notices"
 - Note: Whether the notice of noncompliance is sent in the period at all is the open question "Does a state using the
@@ -3799,3 +3806,36 @@ answer where it holds a working answer; they restate its title and fields for po
   letter"), so the answer bears on whether a State's notices were on time, not on any person's deadline. The statute
   ranks above the rule and the preamble, and the skill's Precedence has a conflict raised whatever the tiers; this
   question picks no side.
+
+### Does a State's failure to send the outreach notice of 42 CFR 435.561 affect a denial or disenrollment for not meeting the requirement?
+
+- Plain question: If a state does not send the outreach notice, does that affect a denial or loss of coverage for not
+  meeting the work requirement?
+- Summary: A state must send people a notice about the work requirement, called an outreach notice, in at least two
+  ways. No source HourKeep holds says what happens if the state sends no notice or sends it only one way. The answer
+  decides whether either failure affects a denial or loss of coverage for not meeting the work requirement. It matters
+  to a person who was never sent the notice or was sent it only one way. CMS could settle it.
+- Why it is open: the sources are silent. 42 CFR 435.561(d) has the outreach notice provided to the individual by
+  regular mail or an electronic format the individual elected and in one or more additional modalities, and 42 CFR
+  435.558(d), on what the State must do before a denial or disenrollment when no satisfactory showing is made after the
+  30-calendar day period that follows a notice of noncompliance, names no outreach notice; CMS's Key Functional
+  Requirements for Community Engagement Implementation, agency guidance that calls itself an optional tool, says systems
+  should let workers confirm notices are issued before adverse action, read as outreach notices (a reading), and 42 CFR
+  435.562(e) makes outcomes that indicate a need for increased outreach a ground for action toward the State. No stored
+  source says whether a State's failure to send the outreach notice, or to send it in an additional modality, affects a
+  denial or disenrollment for not meeting the requirement.
+- Who can answer: CMS
+- Raised: 2026-12-22, by rows outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual and
+  preamble-says-outreach-notices-go-by-at-least-two-different-modalities
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4092 "The notice must be provided to the individual"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:178 "If no satisfactory showing is made after the 30-calendar day period consistent with paragraph (a)(2) of this section, the State must"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:425 "Display outreach history and contact preferences in worker portals to confirm notices are issued before adverse action"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4154 "The agency may be subject to corrective action under section 1904 of the Act, additional data collection, or a requirement to send additional outreach notices under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4157 "determination and/or redetermination outcomes indicate a need for increased outreach."
+- Note: Getting it wrong could go either way: a person told a missing outreach notice undoes a denial may not answer a
+  notice of noncompliance by its printed date and lose coverage, and a person told it changes nothing may not raise at
+  a hearing that the notice never came. Whatever the answer, the notice of noncompliance's printed deadline and a
+  denial's or disenrollment's hearing rights hold under their own rules (docs/design.md, "The letter"). The functional
+  requirements document's line is a system function in an optional tool and states no effect of a failure on a
+  denial, and § 435.562(e) speaks of the State, not of a person's denial. Whether and how a State sent a person a
+  notice is a fact the State holds.

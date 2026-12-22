@@ -714,17 +714,23 @@ outreach-notice-with-the-advance-notice-on-deselection-of-the-short-term-hardshi
 outreach-notice-each-time-a-disaster-hardship-becomes-available-or-an-unemployment-hardship-is-effectuated,
 outreach-notice-with-the-advance-notice-on-the-anticipated-expiration-of-a-short-term-hardship-event,
 outreach-notice-with-the-advance-notice-on-the-loss-of-specified-excluded-status,
-outreach-notice-upon-request-by-cms-on-monitoring-data-or-a-potential-compliance-issue in
-docs/domain/community-engagement-extract.md (2026-12-21).
-
-**Content** — § 435.561(c): how to comply; explanation of exceptions **and** exclusions; who is an
-applicable individual; the number of months required at renewal; how often the State verifies if it
-elected more frequent verification; consequences for Medicaid **and APTC/PTC**; and **how to report
-status changes** affecting exceptions, hardship, or exclusion.
-
-**Modalities** — § 435.561(d): regular mail (or electronic if the individual elects), **plus at least
-one of**: the individual's electronic account, telephone, text message, or other commonly available
-electronic means. MCOs/PIHPs/PAHPs/PCCMs may be used to deliver notice.
+outreach-notice-upon-request-by-cms-on-monitoring-data-or-a-potential-compliance-issue,
+outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state,
+outreach-notice-explains-who-is-an-applicable-individual-and-the-exclusions,
+outreach-notice-gives-the-number-of-months-required-at-renewal,
+outreach-notice-gives-how-often-the-state-verifies-between-renewals-if-it-elects-more-frequent-checks,
+outreach-notice-gives-the-consequences-for-medicaid-and-the-premium-tax-credit,
+outreach-notice-says-how-to-report-a-status-change-for-an-exception,
+outreach-notice-says-how-to-report-a-status-change-for-a-short-term-hardship-exception-if-elected,
+outreach-notice-says-how-to-report-a-status-change-as-a-specified-excluded-individual,
+preamble-says-how-to-comply-includes-how-to-demonstrate-compliance-and-the-activities-that-count,
+outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual,
+outreach-notice-in-an-additional-modality-the-individuals-electronic-account,
+outreach-notice-in-an-additional-modality-by-telephone, outreach-notice-in-an-additional-modality-by-text-message,
+outreach-notice-in-an-additional-modality-by-other-commonly-available-electronic-means,
+preamble-says-outreach-notices-go-by-at-least-two-different-modalities,
+outreach-notice-through-mcos-pihps-pahps-pccms-and-pccm-entities-to-their-enrollees-in-the-additional-modalities in
+docs/domain/community-engagement-extract.md (2026-12-22).
 
 ### Monitoring — § 435.562
 

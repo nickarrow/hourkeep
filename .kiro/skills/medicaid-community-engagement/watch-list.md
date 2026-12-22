@@ -333,6 +333,12 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   closed on 2026-11-30. (Corrected 2026-12-01: said "2026-11-30: comments close on the IRS proposed rule"; the date
   passed with no IRS document on the premium tax credit since, by the Federal Register's API, read 2026-12-01, not
   stored.) Row: `notice-says-consequences-including-premium-tax-credit`.
+  Row also: `outreach-notice-gives-the-consequences-for-medicaid-and-the-premium-tax-credit`, increment 2.8b's row on
+  42 CFR 435.561(c)(2), in the topic on outreach about the requirement, under which the outreach notice includes
+  information on the consequences of noncompliance on eligibility for the premium tax credit and its advance payments,
+  and whose Note names `notice-says-consequences-including-premium-tax-credit`. Its Recheck does not name the IRS rule,
+  and that a final rule could change the consequences the notice describes is an inference. (Added 2026-12-22; read in
+  the row's Rule, Recheck and Note in docs/domain/community-engagement-extract.md.)
 - 2026-11-27: on a proposed timeline, updated draft language of 10 CCR 2505-10 8.100 is to be submitted to Colorado's
   Medical Services Board; the timeline then has an emergency rule reading at the Board's meeting of 2026-12-11, a
   proposed effective date of 2027-01-01 and permanent adoption 2027-02-12 (ledger L5-1, from an HCPF deck that is not
@@ -481,6 +487,14 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `preamble-says-cms-may-request-more-outreach-when-monitoring-data-show-problems-or-concerning-trends`, each of whose
   Recheck names the periodic occasions of § 435.561(b)(3), on which the preamble sought comment. (Added 2026-12-21; read
   in docs/domain/cms-2454-ifc/2026-11094.xml:2285 and in the rows' Recheck in
+  docs/domain/community-engagement-extract.md.)
+  Rows also: the 28 rows increment 2.8b adds in the topic on outreach about the requirement, from
+  `outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state` to
+  `preamble-says-cms-will-not-provide-states-with-templates-for-outreach-notices`, the 15 on 42 CFR 435.561(c), (d) and
+  (e) and the 13 whose Tier is preamble, each of which names a final rule and a correction notice in its Recheck. One of
+  them, `preamble-says-outreach-content-with-the-eligibility-notice-at-renewal-meets-the-periodic-notice-at-renewal`,
+  names in its Recheck the periodic occasions of § 435.561(b)(3), on which the preamble sought comment, as the 12 rows
+  of increment 2.8a named above do. (Added 2026-12-22; read in the rows' Tier and Recheck in
   docs/domain/community-engagement-extract.md.)
   Such a final rule or correction notice is also an event of the item on the open questions that hold a working answer
   or an understanding, the last on this list, for "Are the 5 days after which a notice of noncompliance or a notice of
@@ -669,6 +683,13 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   deck to SMD 26-001, whose Recheck names guidance that revises SMD 26-001 or its companion deck. (Added 2026-12-09;
   read in docs/domain/sources/cms/cib-2026-11-18.txt:484 and in the rows' Recheck in
   docs/domain/community-engagement-extract.md.)
+  Rows also: `outreach-notice-gives-the-consequences-for-medicaid-and-the-premium-tax-credit`, increment 2.8b's row on
+  42 CFR 435.561(c)(2), which the Raised of the open question "What does a notice say to a person whose denial or
+  disenrollment is suspended in the hold harmless period?" names from 2026-12-22, and whose Note says no stored line
+  says what an outreach notice says of the consequences where a State using the hold harmless period suspends denials
+  and disenrollments.
+  Such guidance on a notice in the period could change it (an inference). (Added 2026-12-22; read in the question's
+  Raised in docs/domain/open-questions.md and in the row's Note in docs/domain/community-engagement-extract.md.)
 - A proposed rule changing 42 CFR 435.915, which CMS's bulletin of 2026-11-18 says CMS intends to propose to align the
   regulations with SSA 1902(a)(34), as Public Law 119-21 section 71112 amends it, and a final rule on it. The bulletin
   says that if a final rule on this topic is not effective before January 1, 2027, CMS anticipates that it would not
@@ -937,6 +958,12 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   consent?", whose Sources quote 34 CFR 99.3, 99.31 and 99.37. (Added 2026-12-19; increment 2.6b's eCFR copies; read in
   the manifest entries of the stored sections and in the rows' Recheck and Notes in
   docs/domain/community-engagement-extract.md.)
+  Rows also: increment 2.8b's row on 42 CFR 435.561(e)(2), in the topic on outreach about the requirement,
+  `outreach-notice-through-mcos-pihps-pahps-pccms-and-pccm-entities-to-their-enrollees-in-the-additional-modalities`,
+  whose Note quotes § 438.2's definitions of an enrollee, an MCO, a PIHP, a PAHP, a PCCM and a PCCM entity, and whose
+  Recheck names an eCFR amendment of 42 CFR 435.561 or 438.2. (Added 2026-12-22; read in the row's Recheck and Note in
+  docs/domain/community-engagement-extract.md and in docs/domain/sources/ecfr/2026-12-10/42-cfr-438.2.xml:19, :31, :44,
+  :48, :56 and :67.)
 - An amendment of 28 CFR 35.130, 45 CFR 84.68 or 45 CFR 92.205 on eCFR, stored as of 2026-12-10 in
   docs/domain/sources/ecfr/2026-12-10/28-cfr-35.130.xml, 45-cfr-84.68.xml and 45-cfr-92.205.xml, which eCFR's versions
   API gave as last amended 2016-12-19, 2024-07-08 and 2024-07-05. Event: eCFR shows an amendment of any of them. Rows:
@@ -1031,6 +1058,23 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `preamble-says-states-may-conduct-additional-outreach-on-an-ad-hoc-or-routine-basis`. (Added 2026-12-21; read in the
   rows' Notes in docs/domain/community-engagement-extract.md and in
   docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:373 and :405, the markers of pages 11 and 12.)
+  Rows also: the 12 rows increment 2.8b adds in the topic on outreach about the requirement whose Notes quote it, from
+  its pages 1, 3, 10, 11 and 12,
+  `outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state`,
+  which quotes its hosting page too, `outreach-notice-explains-who-is-an-applicable-individual-and-the-exclusions`,
+  `outreach-notice-gives-the-number-of-months-required-at-renewal`,
+  `outreach-notice-gives-how-often-the-state-verifies-between-renewals-if-it-elects-more-frequent-checks`,
+  `outreach-notice-gives-the-consequences-for-medicaid-and-the-premium-tax-credit`,
+  `outreach-notice-says-how-to-report-a-status-change-for-an-exception`,
+  `outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual`,
+  `outreach-notice-in-an-additional-modality-the-individuals-electronic-account`,
+  `outreach-notice-in-an-additional-modality-by-telephone`,
+  `preamble-says-outreach-notices-go-by-at-least-two-different-modalities`,
+  `outreach-notice-may-be-provided-with-an-eligibility-determination-notice-or-other-communication` and
+  `outreach-notice-through-mcos-pihps-pahps-pccms-and-pccm-entities-to-their-enrollees-in-the-additional-modalities`.
+  (Added 2026-12-22; read in the rows' Notes in docs/domain/community-engagement-extract.md and in
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:1, :73, :335, :373 and :405, the markers of pages 1, 3,
+  10, 11 and 12.)
 - A revision or withdrawal of CMS's informational bulletin of 2025-12-08 on section 71119, stored as served on
   2026-12-18 in docs/domain/sources/cms/cib-2025-12-08.pdf from
   https://medicaid.gov/federal-policy-guidance/downloads/cib12082025.pdf, with its text extraction. Event: the publisher
@@ -1043,6 +1087,23 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans`, in the topic on the
   state's data sources and its verification plan, whose Note quotes its section IX. (Added 2026-12-21; read in the
   manifest entry of the stored bulletin and in the rows' Notes in docs/domain/community-engagement-extract.md.)
+  Rows also: the 13 rows increment 2.8b adds in the topic on outreach about the requirement whose Notes quote its
+  section VIII,
+  `outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state`,
+  `outreach-notice-explains-who-is-an-applicable-individual-and-the-exclusions`,
+  `outreach-notice-gives-the-number-of-months-required-at-renewal`,
+  `outreach-notice-gives-how-often-the-state-verifies-between-renewals-if-it-elects-more-frequent-checks`,
+  `outreach-notice-gives-the-consequences-for-medicaid-and-the-premium-tax-credit`,
+  `outreach-notice-says-how-to-report-a-status-change-for-an-exception`,
+  `outreach-notice-says-how-to-report-a-status-change-as-a-specified-excluded-individual`,
+  `outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual`,
+  `outreach-notice-in-an-additional-modality-the-individuals-electronic-account`,
+  `outreach-notice-in-an-additional-modality-by-telephone`,
+  `outreach-notice-in-an-additional-modality-by-text-message`,
+  `outreach-notice-in-an-additional-modality-by-other-commonly-available-electronic-means` and
+  `preamble-says-the-internet-website-modality-means-the-individuals-electronic-account-not-the-public-website`. (Added
+  2026-12-22; read in the rows' Notes in docs/domain/community-engagement-extract.md and in
+  docs/domain/sources/cms/cib-2025-12-08.txt:329, the heading of section VIII.)
 - CMS's further guidance on the role managed care plans can play, which CMS's bulletin of 2025-12-08 says CMS expects to
   issue "on the potential role that managed care plans can appropriately play in activities that are not related to
   determining beneficiary compliance". Event: such guidance published. Rows: the 4 rows whose Recheck names it,
@@ -1053,6 +1114,11 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   "What makes a contractor's financial relationship with an MCO, PIHP or PAHP indirect under 42 CFR 438.58(b)?".
   (Added 2026-12-19; read in docs/domain/sources/cms/cib-2025-12-08.txt:361 to :363 and in the
   rows' Recheck in docs/domain/community-engagement-extract.md.)
+  Rows also: the 2 rows increment 2.8b adds in the topic on outreach about the requirement whose Recheck names it,
+  `outreach-notice-through-mcos-pihps-pahps-pccms-and-pccm-entities-to-their-enrollees-in-the-additional-modalities`,
+  on 42 CFR 435.561(e)(2), and
+  `preamble-says-states-using-managed-care-plans-are-expected-to-direct-who-gets-the-notice-how-often-and-its-content`.
+  (Added 2026-12-22; read in the rows' Recheck in docs/domain/community-engagement-extract.md.)
 - CMS guidance on outreach under 42 CFR 435.561, such as an FAQ, a letter, or a model or template outreach notice; and
   the two acts of CMS that occasion an outreach notice, a request under § 435.561(b)(3)(v) and CMS's determination of a
   State's request under § 435.555(d)(3). Event: such guidance published, or such a request or determination made public.
@@ -1070,7 +1136,22 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   January 1, 2027, must it send the first outreach notice of 42 CFR 435.561(b)(1), and by what date?" and "Does a State
   starting on January 1, 2027 send its first outreach notice by the date the statute counts back from December 31, 2026,
   or the one the rule counts back from January 1, 2027?", which CMS can answer. (Added 2026-12-21; full review
-  2026-12-21, fix check Opus-10.)
+  2026-12-21, fix check Opus-10.) Rows also: the 14 rows increment 2.8b adds in the topic on outreach about the
+  requirement whose Recheck names guidance on outreach under § 435.561, the 5 from
+  `preamble-says-how-to-comply-includes-how-to-demonstrate-compliance-and-the-activities-that-count` to
+  `preamble-says-states-must-accept-updated-information-the-same-way-even-if-it-does-not-affect-eligibility`,
+  `outreach-notice-in-an-additional-modality-by-other-commonly-available-electronic-means`, the 5 from
+  `preamble-says-state-must-post-the-outreach-notice-via-the-individuals-preferred-electronic-format` to
+  `preamble-says-without-an-electronic-account-the-state-must-use-a-different-additional-modality`, and the 3 from
+  `preamble-says-outreach-content-with-the-eligibility-notice-at-renewal-meets-the-periodic-notice-at-renewal` to
+  `preamble-says-cms-will-not-provide-states-with-templates-for-outreach-notices`, the last of which names a model or
+  template outreach notice in its Recheck, since CMS publishing one would change it. Open question also: "What does a
+  notice say to a person whose denial or disenrollment is suspended in the hold harmless period?", whose Raised names
+  `outreach-notice-gives-the-consequences-for-medicaid-and-the-premium-tax-credit` from 2026-12-22 and whose Why it is
+  open names the outreach notice of 42 CFR 435.561(c)(2). Open question also: "Does a State's failure to send the
+  outreach notice of 42 CFR 435.561 affect a denial or disenrollment for not meeting the requirement?", which CMS can
+  answer. (Added 2026-12-22; read in the rows' Recheck in docs/domain/community-engagement-extract.md and in the
+  questions' Raised and Why it is open, and the second's Who can answer, in docs/domain/open-questions.md.)
 - A published text, from CMS, a court or a state, that speaks to an open question holding a working answer or an
   understanding (decision record 0023). Event: such a text on any of these: "Are the 5 days after which a notice of
   noncompliance or a notice of action counts as received counted as calendar days?", "Is the date a notice of
@@ -1143,3 +1224,25 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   decision record 0023; read in docs/domain/cms-2454-ifc/2026-11094.xml:986 and :1209,
   docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:392 and :398, and the working answers in
   docs/domain/open-questions.md.)
+  The sources increment 2.8b's rows quote, none of them newly stored, were read against the 14 working answers: 42 CFR
+  435.561(c) to (e), the preamble's paragraphs in section II.L, "Outreach", on what the notice says, how it is sent
+  and its coordination with other notices, and the passages elsewhere in the preamble that the rows' Notes quote, in
+  docs/domain/cms-2454-ifc/2026-11094.xml; slides 44 and 45 of CMS's overview slide deck of 2026-07-27; section VIII of
+  CMS's bulletin of 2025-12-08; pages 1, 3, 10, 11 and 12 of CMS's Key Functional Requirements for Community Engagement
+  Implementation and its hosting page; 42 CFR 438.2; and SSA 1902(xx)(2) and (xx)(8), in Public Law 119-21. They
+  confirm or contradict none of them. They come nearest to four. For the family caregiver question's, the preamble's
+  :2290 "Some individuals, particularly family caregivers or those who are medically frail, may not identify themselves
+  as meeting an exception or exclusion if the State does not provide clear communication about how the exceptions and
+  exclusions are defined." names no criteria a family caregiver must meet, so that working answer stands unchanged. For
+  the vacatur's reach, the same sentence names no court order and says nothing of the states that did not sue, so that
+  working answer stands unchanged. For whether community service required by a mandate other than a court order counts,
+  the preamble's :2290 "such as types of community service activities that count towards the community engagement
+  requirement" does not say which community service counts, so that working answer stands unchanged. For whether a
+  notice of noncompliance is itself a notice of action, § 435.561(e)(1)'s :4105 "Provide the outreach notice described
+  in this section with an eligibility determination notice described in" names § 435.917, which is not stored, and
+  neither cites 42 CFR 431.210 nor says whether a notice of noncompliance is a notice of action, so that working answer
+  stands unchanged. None of these sources names the hold harmless period or says what household means in the SNAP
+  exclusion, how hours calculated from income are rounded, whether a month in which enrollment begins partway counts,
+  whether the 5 days, the 10 days and the 90 days are calendar days, or which day is the first of the 30 days to answer
+  a notice of noncompliance. (Added 2026-12-22; decision record 0023; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:2290 and :4105, and the working answers in docs/domain/open-questions.md.)

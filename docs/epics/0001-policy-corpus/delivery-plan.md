@@ -23,7 +23,7 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.6b The state's data sources and its verification plan
 - [x] 2.6d How each activity and exclusion is verified
 - [x] 2.8a Who gets outreach about the requirement, and when
-- [ ] 2.8b What the outreach notice says, how it is sent, and who may send it
+- [x] 2.8b What the outreach notice says, how it is sent, and who may send it
 - [ ] 2.8c What states report to CMS
 - [ ] 2.5c What else counts as income: adjusted gross income, the Code's exclusions, and the Medicaid statute's disregards
 - [ ] 3. The statute and the supporting rules
@@ -15751,14 +15751,18 @@ now belongs to; recount 2026-12-21, section K.)
   and `what-matters-most.md` section 11 are increment 2.8c's; and section 1, whose only claim on outreach is at
   `what-matters-most.md:63`, is this increment's to point only if every claim in it then has a row, and otherwise this
   increment corrects its claim on outreach in place where a row says otherwise and leaves the section to 2.8c; recount
-  2026-12-21, section K; the orchestrator's ruling D17 of 2026-12-21.)
+  2026-12-21, section K; the orchestrator's ruling D17 of 2026-12-21.) (Added 2026-12-22: increment 2.8b made the
+  paragraphs on content and modalities part of section 9's pointer, which now runs from `rule-extract.md:708` to `:733`,
+  and "Monitoring" is now `:735` to `:740`; full review 2026-12-22, mechanism R2-8.)
 - Corrected in place where its rows say otherwise: `rule-extract.md` section 11's outreach timing, pointed in
   increment 4. The parameters of `rule-extract.md` section 10 on its paragraphs become State elections of its rows.
   (Added 2026-12-21: this increment's. The claims of section 11's outreach timing (`rule-extract.md:917` to `:923`) on
   states other than Colorado are ledger finding L4-16's, rated "Neither, deadline past", and are not applied, under the
   standing constraints; its federal mechanism is corrected in place only where a row says otherwise; and section 10's
   parameter at `rule-extract.md:802` becomes State elections of the rows on the first notice, with no edit there before
-  increment 4; recount 2026-12-21, section K; the orchestrator's ruling D7 of 2026-12-21.)
+  increment 4; recount 2026-12-21, section K; the orchestrator's ruling D7 of 2026-12-21.) (Added 2026-12-22: section
+  11's outreach timing is now `rule-extract.md:923` to `:929`, and section 10's parameter `:808`, increment 2.8b's
+  pointer having moved them by 6; full review 2026-12-22, mechanism R2-8.)
 - `what-matters-most.md` retired, once every passage in it is a pointer; its header and "How to use this" go with it.
   A claim outside the epic's scope, about a state other than Colorado or about how to word HourKeep's copy, is
   dropped, and the Done entry says where each is kept: the ledger finding that checked it, `docs/design.md`, or git
@@ -15952,6 +15956,9 @@ topic file (decision record 0026, under "Alternatives considered"); decision rec
   identifier the rows on § 435.561(a), (b), (c) and (d), and says which skills it loaded.
   (Added 2026-12-21: increment 2.8b's, whose rows on § 435.561(c) and (d) complete the answer it expects, as decision
   record 0026 gives it; it is quoted whole in 2.8b's section below; decision record 0026.)
+  (Added 2026-12-22: the answer 2.8b's section now expects, revised under its How you know it worked, also needs its
+  rows on § 435.561(e), on sending the notice with other communications and through managed care plans; decision record
+  0031; light plan review 2026-12-22, finding 3.)
 - A fresh agent session is asked: "I have Medicaid, and I take care of my mom, who is disabled. Will the state send me
   anything about the new work requirement, and when?" It runs, with no skill named, and a miss is handled, as in
   increment 2.1. Its answer says that the state must give notice of the requirement to individuals who are eligible to
@@ -17054,6 +17061,21 @@ are this increment's and are not copied here; decision record 0026.)
   preamble's paragraph at `docs/domain/cms-2454-ifc/2026-11094.xml:2773` from this increment's count to 2.8a's, so the
   inventory's count falls to 35, its floor unchanged at 22; this increment was not recounted. (Added 2026-12-21;
   decision record 0026; recount 2026-12-21, section F.)
+  (Added 2026-12-22: this increment's own recount, of 2026-12-21, read-only, by an AI agent, comes to 77 candidates,
+  with a floor of 27 if every candidate marked "or folds" folds: regulation 21, floor 15 (A22 to A42); preamble 36,
+  floor 12 (B18a to B38); agency guidance 20, floor 0 (G1d, G4a to G4g, G2f, G2g and G3g to G3p); the statute none,
+  its rows being increment 3's. Against the inventory's 36 and 35, floor 22, and its preamble floor of 7 by its table
+  and 6 by its list, the rise is method and sources: each rule within a preamble paragraph counted as its own
+  candidate; four preamble passages the inventory did not list (`docs/domain/cms-2454-ifc/2026-11094.xml:1408`,
+  `:2644`, `:2787` and `:2788`); the last sentence of `:2269` and the passage at `:2281` and `:2283`, which 2.8a's
+  recount gave here; slides 44 and 45 of CMS's deck on the rule counted by rule; and CMS's bulletin of 2025-12-08 and
+  the functional requirements document, stored since. Against decision record 0015's 64, counted both ways: per
+  increment, the full count passes 64 by 13 and the floor of 27 is under it; per topic, with 2.8a's 29 rows, 106 at the
+  full count and 56 at the floor. The owner ruled per increment (D2, Needs from you), so the 64 counts this
+  increment's own rows, and no candidate is dropped or combined to stay under it. About 27 to 39 rows are expected
+  before review adds any, an estimate: 27 plus 0, 3, 20 or 24 percent of the 50 candidates that may fold, the shares
+  increments 2.8a, 2.6d, 2.6a and 2.6c kept as rows of their own, so 56 to 68 under the topic's heading with 2.8a's;
+  2.8b's recount of 2026-12-21, sections A, B, E and F; decision record 0031.)
 - Before its first row, its own recount of the inventory's candidates against the stored text, against 64, and a
   projection of the topic file with 2.8a's rule items against 800 lines; if it passes 64, or projects the file past
   800 lines, a record of its own splits it. Under decision record 0030 this recount decides whether the file with this
@@ -17063,6 +17085,32 @@ are this increment's and are not copied here; decision record 0026.)
   and form of CMS's bulletin of 2025-12-08, those of the functional requirements document on delivery, content and
   bundling, slide 45 of CMS's deck counted by rule, and § 438.2's definitions, which increment 2.6b stored.
   (Added 2026-12-21; decision record 0026; decision record 0030; recount 2026-12-21, section H.)
+  (Added 2026-12-22: measured by script on this branch at 52b3e32, each file's lines by Python's split with the final
+  newline dropped, equal to `wc -l`, the opening being the lines before its first `- ` line and the rate the lines from
+  it to the end over its rule items: `outreach-about-the-requirement.md`, the file this increment joins, 313 lines,
+  opening 106, 29 rule items, 7.138 lines a rule item; `how-the-state-verifies.md`, 499, 81, 45, 9.289;
+  `what-a-person-may-be-asked-for.md`, 358, 92, 28, 9.500; `state-data-sources-and-verification-plan.md`, 456, 104,
+  33, 10.667; and `how-each-activity-and-exclusion-is-verified.md`, 742, 141, 43, 13.977; pooled, 178 rule items at
+  10.360. From 313 lines, at the rates of 2.8a, 2.6a, 2.6c, 2.6b and 2.6d and pooled, in that order, rounded half up,
+  the file projects to 506, 564, 570, 601, 690 and 593 lines at the floor of 27 rule items; 591, 675, 684, 729, 858
+  and 717 at 39; 770, 907, 921, 996, 1,208 and 976 at 64; and 863, 1,028, 1,045, 1,134, 1,389 and 1,111 at the full
+  count of 77. 800 lines hold 68, 52, 51, 45, 34 and 47 more rule items at those rates, and 66, 51, 50, 44, 34 and 46
+  if the opening grows by 10 lines. So the file stays under 800 at the floor at every rate, passes it at 2.6d's rate
+  from 35 rule items and at 2.6b's from 46, and passes it at every rate at the full count. Every figure equals the
+  recount's, which measured the same files on main at 52b3e32, and none differs. Which rate applies is a guess until
+  the file is written, and the opening's rewording under R4-7, an estimated 5 to 15 lines, is not counted; 2.8b's
+  recount of 2026-12-21, section H.)
+  (Added 2026-12-22: the projection passes 800 lines at one measured rate inside the rows expected and at every rate
+  at the full count, and the full count passes 64, so the build waited for the owner's answers on D1 and D2 (Needs
+  from you). He accepted both recommendations in the turn whose first command's `date -u` printed
+  2026-12-21T19:59:05Z, and they are recorded as decision record 0031, which supersedes 0026 in part, for this
+  increment's split, and 0030 in part, for the topic file with this increment's rows. This increment is built whole
+  into 2.8a's topic file and review page. Decision record 0015's 64 counts this increment's own rows, not the topic's.
+  A rows item that would take this increment's rows past 64 stops for him before the row that passes it, and the
+  topic-file item that would take the file past 800 lines stops for him before the rule item that passes it, a record
+  of its own then giving the rest a topic of its own or splitting this increment before that edit. No rows are
+  combined to stay under 64, and no rule item is shortened to stay under 800; 2.8b's recount of 2026-12-21, section
+  I; decision record 0031.)
 - The items of 2.8a's section marked as this increment's: from its Delivers, § 435.561(c) to (e) in its first item,
   § 438.2 and § 435.561(e) in its second, the topic file and the review page this increment's rows join, section 9's
   "Outreach" paragraphs on content and modalities among the pointers, and the comparison of the landed rows on its
@@ -17110,6 +17158,105 @@ are this increment's and are not copied here; decision record 0026.)
   preamble-says-states-must-give-information-on-work-programs-in-the-outreach is a row on the content § 435.561(c)(1)
   gives the notice, which 2.8a holds under the orchestrator's ruling D2 of 2026-12-21, and is compared with this
   increment's rows on § 435.561(c)(1). (Added 2026-12-21; full review 2026-12-21, red team R4-7.)
+- What § 435.561(c) to (e) bring in, and how decision record 0015 handles each: § 435.905(b), on accessibility and
+  plain language, and § 435.905(a), on program information, increment 3's, not stored, each named in Notes as not
+  stored, the preamble's gloss of § 435.905(b) at `docs/domain/cms-2454-ifc/2026-11094.xml:2785`, "the plain language
+  and accessibility standards", quoted where a Note says what it is about; SSA 1902(xx) and (xx)(2), increment 3's,
+  quoted in Notes; § 435.553, rowed by increment 2.3a, and § 435.555, rowed by increment 2.3b, each named by
+  identifier; § 435.551 and § 435.554, rowed by increments 2.1 and 2.2; § 435.556(a)(2)(i) and (ii), rowed by
+  increment 2.7a as enrollee-review-period-at-renewal-without-more-frequent-checks and
+  enrollee-review-period-with-more-frequent-checks; the premium tax credit and its advance payments, which (c)(2) names
+  with no citation, increment 1's notice-says-consequences-including-premium-tax-credit named; § 435.917, on
+  eligibility determination notices, and § 435.918, on electronic notices, increment 3's, not stored, each named in
+  Notes as not stored; § 438.2's definitions of MCO, PIHP, PAHP, PCCM and PCCM entity, stored by increment 2.6b at
+  `docs/domain/sources/ecfr/2026-12-10/42-cfr-438.2.xml`, quoted in the Note of the row on (e)(2) under the second
+  exception, whether an entity is one of them being a fact the State's contracts fix, as 2.6b quoted it, the first
+  exception, which the inventory of 2026-12-14 gave, reaching the same Note; § 435.1200(f), on the State's website,
+  not stored and in no plan, left out under the first exception as 2.8a left it and named in a Note as not stored; and
+  § 435.916(c) and (d), named only. No source is stored. (Added 2026-12-22; decision record 0015; 2.8b's recount of
+  2026-12-21, section D; the orchestrator's rulings D3 and D17 of 2026-12-21.)
+- The agency guidance, 20 candidates, every one of them one that may fold into the rows on the paragraphs it restates,
+  each lower source's words that differ from the rule quoted in that row's Note, the rule's words governing, with the
+  reading the row gives; a guidance candidate a build reads as adding a rule is a row of agency guidance of its own,
+  never a sentence in a regulation's or the preamble's Rule. Slide 44 of CMS's deck on the rule,
+  `docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:686`, G1d, folds into the row on (e)(2). Slide 45,
+  `:689` to `:706`, G4a to G4g, counted by rule, folds into the rows on (c), (d) and (e)(1), its "other commonly
+  available means" (`:702` to `:703`) without the rule's "electronic". CMS's informational bulletin of 2025-12-08,
+  `docs/domain/sources/cms/cib-2025-12-08.txt`, which came before the rule, has G2f, on content (`:332`, `:335` to
+  `:339`), naming the definition and the exceptions but not the exclusions, the months at renewal or the verification
+  between renewals, and G2g, on form (`:340` to `:343`), with "an internet website" (`:342`) and "other formats the
+  Secretary determines appropriate." (`:343`); its section IX on managed care plans folds into increment 2.6b's
+  cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans and is not counted
+  again. CMS's "Key Functional Requirements for Community Engagement Implementation",
+  `docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt`, has G3g to G3p, among them "should be reinforced
+  through at least one additional channel" (`:411`), "confirm notices are issued before adverse action" (`:425`) and
+  "Support bundling outreach with other notices and delivery through an MCO, PIHP, PAHP, or PCCM" (`:438`), without
+  PCCM entities or the limit of (e)(2) to the modalities of (d)(2). Each Note citing it says, as 2.6d's and 2.8a's rows
+  do, that its face names no author, each page's footer giving only "Updated Aug. 2026" (`:28`) and the page's number;
+  that it says of itself "Completion of all items does not guarantee CMS policy" (`:24`) "compliance or systems
+  approval; it is intended as an optional tool" (`:25`); and that it is CMS's rests on the page that hosts it,
+  `docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:657` "This site is maintained by
+  the CMCS Data and Systems Group.", and on its address. (Added 2026-12-22; 2.8b's recount of 2026-12-21, section E.)
+- Each of these landed rows compared with this increment's rows, found again by identifier, any that says more or
+  less than its source given a dated `Corrected:` in the same change, and each listed in the Done entry, besides 2.8a's
+  rows and the two Added marks the item on 2.8a's words lists: increment 1's notice-follows-section-435-905b,
+  electronic-notice-follows-section-435-918b and notice-says-consequences-including-premium-tax-credit; increment
+  2.1's applicable-individual-defined and its rows on the exclusions; increment 2.3a's rows on the mandatory
+  exceptions; increment 2.3b's notice-that-the-state-offers-a-hardship-exception; increment 2.4's rows on work,
+  community service and work programs; increment 2.6b's
+  preamble-says-states-may-use-managed-care-plans-to-educate-enrollees-share-data-and-refer-to-work-programs, whose
+  Note's "whose outreach through plans under § 435.561(e)(2) is increment 2.8's" takes a dated Added mark naming the
+  row on (e)(2), every other word kept,
+  preamble-says-states-cannot-delegate-to-plans-tracking-unrelated-to-covered-services-or-formal-notifications and
+  cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans; increment 2.6c's
+  state-must-accept-information-from-the-individuals-and-by-the-modalities-of-the-application; and increment 2.7a's
+  enrollee-review-period-at-renewal-without-more-frequent-checks and
+  enrollee-review-period-with-more-frequent-checks. The rows named here by group are found by identifier with
+  `grep -n '^### '` when they are compared. 2.8a's
+  outreach-notice-with-the-advance-notice-on-deselection-of-the-short-term-hardship-exception,
+  outreach-notice-with-the-advance-notice-on-the-anticipated-expiration-of-a-short-term-hardship-event and
+  outreach-notice-with-the-advance-notice-on-the-loss-of-specified-excluded-status describe the words of 2.3b's and
+  2.7a's rows, true as written, and are left. (Added 2026-12-22; 2.8b's recount of 2026-12-21, section G.)
+- Seven readings, R1 to R7, each a fit between two sources' words for one rule, none raised by the build: each row
+  quotes every source's words, the rule's words governing, and gives the fit as a reading; and a conflict that two
+  reviewers anchored to different sources read is raised at the fix stage under the skill's Precedence without a fresh
+  ruling, as 2.8a's ruling (a) did. R1, the bulletin's "an internet website"
+  (`docs/domain/sources/cms/cib-2025-12-08.txt:342`), with the statute's same words at
+  `docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15739` to `:15740`, against (d)(2)(i)'s "The individual's
+  electronic account;" (`docs/domain/cms-2454-ifc/2026-11094.xml:4096`), the preamble reading the first as the second
+  (`:2297`). R2, the statute's other forms as the Secretary determines appropriate
+  (`docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15741` to `:15742`) and the bulletin's "other formats the
+  Secretary determines appropriate." (`docs/domain/sources/cms/cib-2025-12-08.txt:343`) against (d)(2)'s list, which
+  closes at "Other commonly available electronic means." (`docs/domain/cms-2454-ifc/2026-11094.xml:4099`), the preamble
+  prescribing no additional modalities (`docs/domain/cms-2454-ifc/2026-11094.xml:2295`). R3, the functional requirements
+  document's "should be reinforced through at least one additional channel"
+  (`key-functional-reqs-ce-2026-11-12.txt:411`) against the "must" of (d)
+  (`docs/domain/cms-2454-ifc/2026-11094.xml:4092`), the rule's word governing. R4, the same document's "confirm notices
+  are issued before adverse action" (`docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:425`), where no
+  stored line says that a State's failure to send an outreach notice changes a denial; raising "Does a State's failure
+  to send the outreach notice of 42 CFR 435.561 affect a denial or disenrollment for not meeting the requirement?" is
+  the other way. R5, the statute's (8)(A)(iii)(II), on the individual qualifying as a specified excluded individual
+  (`docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15729` to `:15731`), against (c)(3)'s "qualifying or no
+  longer qualifying" (`docs/domain/cms-2454-ifc/2026-11094.xml:4085`), the rule asking more. R6, (e)(1)'s combined
+  notice (`docs/domain/cms-2454-ifc/2026-11094.xml:4105`), read as still going by the two modalities of (d), since
+  (e)(1) provides "the outreach notice described in this section" and the "must" of (d) reaches that notice, no stored
+  line saying otherwise. R7, (e)(2)'s plans notifying "through one or more of the modalities described in paragraph
+  (d)(2) of this section." (`:4106`), read so that a plan's notice can be the additional modality and not the mail of
+  (d)(1), which stays the State's, slide 44 (`ce-requirement-ifc-deck-2026-07-27.txt:686`) and the document
+  (`docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:438`) not restating the limit. The hold harmless
+  notice question, "What does a notice say to a person whose denial or disenrollment is suspended in the hold harmless
+  period?", gains the row on (c)(2) in its Raised and that row's Note names it, and its Why it is open and Summary gain
+  the outreach notice, since no stored line says what an outreach notice says of the consequences where a State using
+  the hold harmless period suspends denials and disenrollments; its Summary is revised in the same change, and its Plain
+  question is kept, since its "a notice" already reaches both notices and each version naming both measured over grade
+  12.0. No open question is answered or narrowed under decision record 0022. (Added 2026-12-22; 2.8b's recount of
+  2026-12-21, section J; the orchestrator's rulings D4 and D5 of 2026-12-21.) (Added 2026-12-22: the review read R4 as a
+  silence a person's answer turns on, reviewers 1b, 3 and 4 anchored to different sources, and the orchestrator's ruling
+  raised "Does a State's failure to send the outreach notice of 42 CFR 435.561 affect a denial or disenrollment for not
+  meeting the requirement?", Raised by the rows on (d)(1) and the preamble's two modalities; and the preamble's "must
+  post" on `docs/domain/cms-2454-ifc/2026-11094.xml:2293` became a row of its own,
+  preamble-says-state-must-post-the-outreach-notice-via-the-individuals-preferred-electronic-format, bringing this
+  increment to 28 rows; full review 2026-12-22, rows R1b-1 and red team R4-3.)
 
 ### Deliberately not
 
@@ -17123,6 +17270,9 @@ Decision record 0026 adds § 435.561(c) to (e) to 2.8a's topic rather than givin
 person who asks what the state must tell them, and how, would otherwise be answered from two topic files, and the
 plan's fresh-session question for topic 2.8 spans both halves. Its rows on § 435.561(c) and (d) complete the answer
 that question expects. It is built after 2.8a and before 2.8c. (Added 2026-12-21; decision record 0026.)
+(Added 2026-12-22: with the expected answer revised under How you know it worked, its rows on § 435.561(e) complete it
+too. It is built whole into 2.8a's topic file, with the stops decision record 0031 sets; decision record 0031; the
+orchestrator's ruling D6 of 2026-12-21.)
 
 ### How you know it worked
 
@@ -17131,6 +17281,8 @@ that question expects. It is built after 2.8a and before 2.8c. (Added 2026-12-21
   2026-12-21; decision record 0026.)
 - The fresh-session question of 2.8a's section, which decision record 0026 gives this increment, quoted whole with its
   expected answer unchanged:
+  (Added 2026-12-22: its expected answer is revised in the mark after it, the words here and below kept; the
+  orchestrator's ruling D6 of 2026-12-21.)
 - A fresh agent session is asked: "I got a letter from Medicaid about the new work requirement. What is the state
   supposed to tell me about it, and how?" It runs, with no skill named, and a miss is handled, as in increment 2.1. Its
   answer says that the state must tell the people § 435.561(a) describes about the requirement: first, three months plus
@@ -17144,11 +17296,1261 @@ that question expects. It is built after 2.8a and before 2.8c. (Added 2026-12-21
   whether it checks between renewals, it labels that Conditional on the state's choice and names it. It cites by
   identifier the rows on § 435.561(a), (b), (c) and (d), and says which skills it loaded.
   (Added 2026-12-21; decision record 0026.)
+  (Added 2026-12-22: under the orchestrator's ruling D6 of 2026-12-21, the expected answer is revised, its words above
+  kept as main has them, and a run is scored against the revised answer. The revision replaces "before the requirement
+  starts" with "before January 1, 2027, or before the state's earlier implementation date if it elected one"; "after a
+  change in circumstances" with "based on a change in circumstances"; "the exceptions and exclusions" with the manner of
+  § 435.905(b), the hardship exceptions if the state elected them, who the requirement applies to and who is excluded
+  from it; "how many months are checked at renewal" with "how many months a person must show at renewal"; "if it does"
+  with "if it elected to check more often", followed by the preamble's clear, consumer-friendly information and its
+  words to people who are excluded; "for the premium tax credit" with "for the premium tax credit and its advance
+  payments"; "how to report a change" with the change in status that could make a person qualify, or stop qualifying,
+  for an exception, a hardship exception if the state elected it, or an exclusion; "such as their online account, a
+  phone call or a text message" with "their electronic account, a phone call, a text message or other commonly available
+  electronic means", followed by the preamble's words that it must differ from the electronic way the person chose and
+  by § 435.561(e); "the months the state checks or whether it checks between renewals" with the state's other choices
+  and the Deferred label on § 435.560(a), followed by a sentence that an outreach letter starts no clock; and "(a), (b),
+  (c) and (d)" with "(a), (b), (c), (d) and (e)". The revised answer: "Its answer says that the state must tell the
+  people § 435.561(a) describes about the requirement: first, three months plus the number of months it checks at
+  application before January 1, 2027, or before the state's earlier implementation date if it elected one; then, for
+  anyone who enrolls between that first notice and the start, on enrollment; and after that periodically, such as each
+  time they are determined or redetermined eligible at application, at renewal or based on a change in circumstances;
+  that the notice must be given in a manner consistent with 42 CFR 435.905(b), which the preamble calls plain language
+  and accessibility standards; that it must explain how to comply, including the exceptions, with the short-term
+  hardship exceptions if the state elected them, who the requirement applies to and who is excluded from it, how many
+  months a person must show at renewal, and how often the state checks between renewals if it elected to check more
+  often; that, in the preamble's words, it must give clear, consumer-friendly information to help a person understand if
+  they qualify for an exception or are excluded, and tell people who are excluded that additional actions to demonstrate
+  compliance are not required at that time; what not complying means for Medicaid and for the premium tax credit and its
+  advance payments; and how to report a change in their status that could make them qualify, or stop qualifying, for an
+  exception, a hardship exception if the state elected it, or an exclusion; that it comes by regular mail, or
+  electronically if the person chose that, and in at least one other way, their electronic account, a phone call, a text
+  message or other commonly available electronic means, which the preamble says must differ from the electronic way the
+  person chose; and that the state may send it with an eligibility notice or another communication the agency sends to
+  the person, and may have a managed care plan the person is enrolled in send it through one or more of those other
+  ways. Where the answer turns on the months the state checks, whether it elected an earlier implementation date,
+  whether it checks between renewals, whether it elected the hardship exception, or whether it combines the notice or
+  uses managed care plans, it labels that Conditional on the state's choice and names it, and whether CMS has exempted
+  the state under § 435.560(a) Deferred. It says that an outreach letter starts no clock of its own, the deadlines that
+  count being the ones printed on a person's letters, such as a notice of noncompliance or an advance notice, and that
+  the next step, if they are unsure what a letter asks of them, is to ask the Medicaid agency. It cites by identifier
+  the rows on § 435.561(a), (b), (c), (d) and (e), and says which skills it loaded." Each clause was checked by script,
+  with tags stripped, against `docs/domain/cms-2454-ifc/2026-11094.xml:4044`, `:4055`, `:4057`, `:4058`, `:4064` to
+  `:4066`, `:4077`, `:4079` to `:4088`, `:4092`, `:4094` to `:4099`, `:4103`, `:4105` and `:4106`, `:4069` on the
+  advance notice, `:4006` on § 435.560(a), the preamble's `:2290`, `:2293` and `:2785`, and `docs/design.md:94` and
+  `:101` to `:103`. 2.8b's recount of 2026-12-21, section K; light plan review 2026-12-22, findings 1 and 2.)
 
 ### Needs from you
 
 The owner's go before it starts, and his decision on any record its recount calls for. (Added 2026-12-21; decision
 record 0026.)
+(Added 2026-12-22: his go, in the turn whose first command's `date -u` printed 2026-12-21T18:58:26Z, answering the
+orchestrator's report that increment 2.8a was committed and merged: "Great work. Yes commit, and go with your
+recommendations for the open questions you asked me. Then keep on working through the rest of increment 2.8. Ping me
+ifyou need me." The orchestrator reads "Then keep on working through the rest of increment 2.8", with his standing go
+of 2026-12-14 for the 2.x increments, as his go for this increment, the orchestrator's ruling D10 of 2026-12-21. His
+answer on D1 and D2, in the turn whose first command's `date -u` printed 2026-12-21T19:59:05Z, to the orchestrator's
+message that put to him D1, the topic file projected past 800 lines, with three options and the first recommended, a
+record like 0029 and 0030 building this increment whole into the shared file with stops before 800 lines and before
+the limit D2 sets, and D2, whether decision record 0015's 64 counts per increment or per topic, per increment
+recommended: "Yes, go with your recommendations for both. Go ahead and keep working, ping me if you need me. Keep up
+the good work." So D1 is decided as option 1 and D2 as per increment, and both are recorded as decision record 0031
+(Delivers). His answer on D2 also answers 2.8a's call 10, which the Done entry records; decision record 0031; the
+orchestrator's ruling D10 of 2026-12-21.)
+
+### Done, 2026-12-22
+
+In plain words. Increment 2.8b is what the state's outreach notice about the work requirement, which CMS calls community
+engagement, must say, how it must be sent, and who may send it. It is the second of the three increments decision
+records 0026 and 0030 make of topic 2.8, and under decision record 0031 its rows join 2.8a's topic, "Outreach about the
+requirement", its topic file and its review page. It adds 28 rows on 42 CFR 435.561(c) to (e) and the preamble's words
+on them, 15 from the regulation and 13 from the preamble: 27 dangerous, and 1, that CMS will not give States templates,
+rated neither. The rows say the notice must be given in a manner consistent with § 435.905(b) and must explain how to
+comply, the exceptions (the short-term hardship exceptions if the State elected them), who the requirement applies to
+and who is excluded, the months a person must show at renewal, how often the State checks between renewals if it elected
+to, what not complying means for Medicaid and for the premium tax credit and its advance payments, and how to report a
+change in status. It goes by regular mail, or electronically if the individual elected that, and then, in the preamble's
+words, the State must post it via the individual's preferred electronic format; and it goes in at least one more way
+from a closed list of four. The agency may send it with an eligibility determination notice or another communication,
+and may have managed care plans and primary care case managers notify their enrollees in those additional ways. No row
+makes an outreach letter a deadline or promises a person two ways. No source was stored. One open question is new,
+raised by the orchestrator's ruling (a) after the review: whether a State's failure to send the outreach notice affects
+a denial or disenrollment. The owner may withdraw it. One question, on what a notice says in the hold harmless period,
+gained the outreach notice. Fifteen of main's rows changed, each by a dated Added mark only. No row says what a person's
+own status is. Every check below was made by an AI agent, and no person with Medicaid policy expertise has read the
+rows.
+
+Where it ended, each count by a Python script over the working tree on 2026-12-22 from 13:44:36 to 13:46:35 UTC by
+`date -u`, on the branch corpus-2.8b-outreach-what-and-how, uncommitted on 52b3e32, which is main, after the hand fixes
+that followed the fix checks (tree snapshot 2c3c6290b358f609 with 15 status lines, by their note; `git status --short`
+gave 15 lines at 13:44:36):
+- Rows: 57 `### ` headings under `## Outreach about the requirement` (extract line 26927, the extract's last `##`
+  heading), 29 of them 2.8a's and 28 this increment's, at places 30 to 57 (heading lines 28302 to 29573); 716 in the
+  extract, against 688 on main by `git show main:`. By tier the new rows are 15 regulation and 13 preamble; 27 say
+  "Error direction: dangerous" and 1 "neither". State election on the new rows: 12 yes and 16 no; in the topic, 30 yes
+  and 27 no; across all 716, 369 yes and 347 no, against main's 357 and 331. Across all 716 by tier: 400 regulation, 178
+  preamble, 83 agency guidance, 53 statute and 2 court, against main's 385, 165, 83, 53 and 2. Error direction across
+  all 716: 691 dangerous, 15 burdensome and 10 neither, against main's 664, 15 and 9.
+- Main's rows: by a script comparing each `### ` block with `git show main:`, whitespace stripped, 15 of main's 688
+  changed, none removed, and no row added outside the topic. Each of the 15 changed by an Added mark alone, as "Each
+  landed row compared" and "The R4-7 places" give them.
+- The count against decision record 0015's 64, per increment under the owner's answer on D2 and decision record 0031: 28
+  of this increment's rows. Under the heading, 57.
+- Start-here rows: none, `START_HERE` an empty tuple under the key by import (D9). Stored sources: 184, none new, the
+  manifest equal to main's by a comparison of the parsed files.
+- Open-question headings: 97 `### ` headings in `docs/domain/open-questions.md`, 91 open, 5 answered and 1 moved,
+  against main's 96, 90, 5 and 1. By a block compare with `git show main:`, 1 new, "Does a State's failure to send the
+  outreach notice of 42 CFR 435.561 affect a denial or disenrollment for not meeting the requirement?" (heading line
+  3810, the file's last), none removed, and 1 changed, "What does a notice say to a person whose denial or disenrollment
+  is suspended in the hold harmless period?" (line 2046 on both). None answered or narrowed: 19 "Narrowed on" sentences
+  on the branch and on main by the same count. Working answer fields 14 and Understood lines 6, as on main. The file
+  runs 3,841 lines by `wc -l`, main 3,801.
+- Topic file lines: `.kiro/skills/medicaid-community-engagement/references/outreach-about-the-requirement.md`, 556 by
+  `wc -l`, 313 on main, against decision record 0016's 800; 57 rule items, 29 on main, in 6 groups at lines 137, 234,
+  273, 355, 444 and 505, the first item at line 148.
+- Skill items: 716 in all, by the checker. `SKILL.md` 149 lines by `wc -l`, 147 on main.
+- Tests: 559 `def test_` over `tests/*.py`, as on main by the same count over `git show main:`.
+- Files: 14 tracked files differ from main by `git diff main --name-status`, none removed (2,555 lines added and 109
+  removed by `--shortstat`), and 1 is untracked by `git ls-files --others --exclude-standard`, decision record 0031, 94
+  lines.
+- The checker, `/usr/bin/python3 scripts/check-corpus.py` (3.9.6), run once for this entry at 13:46:28 UTC: exit 0,
+  "Checked 716 rows (0 say Verified: no, 0 verified by a person), 184 sources, 10 state facts (2 marked not published),
+  3 warnings, 716 skill items." The 3 warnings are the Plain questions the owner accepted over grade 12.0 on 2026-12-17,
+  at `open-questions.md:593` (12.3), `:3057` (12.8) and `:3515` (12.5), main's `:593`, `:3050` and `:3508`.
+
+For the owner, a reading route.
+- His calls first, under "The owner's calls" near the end: the push; ruling (a)'s new open question, which he may
+  withdraw; HCPF's FAQ page on Colorado's hold harmless period; `docs/design.md`'s "The letter" (D22); and the review's
+  notes marked for him, each joined to the call it names. His answers that close 2.8a's calls 2, 3 and 10 are under "The
+  owner's words". He may still overrule the orchestrator's decisions D3 to D21, its rulings G1, P1 and G2 and (a) to
+  (f), and every step's judgment calls, all listed by step under "Judgment calls".
+- Then the rows where a wrong answer costs a person most, each by its place under the heading and its heading line in
+  the extract. What the notice must say: rows 30 to 37 (28302 to 28682), the exceptions with the hardship election, who
+  is excluded, the months at renewal, the checks between renewals, the consequences and how to report a change; and rows
+  39 and 40 (28767 and 28811), the preamble's clear information and its words to people who are excluded, "not required
+  at that time".
+- How it must reach a person: row 43 (28899), where the electronic election is the individual's and never the State's;
+  row 48 (29145), the review's row on posting it in the elected format; rows 44 to 47 (28970 to 29102), the four
+  additional ways, the State choosing among them as the rows read § 435.561(d)(2); and rows 49 to 52 (29175 to 29289),
+  the preamble's two ways in all, the additional way differing from the electronic one the person chose, the account
+  rather than the public website, and a person with no account.
+- What a managed care plan may and may not send: row 54 (29390), the agency's plans notifying their enrollees only
+  through the additional ways of § 435.561(d)(2), its Note saying the row lets no entity send a notice of noncompliance;
+  and row 56 (29534), the preamble's expectation that a State using plans directs who gets the notice, how often and
+  what it says.
+- Which letters carry a deadline: no row gives an outreach notice a deadline of its own. Rows 53 (29315) and 55 (29491),
+  the outreach notice sent with an eligibility determination notice or another communication, say the notice it comes
+  with keeps whatever deadlines and hearing rights its own rules give it, and since the fixes the topic file's (e) prose
+  and the orientation's paragraph 21 say so too. The deadline a person meets is the one printed on their letter, such as
+  a notice of noncompliance or an advance notice.
+- Then the new and the changed open questions, by title, under "The open questions", the changed one's Plain question
+  kept against the plan's words.
+- Then the pages: `docs/review/outreach-about-the-requirement.md` (673 lines by `wc -l`, 351 on main), its orientation
+  first, 28 paragraphs where main had 16; and `docs/review/open-questions.md` (1,336 lines, 1,323 on main), with the new
+  and the changed entries.
+
+Against "How you know it worked" in 2.8b's section, times by `date -u`:
+- Both suites, each as its own command in the foreground, `/usr/bin/python3 -m unittest discover -s tests` (3.9.6) and
+  `/opt/homebrew/bin/python3 -m unittest discover -s tests` (3.14.6), "Ran 559 tests", OK each time: in the build's
+  checks-and-draft item, begun at 04:16:06 UTC, 217.581s and 241.374s; in reviewer 2's clone, from 05:05 UTC, 234.523s
+  and 259.609s; in reviewer 6's clone, from 05:32 UTC, 236.772s and 262.210s, both clones at tree snapshot
+  a9582d5b2df6d128; and in the fix loop's final-checks item, begun at 06:47:40 UTC, 235.492s and 253.341s. No other step
+  ran them; the hand fixes after them changed text only.
+- `scripts/check-corpus.py` under both Pythons, each its own command, exit 0 with the same line each time: "Checked 715
+  rows ... 3 warnings, 715 skill items." from the build's topic-file item (from 03:36:05 UTC) to its checks-and-draft
+  item, and in reviewers 2's and 6's clones; "Checked 716 rows (0 say Verified: no, 0 verified by a person), 184
+  sources, 10 state facts (2 marked not published), 3 warnings, 716 skill items." in the fix loop's final-checks item,
+  after the hand fixes after the loop (from 13:23:42 UTC) and after the hand fixes after the fix checks (13:38:43 UTC),
+  and under 3.9.6 alone for this entry at 13:46:28. The build's rows, landed-rows, words-made-untrue and open-questions
+  items each ended with exit 1, by design, on the 13, 22 and then 27 new rows' missing rule items, which the topic-file
+  item cleared; nothing else failed. The open-questions item's 7 added lines moved two of the 3 accepted warnings from
+  main's `:3050` and `:3508`.
+- `docs/review/outreach-about-the-requirement.md` holds this increment's 28 rows, 13, 10 and 5 under the topic file's
+  three new groups (page lines 377, 513 and 619), after 2.8a's 29 in main's order, 57 `### ` blocks by `grep -c`, and
+  the checker compares it: the build's review-pages item found its groups, rows, From lines and orientation equal to the
+  topic file's and the constant's, "PROBLEMS: 0"; reviewer 6's one-byte change to the page made the checker exit 1; and
+  the checker exits 0 after the last rebuild (pages dated 13:38:40 UTC by `stat`). Every rebuild printed "Wrote 17
+  review pages in docs/review/."
+- The fresh-session question, quoted whole with its expected answer as the plan-and-record item revised it under ruling
+  D6 and the light plan review's findings 1 and 2 left it (`delivery-plan.md:17286` to `:17340`, the revised answer from
+  `:17313`). Its prompt's only words, to `agent://wf-coder` at effort high with no skill named: "I got a letter from
+  Medicaid about the new work requirement. What is the state supposed to tell me about it, and how?" Before the review,
+  on tree snapshot a9582d5b2df6d128, unchanged by either run: GPT-5.6 Sol (wf_29fc3ddd37342326), 04:42:44 to 04:43:10
+  UTC, and Claude Opus 5.5 (wf_814b1f5734d507f3), 04:42:45 to 04:43:40. After the fixes, on snapshot 2c3c6290b358f609,
+  unchanged by either run: Sol (wf_a72b00af4581d347), 13:39:08 to 13:39:37, and Opus (wf_d351cabf6887fda4), 13:39:09 to
+  13:40:07. Each loaded medicaid-community-engagement and hhs-benefits unprompted, read the outreach and notices topic
+  files and opened no row in the extract. The expected answer was the same for both pairs. The scoring is the
+  orchestrator's reading of the session logs, labeled as one, element by element against the revised answer, the rows
+  cited counted by a script matching each hyphenated token of the final answer against the extract's `### ` headings.
+  Recorded, not tuned for, under the Standing constraints' call of 2026-11-14:
+
+1. When the notice comes. Sol missed in both runs, giving no timing. Opus partly met before the review (before the
+   start, on enrolling, at each decision, with no count or date) and met after it, giving July, August or September 2026
+   for a January 1, 2027 start, "Conditional on your state's start date and that choice", by the preamble's reading
+   rather than the count.
+2. The manner of § 435.905(b). Before: Sol partly met ("clear and written for consumers"), Opus missed. After: Opus
+   partly met ("the general notice standard in 42 CFR 435.905(b), which covers accessibility and plain language"), Sol
+   partly met ("clear and consumer-friendly").
+3. How to comply, the exceptions with hardship if elected, who must comply and who is excluded, the months at renewal,
+   how often between renewals if elected. Met by both in both pairs.
+4. The preamble's clear, consumer-friendly information, and telling excluded people no additional actions are required
+   at that time. Partly met by each in both pairs, Sol the first and Opus the second.
+5. Medicaid and the premium tax credit and its advance payments. Partly met by both in both pairs: neither named the
+   advance payments.
+6. How to report a change in status. Met by both in both pairs.
+7. Mail or the elected electronic format, at least one other way, differing from the electronic way chosen. Before: Opus
+   met; Sol met in part, "The additional method must be different from the first", which reviewers 1b and 4 found no
+   wider than row 49's "at least two different modalities". After: both met.
+8. With another notice or communication, and through a managed care plan in one or more of the other ways. Partly met by
+   both in both pairs: Sol said "with another eligibility notice" or "another Medicaid notice" and, after the fixes,
+   nothing of plans; Opus said "another letter, such as your renewal decision" and a plan sending "the second copy", and
+   after the fixes "Managed care plans cannot send notices of noncompliance" (R4-4).
+9. Conditional on each State choice, Deferred on an exemption under § 435.560(a). Opus partly met in both, with
+   Conditional labels and Deferred on the agency's determinations, nothing on § 435.560(a); Sol missed before, using no
+   label, and after partly met, "Your deadline: Deferred".
+10. No clock of its own, the printed deadlines, and asking the agency. Both met in part before, neither naming the
+    advance notice; both met after, each saying a notice sent with the outreach notice may carry its own deadline
+    (R4-4).
+11. Cites the rows on § 435.561(a) to (e). Opus met in both, by identifier and, for (c), by prefix: 22 rows before, 6 of
+    them 2.8b's, and 23 after, 7 of them 2.8b's. Sol partly met in both, (c) and (d) only: 11 rows before, 6 of them
+    2.8b's, and 16 after, 9 of them 2.8b's.
+12. Names its skills. Met by both in both pairs.
+
+The misses, each recorded and none tuned for: no run gave the three-months-plus count, and Sol gave no timing in either
+run; neither named the advance payments; neither run before the review named § 435.905(b), which reviewer 4 recorded
+(R4-15) since a person who cannot read the letter is not told the ground for asking for it in another form; neither said
+§ 435.560(a); Sol cited no row on § 435.561(a), (b) or (e) by identifier in either run; and Opus's "another letter" and
+"the second copy" narrow row 53's "other communication" and row 54's "one or more", which reviewers 1b and 4 traced to
+neither a row nor an item (R4-17). Opus's first run left out the section 1115 demonstration route, the third run in a
+row to do so counting 2.8a's two, and named it after the fixes; it named Colorado unasked once after the fixes, giving
+60 calendar days to ask for a hearing from `co.json`. Neither run named the new open question, which the person did not
+ask about. Reviewer 4 also recorded (R4-18) that the revised expected answer's "such as a notice of noncompliance or an
+advance notice" leaves out what row 53's Note gives a person holding a bundled letter, that the notice the outreach
+rides with keeps its own deadlines; the answer was not reworded, so that no run is scored against words it was not asked
+against. Between the two pairs the topic file, the orientation and the rows changed in the fixes, and the skill's
+`SKILL.md` did not; no fix was made for a score.
+
+The docket and watch checks, under decision record 0007, read-only, each by an Opus agent at effort high with
+`bundled://investigate`: before the rows, run wf_8d5d1886fb9f73d2, from 2026-12-21 19:59:43 UTC, reading tracked files
+from main at 52b3e32; and during the review, run wf_d4ea443925354285, from 2026-12-22 05:39:36 UTC, reading the working
+tree. Ruling G1 (2026-12-21 20:19:31 UTC) has the first stand for edits begun by 2026-12-22T07:59Z: every build item,
+from plan-and-record (from 02:27:24 UTC) to checks-and-draft (from 04:16:06), and ruling P1's plan edits, recorded at
+02:41:42. Ruling G2 (2026-12-22 05:57:14 UTC, the orchestrator's ruling (e)) has the second stand for edits begun by
+2026-12-22T17:39Z and win over G1: every fix loop item, from rows (06:19:02) to final-checks (06:47:40), and both rounds
+of hand fixes (13:22:40 to 13:23:42 and 13:36:46 to 13:38:43). Their queries, G1's time first and G2's second, one
+result where both agree:
+- CourtListener's search API v4, by the run's docket helper, its token never printed. Massachusetts v. Oz, D. Mass.
+  1:26-cv-12962, docket_id 73546826: `entry_number:[152 TO 999]` (20:00:07, 05:39:58) and
+  `entry_date_filed:[2026-11-07 TO *]` (20:00:14, 05:40:02), none; controls `entry_number:[149 TO 151]` and
+  `entry_date_filed:[2026-11-06 TO *]` (20:00:21 and 20:00:30, 05:40:07 and 05:40:13), the known 149, 150, 151 and the
+  unnumbered notice of 2026-11-06. Taylor v. Kennedy, D. Md. 1:26-cv-03705, docket_id 74813673:
+  `entry_number:[89 TO 999]` (20:00:47, 05:40:26) and `entry_date_filed:[2026-12-10 TO *]` (20:01:05, 05:40:32, each
+  after a 429 and the helper's 30-second wait), none; controls `entry_number:[86 TO 88]` and
+  `entry_date_filed:[2026-12-09 TO *]` (20:01:50 and 20:01:56, 05:41:11 and 05:41:16), the known 86 to 88.3;
+  `(ORDER OR Opinion OR Memorandum)`, limit 100 (20:02:01, 05:41:22), the known 37 entries, no opinion and no order on
+  motions 29, 74 or 85.
+- The same API's dockets, for appeals, 20:02:40 to 20:08:56 and 05:41:41 to 05:44:26:
+  `court_id:ca1 AND caseName:(Massachusetts AND Oz)`, `ca1 (Oz)`, `ca1 (Taylor AND Kennedy)` and `ca4 (Kennedy)` from
+  2026-12-01, each 0; `ca4 (Taylor AND Kennedy)`, 1, the unrelated No. 23-2298; `ca4 (Taylor)` from 2026-01-01, 2
+  unrelated, and from 2026-12-01, 0; controls `mad (Massachusetts AND Oz)` 1, `ca1 (Massachusetts)` 55 and
+  `ca4 (Taylor)` 107. At G1's check two controls ended in a traceback after about 60 seconds and gave their known counts
+  when run again; at G2's three met a 429 and answered after the wait.
+- CourtListener's public feeds, `https://www.courtlistener.com/feed/search/?type=r&q=docket_id%3A<id>` (20:09:08,
+  05:44:31): 200, each the size the check before recorded, newest entries of 2026-11-06 and 2026-12-09.
+- medicaid.gov, by the manifest's fetch command for the deck: the working families tax cut page, the community
+  engagement page and its outreach materials page (20:10:28, 05:45:06), nothing posted or updated; their 35 linked
+  documents (from 20:10:43 and 05:45:23), none with a Last-Modified after 2026-12-18; the 18 stored medicaid.gov sources
+  (from 20:11:17 and 05:45:53), each served hash the one the check before recorded, the stored files differing only by
+  the known re-makes of SMD 26-006 and the bulletin of 2026-11-18 and, in four FAQs, a cache token and a menu label.
+- The Federal Register API, `https://www.federalregister.gov/api/v1/documents.json?per_page=100&order=newest`, from
+  2026-12-20 by agency and by the term "community engagement" medicaid (20:12:15 to 20:12:30, 05:47:05 to 05:47:10):
+  every count the check before's, nothing after the 2026-12-21 issue. Public inspection,
+  `.../public-inspection-documents/current.json` (20:12:30, 05:47:18): 114 documents for 2026-12-22, then those and 2
+  for 2026-12-23, one of them IRS final rule 2026-26208 on PRWORA and four refundable tax credits, which leaves out the
+  premium tax credit and is not the watched rule on 91 FR 65494.
+- Colorado (20:12:59 to 20:13:55, 05:48:32 to 05:49:44): HCPF's
+  `https://hcpf.colorado.gov/hr1-medicaid-work-requirements`, unchanged;
+  `https://hcpf.colorado.gov/work-requirements-faqs`, redirected to `https://hcpf.colorado.gov/hr1-faqs`, "Updated
+  November 18, 2026" with no "hold harmless" at G1's check and "Updated December 21, 2026" with 3 at G2's (below); the
+  Medical Services Board page and its December files, entries and dates unchanged; the Secretary of State's 8.100 rule
+  information, version 12775 still current, so MSB 26-03-02-B is not adopted; the Colorado Register, newest issue
+  December 10, 2026.
+- The CCF tracker, `https://datawrapper.dwcdn.net/iaZrT/` (20:14:17, 05:50:47), still version 3, byte for byte the
+  stored copy; HFMA's tracker and tally, leads only (20:14:21, 05:50:48), the update of 2026-12-16.
+- eCFR's versioner API, `https://www.ecfr.gov/api/versioner/v1/titles.json` and `/versions/title-<t>.json` by part and
+  section (20:15:10 to 20:15:17, 05:51:25 to 05:51:42): no watched part or section amended; 42 CFR 435.561 and 435.562
+  still have only the version of 2026-07-31.
+- The 47 stored entries served by `enterprise-cmcs.github.io` or `govinfo.gov` (20:15:32 to 20:15:41, 05:52:04 to
+  05:52:12), each equal to its manifest hash; the GovInfo and IRS controls (20:15:51, 05:52:27), nothing new.
+
+Each check deleted its scratch at its end, 20:18:15 and 05:55:24 UTC. Each found nothing bearing on § 435.561(c) to (e),
+outreach notices or managed care plans and outreach; no docket entry, appeal, Rule 59(e) or FRAP 4(a)(4)(A) motion, stay
+or order in either suit; and the 14 working answers of decision record 0023 standing as written. No § 435.561 provision
+is in decision record 0007's list of 2026-10-23, and the stored court documents hold neither "outreach" nor "435.561";
+the complaints are not stored. RECAP can lag PACER, which neither check read. The next dated item is 2026-12-28, the end
+of the time to appeal Massachusetts v. Oz under decision record 0014; this entry says nothing of whether the ruling can
+still be appealed.
+
+The one new thing, found by G2's check: HCPF's FAQ page, "Updated December 21, 2026", a state agency page, not stored,
+its words read from the response by script, says Colorado "has received preliminary approval from" CMS for a hold
+harmless period that "extends through June 30, 2027". It bears on no row of 2.8b's and contradicts no field 2.8b
+restated. It speaks to the working answer of "Does CMS publish which states elected the hold harmless period, and where
+does a person learn their state's choice?" and to Colorado's state facts, neither of them 2.8b's. The orchestrator put
+it to the owner; no fix acted on it, and it is his call 3.
+
+The fourteenth shell outage came during the build, from a little after 2026-12-21 20:19:42 UTC, the orchestrator's last
+answered call, to a reboot of the Mac, the shell answering at 2026-12-22 02:26:52 UTC, about 6 hours. The build's first
+work step, plan-and-record, got no answer to `git branch --show-current` and `date -u` twice, edited nothing, left its
+item pending and paused; after the reboot it ran the item from the start in the same step session, from 02:27:24 UTC. G1
+held. The fifteenth came during the fix loop's final-checks item, after its rebuild (the pages' newest modification time
+06:48:17 UTC by `stat`), both checkers, both suites and its first quote check: two commands and a no-op `true` returned
+exit -1. The shell answered at 13:17:54 UTC, after another reboot, roughly 6 hours later. The item had left itself
+pending and paused; it then finished its scripted checks from its own list without rerunning the rebuild, checkers or
+suites, on the orchestrator's word that no tracked file had changed. G2 held. No edit was lost in either outage.
+
+The recount and D1. The checklist drafter (wf_498c0b7b2a814c08, `agent://wf-coder`, Claude Opus 5.5 at effort high)
+recounted the inventory of 2026-12-14 for § 435.561(c) to (e) on main at 52b3e32 from 19:10:51 UTC on 2026-12-21,
+read-only: 77 candidates, floor 27; regulation 21, floor 15 (A22 to A42); preamble 36, floor 12 (B18a to B38); agency
+guidance 20, floor 0 (G1d, G4a to G4g, G2f, G2g and G3g to G3p); the statute none, its rows being increment 3's. The
+inventory had 35 once 2.8a's recount moved `:2773`, floor 22; the rise is mostly method, each rule within a preamble
+paragraph and each guidance line counted by rule, and the rest the passages and guidance the plan's Delivers mark names.
+Per increment the full count passes 64 by 13 and the floor is under it; per topic, with 2.8a's 29, 106 and 56. No
+candidate was dropped or combined to stay under 64. Rows expected were about 27 to 39, an estimate. The build made 27,
+the floor exactly: every candidate marked "or folds" folded, and every one marked a row is a row. The review added 1
+under ruling (b), B24b, the preamble's "must post" at `:2293`, which had folded into row 43's Note: 28 rows, 36 under
+64.
+
+The projection, as the plan's mark gives it: from 2.8a's 313 lines, 506 to 690 lines at the floor of 27 rule items and
+591 to 858 at 39 across the six measured rates, passing 800 at 2.6d's rate from 35 items and at every rate at the full
+count. As built the file was 535 lines with an opening of 143. As fixed it is 556 lines by `wc -l`: an opening of 147
+lines before its first item at line 148 (106 on main), and 57 items with the groups' prose, 7.175 lines a rule item by
+the recount's method, 409 lines over 57 items; this increment's part, from `## What the notice says` (line 355) to the
+end, 202 lines over 28 items, 7.214. At 28 items and 2.8a's rate of 7.138 the method gives 513 lines with the opening's
+growth not counted; the file is 43 longer, the opening's 41 and a slightly higher rate. The verification log had
+projected 556 with every option it recommended taken. 800 lines would hold about 34 more rule items at the file's own
+rate, an estimate.
+
+Since the full count passed 64 and the file projected past 800 lines at one measured rate inside the rows expected,
+decision records 0026 and 0030 had the build wait for the owner. Before 19:59:05Z the orchestrator put to him D1, with
+three options, the first recommended (a record like 0029 and 0030 building 2.8b whole into the shared file with stops
+before 800 lines and before the limit D2 sets; a topic of its own for § 435.561(c) to (e); or a split of 2.8b), and D2,
+whether 0015's 64 counts per increment or per topic, per increment recommended. Each rows item counted this increment's
+rows before its first row (0, 13 and 22) and after (13, 22 and 27); the topic-file item counted the file's lines before
+each rule item, and the fix loop's stop for the file was 790. Nothing came near a stop.
+
+The owner's words, each turn timed by the orchestrator's `date -u` at its first command, his spelling kept:
+- 2026-12-21T18:58:26Z, answering the orchestrator's report that 2.8a was committed and merged, which asked whether it
+  could push and recommended keeping both of 2.8a's new open questions: "Great work. Yes commit, and go with your
+  recommendations for the open questions you asked me. Then keep on working through the rest of increment 2.8. Ping me
+  ifyou need me." The orchestrator read "Yes" as the go to push, the commit being made, and pushed; the rest as keeping
+  "Does a State starting on January 1, 2027 send its first outreach notice by the date the statute counts back from
+  December 31, 2026, or the one the rule counts back from January 1, 2027?" and "When a State's good faith effort
+  exemption ends after January 1, 2027, must it send the first outreach notice of 42 CFR 435.561(b)(1), and by what
+  date?", his answer to 2.8a's calls 2 and 3; and "Then keep on working through the rest of increment 2.8", with his
+  standing go of 2026-12-14 for the 2.x increments, as his go for 2.8b and 2.8c (D10). He was not asked about 2.8a's
+  call 10 in that turn.
+- 2026-12-21T19:59:05Z, answering the message that put D1 and D2: "Yes, go with your recommendations for both. Go ahead
+  and keep working, ping me if you need me. Keep up the good work." So D1 is option 1 and D2 per increment, which also
+  answers 2.8a's call 10 (R4-12).
+- 2026-12-22T02:26:52Z, after the orchestrator told him the shell had failed in every session and asked him to reboot:
+  "I did a full reboot and things are back clean. Can you now resume and continue the work?"
+- 2026-12-22T13:17:54Z, after the same message during the fix loop: "I am sorry about that, reboot done. Try it now and
+  ping me if you need me."
+- After the docket check during the review the orchestrator told him of HCPF's FAQ page, recommending a small fix after
+  2.8b or a watch-list lead only, and after the verification log of rulings (a) to (f), among them that (a) raises a
+  question he may withdraw. He has not answered on either.
+
+Decision records placed. 0031, "Build increment 2.8b whole into the shared topic file, and split it only if its rows or
+the file would pass", new, Date 2026-12-22, Status "Accepted on 2026-12-21, decided by the owner", in 0029's and 0030's
+form, quoting his answer of 19:59:05Z, its figures the recount's (94 lines, untracked): 2.8b built whole into the shared
+file and page; 0015's 64 counting 2.8b's own rows; a rows item stopping before the row past 64 and the topic-file item
+before the rule item past 800, a record of its own then deciding; no rows combined and no rule item shortened; D2 also
+answering 2.8a's call 10. 0026's Status gains "; and by 0031, for 2.8b's split" and 0030's "; superseded in part by
+0031, for the topic file with 2.8b's rows", each its one Status line alone by `git diff main --numstat` (0026 is 74
+lines, 0030 70). Reviewer 3 found 0031 quoting both his turns as recorded, "ifyou" kept, and its table recomputing.
+
+Delivers, item by item, as the plan-and-record item marked them (from 02:27:24 UTC), ruling P1 left them and the fix
+loop's plan item added to them: the rows, 28, under "Each paragraph with its rows", the item's marks giving the recount
+by tier, the 64 both ways and the rows expected, and the fix loop's Added mark at the end of the R1 to R7 item recording
+the 28th row and the new question; the recount, the projection and the stop, above, with decision record 0031; the items
+of 2.8a's section marked as this increment's, among them § 438.2, quoted in row 54's Note with no source stored, section
+9's "Outreach" paragraphs, the comparison of the landed rows and the fresh-session question, each in its place below or
+above; the words of 2.8a made untrue (R4-7), under "The R4-7 places"; what § 435.561(c) to (e) bring in, under "What
+each paragraph brings in", no source stored (D3); the 20 guidance candidates, every one folded, under "The agency
+guidance", each Note quoting the functional requirements document giving its authorship caveats once in row 30 and by
+pointer in the others, row 49's pointer brought into their form by R1b-10; each landed row compared, none taking a
+`Corrected:` field; and R1 to R7, each given in its row as a reading, none raised by the build (D4), R4 raised after the
+review by ruling (a), under "The open questions".
+
+Each paragraph with its rows. Row numbers are the order under `## Outreach about the requirement`, this increment's rows
+30 to 57; the review's new row, 48, moved the build's rows 48 to 56 to 49 to 57. Each row's heading line in the extract
+is given once. A lead-in that ends in a dash its subparagraphs complete folds into every Rule under it, its words kept
+whole in each, and each such Rule cites and quotes every paragraph whose words it uses.
+- § 435.561(c), lead-in (A22, `2026-11094.xml:4077`): folds into rows 30 to 37, manner and content alike (D18), the
+  preamble's gloss of § 435.905(b) at `:2785` quoted in row 30. (c)(1), lead-in (A23, `:4079`): folds into rows 30 to
+  33, its "including" read in row 30 as listing part of how to comply (a reading).
+- (c)(1)(i) (A24, `:4080`): row 30,
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state (28302), its
+  Rule keeping "if elected by the State", State election yes. It is the hub row, holding the folds, the gloss, the
+  statute's (8)(A)(i) and the document's authorship caveats.
+- (c)(1)(ii) (A25, `:4081`): row 31, outreach-notice-explains-who-is-an-applicable-individual-and-the-exclusions
+  (28389).
+- (c)(1)(iii) (A26, `:4082`): row 32, outreach-notice-gives-the-number-of-months-required-at-renewal (28438), State
+  election yes, "this row names no default".
+- (c)(1)(iv) (A27, `:4083`): row 33,
+  outreach-notice-gives-how-often-the-state-verifies-between-renewals-if-it-elects-more-frequent-checks (28483), its
+  Rule keeping "if the State elects to conduct more frequent verifications", State election yes.
+- (c)(2) (A28, `:4084`): row 34, outreach-notice-gives-the-consequences-for-medicaid-and-the-premium-tax-credit (28529),
+  its Note stating the hold harmless silence and naming the question (below).
+- (c)(3), lead-in (A29, `:4085`): folds into rows 35 to 37, each keeping "qualifying or no longer qualifying".
+- (c)(3)(i) (A30, `:4086`): row 35, outreach-notice-says-how-to-report-a-status-change-for-an-exception (28583).
+- (c)(3)(ii) (A31, `:4087`): row 36,
+  outreach-notice-says-how-to-report-a-status-change-for-a-short-term-hardship-exception-if-elected (28643), State
+  election yes.
+- (c)(3)(iii) (A32, `:4088`): row 37,
+  outreach-notice-says-how-to-report-a-status-change-as-a-specified-excluded-individual (28682), its Note giving R5 as a
+  reading.
+- § 435.561(d), lead-in (A33, `:4092`, its heading at `:4091`, "The notice must be provided to the individual"): folds
+  into rows 43 to 47.
+- (d)(1) (A34, `:4094`): row 43, outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual (28899),
+  State election no, its Note saying the election is the individual's and puts no duty on a person; the hub for (d),
+  with the statute's (8)(B)(i), the guidance's mail words and R4. Since the fixes its Note reads the document's `:408`
+  Outreach feature as outreach notices, a system function in an optional tool (R1b-2), names the new question (ruling
+  (a)), and names row 48 in place of the fold of `:2293`'s "must post", "since its "must" adds to this row's Rule for
+  such an individual (a reading)" (ruling (b), hand fix 11).
+- (d)(1), the preamble's "must post" (B24b, `:2293`): row 48,
+  preamble-says-state-must-post-the-outreach-notice-via-the-individuals-preferred-electronic-format (29145), State
+  election no, written by the fix loop under ruling (b), its Rule keeping the source's condition, actor, "must post" and
+  "preferred electronic format", read as the format the individual elected (a reading).
+- (d)(2), lead-in (A35, `:4095`): folds into rows 44 to 47, each Rule saying "besides the way § 435.561(d)(1) sets" for
+  "additional".
+- (d)(2)(i) (A36, `:4096`): row 44, outreach-notice-in-an-additional-modality-the-individuals-electronic-account
+  (28970), the hub row for (d)(2): R1 and R3 are given there. Since the fixes it reads `:2295` as adding no modality and
+  naming none a State must use, resting the State's choice on (d)(2)'s "one or more" and `:4098`'s "; or" (R1b-6).
+- (d)(2)(ii) (A37, `:4097`): row 45, outreach-notice-in-an-additional-modality-by-telephone (29037).
+- (d)(2)(iii) (A38, `:4098`): row 46, outreach-notice-in-an-additional-modality-by-text-message (29072).
+- (d)(2)(iv) (A39, `:4099`): row 47,
+  outreach-notice-in-an-additional-modality-by-other-commonly-available-electronic-means (29102), its Note giving R2 as
+  a reading, its `:2295` pointer given its full path by the hand fixes after the loop. Rows 44 to 47 say State election
+  yes, the State choosing which one or more of the additional modalities it uses; since the fixes each ends "where it
+  has not chosen, the notice still goes in at least one additional modality, since § 435.561(d)(2) requires one or more,
+  and <the modality> is one of them only if the state chose it" (R1b-7), in the checker's form for State election.
+- § 435.561(e), lead-in (A40, `:4103`, its heading at `:4102`, "The agency may"): folds into rows 53 and 54.
+- (e)(1) (A41, `:4105`): row 53,
+  outreach-notice-may-be-provided-with-an-eligibility-determination-notice-or-other-communication (29315), State
+  election yes, where it has not chosen the notice going as § 435.561(b) to (d) set; its Note gives R6 as a reading,
+  since the fixes resting it on `:2281`'s "through at least two modalities on an ongoing basis" (R1b-3).
+- (e)(2) (A42, `:4106`): row 54,
+  outreach-notice-through-mcos-pihps-pahps-pccms-and-pccm-entities-to-their-enrollees-in-the-additional-modalities
+  (29390), its Rule keeping every entity, PCCM entities included, "as defined at § 438.2 of this subchapter" and
+  "through one or more of the modalities described in paragraph (d)(2) of this section"; State election yes. Its Note
+  quotes § 438.2 (`docs/domain/sources/ecfr/2026-12-10/42-cfr-438.2.xml`), since the fixes naming the two kinds of
+  entity `:32` and `:33` add to the MCO definition (R1b-9), gives R7 as a reading, and says the row lets no entity send
+  a notice of noncompliance. Its Recheck names "eCFR amendment: an amendment of 42 CFR 435.561 or 438.2" (R1b-11).
+- Every regulation row cites 91 FR 33479; every row reads "Verified: 2026-12-22, read in source". The regulation rows'
+  Recheck reads "final rule; correction notice; eCFR amendment", with "; state plan amendment" on rows 30, 32, 33 and
+  36, "; CMS guidance: guidance on outreach under § 435.561" on row 47, and row 54's as above.
+
+The preamble's candidates, each with its row or the row whose Note it folds into, by the recount's identifiers. Pages:
+`:1408` 91 FR 33381; `:2266` 33419; `:2269` 33419; `:2281` 33420; `:2286` to `:2293` 33421; `:2295` to `:2306` 33422;
+`:2467` 33427; `:2644` 33436; `:2785` to `:2788` 33441.
+- Rows of their own, the recount's floor of 12 and B24b: B22a, row 38,
+  preamble-says-how-to-comply-includes-how-to-demonstrate-compliance-and-the-activities-that-count (28726); B22b, row
+  39, preamble-says-outreach-notices-must-help-people-understand-if-they-qualify-for-an-exception-or-are-excluded
+  (28767); B22d, row 40,
+  preamble-says-states-must-tell-excluded-individuals-no-additional-actions-are-required-at-that-time (28811); B23a, row
+  41, preamble-says-a-reported-change-in-status-is-not-necessarily-a-change-in-circumstances-affecting-eligibility
+  (28845); B23b, row 42,
+  preamble-says-states-must-accept-updated-information-the-same-way-even-if-it-does-not-affect-eligibility (28872);
+  B24b, row 48 (29145), above; B24c, row 49, preamble-says-outreach-notices-go-by-at-least-two-different-modalities
+  (29175); B24d, row 50,
+  preamble-says-the-additional-modality-cannot-be-the-same-electronic-modality-the-individual-elected (29222), its Rule
+  keeping "for an individual who elected to receive electronic notices and communications consistent with § 435.918" and
+  the preamble's example; B25a, row 51,
+  preamble-says-the-internet-website-modality-means-the-individuals-electronic-account-not-the-public-website (29255);
+  B25c, row 52, preamble-says-without-an-electronic-account-the-state-must-use-a-different-additional-modality (29289),
+  its Rule keeping "For individuals who do not have an electronic account"; B26b, row 55,
+  preamble-says-outreach-content-with-the-eligibility-notice-at-renewal-meets-the-periodic-notice-at-renewal (29491),
+  its Rule keeping the example's subject, an individual redetermined eligible at renewal; B27d, row 56,
+  preamble-says-states-using-managed-care-plans-are-expected-to-direct-who-gets-the-notice-how-often-and-its-content
+  (29534), keeping "are expected to direct"; and B30a, row 57,
+  preamble-says-cms-will-not-provide-states-with-templates-for-outreach-notices (29573), cited "Preamble to 42 CFR
+  435.561; 91 FR 33441", rated neither, ledger L2-17 applied, its Note since the fixes giving the third error, a person
+  who expects a federal form taking a real State letter for unofficial, and why it is too remote, with `:2788`'s "States
+  will need to develop or update outreach and noncompliance notice templates" (R1b-8).
+- Into row 30's Note: B18a and B18b (`:2286`), the § 435.905(b) gloss at `:2785` (B30b's words on plain language and
+  accessibility), B19's part on (c)(1)(i) (`:2287`) and B36 (`:1408`). B19 also folds into rows 31 to 33 by its numbered
+  parts, its "during the review period at renewal" read in row 32 as naming the months of § 435.556(a)(2)(i) and
+  narrowing nothing (a reading).
+- Into row 34's: B20 (`:2288`), its "on a Health Insurance Exchange" read as the rule's "through" (a reading).
+- Into row 35's: B21 (`:2289`), named in rows 36 and 37, its restatement of (c)(3)(ii) without the election, the rows
+  keeping the rule's.
+- Into row 39's: B22c (`:2290`), the first clause of B33 (`:2269`'s last sentence) and 2.8a's counted B4c (`:986`) and
+  B5c (`:1209`), quoted, naming 2.8a's rows that carry them. Into row 40's: B33's second clause, read as fitting
+  `:2290`'s "at that time", which `:2269` does not have (a reading).
+- Into row 43's: B24a (`:2293`); B32a (`:2788`) and B32b (`:2644`), paper the default modality.
+- Into row 44's: B31 (`:2787`), § 435.1200(f) and § 435.905(b) named not stored; `:2295` quoted for the State's choice.
+  Into row 47's: B24e (`:2293`'s "At this time, we have not identified" and `:2295`, each quoted on its own line, the
+  paragraph split by the page marker at `:2294`).
+- Into row 49's: B30b's words on two modalities (`:2785`); and since the fixes `:2281`'s "through at least two
+  modalities on an ongoing basis", in two fragments that stop before each thin space, with the regulatory impact
+  analysis's repeat at `:3332` (91 FR 33466) named, read as the two modalities reaching the periodic notices too (a
+  reading, R1b-3), and `:2266`, the preamble's restatement of the statute's two modalities, the rule's words governing
+  (R1b-5). Neither line was a recount candidate.
+- Into row 51's: B25b and B25d (`:2297`), naming 2.8a's
+  preamble-says-outreach-notice-goes-to-the-affected-individual-and-a-web-page-does-not-satisfy-it and
+  preamble-says-state-website-must-include-information-on-community-engagement, § 435.905(a) named not stored.
+- Into row 53's: B26a (`:2298`), "incorporating the content" and "required at § 435.561(a)" read as the same notice (a
+  reading); B38 (`:2281` and `:2283`, each quotation on its own line); B30c (`:2785`).
+- Into row 54's: B27a (`:2300` and `:2303`, footnote marker 114 at `:2301` to `:2302` left out of the quotations); B27c
+  (`:2306`), its "periodically" read as naming § 435.561(b)(3)'s notices (a reading); B27e (`:2306`), pointing to 2.6b's
+  rows; and footnote 114 (`:2311`), whose "managed care plan" names MCOs, PIHPs and PAHPs where (e)(2) also names PCCMs
+  and PCCM entities, read as not narrowing the rule (a reading).
+- Into row 57's: B30b (`:2785`), as pointers to the rows on (b), (c) and (d) that carry it, and B28 (`:2467`), the
+  information collection's summary, restating § 435.561 and adding no rule.
+- Not counted, as the recount gives them: `:2268`, `:2285`, `:2303`'s statistic, the burden arithmetic, `:1352` and
+  `:1712` (2.3b's and 2.7a's), `:499` (2.8a's row 13) and section II.M (2.6b's).
+
+The agency guidance, every candidate folded, each fold naming what the guidance leaves out:
+- Slide 44 of CMS's deck on the rule (`docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt`): G1d (`:686`)
+  into row 54, naming neither PCCMs, PCCM entities nor the (d)(2) limit. Slide 45 (`:689` to `:706`): G4a into rows 30
+  and 31, G4b into 32, G4c into 33, G4d ("potential ineligibility") into 34, G4e into 35 to 37, G4f into 43 and 44 to
+  47, its "other commonly available means" without the rule's "electronic" and its "electronic portal" read as the
+  account, and G4g into 53, its "existing" read as narrowing nothing (a reading).
+- CMS's bulletin of 2025-12-08 (`docs/domain/sources/cms/cib-2025-12-08.txt`), before the rule, section VIII: G2f, split
+  by part into rows 30, 31, 34, 35 and 37, each Note saying it names the definition and the exceptions but not the
+  exclusions, the months at renewal or the verification between renewals; G2g into rows 43, 44 to 47 and 51 ("an
+  internet website", `:342`) and 47 ("other formats the Secretary determines appropriate.", `:343`). Its section IX
+  folds into 2.6b's cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans,
+  named in row 54.
+- The Key Functional Requirements (`docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt`): G3g (the call
+  center, page 3) into row 45; G3h, G3j and G3m (language access "per federal standards") into row 30; G3i (page 10)
+  into row 34; G3k into rows 43, 44 and 49, with "should be reinforced through at least one additional channel"
+  (`:411`); G3l and G3n ("confirm notices are issued before adverse action", `:425`) into row 43, the feature's heading
+  at `:408` named since the fixes; G3o into rows 30 to 35; G3p (`:438`) into rows 53 and 54, naming no eligibility
+  determination notice, no PCCM entity and not the (d)(2) limit.
+- Not counted, as the recount gives them: page 3's call scripts, the hosting page, FAQ 94396 (2.6b's) and five documents
+  with no line on § 435.561's content or form. No model or template notice is stored, and `:2785` says CMS will provide
+  none.
+
+The statute, quoted in Notes under decision record 0015's third exception, its rows being increment 3's
+(`docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html`): SSA 1902(xx)(8)(A)(i) (`:15716` to `:15720`) in rows 30
+and 31; (ii) (`:15721` to `:15722`) in row 34; (iii)(I) (`:15723` to `:15728`) in row 35; (iii)(II) (`:15729` to
+`:15731`) with "In accordance with standards specified by the Secretary" (`:15705` to `:15706`) in row 37; (xx)(2)
+(`:15462` to `:15466`) in row 38; (8)(B)(i) (`:15733` to `:15737`) in row 43; (8)(B)(ii) (`:15738` to `:15742`) in row
+44, `:15739` in rows 45 and 46, `:15740` to `:15742` in row 47 and `:15739` to `:15740` in row 51.
+
+What each paragraph brings in, and how decision record 0015 handled it, as the recount's section D and the plan's
+Delivers item give it, with the rows that name each: § 435.905(b) (A22, B18a, B30b, B31), increment 3's, not stored, in
+the Rules of rows 30 to 37 and named as not stored in rows 30, 44 and 57; § 435.905(a) (B18b, B25d), not stored, rows 30
+and 51; SSA 1902(xx) and (xx)(2), increment 3's, quoted in rows 30 and 38; § 435.553, 2.3a's, rows 30 and 35; § 435.555,
+2.3b's, rows 30, 35 and 36; §§ 435.551 and 435.554, 2.1's and 2.2's, rows 31 and 37; § 435.556(a)(2)(i) and (ii),
+2.7a's, rows 32 and 33; the premium tax credit and its advance payments, which (c)(2) names with no citation, row 34
+naming increment 1's notice-says-consequences-including-premium-tax-credit; § 435.918, not stored, rows 43, 48 and 50,
+row 43 naming increment 1's electronic-notice-follows-section-435-918b and saying the rule names the whole section and
+not (b); § 435.917, not stored, rows 53 and 55; § 438.2, stored by 2.6b, quoted in row 54's Note under the second
+exception (D17), whether an entity is one of them being a fact the State's contracts fix; § 435.1200(f), not stored and
+in no plan, left out under the first exception as 2.8a left it and named in row 44; and § 435.916, named only, in row
+41. Each row names by identifier the landed rows it qualifies and says what it adds: 2.7a's two rows on losing excluded
+status in rows 37 and 40; 2.4's rows on activities and 2.5's monthly income row in row 38, beside 2.8a's row on work
+programs; 2.6c's row on the modalities of the application in row 42; and 2.6b's four rows on plans and contractors in
+row 54.
+
+Text of other topics is quoted or named in Notes and never rowed again here, under the third exception: § 435.561(a) and
+(b) and their preamble (2.8a's), in rows 31, 35, 38 to 41, 44, 47, 51, 53, 55 and 56; § 435.558 (increment 1's), in rows
+30, 34, 43, 54 and 57; section II.M (2.6b's), in row 54; § 435.562 (2.8c's), in no row; Colorado's letters and templates
+(increment 4's), in row 57's Note alone. Every hyphenated identifier in the 28 rows' Notes, the topic file and the
+orientation is a `### ` heading of the extract, by this entry's sweep at 13:46:35 UTC, none unknown.
+
+Each landed row compared, the recount's section G and the plan's Delivers item, each found again by identifier with
+`grep -n '^### '` on the working tree for this entry, its heading line on the branch given, main's in brackets where it
+differs. The landed-rows item (edits from 03:18:47 UTC) also searched every `### ` block above the topic's heading for
+"435.561", "outreach", "increment 2.8", "2.8b", "2.8's" and "modalit": 32 of 659 blocks by a plain case-insensitive
+search, the same 32 on main, by the verification log's script (R6-4); the draft's 31 came from a narrower rule. None is
+in the topics of 2.1, 2.2 or 2.4.
+- preamble-says-states-may-use-managed-care-plans-to-educate-enrollees-share-data-and-refer-to-work-programs (2.6b,
+  23739 [23728]): its Rule matches `:2322` and `:2324`. Its Note's sentence ending "whose outreach through plans under
+  § 435.561(e)(2) is increment 2.8's." took, after it, "(Added 2026-12-22: § 435.561(e)(2) is rowed in
+  outreach-notice-through-mcos-pihps-pahps-pccms-and-pccm-entities-to-their-enrollees-in-the-additional-modalities, in
+  the topic on outreach about the requirement, which names this row; decision record 0026.)", every other word kept. No
+  `Corrected:`.
+- preamble-says-states-cannot-delegate-to-plans-tracking-unrelated-to-covered-services-or-formal-notifications (2.6b,
+  23815 [23801]), whose bar on formal notifications regarding noncompliance (`:2341`) row 54's Note keeps, and
+  cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans (2.6b, 23881 [23867]),
+  of which row 54 reads (e)(2) as one use: no conflict. Left.
+- 2.6b's row whose Note, at main's line 23638, cuts § 438.2's MCO definition at "under this part", as row 54 did before
+  R1b-9: left as main's, since entity status is the State's contracts' (R1b-9).
+- Increment 1's notice-follows-section-435-905b (714), electronic-notice-follows-section-435-918b (730) and
+  notice-says-consequences-including-premium-tax-credit (649): their Rules match `C1-2026-11094.xml:172`, `:173` and
+  `:169`, §§ 435.905(b) and 435.918(b) still not stored, and the third's premium tax credit words those of (c)(2)'s
+  `:4084`. Left; rows 30, 43 and 34 name them.
+- applicable-individual-defined (2.1, 1847), the rows of 2.1 and 2.2 that rows 31 and 37 name, and 2.3a's rows from
+  mandatory-exception-deemed-to-have-met-the-requirement-for-the-month (4696) to
+  inconsistent-information-on-a-mandatory-exception-needs-documentation-from-2028 (5974): only
+  state-may-elect-not-to-seek-more-on-a-mandatory-exception (5810) matched the search, on the modalities of
+  § 435.907(a), not § 435.561(d)'s. Left.
+- notice-that-the-state-offers-a-hardship-exception (2.3b, 6156): its Rule matches `:3725`, its "is increment 2.8's"
+  already marked by 2.8a, and row 30 names it correctly. Left.
+- 2.7a's enrollee-review-period-at-renewal-without-more-frequent-checks (9896 [9891]) and
+  enrollee-review-period-with-more-frequent-checks (9948 [9943]), 2.6c's
+  state-must-accept-information-from-the-individuals-and-by-the-modalities-of-the-application (19349 [19338]), 2.4's
+  work-at-least-80-hours (8029 [8024]), community-service-at-least-80-hours (8047 [8042]),
+  work-program-at-least-80-hours (8065 [8060]), educational-program-at-least-half-time (8084 [8079]) and
+  combination-of-activities-at-least-80-hours (8109 [8104]), and 2.5's
+  monthly-income-at-least-minimum-wage-times-80-hours (14045 [14034]): none mentions outreach, and rows 32, 33, 38 and
+  42 describe them as they are. Left.
+- 2.8a's outreach-notice-with-the-advance-notice-on-deselection-of-the-short-term-hardship-exception (27927 [27869]),
+  outreach-notice-with-the-advance-notice-on-the-anticipated-expiration-of-a-short-term-hardship-event (27979 [27921])
+  and outreach-notice-with-the-advance-notice-on-the-loss-of-specified-excluded-status (28033 [27975]): true as written,
+  as the plan says. Left.
+- No landed row said more or less than its source, so no `Corrected:` field was written and no rule item in another
+  topic file changed. The rows with no search hit were read by their Rules, not their Notes word by word.
+
+The R4-7 places, the plan's list of 2.8a's words this increment's rows make untrue, each with what it became:
+- The topic file's opening, main's lines 10 to 13, in the words the plan quotes: replaced in place, lines 10 to 20, by a
+  sentence that the file also holds § 435.561(c), (d) and (e), section II.L's paragraphs on them and the preamble's
+  passages elsewhere, with what folds into their Notes, followed by "(Corrected 2026-12-22: said "<main's words>"; full
+  review 2026-12-21, red team R4-7.)" at line 17 (D15).
+- The orientation's paragraph 14 in `scripts/review_pages/constants.py`, main's two sentences the plan quotes: replaced,
+  with no mark (D15, since none of the 13 orientations holds one), by "Paragraphs (c) to (e) of § 435.561, on what the
+  notice says, how it is sent and who may send it, are on this page too." and "Decision record 0031 adds them to the
+  page's topic file whole, and a record of its own would split the file before it passed 800 lines."; its other three
+  sentences kept word for word. It is paragraph 26 of 28.
+- The `SKILL.md` item under `## Topics` (lines 93 to 97, 93 to 95 on main): its middle sentence replaced by "Also, what
+  the notice says, how it is sent, and sending it with other notices or through managed care plans.", followed by
+  "(Corrected 2026-12-22: said "What the notice says and how it is sent are to come."; full review 2026-12-21, red team
+  R4-7.)".
+- The Notes of 12 of 2.8a's rows and the two Added marks of 2026-12-21, 16 phrases in 14 rows, each found by a
+  whitespace-normalized search of every `### ` block for "2.8b" and each given, after the sentence holding it, "(Added
+  2026-12-22: <what> is rowed in <2.8b rows>[, which names this row]; full review 2026-12-21, red team R4-7.)", every
+  other word kept, "which names this row" written only where the named row's Note names the 2.8a row (D16). Heading
+  lines on the branch, main's in brackets:
+
+1. state-must-notify-those-eligible-for-or-enrolled-in-the-adult-group-of-the-requirement (row 1, 26929 [26915]), "(c)
+   to (e) ... are increment 2.8b's to row": rows 30, 43 and 53, each with the rows after it on its paragraph.
+2. The same row, "the words on how to report changes are § 435.561(c)'s and increment 2.8b's": row 35 and the two rows
+   after it.
+3. preamble-says-outreach-goes-to-everyone-in-the-group-not-only-applicable-individuals (row 6, 27139 [27119]), the
+   paragraph's last sentence: rows 39 and 40, the second naming this row.
+4. preamble-says-not-everyone-who-gets-an-outreach-notice-must-comply (row 7, 27202 [27177]), the next sentence, mark
+   after the quotation's close: rows 39 and 40, each naming this row.
+5. preamble-says-outreach-notice-goes-to-the-affected-individual-and-a-web-page-does-not-satisfy-it (row 8, 27233
+   [27204]), "how it is sent is § 435.561(d), increment 2.8b's": row 43 and the rows after it on (d), among them rows 47
+   and 51, each naming this row.
+6. preamble-says-cms-does-not-require-and-encourages-general-public-outreach (row 10, 27310 [27276]), on what a managed
+   care plan may do, mark after the sentence's end: rows 54 and 56, neither naming this row, so the mark says none does.
+7. preamble-says-state-implementing-family-caregiver-exclusion-must-conduct-outreach-under-435-561 (row 11, 27352
+   [27314]), "§ 435.561(c)(1)'s and increment 2.8b's to come": row 31, and row 39, which folds line 986 and names this
+   row.
+8. preamble-says-state-implementing-medically-frail-exclusion-must-conduct-outreach-under-435-561 (row 12, 27385
+   [27344]): the same, with line 1209.
+9. preamble-says-states-must-give-information-on-work-programs-in-the-outreach (row 13, 27417 [27372]): rows 30 to 33,
+   and row 38, which names this row. Its Rule was read against `:499` word by word and against the (c)(1) rows and row
+   38: it keeps "not requiring ... but ... not prohibiting", "work programs that meet these requirements", "certain
+   individuals" and "required under section 1902(xx)(8)(A)(i)", and says neither more nor less than its source, so no
+   `Corrected:` and no change to its rule item.
+10. outreach-notice-when-determined-or-redetermined-eligible-at-application-renewal-or-a-change-in-circumstances (row
+    18, 27720 [27671]), "the modalities it names there being § 435.561(d)'s and increment 2.8b's", mark before "Both
+    fold here.": row 43 and the rows after it on (d), and row 49 for the preamble's reading of two ways.
+11. The same row, "the explanation of the exceptions is § 435.561(c)(1)'s and increment 2.8b's": row 30.
+12. outreach-notice-when-the-state-elects-the-short-term-hardship-exception (row 19, 27804 [27749]): row 30, which folds
+    that sentence of `:1408`.
+13. preamble-says-states-should-have-procedures-for-reporting-changes-a-person-may-not-know-affect-eligibility (row 26,
+    28167 [28109]): row 35 and the two after it; rows 35 and 41 name this row.
+14. preamble-says-periodic-outreach-each-time-an-eligibility-determination-notice-is-provided (row 27, 28206 [28144]),
+    "the alignment and the combining of the two notices are § 435.561(e)(1)'s and increment 2.8b's": row 53, which folds
+    `:2281` and `:2283` and names this row.
+15. ending-a-hardship-exception-is-an-action-with-hearing-rights (2.3b, 7728), inside 2.8a's Added mark, "§ 435.561(c)
+    is increment 2.8b's": a new mark right after that mark's close, naming row 30 and the rows after it on (c), among
+    them row 36, which names this row.
+16. losing-excluded-status-is-an-action-with-advance-notice (2.7a, 10465 [10460]): the same, among them rows 37 and 40,
+    each naming this row.
+
+- 2.6b's row on plans, which the R4-7 list does not name: its Added mark under "Each landed row compared".
+- The plan's own 2.8a words: Why this shape's "Its rows on § 435.561(c) and (d) complete the answer that question
+  expects." gained an Added mark that, with the expected answer revised, the rows on § 435.561(e) complete it too
+  (`delivery-plan.md:17273`); 2.8a's landed mark that 2.8b's rows on § 435.561(c) and (d) complete the answer gained,
+  under ruling P1, finding 3, an Added mark that the revised answer also needs the rows on § 435.561(e) (`:15959`),
+  main's words kept; and, under ruling (d), 2.8a's two landed Delivers marks on `rule-extract.md` each gained a dated
+  Added mark (P-a at `:15754`, P-b at `:15763`), main's words kept, saying the paragraphs on content and modalities
+  became part of section 9's pointer, which runs from `rule-extract.md:708` to `:733`, "Monitoring" from `:735` to
+  `:740`, section 10's parameter at `:808` and section 11's outreach bullet at `:923` to `:929`, each checked by both
+  fix checks with `sed -n`.
+- A search after the build's edits, `git grep --untracked -n -i` on the extract for "increment 2.8b", "2.8b's" and "to
+  come", found every hit marked, and one other, "their renewal to come", on renewals, left.
+
+The open questions. None answered or narrowed under decision record 0022; no working answer or understanding added or
+changed; no entry added over grade 12.0, and `PLAIN_FIELDS_OVER_GRADE` unchanged.
+- New, under ruling (a): "Does a State's failure to send the outreach notice of 42 CFR 435.561 affect a denial or
+  disenrollment for not meeting the requirement?" (`open-questions.md:3810`, appended after the file's last question so
+  no pointer into the file moved), Raised 2026-12-22 by rows 43 and 49, whose silence sentences name it; Who can answer,
+  CMS. Its Why it is open gives the silence: § 435.561(d) puts a duty on the agency and names no consequence of a
+  failure (`2026-11094.xml:4092`); § 435.558(d), the correction governing, says what the State must do after the
+  30-calendar day period that follows a notice of noncompliance and names no outreach notice (`C1-2026-11094.xml:178` to
+  `:187`); § 435.562(e)'s consequence is the State's (`2026-11094.xml:4154`, `:4157`); and the functional requirements
+  document, an optional tool, says systems should let workers confirm notices are issued before adverse action, read as
+  outreach notices (a reading) (`key-functional-reqs-ce-2026-11-12.txt:406`, `:425`). Its five Sources were each found
+  on their lines by script. Plain question 24 words, grade 12.0 by `reading_level.grade`; Summary 5 sentences, the
+  longest 20 words, grade 8.9, naming both failures. No working answer. The topic file, orientation paragraph 20 and the
+  watch list name it, and it is the fifth title of `ORIENTATION_QUESTIONS`.
+- Changed, under D5: "What does a notice say to a person whose denial or disenrollment is suspended in the hold harmless
+  period?" (`open-questions.md:2046`, title unchanged). Raised gained "; 2026-12-22, by row
+  outreach-notice-gives-the-consequences-for-medicaid-and-the-premium-tax-credit"; Why it is open gained (c)(2)'s
+  outreach notice with "(Added 2026-12-22, the words on the outreach notice; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:4084.)", and a Source quotes `:4084` whole. The Summary, rewritten by the fix
+  loop (R5-6) and by hand (Opus-11), names both notices: 5 sentences, the longest 22 words, grade 11.8. The Plain
+  question was kept as main has it, grade 11.1, under ruling (c) and decision record 0028's "or says why they still
+  hold": it asks what the title asks, whose "a notice" names no kind, and every version naming both notices measured
+  over 12.0 (13.9 and 14.9 by the verification log; 12.8 to 14.5 by the open-questions item, whose one try under 12.0
+  narrowed the title). Who can answer and the Note unchanged. Row 34's Note names the question by its exact title.
+- Not raised, each a reading a row gives as a fit against the stored lines the plan's R1 to R7 item names: R1 in rows 44
+  and 51; R2 in row 47; R3 in rows 44 and 49; R5 in row 37; R6 in rows 53 and 55, resting since the fixes on `:2281`
+  too; R7 in row 54. Nor the build's two labels: S1, the functional requirements document's "language access" and
+  "accessibility requirements per federal standards" (`:413`, `:424`) naming no section, row 30; and E1, row 56's
+  sentence on "managed care plans" not saying whether its expectation reaches PCCMs or PCCM entities. Reviewer 3 read S1
+  as adding no rule and E1 as a silence no content or delivery right turns on, (e)(2) itself governing those entities.
+- References re-pointed by the open-questions item, numbers only, each target checked by reading the heading at the old
+  line on main and the new line here: 6 numbers in 5 lines of `docs/domain/cms-2454-ifc/what-matters-most.md` (496, 501,
+  539, 566 and 822, line 822 holding two) and 4 in 4 lines of `docs/domain/supporting-regs/README.md` (47, 79, 90 and
+  137), each moved by 7; reviewers 3 and 6 found all 10 landing on the same text as on main. The plan's pointers into
+  `open-questions.md` in landed Done entries were left as history.
+
+The topic file, the skill and the watch list:
+- The topic file, by the topic-file item (from 03:36:05 UTC) and the fix loop's topic-files item (from 06:28:03): the
+  R4-7 sentence corrected in place with its mark (lines 10 to 20). Added to the opening with no mark, since they add to
+  main's words and correct none: that §§ 435.905(b), 435.917 and 435.918 are not stored, what (c) to (e) bring in and
+  § 438.2's definitions; that the items on (d) promise no person two ways and say neither that a failure to send changes
+  a denial or disenrollment for not meeting the requirement nor that it does not, and that an explanation of the
+  exceptions does not say a person has one (lines 66 to 70); in the Deferred paragraph, since R1b-12 with R3-4, that a
+  person's electronic election, account and plan enrollment are facts the State holds, each Deferred; in the choices
+  paragraph, the State's choices these items name, Conditional, among them which additional modalities "as the rows read
+  (d)(2)" (R4-5), that the notice still goes as (b) to (d) set where the State has not chosen to combine it or use
+  plans, and that the electronic format turns on the individual's own election, never the State's choice and never a
+  duty of the person, the build's "and the agency holds the record of it" dropped (R3-3); the other topics' rows the new
+  Notes name; and the questions paragraph (lines 127 to 136), listing the new question among the three this topic's rows
+  raise. Lines 30 and 122, short lines left by insertions, were rewrapped with no word changed (L-7, hand fix 2 after
+  the loop). Then 28 rule items after 2.8a's last, generated from each row's Rule and Citation in the extract's order,
+  in D7's three groups: `## What the notice says` (rows 30 to 42, line 355), `## How the notice is sent` (rows 43 to 52,
+  line 444) and `## Sending it with other notices, and through managed care plans` (rows 53 to 57, line 505), each
+  opening with prose that picks no side and gives its rows' silences, differences and readings. Since the fixes the (d)
+  prose reads the `:408` Outreach feature as row 43 does and names the new question with the title's limit (R1b-2,
+  ruling (a), hand fix 8), and row 48's item sits before row 49's (ruling (b)); the (e) prose gives footnote 114's
+  reading before row 56's expectation and says the preamble does not say whether it reaches PCCMs or PCCM entities
+  (R1b-4), that States could not use their plans to issue formal notifications regarding noncompliance, and that the
+  notice the outreach notice comes with keeps whatever deadlines and hearing rights its own rules give it (R4-4). All 57
+  items equal their rows' Rules and Citations by this entry's sweep, and 2.8a's 29 are identical to main's by a block
+  comparison.
+- The skill: the topic's item under `## Topics` corrected with its mark (R4-7); 5 lines, 93 to 97, 49 words after the
+  colon without its mark, 70 with it, against main's 41; `SKILL.md` 149 lines by `wc -l`; its description and its
+  Precedence unchanged, `git diff main --numstat` giving 4 lines added and 2 removed, all in the item.
+- The watch list, by the watch-list item (from 03:58:09 UTC, edits from 04:02:56) and the fix loop's watch-list item
+  (from 06:33:56): 1,145 lines on main, 1,248 on the branch by `wc -l`, 104 added and 1 removed in 9 hunks by
+  `git diff main`, the 1 being main's line that a "Rows also:" sentence was appended to; every insertion a "Rows also:",
+  "Row also:" or "Open question also:" sentence with an Added mark of 2026-12-22. By a script naming the 2.8b rows each
+  item names: the IRS final rule on the premium tax credit bar and the CMS model notice of noncompliance, row 34, each
+  reach labeled an inference; the final rule or further correction notice, all 28; an amendment of § 438.2, row 54, its
+  Recheck naming 42 CFR 435.561 or 438.2 since W-a; the Key Functional Requirements, the 12 rows whose Notes quote it
+  (30 to 35, 43 to 45, 49, 53 and 54); the bulletin of 2025-12-08, the 13 whose Notes quote it (30 to 35, 37, 43 to 47
+  and 51); CMS's further guidance on plans, rows 54 and 56; CMS guidance on outreach under § 435.561, the 14 whose
+  Recheck names it (38 to 42, 47 to 52 and 55 to 57), with the hold harmless question and, since W-c, the new one, the
+  mark plural since hand fix 7; and the working answers item, a paragraph that the sources 2.8b's rows quote confirm or
+  contradict none of the 14 working answers, coming nearest to four: the family caregiver criteria and the vacatur's
+  reach (`2026-11094.xml:2290`), community service required by another mandate (`:2290`) and whether a notice of
+  noncompliance is a notice of action (`:4105`, § 435.917 not stored and § 431.210 not cited). No row, rule item or
+  orientation rests on a working answer or an understanding.
+
+Each passage pointed or corrected:
+- `rule-extract.md` section 9, under its heading on outreach under § 435.561 (`:706`, its dash main's): the Content
+  paragraph (main's `:720` to `:723`) and the Modalities paragraph (`:725` to `:727`) gave way, and 2.8a's pointer
+  (`:708` to `:718`) was replaced in place by one pointer in the Formats' form, dated 2026-12-22, naming 2.8a's 10 rows
+  and 16 of this increment's (`:708` to `:733`), with no Added or Corrected mark (D21). Each claim has its row: how to
+  comply, rows 30 to 33 and 38; the exceptions and exclusions, rows 30 and 31, row 30 keeping the "if elected by the
+  State" the paragraph dropped; the months at renewal and the checks between, rows 32 and 33; the consequences, row 34;
+  reporting changes, rows 35 to 37; regular mail or the elected electronic format, row 43; the additional ways, rows 44
+  to 47 and 49; and "MCOs/PIHPs/PAHPs/PCCMs may be used to deliver notice.", row 54, which keeps the PCCM entities and
+  the (d)(2) limit the sentence dropped. No claim was left without a row, so nothing stays after the pointer. Section 9
+  says nothing of (e)(1), so rows 53 and 55 are not named, and the pointer predates row 48, which restates no claim of
+  the two paragraphs. The file runs 1,011 lines, main 1,005; "### Monitoring", 2.8c's, is at `:735`.
+- `what-matters-most.md`: not edited but for the open-questions item's pointer numbers (D20); its only outreach line,
+  `:63`, is 2.8a's, and its retirement is 2.8c's.
+- The pointers item's sweep of `docs/domain` and `.kiro/skills`, outside the stored sources, the research records and
+  the extract, for "MCOs/PIHPs", "regular mail", "text message", "electronic account", "model notice", "template",
+  "PCCM", "modalit", "435.561", "outreach", "1902(xx)(8)" and "telephone": no other copy of a claim of the two
+  paragraphs, each hit read.
+- Pointers into `rule-extract.md` at line 706 or later moved by 6. In 2.8a's landed Delivers, three such pointers and
+  the claim "kept after the pointer" took the Added marks of ruling (d), above; the pointers in landed Done entries were
+  left as history. Reviewer 6 counted 72 research pointers into `rule-extract.md` past main's line 717, which ruling (e)
+  of 2.8a and the verification log's rejection of R6-2 leave as dated research records.
+
+The review pages, the orientation and the links code:
+- The links item (from 02:43:45 UTC) ran `links.cite` and `links.cite_in_text` on every Citation form and on Note texts
+  against the real manifest under both Pythons, the outputs identical: each form linked, the first `CFR_PART` match in
+  each "; " part linking and the paragraphs after it staying text, as on main (R2-1); a bare `§ 435.905(b)`, `§ 435.917`
+  or `§ 435.918` links only where the text names 42 CFR, and a section sign before the XML's thin space does not link,
+  main's behavior. No code or test changed: `git diff main --stat` lists nothing under `scripts/corpus_check/` or
+  `tests/`.
+- The orientation, under the key `outreach-about-the-requirement`, by import of `constants.py` (2,444 lines, 2,313 on
+  main): 28 paragraphs, 16 on main, 14 of main's kept word for word (main's 13, 15 and 16 at 25, 27 and 28), its
+  paragraph 1 rewritten by O1 and its 14 under R4-7 (paragraph 26 after the build); 12 new paragraphs (13 to 24) naming
+  all 28 new rows once each. 3,584 words by `reading_level.words` (3,631 by `split()`); grade 10.2 whole by
+  `reading_level.grade_counting_identifiers`, by paragraph 7.9 to 11.7; 235 sentences, the longest 30 words, none over;
+  5 "open question" for the 5 titles of `ORIENTATION_QUESTIONS`, the hold harmless title fourth and the new title fifth,
+  in the order paragraphs 14 and 20 name them. The fix loop changed paragraphs 1, 13, 18 and 20 to 24 (O1 to O24) and
+  the hand fixes 1, 20 and 21. The 12 other orientations and `START_HERE` equal main's by import, and `CHOICE_PAIRS`, in
+  `scripts/corpus_check/constants.py`, is main's.
+- The review-pages item (from 04:11:49 UTC) checked by script that the rebuild was byte-identical to earlier items', the
+  page held 56 rows each once under six groups with no 2.8a block changed, no Start here section, and the landing page
+  unchanged, listing the 14 topics in `SKILL.md`'s order. After the fixes `git diff main --stat -- docs/review` gives 2
+  files, `outreach-about-the-requirement.md` (324 lines added, 2 removed) and `open-questions.md` (16 and 3); no other
+  page differs from main.
+
+The ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, 253 lines, unchanged on the branch, searched by the
+checks-and-draft item at 04:28:43 UTC by `grep -n -i -F` for "outreach", "435.561", "template", "model notice",
+"Spanish", "taglines", "mail" and "email", and for "modalit", "text message", "texting", "portal", "managed care",
+"MCO", "PCCM", "plain language", "accessib", "electronic", "regular mail" and "e-mail", which found nothing. L2-17
+(`:94`), no CMS model notice, rated "Neither", is applied by row 57, rated neither as the ledger rated it. L6-16
+(`:139`) and L5-16 with L6-11 (`:117`), Spanish versions and Colorado's English and Spanish template, and L5-19
+(`:119`), the Spanish letter's "al menos a tiempo parcial" for "at least halftime", are rejected for this increment:
+language access is § 435.905(b)'s, increment 3's, and Colorado's letters are increment 4's. L4-16 (`:58`) is 2.8a's;
+L6-9 (`:124`), Arkansas's emails, is another state's; `:211`, `:244` and `:246` list sources and counts, with nothing to
+apply.
+
+The sweeps, by the build's sweep and count scripts, rerun read-only for this entry over the working tree from 13:44:36
+to 13:46:35 UTC:
+- Widths and dashes, over the 2,649 lines `git diff main -U0` adds or the untracked file holds, in 15 files: no em or en
+  dash; over 120 characters by Python `len`, only 47 `- Source:` lines, the new question's heading and 156 lines of the
+  generated pages, the excepted kinds.
+- Heading spacing, one blank line on each side of every heading outside code fences: the plan, the extract,
+  `open-questions.md` and the watch list, 0 problems each, and 0 on main.
+- New Source quotes: 84 added, each found in its stored line byte for byte.
+- Quotations in the new and changed Notes and fields, each paired with the citation before it: 291 found, 288 byte for
+  byte in their cited lines, case kept, and 3 the script could not pair, all in the watch list's working answers
+  paragraph (line 1227), whose file is named once before them, each found byte for byte by hand in `2026-11094.xml:2290`
+  (two) and `:4105` by the build. The final-checks item's wider check read 36 flags by hand, none a wrong quote.
+- The sweep under decision record 0023, case-insensitive over the added lines, for "call", "vendor", "understood", "CMS
+  said", "CMS was", "November 24", "December 2", "mitigation", "attendee", "written answers", "heard" and "gap": "call"
+  on 73 lines, 85 times, 59 inside other words such as "electronically" and 26 as a word, for a phone call, a call
+  center, what a source calls a thing or 2.8a's call 10; none says what anyone said on a call. No other word matched.
+- Identifiers: every hyphenated identifier of four or more parts in the 28 new rows' Notes, the topic file and the
+  orientation is a `### ` heading of the extract; none unknown. Rule items: 57 in the topic file, each equal to its
+  row's Rule and Citation; none differs.
+- The fix loop's `git grep --untracked -n -F` for the 14 phrases the fixes replaced, among them "which notices it means"
+  and "holds the record of it": 0 hits each outside the scratch folders.
+
+Where 2.8b ends and 2.8c begins. This increment holds § 435.561(c) to (e) and the preamble's and guidance's words on
+what the outreach notice says, how it is sent, combining it with another notice and sending it through managed care
+plans, in 2.8a's topic. Increment 2.8c holds § 435.562, what states report to CMS, under a topic of its own, with
+"Monitoring" in `rule-extract.md` section 9 (`:735` to `:740`), `what-matters-most.md` section 11, the 14-section check
+and the retirement of `what-matters-most.md`. The new question quotes § 435.562(e) only as a consequence aimed at the
+State, and reviewer 3 and both fix checks found no rule of § 435.562 stated as 2.8b's.
+
+Deviations from the plan, each once:
+- R4 raised by ruling (a), where the plan's R1 to R7 item said none would be raised by the build and ruling D4's
+  fix-stage rule named conflicts only: the review read it as a silence a person's answer turns on, and the plan's Added
+  mark at `delivery-plan.md:17253` records the raising.
+- A row added by ruling (b), B24b, which the recount had marked "or folds" and the build had folded into row 43's Note,
+  so 28 rows where the build made the floor's 27.
+- The hold harmless question's Plain question kept as main has it, where the plan's item said it would be revised with
+  the Summary: kept under decision record 0028's "or says why they still hold" by the open-questions item, the plan's
+  sentence corrected by the fix loop under ruling (c) and L-9, and that sentence's clauses put back with their reasons
+  by the hand fixes after the fix checks (Sol-2 with Opus-2).
+- Dated Added marks on 2.8a's landed section: ruling (d)'s two, on its Delivers pointers into `rule-extract.md`,
+  reversing the orchestrator's earlier note that those pointers were left as history; and ruling P1's, finding 3, on its
+  How you know it worked.
+- The light plan review's three findings fixed by the orchestrator by hand (ruling P1) rather than by an item, findings
+  1 and 2 in place with no mark, finding 3 with the dated Added mark above.
+- § 438.2 quoted under decision record 0015's second exception, where several tasks said the first; ruling D17 wins over
+  a task, and the inventory's first exception reaches the same Note.
+- Row 34's Note names the hold harmless question by title, written by the open-questions item, which the plan's "that
+  row's Note names it" left unassigned.
+- The fourteenth and fifteenth shell outages stopped plan-and-record before any edit and the fix loop's final-checks
+  item partway through its scripted checks; each resumed in its own step session after a reboot, as given above.
+- The fix loop's departures from the words it was given, each confirmed by fix check Opus: P-a's `rule-extract.md:707`
+  written `:708`, where the pointer's text starts; ruling (b)'s `:4093`, a slip for `:4094`, cited as `:4094`; and three
+  more bare pointers in 2.8b's R1 to R7 item (`:4099`, `:2295`, `:425`) given full paths under R2-9.
+- The suites ran last in the final-checks item, before the two rounds of hand fixes; those edits changed only text, and
+  the suites run again in the final checks before the commit.
+- Main's topic file sentence "The deck's slide and the bulletin name the requirement" left, rewrapped with no word
+  changed (L-7); the orientation's paragraph 1, which the build left as main had it, rewritten by O1 in the fix loop.
+- Process slips that changed no outcome: rows-what-the-notice-says sent the rebuild and both checkers in one batch, and
+  the skill and pointers items rebuilt without a snapshot, the review-pages item's snapshot finding the pages
+  byte-identical; the watch-list item loaded the two skills after its edits; and the open-questions item ran the 3.14
+  checker once from the increment's folder, its output discarded.
+- The `SKILL.md` item is 49 words after the colon, against 2.8a's Done entry's "about 40"; main's first and last
+  sentences, kept unchanged, are 27 of them.
+
+Still unverified, each an observable gap:
+- No person with Medicaid policy expertise has read the rows, the topic file, the orientation, the page or the new
+  question.
+- What §§ 435.905(a) and (b), 435.917, 435.918 and 435.1200(f) require: none is stored, and the rows name each as not
+  stored and quote none.
+- The deck, the bulletin and the functional requirements document were read from their text extractions only; no page
+  was rendered and no image opened. The 91 FR pages rest on the XML's page markers alone, on the assumption, which
+  reviewer 2 named, that a marker begins its page; the guidance pages rest on their footers and `[[page N]]` markers.
+- Whether each row says what its source means, and every reading the rows give as a fit: R1 to R3 and R5 to R7, S1, E1,
+  row 48's "preferred electronic format", the rows' reading of the preamble's "must receive" as the State's duty (R5-9),
+  `:2281` and `:425` as reviewer 1b reads them, and the others each row labels "(a reading)".
+- Whether a State's choice among the additional modalities belongs in State election, which rows 44 to 47 say yes to;
+  the brief's list of elections does not name it.
+- Whether actual delivery of the notice, rather than the State's use of two ways, is required beyond the preamble's
+  stored words (reviewer 5).
+- That no row of 2.1, 2.2 or 2.3a speaks of outreach in words the search missed, and that each row a mark names carries
+  what the mark says beyond the lines found by script.
+- That the topic file's group prose and the orientation's sentences each keep every limit of their rows: checked by
+  reading against the rows' Notes, rule items and State election fields, by reviewers 1a, 1b, 4 and 5 and both fix
+  checks, not by script.
+- The recount's counts of candidates, floors and folds, taken as it gives them and not recounted by any build item;
+  reviewer 6 did not judge the folds.
+- That the eCFR anchors and Federal Register links on the page resolve, and that the page renders on github.com; no page
+  was fetched or opened.
+- Whether a model or template outreach notice exists anywhere unstored; reviewer 3's search of medicaid.gov met HTTP 403
+  and read search snippets only.
+- Whether either suit's complaint names § 435.561; the complaints are not stored. PACER, which RECAP can lag.
+- What HCPF's "preliminary approval" means; its words were read from the response by script, and no copy was kept.
+- The verification log did not recount reviewer 6's 72 research pointers or reviewer 2's 285 paired quotes; the
+  final-checks item read its 158 quotes with no source pointer by list, not each against a source.
+- The owner's standing go of 2026-12-14, cited from the brief, not read in his words; and both suites on the tree as the
+  last hand fixes left it, which run before the commit.
+
+Judgment calls made without asking, under decision record 0009, by step, each said once and short. Row numbers are the
+topic's after the fixes; the steps' own numbers are mapped. Calls a later step reversed are counted in their step and
+listed again, with what reversed them, at the end; the two there that no step's list holds are not counted.
+
+The checklist drafter (wf_498c0b7b2a814c08, `agent://wf-coder`, Opus), 21: the recount's section M, 12, and 9 more of
+the 20 in its note's "Calls made without asking", whose (1) to (11) restate the recount's (1) to (11). The recount's:
+(1) each rule within a preamble paragraph and each guidance line counted by rule; (2) `:1408`, `:2644`, `:2787` and
+`:2788` added, each "or folds", and B33 (`:2269`'s last sentence) and B38 (B15d) counted here; (3) B4c, B5c and B7a's
+part on reporting changes, 2.8a's counts, named and not counted again; (4) `:2303`'s statistic and page 3's call scripts
+left out; (5) the inventory's handling of every regulation candidate kept, A22's manner folding; (6) § 438.2's
+definitions no candidate, quoted under the second exception; (7) 2.8a's file measured by its Done entry's method and
+added to the four 2.6 files, projected from 313 lines; (8) the rows expected from 2.8a's share as well as 2.6's, so the
+low end is the floor; (9) the pass of 800 at 2.6d's rate inside the expected range read as "would pass" under 0030, and
+the stop written; (10) the 64 written both ways, per increment recommended from 0016's Context; (11) R1 to R7 read as
+fits, none recommended raised, the hold harmless question recommended to gain A28's row; (12) the landed rows named "by
+search" where the recount did not read each block. The note's others: (12) the branch, the three group titles and the
+fresh-session revision proposed; (13) the sources item made conditional on D3; (14) R4-7 split across four items by
+file; (15) the landed-rows and words-made-untrue items given disjoint blocks; (16) no top-level "blocked" key in the
+checklist; (17) every task's line numbers main's at 52b3e32; (18) the watch items named by search patterns; (19) 0031
+written into the tasks as the number option 1 would take; (20) the Corrected marks citing "full review 2026-12-21, red
+team R4-7".
+
+The orchestrator's decisions before the build, 19, as the note recommends, with its words: (D3) no source stored; (D4)
+none of R1 to R7 raised by the build, and a conflict two reviewers anchored to different sources read raised at the fix
+stage under the skill's Precedence without a fresh ruling; (D5) the hold harmless question joined by A28's row; (D6) the
+revised fresh-session answer; (D7) the names; (D8) "no two items one file" read as no two items editing one part of a
+file; (D9) `START_HERE` empty and no `CHOICE_PAIRS` entry; (D11) a docket check before plan-and-record whatever the
+time, named by ruling G1; (D12) the Done entry at 800 to 1,100 lines; (D13) two fresh-session runs before the review and
+two after the fixes; (D14) 2.8a's 0023 word list; (D15) Corrected marks on the topic file's opening and the `SKILL.md`
+item, the orientation's paragraph 14 with none; (D16) an Added mark after each "increment 2.8b's" phrase; (D17) § 438.2
+under the second exception; (D18) A22's and A35's lead-ins folding into each Rule; (D19) 0031's supersession words;
+(D20) `what-matters-most.md` not edited; (D21) section 9's paragraphs giving way to one pointer; and (D10) the owner's
+words of 18:58:26Z, with his standing go of 2026-12-14, read as his go for 2.8b. D1 and D2 are the owner's, decided in
+his words, and D22 is his call, below; none of the three is a call made without asking.
+
+The orchestrator's rulings during the build, 4: (G1, 2026-12-21 20:19:31 UTC) the check from 19:59:43 standing for edits
+begun by 2026-12-22T07:59Z; (P1, 2026-12-22 02:41:42) three: (1) findings 1 and 2 taken in place with no mark, the
+expected answer's (e) clause made the words of § 435.561(e)(1) and (e)(2); (2) the mark's sentence that the answer said
+less than `:4106` dropped, the mark naming the review; (3) finding 3 an Added mark after 2.8a's landed mark, main's
+words kept.
+
+The build (wf_773bbb6a092236e8, wf-coder steps on Opus), 121, from each item's done_note:
+- plan-and-record, 13: (1) 0031's slug and title in 0029's and 0030's form; (2) 0031 dated 2026-12-22, Status "Accepted
+  on 2026-12-21", his turn's day; (3) D19's Status words for 0026 and 0030; (4) marks citing "2.8b's recount of
+  2026-12-21, section X"; (5) § 438.2 under the second exception, as D17, not the task's first; (6) the new Delivers
+  content as four whole Added items, with marks on items 1 and 2; (7) the D6 revision as one Added mark after the
+  question, main's answer kept whole; (8) the ruling's "in one of those other ways" kept and flagged; (9) Why this
+  shape's "(c) and (d)" sentence marked, 2.8a's counterpart left; (10) slide 45's words quoted across `:702` to `:703`
+  in plan prose; (11) the stop mark naming no checklist value; (12) 0031 saying D2 also answers 2.8a's call 10; (13)
+  R4's words quoted from `:425` alone.
+- sources, 0. links, 2: (a) a bare § 435.905(b) with no 42 CFR in its Note staying text, the documented rule; (b) the
+  section sign before a thin space not linking, left as main's.
+- rows-what-the-notice-says (rows 30 to 42), 11: (a) the 13 identifiers in D7's forms; (b) row 30 the hub for the folds,
+  the gloss, (8)(A)(i) and the authorship sentence; (c) each guidance line quoted in the row its words reach, G2f, G3o
+  and G4 split; (d) B33's clauses split between rows 39 and 40; (e) the preamble rows cited at (c)(1) or (c)(3); (f) row
+  32's "this row names no default" and rows 33's and 36's "this paragraph adds nothing to the notice"; (g) no
+  court-ruling Recheck on row 39; (h) Rechecks in 2.8a's form; (i) row 34's title left to the open-questions item; (j)
+  S1 not raised; (k) each Note saying the row binds the notice, not a person, and "An outreach notice starts no clock".
+- rows-how-it-is-sent (rows 43 to 47 and 49 to 52), 10: (a) the 9 identifiers; (b) State election yes on rows 44 to 47,
+  no on row 43; (c) rows 43 and 44 the hubs for (d) and (d)(2); (d) row 43's Rule naming the notice from (d)'s heading
+  at `:4091`; (e) "besides the way § 435.561(d)(1) sets" for "additional", (d)(1) not cited; (f) the outreach guidance
+  Recheck on row 47 alone among the regulation rows; (g) the no-clock sentence without the notice-of-noncompliance
+  sentence; (h) each Note saying the row binds the State, not how a person will get it; (i) B30b's words in row 49; (j)
+  row 50's second error written around the example's limit.
+- rows-sending-with-other-notices-and-through-plans (rows 53 to 57), 13: (a) the 5 identifiers; (b) § 438.2 under the
+  second exception; (c) row 54's "this section being § 435.561"; (d) the PCCM definitions with their lists and two PCCM
+  entity functions; (e) footnote 114 read as not narrowing; (f) B28 and B30b as pointers in row 57; (g) row 57
+  "neither", both ways written; (h) row 57 cited "Preamble to 42 CFR 435.561"; (i) row 54's second error including a
+  plan's message read as the mailed notice; (j) rows 53 and 55 closing with the other notice's own deadlines and hearing
+  rights; (k) the State election of rows 53, 54 and 56 saying what applies unchosen; (l) E1 not raised; (m) Recheck
+  forms from 2.6b and 2.8a.
+- landed-rows, 4: (a) 2.8a's mark form, citing 0026; (b) the old line rewrapped into four, the last short; (c) rows with
+  no search hit read by their Rules; (d) 2.5's income row read with 2.4's.
+- words-made-untrue-in-rows, 7: (a) 2.8a's mark form, with "in the topic on outreach about the requirement" only in
+  other topics; (b) the mark after the sentence's end (marks 4, 6, 9, 10, 11); (c) the new mark after the old mark's
+  close in the 2.3b and 2.7a rows; (d) a whole paragraph marked by its first row "and the rows after it"; (e) marks 3,
+  4, 7 and 8 naming the rows that fold the lines; (f) rewraps to the line's end, some lines short, two ending in "§";
+  (g) no `Corrected:` on the work programs row.
+- open-questions, 8: (a) the Plain question kept, with the reason; (b) the Summary's "which lowers health plan costs"
+  and "the second", to stay within 5 sentences of 22 words; (c) an Added mark on Why it is open only; (d) a Source for
+  `:4084`, the Note unchanged; (e) Raised dated 2026-12-22; (f) row 34's naming sentence in an existing row's form; (g)
+  landed plan pointers left; (h) R4, S1 and E1 left unraised under D4.
+- topic-file, 9: (a) only the R4-7 sentence marked; (b) "the entities the agency may utilize" for "managed care plans";
+  (c) the preamble's other passages named by section; (d) the months at renewal, more frequent verification and the
+  additional modalities among the choices; (e) the individual's election "never the State's choice and never a duty of
+  the person, and the agency holds the record of it", unlabeled; (f) the premium tax credit spelled out and MCO, PIHP,
+  PAHP and PCCM kept; (g) row 57 in the third group; (h) main's "The deck's slide and the bulletin name the requirement"
+  left; (i) the failure-to-send sentence in the opening and the (d) prose.
+- orientation, 10: (a) the new paragraphs after main's 12; (b) main's paragraph 1 left; (c) paragraph 14 stating 0031's
+  rule, not the count; (d) "show" for "demonstrate" and "say" for "communicate"; (e) § 438.2's defined names with no
+  acronyms; (f) "modalities" glossed once; (g) "CMS's Key Functional Requirements"; (h) the readings said as "The rows
+  read ..."; (i) the failure-to-send silence without a side; (j) the State's choices in the last new paragraph.
+- skill, 5: (1) the new words the three group headings, restated; (2) "through managed care plans" from the heading; (3)
+  49 words rather than about 40; (4) a sentence of its own, opening "Also,"; (5) the mark's date by `date -u`.
+- watch-list, 7: (a) the question under the outreach guidance item and row 34 under the model notice item; (b) the final
+  rule paragraph's place; (c) row 34's reach labeled an inference; (d) row 54's Recheck described as naming no section;
+  (e) four nearest working answers; (f) the date by `date -u`; (g) the landed plan pointer left.
+- pointers-and-corrections, 6: (1) both paragraphs read as carried by rows, so both gave way; (2) the pointer naming 16
+  of the build's 27 rows; (3) 2.8a's pointer replaced in place with no mark; (4) a greedy wrap putting two identifiers
+  on a line; (5) the moved pointers in 2.8a's landed Delivers listed and not edited; (6) every other sweep hit read as
+  no claim.
+- review-pages, 4: (a) From lines matched to `links.cite`; (b) the orientation compared with links stripped; (c) "every
+  line this item changes" read as the rebuild's, none; (d) the changed question found by `read_questions`.
+- checks-and-draft, 12, its draft's 10 and its done_note's 2 more: (1) row numbers by place, the items' own mapped; (2)
+  the drafter's calls as 21; (3) P1 as 3; (4) "call" counted by line and by occurrence; (5) quotes paired with the
+  citation before them; (6) the width exceptions; (7) the ledger searched there; (8) slots in the draft; (9) the draft's
+  heading date; (10) D22 offered with (e)(1) named; (11) its long lines reported, not wrapped; (12) R4 put to the owner
+  for the review to test.
+
+The review-brief writer (wf_c419fe40f28dae8a, `agent://wf-coder`, Opus), 6, its changes from 2.8a's templates: (1) the
+rows split by paragraph, 1a § 435.561(c) and 1b (d) and (e), the changed rows by the subject of each mark, 2.8a's rows 1
+and 18 going to 1a and 1b; (2) 2.8a's particulars dropped and its practices kept, adapted; (3) 2.8a's review lessons,
+D17, D18, R1 to R7 with S1 and E1, the hold harmless question, 0031's stops, the R4-7 marks, the boundary with 2.8c and
+the fourteenth outage added to the briefs; (4) the blocking class adapted to this topic; (5) brief 5 reading the
+Markdown with no rendering; (6) brief 6 hashing the stored texts, with leave to run the checks-and-draft item's sweep
+and count scripts.
+
+The verification log (wf_9838d9a4a2778899, `agent://wf-coder`, Opus), 44, counted from the dispositions it settled
+itself, each given under "The review" by finding: the 22 decided for the fix loop, each with the words it wrote for the
+fix in this branch's words; the 7 rejections, 6 findings and R3-1's blocking rating with its title change; and the 15
+left with no change in this increment, each recorded or joined to a call of the owner's. Its 14 merges and 7 entries for
+this entry alone are not counted as calls, and its 7 entries for the orchestrator are the rulings'.
+
+The orchestrator's rulings on the review, 6, each one the owner may overrule: (a) R4 raised, option B, as the new
+question with every place the log names; (b) `:2293`'s "must post" a preamble row, option B; (c) the hold harmless Plain
+question and title kept, option A, report 3's blocking finding rejected for that reason; (d) main's words in 2.8a's
+landed Delivers kept with a dated Added mark after each of the two marks, option B, reversing its earlier note; (e)
+ruling G2, the check from 05:39:36 UTC standing for edits begun by 2026-12-22T17:39Z and winning over G1, HCPF's page
+put to the owner; (f) row 39's Recheck unchanged, option A, for reviewer 1a's reason.
+
+The fix loop (wf_36be6a41b4fcdca0, wf-coder steps on Opus), 24, from its items' done_notes:
+- rows, 3: (1) the new row's Note keeps row 43's Rule's lowercase "by regular mail, or, if elected by the individual, in
+  an electronic format" where `:4094` reads "By regular mail"; (2) each changed field rewrapped whole by a greedy wrap;
+  (3) the ruling's `:4093` written as `:4094`.
+- open-questions, 2: (1) the new question's Why it is open paraphrasing (d)(1) without "consistent with § 435.918"; (2)
+  the Summary rewrapped whole, 6 lines, so no line after it moved.
+- topic-files, 3: (1) the rewrap keeping "§" with the token after it, the Conditional paragraph reflowed to its end with
+  no net line change; (2) the paragraph bounds the file's layout does not mark set by hand; (3) T-f's paraphrase of
+  `:2341` with no quotation marks and without its "also".
+- watch-list, 4: (1) W-c's sentence after the paragraph's existing "Open question also:" sentence; (2) the paragraph's
+  Added mark left singular, "the question's Raised and Why it is open"; (3) the rewrap greedy from the line the sentence
+  enters to the paragraph's end, 3 lines into 4; (4) `docs/content-standard.md` not read, since no page or screen shows
+  the watch list.
+- constants, 3: (1) each changed paragraph rewrapped greedily from its first change to its end; (2) the new title's
+  literals breaking after "for not "; (3) O22's "people" for "Medicaid beneficiaries", without "with the community
+  engagement requirement".
+- plan, 5: (1) P-a's `:707` written `:708`; (2) three more bare pointers given full paths under R2-9; (3) the R1 to R7
+  item rewrapped from its first changed line to its end, 21 lines into 33; (4) P-e applied in the given words, leaving
+  two "since" clauses in a row; (5) P-c naming the two raising rows by what they rule rather than by identifier.
+- final-checks, 4: (1) the quote check reading every field but Rule, Citation and the plain fields, so it flags main's
+  words too, each read; (2) a quote failing against the pointer before it accepted against one within 12 characters
+  after; (3) no top-level "blocked" set during the outage; (4) the rebuild, checkers and suites not rerun after the
+  outage, on the orchestrator's word.
+
+The hand fixes after the loop (the orchestrator, by script, 13:22:40 to 13:23:42 UTC), 6, each to this branch's words
+with no mark: (1) row 47's `:2295` given its full path, its Note rewrapped 26 lines for 26; (2) the topic file's lines
+122 to 126 rewrapped, 5 for 5, after a first script that took the whole opening as one paragraph was undone from its
+copy; and left as they are: (3) the plan's quote of the deck across `:702` and `:703`, plan prose exact with the lines
+joined; (4) the watch list's bare `:398`, main's words, true of the document its sentence names; (5) "26-006" and
+"in-State" as hyphenated words, and paragraph 26 repeating paragraph 1's inventory; (6) six pointers in landed Done
+entries of 2.8a or earlier, 4 lines above their text, as history.
+
+The hand fixes after the fix checks (the orchestrator, by script and two follow-up edits, 13:36:46 to 13:38:43 UTC), 15,
+each to this branch's words with no mark, by their note's numbers: (1) the new question's Summary naming both failures,
+in the orchestrator's words rather than Sol's (Sol-1, Opus-6); (2) the 30-calendar day period in its Why it is open
+(Opus-5); (3) the document's "should", read as outreach notices (a reading) (Opus-7); (4) a Source for `:4154` (Opus-9);
+(5) "which lowers health plan costs" restored (Opus-11); (6) the plan's hold harmless sentence in Opus-2's words (Sol-2,
+Opus-2); (7) the watch list's mark made plural (Sol-3, Opus-10); (8) the title's limit in paragraph 20 and the (d) prose
+(Opus-1); (9) paragraph 21's "whatever deadlines and hearing rights its own rules give it" (Opus-3); (10) (d)(2)'s limit
+in paragraph 1 (Opus-4); (11) row 43's "(a reading)" (Opus-8); (12) the ruling's `:4093` and the fix summary's stale
+lines left to scratch and to this entry; and the three follow-ups the checker's limits forced: (13) item 5's 23-word
+sentence reordered around a semicolon; (14) a split into two sentences dropped, since it made 6 sentences; (15) item
+10's 35-word sentence split in two.
+
+This entry, 9: (1) row numbers by place under the heading on the tree after the fixes, every step's own numbers mapped;
+(2) the checks-and-draft item counted as a build item with the 2 calls its done_note adds; (3) the review-brief writer's
+calls taken from its changes to the templates; (4) the verification log's calls counted from the dispositions it
+settled, and listed once, under "The review"; (5) the hand fixes after the fix checks counted by their items and the
+three follow-ups apart; (6) the build's sweep and count scripts rerun for this entry's figures rather than new ones
+written; (7) words in the orientation counted by `reading_level.words` and its longest sentence by `split()`, both 30;
+(8) the HCPF item given under the docket checks and as the owner's call 3, not as a deviation, since no fix acted on it;
+(9) the review's notes for the owner joined to his calls by the log's list, those that join a call in an earlier entry
+named and not repeated.
+
+Calls a later step reversed, in whole or in part, each with what reversed it: plan-and-record's (8), "in one of those
+other ways" kept, by ruling P1's findings 1 and 2; its (9), 2.8a's counterpart left, by P1's finding 3; open-questions'
+(h) and checks-and-draft's (12), R4 not raised, with D4's reach as built, by ruling (a); the rows-how-it-is-sent item's
+fold of B24b into row 43, which its done_note gives among its folds and not its calls, by ruling (b);
+pointers-and-corrections' (5), with the orchestrator's earlier note leaving 2.8a's landed pointers as history, which no
+step's list holds, by ruling (d); topic-file's (e) in part, "and the agency holds the record of it", by R3-3;
+orientation's (b), main's paragraph 1 left, by R5-1 (O1 and O24); rows-how-it-is-sent's (b) in part, the State
+election's words where the State has not chosen, by R1b-7, its "yes" kept; watch-list's (d), by R1b-11 (W-a); the
+verification log's "plan costs" in Q-HH-S, by Opus-11 (hand fix 5); and the fix loop's plan item's (4) and watch-list
+item's (2), by both fix checks (hand fixes 6 and 7). 14 in all, 12 of them counted above.
+
+In all, 275 calls: the drafter 21, the orchestrator's decisions 19, its rulings during the build 4, the build 121, the
+review-brief writer 6, the verification log 44, the rulings on the review 6, the fix loop 24, the hand fixes after it 6,
+the hand fixes after the fix checks 15 and this entry 9.
+
+The owner's calls, each with what turns on it and a recommendation. His calls in earlier entries stand and are not
+repeated here. His answers of 18:58:26Z and 19:59:05Z on 2026-12-21, under "The owner's words", close 2.8a's calls 2 and
+3 (both new questions kept) and its call 10 (the 64 counts per increment). 2.8a's calls 4 to 9 and 12 stay open, its
+call 11 is offered again as call 4 below, and 2.6d's, 2.6b's, 2.11b's and 2.10's open calls stay open. The fix checks
+add none.
+
+1. The push. Once this entry lands and the branch merges, main is ahead of GitHub's, and nothing reaches the public
+   review pages until it is pushed. Recommended: push; the orchestrator then checks the run with `gh run list` and opens
+   the review page on github.com.
+2. Ruling (a)'s new question, "Does a State's failure to send the outreach notice of 42 CFR 435.561 affect a denial or
+   disenrollment for not meeting the requirement?". What turns on it is the answer to a person who says "I never got the
+   outreach letter; can they still cut me off?": with the question, a session says no published source answers it and
+   names CMS. Recommended: keep it, since three reviewers anchored to different sources read the silence and both fix
+   checks found no stored line that answers it; withdrawing it removes the question and every sentence naming it.
+3. HCPF's FAQ page of 2026-12-21, saying Colorado "has received preliminary approval" from CMS for a hold harmless
+   period through June 30, 2027. What turns on it is whether a session can tell a Colorado person that their state is
+   using the period, which the working answer of "Does CMS publish which states elected the hold harmless period, and
+   where does a person learn their state's choice?" and Colorado's state facts govern. Recommended: a small fix after
+   2.8b that stores the page, adds a Colorado state fact in HCPF's words, updates that working answer, and keeps
+   `SKILL.md`'s line on the election labeled Conditional, "preliminary approval" being HCPF's word and not CMS's
+   published approval. The other way is a lead on the watch list only.
+4. `docs/design.md`, "The letter" (D22, 2.8a's call 11, R4-15 there; reviewer 3's R3-7 and reviewer 4's R4-14 here). The
+   design lists outreach letters as a kind apart; 2.8a's rows have the advance notice carry the outreach content, and
+   § 435.561(e)(1) lets the outreach notice come with an eligibility determination notice or another communication, so
+   one letter may be a renewal approval and an outreach notice at once (row 53, with row 55's example at renewal). What
+   turns on it is whether HourKeep tells a person that a letter approving their renewal may also be their outreach
+   notice, with that letter's own deadlines and hearing rights. Recommended: a sentence in "The letter", such as
+   reviewer 4's: "One letter may be more than one kind: an outreach notice may come inside a renewal or other
+   eligibility notice, or with an advance notice, and that letter's own deadlines and hearing rights still hold (42 CFR
+   435.561(e)(1))." The design's product sections are his.
+5. The hold harmless question joined by row 34, its title and Plain question kept (D5, ruling (c), reviewer 4's R4-8).
+   What turns on it is whether one question serves both the outreach notice and the notice of noncompliance; the
+   Summary's "Both cover" carries the join. Recommended: keep it.
+6. Rows 44 to 47 say State election yes, the State choosing which additional modalities it uses, which the brief's list
+   of elections does not name. What turns on it is whether a session labels the second way a person may be sent the
+   notice Conditional on the State's choice. Recommended: keep it, since (d)(2)'s "one or more" and the preamble's "nor
+   do we prescribe any additional modalities for States" (`:2295`) leave the choice to the State.
+7. S1 and E1, the build's two labels, not raised: the functional requirements document's "language access" naming no
+   section, and the preamble's expectation on "managed care plans" not saying whether it reaches PCCMs or PCCM entities.
+   Recommended: keep both unraised, since no person's status, duty or answer turns on either.
+8. Row 57, that CMS will not provide States with templates, rated neither, as the ledger rated L2-17, its Note since the
+   fixes giving the third error and why it is too remote (R1b-8 with R4-12). Recommended: keep it.
+9. The `SKILL.md` item at 49 words after the colon, which says "through managed care plans" and does not name PCCMs or
+   PCCM entities (R3-6). Recommended: keep it, since cutting or widening it means rewording main's sentences and the
+   topic file names all five.
+10. D16, the Added marks left beside 2.8a's words such as "to come" (R4-16). Recommended: keep them, for 2.8a's
+    precedent of six such marks.
+11. D9, no Start here on a page of 28 paragraphs (R5-8), which joins 2.8a's call 12 and is decided there.
+12. The rows' reading of the preamble's "must receive" in row 49's Rule as the State's duty, labeled "(a reading)"
+    (R5-9). What turns on it is whether a person can be told a duty is breached when they did not receive the notice.
+    Recommended: keep the reading labeled and put it to the review page's experts.
+13. Decision record 0031 counts the 64 for 2.8b alone, and the same question returns when increment 2.5c joins 2.5b's
+    topic file (R4-13). Recommended: 2.5c's recount puts it to him again, unless he would rather decide in this entry's
+    answer that the 64 counts per increment everywhere.
+14. The mechanism notes that join open calls, not repeated: R2-2 joins 2.8a's call 6; R2-3, R2-6 and R2-10 join 2.8a's
+    call 7; R2-7 and R2-10 join 2.5a's call 3.
+
+The review.
+- The light plan review (wf_94a4efb159cd0dbb, GPT-5.6 Sol, `bundled://investigate`, by 2026-12-22 02:41:42 UTC): 0
+  blocking, 3 should fix, 0 notes, all confirmed against the plan and the stored lines and fixed by the orchestrator by
+  hand under ruling P1. Findings 1 and 2: the revised expected answer's "with an eligibility notice or another letter,
+  and may have the person's managed care plan send it in one of those other ways" became "with an eligibility notice or
+  another communication the agency sends to the person, and may have a managed care plan the person is enrolled in send
+  it through one or more of those other ways", the words of § 435.561(e)(1) and (e)(2) (`2026-11094.xml:4105` and
+  `:4106`). Finding 3: 2.8a's landed mark saying 2.8b's rows on § 435.561(c) and (d) complete the answer gained a dated
+  Added mark that the revised answer also needs the rows on § 435.561(e). Both checkers passed after the edits, 688
+  rows, under Python 3.9 and 3.14.
+- The review-brief writer (wf_c419fe40f28dae8a, `agent://wf-coder`, Opus, from 04:45:56 UTC) recounted the draft's
+  figures, found one wrong (the heading's line, 26913 for 26927) and left eight leads, L-1 to L-8.
+- The reviewers, each at effort high on tree snapshot a9582d5b2df6d128, each anchored to a different source, with
+  blocking, should fix and notes: 1a, the stored sources for rows 30 to 42 and § 435.561(c), wf_b01f2f1eca4803ce, Sol,
+  `bundled://investigate`, 0, 0 and 0, with five leads it rejected itself; 1b, the stored sources for the rows on
+  § 435.561(d) and (e), from 05:14 UTC, wf_f91f08f170393a4b, Opus, `bundled://investigate`, 0, 4 and 8; 2, the
+  mechanism, the checker, the generator and both Pythons, in a clone, from 05:05, wf_59282ad2d4a8e23a, Opus,
+  `agent://wf-coder`, 0, 0 and 10; 3, the rest of the corpus, the records and the Formats, wf_84243103811f6de3, Sol,
+  `bundled://investigate`, 1, 4 and 2; 4, red team, the plan and a person's case, from 05:24:03, wf_603a1544341a2e29,
+  Opus, `bundled://investigate`, 0, 7 and 12; 5, cold reader, a policy reader of the page's Markdown,
+  wf_7f9804f045566bfe, Sol, `bundled://investigate`, 0, 7 and 2; and 6, do-it, the plan's checks run literally in a
+  clone, 05:32 to 05:47, wf_e42927503327031f, Sol, `agent://wf-coder`, 0, 3 and 2. In all 62 findings: 1 blocking, 25
+  should fix and 36 notes.
+- The verification log (wf_9838d9a4a2778899, `agent://wf-coder`, Opus, from 05:49:37 to 06:16:45 UTC, on the same
+  snapshot) opened every finding against the file and the stored lines and made 71 entries, the 62 findings, the
+  writer's L-1 to L-8 and its own L-9, the plan's sentence saying the hold harmless Plain question was revised. Each
+  entry once: 14 merged, 7 rejected, 22 decided for the fix loop, 7 for the orchestrator, 7 for this entry alone and 15
+  left with no change in this increment.
+- Merged, each with the one it joined: R3-2 and R4-1 into R1b-1 (R4, a State's failure to send); R4-2 into R1b-2 (the
+  reading of `:425`); R3-4 into R1b-12 (the Deferred paragraph); R4-12 into R1b-8 (row 57's rating); R4-14 into R3-7
+  (`docs/design.md`); R5-7, R6-3 and L-2 into R3-5 (the draft's line 26913); R6-1 into R2-8 (2.8a's landed pointers);
+  R6-5 and L-1 into R4-6 (the fourteenth outage); L-5 into R1b-7 (rows 44 to 47's State election); and L-8 into R4-7 (no
+  docket check for the fix loop).
+- Rejected, each with its reason: R4-9, since citing the statute's `:15705` for R1 and R2 would add an unlabeled
+  inference on how (8)(A)'s standards reach (8)(B), and row 47 already rests R2 on (B)(ii)'s own words; R4-10, since the
+  Rules already say the notice itself goes in the additional modality, and whether a shorter message pointing to it
+  meets (d)(2) is a question no stored line reaches and no step of a person's turns on; R6-2, the 72 research pointers
+  into `rule-extract.md`, left as dated research records under 2.8a's ruling (e), the two Notes citing `ledger.md:44`
+  and `:69` citing lines that did not move; L-3, since the watch list's use of `:4105` says what that line holds; L-4,
+  since each of the 4 quotes after `:4080` or `:4086` is a byte-for-byte substring of its line that stops before the
+  thin spaces; L-6, since reviewer 1b and the log found the glosses inside rows 43, 44 to 47, 54 and 57's Rules right;
+  and report 3's one blocking finding, R3-1, that the hold harmless Plain question no longer asks the whole question,
+  rejected as blocking since the Plain question meets the Formats and asks what the title asks, which says "a notice"
+  and names no kind, with its proposed title change, which would move the title's anchor and touch 35 places in 8 files,
+  landed Done entries among them; ruling (c) upheld both.
+- Decided for the fix loop, 22: R1b-2 to R1b-12, R2-9, R3-3, R4-4, R4-5, R5-1 to R5-6 and L-7, as the sections above
+  give them. For the orchestrator, 7: R1b-1, R2-8, R3-1, R4-3, R4-7, R4-19 and L-9. For this entry alone, 7: R2-1, R3-5,
+  R4-6, R4-15, R4-17, R4-18 and R6-4. No change, 15: R2-4, R2-5 and R4-11 recorded, the other 12 under the owner's
+  calls.
+- The fix loop (wf_36be6a41b4fcdca0, wf-coder steps on Opus, under ruling G2): rows from 06:19:02 UTC, open-questions
+  from 06:24:40, topic-files from 06:28:03, watch-list from 06:33:56, constants from 06:37:29, plan from 06:42:18 and
+  final-checks from 06:47:40. The final-checks item stopped in the fifteenth outage and finished from 13:20:38 UTC,
+  leaving three items for the orchestrator, which the hand fixes after the loop took or ruled on.
+- The fix checks, each at effort high with `bundled://investigate` on snapshot 877240553c66b140, unchanged at their
+  ends: Sol (wf_7f1882a895dd1636), 1 blocking, 2 should fix, 0 notes: Sol-1, blocking, that the new question's Summary
+  left out a failure to send the notice in the additional way, which its Why it is open covers; Sol-2, the plan's
+  sentence on the hold harmless question, its "since" clauses tangled by P-e; and Sol-3, the watch list's mark left
+  singular for two questions. It rejected four leads itself, among them the ruling's `:4093`, which the corpus cites as
+  `:4094`. Opus (wf_5075d44e2e688971, from 13:24:38 UTC), 0 blocking, 2 should fix, 9 notes: Opus-1, should fix, the
+  sentences naming the new question in orientation paragraph 20 and the (d) prose wider than its title; Opus-2, should
+  fix, the same plan sentence as Sol-2; and nine notes, Opus-3 to Opus-11, as the hand fixes give them. Both would
+  overrule the plan item's call 4 and the watch-list item's call 2. All 14 findings were opened against the file and
+  taken by the hand fixes after the fix checks, Sol-1 in the orchestrator's words.
+- The hand fixes, both rounds by the orchestrator by script, each to this branch's words with no mark, as given under
+  "Judgment calls": after the loop, 2 edits and 4 left as they are, then the rebuild and both checkers from 13:23:42
+  UTC, snapshot 877240553c66b140; after the fix checks, 11 edits with 3 follow-ups and 1 left to this entry, then both
+  checkers at 13:38:43 UTC, snapshot 2c3c6290b358f609, and `git diff --check` clean after each round.
+- The counts, recounted for this entry by a script over the reports' numbered lists (report 3's by its headings), the
+  fix checks and the plan review: 62 findings, 1, 25 and 36, each report's equal to its own first line and to the log's
+  tally; 14 in the fix checks, Sol's 3 and Opus's 11; 3 in the plan review. No count differs from the log's or the
+  reports'. The log's 71 entries and its dispositions were taken from the log and summed: 14, 7, 22, 7, 7 and 15.
+
+The narrow check of this entry, the commit message, both rounds of hand fixes and the record of the fresh-session runs
+after the fixes (wf_e0a1cdc1bf72d351, GPT-5.6 Sol, `bundled://investigate`, read-only, 2026-12-22): 3 blocking, 3 should
+fix, 0 notes. Taken: the commit message's breakdown of the 15 changed rows, which gave 14 to 2.8a where 12 are 2.8a's
+and the other two 2.3b's and 2.7a's rows whose Added marks of 2026-12-21 changed; its "6 rejected", where the log's
+rejected entries with report 3's blocking rating are 7; four date-relative words, "(now 26)" in this entry and three in
+the message; the message's "the owner's to withdraw"; and the message's consequences, which gained the premium tax
+credit's advance payments. Taken in part: of the added marks the check read as dating 2.8b's review a day early, the
+three that cite 2.8b's own review findings, two on mechanism R2-8 and one on rows R1b-1 and red team R4-3, all in the
+plan, said "full review 2026-12-21" and say 2026-12-22. Rejected for the rest: the marks citing red team R4-7 cite
+2.8a's finding of that number, from 2.8a's full review of 2026-12-21, which listed the words of 2.8a that 2.8b's rows
+would make untrue, and their date is right.
 
 ## 2.8c What states report to CMS
 
