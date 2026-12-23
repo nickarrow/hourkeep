@@ -753,7 +753,16 @@ answer where it holds a working answer; they restate its title and fields for po
   hold-harmless-state-works-toward-full-compliance-not-vacated-portion, the row on footnote 3, which says no more than
   the footnote; on the reading Why it is open gives, the footnote narrows the question only for a state using the hold
   harmless period. (Corrected 2026-12-10: said "and answers none of the question"; full review 2026-12-10, rows R1-3.)
-  (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:66 to :68 and :86 to :88.)
+  (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:66 to :68 and :86 to :88.) (Added 2026-12-23: on
+  2026-12-22 the defendants filed a notice of appeal to the First Circuit, docket entry 152, "from the memorandum order
+  and opinion entered on October 29, 2026, ECF No. 147; the order of vacatur and enjoinment entered on October 29, 2026,
+  ECF No. 148; the final judgment entered on October 29, 2026, ECF No. 149; and from all previous rulings in this case",
+  naming no count; it was read from RECAP at
+  https://storage.courtlistener.com/recap/gov.uscourts.mad.302893/gov.uscourts.mad.302893.152.0.pdf at the docket and
+  watch check of 2026-12-23 and is not stored, so it is named here rather than cited as a Source. RECAP then held no
+  entry after it, no request to stay and no First Circuit docket for the appeal. The working answer stands: under
+  decision record 0013, entry 148 governs within its reach until it is stayed, reversed or vacated; the orchestrator's
+  rulings A1 and G2 of 2026-12-23.)
 
 ### Which describes the six months in Massachusetts v. Oz: the order's bar on penalties for errors or delays in implementing the rule, or the memorandum's stay of enforcement for decisions on medical frailty?
 
@@ -3843,15 +3852,20 @@ answer where it holds a working answer; they restate its title and fields for po
   should let workers confirm notices are issued before adverse action, read as outreach notices (a reading), and 42 CFR
   435.562(e) makes outcomes that indicate a need for increased outreach a ground for action toward the State. No stored
   source says whether a State's failure to send the outreach notice, or to send it in an additional modality, affects a
-  denial or disenrollment for not meeting the requirement.
+  denial or disenrollment for not meeting the requirement. (Added 2026-12-23: its (e)(2) also makes reported data or
+  other available information that indicate a failure to comply substantially with §§ 435.550 through 435.562, which
+  include § 435.561, a ground for action toward the State, and neither of its grounds speaks of a person's denial; full
+  review 2026-12-22, red team R4-9.)
 - Who can answer: CMS
 - Raised: 2026-12-22, by rows outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual and
-  preamble-says-outreach-notices-go-by-at-least-two-different-modalities
+  preamble-says-outreach-notices-go-by-at-least-two-different-modalities; 2026-12-22, by row
+  state-agency-may-be-subject-to-corrective-action-when-data-indicate-substantial-noncompliance-or-need-for-outreach
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4092 "The notice must be provided to the individual"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:178 "If no satisfactory showing is made after the 30-calendar day period consistent with paragraph (a)(2) of this section, the State must"
 - Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:425 "Display outreach history and contact preferences in worker portals to confirm notices are issued before adverse action"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4154 "The agency may be subject to corrective action under section 1904 of the Act, additional data collection, or a requirement to send additional outreach notices under"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4157 "determination and/or redetermination outcomes indicate a need for increased outreach."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4157 "(2) Reported data or other available information indicate a failure to comply substantially with"
 - Note: Getting it wrong could go either way: a person told a missing outreach notice undoes a denial may not answer a
   notice of noncompliance by its printed date and lose coverage, and a person told it changes nothing may not raise at
   a hearing that the notice never came. Whatever the answer, the notice of noncompliance's printed deadline and a
@@ -3859,3 +3873,41 @@ answer where it holds a working answer; they restate its title and fields for po
   requirements document's line is a system function in an optional tool and states no effect of a failure on a
   denial, and § 435.562(e) speaks of the State, not of a person's denial. Whether and how a State sent a person a
   notice is a fact the State holds.
+
+### Do the data a State submits to CMS under 42 CFR 435.562 identify the individuals they are about?
+
+- Plain question: Do the data a state sends CMS about the work requirement identify the people they are about?
+- Summary: A state must send CMS data on people who apply for and get Medicaid, including people the work requirement
+  applies to. The rule lists enrollment totals, how fast applications and renewals are processed, and results of
+  eligibility decisions and reviews. It also lists population counts, including how people complied, and other data CMS
+  specifies. No source HourKeep holds says whether those data identify a person, and CMS could settle the question. It
+  matters to a person who worries that claiming an exclusion will be reported about them.
+- Why it is open: the sources are silent. 42 CFR 435.562(d) has States submit data for individuals who apply for and
+  are receiving medical assistance, including individuals subject to the community engagement requirement, among them
+  enrollment totals in (d)(1) and, in (d)(4), population counts of individuals subject to the requirement and their
+  compliance, including their manner of compliance, and gives no form for the other categories; the preamble says the
+  one-time implementation costs will allow States to automate and integrate community engagement data collection into
+  their ongoing T-MSIS file submissions; and CMS's transcript of its eligibility processing data portal updates defines
+  its new metrics 9 to 13 as numbers of beneficiaries. No stored source says whether the data a State submits identify
+  an individual.
+- Who can answer: CMS
+- Raised: 2026-12-23, by row monitoring-data-include-population-counts-of-those-subject-and-their-compliance
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4144 "States must submit data for the following categories for individuals who apply for and are receiving medical assistance, including individuals subject to the requirements of"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4146 "(1) Enrollment totals of individuals receiving medical assistance."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4149 "(4) Population counts of individuals subject to and their compliance with the requirements of"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2491 "The one-time implementation costs will allow the States to automate and integrate community engagement data collection into their ongoing T-MSIS file submissions."
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:83 "Metric 9, which is, “Of the beneficiaries included in Metric 5a, the number renewed"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:85 "Metric 10, which is, “Of the beneficiaries included in Metric 5a, the number renewed"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:89 "Metric 11, which is, “Of the beneficiaries included in Metric 5a, the number"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:97 "Metric 12, which is, “Of the beneficiaries included in Metric 5b, the number"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:105 "Metric 13, which is, “Of the beneficiaries included in Metric 5c, the number"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:214 "Update T-MSIS files and PI and eligibility processing reporting with new CE-related data fields and values"
+- Source: docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:221 "Distinguish each manner of compliance (each qualifying-activity pathway and each exclusion or exception basis) so the system can"
+- Note: Getting it wrong runs the dangerous way: a person told their State names them to CMS may not claim an
+  exclusion or exception their facts point to, and may lose coverage. CMS's Key Functional Requirements for Community
+  Engagement Implementation, agency guidance that calls itself an optional tool, has a State's system distinguish each
+  manner of compliance so it can report how individuals complied
+  (docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:221 and :222), and names T-MSIS files and PI and
+  eligibility processing reporting as where the new data fields go (:214); it does not say whether what the State sends
+  identifies an individual. Whatever the answer, whether the requirement applies to a person and whether they met it
+  are the agency's determinations, and a State's report changes no decision on a person's case (a reading).

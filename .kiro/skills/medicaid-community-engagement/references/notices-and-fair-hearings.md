@@ -153,6 +153,13 @@ These are the 30 days of the notice of noncompliance; whether they also give the
   they did not receive it within those 5 days. [notice-response-period] 42 CFR 435.558(a)(2); 91 FR 39030
 - The notice of noncompliance counts as received 5 days after the date on it, unless the person shows they did not
   receive it within the 5-day period. [notice-presumed-received-after-5-days] 42 CFR 435.558(c)(4); 91 FR 39031
+- The preamble says a State may not know when a person receives a mailed notice, and gives as examples of a person who
+  might not receive the notice of noncompliance within the 5-day period someone who is hospitalized, whose mail is on
+  hold, or who was away from home. It calls the 5 days consistent with the timelines for receiving a notice of action in
+  § 431.231(c)(2) and an adverse local evidentiary hearing decision in § 431.232(b). Whether a person showed they did
+  not receive the notice in time is the agency's determination.
+  [preamble-gives-hospital-mail-on-hold-or-away-from-home-as-examples-of-a-notice-not-received-in-5-days] Preamble to 42
+  CFR 435.558(c)(4); 91 FR 33413
 - Within the 30 calendar days to answer a notice of noncompliance, the person may show they met the requirement, or
   should be deemed to have met it, including through the short-term hardship exception where the state offers it, for
   each month the State plan requires. [showing-of-compliance-or-exception] 42 CFR 435.558(a)(2)(i); 91 FR 39030
@@ -230,6 +237,15 @@ docs/domain/sources/federal-register/C1-2026-11094.xml:191.)
   noncompliance asked for, and who sends it during the reconsideration period, must have their eligibility
   reconsidered. The period is 90 days after the date of termination, or longer if the state elects.
   [reconsideration-after-disenrollment] 42 CFR 435.558(f); 91 FR 39031; 42 CFR 435.916(a)(3)(iii); 91 FR 33481
+- The preamble says the state must give the reconsideration period to a person enrolled on a MAGI basis who was
+  disenrolled for not sending information a notice of noncompliance asked for and sends it during the period, and may
+  give one to a person enrolled on another basis. During the period, what the notice asked for is treated as an
+  application, and the date the person returns it is the date of application. A person subject to the requirement who
+  returns the renewal form or that information during the period must have demonstrated, or be deemed to have
+  demonstrated, community engagement in the month before the date of application, or additional consecutive months as
+  the state elects, following the procedures at application under § 435.556(a)(1). Whether they did is the agency's
+  determination. [preamble-says-information-returned-during-reconsideration-is-treated-as-an-application] Preamble to 42
+  CFR 435.558(f); 91 FR 33414
 
 ## Hearing rights and the notice of action
 

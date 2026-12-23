@@ -58,6 +58,16 @@ On 2026-10-29, in Massachusetts v. Oz, a federal court vacated and set aside som
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=medically-frail-defined&title=Review:%20medically-frail-defined), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=medically-frail-defined), [by email](mailto:policy@hourkeep.app?subject=Review:%20medically-frail-defined)
 - Full row, with its sources and notes: [medically-frail-defined in the rule extract](../domain/community-engagement-extract.md#medically-frail-defined)
 
+### preamble-says-the-abp-medically-frail-definition-is-separate-from-the-community-engagement-one
+
+- The rule: The preamble says CMS is not adopting the Alternative Benefit Plan (ABP) definition of medically frail, at § 440.315(f), for the community engagement medically frail exclusion. The two exclusions both apply to individuals eligible under the adult group but are distinct: the ABP exclusion only impacts an individual's Medicaid benefit package selection, while the community engagement exclusion determines if an individual needs to demonstrate community engagement to maintain Medicaid eligibility. The ABP definition is very similar to the community engagement definition, but unlike it, the community engagement definition specifically includes blind individuals; uses the term "or" instead of "and" for individuals with serious or complex medical conditions; does not include children under the age of 19 described at § 438.50(d)(3); does not make reference to children with serious emotional disturbances and adults with serious mental illness to further describe individuals with disabling mental disorders; does not use the term "chronic" for individuals with substance use disorders; and does not include individuals with a disability determination based on more restrictive criteria than the SSI program under a State plan. CMS is not changing the ABP definition, and specifies at § 435.554(c)(5) a separate but similar definition for community engagement purposes; States continue to have the discretion to include categories of individuals who are not described at § 440.315(f) in their definition of medically frail for purposes of benefit package selection.
+- From: Preamble to [42 CFR 435.554(c)(5)](https://www.ecfr.gov/current/title-42/section-435.554#p-435.554%28c%29%285%29); [91 FR 33372-33373](https://www.federalregister.gov/citation/91-FR-33372)
+- Can a state choose differently? No.
+- If this row were wrong: a person on Medicaid could do less than the rules ask of them.
+- Checked: 2026-12-22 by an AI agent reading the stored text.
+- Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=preamble-says-the-abp-medically-frail-definition-is-separate-from-the-community-engagement-one&title=Review:%20preamble-says-the-abp-medically-frail-definition-is-separate-from-the-community-engagement-one), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=preamble-says-the-abp-medically-frail-definition-is-separate-from-the-community-engagement-one), [by email](mailto:policy@hourkeep.app?subject=Review:%20preamble-says-the-abp-medically-frail-definition-is-separate-from-the-community-engagement-one)
+- Full row, with its sources and notes: [preamble-says-the-abp-medically-frail-definition-is-separate-from-the-community-engagement-one in the rule extract](../domain/community-engagement-extract.md#preamble-says-the-abp-medically-frail-definition-is-separate-from-the-community-engagement-one)
+
 ## What the court ordered on 2026-10-29
 
 ### medically-frail-impairment-phrase-vacated
@@ -111,6 +121,16 @@ On 2026-10-29, in Massachusetts v. Oz, a federal court vacated and set aside som
 - Checked: 2026-10-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=stable-recovery-read-as-five-consecutive-years&title=Review:%20stable-recovery-read-as-five-consecutive-years), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=stable-recovery-read-as-five-consecutive-years), [by email](mailto:policy@hourkeep.app?subject=Review:%20stable-recovery-read-as-five-consecutive-years)
 - Full row, with its sources and notes: [stable-recovery-read-as-five-consecutive-years in the rule extract](../domain/community-engagement-extract.md#stable-recovery-read-as-five-consecutive-years)
+
+### preamble-reads-sud-group-to-cover-people-not-in-active-treatment-and-in-early-or-sustained-recovery
+
+- The rule: The preamble interprets the statutory reference to the substance use disorder group of medically frail individuals to apply to individuals with a substance use disorder regardless of whether they are in an active treatment program, and to include individuals who are in recovery from a substance use disorder, including individuals who are in early or sustained recovery, but not individuals in stable recovery, which means individuals who are in recovery for 5 or more years. It says that generally, individuals in early recovery have been in recovery for less than 12 months, and individuals in sustained recovery for 1 to less than 5 years.
+- From: Preamble to [42 CFR 435.554(c)(5)(i)(B)](https://www.ecfr.gov/current/title-42/section-435.554#p-435.554%28c%29%285%29%28i%29%28B%29); [91 FR 33374](https://www.federalregister.gov/citation/91-FR-33374)
+- Can a state choose differently? No.
+- If this row were wrong: a person on Medicaid could do less than the rules ask of them.
+- Checked: 2026-12-22 by an AI agent reading the stored text.
+- Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=preamble-reads-sud-group-to-cover-people-not-in-active-treatment-and-in-early-or-sustained-recovery&title=Review:%20preamble-reads-sud-group-to-cover-people-not-in-active-treatment-and-in-early-or-sustained-recovery), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=preamble-reads-sud-group-to-cover-people-not-in-active-treatment-and-in-early-or-sustained-recovery), [by email](mailto:policy@hourkeep.app?subject=Review:%20preamble-reads-sud-group-to-cover-people-not-in-active-treatment-and-in-early-or-sustained-recovery)
+- Full row, with its sources and notes: [preamble-reads-sud-group-to-cover-people-not-in-active-treatment-and-in-early-or-sustained-recovery in the rule extract](../domain/community-engagement-extract.md#preamble-reads-sud-group-to-cover-people-not-in-active-treatment-and-in-early-or-sustained-recovery)
 
 ### medically-frail-disabling-mental-disorder
 
@@ -366,6 +386,17 @@ On 2026-10-29, in Massachusetts v. Oz, a federal court vacated and set aside som
 - Checked: 2026-10-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=frailty-documentation-from-many-kinds-of-practitioner&title=Review:%20frailty-documentation-from-many-kinds-of-practitioner), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=frailty-documentation-from-many-kinds-of-practitioner), [by email](mailto:policy@hourkeep.app?subject=Review:%20frailty-documentation-from-many-kinds-of-practitioner)
 - Full row, with its sources and notes: [frailty-documentation-from-many-kinds-of-practitioner in the rule extract](../domain/community-engagement-extract.md#frailty-documentation-from-many-kinds-of-practitioner)
+
+### preamble-says-states-must-let-people-identify-as-having-an-sud-including-after-a-relapse
+
+- The rule: The preamble says States must ensure that they have reasonable processes and criteria in place for individuals to identify themselves as meeting the substance use disorder medically frail exclusion, including for individuals who have a relapse.
+- From: Preamble to [42 CFR 435.554(c)(5)(i)(B)](https://www.ecfr.gov/current/title-42/section-435.554#p-435.554%28c%29%285%29%28i%29%28B%29); [91 FR 33374](https://www.federalregister.gov/citation/91-FR-33374)
+- Can a state choose differently? Yes. The state chooses its processes and criteria for individuals to identify themselves as meeting the exclusion, which must be reasonable.
+- If the state has not chosen: it must still ensure reasonable processes and criteria, and the preamble names none.
+- If this row were wrong: a person on Medicaid could do less than the rules ask of them.
+- Checked: 2026-12-22 by an AI agent reading the stored text.
+- Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=preamble-says-states-must-let-people-identify-as-having-an-sud-including-after-a-relapse&title=Review:%20preamble-says-states-must-let-people-identify-as-having-an-sud-including-after-a-relapse), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=preamble-says-states-must-let-people-identify-as-having-an-sud-including-after-a-relapse), [by email](mailto:policy@hourkeep.app?subject=Review:%20preamble-says-states-must-let-people-identify-as-having-an-sud-including-after-a-relapse)
+- Full row, with its sources and notes: [preamble-says-states-must-let-people-identify-as-having-an-sud-including-after-a-relapse in the rule extract](../domain/community-engagement-extract.md#preamble-says-states-must-let-people-identify-as-having-an-sud-including-after-a-relapse)
 
 ## Statements under penalty of perjury from 2028, and verifying again
 

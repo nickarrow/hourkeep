@@ -147,6 +147,19 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   § 435.557(a)(vii) and (a)(viii), and `state-must-use-payroll-claims-and-encounter-data-even-if-systems-must-be-built`,
   whose Recheck names an appeal in this case on them; an appeal on Count II could reach them (an inference). (Added
   2026-12-14; read in the rows' Recheck and Notes in docs/domain/community-engagement-extract.md.)
+  On 2026-12-22 the defendants filed a notice of appeal to the First Circuit, docket entry 152, "from the memorandum
+  order and opinion entered on October 29, 2026, ECF No. 147; the order of vacatur and enjoinment entered on October 29,
+  2026, ECF No. 148; the final judgment entered on October 29, 2026, ECF No. 149; and from all previous rulings in this
+  case", dated December 22, 2026; it names no count. At the docket and watch check of 2026-12-23 from 06:07:01 UTC,
+  which read it from RECAP at
+  https://storage.courtlistener.com/recap/gov.uscourts.mad.302893/gov.uscourts.mad.302893.152.0.pdf, not stored, RECAP
+  held no entry after 152 and no First Circuit docket for the appeal. Under Federal Rule of Appellate Procedure 4(a)(3),
+  as a check read it and not stored, another party may file a notice of appeal within 14 days after the first one, to
+  2027-01-05, or within the time this item gives if that ends later; so a check on or after 2026-12-28 and one on or
+  after 2027-01-05 record who else appealed, from what, and any cross-appeal, and neither says the ruling can no longer
+  be appealed (decision record 0014). Entry 148 governs within its reach until it is stayed, reversed or vacated
+  (decision record 0013). (Added 2026-12-23; RECAP docket check of 2026-12-23, not stored; the orchestrator's rulings A1
+  and G2 of 2026-12-23.)
 - A motion to alter or amend the judgment in Massachusetts v. Oz under Federal Rule of Civil Procedure 59(e), due by
   2026-11-27, since the 28 days after the judgment end on Thanksgiving Day, or another motion that Federal Rule of
   Appellate Procedure 4(a)(4)(A) lists. A timely one would have the time to appeal run from the order disposing of the
@@ -159,6 +172,9 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   An order disposing of such a motion is also an event of the item on the open questions that hold a working answer or
   an understanding, the last on this list, for "Does the vacatur of the impairment words in the definition of medically
   frail reach the states that did not sue, in CMS's practice?". (Added 2026-12-10; decision record 0023.)
+  At the docket and watch check of 2026-12-23 RECAP held no such motion; the one entry after 151 is 152, the defendants'
+  notice of appeal of 2026-12-22. (Added 2026-12-23; RECAP docket check of 2026-12-23, not stored; the orchestrator's
+  ruling A1 of 2026-12-23.)
 - A request to stay entry 148, and any stay or reversal of it, each an event of its own whenever it comes. A stay or
   a reversal would bring a dated correction to every place the order touches (decision record 0013). Rows: every
   row whose Citation names docket entry 148 or 147. Places: the topic file's opening paragraph, the review page's
@@ -174,6 +190,9 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `state-must-use-payroll-claims-and-encounter-data-even-if-systems-must-be-built`, whose Recheck names a stay in this
   case on § 435.557(a)(vii) or (a)(viii); a reversal of the judgment on Count II could reach them (an inference). (Added
   2026-12-14; read in the rows' Recheck and Notes in docs/domain/community-engagement-extract.md.)
+  At the docket and watch check of 2026-12-23 RECAP held no request to stay entry 148 and no stay, and entry 152, the
+  notice of appeal, carries none. (Added 2026-12-23; RECAP docket check of 2026-12-23, not stored; the orchestrator's
+  ruling A1 of 2026-12-23.)
 - A supplemental interim final rule, which the government told the court CMS was likely to issue to reimpose the
   provisions if the court vacated them (docket entry 142, ECF page 19, not stored; decision record 0013). Rows and
   places: `medically-frail-defined`, `medically-frail-impairment-phrase-vacated`, the five group rows, from
@@ -333,6 +352,13 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   answer of "Does CMS publish which states elected the hold harmless period, and where does a person learn their
   state's choice?" was corrected on 2026-12-22 to give them for Colorado, labeled Conditional and as HCPF's. (Added
   2026-12-22; read in docs/domain/sources/colorado/hcpf-work-requirements-faqs-2026-12-22.html:411.)
+  Rows also: `each-state-must-submit-monitoring-data-from-its-implementation-date` and
+  `transcript-says-new-metrics-begin-with-the-december-2026-or-january-2027-report-by-implementation-date`, in the topic
+  on what states report to CMS, whose Recheck names CMS's approval, extension or termination of a State's good faith
+  effort exemption, since the first starts a State's data from its implementation date under § 435.559 and the second
+  gives the transcript's first reports for a State implementing before or on January 1, 2027, and each Note reads them
+  for a State CMS has not exempted under § 435.560(a). (Added 2026-12-22; read in the rows' Rule, Recheck and Note in
+  docs/domain/community-engagement-extract.md.)
 - CMS's anticipated five-year lookback, to verify that a person is not in recovery from a substance use disorder for
   5 years or more, notwithstanding the 12-month limit; no row carries it
   (`docs/domain/sources/cms/implementing-medical-frailty-deck-2026-09-08.txt`, lines 755 to 758). Event: guidance or
@@ -349,6 +375,11 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   and whose Note names `notice-says-consequences-including-premium-tax-credit`. Its Recheck does not name the IRS rule,
   and that a final rule could change the consequences the notice describes is an inference. (Added 2026-12-22; read in
   the row's Rule, Recheck and Note in docs/domain/community-engagement-extract.md.)
+  The IRS's correction of the proposal, document 2026-26176, "Premium Tax Credit; Correction", a proposed rule filed for
+  public inspection on 2026-12-22 for publication on 2026-12-23, reopens its comments for 30 days, as the docket and
+  watch check of 2026-12-22 read its public inspection copy; at the check of 2026-12-23 from 06:07 UTC it had no Federal
+  Register citation yet. A correction of a proposed rule changes no row. (Added 2026-12-23; Federal Register public
+  inspection, read 2026-12-22 and 2026-12-23, not stored.)
 - 2026-11-27: on a proposed timeline, updated draft language of 10 CCR 2505-10 8.100 is to be submitted to Colorado's
   Medical Services Board; the timeline then has an emergency rule reading at the Board's meeting of 2026-12-11, a
   proposed effective date of 2027-01-01 and permanent adoption 2027-02-12 (ledger L5-1, from an HCPF deck that is not
@@ -392,6 +423,12 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   page read "Updated November 18, 2026" at 2026-12-21T20:12:59Z and "Updated December 21, 2026" at
   2026-12-22T05:48:32Z, by the docket and watch checks increment 2.8b's Done entry records. (Added 2026-12-22; read in
   docs/domain/sources/colorado/hcpf-work-requirements-faqs-2026-12-22.html:411 and its manifest entry.)
+  HCPF revised the page after the stored copy, its Last-Modified 05:10:15 GMT on 2026-12-23, in one sentence under "What
+  is a qualifying activity?", which now begins "More details about what counts for these qualifying activities can be
+  found in the"; its date line, "Updated December 21, 2026", its answer on the hold harmless option and every sentence
+  the corpus quotes are unchanged, and the page has the same 619 lines, so the stored copy stands and no row or state
+  fact changes. (Added 2026-12-23; docket and watch check of 2026-12-23 from 06:07:01 UTC, the page read and not stored;
+  the orchestrator's ruling G2 of 2026-12-23.)
 - 2034-10-01: 42 CFR 431.231(d) sunsets, and the paragraph says CMS will follow rulemaking procedures so that
   replacement policies take effect that day.
   Row: `reinstate-when-whereabouts-become-known`.
@@ -523,6 +560,14 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   names in its Recheck the periodic occasions of § 435.561(b)(3), on which the preamble sought comment, as the 12 rows
   of increment 2.8a named above do. (Added 2026-12-22; read in the rows' Tier and Recheck in
   docs/domain/community-engagement-extract.md.)
+  Rows also: the 27 rows increment 2.8c adds in the topic on what states report to CMS, from
+  `monitoring-data-section-implements-sections-1902-a-6-and-a-75-of-the-act` to
+  `transcript-defines-metric-13-as-procedural-disenrollments-after-a-notice-of-noncompliance`, the 12 on 42 CFR 435.562,
+  the 7 whose Tier is preamble and the 8 whose Tier is agency guidance, on CMS's transcript of its eligibility
+  processing data portal updates, each of which names a final rule and a correction notice in its Recheck; the 12 on
+  § 435.562 name an eCFR amendment too. The transcript says the data are as included at 42 CFR 435.562
+  (docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:24), so a final rule could change what its 8 rows restate
+  (an inference). (Added 2026-12-22; read in the rows' Tier and Recheck in docs/domain/community-engagement-extract.md.)
   Such a final rule or correction notice is also an event of the item on the open questions that hold a working answer
   or an understanding, the last on this list, for "Are the 5 days after which a notice of noncompliance or a notice of
   action counts as received counted as calendar days?", "Is the date a notice of noncompliance is received the first of
@@ -1179,6 +1224,50 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   outreach notice of 42 CFR 435.561 affect a denial or disenrollment for not meeting the requirement?", which CMS can
   answer. (Added 2026-12-22; read in the rows' Recheck in docs/domain/community-engagement-extract.md and in the
   questions' Raised and Why it is open, and the second's Who can answer, in docs/domain/open-questions.md.)
+- What states report to CMS under 42 CFR 435.562, the topic increment 2.8c adds, and the events that could change its
+  rows, each an event of its own whenever it comes. Event: CMS publishes or revises data specifications, data
+  dictionaries or technical specifications for community engagement monitoring data, such as the data elements it
+  requires, the specifications it prescribes, any other data it specifies, or the Eligibility Processing Data
+  specifications that CMS's transcript names (docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:266). The
+  preamble says CMS will notify States of updates to existing data elements or new ones "through existing PI, EP, and
+  T-MSIS communications for these data collection efforts and related data dictionaries or technical specifications
+  documents", and that modified or new data elements "will be subject to public review and comment processes established
+  under the Paperwork Reduction Act" (docs/domain/cms-2454-ifc/2026-11094.xml:2392). Event: CMS specifies or changes the
+  cadence or the deadline on which the word timely in § 435.562(b)(1) turns. Event: OMB approves the changes to the
+  three collections, which the preamble says "will be submitted to OMB for approval under control numbers 0938-1148
+  (CMS-10398 #35), 0938-1188 (CMS-10434 #66), and 0938-0345 (CMS-R-284)" (:2470). Event: CMS publishes guidance on its
+  approach to compliance issues under § 435.562(e), or a request to a State for more outreach notices under
+  § 435.561(b)(3)(v) or a corrective action under section 1904 of the Social Security Act against a State, if published.
+  Each is CMS's toward the State: the hearing before any financial withholding is the State's and not a person's fair
+  hearing, and more outreach notices are the State's to send. Event: CMS revises or withdraws its transcript of its
+  eligibility processing data portal updates, stored as served on 2026-12-22 in
+  docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.pdf from
+  https://www.medicaid.gov/resources-for-states/downloads/sdis-elig-transcript-2026.pdf, such as a new hash at its
+  address or a new version of it. Rows, the 27 of the topic on what states report to CMS, each of whose Recheck names
+  this item: for the specifications, `monitoring-data-section-implements-sections-1902-a-6-and-a-75-of-the-act`, the 12
+  from `complete-monitoring-data-defined` to `monitoring-data-include-any-other-data-specified-by-cms` and the 8 from
+  `transcript-says-states-subject-to-the-requirement-report-monthly-and-only-they-report-the-new-metrics` to
+  `transcript-defines-metric-13-as-procedural-disenrollments-after-a-notice-of-noncompliance`; for the cadence or the
+  deadline, `monitoring-data-section-implements-sections-1902-a-6-and-a-75-of-the-act`, `timely-monitoring-data-defined`
+  and `each-state-must-submit-monitoring-data-from-its-implementation-date`; for OMB's approval,
+  `preamble-says-cms-will-develop-a-community-engagement-report-from-existing-pi-ep-and-t-msis-data`,
+  `preamble-says-cms-will-notify-states-of-data-element-updates-through-existing-communications-and-specifications` and
+  the 5 from `monitoring-data-include-enrollment-totals` to `monitoring-data-include-any-other-data-specified-by-cms`,
+  which name the three collections, and the 8 on the transcript, which name CMS-10434 #66 alone; for CMS's approach to
+  compliance issues, a request or a corrective action, the 5 from
+  `state-agency-may-be-subject-to-corrective-action-when-reported-data-are-not-timely-complete-or-of-sufficient-quality`
+  to `preamble-says-cms-gives-reasonable-notice-and-opportunity-for-hearing-before-any-financial-withholding`; and for
+  the transcript, its 8. A request for more outreach notices is also an event of the item on CMS guidance on outreach
+  under 42 CFR 435.561, which names increment 2.8a's
+  `outreach-notice-upon-request-by-cms-on-monitoring-data-or-a-potential-compliance-issue` and
+  `preamble-says-cms-may-request-more-outreach-when-monitoring-data-show-problems-or-concerning-trends`, whose Notes
+  name rows of this topic. Open question: "Does a State's failure to send the outreach notice of 42 CFR 435.561 affect a
+  denial or disenrollment for not meeting the requirement?", whose Raised names
+  `state-agency-may-be-subject-to-corrective-action-when-data-indicate-substantial-noncompliance-or-need-for-outreach`
+  from 2026-12-22. (Added 2026-12-22; the orchestrator's ruling D11 of 2026-12-22; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:2392 and :2470, in
+  docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:266 and its manifest entry, in the rows' Recheck in
+  docs/domain/community-engagement-extract.md and in the question's Raised in docs/domain/open-questions.md.)
 - A published text, from CMS, a court or a state, that speaks to an open question holding a working answer or an
   understanding (decision record 0023). Event: such a text on any of these: "Are the 5 days after which a notice of
   noncompliance or a notice of action counts as received counted as calendar days?", "Is the date a notice of

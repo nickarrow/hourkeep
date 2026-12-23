@@ -100,6 +100,9 @@ cross-check.
   notice says, how it is sent, and sending it with other notices or through managed care plans. Read it before answering
   those. (Corrected 2026-12-22: said "What the notice says and how it is sent are to come."; full review 2026-12-21, red
   team R4-7.)
+- [What states report to CMS](references/what-states-report-to-cms.md): the data each state must send CMS on people who
+  apply for and get Medicaid, including those subject to the requirement, how good the data must be, and what CMS may do
+  when they fall short or show a problem, such as requiring more outreach notices. Read it before answering those.
 
 ## Precedence
 
@@ -111,8 +114,9 @@ When two sources disagree, this is the order. It comes from the epic design,
   final rule. The manifest marks the June 3 printing superseded for those two sections. For the rest of the interim
   final rule, the June 3 printing governs.
 - The extract governs over the older analysis files in `docs/domain/`: `cms-2454-ifc/rule-extract.md`,
-  `cms-2454-ifc/what-matters-most.md`, `cms-2454-ifc/state-options.md` and `hr1/HR1-Impact-Summary.md`. Where one of
-  them says something no row says, it is unverified until a row carries it.
+  `cms-2454-ifc/state-options.md` and `hr1/HR1-Impact-Summary.md`. Where one of them says something no row says, it is
+  unverified until a row carries it. (Corrected 2026-12-22: said "`cms-2454-ifc/what-matters-most.md`,"; increment
+  2.8c retired it; decision record 0026.)
 - The stored source a row cites governs over any summary of it, the row's own Rule and this file included. If a
   row's words and its source's words differ, the source wins and the row is corrected, with its date.
 - A row cites the highest source there is: statute and regulation text first, then the preamble, then CMS guidance

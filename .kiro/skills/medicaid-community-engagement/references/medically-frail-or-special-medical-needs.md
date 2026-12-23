@@ -17,7 +17,15 @@ in those states, so a person in one of its five groups is medically frail there.
 that did not sue is an open question. The rows on the definition quote its text as printed, and the items say what is
 in force. Whether a person is medically frail, and whether what they send is enough to show it, is the agency's
 determination. A person's facts may point to more than one group, or to another exclusion as well, and an answer
-names each.
+names each. On 2026-12-22 the defendants filed a notice of appeal to the First Circuit, docket entry 152, "from the
+memorandum order and opinion entered on October 29, 2026, ECF No. 147; the order of vacatur and enjoinment entered on
+October 29, 2026, ECF No. 148; the final judgment entered on October 29, 2026, ECF No. 149; and from all previous
+rulings in this case", read from RECAP at
+https://storage.courtlistener.com/recap/gov.uscourts.mad.302893/gov.uscourts.mad.302893.152.0.pdf and not stored; at the
+docket and watch check of 2026-12-23 RECAP held no entry after it, no request to stay and no First Circuit docket. Under
+decision record 0013 the order governs within its reach until it is stayed, reversed or vacated, so the items still say
+the definition is in force without the vacated words in the states that sued. (Added 2026-12-23; the orchestrator's
+rulings A1 and G2 of 2026-12-23.)
 On whether the vacatur reaches the states that did not sue, HourKeep holds a working answer, restated at the end of the
 group on what the court ordered, under the open question "Does the vacatur of the impairment words in the definition of
 medically frail reach the states that did not sue, in CMS's practice?". (Added 2026-12-10; decision record 0023.)
@@ -35,6 +43,19 @@ medically frail reach the states that did not sue, in CMS's practice?". (Added 2
   in those states a person in one of the five groups is medically frail. Whether the vacatur, which names no party, has
   the same effect in the states that did not sue, in CMS's practice, is an open question. [medically-frail-defined]
   42 CFR 435.554(c)(5)(i); 91 FR 33472; Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962, docket entry 148, pp. 1-2
+- The preamble says the community engagement exclusion for a person who is medically frail is distinct from the one for
+  the Alternative Benefit Plan (ABP) at § 440.315(f), and CMS is not adopting the ABP definition for it: both apply to
+  people eligible under the adult group, but the ABP exclusion only impacts which benefit package a person gets, while
+  this one decides whether a person needs to demonstrate community engagement to keep Medicaid. The definitions are very
+  similar, but unlike the ABP one, this one specifically includes blind individuals; uses "or" instead of "and" for
+  serious or complex medical conditions; does not include children under the age of 19 described at § 438.50(d)(3); does
+  not use children with serious emotional disturbances and adults with serious mental illness to further describe
+  disabling mental disorders; does not use "chronic" for substance use disorders; and does not include a disability
+  determination based on criteria more restrictive than the SSI program under a State plan. CMS is not changing the ABP
+  definition, and a State may still include other categories in it for benefit package selection. Whether a person is
+  medically frail for either is the agency's determination.
+  [preamble-says-the-abp-medically-frail-definition-is-separate-from-the-community-engagement-one] Preamble to 42 CFR
+  435.554(c)(5); 91 FR 33372-33373
 
 ## What the court ordered on 2026-10-29
 
@@ -86,6 +107,12 @@ entry 148 and entry 147 on what the six months reach.
   or more consecutive years, so such a person would not be medically frail under that group. The regulation says in
   recovery for 5 or more years. [stable-recovery-read-as-five-consecutive-years] CMS, Implementing Medical Frailty
   Under Community Engagement, slide 31
+- The preamble reads the substance use disorder group to apply to a person with a substance use disorder whether or not
+  they are in an active treatment program, and to include a person in recovery from one, including early or sustained
+  recovery, but not a person in stable recovery, meaning in recovery for 5 or more years. It says that generally, early
+  recovery is less than 12 months of recovery and sustained recovery 1 to less than 5 years.
+  [preamble-reads-sud-group-to-cover-people-not-in-active-treatment-and-in-early-or-sustained-recovery] Preamble to 42
+  CFR 435.554(c)(5)(i)(B); 91 FR 33374
 - A person with a disabling mental disorder is in one of the five groups. The definition's opening binds this group.
   As printed, it also requires the impairment words, which a federal court vacated and set aside on 2026-10-29, as
   medically-frail-impairment-phrase-vacated records. [medically-frail-disabling-mental-disorder]
@@ -243,6 +270,11 @@ not exist, and the preamble's § 435.554(c)(5)(i)(A) through (E).
   State credentials. A State's list of qualified practitioners must be shared with CMS on request. A state chooses
   whose documentation it accepts. [frailty-documentation-from-many-kinds-of-practitioner] Preamble to
   42 CFR 435.557(f)(1); 91 FR 33406
+- The preamble says States must ensure they have reasonable processes and criteria in place for a person to identify
+  themselves as meeting the substance use disorder group of the medically frail exclusion, including a person who has a
+  relapse. A state chooses its processes and criteria.
+  [preamble-says-states-must-let-people-identify-as-having-an-sud-including-after-a-relapse] Preamble to 42 CFR
+  435.554(c)(5)(i)(B); 91 FR 33374
 
 ## Statements under penalty of perjury from 2028, and verifying again
 

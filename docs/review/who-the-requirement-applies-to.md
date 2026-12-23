@@ -60,6 +60,27 @@ Two terms run through this page. A person the requirement applies to is what the
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=adult-group-eligibility-subject-to-community-engagement&title=Review:%20adult-group-eligibility-subject-to-community-engagement), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=adult-group-eligibility-subject-to-community-engagement), [by email](mailto:policy@hourkeep.app?subject=Review:%20adult-group-eligibility-subject-to-community-engagement)
 - Full row, with its sources and notes: [adult-group-eligibility-subject-to-community-engagement in the rule extract](../domain/community-engagement-extract.md#adult-group-eligibility-subject-to-community-engagement)
 
+### adult-group-eligibility-conditions-include-household-income-at-or-below-133-percent-fpl
+
+- The rule: Effective January 1, 2014, the agency must provide Medicaid under § 435.119 to individuals who are age 19 or older and under age 65; are not pregnant; are not entitled to or enrolled for Medicare benefits under part A or B of title XVIII of the Act; are not otherwise eligible for and enrolled for mandatory coverage under a State's Medicaid State plan in accordance with subpart B of part 435; and have household income that is at or below 133 percent FPL for the applicable family size.
+- From: [42 CFR 435.119(b)](https://www.ecfr.gov/current/title-42/section-435.119#p-435.119%28b%29), (b)(1)-(5); eCFR 2026-10-21
+- Can a state choose differently? No.
+- If this row were wrong: a person on Medicaid could do less than the rules ask of them.
+- Checked: 2026-12-22 by an AI agent reading the stored text.
+- Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=adult-group-eligibility-conditions-include-household-income-at-or-below-133-percent-fpl&title=Review:%20adult-group-eligibility-conditions-include-household-income-at-or-below-133-percent-fpl), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=adult-group-eligibility-conditions-include-household-income-at-or-below-133-percent-fpl), [by email](mailto:policy@hourkeep.app?subject=Review:%20adult-group-eligibility-conditions-include-household-income-at-or-below-133-percent-fpl)
+- Full row, with its sources and notes: [adult-group-eligibility-conditions-include-household-income-at-or-below-133-percent-fpl in the rule extract](../domain/community-engagement-extract.md#adult-group-eligibility-conditions-include-household-income-at-or-below-133-percent-fpl)
+
+### adult-group-excludes-parent-or-caretaker-relative-unless-dependent-child-has-coverage
+
+- The rule: A State may not provide Medicaid under § 435.119 to a parent or other caretaker relative living with a dependent child if the child is under the age specified in § 435.119(c)(2), unless such child is receiving benefits under Medicaid, the Children's Health Insurance Program under subchapter D of 42 CFR chapter IV, or otherwise is enrolled in minimum essential coverage as defined in § 435.4. For that purpose, the age specified is under age 19, unless the State had elected as of March 23, 2010 to provide Medicaid to individuals under age 20 or 21 under § 435.222, in which case the age specified is such higher age.
+- From: [42 CFR 435.119(c)](https://www.ecfr.gov/current/title-42/section-435.119#p-435.119%28c%29), (c)(1), (c)(2); eCFR 2026-10-21
+- Can a state choose differently? Yes. The state chooses whether it had elected, as of March 23, 2010, to provide Medicaid to individuals under age 20 or 21 under § 435.222, which makes the age specified that higher age.
+- If the state has not chosen: the age specified is under age 19.
+- If this row were wrong: a person on Medicaid could do less than the rules ask of them.
+- Checked: 2026-12-23 by an AI agent reading the stored text.
+- Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=adult-group-excludes-parent-or-caretaker-relative-unless-dependent-child-has-coverage&title=Review:%20adult-group-excludes-parent-or-caretaker-relative-unless-dependent-child-has-coverage), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=adult-group-excludes-parent-or-caretaker-relative-unless-dependent-child-has-coverage), [by email](mailto:policy@hourkeep.app?subject=Review:%20adult-group-excludes-parent-or-caretaker-relative-unless-dependent-child-has-coverage)
+- Full row, with its sources and notes: [adult-group-excludes-parent-or-caretaker-relative-unless-dependent-child-has-coverage in the rule extract](../domain/community-engagement-extract.md#adult-group-excludes-parent-or-caretaker-relative-unless-dependent-child-has-coverage)
+
 ## Who is an applicable individual
 
 ### applicable-individual-defined

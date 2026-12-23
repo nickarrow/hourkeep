@@ -734,10 +734,14 @@ docs/domain/community-engagement-extract.md (2026-12-22).
 
 ### Monitoring — § 435.562
 
-States must submit timely, complete, sufficient-quality data on: enrollment totals; application and
-renewal processing and timeliness; determination and redetermination outcomes; **population counts of
-individuals subject to the requirement and their compliance, including their manner of compliance**;
-and anything else CMS specifies. Failure can trigger corrective action under SSA § 1904.
+Now rows each-state-must-submit-monitoring-data-from-its-implementation-date, timely-monitoring-data-defined,
+complete-monitoring-data-defined, sufficient-quality-monitoring-data-defined, monitoring-data-include-enrollment-totals,
+monitoring-data-include-application-and-renewal-processing-and-timeliness,
+monitoring-data-include-outcomes-of-determinations-and-redeterminations,
+monitoring-data-include-population-counts-of-those-subject-and-their-compliance,
+monitoring-data-include-any-other-data-specified-by-cms,
+state-agency-may-be-subject-to-corrective-action-when-reported-data-are-not-timely-complete-or-of-sufficient-quality in
+docs/domain/community-engagement-extract.md (2026-12-22).
 
 ### No waivers — § 435.563
 

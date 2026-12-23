@@ -91,7 +91,6 @@ OWN_FILES = (
     # The analysis files still in use, named under "Stored sources and the manifest".
     "docs/domain/cms-2454-ifc/rule-extract.md",
     "docs/domain/cms-2454-ifc/state-options.md",
-    "docs/domain/cms-2454-ifc/what-matters-most.md",
     "docs/domain/hr1/HR1-Impact-Summary.md",
     "docs/domain/medicaid-work-requirements-cfa-service-blueprint.md",
     "docs/domain/snap-work-requirements-cfa-service-blueprint.md",

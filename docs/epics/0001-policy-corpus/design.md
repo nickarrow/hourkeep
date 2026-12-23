@@ -67,8 +67,10 @@ watch list. The generic `hhs-benefits` skill stays.
 Four analysis files are retired and two move. `rule-extract.md` goes once every section in it is a pointer.
 `what-matters-most.md` goes once its priorities are in the topics' start-here rows and the order of the skill's
 groups, and each entry of its error checklist is in a row of the extract, from which increment 5 assembles the skill's
-checklist. `state-options.md` goes once its federal default profile and its tracker's Colorado values are in the state
-facts files; its v1 schema stays in history on `experiment-1`.
+checklist. (Added 2026-12-22: `what-matters-most.md` went in increment 2.8c, under decision record 0026, once the last
+rows its passages waited on had landed; the claims no row carries were dropped under the orchestrator's rulings D12 and
+W1 of 2026-12-22, and git history keeps the file at a83dfce.) `state-options.md` goes once its federal default profile
+and its tracker's Colorado values are in the state facts files; its v1 schema stays in history on `experiment-1`.
 `hr1/HR1-Impact-Summary.md` gives way to a short extract of the statute sections HourKeep relies on. The two Code for
 America blueprint summaries move to `docs/domain/prior-art/` with a note that they predate the rule, and each error
 already found in them gets a dated correction. Decision record 0006 sets out the whole restructure and where each file
@@ -417,9 +419,11 @@ Of the 29 files in `docs/domain/` outside `research/` when this epic began, 22 a
 byte for byte, and the two PDFs in `blueprint-pdfs/`, taken as verbatim because nothing here reformats a PDF, though
 where they came from was never recorded. Nineteen are derived: `cms-2454-ifc/2026-11094.txt` and `SECTION-INDEX.txt`,
 the 15 files in `hr1/` other than `HR1-Impact-Summary.md`, and the two text files in `supporting-regs/`. The other
-seven are the corpus's own files: six analysis files, namely `rule-extract.md`, `state-options.md` and
-`what-matters-most.md` in `cms-2454-ifc/`, `hr1/HR1-Impact-Summary.md` and the two Code for America summaries; and
-`supporting-regs/README.md`.
+six are the corpus's own files: five analysis files, namely `rule-extract.md` and `state-options.md` in
+`cms-2454-ifc/`, `hr1/HR1-Impact-Summary.md` and the two Code for America summaries; and `supporting-regs/README.md`.
+(Corrected 2026-12-22: said "seven are the corpus's own files: six analysis files, namely `rule-extract.md`,
+`state-options.md` and `what-matters-most.md` in `cms-2454-ifc/`"; seven was the count when this epic began, before
+increment 2.8c retired `what-matters-most.md`; decision record 0026.)
 
 Re-fetching an older source means fetching the same document from its publisher. A verbatim source is re-fetched. A
 derived copy is not, because how it was made was never recorded; its entry names what it came from where a record or
@@ -738,9 +742,10 @@ It finds the repository root from its own path, so it runs from any working dire
 an ignored skill counts as absent. A file counts as present when git lists it, tracked or not yet added, so a source
 nobody has added passes here and is missing in a clone. It keeps the list of the corpus's own files as one constant. In
 this increment that is the extract, `open-questions.md`, every `.json` file directly in `states/`,
-`sources/MANIFEST.json`, `supporting-regs/README.md`, and the six analysis files named under "Stored sources and the
-manifest", so a README anywhere else in `docs/domain/` outside `research/` fails as unlisted. The count of sources it
-prints is the number of manifest entries.
+`sources/MANIFEST.json`, `supporting-regs/README.md`, and the five analysis files named under "Stored sources and the
+manifest", so a README anywhere else in `docs/domain/` outside `research/` fails as unlisted. (Corrected 2026-12-22:
+said "the six analysis files"; increment 2.8c retired `what-matters-most.md`; decision record 0026.) The count of
+sources it prints is the number of manifest entries.
 
 ### The review pages
 

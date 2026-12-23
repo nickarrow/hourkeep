@@ -25,7 +25,6 @@ OWN_FILES = (
     TEXAS,
     "docs/domain/supporting-regs/README.md",
     "docs/domain/cms-2454-ifc/state-options.md",
-    "docs/domain/cms-2454-ifc/what-matters-most.md",
     "docs/domain/hr1/HR1-Impact-Summary.md",
     "docs/domain/medicaid-work-requirements-cfa-service-blueprint.md",
     "docs/domain/snap-work-requirements-cfa-service-blueprint.md",

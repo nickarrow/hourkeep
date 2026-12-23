@@ -453,6 +453,9 @@ MANIFEST = {"sources": [
     {"path": "docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.pdf",
      "cited_url": "https://example.gov/71107-deck.pdf",
      "retrievals": [{"served_url": "https://example.gov/served-71107-deck.pdf"}]},
+    {"path": "docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.pdf",
+     "cited_url": "https://example.gov/sdis-transcript.pdf",
+     "retrievals": [{"served_url": "https://example.gov/served-sdis-transcript.pdf"}]},
 ]}
 
 
@@ -671,6 +674,21 @@ class CitationLinkTest(unittest.TestCase):
         for citation, expected in cases:
             with self.subTest(citation=citation):
                 self.assertLinks(citation, expected)
+
+    def test_the_data_portal_updates_transcript_links_to_the_address_the_manifest_cites(self):
+        cases = [
+            ("CMS eligibility processing data portal updates transcript of 2026-11-20, p. 3",
+             "[CMS eligibility processing data portal updates transcript of 2026-11-20]"
+             "(https://example.gov/sdis-transcript.pdf), p. 3"),
+            ("CMS eligibility processing data portal updates transcript of 2026-11-200, p. 3",
+             "CMS eligibility processing data portal updates transcript of 2026-11-200, p. 3"),
+        ]
+        for citation, expected in cases:
+            with self.subTest(citation=citation):
+                self.assertLinks(citation, expected)
+        self.assertLinks("CMS eligibility processing data portal updates transcript of 2026-11-20, p. 3",
+                         "CMS eligibility processing data portal updates transcript of 2026-11-20, p. 3",
+                         manifest={"sources": []})
 
 
 class RowWordsTest(unittest.TestCase):

@@ -76,9 +76,11 @@ changes no row. The memorandum describes them as limits for verifying medical fr
 words reach every verification under §§ 435.550 through 435.563; these items pick no side on that description. At the
 docket check of 2026-12-14 the case held no notice of appeal and no stay, and the time to appeal runs for every party,
 to 2026-12-28 and in some cases past it, as decision record 0014 sets out. Taylor v. Kennedy, D. Md. 1:26-cv-03705,
-still challenges the 12-month window, and at the same check its docket held no order on it. The skill's watch list holds
-both suits. What date the 12 months count back from is the open question "Which date do the 12 months of claims and
-encounter data in 42 CFR 435.557(a)(vii) and (a)(viii) count back from?".
+still challenges the 12-month window, and at the same check its docket held no order on it. (Added 2026-12-23: at the
+docket and watch check of 2026-12-23 Massachusetts v. Oz held docket entry 152, the defendants' notice of appeal of
+2026-12-22 to the First Circuit, and no stay, as the skill's watch list records; the orchestrator's ruling A1 of
+2026-12-23.) The skill's watch list holds both suits. What date the 12 months count back from is the open question
+"Which date do the 12 months of claims and encounter data in 42 CFR 435.557(a)(vii) and (a)(viii) count back from?".
 - For purposes of § 435.557, period of enrollment means a continuous period of enrollment in coverage under the State
   plan or waiver without the individual being disenrolled, regardless of the number of consecutive eligibility periods,
   of redeterminations or renewals, or of transitions between eligibility groups. [period-of-enrollment-defined] 42 CFR

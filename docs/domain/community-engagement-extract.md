@@ -1788,6 +1788,76 @@ that person met it, is the agency's decision, and nothing here decides it.
   "engagement at renewal, states must follow the procedures and notice requirements for non-". Page 9 was read on
   the rendered PDF on 2026-10-17. Whether a person's eligibility period was reduced is the agency's determination.
 
+### preamble-gives-hospital-mail-on-hold-or-away-from-home-as-examples-of-a-notice-not-received-in-5-days
+
+- Rule: The preamble says many individuals receive notices from the Medicaid agency via mail through the U.S. Postal
+  Service, and States may not know when an individual receives a notice, as mail delivery times vary or circumstances
+  may prevent an individual from receiving their delivered mail. It gives as examples of an individual who might not
+  receive the notice of noncompliance within the 5-day period an individual who is hospitalized, an individual whose
+  mail is on hold, and an individual who was away from home, and it calls the 5 days consistent with established
+  timelines for receipt of a notice of action, in § 431.231(c)(2), and of an adverse local evidentiary hearing decision,
+  in § 431.232(b).
+- Citation: Preamble to 42 CFR 435.558(c)(4); 91 FR 33413
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2091 "We recognize that many individuals receive notices from the Medicaid agency via mail through the U.S. Postal Service"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2091 "States may not know when an individual receives a notice as mail delivery times vary or circumstances may prevent an individual from receiving their delivered mail"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2091 "For example, an individual might not receive the notice in this timeframe if the individual is hospitalized, the individual's mail is on hold, or the individual was away from home."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2091 "This is consistent with established timelines for receipt of a notice of action (in"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2091 "and of an adverse local evidentiary hearing decision (in"
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance
+- Note: Could go either way, so dangerous: a person who was in hospital, had their mail on hold or was away from home,
+  told the 5 days hold whatever happened, may not show that they did not receive the notice within them, and a person
+  told any of these examples moves the date may count on a later date of receipt than the agency finds. The rule is
+  notice-presumed-received-after-5-days, whose regulation names no example; the examples are the preamble's, at its
+  tier, and it says such an individual "might" not receive the notice in that time. The 5 days of § 431.231(c)(2) are in
+  must-reinstate-after-action-without-advance-notice, whose Note quotes the same sentence; § 431.232, for an adverse
+  local evidentiary hearing decision, is not stored and was not read. Line 2091 is on 91 FR 33413, after the page marker
+  on line 2074. Whether a person showed that they did not receive the notice within the 5-day period is the agency's
+  determination.
+
+### preamble-says-information-returned-during-reconsideration-is-treated-as-an-application
+
+- Rule: The preamble says States must provide a reconsideration period consistent with § 435.916(a)(3)(iii) for
+  individuals enrolled on a MAGI basis who were disenrolled for failure to submit information requested in the notice of
+  noncompliance and subsequently submit the requested information during the reconsideration period, and that States
+  have the option to provide a reconsideration period to individuals enrolled on a basis other than MAGI. During the
+  reconsideration period, the information or documentation requested in the notice of noncompliance is treated as an
+  application, and the date on which the individual returns it is considered the date of application. For individuals
+  subject to community engagement who return their renewal form or information requested in the notice of noncompliance
+  during the reconsideration period, States must follow procedures for assessing compliance with community engagement at
+  application, as provided in § 435.556(a)(1), and such applicable individuals are required to have demonstrated or be
+  deemed to have demonstrated community engagement in the month prior to the date of the application, or additional
+  consecutive months, as elected by the State under § 435.556(a)(1).
+- Citation: Preamble to 42 CFR 435.558(f); 91 FR 33414
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2106 "for individuals enrolled on a MAGI basis who were disenrolled for failure to submit information requested in the notice of noncompliance and subsequently submit the requested information during the reconsideration period"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2106 "States have the option to provide a reconsideration period to individuals enrolled on a basis other than MAGI."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2106 "During the reconsideration period, the information or documentation requested in the notice of noncompliance is treated as an application, and the date on which the individual returns the requested information or documentation is considered the date of application."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2109 "For individuals subject to community engagement who return their renewal form or information requested in the notice of noncompliance during the reconsideration period, States must follow procedures for assessing compliance with community engagement at application"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2109 "Such applicable individuals are required to have demonstrated or be deemed to have demonstrated community engagement in the month prior to the date of the application, or additional consecutive months, as elected by the State under"
+- Tier: preamble
+- State election: yes; the state chooses whether to provide a reconsideration period to individuals enrolled on a basis
+  other than MAGI, and the additional consecutive months under § 435.556(a)(1); where it has not chosen, the preamble
+  requires the period for individuals enrolled on a MAGI basis, and the month prior to the date of the application
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance; state plan amendment
+- Note: Could go either way, so dangerous: a person disenrolled for not sending what the notice asked for, told they
+  must file a new application, may not send it within the period, and a person enrolled on a basis other than MAGI, told
+  every State gives them the period, may send it after a period their State does not give. The regulation is
+  reconsideration-after-disenrollment, which speaks of an individual enrolled with eligibility based on MAGI; the option
+  for others and the treatment as an application are the preamble's, at its tier. § 435.916(a)(3)(iii), as the June 3
+  printing reprints it, has the agency reconsider eligibility at docs/domain/cms-2454-ifc/2026-11094.xml:4252 "without
+  requiring a new application". The months at application under § 435.556(a)(1) are
+  applicant-shows-one-to-three-consecutive-months-before-application's: at least one, but not more than 3, consecutive
+  months, as specified in the State plan, immediately preceding the month of application. The paragraph's footnote 106
+  cites CMS's bulletin of December 4, 2020, :2114 "Medicaid and Children's Health Insurance Program (CHIP) Renewal
+  Requirements", not stored. Lines 2106 and 2109 are on 91 FR 33414, after the page marker on line 2096. Whether the
+  information shows the person eligible, and whether they met the requirement for the months assessed, is the agency's
+  determination.
+
 ## Who the requirement applies to, and who is excluded from it
 
 ### adult-group-eligibility-subject-to-community-engagement
@@ -3413,6 +3483,77 @@ that person met it, is the agency's decision, and nothing here decides it.
   (:4165), so its page is 91 FR 33479. Whether a state's demonstration complies is not a determination about a
   person, and this row does not decide it.
 
+### adult-group-eligibility-conditions-include-household-income-at-or-below-133-percent-fpl
+
+- Rule: Effective January 1, 2014, the agency must provide Medicaid under § 435.119 to individuals who are age 19 or
+  older and under age 65; are not pregnant; are not entitled to or enrolled for Medicare benefits under part A or B of
+  title XVIII of the Act; are not otherwise eligible for and enrolled for mandatory coverage under a State's Medicaid
+  State plan in accordance with subpart B of part 435; and have household income that is at or below 133 percent FPL for
+  the applicable family size.
+- Citation: 42 CFR 435.119(b), (b)(1)-(5); eCFR 2026-10-21
+- Source: docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:5 "Effective January 1, 2014, the agency must provide Medicaid to individuals who:"
+- Source: docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:6 "(1) Are age 19 or older and under age 65;"
+- Source: docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:7 "(2) Are not pregnant;"
+- Source: docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:8 "(3) Are not entitled to or enrolled for Medicare benefits under part A or B of title XVIII of the Act;"
+- Source: docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:9 "(4) Are not otherwise eligible for and enrolled for mandatory coverage under a State's Medicaid State plan in accordance with subpart B of this part; and"
+- Source: docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:10 "(5) Have household income that is at or below 133 percent FPL for the applicable family size."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; eCFR amendment
+- Note: Could go either way, so dangerous: a person told that their household income puts them above the limit, when the
+  agency's count of their household and income puts them within it, may not meet a requirement that applies to them, and
+  a person above the limit told they are in the group may gather proof of hours for coverage the group does not give
+  them. Eligibility under § 435.119 is what § 435.119(d) makes subject to the requirement,
+  adult-group-eligibility-subject-to-community-engagement, and someone eligible to enroll, or enrolled, under it is an
+  applicable individual unless excluded, applicable-individual-under-the-state-plan, so each condition of this paragraph
+  bears on whether the requirement applies to a person. The paragraph ends (b)(4) with "; and", so all five conditions
+  must hold (read in source). Household income is determined by the MAGI-based methods of § 435.603, in the topic on
+  household income, where five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group gives §
+  435.603(d)(4)'s subtraction of 5 percentage points of the Federal poverty level, only to determine eligibility under
+  the group with the highest income standard and not for a particular group; whether it applies to the monthly income
+  tested for community engagement is named in that row's Note. Paragraph (c) limits the group for a parent or caretaker
+  relative, at docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:11 "A State may not provide Medicaid under this
+  section to a parent or other caretaker relative living with a dependent child", unless the child is covered as it
+  says, in adult-group-excludes-parent-or-caretaker-relative-unless-dependent-child-has-coverage. The stored rule does
+  not revise paragraph (b); the eCFR copy is of 2026-10-21, and its source note ends with the rule, :14 "91 FR 33469,
+  June 3, 2026", which added paragraph (d). Whether a person meets each condition, and what their household income is,
+  is the agency's determination.
+
+### adult-group-excludes-parent-or-caretaker-relative-unless-dependent-child-has-coverage
+
+- Rule: A State may not provide Medicaid under § 435.119 to a parent or other caretaker relative living with a dependent
+  child if the child is under the age specified in § 435.119(c)(2), unless such child is receiving benefits under
+  Medicaid, the Children's Health Insurance Program under subchapter D of 42 CFR chapter IV, or otherwise is enrolled in
+  minimum essential coverage as defined in § 435.4. For that purpose, the age specified is under age 19, unless the
+  State had elected as of March 23, 2010 to provide Medicaid to individuals under age 20 or 21 under § 435.222, in which
+  case the age specified is such higher age.
+- Citation: 42 CFR 435.119(c), (c)(1), (c)(2); eCFR 2026-10-21
+- Source: docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:11 "A State may not provide Medicaid under this section to a parent or other caretaker relative living with a dependent child if the child is under the age specified in paragraph (c)(2) of this section, unless such child is receiving benefits under Medicaid, the Children's Health Insurance Program under subchapter D of this chapter, or otherwise is enrolled in minimum essential coverage as defined in"
+- Source: docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:12 "For the purpose of paragraph (c)(1) of this section, the age specified is under age 19, unless the State had elected as of March 23, 2010 to provide Medicaid to individuals under age 20 or 21 under"
+- Source: docs/domain/sources/ecfr/2026-10-21/42-cfr-435.119.xml:12 "of this part, in which case the age specified is such higher age."
+- Tier: regulation
+- State election: yes; the state chooses whether it had elected, as of March 23, 2010, to provide Medicaid to
+  individuals under age 20 or 21 under § 435.222, which makes the age specified that higher age; where it has not
+  chosen, the age specified is under age 19
+- Verified: 2026-12-23, read in source
+- Error direction: dangerous
+- Recheck: final rule; eCFR amendment
+- Note: Could go either way, so dangerous: a parent or caretaker relative living with a dependent child who has no
+  coverage, told they are in the adult group, may gather proof of hours for coverage this section does not give them,
+  and one whose child is covered, told the paragraph bars them, may not meet a requirement that applies to them.
+  Eligibility under § 435.119 is what § 435.119(d) makes subject to the requirement,
+  adult-group-eligibility-subject-to-community-engagement, and someone eligible to enroll, or enrolled, under it is an
+  applicable individual unless excluded, applicable-individual-under-the-state-plan, so the paragraph bears on whether
+  the requirement applies to a parent or caretaker relative; the exclusion of a parent or caretaker relative of a
+  dependent child is parent-guardian-caretaker-relative-or-family-caregiver-excluded, and the conditions of (b) are
+  adult-group-eligibility-conditions-include-household-income-at-or-below-133-percent-fpl. § 435.4 is stored as
+  docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml; § 435.222 and subchapter D are not stored and are not rowed
+  here. The eCFR copy is of 2026-10-21, and the stored rule does not revise paragraph (c). Whether a person is a parent
+  or caretaker relative living with a dependent child, the child's age and coverage, and whether the person is eligible
+  under § 435.119 are the agency's determination, and the State's election is the State's.
+
 ## People who are medically frail or have special medical needs
 
 ### medically-frail-or-special-medical-needs-excluded
@@ -4690,6 +4831,120 @@ that person met it, is the agency's decision, and nothing here decides it.
   758), which is CMS's intention, gets no row and goes on the skill's watch list. Taylor v. Kennedy, D. Md.
   1:26-cv-03705, challenges the stable recovery carve-out (ledger L1-12). Whether a person is in stable recovery is
   the agency's determination.
+
+### preamble-says-the-abp-medically-frail-definition-is-separate-from-the-community-engagement-one
+
+- Rule: The preamble says CMS is not adopting the Alternative Benefit Plan (ABP) definition of medically frail, at §
+  440.315(f), for the community engagement medically frail exclusion. The two exclusions both apply to individuals
+  eligible under the adult group but are distinct: the ABP exclusion only impacts an individual's Medicaid benefit
+  package selection, while the community engagement exclusion determines if an individual needs to demonstrate community
+  engagement to maintain Medicaid eligibility. The ABP definition is very similar to the community engagement
+  definition, but unlike it, the community engagement definition specifically includes blind individuals; uses the term
+  "or" instead of "and" for individuals with serious or complex medical conditions; does not include children under the
+  age of 19 described at § 438.50(d)(3); does not make reference to children with serious emotional disturbances and
+  adults with serious mental illness to further describe individuals with disabling mental disorders; does not use the
+  term "chronic" for individuals with substance use disorders; and does not include individuals with a disability
+  determination based on more restrictive criteria than the SSI program under a State plan. CMS is not changing the ABP
+  definition, and specifies at § 435.554(c)(5) a separate but similar definition for community engagement purposes;
+  States continue to have the discretion to include categories of individuals who are not described at § 440.315(f) in
+  their definition of medically frail for purposes of benefit package selection.
+- Citation: Preamble to 42 CFR 435.554(c)(5); 91 FR 33372-33373
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:997 "We are not adopting the ABP medically frail definition for purposes of the community engagement medically frail exclusion"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:997 "While the medically frail exclusions for purposes of ABP and community engagement both apply to individuals eligible under the adult group, they are distinct from each other"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:997 "The medically frail exclusion for the ABP only impacts an individual's Medicaid benefit package selection, while the medically frail exclusion under the community engagement requirement determines if an individual needs to demonstrate community engagement to maintain Medicaid eligibility."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1012 "is very similar to the community engagement medically frail definition at section 1902(xx)(9)(A)(ii)(V) of the Act"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1012 "the community engagement medically frail definition specifically includes blind individuals"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1012 "for individuals with serious or complex medical conditions; does not include children under the age of 19 described at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1012 "does not make reference to children with serious emotional disturbances and adults with serious mental illness to further describe individuals with disabling mental disorders"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1012 "for individuals with SUDs; and does not include individuals with a disability determination based on"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1014 "more restrictive criteria than the SSI program under a State plan."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1016 "We are not changing the ABP definition of medically frail and are specifying at"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1016 "a separate but similar definition of medically frail for community engagement purposes in this IFC."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1016 "States continue to have the discretion to include categories of individuals who are not described at"
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; court ruling: a ruling in Taylor v. Kennedy, D. Md. 1:26-cv-03705, or an
+  appeal, a stay or a new order in Massachusetts v. Oz; CMS guidance
+- Note: Could go either way, so dangerous: a person whose State found them medically frail for its Alternative Benefit
+  Plan, told that settles the community engagement exclusion, may meet no requirement when one applies to them, and a
+  person told a finding for the ABP has no bearing may not raise a condition that places them in one of the five groups.
+  The State's ABP definition may include categories the community engagement definition does not, and the community
+  engagement definition includes blind individuals, whom § 440.315(f) does not name. The words "or" and "and" and
+  "chronic" are quoted from docs/domain/cms-2454-ifc/2026-11094.xml:1012, where they stand in curly quotation marks. The
+  preamble describes § 440.315(f) at :999 "provides that States must identify individuals who are medically frail for
+  purposes of the ABP requirements"; § 440.315 and section 1937(a)(2)(B)(vi) of the Act, which the paragraph names at
+  :997, and § 438.50, whose (d)(3) the Rule names, are not stored and were not read. Lines 997 and 1012 are on 91 FR
+  33372, after the page marker on line 987; the paragraph of :1012 runs on to :1014, after the marker for 91 FR 33373 on
+  line 1013, and :1016 is on 91 FR 33373. The groups are medically-frail-blind-or-disabled to
+  medically-frail-serious-or-complex-condition. Whether a person is medically frail for either purpose is the agency's
+  determination.
+
+### preamble-reads-sud-group-to-cover-people-not-in-active-treatment-and-in-early-or-sustained-recovery
+
+- Rule: The preamble interprets the statutory reference to the substance use disorder group of medically frail
+  individuals to apply to individuals with a substance use disorder regardless of whether they are in an active
+  treatment program, and to include individuals who are in recovery from a substance use disorder, including individuals
+  who are in early or sustained recovery, but not individuals in stable recovery, which means individuals who are in
+  recovery for 5 or more years. It says that generally, individuals in early recovery have been in recovery for less
+  than 12 months, and individuals in sustained recovery for 1 to less than 5 years.
+- Citation: Preamble to 42 CFR 435.554(c)(5)(i)(B); 91 FR 33374
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1087 "We interpret the statutory reference to this medically frail category to apply to individuals with an SUD regardless of whether they are in an active treatment program."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1087 "We also interpret the statutory reference to individuals with an SUD to include individuals who are in recovery from an SUD, including individuals who are in early or sustained recovery."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1087 "it is inappropriate to include individuals with an SUD who are in stable recovery (which means individuals who are in recovery for 5 or more years) in the medically frail exclusion"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1059 "Generally, individuals in early recovery have been in recovery for less than 12 months, individuals in sustained recovery have been in recovery for 1 to less than 5 years"
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; court ruling: a ruling in Taylor v. Kennedy, D. Md. 1:26-cv-03705, or an
+  appeal, a stay or a new order in Massachusetts v. Oz; CMS guidance
+- Note: Could go either way, so dangerous: a person with a substance use disorder who is in no treatment program, or in
+  recovery for less than 5 years, told the group needs active treatment, may meet a requirement that does not apply to
+  them, and a person told that any past substance use disorder places them in the group may not meet one that does. The
+  regulation's group is medically-frail-substance-use-disorder, whose words name neither a treatment program nor early
+  or sustained recovery; this reading is the preamble's, at its tier. The preamble says the stages of recovery are
+  generally based on the length of recovery, at docs/domain/cms-2454-ifc/2026-11094.xml:1059 "there are stages of
+  recovery that are generally based on the length of recovery", and rests the carve-out on the risk of recurrence, :1087
+  "The risk of SUD recurrence for an individual in stable recovery is approximately the same as the general
+  population.", and on the Secretary's authority to define medically frail (:1090). CMS's frailty deck reads the 5 years
+  as consecutive, stable-recovery-read-as-five-consecutive-years. The court's memorandum says the agency lacked
+  authority to exclude any subset of individuals in the five groups
+  (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:252), and its order vacated only the definition's
+  opening words, as medically-frail-substance-use-disorder records, so the carve-out stands as printed; Taylor v.
+  Kennedy, D. Md. 1:26-cv-03705, challenges it (ledger L1-12). Lines 1059, 1087 and 1090 are on 91 FR 33374, after the
+  page marker on line 1026. A person participating in a treatment program may also be excluded under § 435.554(c)(8), as
+  treatment-program-participant-excluded says. Whether a person has a substance use disorder, and whether they are in
+  stable recovery, is the agency's determination.
+
+### preamble-says-states-must-let-people-identify-as-having-an-sud-including-after-a-relapse
+
+- Rule: The preamble says States must ensure that they have reasonable processes and criteria in place for individuals
+  to identify themselves as meeting the substance use disorder medically frail exclusion, including for individuals who
+  have a relapse.
+- Citation: Preamble to 42 CFR 435.554(c)(5)(i)(B); 91 FR 33374
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:1090 "States must ensure that they have reasonable processes and criteria in place for individuals to identify themselves as meeting the SUD medically frail exclusion, including for individuals who have a relapse."
+- Tier: preamble
+- State election: yes; the state chooses its processes and criteria for individuals to identify themselves as meeting
+  the exclusion, which must be reasonable; where it has not chosen, it must still ensure reasonable processes and
+  criteria, and the preamble names none
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; court ruling: a ruling in Taylor v. Kennedy, D. Md. 1:26-cv-03705, or an
+  appeal, a stay or a new order in Massachusetts v. Oz; CMS guidance
+- Note: Could go either way, so dangerous: a person who has had a relapse, told they cannot identify themselves as
+  meeting the exclusion again, may meet a requirement that does not apply to them, and a person told that identifying
+  themselves settles it may not answer the State's request for what it needs to verify the status. The sentence is the
+  preamble's; the regulation text of § 435.554(c)(5)(i)(B), medically-frail-substance-use-disorder, does not state it,
+  and "relapse" is on no other line of the stored rule. The 2026-10-16 research confirmed it at preamble tier (research
+  lane L2, its finding 10). The sentence does not set out the processes or criteria. How the State verifies the status
+  is in the rows on § 435.557(f), from frailty-verified-first-from-reliable-information; among them, an enrollee who
+  declares the status again in the same period of enrollment, after having sought it on or after January 1, 2028 on the
+  basis of a statement under penalty of perjury, has it verified from reliable information available to the State or, if
+  that is not sufficient, from documentation, as second-frailty-claim-after-sworn-statement-needs-other-proof says. Line
+  1090 is on 91 FR 33374, after the page marker on line 1026. Whether a person has a substance use disorder, and whether
+  they are medically frail, is the agency's determination.
 
 ## Exceptions for a month: mandatory exceptions, and optional short-term hardship exceptions
 
@@ -17545,8 +17800,23 @@ that person met it, is the agency's decision, and nothing here decides it.
   individual's MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618
   "MAGI-based income, for their MAGI-based household, as defined at" § 435.603, in
   monthly-income-determined-from-magi-based-household-income and
-  seasonal-average-income-determined-from-magi-based-household-income. Whether an amount a person receives is one of
-  these kinds, and which of their income counts, are the agency's determination.
+  seasonal-average-income-determined-from-magi-based-household-income. § 435.603(j) says the MAGI-based methods are not
+  applied in determining the Medicaid eligibility of the individuals it describes, among them, in (j)(1), individuals
+  receiving supplemental security income who are eligible for Medicaid under § 435.120:
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:57 "The financial methodologies described in this section are
+  not applied in determining the Medicaid eligibility of individuals described in this paragraph." and :58
+  "individuals receiving Supplemental Security Income (SSI) eligible for Medicaid under". It is on the Medicaid
+  eligibility of those individuals, in the groups for which MAGI-based methods are not applied, and not on the income
+  tested for community engagement, which § 435.552(f)(2) and (g)(2) take from the MAGI-based income of a MAGI-based
+  household as defined at § 435.603; it does not say whether supplemental security income counts in another person's
+  MAGI-based income. Decision record 0006 gives § 435.603(j)(1) to increment 2.5 where § 435.552(f)(2) and (g)
+  incorporate it, and the row reads them as not incorporating it, so it has no row (a reading). A person eligible for
+  and enrolled in Medicaid under § 435.120 is outside § 435.119 by its (b)(4), in
+  adult-group-eligibility-conditions-include-household-income-at-or-below-133-percent-fpl (a reading: no stored line
+  shows that § 435.120 is in subpart B of part 435). (Added 2026-12-22; the orchestrator's ruling W1 of 2026-12-22;
+  read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:57 and :58.)
+  Whether an amount a person receives is one of these kinds, and which of their income counts, are the agency's
+  determination.
 
 ### gifts-and-inheritances-not-in-gross-income-but-income-from-them-is
 
@@ -20407,8 +20677,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   for community engagement § 435.557(b) already reaches every time the State verifies,
   ex-parte-verification-applies-every-time-the-state-verifies. The response's sentences before it, on how often a State
   runs data matches between renewals, are on § 435.916, and its last sentence, on § 435.916(d), is increment 3's;
-  § 435.916(d) is not stored. Line 1402 is on 77 FR 17174, after the page marker on line 1390. Whether information can
-  be obtained electronically, and whether it is reasonably compatible, is the agency's determination.
+  § 435.916(d) is printed in the stored interim final rule, at docs/domain/cms-2454-ifc/2026-11094.xml:4267, with no
+  row. Line 1402 is on 77 FR 17174, after the page marker on line 1390. Whether information can be obtained
+  electronically, and whether it is reasonably compatible, is the agency's determination.
 - Corrected: 2026-12-18: the Note said "§ 435.945 is increment 2.6b's under decision record 0027, not stored, and this
   row states no rule of it; the interim final rule amends its paragraph (j)," and "§ 435.949 is increment 2.6b's under
   decision record 0027, not stored."; increment 2.6b stored § 435.945 at
@@ -20416,6 +20687,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/ecfr/2026-12-10/42-cfr-435.949.xml, and rowed them in
   agency-must-develop-and-on-request-submit-a-verification-plan-covering-community-engagement and
   states-must-obtain-eligibility-information-through-the-secretarys-electronic-service.
+- Corrected: 2026-12-23: the Note said "§ 435.916(d) is not stored."; the interim final rule revises § 435.916 in full
+  at docs/domain/cms-2454-ifc/2026-11094.xml:4230, its paragraph (d) at :4267; fix check 2026-12-23, Opus 1.
 
 ### income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard
 
@@ -21193,19 +21466,21 @@ that person met it, is the agency's decision, and nothing here decides it.
   be added to it, docs/domain/sources/federal-register/2012-6560.xml:1696 "We have provided additional guidance at
   redesignated" § 435.912 "regarding the timeliness standards which States are required to establish." and :1698
   "already provide that any time standards adopted by the State agency may not be used as a waiting period to delay
-  eligibility."; § 435.912 is increment 3's and not stored. To comments that the protection of the deleted § 435.955(f)
-  be kept, :1706 "The language cited by the commenters is maintained in" § 435.952(d) and :1706 "of that subpart
-  contains the protection at issue in the comment.", the subpart being subpart E of part 431 and the section named
-  § 431.211 (written "Section" and then the section sign, as printed), stored as
-  docs/domain/sources/ecfr/2026-10-15/42-cfr-431.211.xml and rowed by increment 1 as advance-notice-at-least-10-days. To
-  comments that a person who does not respond be suspended rather than terminated, :1714 "We do not believe it is
-  appropriate to require States to suspend rather than terminate Medicaid eligibility once timely and appropriate notice
-  has been provided." and :1714 "If a beneficiary seeks a timely hearing, benefits are continued in accordance with"
-  § 431.230, stored as docs/domain/sources/ecfr/2026-10-15/42-cfr-431.230.xml and rowed by increment 1 as
-  services-maintained-when-hearing-requested-before-action, whose conditions are § 431.230(a)'s. Line 1696 is on
-  77 FR 17179, after the page marker on line 1643, and lines 1698 to 1714 on 77 FR 17180, after the page marker on line
-  1697. Whether the agency has sought additional information as paragraph (c) provides, whether notice and hearing
-  rights were proper and whether eligibility is denied or terminated are the agency's determination.
+  eligibility."; § 435.912 is increment 3's, printed in the stored interim final rule at 91 FR 33480, with no row. To
+  comments that the protection of the deleted § 435.955(f) be kept, :1706 "The language cited by the commenters is
+  maintained in" § 435.952(d) and :1706 "of that subpart contains the protection at issue in the comment.", the subpart
+  being subpart E of part 431 and the section named § 431.211 (written "Section" and then the section sign, as printed),
+  stored as docs/domain/sources/ecfr/2026-10-15/42-cfr-431.211.xml and rowed by increment 1 as
+  advance-notice-at-least-10-days. To comments that a person who does not respond be suspended rather than terminated,
+  :1714 "We do not believe it is appropriate to require States to suspend rather than terminate Medicaid eligibility
+  once timely and appropriate notice has been provided." and :1714 "If a beneficiary seeks a timely hearing, benefits
+  are continued in accordance with" § 431.230, stored as docs/domain/sources/ecfr/2026-10-15/42-cfr-431.230.xml and
+  rowed by increment 1 as services-maintained-when-hearing-requested-before-action, whose conditions are § 431.230(a)'s.
+  Line 1696 is on 77 FR 17179, after the page marker on line 1643, and lines 1698 to 1714 on 77 FR 17180, after the page
+  marker on line 1697. Whether the agency has sought additional information as paragraph (c) provides, whether notice
+  and hearing rights were proper and whether eligibility is denied or terminated are the agency's determination.
+- Corrected: 2026-12-23: the Note said "§ 435.912 is increment 3's and not stored."; the interim final rule revises
+  § 435.912 in full at docs/domain/cms-2454-ifc/2026-11094.xml:4197; full review 2026-12-22, rows R1b-1.
 
 ### no-denial-or-termination-on-data-matches-without-an-opportunity-to-validate-or-dispute
 
@@ -21638,11 +21913,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   requested clarification that a determination may be made based on self-attested information subject to a later request
   for further information if financial information cannot otherwise be verified." The parenthetical "(including
   documentation from the individual)" and the condition "subject to timeliness standards established in accordance with"
-  § 435.912 are kept; § 435.912 is increment 3's, not stored. The response goes on, :1353 "permits States to accept
-  self-attestation of most elements of Medicaid eligibility", of § 435.945(a), and :1353 "provides that States must
-  request and use information relevant to determining eligibility in accordance with" §§ 435.948 through 435.956, of
-  § 435.945(b); § 435.945 is increment 2.6b's under decision record 0027, stored as of 2026-12-10 at
-  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, with (a) and (b) rowed as
+  § 435.912 are kept; § 435.912 is increment 3's, printed in the stored interim final rule at 91 FR 33480, with no row.
+  The response goes on, :1353 "permits States to accept self-attestation of most elements of Medicaid eligibility", of
+  § 435.945(a), and :1353 "provides that States must request and use information relevant to determining eligibility in
+  accordance with" §§ 435.948 through 435.956, of § 435.945(b); § 435.945 is increment 2.6b's under decision record
+  0027, stored as of 2026-12-10 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, with (a) and (b) rowed as
   agency-may-accept-attestation-except-where-the-law-requires-other-procedures and
   agency-must-request-and-use-information-in-accordance-with-sections-435-948-to-435-956, and this row states no rule of
   it.
@@ -21673,6 +21948,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   row states no rule of it."; increment 2.6b stored § 435.945 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml
   and rowed its paragraphs (a) and (b) in agency-may-accept-attestation-except-where-the-law-requires-other-procedures
   and agency-must-request-and-use-information-in-accordance-with-sections-435-948-to-435-956.
+- Corrected: 2026-12-23: the Note said "§ 435.912 is increment 3's, not stored."; the interim final rule revises
+  § 435.912 in full at docs/domain/cms-2454-ifc/2026-11094.xml:4197; full review 2026-12-22, rows R1b-1.
 
 ### agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible
 
@@ -28103,7 +28380,20 @@ that person met it, is the agency's decision, and nothing here decides it.
   section 1904 of the Act, additional data collection, or a requirement to send additional outreach notices under"
   § 435.561(b)(3)(v) "when", and its (e)(2) at :4157 "Reported data or other available information indicate a failure to
   comply substantially with" §§ 435.550 through 435.562 "or determination and/or redetermination outcomes indicate a
-  need for increased outreach." (91 FR 33479); the monitoring data are § 435.562's, increment 2.8c's too. The preamble's
+  need for increased outreach." (91 FR 33479); the monitoring data are § 435.562's, increment 2.8c's too. (Added
+  2026-12-22: § 435.562(e) is rowed in
+  state-agency-may-be-subject-to-corrective-action-when-reported-data-are-not-timely-complete-or-of-sufficient-quality
+  and
+  state-agency-may-be-subject-to-corrective-action-when-data-indicate-substantial-noncompliance-or-need-for-outreach, in
+  the topic on what states report to CMS; decision record 0026.) (Added 2026-12-22: the monitoring data of § 435.562 are
+  rowed in that topic, the data each State must submit in
+  each-state-must-submit-monitoring-data-from-its-implementation-date, their categories in
+  monitoring-data-include-enrollment-totals, monitoring-data-include-application-and-renewal-processing-and-timeliness,
+  monitoring-data-include-outcomes-of-determinations-and-redeterminations,
+  monitoring-data-include-population-counts-of-those-subject-and-their-compliance and
+  monitoring-data-include-any-other-data-specified-by-cms, and the terms timely, complete and of sufficient quality in
+  timely-monitoring-data-defined, complete-monitoring-data-defined and sufficient-quality-monitoring-data-defined;
+  decision record 0026.) The preamble's
   reasons are preamble-says-cms-may-request-more-outreach-when-monitoring-data-show-problems-or-concerning-trends. The
   preamble restates the paragraph in its definition of "periodic basis thereafter" at :2281 "upon request by CMS, if
   State-reported monitoring data described at" § 435.562 "or other information indicates a need for increased outreach
@@ -28290,10 +28580,22 @@ that person met it, is the agency's decision, and nothing here decides it.
   procedural denials may give up coverage or gather proof they need not, and a person told no notice beyond the State's
   own can come may set one aside and miss what it says. The rule is
   outreach-notice-upon-request-by-cms-on-monitoring-data-or-a-potential-compliance-issue, which quotes § 435.562(e) and
-  (e)(2), increment 2.8c's; what this row adds is the preamble's examples of the data that could lead to a request. The
+  (e)(2), increment 2.8c's; what this row adds is the preamble's examples of the data that could lead to a request.
+  (Added 2026-12-22: § 435.562(e) is rowed in
+  state-agency-may-be-subject-to-corrective-action-when-reported-data-are-not-timely-complete-or-of-sufficient-quality
+  and, with its (e)(2), in
+  state-agency-may-be-subject-to-corrective-action-when-data-indicate-substantial-noncompliance-or-need-for-outreach, in
+  the topic on what states report to CMS; decision record 0026.) The
   preamble goes on, at docs/domain/cms-2454-ifc/2026-11094.xml:2283 "For more information about the monitoring data
   States must submit and about our approach to identifying potential compliance issues that could result in additional
-  outreach, see section II.O. of this IFC.", which is increment 2.8c's. The regulatory impact analysis repeats the
+  outreach, see section II.O. of this IFC.", which is increment 2.8c's. (Added 2026-12-22: section II.O is rowed in that
+  topic, in preamble-says-processing-for-all-other-applicants-and-beneficiaries-may-be-indirectly-impacted,
+  preamble-says-cms-will-develop-a-community-engagement-report-from-existing-pi-ep-and-t-msis-data,
+  preamble-says-cms-will-notify-states-of-data-element-updates-through-existing-communications-and-specifications,
+  preamble-says-data-indicating-program-integrity-issues-include-outlier-determination-outcomes-in-a-state,
+  preamble-says-cms-reviews-a-states-data-month-over-month-and-against-other-states and
+  preamble-says-cms-gives-reasonable-notice-and-opportunity-for-hearing-before-any-financial-withholding, and its
+  restatements of (e) fold into the two rows on (e); decision record 0026.) The regulatory impact analysis repeats the
   sentence at :3332 "if requested by CMS" (91 FR 33466, after the page marker on line 3311), and it folds here. The
   examples are of a State's outcomes, not a person's. An outreach notice starts no clock (docs/design.md, "The letter").
   Line 2283 is on 91 FR 33421, after the page marker on line 2282. Whether CMS asked a State for more outreach is a fact
@@ -29610,3 +29912,1248 @@ that person met it, is the agency's decision, and nothing here decides it.
   4's, and no model or template outreach notice is stored. A model or template notice from CMS would be CMS guidance on
   outreach, which the Recheck names. Line 2785 is on 91 FR 33441, after the page marker on line 2777. Whether a State
   uses a template of its own is a fact the State holds.
+
+## What states report to CMS
+
+### monitoring-data-section-implements-sections-1902-a-6-and-a-75-of-the-act
+
+- Rule: Section 435.562, on the requirements for States to submit data for monitoring community engagement, implements
+  section 1902(a)(6) and (a)(75) of the Act.
+- Citation: 42 CFR 435.562(a); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4110 "Requirements for States to submit data for monitoring community engagement."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4114 "This section implements section 1902(a)(6) and (a)(75) of the Act."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; eCFR amendment; statute amendment: SSA 1902(a)(6) or (a)(75); CMS guidance:
+  CMS's data specifications, cadence or deadline for community engagement monitoring data, in the skill's watch item on
+  what states report to CMS
+- Note: Neither, written both ways first: a person told the section rests on some other provision of the Act, or told it
+  rests on section 1902(xx), which sets the requirement itself, has nothing different to do either way, since the
+  section governs the data a State sends CMS and not whether the requirement applies to a person, whether they meet it
+  or what they must do. The two provisions of the Act it implements are left out of the rows under decision record
+  0015's first exception, for that reason, and are quoted here from the stored United States Code, 2024 edition, 42
+  U.S.C. 1396a. Section 1902(a)(6): docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:24 "provide
+  that the State agency will make such reports, in such form and containing such information, as the Secretary may from
+  time to time require, and comply with such provisions as the Secretary may from time to time find necessary to assure
+  the correctness and verification of such reports;". Section 1902(a)(75): :290 "provide that, beginning January 2015,
+  and annually thereafter, the State shall submit a report to the Secretary that contains" :291 "(A) the total number of
+  enrolled and newly enrolled individuals in the State plan or under a waiver of the plan for the fiscal year ending on
+  September 30 of the preceding calendar year, disaggregated by population" :292 "(B) a description, which may be
+  specified by population, of the outreach and enrollment processes used by the State during such fiscal year; and" :293
+  "(C) any other data reporting determined necessary by the Secretary to monitor enrollment and retention of individuals
+  eligible for medical assistance under the State plan or under a waiver of the plan;". The preamble restates both and
+  gives CMS's reading of them, docs/domain/cms-2454-ifc/2026-11094.xml:2387 "Section 1902(a)(6) of the Act and
+  implementing regulations at" § 431.16 :2387 "require States to submit all reports required by the Secretary, in such
+  form and containing such information as instructed by the Secretary, and to comply with provisions necessary to assure
+  the correctness and verification of such reports." :2387 "In addition, section 1902(a)(75) of the Act requires States
+  to submit a report that contains any other data reporting determined necessary by the Secretary to monitor enrollment
+  and retention of individuals eligible for medical assistance under the State plan or under a waiver of the plan." and
+  :2387 "We interpret the statutory requirements in sections 1902(a)(6) and (a)(75) of the Act to provide authority to
+  require States to submit data that allow for monitoring of their eligibility and enrollment processes." (91 FR 33424),
+  and its collection of information requirements say the same at :2471 "Sections 1902(a)(6) and (a)(75) of the Act
+  provide CMS with the authority to require States to submit data that allows CMS to monitor State eligibility and
+  enrollment processes." (91 FR 33427). The preamble's gloss of section 1902(a)(75) gives the words of its (C) and
+  leaves out its annual report and its (A) and (B); the row reads the gloss as speaking of (C) and keeps the Act's words
+  (a reading). Each restatement adds no rule, so each folds here. 42 CFR 431.16, which the preamble names and the rule
+  does not, is not stored, and is left out under the same exception. Line 4110 and line 4114 are on 91 FR 33479, after
+  the page marker on line 4061; line 2387 is on 91 FR 33424, and line 2471 on 91 FR 33427. Whether a State has made a
+  report is a fact CMS and the State hold, and whether the requirement applies to a person is the agency's
+  determination.
+
+### timely-monitoring-data-defined
+
+- Rule: As used in § 435.562, timely means that all data for required data elements are submitted according to the
+  cadence and not later than the deadline specified by CMS.
+- Citation: 42 CFR 435.562(b), (b)(1); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4119 "As used in this section"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4123 "Timely"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4124 "means that all data for required data elements are submitted according to the cadence and not later than the deadline specified by CMS."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: the cadence and deadline CMS specifies for
+  community engagement monitoring data, in the skill's watch item on what states report to CMS
+- Note: Neither, written both ways first: a person told a State's data are due more often, or less often, or by an
+  earlier or a later deadline than CMS specifies has nothing different to do, since the cadence and the deadline bind
+  the State's reports to CMS and set no date a person meets; no date in this row is a deadline for a person. The cadence
+  and the deadline are CMS's to specify, and the State chooses neither. The rule and the preamble specify neither; the
+  preamble assumes one for its burden estimate, docs/domain/cms-2454-ifc/2026-11094.xml:2478 "For the purpose of
+  estimating burden, we assume these jurisdictions will need to submit the community engagement data to CMS monthly."
+  :2478 "However, CMS may specify a different, less frequent cadence, at a later date." (91 FR 33427), and its burden
+  headings say "Annual Reporting for Monitoring Community Engagement" at :2479 and :2486, against that monthly
+  assumption; the row reads the headings as burden arithmetic that sets no cadence (a reading). CMS's transcript of its
+  eligibility processing data portal updates, stored as docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt,
+  gives reporting periods and due dates for its new metrics; it is agency guidance, and this row does not restate it.
+  The preamble restates the definition at docs/domain/cms-2454-ifc/2026-11094.xml:2394 "We define the term “timely,” at"
+  § 435.562(b)(1) :2394 "to mean that all data for community engagement monitoring are submitted according to the
+  cadence and not later than the deadline specified by CMS." (91 FR 33425), "all data for community engagement
+  monitoring" for the rule's "all data for required data elements"; the rule's words govern, and the row reads the two
+  as the same data (a reading). The collection of information requirements say :2472 "CMS will require State submissions
+  of monitoring and program operations data related to community engagement implementation and outcomes according to the
+  cadence and not later than the deadline specified by us" (91 FR 33427). CMS's Key Functional Requirements for
+  Community Engagement Implementation, page 6, lists among a State system's functions
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:223 "Apply completeness and quality checks and capture
+  sufficient submission metadata so reported data is timely, complete, and of" :224 "sufficient quality". Each
+  restatement adds no rule, so each folds here. The document is CMS's :2 "Key Functional Requirements for Community
+  Engagement Implementation", as the rows of the topic on how each activity and exclusion is verified cite it: its face
+  names no author, each page's footer gives only :28 "Updated Aug. 2026" and the page's number, it says of itself :24
+  "Completion of all items does not guarantee CMS policy" :25 "compliance or systems approval; it is intended as an
+  optional tool", and that it is CMS's rests on the page that hosts it,
+  docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:657 "This site is maintained by the
+  CMCS Data and Systems Group.", and on its address. It is agency guidance, and the rows on the regulation it restates
+  govern over it. Lines 4119 to 4124 are on 91 FR 33479, after the page marker on line 4061; line 2394 is on 91 FR
+  33425, after the page marker on line 2391, and lines 2472 to 2479 on 91 FR 33427, after the page marker on line 2454,
+  and line 2486 on 91 FR 33428, after the page marker on line 2484. Whether a State's data are timely is CMS's
+  determination.
+
+### complete-monitoring-data-defined
+
+- Rule: As used in § 435.562, complete means that all data for required data elements are reported.
+- Citation: 42 CFR 435.562(b), (b)(2); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4119 "As used in this section"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4128 "Complete"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4129 "means that all data for required data elements are reported."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: the data elements CMS requires for community
+  engagement monitoring, in the skill's watch item on what states report to CMS
+- Note: Neither, written both ways first: a person told a State must report more data elements, or fewer, than CMS
+  requires has nothing different to do, since the data elements are what the State reports to CMS and not what a person
+  sends or shows. The required data elements are the categories of § 435.562(d), with any other data CMS specifies under
+  (d)(5); the State chooses none of them. The preamble restates the definition at
+  docs/domain/cms-2454-ifc/2026-11094.xml:2394 "We define the term “complete” at" § 435.562(b)(2) :2394 "to mean that
+  all required community engagement data are reported by the State." (91 FR 33425), "all required community engagement
+  data" for the rule's "all data for required data elements"; the rule's words govern, and the row reads the two as the
+  same data (a reading). CMS's Key Functional Requirements for Community Engagement Implementation, page 6, lists among
+  a State system's functions docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:223 "Apply completeness and
+  quality checks and capture sufficient submission metadata so reported data is timely, complete, and of" :224
+  "sufficient quality". Each restatement adds no rule, so each folds here. The document is CMS's :2 "Key Functional
+  Requirements for Community Engagement Implementation", as the rows of the topic on how each activity and exclusion is
+  verified cite it: its face names no author, each page's footer gives only :28 "Updated Aug. 2026" and the page's
+  number, it says of itself :24 "Completion of all items does not guarantee CMS policy" :25 "compliance or systems
+  approval; it is intended as an optional tool", and that it is CMS's rests on the page that hosts it,
+  docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:657 "This site is maintained by the
+  CMCS Data and Systems Group.", and on its address. It is agency guidance, and the rows on the regulation it restates
+  govern over it. Lines 4119 to 4129 are on 91 FR 33479, after the page marker on line 4061; line 2394 is on 91 FR
+  33425, after the page marker on line 2391. Whether a State's data are complete is CMS's determination.
+
+### sufficient-quality-monitoring-data-defined
+
+- Rule: As used in § 435.562, sufficient quality means that all data for required data elements are reported in a form
+  and manner that adheres to specifications prescribed by CMS.
+- Citation: 42 CFR 435.562(b), (b)(3); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4119 "As used in this section"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4133 "Sufficient quality"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4134 "means that all data for required data elements are reported in a form and manner that adheres to specifications prescribed by CMS."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: the specifications CMS prescribes for community
+  engagement monitoring data, in the skill's watch item on what states report to CMS
+- Note: Neither, written both ways first: a person told a State's data must meet more, or fewer, of CMS's specifications
+  than it prescribes has nothing different to do, since the specifications govern the form and manner of the State's
+  reports to CMS and not what a person sends or shows. The specifications are CMS's to prescribe, and the State chooses
+  none of them. No specification is stored; CMS's transcript of its eligibility processing data portal updates, stored
+  as docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt, says at :266 "This slide includes links to the most
+  recent Eligibility Processing Data specifications as well" (page 8), and the specifications it links are not stored.
+  The preamble restates the definition at docs/domain/cms-2454-ifc/2026-11094.xml:2394 "We define the term “sufficient
+  quality” at" § 435.562(b)(3) :2394 "to mean that all required data elements are reported in a form and manner that
+  adheres to specifications prescribed by CMS." (91 FR 33425), "all required data elements" for the rule's "all data for
+  required data elements"; the rule's words govern (a reading). The preamble calls such data accurate, :2388 "that
+  States submit timely, complete, and accurate data (data of sufficient quality)" (91 FR 33424), and the row reads
+  "accurate" as its word for sufficient quality, as its parenthesis says, the rule's words governing (a reading). CMS's
+  Key Functional Requirements for Community Engagement Implementation, page 6, lists among a State system's functions
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:223 "Apply completeness and quality checks and capture
+  sufficient submission metadata so reported data is timely, complete, and of" :224 "sufficient quality". Each
+  restatement adds no rule, so each folds here. The document is CMS's :2 "Key Functional Requirements for Community
+  Engagement Implementation", as the rows of the topic on how each activity and exclusion is verified cite it: its face
+  names no author, each page's footer gives only :28 "Updated Aug. 2026" and the page's number, it says of itself :24
+  "Completion of all items does not guarantee CMS policy" :25 "compliance or systems approval; it is intended as an
+  optional tool", and that it is CMS's rests on the page that hosts it,
+  docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:657 "This site is maintained by the
+  CMCS Data and Systems Group.", and on its address. It is agency guidance, and the rows on the regulation it restates
+  govern over it. Lines 4119 to 4134 are on 91 FR 33479, after the page marker on line 4061; line 2388 is on 91 FR
+  33424, and line 2394 on 91 FR 33425, after the page marker on line 2391. Whether a State's data are of sufficient
+  quality is CMS's determination.
+
+### each-state-must-submit-monitoring-data-from-its-implementation-date
+
+- Rule: For data about activities described in §§ 435.550 through 435.563 occurring on or after the State's
+  implementation date under § 435.559, each State must submit to CMS the required data for the data elements described
+  in § 435.562(d) to monitor enrollment, retention, and eligibility processes. Such data must be timely, complete, and
+  of sufficient quality.
+- Citation: 42 CFR 435.562(c); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4139 "For data about activities described in"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4139 "occurring on or after the State's implementation date under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4139 "each State must submit to CMS the required data for the data elements described in paragraph (d) of this section to monitor enrollment, retention, and eligibility processes."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4139 "Such data must be timely, complete, and of sufficient quality."
+- Tier: regulation
+- State election: yes; the state chooses its implementation date, January 1, 2027 or an earlier date under § 435.559(b),
+  which sets the date from which its data are about activities; where it has not chosen, the date is January 1, 2027 for
+  a State CMS has not exempted under § 435.560(a)
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: the cadence, deadline, specifications or data
+  elements CMS sets for community engagement monitoring data, in the skill's watch item on what states report to CMS;
+  CMS guidance: CMS's approval, extension or termination of a State's good faith effort exemption, in the skill's watch
+  item on states' decisions and CMS's approvals
+- Note: Neither, written both ways first: a person told a State's data start from a date earlier, or later, than its
+  implementation date has nothing different to do, since the date here sets only which activities the State's data are
+  about; the date from which the requirement is a condition of eligibility is set by § 435.559, rowed as
+  requirement-is-a-condition-of-eligibility-from-january-1-2027, state-may-implement-before-january-1-2027 and
+  implementation-date-defined, and § 435.560(a), rowed as cms-may-temporarily-exempt-a-state-showing-good-faith-effort,
+  can make a State's date later. Those rows are named here under decision record 0015's third exception and are not
+  rowed again. The range §§ 435.550 through 435.563 is the sections of the topics already landed, with § 435.562 itself,
+  and needs no row of its own. The preamble restates the paragraph at docs/domain/cms-2454-ifc/2026-11094.xml:2395 "we
+  establish that States must provide timely and complete data that is of sufficient quality to monitor enrollment,
+  retention and eligibility processes for community engagement activities that begin January 1, 2027, (or earlier date
+  specified by the State)." (91 FR 33425), which is silent on a State CMS has exempted under § 435.560(a); the rule's
+  words, the State's implementation date under § 435.559, govern, and the row reads the preamble's date as the date for
+  a State with no exemption (a reading). The preamble gives the purpose at :2387 "These data sets provide CMS, States,
+  and the public increased insight and transparency into State Medicaid and CHIP eligibility and enrollment operations,
+  and the data allow CMS to identify potential compliance or program integrity issues to rapidly engage with State
+  agencies." (91 FR 33424), :2388 "This data reporting will assist CMS to maintain high levels of program integrity to
+  ensure States implement the community engagement requirement under section 1902(xx) of the Act and maintain timely and
+  accurate determinations and redeterminations of eligibility for all applicants and beneficiaries." (91 FR 33424), and
+  :2471 "These established data collections support program transparency and oversight by enabling CMS, States, and the
+  public to monitor eligibility and enrollment operations and by allowing CMS to identify potential compliance and
+  program integrity concerns and to initiate timely engagement with State agencies." (91 FR 33427), and its expectation
+  at :2394 "We expect States to report timely, complete, and accurate data to monitor community engagement" (91 FR
+  33425), "accurate" being its word for sufficient quality, :2388 "(data of sufficient quality)" (a reading). The
+  regulatory impact analysis says :3338 "We considered not including State data reporting requirements since section
+  71119 of the WFTC legislation does not prescribe new State reporting requirements specific to community engagement."
+  and :3338 "However, we decided to require at" § 435.562 :3338 "that States submit data that is timely, complete, and
+  of sufficient quality to support monitoring of State eligibility and enrollment operations concerning the
+  implementation and impact of the community engagement requirement." (91 FR 33467); section 1902(xx)(11)(D) has a State
+  granted an exemption send quarterly progress reports, rowed as exempt-state-reports-quarterly-on-milestones, and the
+  row reads the analysis's words as speaking of the monitoring data alone (a reading). CMS's deck on the rule, slide 50,
+  says docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:755 "CMS will require States to submit timely,
+  complete, and accurate data to support monitoring of" :756 "State eligibility and enrollment operations and the
+  implementation and impact of the" :757 "community engagement requirement.", "accurate" for the rule's "of sufficient
+  quality", read as the preamble reads it (a reading). Each restatement adds no rule, so each folds here. Line 4139 is
+  on 91 FR 33479, after the page marker on line 4061. Whether a State has submitted its data, and whether they are
+  timely, complete and of sufficient quality, is CMS's determination; whether the requirement applies to a person is the
+  agency's.
+
+### preamble-says-processing-for-all-other-applicants-and-beneficiaries-may-be-indirectly-impacted
+
+- Rule: The preamble says the community engagement requirement under section 1902(xx) of the Act will impact eligibility
+  and enrollment for those subject to it, and that CMS believes States' processing of eligibility and enrollment actions
+  for all other applicants and beneficiaries may be indirectly impacted as States implement requirements in the interim
+  final rule to verify that an individual demonstrates or is deemed as demonstrating community engagement or is a
+  specified excluded individual.
+- Citation: Preamble to 42 CFR 435.562; 91 FR 33424
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2388 "the community engagement requirement under section 1902(xx) of the Act will impact eligibility and enrollment for those subject to it"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2388 "we believe that States' processing of eligibility and enrollment actions for all other applicants and beneficiaries may be indirectly impacted as States implement requirements in this IFC to verify that an individual demonstrates or is deemed as demonstrating community engagement or is a specified excluded individual."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; CMS guidance: the data elements CMS requires for community engagement
+  monitoring, in the skill's watch item on what states report to CMS
+- Note: Neither, written both ways first: a person the requirement does not apply to, told their State's processing of
+  their application or renewal may be affected, or told it cannot be, has nothing different to do because of this row,
+  since it states CMS's belief about States' processing and the reason the data reach beyond the people subject, and
+  sets no step for a person; whether the requirement applies to a person is the agency's determination, which the topic
+  on who the requirement applies to gives. The preamble goes on, docs/domain/cms-2454-ifc/2026-11094.xml:2388 "we are
+  requiring in this IFC at" § 435.562 :2388 "that States submit timely, complete, and accurate data (data of sufficient
+  quality) to support monitoring of State eligibility and enrollment operations concerning the implementation and impact
+  of the community engagement requirement." and :2388 "maintain timely and accurate determinations and redeterminations
+  of eligibility for all applicants and beneficiaries." The rule's paragraph (d) reaches the same people, at :4144
+  "States must submit data for the following categories for individuals who apply for and are receiving medical
+  assistance, including individuals subject to the requirements of" §§ 435.550 through 435.563 (91 FR 33479), and the
+  row reads this sentence as the preamble's reason for that reach (a reading); the rows on (d) give its categories. Line
+  2388 is on 91 FR 33424, and line 4144 on 91 FR 33479, after the page marker on line 4061. Whether a State's processing
+  of a person's case was affected is a fact the State holds.
+
+### preamble-says-cms-will-develop-a-community-engagement-report-from-existing-pi-ep-and-t-msis-data
+
+- Rule: The preamble says that, to the extent possible, CMS will develop a community engagement report using existing
+  data elements reported by States through the Performance Indicator (PI), Eligibility Processing (EP) and Transformed
+  Medicaid Statistical Information System (T-MSIS) data collection efforts, and that States will use the same submission
+  portals currently used for any modified or new data collection gathered through the PI, EP, and T-MSIS data sets.
+- Citation: Preamble to 42 CFR 435.562; 91 FR 33424
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2390 "To the extent possible, we will develop a community engagement report using existing data elements reported by States through the PI, EP, and T-MSIS data collection efforts"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2390 "States will use the same submission portals currently used for any modified or new data collection gathered through the PI, EP, and T-MSIS data sets."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2387 "the Medicaid and CHIP Performance Indicator (PI) data, the Medicaid and CHIP Eligibility Processing (EP) data, and the Transformed Medicaid Statistical Information System (T-MSIS) data."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; CMS guidance: CMS's data specifications for community engagement monitoring,
+  or OMB's approval of CMS-10398 #35, CMS-10434 #66 or CMS-R-284, in the skill's watch item on what states report to CMS
+- Note: Neither, written both ways first: a person told CMS builds the report from new data collections, or only from
+  existing ones, has nothing different to do, since how CMS gathers a State's data sets no step for a person. The
+  preamble says States already report through these efforts, docs/domain/cms-2454-ifc/2026-11094.xml:2387 "States
+  already routinely submit eligibility and enrollment data to CMS on a monthly, basis through three established data
+  collection efforts" (91 FR 33424, the comma as printed), and that data elements may change, :2390 "We anticipate that
+  there will be a need to modify existing data elements in these data sets or create new, additional data elements in
+  key categories described further in this section to capture data that reflect activities associated with
+  implementation of and the impact of the community engagement requirement." (91 FR 33424). Its collection of
+  information requirements name the collections, :2470 "The following changes will be submitted to OMB for approval
+  under control numbers 0938-1148 (CMS-10398 #35), 0938-1188 (CMS-10434 #66), and 0938-0345 (CMS-R-284)." and :2471
+  "States submit monthly Medicaid and CHIP eligibility and enrollment information to CMS through the Medicaid and CHIP
+  Performance Indicator data via CMS-10398 #35, the Medicaid and CHIP Eligibility Processing data via CMS-10434 #66, and
+  T-MSIS data submissions via CMS-R-284." (91 FR 33427); the Paperwork Reduction Act packages of the three collections
+  are not stored. CMS's deck on the rule, slide 48, lists
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:746 "Reporting Metrics:" :747 "Eligibility Processing
+  Data Report and Renewal Compliance Template: CMS-10434 #66" :748 "Performance Indicator Data: CMS-10398 #35" :749
+  "Transformed-Medicaid Statistical Information System (T-MSIS); CMS-R-284", and slide 50 says :758 "To the extent
+  possible, CMS intends to develop a metric set using existing data elements and" :759 "submission portals.". CMS's Key
+  Functional Requirements for Community Engagement Implementation, page 6, says of a State's systems
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:205 "creation of standard reports for CMS oversight" and
+  :206 "Systems should also reflect updates to Performance Indicators (PI) to incorporate CE-related metrics.", :207
+  "alignment with T-MSIS and other federal reporting systems.", and lists :214 "Update T-MSIS files and PI and
+  eligibility processing reporting with new CE-related data fields and values". Each restatement adds no rule, so each
+  folds here. The document is CMS's :2 "Key Functional Requirements for Community Engagement Implementation", as the
+  rows of the topic on how each activity and exclusion is verified cite it: its face names no author, each page's footer
+  gives only :28 "Updated Aug. 2026" and the page's number, it says of itself :24 "Completion of all items does not
+  guarantee CMS policy" :25 "compliance or systems approval; it is intended as an optional tool", and that it is CMS's
+  rests on the page that hosts it, docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:657
+  "This site is maintained by the CMCS Data and Systems Group.", and on its address. It is agency guidance, and the rows
+  on the regulation it restates govern over it. Lines 2387 and 2390 are on 91 FR 33424, before the page marker on line
+  2391, and lines 2470 and 2471 on 91 FR 33427. Which collections a State reports through, and what it has reported, are
+  facts CMS and the State hold.
+
+### preamble-says-cms-will-notify-states-of-data-element-updates-through-existing-communications-and-specifications
+
+- Rule: The preamble says that, while the interim final rule outlines the requirement for States to submit data for
+  monitoring of the community engagement requirement, CMS will notify States of any specific updates to existing data
+  elements or new data elements through existing PI, EP, and T-MSIS communications for these data collection efforts and
+  related data dictionaries or technical specifications documents.
+- Citation: Preamble to 42 CFR 435.562; 91 FR 33424-33425
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2390 "While this IFC outlines the requirement for States to submit data for monitoring"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2392 "of the community engagement requirement, we will notify States of any specific updates to existing data elements or new data elements through existing PI, EP, and T-MSIS communications for these data collection efforts and related data dictionaries or technical specifications documents."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; CMS guidance: CMS's data dictionaries or technical specifications for
+  community engagement monitoring, or OMB's approval of CMS-10398 #35, CMS-10434 #66 or CMS-R-284, in the skill's watch
+  item on what states report to CMS
+- Note: Neither, written both ways first: a person told CMS sends States its data updates in the rule, or only in its
+  own communications, has nothing different to do, since the updates govern what a State reports to CMS and set no step
+  for a person. The preamble goes on, docs/domain/cms-2454-ifc/2026-11094.xml:2392 "In addition, any modified or new
+  data elements to these existing data collection efforts will be subject to public review and comment processes
+  established under the Paperwork Reduction Act." (91 FR 33425); the Paperwork Reduction Act packages of CMS-10398 #35,
+  CMS-10434 #66 and CMS-R-284 are not stored, and no data dictionary or technical specifications document is stored.
+  CMS's transcript of its eligibility processing data portal updates, stored as
+  docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt, is titled :2 "SDIS Eligibility Processing Data Portal
+  Updates: Medicaid Community Engagement" and is agency guidance, which this row does not restate. CMS's Key Functional
+  Requirements for Community Engagement Implementation, page 6, lists among a State system's functions
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:211 "Update systems to reflect changes in CE-related
+  Performance Indicators (PI) and eligibility processing data (changes not yet" :212 "discussed)", its own words saying
+  the changes were not yet discussed when it was written. Each restatement adds no rule, so each folds here. The
+  document is CMS's :2 "Key Functional Requirements for Community Engagement Implementation", as the rows of the topic
+  on how each activity and exclusion is verified cite it: its face names no author, each page's footer gives only :28
+  "Updated Aug. 2026" and the page's number, it says of itself :24 "Completion of all items does not guarantee CMS
+  policy" :25 "compliance or systems approval; it is intended as an optional tool", and that it is CMS's rests on the
+  page that hosts it, docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:657 "This site is
+  maintained by the CMCS Data and Systems Group.", and on its address. It is agency guidance, and the rows on the
+  regulation it restates govern over it. Line 2390 is on 91 FR 33424, and line 2392 on 91 FR 33425, after the page
+  marker on line 2391. What CMS has told a State about its data elements is a fact CMS and the State hold.
+
+### preamble-defines-a-state-for-reporting-monitoring-data-as-one-subject-to-section-1902-xx
+
+- Rule: The preamble's collection of information requirements say that, for reporting community engagement monitoring
+  data, a State is defined as any of the 50 States and the District of Columbia that provides medical assistance that is
+  subject to the requirements at section 1902(xx) of the Act.
+- Citation: Preamble to 42 CFR 435.562; 91 FR 33427
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2478 "For reporting community engagement monitoring data, a State is defined as any of the 50 States and the District of Columbia that provides medical assistance that is subject to the requirements at section 1902(xx) of the Act."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; CMS guidance: CMS's data specifications for community engagement monitoring,
+  in the skill's watch item on what states report to CMS
+- Note: Neither, written both ways first: a person told their State does not report these data, or does, has nothing
+  different to do, since whether a State reports to CMS sets no step for a person and does not decide whether the
+  requirement applies to them. The rule says at docs/domain/cms-2454-ifc/2026-11094.xml:4139 "each State must submit to
+  CMS the required data" (91 FR 33479), and its scope says :3504 "Sections 435.550 through 435.563 implement section
+  1902(xx) of the Act and apply to the 50 States and the District of Columbia." (91 FR 33470) The preamble's definition
+  is given for reporting, beside its burden estimate, :2478 "We estimate that 44 jurisdictions meet this definition (43
+  States and the District of Columbia)" (91 FR 33427), which cms-identified-13-demonstration-populations-in-8-states
+  quotes; the estimate adds no rule, so it folds here. The rule's words, each State, govern; the row reads the
+  definition as naming the States the requirement reaches, and neither the rule nor the preamble says whether a State
+  with no individual subject to the requirement reports (a reading). CMS's transcript of its eligibility processing data
+  portal updates, stored as docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt, speaks of the States subject to
+  the requirement in reporting its new metrics; it is agency guidance, and this row does not restate it. Line 2478 is on
+  91 FR 33427. Which States report to CMS is a fact CMS and the States hold.
+
+### monitoring-data-include-enrollment-totals
+
+- Rule: Under § 435.562(d), States must submit data for the following categories for individuals who apply for and are
+  receiving medical assistance, including individuals subject to the requirements of §§ 435.550 through 435.563; among
+  them, in (d)(1), enrollment totals of individuals receiving medical assistance. The data § 435.562(d) requires are not
+  limited to the individuals subject to those requirements.
+- Citation: 42 CFR 435.562(d), (d)(1); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4144 "States must submit data for the following categories for individuals who apply for and are receiving medical assistance, including individuals subject to the requirements of"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4146 "(1) Enrollment totals of individuals receiving medical assistance."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: the data elements CMS requires for community
+  engagement monitoring, or OMB's approval of CMS-10398 #35, CMS-10434 #66 or CMS-R-284, in the skill's watch item on
+  what states report to CMS
+- Note: Neither, written both ways first: a person told their State's enrollment totals leave out the people the
+  requirement does not apply to, or told they count only those people, has nothing different to do, since the totals are
+  data the State reports to CMS and set no step for a person. The category is of totals. The rule does not say whether
+  the data a State sends identify a person, and the row says nothing of a person's record either way. The preamble
+  restates (d) at docs/domain/cms-2454-ifc/2026-11094.xml:2395 "we require that States submit data elements for
+  applicants and beneficiaries applying for and receiving medical assistance, including individuals subject to the
+  requirements of section 1902(xx) of the Act through five specified categories." and gives the first as :2395 "(1)
+  enrollment totals of individuals applying for and receiving medical assistance;" (91 FR 33425). Its collection of
+  information requirements say :2472 "States must submit data for the following data elements for applicants and
+  beneficiaries applying for and receiving medical assistance, including individuals subject to the requirements of
+  section 1902(xx) of the Act or" § 435.562 :2472 ", or must make system and reporting changes to enable the collection
+  of these data elements:" and list first :2473 "Enrollment totals of individuals applying for and receiving medical
+  assistance." (91 FR 33427). Each says section 1902(xx) of the Act where the rule says §§ 435.550 through 435.563, and
+  the rule's words govern. Each gives the first category as totals of individuals applying for and receiving medical
+  assistance, where the rule's (d)(1) says individuals receiving it; the rule's words govern, and the row keeps them,
+  the individuals who apply being in (d)'s opening words (a reading). CMS's deck on the rule, slide 50, says
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:760 "States will be required to report data for the
+  following categories:" and lists first :761 "Enrollment totals;". CMS's Key Functional Requirements for Community
+  Engagement Implementation, page 6, lists among a State system's functions
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:209 "Integrate CE-related data fields (e.g., exception
+  or exclusion reason, hours reported, disenrollment reason) into the enterprise data" :210 "warehouse" and :215
+  "Structure CE reason codes and reporting fields to roll up to the required reporting categories:", listing first :216
+  "Enrollment totals". Each restatement adds no rule, so each folds here, and the restatements of (d)'s opening words
+  fold here for every row on (d). The document is CMS's :2 "Key Functional Requirements for Community Engagement
+  Implementation", as the rows of the topic on how each activity and exclusion is verified cite it: its face names no
+  author, each page's footer gives only :28 "Updated Aug. 2026" and the page's number, it says of itself :24 "Completion
+  of all items does not guarantee CMS policy" :25 "compliance or systems approval; it is intended as an optional tool",
+  and that it is CMS's rests on the page that hosts it,
+  docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:657 "This site is maintained by the
+  CMCS Data and Systems Group.", and on its address. It is agency guidance, and the rows on the regulation it restates
+  govern over it. Lines 4144 and 4146 are on 91 FR 33479, after the page marker on line 4061; line 2395 is on 91 FR
+  33425, after the page marker on line 2391, and lines 2472 and 2473 on 91 FR 33427, after the page marker on line 2454.
+  A State's enrollment totals are a fact CMS and the State hold, and whether the requirement applies to a person is the
+  agency's determination.
+
+### monitoring-data-include-application-and-renewal-processing-and-timeliness
+
+- Rule: Under § 435.562(d), States must submit data for the following categories for individuals who apply for and are
+  receiving medical assistance, including individuals subject to the requirements of §§ 435.550 through 435.563; among
+  them, in (d)(2), application and renewal processing and timeliness, including information, if relevant, about pending
+  applications and renewals that exceed the timeliness standards. The data § 435.562(d) requires are not limited to the
+  individuals subject to those requirements.
+- Citation: 42 CFR 435.562(d), (d)(2); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4144 "States must submit data for the following categories for individuals who apply for and are receiving medical assistance, including individuals subject to the requirements of"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4147 "(2) Application and renewal processing and timeliness, including information, if relevant, about pending applications and renewals that exceed the timeliness standards."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: the data elements CMS requires for community
+  engagement monitoring, or OMB's approval of CMS-10398 #35, CMS-10434 #66 or CMS-R-284, in the skill's watch item on
+  what states report to CMS
+- Note: Neither, written both ways first: a person told their State reports how long it takes to decide applications and
+  renewals, or told it does not, has nothing different to do, since the data are what the State reports to CMS; no time
+  in this row is a deadline for a person, and none sets how long the State has to decide their case. The rule does not
+  say whether the data a State sends identify a person, and the row says nothing of a person's record either way. The
+  rule names no section for the timeliness standards, and the row brings none in; § 435.912, on timely determination of
+  eligibility, is increment 3's and has no row, and this row does not read it into (d)(2); the interim final rule
+  revises it at docs/domain/cms-2454-ifc/2026-11094.xml:4197 "10. Section 435.912 is revised to read as follows:" (91 FR
+  33480); its (a)(1), :4202 "Timeliness standards refer to the maximum period of time in which every applicant is
+  entitled to a determination of eligibility, subject to the exceptions in paragraph (e) of this section.", defines the
+  term for purposes of § 435.912, and its (e)(3), :4221 "When
+  the agency is unable to meet the standards for applicants who are provided a notice of noncompliance to demonstrate
+  community engagement", is increment 3's too, both on 91 FR 33480, and the row reads neither into (d)(2). The preamble
+  gives the category as :2395 "(2) application and renewal processing, timeliness, and backlogs;" (91 FR 33425), and its
+  collection of information requirements as :2474 "Application and renewal processing timeliness, and backlogs." (91 FR
+  33427). CMS's deck on the rule, slide 50, lists docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:762
+  "Application and renewal processing, timeliness, and backlogs;". Backlogs is the preamble's and the deck's word; the
+  rule's words, including information, if relevant, about pending applications and renewals that exceed the timeliness
+  standards, govern, and the row reads backlogs as those pending applications and renewals, with the rule's "if
+  relevant" kept (a reading). CMS's Key Functional Requirements for Community Engagement Implementation, page 6, lists
+  among the required reporting categories a State system's reporting fields roll up to
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:217 "Application and renewal processing and timeliness",
+  without the rule's words on pending applications and renewals; the rule's words govern. Each restatement adds no rule,
+  so each folds here; the restatements of (d)'s opening words fold into monitoring-data-include-enrollment-totals. The
+  document is CMS's :2 "Key Functional Requirements for Community Engagement Implementation", as the rows of the topic
+  on how each activity and exclusion is verified cite it: its face names no author, each page's footer gives only :28
+  "Updated Aug. 2026" and the page's number, it says of itself :24 "Completion of all items does not guarantee CMS
+  policy" :25 "compliance or systems approval; it is intended as an optional tool", and that it is CMS's rests on the
+  page that hosts it, docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:657 "This site is
+  maintained by the CMCS Data and Systems Group.", and on its address. It is agency guidance, and the rows on the
+  regulation it restates govern over it. Lines 4144 and 4147 are on 91 FR 33479, after the page marker on line 4061, and
+  line 4197 on 91 FR 33480, after the page marker on line 4165; line 2395 is on 91 FR 33425, after the page marker on
+  line 2391, and line 2474 on 91 FR 33427, after the page marker on line 2454. How a State processed a person's
+  application or renewal, and how long it took, are facts the State holds, and whether a State's data are timely is
+  CMS's determination.
+
+### monitoring-data-include-outcomes-of-determinations-and-redeterminations
+
+- Rule: Under § 435.562(d), States must submit data for the following categories for individuals who apply for and are
+  receiving medical assistance, including individuals subject to the requirements of §§ 435.550 through 435.563; among
+  them, in (d)(3), outcomes of determinations and redeterminations of eligibility. The data § 435.562(d) requires are
+  not limited to the individuals subject to those requirements.
+- Citation: 42 CFR 435.562(d), (d)(3); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4144 "States must submit data for the following categories for individuals who apply for and are receiving medical assistance, including individuals subject to the requirements of"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4148 "(3) Outcomes of determinations and redeterminations of eligibility."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: the data elements CMS requires for community
+  engagement monitoring, or OMB's approval of CMS-10398 #35, CMS-10434 #66 or CMS-R-284, in the skill's watch item on
+  what states report to CMS
+- Note: Neither, written both ways first: a person told their State reports the outcome of each eligibility decision, or
+  told it does not, has nothing different to do, since the outcomes are data the State reports to CMS, and a report
+  changes no decision on a person's case. The rule does not say whether the data a State sends identify a person, and
+  the row says nothing of a person's record either way. The preamble gives the category as
+  docs/domain/cms-2454-ifc/2026-11094.xml:2395 "(3) outcomes of determinations and redeterminations eligibility;" (91 FR
+  33425, the words as printed), and its collection of information requirements as :2475 "Outcomes determinations and
+  redeterminations of eligibility." (91 FR 33427, as printed). CMS's deck on the rule, slide 50, lists
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:763 "Outcomes of determinations and redeterminations of
+  eligibility;". CMS's transcript of its eligibility processing data portal updates, stored as
+  docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt, says :26 "CMS added new metrics to the Eligibility
+  Processing Data report for states to submit" :27 "additional detail about the final disposition of renewals for
+  beneficiaries who were" :28 "applicable individuals or specified excluded individuals at renewal, if applicable."
+  (page 1); it is agency guidance, and this row does not restate it or say under which category of (d) its metrics fall.
+  CMS's Key Functional Requirements for Community Engagement Implementation, page 6, lists among a State system's
+  functions docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:213 "Incorporate new reason codes for
+  disenrollment and for exceptions or exclusions (granularity not yet discussed)", its own words saying the granularity
+  was not yet discussed when it was written, and among the required reporting categories :218 "Determination and
+  redetermination outcomes". Each restatement adds no rule, so each folds here; the restatements of (d)'s opening words
+  fold into monitoring-data-include-enrollment-totals. The document is CMS's :2 "Key Functional Requirements for
+  Community Engagement Implementation", as the rows of the topic on how each activity and exclusion is verified cite it:
+  its face names no author, each page's footer gives only :28 "Updated Aug. 2026" and the page's number, it says of
+  itself :24 "Completion of all items does not guarantee CMS policy" :25 "compliance or systems approval; it is intended
+  as an optional tool", and that it is CMS's rests on the page that hosts it,
+  docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:657 "This site is maintained by the
+  CMCS Data and Systems Group.", and on its address. It is agency guidance, and the rows on the regulation it restates
+  govern over it. Lines 4144 and 4148 are on 91 FR 33479, after the page marker on line 4061; line 2395 is on 91 FR
+  33425, after the page marker on line 2391, and line 2475 on 91 FR 33427, after the page marker on line 2454. Whether a
+  person is eligible, and whether the requirement applies to them and they met it, are the agency's determinations, and
+  the outcomes a State has reported are a fact CMS and the State hold.
+
+### monitoring-data-include-population-counts-of-those-subject-and-their-compliance
+
+- Rule: Under § 435.562(d), States must submit data for the following categories for individuals who apply for and are
+  receiving medical assistance, including individuals subject to the requirements of §§ 435.550 through 435.563; among
+  them, in (d)(4), population counts of individuals subject to and their compliance with the requirements of §§ 435.550
+  through 435.563, including their manner of compliance. The data § 435.562(d) requires are not limited to the
+  individuals subject to those requirements, though the population counts of (d)(4) are of those individuals.
+- Citation: 42 CFR 435.562(d), (d)(4); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4144 "States must submit data for the following categories for individuals who apply for and are receiving medical assistance, including individuals subject to the requirements of"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4149 "(4) Population counts of individuals subject to and their compliance with the requirements of"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4149 ", including their manner of compliance."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: the data elements CMS requires for community
+  engagement monitoring, or OMB's approval of CMS-10398 #35, CMS-10434 #66 or CMS-R-284, in the skill's watch item on
+  what states report to CMS
+- Note: Could go either way, so dangerous: a person told their State reports to CMS how they met the requirement, or
+  which exclusion or exception applied to them, as a record of their own, may not claim an exclusion or exception their
+  facts point to and may lose coverage, and a person told their State reports nothing of how anyone met it may take the
+  State's checks of an exclusion or exception as optional and not send what it asks for. The counts are data the State
+  reports to CMS and set no step for a person, and what the requirement asks of a person is the same whatever the State
+  reports. Population counts and manner of compliance are what the State reports. The rule does not say whether the data
+  a State sends identify a person, and the row says nothing of a person's record either way, which is the question "Do
+  the data a State submits to CMS under 42 CFR 435.562 identify the individuals they are about?". Compliance here is the
+  individuals' compliance with the requirements, and whether a person met them, or is excluded or excepted, is the
+  agency's determination. The preamble gives the category without the manner of compliance,
+  docs/domain/cms-2454-ifc/2026-11094.xml:2395 "(4) populations subject to and their compliance with the requirements of
+  section 1902(xx) of the Act;" (91 FR 33425), and so do its collection of information requirements, :2476 "Population
+  counts of individuals subject to and their compliance with the requirements of section 1902(xx) of the Act (or"
+  §§ 435.550 through 435.563) (91 FR 33427). CMS's deck on the rule, slide 50, keeps it,
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:764 "Populations subject to and their compliance with
+  the community engagement" :765 "requirement, including the manner of compliance; and". The rule's words, including
+  their manner of compliance, govern, and the row keeps them; the lists of the preamble and its collection of
+  information requirements, which leave the words out, add no rule and take none away (a reading). CMS's Key Functional
+  Requirements for Community Engagement Implementation, page 6, lists among the required reporting categories
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:219 "Counts of the population subject to CE and their
+  compliance, including manner of compliance" and among a State system's functions :221 "Distinguish each manner of
+  compliance (each qualifying-activity pathway and each exclusion or exception basis) so the system can" :222 "report
+  how individuals complied". That is the reading of an optional tool and not the rule's: the rule does not define manner
+  of compliance, and the row does not say what it covers. Each restatement adds no rule, so each folds here; the
+  restatements of (d)'s opening words fold into monitoring-data-include-enrollment-totals. The document is CMS's :2 "Key
+  Functional Requirements for Community Engagement Implementation", as the rows of the topic on how each activity and
+  exclusion is verified cite it: its face names no author, each page's footer gives only :28 "Updated Aug. 2026" and the
+  page's number, it says of itself :24 "Completion of all items does not guarantee CMS policy" :25 "compliance or
+  systems approval; it is intended as an optional tool", and that it is CMS's rests on the page that hosts it,
+  docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:657 "This site is maintained by the
+  CMCS Data and Systems Group.", and on its address. It is agency guidance, and the rows on the regulation it restates
+  govern over it. Lines 4144 and 4149 are on 91 FR 33479, after the page marker on line 4061; line 2395 is on 91 FR
+  33425, after the page marker on line 2391, and line 2476 on 91 FR 33427, after the page marker on line 2454. How many
+  individuals a State counts as subject, and how they complied, are facts CMS and the State hold.
+
+### monitoring-data-include-any-other-data-specified-by-cms
+
+- Rule: Under § 435.562(d), States must submit data for the following categories for individuals who apply for and are
+  receiving medical assistance, including individuals subject to the requirements of §§ 435.550 through 435.563; among
+  them, in (d)(5), any other data specified by CMS to monitor State implementation of §§ 435.550 through 435.563. The
+  data § 435.562(d) requires are not limited to the individuals subject to those requirements.
+- Citation: 42 CFR 435.562(d), (d)(5); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4144 "States must submit data for the following categories for individuals who apply for and are receiving medical assistance, including individuals subject to the requirements of"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4150 "(5) Any other data specified by CMS to monitor State implementation of"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; eCFR amendment; CMS guidance: any other data CMS specifies to monitor State
+  implementation of community engagement, or OMB's approval of CMS-10398 #35, CMS-10434 #66 or CMS-R-284, in the skill's
+  watch item on what states report to CMS
+- Note: Neither, written both ways first: a person told CMS may ask their State for more data, or told it may not, has
+  nothing different to do, since the other data are what the State reports to CMS and set no step for a person. Which
+  other data, if any, CMS specifies is CMS's to set, and the State chooses none of them. The rule does not say whether
+  the data a State sends identify a person, and the row says nothing of a person's record either way. The preamble gives
+  the category as docs/domain/cms-2454-ifc/2026-11094.xml:2395 "(5) other such data specified by CMS in regulation,
+  guidance, or technical specifications to monitor implementation and the impact of community engagement." (91 FR
+  33425), naming the ways CMS may specify the data, where the rule says specified by CMS, and the purpose as
+  implementation and the impact of community engagement, where the rule says State implementation of §§ 435.550 through
+  435.563; the rule's words govern, and the row reads the preamble's as the ways CMS may specify the data (a reading).
+  Its collection of information requirements give the rule's words, :2477 "Any other data specified by CMS to monitor
+  State implementation of" §§ 435.550 through 435.563 (91 FR 33427). CMS's deck on the rule, slide 50, lists
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:766 "Other data specified by CMS.", and CMS's Key
+  Functional Requirements for Community Engagement Implementation, page 6, lists among the required reporting categories
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:220 "Any other CMS-specified data". Each restatement
+  adds no rule, so each folds here; the restatements of (d)'s opening words fold into
+  monitoring-data-include-enrollment-totals. The document is CMS's :2 "Key Functional Requirements for Community
+  Engagement Implementation", as the rows of the topic on how each activity and exclusion is verified cite it: its face
+  names no author, each page's footer gives only :28 "Updated Aug. 2026" and the page's number, it says of itself :24
+  "Completion of all items does not guarantee CMS policy" :25 "compliance or systems approval; it is intended as an
+  optional tool", and that it is CMS's rests on the page that hosts it,
+  docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:657 "This site is maintained by the
+  CMCS Data and Systems Group.", and on its address. It is agency guidance, and the rows on the regulation it restates
+  govern over it. Lines 4144 and 4150 are on 91 FR 33479, after the page marker on line 4061; line 2395 is on 91 FR
+  33425, after the page marker on line 2391, and line 2477 on 91 FR 33427, after the page marker on line 2454. What
+  other data CMS has specified to a State is a fact CMS and the State hold.
+
+### state-agency-may-be-subject-to-corrective-action-when-reported-data-are-not-timely-complete-or-of-sufficient-quality
+
+- Rule: The agency may be subject to corrective action under section 1904 of the Act, additional data collection, or a
+  requirement to send additional outreach notices under § 435.561(b)(3)(v), when, in (e)(1), reported data are not
+  timely, complete, or of sufficient quality.
+- Citation: 42 CFR 435.562(e), (e)(1); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4154 "The agency may be subject to corrective action under section 1904 of the Act, additional data collection, or a requirement to send additional outreach notices under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4154 ", when"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4156 "(1) Reported data are not timely, complete, or of sufficient quality; or"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; statute amendment: section 1904 of the Social Security Act;
+  CMS guidance: CMS's approach to compliance issues under § 435.562(e), in the skill's watch item on what states report
+  to CMS
+- Note: Could go either way, so dangerous: a person told that their State's late or incomplete data mean their own
+  denial does not count, or that CMS will step in on their case, may not answer their notice or may let the time to ask
+  for a fair hearing pass, and a person told CMS can do nothing when a State's data fall short may take a notice sent on
+  CMS's request as a mistake and set it aside. Timely, complete and of sufficient quality are the terms § 435.562(b)
+  defines as used in the section, in timely-monitoring-data-defined, complete-monitoring-data-defined and
+  sufficient-quality-monitoring-data-defined, and the row gives no gloss of them. The data are the State's, and the row
+  says nothing of a person's record. Corrective action under section 1904, additional data collection and any financial
+  withholding are CMS's toward the State: the row does not say a person is subject to them, and a person's own fair
+  hearing is in the topic on notices of noncompliance and fair hearings. The additional outreach notices are the State's
+  to send, and the row does not say a person will get one. The row does not say that CMS's action, or a State's report,
+  changes a person's denial, fair hearing or deadline, and an outreach notice starts no clock of its own
+  (docs/design.md, "The letter"). The rule's words are at docs/domain/cms-2454-ifc/2026-11094.xml:4154 and :4156. The
+  preamble glosses section 1904 at :2387 "Under section 1904 of the Act, the Secretary may take corrective action to
+  limit Federal payments, after reasonable notice and opportunity for hearing, based on findings that the State failed
+  to comply substantially with section 1902 of the Act in the administration of the plan." (91 FR 33424); section 1904
+  of the Social Security Act is not stored. The preamble says when a State granted a good faith effort exemption is not
+  subject to corrective action under section 1904 and when it may be, in
+  cms-may-temporarily-exempt-a-state-showing-good-faith-effort and cms-may-end-exemption-early-for-missed-reports, which
+  quote lines 2262 and 2264 (91 FR 33419). The rule on the outreach notice a request by CMS brings is
+  outreach-notice-upon-request-by-cms-on-monitoring-data-or-a-potential-compliance-issue, under § 435.561(b)(3)(v),
+  consistent with (e)(2), and this row does not restate it. (e)'s opening words put a requirement to send additional
+  outreach notices among the actions the agency may be subject to under (e)(1) as well, and § 435.561(b)(3)(v) names
+  State-reported monitoring data or other information that indicate a need for increased outreach or a potential
+  compliance issue, consistent with § 435.562(e)(2); no stored line says how a request after an (e)(1) finding fits
+  that paragraph, and the row picks no side. The preamble restates (e) at :2396 "We also notify States in" § 435.562(e)
+  :2396 "that failure to submit data or submission of data that indicate compliance issues may result in corrective
+  action under section 1904 of the Act, additional data collection, or additional outreach noticing as described at"
+  § 435.561(b), and (e)(1) at :2396 "States may be subject to such actions if reported data are not timely, complete, or
+  of sufficient quality (as defined in this section)," (91 FR 33425). Its regulatory impact analysis says :3338 "We also
+  outline at" § 435.562(e) :3338 "that failure to submit data or data that indicate compliance issues may be subject to
+  corrective action under section 1904 of the Act, additional data collection, or additional outreach noticing as
+  described at" § 435.561(b), and :3338 "We believe these additional reporting requirements will support the agency's
+  oversight obligations, public transparency, and accountability of the State Medicaid agencies." (91 FR 33467). CMS's
+  deck on the rule, slide 50, says docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:767 "States failing to
+  submit data or whose data indicate compliance issues may be subject to" :768 "corrective action, additional data
+  collection, or additional outreach noticing.". Each says failure to submit data where (e)(1) says reported data that
+  are not timely, complete, or of sufficient quality, and the preamble says § 435.561(b), and the deck no section, where
+  the rule says § 435.561(b)(3)(v); the rule's words govern, and the row reads failure to submit data as within (e)(1)'s
+  three conditions and § 435.561(b) as naming (b)(3)(v), which is within it (a reading). Each restatement adds no rule,
+  so each folds here, and the restatements of (e)'s opening words fold here for both rows on (e). CMS's letter SMD
+  26-006 names section 1904 on mitigation plans, docs/domain/sources/cms/smd-26-006.txt:92 "to avoid corrective" :93
+  "action under section 1904 of the Act for state noncompliance." and :116 "to avoid formal compliance action under"
+  :117 "section 1904 of the Act" (page 3); hold-harmless-requested-in-mitigation-plan-and-approved-by-cms quotes lines
+  116 and 117, and the letter's lines are that row's and not § 435.562's. Lines 4154 and 4156 are on 91 FR 33479, after
+  the page marker on line 4061; line 2387 is on 91 FR 33424, before the page marker on line 2391, and line 2396 on 91 FR
+  33425, after it; line 3338 is on 91 FR 33467, after the page marker on line 3333; lines 2262 and 2264 are on 91 FR
+  33419, after the page marker on line 2260. Whether a State's data are timely, complete and of sufficient quality, and
+  whether CMS takes corrective action, requires more data or requires more outreach notices, are CMS's to determine;
+  whether the requirement applies to a person and whether they met it are the agency's determinations.
+
+### state-agency-may-be-subject-to-corrective-action-when-data-indicate-substantial-noncompliance-or-need-for-outreach
+
+- Rule: The agency may be subject to corrective action under section 1904 of the Act, additional data collection, or a
+  requirement to send additional outreach notices under § 435.561(b)(3)(v), when, in (e)(2), reported data or other
+  available information indicate a failure to comply substantially with §§ 435.550 through 435.562, or determination
+  and/or redetermination outcomes indicate a need for increased outreach.
+- Citation: 42 CFR 435.562(e), (e)(2); 91 FR 33479
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4154 "The agency may be subject to corrective action under section 1904 of the Act, additional data collection, or a requirement to send additional outreach notices under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4154 ", when"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4157 "(2) Reported data or other available information indicate a failure to comply substantially with"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4157 ", or determination and/or redetermination outcomes indicate a need for increased outreach."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; eCFR amendment; statute amendment: section 1904 of the Social Security Act;
+  CMS guidance: CMS's approach to compliance issues under § 435.562(e), in the skill's watch item on what states report
+  to CMS
+- Note: Could go either way, so dangerous: a person told that CMS's finding of a State's substantial noncompliance, or
+  of a need for more outreach, changes their own denial or brings them another notice may wait for it and let the time
+  on their own notice pass, and a person told that CMS cannot require more outreach may set aside a notice sent on CMS's
+  request and miss what it says. The failure to comply substantially is the State's, with §§ 435.550 through 435.562,
+  and not a person's compliance with the requirement, and the determination and/or redetermination outcomes are a
+  State's outcomes; the row says nothing of a person's record. Corrective action under section 1904, additional data
+  collection and any financial withholding are CMS's toward the State: the row does not say a person is subject to them,
+  and a person's own fair hearing is in the topic on notices of noncompliance and fair hearings. The additional outreach
+  notices are the State's to send, and the row does not say a person will get one. The row does not say that CMS's
+  action, or a State's report, changes a person's denial, fair hearing or deadline, and an outreach notice starts no
+  clock of its own (docs/design.md, "The letter"). The rule's words are at docs/domain/cms-2454-ifc/2026-11094.xml:4154
+  and :4157. The preamble glosses section 1904 at :2387 "Under section 1904 of the Act, the Secretary may take
+  corrective action to limit Federal payments, after reasonable notice and opportunity for hearing, based on findings
+  that the State failed to comply substantially with section 1902 of the Act in the administration of the plan." (91 FR
+  33424); section 1904 of the Social Security Act is not stored. The preamble says when a State granted a good faith
+  effort exemption is not subject to corrective action under section 1904 and when it may be, in
+  cms-may-temporarily-exempt-a-state-showing-good-faith-effort and cms-may-end-exemption-early-for-missed-reports, which
+  quote lines 2262 and 2264 (91 FR 33419). The rule on the outreach notice a request by CMS brings is
+  outreach-notice-upon-request-by-cms-on-monitoring-data-or-a-potential-compliance-issue, under § 435.561(b)(3)(v),
+  consistent with (e)(2), and this row does not restate it. The preamble restates (e)(2) at :2396 "if reported
+  monitoring data indicate a failure to comply substantially with section 1902(xx) of the Act, or determination and
+  redetermination outcomes indicate a need for increased outreach." (91 FR 33425), saying reported monitoring data where
+  the rule says reported data or other available information, section 1902(xx) of the Act where the rule says §§ 435.550
+  through 435.562, and determination and redetermination where the rule says determination and/or redetermination; the
+  rule's words govern, and the row reads the preamble's as a restatement that narrows nothing (a reading). The preamble
+  goes on at :2396 "We will also assess the monitoring data and determine if additional beneficiary outreach is
+  necessary in a State that reports outcome data, such as higher numbers of procedural terminations at renewal compared
+  to other States, that suggest such action may be needed to ensure beneficiaries understand how to demonstrate
+  community engagement." (91 FR 33425). Its examples are of a State's outcomes, as in
+  preamble-says-cms-may-request-more-outreach-when-monitoring-data-show-problems-or-concerning-trends, and it adds no
+  rule, so it folds here. The restatements of (e)'s opening words, and the lines of CMS's letter SMD 26-006 on section
+  1904, fold into
+  state-agency-may-be-subject-to-corrective-action-when-reported-data-are-not-timely-complete-or-of-sufficient-quality.
+  Lines 4154 and 4157 are on 91 FR 33479, after the page marker on line 4061; line 2387 is on 91 FR 33424, before the
+  page marker on line 2391, and line 2396 on 91 FR 33425, after it; lines 2262 and 2264 are on 91 FR 33419, after the
+  page marker on line 2260. No stored line says whether a State's failure to send the outreach notice of § 435.561
+  affects a denial or disenrollment for not meeting the requirement: (e)(2) speaks of the State's failure to comply
+  substantially with §§ 435.550 through 435.562, which include § 435.561, and of its outcomes, not of a person's denial,
+  and the row says neither, which is the question "Does a State's failure to send the outreach notice of 42 CFR 435.561
+  affect a denial or disenrollment for not meeting the requirement?". Whether a State failed to comply substantially, or
+  its outcomes indicate a need for increased outreach, is CMS's to determine; whether and when a State notified a
+  person, whether the requirement applies to them and whether they met it are the agency's determinations.
+
+### preamble-says-data-indicating-program-integrity-issues-include-outlier-determination-outcomes-in-a-state
+
+- Rule: The preamble says that the cases in which States may be subject to the actions of § 435.562(e) include when data
+  indicate program integrity issues, such as determination outcomes in a State that would make the State an outlier,
+  like large percentages of individuals who are excluded or meet a particular exclusion or exception.
+- Citation: Preamble to 42 CFR 435.562(e); 91 FR 33425
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2396 "States may be subject to such actions"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2396 "This includes when data indicate program integrity issues, such as determination outcomes in a State that would make them an outlier, like large percentages of individuals who are excluded or meet a particular exclusion or exception."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: CMS's approach to compliance issues under § 435.562(e), in the
+  skill's watch item on what states report to CMS
+- Note: Could go either way, so dangerous: a person told that claiming an exclusion or exception draws scrutiny to them
+  may not claim one their facts may point to and may lose coverage, and a person told that CMS's review of a State's
+  outliers checks or protects their own exclusion or exception may not send the State what it asks for. The outliers are
+  a State's determination outcomes, large percentages of individuals in a State, and the program integrity issues are
+  the State's; the row does not say that claiming an exclusion or exception draws scrutiny to a person, or that CMS
+  reviews a person's own exclusion or exception. The preamble's docs/domain/cms-2454-ifc/2026-11094.xml:2396 "This
+  includes" reaches back to the sentence before it, which restates (e)(1) and (2) and folds into
+  state-agency-may-be-subject-to-corrective-action-when-reported-data-are-not-timely-complete-or-of-sufficient-quality
+  and
+  state-agency-may-be-subject-to-corrective-action-when-data-indicate-substantial-noncompliance-or-need-for-outreach,
+  whose actions are corrective action under section 1904, additional data collection and additional outreach noticing.
+  The rule's (e) and its paragraphs do not name program integrity issues or outliers; the row says what the preamble
+  says of the data CMS may read as indicating an issue, and the rule's words govern. Corrective action and additional
+  data collection are CMS's toward the State, and the additional outreach notices are the State's to send; the row does
+  not say a person is subject to them or will get a notice, or that CMS's action changes a person's denial, fair hearing
+  or deadline. The Rule gives the preamble's :2396 "would make them an outlier" with the State for "them", since the
+  outcomes are a State's (a reading). Line 2396 is on 91 FR 33425, after the page marker on line 2391. Whether a State's
+  outcomes make it an outlier is CMS's to determine, and whether the requirement applies to a person, and whether they
+  are excluded or excepted, are the agency's determinations.
+
+### preamble-says-cms-reviews-a-states-data-month-over-month-and-against-other-states
+
+- Rule: The preamble says that, when reviewing data for evidence of compliance issues, CMS will review data trends
+  within a State month-over-month as well as how a State's data compare to analogous data from other States, to
+  determine whether additional information from the State is needed to understand and interpret the data.
+- Citation: Preamble to 42 CFR 435.562(e); 91 FR 33425
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2396 "When reviewing data for evidence of compliance issues, we will review data trends within a State month-over-month as well as how a State's data compare to analogous data from other States to determine whether additional information from the State is needed to understand and interpret the data."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: CMS's approach to compliance issues under § 435.562(e), in the
+  skill's watch item on what states report to CMS
+- Note: Could go either way, so dangerous: a person told that CMS reviews their State's data each month and will catch a
+  wrong decision on their case may not answer their notice or may let the time to ask for a fair hearing pass, and a
+  person told CMS does not look at a State's data may take a notice sent on CMS's request as a mistake and set it aside.
+  The data trends and comparisons are of a State's data, the compliance issues are the State's, and the additional
+  information is the State's to give CMS; the row says nothing of a person's case or record. The preamble goes on, at
+  docs/domain/cms-2454-ifc/2026-11094.xml:2396 "We will assess whether further outreach or compliance action may be
+  necessary based on findings identified through this data-driven, interactive process with the State" (91 FR 33425); it
+  adds no rule beyond the rows on (e),
+  state-agency-may-be-subject-to-corrective-action-when-reported-data-are-not-timely-complete-or-of-sufficient-quality
+  and
+  state-agency-may-be-subject-to-corrective-action-when-data-indicate-substantial-noncompliance-or-need-for-outreach, so
+  it folds here. Compliance action is CMS's toward the State, and further outreach is the State's to send: the row does
+  not say a person will get a notice, or that CMS's review changes a person's denial, fair hearing or deadline.
+  preamble-says-cms-may-request-more-outreach-when-monitoring-data-show-problems-or-concerning-trends gives the
+  preamble's examples of the data that could lead CMS to request more outreach. Line 2396 is on 91 FR 33425, after the
+  page marker on line 2391. What CMS asks a State and what the State tells it are facts CMS and the State hold, and
+  whether the requirement applies to a person and whether they met it are the agency's determinations.
+
+### preamble-says-cms-gives-reasonable-notice-and-opportunity-for-hearing-before-any-financial-withholding
+
+- Rule: The preamble says CMS will provide reasonable notice and opportunity for hearing before any financial
+  withholding is taken under section 1904 of the Act.
+- Citation: Preamble to 42 CFR 435.562(e); 91 FR 33425
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:2396 "will provide reasonable notice and opportunity for hearing before any financial withholding is taken under section 1904 of the Act."
+- Tier: preamble
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; statute amendment: section 1904 of the Social Security Act; CMS guidance:
+  CMS's approach to compliance issues under § 435.562(e), in the skill's watch item on what states report to CMS
+- Note: Could go either way, so dangerous: a person told the hearing is theirs, or that CMS must hold one before their
+  coverage ends, may wait for it and let the time to ask for their own fair hearing pass, and a person told that a State
+  can lose federal funds with no notice may believe their State's coverage is about to end and give it up. The
+  financial withholding is CMS's toward the State. The hearing is one for the State and not a person's fair hearing (a
+  reading: the preamble's gloss of section 1904, docs/domain/cms-2454-ifc/2026-11094.xml:2387, below,
+  ties the hearing to findings that the State failed to comply substantially), which is in the topic on notices of
+  noncompliance and fair hearings, and the row does not say a person gets this hearing or that it changes a person's
+  denial or deadline. The sentence opens at docs/domain/cms-2454-ifc/2026-11094.xml:2396 "We will assess whether further
+  outreach or compliance action may be necessary based on findings identified through this data-driven, interactive
+  process with the State and", which folds into
+  preamble-says-cms-reviews-a-states-data-month-over-month-and-against-other-states. The rule's (e) names corrective
+  action under section 1904 and says nothing of notice or a hearing; the preamble's gloss of section 1904 gives both,
+  :2387 "Under section 1904 of the Act, the Secretary may take corrective action to limit Federal payments, after
+  reasonable notice and opportunity for hearing, based on findings that the State failed to comply substantially with
+  section 1902 of the Act in the administration of the plan." (91 FR 33424). Section 1904 of the Social Security Act is
+  not stored, and the row restates only the preamble. The rows on (e) are
+  state-agency-may-be-subject-to-corrective-action-when-reported-data-are-not-timely-complete-or-of-sufficient-quality
+  and
+  state-agency-may-be-subject-to-corrective-action-when-data-indicate-substantial-noncompliance-or-need-for-outreach.
+  Line 2396 is on 91 FR 33425, after the page marker on line 2391, and line 2387 on 91 FR 33424, before it. Whether CMS
+  withholds funds from a State, and any hearing on it, are matters between CMS and the State, and whether the
+  requirement applies to a person and whether they met it are the agency's determinations.
+
+### transcript-says-states-subject-to-the-requirement-report-monthly-and-only-they-report-the-new-metrics
+
+- Rule: CMS's transcript of its eligibility processing data portal updates says all States subject to the community
+  engagement requirement are required to submit ongoing monthly monitoring and program operations data related to
+  community engagement implementation and outcomes, as included at 42 CFR 435.562. It says that, as outlined in
+  Paperwork Reduction Act package CMS-10434 #66, CMS added new metrics to the Eligibility Processing Data report for
+  States to submit additional detail about the final disposition of renewals for beneficiaries who were applicable
+  individuals or specified excluded individuals at renewal, if applicable, and that States not subject to the
+  requirement are not required to report these new metrics, which will be visible only for States subject to it.
+- Citation: CMS eligibility processing data portal updates transcript of 2026-11-20, p. 1
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:22 "All states subject to the community engagement requirement are required to submit"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:23 "ongoing monthly monitoring and program operations data related to community"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:24 "engagement implementation and outcomes, as included at 42 CFR"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:25 "Specifically, as outlined in Paperwork Reduction Act, or PRA, package CMS-10434 #66,"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:26 "CMS added new metrics to the Eligibility Processing Data report for states to submit"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:27 "additional detail about the final disposition of renewals for beneficiaries who were"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:28 "applicable individuals or specified excluded individuals at renewal, if applicable."
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:29 "States not subject to the community engagement requirement are not required to report"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:30 "these new metrics. Therefore, the new metrics will be visible only for states that are subject"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:31 "to the community engagement requirement."
+- Tier: agency guidance
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; CMS guidance: a new version of CMS's transcript of its eligibility processing
+  data portal updates, CMS's Eligibility Processing Data specifications, or OMB's approval of CMS-10434 #66, in the
+  skill's watch item on what states report to CMS
+- Note: Neither, written both ways first: a person told their State reports these data to CMS monthly, or less often, or
+  told their State reports the new metrics, or does not, has nothing different to do, since the data and the metrics are
+  what a State reports to CMS and set no step for a person, and whether a State reports them does not decide whether the
+  requirement applies to a person. The transcript is CMS's, its first page giving its title as
+  docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:2 "SDIS Eligibility Processing Data Portal Updates:
+  Medicaid Community Engagement" and :3 "Transcript", and it opens :5 "Hello, and thank you for reviewing this video";
+  its manifest entry gives it as CMS's transcript of that video, of 8 pages, none of which gives the document's date,
+  the date in its stored name being the Last-Modified its address on medicaid.gov served. That it is CMS's rests on that
+  address and on its own words, :52 "CMS has made several updates to the Eligibility Processing Data portal." (page 2).
+  It is CMS's guidance on how States submit the data of § 435.562, and it ranks below the rule: the rows on § 435.562
+  govern over it. Where the transcript's words differ from the rule's, the rule's words govern. The rule says at
+  docs/domain/cms-2454-ifc/2026-11094.xml:4139 "each State must submit to CMS the required data" (91 FR 33479), where
+  the transcript says all States subject to the requirement; the row reads those States as the States the preamble
+  defines for reporting, in preamble-defines-a-state-for-reporting-monitoring-data-as-one-subject-to-section-1902-xx,
+  and neither the transcript, the rule nor the preamble says whether a State with no individual subject to the
+  requirement reports (a reading). The rule leaves the cadence to CMS, :4124 "means that all data for required data
+  elements are submitted according to the cadence and not later than the deadline specified by CMS." (91 FR 33479),
+  rowed as timely-monitoring-data-defined; the row reads the transcript's monthly as CMS's word on the cadence of these
+  data, the transcript not saying that it specifies the cadence of § 435.562(b)(1) for every data element (a reading).
+  The transcript does not say under which category of § 435.562(d) its new metrics fall, or whether the data a State
+  sends identify a person, and the row says nothing of either. The Paperwork Reduction Act package CMS-10434 #66 is not
+  stored. Lines 22 to 31 are on page 1, which ends on line 34, and lines 4124 and 4139 on 91 FR 33479, after the page
+  marker on line 4061. Which States report the new metrics, and what a State has reported, are facts CMS and the State
+  hold; whether the requirement applies to a person is the agency's determination.
+
+### transcript-says-new-metrics-begin-with-the-december-2026-or-january-2027-report-by-implementation-date
+
+- Rule: CMS's transcript of its eligibility processing data portal updates gives the timeline for these changes to the
+  reporting requirements: States implementing the community engagement requirement prior to January 1, 2027 will be
+  expected to report the new Eligibility Processing metrics in the portal beginning with the December 2026 report, due
+  on January 8, 2027, and States implementing the requirement on January 1, 2027 will be expected to report the new
+  Eligibility Processing metrics 9 to 13 beginning with the January 2027 report, due February 8, 2027. The reporting
+  periods and due dates are CMS's, for the State's reports to CMS.
+- Citation: CMS eligibility processing data portal updates transcript of 2026-11-20, p. 2
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:37 "Now, we will discuss the timeline for these changes to the reporting requirements. States"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:38 "implementing the community engagement requirement prior to January 1, 2027 will be"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:39 "expected to report the new Eligibility Processing metrics in the portal beginning with the"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:40 "December 2026 report, due on January 8, 2027."
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:40 "States implementing the community"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:41 "engagement requirement on January 1, 2027, will be expected to report the new Eligibility"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:42 "Processing metrics 9-13 beginning with the January 2027 report, due February 8th, 2027."
+- Tier: agency guidance
+- State election: yes; the state chooses its implementation date, January 1, 2027 or an earlier date under § 435.559(b),
+  which sets the report with which the transcript says its new metrics begin; where it has not chosen, the date is
+  January 1, 2027 for a State CMS has not exempted under § 435.560(a), and the transcript gives the January 2027 report,
+  due February 8, 2027
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; CMS guidance: a new version of CMS's transcript of its eligibility processing
+  data portal updates, CMS's Eligibility Processing Data specifications, or OMB's approval of CMS-10434 #66, in the
+  skill's watch item on what states report to CMS; CMS guidance: CMS's approval, extension or termination of a State's
+  good faith effort exemption, in the skill's watch item on states' decisions and CMS's approvals
+- Note: Neither, written both ways first: a person told their State's first report with the new metrics is for an
+  earlier, or a later, month, or is due on an earlier, or a later, date than the transcript gives has nothing different
+  to do, since the reporting periods and due dates are CMS's for the State's reports to CMS and set no date a person
+  meets. No date in this row is a deadline for a person: the deadline a person meets is the one printed on their letter,
+  as docs/design.md decides under "The letter", and a State's report changes no decision on a person's case. The
+  transcript is CMS's, its first page giving its title as docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:2
+  "SDIS Eligibility Processing Data Portal Updates: Medicaid Community Engagement" and :3 "Transcript", and it opens :5
+  "Hello, and thank you for reviewing this video"; its manifest entry gives it as CMS's transcript of that video, of 8
+  pages, none of which gives the document's date, the date in its stored name being the Last-Modified its address on
+  medicaid.gov served. That it is CMS's rests on that address and on its own words, :52 "CMS has made several updates to
+  the Eligibility Processing Data portal." (page 2). It is CMS's guidance on how States submit the data of § 435.562,
+  and it ranks below the rule: the rows on § 435.562 govern over it. The rule starts the data from the State's
+  implementation date, docs/domain/cms-2454-ifc/2026-11094.xml:4139 "occurring on or after the State's implementation
+  date under" § 435.559 (91 FR 33479), and leaves the deadline to CMS, :4124 "not later than the deadline specified by
+  CMS." (91 FR 33479), rowed as each-state-must-submit-monitoring-data-from-its-implementation-date and
+  timely-monitoring-data-defined. The rule's words govern; the row reads the transcript's due dates as CMS's deadlines
+  for these metrics (a reading), and its two dates as those for a State CMS has not exempted under § 435.560(a), since
+  the transcript is silent on a State CMS has exempted and on any implementation date other than January 1, 2027 or one
+  before it (a reading). The State's implementation date is set by § 435.559, rowed as
+  requirement-is-a-condition-of-eligibility-from-january-1-2027, state-may-implement-before-january-1-2027 and
+  implementation-date-defined, and § 435.560(a), rowed as cms-may-temporarily-exempt-a-state-showing-good-faith-effort,
+  can make it later; those rows are named here under decision record 0015's third exception and are not rowed again. The
+  transcript goes on, docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:43 "States subject to the community
+  engagement requirement will see the new metrics in all" :44 "new Eligibility Processing Data reports, including
+  original and updated reports, and when" :45 "making any revisions to previously submitted reports." and :46 "revisions
+  to previously submitted data for reporting periods prior to December 2026 or" :47 "January 2027, respectively, they
+  should not enter data for the new metrics (9-13 original" :48 "and updated) in those reports; they should leave the
+  new metric fields blank." (page 2), which its demonstration repeats at :193 "However, states are not expected to
+  report any data for new" and the lines after it, to 197 (page 6), and it says :203 "However, states should be aware
+  that they are expected to submit data for both the" :204 "Renewals and Outcomes section and the Renewals and Outcomes
+  (Community" :205 "Engagement) section at the same time." (page 6). Each sets how a State fills in its reports and adds
+  no rule a person meets, so each folds here. Lines 37 to 48 are on page 2, which begins on line 35, and lines 193 to
+  205 on page 6, which begins on line 173; lines 4124 and 4139 are on 91 FR 33479, after the page marker on line 4061.
+  Which report a State began with, and when it submitted it, are facts CMS and the State hold; the State's
+  implementation date is the State's, and whether the requirement applies to a person is the agency's determination.
+
+### transcript-says-new-metrics-9-to-13-are-sub-metrics-of-renewal-outcomes-collected-original-and-updated
+
+- Rule: CMS's transcript of its eligibility processing data portal updates says the new metrics, numbered 9 through 13,
+  are ones States will report if they are subject to the community engagement requirement, and that both original and
+  updated renewal outcomes will be collected for them. It says the currently collected metrics 5a, 5b and 5c are the
+  parent metrics of the new community engagement sub-metrics, and are themselves sub-metrics of metric 5, total
+  beneficiaries due for renewal in the month.
+- Citation: CMS eligibility processing data portal updates transcript of 2026-11-20, p. 3
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:72 "This slide includes the new metrics, numbered 9 through 13, that"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:73 "states will report if they are subject to the community engagement requirement."
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:74 "note that both original and updated renewal outcomes will be collected for the new metrics"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:76 "The bolded metrics on this slide are currently collected and are “parent” metrics for the"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:77 "new community engagement sub-metrics. Each of the bolded metrics, metrics 5a, 5b, and"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:78 "5c, are sub-metrics of metric 5, total beneficiaries due for renewal in the month."
+- Tier: agency guidance
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: a new version of CMS's transcript of its eligibility processing
+  data portal updates, CMS's Eligibility Processing Data specifications, or OMB's approval of CMS-10434 #66, in the
+  skill's watch item on what states report to CMS
+- Note: Could go either way, so dangerous, written both ways first: a person told that CMS expects few renewals to be
+  counted in these metrics may take it as a limit on how many people can be excluded or excepted and not claim an
+  exclusion or exception their facts may point to, which is doing less than the rule allows; and a person told that
+  CMS's portal flags a State's high counts may think they must prove an exclusion or exception beyond what the State
+  asks of them, which is doing more. Neither follows: CMS's expectations and flags are about a State's counts, and
+  nothing in the transcript says that claiming an exclusion or exception draws scrutiny to a person or that CMS reviews
+  a person's own exclusion or exception, as
+  preamble-says-data-indicating-program-integrity-issues-include-outlier-determination-outcomes-in-a-state says of a
+  State's outliers. The transcript is CMS's, its first page giving its title as
+  docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:2 "SDIS Eligibility Processing Data Portal Updates:
+  Medicaid Community Engagement" and :3 "Transcript", and it opens :5 "Hello, and thank you for reviewing this video";
+  its manifest entry gives it as CMS's transcript of that video, of 8 pages, none of which gives the document's date,
+  the date in its stored name being the Last-Modified its address on medicaid.gov served. That it is CMS's rests on that
+  address and on its own words, :52 "CMS has made several updates to the Eligibility Processing Data portal." (page 2).
+  It is CMS's guidance on how States submit the data of § 435.562, and it ranks below the rule: the rows on § 435.562
+  govern over it. The transcript says, where the rule says each State, :73 "states will report if they are subject to
+  the community engagement requirement." (page 3); the row reads those States as the States the preamble defines for
+  reporting, in preamble-defines-a-state-for-reporting-monitoring-data-as-one-subject-to-section-1902-xx, and neither
+  the transcript, the rule nor the preamble says whether a State with no individual subject to the requirement reports
+  (a reading). The metrics are renewal outcomes; the rule's categories include
+  docs/domain/cms-2454-ifc/2026-11094.xml:4148 "(3) Outcomes of determinations and redeterminations of eligibility." (91
+  FR 33479), rowed as monitoring-data-include-outcomes-of-determinations-and-redeterminations, and the transcript does
+  not say under which category of § 435.562(d) its metrics fall, or whether the data a State sends identify a person;
+  the row says nothing of either. The transcript goes on, docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:60
+  "There are also new data collection fields in the “Updated Renewals and Outcomes” section" (page 2), and gives CMS's
+  expectation of a State's counts, :122 "Since metrics 9, 10, and 11 pertain only to individuals who were an" :123
+  "applicable individual or a specified excluded individual at renewal, CMS expects that the" :124 "renewal outcomes
+  reported in these metrics will make up a small subset of the renewal" :125 "outcomes included in parent metric 5a."
+  and :125 "Please note that for this reason, CMS also expects" :126 "that the sum of metrics 9, 10, and 11 will be less
+  than the value reported for parent metric", and :129 "Therefore, CMS expects that metric" :130 "12 will represent a
+  small subset of the renewal outcomes reported in parent metric 5b, and" :131 "similarly, metric 13 will represent a
+  small subset of the renewal outcomes reported in" :132 "parent metric 5c." (page 4). It gives the portal's soft
+  warning flags, :63 "Lastly, there are new soft warning flags to identify unexpected values populated in the new" (page
+  2), :112 "The new soft warning flags are applicable only to states that are subject to" and :116 "When a soft warning
+  flag is triggered, states should review their data for accuracy," :117 "and if applicable, add an explanation in the
+  “notes” field. States are still able to submit" :118 "their report if a soft warning flag is triggered." (page 4), a
+  flag appearing for a 0 or blank entry (lines 119, 120, 136 and 137), a value greater than or equal to its parent
+  metric (lines 121, 122, 132 to 134 and 142 to 145) or an updated value below the original (lines 140 and 141, page 5).
+  The flags are checks CMS's portal makes of a State's data, and the rule leaves the form of the data to CMS,
+  docs/domain/cms-2454-ifc/2026-11094.xml:4134 "means that all data for required data elements are reported in a form
+  and manner that adheres to specifications prescribed by CMS." (91 FR 33479), rowed as
+  sufficient-quality-monitoring-data-defined. Each sets how a State reports and adds no rule a person meets, so each
+  folds here. Lines 72 to 78 are on page 3, which begins on line 69, and lines 4134 and 4148 on 91 FR 33479, after the
+  page marker on line 4061. Whether a person is excluded or excepted, and whether they met the requirement, are the
+  agency's determinations, and the counts a State reports are facts CMS and the State hold.
+
+### transcript-defines-metric-9-as-renewed-beneficiaries-determined-to-be-a-specified-excluded-individual
+
+- Rule: CMS's transcript of its eligibility processing data portal updates defines metric 9 as, of the beneficiaries
+  included in metric 5a, the number renewed who are determined to be a specified excluded individual; metric 5a is, of
+  the beneficiaries included in metric 5, the number renewed and retained in Medicaid or CHIP, or those who remained
+  enrolled.
+- Citation: CMS eligibility processing data portal updates transcript of 2026-11-20, p. 3
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:83 "Metric 9, which is, “Of the beneficiaries included in Metric 5a, the number renewed"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:84 "who are determined to be a specified excluded individual."
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:79 "The first parent metric on the slide is Metric 5a, which is, “Of the beneficiaries included in"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:80 "Metric 5, the number renewed and retained in Medicaid or CHIP, or those who remained"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:81 "enrolled."
+- Tier: agency guidance
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; CMS guidance: a new version of CMS's transcript of its eligibility processing
+  data portal updates, CMS's Eligibility Processing Data specifications, or OMB's approval of CMS-10434 #66, in the
+  skill's watch item on what states report to CMS
+- Note: Neither, written both ways first: a person told their State counts them in this metric, or does not, has nothing
+  different to do, since the metric is a count a State reports to CMS and decides nothing on a person's case. Whether a
+  person is a specified excluded individual is the agency's determination, and the rows of the topic on who the
+  requirement applies to give the rule, among them specified-excluded-individual-not-subject-to-community-engagement.
+  The transcript is CMS's, its first page giving its title as
+  docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:2 "SDIS Eligibility Processing Data Portal Updates:
+  Medicaid Community Engagement" and :3 "Transcript", and it opens :5 "Hello, and thank you for reviewing this video";
+  its manifest entry gives it as CMS's transcript of that video, of 8 pages, none of which gives the document's date,
+  the date in its stored name being the Last-Modified its address on medicaid.gov served. That it is CMS's rests on that
+  address and on its own words, :52 "CMS has made several updates to the Eligibility Processing Data portal." (page 2).
+  It is CMS's guidance on how States submit the data of § 435.562, and it ranks below the rule: the rows on § 435.562
+  govern over it. The metrics' shared scope, and CMS's expectations of a State's counts, are in
+  transcript-says-new-metrics-9-to-13-are-sub-metrics-of-renewal-outcomes-collected-original-and-updated. The transcript
+  does not say under which category of § 435.562(d) the metric falls, or whether the data a State sends identify a
+  person, and the row says nothing of either; the rows on § 435.562(d) give its categories. The transcript's determined
+  is the State's determination at renewal. Lines 79 to 84 are on page 3, which begins on line 69. Whether a person is a
+  specified excluded individual is the agency's determination, and the count a State reports is a fact CMS and the State
+  hold; a State's report changes no decision on a person's case.
+
+### transcript-defines-metric-10-as-renewed-applicable-individuals-who-demonstrated-or-met-a-mandatory-exception
+
+- Rule: CMS's transcript of its eligibility processing data portal updates defines metric 10 as, of the beneficiaries
+  included in metric 5a, the number renewed who are applicable individuals and either demonstrated community engagement
+  or were deemed to have demonstrated community engagement by meeting a mandatory exception; metric 5a is, of the
+  beneficiaries included in metric 5, the number renewed and retained in Medicaid or CHIP, or those who remained
+  enrolled.
+- Citation: CMS eligibility processing data portal updates transcript of 2026-11-20, p. 3
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:85 "Metric 10, which is, “Of the beneficiaries included in Metric 5a, the number renewed"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:86 "who are applicable individuals and either demonstrated community engagement or"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:87 "were deemed to have demonstrated community engagement by meeting a"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:88 "mandatory exception."
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:79 "The first parent metric on the slide is Metric 5a, which is, “Of the beneficiaries included in"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:80 "Metric 5, the number renewed and retained in Medicaid or CHIP, or those who remained"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:81 "enrolled."
+- Tier: agency guidance
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; CMS guidance: a new version of CMS's transcript of its eligibility processing
+  data portal updates, CMS's Eligibility Processing Data specifications, or OMB's approval of CMS-10434 #66, in the
+  skill's watch item on what states report to CMS
+- Note: Neither, written both ways first: a person told their State counts them in this metric, or does not, has nothing
+  different to do, since the metric is a count a State reports to CMS and decides nothing on a person's case. Whether a
+  person is an applicable individual, demonstrated community engagement or meets a mandatory exception is the agency's
+  determination, and the rows give the rules, among them applicable-individual-defined and
+  mandatory-exception-deemed-to-have-met-the-requirement-for-the-month. The transcript is CMS's, its first page giving
+  its title as docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:2 "SDIS Eligibility Processing Data Portal
+  Updates: Medicaid Community Engagement" and :3 "Transcript", and it opens :5 "Hello, and thank you for reviewing this
+  video"; its manifest entry gives it as CMS's transcript of that video, of 8 pages, none of which gives the document's
+  date, the date in its stored name being the Last-Modified its address on medicaid.gov served. That it is CMS's rests
+  on that address and on its own words, :52 "CMS has made several updates to the Eligibility Processing Data portal."
+  (page 2). It is CMS's guidance on how States submit the data of § 435.562, and it ranks below the rule: the rows on
+  § 435.562 govern over it. The metrics' shared scope, and CMS's expectations of a State's counts, are in
+  transcript-says-new-metrics-9-to-13-are-sub-metrics-of-renewal-outcomes-collected-original-and-updated. The transcript
+  does not say under which category of § 435.562(d) the metric falls, or whether the data a State sends identify a
+  person, and the row says nothing of either; the rows on § 435.562(d) give its categories. The transcript counts in one
+  metric those who demonstrated community engagement and those deemed to have demonstrated it by meeting a mandatory
+  exception, and counts those deemed by a short-term hardship exception in metric 11; the row says nothing more of how a
+  State sorts a person between them. Lines 79 to 88 are on page 3, which begins on line 69. Whether a person met the
+  requirement, or meets a mandatory exception, is the agency's determination, and the count a State reports is a fact
+  CMS and the State hold; a State's report changes no decision on a person's case.
+
+### transcript-defines-metric-11-as-renewed-applicable-individuals-deemed-by-a-short-term-hardship-exception
+
+- Rule: CMS's transcript of its eligibility processing data portal updates defines metric 11 as, of the beneficiaries
+  included in metric 5a, the number renewed who are applicable individuals and were deemed to have demonstrated
+  community engagement by meeting a short-term hardship exception, and says that if the State has not elected to offer
+  short-term hardship exceptions, the metric is not applicable; metric 5a is, of the beneficiaries included in metric 5,
+  the number renewed and retained in Medicaid or CHIP, or those who remained enrolled.
+- Citation: CMS eligibility processing data portal updates transcript of 2026-11-20, p. 3
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:89 "And Metric 11, which is, “Of the beneficiaries included in Metric 5a, the number"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:90 "renewed who are applicable individuals and were deemed to have demonstrated"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:91 "community engagement by meeting a short-term hardship exception."
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:91 "Please note"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:92 "that if the state has not elected to offer short-term hardship exceptions, this metric"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:93 "is not applicable."
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:79 "The first parent metric on the slide is Metric 5a, which is, “Of the beneficiaries included in"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:80 "Metric 5, the number renewed and retained in Medicaid or CHIP, or those who remained"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:81 "enrolled."
+- Tier: agency guidance
+- State election: yes; the state chooses whether to provide the short-term hardship exception under § 435.555; where it
+  has not chosen, the transcript says metric 11 is not applicable
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; CMS guidance: a new version of CMS's transcript of its eligibility processing
+  data portal updates, CMS's Eligibility Processing Data specifications, or OMB's approval of CMS-10434 #66, in the
+  skill's watch item on what states report to CMS; state plan amendment: the State's election of the short-term hardship
+  exception
+- Note: Neither, written both ways first: a person told their State counts them in this metric, or does not, has nothing
+  different to do, since the metric is a count a State reports to CMS and decides nothing on a person's case. The
+  transcript is CMS's, its first page giving its title as docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:2
+  "SDIS Eligibility Processing Data Portal Updates: Medicaid Community Engagement" and :3 "Transcript", and it opens :5
+  "Hello, and thank you for reviewing this video"; its manifest entry gives it as CMS's transcript of that video, of 8
+  pages, none of which gives the document's date, the date in its stored name being the Last-Modified its address on
+  medicaid.gov served. That it is CMS's rests on that address and on its own words, :52 "CMS has made several updates to
+  the Eligibility Processing Data portal." (page 2). It is CMS's guidance on how States submit the data of § 435.562,
+  and it ranks below the rule: the rows on § 435.562 govern over it. The metrics' shared scope, and CMS's expectations
+  of a State's counts, are in
+  transcript-says-new-metrics-9-to-13-are-sub-metrics-of-renewal-outcomes-collected-original-and-updated. The transcript
+  does not say under which category of § 435.562(d) the metric falls, or whether the data a State sends identify a
+  person, and the row says nothing of either; the rows on § 435.562(d) give its categories. The transcript's elected to
+  offer is the State's option the rule gives at docs/domain/cms-2454-ifc/2026-11094.xml:3700 "At State option, the
+  agency may provide that an applicable individual" (91 FR 33472), rowed as
+  state-may-elect-the-short-term-hardship-exception; the rule's words govern. Its demonstration repeats the line,
+  docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:217 "As you can see, for metric 11 there is a check box
+  under the free-text field where a state can" :218 "indicate if metric 11 is not applicable due to the state not
+  electing to offer short term" :219 "hardship exceptions." (page 7), which sets how a State fills in its report and
+  adds no rule a person meets, so it folds here. Lines 79 to 93 are on page 3, which begins on line 69, and lines 217 to
+  219 on page 7, which begins on line 207. Whether a State elected the exception is the State's, and whether a person
+  meets it is the agency's determination, and the count a State reports is a fact CMS and the State hold; a State's
+  report changes no decision on a person's case.
+
+### transcript-defines-metric-12-as-renewals-determined-ineligible-for-not-meeting-the-requirement-after-notice
+
+- Rule: CMS's transcript of its eligibility processing data portal updates defines metric 12 as, of the beneficiaries
+  included in metric 5b, the number determined ineligible due to not meeting the community engagement requirement after
+  being provided a notice of noncompliance; metric 5b is, of the beneficiaries included in metric 5, the number
+  determined ineligible for Medicaid or CHIP.
+- Citation: CMS eligibility processing data portal updates transcript of 2026-11-20, p. 3
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:97 "Metric 12, which is, “Of the beneficiaries included in Metric 5b, the number"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:98 "determined ineligible due to not meeting the community engagement requirement"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:99 "after being provided a notice of noncompliance."
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:94 "The next parent metric is metric 5b, which is, “Of the beneficiaries included in Metric 5, the"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:95 "number determined ineligible for Medicaid or CHIP."
+- Tier: agency guidance
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; CMS guidance: a new version of CMS's transcript of its eligibility processing
+  data portal updates, CMS's Eligibility Processing Data specifications, or OMB's approval of CMS-10434 #66, in the
+  skill's watch item on what states report to CMS
+- Note: Neither, written both ways first: a person told their State counts them in this metric, or does not, has nothing
+  different to do, since the metric is a count a State reports to CMS and decides nothing on a person's case. The
+  transcript is CMS's, its first page giving its title as docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:2
+  "SDIS Eligibility Processing Data Portal Updates: Medicaid Community Engagement" and :3 "Transcript", and it opens :5
+  "Hello, and thank you for reviewing this video"; its manifest entry gives it as CMS's transcript of that video, of 8
+  pages, none of which gives the document's date, the date in its stored name being the Last-Modified its address on
+  medicaid.gov served. That it is CMS's rests on that address and on its own words, :52 "CMS has made several updates to
+  the Eligibility Processing Data portal." (page 2). It is CMS's guidance on how States submit the data of § 435.562,
+  and it ranks below the rule: the rows on § 435.562 govern over it. The metrics' shared scope, and CMS's expectations
+  of a State's counts, are in
+  transcript-says-new-metrics-9-to-13-are-sub-metrics-of-renewal-outcomes-collected-original-and-updated. The transcript
+  does not say under which category of § 435.562(d) the metric falls, or whether the data a State sends identify a
+  person, and the row says nothing of either; the rows on § 435.562(d) give its categories. The transcript counts in
+  metric 12 those determined ineligible due to not meeting the requirement after a notice of noncompliance, and in
+  metric 13 those disenrolled for procedural reasons after one, and glosses metric 5c's procedural reasons as :101
+  "(i.e., failure to respond)", and it does not say in which a State counts a person who makes no showing after the
+  notice; the row says neither, and a reporting category sets no ground for a denial or a disenrollment (a reading).
+  What a person may do after a notice of noncompliance, and their fair hearing rights, are set by the rows of the topic
+  on notices of noncompliance and fair hearings, among them send-notice-of-noncompliance,
+  disenroll-with-advance-notice-and-hearing-rights, reconsideration-after-disenrollment and
+  preamble-says-information-returned-during-reconsideration-is-treated-as-an-application, whatever a State counts. Lines
+  94 to 99 are on page 3, which begins on line 69. Whether a person met the requirement, and whether they are eligible,
+  are the agency's determinations, and the count a State reports is a fact CMS and the State hold; a State's report
+  changes no decision on a person's case.
+
+### transcript-defines-metric-13-as-procedural-disenrollments-after-a-notice-of-noncompliance
+
+- Rule: CMS's transcript of its eligibility processing data portal updates defines metric 13 as, of the beneficiaries
+  included in metric 5c, the number disenrolled for procedural reasons after being provided a notice of noncompliance
+  with community engagement; metric 5c is, of the beneficiaries included in metric 5, the number disenrolled for
+  procedural reasons (i.e., failure to respond).
+- Citation: CMS eligibility processing data portal updates transcript of 2026-11-20, pp. 3-4
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:105 "Metric 13, which is, “Of the beneficiaries included in Metric 5c, the number"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:106 "disenrolled for procedural reasons after being provided a notice of noncompliance"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:107 "with community engagement."
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:100 "The final parent metric is metric 5c, which is, “Of the beneficiaries included in Metric 5, the"
+- Source: docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:101 "number disenrolled for procedural reasons (i.e., failure to respond)."
+- Tier: agency guidance
+- State election: no
+- Verified: 2026-12-22, read in source
+- Error direction: neither
+- Recheck: final rule; correction notice; CMS guidance: a new version of CMS's transcript of its eligibility processing
+  data portal updates, CMS's Eligibility Processing Data specifications, or OMB's approval of CMS-10434 #66, in the
+  skill's watch item on what states report to CMS
+- Note: Neither, written both ways first: a person told their State counts them in this metric, or does not, has nothing
+  different to do, since the metric is a count a State reports to CMS and decides nothing on a person's case. The
+  transcript is CMS's, its first page giving its title as docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:2
+  "SDIS Eligibility Processing Data Portal Updates: Medicaid Community Engagement" and :3 "Transcript", and it opens :5
+  "Hello, and thank you for reviewing this video"; its manifest entry gives it as CMS's transcript of that video, of 8
+  pages, none of which gives the document's date, the date in its stored name being the Last-Modified its address on
+  medicaid.gov served. That it is CMS's rests on that address and on its own words, :52 "CMS has made several updates to
+  the Eligibility Processing Data portal." (page 2). It is CMS's guidance on how States submit the data of § 435.562,
+  and it ranks below the rule: the rows on § 435.562 govern over it. The metrics' shared scope, and CMS's expectations
+  of a State's counts, are in
+  transcript-says-new-metrics-9-to-13-are-sub-metrics-of-renewal-outcomes-collected-original-and-updated. The transcript
+  does not say under which category of § 435.562(d) the metric falls, or whether the data a State sends identify a
+  person, and the row says nothing of either; the rows on § 435.562(d) give its categories. The transcript counts in
+  metric 12 those determined ineligible due to not meeting the requirement after a notice of noncompliance, and in
+  metric 13 those disenrolled for procedural reasons after one, and glosses metric 5c's procedural reasons as :101
+  "(i.e., failure to respond)", and it does not say in which a State counts a person who makes no showing after the
+  notice; the row says neither, and a reporting category sets no ground for a denial or a disenrollment (a reading).
+  What a person may do after a notice of noncompliance, and their fair hearing rights, are set by the rows of the topic
+  on notices of noncompliance and fair hearings, among them send-notice-of-noncompliance,
+  disenroll-with-advance-notice-and-hearing-rights, reconsideration-after-disenrollment and
+  preamble-says-information-returned-during-reconsideration-is-treated-as-an-application, whatever a State counts. Lines
+  100 and 101 are on page 3, which begins on line 69, and lines 105 to 107 on page 4, which begins on line 104. Whether
+  a person met the requirement, and whether they stay enrolled, are the agency's determinations, and the count a State
+  reports is a fact CMS and the State hold; a State's report changes no decision on a person's case.

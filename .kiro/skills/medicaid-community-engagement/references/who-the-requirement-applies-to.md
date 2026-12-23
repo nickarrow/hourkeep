@@ -22,6 +22,20 @@ both a caretaker relative and a family caregiver, and an answer names each.
 - From the state's implementation date, eligibility under § 435.119, the coverage for people age 19 or older and
   under 65 with income at or below 133 percent FPL, is subject to the requirement.
   [adult-group-eligibility-subject-to-community-engagement] 42 CFR 435.119(d); 91 FR 33469
+- Under § 435.119(b), the agency must provide Medicaid in the adult group to people who are age 19 or older and under
+  65; are not pregnant; are not entitled to or enrolled for Medicare Part A or B; are not otherwise eligible for and
+  enrolled for mandatory coverage under the State plan under subpart B of part 435; and have household income at or
+  below 133 percent FPL for the applicable family size. All five must hold. Whether a person meets each, and what their
+  household income is, is the agency's determination.
+  [adult-group-eligibility-conditions-include-household-income-at-or-below-133-percent-fpl] 42 CFR 435.119(b),
+  (b)(1)-(5); eCFR 2026-10-21
+- Under § 435.119(c), a State may not provide Medicaid in the adult group to a parent or other caretaker relative living
+  with a dependent child under the age (c)(2) specifies, unless the child is receiving benefits under Medicaid or the
+  Children's Health Insurance Program, or otherwise is enrolled in minimum essential coverage as § 435.4 defines it.
+  That age is under 19, unless the State had elected as of March 23, 2010 to provide Medicaid to individuals under age
+  20 or 21 under § 435.222, in which case it is that higher age. Whether this applies to a person is the agency's
+  determination. [adult-group-excludes-parent-or-caretaker-relative-unless-dependent-child-has-coverage] 42 CFR
+  435.119(c), (c)(1), (c)(2); eCFR 2026-10-21
 
 ## Who is an applicable individual
 

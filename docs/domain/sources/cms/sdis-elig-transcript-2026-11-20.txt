@@ -1,0 +1,271 @@
+[[page 1]]
+SDIS Eligibility Processing Data Portal Updates: Medicaid Community Engagement
+Transcript
+[Slide 1]
+Hello, and thank you for reviewing this video, in which we will describe and demonstrate
+SDIS Eligibility Processing Data portal updates related to Medicaid community
+engagement.
+[Slide 2]
+We have three objectives for this demonstration video. First, we will provide background
+information and an overview of recent updates to the Eligibility Processing Data collection
+portal, which include new metrics related to Medicaid community engagement and soft
+warning flags. We will then provide a demonstration showing the new metrics and soft
+warning flags and how to submit Eligibility Processing Data when a soft warning flag is
+triggered. Lastly, we’ll highlight available Eligibility Processing Data resources.
+[Slide 3]
+Let’s move on to provide some background information before we dive into the data
+collection portal updates.
+The interim final rule with comment period for implementing section 71119 of the Working
+Families Tax Cut (WFTC) legislation adds section 1902(xx) to the Social Security Act and
+requires states, as a condition of Medicaid eligibility for certain individuals, to establish and
+administer a community engagement requirement.
+All states subject to the community engagement requirement are required to submit
+ongoing monthly monitoring and program operations data related to community
+engagement implementation and outcomes, as included at 42 CFR § 435.562.
+Specifically, as outlined in Paperwork Reduction Act, or PRA, package CMS-10434 #66,
+CMS added new metrics to the Eligibility Processing Data report for states to submit
+additional detail about the final disposition of renewals for beneficiaries who were
+applicable individuals or specified excluded individuals at renewal, if applicable.
+States not subject to the community engagement requirement are not required to report
+these new metrics. Therefore, the new metrics will be visible only for states that are subject
+to the community engagement requirement.
+Hyperlinks to the interim final rule and to the PRA package are included at the bottom of
+this slide for additional information.
+1
+[[page 2]]
+[Slide 4]
+Now, we will discuss the timeline for these changes to the reporting requirements. States
+implementing the community engagement requirement prior to January 1, 2027 will be
+expected to report the new Eligibility Processing metrics in the portal beginning with the
+December 2026 report, due on January 8, 2027. States implementing the community
+engagement requirement on January 1, 2027, will be expected to report the new Eligibility
+Processing metrics 9-13 beginning with the January 2027 report, due February 8th, 2027.
+States subject to the community engagement requirement will see the new metrics in all
+new Eligibility Processing Data reports, including original and updated reports, and when
+making any revisions to previously submitted reports. However, if a state needs to submit
+revisions to previously submitted data for reporting periods prior to December 2026 or
+January 2027, respectively, they should not enter data for the new metrics (9-13 original
+and updated) in those reports; they should leave the new metric fields blank.
+[Slide 5]
+Now we’ll provide an overview of the Eligibility Processing Data portal updates.
+[Slide 6]
+CMS has made several updates to the Eligibility Processing Data portal. The first update is
+the only one that does not specifically relate to the community engagement requirement.
+For this update, the names of metric 5c and metric 5c (updated) have been revised to
+replace “terminated for procedural reasons” with “disenrolled for procedural reasons. ”
+In addition, there is a new “Renewals and Outcomes (Community Engagement)” section
+for states to report additional detail about the outcomes of renewals for beneficiaries who
+are an applicable individual or a specified excluded individual at renewal. On the next slide,
+we will walk through each new metric name and its corresponding metric number.
+There are also new data collection fields in the “Updated Renewals and Outcomes” section
+to collect updated data about the outcomes of renewals for beneficiaries who are an
+applicable individual or a specified excluded individual at renewal.
+Lastly, there are new soft warning flags to identify unexpected values populated in the new
+metrics added to the “Renewals and Outcomes (Community Engagement)” and “Updated
+Renewals and Outcomes” sections. Soft warning flags prompt users to add an explanation
+for their reporting, if applicable, but do not block submission of the report. We will discuss
+the soft warning flags in more detail later.
+2
+[[page 3]]
+[Slide 7]
+Now I’ll provide a high-level overview of the new renewals and outcomes metrics related to
+community engagement. This slide includes the new metrics, numbered 9 through 13, that
+states will report if they are subject to the community engagement requirement. Please
+note that both original and updated renewal outcomes will be collected for the new metrics
+shown here.
+The bolded metrics on this slide are currently collected and are “parent” metrics for the
+new community engagement sub-metrics. Each of the bolded metrics, metrics 5a, 5b, and
+5c, are sub-metrics of metric 5, total beneficiaries due for renewal in the month.
+The first parent metric on the slide is Metric 5a, which is, “Of the beneficiaries included in
+Metric 5, the number renewed and retained in Medicaid or CHIP, or those who remained
+enrolled. ” Metric 5a serves as the “parent” metric for the following new community
+engagement sub-metrics:
+• Metric 9, which is, “Of the beneficiaries included in Metric 5a, the number renewed
+who are determined to be a specified excluded individual.”
+• Metric 10, which is, “Of the beneficiaries included in Metric 5a, the number renewed
+who are applicable individuals and either demonstrated community engagement or
+were deemed to have demonstrated community engagement by meeting a
+mandatory exception.”
+• And Metric 11, which is, “Of the beneficiaries included in Metric 5a, the number
+renewed who are applicable individuals and were deemed to have demonstrated
+community engagement by meeting a short-term hardship exception. ” Please note
+that if the state has not elected to offer short-term hardship exceptions, this metric
+is not applicable.
+The next parent metric is metric 5b, which is, “Of the beneficiaries included in Metric 5, the
+number determined ineligible for Medicaid or CHIP. ” Metric 5b serves as the “parent”
+metric for the following new community engagement sub-metric:
+• Metric 12, which is, “Of the beneficiaries included in Metric 5b, the number
+determined ineligible due to not meeting the community engagement requirement
+after being provided a notice of noncompliance.”
+The final parent metric is metric 5c, which is, “Of the beneficiaries included in Metric 5, the
+number disenrolled for procedural reasons (i.e., failure to respond). ” Metric 5c serves as
+the “parent” metric for the following new community engagement sub-metric:
+3
+[[page 4]]
+• Metric 13, which is, “Of the beneficiaries included in Metric 5c, the number
+disenrolled for procedural reasons after being provided a notice of noncompliance
+with community engagement.”
+[Slide 8]
+In the next two slides, we will walk through each of the new validation features in the
+original and updated reports.
+CMS has added new soft warning flags to the Eligibility Processing Data collection portal
+for metrics 9-13. The new soft warning flags are applicable only to states that are subject to
+the community engagement requirement.
+As a reminder, soft warning flags identify unexpected values in the data. If a soft warning
+flag is triggered, a warning message, highlighted in yellow, will appear below the applicable
+field. When a soft warning flag is triggered, states should review their data for accuracy,
+and if applicable, add an explanation in the “notes” field. States are still able to submit
+their report if a soft warning flag is triggered.
+In the original reports, a soft warning flag will appear if a state enters a 0 value or leaves the
+field blank for new metrics 9, 10, and 11 (if applicable to the state), 12, or 13. A soft warning
+flag will also appear if the value entered for each of metrics 9, 10, or 11 is greater than or
+equal to metric 5a. Since metrics 9, 10, and 11 pertain only to individuals who were an
+applicable individual or a specified excluded individual at renewal, CMS expects that the
+renewal outcomes reported in these metrics will make up a small subset of the renewal
+outcomes included in parent metric 5a. Please note that for this reason, CMS also expects
+that the sum of metrics 9, 10, and 11 will be less than the value reported for parent metric
+5a.
+Similarly, metrics 12 and 13 are only applicable to individuals who were an applicable
+individual or a specified excluded individual at renewal. Therefore, CMS expects that metric
+12 will represent a small subset of the renewal outcomes reported in parent metric 5b, and
+similarly, metric 13 will represent a small subset of the renewal outcomes reported in
+parent metric 5c. A soft warning will appear if the value entered for metric 12 is greater than
+or equal to the value reported for metric 5b, or if the value entered for metric 13 is greater
+than or equal to the value reported for metric 5c.
+[Slide 9]
+In the updated reports, a soft warning flag will appear if a state enters a 0 value or leaves
+the field blank for updated metrics 9, 10, 11 (If applicable to the state), 12, or 13.
+4
+[[page 5]]
+Additional soft warning flags will appear if the value entered for each metric 9, 10, 11, 12, or
+13 is greater in the original report than the value entered in the updated reports.
+Lastly, soft warning flags will appear in the updated reports if the value entered for metric 9,
+10, or 11 is greater than or equal to their parent metric 5a, if the value entered for metric 12
+is greater than or equal to the value entered for its parent metric 5b, or if the value entered
+for metric 13 is greater than or equal to the value entered for its parent metric 5c.
+[Slide 10]
+On this slide, we have an example from a test environment of the portal showing what
+Eligibility Processing Data report submitters can expect to see if their state is subject to the
+community engagement requirement. A new Renewals and Outcomes (Community
+Engagement) section will appear directly below the existing Medicaid Fair Hearings report
+section. This new Renewals and Outcomes (Community Engagement) section includes
+new Metrics 9 through 13.
+This example also displays where report submitters can see text indicating the new
+metric’s parent metric.
+[Slide 11]
+On this slide, we have an example from a test environment of the portal showing the new
+fields to collect new Metrics 9 through 13 (Updated). These new fields will appear in the
+existing Updated Renewals and Outcomes report section.
+The example also displays where report submitters can see the new fields to collect
+updated data. New Metrics 9 through 13 (Updated) will appear directly after the existing
+Metric 5d (Updated) Notes field.
+[Slide 12]
+On this slide, we have an example showing what report submitters can expect to see if a
+soft warning flag is triggered for one of the new metrics. If a soft warning flag is triggered, a
+warning message highlighted in yellow will appear under the applicable field, asking the
+submitter to please use the notes fields to explain their reporting. If narration is turned on,
+the soft validation text will be read aloud.
+[Slide 13]
+This slide shows an example from a test environment of the portal showing what report
+submitters can expect to see if their state is not subject to the community engagement
+requirement. As you can see, for states that are not subject to the community engagement
+5
+[[page 6]]
+requirement, there are no changes to the report section headers. Similarly, there are no
+new data collection fields in the report pertaining to community engagement.
+[Slide 14]:
+Next, let’s transition to a demonstration of the new community engagement metrics and
+soft warning flags in the data collection portal.
+[Demonstration]
+For today’s demonstration, I’m going to use a test environment of the data collection
+portal. This test environment does have the same look and feel as the production
+environment that states use to submit Eligibility Processing Data. I’m going to log in using
+my test state credentials.
+I’m using a test account that is associated with Delaware with fake data added for
+demonstration purposes only. Since this is a test environment, this demonstration will not
+impact any existing report submissions in any way.
+Once you log in, you’re taken to this overview page, then navigate to the Eligibility
+Processing Reports tab.
+First, I’m going to navigate to an original monthly report. In order to show a blank report, I
+cleared out the data from a previously submitted reporting period. As a reminder,
+applicable states will see metrics 9 through 13 in all new Eligibility Processing Data
+submissions, including original and updated reports, and also when making any revisions
+to previous data submissions. However, states are not expected to report any data for new
+metrics 9-13 if revising data submitted prior to the December 2026 reporting period (for
+states implementing the community engagement requirement prior to January 1, 2027) or
+the January 2027 reporting period (for states implementing the community engagement
+requirement on January 1, 2027) – they should leave these fields blank.
+I’m going to scroll down past the PRA disclosure statement and the instructions for the
+report, to the “Renewals and Outcomes (Community Engagement)” section.
+We will focus on the new metrics in the Renewals and Outcomes (Community
+Engagement) section for this demonstration. For this demonstration, we have pre-
+populated data values for the metric 5 series in the Renewals and Outcomes section.
+However, states should be aware that they are expected to submit data for both the
+Renewals and Outcomes section and the Renewals and Outcomes (Community
+Engagement) section at the same time.
+6
+[[page 7]]
+As you can see, since I have not entered any data yet in the Renewals and Outcomes
+(Community Engagement) section, soft warning flags are already present since the fields
+are blank. If a state reports a 0 value or leaves the field blank, these flags will remain.
+For this hypothetical example, I’m going to populate 2,000 for metric 9, and 1,500 for
+metric 10.
+There is a note under each of these metrics indicating they are a subset of metric 5a.
+Scrolling up, I can see that the value entered for parent metric 5a is 14,000.
+Since I have entered a value for metrics 9 and 10, and the value entered for each metric is
+considerably less than the value of parent metric 5a, no soft warning message appears.
+As you can see, for metric 11 there is a check box under the free-text field where a state can
+indicate if metric 11 is not applicable due to the state not electing to offer short term
+hardship exceptions.
+As you can see, if I select the checkbox indicating that metric 11 is not applicable, the field
+for metric 11 is still visible, but it is grayed out. To enter data in the field, report submitters
+can uncheck the checkbox.
+Now, I will populate a value of 1,200 for metric 11. Since I entered data for metric 11, the
+checkbox is no longer available. If I later decide I want to select the checkbox, I would first
+need to clear out the data from the metric 11 field.
+Next, I’m going to populate a 0 for metric 12, and 8,000 for metric 13.
+Since I entered a 0 for metric 12, the soft warning flag is still triggered, and I am still seeing
+the message in yellow to use the notes field to explain my reporting.
+As you can see, the field for metric 13 is also highlighted in yellow and there is a warning
+message asking that I use the notes field to explain why metric 13 is greater than or equal
+to metric 5c. This soft warning message was triggered because I entered a value of 8,000
+for metric 13, but I previously entered a value of 4,000 for parent metric metric 5c.
+We would not expect the value for metric 13 to be larger than the value submitted for its
+parent metric, 5c.
+Additionally, you can see here the revisions to the names of metric 5c and metric 5c
+(updated) to replace “terminated” with “disenrolled” . This change is applicable to all states
+and territories, and the update is unrelated to the community engagement requirement.
+If I revise and populate a 3,000 for metric 13, a value less than the value of 4,000 entered
+for parent metric 5c, the warning message is resolved.
+7
+[[page 8]]
+Next, I’m going to navigate to metrics 9-13 Updated in the “Updated Renewals and
+Outcomes” report section.
+For this demonstration, we have pre-populated data values for the updated metric 5 series.
+We will scroll past the pre-populated metric 5 (updated) series until we reach metric 9
+(updated), immediately following metric 5d (updated). For this hypothetical example, I’m
+going to populate 1,000 for metrics 9, 10, and 11 (updated).
+There is now a soft warning flag showing for updated metrics 9-11 since the values for the
+updated metrics are less than the metric 9-11 values in the original report. The soft warning
+message, highlighted here in yellow, asks the state to use the notes field to explain why the
+number declined from the original report. I reviewed my entries and realized the correct
+value for metric 11 (updated) is 1,200. I’m going to revise and populate a 1,200 for metric
+11.
+Since the value for Metric 11 (updated) is now greater than or equal to the value reported
+for metric 11 original (which was also 1,200), the warning message will resolve. However,
+there are still soft warning flags on metrics 9 and 10 (updated). I’m going to populate the
+notes field for both metrics 9 and 10 (updated) with “Updated metric value reflects
+corrections.” The warning message is still triggered on each metric, but since I have
+provided an explanation of my data report and confirmed the updated values are accurate,
+I can go ahead and select “save” to save and submit my data.
+I can see that the submission status has been updated to today’s date, confirming that my
+report was submitted, even though a soft warning flag was triggered on metrics 9 and 10
+(updated).
+This concludes our demo, and I will now return to the presentation.
+[Slide 15]
+This slide includes links to the most recent Eligibility Processing Data specifications as well
+as a link to the data submission portal. If you have any questions about the new Eligibility
+Processing metrics or soft warning flags, please reach out to
+CMSEligEnrollSupport@cms.hhs.gov.
+Thank you.
+8
