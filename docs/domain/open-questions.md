@@ -2727,16 +2727,30 @@ answer where it holds a working answer; they restate its title and fields for po
   household rule uses it?
 - Summary: Household income leaves out some children's and tax dependents' income if they are not expected to have to
   file a tax return. The tax law set aside its usual filing test for tax years beginning after December 31, 2017 and
-  before January 1, 2026. Nothing HourKeep holds states the test for 2026, and the IRS gives that year's standard
-  deduction amounts without saying which test applies. The answer decides whose income counts in a household, and CMS
-  could settle it.
+  before January 1, 2026. A later tax law keeps the exemption amount that test uses at zero from 2026 on. Nothing
+  HourKeep holds says outright which test applies for 2026, and the IRS gives that year's amounts without saying. The
+  answer decides whose income counts in a household, and CMS could settle it.
 - Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. 42 CFR
   435.603(d)(2) leaves out of household income the MAGI-based income of a child or tax dependent not expected to be
   required to file under section 6012(a)(1), and section 6012(f), which displaces (a)(1), reaches only taxable years
   beginning before January 1, 2026; no stored source states the test for 2026, whose terms section 6012 gives the
-  meanings of 26 U.S.C. 63(c), not stored. Narrowed on 2026-12-13 by docs/domain/sources/irs/rp-25-32.txt:534: the IRS
-  gives the standard deduction amounts under 26 U.S.C. 63(c)(2), the limit under 63(c)(5) and the additional amounts
-  under 63(f) for taxable years beginning in 2026, and does not say which test section 6012(a)(1) applies for 2026.
+  meanings of 26 U.S.C. 63(c), stored since 2026-12-23 at
+  docs/domain/sources/govinfo/26-usc-63-2024-edition-2026-12-23.html. (Corrected 2026-12-23: said "whose terms section
+  6012 gives the meanings of 26 U.S.C. 63(c), not stored."; increment 2.5c stored 63, decision record 0033.) Narrowed
+  on 2026-12-13 by docs/domain/sources/irs/rp-25-32.txt:534: the IRS gives the standard deduction amounts under 26
+  U.S.C. 63(c)(2), the limit under 63(c)(5) and the additional amounts under 63(f) for taxable years beginning in 2026,
+  and does not say which test section 6012(a)(1) applies for 2026. Narrowed on 2026-12-23 by
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5614: section 70102 of Pub. L. 119-21 strikes ", and before
+  January 1, 2026" from 26 U.S.C. 63(c)(7), for taxable years beginning after December 31, 2024 (lines 5632 to 5634),
+  so the increased basic standard deduction of (c)(7) reaches taxable years beginning in 2026, and
+  section 6012 gives the basic standard deduction the meaning 63(c) gives it
+  (docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:38); which test section 6012(a)(1) applies for
+  2026 stays unsettled. Narrowed on 2026-12-23 by docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5642: section
+  70103 of Pub. L. 119-21 strikes ", and before January 1, 2026" from 26 U.S.C. 151(d)(5), for taxable years beginning
+  after December 31, 2024 (lines 5709 to 5711), so for a taxable year beginning in 2026 the exemption amount is zero
+  under 151(d)(5)(A) (docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:45), the meaning section
+  6012(a)(1) takes from 151(d) (docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:39); whether
+  151(d)(5)(B) bears on section 6012's test stays unsettled.
 - Who can answer: CMS
 - Raised: 2026-12-13, by rows child-income-not-in-household-income-when-not-required-to-file,
   tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file,
@@ -2748,7 +2762,10 @@ answer where it holds a working answer; they restate its title and fields for po
   filing-thresholds-increased-by-additional-standard-deduction-for-age-65,
   filing-exception-not-for-section-63c5-individual-with-income-over-limits,
   filing-exception-not-for-individual-whose-standard-deduction-is-zero and
-  filing-exemption-amount-has-section-151d-meaning-and-is-zero-for-151d2-individual
+  filing-exemption-amount-has-section-151d-meaning-and-is-zero-for-151d2-individual; 2026-12-23, by rows
+  basic-standard-deduction-limited-where-section-151-deduction-allowable-to-another-taxpayer,
+  standard-deduction-zero-for-certain-individuals and
+  basic-standard-deduction-increased-for-taxable-years-beginning-after-2017
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "is not expected to be required to file a tax return under section 6012(a)(1) of the Code for the taxable year in which eligibility for Medicaid is being determined, is not included in household income"
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:17 "is not expected to be required to file a tax return under section 6012(a)(1) of the Code for the taxable year in which eligibility for Medicaid is being determined is not included in the household income of the taxpayer"
 - Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:22 "Every individual having for the taxable year gross income which equals or exceeds the exemption amount, except that a return shall not be required of an individual"
@@ -2769,11 +2786,20 @@ answer where it holds a working answer; they restate its title and fields for po
   section 6012(a)(1) applies with an exemption amount of zero, so the amounts of its clauses (i) to (iii) would be the
   basic standard deduction; that row reads section 151(d)(5)(B) as speaking to deductions under section 151 and not to
   section 6012's test. The IRS publishes the amounts for 2026 in Revenue Procedure 2025-32,
-  docs/domain/sources/irs/rp-25-32.txt:533 "Standard Deduction.", and none is stated here. Within the test, the stored
-  Code sections also do not say which individuals section 63(c)(5) describes or the amount in effect under 63(c)(5)(A),
-  for whom 63(c)(6) makes the standard deduction zero, what earned income is for (a)(1)(C)(i)(I), or whether another
-  taxpayer is entitled to an exemption for a spouse under section 151(c) while the exemption amount is zero, for the
-  closing sentence of (a)(1)(A); Revenue Procedure 2025-32 gives the 2026 limit on the standard deduction under 63(c)(5)
+  docs/domain/sources/irs/rp-25-32.txt:533 "Standard Deduction.", and none is stated here. Within the test, section
+  63(c)(5) describes an individual with respect to whom a deduction under section 151 is allowable to another taxpayer,
+  and limits that individual's basic standard deduction to the greater of the dollar amount (c)(5)(A) states and the sum
+  of the dollar amount (c)(5)(B) states and the individual's earned income, in
+  basic-standard-deduction-limited-where-section-151-deduction-allowable-to-another-taxpayer, and 63(c)(6) names the
+  individuals whose standard deduction is zero, in standard-deduction-zero-for-certain-individuals; the stored Code
+  sections do not say what earned income is for (a)(1)(C)(i)(I), or whether another taxpayer is entitled to an
+  exemption for a spouse under section 151(c) while the exemption amount is zero, for the closing sentence of
+  (a)(1)(A). (Corrected 2026-12-23: said "the stored Code sections also do not say which individuals section 63(c)(5)
+  describes or the amount in effect under 63(c)(5)(A), for whom 63(c)(6) makes the standard deduction zero,"; increment
+  2.5c's rows on 63, decision record 0033.) Section 63(c)(4) increases the dollar amounts of (c)(5) by a cost-of-living
+  adjustment for a taxable year beginning in a calendar year after 1988
+  (docs/domain/sources/govinfo/26-usc-63-2024-edition-2026-12-23.html:44), and Revenue Procedure 2025-32 gives the 2026
+  limit on the standard deduction under 63(c)(5)
   for an individual who may be claimed as a dependent by another taxpayer (docs/domain/sources/irs/rp-25-32.txt:546 to
   :549) and names no subparagraph of 63(c)(5). The preamble does not cite section 6012: a case-insensitive search of the
   June 3 printing for "6012" and "filing threshold" finds nothing. Getting it wrong could go either way: a household
@@ -2876,24 +2902,71 @@ answer where it holds a working answer; they restate its title and fields for po
   work rule tests?
 - Summary: The income tested for the work requirement starts from federal tax law's adjusted gross income. That is gross
   income less some deductions, and gross income is all income from whatever source. A person may choose to put some pay,
-  before tax, into a retirement plan or a cafeteria plan. Whether that pay is gross income turns on tax laws HourKeep
-  has not stored. The answer decides whether such pay counts in a person's income, and a policy person could settle it.
+  before tax, into a retirement plan or a cafeteria plan. The tax laws HourKeep holds cover only some plans and
+  benefits, and treat deferred pay above a yearly limit as gross income. The rest turn on laws HourKeep lacks; the
+  answer decides whether such pay counts, and a policy person could settle it.
 - Why it is open: the answer may be in a provision the corpus has not stored. 26 U.S.C. 61(a) makes gross income all
   income from whatever source derived, and 62(a) makes adjusted gross income gross income minus the deductions it lists;
   whether pay a person elects to put before tax into a retirement plan or a cafeteria plan is in gross income turns on
-  26 U.S.C. 125 and 402(e)(3), which are not stored.
+  26 U.S.C. 125 and 402(e)(3), stored since 2026-12-23, and on 26 U.S.C. 403(b), which is not stored and which
+  decision record 0033 gives to increment 2.5d, and on the provisions that leave each qualified benefit of a cafeteria
+  plan out of gross income, which no row states. (Corrected 2026-12-23: said "26 U.S.C. 125 and 402(e)(3), which are
+  not stored."; increment 2.5c stored both, decision record 0033.) Narrowed on 2026-12-23 by
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:167: 26 U.S.C. 402(e)(3) reaches only
+  contributions made by an employer on behalf of an employee to a trust which is a part of a qualified cash or deferred
+  arrangement, or which is part of a salary reduction agreement under section 403(b), and does not treat them as
+  distributed or made available to the employee, nor as contributions made to the trust by the employee, merely because
+  the arrangement includes provisions under which the employee has an election whether the contribution will be made to
+  the trust or received by the employee in cash; 402(g)(1), notwithstanding (e)(3), includes an individual's elective
+  deferrals in gross income to the extent they exceed the applicable dollar amount for the taxable year (line 225); and
+  26 U.S.C. 125(a), except as provided in subsection (b), includes no amount in the gross income of a participant in a
+  cafeteria plan solely because the participant may choose among the benefits of the plan, a qualified benefit being
+  one which, with the application of subsection (a), is not includible in the gross income of the employee by reason of
+  an express provision of the chapter (other than section 106(b), 117, 127, or 132)
+  (docs/domain/sources/govinfo/26-usc-125-2024-edition-2026-12-23.html:20 and :64).
 - Who can answer: a policy person
 - Raised: 2026-12-13, by rows gross-income-is-all-income-from-whatever-source-derived and
-  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; 2026-12-23, by rows
+  cafeteria-plan-choice-alone-puts-no-amount-in-gross-income-except-as-subsection-b-provides,
+  cafeteria-plan-rule-not-applied-to-highly-compensated-participants-or-key-employees-of-discriminating-plans,
+  cafeteria-plan-not-discriminatory-under-subsections-c-and-g,
+  cafeteria-plan-defined-excluding-deferred-compensation-plans-with-exceptions,
+  highly-compensated-participant-and-highly-compensated-individual-defined-for-cafeteria-plans,
+  qualified-benefit-defined-for-cafeteria-plans-with-health-flexible-spending-arrangement-limit,
+  cafeteria-plan-not-disqualified-by-qualified-reservist-distributions,
+  simple-cafeteria-plan-of-eligible-small-employer-treated-as-meeting-nondiscrimination-requirements,
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election,
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income and
+  qualified-cash-or-deferred-arrangement-defined
 - Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever source derived"
 - Source: docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:"
 - Note: § 435.603(e)'s exceptions do not name such pay (docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml lines 21
-  to 33), and no row says whether an elective deferral into a retirement plan or a salary reduction under a cafeteria
-  plan is in gross income. Getting it wrong could go either way: a person who puts part of their pay before tax into
-  such a plan, told their whole gross pay counts where the State counts only the pay left after it, may rest on income
-  the State does not count and not meet the requirement, and one told the amount put in is left out where the State
-  counts it may look for hours they do not need. A household's income is the agency's determination. Increment 2.5c rows
-  26 U.S.C. 125 and 402(e)(3), as decision record 0024 decides.
+  to 33). The rows on 26 U.S.C. 125, 402(e)(3), 402(g)(1) and 401(k)(2) narrow the question and do not answer it: 125(a)
+  speaks of the choice only, and whether a benefit chosen is in gross income turns on the provision that leaves it out
+  (a reading of (a) with (f)(1)); that the contributions 402(e)(3) reaches are not in the employee's gross income for
+  the year, within 402(g)(1)'s limit, is a reading of (e)(3) with (g)(3)(A)
+  (docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:247); no row says that every amount a person
+  puts into a plan before tax is left out of gross income, and neither 125 nor 402 uses the words before tax or
+  pre-tax. They leave whether a person's plan is one these sections reach, 403(b)'s own words, and the provisions that
+  leave each qualified benefit out. (Corrected 2026-12-23: said "and no row says whether an elective deferral into a
+  retirement plan or a salary reduction under a cafeteria plan is in gross income."; increment 2.5c's rows, decision
+  record 0033.) (Added 2026-12-23: whether a deferral under an eligible deferred compensation plan described in 26
+  U.S.C. 457(b) is in gross income turns on section 457, which is not stored; the stored 402 and 401 name such a plan
+  only as an eligible retirement plan and in the waiver of minimum required distributions for 2020,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:117 and
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:131, and the stored Public Law 119-21 only in its
+  text on ABLE accounts, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:6179, and increment 2.5d's inventory
+  names it; full review 2026-12-23, rows R1b-11 and red team R4-5.) Getting it wrong could go either way: a person who
+  puts part of their pay before tax into such a plan, told their whole gross pay counts where the State counts only the
+  pay left after it, may rest on income the State does not count and not meet the requirement, and one told the amount
+  put in is left out where the State counts it may look for hours they do not need. A household's income is the agency's
+  determination. Increment 2.5c rows 26 U.S.C. 125 and 402(e)(3), as decision record 0024 decides. (Added 2026-12-23:
+  increment 2.5c rows 125 from
+  cafeteria-plan-choice-alone-puts-no-amount-in-gross-income-except-as-subsection-b-provides to
+  simple-cafeteria-plan-of-eligible-small-employer-treated-as-meeting-nondiscrimination-requirements, and 402(e)(3) in
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election,
+  with 402(g)(1) in elective-deferrals-above-applicable-dollar-amount-included-in-gross-income and 401(k)(2) in
+  qualified-cash-or-deferred-arrangement-defined, in the topic on what else counts as income; decision record 0033.)
 
 ### Is income counted for a month assessed for community engagement in the month it is earned or in the month it is received?
 
@@ -2919,7 +2992,27 @@ answer where it holds a working answer; they restate its title and fields for po
   workers-compensation-for-injury-or-sickness-not-in-gross-income,
   gifts-and-inheritances-not-in-gross-income-but-income-from-them-is,
   employer-transfers-to-employee-not-excluded-as-gifts, monthly-income-determined-from-magi-based-household-income and
-  seasonal-average-income-determined-from-magi-based-household-income
+  seasonal-average-income-determined-from-magi-based-household-income; 2026-12-23, by rows
+  interest-on-state-or-local-bond-not-in-gross-income-except-bonds-subsection-b-names,
+  damages-for-personal-physical-injuries-or-physical-sickness-not-in-gross-income,
+  punitive-damages-in-certain-wrongful-death-actions-under-prior-state-law-not-in-gross-income,
+  accident-or-health-insurance-amounts-for-injuries-or-sickness-not-in-gross-income-unless-employer-paid,
+  armed-forces-pension-for-injuries-or-sickness-not-in-gross-income-for-individuals-subsection-b-describes,
+  armed-forces-pension-exclusion-not-less-than-veterans-disability-compensation,
+  disability-income-from-injuries-of-terroristic-or-military-action-not-in-gross-income,
+  public-safety-officer-survivor-benefits-not-in-gross-income-for-line-of-duty-deaths,
+  qualified-foster-care-payments-not-in-gross-income-within-limits-on-number-of-individuals,
+  cafeteria-plan-choice-alone-puts-no-amount-in-gross-income-except-as-subsection-b-provides,
+  cafeteria-plan-rule-not-applied-to-highly-compensated-participants-or-key-employees-of-discriminating-plans,
+  cafeteria-plan-not-discriminatory-under-subsections-c-and-g,
+  cafeteria-plan-defined-excluding-deferred-compensation-plans-with-exceptions,
+  highly-compensated-participant-and-highly-compensated-individual-defined-for-cafeteria-plans,
+  qualified-benefit-defined-for-cafeteria-plans-with-health-flexible-spending-arrangement-limit,
+  cafeteria-plan-not-disqualified-by-qualified-reservist-distributions,
+  simple-cafeteria-plan-of-eligible-small-employer-treated-as-meeting-nondiscrimination-requirements,
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election,
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income and
+  qualified-cash-or-deferred-arrangement-defined
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:21 "(1) An amount received as a lump sum is counted as income only in the month received."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:676 "we decided to apply the requirement to use “current monthly household income and family size” in"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:676 "to the month that the State is evaluating for the purpose of community engagement, rather than to the month of application or renewal."
@@ -2957,7 +3050,13 @@ answer where it holds a working answer; they restate its title and fields for po
   § 435.552(f)(2) and (g)(2), which take MAGI-based income as defined at § 435.603.
 - Who can answer: CMS
 - Raised: 2026-12-13, by rows magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods and
-  lump-sum-counted-as-income-only-in-month-received
+  lump-sum-counted-as-income-only-in-month-received; 2026-12-23, by rows
+  parent-mentor-compensation-disregarded-for-income-eligibility,
+  qualified-lottery-winnings-or-lump-sum-income-under-80000-counted-in-month-received,
+  qualified-lottery-winnings-or-lump-sum-income-of-80000-or-more-counted-in-equal-monthly-installments,
+  income-over-state-threshold-by-lottery-or-lump-sum-rule-stays-eligible-on-undue-hardship,
+  state-informs-and-assists-individual-losing-eligibility-by-lottery-or-lump-sum-rule and
+  first-2000-of-rare-disease-clinical-trial-compensation-disregarded-for-income-eligibility
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:21 "(1) An amount received as a lump sum is counted as income only in the month received."
 - Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:508 "shall be disregarded for purposes of determining the income eligibility of such individual for medical assistance under the State plan or any waiver of such plan."
 - Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:510 "a State shall, in determining such eligibility, include such winnings or income (as applicable) as income received"
@@ -2976,7 +3075,24 @@ answer where it holds a working answer; they restate its title and fields for po
   look for hours in later months they do not need, and one told they are spread where the State counts them in one month
   may rest on income the State does not count in those months; a person told parent mentor compensation counts where the
   State disregards it may rest on it and not meet the requirement. A household's income is the agency's determination.
-  Increment 2.5c rows SSA 1902(e)(14)(J) and (K) and (e)(15), as decision record 0024 decides.
+  Increment 2.5c rows SSA 1902(e)(14)(J) and (K) and (e)(15), as decision record 0024 decides. (Added 2026-12-23:
+  increment 2.5c rows (J) in parent-mentor-compensation-disregarded-for-income-eligibility, (K) in
+  qualified-lottery-winnings-or-lump-sum-income-under-80000-counted-in-month-received,
+  qualified-lottery-winnings-or-lump-sum-income-of-80000-or-more-counted-in-equal-monthly-installments,
+  income-over-state-threshold-by-lottery-or-lump-sum-rule-stays-eligible-on-undue-hardship and
+  state-informs-and-assists-individual-losing-eligibility-by-lottery-or-lump-sum-rule, and (e)(15) in
+  first-2000-of-rare-disease-clinical-trial-compensation-disregarded-for-income-eligibility, in the topic on what else
+  counts as income, and those rows pick no side, as decision record 0024 decides; decision record 0033.) (Added
+  2026-12-23: the 2.5c rows admit silences that matter only where (J), (K) or (e)(15) reaches the income tested for
+  community engagement, which is this question. Four are open questions of their own: "What amount of parent mentor
+  compensation is nominal under SSA 1902(e)(14)(J)?", "What is gambling, as the Secretary defines it, for qualified lump
+  sum income under SSA 1902(e)(14)(K)(vi)?", "How does section 53103(b)(2) of Public Law 115-123 bear on the income
+  tested for community engagement of a household member other than the individual who received qualified lottery
+  winnings or qualified lump sum income?" and "Is the first $2,000 SSA 1902(e)(15) disregards counted by calendar year,
+  as the first $2,000 of 42 U.S.C. 1382a(b)(26) is?". The Secretary's standards and criteria in (K)(iii),
+  docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:517, which no stored source gives, raise no
+  question of their own until this question is answered; the orchestrator's ruling Q1 of 2026-12-23, and full review
+  2026-12-23, corpus R3-3 and red team R4-9.)
 
 ### Do the American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3) leave income out for anyone who receives it, or only for American Indians and Alaska Natives?
 
@@ -3911,3 +4027,102 @@ answer where it holds a working answer; they restate its title and fields for po
   eligibility processing reporting as where the new data fields go (:214); it does not say whether what the State sends
   identifies an individual. Whatever the answer, whether the requirement applies to a person and whether they met it
   are the agency's determinations, and a State's report changes no decision on a person's case (a reading).
+
+### What amount of parent mentor compensation is nominal under SSA 1902(e)(14)(J)?
+
+- Plain question: How much parent mentor pay counts as the nominal amount the Medicaid law leaves out?
+- Summary: In deciding Medicaid income eligibility, the law leaves out any nominal amount a person is paid as a parent
+  mentor. That holds only for an activity or program a certain federal grant funds. Nothing HourKeep holds says what
+  amount is nominal. This matters only if the rule reaches the income the work requirement tests, which is another open
+  question. The answer decides how much of that pay is left out, and CMS could settle it.
+- Why it is open: the sources are silent. SSA 1902(e)(14)(J) disregards any nominal amount received by an individual as
+  compensation, including a stipend, for participation as a parent mentor in an activity or program funded through a
+  grant under 42 U.S.C. 1397mm, for purposes of determining income eligibility, and no stored source says what amount is
+  nominal. The question matters only where (J) reaches the income tested for community engagement, which is the open
+  question "Do SSA 1902(e)(14)(J) and (K), on parent mentor compensation and on lottery and gambling winnings, govern
+  the MAGI-based income tested for community engagement where 42 CFR 435.603(e) says otherwise?".
+- Who can answer: CMS
+- Raised: 2026-12-23, by row parent-mentor-compensation-disregarded-for-income-eligibility
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:508 "Any nominal amount received by an individual as compensation, including a stipend, for participation as a parent mentor (as defined in paragraph (5) of section 1397mm(f) of this title) in an activity or program funded through a grant under such section shall be disregarded for purposes of determining the income eligibility of such individual for medical assistance under the State plan or any waiver of such plan."
+- Note: Getting it wrong could go either way: a parent mentor told an amount is nominal where the State counts it may
+  look for hours they do not need, and one told it is not nominal where the State disregards it may rest on income the
+  State does not count and not meet the requirement. Whether an amount is nominal, and a person's income, are the
+  agency's determination. (Added 2026-12-23; full review 2026-12-23, corpus R3-3 and red team R4-9; the orchestrator's
+  ruling Q1 of 2026-12-23.)
+
+### What is gambling, as the Secretary defines it, for qualified lump sum income under SSA 1902(e)(14)(K)(vi)?
+
+- Plain question: What counts as gambling for the Medicaid law's rule that spreads large gambling winnings over months?
+- Summary: Where Medicaid uses modified adjusted gross income, a state spreads large qualified lottery winnings or
+  qualified lump sum income over months. That income is a lump sum won from gambling, which the law says the Secretary
+  defines. Nothing HourKeep holds gives that definition. This matters only if the rule reaches the income the work
+  requirement tests, which is another open question. The answer decides which winnings the rule reaches, and CMS could
+  settle it.
+- Why it is open: the sources are silent. SSA 1902(e)(14)(K)(vi) defines qualified lump sum income as income that is
+  received as a lump sum from monetary winnings from gambling, as defined by the Secretary and including gambling
+  activities described in 18 U.S.C. 1955(b)(4), and no stored source gives the Secretary's definition. The question
+  matters only where (K) reaches the income tested for community engagement, which is the open question "Do SSA
+  1902(e)(14)(J) and (K), on parent mentor compensation and on lottery and gambling winnings, govern the MAGI-based
+  income tested for community engagement where 42 CFR 435.603(e) says otherwise?".
+- Who can answer: CMS
+- Raised: 2026-12-23, by rows qualified-lottery-winnings-or-lump-sum-income-under-80000-counted-in-month-received and
+  qualified-lottery-winnings-or-lump-sum-income-of-80000-or-more-counted-in-equal-monthly-installments
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:526 "means income that is received as a lump sum from monetary winnings from gambling (as defined by the Secretary and including gambling activities described in section 1955(b)(4) of title 18)."
+- Note: Getting it wrong could go either way: a person told winnings are qualified lump sum income, spread over months,
+  where the State counts them in the month received may rest on income the State does not count in the later months, and
+  one told they count only in the month received where the State spreads them may look for hours in later months they do
+  not need. Whether winnings are qualified lump sum income, and a household's income, are the agency's determination.
+  (Added 2026-12-23; full review 2026-12-23, corpus R3-3 and red team R4-9; the orchestrator's ruling Q1 of 2026-12-23.)
+
+### How does section 53103(b)(2) of Public Law 115-123 bear on the income tested for community engagement of a household member other than the individual who received qualified lottery winnings or qualified lump sum income?
+
+- Plain question: Does the lottery and gambling rule change the income of household members other than the person who
+  won?
+- Summary: Where Medicaid uses modified adjusted gross income, a state spreads large qualified lottery winnings or
+  qualified lump sum income over months. For household income figured that way, the law that added this rule says it
+  limits no other household member's eligibility. Nothing HourKeep holds says how that bears on their income for the
+  work requirement. This matters only if the rule reaches that income, which is another open question. The answer
+  decides whose income the winnings count in, and CMS could settle it.
+- Why it is open: the sources are silent. Section 53103(b)(2) of Pub. L. 115-123, printed as a note to 42 U.S.C. 1396a,
+  says nothing in the amendment that added SSA 1902(e)(14)(K) shall be construed, with respect to a determination of
+  household income for purposes of a determination of eligibility for medical assistance made by applying modified
+  adjusted gross income under SSA 1902(e)(14)(A), as limiting the eligibility for such medical assistance of any
+  individual that is a member of the household other than the individual who received qualified lottery winnings or
+  qualified lump-sum income, and no stored source says how that bears on a household member's income tested for
+  community engagement. The question matters only where (K) reaches that income, which is the open question "Do SSA
+  1902(e)(14)(J) and (K), on parent mentor compensation and on lottery and gambling winnings, govern the MAGI-based
+  income tested for community engagement where 42 CFR 435.603(e) says otherwise?".
+- Who can answer: CMS
+- Raised: 2026-12-23, by rows qualified-lottery-winnings-or-lump-sum-income-under-80000-counted-in-month-received and
+  qualified-lottery-winnings-or-lump-sum-income-of-80000-or-more-counted-in-equal-monthly-installments
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:2297 "Nothing in the amendment made by subsection (a)(2) shall be construed, with respect to a determination of household income for purposes of a determination of eligibility for medical assistance"
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:2297 "as limiting the eligibility for such medical assistance of any individual that is a member of the household other than the individual who received qualified lottery winnings or qualified lump-sum income"
+- Note: Getting it wrong could go either way: a household member told the winnings count in their income where the State
+  leaves them out may rest on income the State does not count and not meet the requirement, and one told they are left
+  out where the State counts them may look for hours they do not need. A household's income is the agency's
+  determination. (Added 2026-12-23; full review 2026-12-23, corpus R3-3 and red team R4-9; the orchestrator's ruling Q1
+  of 2026-12-23.)
+
+### Is the first $2,000 SSA 1902(e)(15) disregards counted by calendar year, as the first $2,000 of 42 U.S.C. 1382a(b)(26) is?
+
+- Plain question: Is the first $2,000 of clinical trial pay the Medicaid law leaves out counted each calendar year?
+- Summary: In deciding Medicaid income eligibility, the law leaves out the first $2,000 a person 19 or older gets for
+  some clinical trials. It names no period for that amount. A related law leaves out the first $2,000 received in a
+  calendar year. This matters only if the rule reaches the income the work requirement tests, which is another open
+  question. The answer decides how much of that pay is left out, and CMS could settle it.
+- Why it is open: the sources are silent. SSA 1902(e)(15) disregards the first $2,000 received by an individual who has
+  attained 19 years of age as compensation for participation in a clinical trial meeting the requirements of 42 U.S.C.
+  1382a(b)(26), and names no period; 1382a(b)(26) excludes the first $2,000 received during a calendar year; no stored
+  source says whether (e)(15)'s first $2,000 is counted by calendar year. The question matters only where (e)(15)
+  reaches the income tested for community engagement, the reach the open question "Do SSA 1902(e)(14)(J) and (K), on
+  parent mentor compensation and on lottery and gambling winnings, govern the MAGI-based income tested for community
+  engagement where 42 CFR 435.603(e) says otherwise?" holds for (J) and (K) and its Note gives (e)(15).
+- Who can answer: CMS
+- Raised: 2026-12-23, by row first-2000-of-rare-disease-clinical-trial-compensation-disregarded-for-income-eligibility
+- Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:528 "The first $2,000 received by an individual (who has attained 19 years of age) as compensation for participation in a clinical trial meeting the requirements of section 1382a(b)(26) of this title shall be disregarded for purposes of determining the income eligibility of such individual for medical assistance under the State plan or any waiver of such plan."
+- Source: docs/domain/sources/govinfo/42-usc-1382a-2024-edition-2026-12-23.html:74 "the first $2,000 received during a calendar year"
+- Note: Getting it wrong could go either way: a person told the first $2,000 is disregarded only once where the State
+  disregards it in each calendar year may count more income than the State counts, rest on it and not meet the
+  requirement, and one told it is disregarded in each calendar year where the State disregards it once may count less
+  income than the State counts and look for hours they do not need. A person's income is the agency's determination.
+  (Added 2026-12-23; full review 2026-12-23, corpus R3-3 and red team R4-9; the orchestrator's ruling Q1 of 2026-12-23.)

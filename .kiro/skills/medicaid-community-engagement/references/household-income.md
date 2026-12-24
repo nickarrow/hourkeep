@@ -296,8 +296,10 @@ earned or in the month it is received is an open question named at the start of 
 to put before tax into a retirement plan or a cafeteria plan is counted is an open question named there too. No item
 here picks an answer to either. Adjusted gross income is defined in 26 U.S.C. 62(a), stored and quoted in the Note of
 modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; this topic has no row on 62, and
-none on the sections of part III of subchapter B beyond 102 and 104(a)(1), leaving them to increment 2.5c, as
-decision record 0024 decides. CMS's guidance on MAGI answers the questions on supplemental security income and on child
+none on the sections of part III of subchapter B beyond 102 and 104(a)(1), leaving them to increment 2.5c, as decision
+record 0024 decides. (Added 2026-12-23: increment 2.5c rows 62(a), 103, 104 beyond (a)(1), 125 and 131 in the topic on
+what else counts as income, and increment 2.5d takes the rest of part III; decision record 0033.) CMS's guidance on MAGI
+answers the questions on supplemental security income and on child
 support received, and, with 26 U.S.C. 104(a)(1), the question on a workers' compensation benefit beyond the part
 86(d)(3) treats as a social security benefit; docs/domain/open-questions.md keeps the three under their old titles. The
 group also holds the Treasury's regulation on tips and that guidance of CMS.

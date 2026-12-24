@@ -154,6 +154,15 @@ class QuestionGroupsTest(GeneratorTestCase):
         page = self.page("open-questions.md")
         self.assertIn("\n### May an appeals entity hear the case?\n", self.section(page, FEDERAL))
 
+    def test_a_silent_source_that_a_policy_person_can_answer_first_goes_to_the_federal_group(self):
+        policy = question("Is the 80 hours a monthly floor?", "the sources are silent. The rule does not say.",
+                          "a policy person")
+        self.corpus.files[OPEN_QUESTIONS] = questions_text(QUESTIONS) + "\n" + policy
+        self.corpus.write(self.root)
+        page = self.page("open-questions.md")
+        self.assertIn("\n### Is the 80 hours a monthly floor?\n", self.section(page, FEDERAL))
+        self.assertNotIn("\n### Is the 80 hours a monthly floor?\n", self.section(page, STATE_RULES))
+
     def test_a_conflict_goes_to_the_conflicts_whoever_can_answer(self):
         page = self.page("open-questions.md")
         self.assertIn("\n### Which 10 days govern in Colorado?\n", self.section(page, CONFLICTS))

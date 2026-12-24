@@ -160,6 +160,14 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   be appealed (decision record 0014). Entry 148 governs within its reach until it is stayed, reversed or vacated
   (decision record 0013). (Added 2026-12-23; RECAP docket check of 2026-12-23, not stored; the orchestrator's rulings A1
   and G2 of 2026-12-23.)
+  On 2026-12-23 the district docket gained entries 153 and 154: entry 153, the clerk's transmission of the abbreviated
+  electronic record on appeal to the court of appeals "re 152 Notice of Appeal", and entry 154, the court of appeals'
+  case number, 26-2440, for entry 152, naming its filers as the federal defendants. At the docket and watch check of
+  2026-12-23 from 15:00:44 UTC, which read their descriptions from RECAP, RECAP held no document of either, no second
+  notice of appeal, no motion under Federal Rule of Civil Procedure 59(e) or Federal Rule of Appellate Procedure
+  4(a)(4)(A), no request to stay and no order, and no First Circuit docket for No. 26-2440. The note above gives the
+  docket as the check from 06:07:01 UTC read it. No row changes. (Added 2026-12-23; RECAP docket check of 2026-12-23
+  from 15:00:44 UTC, not stored; the orchestrator's ruling G1 of 2026-12-23.)
 - A motion to alter or amend the judgment in Massachusetts v. Oz under Federal Rule of Civil Procedure 59(e), due by
   2026-11-27, since the 28 days after the judgment end on Thanksgiving Day, or another motion that Federal Rule of
   Appellate Procedure 4(a)(4)(A) lists. A timely one would have the time to appeal run from the order disposing of the
@@ -380,6 +388,10 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   watch check of 2026-12-22 read its public inspection copy; at the check of 2026-12-23 from 06:07 UTC it had no Federal
   Register citation yet. A correction of a proposed rule changes no row. (Added 2026-12-23; Federal Register public
   inspection, read 2026-12-22 and 2026-12-23, not stored.)
+  The IRS's correction, document 2026-26176, was published on 2026-12-23 at 91 FR 85254, pages 85254 to 85255, and
+  reopens comments to 2027-01-22, as the docket and watch check during increment 2.5c's review read it; it corrects
+  applicability paragraphs of the proposed 26 CFR 1.36B-1, 1.36B-2 and 1.36B-4 and changes no row. (Added 2026-12-23;
+  full review 2026-12-23, corpus R3-13; Federal Register API, read 2026-12-23, not stored.)
 - 2026-11-27: on a proposed timeline, updated draft language of 10 CCR 2505-10 8.100 is to be submitted to Colorado's
   Medical Services Board; the timeline then has an emergency rule reading at the Board's meeting of 2026-12-11, a
   proposed effective date of 2027-01-01 and permanent adoption 2027-02-12 (ledger L5-1, from an HCPF deck that is not
@@ -568,6 +580,13 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   § 435.562 name an eCFR amendment too. The transcript says the data are as included at 42 CFR 435.562
   (docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:24), so a final rule could change what its 8 rows restate
   (an inference). (Added 2026-12-22; read in the rows' Tier and Recheck in docs/domain/community-engagement-extract.md.)
+  Rows also: the 61 rows increment 2.5c adds in the topic on what else counts as income, from
+  `adjusted-gross-income-is-gross-income-minus-trade-or-business-deductions-not-of-an-employee` to
+  `first-2000-of-rare-disease-clinical-trial-compensation-disregarded-for-income-eligibility`, the 55 on 26 U.S.C. 62,
+  63, 103, 104, 125, 131, 401 and 402 and the 6 on SSA 1902(e)(14)(J) and (K) and (e)(15), each of which names a final
+  rule in its Recheck; a final rule could change how § 435.552(f)(2) and (g)(2) bring in § 435.603 and the sections
+  these rows quote (an inference). (Added 2026-12-23; read in the rows' Recheck in
+  docs/domain/community-engagement-extract.md.)
   Such a final rule or correction notice is also an event of the item on the open questions that hold a working answer
   or an understanding, the last on this list, for "Are the 5 days after which a notice of noncompliance or a notice of
   action counts as received counted as calendar days?", "Is the date a notice of noncompliance is received the first of
@@ -612,6 +631,12 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `tips-are-income-to-the-recipient` quotes and names in its Recheck; eCFR showing an amendment of it is an event of
   this item. (Added 2026-12-13; full review 2026-12-13, corpus R3-4; read in
   docs/domain/sources/ecfr/2026-12-10/26-cfr-1.61-2.xml:4 and its manifest entry.)
+  Rows also: the 61 rows increment 2.5c adds in the topic on what else counts as income, from
+  `adjusted-gross-income-is-gross-income-minus-trade-or-business-deductions-not-of-an-employee` to
+  `first-2000-of-rare-disease-clinical-trial-compensation-disregarded-for-income-eligibility`, each of which names this
+  check in its Recheck; an amendment of § 435.603 could change how the income it counts reaches the sections these rows
+  quote (an inference). (Added 2026-12-23; full review 2026-12-23, corpus R3-10 and do-it R6-6; read in the rows'
+  Recheck in docs/domain/community-engagement-extract.md.)
 - The next eCFR check of 42 CFR 431.10, 7 CFR 273.1 and 7 CFR 273.24, stored as of 2026-12-07 in
   docs/domain/sources/ecfr/2026-12-07/. On 2026-12-09 eCFR gave 2026-07-31 as part 431's last amendment and 2025-01-17
   as part 273's. Event: eCFR shows an amendment of any of the three. Rows, each citing its section in its Note: for §
@@ -687,14 +712,19 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   docs/domain/sources/govinfo/26-usc-<section>-2024-edition-2026-12-13.html.) The event occurred on 2026-09-18, when
   Public Law 119-111 was approved, which amends 26 U.S.C. 62(d)(1) and the heading of 62(a)(2)(D), inside the 62(a)
   named here, https://www.govinfo.gov/content/pkg/PLAW-119publ111/html/PLAW-119publ111.htm, lines 1460 and 1487. The
-  stored 2024 Edition does not show either amendment, no row or Note quotes either paragraph, the full review's
-  comparison with the text of the Office of the Law Revision Counsel found no quoted word changed, and the law is not
-  stored. (Added 2026-12-13; full review 2026-12-13, do-it R6-3; read by the orchestrator on GovInfo at
-  2026-12-13T20:08Z, not stored, and in the manifest entry of
+  stored 2024 Edition does not show either amendment; the law is stored, as
+  docs/domain/sources/govinfo/pub-l-119-111-2026-12-23.html, and
+  `adjusted-gross-income-subtracts-expenses-of-an-eligible-educator-up-to-the-amount-62a2d-allows` states 62(d)(1) as it
+  amends it. (Corrected 2026-12-23: said "no row or Note quotes either paragraph, the full review's comparison with the
+  text of the Office of the Law Revision Counsel found no quoted word changed, and the law is not stored."; full review
+  2026-12-23, rows R1a-1 and red team R4-2.) (Added 2026-12-13; full review 2026-12-13, do-it R6-3; read by the
+  orchestrator on GovInfo at 2026-12-13T20:08Z, not stored, and in the manifest entry of
   docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html.)
 - The IRS's amounts for each taxable year that set the filing thresholds of 26 U.S.C. 6012(a)(1): the exemption amount,
   which (a)(1)(D)(ii) gives the meaning of 26 U.S.C. 151(d), and the standard deduction, basic standard deduction and
-  additional standard deduction, which (a)(1)(D)(i) gives the meanings of 26 U.S.C. 63(c). Section 63 is not stored.
+  additional standard deduction, which (a)(1)(D)(i) gives the meanings of 26 U.S.C. 63(c). Section 63 is stored, in
+  docs/domain/sources/govinfo/26-usc-63-2024-edition-2026-12-23.html. (Corrected 2026-12-23: said "Section 63 is not
+  stored."; increment 2.5c stored it; read in its manifest entry in docs/domain/sources/MANIFEST.json.)
   The IRS's amounts for taxable years beginning in 2026 are stored in Revenue Procedure 2025-32,
   docs/domain/sources/irs/rp-25-32.pdf, with its text at docs/domain/sources/irs/rp-25-32.txt, whose section on the
   standard deduction begins at line 533; no row or Note states an amount. Event: the IRS publishes the amounts for a
@@ -717,6 +747,51 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   2026-12-13; read in docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:38 and :39, in
   docs/domain/sources/irs/rp-25-32.txt:533 and :534 and in the Note of
   `return-required-of-individual-with-gross-income-at-or-over-exemption-amount`.)
+- An amendment of a section increment 2.5c rows: 26 U.S.C. 62, 63, 103, 104, 125, 131, 401 and 402, SSA 1902(e)(14)(J)
+  and (K) and (e)(15), and 42 U.S.C. 1382a(b)(26), each stored as the United States Code, 2024 Edition, current through
+  2025-01-06, which predates Public Law 119-21, under docs/domain/sources/govinfo/ (62 and 104 as of 2026-12-13, 42
+  U.S.C. 1396a as of 2026-11-13, the rest as of 2026-12-23). The stored law's amendments of 63(c)(7) and 63(b) are read
+  in docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5613 and :5620 and at :6461, :6679 and :6875;
+  `basic-standard-deduction-increased-for-taxable-years-beginning-after-2017` states (c)(7) as amended, and 63(b) has no
+  row. The law adds subparagraph (L) to SSA 1902(e)(14), at :14701 and :14702, and a search of it finds no amendment of
+  (J), (K) or (e)(15), as those rows' Notes say (an inference from the search). Event: an Act amending one of them, or
+  one of the sections a row's Recheck names beside them, 26 U.S.C. 36B, 151, 162, 165, 199A, 217, 219, 223, 274, 443 and
+  7703, each named in that row's Note; or a later edition of the United States Code that shows one. For 62 the event
+  occurred on 2026-09-18, with Public Law 119-111, as the item on an amendment of 26 U.S.C. 36B(d)(2)(B), 61(a), 62(a)
+  and the others says, and the law is stored, as docs/domain/sources/govinfo/pub-l-119-111-2026-12-23.html, and read
+  into `adjusted-gross-income-subtracts-expenses-of-an-eligible-educator-up-to-the-amount-62a2d-allows`. Rows: the 61
+  rows increment 2.5c adds in the topic on what else counts as income, from
+  `adjusted-gross-income-is-gross-income-minus-trade-or-business-deductions-not-of-an-employee` to
+  `first-2000-of-rare-disease-clinical-trial-compensation-disregarded-for-income-eligibility`, each of whose Recheck
+  names the amendment first: 21 on 62, 9 on 63, 1 on 103, 8 on 104, 8 on 125, 5 on 131, 1 on 401, 2 on 402, 5 on SSA
+  1902(e)(14)(J) and (K), and 1 on (e)(15) and 1382a(b)(26).
+  Treasury or IRS guidance on the sections Public Law 119-21 adds to or amends in part III of subchapter B or in 63 is
+  an event of this item too: sections 128, 139J, 139K and 139L, which the law adds
+  (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:7413, :7458, :9495 and :11322); 108(f)(5), 127,
+  129(a)(2)(A), 132(f) and 132(g)(2), which it amends (:6246, :9528 and :9530, :9289, :6048, and :6098 and :6105); and
+  63(b) and (c)(7). Guidance on 63 could change the 9 rows on 63 (an inference). No row of increment 2.5c is on a part
+  III section the law adds or amends, since decision record 0033 gives the rest of part III to increment 2.5d, so
+  guidance on those sections changes no row of this increment. The IRS's yearly figures, which no row states, are an
+  event of this item as well: the eligible educator amount of 62(d), the standard deduction amounts of 63(c)(2), (c)(5),
+  (c)(7) and (f), and the health flexible spending arrangement limit of 125(i), which the stored Revenue Procedure
+  2025-32 gives for taxable years beginning in 2026 (docs/domain/sources/irs/rp-25-32.txt:518, :533 to :552 and :554),
+  and the applicable dollar amount of 402(g)(1), which the Secretary adjusts and no stored source gives for a year.
+  Event: the IRS publishes them for a taxable year a month assessed for community engagement falls in. Revenue Procedure
+  2026-35, the IRS's adjusted items for taxable years beginning in 2027, was served by the IRS at the docket and watch
+  check of 2026-12-23 from 15:00:44 UTC, as that check read it, and is not stored. Rows: the 10 rows whose Note names a
+  yearly figure, `adjusted-gross-income-subtracts-expenses-of-an-eligible-educator-up-to-the-amount-62a2d-allows`,
+  `standard-deduction-is-sum-of-basic-and-additional-standard-deduction`,
+  `basic-standard-deduction-for-joint-return-surviving-spouse-head-of-household-or-other-case`,
+  `additional-standard-deduction-is-sum-of-additional-amounts-including-for-age-65`,
+  `additional-amount-for-blindness-with-blindness-defined`,
+  `higher-additional-amounts-for-individual-not-married-and-not-surviving-spouse`,
+  `basic-standard-deduction-limited-where-section-151-deduction-allowable-to-another-taxpayer`,
+  `basic-standard-deduction-increased-for-taxable-years-beginning-after-2017`,
+  `qualified-benefit-defined-for-cafeteria-plans-with-health-flexible-spending-arrangement-limit` and
+  `elective-deferrals-above-applicable-dollar-amount-included-in-gross-income`. (Added 2026-12-23; read in the manifest
+  entries of the stored sections, in the stored law at the lines named, in docs/domain/sources/irs/rp-25-32.txt and in
+  the rows' Recheck and Notes in docs/domain/community-engagement-extract.md; the orchestrator's ruling D14 of
+  2026-12-23.)
 - A CMS model notice of noncompliance, which the research found none of (ledger L2-17, research L6 finding 1), or
   further CMS guidance. The seven rows
   for what the notice must say, from `notice-says-how-to-show-compliance` to

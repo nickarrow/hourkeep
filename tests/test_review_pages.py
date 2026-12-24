@@ -510,6 +510,7 @@ class CitationLinkTest(unittest.TestCase):
             ("SSA 16140", "SSA 16140"),
             ("Pub. L. 119-21, sec. 71107", "[Pub. L. 119-21](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/"
              "PLAW-119publ21.htm), sec. 71107"),
+            ("Pub. L. 119-211, sec. 3", "Pub. L. 119-211, sec. 3"),
             ("42 U.S.C. 1396a(a)(10)(A)(i)(I)",
              "[42 U.S.C. 1396a(a)(10)(A)(i)(I)](https://example.gov/sec1396a.htm)"),
             ("42 U.S.C. 1396a-1", "42 U.S.C. 1396a-1"),

@@ -181,8 +181,8 @@ def row_link(identifier: str, pages: Dict[str, str]) -> str:
 def question_group(question: Question) -> str:
     """The group a question goes in: the moved questions if it holds Moved, else the answered questions if it holds
     Answered, else those with a working answer if it holds one, whatever its reasons, else the conflicts if a source
-    conflicts, else a state's choice if it turns on one, else the federal rule if CMS is named first to answer it,
-    else a state's own rules. Its reasons are read as the checker reads them."""
+    conflicts, else a state's choice if it turns on one, else the federal rule if CMS, or a policy person, is named
+    first to answer it, else a state's own rules. Its reasons are read as the checker reads them."""
     if MOVED_FIELD in question.fields:
         return MOVED_GROUP
     if ANSWERED_FIELD in question.fields:
@@ -194,7 +194,7 @@ def question_group(question: Question) -> str:
         return CONFLICT_GROUP
     if STATE_CHOICE_REASON in reasons:
         return STATE_CHOICE_GROUP
-    if question.fields.get("Who can answer", "").startswith("CMS"):
+    if question.fields.get("Who can answer", "").startswith(("CMS", "a policy person")):
         return FEDERAL_GROUP
     return STATE_RULES_GROUP
 

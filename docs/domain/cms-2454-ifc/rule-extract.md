@@ -31,9 +31,13 @@ folded in and for content this extract still omits.
 >    filing-exemption-amount-has-section-151d-meaning-and-is-zero-for-151d2-individual in
 >    docs/domain/community-engagement-extract.md, and their stored source, for any household-income or countable-income
 >    claim.** (Corrected 2026-12-13: said "For any household-income or countable-income claim, cite that document, not
->    this one."; full review 2026-12-13, corpus R3-6.) Anything § 435.603-related in this file is the IFC's
->    *characterization* of § 435.603 and is one source
->    tier down.
+>    this one."; full review 2026-12-13, corpus R3-6.) (Added 2026-12-23: for a claim on adjusted gross income, the
+>    Code's exclusions from gross income beyond the household income topic, or the Medicaid statute's disregards, cite
+>    the rows of the topic on what else counts as income, from
+>    adjusted-gross-income-is-gross-income-minus-trade-or-business-deductions-not-of-an-employee to
+>    first-2000-of-rare-disease-clinical-trial-compensation-disregarded-for-income-eligibility; full review 2026-12-23,
+>    corpus R3-7 and do-it R6-5.) Anything § 435.603-related in this file is the IFC's *characterization* of § 435.603
+>    and is one source tier down.
 > 2. Where this document breaks out § 435.603 into `(d)`, `(e)`, `(f)`, that breakdown is **preamble**.
 >    The regulatory text at § 435.552(f)(2) and (g)(2) says only "as defined at § 435.603."
 >    One such gloss — "the total income of everyone in the household" — was **wrong and user-unfavorable**,

@@ -2,7 +2,7 @@
 
 Date: 2026-12-13
 
-Status: Accepted on 2026-12-13, decided by the owner
+Status: Accepted on 2026-12-13, decided by the owner; superseded in part by 0033, for 2.5c's split and topic
 
 ## Context
 

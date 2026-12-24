@@ -45,6 +45,13 @@ where the individual:
 > and which amounts decide whether a person is required to file a tax return under 26 U.S.C. 6012(a)(1) for a taxable
 > year beginning in 2026, as 42 CFR 435.603(d)(2) uses it?" in docs/domain/open-questions.md; read in
 > docs/domain/open-questions.md:2724.) (Corrected 2026-12-14: said ":2150"; full review 2026-12-14, red team R4-7.)
+> (Added 2026-12-23: the basic standard deduction and the additional standard deduction that 26 U.S.C. 6012(a)(1) uses
+> in the filing test are in rows standard-deduction-is-sum-of-basic-and-additional-standard-deduction to
+> standard-deduction-marital-status-determined-under-section-7703, on 26 U.S.C. 63, among them
+> basic-standard-deduction-limited-where-section-151-deduction-allowable-to-another-taxpayer, for an individual with
+> respect to whom a deduction under section 151 is allowable to another taxpayer; read in
+> docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:23 to :31 and
+> docs/domain/sources/govinfo/26-usc-63-2024-edition-2026-12-23.html:50.)
 
 **(d)(3) — STATE OPTION.** Household income **may, at State option, also include actually available cash
 support, exceeding nominal amounts,** provided by the person claiming the individual as a tax dependent. (Added
@@ -62,6 +69,21 @@ MAGI-based income means income calculated using **the same financial methodologi
 income under IRC § 36B(d)(2)(B)**, with three exceptions:
 
 1. **Lump sums** are counted as income **only in the month received**.
+   (Added 2026-12-23: for qualified lottery winnings, from lotteries occurring on or after January 1, 2018, and
+   qualified lump sum income received on or after that date, of an individual whose eligibility for medical assistance
+   is determined based on the application of modified adjusted gross income, SSA 1902(e)(14)(K) has a State count an
+   amount of less than $80,000 in the month received and an amount of $80,000 or more in equal monthly installments over
+   the period of months it specifies, in rows
+   qualified-lottery-winnings-or-lump-sum-income-under-80000-counted-in-month-received,
+   qualified-lottery-winnings-or-lump-sum-income-of-80000-or-more-counted-in-equal-monthly-installments,
+   income-over-state-threshold-by-lottery-or-lump-sum-rule-stays-eligible-on-undue-hardship and
+   state-informs-and-assists-individual-losing-eligibility-by-lottery-or-lump-sum-rule. The statute and this paragraph,
+   § 435.603(e)(1), say different things for these amounts, and no row picks a side, as decision record 0024 decides;
+   whether (K) governs the income tested for community engagement is the open question "Do SSA 1902(e)(14)(J) and (K),
+   on parent mentor compensation and on lottery and gambling winnings, govern the MAGI-based income tested for community
+   engagement where 42 CFR 435.603(e) says otherwise?" in docs/domain/open-questions.md; read in
+   docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:510 to :516,
+   docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:21 and docs/domain/open-questions.md:3034.)
 2. **Scholarships, awards, and fellowship grants used for education** and not for living expenses are
    **excluded**.
 3. **Six categories of American Indian / Alaska Native income are excluded**: Alaska Native Corporation and Settlement
@@ -76,8 +98,22 @@ income under IRC § 36B(d)(2)(B)**, with three exceptions:
    is the open question "Do the American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3) leave income out
    for anyone who receives it, or only for American Indians and Alaska Natives?" in docs/domain/open-questions.md, which
    CMS's 2012 preamble narrows; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 to :33,
-   docs/domain/sources/federal-register/2012-6560.xml:2382 and docs/domain/open-questions.md:2981.) (Corrected
+   docs/domain/sources/federal-register/2012-6560.xml:2382 and docs/domain/open-questions.md:3097.) (Corrected
    2026-12-14: said ":2370", two lines before its question's heading on main; full review 2026-12-14, red team R4-7.)
+   (Added 2026-12-23: SSA 1902(e)(14)(J) disregards any nominal amount received by an individual as compensation,
+   including a stipend, for participation as a parent mentor, as 42 U.S.C. 1397mm(f)(5) defines one, in an activity or
+   program funded through a grant under 42 U.S.C. 1397mm, in row
+   parent-mentor-compensation-disregarded-for-income-eligibility; and SSA 1902(e)(15) disregards the first $2,000
+   received by an individual who has attained 19 years of age as compensation for participation in a clinical trial
+   meeting the requirements of 42 U.S.C. 1382a(b)(26), in row
+   first-2000-of-rare-disease-clinical-trial-compensation-disregarded-for-income-eligibility; each for purposes of
+   determining the income eligibility of the individual for medical assistance. The exceptions of § 435.603(e) name
+   neither, and neither row picks a side, as decision record 0024 decides; whether (J) reaches the income tested for
+   community engagement is the open question "Do SSA 1902(e)(14)(J) and (K), on parent mentor compensation and on
+   lottery and gambling winnings, govern the MAGI-based income tested for community engagement where 42 CFR 435.603(e)
+   says otherwise?" in docs/domain/open-questions.md, whose Note gives (e)(15) the same question of reach; read in
+   docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:508 and :528 and
+   docs/domain/open-questions.md:3034.)
 
 > **§ 36B(d)(2)(B) is the ACA premium-tax-credit MAGI definition:** adjusted gross income increased by excluded foreign
 > earned income, tax-exempt interest, and **the portion of Social Security benefits not included in gross income.** That
@@ -87,8 +123,16 @@ income under IRC § 36B(d)(2)(B)**, with three exceptions:
 > title XVI is an inference in
 > social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit; they answer the question
 > "Does supplemental security income count in the MAGI-based income tested for community engagement?"; read in
-> docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2830.) (Corrected 2026-12-14:
+> docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2856.) (Corrected 2026-12-14:
 > said ":2242"; full review 2026-12-14, red team R4-7.)
+> (Added 2026-12-23: adjusted gross income, which 26 U.S.C. 62(a) defines, for purposes of subtitle A and in the case of
+> an individual, as gross income minus the deductions it lists, is in rows
+> adjusted-gross-income-is-gross-income-minus-trade-or-business-deductions-not-of-an-employee to
+> adjusted-gross-income-subtracts-attorney-fees-for-whistleblower-awards-up-to-the-award-included; and interest on a
+> State or local bond, which 26 U.S.C. 103(a) leaves out of gross income except as 103(b) provides, is in row
+> interest-on-state-or-local-bond-not-in-gross-income-except-bonds-subsection-b-names; read in
+> docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 and
+> docs/domain/sources/govinfo/26-usc-103-2024-edition-2026-12-23.html:20.)
 
 ### 1.3 Household composition — (f) · asymmetric and per-person
 

@@ -81,6 +81,11 @@ cross-check.
   left out of it, and who must file a tax return. Read it before answering those. The household here is the household
   of 42 CFR 435.603(f), for income; the household of the SNAP exclusion is another, in the open question "What does
   household mean in the SNAP exclusion of 42 CFR 435.554(c)(7)?".
+- [What else counts as income: adjusted gross income, the Code's exclusions, and the Medicaid statute's disregards](references/what-else-counts-as-income.md):
+  adjusted gross income, the standard deduction for filing, exclusions such as interest on state and local bonds and
+  foster care payments, pay put before tax into a cafeteria plan or a 401(k) arrangement, and the Medicaid statute's
+  disregards of parent mentor pay, lottery and gambling winnings and pay for a clinical trial. Read it before answering
+  those.
 - [How the state verifies: reliable information first, then what a person sends](references/how-the-state-verifies.md):
   how a state checks its records before asking a person, when it may ask, what documents it may require before and
   from 2028, what else it must accept, and the order of checks. Read it before answering those.

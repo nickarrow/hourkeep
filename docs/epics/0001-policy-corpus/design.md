@@ -529,8 +529,9 @@ is `# <title>`, and the title is the `##` heading of one topic in the extract, w
 topic's one title, which decision record 0006 sets for eight topics, decision record 0019 for the ninth, on renewals
 every 6 months, decision record 0020 for the tenth, on household income, decision record 0025 for the eleventh, on what
 a person may be asked for, whose present title decision record 0027 sets, decision record 0027 for two more, on the
-state's data sources and its verification plan and on how each activity and exclusion is verified, and decision record
-0026 for two more, on outreach about the requirement and on what states report to CMS, cannot drift between the two.
+state's data sources and its verification plan and on how each activity and exclusion is verified, decision record 0026
+for two more, on outreach about the requirement and on what states report to CMS, and decision record 0033 for the
+sixteenth, on what else counts as income, cannot drift between the two.
 (Corrected 2026-12-04: said "which decision record 0006 sets"; decision record 0019; fix check 2026-12-04,
 FC-O-6.) (Corrected 2026-12-13: said "which decision record 0006 sets for eight topics and decision record 0019 for the
 ninth, on renewals every 6 months,"; decision record 0020.) (Corrected 2026-12-14: said "which decision record 0006 sets
@@ -539,7 +540,9 @@ tenth, on household income,"; decision record 0025.) (Corrected 2026-12-15: said
 eight topics, decision record 0019 for the ninth, on renewals every 6 months, decision record 0020 for the tenth, on
 household income, and decision record 0025 for the eleventh, on what a person may be asked for,"; decision record 0027.)
 (Corrected 2026-12-21: said "and decision record 0027 for two more, on the state's data sources and its verification
-plan and on how each activity and exclusion is verified,"; decision record 0026.)
+plan and on how each activity and exclusion is verified,"; decision record 0026.) (Corrected 2026-12-23: said "and
+decision record 0026 for two more, on outreach about the requirement and on what states report to CMS,"; decision record
+0033.)
 No two topic files share a title.
 Every `.md` file directly in `references/` is linked from `## Topics`, and every link there names a file that exists.
 Prose may stand under the title or at the start of a group, and holds no rule; it is left to review. Where two sources
@@ -877,7 +880,8 @@ it, and so in exactly one: "Moved to the state facts" if it holds `Moved`; "Answ
 `Answered` (Added 2026-12-09; decision record 0022.); "Open, with a working answer HourKeep acts on" if it holds a
 `Working answer`, whatever its reasons (Added 2026-12-10; decision record 0023.); "Where the sources conflict" if its
 reasons include `the sources conflict`; "Waiting on a choice a state has not published" if they include `it turns on
-a choice the state has not published`; "Questions about the federal rule" if its Who can answer starts with `CMS`;
+a choice the state has not published`; "Questions about the federal rule" if its Who can answer starts with `CMS` (Added
+2026-12-23: or with `a policy person`; full review 2026-12-23, cold reader R5-1.);
 and "Questions about a state's own rules" otherwise. Its reasons are read as the checker reads them. The page shows
 the conflicts, then the federal rule, then a state's own rules, then a state's choice, then the questions holding a
 working answer (Added 2026-12-10; decision record 0023.), then the questions a published
