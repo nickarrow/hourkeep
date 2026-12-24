@@ -2838,7 +2838,15 @@ answer where it holds a working answer; they restate its title and fields for po
   filing-exception-not-for-section-63c5-individual-with-income-over-limits,
   filing-exception-not-for-individual-whose-standard-deduction-is-zero,
   filing-standard-deduction-terms-have-section-63c-meanings and
-  filing-exemption-amount-has-section-151d-meaning-and-is-zero-for-151d2-individual
+  filing-exemption-amount-has-section-151d-meaning-and-is-zero-for-151d2-individual; 2026-12-24, by rows
+  surviving-spouse-defined-for-section-1, surviving-spouse-status-limited-by-remarriage-or-joint-return,
+  surviving-spouse-death-date-for-spouse-missing-in-combat-zone, head-of-household-defined,
+  head-of-household-marital-status-determined-for-subsection-b,
+  head-of-household-status-limited-for-nonresident-alien-or-certain-dependents,
+  married-individual-living-apart-treated-as-not-married-for-part-i,
+  marital-status-determined-at-close-of-taxable-year-or-at-spouse-death,
+  legally-separated-individual-not-considered-married and
+  married-individual-living-apart-with-child-not-considered-married
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "for the taxable year in which eligibility for Medicaid is being determined"
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:34 "for the taxable year in which an initial determination or renewal of eligibility is being made"
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:10 "means the number of persons counted as members of an individual's household."
@@ -2900,18 +2908,20 @@ answer where it holds a working answer; they restate its title and fields for po
 
 - Plain question: Does pay a person chooses to put pretax into a retirement or cafeteria plan count in the income the
   work rule tests?
-- Summary: The income tested for the work requirement starts from federal tax law's adjusted gross income. That is gross
-  income less some deductions, and gross income is all income from whatever source. A person may choose to put some pay,
-  before tax, into a retirement plan or a cafeteria plan. The tax laws HourKeep holds cover only some plans and
-  benefits, and treat deferred pay above a yearly limit as gross income. The rest turn on laws HourKeep lacks; the
-  answer decides whether such pay counts, and a policy person could settle it.
+- Summary: The income tested starts from gross income, less some deductions; sources count Roth pay and some deferred
+  pay over a yearly limit. They leave out some employers' 403(b) contributions and other additions within a limit when
+  five conditions hold, a church spared one. Pay deferred into some plans counts only for the year it is paid out or,
+  for some employers' plans, made available. If such a plan fails the rules, deferred pay counts once it can no longer
+  be lost, outside six exceptions. Other pay, such as cafeteria plan benefits, turns on laws HourKeep lacks; a policy
+  person could settle whether it counts.
 - Why it is open: the answer may be in a provision the corpus has not stored. 26 U.S.C. 61(a) makes gross income all
   income from whatever source derived, and 62(a) makes adjusted gross income gross income minus the deductions it lists;
   whether pay a person elects to put before tax into a retirement plan or a cafeteria plan is in gross income turns on
-  26 U.S.C. 125 and 402(e)(3), stored since 2026-12-23, and on 26 U.S.C. 403(b), which is not stored and which
-  decision record 0033 gives to increment 2.5d, and on the provisions that leave each qualified benefit of a cafeteria
-  plan out of gross income, which no row states. (Corrected 2026-12-23: said "26 U.S.C. 125 and 402(e)(3), which are
-  not stored."; increment 2.5c stored both, decision record 0033.) Narrowed on 2026-12-23 by
+  26 U.S.C. 125 and 402(e)(3), stored since 2026-12-23, and on 26 U.S.C. 403(b) and 457, stored since 2026-12-24, and
+  on the provisions that leave each qualified benefit of a cafeteria plan out of gross income, which no row states.
+  (Corrected 2026-12-23: said "26 U.S.C. 125 and 402(e)(3), which are not stored."; increment 2.5c stored both, decision
+  record 0033.) (Corrected 2026-12-24: said "and on 26 U.S.C. 403(b), which is not stored and which decision record 0033
+  gives to increment 2.5d,"; increment 2.5d stored 403 and 457, decision record 0034.) Narrowed on 2026-12-23 by
   docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:167: 26 U.S.C. 402(e)(3) reaches only
   contributions made by an employer on behalf of an employee to a trust which is a part of a qualified cash or deferred
   arrangement, or which is part of a salary reduction agreement under section 403(b), and does not treat them as
@@ -2923,7 +2933,31 @@ answer where it holds a working answer; they restate its title and fields for po
   cafeteria plan solely because the participant may choose among the benefits of the plan, a qualified benefit being
   one which, with the application of subsection (a), is not includible in the gross income of the employee by reason of
   an express provision of the chapter (other than section 106(b), 117, 127, or 132)
-  (docs/domain/sources/govinfo/26-usc-125-2024-edition-2026-12-23.html:20 and :64).
+  (docs/domain/sources/govinfo/26-usc-125-2024-edition-2026-12-23.html:20 and :64). Narrowed on 2026-12-24 by
+  docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:52: under 26 U.S.C. 403(b)(1), if an annuity
+  contract meets (b)(1)(A) to (E), (D) applying except in the case of a contract purchased by a church (line 49),
+  contributions and other additions by the employer for it are excluded from the gross income of the employee for the
+  taxable year to the extent that their aggregate, expressed as an annual addition, does not exceed the applicable limit
+  under section 415; (A) reaches a contract purchased for an employee by an employer described in section 501(c)(3)
+  which is exempt from tax under section 501(a), for an employee (other than one so described) who performs services for
+  an educational organization described in section 170(b)(1)(A)(ii) by an employer which is a State, a political
+  subdivision of a State, or an agency or instrumentality of any one or more of them, or for a minister described in
+  section 414(e)(5)(A) by the minister or by an employer (lines 42 to 45). Narrowed on 2026-12-24 by
+  docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:22: under 26 U.S.C. 457(a)(1), any amount of
+  compensation deferred under an eligible deferred compensation plan, and any income attributable to the amounts so
+  deferred, is includible in gross income only for the taxable year in which it is paid to the participant or other
+  beneficiary, for a plan of an eligible employer described in (e)(1)(A), a State, a political subdivision of a State,
+  or an agency or instrumentality of either, or in which it is paid or otherwise made available to them, for a plan of
+  an eligible employer described in (e)(1)(B), any other organization (other than a governmental unit) exempt from tax
+  under subtitle A, other than a church or a qualified church-controlled organization, which (e)(13) excepts (lines 23,
+  24, 85, 86 and 152); and under 457(f)(1)(A), where a plan of an eligible employer providing for a deferral of
+  compensation is not an eligible deferred compensation plan, the compensation is included in gross income for the 1st
+  taxable year in which there is no substantial risk of forfeiture of the rights to it, except for the plans and
+  portions of plans 457(f)(2) names (lines 185, 186 and 189). Narrowed on 2026-12-24 by
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22: under 26 U.S.C. 402A(a)(1), if an applicable
+  retirement plan includes a qualified Roth contribution program (line 21), any designated Roth contribution made by an
+  employee pursuant to the program is treated as an elective deferral for purposes of chapter 1, except that it is not
+  excludable from gross income.
 - Who can answer: a policy person
 - Raised: 2026-12-13, by rows gross-income-is-all-income-from-whatever-source-derived and
   modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; 2026-12-23, by rows
@@ -2937,7 +2971,35 @@ answer where it holds a working answer; they restate its title and fields for po
   simple-cafeteria-plan-of-eligible-small-employer-treated-as-meeting-nondiscrimination-requirements,
   employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election,
   elective-deferrals-above-applicable-dollar-amount-included-in-gross-income and
-  qualified-cash-or-deferred-arrangement-defined
+  qualified-cash-or-deferred-arrangement-defined; 2026-12-24, by rows
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit,
+  amounts-distributed-under-403b-annuity-contract-taxable-in-year-distributed-under-section-72,
+  includible-compensation-and-years-of-service-defined-for-403b,
+  custodial-account-payments-treated-as-contributions-for-403b-annuity-contract,
+  eligible-rollover-distribution-from-403b-annuity-not-in-gross-income-to-extent-transferred,
+  church-retirement-income-account-treated-as-403b-annuity-contract,
+  section-403b-applies-only-if-distribution-and-death-benefit-requirements-met,
+  section-403b-salary-reduction-distributions-limited-to-age-severance-death-disability-or-hardship,
+  section-403b-nondiscrimination-requirements-for-contributions,
+  section-403b-nondiscrimination-church-governmental-plan-and-part-time-employee-rules,
+  trustee-to-trustee-transfer-from-403b-for-permissive-service-credit-not-in-gross-income,
+  section-403b-applies-to-annuity-under-multiple-employer-plan,
+  safe-harbor-deferral-only-plan-treated-as-meeting-403b-nondiscrimination-requirements,
+  section-403b-hardship-withdrawal-amounts-and-no-loan-requirement,
+  compensation-deferred-under-eligible-457b-plan-in-gross-income-only-for-year-paid-or-made-available,
+  eligible-deferred-compensation-plan-defined-for-457,
+  section-457b-deferral-ceiling-and-catch-up-for-last-three-years-and-age-50,
+  section-457b-plan-distribution-requirements, transfers-and-rollovers-from-457b-plan-not-in-gross-income,
+  tax-exempt-organization-457b-plan-amounts-not-made-available-by-certain-elections,
+  leave-severance-disability-and-death-benefit-plans-treated-as-not-deferring-compensation,
+  length-of-service-award-plans-for-bona-fide-volunteers-treated-as-not-deferring-compensation,
+  section-457-does-not-apply-to-nonelective-deferred-compensation-of-nonemployees,
+  eligible-employer-defined-for-457-excluding-churches,
+  section-457-participant-beneficiary-performance-of-service-and-includible-compensation-defined,
+  compensation-deferred-under-ineligible-457-plan-in-gross-income-when-no-substantial-risk-of-forfeiture,
+  ineligible-457-plan-rule-does-not-apply-to-qualified-plans-403-annuities-and-other-exceptions,
+  governmental-457b-plan-assets-held-in-trust-for-participants and
+  governmental-457b-plan-trust-amounts-in-gross-income-only-as-457-provides
 - Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever source derived"
 - Source: docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:"
 - Note: § 435.603(e)'s exceptions do not name such pay (docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml lines 21
@@ -2951,22 +3013,112 @@ answer where it holds a working answer; they restate its title and fields for po
   leave each qualified benefit out. (Corrected 2026-12-23: said "and no row says whether an elective deferral into a
   retirement plan or a salary reduction under a cafeteria plan is in gross income."; increment 2.5c's rows, decision
   record 0033.) (Added 2026-12-23: whether a deferral under an eligible deferred compensation plan described in 26
-  U.S.C. 457(b) is in gross income turns on section 457, which is not stored; the stored 402 and 401 name such a plan
-  only as an eligible retirement plan and in the waiver of minimum required distributions for 2020,
+  U.S.C. 457(b) is in gross income turns on section 457, stored since 2026-12-24; the stored 402 and 401 name such a
+  plan only as an eligible retirement plan and in the waiver of minimum required distributions for 2020,
   docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:117 and
   docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:131, and the stored Public Law 119-21 only in its
   text on ABLE accounts, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:6179, and increment 2.5d's inventory
-  names it; full review 2026-12-23, rows R1b-11 and red team R4-5.) Getting it wrong could go either way: a person who
-  puts part of their pay before tax into such a plan, told their whole gross pay counts where the State counts only the
-  pay left after it, may rest on income the State does not count and not meet the requirement, and one told the amount
-  put in is left out where the State counts it may look for hours they do not need. A household's income is the agency's
-  determination. Increment 2.5c rows 26 U.S.C. 125 and 402(e)(3), as decision record 0024 decides. (Added 2026-12-23:
-  increment 2.5c rows 125 from
+  names it; full review 2026-12-23, rows R1b-11 and red team R4-5.) (Corrected 2026-12-24: said "turns on section 457,
+  which is not stored;"; increment 2.5d stored 457, decision record 0034.)
+  Getting it wrong could go either way: a person who puts part of their pay before tax into such a plan, told their
+  whole gross pay counts where the State counts only the pay left after it, may rest on income the State does not count
+  and not meet the requirement, and one told the amount put in is left out where the State counts it may look for hours
+  they do not need. A household's income is the agency's determination. Increment 2.5c rows 26 U.S.C. 125 and 402(e)(3),
+  as decision record 0024 decides. (Added 2026-12-23: increment 2.5c rows 125 from
   cafeteria-plan-choice-alone-puts-no-amount-in-gross-income-except-as-subsection-b-provides to
   simple-cafeteria-plan-of-eligible-small-employer-treated-as-meeting-nondiscrimination-requirements, and 402(e)(3) in
   employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election,
   with 402(g)(1) in elective-deferrals-above-applicable-dollar-amount-included-in-gross-income and 401(k)(2) in
   qualified-cash-or-deferred-arrangement-defined, in the topic on what else counts as income; decision record 0033.)
+  (Added 2026-12-24: increment 2.5d rows 403(b) from
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
+  section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, section 457 from
+  compensation-deferred-under-eligible-457b-plan-in-gross-income-only-for-year-paid-or-made-available to
+  governmental-457b-plan-trust-amounts-in-gross-income-only-as-457-provides, section 402A from
+  designated-roth-contributions-not-excludable-from-gross-income to
+  applicable-retirement-plan-elective-deferral-and-matching-contribution-defined-for-402a, and 401(k)(3) and
+  402(g)(2)(C)(i), (g)(5) and (g)(7) from
+  qualified-cash-or-deferred-arrangement-must-meet-participation-and-actual-deferral-percentage-tests to
+  elective-deferral-limit-increased-for-qualified-employees-of-qualified-organizations, in the topic on pay put into a
+  retirement plan; decision record 0034. They narrow the question and do not answer it. That an amount they keep out of
+  gross income is kept out of the income 42 CFR 435.552(f)(2) and (g)(2) test, through 26 U.S.C. 36B(d)(2)(B), 62(a) and
+  61, is a reading, as in increment 2.5c's rows; so is that 402(g)(1), with (g)(3)(C), reaches contributions under a
+  salary reduction agreement under 403(b); and whether a deferral past the ceiling of 457(b)(2) stays out of gross
+  income turns on 457(c) and on whether the plan is still an eligible deferred compensation plan, a reading, in
+  section-457b-deferral-ceiling-and-catch-up-for-last-three-years-and-age-50. No row says whether a person's employer,
+  contract or plan is one these sections reach, which is the agency's determination. The provisions that leave a
+  qualified benefit of a cafeteria plan out of gross income stay unrowed, among them sections 105, 106, 129 and 137,
+  which decision record 0034 gives to increment 2.5e.)
+
+### Who is highly compensated under 26 U.S.C. 125(e)(1)(C), which section 125 does not define?
+
+- Plain question: Who counts as highly compensated in the tax law on cafeteria plans, which does not define the words?
+- Summary: A cafeteria plan is a written plan letting workers pick between cash and some benefits the tax law leaves out
+  of income. The pick alone adds nothing to gross income, with exceptions, among them some workers in a plan year the
+  plan favors them. They are officers, the highly compensated, and holders of over 5 percent of all the employer's stock
+  by vote or value. Their spouses or dependents count too, but the cafeteria plan law does not say who is highly
+  compensated. The answer can decide whether a worker's benefits count in income for the work requirement, and a policy
+  person could settle it.
+- Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. 26 U.S.C.
+  125(e)(1), for purposes of section 125, makes a participant who is highly compensated a highly compensated
+  participant and defines the words no further, and 125(j)(3)(D)(iii) gives highly compensated employee the meaning of
+  section 414(q) for paragraph (j)(3) only; section 414 is not stored, and no stored source says who is highly
+  compensated under (e)(1)(C).
+- Who can answer: a policy person
+- Raised: 2026-12-24, by row
+  highly-compensated-participant-and-highly-compensated-individual-defined-for-cafeteria-plans
+- Source: docs/domain/sources/govinfo/26-usc-125-2024-edition-2026-12-23.html:52 "For purposes of this section"
+- Source: docs/domain/sources/govinfo/26-usc-125-2024-edition-2026-12-23.html:57 "(C) highly compensated, or"
+- Source: docs/domain/sources/govinfo/26-usc-125-2024-edition-2026-12-23.html:23 "In the case of a highly compensated participant, subsection (a) shall not apply to any benefit attributable to a plan year for which the plan discriminates in favor of"
+- Source: docs/domain/sources/govinfo/26-usc-125-2024-edition-2026-12-23.html:125 "For purposes of this paragraph"
+- Source: docs/domain/sources/govinfo/26-usc-125-2024-edition-2026-12-23.html:131 "has the meaning given such term by section 414(q)."
+- Note: 125(b)(1) takes subsection (a)'s rule away from a highly compensated participant for any benefit attributable
+  to a plan year for which the plan discriminates in favor of highly compensated individuals as to eligibility to
+  participate, or highly compensated participants as to contributions and benefits (lines 24 and 25), in
+  cafeteria-plan-rule-not-applied-to-highly-compensated-participants-or-key-employees-of-discriminating-plans; (e)(1)
+  also names an officer, a shareholder owning more than 5 percent of the voting power or value of all classes of stock
+  of the employer, and a spouse or dependent (within the meaning of section 152, as (D) qualifies it) of an individual
+  described in (A), (B) or (C) (lines 55, 56 and 58). That a benefit 125(b)(1) puts in gross income is in the income 42
+  CFR 435.552(f)(2) and (g)(2) test, through 26 U.S.C. 36B(d)(2)(B), 62(a) and 61, is a reading, as in increment 2.5c's
+  rows. Getting it wrong could go either way: a participant told they are highly compensated, who is not, may count
+  benefits subsection (a) keeps out of gross income, rest on income the State does not count and not meet the
+  requirement; and one told they are not, who is, may leave out benefits 125(b)(1) puts in gross income and look for
+  hours they do not need. Whether a person is highly compensated, whether a plan discriminates, and a household's income
+  are the agency's determination.
+
+### Is a qualified reservist distribution under 26 U.S.C. 125(h) in gross income?
+
+- Plain question: Does a qualified payment to a called-up reservist from a health spending account count as gross
+  income?
+- Summary: A reservist called up for over 179 days, or indefinitely, may get some or all of a health spending balance
+  paid out. The payment must come between the order or call and the last day the plan could repay costs for that plan
+  year. The law says only that this payment does not by itself cost a plan its status as a cafeteria or health plan.
+  No source HourKeep holds says whether the payment is gross income, which can change the income tested for the work
+  requirement. A policy person could settle it.
+- Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. 26 U.S.C.
+  125(h)(1), for purposes of title 26, says a plan or other arrangement does not fail to be treated as a cafeteria plan
+  or health flexible spending arrangement, or as an accident or health plan, merely because it provides for qualified
+  reservist distributions, and says nothing of whether such a distribution is in gross income; 26 U.S.C. 61(a) makes
+  gross income all income from whatever source derived, and no stored source says whether a qualified reservist
+  distribution is in it. Sections 105 and 106, which decision record 0034 places with health coverage from an
+  employer, are not stored and are increment 2.5e's.
+- Who can answer: a policy person
+- Raised: 2026-12-24, by row cafeteria-plan-not-disqualified-by-qualified-reservist-distributions
+- Source: docs/domain/sources/govinfo/26-usc-125-2024-edition-2026-12-23.html:92 "merely because such arrangement provides for qualified reservist distributions."
+- Source: docs/domain/sources/govinfo/26-usc-125-2024-edition-2026-12-23.html:94 " means any distribution to an individual of all or a portion of the balance in the employee's account under such arrangement if"
+- Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever source derived"
+- Note: (h)(2)(A) and (B) both apply: the individual was, by reason of being a member of a reserve component (as
+  defined in section 101 of title 37, United States Code), ordered or called to active duty for a period in excess of
+  179 days or for an indefinite period, and the distribution is made during the period beginning on the date of the
+  order or call and ending on the last date that reimbursements could otherwise be made under the arrangement for the
+  plan year which includes that date (lines 95 and 96), in
+  cafeteria-plan-not-disqualified-by-qualified-reservist-distributions. That an amount in gross income is in the income
+  42 CFR 435.552(f)(2) and (g)(2) test, through 26 U.S.C. 36B(d)(2)(B), 62(a) and 61, is a reading, as in increment
+  2.5c's rows. Getting it wrong could go either way: a reservist told a qualified reservist distribution is in gross
+  income, where the State leaves it out, may rest on income the State does not count and not meet the requirement; and
+  one told it is left out, where the State counts it, may leave out income that counts and look for hours they do not
+  need. Whether a person is a member of a reserve component, whether a distribution is a qualified reservist
+  distribution, and a household's income are the agency's determination.
 
 ### Is income counted for a month assessed for community engagement in the month it is earned or in the month it is received?
 
@@ -3012,7 +3164,48 @@ answer where it holds a working answer; they restate its title and fields for po
   simple-cafeteria-plan-of-eligible-small-employer-treated-as-meeting-nondiscrimination-requirements,
   employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election,
   elective-deferrals-above-applicable-dollar-amount-included-in-gross-income and
-  qualified-cash-or-deferred-arrangement-defined
+  qualified-cash-or-deferred-arrangement-defined; 2026-12-24, by rows
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit,
+  amounts-distributed-under-403b-annuity-contract-taxable-in-year-distributed-under-section-72,
+  includible-compensation-and-years-of-service-defined-for-403b,
+  custodial-account-payments-treated-as-contributions-for-403b-annuity-contract,
+  eligible-rollover-distribution-from-403b-annuity-not-in-gross-income-to-extent-transferred,
+  church-retirement-income-account-treated-as-403b-annuity-contract,
+  section-403b-applies-only-if-distribution-and-death-benefit-requirements-met,
+  section-403b-salary-reduction-distributions-limited-to-age-severance-death-disability-or-hardship,
+  section-403b-nondiscrimination-requirements-for-contributions,
+  section-403b-nondiscrimination-church-governmental-plan-and-part-time-employee-rules,
+  trustee-to-trustee-transfer-from-403b-for-permissive-service-credit-not-in-gross-income,
+  section-403b-applies-to-annuity-under-multiple-employer-plan,
+  safe-harbor-deferral-only-plan-treated-as-meeting-403b-nondiscrimination-requirements,
+  section-403b-hardship-withdrawal-amounts-and-no-loan-requirement,
+  compensation-deferred-under-eligible-457b-plan-in-gross-income-only-for-year-paid-or-made-available,
+  eligible-deferred-compensation-plan-defined-for-457,
+  section-457b-deferral-ceiling-and-catch-up-for-last-three-years-and-age-50,
+  section-457b-plan-distribution-requirements, transfers-and-rollovers-from-457b-plan-not-in-gross-income,
+  tax-exempt-organization-457b-plan-amounts-not-made-available-by-certain-elections,
+  leave-severance-disability-and-death-benefit-plans-treated-as-not-deferring-compensation,
+  length-of-service-award-plans-for-bona-fide-volunteers-treated-as-not-deferring-compensation,
+  section-457-does-not-apply-to-nonelective-deferred-compensation-of-nonemployees,
+  eligible-employer-defined-for-457-excluding-churches,
+  section-457-participant-beneficiary-performance-of-service-and-includible-compensation-defined,
+  compensation-deferred-under-ineligible-457-plan-in-gross-income-when-no-substantial-risk-of-forfeiture,
+  ineligible-457-plan-rule-does-not-apply-to-qualified-plans-403-annuities-and-other-exceptions,
+  governmental-457b-plan-assets-held-in-trust-for-participants,
+  governmental-457b-plan-trust-amounts-in-gross-income-only-as-457-provides,
+  designated-roth-contributions-not-excludable-from-gross-income,
+  qualified-roth-contribution-program-defined-with-separate-designated-roth-accounts,
+  designated-roth-contribution-defined-with-designation-limit,
+  rollover-from-designated-roth-account-only-to-another-designated-roth-account-or-roth-ira,
+  taxable-rollover-to-designated-roth-account-included-in-gross-income-as-if-not-rolled-over,
+  qualified-distribution-from-designated-roth-account-not-in-gross-income,
+  roth-excess-deferral-not-distributed-by-april-15-included-in-gross-income-when-distributed,
+  pension-linked-emergency-savings-account-treated-as-designated-roth-account-for-eligible-participants,
+  pension-linked-emergency-savings-account-contribution-limit-and-automatic-contribution-arrangement,
+  pension-linked-emergency-savings-account-withdrawals-treated-as-qualified-distributions,
+  pension-linked-emergency-savings-account-balance-after-termination-and-excess-deferrals-distributed-first,
+  excess-deferrals-distributed-by-april-15-not-in-gross-income-except-income-on-them and
+  elective-deferral-limit-increased-for-qualified-employees-of-qualified-organizations
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:21 "(1) An amount received as a lump sum is counted as income only in the month received."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:676 "we decided to apply the requirement to use “current monthly household income and family size” in"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:676 "to the month that the State is evaluating for the purpose of community engagement, rather than to the month of application or renewal."
@@ -4126,3 +4319,68 @@ answer where it holds a working answer; they restate its title and fields for po
   requirement, and one told it is disregarded in each calendar year where the State disregards it once may count less
   income than the State counts and look for hours they do not need. A person's income is the agency's determination.
   (Added 2026-12-23; full review 2026-12-23, corpus R3-3 and red team R4-9; the orchestrator's ruling Q1 of 2026-12-23.)
+
+### Do 26 U.S.C. 6012(a)(1)(A)(i) and 63, which determine marital status under section 7703, take in 7703(b), which applies only to provisions that refer to that subsection?
+
+- Plain question: Does the tax rule treating some married people who live apart with a child as unmarried reach the
+  filing test and standard deduction?
+- Summary: A married person filing separately is not treated as married if they keep a home for a child over half the
+  year. They must also pay over half its cost and be able to claim the child. Their spouse must not have lived in the
+  home for the last 6 months of the year. That rule reaches only laws that refer to it, and the filing test and
+  standard deduction name only the marriage section. The answer can decide whether a household member's income counts
+  for the work requirement; a policy person could settle it.
+- Why it is open: the sources are silent. 26 U.S.C. 7703(b) applies for purposes of those provisions of title 26 which
+  refer to subsection (b), and treats an individual who is married and files a separate return as not married where
+  (b)(1) to (3) are met, (3) being that during the last 6 months of the taxable year the individual's spouse is not a
+  member of the household; 26 U.S.C. 6012(a)(1)(A)(i) decides who is not married by applying section 7703, and 26 U.S.C.
+  63 determines marital status under section 7703, each naming no subsection, and no stored source says whether their
+  words take in (b).
+- Who can answer: a policy person
+- Raised: 2026-12-24, by rows married-individual-living-apart-treated-as-not-married-for-part-i,
+  married-individual-living-apart-with-child-not-considered-married,
+  unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction and
+  standard-deduction-marital-status-determined-under-section-7703
+- Source: docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:22 "For purposes of those provisions of this title which refer to this subsection, if"
+- Source: docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:25 "(3) during the last 6 months of the taxable year, such individual's spouse is not a member of such household,"
+- Source: docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:23 "(i) who is not married (determined by applying section 7703)"
+- Source: docs/domain/sources/govinfo/26-usc-63-2024-edition-2026-12-23.html:107 "For purposes of this section, marital status shall be determined under section 7703."
+- Note: 26 U.S.C. 2(c) treats an individual as not married for part I of subchapter A of chapter 1 if 7703(b) so treats
+  them, docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:59 "if such individual is so treated under the
+  provisions of section 7703(b).", and section 6012 is in subtitle F, so 2(c) does not bring 7703(b) into
+  6012(a)(1)(A)(i) (a reading, in married-individual-living-apart-treated-as-not-married-for-part-i). Getting it wrong
+  could go either way: a household that applies (b) where 6012 or 63 does not take it in, or leaves it out where they
+  do, applies the amount of the wrong clause of 6012(a)(1)(A) to a married member living apart with a child; where that
+  amount is higher than the right one, it may conclude that a child or tax dependent is not expected to be required to
+  file, leave their income out of household income where it counts and look for hours they do not need, and where it is
+  lower, it may count income 42 CFR 435.603(d)(2) leaves out, rest on it and not meet the requirement. Whether a person
+  or a household member is married, whether they meet (b)(1) to (3), whether they are expected to be required to file,
+  and a household's income are the agency's determination.
+
+### Does the monthly annuity amount under section 3(f)(3) of the Railroad Retirement Act of 1974, which 26 U.S.C. 86(d)(4)(B) names, mean the paragraph the stored 45 U.S.C. 231b numbers (f)(2)?
+
+- Plain question: Which railroad retirement amount does a tax rule mean when it names a paragraph number that a 2001
+  law changed?
+- Summary: Social security benefits include part of a railroad retirement annuity, and Medicaid's income count adds
+  back their untaxed part. One part is the amount under a paragraph numbered 3(f)(3), which a 2001 law renumbered as
+  3(f)(2). The tax law still names 3(f)(3), and no source HourKeep holds says whether it means the renumbered paragraph.
+  The answer can change how much of a railroad annuity counts for the work requirement, and a policy person could
+  settle it.
+- Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. 26 U.S.C.
+  86(d)(4)(B) makes part of a tier 1 railroad retirement benefit a monthly annuity amount under section 3(f)(3) of the
+  Railroad Retirement Act of 1974, and the edition's note to section 86 classifies that paragraph to 45 U.S.C.
+  231b(f)(3); the stored 45 U.S.C. 231b, section 3 of the Act, prints subsection (f) as paragraphs (1) and (2) only, and
+  its note says Public Law 107-90, of December 21, 2001, redesignated paragraphs (2) and (3) as (1) and (2); no stored
+  source says whether 86(d)(4)(B) reaches the paragraph printed as (f)(2).
+- Who can answer: a policy person
+- Raised: 2026-12-24, by row social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit
+- Source: docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:72 "(B) a monthly annuity amount under section 3(f)(3) of the Railroad Retirement Act of 1974."
+- Source: docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:107 "Section 3(a)(1), (f)(3) of the Act is classified to section 231b(a)(1), (f)(3) of Title 45."
+- Source: docs/domain/sources/govinfo/45-usc-231b-2024-edition-2026-12-24.html:35 "(2) If for any month in which an annuity accrues and is payable under this subchapter"
+- Source: docs/domain/sources/govinfo/45-usc-231b-2024-edition-2026-12-24.html:83 "redesignated pars. (2) and (3) as (1) and (2), respectively"
+- Note: 26 U.S.C. 36B(d)(2)(B)(iii) adds back to modified adjusted gross income the portion of a taxpayer's social
+  security benefits, as 86(d) defines them, not included in gross income under section 86, in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts. Getting it wrong could go either
+  way: a railroad annuitant told an amount is a tier 1 railroad retirement benefit, where it is not, may count an
+  untaxed part the State does not add back, rest on it and not meet the requirement; and one told it is not, where it
+  is, may leave out a part that counts and look for hours they do not need. Whether a person receives an annuity under
+  the Act, its amount and a household's income are the agency's determination.

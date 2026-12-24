@@ -36,8 +36,13 @@ folded in and for content this extract still omits.
 >    the rows of the topic on what else counts as income, from
 >    adjusted-gross-income-is-gross-income-minus-trade-or-business-deductions-not-of-an-employee to
 >    first-2000-of-rare-disease-clinical-trial-compensation-disregarded-for-income-eligibility; full review 2026-12-23,
->    corpus R3-7 and do-it R6-5.) Anything § 435.603-related in this file is the IFC's *characterization* of § 435.603
->    and is one source tier down.
+>    corpus R3-7 and do-it R6-5.) (Added 2026-12-24: the household income range ends at
+>    married-individual-living-apart-with-child-not-considered-married; for a claim on pay put into a retirement plan,
+>    cite the rows of the topic on pay put into a retirement plan, from
+>    annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
+>    elective-deferral-limit-increased-for-qualified-employees-of-qualified-organizations; full review 2026-12-24,
+>    corpus R3-7.) Anything § 435.603-related in this file is the IFC's *characterization* of § 435.603 and is one
+>    source tier down.
 > 2. Where this document breaks out § 435.603 into `(d)`, `(e)`, `(f)`, that breakdown is **preamble**.
 >    The regulatory text at § 435.552(f)(2) and (g)(2) says only "as defined at § 435.603."
 >    One such gloss — "the total income of everyone in the household" — was **wrong and user-unfavorable**,

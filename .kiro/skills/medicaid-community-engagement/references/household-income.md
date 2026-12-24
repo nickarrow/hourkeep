@@ -6,7 +6,10 @@ person's household, under (f), with the preamble of the 2012 final rule on full-
 Internal Revenue Code they bring in say: modified adjusted gross income under 26 U.S.C. 36B(d)(2)(B), gross income under
 61(a), with the Treasury's regulation on tips, 26 CFR 1.61-2(a)(1), unemployment compensation under 85, the social
 security benefit under 86(d), workers' compensation under 104(a)(1), gifts and inheritances under 102(a) to (c)(1), and
-who must file a tax return under 6012(a)(1); and CMS's guidance on income excluded from MAGI. The household here is the
+who must file a tax return under 6012(a)(1); and CMS's guidance on income excluded from MAGI. (Added 2026-12-24:
+increment 2.5d rows filing status under 26 U.S.C. 2(a), (b) and (c) and 7703, meaning who is a surviving spouse, who is
+a head of a household and whether an individual is considered married, in the group on who must file a tax return;
+decision record 0034.) The household here is the
 household of 42 CFR 435.603(f), for income; the household of the SNAP exclusion is another, in the open question "What
 does household mean in the SNAP exclusion of 42 CFR 435.554(c)(7)?". 42 CFR 435.552(f)(2) and (g)(2) bring § 435.603
 into community engagement: the agency determines a person's monthly income, and a seasonal worker's average monthly
@@ -19,7 +22,9 @@ from this skill's folder. Each item ends with its row's identifier in square bra
 items, the requirement is the community engagement requirement, and the Code is the Internal Revenue Code. Who is in a
 person's household, what their household income is, whether a household member is expected to be required to file a tax
 return, and whether the income is enough to meet the requirement are the agency's determination, and each is Deferred,
-as `SKILL.md` says. An answer that turns on a choice the State makes is Conditional on that choice, and the choices
+as `SKILL.md` says. (Added 2026-12-24: so is whether a person or a household member is married, a surviving spouse or a
+head of a household; decision record 0034.)
+An answer that turns on a choice the State makes is Conditional on that choice, and the choices
 these items name are the age of § 435.603(f)(3)(iv), whether household income includes a tax dependent's cash support
 under (d)(3), how a pregnant woman is counted in the family size of others in her household under (b), and the
 procedures by which a taxpayer establishes that another individual is their tax dependent, which (f)(5) uses. The copies
@@ -44,12 +49,16 @@ that includes a tax dependent's cash support under 42 CFR 435.603(d)(3), what am
 the words of the household rules in 42 CFR 435.603(f) that the section does not define mean: living with, living
 together, married, spouse, non-custodial parent, most nights and full-time student?", "Is a spouse on a joint tax return
 who does not live with the individual in the individual's household under 42 CFR 435.603(f)(1)?" and "What are a lump
-sum under 42 CFR 435.603(e)(1), and a reservation and near under (e)(3)(iv)(A)?". They also raise "While the personal
-exemption amount is zero, is a person someone's tax dependent under 42 CFR 435.4?", which rows of the topic on
-exceptions for a month raised first. None of these questions holds a working answer. The questions this topic's rows
-raised on supplemental security income, on child support received, on a workers' compensation benefit beyond the part 26
-U.S.C. 86(d)(3) treats as a social security benefit, and on whether the age in § 435.603(f)(3)(iii) limits the parents
-are answered by stored sources, and docs/domain/open-questions.md keeps them under their old titles.
+sum under 42 CFR 435.603(e)(1), and a reservation and near under (e)(3)(iv)(A)?". (Added 2026-12-24: and "Do
+26 U.S.C. 6012(a)(1)(A)(i) and 63, which determine marital status under section 7703, take in 7703(b), which applies
+only to provisions that refer to that subsection?" and "Does the monthly annuity amount under section 3(f)(3) of the
+Railroad Retirement Act of 1974, which 26 U.S.C. 86(d)(4)(B) names, mean the paragraph the stored 45 U.S.C. 231b numbers
+(f)(2)?"; full review 2026-12-24, rows R1a-2 and R1a-3.) They also raise "While the personal exemption amount is zero,
+is a person someone's tax dependent under 42 CFR 435.4?", which rows of the topic on exceptions for a month raised
+first. None of these questions holds a working answer. The questions this topic's rows raised on supplemental security
+income, on child support received, on a workers' compensation benefit beyond the part 26 U.S.C. 86(d)(3) treats as a
+social security benefit, and on whether the age in § 435.603(f)(3)(iii) limits the parents are answered by stored
+sources, and docs/domain/open-questions.md keeps them under their old titles.
 ## Definitions for household income
 Household income sums income and does not count persons, so family size reaches the monthly income tested for community
 engagement only through § 435.603(d)(4) (an inference from (d)(1), as the Note of topic 2.5's
@@ -298,7 +307,9 @@ here picks an answer to either. Adjusted gross income is defined in 26 U.S.C. 62
 modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; this topic has no row on 62, and
 none on the sections of part III of subchapter B beyond 102 and 104(a)(1), leaving them to increment 2.5c, as decision
 record 0024 decides. (Added 2026-12-23: increment 2.5c rows 62(a), 103, 104 beyond (a)(1), 125 and 131 in the topic on
-what else counts as income, and increment 2.5d takes the rest of part III; decision record 0033.) CMS's guidance on MAGI
+what else counts as income, and increment 2.5d takes the rest of part III; decision record 0033.) (Added 2026-12-24:
+decision record 0034 gives increment 2.5d filing status and pay put into a retirement plan, and the rest of part III to
+increments 2.5e to 2.5j; decision record 0034.) CMS's guidance on MAGI
 answers the questions on supplemental security income and on child
 support received, and, with 26 U.S.C. 104(a)(1), the question on a workers' compensation benefit beyond the part
 86(d)(3) treats as a social security benefit; docs/domain/open-questions.md keeps the three under their old titles. The
@@ -453,3 +464,76 @@ which test 6012(a)(1) applies; no item here states the amounts or picks an answe
   such term by section 151(d), and in the case of an individual described in section 151(d)(2), the exemption amount is
   zero. [filing-exemption-amount-has-section-151d-meaning-and-is-zero-for-151d2-individual] 26 U.S.C. 6012(a)(1)(D)(ii);
   United States Code, 2024 Edition
+- Under 26 U.S.C. 2(a)(1), for purposes of section 1, the term surviving spouse means a taxpayer (A) whose spouse died
+  during either of his two taxable years immediately preceding the taxable year, and (B) who maintains as his home a
+  household which constitutes for the taxable year the principal place of abode (as a member of such household) of a
+  dependent (i) who (within the meaning of section 152, determined without regard to subsections (b)(1), (b)(2), and
+  (d)(1)(B) thereof) is a son, stepson, daughter, or stepdaughter of the taxpayer, and (ii) with respect to whom the
+  taxpayer is entitled to a deduction for the taxable year under section 151. For purposes of (a)(1), an individual is
+  considered as maintaining a household only if over half of the cost of maintaining the household during the taxable
+  year is furnished by such individual. Both (A) and (B) bind, and both (i) and (ii).
+  [surviving-spouse-defined-for-section-1] 26 U.S.C. 2(a)(1); United States Code, 2024 Edition
+- Under 26 U.S.C. 2(a)(2), notwithstanding paragraph (1), for purposes of section 1 a taxpayer is not considered to be a
+  surviving spouse (A) if the taxpayer has remarried at any time before the close of the taxable year, or (B) unless,
+  for the taxpayer's taxable year during which his spouse died, a joint return could have been made under the provisions
+  of section 6013 (without regard to subsection (a)(3) thereof). Either one alone keeps a taxpayer from being a
+  surviving spouse. [surviving-spouse-status-limited-by-remarriage-or-joint-return] 26 U.S.C. 2(a)(2); United States
+  Code, 2024 Edition
+- Under 26 U.S.C. 2(a)(3), if an individual was in a missing status (within the meaning of section 6013(f)(3)) as a
+  result of service in a combat zone (as determined for purposes of section 112) and if such individual remains in such
+  status until the date referred to in (A) or (B), then, for purposes of (a)(1)(A), the date on which such individual
+  died is treated as the earlier of the date determined under (A) or the date determined under (B): (A) the date on
+  which the determination is made under section 556 of title 37 of the United States Code or under section 5566 of title
+  5 of such Code (whichever is applicable) that such individual died while in such missing status, or (B) except in the
+  case of the combat zone designated for purposes of the Vietnam conflict, the date which is 2 years after the date
+  designated under section 112 as the date of termination of combatant activities in that zone. Both conditions bind:
+  the missing status is a result of service in a combat zone, and the individual remains in it until the date referred
+  to in (A) or (B). [surviving-spouse-death-date-for-spouse-missing-in-combat-zone] 26 U.S.C. 2(a)(3); United States
+  Code, 2024 Edition
+- Under 26 U.S.C. 2(b)(1), for purposes of this subtitle, subtitle A of the Code, an individual is considered a head of
+  a household if, and only if, such individual is not married at the close of his taxable year, is not a surviving
+  spouse (as defined in subsection (a)), and either (A) maintains as his home a household which constitutes for more
+  than one-half of such taxable year the principal place of abode, as a member of such household, of (i) a qualifying
+  child of the individual (as defined in section 152(c), determined without regard to section 152(e)), but not if such
+  child (I) is married at the close of the taxpayer's taxable year, and (II) is not a dependent of such individual by
+  reason of section 152(b)(2) or 152(b)(3), or both, or (ii) any other person who is a dependent of the taxpayer, if the
+  taxpayer is entitled to a deduction for the taxable year for such person under section 151, or (B) maintains a
+  household which constitutes for such taxable year the principal place of abode of the father or mother of the
+  taxpayer, if the taxpayer is entitled to a deduction for the taxable year for such father or mother under section 151.
+  For purposes of (b)(1), an individual is considered as maintaining a household only if over half of the cost of
+  maintaining the household during the taxable year is furnished by such individual. Each condition binds: not married
+  at the close of the taxable year, not a surviving spouse, and (A) or (B). [head-of-household-defined] 26 U.S.C.
+  2(b)(1); United States Code, 2024 Edition
+- Under 26 U.S.C. 2(b)(2), for purposes of subsection (b), (A) an individual who is legally separated from his spouse
+  under a decree of divorce or of separate maintenance is not considered as married; (B) a taxpayer is considered as not
+  married at the close of his taxable year if at any time during the taxable year his spouse is a nonresident alien; and
+  (C) a taxpayer is considered as married at the close of his taxable year if his spouse (other than a spouse described
+  in (B)) died during the taxable year. [head-of-household-marital-status-determined-for-subsection-b] 26 U.S.C.
+  2(b)(2); United States Code, 2024 Edition
+- Under 26 U.S.C. 2(b)(3), notwithstanding paragraph (1), for purposes of this subtitle a taxpayer is not considered to
+  be a head of a household (A) if at any time during the taxable year he is a nonresident alien; or (B) by reason of an
+  individual who would not be a dependent for the taxable year but for (i) subparagraph (H) of section 152(d)(2), or
+  (ii) paragraph (3) of section 152(d). [head-of-household-status-limited-for-nonresident-alien-or-certain-dependents]
+  26 U.S.C. 2(b)(3); United States Code, 2024 Edition
+- Under 26 U.S.C. 2(c), for purposes of this part, part I of subchapter A of chapter 1 of the Code, an individual is
+  treated as not married at the close of the taxable year if such individual is so treated under the provisions of
+  section 7703(b). [married-individual-living-apart-treated-as-not-married-for-part-i] 26 U.S.C. 2(c); United States
+  Code, 2024 Edition
+- Under 26 U.S.C. 7703(a)(1), for purposes of part V of subchapter B of chapter 1 and those provisions of title 26 which
+  refer to subsection (a), the determination of whether an individual is married is made as of the close of his taxable
+  year; except that if his spouse dies during his taxable year such determination is made as of the time of such death.
+  [marital-status-determined-at-close-of-taxable-year-or-at-spouse-death] 26 U.S.C. 7703(a)(1); United States Code, 2024
+  Edition
+- Under 26 U.S.C. 7703(a)(2), for purposes of part V of subchapter B of chapter 1 and those provisions of title 26 which
+  refer to subsection (a), an individual legally separated from his spouse under a decree of divorce or of separate
+  maintenance is not considered as married. [legally-separated-individual-not-considered-married] 26 U.S.C. 7703(a)(2);
+  United States Code, 2024 Edition
+- Under 26 U.S.C. 7703(b), for purposes of those provisions of title 26 which refer to subsection (b), if (1) an
+  individual who is married (within the meaning of subsection (a)) and who files a separate return maintains as his home
+  a household which constitutes for more than one-half of the taxable year the principal place of abode of a child
+  (within the meaning of section 152(f)(1)) with respect to whom such individual is entitled to a deduction for the
+  taxable year under section 151 (or would be so entitled but for section 152(e)), (2) such individual furnishes over
+  one-half of the cost of maintaining such household during the taxable year, and (3) during the last 6 months of the
+  taxable year, such individual's spouse is not a member of such household, such individual is not considered as
+  married. All three conditions bind. [married-individual-living-apart-with-child-not-considered-married] 26 U.S.C.
+  7703(b); United States Code, 2024 Edition

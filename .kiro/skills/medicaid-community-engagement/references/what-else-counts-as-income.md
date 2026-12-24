@@ -14,8 +14,12 @@ decided for this topic, are 26 U.S.C. 401(k)(2), which 402(e)(3) brings in for i
 deferred arrangement; 26 U.S.C. 402(g)(1), which limits 402(e)(3) by name; and 42 U.S.C. 1382a(b)(26), which sets the
 requirements a clinical trial must meet for 1902(e)(15). The rest of part III of subchapter B of chapter 1 of the Code,
 the Code's other exclusions from gross income, is increment 2.5d's, as decision record 0033 decides, and no item here
-restates it. [The household income topic](household-income.md) holds modified adjusted gross income under 26 U.S.C.
-36B(d)(2)(B), gross income under 61, unemployment compensation under 85, the social security benefit under 86(d), gifts
+restates it. (Added 2026-12-24: decision record 0034 gives the rest of part III to increments 2.5e to 2.5j, and
+increment 2.5d rows filing status under 26 U.S.C. 2(a), (b) and (c) and 7703 in the household income topic, and pay put
+into a retirement plan under 26 U.S.C. 403(b), 457 and 402A in
+[the topic on pay put into a retirement plan](pay-put-into-a-retirement-plan.md); decision record 0034.)
+[The household income topic](household-income.md) holds modified adjusted gross income under 26 U.S.C. 36B(d)(2)(B),
+gross income under 61, unemployment compensation under 85, the social security benefit under 86(d), gifts
 and inheritances under 102, workers' compensation under 104(a)(1), and who must file a tax return under 6012(a)(1), with
 42 CFR 435.603 and CMS's guidance on income excluded from MAGI.
 Each item restates one row of `docs/domain/community-engagement-extract.md` in short form, and where an item and its row
@@ -476,9 +480,18 @@ above the applicable dollar amount back in gross income, except the portion of t
 designated Roth contributions. Where one of these sections keeps an amount out of gross income, it is out of the income
 42 CFR 435.603(e) counts (a reading, through 36B(d)(2)(B), 62(a) and 61(b)). Section 403(b)'s own words, who is highly
 compensated under 125(e)(1)(C), whether a qualified reservist distribution under 125(h) is in gross income, section
-402A, 402(g)(2)(C)(i), (g)(5) and (g)(7), and 401(k)(3) are not rowed here and are given to increment 2.5d. The
-provisions that leave each qualified benefit out of gross income have no item here, and no row says whether a deferral
-under a plan of section 457(b) counts, which that open question leaves open too. The items state no dollar amount for
+402A, 402(g)(2)(C)(i), (g)(5) and (g)(7), and 401(k)(3) are not rowed here and are given to increment 2.5d. (Added
+2026-12-24: increment 2.5d rows 403(b), 457, 402A, 401(k)(3) and 402(g)(2)(C), (g)(5) and (g)(7) in
+[the topic on pay put into a retirement plan](pay-put-into-a-retirement-plan.md), from row
+annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to row
+elective-deferral-limit-increased-for-qualified-employees-of-qualified-organizations, and raises an open question on
+each of 125(e)(1)(C) and 125(h) rather than rows, "Who is highly compensated under 26 U.S.C. 125(e)(1)(C), which
+section 125 does not define?" and "Is a qualified reservist distribution under 26 U.S.C. 125(h) in gross income?";
+decision record 0034.) The provisions that leave each qualified benefit out of gross income have no item here, and no
+row says whether a deferral under a plan of section 457(b) counts, which that open question leaves open too. (Added
+2026-12-24: increment 2.5d's rows on 26 U.S.C. 457 say for which taxable year an amount deferred under a plan of 457 is
+in gross income, and that open question still leaves open whether it counts in the income tested; decision record
+0034.) The items state no dollar amount for
 402(g)(1) or 125(i), as their rows state none. Whether a person's plan or arrangement is one these sections reach, and
 what is in their gross income, are the agency's determination.
 - Under 26 U.S.C. 125(a), except as provided in subsection (b), no amount shall be included in the gross income of a

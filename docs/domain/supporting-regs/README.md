@@ -52,6 +52,13 @@ where the individual:
 > respect to whom a deduction under section 151 is allowable to another taxpayer; read in
 > docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:23 to :31 and
 > docs/domain/sources/govinfo/26-usc-63-2024-edition-2026-12-23.html:50.)
+> (Added 2026-12-24: the words 26 U.S.C. 6012(a)(1)(A) uses in the filing test, in clause (i) "not married
+> (determined by applying section 7703)", "a surviving spouse (as defined in section 2(a))" and "a head of a household
+> (as defined in section 2(b))", are in rows surviving-spouse-defined-for-section-1 to
+> married-individual-living-apart-with-child-not-considered-married, on 26 U.S.C. 2 and 7703, the last rows of the
+> topic on household income; read in docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:23,
+> docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:21 and :36 and
+> docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:18.)
 
 **(d)(3) — STATE OPTION.** Household income **may, at State option, also include actually available cash
 support, exceeding nominal amounts,** provided by the person claiming the individual as a tax dependent. (Added
@@ -83,7 +90,7 @@ income under IRC § 36B(d)(2)(B)**, with three exceptions:
    on parent mentor compensation and on lottery and gambling winnings, govern the MAGI-based income tested for community
    engagement where 42 CFR 435.603(e) says otherwise?" in docs/domain/open-questions.md; read in
    docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:510 to :516,
-   docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:21 and docs/domain/open-questions.md:3034.)
+   docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:21 and docs/domain/open-questions.md:3227.)
 2. **Scholarships, awards, and fellowship grants used for education** and not for living expenses are
    **excluded**.
 3. **Six categories of American Indian / Alaska Native income are excluded**: Alaska Native Corporation and Settlement
@@ -98,7 +105,7 @@ income under IRC § 36B(d)(2)(B)**, with three exceptions:
    is the open question "Do the American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3) leave income out
    for anyone who receives it, or only for American Indians and Alaska Natives?" in docs/domain/open-questions.md, which
    CMS's 2012 preamble narrows; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 to :33,
-   docs/domain/sources/federal-register/2012-6560.xml:2382 and docs/domain/open-questions.md:3097.) (Corrected
+   docs/domain/sources/federal-register/2012-6560.xml:2382 and docs/domain/open-questions.md:3290.) (Corrected
    2026-12-14: said ":2370", two lines before its question's heading on main; full review 2026-12-14, red team R4-7.)
    (Added 2026-12-23: SSA 1902(e)(14)(J) disregards any nominal amount received by an individual as compensation,
    including a stipend, for participation as a parent mentor, as 42 U.S.C. 1397mm(f)(5) defines one, in an activity or
@@ -113,7 +120,7 @@ income under IRC § 36B(d)(2)(B)**, with three exceptions:
    lottery and gambling winnings, govern the MAGI-based income tested for community engagement where 42 CFR 435.603(e)
    says otherwise?" in docs/domain/open-questions.md, whose Note gives (e)(15) the same question of reach; read in
    docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:508 and :528 and
-   docs/domain/open-questions.md:3034.)
+   docs/domain/open-questions.md:3227.)
 
 > **§ 36B(d)(2)(B) is the ACA premium-tax-credit MAGI definition:** adjusted gross income increased by excluded foreign
 > earned income, tax-exempt interest, and **the portion of Social Security benefits not included in gross income.** That
@@ -123,7 +130,7 @@ income under IRC § 36B(d)(2)(B)**, with three exceptions:
 > title XVI is an inference in
 > social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit; they answer the question
 > "Does supplemental security income count in the MAGI-based income tested for community engagement?"; read in
-> docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2856.) (Corrected 2026-12-14:
+> docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 and docs/domain/open-questions.md:2864.) (Corrected 2026-12-14:
 > said ":2242"; full review 2026-12-14, red team R4-7.)
 > (Added 2026-12-23: adjusted gross income, which 26 U.S.C. 62(a) defines, for purposes of subtitle A and in the case of
 > an individual, as gross income minus the deductions it lists, is in rows

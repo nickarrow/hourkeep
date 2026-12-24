@@ -165,7 +165,7 @@ TOPIC_NAME = re.compile(r"^references/[a-z0-9]+(?:-[a-z0-9]+)*\.md$")
 TOPIC_TITLE = re.compile(r"^# \S")
 FRONTMATTER_KEY = re.compile(r"^([A-Za-z_-]+):(.*)$")
 LIST_ITEM = re.compile(r"^\s*(?:[-*+]|\d+[.)])\s+")
-SKILL_ITEM_END = re.compile(r"^(.*)\[([a-z0-9]+(?:-[a-z0-9]+)*)\] (\S.*)$")
+SKILL_ITEM_END = re.compile(r"^(.*)\[([a-z][a-z0-9]*(?:-[a-z0-9]+)*)\] (\S.*)$")
 BRACKETED = re.compile(r"\[([a-z0-9]+(?:-[a-z0-9]+)*)\](?!\()")
 NUMBER = re.compile(r"\d+(?:[.,]\d+)*")
 # A number in parentheses straight after a letter, a digit or a closing parenthesis, as in (c)(4) or 1902(e)(14), is
@@ -311,5 +311,5 @@ IDENTIFIER_SHAPED = re.compile(r"(?<![A-Za-z0-9-])[a-z][a-z0-9]*(?:-[a-z0-9]+)+(
 OPEN_QUESTION_WORDS = re.compile(r"\bopen question", re.IGNORECASE)
 
 HEADING = re.compile(r"^(#+) (.*)$")
-IDENTIFIER = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+IDENTIFIER = re.compile(r"^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$")
 FIELD = re.compile(r"^- ([A-Za-z][A-Za-z ]*):(?: (.*))?$")

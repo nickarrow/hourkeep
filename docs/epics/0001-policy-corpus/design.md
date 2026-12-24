@@ -245,8 +245,9 @@ checker warns of it rather than failing. The list started empty. (Added 2026-12-
 
 ### A rule row
 
-A row is a `###` section in the extract. Its heading is its identifier: lowercase words joined by single hyphens,
-unique, and never reused for a different rule. Under the heading comes a list with one field per item. A long value
+A row is a `###` section in the extract. Its heading is its identifier: lowercase words joined by single hyphens, the
+first starting with a letter, unique, and never reused for a different rule. (Added 2026-12-24: the first starting with
+a letter; full review 2026-12-24, mechanism R2-1.) Under the heading comes a list with one field per item. A long value
 continues on lines indented by two spaces, and a continuation line never begins with `- `. A row has no blank line
 inside it, and nothing comes between rows except blank lines and headings. This illustration has not been checked
 against its source, so it says so:
@@ -314,7 +315,8 @@ The checker reads a row this way:
 - The extract's first line is its `#` title, at least one line of introduction follows, and prose is allowed only
   there, before the first `##` heading. Each topic is a `##` heading that holds only rows. This increment's is
   `## Notices of noncompliance and fair hearings`.
-- An identifier is one or more words of lowercase letters and digits, joined by single hyphens.
+- An identifier is one or more words of lowercase letters and digits, joined by single hyphens, and starts with a
+  letter. (Added 2026-12-24: and starts with a letter; full review 2026-12-24, mechanism R2-1.)
 - Each field is a list item, `- Name: value`. The required fields come in the order listed above, each once, except
   that Source may repeat; `Corrected:`, which may repeat, and `Note:` come last, in either order. A field name not
   listed fails.
@@ -530,8 +532,9 @@ topic's one title, which decision record 0006 sets for eight topics, decision re
 every 6 months, decision record 0020 for the tenth, on household income, decision record 0025 for the eleventh, on what
 a person may be asked for, whose present title decision record 0027 sets, decision record 0027 for two more, on the
 state's data sources and its verification plan and on how each activity and exclusion is verified, decision record 0026
-for two more, on outreach about the requirement and on what states report to CMS, and decision record 0033 for the
-sixteenth, on what else counts as income, cannot drift between the two.
+for two more, on outreach about the requirement and on what states report to CMS, decision record 0033 for the
+sixteenth, on what else counts as income, and decision record 0034 for the seventeenth, on pay put into a retirement
+plan, cannot drift between the two.
 (Corrected 2026-12-04: said "which decision record 0006 sets"; decision record 0019; fix check 2026-12-04,
 FC-O-6.) (Corrected 2026-12-13: said "which decision record 0006 sets for eight topics and decision record 0019 for the
 ninth, on renewals every 6 months,"; decision record 0020.) (Corrected 2026-12-14: said "which decision record 0006 sets
@@ -542,7 +545,8 @@ household income, and decision record 0025 for the eleventh, on what a person ma
 (Corrected 2026-12-21: said "and decision record 0027 for two more, on the state's data sources and its verification
 plan and on how each activity and exclusion is verified,"; decision record 0026.) (Corrected 2026-12-23: said "and
 decision record 0026 for two more, on outreach about the requirement and on what states report to CMS,"; decision record
-0033.)
+0033.) (Corrected 2026-12-24: said "and decision record 0033 for the sixteenth, on what else counts as income,";
+decision record 0034.)
 No two topic files share a title.
 Every `.md` file directly in `references/` is linked from `## Topics`, and every link there names a file that exists.
 Prose may stand under the title or at the start of a group, and holds no rule; it is left to review. Where two sources

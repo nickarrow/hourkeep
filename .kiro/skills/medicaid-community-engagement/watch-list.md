@@ -771,7 +771,12 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   129(a)(2)(A), 132(f) and 132(g)(2), which it amends (:6246, :9528 and :9530, :9289, :6048, and :6098 and :6105); and
   63(b) and (c)(7). Guidance on 63 could change the 9 rows on 63 (an inference). No row of increment 2.5c is on a part
   III section the law adds or amends, since decision record 0033 gives the rest of part III to increment 2.5d, so
-  guidance on those sections changes no row of this increment. The IRS's yearly figures, which no row states, are an
+  guidance on those sections changes no row of this increment. (Added 2026-12-24: decision record 0034 gives increment
+  2.5d filing status and pay put into a retirement plan, and the rest of part III to increments 2.5e to 2.5j; of the
+  sections the law adds or amends, 129(a)(2)(A) goes to 2.5e, 127, 128, 132(f) and (g)(2) and 139J to 2.5f, 108(f)(5)
+  to 2.5i, which names 139L in its inventory with the reason it is left out, and 139K to 2.5j. Increment 2.5d rows no
+  section of part III, so guidance on those sections changes none of its rows either; decision record 0034.) The IRS's
+  yearly figures, which no row states, are an
   event of this item as well: the eligible educator amount of 62(d), the standard deduction amounts of 63(c)(2), (c)(5),
   (c)(7) and (f), and the health flexible spending arrangement limit of 125(i), which the stored Revenue Procedure
   2025-32 gives for taxable years beginning in 2026 (docs/domain/sources/irs/rp-25-32.txt:518, :533 to :552 and :554),
@@ -792,6 +797,53 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   entries of the stored sections, in the stored law at the lines named, in docs/domain/sources/irs/rp-25-32.txt and in
   the rows' Recheck and Notes in docs/domain/community-engagement-extract.md; the orchestrator's ruling D14 of
   2026-12-23.)
+- An amendment of a section increment 2.5d rows: 26 U.S.C. 2 and 7703, on filing status, and 26 U.S.C. 403(b), 457 and
+  402A, with 401(k)(3) and 402(g)(2)(C), (g)(5) and (g)(7), on pay put into a retirement plan, each stored as the United
+  States Code, 2024 Edition, current through 2025-01-06, which predates Public Law 119-21, under
+  docs/domain/sources/govinfo/ (2, 7703, 403, 457 and 402A as of 2026-12-24, 401 and 402 as of 2026-12-23); and SSA 224,
+  SSA 708 and section 3 of the Railroad Retirement Act of 1974, stored with no rows under decision record 0015's second
+  exception, as docs/domain/sources/govinfo/42-usc-424a-2024-edition-2026-12-24.html,
+  docs/domain/sources/govinfo/42-usc-909-2024-edition-2026-12-24.html and
+  docs/domain/sources/govinfo/45-usc-231b-2024-edition-2026-12-24.html. The manifest entry of each section stored on
+  2026-12-24 says a search of Public Laws 119-21 and 119-111 found no amendment of it (an inference from the searches).
+  Event: an Act amending one of them, or a later edition of the United States Code that shows one; or Treasury or IRS
+  guidance on them, such as an amendment of 26 CFR 1.2-2, 1.403(b)-1, 1.402A-1, 1.457-2, 1.401(k)-1 or 1.402(g)-1,
+  which no row quotes and which the docket and watch check of 2026-12-24 from 04:56:25 UTC read as last amended between
+  2016 and 2025-11-17. Rows: the 58 rows increment 2.5d adds, each of whose Recheck names the amendment first. In the
+  topic on household income, the 10 filing status rows, from `surviving-spouse-defined-for-section-1` to
+  `married-individual-living-apart-with-child-not-considered-married`: 6 on 2, 1 on 2 or 7703 and 3 on 7703, each with
+  6012. In the topic on pay put into a retirement plan, the 48 rows, from
+  `annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit` to
+  `elective-deferral-limit-increased-for-qualified-employees-of-qualified-organizations`: 14 on 403 or 402, 15 on 457,
+  15 on 402A, 1 on 401 and 3 on 402. An amendment of SSA 224, SSA 708 or section 3 of the Railroad Retirement Act could
+  change the rows of increment 2.5b whose Notes name the stored sections,
+  `social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit`,
+  `workers-compensation-substituted-for-reduced-social-security-benefit-counts-as-one` and
+  `early-delivered-social-security-check-deemed-received-in-next-month` (an inference).
+  The IRS's yearly limits, which no row states, are an event of this item as well: the applicable dollar amount of
+  457(e)(15), which (e)(15)(B) has the Secretary adjust, and the applicable dollar amount for the taxable year under
+  414(v)(2)(B)(i) that 457(e)(18) uses for an eligible participant, as section 414(v) defines one; the applicable dollar
+  amount of 402(g)(1), which the item on an amendment of a section increment 2.5c rows names too; the dollar amounts of
+  457(e)(11)(B)(ii) and 402A(e)(3)(A)(i), which the Secretary adjusts; and the amount of 403(b)(16)(D), adjusted in the
+  same manner as under 402(g)(4). The stored editions of 457 and 402A point to Internal Revenue Notices listed in a
+  table under section 401 for the adjusted amounts,
+  docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:237 and
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:218. The IRS's Notice 2025-67 and Notice 2026-66
+  give the 402(g)(1) and 457(e)(15) limits for 2026 and 2027, as the docket and watch check of 2026-12-24 read them, and
+  are not stored, by the orchestrator's ruling G1 of 2026-12-24. Event: the IRS publishes them for a taxable year a
+  month assessed for community engagement falls in, or Treasury or the IRS publishes further guidance under 402A(e)(12).
+  The IRS's Notice 2024-22 gives guidance under 402A(e)(12), and is not stored. Rows: the rows whose Note names one of
+  these amounts, `eligible-deferred-compensation-plan-defined-for-457` and
+  `section-457b-deferral-ceiling-and-catch-up-for-last-three-years-and-age-50` on 457(e)(15),
+  `length-of-service-award-plans-for-bona-fide-volunteers-treated-as-not-deferring-compensation` on 457(e)(11)(B),
+  `pension-linked-emergency-savings-account-contribution-limit-and-automatic-contribution-arrangement` on 402A(e)(3),
+  `designated-roth-contribution-defined-with-designation-limit` and the 14 rows on 403(b) on 402(g)(1), and
+  `safe-harbor-deferral-only-plan-treated-as-meeting-403b-nondiscrimination-requirements` on 403(b)(16)(D) as well; and
+  `pension-linked-emergency-savings-account-matching-contributions-and-anti-abuse-rules` on Notice 2024-22.
+  (Added 2026-12-24; read in the manifest entries of the stored sections in docs/domain/sources/MANIFEST.json, in the
+  stored sections at the lines named and in the rows' Recheck and Notes in
+  docs/domain/community-engagement-extract.md; decision record 0034; the orchestrator's ruling D12 of 2026-12-24 and
+  its ruling G1 of 2026-12-24.)
 - A CMS model notice of noncompliance, which the research found none of (ledger L2-17, research L6 finding 1), or
   further CMS guidance. The seven rows
   for what the notice must say, from `notice-says-how-to-show-compliance` to

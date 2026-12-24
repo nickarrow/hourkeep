@@ -15890,7 +15890,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   in topic 2.5's applicants-budget-period-current-monthly-household-income,
   current-beneficiaries-budget-period-current-monthly-or-projected-annual and
   budget-period-may-include-reasonably-predictable-future-income. The option is listed among § 435.603's State options
-  in docs/domain/supporting-regs/README.md:291. § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement:
+  in docs/domain/supporting-regs/README.md:298. § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement:
   the agency determines the monthly income, and a seasonal worker's average monthly income, based on the individual's
   MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based
   income, for their MAGI-based household, as defined at" § 435.603, in
@@ -16066,7 +16066,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   2026-11094.xml for "nominal" finds nothing); in a State that chooses the option, a person's status can turn on it.
   This is the open question "In a State that includes a tax dependent's cash support under 42 CFR 435.603(d)(3), what
   amount of support is nominal?" in docs/domain/open-questions.md, which this row does not answer. The option is listed
-  among § 435.603's State options in docs/domain/supporting-regs/README.md:287, and topic 2.5's
+  among § 435.603's State options in docs/domain/supporting-regs/README.md:294, and topic 2.5's
   monthly-income-determined-from-magi-based-household-income names it in its State election. Tax dependent is
   magi-tax-dependent-has-meaning-in-435-4. § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement: the
   agency determines the monthly income, and a seasonal worker's average monthly income, based on the individual's
@@ -17136,7 +17136,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   educational programs and not on (iv), and no row applies it here. This is the open question "What do the words of the
   household rules in 42 CFR 435.603(f) that the section does not define mean: living with, living together, married,
   spouse, non-custodial parent, most nights and full-time student?" in docs/domain/open-questions.md, which this row
-  does not answer. The option is listed among § 435.603's State options in docs/domain/supporting-regs/README.md:288,
+  does not answer. The option is listed among § 435.603's State options in docs/domain/supporting-regs/README.md:295,
   and no State's election is stored in this topic. § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement:
   the agency determines the monthly income, and a seasonal worker's average monthly income, based on the individual's
   MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based
@@ -17394,8 +17394,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   difficulty-of-care-payments-defined and 125 from
   cafeteria-plan-choice-alone-puts-no-amount-in-gross-income-except-as-subsection-b-provides to
   simple-cafeteria-plan-of-eligible-small-employer-treated-as-meeting-nondiscrimination-requirements, and gives the
-  others to increment 2.5d; decision record 0033.) The Treasury's regulation on 61(a)(1) names tips,
-  tips-are-income-to-the-recipient. 61(b) points also to part II,
+  others to increment 2.5d; decision record 0033.) (Added 2026-12-24: decision record 0034 gives increment 2.5d filing
+  status and pay put into a retirement plan, and the rest of part III to increments 2.5e to 2.5j; decision record 0034.)
+  The Treasury's regulation on 61(a)(1) names tips, tips-are-income-to-the-recipient. 61(b) points also to part II,
   docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:36 "For items specifically included in gross
   income, see part II (sec. 71 and following).", which holds 26 U.S.C. 85 and 86,
   unemployment-compensation-is-in-gross-income and
@@ -17624,14 +17625,22 @@ that person met it, is the agency's decision, and nothing here decides it.
   cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi,
   docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 "Supplemental Security Income (SSI)". It answers the question
   "Does supplemental security income count in the MAGI-based income tested for community engagement?", in
-  docs/domain/open-questions.md, now marked answered. The Railroad Retirement Act of 1974 is not stored. § 435.603(e)
-  takes the financial methodologies used to determine modified adjusted gross income, and the Code speaks of a taxable
-  year; the months whose income is counted are § 435.603(h)'s, in topic 2.5's
-  applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
-  Code writes for a taxable year applies to one month's income. This is the open question "Is income counted for a month
-  assessed for community engagement in the month it is earned or in the month it is received?" in
-  docs/domain/open-questions.md, which this row does not answer. Quoted from govinfo's United States Code, 2024 Edition,
-  current through 2025-01-06, docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:11
+  docs/domain/open-questions.md, now marked answered. Section 3 of the Railroad Retirement Act of 1974, to which
+  86(d)(4)(B) points, is stored as 45 U.S.C. 231b, at
+  docs/domain/sources/govinfo/45-usc-231b-2024-edition-2026-12-24.html, with no row, under decision record 0015's second
+  exception (decision record 0034); the Act's other sections are not stored. The stored section prints subsection (f) as
+  paragraphs (1) and (2) only, and its note says Public Law 107-90 redesignated them,
+  docs/domain/sources/govinfo/45-usc-231b-2024-edition-2026-12-24.html:83 "redesignated pars. (2) and (3) as (1) and
+  (2), respectively", while 86(d)(4)(B) still names section 3(f)(3); which paragraph it reaches is the open question
+  "Does the monthly annuity amount under section 3(f)(3) of the Railroad Retirement Act of 1974, which
+  26 U.S.C. 86(d)(4)(B) names, mean the paragraph the stored 45 U.S.C. 231b numbers (f)(2)?" in
+  docs/domain/open-questions.md, which this row does not answer. § 435.603(e) takes the financial methodologies used to
+  determine modified adjusted gross income, and the Code speaks of a taxable year; the months whose income is counted
+  are § 435.603(h)'s, in topic 2.5's applicants-budget-period-current-monthly-household-income, and the stored sources
+  do not say more of how a rule the Code writes for a taxable year applies to one month's income. This is the open
+  question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
+  is received?" in docs/domain/open-questions.md, which this row does not answer. Quoted from govinfo's United States
+  Code, 2024 Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:11
   "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04; a search of the stored law,
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, found no amendment of section 86 (the section's manifest
   entry). § 435.603(e) brings 26 U.S.C. 36B(d)(2)(B) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
@@ -17651,6 +17660,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   gross-income-is-all-income-from-whatever-source-derived says how the rest of the correction holds against the rows and
   where it says more than they do. Whether an amount a person receives is a social security benefit, and which of their
   income counts, are the agency's determination.
+- Corrected: 2026-12-24: the Note said "The Railroad Retirement Act of 1974 is not stored."; increment 2.5d stored
+  section 3 of the Act, 45 U.S.C. 231b, at docs/domain/sources/govinfo/45-usc-231b-2024-edition-2026-12-24.html, and the
+  Act's other sections stay unstored; decision record 0034; increment 2.5d's recount of 2026-12-24, section K.
 
 ### social-security-benefits-reduced-by-repayments-during-year
 
@@ -17724,11 +17736,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   36B(d)(2)(B)(iii) brings 86(d) in, adding back the portion of the taxpayer's social security benefits (as defined in
   section 86(d)) not included in gross income under section 86,
   modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts. Section 224 of the Social Security
-  Act and the Railroad Retirement Act of 1974 are not stored. The rest of a benefit received under workmen's
-  compensation acts as compensation for personal injuries or sickness is not in gross income under 26 U.S.C. 104(a)(1),
-  in the part III to which 61(b) points, workers-compensation-for-injury-or-sickness-not-in-gross-income, save amounts
-  attributable to, and not in excess of, deductions allowed under section 213 for any prior taxable year, and CMS's
-  guidance lists workers' compensation as not taxable,
+  Act is stored as 42 U.S.C. 424a, at docs/domain/sources/govinfo/42-usc-424a-2024-edition-2026-12-24.html, and section
+  3 of the Railroad Retirement Act of 1974, which the Source names by its 3(a)(1), as 45 U.S.C. 231b, at
+  docs/domain/sources/govinfo/45-usc-231b-2024-edition-2026-12-24.html, each with no row, under decision record 0015's
+  second exception (decision record 0034); the Act's other sections are not stored. The rest of a benefit received under
+  workmen's compensation acts as compensation for personal injuries or sickness is not in gross income under 26 U.S.C.
+  104(a)(1), in the part III to which 61(b) points, workers-compensation-for-injury-or-sickness-not-in-gross-income,
+  save amounts attributable to, and not in excess of, deductions allowed under section 213 for any prior taxable year,
+  and CMS's guidance lists workers' compensation as not taxable,
   cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi,
   docs/domain/sources/cms/faq-92581-2026-12-13.html:1866 "Workers' Compensation". They answer the question "Does a
   workers' compensation benefit count in the MAGI-based income tested for community engagement, beyond the part 26
@@ -17751,6 +17766,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
   seasonal-average-income-determined-from-magi-based-household-income. Whether a person's benefit was reduced, and which
   of their income counts, are the agency's determination.
+- Corrected: 2026-12-24: the Note said "Section 224 of the Social Security Act and the Railroad Retirement Act of 1974
+  are not stored."; increment 2.5d stored section 224 of the Social Security Act, 42 U.S.C. 424a, at
+  docs/domain/sources/govinfo/42-usc-424a-2024-edition-2026-12-24.html, and section 3 of the Railroad Retirement Act of
+  1974, 45 U.S.C. 231b, at docs/domain/sources/govinfo/45-usc-231b-2024-edition-2026-12-24.html, and the Act's other
+  sections stay unstored; decision record 0034; increment 2.5d's recount of 2026-12-24, section K.
 
 ### early-delivered-social-security-check-deemed-received-in-next-month
 
@@ -17776,15 +17796,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   benefit is received, not what one is. 36B(d)(2)(B)(iii) brings 86(d) in, adding back the portion of the taxpayer's
   social security benefits (as defined in section 86(d)) not included in gross income under section 86,
   modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts. Section 708 of the Social Security
-  Act is not stored. Whether (d)(5), written for subsection (a) and a taxable year, sets the month in which such a check
-  counts for the monthly income of § 435.552(f)(2), the stored sources do not say, and no row says either way. This is
-  the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
-  month it is received?" in docs/domain/open-questions.md, which this row does not answer. § 435.603(e) takes the
-  financial methodologies used to determine modified adjusted gross income, and the Code speaks of a taxable year; the
-  months whose income is counted are § 435.603(h)'s, in topic 2.5's
-  applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
-  Code writes for a taxable year applies to one month's income. Quoted from govinfo's United States Code, 2024 Edition,
-  current through 2025-01-06, docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:11
+  Act is stored as 42 U.S.C. 909, at docs/domain/sources/govinfo/42-usc-909-2024-edition-2026-12-24.html, with no row,
+  under decision record 0015's second exception (decision record 0034). Whether (d)(5), written for subsection (a) and a
+  taxable year, sets the month in which such a check counts for the monthly income of § 435.552(f)(2), the stored
+  sources do not say, and no row says either way. This is the open question "Is income counted for a month assessed for
+  community engagement in the month it is earned or in the month it is received?" in docs/domain/open-questions.md,
+  which this row does not answer. § 435.603(e) takes the financial methodologies used to determine modified adjusted
+  gross income, and the Code speaks of a taxable year; the months whose income is counted are § 435.603(h)'s, in topic
+  2.5's applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule
+  the Code writes for a taxable year applies to one month's income. Quoted from govinfo's United States Code, 2024
+  Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html:11
   "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04; a search of the stored law,
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, found no amendment of section 86 (the section's manifest
   entry). § 435.603(e) brings 26 U.S.C. 36B(d)(2)(B) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
@@ -17796,6 +17817,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
   seasonal-average-income-determined-from-magi-based-household-income. When a person received a benefit, and which of
   their income counts, are the agency's determination.
+- Corrected: 2026-12-24: the Note said "Section 708 of the Social Security Act is not stored."; increment 2.5d stored
+  it, 42 U.S.C. 909, at docs/domain/sources/govinfo/42-usc-909-2024-edition-2026-12-24.html; decision record 0034;
+  increment 2.5d's recount of 2026-12-24, section K.
 
 ### workers-compensation-for-injury-or-sickness-not-in-gross-income
 
@@ -17833,7 +17857,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   disability-income-from-injuries-of-terroristic-or-military-action-not-in-gross-income and
   public-safety-officer-survivor-benefits-not-in-gross-income-for-line-of-duty-deaths, in the topic on what else counts
   as income; of the rest of part III, decision record 0033 gives increment 2.5c 103, 125 and 131 and gives the others to
-  increment 2.5d; decision record 0033.) CMS's guidance lists workers' compensation among income that is not taxable,
+  increment 2.5d; decision record 0033.) (Added 2026-12-24: decision record 0034 gives increment 2.5d filing status and
+  pay put into a retirement plan, and the rest of part III to increments 2.5e to 2.5j; decision record 0034.) CMS's
+  guidance lists workers' compensation among income that is not taxable,
   cms-lists-ssi-workers-compensation-and-child-support-as-income-excluded-from-magi. With it, this row answers the
   question "Does a workers' compensation benefit count in the MAGI-based income tested for community engagement, beyond
   the part 26 U.S.C. 86(d)(3) treats as a social security benefit?", in docs/domain/open-questions.md, now marked
@@ -17961,12 +17987,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   difficulty-of-care-payments-defined and 125 from
   cafeteria-plan-choice-alone-puts-no-amount-in-gross-income-except-as-subsection-b-provides to
   simple-cafeteria-plan-of-eligible-small-employer-treated-as-meeting-nondiscrimination-requirements, and gives the
-  others to increment 2.5d; decision record 0033.) Subchapter J is not stored. Cash support from the person who claims
-  an individual as a tax dependent is
-  a State option of its own under § 435.603(d)(3),
-  cash-support-from-claiming-taxpayer-in-household-income-at-state-option, which this row does not change. § 435.603(e)
-  takes the financial methodologies used to determine modified adjusted gross income, and the Code speaks of a taxable
-  year; the months whose income is counted are § 435.603(h)'s, in topic 2.5's
+  others to increment 2.5d; decision record 0033.) (Added 2026-12-24: decision record 0034 gives increment 2.5d filing
+  status and pay put into a retirement plan, and the rest of part III to increments 2.5e to 2.5j; decision record 0034.)
+  Subchapter J is not stored. Cash support from the person who claims an individual as a tax dependent is a State option
+  of its own under § 435.603(d)(3), cash-support-from-claiming-taxpayer-in-household-income-at-state-option, which this
+  row does not change. § 435.603(e) takes the financial methodologies used to determine modified adjusted gross income,
+  and the Code speaks of a taxable year; the months whose income is counted are § 435.603(h)'s, in topic 2.5's
   applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
   Code writes for a taxable year applies to one month's income. This is the open question "Is income counted for a month
   assessed for community engagement in the month it is earned or in the month it is received?" in
@@ -18124,8 +18150,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   for hours they do not need. Not folded with the other clauses of (a)(1)(A): each clause is its own alternative, the
   four joined by "or" (line 25), with its own status and its own amount, so each states a rule with (A)'s opening words
   and none needs another. 26 U.S.C. 7703 and 2, which (i) names for marriage, the surviving spouse and the head of a
-  household, are not stored, and no row says who is married, a surviving spouse or a head of a household. (B) raises the
-  amount for age 65 or more, filing-thresholds-increased-by-additional-standard-deduction-for-age-65, and (C) keeps some
+  household, are stored, at docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html and
+  docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html, and rowed in this topic from
+  surviving-spouse-defined-for-section-1 to married-individual-living-apart-with-child-not-considered-married; whether a
+  person is married, a surviving spouse or a head of a household is the agency's determination. (B) raises the amount
+  for age 65 or more, filing-thresholds-increased-by-additional-standard-deduction-for-age-65, and (C) keeps some
   individuals out of this exception, filing-exception-not-for-section-63c5-individual-with-income-over-limits and
   filing-exception-not-for-individual-whose-standard-deduction-is-zero. The rule that a return is required is
   return-required-of-individual-with-gross-income-at-or-over-exemption-amount. Which test and which amounts set the
@@ -18157,6 +18186,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   monthly-income-determined-from-magi-based-household-income and
   seasonal-average-income-determined-from-magi-based-household-income. Whether a person or a household member is
   expected to be required to file, and what their gross income is, are the agency's determination.
+- Corrected: 2026-12-24: the Note said "are not stored, and no row says who is married, a surviving spouse or a head of
+  a household"; increment 2.5d stored 26 U.S.C. 7703 at
+  docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html and 26 U.S.C. 2 at
+  docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html, and rows 2(a), 2(b), 2(c) and 7703 in this topic;
+  decision record 0034; increment 2.5d's recount of 2026-12-24, section K.
 
 ### head-of-household-not-required-to-file-below-exemption-plus-basic-standard-deduction
 
@@ -18177,10 +18211,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   need not file at any income may leave out income that counts and look for hours they do not need. Not folded with the
   other clauses of (a)(1)(A): each clause is its own alternative, the four joined by "or" (line 25), with its own status
   and its own amount, so each states a rule with (A)'s opening words and none needs another. 26 U.S.C. 7703 and 2, which
-  (i) names for marriage, the surviving spouse and the head of a household, are not stored, and no row says who is
-  married, a surviving spouse or a head of a household. (B) raises the amount for age 65 or more,
-  filing-thresholds-increased-by-additional-standard-deduction-for-age-65, and (C) keeps some individuals out of this
-  exception, filing-exception-not-for-section-63c5-individual-with-income-over-limits and
+  (i) names for marriage, the surviving spouse and the head of a household, are stored, at
+  docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html and
+  docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html, and rowed in this topic from
+  surviving-spouse-defined-for-section-1 to married-individual-living-apart-with-child-not-considered-married; whether a
+  person is married, a surviving spouse or a head of a household is the agency's determination. (B) raises the amount
+  for age 65 or more, filing-thresholds-increased-by-additional-standard-deduction-for-age-65, and (C) keeps some
+  individuals out of this exception, filing-exception-not-for-section-63c5-individual-with-income-over-limits and
   filing-exception-not-for-individual-whose-standard-deduction-is-zero. The rule that a return is required is
   return-required-of-individual-with-gross-income-at-or-over-exemption-amount. Which test and which amounts set the
   requirement to file for a taxable year beginning in 2026 the stored texts do not state, as
@@ -18211,6 +18248,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   monthly-income-determined-from-magi-based-household-income and
   seasonal-average-income-determined-from-magi-based-household-income. Whether a person or a household member is
   expected to be required to file, and what their gross income is, are the agency's determination.
+- Corrected: 2026-12-24: the Note said "are not stored, and no row says who is married, a surviving spouse or a head of
+  a household"; increment 2.5d stored 26 U.S.C. 7703 at
+  docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html and 26 U.S.C. 2 at
+  docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html, and rows 2(a), 2(b), 2(c) and 7703 in this topic;
+  decision record 0034; increment 2.5d's recount of 2026-12-24, section K.
 
 ### surviving-spouse-not-required-to-file-below-exemption-plus-basic-standard-deduction
 
@@ -18231,10 +18273,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   file at any income may leave out income that counts and look for hours they do not need. Not folded with the other
   clauses of (a)(1)(A): each clause is its own alternative, the four joined by "or" (line 25), with its own status and
   its own amount, so each states a rule with (A)'s opening words and none needs another. 26 U.S.C. 7703 and 2, which (i)
-  names for marriage, the surviving spouse and the head of a household, are not stored, and no row says who is married,
-  a surviving spouse or a head of a household. (B) raises the amount for age 65 or more,
-  filing-thresholds-increased-by-additional-standard-deduction-for-age-65, and (C) keeps some individuals out of this
-  exception, filing-exception-not-for-section-63c5-individual-with-income-over-limits and
+  names for marriage, the surviving spouse and the head of a household, are stored, at
+  docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html and
+  docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html, and rowed in this topic from
+  surviving-spouse-defined-for-section-1 to married-individual-living-apart-with-child-not-considered-married; whether a
+  person is married, a surviving spouse or a head of a household is the agency's determination. (B) raises the amount
+  for age 65 or more, filing-thresholds-increased-by-additional-standard-deduction-for-age-65, and (C) keeps some
+  individuals out of this exception, filing-exception-not-for-section-63c5-individual-with-income-over-limits and
   filing-exception-not-for-individual-whose-standard-deduction-is-zero. The rule that a return is required is
   return-required-of-individual-with-gross-income-at-or-over-exemption-amount. Which test and which amounts set the
   requirement to file for a taxable year beginning in 2026 the stored texts do not state, as
@@ -18265,6 +18310,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   monthly-income-determined-from-magi-based-household-income and
   seasonal-average-income-determined-from-magi-based-household-income. Whether a person or a household member is
   expected to be required to file, and what their gross income is, are the agency's determination.
+- Corrected: 2026-12-24: the Note said "are not stored, and no row says who is married, a surviving spouse or a head of
+  a household"; increment 2.5d stored 26 U.S.C. 7703 at
+  docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html and 26 U.S.C. 2 at
+  docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html, and rows 2(a), 2(b), 2(c) and 7703 in this topic;
+  decision record 0034; increment 2.5d's recount of 2026-12-24, section K.
 
 ### spouses-sharing-a-home-not-required-to-file-below-joint-return-threshold
 
@@ -18296,9 +18346,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   taxpayer is entitled to an exemption for the spouse while the exemption amount is zero the stored texts do not say in
   words; read with 151(d)(5)(B), docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:47 "or whether a
   taxpayer is entitled to a deduction, under this section", the zero would not be taken into account, an inference. 26
-  U.S.C. 7703 and 6013 are not stored, and no row says who is entitled to make a joint return. (B) raises the amount for
-  age 65 or more, filing-thresholds-increased-by-additional-standard-deduction-for-age-65, and (C) keeps some
-  individuals out of this exception, filing-exception-not-for-section-63c5-individual-with-income-over-limits and
+  U.S.C. 7703 is stored, at docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html, and rowed in this
+  topic from marital-status-determined-at-close-of-taxable-year-or-at-spouse-death to
+  married-individual-living-apart-with-child-not-considered-married; 26 U.S.C. 6013 is not stored, and no row says who
+  is entitled to make a joint return. (B) raises the amount for age 65 or more,
+  filing-thresholds-increased-by-additional-standard-deduction-for-age-65, and (C) keeps some individuals out of this
+  exception, filing-exception-not-for-section-63c5-individual-with-income-over-limits and
   filing-exception-not-for-individual-whose-standard-deduction-is-zero. The rule that a return is required is
   return-required-of-individual-with-gross-income-at-or-over-exemption-amount. Which test and which amounts set the
   requirement to file for a taxable year beginning in 2026 the stored texts do not state, as
@@ -18329,6 +18382,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   monthly-income-determined-from-magi-based-household-income and
   seasonal-average-income-determined-from-magi-based-household-income. Whether a person or a household member is
   expected to be required to file, and what their gross income is, are the agency's determination.
+- Corrected: 2026-12-24: the Note said "26 U.S.C. 7703 and 6013 are not stored"; increment 2.5d stored 26 U.S.C. 7703 at
+  docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html and rows it in this topic, and 26 U.S.C. 6013
+  stays unstored; decision record 0034; increment 2.5d's recount of 2026-12-24, section K.
 
 ### filing-thresholds-increased-by-additional-standard-deduction-for-age-65
 
@@ -18636,6 +18692,676 @@ that person met it, is the agency's decision, and nothing here decides it.
   seasonal-average-income-determined-from-magi-based-household-income. Whether a person or a household member is
   expected to be required to file, and what their gross income is, are the agency's determination.
 
+### surviving-spouse-defined-for-section-1
+
+- Rule: Under 26 U.S.C. 2(a)(1), for purposes of section 1, the term surviving spouse means a taxpayer (A) whose spouse
+  died during either of his two taxable years immediately preceding the taxable year, and (B) who maintains as his home
+  a household which constitutes for the taxable year the principal place of abode (as a member of such household) of a
+  dependent (i) who (within the meaning of section 152, determined without regard to subsections (b)(1), (b)(2), and
+  (d)(1)(B) thereof) is a son, stepson, daughter, or stepdaughter of the taxpayer, and (ii) with respect to whom the
+  taxpayer is entitled to a deduction for the taxable year under section 151. For purposes of (a)(1), an individual is
+  considered as maintaining a household only if over half of the cost of maintaining the household during the taxable
+  year is furnished by such individual.
+- Citation: 26 U.S.C. 2(a)(1); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:21 "For purposes of section 1, the term"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:21 "means a taxpayer"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:22 "(A) whose spouse died during either of his two taxable years immediately preceding the taxable year, and"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:23 "(B) who maintains as his home a household which constitutes for the taxable year the principal place of abode (as a member of such household) of a dependent (i) who (within the meaning of section 152, determined without regard to subsections (b)(1), (b)(2), and (d)(1)(B) thereof) is a son, stepson, daughter, or stepdaughter of the taxpayer, and (ii) with respect to whom the taxpayer is entitled to a deduction for the taxable year under section 151."
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:25 "For purposes of this paragraph, an individual shall be considered as maintaining a household only if over half of the cost of maintaining the household during the taxable year is furnished by such individual."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 2 or 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household that takes a member as a surviving spouse where this paragraph
+  does not make them one, or as not one where it does, applies the amount of the wrong clause of 6012(a)(1)(A) to that
+  member. Where that amount is higher than the right one, it may conclude that a child or tax dependent is not expected
+  to be required to file, leave their income out of household income where it counts and look for hours they do not
+  need; where it is lower, it may count income § 435.603(d)(2) leaves out, rest on it and not meet the requirement. The
+  sentence after (B) (line 25) is folded into this row, since it says only when an individual maintains a household for
+  (1). (2) limits the definition, in surviving-spouse-status-limited-by-remarriage-or-joint-return, and (3) sets the
+  date of death for (1)(A) where a spouse was in a missing status, in
+  surviving-spouse-death-date-for-spouse-missing-in-combat-zone. 26 U.S.C. 6012(a)(1)(A) brings the definition in,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:23 "is not a surviving spouse (as defined in
+  section 2(a))" and :25 "(iii) who is a surviving spouse (as so defined)", in
+  unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction and
+  surviving-spouse-not-required-to-file-below-exemption-plus-basic-standard-deduction. (1) opens "For purposes of
+  section 1", and 6012 takes the definition by its own words. Section 63 uses it too,
+  docs/domain/sources/govinfo/26-usc-63-2024-edition-2026-12-23.html:37 "(ii) a surviving spouse (as defined in section
+  2(a)),", in basic-standard-deduction-for-joint-return-surviving-spouse-head-of-household-or-other-case. Sections 151
+  and 152 are stored, and increment 2.3's tax-dependent-defined quotes them; they and section 1 are pointers, cited here
+  with no row of their own, and no row says who is a dependent of a taxpayer or who is entitled to a deduction under
+  section 151. 151(d)(5)(B) says that, for purposes of any other provision of title 26, the reduction of the exemption
+  amount to zero is not taken into account in determining whether a taxpayer is entitled to a deduction under section
+  151, docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:47 "or whether a taxpayer is entitled to a
+  deduction, under this section.", so a zero exemption amount does not by itself keep a taxpayer from being entitled to
+  one here (a reading, as basic-standard-deduction-limited-where-section-151-deduction-allowable-to-another-taxpayer
+  reads it for 63(c)(5)). Subsection (d), docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:61 "In the
+  case of a nonresident alien individual, the taxes imposed by sections 1 and 55 shall apply only as provided by section
+  871 or 877.", is brought in by nothing this topic rows, so it has no row, and (e), :63 "For definition of taxable
+  income, see section 63.", is a cross reference, a pointer. The surviving spouse here is the Code's term, with every
+  condition of (A) and (B), and not the everyday sense of a widow or widower. The definition looks to the taxable year,
+  and § 435.603(d)(2) asks whether a child or tax dependent is expected to be required to file for the taxable year in
+  which eligibility for Medicaid is being determined, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "for the
+  taxable year in which eligibility for Medicaid is being determined". That a month assessed for community engagement
+  takes the status a member holds for that taxable year is a reading. Which taxable year that is, for a
+  month assessed that falls in an earlier taxable year than the determination, is the open question "For a month
+  assessed for community engagement that falls in an earlier taxable year than the determination, which taxable year do
+  42 CFR 435.603(d)(2) and (f) use?" in docs/domain/open-questions.md, which this row does not answer.
+  § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16
+  "is not expected to be required to file a tax return under section 6012(a)(1) of the Code" and :17 "is not expected to
+  be required to file a tax return under section 6012(a)(1) of the Code", in
+  child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. § 435.552(f)(2)
+  and (g)(2) bring § 435.603 into community engagement, docs/domain/cms-2454-ifc/2026-11094.xml:3612 "MAGI-based income,
+  for their MAGI-based household, as defined at" and :3618 "MAGI-based income, for their MAGI-based household, as
+  defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Which test and which amounts set the requirement
+  to file for a taxable year beginning in 2026 are what
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount records the stored texts do not state;
+  this row gives the status in the Code's words, states no amount and picks no answer. Whether a person or a household
+  member is a surviving spouse, whether they are expected to be required to file, and which of their income counts are
+  each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates Public
+  Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's manifest
+  entry, found no amendment of section 2, so the 2024 Edition stands for it (an inference from the search).
+
+### surviving-spouse-status-limited-by-remarriage-or-joint-return
+
+- Rule: Under 26 U.S.C. 2(a)(2), notwithstanding paragraph (1), for purposes of section 1 a taxpayer is not considered
+  to be a surviving spouse (A) if the taxpayer has remarried at any time before the close of the taxable year, or (B)
+  unless, for the taxpayer's taxable year during which his spouse died, a joint return could have been made under the
+  provisions of section 6013 (without regard to subsection (a)(3) thereof).
+- Citation: 26 U.S.C. 2(a)(2); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:27 "Notwithstanding paragraph (1), for purposes of section 1 a taxpayer shall not be considered to be a surviving spouse"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:28 "(A) if the taxpayer has remarried at any time before the close of the taxable year, or"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:29 "(B) unless, for the taxpayer's taxable year during which his spouse died, a joint return could have been made under the provisions of section 6013 (without regard to subsection (a)(3) thereof)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 2 or 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household that takes a member as a surviving spouse where this paragraph
+  says they are not one, or as not one by this paragraph where neither (A) nor (B) applies, applies the amount of the
+  wrong clause of 6012(a)(1)(A) to that member. Where that amount is higher than the right one, it may conclude that a
+  child or tax dependent is not expected to be required to file, leave their income out of household income where it
+  counts and look for hours they do not need; where it is lower, it may count income § 435.603(d)(2) leaves out, rest on
+  it and not meet the requirement. Not folded into surviving-spouse-defined-for-section-1: (2) is a paragraph of its
+  own, which takes away, notwithstanding (1), a status (1) gives, and each of (A) and (B) does so alone, the two joined
+  by "or" (line 28). Section 6013, on joint returns, is a pointer, cited here with no row, and no row says who has
+  remarried or who could have made a joint return for a taxable year. The definition this paragraph limits is the one 26
+  U.S.C. 6012(a)(1)(A) brings in, docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:23 "is not a
+  surviving spouse (as defined in section 2(a))" and :25 "(iii) who is a surviving spouse (as so defined)", in
+  unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction and
+  surviving-spouse-not-required-to-file-below-exemption-plus-basic-standard-deduction. That 6012's "as defined in
+  section 2(a)" takes in this paragraph as well as (1) is a reading. The paragraph looks to the taxable
+  year, and § 435.603(d)(2) asks whether a child or tax dependent is expected to be required to file for the taxable
+  year in which eligibility for Medicaid is being determined, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16
+  "for the taxable year in which eligibility for Medicaid is being determined". That a month assessed for community
+  engagement takes the status a member holds for that taxable year is a reading. Which taxable year that is,
+  for a month assessed that falls in an earlier taxable year than the determination, is the open question "For a month
+  assessed for community engagement that falls in an earlier taxable year than the determination, which taxable year do
+  42 CFR 435.603(d)(2) and (f) use?" in docs/domain/open-questions.md, which this row does not answer.
+  § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16
+  "is not expected to be required to file a tax return under section 6012(a)(1) of the Code" and :17 "is not expected to
+  be required to file a tax return under section 6012(a)(1) of the Code", in
+  child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. § 435.552(f)(2)
+  and (g)(2) bring § 435.603 into community engagement, docs/domain/cms-2454-ifc/2026-11094.xml:3612 "MAGI-based income,
+  for their MAGI-based household, as defined at" and :3618 "MAGI-based income, for their MAGI-based household, as
+  defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Which test and which amounts set the requirement
+  to file for a taxable year beginning in 2026 are what
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount records the stored texts do not state;
+  this row gives the status in the Code's words, states no amount and picks no answer. Whether a person or a household
+  member is a surviving spouse, whether they are expected to be required to file, and which of their income counts are
+  each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates Public
+  Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's manifest
+  entry, found no amendment of section 2, so the 2024 Edition stands for it (an inference from the search).
+
+### surviving-spouse-death-date-for-spouse-missing-in-combat-zone
+
+- Rule: Under 26 U.S.C. 2(a)(3), if an individual was in a missing status (within the meaning of section 6013(f)(3)) as
+  a result of service in a combat zone (as determined for purposes of section 112) and if such individual remains in
+  such status until the date referred to in (A) or (B), then, for purposes of (a)(1)(A), the date on which such
+  individual died is treated as the earlier of the date determined under (A) or the date determined under (B): (A) the
+  date on which the determination is made under section 556 of title 37 of the United States Code or under section 5566
+  of title 5 of such Code (whichever is applicable) that such individual died while in such missing status, or (B)
+  except in the case of the combat zone designated for purposes of the Vietnam conflict, the date which is 2 years after
+  the date designated under section 112 as the date of termination of combatant activities in that zone.
+- Citation: 26 U.S.C. 2(a)(3); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:31 "If an individual was in a missing status (within the meaning of section 6013(f)(3)) as a result of service in a combat zone (as determined for purposes of section 112) and if such individual remains in such status until the date referred to in subparagraph (A) or (B), then, for purposes of paragraph (1)(A), the date on which such individual died shall be treated as the earlier of the date determined under subparagraph (A) or the date determined under subparagraph (B):"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:32 "(A) the date on which the determination is made under section 556 of title 37 of the United States Code or under section 5566 of title 5 of such Code (whichever is applicable) that such individual died while in such missing status, or"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:33 "(B) except in the case of the combat zone designated for purposes of the Vietnam conflict, the date which is 2 years after the date designated under section 112 as the date of termination of combatant activities in that zone."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 2 or 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household that takes the wrong date of death for a spouse in a missing
+  status, and so takes a member as a surviving spouse where (1)(A) does not make them one or as not one where it does,
+  applies the amount of the wrong clause of 6012(a)(1)(A) to that member. Where that amount is higher than the right
+  one, it may conclude that a child or tax dependent is not expected to be required to file, leave their income out of
+  household income where it counts and look for hours they do not need; where it is lower, it may count income
+  § 435.603(d)(2) leaves out, rest on it and not meet the requirement. Not left out under decision record 0015's first
+  exception: the date it sets decides whether (1)(A) holds, and so whether a member is a surviving spouse for
+  6012(a)(1)(A). Not folded into surviving-spouse-defined-for-section-1: (3) is a paragraph of its own, with its own
+  conditions, that sets a date (1)(A) uses. Sections 6013(f)(3) and 112, section 556 of title 37 and section 5566 of
+  title 5 are pointers, cited here with no row, and no row says who was in a missing status, what a combat zone is or
+  which date was determined or designated. The definition this paragraph limits is the one 26 U.S.C. 6012(a)(1)(A)
+  brings in, docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:23 "is not a surviving spouse (as
+  defined in section 2(a))" and :25 "(iii) who is a surviving spouse (as so defined)", in
+  unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction and
+  surviving-spouse-not-required-to-file-below-exemption-plus-basic-standard-deduction. That 6012's "as defined in
+  section 2(a)" takes in this paragraph as well as (1) is a reading. The definition it serves looks to the
+  taxable year, and § 435.603(d)(2) asks whether a child or tax dependent is expected to be required to file for the
+  taxable year in which eligibility for Medicaid is being determined,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "for the taxable year in which eligibility for Medicaid is
+  being determined". That a month assessed for community engagement takes the status a member holds for that taxable
+  year is a reading. Which taxable year that is, for a month assessed that falls in an earlier taxable year
+  than the determination, is the open question "For a month assessed for community engagement that falls in an earlier
+  taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1)
+  in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "is not expected to be required to file a tax return
+  under section 6012(a)(1) of the Code" and :17 "is not expected to be required to file a tax return under section
+  6012(a)(1) of the Code", in child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. § 435.552(f)(2)
+  and (g)(2) bring § 435.603 into community engagement, docs/domain/cms-2454-ifc/2026-11094.xml:3612 "MAGI-based income,
+  for their MAGI-based household, as defined at" and :3618 "MAGI-based income, for their MAGI-based household, as
+  defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Which test and which amounts set the requirement
+  to file for a taxable year beginning in 2026 are what
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount records the stored texts do not state;
+  this row gives the status in the Code's words, states no amount and picks no answer. Which date this paragraph sets
+  for a spouse in a missing status is the agency's determination. Whether a person or a household member is a surviving
+  spouse, whether they are expected to be required to file, and which of their income counts are each the agency's
+  determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates Public
+  Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's manifest
+  entry, found no amendment of section 2, so the 2024 Edition stands for it (an inference from the search).
+
+### head-of-household-defined
+
+- Rule: Under 26 U.S.C. 2(b)(1), for purposes of this subtitle, subtitle A of the Code, an individual is considered a
+  head of a household if, and only if, such individual is not married at the close of his taxable year, is not a
+  surviving spouse (as defined in subsection (a)), and either (A) maintains as his home a household which constitutes
+  for more than one-half of such taxable year the principal place of abode, as a member of such household, of (i) a
+  qualifying child of the individual (as defined in section 152(c), determined without regard to section 152(e)), but
+  not if such child (I) is married at the close of the taxpayer's taxable year, and (II) is not a dependent of such
+  individual by reason of section 152(b)(2) or 152(b)(3), or both, or (ii) any other person who is a dependent of the
+  taxpayer, if the taxpayer is entitled to a deduction for the taxable year for such person under section 151, or (B)
+  maintains a household which constitutes for such taxable year the principal place of abode of the father or mother of
+  the taxpayer, if the taxpayer is entitled to a deduction for the taxable year for such father or mother under section
+  151. For purposes of (b)(1), an individual is considered as maintaining a household only if over half of the cost of
+  maintaining the household during the taxable year is furnished by such individual.
+- Citation: 26 U.S.C. 2(b)(1); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:36 "For purposes of this subtitle, an individual shall be considered a head of a household if, and only if, such individual is not married at the close of his taxable year, is not a surviving spouse (as defined in subsection (a)), and either"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:37 "(A) maintains as his home a household which constitutes for more than one-half of such taxable year the principal place of abode, as a member of such household, of"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:38 "(i) a qualifying child of the individual (as defined in section 152(c), determined without regard to section 152(e)), but not if such child"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:39 "(I) is married at the close of the taxpayer's taxable year, and"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:40 "(II) is not a dependent of such individual by reason of section 152(b)(2) or 152(b)(3), or both, or"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:42 "(ii) any other person who is a dependent of the taxpayer, if the taxpayer is entitled to a deduction for the taxable year for such person under section 151, or"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:44 "(B) maintains a household which constitutes for such taxable year the principal place of abode of the father or mother of the taxpayer, if the taxpayer is entitled to a deduction for the taxable year for such father or mother under section 151."
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:46 "For purposes of this paragraph, an individual shall be considered as maintaining a household only if over half of the cost of maintaining the household during the taxable year is furnished by such individual."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 2 or 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household that takes a member as a head of a household where this paragraph
+  does not make them one, or as not one where it does, applies the amount of the wrong clause of 6012(a)(1)(A) to that
+  member. Where that amount is higher than the right one, it may conclude that a child or tax dependent is not expected
+  to be required to file, leave their income out of household income where it counts and look for hours they do not
+  need; where it is lower, it may count income § 435.603(d)(2) leaves out, rest on it and not meet the requirement. The
+  sentence after (B) (line 46) is folded into this row, since it says only when an individual maintains a household for
+  (1). Whether an individual is married is decided for subsection (b) by (2), in
+  head-of-household-marital-status-determined-for-subsection-b, and for part I by 2(c), in
+  married-individual-living-apart-treated-as-not-married-for-part-i; (3) limits the definition, in
+  head-of-household-status-limited-for-nonresident-alien-or-certain-dependents; and the surviving spouse (1) leaves out
+  is the one of surviving-spouse-defined-for-section-1. 26 U.S.C. 6012(a)(1)(A) brings the definition in,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:23 "is not a head of a household (as defined in
+  section 2(b))" and :24 "(ii) who is a head of a household (as so defined)", in
+  unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction and
+  head-of-household-not-required-to-file-below-exemption-plus-basic-standard-deduction. (1) opens "For purposes of this
+  subtitle", subtitle A, docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:5 "Subtitle A - Income
+  Taxes", and 6012 takes the definition by its own words. Section 63 uses it too,
+  docs/domain/sources/govinfo/26-usc-63-2024-edition-2026-12-23.html:39 "head of household (as defined in section
+  2(b))", in basic-standard-deduction-for-joint-return-surviving-spouse-head-of-household-or-other-case. Sections 151
+  and 152 are stored, and increment 2.3's tax-dependent-defined quotes them; they are pointers, cited here with no row
+  of their own, and no row says who is a qualifying child or a dependent of a taxpayer, who is entitled to a deduction
+  under section 151, or who furnishes over half of the cost of maintaining a household. 151(d)(5)(B) says that, for
+  purposes of any other provision of title 26, the reduction of the exemption amount to zero is not taken into account
+  in determining whether a taxpayer is entitled to a deduction under section 151,
+  docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:47 "or whether a taxpayer is entitled to a
+  deduction, under this section.", so a zero exemption amount does not by itself keep a taxpayer from being entitled to
+  one here (a reading, as basic-standard-deduction-limited-where-section-151-deduction-allowable-to-another-taxpayer
+  reads it for 63(c)(5)). The head of a household here is the Code's term, with every condition of (1), and not the
+  everyday sense of the person who heads a home. The definition looks to the taxable year, and § 435.603(d)(2) asks
+  whether a child or tax dependent is expected to be required to file for the taxable year in which eligibility for
+  Medicaid is being determined, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "for the taxable year in which
+  eligibility for Medicaid is being determined". That a month assessed for community engagement takes the status a
+  member holds for that taxable year is a reading. Which taxable year that is, for a month assessed that
+  falls in an earlier taxable year than the determination, is the open question "For a month assessed for community
+  engagement that falls in an earlier taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2)
+  and (f) use?" in docs/domain/open-questions.md, which this row does not answer. § 435.603(d)(2)(i) and (ii) bring
+  26 U.S.C. 6012(a)(1) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "is not expected to be required to
+  file a tax return under section 6012(a)(1) of the Code" and :17 "is not expected to be required to file a tax return
+  under section 6012(a)(1) of the Code", in child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. § 435.552(f)(2)
+  and (g)(2) bring § 435.603 into community engagement, docs/domain/cms-2454-ifc/2026-11094.xml:3612 "MAGI-based income,
+  for their MAGI-based household, as defined at" and :3618 "MAGI-based income, for their MAGI-based household, as
+  defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Which test and which amounts set the requirement
+  to file for a taxable year beginning in 2026 are what
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount records the stored texts do not state;
+  this row gives the status in the Code's words, states no amount and picks no answer. Whether a person or a household
+  member is a head of a household, whether they are expected to be required to file, and which of their income counts
+  are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through
+  2025-01-06, docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which
+  predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 2, so the 2024 Edition stands for it (an inference from the
+  search).
+
+### head-of-household-marital-status-determined-for-subsection-b
+
+- Rule: Under 26 U.S.C. 2(b)(2), for purposes of subsection (b), (A) an individual who is legally separated from his
+  spouse under a decree of divorce or of separate maintenance is not considered as married; (B) a taxpayer is considered
+  as not married at the close of his taxable year if at any time during the taxable year his spouse is a nonresident
+  alien; and (C) a taxpayer is considered as married at the close of his taxable year if his spouse (other than a spouse
+  described in (B)) died during the taxable year.
+- Citation: 26 U.S.C. 2(b)(2); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:48 "For purposes of this subsection"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:49 "(A) an individual who is legally separated from his spouse under a decree of divorce or of separate maintenance shall not be considered as married;"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:50 "(B) a taxpayer shall be considered as not married at the close of his taxable year if at any time during the taxable year his spouse is a nonresident alien; and"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:51 "(C) a taxpayer shall be considered as married at the close of his taxable year if his spouse (other than a spouse described in subparagraph (B)) died during the taxable year."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 2 or 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household that takes a member as married or not married for (1) otherwise
+  than (2) provides, and so as a head of a household where subsection (b) does not make them one or as not one where it
+  does, applies the amount of the wrong clause of 6012(a)(1)(A) to that member. Where that amount is higher than the
+  right one, it may conclude that a child or tax dependent is not expected to be required to file, leave their income
+  out of household income where it counts and look for hours they do not need; where it is lower, it may count income
+  § 435.603(d)(2) leaves out, rest on it and not meet the requirement. Not folded into head-of-household-defined: (2) is
+  a paragraph of its own whose three rules each decide whether an individual is married for all of subsection (b), (1)
+  and (3) alike, listed with "and" (line 50) and not conditions of one rule. (2) reaches subsection (b) only,
+  docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:48 "For purposes of this subsection".
+  6012(a)(1)(A)(i) decides whether an individual is not married by applying section 7703,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:23 "(i) who is not married (determined by
+  applying section 7703)", in marital-status-determined-at-close-of-taxable-year-or-at-spouse-death,
+  legally-separated-individual-not-considered-married and
+  married-individual-living-apart-with-child-not-considered-married. 7703 has no rule like (B), so a member whose spouse
+  is a nonresident alien may be not married for subsection (b) and married for 6012(a)(1)(A)(i), each by its own words
+  (a reading); this row picks no meaning for a provision outside subsection (b). 26 U.S.C. 6012(a)(1)(A) brings in the
+  definition this paragraph serves, docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:23 "is not a
+  head of a household (as defined in section 2(b))" and :24 "(ii) who is a head of a household (as so defined)", in
+  unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction and
+  head-of-household-not-required-to-file-below-exemption-plus-basic-standard-deduction. That 6012's "as defined in
+  section 2(b)" takes in this paragraph as well as (1) is a reading. No row says who is legally separated
+  under a decree, whose spouse is a nonresident alien, or whose spouse died during a taxable year. The paragraph looks
+  to the close of the taxable year, and § 435.603(d)(2) asks whether a child or tax dependent is expected to be required
+  to file for the taxable year in which eligibility for Medicaid is being determined,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "for the taxable year in which eligibility for Medicaid is
+  being determined". That a month assessed for community engagement takes the status a member holds for that taxable
+  year is a reading. Which taxable year that is, for a month assessed that falls in an earlier taxable year
+  than the determination, is the open question "For a month assessed for community engagement that falls in an earlier
+  taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1)
+  in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "is not expected to be required to file a tax return
+  under section 6012(a)(1) of the Code" and :17 "is not expected to be required to file a tax return under section
+  6012(a)(1) of the Code", in child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. § 435.552(f)(2)
+  and (g)(2) bring § 435.603 into community engagement, docs/domain/cms-2454-ifc/2026-11094.xml:3612 "MAGI-based income,
+  for their MAGI-based household, as defined at" and :3618 "MAGI-based income, for their MAGI-based household, as
+  defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Which test and which amounts set the requirement
+  to file for a taxable year beginning in 2026 are what
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount records the stored texts do not state;
+  this row gives the status in the Code's words, states no amount and picks no answer. Whether a person or a household
+  member is married, or a head of a household, whether they are expected to be required to file, and which of their
+  income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current
+  through 2025-01-06, docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:11 "currentthrough:20250106",
+  which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 2, so the 2024 Edition stands for it (an inference from the
+  search).
+
+### head-of-household-status-limited-for-nonresident-alien-or-certain-dependents
+
+- Rule: Under 26 U.S.C. 2(b)(3), notwithstanding paragraph (1), for purposes of this subtitle a taxpayer is not
+  considered to be a head of a household (A) if at any time during the taxable year he is a nonresident alien; or (B) by
+  reason of an individual who would not be a dependent for the taxable year but for (i) subparagraph (H) of section
+  152(d)(2), or (ii) paragraph (3) of section 152(d).
+- Citation: 26 U.S.C. 2(b)(3); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:53 "Notwithstanding paragraph (1), for purposes of this subtitle a taxpayer shall not be considered to be a head of a household"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:54 "(A) if at any time during the taxable year he is a nonresident alien; or"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:55 "(B) by reason of an individual who would not be a dependent for the taxable year but for"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:56 "(i) subparagraph (H) of section 152(d)(2), or"
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:57 "(ii) paragraph (3) of section 152(d)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 2 or 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household that takes a member as a head of a household where this paragraph
+  says they are not one, or as not one by this paragraph where neither (A) nor (B) applies, applies the amount of the
+  wrong clause of 6012(a)(1)(A) to that member. Where that amount is higher than the right one, it may conclude that a
+  child or tax dependent is not expected to be required to file, leave their income out of household income where it
+  counts and look for hours they do not need; where it is lower, it may count income § 435.603(d)(2) leaves out, rest on
+  it and not meet the requirement. Not folded into head-of-household-defined: (3) is a paragraph of its own, which takes
+  away, notwithstanding (1), a status (1) gives, and each of (A) and (B) does so alone, the two joined by "or" (line
+  54). Sections 151 and 152 are stored, and increment 2.3's tax-dependent-defined quotes them; they are pointers, cited
+  here with no row of their own, 152(d)(2)(H) and 152(d)(3) among them, and no row says who is a nonresident alien or
+  who would not be a dependent but for either. 26 U.S.C. 6012(a)(1)(A) brings in the definition this paragraph serves,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:23 "is not a head of a household (as defined in
+  section 2(b))" and :24 "(ii) who is a head of a household (as so defined)", in
+  unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction and
+  head-of-household-not-required-to-file-below-exemption-plus-basic-standard-deduction. That 6012's "as defined in
+  section 2(b)" takes in this paragraph as well as (1) is a reading. The paragraph looks to the taxable
+  year, and § 435.603(d)(2) asks whether a child or tax dependent is expected to be required to file for the taxable
+  year in which eligibility for Medicaid is being determined, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16
+  "for the taxable year in which eligibility for Medicaid is being determined". That a month assessed for community
+  engagement takes the status a member holds for that taxable year is a reading. Which taxable year that is,
+  for a month assessed that falls in an earlier taxable year than the determination, is the open question "For a month
+  assessed for community engagement that falls in an earlier taxable year than the determination, which taxable year do
+  42 CFR 435.603(d)(2) and (f) use?" in docs/domain/open-questions.md, which this row does not answer.
+  § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16
+  "is not expected to be required to file a tax return under section 6012(a)(1) of the Code" and :17 "is not expected to
+  be required to file a tax return under section 6012(a)(1) of the Code", in
+  child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. § 435.552(f)(2)
+  and (g)(2) bring § 435.603 into community engagement, docs/domain/cms-2454-ifc/2026-11094.xml:3612 "MAGI-based income,
+  for their MAGI-based household, as defined at" and :3618 "MAGI-based income, for their MAGI-based household, as
+  defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Which test and which amounts set the requirement
+  to file for a taxable year beginning in 2026 are what
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount records the stored texts do not state;
+  this row gives the status in the Code's words, states no amount and picks no answer. Whether a person or a household
+  member is a head of a household, whether they are expected to be required to file, and which of their income counts
+  are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through
+  2025-01-06, docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which
+  predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 2, so the 2024 Edition stands for it (an inference from the
+  search).
+
+### married-individual-living-apart-treated-as-not-married-for-part-i
+
+- Rule: Under 26 U.S.C. 2(c), for purposes of this part, part I of subchapter A of chapter 1 of the Code, an individual
+  is treated as not married at the close of the taxable year if such individual is so treated under the provisions of
+  section 7703(b).
+- Citation: 26 U.S.C. 2(c); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:59 "For purposes of this part, an individual shall be treated as not married at the close of the taxable year if such individual is so treated under the provisions of section 7703(b)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 2 or 7703 or 6012 or a later edition of the Code that shows one;
+  eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household that takes a member 7703(b) treats as not married as married for
+  (b)(1), or the reverse, and so as not a head of a household where subsection (b) makes them one or as one where it
+  does not, applies the amount of the wrong clause of 6012(a)(1)(A) to that member. Where that amount is higher than the
+  right one, it may conclude that a child or tax dependent is not expected to be required to file, leave their income
+  out of household income where it counts and look for hours they do not need; where it is lower, it may count income
+  § 435.603(d)(2) leaves out, rest on it and not meet the requirement. 2(b)(1)'s "not married" brings it in,
+  docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:36 "such individual is not married at the close of
+  his taxable year", in head-of-household-defined, since section 2 is in part I, :8 "PART I - TAX ON INDIVIDUALS". A row
+  of its own and not folded into head-of-household-defined or
+  married-individual-living-apart-with-child-not-considered-married: (c) reaches every provision of part I, and not
+  (b)(1) alone, and states its own rule, that the treatment of 7703(b) holds in part I; the conditions of that treatment
+  are married-individual-living-apart-with-child-not-considered-married's. Section 6012 is not in part I,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:5 "Subtitle F - Procedure and Administration", so
+  (c) does not bring 7703(b) into 6012(a)(1)(A)(i) (a reading); the head of a household of :24 "(ii) who is a head of a
+  household (as so defined)", in head-of-household-not-required-to-file-below-exemption-plus-basic-standard-deduction,
+  is the one (c) reaches through 2(b)(1) (a reading of 2(b)(1) with (c)), and
+  unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction applies section 7703 by its
+  own words; whether those words take in 7703(b) is the open question "Do 26 U.S.C. 6012(a)(1)(A)(i) and 63, which
+  determine marital status under section 7703, take in 7703(b), which applies only to provisions that refer to that
+  subsection?" in docs/domain/open-questions.md, which this row does not answer. The subsection looks to the close of
+  the taxable year, and § 435.603(d)(2) asks whether a child or tax dependent is expected to be required to file for the
+  taxable year in which eligibility for Medicaid is being determined,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "for the taxable year in which eligibility for Medicaid is
+  being determined". That a month assessed for community engagement takes the status a member holds for that taxable
+  year is a reading. Which taxable year that is, for a month assessed that falls in an earlier taxable year
+  than the determination, is the open question "For a month assessed for community engagement that falls in an earlier
+  taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1)
+  in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "is not expected to be required to file a tax return
+  under section 6012(a)(1) of the Code" and :17 "is not expected to be required to file a tax return under section
+  6012(a)(1) of the Code", in child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. § 435.552(f)(2)
+  and (g)(2) bring § 435.603 into community engagement, docs/domain/cms-2454-ifc/2026-11094.xml:3612 "MAGI-based income,
+  for their MAGI-based household, as defined at" and :3618 "MAGI-based income, for their MAGI-based household, as
+  defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Which test and which amounts set the requirement
+  to file for a taxable year beginning in 2026 are what
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount records the stored texts do not state;
+  this row gives the status in the Code's words, states no amount and picks no answer. Whether a person or a household
+  member is married, or a head of a household, whether they are expected to be required to file, and which of their
+  income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current
+  through 2025-01-06, docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:11 "currentthrough:20250106",
+  which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 2, so the 2024 Edition stands for it (an inference from the
+  search).
+
+### marital-status-determined-at-close-of-taxable-year-or-at-spouse-death
+
+- Rule: Under 26 U.S.C. 7703(a)(1), for purposes of part V of subchapter B of chapter 1 and those provisions of title 26
+  which refer to subsection (a), the determination of whether an individual is married is made as of the close of his
+  taxable year; except that if his spouse dies during his taxable year such determination is made as of the time of such
+  death.
+- Citation: 26 U.S.C. 7703(a)(1); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:18 "For purposes of part V of subchapter B of chapter 1 and those provisions of this title which refer to this subsection"
+- Source: docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:19 "(1) the determination of whether an individual is married shall be made as of the close of his taxable year; except that if his spouse dies during his taxable year such determination shall be made as of the time of such death; and"
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 7703 or 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household that takes a member as married where 7703 does not, or as not
+  married where it does, applies the amount of the wrong clause of 6012(a)(1)(A) to that member. Where that amount is
+  higher than the right one, it may conclude that a child or tax dependent is not expected to be required to file, leave
+  their income out of household income where it counts and look for hours they do not need; where it is lower, it may
+  count income § 435.603(d)(2) leaves out, rest on it and not meet the requirement. Not folded with (2): (1) and (2) are
+  two rules joined by "and" (line 19), each with its own subject, the time of the determination and an individual
+  legally separated, so each states a rule with (a)'s opening words and neither needs the other; (2) is
+  legally-separated-individual-not-considered-married. (b) uses (a),
+  docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:23 "an individual who is married (within the
+  meaning of subsection (a))", in married-individual-living-apart-with-child-not-considered-married. 26 U.S.C.
+  6012(a)(1)(A)(i) decides whether an individual is not married by applying section 7703,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:23 "(i) who is not married (determined by
+  applying section 7703)", in unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction,
+  and section 63 does the same for the standard deduction,
+  docs/domain/sources/govinfo/26-usc-63-2024-edition-2026-12-23.html:107 "For purposes of this section, marital status
+  shall be determined under section 7703.", in standard-deduction-marital-status-determined-under-section-7703. (a)
+  reaches part V of subchapter B of chapter 1 and the provisions "which refer to this subsection", and 6012 and 63 each
+  name the section rather than subsection (a); that their words take in (a) is a reading. Section 7703 says
+  when the determination is made and, in (a)(2) and (b), when an individual is not considered married; no row says who
+  is married. Married here is 7703's, determined as of the close of the taxable year or the time of a spouse's death.
+  The determination is made as of the close of the taxable year, and § 435.603(d)(2) asks whether a child or tax
+  dependent is expected to be required to file for the taxable year in which eligibility for Medicaid is being
+  determined, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "for the taxable year in which eligibility for
+  Medicaid is being determined". That a month assessed for community engagement takes the status a member holds for that
+  taxable year is a reading. Which taxable year that is, for a month assessed that falls in an earlier
+  taxable year than the determination, is the open question "For a month assessed for community engagement that falls in
+  an earlier taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1)
+  in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "is not expected to be required to file a tax return
+  under section 6012(a)(1) of the Code" and :17 "is not expected to be required to file a tax return under section
+  6012(a)(1) of the Code", in child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. § 435.552(f)(2)
+  and (g)(2) bring § 435.603 into community engagement, docs/domain/cms-2454-ifc/2026-11094.xml:3612 "MAGI-based income,
+  for their MAGI-based household, as defined at" and :3618 "MAGI-based income, for their MAGI-based household, as
+  defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Which test and which amounts set the requirement
+  to file for a taxable year beginning in 2026 are what
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount records the stored texts do not state;
+  this row gives the status in the Code's words, states no amount and picks no answer. Whether a person or a household
+  member is married, whether they are expected to be required to file, and which of their income counts are each the
+  agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:9 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 7703, so the 2024 Edition stands for it (an inference from the search).
+
+### legally-separated-individual-not-considered-married
+
+- Rule: Under 26 U.S.C. 7703(a)(2), for purposes of part V of subchapter B of chapter 1 and those provisions of title 26
+  which refer to subsection (a), an individual legally separated from his spouse under a decree of divorce or of
+  separate maintenance is not considered as married.
+- Citation: 26 U.S.C. 7703(a)(2); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:18 "For purposes of part V of subchapter B of chapter 1 and those provisions of this title which refer to this subsection"
+- Source: docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:20 "(2) an individual legally separated from his spouse under a decree of divorce or of separate maintenance shall not be considered as married."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 7703 or 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household that takes a member legally separated under a decree of divorce
+  or of separate maintenance as married, or takes a member as so separated where they are not, applies the amount of the
+  wrong clause of 6012(a)(1)(A) to that member. Where that amount is higher than the right one, it may conclude that a
+  child or tax dependent is not expected to be required to file, leave their income out of household income where it
+  counts and look for hours they do not need; where it is lower, it may count income § 435.603(d)(2) leaves out, rest on
+  it and not meet the requirement. Not folded with (1), for the reason
+  marital-status-determined-at-close-of-taxable-year-or-at-spouse-death gives. 2(b)(2)(A) gives the same rule in the
+  same words for subsection (b) of section 2, in head-of-household-marital-status-determined-for-subsection-b. 26 U.S.C.
+  6012(a)(1)(A)(i) decides whether an individual is not married by applying section 7703,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:23 "(i) who is not married (determined by
+  applying section 7703)", in unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction,
+  and section 63 does the same for the standard deduction,
+  docs/domain/sources/govinfo/26-usc-63-2024-edition-2026-12-23.html:107 "For purposes of this section, marital status
+  shall be determined under section 7703.", in standard-deduction-marital-status-determined-under-section-7703. (a)
+  reaches part V of subchapter B of chapter 1 and the provisions "which refer to this subsection", and 6012 and 63 each
+  name the section rather than subsection (a); that their words take in (a) is a reading. No row says who is
+  legally separated under a decree of divorce or of separate maintenance. Whether an individual is married is determined
+  as of the close of the taxable year, under (1), and § 435.603(d)(2) asks whether a child or tax dependent is expected
+  to be required to file for the taxable year in which eligibility for Medicaid is being determined,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "for the taxable year in which eligibility for Medicaid is
+  being determined". That a month assessed for community engagement takes the status a member holds for that taxable
+  year is a reading. Which taxable year that is, for a month assessed that falls in an earlier taxable year
+  than the determination, is the open question "For a month assessed for community engagement that falls in an earlier
+  taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1)
+  in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "is not expected to be required to file a tax return
+  under section 6012(a)(1) of the Code" and :17 "is not expected to be required to file a tax return under section
+  6012(a)(1) of the Code", in child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. § 435.552(f)(2)
+  and (g)(2) bring § 435.603 into community engagement, docs/domain/cms-2454-ifc/2026-11094.xml:3612 "MAGI-based income,
+  for their MAGI-based household, as defined at" and :3618 "MAGI-based income, for their MAGI-based household, as
+  defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Which test and which amounts set the requirement
+  to file for a taxable year beginning in 2026 are what
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount records the stored texts do not state;
+  this row gives the status in the Code's words, states no amount and picks no answer. Whether a person or a household
+  member is married, whether they are expected to be required to file, and which of their income counts are each the
+  agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:9 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 7703, so the 2024 Edition stands for it (an inference from the search).
+
+### married-individual-living-apart-with-child-not-considered-married
+
+- Rule: Under 26 U.S.C. 7703(b), for purposes of those provisions of title 26 which refer to subsection (b), if (1) an
+  individual who is married (within the meaning of subsection (a)) and who files a separate return maintains as his home
+  a household which constitutes for more than one-half of the taxable year the principal place of abode of a child
+  (within the meaning of section 152(f)(1)) with respect to whom such individual is entitled to a deduction for the
+  taxable year under section 151 (or would be so entitled but for section 152(e)), (2) such individual furnishes over
+  one-half of the cost of maintaining such household during the taxable year, and (3) during the last 6 months of the
+  taxable year, such individual's spouse is not a member of such household, such individual is not considered as
+  married.
+- Citation: 26 U.S.C. 7703(b); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:22 "For purposes of those provisions of this title which refer to this subsection, if"
+- Source: docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:23 "(1) an individual who is married (within the meaning of subsection (a)) and who files a separate return maintains as his home a household which constitutes for more than one-half of the taxable year the principal place of abode of a child (within the meaning of section 152(f)(1)) with respect to whom such individual is entitled to a deduction for the taxable year under section 151 (or would be so entitled but for section 152(e)),"
+- Source: docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:24 "(2) such individual furnishes over one-half of the cost of maintaining such household during the taxable year, and"
+- Source: docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:25 "(3) during the last 6 months of the taxable year, such individual's spouse is not a member of such household,"
+- Source: docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:27 "such individual shall not be considered as married."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 7703 or 6012 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a household that takes a member who meets (1), (2) and (3) as married, or one
+  who does not meet all three as not married, applies the amount of the wrong clause of 6012(a)(1)(A) to that member.
+  Where that amount is higher than the right one, it may conclude that a child or tax dependent is not expected to be
+  required to file, leave their income out of household income where it counts and look for hours they do not need;
+  where it is lower, it may count income § 435.603(d)(2) leaves out, rest on it and not meet the requirement. (1), (2)
+  and (3) are folded into one row: they are conditions of one rule, joined by "and" (line 24), its closing words at line
+  27, and none states a rule alone. 2(c) refers to this subsection by name,
+  docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html:59 "if such individual is so treated under the
+  provisions of section 7703(b).", in married-individual-living-apart-treated-as-not-married-for-part-i, so its
+  treatment reaches the head of a household of head-of-household-defined (a reading). 26 U.S.C. 6012(a)(1)(A)(i) decides
+  whether an individual is not married by applying section 7703,
+  docs/domain/sources/govinfo/26-usc-6012-2024-edition-2026-12-13.html:23 "(i) who is not married (determined by
+  applying section 7703)", in unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction,
+  and section 63 does the same for the standard deduction,
+  docs/domain/sources/govinfo/26-usc-63-2024-edition-2026-12-23.html:107 "For purposes of this section, marital status
+  shall be determined under section 7703.", in standard-deduction-marital-status-determined-under-section-7703. (b)
+  reaches the provisions "which refer to this subsection", and 6012 and 63 each name the section; whether their words
+  take in (b) as well as (a) is the open question "Do 26 U.S.C. 6012(a)(1)(A)(i) and 63, which determine marital status
+  under section 7703, take in 7703(b), which applies only to provisions that refer to that subsection?" in
+  docs/domain/open-questions.md, which this row does not answer. Sections 151 and 152 are stored, and increment 2.3's
+  tax-dependent-defined quotes them; they are pointers, cited here with no row of their own, and no row says who is a
+  child within the meaning of 152(f)(1), who files a separate return, who furnishes over one-half of the cost of a
+  household, or whose spouse was not a member of it. 151(d)(5)(B) says that, for purposes of any other provision of
+  title 26, the reduction of the exemption amount to zero is not taken into account in determining whether a taxpayer is
+  entitled to a deduction under section 151, docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:47 "or
+  whether a taxpayer is entitled to a deduction, under this section.", so a zero exemption amount does not by itself
+  keep a taxpayer from being entitled to one here (a reading, as
+  basic-standard-deduction-limited-where-section-151-deduction-allowable-to-another-taxpayer reads it for 63(c)(5)).
+  Each condition looks to the taxable year, and § 435.603(d)(2) asks whether a child or tax dependent is expected to be
+  required to file for the taxable year in which eligibility for Medicaid is being determined,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "for the taxable year in which eligibility for Medicaid is
+  being determined". That a month assessed for community engagement takes the status a member holds for that taxable
+  year is a reading. Which taxable year that is, for a month assessed that falls in an earlier taxable year
+  than the determination, is the open question "For a month assessed for community engagement that falls in an earlier
+  taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?" in
+  docs/domain/open-questions.md, which this row does not answer. § 435.603(d)(2)(i) and (ii) bring 26 U.S.C. 6012(a)(1)
+  in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:16 "is not expected to be required to file a tax return
+  under section 6012(a)(1) of the Code" and :17 "is not expected to be required to file a tax return under section
+  6012(a)(1) of the Code", in child-income-not-in-household-income-when-not-required-to-file and
+  tax-dependent-income-not-in-taxpayer-household-income-when-not-required-to-file: the MAGI-based income of a child in a
+  parent's household, or of a tax dependent described in (f)(2)(i), who is not expected to be required to file a tax
+  return under (a)(1) is not included in household income, in (ii) the household income of the taxpayer. § 435.552(f)(2)
+  and (g)(2) bring § 435.603 into community engagement, docs/domain/cms-2454-ifc/2026-11094.xml:3612 "MAGI-based income,
+  for their MAGI-based household, as defined at" and :3618 "MAGI-based income, for their MAGI-based household, as
+  defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. Which test and which amounts set the requirement
+  to file for a taxable year beginning in 2026 are what
+  return-required-of-individual-with-gross-income-at-or-over-exemption-amount records the stored texts do not state;
+  this row gives the status in the Code's words, states no amount and picks no answer. Whether a person or a household
+  member is married, whether they are expected to be required to file, and which of their income counts are each the
+  agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:9 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 7703, so the 2024 Edition stands for it (an inference from the search).
+
 ## What else counts as income: adjusted gross income, the Code's exclusions, and the Medicaid statute's disregards
 
 ### adjusted-gross-income-is-gross-income-minus-trade-or-business-deductions-not-of-an-employee
@@ -18846,14 +19572,18 @@ that person met it, is the agency's decision, and nothing here decides it.
   adjusted-gross-income-is-gross-income-minus-trade-or-business-deductions-not-of-an-employee states them. Section 162
   and section 7703(a) are each a pointer under the owner's call of 2026-11-14 in the plan's Standing constraints, that a
   provision a topic only points to is cited in a row's Note and gets no rows of its own; section 6013 is named in a Note
-  only, as increment 2.5c's plan has it. None is stored as a section of the Code. Decision record 0033 gives section
-  7703 to increment 2.5d. The stored Public Law 119-21 amends 162(m),
-  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:13978 "Section 162(m) is amended by", and uses section 7703
-  without amending it, :6449 "is a married individual (within the meaning of section 7703), this"; a search of it for
-  section 6013 finds no line. Gross income, from which the deductions are taken, is
-  gross-income-is-all-income-from-whatever-source-derived. Adjusted gross income is where 26 U.S.C. 36B(d)(2)(B) starts
-  modified adjusted gross income, docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means
-  adjusted gross income increased by", in
+  only, as increment 2.5c's plan has it. Sections 162 and 6013 are not stored as sections of the Code, and section 7703
+  is stored, at docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html. Decision record 0033 gives section
+  7703 to increment 2.5d. (Added 2026-12-24: increment 2.5d rows section 7703 in
+  marital-status-determined-at-close-of-taxable-year-or-at-spouse-death,
+  legally-separated-individual-not-considered-married and
+  married-individual-living-apart-with-child-not-considered-married, in the topic on household income; decision record
+  0034.) The stored Public Law 119-21 amends 162(m), docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:13978
+  "Section 162(m) is amended by", and uses section 7703 without amending it, :6449 "is a married individual (within the
+  meaning of section 7703), this"; a search of it for section 6013 finds no line. Gross income, from which the
+  deductions are taken, is gross-income-is-all-income-from-whatever-source-derived. Adjusted gross income is where 26
+  U.S.C. 36B(d)(2)(B) starts modified adjusted gross income,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
   modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, and § 435.603(e) takes that
   definition, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the
   Code", in magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods, so the deduction this row states
@@ -18876,6 +19606,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   adjusted-gross-income-subtracts-expenses-of-an-eligible-educator-up-to-the-amount-62a2d-allows (the section's manifest
   entry). Whether a person is a qualified performing artist, whether they are married or file a joint return, which of
   their expenses come off, and which of their income counts, are the agency's determination.
+- Corrected: 2026-12-24: the Note said "None is stored as a section of the Code."; increment 2.5d stored 26 U.S.C. 7703
+  at docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html, and sections 162 and 6013 stay unstored;
+  decision record 0034; increment 2.5d's search of the extract for "not stored", 2026-12-24.
 
 ### adjusted-gross-income-subtracts-expenses-of-a-fee-basis-state-or-local-official
 
@@ -20182,13 +20915,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   basic-standard-deduction-limited-where-section-151-deduction-allowable-to-another-taxpayer. Sections 2(a) and 2(b),
   which define surviving spouse and head of household, are each a pointer under the owner's call of 2026-11-14 in the
   plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and gets no rows of its
-  own, and decision record 0033 gives them to increment 2.5d; neither is stored, and the stored Public Law 119-21 names
-  neither (its one section 2(a), docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:4831, is the Mineral Leasing
-  Act's), so no row says who is a surviving spouse or a head of household. The standard deduction is taken from adjusted
-  gross income in figuring taxable income under 63(b),
-  docs/domain/sources/govinfo/26-usc-63-2024-edition-2026-12-23.html:22 "means adjusted gross income, minus" and :23
-  "(1) the standard deduction,", and is none of 62(a)'s deductions, so it does not reduce the modified adjusted gross
-  income of 26 U.S.C. 36B(d)(2)(B), docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means
+  own, and decision record 0033 gives them to increment 2.5d; section 2 is stored, at
+  docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html, and the stored Public Law 119-21 names neither (its
+  one section 2(a), docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:4831, is the Mineral Leasing Act's), and
+  whether a person is a surviving spouse or a head of household is the agency's determination. (Added 2026-12-24:
+  increment 2.5d rows section 2(a) from surviving-spouse-defined-for-section-1 to
+  surviving-spouse-death-date-for-spouse-missing-in-combat-zone and section 2(b) from head-of-household-defined to
+  head-of-household-status-limited-for-nonresident-alien-or-certain-dependents, in the topic on household income;
+  decision record 0034.) The standard deduction is taken from adjusted gross income in figuring taxable income under
+  63(b), docs/domain/sources/govinfo/26-usc-63-2024-edition-2026-12-23.html:22 "means adjusted gross income, minus" and
+  :23 "(1) the standard deduction,", and is none of 62(a)'s deductions, so it does not reduce the modified adjusted
+  gross income of 26 U.S.C. 36B(d)(2)(B), docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means
   adjusted gross income increased by", that § 435.603(e) counts,
   docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code" (a
   reading); its part here is the filing test of 26 U.S.C. 6012(a)(1). (c)(2)'s dollar amounts are adjusted for inflation
@@ -20218,6 +20955,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   a return is a joint return, whether a person is a surviving spouse or a head of household, and which basic standard
   deduction applies to them; whether they are expected to be required to file; and which of their income counts are each
   the agency's determination.
+- Corrected: 2026-12-24: the Note said "neither is stored" and "so no row says who is a surviving spouse or a head of
+  household"; increment 2.5d stored 26 U.S.C. 2 at docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html and
+  rows 2(a) and 2(b) in the topic on household income; decision record 0034; increment 2.5d's search of the extract for
+  "not stored", 2026-12-24.
 
 ### additional-standard-deduction-is-sum-of-additional-amounts-including-for-age-65
 
@@ -20419,8 +21160,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   7703, in standard-deduction-marital-status-determined-under-section-7703. (f)(3) does not say where surviving spouse
   is defined; (c)(2)(A)(ii) names section 2(a) for its own use,
   docs/domain/sources/govinfo/26-usc-63-2024-edition-2026-12-23.html:37 "(ii) a surviving spouse (as defined in section
-  2(a)),", section 2(a) is not stored, and no row says who is a surviving spouse. The standard deduction is taken from
-  adjusted gross income in figuring taxable income under 63(b),
+  2(a)),", section 2(a) is stored, at docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html, and rowed from
+  surviving-spouse-defined-for-section-1 to surviving-spouse-death-date-for-spouse-missing-in-combat-zone, in the topic
+  on household income, and whether a person is a surviving spouse is the agency's determination. The standard deduction
+  is taken from adjusted gross income in figuring taxable income under 63(b),
   docs/domain/sources/govinfo/26-usc-63-2024-edition-2026-12-23.html:22 "means adjusted gross income, minus" and :23
   "(1) the standard deduction,", and is none of 62(a)'s deductions, so it does not reduce the modified adjusted gross
   income of 26 U.S.C. 36B(d)(2)(B), docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means
@@ -20452,6 +21195,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   or (g), so the 2024 Edition stands for (f)(3) (an inference from the search). Whether a person is married or a
   surviving spouse; whether they are expected to be required to file; and which of their income counts are each the
   agency's determination.
+- Corrected: 2026-12-24: the Note said "section 2(a) is not stored, and no row says who is a surviving spouse.";
+  increment 2.5d stored 26 U.S.C. 2 at docs/domain/sources/govinfo/26-usc-2-2024-edition-2026-12-24.html and rows 2(a)
+  in the topic on household income; decision record 0034; increment 2.5d's recount of 2026-12-24, section K.
 
 ### basic-standard-deduction-limited-where-section-151-deduction-allowable-to-another-taxpayer
 
@@ -20746,13 +21492,19 @@ that person met it, is the agency's decision, and nothing here decides it.
   (f)(3) changes, in filing-thresholds-increased-by-additional-standard-deduction-for-age-65. Section 7703 is a pointer
   under the owner's call of 2026-11-14 in the plan's Standing constraints, that a provision a topic only points to is
   cited in a row's Note and gets no rows of its own, and decision record 0033 gives it to increment 2.5d, with sections
-  2(a) and 2(b); it is not stored, and the stored Public Law 119-21 uses it without amending it,
-  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:6449 "is a married individual (within the meaning of section
-  7703), this" and :6668 "taxpayer is a married individual (within the meaning of section 7703),", so no row says who is
-  married. The standard deduction is taken from adjusted gross income in figuring taxable income under 63(b),
-  docs/domain/sources/govinfo/26-usc-63-2024-edition-2026-12-23.html:22 "means adjusted gross income, minus" and :23
-  "(1) the standard deduction,", and is none of 62(a)'s deductions, so it does not reduce the modified adjusted gross
-  income of 26 U.S.C. 36B(d)(2)(B), docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means
+  2(a) and 2(b); it is stored, at docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html, and the stored
+  Public Law 119-21 uses it without amending it, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:6449 "is a
+  married individual (within the meaning of section 7703), this" and :6668 "taxpayer is a married individual (within the
+  meaning of section 7703),", and whether a person is married is the agency's determination. (Added 2026-12-24:
+  increment 2.5d rows section 7703 in marital-status-determined-at-close-of-taxable-year-or-at-spouse-death,
+  legally-separated-individual-not-considered-married and
+  married-individual-living-apart-with-child-not-considered-married, and sections 2(a) and 2(b) from
+  surviving-spouse-defined-for-section-1 to
+  head-of-household-status-limited-for-nonresident-alien-or-certain-dependents, in the topic on household income;
+  decision record 0034.) The standard deduction is taken from adjusted gross income in figuring taxable income under
+  63(b), docs/domain/sources/govinfo/26-usc-63-2024-edition-2026-12-23.html:22 "means adjusted gross income, minus" and
+  :23 "(1) the standard deduction,", and is none of 62(a)'s deductions, so it does not reduce the modified adjusted
+  gross income of 26 U.S.C. 36B(d)(2)(B), docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means
   adjusted gross income increased by", that § 435.603(e) counts,
   docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code" (a
   reading); its part here is the filing test of 26 U.S.C. 6012(a)(1). § 435.603(d)(2)(i) and (ii) bring 6012(a)(1) in,
@@ -20776,6 +21528,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   63(c)(7), and a search of it, recorded in the section's manifest entry, found no amendment of 63(c)(1) to (c)(6), (f)
   or (g), so the 2024 Edition stands for (g) (an inference from the search). Whether a person is married; whether they
   are expected to be required to file; and which of their income counts are each the agency's determination.
+- Corrected: 2026-12-24: the Note said "it is not stored" and "so no row says who is married."; increment 2.5d stored 26
+  U.S.C. 7703 at docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html and rows it in the topic on
+  household income; decision record 0034; increment 2.5d's recount of 2026-12-24, section K.
 
 ### interest-on-state-or-local-bond-not-in-gross-income-except-bonds-subsection-b-names
 
@@ -21011,14 +21766,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   Whether an amount (a)(3) leaves out of its exclusion is excluded by another section of part III no row says: the rest
   of part III is increment 2.5d's (decision record 0033), and 104(d)(1) points to one such section,
   docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:61 "(1) For exclusion from employee's gross income
-  of employer contributions to accident and health plans, see section 106.", which is not stored. Sections 401(c)(1) and
-  401(a), 501(a), 403(a) and 404 are each a pointer under the owner's call of 2026-11-14 in the plan's Standing
-  constraints, that a provision a topic only points to is cited in a row's Note and gets no rows of its own (decision
-  record 0033 and the orchestrator's ruling D4 of 2026-12-23); 401 and 501 are stored,
-  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html and
-  docs/domain/sources/govinfo/26-usc-501-2024-edition-2026-12-01.html, and 403 and 404 are not, and the stored Public
-  Law 119-21 neither prints nor amends 403(a) or 404 (its use of a section 403, at
-  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:2773, is of title 10). The exclusion keeps the amount out of
+  of employer contributions to accident and health plans, see section 106.", which is not stored. (Added 2026-12-24:
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j, and section 106 to increment 2.5e;
+  decision record 0034.) Sections 401(c)(1) and 401(a), 501(a), 403(a) and 404 are each a pointer under the owner's call
+  of 2026-11-14 in the plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and
+  gets no rows of its own (decision record 0033 and the orchestrator's ruling D4 of 2026-12-23); 401, 403 and 501 are
+  stored, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html,
+  docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html and
+  docs/domain/sources/govinfo/26-usc-501-2024-edition-2026-12-01.html, and 404 is not, and the stored Public Law 119-21
+  neither prints nor amends 403(a) or 404 (its use of a section 403, at
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:2773, is of title 37). The exclusion keeps the amount out of
   gross income, and so out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
   docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:",
   and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
@@ -21050,6 +21807,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   of section 104, so the 2024 Edition stands (an inference from the search). Whether an amount a person or a household
   member receives is received through accident or health insurance, whether it is attributable to the employer's
   contributions or paid by the employer, and which of their income counts, are the agency's determination.
+- Corrected: 2026-12-24: the Note said "401 and 501 are stored" and "and 403 and 404 are not,"; increment 2.5d stored 26
+  U.S.C. 403 at docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html, its (a) named in Notes only, and
+  section 404 stays unstored; decision record 0034; increment 2.5d's search of the extract for "not stored", 2026-12-24.
+- Corrected: 2026-12-24: the Note said "is of title 10"; the stored law's section 403 is of title 37,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:2773 "notwithstanding section 403 of title" and :2774 "37,
+  United States Code;"; fix check 2026-12-24, opus 1.
 
 ### armed-forces-pension-for-injuries-or-sickness-not-in-gross-income-for-individuals-subsection-b-describes
 
@@ -21110,11 +21873,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/ecfr/2026-12-10/26-cfr-1.61-2.xml:15 "Subsistence and uniform allowances granted commissioned
   officers", on allowances of the Armed Forces, the National Oceanic and Atmospheric Administration and the Public
   Health Service, is not brought in by 104, and decision record 0033 gives it to increment 2.5d (the orchestrator's
-  ruling D5 of 2026-12-23). The row workers-compensation-for-injury-or-sickness-not-in-gross-income states (a)(1) and
-  named (a)(4) as left to this increment. The exclusion keeps the amount out of gross income, and so out of adjusted
-  gross income, which 26 U.S.C. 62(a) defines from gross income,
-  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:",
-  and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
+  ruling D5 of 2026-12-23). (Added 2026-12-24: decision record 0034 gives 26 CFR 1.61-2(b) to increment 2.5g, on pay and
+  benefits for military and public service; decision record 0034.) The row
+  workers-compensation-for-injury-or-sickness-not-in-gross-income states (a)(1) and named (a)(4) as left to this
+  increment. The exclusion keeps the amount out of gross income, and so out of adjusted gross income, which 26 U.S.C.
+  62(a) defines from gross income, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income
+  minus the following deductions:", and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
   docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by",
   whose three additions, in modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, do not
   reach it; that is the income § 435.603(e) counts, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
@@ -21727,11 +22491,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   these sections do not reach; the provisions that leave each qualified benefit out of gross income, part III's and the
   others, which 0033 gives to 2.5d or which are pointers; whether a person's plan is one these sections reach; the month
   the income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
-  which rests on a reading. Neither 125 nor 402 uses the words before tax or pre-tax (a search of the stored sections, 0
-  lines each), and no row says that every amount taken out of pay before tax is left out of income. Where (a) keeps an
-  amount out of the gross income of a participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines
-  from gross income, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the
-  following deductions:", and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
+  which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
+  section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
+  amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the gross income of a
+  participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:",
+  and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
   docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by",
   whose three additions, in modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, do not
   reach it; that is the income § 435.603(e) counts, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
@@ -21820,11 +22588,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   these sections do not reach; the provisions that leave each qualified benefit out of gross income, part III's and the
   others, which 0033 gives to 2.5d or which are pointers; whether a person's plan is one these sections reach; the month
   the income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
-  which rests on a reading. Neither 125 nor 402 uses the words before tax or pre-tax (a search of the stored sections, 0
-  lines each), and no row says that every amount taken out of pay before tax is left out of income. Where (a) keeps an
-  amount out of the gross income of a participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines
-  from gross income, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the
-  following deductions:", and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
+  which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
+  section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
+  amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the gross income of a
+  participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:",
+  and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
   docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by",
   whose three additions, in modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, do not
   reach it; that is the income § 435.603(e) counts, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
@@ -21929,11 +22701,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   these sections do not reach; the provisions that leave each qualified benefit out of gross income, part III's and the
   others, which 0033 gives to 2.5d or which are pointers; whether a person's plan is one these sections reach; the month
   the income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
-  which rests on a reading. Neither 125 nor 402 uses the words before tax or pre-tax (a search of the stored sections, 0
-  lines each), and no row says that every amount taken out of pay before tax is left out of income. Where (a) keeps an
-  amount out of the gross income of a participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines
-  from gross income, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the
-  following deductions:", and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
+  which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
+  section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
+  amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the gross income of a
+  participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:",
+  and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
   docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by",
   whose three additions, in modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, do not
   reach it; that is the income § 435.603(e) counts, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
@@ -22033,11 +22809,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   these sections do not reach; the provisions that leave each qualified benefit out of gross income, part III's and the
   others, which 0033 gives to 2.5d or which are pointers; whether a person's plan is one these sections reach; the month
   the income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
-  which rests on a reading. Neither 125 nor 402 uses the words before tax or pre-tax (a search of the stored sections, 0
-  lines each), and no row says that every amount taken out of pay before tax is left out of income. Where (a) keeps an
-  amount out of the gross income of a participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines
-  from gross income, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the
-  following deductions:", and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
+  which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
+  section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
+  amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the gross income of a
+  participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:",
+  and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
   docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by",
   whose three additions, in modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, do not
   reach it; that is the income § 435.603(e) counts, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
@@ -22098,7 +22878,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   purposes of this paragraph", in
   simple-cafeteria-plan-of-eligible-small-employer-treated-as-meeting-nondiscrimination-requirements, so the stored
   sources do not say who is highly compensated under (e)(1)(C) (a reading). Who is highly compensated under (e)(1)(C) is
-  not rowed here and is given to increment 2.5d, for its inventory (the orchestrator's ruling Q1 of 2026-12-23). Section
+  not rowed here and is given to increment 2.5d, for its inventory (the orchestrator's ruling Q1 of 2026-12-23). (Added
+  2026-12-24: increment 2.5d gives it no row and raises the open question "Who is highly compensated under 26 U.S.C.
+  125(e)(1)(C), which section 125 does not define?", in docs/domain/open-questions.md; decision record 0034.) Section
   152, which (D) cites for dependent, is stored, docs/domain/sources/govinfo/26-usc-152-2024-edition-2026-11-14.html,
   and is a pointer under the owner's call of 2026-11-14 in the plan's Standing constraints, that a provision a topic
   only points to is cited in a row's Note and gets no rows of its own (decision record 0033 and the orchestrator's
@@ -22127,11 +22909,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   these sections do not reach; the provisions that leave each qualified benefit out of gross income, part III's and the
   others, which 0033 gives to 2.5d or which are pointers; whether a person's plan is one these sections reach; the month
   the income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
-  which rests on a reading. Neither 125 nor 402 uses the words before tax or pre-tax (a search of the stored sections, 0
-  lines each), and no row says that every amount taken out of pay before tax is left out of income. Where (a) keeps an
-  amount out of the gross income of a participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines
-  from gross income, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the
-  following deductions:", and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
+  which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
+  section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
+  amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the gross income of a
+  participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:",
+  and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
   docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by",
   whose three additions, in modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, do not
   reach it; that is the income § 435.603(e) counts, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
@@ -22206,11 +22992,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   reductions for contributions to health flexible", and no row states it. A qualified benefit is one an express
   provision of the chapter leaves out of gross income, so 125 does not itself say which benefits are left out; those
   provisions, part III's among them, are given to increment 2.5d by decision record 0033 or are pointers (a reading of
-  (f)(1)). Sections 106(b), 117, 127, 132 and 79, and sections 1301(a), 1311 and 1312(f)(2) of the Patient Protection
-  and Affordable Care Act, which (f) cites, are each a pointer under the owner's call of 2026-11-14 in the plan's
-  Standing constraints, that a provision a topic only points to is cited in a row's Note and gets no rows of its own
-  (decision record 0033 and the orchestrator's ruling D4 of 2026-12-23), and no row says what they provide. (h) and
-  (j)(3)(D)(i) speak of a health flexible spending arrangement and of a salary reduction contribution, in
+  (f)(1)). (Added 2026-12-24: decision record 0034 gives increment 2.5d filing status and pay put into a retirement
+  plan, and the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Sections 106(b), 117, 127, 132 and
+  79, and sections 1301(a), 1311 and 1312(f)(2) of the Patient Protection and Affordable Care Act, which (f) cites, are
+  each a pointer under the owner's call of 2026-11-14 in the plan's Standing constraints, that a provision a topic only
+  points to is cited in a row's Note and gets no rows of its own (decision record 0033 and the orchestrator's ruling D4
+  of 2026-12-23), and no row says what they provide. (h) and (j)(3)(D)(i) speak of a health flexible spending
+  arrangement and of a salary reduction contribution, in
   cafeteria-plan-not-disqualified-by-qualified-reservist-distributions and
   simple-cafeteria-plan-of-eligible-small-employer-treated-as-meeting-nondiscrimination-requirements. The rows
   gross-income-is-all-income-from-whatever-source-derived and
@@ -22234,11 +23022,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   these sections do not reach; the provisions that leave each qualified benefit out of gross income, part III's and the
   others, which 0033 gives to 2.5d or which are pointers; whether a person's plan is one these sections reach; the month
   the income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
-  which rests on a reading. Neither 125 nor 402 uses the words before tax or pre-tax (a search of the stored sections, 0
-  lines each), and no row says that every amount taken out of pay before tax is left out of income. Where (a) keeps an
-  amount out of the gross income of a participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines
-  from gross income, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the
-  following deductions:", and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
+  which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
+  section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
+  amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the gross income of a
+  participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:",
+  and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
   docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by",
   whose three additions, in modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, do not
   reach it; that is the income § 435.603(e) counts, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
@@ -22298,10 +23090,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   such arrangement provides for qualified reservist distributions", and says nothing of whether the distribution itself
   is in gross income, and no stored source this row cites says (a reading of (h)(1)'s words). Whether a qualified
   reservist distribution is in gross income is not rowed here and is given to increment 2.5d, for its inventory (the
-  orchestrator's ruling Q1 of 2026-12-23). Section 101 of title 37, United States Code, is a pointer under the owner's
-  call of 2026-11-14 in the plan's Standing constraints, that a provision a topic only points to is cited in a row's
-  Note and gets no rows of its own (decision record 0033 and the orchestrator's ruling D4 of 2026-12-23), and no row
-  says what a reserve component is. Cafeteria plan is
+  orchestrator's ruling Q1 of 2026-12-23). (Added 2026-12-24: increment 2.5d gives it no row and raises the open
+  question "Is a qualified reservist distribution under 26 U.S.C. 125(h) in gross income?", in
+  docs/domain/open-questions.md; decision record 0034.) Section 101 of title 37, United States Code, is a pointer under
+  the owner's call of 2026-11-14 in the plan's Standing constraints, that a provision a topic only points to is cited in
+  a row's Note and gets no rows of its own (decision record 0033 and the orchestrator's ruling D4 of 2026-12-23), and no
+  row says what a reserve component is. Cafeteria plan is
   cafeteria-plan-defined-excluding-deferred-compensation-plans-with-exceptions. The rows
   gross-income-is-all-income-from-whatever-source-derived and
   modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts name the question
@@ -22324,11 +23118,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   these sections do not reach; the provisions that leave each qualified benefit out of gross income, part III's and the
   others, which 0033 gives to 2.5d or which are pointers; whether a person's plan is one these sections reach; the month
   the income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
-  which rests on a reading. Neither 125 nor 402 uses the words before tax or pre-tax (a search of the stored sections, 0
-  lines each), and no row says that every amount taken out of pay before tax is left out of income. Where (a) keeps an
-  amount out of the gross income of a participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines
-  from gross income, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the
-  following deductions:", and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
+  which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
+  section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
+  amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the gross income of a
+  participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:",
+  and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
   docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by",
   whose three additions, in modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, do not
   reach it; that is the income § 435.603(e) counts, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
@@ -22489,11 +23287,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   these sections do not reach; the provisions that leave each qualified benefit out of gross income, part III's and the
   others, which 0033 gives to 2.5d or which are pointers; whether a person's plan is one these sections reach; the month
   the income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
-  which rests on a reading. Neither 125 nor 402 uses the words before tax or pre-tax (a search of the stored sections, 0
-  lines each), and no row says that every amount taken out of pay before tax is left out of income. Where (a) keeps an
-  amount out of the gross income of a participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines
-  from gross income, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the
-  following deductions:", and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
+  which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
+  section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
+  amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the gross income of a
+  participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:",
+  and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
   docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by",
   whose three additions, in modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, do not
   reach it; that is the income § 435.603(e) counts, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
@@ -22552,12 +23354,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   subsections (e)(3) and (h)(1)(B)". Qualified cash or deferred arrangement is
   qualified-cash-or-deferred-arrangement-defined. Section 403(b), which (e)(3) names, :167 "a salary reduction agreement
   under section 403(b)", is given to increment 2.5d by decision record 0033 (the orchestrator's ruling D5 of 2026-12-23,
-  the owner's); it is not stored, the stored Public Law 119-21 naming a section 403 only of title 10,
-  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:2773 "notwithstanding section 403 of title", and no row says
-  which agreements are salary reduction agreements under it. Section 402 is not in part III, and (e)(3) is the paragraph
-  decision record 0024 names; 402's other subsections, (g)(1) apart, have no row here. The rows
-  gross-income-is-all-income-from-whatever-source-derived and
-  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts name the question
+  the owner's); it is stored, at docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html; the stored Public
+  Law 119-21 names a section 403 only of title 37, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:2773
+  "notwithstanding section 403 of title", and so amends no section 403 of title 26 (an inference from the search); and
+  no row says which agreements are salary reduction agreements under it. (Added 2026-12-24: increment 2.5d rows 403(b)
+  from annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
+  section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan;
+  decision record 0034.) Section 402 is not in part III, and (e)(3) is the paragraph decision record 0024 names; 402's
+  other subsections, (g)(1) apart, have no row here. The rows gross-income-is-all-income-from-whatever-source-derived
+  and modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts name the question
   docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement plan or a cafeteria
   plan, and the rows on 26 U.S.C. 125, 402(e)(3), 402(g)(1) and 401(k)(2) narrow it and do not answer it. What they
   settle, each on a stored line: 402(e)(3) reaches only contributions to a trust which is a part of a qualified cash or
@@ -22577,11 +23382,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   these sections do not reach; the provisions that leave each qualified benefit out of gross income, part III's and the
   others, which 0033 gives to 2.5d or which are pointers; whether a person's plan is one these sections reach; the month
   the income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
-  which rests on a reading. Neither 125 nor 402 uses the words before tax or pre-tax (a search of the stored sections, 0
-  lines each), and no row says that every amount taken out of pay before tax is left out of income. Where 402(e)(3) or
-  402(g)(1) keeps an amount out of the gross income of an employee, it is out of adjusted gross income, which 26 U.S.C.
-  62(a) defines from gross income, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income
-  minus the following deductions:", and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
+  which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
+  section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
+  amount taken out of pay before tax is left out of income. Where 402(e)(3) or 402(g)(1) keeps an amount out of the
+  gross income of an employee, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:",
+  and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
   docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by",
   whose three additions, in modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, do not
   reach it; that is the income § 435.603(e) counts, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
@@ -22606,6 +23415,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   of section 402, so the 2024 Edition stands (an inference from the search). Whether a person or a household member has
   such an arrangement or agreement, and whether an amount is in their gross income, and which of a person's or a
   household member's income counts, are the agency's determination.
+- Corrected: 2026-12-24: the Note said "it is not stored, the stored Public Law 119-21 naming"; increment 2.5d stored 26
+  U.S.C. 403 at docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html and rows 403(b) in the topic on pay
+  put into a retirement plan; decision record 0034; increment 2.5d's recount of 2026-12-24, section K.
+- Corrected: 2026-12-24: the Note said "naming a section 403 only of title 10"; the stored law's section 403 is of title
+  37, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:2773 "notwithstanding section 403 of title" and :2774
+  "37, United States Code;"; fix check 2026-12-24, opus 1.
 
 ### elective-deferrals-above-applicable-dollar-amount-included-in-gross-income
 
@@ -22643,18 +23458,26 @@ that person met it, is the agency's decision, and nothing here decides it.
   :239 "(i) except as provided in clause (ii), such distribution shall not be included in gross income, and";
   (g)(2)(C)(i), whose words these are, is not rowed here and is given to increment 2.5d, for its inventory (the
   orchestrator's ruling Q1 of 2026-12-23), decision record 0033 gives the rest of (g)(2) to no increment, and no row
-  states it. Two other paragraphs bear on (g)(1)'s limit and have no row, since the ruling gave 2.5c (g)(1) alone:
-  (g)(5), :256 "This subsection shall be applied without regard to community property laws.", and (g)(7)(A), under
-  which, for a qualified employee of a qualified organization and employer contributions described in paragraph (3)(C),
-  which are 403(b)'s, :261 "the limitation of paragraph (1) for any taxable year shall be increased by whichever of the
-  following is the least:"; (g)(6) and (g)(8) have no row either. (g)(5) and (g)(7) are not rowed here and are given to
-  increment 2.5d, for its inventory (the orchestrator's ruling Q1 of 2026-12-23). (h)(1)(B), which (g)(1)(A) also
-  overrides, is 402(h)'s, which has no row. Designated Roth contributions are defined in section 402A(c), as 402(g)(7)
-  says, :265 "designated Roth contributions (as defined in section 402A(c))"; section 402A is not stored, the stored
-  sections naming it only by number and the stored Public Law 119-21 not at all (a search, 0 lines), and no row says
-  what designated Roth contributions are or whether they are in gross income. Section 402A is not rowed here and is
-  given to increment 2.5d, for its inventory (the orchestrator's ruling Q1 of 2026-12-23). The rows
-  gross-income-is-all-income-from-whatever-source-derived and
+  states it. (Added 2026-12-24: increment 2.5d rows (g)(2)(C) in
+  excess-deferrals-distributed-by-april-15-not-in-gross-income-except-income-on-them, in the topic on pay put into a
+  retirement plan; decision record 0034.) Two other paragraphs bear on (g)(1)'s limit and have no row, since the ruling
+  gave 2.5c (g)(1) alone: (g)(5), :256 "This subsection shall be applied without regard to community property laws.",
+  and (g)(7)(A), under which, for a qualified employee of a qualified organization and employer contributions described
+  in paragraph (3)(C), which are 403(b)'s, :261 "the limitation of paragraph (1) for any taxable year shall be increased
+  by whichever of the following is the least:"; (g)(6) and (g)(8) have no row either. (g)(5) and (g)(7) are not rowed
+  here and are given to increment 2.5d, for its inventory (the orchestrator's ruling Q1 of 2026-12-23). (Added
+  2026-12-24: increment 2.5d rows (g)(5) in elective-deferral-limit-applied-without-regard-to-community-property-laws
+  and (g)(7) in elective-deferral-limit-increased-for-qualified-employees-of-qualified-organizations, in the topic on
+  pay put into a retirement plan; decision record 0034.) (h)(1)(B), which (g)(1)(A) also overrides, is 402(h)'s, which
+  has no row. Designated Roth contributions are defined in section 402A(c), as 402(g)(7) says, :265 "designated Roth
+  contributions (as defined in section 402A(c))"; section 402A is stored, at
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html, and the stored Public Law 119-21 names it not at
+  all (a search, 0 lines). Section 402A is not rowed here and is given to increment 2.5d, for its inventory (the
+  orchestrator's ruling Q1 of 2026-12-23). (Added 2026-12-24: increment 2.5d rows section 402A from
+  designated-roth-contributions-not-excludable-from-gross-income to
+  applicable-retirement-plan-elective-deferral-and-matching-contribution-defined-for-402a, in the topic on pay put into
+  a retirement plan, among them designated-roth-contribution-defined-with-designation-limit, on what designated Roth
+  contributions are; decision record 0034.) The rows gross-income-is-all-income-from-whatever-source-derived and
   modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts name the question
   docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement plan or a cafeteria
   plan, and the rows on 26 U.S.C. 125, 402(e)(3), 402(g)(1) and 401(k)(2) narrow it and do not answer it. What they
@@ -22675,11 +23498,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   these sections do not reach; the provisions that leave each qualified benefit out of gross income, part III's and the
   others, which 0033 gives to 2.5d or which are pointers; whether a person's plan is one these sections reach; the month
   the income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
-  which rests on a reading. Neither 125 nor 402 uses the words before tax or pre-tax (a search of the stored sections, 0
-  lines each), and no row says that every amount taken out of pay before tax is left out of income. Where 402(e)(3) or
-  402(g)(1) keeps an amount out of the gross income of an employee, it is out of adjusted gross income, which 26 U.S.C.
-  62(a) defines from gross income, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income
-  minus the following deductions:", and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
+  which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
+  section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
+  amount taken out of pay before tax is left out of income. Where 402(e)(3) or 402(g)(1) keeps an amount out of the
+  gross income of an employee, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:",
+  and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
   docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by",
   whose three additions, in modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, do not
   reach it; that is the income § 435.603(e) counts, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
@@ -22704,6 +23531,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   of section 402, so the 2024 Edition stands (an inference from the search). Whether a person's or a household member's
   elective deferrals pass the applicable dollar amount, and whether an amount is in their gross income, and which of a
   person's or a household member's income counts, are the agency's determination.
+- Corrected: 2026-12-24: the Note said "section 402A is not stored, the stored sections naming it only by number and the
+  stored Public Law 119-21 not at all (a search, 0 lines), and no row says what designated Roth contributions are or
+  whether they are in gross income."; increment 2.5d stored 26 U.S.C. 402A at
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html and rows it in the topic on pay put into a
+  retirement plan; decision record 0034; increment 2.5d's recount of 2026-12-24, section K.
 
 ### qualified-cash-or-deferred-arrangement-defined
 
@@ -22766,11 +23598,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   Rule. (k)(3)(A) adds conditions, :547 "(A) A cash or deferred arrangement shall not be treated as a qualified cash or
   deferred arrangement unless", which the owner's ruling D5 of 2026-12-23 did not give to 2.5c, and no row states (k)(3)
   or says whether an arrangement meets it. (k)(3) is not rowed here and is given to increment 2.5d, for its inventory
-  (the orchestrator's ruling Q1 of 2026-12-23). The requirements of subsection (a), stored in the same file, :20 "(a)
-  Requirements for qualification", paragraphs (10), (14) and (15) of (k), subsection (a)(38), section 72(t)(2)(G)(iii)
-  and section 410(a)(1) are each a pointer under the owner's call of 2026-11-14 in the plan's Standing constraints, that
-  a provision a topic only points to is cited in a row's Note and gets no rows of its own (decision record 0033 and the
-  orchestrator's ruling D4 of 2026-12-23), and no row says what they provide. The rows
+  (the orchestrator's ruling Q1 of 2026-12-23). (Added 2026-12-24: increment 2.5d rows (k)(3) in
+  qualified-cash-or-deferred-arrangement-must-meet-participation-and-actual-deferral-percentage-tests, in the topic on
+  pay put into a retirement plan; decision record 0034.) The requirements of subsection (a), stored in the same file,
+  :20 "(a) Requirements for qualification", paragraphs (10), (14) and (15) of (k), subsection (a)(38), section
+  72(t)(2)(G)(iii) and section 410(a)(1) are each a pointer under the owner's call of 2026-11-14 in the plan's Standing
+  constraints, that a provision a topic only points to is cited in a row's Note and gets no rows of its own (decision
+  record 0033 and the orchestrator's ruling D4 of 2026-12-23), and no row says what they provide. The rows
   gross-income-is-all-income-from-whatever-source-derived and
   modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts name the question
   docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement plan or a cafeteria
@@ -22792,11 +23626,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   these sections do not reach; the provisions that leave each qualified benefit out of gross income, part III's and the
   others, which 0033 gives to 2.5d or which are pointers; whether a person's plan is one these sections reach; the month
   the income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
-  which rests on a reading. Neither 125 nor 402 uses the words before tax or pre-tax (a search of the stored sections, 0
-  lines each), and no row says that every amount taken out of pay before tax is left out of income. Where 402(e)(3) or
-  402(g)(1) keeps an amount out of the gross income of an employee, it is out of adjusted gross income, which 26 U.S.C.
-  62(a) defines from gross income, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income
-  minus the following deductions:", and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
+  which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
+  section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
+  amount taken out of pay before tax is left out of income. Where 402(e)(3) or 402(g)(1) keeps an amount out of the
+  gross income of an employee, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:",
+  and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
   docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by",
   whose three additions, in modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, do not
   reach it; that is the income § 435.603(e) counts, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
@@ -23346,6 +24184,4370 @@ that person met it, is the agency's decision, and nothing here decides it.
   member received is compensation (e)(15) disregards, and whether a trial meets the requirements of section
   1382a(b)(26), and which of a person's or a household member's income counts in a month, are the agency's
   determination.
+
+## Pay put into a retirement plan: 403(b) annuities, 457 deferred compensation and Roth contributions
+
+### annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit
+
+- Rule: Under 26 U.S.C. 403(b)(1), if (A) an annuity contract is purchased (i) for an employee by an employer described
+  in section 501(c)(3) which is exempt from tax under section 501(a), (ii) for an employee (other than an employee
+  described in clause (i)), who performs services for an educational organization described in section 170(b)(1)(A)(ii),
+  by an employer which is a State, a political subdivision of a State, or an agency or instrumentality of any one or
+  more of the foregoing, or (iii) for the minister described in section 414(e)(5)(A) by the minister or by an employer,
+  (B) such annuity contract is not subject to subsection (a), (C) the employee's rights under the contract are
+  nonforfeitable, except for failure to pay future premiums, (D) except in the case of a contract purchased by a church,
+  such contract is purchased under a plan which meets the nondiscrimination requirements of paragraph (12), and (E) in
+  the case of a contract purchased under a salary reduction agreement, the contract meets the requirements of section
+  401(a)(30), then contributions and other additions by such employer for such annuity contract shall be excluded from
+  the gross income of the employee for the taxable year to the extent that the aggregate of such contributions and
+  additions (when expressed as an annual addition (within the meaning of section 415(c)(2))) does not exceed the
+  applicable limit under section 415. For purposes of applying the rules of subsection (b) to contributions and other
+  additions by an employer for a taxable year, amounts transferred to a contract described in paragraph (1) by reason of
+  a rollover contribution described in paragraph (8) or section 408(d)(3)(A)(ii) shall not be considered contributed by
+  such employer. Under (b)(5), if for any taxable year of the employee subsection (b) applies to 2 or more annuity
+  contracts purchased by the employer, such contracts shall be treated as one contract.
+- Citation: 26 U.S.C. 403(b)(1), (b)(1)(A) to (E) and (b)(5); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:39 "Taxability of beneficiary under annuity purchased by section 501(c)(3) organization or public school"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:42 "(A) an annuity contract is purchased"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:43 "(i) for an employee by an employer described in section 501(c)(3) which is exempt from tax under section 501(a),"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:44 "(ii) for an employee (other than an employee described in clause (i)), who performs services for an educational organization described in section 170(b)(1) (A)(ii), by an employer which is a State, a political subdivision of a State, or an agency or instrumentality of any one or more of the foregoing, or"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:45 "(iii) for the minister described in section 414(e)(5)(A) by the minister or by an employer,"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:47 "(B) such annuity contract is not subject to subsection (a),"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:48 "(C) the employee's rights under the contract are nonforfeitable, except for failure to pay future premiums,"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:49 "(D) except in the case of a contract purchased by a church, such contract is purchased under a plan which meets the nondiscrimination requirements of paragraph (12), and"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:50 "(E) in the case of a contract purchased under a salary reduction agreement, the contract meets the requirements of section 401(a)(30),"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:52 "then contributions and other additions by such employer for such annuity contract shall be excluded from the gross income of the employee for the taxable year to the extent that the aggregate of such contributions and additions (when expressed as an annual addition (within the meaning of section 415(c)(2))) does not exceed the applicable limit under section 415."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:52 "For purposes of applying the rules of this subsection to contributions and other additions by an employer for a taxable year, amounts transferred to a contract described in this paragraph by reason of a rollover contribution described in paragraph (8) of this subsection or section 408(d)(3)(A)(ii) shall not be considered contributed by such employer."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:66 "If for any taxable year of the employee this subsection applies to 2 or more annuity contracts purchased by the employer, such contracts shall be treated as one contract."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 403 or 402 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee whose employer's contributions for an annuity contract meet (A)
+  to (E) and stay within the applicable limit under section 415, told they count, where the State leaves them out, may
+  rest on income the State does not count and not meet the requirement; and an employee told every contribution is left
+  out, though the contract fails a condition of (A) to (E) or the contributions pass the limit, which (b)(1) does not
+  exclude, may leave out income that counts and look for hours they do not need. The lead-in, (A) with its clauses (i)
+  to (iii), and (B) to (E) are folded into one row: they are the conditions of one rule, joined by "and" (line 49), and
+  none states a rule alone; its closing words, line 52, carry the exclusion. (b)(1)'s second sentence, on amounts
+  distributed, is amounts-distributed-under-403b-annuity-contract-taxable-in-year-distributed-under-section-72. (b)(5)
+  is folded in because it says how (b)(1)'s limit reaches 2 or more contracts for a taxable year and states no rule
+  alone. (b)(6) is repealed, docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:67 "(6) Repealed. Pub.
+  L. 107", and has no row. Subsections (a) and (c) are named here and have no row, as decision record 0034 decides (the
+  owner's D2): (a) taxes amounts distributed under an annuity contract purchased under a plan which meets the
+  requirements of section 404(a)(2), :22 "If an annuity contract is purchased by an employer for an employee under a
+  plan which meets the requirements of section 404(a)(2)", and (B) leaves such a contract out of (b)(1); (c) includes in
+  gross income, in accordance with section 83, premiums paid by an employer for an annuity contract which is not subject
+  to subsection (a), but not the portion excluded under (b), :196 "The preceding sentence shall not apply to that
+  portion of the premiums paid which is excluded from gross income under subsection (b)." Sections 83, 170(b)(1)(A)(ii),
+  401(a)(30), 404(a)(2), 408(d)(3)(A)(ii), 414(e)(5)(A), 415 and 501 are pointers, cited with no row of their own, and
+  no row states the applicable limit under section 415 or says who is an employer described in section 501(c)(3). The
+  church of (D) is defined in (b)(12)(B), in
+  section-403b-nondiscrimination-church-governmental-plan-and-part-time-employee-rules, and the requirements of
+  paragraph (12) are section-403b-nondiscrimination-requirements-for-contributions. Section 403 is in part I of
+  subchapter D of chapter 1, :7 "Subchapter D - Deferred Compensation, Etc." and :8 "PART I - PENSION, PROFIT-SHARING,
+  STOCK BONUS PLANS, ETC.", and not in part III, to which 26 U.S.C. 61(b) points; it is rowed because 402(e)(3) names
+  it, as decision record 0034 decides. 26 U.S.C. 402(e)(3) names 403(b),
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:167 "a salary reduction agreement under section
+  403(b)", and does not treat contributions an employer makes to a trust which is part of such an agreement as
+  distributed or made available to the employee merely because of the employee's election, in
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election.
+  402(g)(3)(C) counts among elective deferrals :249 "(C) any employer contribution to purchase an annuity contract under
+  section 403(b) under a salary reduction agreement", so 402(g)(1) includes such contributions in gross income to the
+  extent the elective deferrals for the taxable year exceed the applicable dollar amount, in
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which states no amount for any year, and
+  no row here states one (a reading of (g)(1) with (g)(3)(C)). 26 U.S.C. 61(a), except as otherwise provided in subtitle
+  A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 403(b) keeps out of an employee's
+  gross income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions
+  adds it back, and an amount 403(b) or a section it names puts in gross income is in it unless a deduction of 62(a)
+  takes it out (a reading). This row bears on the open question "Is pay a person elects to put before tax into a
+  retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" in
+  docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
+  words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
+  into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
+  counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
+  earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
+  annuity contract or account is one 403(b) describes, whether their employer is one (b)(1)(A) names, whether an amount
+  is in their gross income, and which of their income counts are each the agency's determination. Quoted from govinfo's
+  United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the search).
+
+### amounts-distributed-under-403b-annuity-contract-taxable-in-year-distributed-under-section-72
+
+- Rule: Under 26 U.S.C. 403(b)(1), the amount actually distributed to any distributee under such contract shall be
+  taxable to the distributee (in the year in which so distributed) under section 72 (relating to annuities). Under
+  (b)(2), to the extent provided in section 402(l), paragraph (1) shall not apply to the amount distributed under the
+  contract which is otherwise includible in gross income under subsection (b).
+- Citation: 26 U.S.C. 403(b)(1) and (b)(2); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:52 "The amount actually distributed to any distributee under such contract shall be taxable to the distributee (in the year in which so distributed) under section 72 (relating to annuities)."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:54 "To the extent provided in section 402(l), paragraph (1) shall not apply to the amount distributed under the contract which is otherwise includible in gross income under this subsection."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 403 or 402 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a distributee told an amount distributed under the contract is left out of
+  income, where section 72 makes it taxable in the year distributed, may leave out income that counts and look for hours
+  they do not need; and one told the whole amount counts, where section 72, (b)(2) with section 402(l), or a rollover
+  under (b)(8) leaves part of it out, may rest on income the State does not count and not meet the requirement. This row
+  holds (b)(1)'s second sentence, a rule of its own on amounts distributed, apart from the exclusion of contributions in
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit, and
+  (b)(2), folded in because it limits that sentence and states no rule alone. Sections 72 and 402(l) are pointers, cited
+  with no row of their own: no row says how much of an amount distributed section 72 makes taxable or what section
+  402(l) provides, and 2.5c rows no part of 402(l). A rollover is
+  eligible-rollover-distribution-from-403b-annuity-not-in-gross-income-to-extent-transferred, and the limits on when an
+  amount may be distributed are custodial-account-payments-treated-as-contributions-for-403b-annuity-contract and
+  section-403b-salary-reduction-distributions-limited-to-age-severance-death-disability-or-hardship. 26 U.S.C. 402(e)(3)
+  names 403(b), docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:167 "a salary reduction agreement
+  under section 403(b)", and does not treat contributions an employer makes to a trust which is part of such an
+  agreement as distributed or made available to the employee merely because of the employee's election, in
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election.
+  402(g)(3)(C) counts among elective deferrals :249 "(C) any employer contribution to purchase an annuity contract under
+  section 403(b) under a salary reduction agreement", so 402(g)(1) includes such contributions in gross income to the
+  extent the elective deferrals for the taxable year exceed the applicable dollar amount, in
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which states no amount for any year, and
+  no row here states one (a reading of (g)(1) with (g)(3)(C)). 26 U.S.C. 61(a), except as otherwise provided in subtitle
+  A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 403(b) keeps out of an employee's
+  gross income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions
+  adds it back, and an amount 403(b) or a section it names puts in gross income is in it unless a deduction of 62(a)
+  takes it out (a reading). This row bears on the open question "Is pay a person elects to put before tax into a
+  retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" in
+  docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
+  words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
+  into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
+  counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
+  earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
+  annuity contract is one 403(b) describes, what was distributed to them and when, whether an amount is in their gross
+  income, and which of their income counts are each the agency's determination. Quoted from govinfo's United States
+  Code, 2024 Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 403, so the 2024 Edition stands
+  for it (an inference from the search).
+
+### includible-compensation-and-years-of-service-defined-for-403b
+
+- Rule: Under 26 U.S.C. 403(b)(3), for purposes of subsection (b), the term includible compensation means, in the case
+  of any employee, the amount of compensation which is received from the employer described in paragraph (1)(A), and
+  which is includible in gross income (computed without regard to section 911) for the most recent period (ending not
+  later than the close of the taxable year) which under paragraph (4) may be counted as one year of service, and which
+  precedes the taxable year by no more than five years. Such term does not include any amount contributed by the
+  employer for any annuity contract to which subsection (b) applies. Such term includes (A) any elective deferral (as
+  defined in section 402(g)(3)), and (B) any amount which is contributed or deferred by the employer at the election of
+  the employee and which is not includible in the gross income of the employee by reason of section 125, 132(f)(4), or
+  457. Under (b)(4), in determining the number of years of service for purposes of subsection (b), there shall be
+  included (A) one year for each full year during which the individual was a full-time employee of the organization
+  purchasing the annuity for him, and (B) a fraction of a year (determined in accordance with regulations prescribed by
+  the Secretary) for each full year during which such individual was a part-time employee of such organization and for
+  each part of a year during which such individual was a full-time or part-time employee of such organization; in no
+  case shall the number of years of service be less than one.
+- Citation: 26 U.S.C. 403(b)(3), (b)(3)(A) and (B), and (b)(4), (b)(4)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:56 "For purposes of this subsection, the term"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:56 "means, in the case of any employee, the amount of compensation which is received from the employer described in paragraph (1)(A), and which is includible in gross income (computed without regard to section 911) for the most recent period (ending not later than the close of the taxable year) which under paragraph (4) may be counted as one year of service, and which precedes the taxable year by no more than five years."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:56 "Such term does not include any amount contributed by the employer for any annuity contract to which this subsection applies. Such term includes"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:57 "(A) any elective deferral (as defined in section 402(g)(3)), and"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:58 "(B) any amount which is contributed or deferred by the employer at the election of the employee and which is not includible in the gross income of the employee by reason of section 125, 132(f)(4), or 457."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:60 "In determining the number of years of service for purposes of this subsection, there shall be included"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:61 "(A) one year for each full year during which the individual was a full-time employee of the organization purchasing the annuity for him, and"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:62 "(B) a fraction of a year (determined in accordance with regulations prescribed by the Secretary) for each full year during which such individual was a part-time employee of such organization and for each part of a year during which such individual was a full-time or part-time employee of such organization."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:64 "In no case shall the number of years of service be less than one."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 403 or 402 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: where a limit on what is excluded turns on years of service, as 402(g)(7)'s
+  does, or on includible compensation (a reading for includible compensation, set out below), counting them higher than
+  (b)(3) and (b)(4) allow may lead an employee to take contributions past the limit as excluded, leave out income that
+  counts and look for hours they do not need, and counting them lower, to take contributions within it as counted, rest
+  on income the State does not count and not meet the requirement. (b)(3) defines the term for purposes of subsection
+  (b), and the stored section uses it on no other line (a search of the stored section, 1 line); section 415, whose
+  limit (b)(1) names, is a pointer, and that its limit turns on the term is a reading. (b)(4) is folded into
+  this row because it sets the years of service (b)(3) counts,
+  docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:56 "which under paragraph (4) may be counted as
+  one year of service", and states no rule alone; 26 U.S.C. 402(g)(7) takes its meaning,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:273 "has the meaning given such term by section
+  403(b).", and its increase of 402(g)(1)'s limit turns on them, :267 "multiplied by the number of years of service of
+  the employee with the qualified organization"; this increment writes rows for 402(g)(7) (decision record 0034).
+  Sections 125, 132(f)(4), 402(g)(3), 457 and 911 are pointers here: 2.5c rows section 125, this increment rows section
+  457, and no row here says which amounts they leave out. No row says what any person's includible compensation or years
+  of service are. 26 U.S.C. 402(e)(3) names 403(b),
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:167 "a salary reduction agreement under section
+  403(b)", and does not treat contributions an employer makes to a trust which is part of such an agreement as
+  distributed or made available to the employee merely because of the employee's election, in
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election.
+  402(g)(3)(C) counts among elective deferrals :249 "(C) any employer contribution to purchase an annuity contract under
+  section 403(b) under a salary reduction agreement", so 402(g)(1) includes such contributions in gross income to the
+  extent the elective deferrals for the taxable year exceed the applicable dollar amount, in
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which states no amount for any year, and
+  no row here states one (a reading of (g)(1) with (g)(3)(C)). 26 U.S.C. 61(a), except as otherwise provided in subtitle
+  A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 403(b) keeps out of an employee's
+  gross income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions
+  adds it back, and an amount 403(b) or a section it names puts in gross income is in it unless a deduction of 62(a)
+  takes it out (a reading). This row bears on the open question "Is pay a person elects to put before tax into a
+  retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" in
+  docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
+  words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
+  into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
+  counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
+  earned or in the month it is received?", and this row does not answer it. What a person's or a household member's
+  includible compensation and years of service are, whether their annuity contract is one 403(b) describes, whether an
+  amount is in their gross income, and which of their income counts are each the agency's determination. Quoted from
+  govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the search).
+
+### custodial-account-payments-treated-as-contributions-for-403b-annuity-contract
+
+- Rule: Under 26 U.S.C. 403(b)(7)(A), for purposes of title 26, amounts paid by an employer described in paragraph
+  (1)(A) to a custodial account which satisfies the requirements of section 401(f)(2) shall be treated as amounts
+  contributed by him for an annuity contract for his employee if the amounts are to be held in that custodial account
+  and are invested in regulated investment company stock or a group trust intended to satisfy the requirements of
+  Internal Revenue Service Revenue Ruling 81-100 (or any successor guidance), and under the custodial account (i) no
+  such amounts may be paid or made available to any distributee (unless such amount is a distribution to which section
+  72(t)(2)(G) applies) before (I) the employee dies, (II) the employee attains age 59½, (III) the employee has a
+  severance from employment, (IV) the employee becomes disabled (within the meaning of section 72(m)(7)), (V) subject to
+  the provisions of paragraph (17), the employee encounters financial hardship, or (VI) except as may be otherwise
+  provided by regulations, with respect to amounts invested in a lifetime income investment (as defined in section
+  401(a)(38)(B)(ii)), the date that is 90 days prior to the date that such lifetime income investment may no longer be
+  held as an investment option under the contract, and (ii) in the case of amounts described in clause (i)(VI), such
+  amounts will be distributed only in the form of a qualified distribution (as defined in section 401(a)(38)(B)(i)) or a
+  qualified plan distribution annuity contract (as defined in section 401(a)(38)(B)(iv)). As the edition's note prints
+  it, Public Law 117-328, applicable to distributions made after the date which is 3 years after Dec. 29, 2022, adds to
+  clause (i), after (VI), a subclause (VII), as provided for distributions to which section 401(a)(39) applies. Under
+  (b)(7)(B), for purposes of title 26, a custodial account which satisfies the requirements of section 401(f)(2) shall
+  be treated as an organization described in section 401(a) solely for purposes of subchapter F and subtitle F with
+  respect to amounts received by it (and income from investment thereof). Under (b)(7)(C), for purposes of paragraph
+  (7), the term regulated investment company means a domestic corporation which is a regulated investment company within
+  the meaning of section 851(a). Under (b)(7)(D), in determining whether a distribution is upon the financial hardship
+  of an employee, the administrator of the plan may rely on a written certification by the employee that the
+  distribution is (i) on account of a financial need of a type which is deemed in regulations prescribed by the
+  Secretary to be an immediate and heavy financial need, and (ii) not in excess of the amount required to satisfy such
+  financial need, and that the employee has no alternative means reasonably available to satisfy such financial need;
+  the Secretary may provide by regulations for exceptions to the rule of the preceding sentence in cases where the plan
+  administrator has actual knowledge to the contrary of the employee's certification, and for procedures for addressing
+  cases of employee misrepresentation.
+- Citation: 26 U.S.C. 403(b)(7), (b)(7)(A) to (D); Pub. L. 117-328, div. T, sec. 334(b)(2) to (4) and (e), as the note
+  Amendment of Section prints it; United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:70 "For purposes of this title, amounts paid by an employer described in paragraph (1)(A) to a custodial account which satisfies the requirements of section 401(f)(2) shall be treated as amounts contributed by him for an annuity contract for his employee if the amounts are to be held in that custodial account and are invested in regulated investment company stock or a group trust intended to satisfy the requirements of Internal Revenue Service Revenue Ruling 81"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:70 "(or any successor guidance), and under the custodial account"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:71 "(i) no such amounts may be paid or made available to any distributee (unless such amount is a distribution to which section 72(t)(2)(G) applies) before"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:72 "(I) the employee dies,"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:73 "(II) the employee attains age 59"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:74 "(III) the employee has a severance from employment,"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:75 "(IV) the employee becomes disabled (within the meaning of section 72(m)(7)),"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:76 "(V) subject to the provisions of paragraph (17), the employee encounters financial hardship, or"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:77 "(VI) except as may be otherwise provided by regulations, with respect to amounts invested in a lifetime income investment (as defined in section 401(a)(38)(B)(ii)), the date that is 90 days prior to the date that such lifetime income investment may no longer be held as an investment option under the contract, and"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:79 "(ii) in the case of amounts described in clause (i)(VI), such amounts will be distributed only in the form of a qualified distribution (as defined in section 401(a)(38)(B)(i)) or a qualified plan"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:79 "annuity contract (as defined in section 401(a)(38)(B)(iv))."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:204 "applicable to distributions made after the date which is 3 years after Dec. 29, 2022, this section is amended as follows:"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:210 "(A) in paragraph (7)(A)(i), by striking"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:211 "(VII) as provided for distributions to which section 401(a)(39) applies, and"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:81 "For purposes of this title, a custodial account which satisfies the requirements of section 401(f)(2) shall be treated as an organization described in section 401(a) solely for purposes of subchapter F and subtitle F with respect to amounts received by it (and income from investment thereof)."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:83 "means a domestic corporation which is a regulated investment company within the meaning of section 851(a)."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:85 "In determining whether a distribution is upon the financial hardship of an employee, the administrator of the plan may rely on a written certification by the employee that the distribution is"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:86 "(i) on account of a financial need of a type which is deemed in regulations prescribed by the Secretary to be an immediate and heavy financial need, and"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:87 "(ii) not in excess of the amount required to satisfy such financial need, and"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:89 "that the employee has no alternative means reasonably available to satisfy such financial need. The Secretary may provide by regulations for exceptions to the rule of the preceding sentence in cases where the plan administrator has actual knowledge to the contrary of the employee's certification, and for procedures for addressing cases of employee misrepresentation."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 403 or 402 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee whose employer pays amounts to a custodial account that meets
+  (A), told they count, where (A) treats them as contributed for an annuity contract and (b)(1) leaves them out within
+  its limit, may rest on income the State does not count and not meet the requirement; and one told amounts paid to an
+  account that does not meet (A), its investments or its limits on payment before the events of (A)(i) among them, are
+  left out may leave out income that counts and look for hours they do not need. (A) to (D) are folded into one row: (A)
+  states the rule, and (B), (C) and (D) each serve it and state no rule on an amount alone, (B) treating the account as
+  an organization only for subchapter F and subtitle F, (C) defining a term (A) uses, and (D) saying what an
+  administrator may rely on for (A)(i)(V). The edition prints an amendment in its note Amendment of Section and not in
+  the text: Public Law 117-328, section 334, docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:204
+  "applicable to distributions made after the date which is 3 years after Dec. 29, 2022, this section is amended as
+  follows:" and :211 "(VII) as provided for distributions to which section 401(a)(39) applies, and", the subclause the
+  Rule names; the edition's note says nothing more of it. Line 73 prints age 59 and a half with an HTML entity, quoted
+  up to it, and line 79 holds a page comment inside the word distribution, quoted on each side of it. Sections 72(m)(7),
+  72(t)(2)(G), 401(a)(38)(B), 401(a)(39), 401(f)(2), 851(a), subchapter F, subtitle F and Revenue Ruling 81-100 are
+  pointers, cited with no row of their own, and no row says what any of them provides. The hardship amounts are
+  section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, and the exclusion of contributions is
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit. 26
+  U.S.C. 402(e)(3) names 403(b), docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:167 "a salary
+  reduction agreement under section 403(b)", and does not treat contributions an employer makes to a trust which is part
+  of such an agreement as distributed or made available to the employee merely because of the employee's election, in
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election.
+  402(g)(3)(C) counts among elective deferrals :249 "(C) any employer contribution to purchase an annuity contract under
+  section 403(b) under a salary reduction agreement", so 402(g)(1) includes such contributions in gross income to the
+  extent the elective deferrals for the taxable year exceed the applicable dollar amount, in
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which states no amount for any year, and
+  no row here states one (a reading of (g)(1) with (g)(3)(C)). 26 U.S.C. 61(a), except as otherwise provided in subtitle
+  A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 403(b) keeps out of an employee's
+  gross income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions
+  adds it back, and an amount 403(b) or a section it names puts in gross income is in it unless a deduction of 62(a)
+  takes it out (a reading). This row bears on the open question "Is pay a person elects to put before tax into a
+  retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" in
+  docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
+  words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
+  into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
+  counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
+  earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
+  custodial account is one (A) describes, whether an amount is in their gross income, and which of their income counts
+  are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through
+  2025-01-06, docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which
+  predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the
+  search).
+
+### eligible-rollover-distribution-from-403b-annuity-not-in-gross-income-to-extent-transferred
+
+- Rule: Under 26 U.S.C. 403(b)(8)(A), if (i) any portion of the balance to the credit of an employee in an annuity
+  contract described in paragraph (1) is paid to him in an eligible rollover distribution (within the meaning of section
+  402(c)(4)), (ii) the employee transfers any portion of the property he receives in such distribution to an eligible
+  retirement plan described in section 402(c)(8)(B), and (iii) in the case of a distribution of property other than
+  money, the property so transferred consists of the property distributed, then such distribution (to the extent so
+  transferred) shall not be includible in gross income for the taxable year in which paid. Under (b)(8)(B), the rules of
+  paragraphs (2) through (7), (9), and (11) of section 402(c) and section 402(f) shall apply for purposes of
+  subparagraph (A), except that section 402(f) shall be applied to the payor in lieu of the plan administrator.
+- Citation: 26 U.S.C. 403(b)(8), (b)(8)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:93 "(i) any portion of the balance to the credit of an employee in an annuity contract described in paragraph (1) is paid to him in an eligible rollover distribution (within the meaning of section 402(c)(4)),"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:94 "(ii) the employee transfers any portion of the property he receives in such distribution to an eligible retirement plan described in section 402(c)(8)(B), and"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:95 "(iii) in the case of a distribution of property other than money, the property so transferred consists of the property distributed,"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:97 "then such distribution (to the extent so transferred) shall not be includible in gross income for the taxable year in which paid."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:99 "The rules of paragraphs (2) through (7), (9), and (11) of section 402(c) and section 402(f) shall apply for purposes of subparagraph (A), except that section 402(f) shall be applied to the payor in lieu of the plan administrator."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 403 or 402 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told an eligible rollover distribution transferred as (A)
+  requires counts, where it is not includible to the extent transferred, may rest on income the State does not count and
+  not meet the requirement; and one told a distribution is left out, where it was not transferred or past the part
+  transferred, may leave out income that counts and look for hours they do not need. (A) and (B) are folded into one
+  row: (B) applies other rules for purposes of (A) and states no rule alone. The stored 402 lists, among the eligible
+  retirement plans of 402(c)(8)(B), docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:118 "(vi) an
+  annuity contract described in section 403(b).", and an amount rolled over into such a contract is not considered
+  contributed by the employer, in
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit. Sections
+  402(c)(2) to (7), (9) and (11), 402(c)(4), 402(c)(8)(B) and 402(f) are stored in 26 U.S.C. 402 and are pointers here,
+  cited with no row of their own, since 2.5c rows only 402(e)(3) and (g)(1); no row says what an eligible rollover
+  distribution is. Amounts distributed and not rolled over are
+  amounts-distributed-under-403b-annuity-contract-taxable-in-year-distributed-under-section-72. 26 U.S.C. 402(e)(3)
+  names 403(b), docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:167 "a salary reduction agreement
+  under section 403(b)", and does not treat contributions an employer makes to a trust which is part of such an
+  agreement as distributed or made available to the employee merely because of the employee's election, in
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election.
+  402(g)(3)(C) counts among elective deferrals :249 "(C) any employer contribution to purchase an annuity contract under
+  section 403(b) under a salary reduction agreement", so 402(g)(1) includes such contributions in gross income to the
+  extent the elective deferrals for the taxable year exceed the applicable dollar amount, in
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which states no amount for any year, and
+  no row here states one (a reading of (g)(1) with (g)(3)(C)). 26 U.S.C. 61(a), except as otherwise provided in subtitle
+  A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 403(b) keeps out of an employee's
+  gross income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions
+  adds it back, and an amount 403(b) or a section it names puts in gross income is in it unless a deduction of 62(a)
+  takes it out (a reading). This row bears on the open question "Is pay a person elects to put before tax into a
+  retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" in
+  docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
+  words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
+  into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
+  counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
+  earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
+  distribution is an eligible rollover distribution, what they transferred and when, whether an amount is in their gross
+  income, and which of their income counts are each the agency's determination. Quoted from govinfo's United States
+  Code, 2024 Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 403, so the 2024 Edition stands
+  for it (an inference from the search).
+
+### church-retirement-income-account-treated-as-403b-annuity-contract
+
+- Rule: Under 26 U.S.C. 403(b)(9)(A), for purposes of title 26, (i) a retirement income account shall be treated as an
+  annuity contract described in subsection (b), and (ii) amounts paid by an employer described in paragraph (1)(A) to a
+  retirement income account shall be treated as amounts contributed by the employer for an annuity contract for the
+  employee on whose behalf such account is maintained. Under (b)(9)(B), for purposes of paragraph (9), the term
+  retirement income account means a defined contribution program established or maintained by a church, or a convention
+  or association of churches, including an organization described in section 414(e)(3)(A), to provide benefits under
+  section 403(b) for an employee described in paragraph (1) (including an employee described in section 414(e)(3)(B)) or
+  his beneficiaries.
+- Citation: 26 U.S.C. 403(b)(9), (b)(9)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:102 "For purposes of this title"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:103 "(i) a retirement income account shall be treated as an annuity contract described in this subsection, and"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:104 "(ii) amounts paid by an employer described in paragraph (1)(A) to a retirement income account shall be treated as amounts contributed by the employer for an annuity contract for the employee on whose behalf such account is maintained."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:106 "For purposes of this paragraph, the term"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:106 "means a defined contribution program established or maintained by a church, or a convention or association of churches, including an organization described in section 414(e)(3)(A), to provide benefits under section 403(b) for an employee described in paragraph (1) (including an employee described in section 414(e)(3)(B)) or his beneficiaries."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 403 or 402 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee whose employer pays amounts to a retirement income account (B)
+  defines, told they count, where (A) treats them as contributed for an annuity contract and (b)(1) leaves them out
+  within its limit, may rest on income the State does not count and not meet the requirement; and one told amounts paid
+  to a program that is not such an account are left out may leave out income that counts and look for hours they do not
+  need. (A) and (B) are folded into one row: (B) defines the term (A) uses and states no rule alone. A contract
+  purchased by a church need not meet paragraph (12), in
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit, and the
+  church of (b)(1)(D) is defined in
+  section-403b-nondiscrimination-church-governmental-plan-and-part-time-employee-rules. Section 414(e)(3) is a pointer,
+  cited with no row of its own, and no row says who is a church or an organization it describes. 26 U.S.C. 402(e)(3)
+  names 403(b), docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:167 "a salary reduction agreement
+  under section 403(b)", and does not treat contributions an employer makes to a trust which is part of such an
+  agreement as distributed or made available to the employee merely because of the employee's election, in
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election.
+  402(g)(3)(C) counts among elective deferrals :249 "(C) any employer contribution to purchase an annuity contract under
+  section 403(b) under a salary reduction agreement", so 402(g)(1) includes such contributions in gross income to the
+  extent the elective deferrals for the taxable year exceed the applicable dollar amount, in
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which states no amount for any year, and
+  no row here states one (a reading of (g)(1) with (g)(3)(C)). 26 U.S.C. 61(a), except as otherwise provided in subtitle
+  A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 403(b) keeps out of an employee's
+  gross income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions
+  adds it back, and an amount 403(b) or a section it names puts in gross income is in it unless a deduction of 62(a)
+  takes it out (a reading). This row bears on the open question "Is pay a person elects to put before tax into a
+  retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" in
+  docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
+  words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
+  into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
+  counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
+  earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
+  employer is a church or an organization 414(e)(3)(A) describes, whether their account is a retirement income account,
+  whether an amount is in their gross income, and which of their income counts are each the agency's determination.
+  Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the search).
+
+### section-403b-applies-only-if-distribution-and-death-benefit-requirements-met
+
+- Rule: Under 26 U.S.C. 403(b)(10), under regulations prescribed by the Secretary, subsection (b) shall not apply to any
+  annuity contract (or to any custodial account described in paragraph (7) or retirement income account described in
+  paragraph (9)) unless requirements similar to the requirements of sections 401(a)(9) and 401(a)(31) are met (and
+  requirements similar to the incidental death benefit requirements of section 401(a) are met) with respect to such
+  annuity contract (or custodial account or retirement income account); any amount transferred in a direct
+  trustee-to-trustee transfer in accordance with section 401(a)(31) shall not be includible in gross income for the
+  taxable year of the transfer. Under (b)(14), subsection (b) shall not apply to an annuity contract unless such
+  contract meets the requirements of section 401(a)(37).
+- Citation: 26 U.S.C. 403(b)(10) and (b)(14); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:108 "Under regulations prescribed by the Secretary, this subsection shall not apply to any annuity contract (or to any custodial account described in paragraph (7) or retirement income account described in paragraph (9)) unless requirements similar to the requirements of sections 401(a)(9) and 401(a)(31) are met (and requirements similar to the incidental death benefit requirements of section 401(a) are met) with respect to such annuity contract (or custodial account or retirement income account)."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:108 "Any amount transferred in a direct trustee-to-trustee transfer in accordance with section 401(a)(31) shall not be includible in gross income for the taxable year of the transfer."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:140 "This subsection shall not apply to an annuity contract unless such contract meets the requirements of section 401(a)(37)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 403 or 402 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told contributions for a contract or account that does not meet
+  the requirements of (b)(10) or (b)(14) are left out under (b)(1) may leave out income that counts and look for hours
+  they do not need; and one told contributions for a contract that meets them count, or that a direct trustee-to-trustee
+  transfer under section 401(a)(31) is income for the year of the transfer, may rest on income the State does not count
+  and not meet the requirement. (b)(14) is folded into this row: like (b)(10)'s first sentence it is a condition on
+  which subsection (b) applies to a contract at all, and it states no rule on an amount alone. That a contract to which
+  subsection (b) does not apply has no exclusion under (b)(1), its premiums falling under 403(c), is a reading of
+  (b)(1), (b)(10) and (c) together. Sections 401(a), 401(a)(9), 401(a)(31) and 401(a)(37) are stored in 26
+  U.S.C. 401 and are pointers here, cited with no row of their own; no row states the regulations (b)(10) names or says
+  what those requirements are. 26 U.S.C. 402(e)(3) names 403(b),
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:167 "a salary reduction agreement under section
+  403(b)", and does not treat contributions an employer makes to a trust which is part of such an agreement as
+  distributed or made available to the employee merely because of the employee's election, in
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election.
+  402(g)(3)(C) counts among elective deferrals :249 "(C) any employer contribution to purchase an annuity contract under
+  section 403(b) under a salary reduction agreement", so 402(g)(1) includes such contributions in gross income to the
+  extent the elective deferrals for the taxable year exceed the applicable dollar amount, in
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which states no amount for any year, and
+  no row here states one (a reading of (g)(1) with (g)(3)(C)). 26 U.S.C. 61(a), except as otherwise provided in subtitle
+  A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 403(b) keeps out of an employee's
+  gross income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions
+  adds it back, and an amount 403(b) or a section it names puts in gross income is in it unless a deduction of 62(a)
+  takes it out (a reading). This row bears on the open question "Is pay a person elects to put before tax into a
+  retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" in
+  docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
+  words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
+  into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
+  counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
+  earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
+  contract or account meets these requirements, whether an amount is in their gross income, and which of their income
+  counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through
+  2025-01-06, docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which
+  predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the
+  search).
+
+### section-403b-salary-reduction-distributions-limited-to-age-severance-death-disability-or-hardship
+
+- Rule: Under 26 U.S.C. 403(b)(11), subsection (b) shall not apply to any annuity contract unless under such contract
+  distributions attributable to contributions made pursuant to a salary reduction agreement (within the meaning of
+  section 402(g)(3)(C)) may be paid only (A) when the employee attains age 59½, has a severance from employment, dies,
+  or becomes disabled (within the meaning of section 72(m)(7)), (B) subject to the provisions of paragraph (17), in the
+  case of hardship, (C) for distributions to which section 72(t)(2)(G) applies, or (D) except as may be otherwise
+  provided by regulations, with respect to amounts invested in a lifetime income investment (as defined in section
+  401(a)(38)(B)(ii)), (i) on or after the date that is 90 days prior to the date that such lifetime income investment
+  may no longer be held as an investment option under the contract, and (ii) in the form of a qualified distribution (as
+  defined in section 401(a)(38)(B)(i)) or a qualified plan distribution annuity contract (as defined in section
+  401(a)(38)(B)(iv)). As the edition's note prints it, Public Law 117-328, applicable to distributions made after the
+  date which is 3 years after Dec. 29, 2022, adds after (D) a subparagraph (E), for distributions to which section
+  401(a)(39) applies. In determining whether a distribution is upon hardship of an employee, the administrator of the
+  plan may rely on a written certification by the employee that the distribution is on account of a financial need of a
+  type which is deemed in regulations prescribed by the Secretary to be an immediate and heavy financial need and is not
+  in excess of the amount required to satisfy such financial need, and that the employee has no alternative means
+  reasonably available to satisfy such financial need; the Secretary may provide by regulations for exceptions to the
+  rule of the preceding sentence in cases where the plan administrator has actual knowledge to the contrary of the
+  employee's certification, and for procedures for addressing cases of employee misrepresentation.
+- Citation: 26 U.S.C. 403(b)(11), (b)(11)(A) to (D); Pub. L. 117-328, div. T, sec. 334(b)(2) to (4) and (e), as the note
+  Amendment of Section prints it; United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:110 "This subsection shall not apply to any annuity contract unless under such contract distributions attributable to contributions made pursuant to a salary reduction agreement (within the meaning of section 402(g)(3)(C)) may be paid only"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:111 "(A) when the employee attains age 59"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:111 ", has a severance from employment, dies, or becomes disabled (within the meaning of section 72(m)(7)),"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:112 "(B) subject to the provisions of paragraph (17), in the case of hardship,"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:113 "(C) for distributions to which section 72(t)(2)(G) applies, or"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:114 "(D) except as may be otherwise provided by regulations, with respect to amounts invested in a lifetime income investment (as defined in section 401(a)(38)(B)(ii))"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:115 "(i) on or after the date that is 90 days prior to the date that such lifetime income investment may no longer be held as an investment option under the contract, and"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:116 "(ii) in the form of a qualified distribution (as defined in section 401(a)(38)(B)(i)) or a qualified plan distribution annuity contract (as defined in section 401(a)(38)(B)(iv))."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:204 "applicable to distributions made after the date which is 3 years after Dec. 29, 2022, this section is amended as follows:"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:213 "(B) in paragraph (11), by striking"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:214 "(E) for distributions to which section 401(a)(39) applies."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:118 "In determining whether a distribution is upon hardship of an employee, the administrator of the plan may rely on a written certification"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:118 "by the employee that the distribution is on account of a financial need of a type which is deemed in regulations prescribed by the Secretary to be an immediate and heavy financial need and is not in excess of the amount required to satisfy such financial need, and that the employee has no alternative means reasonably available to satisfy such financial need."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:118 "The Secretary may provide by regulations for exceptions to the rule of the preceding sentence in cases where the plan administrator has actual knowledge to the contrary of the employee's certification, and for procedures for addressing cases of employee misrepresentation."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 403 or 402 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told contributions under a salary reduction agreement for a
+  contract that does not limit distributions as (b)(11) requires are left out under (b)(1) may leave out income that
+  counts and look for hours they do not need; and one told contributions for a contract that meets (b)(11) count may
+  rest on income the State does not count and not meet the requirement. That a contract to which subsection (b) does not
+  apply has no exclusion under (b)(1) is a reading of (b)(1) and (b)(11) together. (A) to (D) and the
+  closing words on hardship are folded into one row: they are the events and the reliance of one condition, joined by
+  "or" (line 113), and none states a rule alone. The edition prints an amendment in its note Amendment of Section and
+  not in the text: Public Law 117-328, section 334,
+  docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:204 "applicable to distributions made after the
+  date which is 3 years after Dec. 29, 2022, this section is amended as follows:" and :214 "(E) for distributions to
+  which section 401(a)(39) applies.", the subparagraph the Rule names; the edition's note says nothing more of it. Line
+  111 prints age 59 and a half with an HTML entity, quoted on each side of it, and line 118 holds a page comment after
+  the word certification, quoted on each side of it. Sections 72(m)(7), 72(t)(2)(G), 401(a)(38)(B), 401(a)(39) and
+  402(g)(3)(C) are pointers, cited with no row of their own; 402(g)(3)(C) is stored, at
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:249 "(C) any employer contribution to purchase an
+  annuity contract under section 403(b) under a salary reduction agreement". The hardship amounts are
+  section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, and the same limits for a custodial account are
+  custodial-account-payments-treated-as-contributions-for-403b-annuity-contract. 26 U.S.C. 402(e)(3) names 403(b),
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:167 "a salary reduction agreement under section
+  403(b)", and does not treat contributions an employer makes to a trust which is part of such an agreement as
+  distributed or made available to the employee merely because of the employee's election, in
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election.
+  402(g)(3)(C) counts among elective deferrals :249 "(C) any employer contribution to purchase an annuity contract under
+  section 403(b) under a salary reduction agreement", so 402(g)(1) includes such contributions in gross income to the
+  extent the elective deferrals for the taxable year exceed the applicable dollar amount, in
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which states no amount for any year, and
+  no row here states one (a reading of (g)(1) with (g)(3)(C)). 26 U.S.C. 61(a), except as otherwise provided in subtitle
+  A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 403(b) keeps out of an employee's
+  gross income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions
+  adds it back, and an amount 403(b) or a section it names puts in gross income is in it unless a deduction of 62(a)
+  takes it out (a reading). This row bears on the open question "Is pay a person elects to put before tax into a
+  retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" in
+  docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
+  words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
+  into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
+  counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
+  earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
+  contract limits distributions as (b)(11) requires, whether an amount is in their gross income, and which of their
+  income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current
+  through 2025-01-06, docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106",
+  which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the
+  search).
+
+### section-403b-nondiscrimination-requirements-for-contributions
+
+- Rule: Under 26 U.S.C. 403(b)(12)(A), for purposes of paragraph (1)(D), a plan meets the nondiscrimination requirements
+  of paragraph (12) if (i) with respect to contributions not made pursuant to a salary reduction agreement, such plan
+  meets the requirements of paragraphs (4), (5), (17), and (26) of section 401(a), section 401(m), and section 410(b) in
+  the same manner as if such plan were described in section 401(a), and (ii) all employees of the organization may elect
+  to have the employer make contributions of more than $200 pursuant to a salary reduction agreement if any employee of
+  the organization may elect to have the organization make contributions for such contracts pursuant to such agreement.
+  For purposes of clause (i), a contribution shall be treated as not made pursuant to a salary reduction agreement if
+  under the agreement it is made pursuant to a 1-time irrevocable election made by the employee at the time of initial
+  eligibility to participate in the agreement or is made pursuant to a similar arrangement involving a one-time
+  irrevocable election specified in regulations. For purposes of clause (ii), there may be excluded any employee who is
+  a participant in an eligible deferred compensation plan (within the meaning of section 457) or a qualified cash or
+  deferred arrangement of the organization or another annuity contract described in subsection (b). Any nonresident
+  alien described in section 410(b)(3)(C) may also be excluded. Subject to the conditions applicable under section
+  410(b)(4) and section 202(c) of the Employee Retirement Income Security Act of 1974, there may be excluded for
+  purposes of subparagraph (A) employees who are students performing services described in section 3121(b)(10) and
+  employees who normally work less than 20 hours per week. The fact that the employer offers matching contributions on
+  account of qualified student loan payments as described in section 401(m)(13) shall not be taken into account in
+  determining whether the arrangement satisfies the requirements of clause (ii) (and any regulation thereunder). A plan
+  shall not fail to satisfy clause (ii) solely by reason of offering a de minimis financial incentive (not derived from
+  plan assets) to employees to elect to have the employer make contributions pursuant to a salary reduction agreement.
+- Citation: 26 U.S.C. 403(b)(12)(A), (A)(i) and (ii); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:121 "For purposes of paragraph (1)(D), a plan meets the nondiscrimination requirements of this paragraph if"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:122 "(i) with respect to contributions not made pursuant to a salary reduction agreement, such plan meets the requirements of paragraphs (4), (5), (17), and (26) of section 401(a), section 401(m), and section 410(b) in the same manner as if such plan were described in section 401(a), and"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:123 "(ii) all employees of the organization may elect to have the employer make contributions of more than $200 pursuant to a salary reduction agreement if any employee of the organization may elect to have the organization make contributions for such contracts pursuant to such agreement."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:125 "For purposes of clause (i), a contribution shall be treated as not made pursuant to a salary reduction agreement if under the agreement it is made pursuant to a 1-time irrevocable election made by the employee at the time of initial eligibility to participate in the agreement or is made pursuant to a similar arrangement involving a one-time irrevocable election specified in regulations."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:125 "For purposes of clause (ii), there may be excluded any employee who is a participant in an eligible deferred compensation plan (within the meaning of section 457) or a qualified cash or deferred arrangement of the organization or another annuity contract described in this subsection. Any nonresident alien described in section 410(b)(3)(C) may also be excluded."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:125 "Subject to the conditions applicable under section 410(b)(4) and section 202(c) of the Employee Retirement Income Security Act of 1974, there may be excluded for purposes of this subparagraph employees who are students performing services described in section 3121(b)(10) and employees who normally work less than 20 hours per week."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:125 "The fact that the employer offers matching contributions on account of qualified student loan payments as described in section 401(m)(13) shall not be taken into account in determining whether the arrangement satisfies the requirements of clause (ii) (and any regulation thereunder). A plan shall not fail to satisfy clause (ii) solely by reason of offering a de minimis financial incentive (not derived from plan assets) to employees to elect to have the employer make contributions pursuant to a salary reduction agreement."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 403 or 402 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told contributions for a contract purchased under a plan that
+  fails these requirements, where no exception of (b)(1)(D), (b)(12)(C) or (b)(16) reaches it, are left out under (b)(1)
+  may leave out income that counts and look for hours they do not need; and one told contributions under a plan that
+  meets them count may rest on income the State does not count and not meet the requirement. That a contract which fails
+  (b)(1)(D) has no exclusion under (b)(1) is a reading of (b)(1) and (b)(12) together. (A)(i) and (ii) and
+  the closing words, line 125, are folded into one row: they are the two conditions of one test, joined by "and" (line
+  122), with the words that qualify each, and none states a rule alone. (B) to (D) are
+  section-403b-nondiscrimination-church-governmental-plan-and-part-time-employee-rules, and (b)(16)'s plans, treated as
+  meeting this paragraph, are safe-harbor-deferral-only-plan-treated-as-meeting-403b-nondiscrimination-requirements.
+  (A)(ii)'s $200 is a figure of the statute's text, and the stored section names no adjustment of it (a search of the
+  stored section for $200, 1 line). Sections 401(a)(4), (5), (17) and (26), 401(m), 401(m)(13), 410(b), 410(b)(3)(C),
+  410(b)(4), 457, 3121(b)(10) and section 202(c) of the Employee Retirement Income Security Act of 1974 are pointers,
+  cited with no row of their own, and no row says whether a plan meets them; section 457 is one for which this increment
+  writes rows (decision record 0034), and a qualified cash or deferred arrangement is
+  qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 402(e)(3) names 403(b),
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:167 "a salary reduction agreement under section
+  403(b)", and does not treat contributions an employer makes to a trust which is part of such an agreement as
+  distributed or made available to the employee merely because of the employee's election, in
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election.
+  402(g)(3)(C) counts among elective deferrals :249 "(C) any employer contribution to purchase an annuity contract under
+  section 403(b) under a salary reduction agreement", so 402(g)(1) includes such contributions in gross income to the
+  extent the elective deferrals for the taxable year exceed the applicable dollar amount, in
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which states no amount for any year, and
+  no row here states one (a reading of (g)(1) with (g)(3)(C)). 26 U.S.C. 61(a), except as otherwise provided in subtitle
+  A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 403(b) keeps out of an employee's
+  gross income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions
+  adds it back, and an amount 403(b) or a section it names puts in gross income is in it unless a deduction of 62(a)
+  takes it out (a reading). This row bears on the open question "Is pay a person elects to put before tax into a
+  retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" in
+  docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
+  words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
+  into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
+  counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
+  earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
+  employer's plan meets these requirements, whether their annuity contract is one 403(b) describes, whether an amount is
+  in their gross income, and which of their income counts are each the agency's determination. Quoted from govinfo's
+  United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the search).
+
+### section-403b-nondiscrimination-church-governmental-plan-and-part-time-employee-rules
+
+- Rule: Under 26 U.S.C. 403(b)(12)(B), for purposes of paragraph (1)(D), the term church has the meaning given to such
+  term by section 3121(w)(3)(A), and such term shall include any qualified church-controlled organization (as defined in
+  section 3121(w)(3)(B)). Under (b)(12)(C), for purposes of paragraph (1)(D), the requirements of subparagraph (A)(i)
+  (other than those relating to section 401(a)(17)) shall not apply to a governmental plan (within the meaning of
+  section 414(d)) maintained by a State or local government or political subdivision thereof (or agency or
+  instrumentality thereof). Under (b)(12)(D)(i), in the case of employees who are eligible to participate in the
+  agreement solely by reason of section 202(c)(1)(B) of the Employee Retirement Income Security Act of 1974, (I)
+  notwithstanding section 401(a)(4), an employer shall not be required to make nonelective or matching contributions on
+  behalf of such employees even if such contributions are made on behalf of other employees eligible to participate in
+  the plan, and (II) the employer may elect to exclude such employees from the application of subsections (a)(4),
+  (k)(3), (k)(12), (k)(13), and (m)(2) of section 401 and section 410(b).
+- Citation: 26 U.S.C. 403(b)(12)(B), (C) and (D), (D)(i)(I) and (II); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:127 "For purposes of paragraph (1)(D), the term"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:127 "has the meaning given to such term by section 3121(w)(3)(A). Such term shall include any qualified church-controlled organization (as defined in section 3121(w)(3)(B))."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:129 "For purposes of paragraph (1)(D), the requirements of subparagraph (A)(i) (other than those relating to section 401(a)(17)) shall not apply to a governmental plan (within the meaning of section 414(d)) maintained by a State or local government or political subdivision thereof (or agency or instrumentality thereof)."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:132 "In the case of employees who are eligible to participate in the agreement solely by reason of section 202(c)(1)(B) of the Employee Retirement Income Security Act of 1974"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:133 "(I) notwithstanding section 401(a)(4), an employer shall not be required to make nonelective or matching contributions on behalf of such employees even if such contributions are made on behalf of other employees eligible to participate in the plan, and"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:134 "(II) the employer may elect to exclude such employees from the application of subsections (a)(4), (k)(3), (k)(12), (k)(13), and (m)(2) of section 401 and section 410(b)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 403 or 402 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee of a church, or of a State or local government, told
+  contributions are left out where the plan is not one (B) or (C) reaches and fails paragraph (12) may leave out income
+  that counts and look for hours they do not need; and one told they count, where (B) or (C) means the plan need not
+  meet the part of (12) it would fail, may rest on income the State does not count and not meet the requirement. (B),
+  (C) and (D) are folded into one row: each qualifies (b)(1)(D) or (A), none states a rule on an amount alone, and (D)
+  prints only a clause (i), docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:533 "So in original. No
+  cl. (ii) has been enacted." That a governmental plan need not meet the part of (A)(i) (C) lifts for its contributions
+  to keep the exclusion of (b)(1) is a reading of (b)(1)(D) with (A) and (C). (A) is
+  section-403b-nondiscrimination-requirements-for-contributions, and a contract purchased by a church need not meet
+  paragraph (12) at all, in
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit. Sections
+  401(a)(4) and (17), 401(k)(3), (k)(12) and (k)(13), 401(m)(2), 410(b), 414(d), 3121(w)(3) and section 202(c)(1)(B) of
+  the Employee Retirement Income Security Act of 1974 are pointers, cited with no row of their own, and no row says who
+  is a church, a qualified church-controlled organization or a governmental plan; 401(k)(3) is one for which this
+  increment writes rows (decision record 0034). 26 U.S.C. 402(e)(3) names 403(b),
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:167 "a salary reduction agreement under section
+  403(b)", and does not treat contributions an employer makes to a trust which is part of such an agreement as
+  distributed or made available to the employee merely because of the employee's election, in
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election.
+  402(g)(3)(C) counts among elective deferrals :249 "(C) any employer contribution to purchase an annuity contract under
+  section 403(b) under a salary reduction agreement", so 402(g)(1) includes such contributions in gross income to the
+  extent the elective deferrals for the taxable year exceed the applicable dollar amount, in
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which states no amount for any year, and
+  no row here states one (a reading of (g)(1) with (g)(3)(C)). 26 U.S.C. 61(a), except as otherwise provided in subtitle
+  A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 403(b) keeps out of an employee's
+  gross income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions
+  adds it back, and an amount 403(b) or a section it names puts in gross income is in it unless a deduction of 62(a)
+  takes it out (a reading). This row bears on the open question "Is pay a person elects to put before tax into a
+  retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" in
+  docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
+  words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
+  into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
+  counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
+  earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
+  employer is a church, a qualified church-controlled organization or a State or local government, whether their plan
+  meets paragraph (12), whether an amount is in their gross income, and which of their income counts are each the
+  agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the search).
+
+### trustee-to-trustee-transfer-from-403b-for-permissive-service-credit-not-in-gross-income
+
+- Rule: Under 26 U.S.C. 403(b)(13), no amount shall be includible in gross income by reason of a direct
+  trustee-to-trustee transfer to a defined benefit governmental plan (as defined in section 414(d)) if such transfer is
+  (A) for the purchase of permissive service credit (as defined in section 415(n)(3)(A)) under such plan, or (B) a
+  repayment to which section 415 does not apply by reason of subsection (k)(3) thereof.
+- Citation: 26 U.S.C. 403(b)(13), (b)(13)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:136 "No amount shall be includible in gross income by reason of a direct trustee-to-trustee transfer to a defined benefit governmental plan (as defined in section 414(d)) if such transfer is"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:137 "(A) for the purchase of permissive service credit (as defined in section 415(n)(3)(A)) under such plan, or"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:138 "(B) a repayment to which section 415 does not apply by reason of subsection (k)(3) thereof."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 403 or 402 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told a transfer (b)(13) reaches is income may rest on income the
+  State does not count and not meet the requirement; and one told a transfer that is neither (A) nor (B), or not direct
+  from trustee to trustee, is left out may leave out income that counts and look for hours they do not need. (A) and (B)
+  are folded into one row: they are the two kinds of transfer of one rule, joined by "or" (line 137). Sections 414(d),
+  415(k)(3) and 415(n)(3)(A) are pointers, cited with no row of their own, and no row says what permissive service
+  credit is or which plans are defined benefit governmental plans. The transfers of (b)(10) are
+  section-403b-applies-only-if-distribution-and-death-benefit-requirements-met. 26 U.S.C. 402(e)(3) names 403(b),
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:167 "a salary reduction agreement under section
+  403(b)", and does not treat contributions an employer makes to a trust which is part of such an agreement as
+  distributed or made available to the employee merely because of the employee's election, in
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election.
+  402(g)(3)(C) counts among elective deferrals :249 "(C) any employer contribution to purchase an annuity contract under
+  section 403(b) under a salary reduction agreement", so 402(g)(1) includes such contributions in gross income to the
+  extent the elective deferrals for the taxable year exceed the applicable dollar amount, in
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which states no amount for any year, and
+  no row here states one (a reading of (g)(1) with (g)(3)(C)). 26 U.S.C. 61(a), except as otherwise provided in subtitle
+  A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 403(b) keeps out of an employee's
+  gross income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions
+  adds it back, and an amount 403(b) or a section it names puts in gross income is in it unless a deduction of 62(a)
+  takes it out (a reading). This row bears on the open question "Is pay a person elects to put before tax into a
+  retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" in
+  docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
+  words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
+  into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
+  counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
+  earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
+  transfer is one (b)(13) reaches, whether an amount is in their gross income, and which of their income counts are each
+  the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the search).
+
+### section-403b-applies-to-annuity-under-multiple-employer-plan
+
+- Rule: Under 26 U.S.C. 403(b)(15)(A), except in the case of a church plan, subsection (b) shall not be treated as
+  failing to apply to an annuity contract solely by reason of such contract being purchased under a plan maintained by
+  more than 1 employer. Under (b)(15)(B)(i), in the case of a plan maintained by more than 1 employer, subsection (b)
+  shall not be treated as failing to apply to an annuity contract held under such plan merely because of one or more
+  employers failing to meet the requirements of subsection (b) if such plan satisfies rules similar to the rules of
+  section 413(e)(2) with respect to any such employer failure; under (B)(ii), a plan shall not be treated as meeting the
+  requirements of subparagraph (B) unless the plan satisfies rules similar to the rules of subparagraph (A) or (B) of
+  section 413(e)(1), except in the case of a multiple employer plan maintained solely by any of the following: a State,
+  a political subdivision of a State, or an agency or instrumentality of any one or more of the foregoing.
+- Citation: 26 U.S.C. 403(b)(15)(A) and (B), (B)(i) and (ii); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:143 "Except in the case of a church plan, this subsection shall not be treated as failing to apply to an annuity contract solely by reason of such contract being purchased under a plan maintained by more than 1 employer."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:146 "In the case of a plan maintained by more than 1 employer, this subsection shall not be treated as failing to apply to an annuity contract held under such plan merely because of one or more employers failing to meet the requirements of this subsection if such plan satisfies rules similar to the rules of section 413(e)(2) with respect to any such employer failure."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:148 "A plan shall not be treated as meeting the requirements of this subparagraph unless the plan satisfies rules similar to the rules of subparagraph (A) or (B) of section 413(e)(1), except in the case of a multiple employer plan maintained solely by any of the following: A State, a political subdivision of a State, or an agency or instrumentality of any one or more of the foregoing."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 403 or 402 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told contributions for a contract under a plan of more than 1
+  employer count only because of that, where (A) or (B) keeps subsection (b) applying, may rest on income the State does
+  not count and not meet the requirement; and one told they are left out, where the plan is a church plan (A) does not
+  reach, or one that fails (B)'s rules, may leave out income that counts and look for hours they do not need. (A) and
+  (B) are folded into one row: (B) carries (A)'s rule to a failure by one employer and states its own conditions on it,
+  and neither states a rule on an amount apart from (b)(1). That contributions keep their exclusion under (b)(1) where
+  (b)(15) keeps subsection (b) applying is a reading of (b)(1) with (b)(15). Section 413(e) is a pointer,
+  cited with no row of its own, and no row says what a church plan is or whether a plan satisfies section 413(e)'s
+  rules. 26 U.S.C. 402(e)(3) names 403(b), docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:167 "a
+  salary reduction agreement under section 403(b)", and does not treat contributions an employer makes to a trust which
+  is part of such an agreement as distributed or made available to the employee merely because of the employee's
+  election, in
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election.
+  402(g)(3)(C) counts among elective deferrals :249 "(C) any employer contribution to purchase an annuity contract under
+  section 403(b) under a salary reduction agreement", so 402(g)(1) includes such contributions in gross income to the
+  extent the elective deferrals for the taxable year exceed the applicable dollar amount, in
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which states no amount for any year, and
+  no row here states one (a reading of (g)(1) with (g)(3)(C)). 26 U.S.C. 61(a), except as otherwise provided in subtitle
+  A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 403(b) keeps out of an employee's
+  gross income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions
+  adds it back, and an amount 403(b) or a section it names puts in gross income is in it unless a deduction of 62(a)
+  takes it out (a reading). This row bears on the open question "Is pay a person elects to put before tax into a
+  retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" in
+  docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
+  words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
+  into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
+  counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
+  earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
+  employer's plan is maintained by more than 1 employer, is a church plan, or satisfies (B)'s rules, whether an amount
+  is in their gross income, and which of their income counts are each the agency's determination. Quoted from govinfo's
+  United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the search).
+
+### safe-harbor-deferral-only-plan-treated-as-meeting-403b-nondiscrimination-requirements
+
+- Rule: Under 26 U.S.C. 403(b)(16)(A), a safe harbor deferral-only plan maintained by an eligible employer shall be
+  treated as meeting the requirements of paragraph (12). Under (B), for purposes of paragraph (16), the term safe harbor
+  deferral-only plan means any plan which meets (i) the automatic deferral requirements of subparagraph (C), (ii) the
+  contribution limitations of subparagraph (D), and (iii) the requirements of subparagraph (E) of section 401(k)(13).
+  Under (C)(i), the requirements of (C) are met if, under the plan, each eligible employee is treated as having elected
+  to have the employer make elective contributions in an amount equal to a qualified percentage of compensation; under
+  (C)(ii), the election treated as having been made under clause (i) shall cease to apply with respect to any eligible
+  employee if such eligible employee makes an affirmative election (I) to not have such contributions made, or (II) to
+  make elective contributions at a level specified in such affirmative election; and under (C)(iii), for purposes of
+  (C), the term qualified percentage means, with respect to any employee, any percentage determined under the plan if
+  such percentage is applied uniformly and is not less than 3 or more than 15 percent. Under (D)(i), the requirements of
+  (D) are met if, under the plan, (I) the only contributions which may be made are elective contributions of eligible
+  employees, and (II) the aggregate amount of such elective contributions which may be made with respect to any employee
+  for any calendar year shall not exceed the dollar amount (D)(i)(II) states, which this row does not state; under
+  (D)(ii), in the case of any calendar year beginning after December 31, 2024, that amount shall be adjusted in the same
+  manner as under section 402(g)(4), except that 2023 shall be substituted for 2005; and under (D)(iii), in the case of
+  an individual who has attained the age of 50 before the close of the taxable year, the limitation under clause (i)(II)
+  shall be increased by the applicable amount determined under section 219(b)(5)(B)(ii) (after the application of
+  section 219(b)(5)(C)(iii)). Under (E), for purposes of paragraph (16), (i) the term eligible employer means any
+  employer if the employer does not maintain a qualified plan with respect to which contributions are made, or benefits
+  are accrued, for service in the year for which the determination is being made, and if only individuals other than
+  employees described in subparagraph (A) of section 410(b)(3) are eligible to participate in such arrangement, then the
+  preceding sentence shall be applied without regard to any qualified plan in which only employees described in such
+  subparagraph are eligible to participate; (ii) rules similar to the rules of section 408(p)(10) shall apply for
+  purposes of clause (i); and (iii) the term qualified plan means a plan, contract, pension, account, or trust described
+  in subparagraph (A) or (B) of paragraph (5) of section 219(g) (determined without regard to the last sentence of such
+  paragraph (5)). Under (F), for purposes of paragraph (16), the term eligible employee means any employee of the
+  employer other than an employee who is permitted to be excluded under paragraph (12)(A).
+- Citation: 26 U.S.C. 403(b)(16)(A) to (F); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:151 "A safe harbor deferral-only plan maintained by an eligible employer shall be treated as meeting the requirements of paragraph (12)."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:153 "For purposes of this paragraph, the term"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:153 "means any plan which meets"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:154 "(i) the automatic deferral requirements of subparagraph (C),"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:155 "(ii) the contribution limitations of subparagraph (D), and"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:156 "(iii) the requirements of subparagraph (E) of section 401(k)(13)."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:159 "The requirements of this subparagraph are met if, under the plan, each eligible employee is treated as having elected to have the employer make elective contributions in an amount equal to a qualified percentage of compensation."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:161 "The election treated as having been made under clause (i) shall cease to apply with respect to any eligible employee if such eligible employee makes an affirmative election"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:162 "(I) to not have such contributions made, or"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:163 "(II) to make elective contributions at a level specified in such affirmative election."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:165 "means, with respect to any employee, any percentage determined under the plan if such percentage is applied uniformly and is not less than 3 or more than 15 percent."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:168 "The requirements of this subparagraph are met if, under the plan"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:169 "(I) the only contributions which may be made are elective contributions of eligible employees, and"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:170 "(II) the aggregate amount of such elective contributions which may be made with respect to any employee for any calendar year shall not exceed"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:172 "In the case of any calendar year beginning after December 31, 2024, the"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:172 "amount under clause (i) shall be adjusted in the same manner as under section 402(g)(4), except that"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:174 "In the case of an individual who has attained the age of 50 before the close of the taxable year, the limitation under clause (i)(II) shall be increased by the applicable amount determined under section 219(b)(5)(B)(ii) (after the application of section 219(b)(5)(C)(iii))."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:178 "means any employer if the employer does not maintain a qualified plan with respect to which contributions are made, or benefits are accrued, for service in the year for which the determination is being made. If only individuals other than employees described in subparagraph (A) of section 410(b)(3) are eligible to participate in such arrangement, then the preceding sentence shall be applied without regard to any qualified plan in which only employees described in such subparagraph are eligible to participate."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:180 "Rules similar to the rules of section 408(p)(10) shall apply for purposes of clause (i)."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:182 "means a plan, contract, pension, account, or trust described in subparagraph (A) or (B) of paragraph (5) of section 219(g) (determined without regard to the last sentence of such paragraph (5))."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:184 "means any employee of the employer other than an employee who is permitted to be excluded under paragraph (12)(A)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 403 or 402 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told contributions under a plan that meets (B) and is maintained
+  by an eligible employer count, because the plan does not itself meet paragraph (12), may rest on income the State does
+  not count and not meet the requirement; and one told contributions under a plan that fails (B), or of an employer that
+  is not eligible, are left out on the strength of (A) may leave out income that counts and look for hours they do not
+  need. That (A)'s treatment satisfies (b)(1)(D) for such a plan, so the exclusion of (b)(1) can reach its
+  contributions, is a reading of (A) with (b)(1)(D). (A) to (F) are folded into one row: (B) to (F) define
+  the plan, the employer and the employee (A) names and state no rule alone. (D)(i)(II)'s dollar amount, which (D)(ii)
+  adjusts for each calendar year after 2024 in the same manner as 402(g)(4),
+  docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:172 "shall be adjusted in the same manner as under
+  section 402(g)(4)", is a figure the Secretary sets for a year, a fact a public body publishes, under decision record
+  0015's second exception; no row states it or the amount for any year, and (D)(iii)'s applicable amount under section
+  219(b)(5)(B)(ii) is not stated either. Sections 219(b)(5), 219(g)(5), 401(k)(13)(E), 402(g)(4), 408(p)(10) and
+  410(b)(3)(A) are pointers, cited with no row of their own; 402(g)(4) is stored, in 26 U.S.C. 402, and 2.5c names it in
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income. Paragraph (12) is
+  section-403b-nondiscrimination-requirements-for-contributions. 26 U.S.C. 402(e)(3) names 403(b),
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:167 "a salary reduction agreement under section
+  403(b)", and does not treat contributions an employer makes to a trust which is part of such an agreement as
+  distributed or made available to the employee merely because of the employee's election, in
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election.
+  402(g)(3)(C) counts among elective deferrals :249 "(C) any employer contribution to purchase an annuity contract under
+  section 403(b) under a salary reduction agreement", so 402(g)(1) includes such contributions in gross income to the
+  extent the elective deferrals for the taxable year exceed the applicable dollar amount, in
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which states no amount for any year, and
+  no row here states one (a reading of (g)(1) with (g)(3)(C)). 26 U.S.C. 61(a), except as otherwise provided in subtitle
+  A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 403(b) keeps out of an employee's
+  gross income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions
+  adds it back, and an amount 403(b) or a section it names puts in gross income is in it unless a deduction of 62(a)
+  takes it out (a reading). This row bears on the open question "Is pay a person elects to put before tax into a
+  retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" in
+  docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
+  words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
+  into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
+  counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
+  earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
+  employer is an eligible employer, whether their plan is a safe harbor deferral-only plan, whether an amount is in
+  their gross income, and which of their income counts are each the agency's determination. Quoted from govinfo's United
+  States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the search).
+
+### section-403b-hardship-withdrawal-amounts-and-no-loan-requirement
+
+- Rule: Under 26 U.S.C. 403(b)(17), for purposes of paragraphs (7) and (11), (A) the following amounts may be
+  distributed upon hardship of the employee: (i) contributions made pursuant to a salary reduction agreement (within the
+  meaning of section 3121(a)(5)(D)), (ii) qualified nonelective contributions (as defined in section 401(m)(4)(C)),
+  (iii) qualified matching contributions described in section 401(k)(3)(D)(ii)(I), and (iv) earnings on any
+  contributions described in clause (i), (ii), or (iii); and (B) a distribution shall not be treated as failing to be
+  made upon the hardship of an employee solely because the employee does not take any available loan under the plan.
+- Citation: 26 U.S.C. 403(b)(17), (b)(17)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:186 "For purposes of paragraphs (7) and (11)"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:188 "The following amounts may be distributed upon hardship of the employee:"
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:189 "(i) Contributions made pursuant to a salary reduction agreement (within the meaning of section 3121(a)(5)(D))."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:190 "(ii) Qualified nonelective contributions (as defined in section 401(m)(4)(C))."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:191 "(iii) Qualified matching contributions described in section 401(k)(3)(D)(ii)(I)."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:192 "(iv) Earnings on any contributions described in clause (i), (ii), or (iii)."
+- Source: docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:194 "A distribution shall not be treated as failing to be made upon the hardship of an employee solely because the employee does not take any available loan under the plan."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 403 or 402 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told a contract or account that pays these amounts upon hardship
+  fails (b)(7) or (b)(11), and so that contributions count, may rest on income the State does not count and not meet the
+  requirement; and one told a contract that pays other amounts upon hardship still meets them, so that contributions are
+  left out, may leave out income that counts and look for hours they do not need. That a hardship distribution of the
+  amounts (A) lists, or one made though a loan was not taken, does not stop (b)(7) or (b)(11) being met is a reading of
+  (17) with those paragraphs. (A) and (B) are folded into one row: each qualifies (b)(7)(A)(i)(V) and
+  (b)(11)(B), which name paragraph (17), and neither states a rule on an amount alone. An amount distributed upon
+  hardship is taxed as amounts-distributed-under-403b-annuity-contract-taxable-in-year-distributed-under-section-72
+  says. Sections 3121(a)(5)(D), 401(k)(3)(D)(ii)(I) and 401(m)(4)(C) are pointers, cited with no row of their own;
+  401(k)(3) is one for which this increment writes rows (decision record 0034), and no row here says what a qualified
+  nonelective or qualified matching contribution is. The paragraphs (17) serves are
+  custodial-account-payments-treated-as-contributions-for-403b-annuity-contract and
+  section-403b-salary-reduction-distributions-limited-to-age-severance-death-disability-or-hardship. 26 U.S.C. 402(e)(3)
+  names 403(b), docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:167 "a salary reduction agreement
+  under section 403(b)", and does not treat contributions an employer makes to a trust which is part of such an
+  agreement as distributed or made available to the employee merely because of the employee's election, in
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election.
+  402(g)(3)(C) counts among elective deferrals :249 "(C) any employer contribution to purchase an annuity contract under
+  section 403(b) under a salary reduction agreement", so 402(g)(1) includes such contributions in gross income to the
+  extent the elective deferrals for the taxable year exceed the applicable dollar amount, in
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which states no amount for any year, and
+  no row here states one (a reading of (g)(1) with (g)(3)(C)). 26 U.S.C. 61(a), except as otherwise provided in subtitle
+  A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 403(b) keeps out of an employee's
+  gross income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions
+  adds it back, and an amount 403(b) or a section it names puts in gross income is in it unless a deduction of 62(a)
+  takes it out (a reading). This row bears on the open question "Is pay a person elects to put before tax into a
+  retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" in
+  docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
+  words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
+  into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
+  counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
+  earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
+  contract or account pays amounts upon hardship as (b)(17) allows, whether an amount is in their gross income, and
+  which of their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024
+  Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 403, so the 2024 Edition stands
+  for it (an inference from the search).
+
+### compensation-deferred-under-eligible-457b-plan-in-gross-income-only-for-year-paid-or-made-available
+
+- Rule: Under 26 U.S.C. 457(a)(1), any amount of compensation deferred under an eligible deferred compensation plan, and
+  any income attributable to the amounts so deferred, shall be includible in gross income only for the taxable year in
+  which such compensation or other income (A) is paid to the participant or other beneficiary, in the case of a plan of
+  an eligible employer described in subsection (e)(1)(A), and (B) is paid or otherwise made available to the participant
+  or other beneficiary, in the case of a plan of an eligible employer described in subsection (e)(1)(B). Under (a)(2),
+  to the extent provided in section 72(t)(9), section 72(t) shall apply to any amount includible in gross income under
+  this subsection. Under (a)(3), in the case of a plan of an eligible employer described in subsection (e)(1)(A), to the
+  extent provided in section 402(l), paragraph (1) shall not apply to amounts otherwise includible in gross income under
+  this subsection. Under (e)(8), gains from the disposition of property shall be treated as income attributable to such
+  property.
+- Citation: 26 U.S.C. 457(a)(1), (a)(1)(A) and (B), (a)(2), (a)(3) and (e)(8); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:22 "Any amount of compensation deferred under an eligible deferred compensation plan, and any income attributable to the amounts so deferred, shall be includible in gross income only for the taxable year in which such compensation or other income"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:23 "(A) is paid to the participant or other beneficiary, in the case of a plan of an eligible employer described in subsection (e)(1)(A), and"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:24 "(B) is paid or otherwise made available to the participant or other beneficiary, in the case of a plan of an eligible employer described in subsection (e)(1)(B)."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:26 "To the extent provided in section 72(t)(9), section 72(t) shall apply to any amount includible in gross income under this subsection."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:28 "In the case of a plan of an eligible employer described in subsection (e)(1)(A), to the extent provided in section 402(l), paragraph (1) shall not apply to amounts otherwise includible in gross income under this subsection."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:100 "Gains from the disposition of property shall be treated as income attributable to such property."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 457 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a participant told an amount deferred under an eligible deferred compensation
+  plan counts for a taxable year before the one in which it is paid, or, for a plan of an employer (e)(1)(B) describes,
+  paid or otherwise made available, may rest on income the State does not count and not meet the requirement; and one
+  told an amount paid from the plan is left out because it was deferred may leave out income that counts and look for
+  hours they do not need. That (a)(1) keeps an amount deferred under an eligible plan out of gross income for each
+  taxable year before the one (A) or (B) names, and puts it in for that year, which may be the year of the deferral, is
+  a reading of (a)(1)'s words, only for the taxable year in which. (A) and (B) differ: for a plan of a
+  State, a political subdivision of a State, or an agency or instrumentality of either, the year is the one in which the
+  amount is paid; for a plan of any other organization (other than a governmental unit) exempt from tax under subtitle
+  A, the year in which it is paid or otherwise made available, in eligible-employer-defined-for-457-excluding-churches,
+  and tax-exempt-organization-457b-plan-amounts-not-made-available-by-certain-elections says when an amount is not
+  treated as made available. An eligible deferred compensation plan is
+  eligible-deferred-compensation-plan-defined-for-457; a plan of an eligible employer that is not one is
+  compensation-deferred-under-ineligible-457-plan-in-gross-income-when-no-substantial-risk-of-forfeiture. (a)(2), (a)(3)
+  and (e)(8) are folded into this row: (a)(2) and (a)(3) qualify the amounts paragraph (1) includes, and (e)(8) says
+  what the income attributable that (a)(1) names includes. Sections 72(t) and 72(t)(9) are pointers, cited with no row;
+  section 402(l), which (a)(3) names, is in the stored 402,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:300 "(l) Distributions from governmental plans for
+  health and long-term care insurance", and has no row. The edition's notes print rules that keep section 457, or its
+  amendments, from reaching some deferrals of earlier years and some plans, among them,
+  docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:450 "shall not apply to any qualified State
+  judicial plan."; none has a row, since each is a provision of the Act the note sets out and not of section 457's text,
+  and whether a person's plan is one of them is the agency's determination. The stored 26 U.S.C. 402 and 401 name a plan
+  457(b) describes: 402(c)(8)(B) lists among eligible retirement plans
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:117 "(v) an eligible deferred compensation plan
+  described in section 457(b) which is maintained by an eligible employer described in section 457(e)(1)(A), and", and
+  401(a)(9)(I) waived the minimum distribution requirements for calendar year 2020 for
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:131 "(II) a defined contribution plan which is an
+  eligible deferred compensation plan described in section 457(b) but only if such plan is maintained by an employer
+  described in section 457(e)(1)(A), or". 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 457 keeps out of a participant's
+  gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year, since none
+  of 36B(d)(2)(B)'s three additions adds it back, and an amount 457 or a section it names puts in gross income is in it
+  unless a deduction of 62(a) takes it out (a reading). This row bears on the open question "Is pay a person elects to
+  put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community
+  engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
+  or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
+  before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
+  the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
+  month it is received?", and this row does not answer it. Whether a person's or a household member's employer is an
+  eligible employer and their plan an eligible deferred compensation plan, whether an amount is in their gross income,
+  and which of their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024
+  Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
+  for it (an inference from the search).
+
+### eligible-deferred-compensation-plan-defined-for-457
+
+- Rule: Under 26 U.S.C. 457(b), for purposes of this section, the term eligible deferred compensation plan means a plan
+  established and maintained by an eligible employer (1) in which only individuals who perform service for the employer
+  may be participants, (2) which provides that (except as provided in paragraph (3)) the maximum amount which may be
+  deferred under the plan for the taxable year (other than rollover amounts) shall not exceed the lesser of (A) the
+  applicable dollar amount, or (B) 100 percent of the participant's includible compensation, (3) which may provide the
+  ceiling for 1 or more of the participant's last 3 taxable years ending before he attains normal retirement age under
+  the plan that paragraph (3) sets, in section-457b-deferral-ceiling-and-catch-up-for-last-three-years-and-age-50, (4)
+  which provides that compensation (A) in the case of an eligible employer described in subsection (e)(1)(A), will be
+  deferred only if an agreement providing for such deferral has been entered into before the compensation is currently
+  available to the individual, and (B) in any other case, will be deferred for any calendar month only if an agreement
+  providing for such deferral has been entered into before the beginning of such month, (5) which meets the distribution
+  requirements of subsection (d), and (6) except as provided in subsection (g), which provides that (A) all amounts of
+  compensation deferred under the plan, (B) all property and rights purchased with such amounts, and (C) all income
+  attributable to such amounts, property, or rights, shall remain (until made available to the participant or other
+  beneficiary) solely the property and rights of the employer (without being restricted to the provision of benefits
+  under the plan), subject only to the claims of the employer's general creditors. A plan which is established and
+  maintained by an employer which is described in subsection (e)(1)(A) and which is administered in a manner which is
+  inconsistent with the requirements of any of the preceding paragraphs shall be treated as not meeting the requirements
+  of such paragraph as of the 1st plan year beginning more than 180 days after the date of notification by the Secretary
+  of the inconsistency unless the employer corrects the inconsistency before the 1st day of such plan year. A plan which
+  is established and maintained by an employer which is described in subsection (e)(1)(A) shall not be treated as
+  failing to meet the requirements of this subsection solely because the plan, or another plan maintained by the
+  employer which meets the requirements of section 401(a) or 403(b), provides for matching contributions on account of
+  qualified student loan payments as described in section 401(m)(13).
+- Citation: 26 U.S.C. 457(b), (b)(1), (b)(2), (b)(2)(A) and (B), (b)(3), (b)(4), (b)(4)(A) and (B), (b)(5), (b)(6),
+  (b)(6)(A) to (C) and the paragraph after (b)(6); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:30 "For purposes of this section, the term "
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:30 "eligible deferred compensation plan"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:30 " means a plan established and maintained by an eligible employer"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:31 "(1) in which only individuals who perform service for the employer may be participants,"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:32 "(2) which provides that (except as provided in paragraph (3)) the maximum amount which may be deferred under the plan for the taxable"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:32 "year (other than rollover amounts) shall not exceed the lesser of"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:33 "(A) the applicable dollar amount, or"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:34 "(B) 100 percent of the participant's includible compensation,"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:36 "(3) which may provide that, for 1 or more of the participant's last 3 taxable years ending before he attains normal retirement age under the plan, the ceiling set forth in paragraph (2) shall be the lesser of"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:42 "(4) which provides that compensation"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:43 "(A) in the case of an eligible employer described in subsection (e)(1)(A), will be deferred only if an agreement providing for such deferral has been entered into before the compensation is currently available to the individual, and"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:44 "(B) in any other case, will be deferred for any calendar month only if an agreement providing for such deferral has been entered into before the beginning of such month,"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:46 "(5) which meets the distribution requirements of subsection (d), and"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:47 "(6) except as provided in subsection (g), which provides that"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:48 "(A) all amounts of compensation deferred under the plan,"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:49 "(B) all property and rights purchased with such amounts, and"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:50 "(C) all income attributable to such amounts, property, or rights,"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:52 "shall remain (until made available to the participant or other beneficiary) solely the property and rights of the employer (without being restricted to the provision of benefits under the plan), subject only to the claims of the employer's general creditors."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:54 "A plan which is established and maintained by an employer which is described in subsection (e)(1)(A) and which is administered in a manner which is inconsistent with the requirements of any of the preceding paragraphs shall be treated as not meeting the requirements of such paragraph as of the 1st plan year beginning more than 180 days after the date of notification by the Secretary of the inconsistency unless the employer corrects the inconsistency before the 1st day of such plan year."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:54 "A plan which is established and maintained by an employer which is described in subsection (e)(1)(A) shall not be treated as failing to meet the requirements of this subsection solely because the plan, or another plan maintained by the employer which meets the requirements of section 401(a) or 403(b), provides for matching contributions on account of qualified student loan payments as described in section 401(m)(13)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 457 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a participant told their plan is an eligible deferred compensation plan where
+  it is not may leave out of a year's income compensation that counts for it under
+  compensation-deferred-under-ineligible-457-plan-in-gross-income-when-no-substantial-risk-of-forfeiture and look for
+  hours they do not need; and one told it is not, where it is, may count deferred compensation in the year deferred,
+  rest on income the State does not count and not meet the requirement. The lead-in's conditions bind each paragraph: a
+  plan is an eligible deferred compensation plan only if an eligible employer, in
+  eligible-employer-defined-for-457-excluding-churches, establishes and maintains it and it meets (1) to (6), as
+  subsection (g) adds conditions for a governmental plan, in
+  governmental-457b-plan-assets-held-in-trust-for-participants. That compensation deferred under a plan that is not an
+  eligible deferred compensation plan has no treatment under (a)(1), which names only compensation deferred under an
+  eligible deferred compensation plan, is a reading of (a)(1) with (b). The paragraph after (b)(6), on a
+  plan of an employer (e)(1)(A) describes administered inconsistently, treats the plan as not meeting the requirement as
+  of the 1st plan year beginning more than 180 days after the Secretary's notification of the inconsistency, unless the
+  employer corrects it before the 1st day of that plan year; that the plan stays eligible until then, if it meets every
+  other requirement, is a reading; whether a plan has been administered inconsistently, notified or
+  corrected is the agency's determination, not the person's. The applicable dollar amount is (e)(15)'s, whose amount for
+  a year the Secretary sets under (e)(15)(B), docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:159
+  "In the case of taxable years beginning after December 31, 2006, the Secretary shall", a fact a public body publishes,
+  so under decision record 0015's second exception no row states it or the amount for any year; the edition points to
+  where the adjusted amounts are published, :237 "For inflation adjustment of certain items in this section, see
+  Internal Revenue Notices listed in a table under section 401 of this title.", and no stored source gives the amount
+  for a year (git grep --untracked over docs/domain/sources/ for 457(e)(15), Notice 2025-67 and Notice 2026-66, 0 lines
+  each, and docs/domain/sources/irs/rp-25-32.txt holds no line on 457). (b)(3) is
+  section-457b-deferral-ceiling-and-catch-up-for-last-three-years-and-age-50, which also holds the limit of subsection
+  (c); (b)(5)'s distribution requirements are section-457b-plan-distribution-requirements. Line 32 holds a page comment
+  between taxable and year, quoted on each side of it, and line 30 prints the quoted term with HTML entities, quoted
+  between them. Includible compensation is (e)(5)'s, in
+  section-457-participant-beneficiary-performance-of-service-and-includible-compensation-defined. Sections 401(a),
+  401(m)(13) and 403(b) are pointers here; 403(b) is rowed in
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit and the
+  rows after it. The stored 26 U.S.C. 402 and 401 name a plan 457(b) describes: 402(c)(8)(B) lists among eligible
+  retirement plans docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:117 "(v) an eligible deferred
+  compensation plan described in section 457(b) which is maintained by an eligible employer described in section
+  457(e)(1)(A), and", and 401(a)(9)(I) waived the minimum distribution requirements for calendar year 2020 for
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:131 "(II) a defined contribution plan which is an
+  eligible deferred compensation plan described in section 457(b) but only if such plan is maintained by an employer
+  described in section 457(e)(1)(A), or". 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 457 keeps out of a participant's
+  gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year, since none
+  of 36B(d)(2)(B)'s three additions adds it back, and an amount 457 or a section it names puts in gross income is in it
+  unless a deduction of 62(a) takes it out (a reading). This row bears on the open question "Is pay a person elects to
+  put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community
+  engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
+  or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
+  before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
+  the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
+  month it is received?", and this row does not answer it. Whether a person's or a household member's employer is an
+  eligible employer and their plan an eligible deferred compensation plan, whether an amount is in their gross income,
+  and which of their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024
+  Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
+  for it (an inference from the search).
+
+### section-457b-deferral-ceiling-and-catch-up-for-last-three-years-and-age-50
+
+- Rule: Under 26 U.S.C. 457(b)(3), an eligible deferred compensation plan may provide that, for 1 or more of the
+  participant's last 3 taxable years ending before he attains normal retirement age under the plan, the ceiling set
+  forth in paragraph (2) shall be the lesser of (A) twice the dollar amount in effect under subsection (b)(2)(A), or (B)
+  the sum of (i) the plan ceiling established for purposes of paragraph (2) for the taxable year (determined without
+  regard to this paragraph), plus (ii) so much of the plan ceiling established for purposes of paragraph (2) for taxable
+  years before the taxable year as has not previously been used under paragraph (2) or this paragraph. Under 457(c), the
+  maximum amount of the compensation of any one individual which may be deferred under subsection (a) during any taxable
+  year shall not exceed the amount in effect under subsection (b)(2)(A) (as modified by any adjustment provided under
+  subsection (b)(3)). Under (e)(15), the applicable dollar amount is the amount (e)(15)(A) states, which this row does
+  not state, and in the case of taxable years beginning after December 31, 2006, the Secretary shall adjust it at the
+  same time and in the same manner as under section 415(d), with the base period and the rounding (e)(15)(B) sets. Under
+  (e)(18), in the case of an individual who is an eligible participant (as defined by section 414(v)) and who is a
+  participant in an eligible deferred compensation plan of an employer described in paragraph (1)(A), subsections (b)(3)
+  and (c) shall be applied by substituting for the amount otherwise determined under the applicable subsection the
+  greater of (A) the sum of (i) the plan ceiling established for purposes of subsection (b)(2) (without regard to
+  subsection (b)(3)), plus (ii) the lesser of any designated Roth contributions made by the participant to the plan or
+  the applicable dollar amount for the taxable year determined under section 414(v)(2)(B)(i), or (B) the amount
+  determined under the applicable subsection (without regard to this paragraph). Under (e)(14), subsections (b)(2) and
+  (c)(1) shall not apply to any qualified governmental excess benefit arrangement (as defined in section 415(m)(3)), and
+  benefits provided under such an arrangement shall not be taken into account in determining whether any other plan is
+  an eligible deferred compensation plan.
+- Citation: 26 U.S.C. 457(b)(3), (b)(3)(A) and (B), 457(c), (e)(14), (e)(15), (e)(15)(A) and (B), (e)(18), (e)(18)(A)
+  and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:36 "(3) which may provide that, for 1 or more of the participant's last 3 taxable years ending before he attains normal retirement age under the plan, the ceiling set forth in paragraph (2) shall be the lesser of"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:37 "(A) twice the dollar amount in effect under subsection (b)(2)(A), or"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:38 "(B) the sum of"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:39 "(i) the plan ceiling established for purposes of paragraph (2) for the taxable year (determined without regard to this paragraph), plus"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:40 "(ii) so much of the plan ceiling established for purposes of paragraph (2) for taxable years before the taxable year as has not previously been used under paragraph (2) or this paragraph,"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:56 "The maximum amount of the compensation of any one individual which may be deferred under subsection (a) during any taxable year shall not exceed the amount in effect under subsection (b)(2)(A) (as modified by any adjustment provided under subsection (b)(3))."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:155 "Applicable dollar amount"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:159 "In the case of taxable years beginning after December 31, 2006, the Secretary shall"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:159 "at the same time and in the same manner as under section 415(d), except that the base period shall be the calendar quarter beginning July 1, 2005"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:177 "In the case of an individual who is an eligible participant (as defined by section 414(v)) and who is a participant in an eligible deferred compensation plan of an employer described in paragraph (1)(A), subsections (b)(3) and (c) shall be applied by substituting for the amount otherwise determined under the applicable subsection the greater of"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:178 "(A) the sum of"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:179 "(i) the plan ceiling established for purposes of subsection (b)(2) (without regard to subsection (b)(3)), plus"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:180 "(ii) the lesser of any designated Roth contributions made by the participant to the plan or the applicable dollar amount for the taxable year determined under section 414(v)(2)(B)(i), or"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:182 "(B) the amount determined under the applicable subsection (without regard to this paragraph)."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:154 "Subsections (b)(2) and (c)(1) shall not apply to any qualified governmental excess benefit arrangement (as defined in section 415(m)(3)), and benefits provided under such an arrangement shall not be taken into account in determining whether any other plan is an eligible deferred compensation plan."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 457 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a participant told deferrals within the ceiling this row and (b)(2) set count
+  for the year deferred may rest on income the State does not count and not meet the requirement; and one told deferrals
+  past the ceiling are left out may leave out income that counts and look for hours they do not need, where the plan is
+  not, or is no longer, an eligible deferred compensation plan. Whether an amount deferred past the ceiling stays out of
+  gross income under (a)(1) turns on (c) and on whether the plan is still an eligible deferred compensation plan under
+  (b) and the paragraph after (b)(6), in eligible-deferred-compensation-plan-defined-for-457, which is the agency's
+  determination (a reading of (b)(2), (c) and (a)(1) together). (b)(3), (c), (e)(14), (e)(15) and (e)(18) are folded
+  into one row: each sets or changes the one ceiling (b)(2) names, and none states a rule alone. The applicable dollar
+  amount is (e)(15)'s, whose amount for a year the Secretary sets under (e)(15)(B),
+  docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:159 "In the case of taxable years beginning after
+  December 31, 2006, the Secretary shall", a fact a public body publishes, so under decision record 0015's second
+  exception no row states it or the amount for any year; the edition points to where the adjusted amounts are published,
+  :237 "For inflation adjustment of certain items in this section, see Internal Revenue Notices listed in a table under
+  section 401 of this title.", and no stored source gives the amount for a year (git grep --untracked over
+  docs/domain/sources/ for 457(e)(15), Notice 2025-67 and Notice 2026-66, 0 lines each, and
+  docs/domain/sources/irs/rp-25-32.txt holds no line on 457). (e)(15)(B)'s rounding is to a multiple the paragraph
+  states, which this row does not restate. (e)(14) names (c)(1), and the edition prints subsection (c) with no
+  paragraphs, its note recording that Public Law 107-16, section 615(a),
+  docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:280 "amended heading and text of subsec. (c)
+  generally"; this row quotes (e)(14) as printed and reads its (c)(1) as subsection (c) (a reading). The edition's note
+  records that (e)(18)(A)(ii)'s words on designated Roth contributions were inserted by Public Law 117-328, section
+  603(b)(2), :257 "Subsec. (e)(18)(A)(ii). Pub. L. 117", an amendment :334 "applicable to taxable years beginning after
+  Dec. 31, 2023". Designated Roth contributions are section 402A's, and sections 414(v), 415(d) and 415(m) are pointers,
+  cited with no row; this row does not say whether a designated Roth contribution is in gross income. The stored 26
+  U.S.C. 402 and 401 name a plan 457(b) describes: 402(c)(8)(B) lists among eligible retirement plans
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:117 "(v) an eligible deferred compensation plan
+  described in section 457(b) which is maintained by an eligible employer described in section 457(e)(1)(A), and", and
+  401(a)(9)(I) waived the minimum distribution requirements for calendar year 2020 for
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:131 "(II) a defined contribution plan which is an
+  eligible deferred compensation plan described in section 457(b) but only if such plan is maintained by an employer
+  described in section 457(e)(1)(A), or". 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 457 keeps out of a participant's
+  gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year, since none
+  of 36B(d)(2)(B)'s three additions adds it back, and an amount 457 or a section it names puts in gross income is in it
+  unless a deduction of 62(a) takes it out (a reading). This row bears on the open question "Is pay a person elects to
+  put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community
+  engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
+  or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
+  before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
+  the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
+  month it is received?", and this row does not answer it. Whether a person's or a household member's employer is an
+  eligible employer and their plan an eligible deferred compensation plan, whether an amount is in their gross income,
+  and which of their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024
+  Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
+  for it (an inference from the search).
+
+### section-457b-plan-distribution-requirements
+
+- Rule: Under 26 U.S.C. 457(d)(1), for purposes of subsection (b)(5), a plan meets the distribution requirements of this
+  subsection if (A) under the plan amounts will not be made available to participants or beneficiaries earlier than (i)
+  the calendar year in which the participant attains age 70½ (in the case of a plan maintained by an employer described
+  in subsection (e)(1)(A), age 59½), (ii) when the participant has a severance from employment with the employer, (iii)
+  when the participant is faced with an unforeseeable emergency (determined in the manner prescribed by the Secretary in
+  regulations), or (iv) except as may be otherwise provided by regulations, in the case of a plan maintained by an
+  employer described in subsection (e)(1)(A), with respect to amounts invested in a lifetime income investment (as
+  defined in section 401(a)(38)(B)(ii)), the date that is 90 days prior to the date that such lifetime income investment
+  may no longer be held as an investment option under the plan, (B) the plan meets the minimum distribution requirements
+  of paragraph (2), (C) in the case of a plan maintained by an employer described in subsection (e)(1)(A), the plan
+  meets requirements similar to the requirements of section 401(a)(31), and (D) except as may be otherwise provided by
+  regulations, in the case of amounts described in subparagraph (A)(iv), such amounts will be distributed only in the
+  form of a qualified distribution (as defined in section 401(a)(38)(B)(i)) or a qualified plan distribution annuity
+  contract (as defined in section 401(a)(38)(B)(iv)). As the edition's note prints it, Public Law 117-328, applicable to
+  distributions made after the date which is 3 years after Dec. 29, 2022, adds to (A) a clause (v), as provided in
+  section 401(a)(39). Under (d)(2), a plan meets the minimum distribution requirements of this paragraph if such plan
+  meets the requirements of section 401(a)(9). Under (d)(3), an eligible deferred compensation plan of an employer
+  described in subsection (e)(1)(A) shall not be treated as failing to meet the requirements of this subsection solely
+  by reason of making a distribution described in subsection (e)(9)(A). Under (d)(4), in determining whether a
+  distribution to a participant is made when the participant is faced with an unforeseeable emergency, the administrator
+  of a plan maintained by an eligible employer described in subsection (e)(1)(A) may rely on a written certification by
+  the participant that the distribution is (A) made when the participant is faced with an unforeseeable emergency of a
+  type which is described in regulations prescribed by the Secretary as an unforeseeable emergency, and (B) not in
+  excess of the amount required to satisfy the emergency need, and that the participant has no alternative means
+  reasonably available to satisfy such emergency need; the Secretary may provide by regulations for exceptions to the
+  rule of the preceding sentence in cases where the plan administrator has actual knowledge to the contrary of the
+  participant's certification, and for procedures for addressing cases of participant misrepresentation.
+- Citation: 26 U.S.C. 457(d)(1), (d)(1)(A)(i) to (iv), (d)(1)(B) to (D), (d)(2), (d)(3), (d)(4), (d)(4)(A) and (B); Pub.
+  L. 117-328, div. T, sec. 334(b)(5) and (e), as the note Amendment of Subsection (d)(1)(A) prints it; United States
+  Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:59 "For purposes of subsection (b)(5), a plan meets the distribution requirements of this subsection if"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:60 "(A) under the plan amounts will not be made available to participants or beneficiaries earlier than"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:61 "(i) the calendar year in which the participant attains age 70"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:61 "(in the case of a plan maintained by an employer described in subsection (e)(1)(A), age 59"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:62 "(ii) when the participant has a severance from employment with the employer,"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:63 "(iii) when the participant is faced with an unforeseeable emergency (determined in the manner prescribed by the Secretary in regulations), or"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:64 "(iv) except as may be otherwise provided by regulations, in the case of a plan maintained by an employer described in subsection (e)(1)(A), with respect to amounts invested in a lifetime income investment (as defined in section 401(a)(38)(B)(ii)), the date that is 90 days prior to the date that such lifetime income investment may no longer be held as an investment option under the plan,"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:66 "(B) the plan meets the minimum distribution requirements of paragraph (2),"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:67 "(C) in the case of a plan maintained by an employer described in subsection (e)(1)(A), the plan meets requirements similar to the requirements of section 401(a)(31), and"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:68 "(D) except as may be otherwise provided by regulations, in the case of amounts described in subparagraph (A)(iv), such amounts will be distributed only in the form of a qualified distribution (as defined in section 401(a)(38)(B)(i)) or a qualified plan distribution annuity contract (as defined in section 401(a)(38)(B)(iv))."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:239 "applicable to distributions made after the date which is 3 years after Dec. 29, 2022, subsection (d)(1)(A) of this section is amended by striking"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:240 "(v) as provided in section 401(a)(39),"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:72 "A plan meets the minimum distribution requirements of this paragraph if such plan meets the requirements of section 401(a)(9)."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:74 "An eligible deferred compensation plan of an employer described in subsection (e)(1)(A) shall not be treated as failing to meet the requirements of this subsection solely by reason of making a distribution described in subsection (e)(9)(A)."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:76 "In determining whether a distribution to a participant is made when the participant is"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:76 "faced with an unforeseeable emergency, the administrator of a plan maintained by an eligible employer described in subsection (e)(1)(A) may rely on a written certification by the participant that the distribution is"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:77 "(A) made when the participant is faced with an unforeseeable emergency of a type which is described in regulations prescribed by the Secretary as an unforeseeable emergency, and"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:78 "(B) not in excess of the amount required to satisfy the emergency need, and"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:80 "that the participant has no alternative means reasonably available to satisfy such emergency need. The Secretary may provide by regulations for exceptions to the rule of the preceding sentence in cases where the plan administrator has actual knowledge to the contrary of the participant's certification, and for procedures for addressing cases of participant misrepresentation."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 457 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a participant told a plan that does not meet the distribution requirements is
+  an eligible deferred compensation plan may leave out of a year's income compensation that counts and look for hours
+  they do not need; and one told a plan that meets them is not one may count deferred compensation in the year deferred,
+  rest on income the State does not count and not meet the requirement. That a plan which does not meet these
+  requirements is not an eligible deferred compensation plan, since (b)(5) is one of the conditions of
+  eligible-deferred-compensation-plan-defined-for-457, is a reading of (b)(5) with (d). When an amount
+  counts is (a)(1)'s, in
+  compensation-deferred-under-eligible-457b-plan-in-gross-income-only-for-year-paid-or-made-available: for a plan of an
+  employer (e)(1)(A) describes, the year it is paid, and for a plan of an employer (e)(1)(B) describes, the year it is
+  paid or otherwise made available; this row says when a plan may make amounts available, not when an amount counts.
+  (d)(1)'s closing sentence, on a direct trustee-to-trustee transfer, is
+  transfers-and-rollovers-from-457b-plan-not-in-gross-income. (d)(1) to (d)(4) are folded into one row: (d)(2) and
+  (d)(3) say when (d)(1)'s requirements are met, and (d)(4) is the reliance of (d)(1)(A)(iii); none states a rule alone.
+  The edition prints an amendment in its note Amendment of Subsection (d)(1)(A) and not in the text: Public Law 117-328,
+  section 334(b)(5) and (e), docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:239 "applicable to
+  distributions made after the date which is 3 years after Dec. 29, 2022, subsection (d)(1)(A) of this section is
+  amended by striking" and :240 "(v) as provided in section 401(a)(39),", the clause the Rule names; the edition's note
+  says nothing more of it. Line 61 prints the half of each age with an HTML entity, quoted on each side of it, and line
+  76 holds a page comment between is and faced, quoted on each side of it. Sections 401(a)(9), 401(a)(31), 401(a)(38)
+  and 401(a)(39) are pointers, cited with no row; the distribution described in (e)(9)(A) is
+  tax-exempt-organization-457b-plan-amounts-not-made-available-by-certain-elections. The stored 26 U.S.C. 402 and 401
+  name a plan 457(b) describes: 402(c)(8)(B) lists among eligible retirement plans
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:117 "(v) an eligible deferred compensation plan
+  described in section 457(b) which is maintained by an eligible employer described in section 457(e)(1)(A), and", and
+  401(a)(9)(I) waived the minimum distribution requirements for calendar year 2020 for
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:131 "(II) a defined contribution plan which is an
+  eligible deferred compensation plan described in section 457(b) but only if such plan is maintained by an employer
+  described in section 457(e)(1)(A), or". 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 457 keeps out of a participant's
+  gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year, since none
+  of 36B(d)(2)(B)'s three additions adds it back, and an amount 457 or a section it names puts in gross income is in it
+  unless a deduction of 62(a) takes it out (a reading). This row bears on the open question "Is pay a person elects to
+  put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community
+  engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
+  or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
+  before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
+  the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
+  month it is received?", and this row does not answer it. Whether a person's plan meets the distribution requirements,
+  whether they have had a severance from employment or an unforeseeable emergency, whether an amount is in their gross
+  income, and which of their income counts are each the agency's determination. Quoted from govinfo's United States
+  Code, 2024 Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
+  for it (an inference from the search).
+
+### transfers-and-rollovers-from-457b-plan-not-in-gross-income
+
+- Rule: Under the closing sentence of 26 U.S.C. 457(d)(1), any amount transferred in a direct trustee-to-trustee
+  transfer in accordance with section 401(a)(31) shall not be includible in gross income for the taxable year of
+  transfer. Under (e)(10), a participant shall not be required to include in gross income any portion of the entire
+  amount payable to such participant solely by reason of the transfer of such portion from 1 eligible deferred
+  compensation plan to another eligible deferred compensation plan. Under (e)(16)(A), in the case of an eligible
+  deferred compensation plan established and maintained by an employer described in subsection (e)(1)(A), if (i) any
+  portion of the balance to the credit of an employee in such plan is paid to such employee in an eligible rollover
+  distribution (within the meaning of section 402(c)(4)), (ii) the employee transfers any portion of the property such
+  employee receives in such distribution to an eligible retirement plan described in section 402(c)(8)(B), and (iii) in
+  the case of a distribution of property other than money, the amount so transferred consists of the property
+  distributed, then such distribution (to the extent so transferred) shall not be includible in gross income for the
+  taxable year in which paid; under (e)(16)(B), the rules of paragraphs (2) through (7), (9), and (11) of section 402(c)
+  and section 402(f) shall apply for purposes of subparagraph (A); and under (e)(16)(C), rollovers under this paragraph
+  shall be reported to the Secretary in the same manner as rollovers from qualified retirement plans (as defined in
+  section 4974(c)). Under (e)(17), no amount shall be includible in gross income by reason of a direct
+  trustee-to-trustee transfer to a defined benefit governmental plan (as defined in section 414(d)) if such transfer is
+  (A) for the purchase of permissive service credit (as defined in section 415(n)(3)(A)) under such plan, or (B) a
+  repayment to which section 415 does not apply by reason of subsection (k)(3) thereof.
+- Citation: 26 U.S.C. 457(d)(1), its closing sentence, (e)(10), (e)(16), (e)(16)(A)(i) to (iii), (B) and (C), (e)(17),
+  (e)(17)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:70 "Any amount transferred in a direct trustee-to-trustee transfer in accordance with section 401(a)(31) shall not be includible in gross income for the taxable year of transfer."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:116 "A participant shall not be required to include in gross income any portion of the entire amount payable to such participant solely by reason of the transfer of such portion from 1 eligible deferred compensation plan to another eligible deferred compensation plan."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:162 "In the case of an eligible deferred compensation plan established and maintained by an employer described in subsection (e)(1)(A), if"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:163 "(i) any portion of the balance to the credit of an employee in such plan is paid to such employee in an eligible rollover distribution (within the meaning of section 402(c)(4)),"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:164 "(ii) the employee transfers any portion of the property such employee receives in such distribution to an eligible retirement plan described in section 402(c)(8)(B), and"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:165 "(iii) in the case of a distribution of property other than money, the amount so transferred consists of the property distributed,"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:167 "then such distribution (to the extent so transferred) shall not be includible in gross income for the taxable year in which paid."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:169 "The rules of paragraphs (2) through (7), (9), and (11) of section 402(c) and section 402(f) shall apply for purposes of subparagraph (A)."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:171 "Rollovers under this paragraph shall be reported to the Secretary in the same manner as rollovers from qualified retirement plans (as defined in section 4974(c))."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:173 "No amount shall be includible in gross income by reason of a direct trustee-to-trustee transfer to a defined benefit governmental plan (as defined in section 414(d)) if such transfer is"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:174 "(A) for the purchase of permissive service credit (as defined in section 415(n)(3)(A)) under such plan, or"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:175 "(B) a repayment to which section 415 does not apply by reason of subsection (k)(3) thereof."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 457 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a participant told an amount transferred or rolled over as this row describes
+  counts may rest on income the State does not count and not meet the requirement; and one told an amount paid to them
+  and not transferred, or transferred beyond what the row describes, is left out may leave out income that counts and
+  look for hours they do not need. That the part of an eligible rollover distribution not transferred is in gross income
+  for the year paid, under (a)(1) in
+  compensation-deferred-under-eligible-457b-plan-in-gross-income-only-for-year-paid-or-made-available, is a reading of
+  (e)(16)(A)'s words to the extent so transferred. (d)(1)'s closing sentence is here and not in
+  section-457b-plan-distribution-requirements: it states an exclusion from gross income, and the rest of (d)(1) states
+  requirements of a plan. (e)(10), (e)(16) and (e)(17) are folded with it: each keeps out of gross income an amount
+  moved from an eligible deferred compensation plan to another plan, and (e)(16)(B) and (C) are the rules and the
+  reporting of (e)(16)(A). The eligible retirement plans of 402(c)(8)(B) are listed in the stored 402 at lines 113 to
+  118, among them docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:113 "(i) an individual retirement
+  account described in section 408(a)," and :118 "(vi) an annuity contract described in section 403(b)."; sections
+  401(a)(31), 402(c)(4), 402(f), 414(d), 415 and 4974(c) are pointers, cited with no row. The same rules for a 403(b)
+  annuity contract are eligible-rollover-distribution-from-403b-annuity-not-in-gross-income-to-extent-transferred and
+  trustee-to-trustee-transfer-from-403b-for-permissive-service-credit-not-in-gross-income. The stored 26 U.S.C. 402 and
+  401 name a plan 457(b) describes: 402(c)(8)(B) lists among eligible retirement plans
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:117 "(v) an eligible deferred compensation plan
+  described in section 457(b) which is maintained by an eligible employer described in section 457(e)(1)(A), and", and
+  401(a)(9)(I) waived the minimum distribution requirements for calendar year 2020 for
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:131 "(II) a defined contribution plan which is an
+  eligible deferred compensation plan described in section 457(b) but only if such plan is maintained by an employer
+  described in section 457(e)(1)(A), or". 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 457 keeps out of a participant's
+  gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year, since none
+  of 36B(d)(2)(B)'s three additions adds it back, and an amount 457 or a section it names puts in gross income is in it
+  unless a deduction of 62(a) takes it out (a reading). This row bears on the open question "Is pay a person elects to
+  put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community
+  engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
+  or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
+  before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
+  the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
+  month it is received?", and this row does not answer it. Whether a person's or a household member's employer is an
+  eligible employer and their plan an eligible deferred compensation plan, whether an amount is in their gross income,
+  and which of their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024
+  Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
+  for it (an inference from the search).
+
+### tax-exempt-organization-457b-plan-amounts-not-made-available-by-certain-elections
+
+- Rule: Under 26 U.S.C. 457(e)(9), in the case of an eligible deferred compensation plan of an employer described in
+  subsection (e)(1)(B), (A) the total amount payable to a participant under the plan shall not be treated as made
+  available merely because the participant may elect to receive such amount (or the plan may distribute such amount
+  without the participant's consent) if (i) the portion of such amount which is not attributable to rollover
+  contributions (as defined in section 411(a)(11)(D)) does not exceed the dollar limit under section 411(a)(11)(A), and
+  (ii) such amount may be distributed only if (I) no amount has been deferred under the plan with respect to such
+  participant during the 2-year period ending on the date of the distribution, and (II) there has been no prior
+  distribution under the plan to such participant to which this subparagraph applied, and a plan shall not be treated as
+  failing to meet the distribution requirements of subsection (d) by reason of a distribution to which this subparagraph
+  applies; and (B) the total amount payable to a participant under the plan shall not be treated as made available
+  merely because the participant may elect to defer commencement of distributions under the plan if (i) such election is
+  made after amounts may be available under the plan in accordance with subsection (d)(1)(A) and before commencement of
+  such distributions, and (ii) the participant may make only 1 such election.
+- Citation: 26 U.S.C. 457(e)(9), (e)(9)(A)(i) and (ii)(I) and (II), (e)(9)(B)(i) and (ii); United States Code, 2024
+  Edition
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:102 "In the case of an eligible deferred compensation plan of an employer described in subsection (e)(1)(B)"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:104 "The total amount payable to a participant under the plan shall not be treated as made available merely because the participant may elect to receive such amount (or the plan may distribute such amount without the participant's consent) if"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:105 "(i) the portion of such amount which is not attributable to rollover contributions (as defined in section 411(a)(11)(D)) does not exceed the dollar limit under section 411(a)(11)(A), and"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:106 "(ii) such amount may be distributed only if"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:107 "(I) no amount has been deferred under the plan with respect to such participant during the 2-year period ending on the date of the distribution, and"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:108 "(II) there has been no prior distribution under the plan to such participant to which this subparagraph applied."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:110 "A plan shall not be treated as failing to meet the distribution requirements of subsection (d) by reason of a distribution to which this subparagraph applies."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:112 "The total amount payable to a participant under the plan shall not be treated as made available merely because the participant may elect to defer commencement of distributions under the plan if"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:113 "(i) such election is made after amounts may be available under the plan in accordance with subsection (d)(1)(A) and before commencement of such distributions, and"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:114 "(ii) the participant may make only 1 such election."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 457 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a participant in a plan of an employer (e)(1)(B) describes, told an amount
+  counts because they may elect to receive it where this row keeps it from being made available, may rest on income the
+  State does not count and not meet the requirement; and one told an amount is not made available where (A) or (B) does
+  not apply may leave out income that counts and look for hours they do not need. That an amount this row keeps from
+  being treated as made available stays out of gross income under (a)(1)(B) until it is paid or otherwise made available
+  is a reading of (e)(9) with (a)(1)(B), in
+  compensation-deferred-under-eligible-457b-plan-in-gross-income-only-for-year-paid-or-made-available. The
+  row reaches only a plan of an employer (e)(1)(B) describes, any other organization (other than a governmental unit)
+  exempt from tax under subtitle A, in eligible-employer-defined-for-457-excluding-churches; for a plan of an employer
+  (e)(1)(A) describes, (a)(1)(A) counts an amount when paid, and (d)(3) lets such a plan make a distribution (e)(9)(A)
+  describes, in section-457b-plan-distribution-requirements. The dollar limit under section 411(a)(11)(A) is a pointer,
+  which this row does not state; sections 411(a)(11)(A) and (D) are cited with no row. (A) and (B) are one row: they are
+  the two cases of one rule on when an amount is made available, and neither states a rule alone. The stored 26 U.S.C.
+  402 and 401 name a plan 457(b) describes: 402(c)(8)(B) lists among eligible retirement plans
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:117 "(v) an eligible deferred compensation plan
+  described in section 457(b) which is maintained by an eligible employer described in section 457(e)(1)(A), and", and
+  401(a)(9)(I) waived the minimum distribution requirements for calendar year 2020 for
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:131 "(II) a defined contribution plan which is an
+  eligible deferred compensation plan described in section 457(b) but only if such plan is maintained by an employer
+  described in section 457(e)(1)(A), or". 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 457 keeps out of a participant's
+  gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year, since none
+  of 36B(d)(2)(B)'s three additions adds it back, and an amount 457 or a section it names puts in gross income is in it
+  unless a deduction of 62(a) takes it out (a reading). This row bears on the open question "Is pay a person elects to
+  put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community
+  engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
+  or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
+  before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
+  the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
+  month it is received?", and this row does not answer it. Whether a person's or a household member's employer is an
+  eligible employer and their plan an eligible deferred compensation plan, whether an amount is in their gross income,
+  and which of their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024
+  Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
+  for it (an inference from the search).
+
+### leave-severance-disability-and-death-benefit-plans-treated-as-not-deferring-compensation
+
+- Rule: Under 26 U.S.C. 457(e)(11)(A)(i), any bona fide vacation leave, sick leave, compensatory time, severance pay,
+  disability pay, or death benefit plan shall be treated as not providing for the deferral of compensation. Under
+  (e)(11)(D)(i), if an applicable voluntary early retirement incentive plan (I) makes payments or supplements as an
+  early retirement benefit, a retirement-type subsidy, or a benefit described in the last sentence of section 411(a)(9),
+  and (II) such payments or supplements are made in coordination with a defined benefit plan which is described in
+  section 401(a) and includes a trust exempt from tax under section 501(a) and which is maintained by an eligible
+  employer described in paragraph (1)(A) or by an education association described in clause (ii)(II), such applicable
+  plan shall be treated for purposes of subparagraph (A)(i) as a bona fide severance pay plan with respect to such
+  payments or supplements to the extent such payments or supplements could otherwise have been provided under such
+  defined benefit plan (determined as if section 411 applied to such defined benefit plan). Under (e)(11)(D)(ii), the
+  term applicable voluntary early retirement incentive plan means a voluntary early retirement incentive plan maintained
+  by (I) a local educational agency (as defined in section 8101 of the Elementary and Secondary Education Act of 1965),
+  or (II) an education association which principally represents employees of 1 or more agencies described in subclause
+  (I) and which is described in section 501(c)(5) or (6) and exempt from tax under section 501(a).
+- Citation: 26 U.S.C. 457(e)(11), (e)(11)(A)(i), (e)(11)(D)(i)(I) and (II), (e)(11)(D)(ii)(I) and (II); United States
+  Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:119 "The following plans shall be treated as not providing for the deferral of compensation:"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:120 "(i) Any bona fide vacation leave, sick leave, compensatory time, severance pay, disability pay, or death benefit plan."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:137 "If an applicable voluntary early retirement incentive plan"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:138 "(I) makes payments or supplements as an early retirement benefit, a retirement-type subsidy, or a benefit described in the last sentence of section 411(a)(9), and"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:139 "(II) such payments or supplements are made in coordination with a defined benefit plan which is described in section 401(a) and includes a trust exempt from tax under section 501(a) and which is maintained by an eligible employer described in paragraph (1)(A) or by an education association described in clause (ii)(II),"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:141 "such applicable plan shall be treated for purposes of subparagraph (A)(i) as a bona fide severance pay plan with respect to such payments or supplements to the extent such payments or supplements could otherwise have been provided under such defined benefit plan (determined as if section 411 applied to such defined benefit plan)."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:143 "For purposes of this subparagraph, the term "
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:143 "applicable voluntary early retirement incentive plan"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:143 " means a voluntary early retirement incentive plan maintained by"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:144 "(I) a local educational agency (as defined in section 8101 of the Elementary and Secondary Education Act of 1965), or"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:145 "(II) an education association which principally represents employees of 1 or more agencies described in subclause (I) and which is described in section 501(c)(5) or (6) and exempt from tax under section 501(a)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 457 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person told pay from a bona fide vacation leave, sick leave, compensatory
+  time, severance pay, disability pay or death benefit plan is deferred compensation, left out until paid under (a)(1),
+  may leave out income that counts and look for hours they do not need; and one told every amount from such a plan
+  counts may rest on income the State does not count where another section of the Code keeps it out and not meet the
+  requirement. That a plan treated as not providing for the deferral of compensation is outside both (a)(1) and (f)(1),
+  so that neither sets the year its payments are in gross income and 61(a) and the sections that reach them do, is a
+  reading of (e)(11) with (a)(1) and (f)(1); this row does not say whether such a payment is in gross
+  income. (A)(i) and (D) are one row, since (D) treats a plan as one (A)(i) names; (A)(ii), with (B) and (C), is
+  length-of-service-award-plans-for-bona-fide-volunteers-treated-as-not-deferring-compensation. Line 141 opens with an
+  HTML entity, quoted after it, and line 143 prints the quoted term with HTML entities, quoted between them. Sections
+  401(a), 411, 411(a)(9), 501(a) and 501(c)(5) and (6), and section 8101 of the Elementary and Secondary Education Act
+  of 1965, are pointers, cited with no row. The stored 26 U.S.C. 402 and 401 name a plan 457(b) describes: 402(c)(8)(B)
+  lists among eligible retirement plans docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:117 "(v) an
+  eligible deferred compensation plan described in section 457(b) which is maintained by an eligible employer described
+  in section 457(e)(1)(A), and", and 401(a)(9)(I) waived the minimum distribution requirements for calendar year 2020
+  for docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:131 "(II) a defined contribution plan which is
+  an eligible deferred compensation plan described in section 457(b) but only if such plan is maintained by an employer
+  described in section 457(e)(1)(A), or". 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 457 keeps out of a participant's
+  gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year, since none
+  of 36B(d)(2)(B)'s three additions adds it back, and an amount 457 or a section it names puts in gross income is in it
+  unless a deduction of 62(a) takes it out (a reading). This row bears on the open question "Is pay a person elects to
+  put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community
+  engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
+  or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
+  before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
+  the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
+  month it is received?", and this row does not answer it. Whether a person's or a household member's plan is one (A)(i)
+  or (D) describes, whether an amount is in their gross income, and which of their income counts are each the agency's
+  determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 457, so the 2024 Edition stands for it (an inference from the search).
+
+### length-of-service-award-plans-for-bona-fide-volunteers-treated-as-not-deferring-compensation
+
+- Rule: Under 26 U.S.C. 457(e)(11)(A)(ii), any plan paying solely length of service awards to bona fide volunteers (or
+  their beneficiaries) on account of qualified services performed by such volunteers shall be treated as not providing
+  for the deferral of compensation. Under (e)(11)(B)(i), an individual shall be treated as a bona fide volunteer for
+  purposes of subparagraph (A)(ii) if the only compensation received by such individual for performing qualified
+  services is in the form of (I) reimbursement for (or a reasonable allowance for) reasonable expenses incurred in the
+  performance of such services, or (II) reasonable benefits (including length of service awards), and nominal fees for
+  such services, customarily paid by eligible employers in connection with the performance of such services by
+  volunteers. Under (e)(11)(B)(ii), a plan shall not be treated as described in subparagraph (A)(ii) if the aggregate
+  amount of length of service awards accruing with respect to any year of service for any bona fide volunteer exceeds
+  the dollar amount (B)(ii) states, which this row does not state, and which, under (B)(iii), in the case of taxable
+  years beginning after December 31, 2017, the Secretary shall adjust at the same time and in the same manner as under
+  section 415(d), with the base period and the rounding (B)(iii) sets. Under (e)(11)(B)(iv), in the case of a plan
+  described in subparagraph (A)(ii) which is a defined benefit plan (as defined in section 414(j)), the limitation under
+  clause (ii) shall apply to the actuarial present value of the aggregate amount of length of service awards accruing
+  with respect to any year of service, calculated as (B)(iv) provides. Under (e)(11)(C), for purposes of this paragraph,
+  the term qualified services means fire fighting and prevention services, emergency medical services, and ambulance
+  services.
+- Citation: 26 U.S.C. 457(e)(11), (e)(11)(A)(ii), (e)(11)(B)(i)(I) and (II), (e)(11)(B)(ii) to (iv), (e)(11)(C); United
+  States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:119 "The following plans shall be treated as not providing for the deferral of compensation:"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:121 "(ii) Any plan paying solely length of service awards to bona fide volunteers (or their beneficiaries) on account of qualified services performed by such volunteers."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:124 "An individual shall be treated as a bona fide volunteer for purposes of subpara"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:124 "graph (A)(ii) if the only compensation received by such individual for performing qualified services is in the form of"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:125 "(I) reimbursement for (or a reasonable allowance for) reasonable expenses incurred in the performance of such services, or"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:126 "(II) reasonable benefits (including length of service awards), and nominal fees for such services, customarily paid by eligible employers in connection with the performance of such services by volunteers."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:128 "A plan shall not be treated as described in subparagraph (A)(ii) if the aggregate amount of length of service awards accruing with respect to any year of service for any bona fide volunteer exceeds"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:130 "In the case of taxable years beginning after December 31, 2017, the Secretary shall adjust the"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:130 "at the same time and in the same manner as under section 415(d), except that the base period shall be the calendar quarter beginning July 1, 2016"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:132 "In the case of a plan described in subparagraph (A)(ii) which is a defined benefit plan (as defined in section 414(j)), the limitation under clause (ii) shall apply to the actuarial present value of the aggregate amount of length of service awards accruing with respect to any year of service."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:134 "For purposes of this paragraph, the term "
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:134 "qualified services"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:134 " means fire fighting and prevention services, emergency medical services, and ambulance services."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 457 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a volunteer told length of service awards under a plan this row describes are
+  deferred compensation, left out until paid under (a)(1), may leave out income that counts and look for hours they do
+  not need; and one told they count where another section of the Code keeps them out may rest on income the State does
+  not count and not meet the requirement. That a plan treated as not providing for the deferral of compensation is
+  outside both (a)(1) and (f)(1) is a reading of (e)(11) with (a)(1) and (f)(1); this row does not say
+  whether a length of service award is in gross income, and 26 U.S.C. 139B, on benefits provided to volunteer
+  firefighters and emergency medical responders, which decision record 0034 gives to increment 2.5g, is not stored.
+  (A)(ii), (B) and (C) are one row: (B) and (C) define the volunteers and the services (A)(ii) names and limit the plans
+  it reaches, and none states a rule alone. (B)(ii)'s dollar amount, which (B)(iii) has the Secretary adjust,
+  docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:130 "the Secretary shall adjust the", is a fact a
+  public body publishes, so under decision record 0015's second exception no row states it or the amount for any year.
+  Line 124 holds a page comment inside the word subparagraph, quoted on each side of it, and line 134 prints the quoted
+  term with HTML entities, quoted between them. (B)(iv)'s actuarial assumptions are named and not restated. Whether a
+  volunteer's fire fighting, emergency medical or ambulance services count toward the requirement as community service
+  is for the rows on community service, and this row does not decide it. Sections 414(j) and 415(d) are pointers, cited
+  with no row. The stored 26 U.S.C. 402 and 401 name a plan 457(b) describes: 402(c)(8)(B) lists among eligible
+  retirement plans docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:117 "(v) an eligible deferred
+  compensation plan described in section 457(b) which is maintained by an eligible employer described in section
+  457(e)(1)(A), and", and 401(a)(9)(I) waived the minimum distribution requirements for calendar year 2020 for
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:131 "(II) a defined contribution plan which is an
+  eligible deferred compensation plan described in section 457(b) but only if such plan is maintained by an employer
+  described in section 457(e)(1)(A), or". 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 457 keeps out of a participant's
+  gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year, since none
+  of 36B(d)(2)(B)'s three additions adds it back, and an amount 457 or a section it names puts in gross income is in it
+  unless a deduction of 62(a) takes it out (a reading). This row bears on the open question "Is pay a person elects to
+  put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community
+  engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
+  or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
+  before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
+  the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
+  month it is received?", and this row does not answer it. Whether a person is a bona fide volunteer and their plan one
+  (A)(ii) describes, whether an amount is in their gross income, and which of their income counts are each the agency's
+  determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 457, so the 2024 Edition stands for it (an inference from the search).
+
+### section-457-does-not-apply-to-nonelective-deferred-compensation-of-nonemployees
+
+- Rule: Under 26 U.S.C. 457(e)(12)(A), this section shall not apply to nonelective deferred compensation attributable to
+  services not performed as an employee. Under (e)(12)(B), for purposes of subparagraph (A), deferred compensation shall
+  be treated as nonelective only if all individuals (other than those who have not satisfied any applicable initial
+  service requirement) with the same relationship to the payor are covered under the same plan with no individual
+  variations or options under the plan.
+- Citation: 26 U.S.C. 457(e)(12), (e)(12)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:148 "This section shall not apply to nonelective deferred compensation attributable to services not performed as an employee."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:150 "For purposes of subparagraph (A), deferred compensation shall be treated as nonelective only if all individuals (other than those who have not satisfied any applicable initial service requirement) with the same relationship to the payor are covered under the same plan with no individual variations or options under the plan."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 457 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person who performs services other than as an employee, such as an
+  independent contractor, told (a)(1) keeps nonelective deferred compensation this row describes out of their income
+  until it is paid may leave out income that counts and look for hours they do not need; and one told (f)(1) puts it in
+  their income before it is paid may rest on income the State does not count and not meet the requirement, where another
+  section of the Code sets a later year. Where section 457 does not apply, the year such compensation is in gross income
+  is set by other sections of the Code, which no row here states (a reading). (e)(2), in
+  section-457-participant-beneficiary-performance-of-service-and-includible-compensation-defined, makes the performance
+  of service include service as an independent contractor, and this row takes out of section 457 the nonelective
+  deferred compensation of those who are not employees. (A) and (B) are one row, since (B) defines a word of (A). The
+  stored 26 U.S.C. 402 and 401 name a plan 457(b) describes: 402(c)(8)(B) lists among eligible retirement plans
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:117 "(v) an eligible deferred compensation plan
+  described in section 457(b) which is maintained by an eligible employer described in section 457(e)(1)(A), and", and
+  401(a)(9)(I) waived the minimum distribution requirements for calendar year 2020 for
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:131 "(II) a defined contribution plan which is an
+  eligible deferred compensation plan described in section 457(b) but only if such plan is maintained by an employer
+  described in section 457(e)(1)(A), or". 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 457 keeps out of a participant's
+  gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year, since none
+  of 36B(d)(2)(B)'s three additions adds it back, and an amount 457 or a section it names puts in gross income is in it
+  unless a deduction of 62(a) takes it out (a reading). This row bears on the open question "Is pay a person elects to
+  put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community
+  engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
+  or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
+  before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
+  the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
+  month it is received?", and this row does not answer it. Whether a person's services are performed as an employee and
+  their deferred compensation nonelective, whether an amount is in their gross income, and which of their income counts
+  are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through
+  2025-01-06, docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which
+  predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 457, so the 2024 Edition stands for it (an inference from the
+  search).
+
+### eligible-employer-defined-for-457-excluding-churches
+
+- Rule: Under 26 U.S.C. 457(e)(1), for purposes of this section, the term eligible employer means (A) a State, political
+  subdivision of a State, and any agency or instrumentality of a State or political subdivision of a State, and (B) any
+  other organization (other than a governmental unit) exempt from tax under this subtitle. Under (e)(13), the term
+  eligible employer shall not include a church (as defined in section 3121(w)(3)(A)) or qualified church-controlled
+  organization (as defined in section 3121(w)(3)(B)).
+- Citation: 26 U.S.C. 457(e), its lead-in, (e)(1), (e)(1)(A) and (B), (e)(13); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:82 "For purposes of this section"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:84 "The term "
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:84 "eligible employer"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:84 " means"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:85 "(A) a State, political subdivision of a State, and any agency or instrumentality of a State or political subdivision of a State, and"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:86 "(B) any other organization (other than a governmental unit) exempt from tax under this subtitle."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:152 " shall not include a church (as defined in section 3121(w)(3)(A)) or qualified church-controlled organization (as defined in section 3121(w)(3)(B))."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 457 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person whose employer is not an eligible employer, told their plan is an
+  eligible deferred compensation plan, may leave out of a year's income compensation that counts and look for hours they
+  do not need; and one whose employer is one, told it is not, may count deferred compensation in the year deferred, rest
+  on income the State does not count and not meet the requirement. The two kinds of eligible employer are treated
+  differently: under (a)(1), in
+  compensation-deferred-under-eligible-457b-plan-in-gross-income-only-for-year-paid-or-made-available, an amount
+  deferred under a plan of an employer (A) describes counts for the year it is paid, and one under a plan of an employer
+  (B) describes for the year it is paid or otherwise made available; (b)(4), (d) and (g) set further rules for the plan
+  of an employer (A) describes, in eligible-deferred-compensation-plan-defined-for-457,
+  section-457b-plan-distribution-requirements and governmental-457b-plan-assets-held-in-trust-for-participants. The
+  words governmental employer and tax-exempt employer are not the section's, and this row uses (A)'s and (B)'s own.
+  (e)(13) is folded into this row, since it narrows (e)(1)'s term: a church or qualified church-controlled organization
+  is not an eligible employer, so a plan it keeps is neither an eligible deferred compensation plan nor, under (f)(1), a
+  plan of an eligible employer (a reading of (e)(13) with (b) and (f)(1)), and the stored 403 gives a church plan its
+  own rules, in church-retirement-income-account-treated-as-403b-annuity-contract. Line 84 prints the quoted term with
+  HTML entities, quoted between them, and line 152 likewise, quoted after them. Section 3121(w)(3) is a pointer, cited
+  with no row. The stored 26 U.S.C. 402 and 401 name a plan 457(b) describes: 402(c)(8)(B) lists among eligible
+  retirement plans docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:117 "(v) an eligible deferred
+  compensation plan described in section 457(b) which is maintained by an eligible employer described in section
+  457(e)(1)(A), and", and 401(a)(9)(I) waived the minimum distribution requirements for calendar year 2020 for
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:131 "(II) a defined contribution plan which is an
+  eligible deferred compensation plan described in section 457(b) but only if such plan is maintained by an employer
+  described in section 457(e)(1)(A), or". 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 457 keeps out of a participant's
+  gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year, since none
+  of 36B(d)(2)(B)'s three additions adds it back, and an amount 457 or a section it names puts in gross income is in it
+  unless a deduction of 62(a) takes it out (a reading). This row bears on the open question "Is pay a person elects to
+  put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community
+  engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
+  or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
+  before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
+  the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
+  month it is received?", and this row does not answer it. Whether a person's or a household member's employer is a
+  State, a political subdivision of a State, an agency or instrumentality of either, another tax-exempt organization or
+  a church, and their plan an eligible deferred compensation plan, whether an amount is in their gross income, and which
+  of their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition,
+  current through 2025-01-06, docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
+  for it (an inference from the search).
+
+### section-457-participant-beneficiary-performance-of-service-and-includible-compensation-defined
+
+- Rule: Under 26 U.S.C. 457(e)(2), the performance of service includes performance of service as an independent
+  contractor and the person (or governmental unit) for whom such services are performed shall be treated as the
+  employer. Under (e)(3), the term participant means an individual who is eligible to defer compensation under the plan.
+  Under (e)(4), the term beneficiary means a beneficiary of the participant, his estate, or any other person whose
+  interest in the plan is derived from the participant. Under (e)(5), the term includible compensation has the meaning
+  given to the term participant's compensation by section 415(c)(3). Under (e)(6), compensation shall be taken into
+  account at its present value. Under (e)(7), the amount of includible compensation shall be determined without regard
+  to any community property laws.
+- Citation: 26 U.S.C. 457(e)(2) to (e)(7); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:88 "The performance of service includes performance of service as an independent contractor and the person (or governmental unit) for whom such services are performed shall be treated as the employer."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:90 " means an individual who is eligible to defer compensation under the plan."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:92 " means a beneficiary of the participant, his estate, or any other person whose interest in the plan is derived from the participant."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:94 " has the meaning given to the term "
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:94 " by section 415(c)(3)."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:96 "Compensation shall be taken into account at its present value."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:98 "The amount of includible compensation shall be determined without regard to any community property laws."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 457 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person who performs service as an independent contractor, told they cannot
+  be a participant in an eligible deferred compensation plan, may count deferred compensation in the year deferred, rest
+  on income the State does not count and not meet the requirement; and a person told an amount is deferred under a plan
+  in which they are not a participant may leave out income that counts and look for hours they do not need. (e)(2) to
+  (e)(7) are folded into one row: each defines a term or sets a measure that (a), (b) and (c) use, in
+  compensation-deferred-under-eligible-457b-plan-in-gross-income-only-for-year-paid-or-made-available,
+  eligible-deferred-compensation-plan-defined-for-457 and
+  section-457b-deferral-ceiling-and-catch-up-for-last-three-years-and-age-50, and none states a rule alone. Lines 90, 92
+  and 94 print each defined term with HTML entities, and the quotations are the words after them; line 94 prints
+  participant's compensation the same way, quoted on each side of it. Section 415(c)(3), the meaning of participant's
+  compensation, is a pointer, cited with no row; includible compensation for 403(b) is the stored 403's own, in
+  includible-compensation-and-years-of-service-defined-for-403b, and this row does not say the two are the same. The
+  nonelective deferred compensation of a person who performs services other than as an employee is
+  section-457-does-not-apply-to-nonelective-deferred-compensation-of-nonemployees. The stored 26 U.S.C. 402 and 401 name
+  a plan 457(b) describes: 402(c)(8)(B) lists among eligible retirement plans
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:117 "(v) an eligible deferred compensation plan
+  described in section 457(b) which is maintained by an eligible employer described in section 457(e)(1)(A), and", and
+  401(a)(9)(I) waived the minimum distribution requirements for calendar year 2020 for
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:131 "(II) a defined contribution plan which is an
+  eligible deferred compensation plan described in section 457(b) but only if such plan is maintained by an employer
+  described in section 457(e)(1)(A), or". 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 457 keeps out of a participant's
+  gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year, since none
+  of 36B(d)(2)(B)'s three additions adds it back, and an amount 457 or a section it names puts in gross income is in it
+  unless a deduction of 62(a) takes it out (a reading). This row bears on the open question "Is pay a person elects to
+  put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community
+  engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
+  or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
+  before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
+  the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
+  month it is received?", and this row does not answer it. Whether a person is a participant or a beneficiary, performs
+  service for an employer, and what their includible compensation is, whether an amount is in their gross income, and
+  which of their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024
+  Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
+  for it (an inference from the search).
+
+### compensation-deferred-under-ineligible-457-plan-in-gross-income-when-no-substantial-risk-of-forfeiture
+
+- Rule: Under 26 U.S.C. 457(f)(1), in the case of a plan of an eligible employer providing for a deferral of
+  compensation, if such plan is not an eligible deferred compensation plan, then (A) the compensation shall be included
+  in the gross income of the participant or beneficiary for the 1st taxable year in which there is no substantial risk
+  of forfeiture of the rights to such compensation, and (B) the tax treatment of any amount made available under the
+  plan to a participant or beneficiary shall be determined under section 72 (relating to annuities, etc.), except that,
+  under (f)(2), paragraph (1) shall not apply to the six plans and portions of plans (f)(2) names, in
+  ineligible-457-plan-rule-does-not-apply-to-qualified-plans-403-annuities-and-other-exceptions. Under (f)(3), for
+  purposes of this subsection, (A) the term plan includes any agreement or arrangement, and (B) the rights of a person
+  to compensation are subject to a substantial risk of forfeiture if such person's rights to such compensation are
+  conditioned upon the future performance of substantial services by any individual.
+- Citation: 26 U.S.C. 457(f)(1), (f)(1)(A) and (B), (f)(2), its lead-in, (f)(3), (f)(3)(A) and (B); United States Code,
+  2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:185 "In the case of a plan of an eligible employer providing for a deferral of compensation, if such plan is not an eligible deferred compensation plan, then"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:186 "(A) the compensation shall be included in the gross income of the participant or beneficiary for the 1st taxable year in which there is no substantial risk of forfeiture of the rights to such compensation, and"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:187 "(B) the tax treatment of any amount made available under the plan to a participant or beneficiary shall be determined under section 72 (relating to annuities, etc.)."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:189 "Paragraph (1) shall not apply to"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:197 "For purposes of this subsection"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:199 " includes any agreement or arrangement."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:201 "The rights of a person to compensation are subject to a substantial risk of forfeiture if such person's rights to such compensation are conditioned upon the future performance of substantial services by any individual."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 457 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a participant in a plan of an eligible employer that is not an eligible
+  deferred compensation plan, told compensation deferred under it is left out until paid, may leave out income that
+  counts for the 1st taxable year with no substantial risk of forfeiture and look for hours they do not need; and one
+  told it counts for a year in which their rights are still conditioned on the future performance of substantial
+  services, or under a plan (f)(2) excepts, may rest on income the State does not count and not meet the requirement.
+  (A) can put compensation in gross income for a year before it is paid (a reading of (f)(1)(A) with (f)(3)(B)), and the
+  year is the Code's taxable year. (f)(3) is folded into this row, since it defines two terms of (f)(1). (f)(2)'s
+  exceptions, among them a plan described in section 401(a) which includes a trust exempt from tax under section 501(a)
+  and an annuity plan or contract described in section 403, are named in the Rule and stated in
+  ineligible-457-plan-rule-does-not-apply-to-qualified-plans-403-annuities-and-other-exceptions. A plan whose employer
+  is not an eligible employer, such as a church, is outside (f)(1) as well as (b) (a reading of (f)(1) with (e)(13), in
+  eligible-employer-defined-for-457-excluding-churches). Section 72 is a pointer, cited with no row. Line 199 prints the
+  term plan with HTML entities, and the quotation is the words after them. The stored 26 U.S.C. 402 and 401 name a plan
+  457(b) describes: 402(c)(8)(B) lists among eligible retirement plans
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:117 "(v) an eligible deferred compensation plan
+  described in section 457(b) which is maintained by an eligible employer described in section 457(e)(1)(A), and", and
+  401(a)(9)(I) waived the minimum distribution requirements for calendar year 2020 for
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:131 "(II) a defined contribution plan which is an
+  eligible deferred compensation plan described in section 457(b) but only if such plan is maintained by an employer
+  described in section 457(e)(1)(A), or". 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 457 keeps out of a participant's
+  gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year, since none
+  of 36B(d)(2)(B)'s three additions adds it back, and an amount 457 or a section it names puts in gross income is in it
+  unless a deduction of 62(a) takes it out (a reading). This row bears on the open question "Is pay a person elects to
+  put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community
+  engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
+  or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
+  before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
+  the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
+  month it is received?", and this row does not answer it. Whether a person's plan is a plan of an eligible employer and
+  an eligible deferred compensation plan, whether one of (f)(2)'s exceptions reaches it, and whether their rights are
+  subject to a substantial risk of forfeiture, whether an amount is in their gross income, and which of their income
+  counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through
+  2025-01-06, docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which
+  predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 457, so the 2024 Edition stands for it (an inference from the
+  search).
+
+### ineligible-457-plan-rule-does-not-apply-to-qualified-plans-403-annuities-and-other-exceptions
+
+- Rule: Under 26 U.S.C. 457(f)(2), paragraph (1) shall not apply to (A) a plan described in section 401(a) which
+  includes a trust exempt from tax under section 501(a), (B) an annuity plan or contract described in section 403, (C)
+  that portion of any plan which consists of a transfer of property described in section 83, (D) that portion of any
+  plan which consists of a trust to which section 402(b) applies, (E) a qualified governmental excess benefit
+  arrangement described in section 415(m), and (F) that portion of any applicable employment retention plan described in
+  paragraph (4) with respect to any participant. Under (f)(4)(A), for purposes of paragraph (2)(F), the portion of an
+  applicable employment retention plan described in this paragraph with respect to any participant is that portion of
+  the plan which provides benefits payable to the participant not in excess of twice the applicable dollar limit
+  determined under subsection (e)(15); under (f)(4)(B)(i), paragraph (2)(F) shall only apply to the portion of the plan
+  described in subparagraph (A) for years preceding the year in which such portion is paid or otherwise made available
+  to the participant; under (f)(4)(B)(ii), a plan shall not be treated for purposes of this title as providing for the
+  deferral of compensation for any year with respect to the portion of the plan described in subparagraph (A); under
+  (f)(4)(C), the term applicable employment retention plan means an employment retention plan maintained by (i) a local
+  educational agency (as defined in section 8101 of the Elementary and Secondary Education Act of 1965 (20 U.S.C.
+  7801)), or (ii) an education association which principally represents employees of 1 or more agencies described in
+  clause (i) and which is described in section 501(c)(5) or (6) and exempt from taxation under section 501(a); and under
+  (f)(4)(D), the term employment retention plan means a plan to pay, upon termination of employment, compensation to an
+  employee of a local educational agency or education association described in subparagraph (C) for purposes of (i)
+  retaining the services of the employee, or (ii) rewarding such employee for the employee's service with 1 or more such
+  agencies or associations.
+- Citation: 26 U.S.C. 457(f)(2), (f)(2)(A) to (F), (f)(4), its lead-in, (f)(4)(A), (B)(i) and (ii), (C)(i) and (ii),
+  (D)(i) and (ii); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:189 "Paragraph (1) shall not apply to"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:190 "(A) a plan described in section 401(a) which includes a trust exempt from tax under section 501(a),"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:191 "(B) an annuity plan or contract described in section 403,"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:192 "(C) that portion of any plan which consists of a transfer of property described in section 83,"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:193 "(D) that portion of any plan which consists of a trust to which section 402(b) applies,"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:194 "(E) a qualified governmental excess benefit arrangement described in section 415(m), and"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:195 "(F) that portion of any applicable employment retention plan described in paragraph (4) with respect to any participant."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:203 "For purposes of paragraph (2)(F)"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:205 "The portion of an applicable employment retention plan described in this paragraph with respect to any participant is that portion of the plan which provides benefits payable to the participant not in excess of twice the applicable dollar limit determined under subsection (e)(15)."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:208 "Paragraph (2)(F) shall only apply to the portion of the plan described in subparagraph (A) for years preceding the year in"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:208 "which such portion is paid or otherwise made available to the participant."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:210 "A plan shall not be treated for purposes of this title as providing for the deferral of compensation for any year with respect to the portion of the plan described in subparagraph (A)."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:212 " means an employment retention plan maintained by"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:213 "(i) a local educational agency (as defined in section 8101 of the Elementary and Secondary Education Act of 1965 (20 U.S.C. 7801)), or"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:214 "(ii) an education association which principally represents employees of 1 or more agencies described in clause (i) and which is described in section 501(c)(5) or (6) and exempt from taxation under section 501(a)."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:216 " means a plan to pay, upon termination of employment, compensation to an employee of a local educational agency or education association described in subparagraph (C) for purposes of"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:217 "(i) retaining the services of the employee, or"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:218 "(ii) rewarding such employee for the employee's service with 1 or more such agencies or associations."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 457 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a participant in a plan (f)(2) excepts, told compensation deferred under it
+  counts for the 1st taxable year with no substantial risk of forfeiture under (f)(1), may rest on income the State does
+  not count and not meet the requirement; and one in a plan (f)(2) does not except, told (f)(1) does not reach it, may
+  leave out income that counts and look for hours they do not need. That an exception here takes a plan out of (f)(1)
+  and leaves its treatment to the section it names, such as 401(a) or 403, is a reading of (f)(2); this row
+  does not say whether an amount under such a plan is in gross income. (B)'s annuity plan or contract described in
+  section 403 includes a contract 403(b) describes, in
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit and the
+  rows after it, and 403(a) and (c), which that row names. (f)(4) is folded into this row, since it defines and limits
+  (f)(2)(F). (f)(4)(A)'s applicable dollar limit is (e)(15)'s, named in
+  section-457b-deferral-ceiling-and-catch-up-for-last-three-years-and-age-50, and no row states it or the amount for any
+  year, under decision record 0015's second exception. Line 208 holds a page comment between in and which, quoted on
+  each side of it, and lines 212 and 216 print each defined term with HTML entities, and the quotations are the words
+  after them. Sections 83, 401(a), 402(b), 415(m), 501(a) and 501(c)(5) and (6), and section 8101 of the Elementary and
+  Secondary Education Act of 1965, are pointers, cited with no row. The stored 26 U.S.C. 402 and 401 name a plan 457(b)
+  describes: 402(c)(8)(B) lists among eligible retirement plans
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:117 "(v) an eligible deferred compensation plan
+  described in section 457(b) which is maintained by an eligible employer described in section 457(e)(1)(A), and", and
+  401(a)(9)(I) waived the minimum distribution requirements for calendar year 2020 for
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:131 "(II) a defined contribution plan which is an
+  eligible deferred compensation plan described in section 457(b) but only if such plan is maintained by an employer
+  described in section 457(e)(1)(A), or". 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 457 keeps out of a participant's
+  gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year, since none
+  of 36B(d)(2)(B)'s three additions adds it back, and an amount 457 or a section it names puts in gross income is in it
+  unless a deduction of 62(a) takes it out (a reading). This row bears on the open question "Is pay a person elects to
+  put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community
+  engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
+  or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
+  before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
+  the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
+  month it is received?", and this row does not answer it. Whether a person's plan is one (f)(2) names, or a portion of
+  one, and whether their employer is a local educational agency or an education association (f)(4)(C) describes, whether
+  an amount is in their gross income, and which of their income counts are each the agency's determination. Quoted from
+  govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 457, so the 2024 Edition stands for it (an inference from the search).
+
+### governmental-457b-plan-assets-held-in-trust-for-participants
+
+- Rule: Under 26 U.S.C. 457(g)(1), a plan maintained by an eligible employer described in subsection (e)(1)(A) shall not
+  be treated as an eligible deferred compensation plan unless all assets and income of the plan described in subsection
+  (b)(6) are held in trust for the exclusive benefit of participants and their beneficiaries. Under (g)(3), for purposes
+  of this subsection, custodial accounts and contracts described in section 401(f) shall be treated as trusts under
+  rules similar to the rules under section 401(f). Under (g)(4), a plan described in paragraph (1) shall not be treated
+  as an eligible deferred compensation plan unless such plan meets the requirements of section 401(a)(37).
+- Citation: 26 U.S.C. 457(g)(1), (g)(3) and (g)(4); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:221 "A plan maintained by an eligible employer described in subsection (e)(1)(A) shall not be treated as an eligible deferred compensation plan unless all assets and income of the plan described in subsection (b)(6) are held in trust for the exclusive benefit of participants and their beneficiaries."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:227 "For purposes of this subsection, custodial accounts and contracts described in section 401(f) shall be treated as trusts under rules similar to the rules under section 401(f)."
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:229 "A plan described in paragraph (1) shall not be treated as an eligible deferred compensation plan unless such plan meets the requirements of section 401(a)(37)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 457 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a participant in a plan of an employer (e)(1)(A) describes whose assets are
+  not held in trust as (g)(1) requires, or which does not meet section 401(a)(37), told the plan is an eligible deferred
+  compensation plan, may leave out of a year's income compensation that counts and look for hours they do not need; and
+  one in a plan that meets them, told it is not one, may count deferred compensation in the year deferred, rest on
+  income the State does not count and not meet the requirement. (g)(1) and (g)(4) add conditions to (b) for a plan of an
+  employer (e)(1)(A) describes, in eligible-deferred-compensation-plan-defined-for-457 and
+  eligible-employer-defined-for-457-excluding-churches, and (b)(6), which would keep the plan's amounts the employer's,
+  applies except as provided in subsection (g); (g)(3) is folded into this row, since it says what counts as a trust for
+  (g)(1). How amounts in such a trust are taxed is
+  governmental-457b-plan-trust-amounts-in-gross-income-only-as-457-provides. Sections 401(f) and 401(a)(37) are
+  pointers, cited with no row. The stored 26 U.S.C. 402 and 401 name a plan 457(b) describes: 402(c)(8)(B) lists among
+  eligible retirement plans docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:117 "(v) an eligible
+  deferred compensation plan described in section 457(b) which is maintained by an eligible employer described in
+  section 457(e)(1)(A), and", and 401(a)(9)(I) waived the minimum distribution requirements for calendar year 2020 for
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:131 "(II) a defined contribution plan which is an
+  eligible deferred compensation plan described in section 457(b) but only if such plan is maintained by an employer
+  described in section 457(e)(1)(A), or". 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 457 keeps out of a participant's
+  gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year, since none
+  of 36B(d)(2)(B)'s three additions adds it back, and an amount 457 or a section it names puts in gross income is in it
+  unless a deduction of 62(a) takes it out (a reading). This row bears on the open question "Is pay a person elects to
+  put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community
+  engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
+  or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
+  before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
+  the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
+  month it is received?", and this row does not answer it. Whether a person's plan holds its assets in trust as (g)(1)
+  requires and meets section 401(a)(37), and whether it is an eligible deferred compensation plan, whether an amount is
+  in their gross income, and which of their income counts are each the agency's determination. Quoted from govinfo's
+  United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 457, so the 2024 Edition stands for it (an inference from the search).
+
+### governmental-457b-plan-trust-amounts-in-gross-income-only-as-457-provides
+
+- Rule: Under 26 U.S.C. 457(g)(2), for purposes of this title, (A) a trust described in paragraph (1) shall be treated
+  as an organization exempt from taxation under section 501(a), and (B) notwithstanding any other provision of this
+  title, amounts in the trust shall be includible in the gross income of participants and beneficiaries only to the
+  extent, and at the time, provided in this section.
+- Citation: 26 U.S.C. 457(g)(2), (g)(2)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:223 "For purposes of this title"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:224 "(A) a trust described in paragraph (1) shall be treated as an organization exempt from taxation under section 501(a), and"
+- Source: docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:225 "(B) notwithstanding any other provision of this title, amounts in the trust shall be includible in the gross income of participants and beneficiaries only to the extent, and at the time, provided in this section."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 457 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a participant told amounts held in a governmental plan's trust count for a
+  year before section 457 puts them in gross income, such as a year in which they are only held in trust, may rest on
+  income the State does not count and not meet the requirement; and one told amounts paid from the trust are left out
+  because the trust holds them for participants may leave out income that counts and look for hours they do not need.
+  That (B) leaves the year to (a)(1), so that amounts in the trust of an eligible plan count for the taxable year in
+  which they are paid, is a reading of (g)(2)(B) with (a)(1)(A), in
+  compensation-deferred-under-eligible-457b-plan-in-gross-income-only-for-year-paid-or-made-available. The
+  trust is the one governmental-457b-plan-assets-held-in-trust-for-participants requires. Section 501(a) is a pointer,
+  cited with no row. The stored 26 U.S.C. 402 and 401 name a plan 457(b) describes: 402(c)(8)(B) lists among eligible
+  retirement plans docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:117 "(v) an eligible deferred
+  compensation plan described in section 457(b) which is maintained by an eligible employer described in section
+  457(e)(1)(A), and", and 401(a)(9)(I) waived the minimum distribution requirements for calendar year 2020 for
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:131 "(II) a defined contribution plan which is an
+  eligible deferred compensation plan described in section 457(b) but only if such plan is maintained by an employer
+  described in section 457(e)(1)(A), or". 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 457 keeps out of a participant's
+  gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year, since none
+  of 36B(d)(2)(B)'s three additions adds it back, and an amount 457 or a section it names puts in gross income is in it
+  unless a deduction of 62(a) takes it out (a reading). This row bears on the open question "Is pay a person elects to
+  put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community
+  engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
+  or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
+  before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
+  the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
+  month it is received?", and this row does not answer it. Whether a person's or a household member's employer is an
+  eligible employer and their plan an eligible deferred compensation plan, whether an amount is in their gross income,
+  and which of their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024
+  Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
+  for it (an inference from the search).
+
+### designated-roth-contributions-not-excludable-from-gross-income
+
+- Rule: Under 26 U.S.C. 402A(a), if an applicable retirement plan includes a qualified Roth contribution program, (1)
+  any designated Roth contribution made by an employee pursuant to the program shall be treated as an elective deferral
+  for purposes of this chapter, except that such contribution shall not be excludable from gross income, (2) any
+  designated Roth contribution which pursuant to the program is made by the employer on the employee's behalf on account
+  of the employee's contribution, elective deferral, or (subject to the requirements of section 401(m)(13)) qualified
+  student loan payment shall be treated as a matching contribution for purposes of this chapter, except that such
+  contribution shall not be excludable from gross income, (3) any designated Roth contribution which pursuant to the
+  program is made by the employer on the employee's behalf and which is a nonelective contribution shall be
+  nonforfeitable and shall not be excludable from gross income, and (4) such plan (and any arrangement which is part of
+  such plan) shall not be treated as failing to meet any requirement of this chapter solely by reason of including such
+  program.
+- Citation: 26 U.S.C. 402A(a), (a)(1) to (a)(4); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:21 "If an applicable retirement plan includes a qualified Roth contribution program"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "(1) any designated Roth contribution made by an employee pursuant to the program shall be treated as an elective deferral for purposes of this chapter, except that such contribution shall not be excludable from gross income,"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:23 "(2) any designated Roth contribution which pursuant to the program is made by the employer on the employee's behalf on account of the employee's contribution, elective deferral, or (subject to the requirements of section 401(m)(13)) qualified student loan payment shall be treated as a matching contribution for purposes of this chapter, except that such contribution shall not be excludable from gross income,"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:24 "(3) any designated Roth contribution which pursuant to the program is made by the employer on the employee's behalf and which is a nonelective contribution shall be nonforfeitable and shall not be excludable from gross income, and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:25 "(4) such plan (and any arrangement which is part of such plan) shall not be treated as failing to meet any requirement of this chapter solely by reason of including such program."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402A or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee who makes designated Roth contributions, or for whom the employer
+  makes them, told the contributions are left out of income because they are elective deferrals or matching
+  contributions put into a plan, where the State counts them, may leave out income that counts and look for hours they
+  do not need; and an employee whose elective deferrals are not designated Roth contributions, told every deferral into
+  a plan with a Roth program counts as a Roth contribution does, where the State leaves the deferral out, may rest on
+  income the State does not count and not meet the requirement. Each of (a)(1), (a)(2) and (a)(3) keeps the words shall
+  not be excludable from gross income, in the same sentence as the treatment it limits; that a designated Roth
+  contribution is in the employee's gross income as the pay it is made from would be, though it is treated as an
+  elective deferral or a matching contribution for the chapter's other purposes, is a reading of those words with 61(a).
+  The lead-in binds every paragraph: the plan must be an applicable retirement plan, in
+  applicable-retirement-plan-elective-deferral-and-matching-contribution-defined-for-402a, and the program a qualified
+  Roth contribution program, in qualified-roth-contribution-program-defined-with-separate-designated-roth-accounts; a
+  designated Roth contribution is designated-roth-contribution-defined-with-designation-limit. (a)(2) and (a)(3) were
+  added by Public Law 117-328, section 604(a), docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:232
+  "added pars. (2) and (3) and redesignated former par. (2) as (4)", and apply to contributions made after its
+  enactment, :255 "shall apply to contributions made after the date of the enactment of this Act [Dec. 29, 2022]".
+  Sections 401(m)(13) and 401(m) are pointers, cited with no row. Section 457(e)(18)(A)(ii) names designated Roth
+  contributions made by the participant to the plan in the ceiling it sets for an individual age 50 or older, in
+  section-457b-deferral-ceiling-and-catch-up-for-last-three-years-and-age-50. Increment 2.5c's rows on 402(g)(1) and
+  401(k)(2) are elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which leaves out of (g)(1)'s
+  inclusion the portion of an excess that does not exceed the designated Roth contributions,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall not apply to the
+  portion of such excess as does not exceed the designated Roth contributions of the individual for the taxable year.",
+  and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
+  question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
+  is received?", and this row does not answer it. Whether a person's or a household member's plan includes a qualified
+  Roth contribution program and whether a contribution is a designated Roth contribution, whether an amount is in their
+  gross income, and which of their income counts are each the agency's determination. Quoted from govinfo's United
+  States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the search).
+
+### qualified-roth-contribution-program-defined-with-separate-designated-roth-accounts
+
+- Rule: Under 26 U.S.C. 402A(b), for purposes of this section, (1) the term qualified Roth contribution program means a
+  program under which an employee may elect to make, or to have made on the employee's behalf, designated Roth
+  contributions in lieu of all or a portion of elective deferrals the employee is otherwise eligible to make, or of
+  matching contributions or nonelective contributions which may otherwise be made on the employee's behalf, under the
+  applicable retirement plan; and (2) a program shall not be treated as a qualified Roth contribution program unless the
+  applicable retirement plan (A) establishes separate accounts (designated Roth accounts) for the designated Roth
+  contributions of each employee and any earnings properly allocable to the contributions, and (B) maintains separate
+  recordkeeping with respect to each account.
+- Citation: 26 U.S.C. 402A(b), (b)(1), (b)(2)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:27 "For purposes of this section"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:29 "qualified Roth contribution program"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:29 " means a program under which an employee may elect to make, or to have made on the employee's behalf, designated Roth contributions in lieu of all or a portion of elective deferrals the employee is otherwise eligible to make, or of matching contributions or nonelective contributions which may otherwise be made on the employee's behalf, under the applicable retirement plan."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:31 "A program shall not be treated as a qualified Roth contribution program unless the applicable retirement plan"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:32 "(A) establishes separate accounts ("
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:32 "designated Roth accounts"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:32 ") for the designated Roth contributions of each employee and any earnings properly allocable to the contributions, and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:33 "(B) maintains separate recordkeeping with respect to each account."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402A or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told their plan has a qualified Roth contribution program where
+  it has none, or where it keeps no separate accounts and records as (b)(2) requires, may count deferrals as Roth
+  contributions, rest on income the State does not count and not meet the requirement; and an employee told
+  contributions they designated under such a program are ordinary elective deferrals left out of income may leave out
+  income that counts and look for hours they do not need. (b)(1) and (b)(2) both apply: a program that meets (b)(1) is
+  not a qualified Roth contribution program unless the plan meets (A) and (B). The stored line quotes the defined terms,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:29 "qualified Roth contribution program" and :32
+  "designated Roth accounts", and the Sources quote the words on each side of them. (b)(1)'s words on contributions made
+  on the employee's behalf and on matching and nonelective contributions were inserted by Public Law 117-328, section
+  604(b), as the edition's note records, :233 "Subsec. (b)(1). Pub. L. 117". Applicable retirement plan, elective
+  deferral and matching contribution are
+  applicable-retirement-plan-elective-deferral-and-matching-contribution-defined-for-402a; a plan that has such a
+  program is the one designated-roth-contributions-not-excludable-from-gross-income speaks of. That an employee's
+  election under such a program decides whether a contribution is a designated Roth contribution, and so whether it is
+  excludable, is a reading of (b)(1) with (c)(1). Increment 2.5c's rows on 402(g)(1) and 401(k)(2) are
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which leaves out of (g)(1)'s inclusion the
+  portion of an excess that does not exceed the designated Roth contributions,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall not apply to the
+  portion of such excess as does not exceed the designated Roth contributions of the individual for the taxable year.",
+  and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
+  question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
+  is received?", and this row does not answer it. Whether a person's or a household member's plan has a qualified Roth
+  contribution program, whether an amount is in their gross income, and which of their income counts are each the
+  agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the search).
+
+### designated-roth-contribution-defined-with-designation-limit
+
+- Rule: Under 26 U.S.C. 402A(c)(1), for purposes of this section, the term designated Roth contribution means any
+  elective deferral, matching contribution, or nonelective contribution which (A) is excludable from gross income of an
+  employee without regard to this section, and (B) the employee designates (at such time and in such manner as the
+  Secretary may prescribe) as not being so excludable. Under (c)(2), the amount of elective deferrals which an employee
+  may designate under paragraph (1) shall not exceed the excess (if any) of (A) the maximum amount of elective deferrals
+  excludable from gross income of the employee for the taxable year (without regard to this section), over (B) the
+  aggregate amount of elective deferrals of the employee for the taxable year which the employee does not designate
+  under paragraph (1).
+- Citation: 26 U.S.C. 402A(c), (c)(1)(A) and (B), (c)(2)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:35 "For purposes of this section"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:37 "designated Roth contribution"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:37 " means any elective deferral, matching contribution, or nonelective contribution which"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:38 "(A) is excludable from gross income of an employee without regard to this section, and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not being so excludable."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:41 "The amount of elective deferrals which an employee may designate under paragraph (1) shall not exceed the excess (if any) of"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:42 "(A) the maximum amount of elective deferrals excludable from gross income of the employee for the taxable year (without regard to this section), over"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:43 "(B) the aggregate amount of elective deferrals of the employee for the taxable year which the employee does not designate under paragraph (1)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402A or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told a contribution is a designated Roth contribution, and so
+  counts, where it is not one, because it was not excludable without regard to 402A or was not designated, may rest on
+  income the State does not count and not meet the requirement; and an employee told a contribution they designated as
+  not excludable is left out of income because it is an elective deferral may leave out income that counts and look for
+  hours they do not need. (c)(1)'s (A) and (B) both apply. (c)(1)'s words matching contribution, or nonelective
+  contribution were inserted by Public Law 117-328, section 604(c), as the edition's note records,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:234 "Subsec. (c)(1). Pub. L. 117". (c)(2) caps
+  the designation by the most that is excludable for the taxable year without regard to 402A, which is (g)(1)'s limit
+  and the plans' own limits; no row states an amount for a year, and the applicable dollar amount of 402(g)(1) is named
+  in elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which does not state it. Rollovers are
+  not counted toward the designation, :50 "Any rollover contribution to a designated Roth account under subparagraph (A)
+  shall not be taken into account for purposes of paragraph (1).", in
+  rollover-from-designated-roth-account-only-to-another-designated-roth-account-or-roth-ira, and nor are taxable in-plan
+  rollovers, in taxable-rollover-to-designated-roth-account-included-in-gross-income-as-if-not-rolled-over. That a
+  designated contribution is in gross income is designated-roth-contributions-not-excludable-from-gross-income's rule,
+  (a)(1) to (a)(3). Increment 2.5c's rows on 402(g)(1) and 401(k)(2) are
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which leaves out of (g)(1)'s inclusion the
+  portion of an excess that does not exceed the designated Roth contributions,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall not apply to the
+  portion of such excess as does not exceed the designated Roth contributions of the individual for the taxable year.",
+  and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
+  question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
+  is received?", and this row does not answer it. Whether a contribution of a person or a household member is a
+  designated Roth contribution and within (c)(2)'s limit, whether an amount is in their gross income, and which of their
+  income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current
+  through 2025-01-06, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106",
+  which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the
+  search).
+
+### rollover-from-designated-roth-account-only-to-another-designated-roth-account-or-roth-ira
+
+- Rule: Under 26 U.S.C. 402A(c)(3)(A), a rollover contribution of any payment or distribution from a designated Roth
+  account which is otherwise allowable under this chapter may be made only if the contribution is to (i) another
+  designated Roth account of the individual from whose account the payment or distribution was made, or (ii) a Roth IRA
+  of such individual. Under (c)(3)(B), any rollover contribution to a designated Roth account under subparagraph (A)
+  shall not be taken into account for purposes of paragraph (1).
+- Citation: 26 U.S.C. 402A(c)(3), (c)(3)(A)(i) and (ii), (c)(3)(B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:46 "A rollover contribution of any payment or distribution from a designated Roth account which is otherwise allowable under this chapter may be made only if the contribution is to"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:47 "(i) another designated Roth account of the individual from whose account the payment or distribution was made, or"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:48 "(ii) a Roth IRA of such individual."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:50 "Any rollover contribution to a designated Roth account under subparagraph (A) shall not be taken into account for purposes of paragraph (1)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402A or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person told a payment from a designated Roth account that was rolled over
+  as (A) allows counts as income, where the State leaves it out, may rest on income the State does not count and not
+  meet the requirement; and a person told a payment from such an account is left out because it could have been rolled
+  over, where it was paid to them and not rolled over, or was put into an account (A) does not name, may leave out
+  income that counts and look for hours they do not need. (c)(3) says where a rollover from a designated Roth account
+  may go and that it is not counted toward the designation of (c)(1); it does not itself say a rollover is left out of
+  gross income. Whether a payment from the account is in gross income turns on (d), in
+  qualified-distribution-from-designated-roth-account-not-in-gross-income, and on section 72, which (d)(4) applies
+  separately to the account (a reading). Section 72 and the Roth IRA of section 408A are pointers, cited with no row;
+  the stored 402A names a Roth IRA only here, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:48
+  "(ii) a Roth IRA of such individual.", and in its pointers to section 408A. Paragraph (1) is
+  designated-roth-contribution-defined-with-designation-limit. Increment 2.5c's rows on 402(g)(1) and 401(k)(2) are
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which leaves out of (g)(1)'s inclusion the
+  portion of an excess that does not exceed the designated Roth contributions,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall not apply to the
+  portion of such excess as does not exceed the designated Roth contributions of the individual for the taxable year.",
+  and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
+  question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
+  is received?", and this row does not answer it. Whether a payment from a person's or a household member's designated
+  Roth account was rolled over as (c)(3) allows, whether an amount is in their gross income, and which of their income
+  counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through
+  2025-01-06, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which
+  predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the
+  search).
+
+### taxable-rollover-to-designated-roth-account-included-in-gross-income-as-if-not-rolled-over
+
+- Rule: Under 26 U.S.C. 402A(c)(4)(A), notwithstanding sections 402(c), 403(b)(8), and 457(e)(16), in the case of any
+  distribution to which this paragraph applies (i) there shall be included in gross income any amount which would be
+  includible were it not part of a qualified rollover contribution, (ii) section 72(t) shall not apply, and (iii) unless
+  the taxpayer elects not to have this clause apply, any amount required to be included in gross income for any taxable
+  year beginning in 2010 by reason of this paragraph shall be so included ratably over the 2-taxable-year period
+  beginning with the first taxable year beginning in 2011, and any election under clause (iii) for any distributions
+  during a taxable year may not be changed after the due date for such taxable year. Under (c)(4)(B), in the case of an
+  applicable retirement plan which includes a qualified Roth contribution program, this paragraph shall apply to a
+  distribution from such plan other than from a designated Roth account which is contributed in a qualified rollover
+  contribution (within the meaning of section 408A(e)) to the designated Roth account maintained under such plan for the
+  benefit of the individual to whom the distribution is made. Under (c)(4)(C), any distribution to which this paragraph
+  applies shall not be taken into account for purposes of paragraph (1); under (c)(4)(D), the rules of subparagraphs
+  (D), (E), and (F) of section 408A(d)(3) (as in effect for taxable years beginning after 2009) shall apply for purposes
+  of this paragraph; and under (c)(4)(E), in the case of an applicable retirement plan which includes a qualified Roth
+  contribution program, (i) the plan may allow an individual to elect to have the plan transfer any amount not otherwise
+  distributable under the plan to a designated Roth account maintained for the benefit of the individual, (ii) such
+  transfer shall be treated as a distribution to which this paragraph applies which was contributed in a qualified
+  rollover contribution (within the meaning of section 408A(e)) to such account, and (iii) the plan shall not be treated
+  as violating the provisions of section 401(k)(2)(B)(i), 403(b)(7)(A)(ii), 403(b)(11), or 457(d)(1)(A), or of section
+  8433 of title 5, United States Code, solely by reason of such transfer.
+- Citation: 26 U.S.C. 402A(c)(4), (c)(4)(A) to (E); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:53 "Notwithstanding sections 402(c), 403(b)(8), and 457(e)(16), in the case of any distribution to which this paragraph applies"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:54 "(i) there shall be included in gross income any amount which would be includible were it not part of a qualified rollover contribution,"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:55 "(ii) section 72(t) shall not apply, and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:56 "(iii) unless the taxpayer elects not to have this clause apply, any amount required to be included in gross income for any taxable year beginning in 2010 by reason of this paragraph shall be so included ratably over the 2-taxable-year period beginning with the first taxable year beginning in 2011."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:58 "Any election under clause (iii) for any distributions during a taxable year may not be changed after the due date for such taxable year."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:60 "In the case of an applicable retirement plan which includes a qualified Roth contribution program, this paragraph shall apply to a distribution from such plan other than from a designated Roth account which is contributed in a qualified rollover contribution (within the meaning of section 408A(e)) to the designated Roth account maintained under such plan for the benefit of the individual to whom the distribution is made."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:62 "Any distribution to which this paragraph applies shall not be taken into account for purposes of paragraph (1)."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:64 "The rules of subparagraphs (D), (E), and (F) of section 408A(d)(3) (as in effect for taxable years beginning after 2009) shall apply for purposes of this paragraph."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:66 "In the case of an applicable retirement plan which includes a qualified Roth contribution program"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:67 "(i) the plan may allow an individual to elect to have the plan transfer any amount not otherwise distributable under the plan to a designated Roth account maintained for the benefit of the individual,"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:68 "(ii) such transfer shall be treated as a distribution to which this paragraph applies which was contributed in a qualified rollover contribution (within the meaning of section 408A(e)) to such account, and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:69 "(iii) the plan shall not be treated as violating the provisions of section 401(k)(2)(B)(i), 403(b)(7)(A)(ii),"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:69 " 403(b)(11), or 457(d)(1)(A), or of section 8433 of title 5, United States Code, solely by reason of such transfer."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402A or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person who moved an amount from the plan's other accounts into its
+  designated Roth account, told the amount is left out as a rollover would be, where (A)(i) includes it, may leave out
+  income that counts and look for hours they do not need; and a person told a rollover between plans that (c)(4) does
+  not reach is included as (c)(4) includes it, where the State leaves it out, may rest on income the State does not
+  count and not meet the requirement. (A) overrides the rollover rules of 402(c), 403(b)(8) and 457(e)(16), which would
+  otherwise keep such an amount out, in
+  eligible-rollover-distribution-from-403b-annuity-not-in-gross-income-to-extent-transferred and
+  transfers-and-rollovers-from-457b-plan-not-in-gross-income; 402(c) has no row. That (A)(i) puts the amount in gross
+  income for the taxable year of the distribution, or of the transfer (E)(ii) treats as one, is a reading, since (A)(i)
+  names no year (a reading). (A)(iii) reaches only amounts for taxable years beginning in 2010. The stored line prints a
+  footnote mark after 403(b)(7)(A)(ii), docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:69
+  "403(b)(7)(A)(ii),", which the Sources quote around, and the edition's note on it reads :226 "probably means section
+  403(b)(7)(A)(ii) of this title prior to amendment by Pub. L. 116"; no row says what that clause provided. Sections
+  72(t), 402(c), 408A(d)(3) and (e), 401(k)(2)(B)(i), 403(b)(11) and 457(d)(1)(A) and section 8433 of title 5 are
+  pointers, cited with no row, apart from the 403(b) and 457 rows that state 403(b)(11) and 457(d)(1)(A):
+  section-403b-salary-reduction-distributions-limited-to-age-severance-death-disability-or-hardship and
+  section-457b-plan-distribution-requirements. Paragraph (1) is
+  designated-roth-contribution-defined-with-designation-limit; the plan and program are
+  applicable-retirement-plan-elective-deferral-and-matching-contribution-defined-for-402a and
+  qualified-roth-contribution-program-defined-with-separate-designated-roth-accounts. Increment 2.5c's rows on 402(g)(1)
+  and 401(k)(2) are elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which leaves out of
+  (g)(1)'s inclusion the portion of an excess that does not exceed the designated Roth contributions,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall not apply to the
+  portion of such excess as does not exceed the designated Roth contributions of the individual for the taxable year.",
+  and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are §
+  435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of how
+  a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
+  question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
+  is received?", and this row does not answer it. Whether an amount of a person or a household member was moved into a
+  designated Roth account as (c)(4) describes, whether an amount is in their gross income, and which of their income
+  counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through
+  2025-01-06, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which
+  predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the
+  search).
+
+### qualified-distribution-from-designated-roth-account-not-in-gross-income
+
+- Rule: Under 26 U.S.C. 402A(d), for purposes of this title, (1) any qualified distribution from a designated Roth
+  account shall not be includible in gross income; (2) for purposes of this subsection, (A) the term qualified
+  distribution has the meaning given such term by section 408A(d)(2)(A) (without regard to clause (iv) thereof), (B) a
+  payment or distribution from a designated Roth account shall not be treated as a qualified distribution if such
+  payment or distribution is made within the 5-taxable-year period beginning with the earlier of (i) the first taxable
+  year for which the individual made a designated Roth contribution to any designated Roth account established for such
+  individual under the same applicable retirement plan, or (ii) if a rollover contribution was made to such designated
+  Roth account from a designated Roth account previously established for such individual under another applicable
+  retirement plan, the first taxable year for which the individual made a designated Roth contribution to such
+  previously established account, and (C) the term qualified distribution shall not include any distribution of any
+  excess deferral under section 402(g)(2) or any excess contribution under section 401(k)(8), and any income on the
+  excess deferral or contribution; and (4) section 72 shall be applied separately with respect to distributions and
+  payments from a designated Roth account and other distributions and payments from the plan.
+- Citation: 26 U.S.C. 402A(d), (d)(1), (d)(2)(A) to (C), (d)(4); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:71 "For purposes of this title"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:73 "Any qualified distribution from a designated Roth account shall not be includible in gross income."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:75 "For purposes of this subsection"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:77 "qualified distribution"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:77 " has the meaning given such term by section 408A(d)(2)(A) (without regard to clause (iv) thereof)."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:79 "A payment or distribution from a designated Roth account shall not be treated as a qualified distribution if such payment or distribution is made within the 5-taxable-year period beginning with the earlier of"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:80 "(i) the first taxable year for which the individual made a designated Roth contribution to any designated Roth account established for such individual under the same applicable retirement plan, or"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:81 "(ii) if a rollover contribution was made to such designated Roth account from a designated Roth account previously established for such individual under another applicable retirement plan, the first taxable year for which the individual made a designated Roth contribution to such previously established account."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:83 " shall not include any distribution of any excess deferral under section 402(g)(2) or any excess contribution under section 401(k)(8), and any income on the excess deferral or contribution."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:89 "Section 72 shall be applied separately with respect to distributions and payments from a designated Roth account and other distributions and payments from the plan."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402A or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person told a qualified distribution from a designated Roth account counts
+  as income, where (d)(1) leaves it out, may rest on income the State does not count and not meet the requirement; and a
+  person told every payment from a designated Roth account is left out, where it is not a qualified distribution, as one
+  made within (B)'s 5-taxable-year period or a distribution (C) names, may leave out income that counts and look for
+  hours they do not need. (d)(1) reaches a qualified distribution only, and (B) and (C) narrow which distributions are
+  qualified, in the same sentence as the term. The term's meaning is section 408A(d)(2)(A)'s, a pointer cited with no
+  row, so no row says which ages or events make a distribution qualified; what part of a distribution that is not
+  qualified is in gross income turns on section 72, which (d)(4) applies separately to the account, a pointer cited with
+  no row, and no row says it. (d)(4) is folded into this row, since it says how the distributions (d)(1) does not reach
+  are taxed. Excess deferrals under 402(g)(2) are
+  excess-deferrals-distributed-by-april-15-not-in-gross-income-except-income-on-them, and a Roth excess deferral not
+  distributed by the April 15 after the year is
+  roth-excess-deferral-not-distributed-by-april-15-included-in-gross-income-when-distributed; section 401(k)(8) is a
+  pointer with no row. A withdrawal from a pension-linked emergency savings account is treated as a qualified
+  distribution, in pension-linked-emergency-savings-account-withdrawals-treated-as-qualified-distributions. Increment
+  2.5c's rows on 402(g)(1) and 401(k)(2) are elective-deferrals-above-applicable-dollar-amount-included-in-gross-income,
+  which leaves out of (g)(1)'s inclusion the portion of an excess that does not exceed the designated Roth
+  contributions, docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall
+  not apply to the portion of such excess as does not exceed the designated Roth contributions of the individual for the
+  taxable year.", and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in
+  subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
+  question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
+  is received?", and this row does not answer it. Whether a payment to a person or a household member is a qualified
+  distribution, whether an amount is in their gross income, and which of their income counts are each the agency's
+  determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the search).
+
+### roth-excess-deferral-not-distributed-by-april-15-included-in-gross-income-when-distributed
+
+- Rule: Under 26 U.S.C. 402A(d)(3), notwithstanding section 72, if any excess deferral under section 402(g)(2)
+  attributable to a designated Roth contribution is not distributed on or before the 1st April 15 following the close of
+  the taxable year in which such excess deferral is made, the amount of such excess deferral shall (A) not be treated as
+  investment in the contract, and (B) be included in gross income for the taxable year in which such excess is
+  distributed.
+- Citation: 26 U.S.C. 402A(d)(3), (d)(3)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:85 "Notwithstanding section 72, if any excess deferral under section 402(g)(2) attributable to a designated Roth contribution is not distributed on or before the 1st April 15 following the close of the taxable year in which such excess deferral is made, the amount of such excess deferral shall"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:86 "(A) not be treated as investment in the contract, and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:87 "(B) be included in gross income for the taxable year in which such excess is distributed."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402A or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person whose excess deferral attributable to a designated Roth contribution
+  was not distributed by the April 15 after the year, told the amount is left out when it is later distributed because
+  it was a Roth contribution, may leave out income that counts and look for hours they do not need; and a person whose
+  excess was distributed by that date, told (d)(3) includes it again, where the State leaves it out, may rest on income
+  the State does not count and not meet the requirement. (d)(3) reaches only an excess deferral attributable to a
+  designated Roth contribution and not distributed on or before the 1st April 15 following the close of the taxable year
+  in which it is made. An excess deferral under 402(g)(2) is the amount 402(g)(1) includes, or would include but for its
+  last sentence, docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:230 "is included in the gross
+  income of an individual under paragraph (1) (or would be included but for the last sentence thereof) for any taxable
+  year", in elective-deferrals-above-applicable-dollar-amount-included-in-gross-income; one distributed by that date is
+  excess-deferrals-distributed-by-april-15-not-in-gross-income-except-income-on-them. That (B) puts the amount in gross
+  income for the year it is distributed whatever year it was made in is a reading of (B)'s words, for the taxable year
+  in which such excess is distributed. Section 72 and investment in the contract are pointers, cited with no
+  row. Increment 2.5c's rows on 402(g)(1) and 401(k)(2) are
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which leaves out of (g)(1)'s inclusion the
+  portion of an excess that does not exceed the designated Roth contributions,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall not apply to the
+  portion of such excess as does not exceed the designated Roth contributions of the individual for the taxable year.",
+  and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
+  question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
+  is received?", and this row does not answer it. Whether a person's or a household member's excess deferral was
+  distributed by the April 15 after the year, whether an amount is in their gross income, and which of their income
+  counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through
+  2025-01-06, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which
+  predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the
+  search).
+
+### designated-roth-account-not-subject-to-required-distribution-rules-before-death
+
+- Rule: Under 26 U.S.C. 402A(d)(5), notwithstanding sections 403(b)(10) and 457(d)(2), the following provisions shall
+  not apply to any designated Roth account: (A) section 401(a)(9)(A); (B) the incidental death benefit requirements of
+  section 401(a).
+- Citation: 26 U.S.C. 402A(d)(5), (d)(5)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:91 "Notwithstanding sections 403(b)(10) and 457(d)(2), the following provisions shall not apply to any designated Roth account:"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:92 "(A) Section 401(a)(9)(A)."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:93 "(B) The incidental death benefit requirements of section 401(a)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402A or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person with a designated Roth account told the plan must pay part of it out
+  to them each year under the required distribution rules, and so that such amounts are income, where (d)(5) turns those
+  rules off for the account, may rest on income the State does not count and not meet the requirement; and a person told
+  no payment from such an account can count because none is required may leave out income that counts where a payment
+  that is not a qualified distribution is made, and look for hours they do not need. (d)(5) turns off for designated
+  Roth accounts the rules it names, and its heading,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:90 "Mandatory distribution rules not to apply
+  before death", speaks of before death; it says nothing of whether a payment from the account is in gross income, which
+  is qualified-distribution-from-designated-roth-account-not-in-gross-income. (d)(5) was added by Public Law 117-328,
+  section 325(a), docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:235 "added par. (5).", and
+  applies, but for the special rule of its paragraph (2), to taxable years beginning after December 31, 2023, :253
+  "shall apply to taxable years beginning after December 31, 2023." Sections 401(a)(9)(A), 401(a), 403(b)(10) and
+  457(d)(2) are pointers, cited with no row, apart from the rows that state 403(b)(10) and 457(d)(2):
+  section-403b-applies-only-if-distribution-and-death-benefit-requirements-met and
+  section-457b-plan-distribution-requirements. That no payment is required before death because of (d)(5) does not mean
+  none is made; a payment the holder asks for is a distribution under (d) (a reading). Increment 2.5c's rows on
+  402(g)(1) and 401(k)(2) are elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which leaves
+  out of (g)(1)'s inclusion the portion of an excess that does not exceed the designated Roth contributions,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall not apply to the
+  portion of such excess as does not exceed the designated Roth contributions of the individual for the taxable year.",
+  and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Whether a payment to a person or a household member came from a designated Roth account, whether an amount is
+  in their gross income, and which of their income counts are each the agency's determination. Quoted from govinfo's
+  United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the search).
+
+### pension-linked-emergency-savings-account-treated-as-designated-roth-account-for-eligible-participants
+
+- Rule: Under 26 U.S.C. 402A(e)(1), an applicable retirement plan (A) may (i) include a pension-linked emergency savings
+  account established pursuant to section 801 of the Employee Retirement Income Security Act of 1974, which, except as
+  otherwise provided in this subsection, shall be treated for purposes of this title as a designated Roth account, and
+  (ii) either (I) offer to enroll an eligible participant in such pension-linked emergency savings account, or (II)
+  automatically enroll an eligible participant in such account pursuant to an automatic contribution arrangement
+  described in paragraph (4), and (B) shall (i) separately account for contributions to such account and any earnings
+  properly allocable to the contributions, (ii) maintain separate recordkeeping with respect to each such account, and
+  (iii) allow withdrawals from such account in accordance with paragraph (7). Under (e)(2)(A), for purposes of this
+  subsection, the term eligible participant, with regard to a defined contribution plan, means an individual, without
+  regard to whether the individual is otherwise a participant in such plan, who (i) meets any age, service, and other
+  eligibility requirements of the plan, and (ii) is not a highly compensated employee (as defined in section 414(q));
+  under (e)(2)(B), notwithstanding subparagraph (A)(ii), an individual on whose behalf a pension-linked emergency
+  savings account is established who thereafter becomes a highly compensated employee (as so defined) may not make
+  further contributions to such account, but retains the right to withdraw any account balance of such account in
+  accordance with paragraphs (7) and (8). Under (e)(11), notwithstanding section 411(d)(6), a plan which includes a
+  pension-linked emergency savings account may cease to offer such accounts at any time.
+- Citation: 26 U.S.C. 402A(e)(1), (e)(1)(A) and (B), (e)(2)(A) and (B), (e)(11); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:96 "An applicable retirement plan"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:97 "(A) may"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:98 "(i) include a pension-linked emergency savings account established pursuant to section 801 of the Employee Retirement Income Security Act of 1974, which, except as otherwise provided in this subsection, shall be treated for purposes of this title as a designated Roth account, and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:99 "(ii) either"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:100 "(I) offer to enroll an eligible participant in such pension-linked emergency savings account, or"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:101 "(II) automatically enroll an eligible participant in such account pursuant to an automatic contribution arrangement described in paragraph (4), and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:103 "(B) shall"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:104 "(i) separately account for contributions to such account and any earnings properly allocable to the contributions,"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:105 "(ii) maintain separate recordkeeping with respect to each such account, and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:106 "(iii) allow withdrawals from such account in accordance with paragraph (7)."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:109 "For purposes of this subsection, the term "
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:109 ", with regard to a defined contribution plan, means an individual, without regard to whether the individual is otherwise a participant in such plan, who"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:110 "(i) meets any age, service, and other eligibility requirements of the plan, and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:111 "(ii) is not a highly compensated employee (as defined in section 414(q))."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:113 "Notwithstanding subparagraph (A)(ii), an individual on whose behalf a pension-linked "
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:113 "emergency savings account is established who thereafter becomes a highly compensated employee (as so defined) may not make further contributions to such account, but retains the right to withdraw any account balance of such account in accordance with paragraphs (7) and (8)."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:187 "Notwithstanding section 411(d)(6), a plan which includes a pension-linked emergency savings account may cease to offer such accounts at any time."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402A or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee who puts pay into a pension-linked emergency savings account,
+  told the contributions are left out of income because they go into a retirement plan, where the account is treated as
+  a designated Roth account and the contributions are not excludable, may leave out income that counts and look for
+  hours they do not need; and an employee told a withdrawal from the account counts as income, where it is treated as a
+  qualified distribution and left out, may rest on income the State does not count and not meet the requirement. That
+  contributions to such an account are not excludable from gross income is a reading of (e)(1)(A)(i), which treats the
+  account as a designated Roth account, with (a)(1) to (a)(3), in
+  designated-roth-contributions-not-excludable-from-gross-income, and (e)(1)(A)(i) keeps its except as otherwise
+  provided in this subsection. (A) is what a plan may do and (B) what a plan that includes such an account
+  shall do; an eligible participant meets both (e)(2)(A)(i) and (ii). The stored line quotes the defined term,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:109 "eligible participant", and the Sources quote
+  the words on each side of it; a page comment falls inside :113, and the Source is quoted in two parts around it.
+  Subsection (e) was added by Public Law 117-328, section 127(e)(1), and applies, as the edition's note says,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:251 "applicable to plan years beginning after
+  Dec. 31, 2023". Section 801 of the Employee Retirement Income Security Act of 1974, which the edition places at 29
+  U.S.C. 1193, :227 "Sections 404, 514, and 801 of the Act are classifed to sections 1104, 1144, and 1193, respectively,
+  of Title 29, Labor.", and sections 414(q) and 411(d)(6) are pointers, cited with no row. The account's contribution
+  limit and automatic contribution arrangement are
+  pension-linked-emergency-savings-account-contribution-limit-and-automatic-contribution-arrangement, its withdrawals
+  pension-linked-emergency-savings-account-withdrawals-treated-as-qualified-distributions, and its balance after
+  termination pension-linked-emergency-savings-account-balance-after-termination-and-excess-deferrals-distributed-first.
+  Increment 2.5c's rows on 402(g)(1) and 401(k)(2) are
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which leaves out of (g)(1)'s inclusion the
+  portion of an excess that does not exceed the designated Roth contributions,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall not apply to the
+  portion of such excess as does not exceed the designated Roth contributions of the individual for the taxable year.",
+  and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
+  question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
+  is received?", and this row does not answer it. Whether a person's or a household member's plan includes such an
+  account and whether they are an eligible participant, whether an amount is in their gross income, and which of their
+  income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current
+  through 2025-01-06, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106",
+  which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the
+  search).
+
+### pension-linked-emergency-savings-account-contribution-limit-and-automatic-contribution-arrangement
+
+- Rule: Under 26 U.S.C. 402A(e)(3)(A), subject to subparagraph (B), no contribution shall be accepted to a
+  pension-linked emergency savings account to the extent such contribution would cause the portion of the account
+  balance attributable to participant contributions to exceed the lesser of (i) the dollar amount clause (i) states,
+  which the Secretary shall adjust for contributions made in taxable years beginning after December 31, 2024, and which
+  this row does not state, or (ii) an amount determined by the plan sponsor of the pension-linked emergency savings
+  account. Under (e)(3)(B), to the extent any contribution to the pension-linked emergency savings account of a
+  participant for a taxable year would exceed the limitation of subparagraph (A), (i) in the case of an eligible
+  participant with another designated Roth account under the defined contribution plan, the plan may provide that (I)
+  the participant may elect to increase the participant's contribution to such other account, and (II) in the absence of
+  such a participant election, the participant is deemed to have elected to increase the participant's contributions to
+  such account at the rate at which contributions were being made to the pension-linked emergency savings account, and
+  (ii) in any other case, such plan shall provide that such excess contributions will not be accepted. Under (e)(4)(A),
+  for purposes of this section, an automatic contribution arrangement described in this paragraph is an arrangement
+  under which an eligible participant is treated as having elected to have the plan sponsor make elective contributions
+  to a pension-linked emergency savings account at a participant contribution rate that is not more than 3 percent of
+  the compensation of the eligible participant, unless the eligible participant, at any time (subject to such reasonable
+  advance notice as is required by the plan administrator), affirmatively elects to (i) make contributions at a
+  different rate, or (ii) opt out of such contributions; under (e)(4)(B), for purposes of an automatic contribution
+  arrangement described in subparagraph (A), the plan sponsor (i) shall select a participant contribution rate under
+  such automatic contribution arrangement which meets the requirements of subparagraph (A), and (ii) may amend such rate
+  (prior to the plan year for which such amendment would take effect) not more than once annually.
+- Citation: 26 U.S.C. 402A(e)(3), (e)(3)(A) and (B), (e)(4), (e)(4)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:116 "Subject to subparagraph (B), no contribution shall be accepted to a pension-linked emergency savings account to the extent such contribution would cause the portion of the account balance attributable to participant contributions to exceed the lesser of"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:118 "(ii) an amount determined by the plan sponsor of the pension-linked emergency savings account."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:120 "In the case of contributions made in taxable years beginning after December 31, 2024, the Secretary shall adjust the amount under clause (i)"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:122 "To the extent any contribution to the pension-linked emergency savings account of a participant for a taxable year would exceed the limitation of subparagraph (A)"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:123 "(i) in the case of an eligible participant with another designated Roth account under the defined contribution plan, the plan may provide that"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:124 "(I) the participant may elect to increase the participant's contribution to such other account, and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:125 "(II) in the absence of such a participant election, the participant is deemed to have elected to increase the participant's contributions to such account at the rate at which contributions were being made to the pension-linked emergency savings account, and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:127 "(ii) in any other case, such plan shall provide that such excess contributions will not be accepted."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:129 "For purposes of this section"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:131 "An automatic contribution arrangement described in this paragraph is an arrangement under which an eligible participant is treated as having elected to have the plan sponsor make elective contributions to a pension-linked emergency savings account at a participant contribution rate that is not more than 3 percent of the compensation of the eligible participant, unless the eligible participant, at any time (subject to such reasonable advance notice as is required by the plan administrator), affirmatively elects to"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:132 "(i) make contributions at a different rate, or"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:133 "(ii) opt out of such contributions."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:135 "For purposes of an automatic contribution arrangement described in subparagraph (A), the plan sponsor"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:136 "(i) shall select a participant contribution rate under such automatic contribution arrangement which meets the requirements of subparagraph (A), and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:137 "(ii) may amend such rate (prior to the plan year for which such amendment would take effect) not more than once annually."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402A or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee enrolled automatically, told the pay the plan puts into a
+  pension-linked emergency savings account is left out of income, where the account is treated as a designated Roth
+  account, may leave out income that counts and look for hours they do not need; and an employee told contributions the
+  plan did not accept, or put into another designated Roth account under (B)(i), were taken out of their pay as income
+  twice, or count as more than the pay they came from, may rest on income the State does not count and not meet the
+  requirement. (A)(i)'s dollar amount, which (A)'s closing sentence has the Secretary adjust,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:120 "the Secretary shall adjust the amount under
+  clause (i) at the same time and in the same manner as the adjustment made under section 415(d)", is a fact a public
+  body publishes, so under decision record 0015's second exception no row states it or the amount for any year, and the
+  Source for (A)(i) is not quoted, its line, :117, holding the amount; the edition points to where adjusted amounts are
+  published, :218 "For inflation adjustment of certain items in this section, see Internal Revenue Notices listed in a
+  table under section 401 of this title.", and no stored source gives the amount for a year. The limit is on the part of
+  the balance attributable to participant contributions, and the lesser of (i) and (ii) applies. That an employee
+  treated as having elected under (e)(4)(A) makes elective contributions the account treats as designated Roth
+  contributions, not excludable, is a reading of (e)(4)(A) with (e)(1)(A)(i). (e)(4)'s 3 percent is the
+  statute's own ceiling on the rate and not a figure for a year. Section 415(d) is a pointer, cited with no row.
+  Subsection (e) was added by Public Law 117-328, section 127(e)(1), and applies, as the edition's note says,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:251 "applicable to plan years beginning after
+  Dec. 31, 2023". The account and the eligible participant are
+  pension-linked-emergency-savings-account-treated-as-designated-roth-account-for-eligible-participants. Increment
+  2.5c's rows on 402(g)(1) and 401(k)(2) are elective-deferrals-above-applicable-dollar-amount-included-in-gross-income,
+  which leaves out of (g)(1)'s inclusion the portion of an excess that does not exceed the designated Roth
+  contributions, docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall
+  not apply to the portion of such excess as does not exceed the designated Roth contributions of the individual for the
+  taxable year.", and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in
+  subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
+  question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
+  is received?", and this row does not answer it. Whether a person or a household member was enrolled under such an
+  arrangement and at what rate, whether an amount is in their gross income, and which of their income counts are each
+  the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the search).
+
+### pension-linked-emergency-savings-account-notice-to-participants
+
+- Rule: Under 26 U.S.C. 402A(e)(5)(A), with respect to a defined contribution plan which includes a pension-linked
+  emergency savings account, the administrator of the plan shall, not less than 30 days and not more than 90 days prior
+  to the date of the first contribution to the pension-linked emergency savings account, including any contribution
+  under an automatic contribution arrangement described in section 801(d)(2) of the Employee Retirement Income Security
+  Act of 1974, or the date of any adjustment to the participant contribution rate under section 801(d)(2)(B)(ii) of such
+  Act, and not less than annually thereafter, furnish to the participant a notice describing (i) the purpose of the
+  account, which is for short-term, emergency savings; (ii) the limits on, and tax treatment of, contributions to the
+  pension-linked emergency savings account of the participant; (iii) any fees, expenses, restrictions, or charges
+  associated with such pension-linked emergency savings account; (iv) procedures for electing to make contributions or
+  opting out of the pension-linked emergency savings account, changing participant contribution rates for such account,
+  and making participant withdrawals from such pension-linked emergency savings account, including any limits on
+  frequency; (v) the amount of the intended contribution or the change in the percentage of the compensation of the
+  participant of such contribution, if applicable; (vi) the amount in the pension-linked emergency savings account and
+  the amount or percentage of compensation that a participant has contributed to such account; (vii) the designated
+  investment option under section 801(c)(1)(A)(iii) of the Employee Retirement Income Security Act of 1974 for amounts
+  contributed to the pension-linked emergency savings account; (viii) the options under section 801(e) of such Act for
+  the account balance of the pension-linked emergency savings account after termination of the employment of the
+  participant; and (ix) the ability of a participant who becomes a highly compensated employee (as such term is defined
+  in section 414(q)) to, as described in section 801(b)(2) of the Employee Retirement Income Security Act of 1974,
+  withdraw any account balance from a pension-linked emergency savings account and the restriction on the ability of
+  such a participant to make further contributions to the pension-linked emergency savings account. Under (e)(5)(B), a
+  notice furnished to a participant under subparagraph (A) shall be (i) sufficiently accurate and comprehensive to
+  apprise the participant of the rights and obligations of the participant with regard to the pension-linked emergency
+  savings account of the participant; and (ii) written in a manner calculated to be understood by the average
+  participant. Under (e)(5)(C), the required notices under subparagraph (A) may be included with any other notice under
+  the Employee Retirement Income Security Act of 1974, including under section 404(c)(5)(B) or 514(e)(3) of such Act, or
+  under section 401(k)(13)(E) or 414(w)(4), if such other notice is provided to the participant at the time required for
+  such notice.
+- Citation: 26 U.S.C. 402A(e)(5), (e)(5)(A)(i) to (ix), (e)(5)(B)(i) and (ii), (e)(5)(C); United States Code, 2024
+  Edition
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:140 "With respect to a defined contribution plan which includes a pension-linked emergency savings account, the administrator of the plan shall, not less than 30 days and not more than 90 days prior to the date of the first contribution to the pension-linked emergency savings account, including any contribution under an automatic contribution arrangement described in section 801(d)(2) of the Employee Retirement Income Security Act of 1974, or the date of any adjustment to the participant contribution rate under section 801(d)(2)(B)(ii) of such Act, and not less than annually thereafter, shall furnish to the participant a notice describing"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:141 "(i) the purpose of the account, which is for short-term, emergency savings;"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:142 "(ii) the limits on, and tax treatment of, contributions to the pension-linked emergency savings account of the participant;"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:143 "(iii) any fees, expenses, restrictions, or charges associated with such pension-linked emergency savings account;"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:144 "(iv) procedures for electing to make contributions or opting out of the pension-linked emergency savings account, changing participant contribution rates for such account, and making participant withdrawals from such pension-linked emergency savings account, including any limits on frequency;"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:145 "(v) the amount of the intended contribution or the change in the percentage of the compensation of the participant of such contribution, if applicable;"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:146 "(vi) the amount in the pension-linked emergency savings account and the amount or percentage of compensation that a participant has contributed to such account;"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:147 "(vii) the designated investment option under section 801(c)(1)(A)(iii) of the Employee Retirement Income Security Act of 1974 for amounts contributed to the pension-linked emergency savings account;"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:148 "(viii) the options under section 801(e) of such Act for the account balance of the pension-linked emergency savings account after termination of the employment of the participant; and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:149 "(ix) the ability of a participant who becomes a highly compensated employee (as "
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:149 "such term is defined in section 414(q)) to, as described in section 801(b)(2) of the Employee Retirement Income Security Act of 1974, withdraw any account balance from a pension-linked emergency savings account and the restriction on the ability of such a participant to make further contributions to the pension-linked emergency savings account."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:151 "A notice furnished to a participant under subparagraph (A) shall be"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:152 "(i) sufficiently accurate and comprehensive to apprise the participant of the rights and obligations of the participant with regard to the pension-linked emergency savings account of the participant; and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:153 "(ii) written in a manner calculated to be understood by the average participant."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:155 "The required notices under subparagraph (A) may be included with any other notice under the Employee Retirement Income Security Act of 1974, including under section 404(c)(5)(B) or 514(e)(3) of such Act, or under section 401(k)(13)(E) or 414(w)(4), if such other notice is provided to the participant at the time required for such notice."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: neither
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402A or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Written both ways before choosing: a person told the plan owes them this notice where it does not, or that it
+  owes them none where it does, is not led by either to do less or more than the community engagement requirement asks,
+  since (e)(5) sets a duty of the plan's administrator to a participant and decides no amount's place in income; so
+  neither, the rule changing only the context a person reads their plan's papers in. The notice describes, among the
+  nine matters (A) lists, the tax treatment of contributions to the account, (A)(ii); what that treatment is turns on
+  pension-linked-emergency-savings-account-treated-as-designated-roth-account-for-eligible-participants and
+  designated-roth-contributions-not-excludable-from-gross-income, and a notice is not a source for any row. A page
+  comment falls inside docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:149, and the Source is
+  quoted in two parts around it. Subsection (e) was added by Public Law 117-328, section 127(e)(1), and applies, as the
+  edition's note says, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:251 "applicable to plan
+  years beginning after Dec. 31, 2023". Sections 801(b)(2), (c)(1)(A)(iii), (d)(2) and (e), 404(c)(5)(B) and 514(e)(3)
+  of the Employee Retirement Income Security Act of 1974, and sections 401(k)(13)(E), 414(q) and 414(w)(4), are
+  pointers, cited with no row. The account is
+  pension-linked-emergency-savings-account-treated-as-designated-roth-account-for-eligible-participants; the automatic
+  contribution arrangement is
+  pension-linked-emergency-savings-account-contribution-limit-and-automatic-contribution-arrangement. Increment 2.5c's
+  rows on 402(g)(1) and 401(k)(2) are elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which
+  leaves out of (g)(1)'s inclusion the portion of an excess that does not exceed the designated Roth contributions,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall not apply to the
+  portion of such excess as does not exceed the designated Roth contributions of the individual for the taxable year.",
+  and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Whether a person or a household member was given such a notice, and which of their income counts, are the
+  agency's determination where they bear on it. Quoted from govinfo's United States Code, 2024 Edition, current through
+  2025-01-06, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which
+  predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the
+  search).
+
+### pension-linked-emergency-savings-account-matching-contributions-and-anti-abuse-rules
+
+- Rule: Under 26 U.S.C. 402A(e)(6)(A), if an employer makes any matching contributions to a defined contribution plan of
+  which a pension-linked emergency savings account is part, subject to the limitations of paragraph (3), the employer
+  shall make matching contributions on behalf of an eligible participant on account of the participant's contributions
+  to the pension-linked emergency savings account at the same rate as any other matching contribution on account of an
+  elective contribution by such participant; the matching contributions shall be made to the participant's account under
+  the defined contribution plan which is not the pension-linked emergency savings account; and such matching
+  contributions on account of contributions to the pension-linked emergency savings account shall not exceed the maximum
+  account balance under paragraph (3)(A) for such plan year. Under (e)(6)(B), for purposes of any applicable limitation
+  on matching contributions, any matching contributions made under the plan shall be treated first as attributable to
+  the elective deferrals of the participant other than contributions to a pension-linked emergency savings account;
+  under (e)(6)(C), for purposes of subparagraph (A), the term matching contribution has the meaning given such term in
+  section 401(m)(4). Under (e)(12), a plan of which a pension-linked emergency savings account is part (A) may employ
+  reasonable procedures to limit the frequency or amount of matching contributions with respect to contributions to such
+  account, solely to the extent necessary to prevent manipulation of the rules of the plan to cause matching
+  contributions to exceed the intended amounts or frequency, and (B) shall not be required to suspend matching
+  contributions following any participant withdrawal of contributions, including elective deferrals and employee
+  contributions, whether or not matched and whether or not made pursuant to an automatic contribution arrangement
+  described in paragraph (4); and the Secretary, in consultation with the Secretary of Labor, shall issue regulations or
+  other guidance not later than 12 months after the date of the enactment of the SECURE 2.0 Act of 2022 with respect to
+  the anti-abuse rules described in the preceding sentence.
+- Citation: 26 U.S.C. 402A(e)(6), (e)(6)(A) to (C), (e)(12), (e)(12)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:158 "If an employer makes any matching contributions to a defined contribution plan of which a pension-linked emergency savings account is part, subject to the limitations of paragraph (3), the employer shall make matching contributions on behalf of an eligible participant on account of the participant's contributions to the pension-linked emergency savings account at the same rate as any other matching contribution on account of an elective contribution by such participant."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:158 "The matching contributions shall be made to the participant's account under the defined contribution plan which is not the pension-linked emergency savings account."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:158 "Such matching contributions on account of contributions to the pension-linked emergency savings account shall not exceed the maximum account balance under paragraph (3)(A) for such plan year."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:160 "For purposes of any applicable limitation on matching contributions, any matching contributions made under the plan shall be treated first as attributable to the elective deferrals of the participant other than contributions to a pension-linked emergency savings account."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:162 "For purposes of subparagraph (A), the term "
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:162 " has the meaning given such term in section 401(m)(4)."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:189 "A plan of which a pension-linked emergency savings account is part"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:190 "(A) may employ reasonable procedures to limit the frequency or amount of matching contributions with respect to contributions to such account, solely to the extent necessary to prevent manipulation of the rules of the plan to cause matching contributions to exceed the intended amounts or frequency, and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:191 "(B) shall not be required to suspend matching contributions following any participant withdrawal of contributions, including elective deferrals and employee contributions, whether or not matched and whether or not made pursuant to an automatic contribution arrangement described in paragraph (4)."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:193 "The Secretary, in consultation with the Secretary of Labor, shall issue regulations or other guidance not later than 12 months after the date of the enactment of the SECURE 2.0 Act of 2022 with respect to the anti-abuse rules described in the preceding sentence."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402A or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told the employer's matching contributions on account of what
+  they put into a pension-linked emergency savings account are pay that counts now, where they go into the plan's other
+  account and the State leaves them out, may rest on income the State does not count and not meet the requirement; and
+  an employee told every matching contribution is left out, where it is a designated Roth contribution the employer made
+  under (a)(2) and not excludable, may leave out income that counts and look for hours they do not need. (e)(6) says
+  where a match goes and how much it may be, not whether it is in gross income; whether a match is excludable turns on
+  the plan and on whether it is a designated Roth contribution, in
+  designated-roth-contributions-not-excludable-from-gross-income (a reading). (e)(6)(A) binds only an employer that
+  makes matching contributions to the plan, and only subject to the limitations of paragraph (3), in
+  pension-linked-emergency-savings-account-contribution-limit-and-automatic-contribution-arrangement. The stored line
+  quotes the defined term, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:162 "matching
+  contribution", and the Sources quote the words on each side of it; section 401(m)(4) is a pointer, cited with no row.
+  The SECURE 2.0 Act of 2022 is division T of Public Law 117-328, :228 "is the date of enactment of div. T of Pub. L.
+  117"; no stored source holds the regulations or other guidance (e)(12) asks for, and no row states them; the IRS
+  published guidance under (e)(12) in Notice 2024-22, which is not stored. Subsection (e) was added by Public Law
+  117-328, section 127(e)(1), and applies, as the edition's note says,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:251 "applicable to plan years beginning after
+  Dec. 31, 2023". Increment 2.5c's rows on 402(g)(1) and 401(k)(2) are
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which leaves out of (g)(1)'s inclusion the
+  portion of an excess that does not exceed the designated Roth contributions,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall not apply to the
+  portion of such excess as does not exceed the designated Roth contributions of the individual for the taxable year.",
+  and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Whether an employer of a person or a household member made matching contributions, and to which account,
+  whether an amount is in their gross income, and which of their income counts are each the agency's determination.
+  Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the search).
+
+### pension-linked-emergency-savings-account-withdrawals-treated-as-qualified-distributions
+
+- Rule: Under 26 U.S.C. 402A(e)(7)(A), a pension-linked emergency savings account shall allow for withdrawal by the
+  participant on whose behalf the account is established of the account balance, in whole or in part at the discretion
+  of the participant, at least once per calendar month and for distribution of such withdrawal to the participant as
+  soon as practicable after the date on which the participant elects to make such withdrawal. Under (e)(7)(B), any
+  distribution from a pension-linked emergency savings account in accordance with subparagraph (A) (i) shall be treated
+  as a qualified distribution for purposes of subsection (d), and (ii) shall be treated as meeting the requirements of
+  sections 401(k)(2)(B)(i), 403(b)(7)(A)(i), 403(b)(11), and 457(d)(1)(A). Under (e)(10)(A), except as provided in
+  subparagraph (B), a distribution from a pension-linked emergency savings account shall not be treated as an eligible
+  rollover distribution for purposes of sections 401(a)(31), 402(f), and 3405; under (e)(10)(B), in the case of
+  termination of employment of the participant, or termination by the plan sponsor of the pension-linked emergency
+  savings account, except for purposes of 401(a)(31)(B), a distribution from a pension-linked emergency savings account
+  which is contributed as provided in paragraph (8)(A)(i) shall be treated as an eligible rollover distribution.
+- Citation: 26 U.S.C. 402A(e)(7), (e)(7)(A) and (B), (e)(10), (e)(10)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:165 "A pension-linked emergency savings account shall allow for withdrawal by the participant on whose behalf the account is established of the account balance, in whole or in part at the discretion of the participant, at least once per calendar month and for distribution of such withdrawal to the participant as soon as practicable after the date on which the participant elects to make such withdrawal."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:167 "Any distribution from a pension-linked emergency savings account in accordance with subparagraph (A)"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:168 "(i) shall be treated as a qualified distribution for purposes of subsection (d), and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:169 "(ii) shall be treated as meeting the requirements of sections 401(k)(2)(B)(i), 403(b)(7)(A)(i), 403(b)(11), and 457(d)(1)(A)."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:183 "Except as provided in subparagraph (B), a distribution from a pension-linked emer"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:183 "gency savings account shall not be treated as an eligible rollover distribution for purposes of sections 401(a)(31), 402(f), and 3405."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:185 "In the case of termination of employment of the participant, or termination by the plan sponsor of the pension-linked emergency savings account, except for purposes of 401(a)(31)(B), a distribution from a pension-linked emergency savings account which is contributed as provided in paragraph (8)(A)(i) shall be treated as an eligible rollover distribution."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402A or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person who withdraws from a pension-linked emergency savings account as (A)
+  allows, told the withdrawal counts as income, where (B)(i) treats it as a qualified distribution and (d)(1) leaves it
+  out, may rest on income the State does not count and not meet the requirement; and a person told any payment from such
+  an account is left out, where it is not a distribution in accordance with (A), may leave out income that counts and
+  look for hours they do not need. (B) reaches only a distribution in accordance with subparagraph (A). That a
+  withdrawal (B)(i) treats as a qualified distribution is not includible in gross income follows from (d)(1), in
+  qualified-distribution-from-designated-roth-account-not-in-gross-income, and is a reading of (B)(i) with (d)(1).
+  (e)(10) says only how such a distribution is treated for the rollover and withholding rules it names. A page
+  comment falls inside a word on docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:183, and the
+  Source is quoted in two parts around it. Subsection (e) was added by Public Law 117-328, section 127(e)(1), and
+  applies, as the edition's note says, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:251
+  "applicable to plan years beginning after Dec. 31, 2023". Sections 401(a)(31) and (31)(B), 402(f), 3405,
+  401(k)(2)(B)(i) and 403(b)(7)(A)(i) are pointers, cited with no row, apart from the rows that state 401(k)(2)(B)(i),
+  403(b)(11) and 457(d)(1)(A): qualified-cash-or-deferred-arrangement-defined,
+  section-403b-salary-reduction-distributions-limited-to-age-severance-death-disability-or-hardship and
+  section-457b-plan-distribution-requirements. The account is
+  pension-linked-emergency-savings-account-treated-as-designated-roth-account-for-eligible-participants, and paragraph
+  (8)(A)(i) is
+  pension-linked-emergency-savings-account-balance-after-termination-and-excess-deferrals-distributed-first. Increment
+  2.5c's rows on 402(g)(1) and 401(k)(2) are elective-deferrals-above-applicable-dollar-amount-included-in-gross-income,
+  which leaves out of (g)(1)'s inclusion the portion of an excess that does not exceed the designated Roth
+  contributions, docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall
+  not apply to the portion of such excess as does not exceed the designated Roth contributions of the individual for the
+  taxable year.", and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in
+  subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
+  question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
+  is received?", and this row does not answer it. Whether a payment to a person or a household member was a withdrawal
+  in accordance with (A), whether an amount is in their gross income, and which of their income counts are each the
+  agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the search).
+
+### pension-linked-emergency-savings-account-balance-after-termination-and-excess-deferrals-distributed-first
+
+- Rule: Under 26 U.S.C. 402A(e)(8)(A), upon termination of employment of the participant, or termination by the plan
+  sponsor of the pension-linked emergency savings account, the pension-linked emergency savings account of such
+  participant in a defined contribution plan shall (i) allow, at the election of the participant, for transfer by the
+  participant of the account balance of such account, in whole or in part, into another designated Roth account of the
+  participant under the defined contribution plan; and (ii) for any amounts in such account not transferred under
+  paragraph (1), make such amounts available within a reasonable time to the participant. Under (e)(8)(B), no amounts
+  shall be transferred by the participant from another account of the participant under any plan of the employer into
+  the pension-linked emergency savings account of the participant; under (e)(8)(C), subparagraph (F) of section
+  408A(d)(3) shall not apply (including by reason of subsection (c)(4)(D) of this section) to any rollover contribution
+  of amounts in a pension-linked emergency savings account under subparagraph (A). Under (e)(9), if any excess deferrals
+  are distributed under section 402(g)(2)(A) to a participant, such amounts shall be distributed first from any
+  pension-linked emergency savings account of the participant to the extent contributions were made to such account for
+  the taxable year.
+- Citation: 26 U.S.C. 402A(e)(8), (e)(8)(A) to (C), (e)(9); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:172 "Upon termination of employment of the participant, or termination by the plan sponsor of the pension-linked emergency savings account, the pension-linked emergency savings account of such participant in a defined contribution plan shall"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:173 "(i) allow, at the election of the participant, for transfer by the participant of the account balance of such account, in whole or in part, into another designated Roth account of the participant under the defined contribution plan; and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:174 "(ii) for any amounts in such account not transferred under paragraph (1), make such amounts available within a reasonable time to the participant."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:176 "No amounts shall be transferred by the participant from another account of the participant under any plan of the employer into the pension-linked emergency savings account of the participant."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:178 "Subparagraph (F) of section 408A(d)(3) shall not apply (including by reason of subsection (c)(4)(D) of this section) to any rollover contribution of amounts in a pension-linked emergency savings account under subparagraph (A)."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:180 "If any excess deferrals are distributed under section 402(g)(2)(A) to a participant, such amounts shall be distributed first from any pension-linked emergency savings account of the participant to the extent contributions were made to such account for the taxable year."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402A or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a participant whose account balance was transferred into another designated
+  Roth account under (A)(i), told the transfer counts as income, where the State leaves it out, may rest on income the
+  State does not count and not meet the requirement; and a participant told the amounts (A)(ii) makes available are left
+  out whatever their treatment, where a part counts, may leave out income that counts and look for hours they do not
+  need. (A)(ii)'s words not transferred under paragraph (1) are quoted as printed; that they mean amounts not
+  transferred under (A)(i) is a reading, since paragraph (1) of (e) holds no transfer (a reading). (e)(8) says what the
+  account must allow and does not say whether a transfer or an amount made available is in gross income; that turns on
+  (d), in qualified-distribution-from-designated-roth-account-not-in-gross-income, and on
+  pension-linked-emergency-savings-account-withdrawals-treated-as-qualified-distributions, whose (e)(10)(B) treats a
+  distribution contributed as (A)(i) provides as an eligible rollover distribution (a reading). (e)(9) sets the order in
+  which excess deferrals distributed under 402(g)(2)(A) come out; how they are taxed is
+  excess-deferrals-distributed-by-april-15-not-in-gross-income-except-income-on-them, and 402(g)(2)(A) is quoted there.
+  Section 408A(d)(3)(F) is a pointer, cited with no row; subsection (c)(4)(D) is
+  taxable-rollover-to-designated-roth-account-included-in-gross-income-as-if-not-rolled-over. Subsection (e) was added
+  by Public Law 117-328, section 127(e)(1), and applies, as the edition's note says,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:251 "applicable to plan years beginning after
+  Dec. 31, 2023". Increment 2.5c's rows on 402(g)(1) and 401(k)(2) are
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which leaves out of (g)(1)'s inclusion the
+  portion of an excess that does not exceed the designated Roth contributions,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall not apply to the
+  portion of such excess as does not exceed the designated Roth contributions of the individual for the taxable year.",
+  and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
+  question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
+  is received?", and this row does not answer it. Whether amounts of a person or a household member were transferred or
+  made available under (e)(8), whether an amount is in their gross income, and which of their income counts are each the
+  agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the search).
+
+### applicable-retirement-plan-elective-deferral-and-matching-contribution-defined-for-402a
+
+- Rule: Under 26 U.S.C. 402A(f), for purposes of this section, (1) the term applicable retirement plan means (A) an
+  employees' trust described in section 401(a) which is exempt from tax under section 501(a), (B) a plan under which
+  amounts are contributed by an individual's employer for an annuity contract described in section 403(b), and (C) an
+  eligible deferred compensation plan (as defined in section 457(b)) of an eligible employer described in section
+  457(e)(1)(A); (2) the term elective deferral means (A) any elective deferral described in subparagraph (A) or (C) of
+  section 402(g)(3), and (B) any elective deferral of compensation by an individual under an eligible deferred
+  compensation plan (as defined in section 457(b)) of an eligible employer described in section 457(e)(1)(A); and (3)
+  the term matching contribution means (A) any matching contribution described in section 401(m)(4)(A), and (B) any
+  contribution to an eligible deferred compensation plan (as defined in section 457(b)) by an eligible employer
+  described in section 457(e)(1)(A) on behalf of an employee and on account of such employee's elective deferral under
+  such plan, but only if such contribution is nonforfeitable at the time received.
+- Citation: 26 U.S.C. 402A(f), (f)(1)(A) to (C), (f)(2)(A) and (B), (f)(3)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:195 "For purposes of this section"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:197 "applicable retirement plan"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:197 " means"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:198 "(A) an employees"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:198 " trust described in section 401(a) which is exempt from tax under section 501(a),"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:199 "(B) a plan under which amounts are contributed by an individual's employer for an annuity contract described in section 403(b), and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:200 "(C) an eligible deferred compensation plan (as defined in section 457(b)) of an eligible employer described in section 457(e)(1)(A)."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:202 "elective deferral"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:203 "(A) any elective deferral described in subparagraph (A) or (C) of section 402(g)(3), and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:204 "(B) any elective deferral of compensation by an individual under an eligible deferred compensation plan (as defined in section 457(b)) of an eligible employer described in section 457(e)(1)(A)."
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:206 "matching contribution"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:207 "(A) any matching contribution described in section 401(m)(4)(A), and"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:208 "(B) any contribution to an eligible deferred compensation plan (as defined in section 457(b)) by an eligible employer described in section 457(e)(1)(A) on behalf of an employee and on account of such employee's elective deferral under such plan,"
+- Source: docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:210 "but only if such contribution is nonforfeitable at the time received."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402A or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee of a tax-exempt organization that is not a State, a political
+  subdivision or an agency or instrumentality of either, told their 457(b) plan is an applicable retirement plan whose
+  Roth contributions count, where (f)(1)(C) does not reach it, may rest on income the State does not count and not meet
+  the requirement; and an employee told their plan is not one, so that contributions they designated as Roth are left
+  out, where (f)(1) reaches it, may leave out income that counts and look for hours they do not need. The three plans of
+  (f)(1) are the only applicable retirement plans; (f)(1)(C) and (f)(2)(B) reach an eligible deferred compensation plan
+  only of an eligible employer described in section 457(e)(1)(A), in
+  eligible-employer-defined-for-457-excluding-churches, the plan being
+  eligible-deferred-compensation-plan-defined-for-457; (f)(3) closes on but only if such contribution is nonforfeitable
+  at the time received, which the Rule keeps in the same sentence. The stored line quotes each defined term, and the
+  Sources quote the words beside them; :198 prints the apostrophe of employees' as an entity, and its Source is quoted
+  in two parts around it. Elective deferrals described in 402(g)(3)(A) and (C) are employer contributions under a
+  qualified cash or deferred arrangement, in qualified-cash-or-deferred-arrangement-defined, and employer contributions
+  to purchase a 403(b) annuity under a salary reduction agreement,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:249 "(C) any employer contribution to purchase an
+  annuity contract under section 403(b) under a salary reduction agreement", in
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit;
+  402(g)(3) has no row, and elective-deferrals-above-applicable-dollar-amount-included-in-gross-income quotes it. (f)(3)
+  was added by Public Law 117-328, section 604(d), as the edition's note records,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:238 "Subsec. (f)(3). Pub. L. 117". Sections
+  401(a), 501(a) and 401(m)(4)(A) are pointers, cited with no row. Increment 2.5c's rows on 402(g)(1) and 401(k)(2) are
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which leaves out of (g)(1)'s inclusion the
+  portion of an excess that does not exceed the designated Roth contributions,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall not apply to the
+  portion of such excess as does not exceed the designated Roth contributions of the individual for the taxable year.",
+  and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Whether a person's or a household member's plan is an applicable retirement plan, whether an amount is in
+  their gross income, and which of their income counts are each the agency's determination. Quoted from govinfo's United
+  States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the search).
+
+### qualified-cash-or-deferred-arrangement-must-meet-participation-and-actual-deferral-percentage-tests
+
+- Rule: Under 26 U.S.C. 401(k)(3)(A), a cash or deferred arrangement shall not be treated as a qualified cash or
+  deferred arrangement unless (i) those employees eligible to benefit under the arrangement satisfy the provisions of
+  section 410(b)(1), and (ii) the actual deferral percentage for eligible highly compensated employees (as defined in
+  paragraph (5)) for the plan year bears a relationship to the actual deferral percentage for all other eligible
+  employees for the preceding plan year which meets either of the following tests: (I) the actual deferral percentage
+  for the group of eligible highly compensated employees is not more than the actual deferral percentage of all other
+  eligible employees multiplied by 1.25; (II) the excess of the actual deferral percentage for the group of eligible
+  highly compensated employees over that of all other eligible employees is not more than 2 percentage points, and the
+  actual deferral percentage for the group of eligible highly compensated employees is not more than the actual deferral
+  percentage of all other eligible employees multiplied by 2. If 2 or more plans which include cash or deferred
+  arrangements are considered as 1 plan for purposes of section 401(a)(4) or 410(b), the cash or deferred arrangements
+  included in such plans shall be treated as 1 arrangement for purposes of this subparagraph. If any highly compensated
+  employee is a participant under 2 or more cash or deferred arrangements of the employer, for purposes of determining
+  the deferral percentage with respect to such employee, all such cash or deferred arrangements shall be treated as 1
+  cash or deferred arrangement. An arrangement may apply clause (ii) by using the plan year rather than the preceding
+  plan year if the employer so elects, except that if such an election is made, it may not be changed except as provided
+  by the Secretary. Under (k)(3)(B), for purposes of subparagraph (A), the actual deferral percentage for a specified
+  group of employees for a plan year shall be the average of the ratios (calculated separately for each employee in such
+  group) of (i) the amount of employer contributions actually paid over to the trust on behalf of each such employee for
+  such plan year, to (ii) the employee's compensation for such plan year. Under (k)(3)(C), a cash or deferred
+  arrangement shall be treated as meeting the requirements of subsection (a)(4) with respect to contributions if the
+  requirements of subparagraph (A)(ii) are met. Under (k)(3)(D), for purposes of subparagraph (B), the employer
+  contributions on behalf of any employee (i) shall include any employer contributions made pursuant to the employee's
+  election under paragraph (2), and (ii) under such rules as the Secretary may prescribe, may, at the election of the
+  employer, include (I) matching contributions (as defined in 401(m)(4)(A)) which meet the requirements of paragraph
+  (2)(B) and (C), and (II) qualified nonelective contributions (within the meaning of section 401(m)(4)(C)). Under
+  (k)(3)(E), for purposes of this paragraph, in the case of the first plan year of any plan (other than a successor
+  plan), the amount taken into account as the actual deferral percentage of nonhighly compensated employees for the
+  preceding plan year shall be (i) 3 percent, or (ii) if the employer makes an election under this subclause, the actual
+  deferral percentage of nonhighly compensated employees determined for such first plan year. Under (k)(3)(F), if an
+  employer elects to apply section 410(b)(4)(B) in determining whether a cash or deferred arrangement meets the
+  requirements of subparagraph (A)(i), the employer may, in determining whether the arrangement meets the requirements
+  of subparagraph (A)(ii), exclude from consideration all eligible employees (other than highly compensated employees)
+  who have not met the minimum age and service requirements of section 410(a)(1)(A). Under (k)(3)(G), a governmental
+  plan (within the meaning of section 414(d)) shall be treated as meeting the requirements of this paragraph.
+- Citation: 26 U.S.C. 401(k)(3), (k)(3)(A) to (G); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement shall not be treated as a qualified cash or deferred arrangement unless"
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:548 "(i) those employees eligible to benefit under the arrangement satisfy the provisions of section 410(b)(1), and"
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:549 "(ii) the actual deferral percentage for eligible highly compensated employees (as defined in paragraph (5)) for the plan year bears a relationship to the actual deferral percentage for all other eligible employees for the preceding plan year which meets either of the following tests:"
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:550 "(I) The actual deferral percentage for the group of eligible highly compensated employees is not more than the actual deferral percentage of all other eligible employees multiplied by 1.25."
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:551 "(II) The excess of the actual deferral percentage for the group of eligible highly compensated employees over that of all other eligible employees is not more than 2 percentage points, and the actual deferral percentage for the group of eligible highly compensated employees is not more than the actual deferral percentage of all other eligible employees multiplied by 2."
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:553 "If 2 or more plans which include cash or deferred arrangements are considered as 1 plan for purposes of section 401(a)(4) or 410(b), the cash or deferred arrangements included in such plans shall be treated as 1 arrangement for purposes of this subparagraph."
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:555 "If any highly compensated employee is a participant under 2 or more cash or deferred arrangements of the employer, for purposes of determining the deferral percentage with respect to such employee, all such cash or deferred arrangements shall be treated as 1 cash or deferred arrangement."
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:555 "An arrangement may apply clause (ii) by using the plan year rather than the preceding plan year if the employer so elects, except that if such an election is made, it may not be changed except as provided by the Secretary."
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:556 "(B) For purposes of subparagraph (A), the actual deferral percentage for a specified group of employees for a plan year shall be the average of the ratios (calculated separately for each employee in such group) of"
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:557 "(i) the amount of employer contributions actually paid over to the trust on behalf of each such employee for such plan year, to"
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:558 "(ii) the employee's compensation for such plan year."
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:560 "(C) A cash or deferred arrangement shall be treated as meeting the requirements of subsection (a)(4) with respect to contributions if the requirements of subparagraph (A)(ii) are met."
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:561 "(D) For purposes of subparagraph (B), the employer contributions on behalf of any employee"
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:562 "(i) shall include any employer contributions made pursuant to the employee's election under paragraph (2), and"
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:563 "(ii) under such rules as the Secretary may prescribe, may, at the election of the employer, include"
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:564 "(I) matching contributions (as defined in 401(m)(4)(A)) which meet the requirements of paragraph (2)(B) and (C), and"
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:565 "(II) qualified nonelective contributions (within the meaning of section 401(m)(4)(C))."
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:567 "(E) For purposes of this paragraph, in the case of the first plan year of any plan (other than a successor plan), the amount taken into account as the actual deferral percentage of nonhighly compensated employees for the preceding plan year shall be"
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:568 "(i) 3 percent, or"
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:569 "(ii) if the employer makes an election under this subclause, the actual deferral percentage of nonhighly compensated employees determined for such first plan year."
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:571 "If an employer elects to apply section 410(b)(4)(B) in determining whether a cash or deferred arrangement meets the requirements of subparagraph (A)(i), the employer may, in determining whether the arrangement meets the requirements of subparagraph (A)(ii), exclude from consideration all eligible employees (other than highly compensated employees) who have not met the minimum age and service requirements of section 410(a)(1)(A)."
+- Source: docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:572 "A governmental plan (within the meaning of section 414(d)) shall be treated as meeting the requirements of this paragraph."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 401 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee in a cash or deferred arrangement that fails (A), told it is a
+  qualified one, so that contributions made at their election are left out under 402(e)(3), may leave out income that
+  counts and look for hours they do not need; and an employee told their arrangement is not a qualified one, where it
+  meets (A), or is a governmental plan (G) treats as meeting (k)(3) and is not one (k)(4)(B)(ii) disqualifies, may count
+  contributions 402(e)(3) reaches, rest on income the State does not count and not meet the requirement. (A)'s (i) and
+  (ii) both apply, and (ii) is met by either of its two tests; (A) is a condition added to (k)(2)'s, in
+  qualified-cash-or-deferred-arrangement-defined, so an arrangement must meet both. That contributions under an
+  arrangement that is not a qualified cash or deferred arrangement are not ones 402(e)(3) reaches, in
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election, is
+  a reading of (e)(3)'s words, qualified cash or deferred arrangement (as defined in section 401(k)(2)), with (A);
+  whether such contributions are then in gross income turns on provisions no row states. (G) treats a
+  governmental plan within section 414(d) as meeting (k)(3); (k)(4)(B)(ii), which has no row, says a cash or deferred
+  arrangement is not a qualified one if it is part of a plan maintained by a State or local government,
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:580 "A cash or deferred arrangement shall not be
+  treated as a qualified cash or deferred arrangement if it is part of a plan maintained by a State or local government
+  or political subdivision thereof, or any agency or instrumentality thereof.", with its exceptions, :580 "This clause
+  shall not apply to a rural cooperative plan or to a plan of an employer described in clause (iii).". (G) speaks of the
+  requirements of (k)(3) only, :572 "shall be treated as meeting the requirements of this paragraph.", so an arrangement
+  (k)(4)(B)(ii) reaches is not a qualified one, but for its exceptions, though (G) treats its
+  plan as meeting (k)(3) (a reading of (G) with (k)(4)(B)(ii)); (k)(4) is a pointer, cited here with no row, since
+  402(g)(3)(A) cites section 401(k) for a definition. Under 402(g)(2)(B), an excess deferral distributed under
+  (g)(2)(A)(ii) is treated as an employer contribution for (k)(3)(A)(ii),
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:236 "such portion shall, for purposes of applying
+  section 401(k)(3)(A)(ii), be treated as an employer contribution."; 402(g)(2)(B) has no row. 1.25, 2 percentage
+  points, 2 and 3 percent are the statute's own figures and not figures for a year. A stored line,
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:553, opens with a no-break space entity, and :571
+  and :572 print their headings in markup, so their Sources begin after them. Sections 410(b)(1), 410(b)(4)(B),
+  410(a)(1)(A), 401(a)(4), 401(m)(4)(A) and (C), 414(d), paragraph (5) and its section 414(q), and paragraphs (2)(B) and
+  (C), are pointers, cited with no row, apart from (k)(2), which qualified-cash-or-deferred-arrangement-defined states.
+  (k)(3) is folded into no 2.5c row; this row states it whole. Increment 2.5c's rows on 402(g)(1) and 401(k)(2) are
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which leaves out of (g)(1)'s inclusion the
+  portion of an excess that does not exceed the designated Roth contributions,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall not apply to the
+  portion of such excess as does not exceed the designated Roth contributions of the individual for the taxable year.",
+  and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Whether a person's or a household member's arrangement meets (k)(3), whether an amount is in their gross
+  income, and which of their income counts are each the agency's determination. Quoted from govinfo's United States
+  Code, 2024 Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:12
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of Public
+  Law 119-21, recorded in the section's manifest entry, and a search of Public Law 119-111 made for this row,
+  docs/domain/sources/govinfo/pub-l-119-111-2026-12-23.html, for the section and for cash or deferred and deferral
+  percentage (0 lines each), found no amendment of section 401, so the 2024 Edition stands for it (an inference from the
+  searches).
+
+### excess-deferrals-distributed-by-april-15-not-in-gross-income-except-income-on-them
+
+- Rule: Under 26 U.S.C. 402(g)(2)(C), in the case of a distribution to which subparagraph (A) applies, (i) except as
+  provided in clause (ii), such distribution shall not be included in gross income, and (ii) any income on the excess
+  deferral shall, for purposes of this chapter, be treated as earned and received in the taxable year in which such
+  income is distributed; and no tax shall be imposed under section 72(t) on any distribution described in the preceding
+  sentence.
+- Citation: 26 U.S.C. 402(g)(2)(C), (g)(2)(C)(i) and (ii); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:238 "In the case of a distribution to which subparagraph (A) applies"
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such distribution shall not be included in gross income, and"
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:240 "(ii) any income on the excess deferral shall, for purposes of this chapter, be treated as earned and received in the taxable year in which such income is distributed."
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:242 "No tax shall be imposed under section 72(t) on any distribution described in the preceding sentence."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an individual whose excess deferrals were distributed under (A), told the
+  distribution counts as income again in the year it is paid, where (C)(i) leaves it out, may rest on income the State
+  does not count and not meet the requirement; and one told the whole distribution is left out, where the income on the
+  excess deferral is treated as earned and received in the year it is distributed, may leave out income that counts and
+  look for hours they do not need. (C)(i) keeps its except as provided in clause (ii), and the Rule states (ii) in the
+  same sentence. A distribution to which (A) applies is one of the excess deferrals 402(g)(1) includes, or would include
+  but for its last sentence, docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:230 "is included in the
+  gross income of an individual under paragraph (1) (or would be included but for the last sentence thereof) for any
+  taxable year", which the individual may allocate among the plans by the 1st March 1 following the close of the taxable
+  year and each plan may distribute by the 1st April 15, :232 "(ii) not later than the 1st April 15 following the close
+  of the taxable year, each such plan may distribute to the individual the amount allocated to it under clause (i) (and
+  any income allocable to such amount through the end of such taxable year)."; decision record 0034 names (g)(2)(C)(i)
+  alone of (g)(2), (C)'s lead-in, clause (ii) and closing sentence are folded into this row as (C)'s own words, and (A),
+  (B) and (D) have no row, (A)'s words quoted here for what a distribution to which it applies is. That (C)(i) keeps a
+  distributed excess from being counted a second time, the excess having been included under (g)(1) for the year it was
+  deferred, is a reading of (C)(i) with (g)(1). For an excess attributable to designated Roth contributions,
+  a distribution of it is not a qualified distribution, in
+  qualified-distribution-from-designated-roth-account-not-in-gross-income, and one not distributed by the April 15 after
+  the year is roth-excess-deferral-not-distributed-by-april-15-included-in-gross-income-when-distributed. Section 72(t)
+  is a pointer, cited with no row. Increment 2.5c's rows on 402(g)(1) and 401(k)(2) are
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which leaves out of (g)(1)'s inclusion the
+  portion of an excess that does not exceed the designated Roth contributions,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall not apply to the
+  portion of such excess as does not exceed the designated Roth contributions of the individual for the taxable year.",
+  and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Section 402 speaks of the taxable year, the Code's, and the months whose income is counted are § 435.603(h)'s,
+  in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. The month income counts in is the open question "Is
+  income counted for a month assessed for community engagement in the month it is earned or in the month it is
+  received?", and this row does not answer it. Whether a person's or a household member's deferrals passed the limit and
+  whether an excess was distributed under (A), whether an amount is in their gross income, and which of their income
+  counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through
+  2025-01-06, docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:12 "currentthrough:20250106", which
+  predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of Public Law 119-21, recorded in the
+  section's manifest entry, and a search of Public Law 119-111 made for this row,
+  docs/domain/sources/govinfo/pub-l-119-111-2026-12-23.html, for the section and for elective deferral and excess
+  deferral (0 lines each), found no amendment of section 402, so the 2024 Edition stands for it (an inference from the
+  searches).
+
+### elective-deferral-limit-applied-without-regard-to-community-property-laws
+
+- Rule: Under 26 U.S.C. 402(g)(5), this subsection shall be applied without regard to community property laws.
+- Citation: 26 U.S.C. 402(g)(5); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:256 "This subsection shall be applied without regard to community property laws."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a married individual in a State with community property laws, told half of
+  their spouse's elective deferrals count toward their own limit under 402(g)(1), so that an excess is included in their
+  gross income, where (g)(5) applies the subsection without regard to those laws, may rest on income the State does not
+  count and not meet the requirement; and an individual told their own deferrals past the limit are half their spouse's
+  and so within it may leave out income that counts and look for hours they do not need. That (g)(5) makes each
+  individual's limit and excess turn on their own elective deferrals, whatever a State's community property laws say of
+  who owns the pay, is a reading of (g)(5)'s words. The subsection is 402(g), whose limit is
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, whose distributions of excess deferrals
+  are excess-deferrals-distributed-by-april-15-not-in-gross-income-except-income-on-them, and whose increase for some
+  organizations is elective-deferral-limit-increased-for-qualified-employees-of-qualified-organizations. No row names a
+  State's community property laws or says which States have them. Increment 2.5c's rows on 402(g)(1) and 401(k)(2) are
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which leaves out of (g)(1)'s inclusion the
+  portion of an excess that does not exceed the designated Roth contributions,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall not apply to the
+  portion of such excess as does not exceed the designated Roth contributions of the individual for the taxable year.",
+  and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Whether a person's or a household member's elective deferrals pass the limit, whether an amount is in their
+  gross income, and which of their income counts are each the agency's determination. Quoted from govinfo's United
+  States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of Public Law 119-21, recorded in the section's
+  manifest entry, and a search of Public Law 119-111 made for this row,
+  docs/domain/sources/govinfo/pub-l-119-111-2026-12-23.html, for the section and for elective deferral and excess
+  deferral (0 lines each), found no amendment of section 402, so the 2024 Edition stands for it (an inference from the
+  searches).
+
+### elective-deferral-limit-increased-for-qualified-employees-of-qualified-organizations
+
+- Rule: Under 26 U.S.C. 402(g)(7)(A), in the case of a qualified employee of a qualified organization, with respect to
+  employer contributions described in paragraph (3)(C) made by such organization, the limitation of paragraph (1) for
+  any taxable year shall be increased by whichever of the following is the least: (i) $3,000, (ii) $15,000 reduced by
+  the sum of (I) the amounts not included in gross income for prior taxable years by reason of this paragraph, plus (II)
+  the aggregate amount of designated Roth contributions (as defined in section 402A(c)) permitted for prior taxable
+  years by reason of this paragraph, or (iii) the excess of $5,000 multiplied by the number of years of service of the
+  employee with the qualified organization over the employer contributions described in paragraph (3) made by the
+  organization on behalf of such employee for prior taxable years (determined in the manner prescribed by the
+  Secretary). Under (g)(7)(B), for purposes of this paragraph, the term qualified organization means any educational
+  organization, hospital, home health service agency, health and welfare service agency, church, or convention or
+  association of churches; such term includes any organization described in section 414(e)(3)(B)(ii); and terms used in
+  this subparagraph shall have the same meaning as when used in section 415(c)(4) (as in effect before the enactment of
+  the Economic Growth and Tax Relief Reconciliation Act of 2001). Under (g)(7)(C), for purposes of this paragraph, the
+  term qualified employee means any employee who has completed 15 years of service with the qualified organization;
+  under (g)(7)(D), for purposes of this paragraph, the term years of service has the meaning given such term by section
+  403(b).
+- Citation: 26 U.S.C. 402(g)(7), (g)(7)(A) to (D); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:261 "In the case of a qualified employee of a qualified organization, with respect to employer contributions described in paragraph (3)(C) made by such organization, the limitation of paragraph (1) for any taxable year shall be increased by whichever of the following is the least:"
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:262 "(i) $3,000,"
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:263 "(ii) $15,000 reduced by the sum of"
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:264 "(I) the amounts not included in gross income for prior taxable years by reason of this paragraph, plus"
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:265 "(II) the aggregate amount of designated Roth contributions (as defined in section 402A(c)) permitted for prior taxable years by reason of this paragraph, or"
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:267 "(iii) the excess of $5,000 multiplied by the number of years of service of the employee with the qualified organization over the employer contributions described in paragraph (3) made by the organization on behalf of such employee for prior taxable years (determined in the manner prescribed by the Secretary)."
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:269 "For purposes of this paragraph, the term "
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:269 " means any educational organization, hospital, home health service agency, health and welfare service agency, church, or convention or association of churches."
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:269 "Such term includes any organization described in section 414(e)(3)(B)(ii)."
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:269 "Terms used in this subparagraph shall have the same meaning as when used in section 415(c)(4) (as in effect before the enactment of the Economic Growth and Tax Relief Reconciliation Act of 2001)."
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:271 "For purposes of this paragraph, the term "
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:271 " means any employee who has completed 15 years of service with the qualified organization."
+- Source: docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:273 " has the meaning given such term by section 403(b)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 402 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a qualified employee of a qualified organization, told their 403(b) salary
+  reduction contributions past the limit of 402(g)(1) are included in gross income, where (g)(7) raises the limit for
+  them, may rest on income the State does not count and not meet the requirement; and an employee told (g)(7) raises
+  their limit, where they have not completed 15 years of service with the organization, the organization is not a
+  qualified one, or the contributions are not 403(b) contributions under paragraph (3)(C), may leave out income that
+  counts and look for hours they do not need. (g)(7)(A) reaches only a qualified employee of a qualified organization
+  and only employer contributions described in paragraph (3)(C),
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:249 "(C) any employer contribution to purchase an
+  annuity contract under section 403(b) under a salary reduction agreement", and the increase is the least of (i), (ii)
+  and (iii). The three dollar amounts are the statute's own: (g)(4) has the Secretary adjust only (g)(1)(B)'s amount,
+  :254 "the Secretary shall adjust the $15,000 amount under paragraph (1)(B)", so the Rule states them, and they are not
+  figures for a year. The stored lines quote the defined terms, :269 "qualified organization", :271 "qualified employee"
+  and :273 "years of service", and the Sources quote the words beside them. Years of service under 403(b) are in
+  includible-compensation-and-years-of-service-defined-for-403b; designated Roth contributions under 402A(c) are
+  designated-roth-contribution-defined-with-designation-limit. The limit raised is
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income. Sections 414(e)(3)(B)(ii) and 415(c)(4)
+  and the Economic Growth and Tax Relief Reconciliation Act of 2001 are pointers, cited with no row. Increment 2.5c's
+  rows on 402(g)(1) and 401(k)(2) are elective-deferrals-above-applicable-dollar-amount-included-in-gross-income, which
+  leaves out of (g)(1)'s inclusion the portion of an excess that does not exceed the designated Roth contributions,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:225 "The preceding sentence shall not apply to the
+  portion of such excess as does not exceed the designated Roth contributions of the individual for the taxable year.",
+  and qualified-cash-or-deferred-arrangement-defined. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; § 435.603(e) counts it,
+  docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the Code", in
+  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods; and § 435.552(f)(2) and (g)(2) test it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
+  at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 402A or 402(g) keeps out of an
+  employee's gross income for a taxable year is kept out of the MAGI-based income those paragraphs test for that year,
+  since none of 36B(d)(2)(B)'s three additions adds it back, and an amount 402A says shall not be excludable from gross
+  income, or that 402A or 402(g) includes in it, is in it unless a deduction of 62(a) takes it out (a reading). This row
+  bears on the question docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement
+  plan or a cafeteria plan, and does not answer it. What the rows on 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and
+  (g)(7) settle, each on a stored line: a designated Roth contribution an employee makes is treated as an elective
+  deferral, docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22 "except that such contribution shall
+  not be excludable from gross income,", and a designated Roth contribution is one the employee designates as not being
+  excludable, :39 "(B) the employee designates (at such time and in such manner as the Secretary may prescribe) as not
+  being so excludable."; a qualified distribution from a designated Roth account is not in gross income, :73 "Any
+  qualified distribution from a designated Roth account shall not be includible in gross income."; the plans 402A
+  reaches are the three (f)(1) names; a cash or deferred arrangement is not a qualified one unless it meets 401(k)(3)'s
+  tests, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:547 "(A) A cash or deferred arrangement
+  shall not be treated as a qualified cash or deferred arrangement unless"; a distribution of excess deferrals to which
+  402(g)(2)(A) applies is not included in gross income, but for the income on them,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:239 "(i) except as provided in clause (ii), such
+  distribution shall not be included in gross income, and"; the limit of 402(g)(1) is applied without regard to
+  community property laws and, for 403(b) contributions, is raised for a qualified employee of a qualified organization.
+  What they leave: whether a person's plan includes a qualified Roth contribution program and whether an amount was
+  designated; whether an arrangement meets 401(k)(3); any plan or arrangement these sections do not reach; the month the
+  income counts in; and whether what the Code leaves out of gross income stays out of the income § 435.552(f) tests,
+  which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
+  stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
+  income. Section 402 speaks of the taxable year, the Code's, and the months whose income is counted are § 435.603(h)'s,
+  in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. The month income counts in is the open question "Is
+  income counted for a month assessed for community engagement in the month it is earned or in the month it is
+  received?", and this row does not answer it. Whether a person or a household member is a qualified employee of a
+  qualified organization, whether an amount is in their gross income, and which of their income counts are each the
+  agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:12 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of Public Law 119-21, recorded in the section's
+  manifest entry, and a search of Public Law 119-111 made for this row,
+  docs/domain/sources/govinfo/pub-l-119-111-2026-12-23.html, for the section and for elective deferral and excess
+  deferral (0 lines each), found no amendment of section 402, so the 2024 Edition stands for it (an inference from the
+  searches).
 
 ## How the state verifies: reliable information first, then what a person sends
 

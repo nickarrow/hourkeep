@@ -90,6 +90,27 @@ class ExtractLayoutTest(CorpusTestCase):
                 result = self.check_extract(extract_with("### notice-response-period", "### " + bad))
                 self.assertFails(result, EXTRACT, 20, "is not an identifier")
 
+    def test_an_identifier_starting_with_a_digit_fails(self):
+        # Formats: an identifier starts with a letter. The fact, the item and the question follow the new name, as in
+        # the test above, so the heading alone is wrong.
+        corpus = Corpus()
+        corpus.files[EXTRACT] = extract_with("### notice-response-period", "### 30-notice-response-period")
+        corpus.states[COLORADO]["facts"][0]["row"] = "30-notice-response-period"
+        corpus.files[TOPIC] = topic_with("[notice-response-period]", "[30-notice-response-period]")
+        corpus.files[OPEN_QUESTIONS] = OPEN_QUESTIONS_TEXT.replace("notice-response-period",
+                                                                   "30-notice-response-period")
+        self.assertFails(run_checker(corpus), EXTRACT, 20, "is not an identifier")
+
+    def test_a_rule_item_ending_with_an_identifier_starting_with_a_digit_fails(self):
+        corpus = Corpus()
+        corpus.files[TOPIC] = topic_with("[notice-response-period]", "[30-notice-response-period]")
+        self.assertFails(run_checker(corpus), TOPIC, 9, "a rule item ends with [identifier] citation")
+
+    def test_a_bracketed_word_starting_with_a_digit_fails(self):
+        corpus = Corpus()
+        corpus.files[TOPIC] = topic_with("The row", "The row [30-day]")
+        self.assertFails(run_checker(corpus), TOPIC, 3, "[30-day] names no row")
+
     def test_an_identifier_used_twice_fails(self):
         result = self.check_extract(extract_with("### notice-response-period", "### hearing-request-period"))
         self.assertFails(result, EXTRACT, 20, "used twice")
