@@ -309,7 +309,9 @@ none on the sections of part III of subchapter B beyond 102 and 104(a)(1), leavi
 record 0024 decides. (Added 2026-12-23: increment 2.5c rows 62(a), 103, 104 beyond (a)(1), 125 and 131 in the topic on
 what else counts as income, and increment 2.5d takes the rest of part III; decision record 0033.) (Added 2026-12-24:
 decision record 0034 gives increment 2.5d filing status and pay put into a retirement plan, and the rest of part III to
-increments 2.5e to 2.5j; decision record 0034.) CMS's guidance on MAGI
+increments 2.5e to 2.5j; decision record 0034.) (Added 2026-12-24: increment 2.5e rows 26 U.S.C. 105, 106, 129 and 137
+in the topic on health coverage, dependent care and adoption assistance from an employer, and the rest of part III is
+increments 2.5f to 2.5j's; decision record 0034.) CMS's guidance on MAGI
 answers the questions on supplemental security income and on child
 support received, and, with 26 U.S.C. 104(a)(1), the question on a workers' compensation benefit beyond the part
 86(d)(3) treats as a social security benefit; docs/domain/open-questions.md keeps the three under their old titles. The

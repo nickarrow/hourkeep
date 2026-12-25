@@ -637,6 +637,17 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   check in its Recheck; an amendment of § 435.603 could change how the income it counts reaches the sections these rows
   quote (an inference). (Added 2026-12-23; full review 2026-12-23, corpus R3-10 and do-it R6-6; read in the rows'
   Recheck in docs/domain/community-engagement-extract.md.)
+  Rows also: the 58 rows increment 2.5d adds, 10 in the topic on household income, from
+  `surviving-spouse-defined-for-section-1` to `married-individual-living-apart-with-child-not-considered-married`, and
+  48 in the topic on pay put into a retirement plan, from
+  `annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit` to
+  `elective-deferral-limit-increased-for-qualified-employees-of-qualified-organizations`; and the 48 rows increment 2.5e
+  adds in the topic on health coverage, dependent care and adoption assistance from an employer, from
+  `amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid` to
+  `rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion`. Each names this check in
+  its Recheck; an amendment of § 435.603 could change how the income it counts reaches the sections these rows quote (an
+  inference). (Added 2026-12-24; full review 2026-12-24, rows R1b-12 and corpus R3-9; read in the rows' Recheck in
+  docs/domain/community-engagement-extract.md.)
 - The next eCFR check of 42 CFR 431.10, 7 CFR 273.1 and 7 CFR 273.24, stored as of 2026-12-07 in
   docs/domain/sources/ecfr/2026-12-07/. On 2026-12-09 eCFR gave 2026-07-31 as part 431's last amendment and 2025-01-17
   as part 273's. Event: eCFR shows an amendment of any of the three. Rows, each citing its section in its Note: for §
@@ -775,7 +786,13 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   2.5d filing status and pay put into a retirement plan, and the rest of part III to increments 2.5e to 2.5j; of the
   sections the law adds or amends, 129(a)(2)(A) goes to 2.5e, 127, 128, 132(f) and (g)(2) and 139J to 2.5f, 108(f)(5)
   to 2.5i, which names 139L in its inventory with the reason it is left out, and 139K to 2.5j. Increment 2.5d rows no
-  section of part III, so guidance on those sections changes none of its rows either; decision record 0034.) The IRS's
+  section of part III, so guidance on those sections changes none of its rows either; decision record 0034.) (Added
+  2026-12-24: increment 2.5e rows 129(a)(2)(A) as section 70404 amends it, in
+  `dependent-care-assistance-exclusion-limited-each-taxable-year-with-lower-limit-for-married-separate-return`, and the
+  item on an amendment of a section increment 2.5e rows holds that row, with its other rows on 26 U.S.C. 105, 106, 129
+  and 137, so Treasury or IRS guidance on 129(a)(2)(A) is an event of that item too; read in the row in
+  docs/domain/community-engagement-extract.md; decision record 0034; the orchestrator's ruling D12 of
+  2026-12-24.) The IRS's
   yearly figures, which no row states, are an
   event of this item as well: the eligible educator amount of 62(d), the standard deduction amounts of 63(c)(2), (c)(5),
   (c)(7) and (f), and the health flexible spending arrangement limit of 125(i), which the stored Revenue Procedure
@@ -844,6 +861,72 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   stored sections at the lines named and in the rows' Recheck and Notes in
   docs/domain/community-engagement-extract.md; decision record 0034; the orchestrator's ruling D12 of 2026-12-24 and
   its ruling G1 of 2026-12-24.)
+- An amendment of a section increment 2.5e rows: 26 U.S.C. 105, 106, 129 and 137, on health coverage, dependent care and
+  adoption assistance from an employer, each stored as the United States Code, 2024 Edition, current through 2025-01-06,
+  which predates Public Law 119-21, as docs/domain/sources/govinfo/26-usc-<section>-2024-edition-2026-12-24.html; and
+  section 2 of the Railroad Unemployment Insurance Act, 45 U.S.C. 352, which 26 U.S.C. 105(i) names, stored with no rows
+  under decision record 0015's second exception, as docs/domain/sources/govinfo/45-usc-352-2024-edition-2026-12-24.html.
+  Section 70404 of Public Law 119-21 amends 129(a)(2)(A), striking "$5,000 ($2,500" and inserting "$7,500 ($3,750" for
+  taxable years beginning after December 31, 2025 (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:9289 to
+  :9293), and
+  `dependent-care-assistance-exclusion-limited-each-taxable-year-with-lower-limit-for-married-separate-return` states
+  (a)(2)(A) as it amends it, with the edition's words for earlier taxable years. The manifest entry of each of the five
+  stored sections says a search of Public Laws 119-21 and 119-111 found no amendment of it, but for section 70404's of
+  129, and that no later Act was searched (an inference from the searches). Event: an Act amending one of them, or a
+  later edition of the United States Code that shows one; or Treasury or IRS guidance on the four sections of the Code,
+  such as an amendment of 26 CFR 1.105-1, 1.105-2, 1.105-3, 1.105-5, 1.105-11 or 1.106-1, which no row quotes and which
+  the docket and watch check of 2026-12-24 from 16:39:19 UTC read on eCFR as last amended on 2016-07-26, or guidance on
+  section 70404, of which that check found none. Rows: the 48 rows increment 2.5e adds in the topic on health coverage,
+  dependent care and adoption assistance from an employer, from
+  `amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid` to
+  `rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion`, each of whose Recheck
+  names the amendment first: 13 on 105, 8 on 106, 21 on 129 and 6 on 137. An amendment of 45 U.S.C. 352 could change
+  `railroad-unemployment-insurance-sickness-benefits-in-gross-income-except-for-on-the-job-injury`, whose Note names it,
+  and an amendment of 105, 106, 129 or 137 could change the rows of increments 2.5b and 2.5c whose Notes quote the
+  stored sections, `gross-income-is-all-income-from-whatever-source-derived` and
+  `accident-or-health-insurance-amounts-for-injuries-or-sickness-not-in-gross-income-unless-employer-paid` (each an
+  inference).
+  The IRS's yearly figures, which no row states, are an event of this item as well: the dollar amounts of 137(a)(2),
+  (b)(1) and (b)(2)(A), which the statute prints as $10,000, $10,000 and $150,000 and which 137(f) increases for each
+  taxable year beginning after December 31, 2002
+  (docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:46); the $40,000 of (b)(2)(B) is not among them.
+  The stored Revenue Procedure 2025-32 gives them for taxable years beginning in 2026
+  (docs/domain/sources/irs/rp-25-32.txt:572 to :580 and :583), and the edition's note at
+  docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:58 points to Revenue Procedures listed in a table
+  under section 1. Revenue Procedure 2026-35, the IRS's adjusted items for taxable years beginning in 2027, which the
+  docket and watch check of 2026-12-24 found served, is not stored. Event: the IRS publishes them for a taxable year a
+  month assessed for community engagement falls in. Rows: the 4 rows whose Note names 137(f),
+  `qualified-adoption-expenses-paid-by-employer-under-adoption-assistance-program-not-in-gross-income-of-employee`,
+  `qualified-adoption-expenses-for-adoption-of-child-with-special-needs-increased-by-excess-over-actual-expenses`,
+  `adoption-assistance-exclusion-dollar-limitation-for-all-taxable-years-for-adoption-of-a-child` and
+  `adoption-assistance-exclusion-reduced-for-adjusted-gross-income-over-threshold-determined-under-b3`.
+  The limitations under 26 U.S.C. 220(b)(1) and 223(b) that 106(b)(1) and (d)(1) name, each applicable to an employee
+  for a taxable year, are an event of this item as well: sections 220 and 223 are not stored, and no row states a limit
+  for a year. Event: the IRS publishes such a limit for a taxable year a month assessed for community engagement falls
+  in. Rows:
+  `employer-contributions-to-archer-msa-of-eligible-individual-treated-as-employer-provided-coverage-up-to-limit` and
+  `employer-contributions-to-health-savings-account-of-eligible-individual-treated-as-employer-provided-coverage`.
+  The Treasury and the IRS proposed regulations on the nondiscrimination rules for dependent care assistance programs,
+  and on employer contributions to Trump accounts, in REG-101355-26, published at 91 FR 51611 on 2026-08-11 and
+  corrected at 91 FR 54686 on 2026-08-24, which the Federal Register lists as a proposed rule with no effective date;
+  the proposal is not stored, and no row quotes it. Event: a final rule from it, or its withdrawal. Rows: the 9 rows on
+  section 129 it speaks to,
+  `dependent-care-assistance-program-defined-as-separate-written-plan-for-exclusive-benefit-of-employees`,
+  `dependent-care-assistance-program-must-not-discriminate-in-favor-of-highly-compensated-employees`,
+  `dependent-care-assistance-program-must-benefit-nondiscriminatory-classification-of-employees`,
+  `not-more-than-25-percent-of-dependent-care-assistance-to-more-than-5-percent-owners`,
+  `dependent-care-assistance-program-benefits-test-of-55-percent-with-salary-reduction-disregard`,
+  `employees-excluded-from-consideration-for-dependent-care-assistance-eligibility-and-benefits-tests`,
+  `dependent-care-assistance-defined-as-services-that-would-be-employment-related-expenses`,
+  `self-employed-individual-is-employee-and-sole-proprietor-or-partnership-is-employer-for-dependent-care` and
+  `dependent-care-assistance-program-not-failed-merely-because-of-utilization-rates` (an inference); and increment
+  2.5f's rows on section 128 once written. (Added 2026-12-24; read in the manifest entries of the stored sections in
+  docs/domain/sources/MANIFEST.json, in the stored sections and law at the lines named, in
+  docs/domain/sources/irs/rp-25-32.txt, in the rows' Recheck and Notes in docs/domain/community-engagement-extract.md,
+  in the Federal Register's records of documents 2026-16314 and C1-2026-16314, fetched 2026-12-24, and in
+  https://www.federalregister.gov/documents/full_text/text/2026/08/11/2026-16314.txt, not stored; decision record 0034;
+  the orchestrator's ruling D12 of 2026-12-24, its ruling G1 of 2026-12-24 and, for the proposal, its ruling G2 of
+  2026-12-24, on the docket and watch check of 2026-12-24 from 20:48:40 UTC, which found the proposal.)
 - A CMS model notice of noncompliance, which the research found none of (ledger L2-17, research L6 finding 1), or
   further CMS guidance. The seven rows
   for what the notice must say, from `notice-says-how-to-show-compliance` to

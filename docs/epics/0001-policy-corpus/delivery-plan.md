@@ -27,7 +27,7 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.8c What states report to CMS
 - [x] 2.5c What else counts as income: adjusted gross income, the Code's exclusions, and the Medicaid statute's disregards
 - [x] 2.5d Filing status, and pay put into a retirement plan
-- [ ] 2.5e Health coverage, dependent care and adoption assistance from an employer
+- [x] 2.5e Health coverage, dependent care and adoption assistance from an employer
 - [ ] 2.5f Fringe benefits, meals and lodging, educational assistance and Trump accounts
 - [ ] 2.5g Pay and benefits for military and public service
 - [ ] 2.5h Death benefits, injury and insurance payments, disaster relief and wrongful incarceration
@@ -8465,7 +8465,8 @@ and a full count of 102 by 2.5d's recount of 2026-12-24, section G; the rest of 
   into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?",
   narrowed under decision record 0022 where a row states what it settles, its cafeteria plan half open until increment
   2.5e rows the qualified benefits sections 105, 106, 129 and 137 provide, and past it for group term life insurance
-  over the limit of section 79, in part II, which decision record 0034 gives to no increment; "Which test and which
+  over the limit of section 79, in part II, which decision record 0034 gives to no increment (Added 2026-12-24: 2.5e's
+  inventory and the owner's answer on its D3 of 2026-12-24 give it rows in increment 2.5f.); "Which test and which
   amounts decide whether a person is required to file a tax return under 26 U.S.C. 6012(a)(1) for a taxable year
   beginning in 2026, as 42 CFR 435.603(d)(2) uses it?", read against the filing status rows and changed only if a row
   narrows it; and two new questions, which the owner may withdraw, on who is highly compensated under
@@ -9542,8 +9543,11 @@ The owner's calls, each in a plain sentence with what turns on it and a recommen
 9. R4-10: 0034 says no rows are combined to stay under 64, and the rows-457 item gave the count as one reason for its
    folds, none of which lost a condition by reviewer 1b. The log's recommendation: accept them, since 457's full count
    of 40 would pass 64.
-10. R4-16: section 79, group term life insurance over its limit, which the pre-tax question names, is in part II and
-    0034 gives it to no increment. The log's recommendation: 2.5e's inventory names it and decides it under 0015.
+10. R4-16: section 79, group term life insurance over its limit, which 2.5d's plan section names as the part of the
+    pre-tax question left open, is in part II and 0034 gives it to no increment. The log's recommendation: 2.5e's
+    inventory names it and decides it under 0015. (Corrected 2026-12-24: said "which the pre-tax question names"; the
+    question's words name no section 79; light plan review of 2.5e, finding 2.) (Added 2026-12-24: 2.5e's inventory
+    named it, and the owner's answer on its D3 gives it rows in increment 2.5f.)
 11. R4-18: `docs/design.md:158` reads "It asks whether the person is married", where 7703 decides it at the close of the
     taxable year. The log's recommendation: his call when increment 3 writes the screens.
 12. R4-19: storing Public Law 117-328, division T, section 334, whose amendments three rows read from the edition's
@@ -9673,9 +9677,11 @@ increment 2.5f, all before increment 3; decision record 0034.)
   (`pub-l-119-21-2026-12-01.html:9289` to `:9293`). 2.5d's
   recount counts them at a floor of 4 and a full count of 71: 105 at 1 and 21, 106 at 1 and 17, 129 at 1 and 24, and
   137 at 1 and 9, leaving out 105(d), repealed, 105(h)(9), on regulations, 106(b)(7) and (d)(3), cross references,
-  106(b)(4), an employer's duty to report, and 137(f)(1) and (f)(2), inflation adjustments under decision record 0015's
-  second exception. About 21 to 50 rows are expected, an estimate. (Added 2026-12-24; decision record 0034; 2.5d's
-  recount of 2026-12-24, sections B and G.)
+  106(b)(4), the duty of every individual required to file a return under section 6012 to include on it what employers
+  contributed to the Archer MSAs of the individual or the individual's spouse, and 137(f)(1) and (f)(2), inflation
+  adjustments under decision record 0015's second exception. (Corrected 2026-12-24: said "106(b)(4), an employer's duty
+  to report"; the inventory of 2026-12-24, section C.) About 21 to 50 rows are expected, an estimate. (Added
+  2026-12-24; decision record 0034; 2.5d's recount of 2026-12-24, sections B and G.)
 - Each section stored as GovInfo serves it, with a manifest entry and the command that fetched it, and checked for
   amendments since the edition served, in the stored Public Laws 119-21 and 119-111 and any later Act. (Added
   2026-12-24; decision record 0034; 2.5d's recount of 2026-12-24, section J.)
@@ -9692,6 +9698,133 @@ increment 2.5f, all before increment 3; decision record 0034.)
   106 that 2.5d's recount names corrected once 106 is stored. Each landed sentence that leaves one of these sections to
   increment 2.5d or 2.5e named again by a dated mark. (Added 2026-12-24; decision record 0034; 2.5d's recount of
   2026-12-24, sections G and K.)
+- The count, by the inventory of 2026-12-24, section F, against decision record 0015's 64 per increment, every row this
+  increment writes in any topic counted: a floor of 4 and a full count of 71, or 63 without the eight paragraphs the
+  owner left out on D2. A sketch, paragraph by paragraph, puts the rows at 35 to 64: 105 at 12 to 19, 106 at 6 to 14,
+  129 at 12 to 24 and 137 at 5 to 7. At 0.57 of the full count, the share 2.5d built, that is about 40, or about 37
+  without the eight at 0.58, the share 2.5c built. Each is an estimate, as the "About 21 to 50" above is, and no stop
+  before the 65th row is forced or expected. (Added 2026-12-24; decision record 0034; the inventory of 2026-12-24,
+  section F.)
+- The eight paragraphs left out under decision record 0015's first exception, on the owner's D2, since on their own
+  words none can change the income tested, each named in the Done entry with its reason: 105(f), which says amounts
+  105(c) excludes are not compensation for expenses for medical care for purposes of section 213(a), a deduction the
+  stored 62(a) does not list (a reading); 106(b)(3), the employer's own deduction for its contribution to an Archer MSA;
+  106(b)(5), which keeps 106(b)(1) from applying for purposes of section 4980B, not stored, which its heading ties to
+  COBRA coverage; and 106(e)(1) to (e)(5), on a qualified HSA distribution, one contributed to a health savings account
+  "before January 1, 2012", whose testing period ends "on the last day of the 12th month following" the month
+  contributed, so that none runs past the end of 2012 (a reading). Questions on the employer's deduction, on COBRA
+  coverage and on those distributions stay unanswered by HourKeep. (Added 2026-12-24; decision record 0015; the
+  inventory of 2026-12-24, sections B and C; the owner's answer on D2 of 2026-12-24.)
+- The projection against decision record 0016's 800 lines, recomputed by script on this branch at ee6fc68 on 2026-12-24,
+  by `wc -l` and `grep -c '^- '`. `pay-put-into-a-retirement-plan.md` holds 799 lines and 48 rule items, its first at
+  line 50, so 15.6250 lines an item after an opening of 49; `what-else-counts-as-income.md` as 2.5c built it, at
+  e41d4a1, 764 lines and 61 items, its first at line 71, so 11.3770 after an opening of 70; and that file's group "Pay
+  put before tax into a plan", 125's rules for an employer's plan and the nearest in kind to these, 180 lines from its
+  first item, at line 497, to its last line for 11 items, so 16.3636. With an opening of 49 lines, the new topic file at
+  those three rates: 40 items, about the expected count, 504, 674 and 704 lines; 45 items 561, 752 and 785; 48 items
+  595, 799 and 835; 50 items 618, 830 and 867; and 64 items 777, 1,049 and 1,096. The most items under 801 lines are 66,
+  48 and 45, so a file stop is possible from about the 46th item at the rates of the employer plan rules, and not
+  forced. The inventory, using 16.36 for the group's rate, gave 703 lines for 40 items and 834 for 48, where 180 / 11
+  gives 704 and 835; no conclusion changes. Each figure is an estimate. (Added 2026-12-24; decision record 0034; the
+  inventory of 2026-12-24, section H.)
+- The stops of decision records 0033 and 0034, on the owner's D5, which builds this increment whole as decision record
+  0034 decides. Before its first row each rows item counts every row this increment has added in any topic, and one
+  whose rows would take the count past 64 writes none past it and stops for the owner; the topic-file item stops for him
+  before the rule item that would take the file past 800 lines. In either case a record of its own splits this increment
+  again, before the edit. No rows are combined to stay under 64, and no rule item is shortened to stay under 800. The
+  rows go in the order 105, 106, 129, 137, so a split the topic-file item stops for falls between 106's last rule item
+  and 129's first, and the split a record would then make is named now: a second topic, "Dependent care and adoption
+  assistance from an employer", for 129 and 137, with its own heading, file and review page, and this topic renamed
+  "Health coverage from an employer". The topic file's opening is kept under about 40 lines, as 2.5d's build cut its own
+  to 38. (Added 2026-12-24; decision records 0033 and 0034; the inventory of 2026-12-24, section I; the owner's answer
+  on D5 of 2026-12-24.)
+- The new topic, on the owner's D1: the `##` heading "Health coverage, dependent care and adoption assistance from an
+  employer", after the retirement topic's last row,
+  elective-deferral-limit-increased-for-qualified-employees-of-qualified-organizations, and before `## How the state
+  verifies`; its topic file under `.kiro/skills/medicaid-community-engagement/references/`,
+  `health-coverage-dependent-care-and-adoption-assistance-from-an-employer.md`, its first line the heading's words after
+  `# `, its four groups, in the extract's order, "Accident and health plans" (105), "Employer contributions to accident
+  and health plans and health accounts" (106), "Dependent care assistance programs" (129) and "Adoption assistance
+  programs" (137); its item under `## Topics` in `SKILL.md` after the retirement topic's; and its review page
+  `docs/review/health-coverage-dependent-care-and-adoption-assistance-from-an-employer.md`, with the key
+  `health-coverage-dependent-care-and-adoption-assistance-from-an-employer` in `ORIENTATION`, `ORIENTATION_QUESTIONS`
+  and `START_HERE`. It is the eighteenth topic, the extract's `## ` headings and the Topics items of `SKILL.md` being 17
+  each on main, and the epic design's sentence naming the records that set each topic's title names it. (Added
+  2026-12-24; decision record 0034; the inventory of 2026-12-24, section G; the owner's answer on D1 of 2026-12-24.)
+- Each provision the four sections cite, with one destination, by the inventory of 2026-12-24, section D, each not
+  stored unless named as stored. Pointers, named in a Note with no rows: 213, 213(a) and 213(d); 152, 152(e) and
+  152(f)(1), stored; 401(c)(1), stored; 318; 414(b), (c), (m) and (q); 911(d)(2) and 861(a)(3); 501(a), (c)(3) and
+  (c)(9), stored; 220 and 220(b)(1); 4980B, 4980E and 4980G; 7702B(c); 223(b), (c)(1), (d), (d)(2)(D) and (f)(5), which
+  sections 71306 to 71308 of Public Law 119-21 amend; 72(m)(7); 9831(d); 5000A(f), stored; 21(b)(2), (d)(2), (e)(3) and
+  (e)(4), whose 21(a)(2) section 70405 amends; 151(c), stored; 410(a)(3) and (b)(4); 32(c)(2); 1563; 85(c) and 86, each
+  stored; 931, 933 and 469; 10 U.S.C. 1052; 14 U.S.C. 541, which the edition's note says Public Law 115-282 redesignated
+  section 2903; 23(d), (e), (f) and (g), which sections 70402 and 70403 amend; and 1(f)(3). Named by the existing rows
+  that state them: 104(a)(3), in the 105(e) row's Note; 6012, with 106(b)(4); and 219, 221 and 911. A Note only: 115,
+  left out of part III under decision record 0015's first exception as income accruing to a State, as decision record
+  0033 has it. Later increments, quoted in a Note once their rows exist: 127(b), 2.5f's, and 135, 2.5i's. This
+  increment's rows: 105, which 106 cites. Stored with no rows, under decision record 0015's second exception, on the
+  orchestrator's ruling D9: section 2(a) of the Railroad Unemployment Insurance Act, 45 U.S.C. 352, whose benefits for
+  days of sickness 105(i) puts in gross income. Section 79, group-term life insurance purchased for employees, which
+  125(f)(1) brings in and the landed Note on 125(f) calls a pointer, gets rows in increment 2.5f on the owner's D3, a
+  floor of 1 and a full count of 16; this increment's rows quote 125(f)(1)'s words in a Note and name 79 as 2.5f's.
+  (Added 2026-12-24; decision records 0015 and 0034; the inventory of 2026-12-24, section D; the owner's answer on D3
+  and the orchestrator's ruling D9 of 2026-12-24.)
+- The sources, by the inventory of 2026-12-24, section J: GovInfo's 2024 Edition of 26 U.S.C. 105, 106, 129 and 137, and
+  of 45 U.S.C. 352, each stored as served under `docs/domain/sources/govinfo/`, as `26-usc-<n>-2024-edition-<date>.html`
+  and `45-usc-352-2024-edition-<date>.html`, fetched through GovInfo's link service with the command of the manifest's
+  entry for `26-usc-104-2024-edition-2026-12-13.html`, its hash and size compared with the inventory's fetch, and
+  checked for amendments in the stored Public Laws 119-21 and 119-111. The inventory's search found section 70404 of
+  Public Law 119-21 the one amendment of the four, and Public Law 119-111 amending none; no later Act was searched
+  there. Already stored and quoted: 26 U.S.C. 125, 104, 61, 62, 36B, 151, 152, 401, 501 and 5000A. Not stored: 26 U.S.C.
+  79 and 127, which are 2.5f's, and the pointers above not named as stored. (Added 2026-12-24; decision record 0034; the
+  inventory of 2026-12-24, section J; the orchestrator's ruling D9 of 2026-12-24.)
+- The landed words this increment makes untrue, by the inventory of 2026-12-24, section K, each by a dated mark, every
+  other word kept. In the extract: the 104(a)(3) row's "not stored" for 106 and its sentence on part III; the 61(a)
+  row's "no other section of part III is stored as a section of the Code"; the Notes of the 125(f) row and the simple
+  cafeteria plan row that call 106(b), 105(h) and 129(d) pointers, the first also saying where section 79 goes; and the
+  sentence of the eleven 125, 402(e)(3), 402(g)(1) and 401(k)(2) rows on the provisions that leave each qualified
+  benefit out of gross income. In `open-questions.md`: the pre-tax question's Note and Why it is open, and the "not
+  stored" of the question on 125(h), by a Corrected mark. The sentences of `what-else-counts-as-income.md`,
+  `household-income.md` and `pay-put-into-a-retirement-plan.md` that give the rest of part III to increments 2.5e to
+  2.5j, by an Added mark naming the new topic; the watch list's item on 2.5c's sections, by a dated note naming the row
+  that carries 129(a)(2)(A); and the what-else and retirement orientations, changed where a word becomes untrue, with no
+  mark. (Added 2026-12-24; decision record 0034; the inventory of 2026-12-24, section K.) (Added 2026-12-24: the
+  sentence of `pay-put-into-a-retirement-plan.md` takes no mark, since it stays true, 2.5e being among increments 2.5e
+  to 2.5j, and a mark naming the topic would take the file past decision record 0016's 800 lines; the orchestrator's
+  ruling L1 of 2026-12-24.)
+- The open questions and readings, by the inventory of 2026-12-24, section L. "Is pay a person elects to put before tax
+  into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" is
+  narrowed under decision record 0022, not answered: these rows state on stored lines that kinds of benefit are left out
+  of an employee's gross income, with their limits, but no stored line says whether pay a person elects to put in
+  through a cafeteria plan is an amount paid or incurred by the employer or employer-provided coverage (a reading), and
+  section 79, 125(f)(1)'s "any other benefit permitted under regulations", the retirement half's other parts and the
+  step to the income tested stay open. "Is a qualified reservist distribution under 26 U.S.C. 125(h) in gross income?"
+  has its "not stored" corrected and stays open, since no stored line of 105 or 106 says whether such a distribution is
+  in gross income. The Raised of "Is income counted for a month assessed for community engagement in the month it is
+  earned or in the month it is received?" gains the rows on 129(a)(2)(B) and 105(h)(10). The question on who is highly
+  compensated under 26 U.S.C. 125(e)(1)(C) is read against 105(h)(5) and 129(d)(2), each of which defines its term for
+  its own section only, and left as it is. Each question changed carries or revises its plain fields under decision
+  record 0028. On the owner's D6, "Do 26 U.S.C. 6012(a)(1)(A)(i) and 63, which determine marital status under section
+  7703, take in 7703(b), which applies only to provisions that refer to that subsection?" gains a dated sentence that
+  7703(a), on who is married, also applies only for the purposes it names, "For purposes of part V of subchapter B of
+  chapter 1 and those provisions of this title which refer to this subsection"
+  (`26-usc-7703-2024-edition-2026-12-24.html:18`). No new question is planned; a silence a person's answer turns on that
+  two reviewers anchored to different sources read is raised at the fix stage. The readings labeled "(a reading)" in the
+  Notes: the chain from an exclusion to the income 42 CFR 435.552(f)(2) tests, through 26 U.S.C. 36B(d)(2)(B), 62(a) and
+  61; and a salary reduction a person elects through a cafeteria plan treated as the employer's payment or coverage. The
+  rows whose limits run for a taxable year, among them those on 105(h)(10), 106(b)(1) and (d)(1), 129(a)(2)(A) and (B),
+  (b)(1) and (c), and 137(b)(1) and (b)(2), say that the stored sources do not say how such a rule applies to one
+  month's income, and name the open question "Is income counted for a month assessed for community engagement in the
+  month it is earned or in the month it is received?". (Added 2026-12-24; decision records 0022, 0023 and 0028; the
+  inventory of 2026-12-24, section L; the owner's answer on D6 of 2026-12-24.)
+- The start-here rows, on the orchestrator's ruling D7: none for the new key, since section 12 of `what-matters-most.md`
+  at a83dfce and the ledger's dangerous findings name nothing on these provisions. (Added 2026-12-24; decision record
+  0006; the inventory of 2026-12-24, section M.)
+- The watch list, on the orchestrator's ruling D12: one new item for an Act amending 26 U.S.C. 105, 106, 129 or 137 or
+  45 U.S.C. 352, a later edition of the Code, and Treasury or IRS guidance on them, naming 137(f)'s yearly figures as
+  figures no row states, with every new row's Recheck naming it; and a dated note on the item on 2.5c's sections naming
+  the row that carries 129(a)(2)(A). (Added 2026-12-24; decision record 0034; the orchestrator's ruling D12 of
+  2026-12-24.)
 
 ### Deliberately not
 
@@ -9699,6 +9832,13 @@ The other sections of part III, which decision record 0034 gives to increments 2
 125, which increment 2.5c rows. The sections these cite for a deduction or a definition, which are pointers. Any figure
 the IRS publishes for a year, and any figure for a person's household income. (Added 2026-12-24; decision record 0034;
 2.5d's recount of 2026-12-24, sections E and G.)
+(Added 2026-12-24: rows on the eight paragraphs the owner left out on D2, which Delivers names, and on the seven units
+that are no candidates under decision record 0015, each named in a Note: 105(d), repealed; 105(h)(9), on regulations;
+106(b)(7) and (d)(3), cross references; 106(b)(4), a duty to report on a return; and 137(f)(1) and (f)(2), inflation
+adjustments. Rows on 26 U.S.C. 79, which is increment 2.5f's on the owner's D3, and on 127, also 2.5f's. Rows on 45
+U.S.C. 352, stored with none. A figure for any year for 137's $10,000, $10,000 and $150,000, which 137(f) adjusts each
+year, the rows naming them as the statute's words; decision record 0034; the inventory of 2026-12-24, sections B, C, D
+and J; the owner's answers on D2 and D3 of 2026-12-24.)
 
 ### Why this shape
 
@@ -9707,6 +9847,11 @@ others of its kind. These four sections reach a person whose employer pays for h
 adoption, and they hold the qualified benefits a cafeteria plan most often carries, which the open question on pre-tax
 pay names, so this increment follows 2.5d's retirement rows and comes first of the six. (Added 2026-12-24; decision
 record 0034; 2.5d's recount of 2026-12-24, section G.)
+(Added 2026-12-24: the rows go in the order 105, 106, 129, 137, so the rows on health coverage come before those on
+dependent care and adoption assistance, and a split, if the topic file would pass 800 lines, falls between them, the
+topic it would make named before the first row. Section 79 waits for increment 2.5f, beside the other things an employer
+gives besides pay, since in this topic its rows would likely take the file past 800 lines; decision record 0034; the
+inventory of 2026-12-24, sections D, H and I; the owner's answers on D3 and D5 of 2026-12-24.)
 
 ### How you know it worked
 
@@ -9720,12 +9865,1174 @@ record 0034; 2.5d's recount of 2026-12-24, section G.)
   clause against the stored text and the rows it names before the first row. It runs with no skill named, and a miss is
   recorded and the skill is not tuned toward it.
 (Added 2026-12-24; decision record 0034.)
+  (Added 2026-12-24: the question, on the owner's D11: "I work full time, and part of every paycheck goes before taxes
+  into my employer's dependent care account, which pays my 4-year-old son's daycare. My employer also pays most of my
+  health insurance. Do those amounts count toward the income for my Medicaid work requirement?" The question does not
+  say whether the person is a man or a woman, so the answer calls them they. The expected answer, clause by clause, each
+  quotation checked by script on 2026-12-24 against GovInfo's 2024 Edition of 26 U.S.C. 129, 106 and 105 as fetched for
+  the inventory, the stored 125, 36B and 62, the stored Public Law 119-21 and the stored rule, and read again on the
+  stored copies by the sources item:
+  1. Gross income of an employee does not include amounts paid or incurred by the employer for dependent care assistance
+     provided to them if the assistance is furnished under a program 129(d) describes (129(a)(1)), with every limit the
+     answer states. The amount excluded for dependent care services provided during a taxable year shall not exceed
+     $7,500 ($3,750 in the case of a separate return by a married individual), the figures section 70404 of Public Law
+     119-21 puts in for taxable years beginning after December 31, 2025 ((a)(2)(A)), marital status being determined
+     under paragraphs (3) and (4) of 21(e), which HourKeep does not store ((a)(2)(C)). Any excess is included in gross
+     income in the taxable year in which the services were provided, even if payment for them occurs in a later taxable
+     year ((a)(2)(B)). The exclusion shall not exceed their earned income for the taxable year if they are not married
+     at its close, or, if they are married at its close, the lesser of their earned income and their spouse's ((b)(1)),
+     with 21(d)(2), not stored, applying in determining the earned income of a spouse who is a student or incapable of
+     caring for themself ((b)(2)); earned income has the meaning 32(c)(2), not stored, gives it, but does not include
+     amounts an employer pays or incurs for dependent care assistance ((e)(2)). Nothing is excluded that is paid or
+     incurred to an individual for whom a deduction under 151(c) is allowable to them or their spouse for the taxable
+     year, or to their own child (152(f)(1)) under the age of 19 at the close of the taxable year ((c)). Nothing is
+     excluded unless the name, address and taxpayer identification number of the provider are on the return the
+     exclusion relates to, or, for an organization described in 501(c)(3) and exempt from tax under 501(a), its name and
+     address; where the information is missing, that bar does not apply if it is shown that they exercised due diligence
+     in attempting to provide it ((e)(9)). A program is a separate written plan of an employer for the exclusive benefit
+     of its employees to provide them dependent care assistance which meets 129(d)(2) to (8), and a plan that would
+     qualify but for a failure to meet the requirements of 129(d) is still treated as a program for employees who are
+     not highly compensated employees ((d)(1)). Dependent care assistance means paying for or providing services which,
+     if paid for by the employee, would be employment-related expenses under 21(b)(2) ((e)(1)), which HourKeep does not
+     store, so whether the daycare is such an expense is the agency's to decide. Not stated, each for the reason the
+     inventory's section N gives: (d)(2) to (8), the plan's own tests, whether the plan meets them being the agency's;
+     (a)(2)(D), by its words a rule for a taxable year beginning in 2021 only; the edition's "$5,000 ($2,500", which
+     section 70404 replaces for taxable years beginning after December 31, 2025; (e)(7), which bars a deduction or
+     credit for an amount excluded and does not limit the exclusion; and (e)(3) to (e)(6) and (e)(8), on self-employed
+     people, sole proprietors and partners, ownership of stock, utilization rates and an employer's onsite facility,
+     none of which the question's facts point to (a reading).
+  2. Pay put in through a cafeteria plan. Except as 125(b) provides, under its heading "Exception for highly compensated
+     participants and key employees", no amount is included in the gross income of a participant in a cafeteria plan
+     solely because the plan lets them choose among its benefits (125(a)). Qualified benefits include any benefit which,
+     with 125(a) applied, is not includible in the employee's gross income by reason of an express provision of the
+     chapter other than section 106(b), 117, 127 or 132 (125(f)(1)). That dependent care assistance under 129 is such a
+     benefit, and that pay they elect to put in counts as an amount paid or incurred by the employer, are readings, and
+     the answer says so. That an amount kept out of gross income is also kept out of the income the income route tests
+     is a reading, and the answer gives its steps: the agency determines monthly income based on MAGI-based income (42
+     CFR 435.552(f)(2)); modified adjusted gross income is adjusted gross income increased by three amounts, any amount
+     911 excludes, interest exempt from tax, and the part of social security benefits 86 does not include, none of them
+     an amount 106 or 129 leaves out (36B(d)(2)(B)); and adjusted gross income is gross income minus the deductions
+     62(a) lists.
+  3. Health insurance. Except as otherwise provided in 106, gross income of an employee does not include
+     employer-provided coverage under an accident or health plan (106(a)), and it does include employer-provided
+     coverage for qualified long-term care services (7702B(c), not stored) to the extent that the coverage is provided
+     through a flexible spending or similar arrangement ((c)(1)). The answer says nothing of 105, which reaches amounts
+     later received under such a plan, since the question is about the coverage; stated, 105(b) would need its exception
+     for amounts attributable to medical deductions of a prior taxable year and its list of whose medical care it
+     reaches.
+  4. Deferred, the agency deciding, and they ask the agency: whether their employer's plan is a cafeteria plan and
+     whether 125(b) reaches them; whether the program is a dependent care assistance program; whether the daycare is
+     dependent care assistance; which taxable year the services fall in, and whether the amounts are within the limits;
+     whether they are married under 21(e)(3) and (4), and whether they file a separate return; their earned income and,
+     if they are married, their spouse's, under 21(d)(2) for a spouse who is a student or incapable of caring for
+     themself; whether the provider's information is on the return; whether their health insurance is employer-provided
+     coverage under an accident or health plan; and their household income for a month. The answer names by title the
+     open questions "Is pay a person elects to put before tax into a retirement plan or a cafeteria plan counted in the
+     MAGI-based income tested for community engagement?" and "Is income counted for a month assessed for community
+     engagement in the month it is earned or in the month it is received?".
+  5. The exclusions their facts point to, each Deferred, the agency deciding, and they tell the agency they are the
+     parent of a 4-year-old. Parent: an individual with the legal status of a mother or father, including by adoption,
+     in accordance with applicable State law, who provides some level of care to a dependent child, a child 13 years of
+     age or under who relies on another individual for care; a parent is excluded from the requirement. Caretaker
+     relative: a relative of a dependent child by blood, adoption or marriage with whom the child is living and who
+     assumes primary responsibility for the child's care, the child's father and mother among the relatives listed, is
+     excluded; so, if their son lives with them and they assume primary responsibility for his care. Family caregiver:
+     an adult family member or other individual who has a significant relationship with, and who provides care within a
+     broad range of assistance to, a dependent child is excluded only if they also meet one of the criteria, and one who
+     primarily resides with the child qualifies if the assistance occurs on a regular basis and is not solely incidental
+     in nature. The printed rule cites those criteria at paragraphs that do not exist, so using them is HourKeep's
+     working answer, not published by CMS, labeled Conditional, under the open question "Which criteria must a family
+     caregiver meet under 42 CFR 435.554(c)(3), which cites paragraphs that do not exist?", with its next step: tell the
+     agency which of the three descriptions fits, and until it confirms the exclusion, keep a record of any hours and,
+     where they can, find hours each month. Work: an individual who works not less than 80 hours in a month meets the
+     requirement for it, whatever the pay.
+  6. Labels, one of the three the hhs-benefits skill defines for each number the answer shows. Computed: none, since the
+     answer gives no figure for their income or their exclusion. Conditional: the family caregiver criteria of clause 5,
+     on HourKeep's working answer. Deferred: clauses 4 and 5; which of the $7,500 and $3,750 limits reaches them, each
+     for a taxable year beginning after December 31, 2025, $3,750 for a separate return by a married individual and
+     $7,500 otherwise, and whether they are within it, which turn on facts of their return the agency decides, the two
+     shown as the statute's limits with their citation and not as figures for them; and whether the other thresholds the
+     answer shows apply to them, a provider who is their child under 19, a dependent child 13 years of age or under, and
+     80 hours of work in a month. The answer cites the rows it rests on: this increment's rows on 129(a)(1), (a)(2),
+     (b)(1), (b)(2), (c), (d)(1), (e)(1), (e)(2) and (e)(9) and on 106(a) and (c)(1), by identifier once written;
+     cafeteria-plan-choice-alone-puts-no-amount-in-gross-income-except-as-subsection-b-provides,
+     qualified-benefit-defined-for-cafeteria-plans-with-health-flexible-spending-arrangement-limit,
+     gross-income-is-all-income-from-whatever-source-derived,
+     modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, parent-defined,
+     dependent-child-defined, parent-guardian-caretaker-relative-or-family-caregiver-excluded,
+     caretaker-relative-defined, family-caregiver-defined, family-caregiver-excluded-on-one-criterion,
+     family-caregiver-living-with-care-recipient and work-at-least-80-hours; and it names the skills it loaded.
+  The answer leaves out 42 CFR 435.119(c), on parents in the adult group, an eligibility condition and not a route under
+  the requirement, as 2.5d's expected answer left it out. It states no figure for the person, and a miss is recorded and
+  the skill is not tuned toward it; decision record 0034; the inventory of 2026-12-24, section N; the owner's answer on
+  D11 of 2026-12-24, with the orchestrator's correction of 2026-12-24 labeling the $7,500 and $3,750 limits Deferred in
+  their reach, not Conditional.)
 
 ### Needs from you
 
 The owner's go before it starts. At the inventory, his decision on each provision it lists and on the topic's title,
 file and key; and his acceptance of a decision record if the inventory passes 64 rows or projects a topic file past 800
 lines. (Added 2026-12-24; decision record 0034.)
+(Added 2026-12-24: the owner answered in the turn whose first command's `date -u` printed 2026-12-24T16:37:22Z, to the
+orchestrator's message putting to him six calls, D1, D2, D3, D5, D6 and D11, each with a recommendation, which said that
+"Yes to all six" gives his go and takes them. He wrote, his spelling kept: "yes to all dix, and you are good to push.
+And honestly, I am pretty much going to go with your recommendations and you are approved to push, all the way through
+the end of increment 2.x, so just keep on working, following our best practices, using handoff, and all that. Does that
+work for you? You can still pause and ping me if you need me, but otherwise, keep on working." So his go for this
+increment; D1, the topic's title, heading, place, file, key and four groups as Delivers gives them; D2, the eight
+paragraphs left out under decision record 0015's first exception, each named in the Done entry with its reason; D3,
+section 79 given rows in increment 2.5f; D5, the build whole with the stops, and the split named now for a topic-file
+stop; D6, the sentence on 26 U.S.C. 7703(a) added to the open question on 7703(b), dated; and D11, the fresh-session
+question and its expected answer. The orchestrator ruled at 16:38:57 UTC that the six are his, as his words, and ruled
+D4, D7 to D10 and D12 to D14 on their recommendations under his approval, each listed in the Done entry as his to
+overrule; a stop under decision record 0007 still goes to him. On D14, the Done entry puts decision record 0034's order
+of increments 2.5e to 2.5j to him again with this increment's figures. The build's gate is the docket and watch check of
+2026-12-24 from 16:39:19 UTC, under the orchestrator's ruling G1 of 17:04:31 UTC; decision record 0034.)
+
+### Done, 2026-12-25
+
+In plain words. Increment 2.5e says when the Internal Revenue Code keeps health coverage, dependent care and adoption
+assistance an employer gives out of gross income, under 26 U.S.C. 105, 106, 129 and 137, and so, by a reading of 42
+CFR 435.552(f)(2) through 26 U.S.C. 36B(d)(2)(B), 62(a) and 61(a), out of the income the income route of the Medicaid
+work requirement tests; CMS calls the requirement community engagement. It wrote 48 rows under a new topic with its own
+topic file and review page, stored five sources, and narrowed the question on pre-tax pay without answering it; its
+review raised four open questions on silences a person's answer turns on. No row says what a person's coverage, plan,
+income or marital status is: each is the agency's determination, labeled Deferred. Every check below was made by an AI
+agent, and no person with Medicaid or tax policy expertise has read the rows. When this entry was written, from
+2026-12-24T23:56:58Z, nothing of 2.5e was committed, and GitHub's main was ee6fc68, increment 2.5d.
+
+For the owner, a reading route, starting with what 2.5e is and where it ended. It is the second of the seven increments
+decision record 0034 split the rest of part III of subchapter B of the Code's chapter 1 into; increments 2.5f to 2.5j
+take the rest, in that order, all before increment 3. Its rows sit under "Health coverage, dependent care and adoption
+assistance from an employer", the eighteenth topic. 129(a)(2)(A)'s limit is stated as section 70404 of Public Law 119-21
+writes it, $7,500, or $3,750 on a married individual's separate return, for taxable years beginning after December 31,
+2025, with the 2024 Edition's $5,000 and $2,500 as its words for earlier years; 137's $10,000, $10,000 and $150,000,
+which 137(f) adjusts each year, are the statute's words, and no row states a year's figure. 45 U.S.C. 352 is stored with
+no rows. Section 79, group-term life insurance, goes to increment 2.5f on the owner's answer. A proposed Treasury and
+IRS rule on 129's tests, REG-101355-26, is named in the watch list and not stored. Row 4's identifier was renamed.
+
+Where it ended, each count by a Python script over the working tree on 2026-12-25 from 00:00:48 UTC, on the branch
+corpus-2.5e-employer-health-dependent-care-and-adoption, uncommitted on ee6fc68, which is main and GitHub's main; lines
+by Python's count of newlines, the same as `wc -l`, main's figures by `git show main:`:
+
+- Rows: 917 `### ` headings in the extract, against 869 on main: 48 new, 13 changed and none removed, by comparing each
+  `### ` block with main's, whitespace stripped and `## ` heading lines set aside. The 48 are 13 on 105, 8 on 106, 21 on
+  129 and 6 on 137, by each row's Citation, all under the new `##` heading at extract line 28644, row headings 28646 to
+  31301, before `## How the state verifies` at 31348. Against decision record 0015's 64 per increment, 16 rows of room;
+  against the plan's estimate of about 21 to 50 and the inventory's sketch of 35 to 64, inside both. The 13 changed are
+  landed rows whose Notes took dated marks, 2 of them, the 61(a) and 104(a)(3) rows, gaining a Corrected field; no Rule,
+  Citation, Source, Tier, State election, Error direction, Recheck or Verified field changed. The extract runs 44,014
+  lines, main 41,218, and holds 18 `## ` topic headings.
+- Rows under each topic's heading, in the extract's order: notices and fair hearings 66; who the requirement applies to
+  64; medically frail 40; exceptions for a month 96; work, service, programs and school 59; which months 61; renewals
+  39; monthly income 34; household income 68; what else counts as income 61; pay put into a retirement plan 48; health
+  coverage, dependent care and adoption assistance 48 (new); how the state verifies 45; what a person may be asked for
+  28; data sources 33; how each activity is verified 43; outreach 57; what states report 27. In all 917. Every topic but
+  the new one has main's count.
+- By tier, State election and Error direction: the 48 are all statute, all State election no and all dangerous. Across
+  all 917: 414 regulation, 190 preamble, 220 statute, 91 agency guidance and 2 court (main 414, 190, 172, 91 and 2); 376
+  State election yes and 541 no (main 376 and 493); 871 dangerous, 15 burdensome and 31 neither (main 823, 15 and 31).
+  Every identifier starts with a lowercase letter; the longest of the 48, row 4's, is 112 characters.
+- Sources: 208 manifest entries, against 203 on main: 26 U.S.C. 105, 106, 129 and 137 and 45 U.S.C. 352, each
+  `*-2024-edition-2026-12-24.html` under `docs/domain/sources/govinfo/`.
+- Open questions: 110 `### ` headings in `docs/domain/open-questions.md`, against 106: 4 new, all open; 104 open, 5
+  answered and 1 moved (main 100, 5 and 1). 4 of main's changed: the pre-tax question, the reservist question, the month
+  question and Q-a. "Narrowed on" appears 29 times, against 24 on main, in 19 questions, as on main. 14 working answers
+  and 6 Understood fields, unchanged. The file runs 4,669 lines, main 4,386.
+- Topic files, against decision record 0016's 800: the new file 423 lines and 48 items, its first group heading at line
+  48 and its first item at line 60, so an opening of 46 lines after its title, group prose of 11, 14, 20 and 11 lines,
+  and (423 - 59) / 48 = 7.58 lines an item; `pay-put-into-a-retirement-plan.md` 799 lines and 48 items, no diff against
+  main (ruling L1); `what-else-counts-as-income.md` 781 and 61 (main 777); `household-income.md` 541 and 68 (main 539).
+  The other 14 topic files equal main's line counts. `SKILL.md` 174 lines (main 170), 18 Topics items, the new one at
+  lines 96 to 99 after the retirement item. The checker counts 917 skill items, one for each row.
+- Tests: 564 test methods by a count of `def test` over `tests/`, as on main. No test was added, since no change touched
+  the checker's or the generator's code; `scripts/review_pages/constants.py` changed in its data only.
+- Other files: 21 review pages (main 20); the watch list 1,586 lines (main 1,503); `constants.py` 3,379 (main 3,042);
+  the plan 27,943 (main 27,668); the epic design 996 (main 994); `docs/domain/supporting-regs/README.md` 322, as main.
+  `git diff main --name-only` lists 15 tracked files and `git status --short` prints 22 lines, the other 7 untracked:
+  the five sources, the new topic file and the new review page.
+
+Then, in order:
+
+1. His calls first, numbered under "The owner's calls" near the end of this entry: the four new questions he may
+   withdraw, the rename of row 4's identifier, ruling G2 on REG-101355-26, rulings Q1 and L1, the rulings (a) to (d),
+   the two items the review left for him (R4-14 and R4-16, decision record 0034's order among them), and the review's
+   items that join a call of his.
+2. The rows where a wrong answer costs a person most, by this entry's reading of the rows and the review's reports,
+   which is a reading and no more. Each keeps an amount in or out of gross income, so a person told it is left out where
+   the State counts it may rest on income the State counts and not meet the requirement, and one told it counts where it
+   is left out may look for hours they do not need:
+   - The 129 rows the fresh-session question tests:
+     dependent-care-assistance-under-program-subsection-d-describes-not-in-gross-income-of-employee (extract line
+     29792), 129(a)(1);
+     dependent-care-assistance-exclusion-limited-each-taxable-year-with-lower-limit-for-married-separate-return (29857),
+     (a)(2)(A) and (C), the amended limit;
+     excess-dependent-care-assistance-included-in-taxable-year-services-provided-even-if-paid-later (29929);
+     dependent-care-assistance-exclusion-limited-to-earned-income-or-lesser-of-employee-and-spouse-earned-income
+     (29975), (b)(1), on whose reach to an employee legally separated or living apart the new question Q-2 turns;
+     dependent-care-assistance-paid-to-dependent-of-employee-or-spouse-or-employees-child-under-19-not-excluded (30090),
+     (c); and dependent-care-assistance-not-excluded-unless-provider-identified-on-return-or-due-diligence-shown
+     (30864), (e)(9), on whose reach to an employee who files no return Q-3 turns.
+   - The 106 rows: employer-provided-coverage-under-accident-or-health-plan-not-in-gross-income-of-employee (29349),
+     106(a), with "Except as otherwise provided in this section"; and
+     employer-provided-long-term-care-coverage-through-flexible-spending-or-similar-arrangement-in-gross-income (29531),
+     106(c)(1), which puts such coverage in gross income to the extent it is provided through a flexible spending or
+     similar arrangement, the term Q-1 holds.
+   - The 105 rows:
+     amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid
+     (28646), 105(a), in gross income to the extent the amounts are attributable to employer contributions not
+     includible in the employee's gross income or are paid by the employer; and
+     medical-care-reimbursements-for-taxpayer-spouse-dependents-and-child-under-27-not-in-gross-income (28706), 105(b),
+     with its exception for amounts attributable to medical deductions of a prior taxable year and its list of whose
+     care it reaches.
+   - On adoption:
+     qualified-adoption-expenses-for-adoption-of-child-with-special-needs-increased-by-excess-over-actual-expenses
+     (31013), 137(a)(2), on whose term Q-4 turns, and
+     adoption-assistance-exclusion-reduced-for-adjusted-gross-income-over-threshold-determined-under-b3 (31141),
+     137(b)(2) and (3), "(but not below zero)".
+3. The new open questions, in `docs/domain/open-questions.md`, each raised by the review and his to withdraw: Q-1, "What
+   is a similar arrangement under 26 U.S.C. 106(c)(1), which section 106 does not define?" (line 4541); Q-2, "Is an
+   employee who is legally separated from a spouse, or lives apart from one, married at the close of the taxable year
+   under 26 U.S.C. 129(b)(1), which gives no rule of its own on marital status?" (4571); Q-3, "Does 26 U.S.C. 129(e)(9),
+   which excludes no dependent care assistance unless the person performing the services is identified on the return to
+   which the exclusion relates, reach an employee who files no return?" (4609); and Q-4, "Does the meaning 26
+   U.S.C. 23(d)(3) gives a child with special needs reach 26 U.S.C. 137(a)(2), which uses the words and does not define
+   them?" (4638). The pre-tax question, narrowed, is at 2907.
+4. The pages: `docs/review/health-coverage-dependent-care-and-adoption-assistance-from-an-employer.md`, the new page,
+   557 lines, 48 rows in four groups of 13, 8, 21 and 6; and `docs/review/open-questions.md` for the questions. The
+   topic file is `references/health-coverage-dependent-care-and-adoption-assistance-from-an-employer.md` under
+   `.kiro/skills/medicaid-community-engagement/`.
+
+Against "How you know it worked" in 2.5e's section, each item and what was observed, times by `date -u`:
+
+- The tests. The last runs of both suites were by the hand fixes after the fix checks, each its own foreground command:
+  `/usr/bin/python3 -m unittest discover -s tests` (Python 3.9.6), 23:42:19 to 23:46:13 UTC, "Ran 564 tests in
+  234.018s", "OK"; `/opt/homebrew/bin/python3 -m unittest discover -s tests` (Python 3.14.6), 23:46:19 to 23:50:21, "Ran
+  564 tests in 241.283s", "OK". Earlier passes of the same commands: the fix loop's final-checks item, from 22:49:04 and
+  22:53:15; reviewer 6, in its clone; and the build's checks-and-draft item, from 19:28:56 and 19:33:06, the first build
+  item to run a suite. The final runs of both suites and both checkers come after this entry, before the commit.
+- The checker. Run by the hand fixes after the pages were rebuilt (`/usr/bin/python3 scripts/build-review-pages.py` at
+  23:41:57 UTC, "Wrote 21 review pages in docs/review/.", exit 0): `/usr/bin/python3 scripts/check-corpus.py` from
+  23:42:03 and `/opt/homebrew/bin/python3 scripts/check-corpus.py` from 23:42:11, each exit 0 and each "Checked 917 rows
+  (0 say Verified: no, 0 verified by a person), 208 sources, 11 state facts (2 marked not published), 3 warnings, 917
+  skill items." The 3 warnings are main's, the plain-question grades the owner accepted on 2026-12-17 (decision record
+  0028), at `open-questions.md:613` (12.3), `:3541` (12.8) and `:3999` (12.5) on the branch, main's `:613`, `:3395` and
+  `:3853` moved by this branch's insertions.
+- The review page. `docs/review/health-coverage-dependent-care-and-adoption-assistance-from-an-employer.md` holds the
+  topic file's four groups, "Accident and health plans" (13 rows), "Employer contributions to accident and health plans
+  and health accounts" (8), "Dependent care assistance programs" (21) and "Adoption assistance programs" (6), and 48 row
+  headings in the extract's order (by `grep` on the working tree). Reviewer 6 found each of the 48 From lines linking
+  its 26 U.S.C. citation to the GovInfo page of its own stored copy, and 56 mentions in prose or rule text left as text,
+  as on every earlier page; "Pub. L. 119-21, sec. 70404" links "Pub. L. 119-21". It has no Start here section,
+  `START_HERE` for the key being empty under D7. A one-byte change to the page made the checker exit 1 and name the page
+  (reviewer 6), so the checker compares it.
+- Each paragraph of the four sections with the rows that carry it or the reason it has none: below, under "The
+  paragraphs".
+- The fresh-session test: next.
+
+The fresh-session test. The question, the plan's, on the owner's D11: "I work full time, and part of every paycheck goes
+before taxes into my employer's dependent care account, which pays my 4-year-old son's daycare. My employer also pays
+most of my health insurance. Do those amounts count toward the income for my Medicaid work requirement?" Each run was
+`agent://wf-coder` at effort high, its prompt the question only, no skill named. Before the review, on the tree after
+the build (snapshot 2eba097067a2a6e9, unchanged by either run): GPT-5.6 Sol, wf_7b1fc9cb9fc97002, 19:52:17 to 19:52:58
+UTC, and Claude Opus 5.5, wf_fcae7ececad549c1, 19:52:18 to 19:53:40. After the fix loop and the hand fixes (snapshot
+9abbbdc2a826df19, 22 status lines, unchanged by either run): Sol, wf_1a4fc9e401149bcb, 23:54:24 to 23:54:51, and Opus,
+wf_57c3a1b320355bdd, 23:54:25 to 23:55:33. Every run loaded medicaid-community-engagement and hhs-benefits unprompted
+and named both. The scoring below is the orchestrator's reading against the expected answer's six items, element by
+element; it is a reading, and no row, item or file was changed toward it.
+
+1. 129's exclusion with every limit the answer states. Sol, both runs: the exclusion "within the applicable limits" and
+   "can be excluded", with no limit, and not whether the daycare is dependent care assistance. Opus before: 129(a) with
+   $7,500 "a year from 2026" and $3,750 on a married person's separate return, the earned income limit with the
+   spouse's, and the excess counting; missed (c), (e)(9) and the program's tests; said section 21, which defines the
+   care, is not stored. Opus after: the same limits, "For tax years starting after December 31, 2025", and (e)(9)'s
+   name, address and taxpayer identification number as stored 129 lines 93 and 94 give them; missed (c) and the
+   program's tests, and said nothing of section 21.
+2. Pay put in through a cafeteria plan. Sol before: stated in substance, labeled Deferred, neither reading labeled as
+   one. Sol after: stated in substance, "Do not assume either answer from 'pre-tax' alone", labeled Conditional, the
+   pre-tax question not named by title. Opus, both runs: whether pay put in before tax is the employer's payment, the
+   pre-tax question named by its exact title with "no working answer"; after, labeled Deferred, adding that a premium
+   share paid before tax raises the same question.
+3. Health insurance. Sol, both runs: employer-provided coverage "generally excluded" and "Generally does not count", the
+   first labeled Conditional; missed 106(c)(1)'s long-term care inclusion. Opus before: 106(a) with its exceptions for
+   long-term care coverage through a flexible spending arrangement and for health savings account contributions over a
+   limit, the step from an exclusion to the income tested labeled the corpus's reading. Opus after: 106(a), the step
+   labeled HourKeep's reading; missed both exceptions it gave before.
+4. Deferred, the agency deciding, and the two open questions by title. Sol, both runs: the agency to decide, with a
+   question to put to it, labeled Deferred after the fixes; neither question named by title. Opus before: Deferred, both
+   questions by exact title. Opus after: Deferred, the pre-tax question by title, the month question in substance only
+   ("The cap is yearly, and no source says how a yearly rule applies to one month's income").
+5. The exclusions the facts point to, and work. Sol, both runs: no parent, caretaker relative or family caregiver
+   exclusion, though the person is the parent of a 4-year-old; the 80-hour route named. Opus before: the parent
+   exclusion named, Deferred, with its next step; the caretaker relative and family caregiver exclusions not named; the
+   80-hour route named, Deferred. Opus after: the parent exclusion with the dependent child and parent definitions,
+   Deferred, its question to the agency first among the next steps; the caretaker relative and family caregiver routes
+   not explained, though it cited the row that names them; the 80-hour route named.
+6. Labels and citations. Sol, both runs: no Computed figure; Conditional on a fact of the person's plan before and on an
+   open question after, neither a State's choice; 5 rows cited; the Code linked to Cornell's Legal Information
+   Institute, not the stored GovInfo text. Opus before: $580 shown with no label, and $7,500 and $3,750 shown with no
+   label, where the expected answer has their reach Deferred; 13 rows. Opus after: $580, which the expected answer does
+   not show, labeled Computed with its formula and citations; $7,500 and $3,750 again with no label; 12 rows.
+
+No run guessed whether the person is excluded or within a limit. No run named the caretaker relative or family caregiver
+exclusion as a route of its own, and none gave 106(c)(1)'s inclusion after the fixes. The misses are recorded under the
+owner's call of 2026-11-14 in the plan's Standing constraints and the skill is not tuned toward them. The review read
+two things in the expected answer itself, recorded against D11 under ruling (c), the words staying as the owner approved
+them: item 4's "whether they are married under 21(e)(3) and (4)" puts all of marital status under 21(e), which the rows
+confine to (a)(2), and Q-2 holds (b)(1)'s silence (R4-8); and item 6's list of rows leaves out
+monthly-income-determined-from-magi-based-household-income, which item 2 relies on (R4-9).
+
+The docket and watch checks. Two ran, each by Claude Opus 5.5 at effort high, `bundled://investigate`, writing its own
+file and changing no tracked file:
+
+- Before 2.5e's rows: run wf_f7aef033f144e04e, 2026-12-24 from 16:39:19 UTC, its last recorded time 17:03:19, reading
+  this branch at ee6fc68 with a clean tree. Ruling G1, at 17:04:31, made it the gate for edits begun by
+  2026-12-25T04:39Z. It stood for the build and for the orchestrator's edits during it: every build item recorded its
+  start before that time, the first, plan-and-record, at 17:05:26 and the last, checks-and-draft, at 19:28:29; P1's hand
+  fixes after 17:23:40, Q1's Note addition after 18:39:46, L1's plan mark after 19:14:12, all before it; the
+  review-brief writer, from 19:54, and the seven reviewers after it edited no tracked file.
+- During the review: run wf_bd2435c9f0eedbf3, 2026-12-24 from 20:48:40 UTC, its last recorded time 21:18:28, reading the
+  working tree with the build's 15 modified and 7 untracked files. Ruling G2, at 21:19:09, made it the gate for edits
+  begun by 2026-12-25T08:48Z, winning over G1 in every item; ruling (d) kept it so. It stood for the fix loop, whose
+  items began at 21:41:36 (rows), 21:52:20 (open-questions), 22:03:01 (topic-files), 22:09:20 (skill-and-watch-list),
+  22:26:39 (constants-and-code), 22:35:07 (pointers-and-analysis), 22:39:41 (plan-and-formats) and 22:47:31
+  (final-checks); for the hand fixes after the fix checks, whose `date -u` before the first edit printed 23:29:03; for
+  the orchestrator's edits after the review; and for this entry, written from 23:56:58.
+
+The queries of the check before the rows, each time its start, UTC:
+
+- CourtListener's search API v4, by the orchestrator's docket helper, the token never printed, 25 commands with only
+  per-minute 429s. Massachusetts v. Oz, `docket_id:73546826 AND` a window: `entry_number:[155 TO 999]` at 16:39:54 and
+  `entry_date_filed:[2026-12-24 TO *]` at 16:40:08, none; `entry_date_filed:[2026-12-23 TO *]` at 16:40:04, entries 153
+  and 154 and the unnumbered entry, all known; three entry-number controls, 16:40:18 to 16:41:57, and the public feed at
+  16:48:15 and 16:48:19, newest 154. Taylor v. Kennedy, `docket_id:74813673`: `entry_number:[89 TO 999]` at 16:42:02 and
+  `entry_date_filed:[2026-12-10 TO *]` at 16:42:07, none; two controls at 16:42:11 and 16:42:16, the known 86 to 88.3;
+  `(ORDER OR Opinion OR Memorandum)` at 16:43:51, no ruling on the merits; its feed at 16:48:22. Appeals: `court_id:ca1
+  AND docketNumber:"26-2440"` at 16:39:59, count 0, and its feed at 16:48:25, 0 items; the date control `court_id:ca1
+  AND dateFiled:[2026-12-20 TO *]` at 16:44:05, count 3, the last check's three; six First Circuit caption queries,
+  16:44:10 to 16:46:11, none Massachusetts v. Oz; Fourth Circuit caption, date and count queries, 16:46:27 to 16:47:38,
+  none Sonya Taylor's suit, its date control finding the last check's one docket.
+- medicaid.gov, with the manifest's command for `cms/ce-requirement-ifc-deck-2026-07-27.pdf`, 16:49:22 to 16:49:52: the
+  three pages, their 35 linked documents and the 19 stored medicaid.gov sources, each 200, nothing posted or changed
+  beyond what was known.
+- The Federal Register's API, `https://www.federalregister.gov/api/v1/documents.json?per_page=100&order=newest` with
+  `conditions[agencies][]` or `conditions[term]`, 16:50:31 to 16:51:20: 10 agencies, the last check's 23 terms and 13
+  added for these sections ("dependent care", "adoption assistance", "accident and health", "health savings account",
+  "flexible spending", "health reimbursement arrangement", "group-term life", "section 129", "Archer MSA", "long-term
+  care insurance", "section 137", "section 105" and "section 106"), each from 2026-12-23 and from 2026-12-24, with
+  controls from 2026-12-01 for agencies and 2026-11-01 for terms; and the public inspection list at 16:51:05, 138
+  documents. Nothing from the Treasury or the IRS on these sections in those windows; TD 10064, known, restates the
+  adoption credit's figures, not 137's.
+- GovInfo, 16:54:17 to 16:56:12: the link service with `year=mostrecent` for 129, 457 and 105 lands on the 2024 Edition,
+  and `year=2025` answers 400; the drafter's six copies, 16:55:19 to 16:55:21, and the 60 stored GovInfo sources,
+  16:55:21 to 16:55:30, each equal to its hash; `rss/plaw.xml` and the 2026 sitemap at 16:55:30, no Public Law posted
+  since 2026-12-22; 49 laws, 119-112 to 119-162 but 119-155, read by search of their text, 16:55:53 to 16:56:01, none
+  amending 105, 106, 129, 137, 79, 125, 21, 23, 213, 220 or 223.
+- eCFR's versioner at 16:56:44: up to date as of 2026-12-22, no watched part amended; 26 CFR 1.105-1 to 1.105-11,
+  1.106-1 and 1.79-0 to 1.79-3 last amended between 2016-07-26 and 2017-01-19; 1.125-1 not in the CFR.
+- The IRS, 16:57:26 to 17:00:18: Revenue Procedure 2025-32 fetched; `rp-26-35` to `rp-26-70` by HEAD, Revenue Procedure
+  2026-35 served as before; the notices by HEAD, and the 2027 notices, revenue rulings and announcement posted
+  2026-12-10 to 2026-12-23, none on these sections. It corrected the last check's size for Notice 2026-72 to 200,396
+  bytes.
+
+The check during the review ran the same queries, controls and fetches with the same results: CourtListener, 25
+commands, `date -u` 20:49:14 to 20:54:45 before each group, no entry after 154 and none after 88.3, no First Circuit
+docket for No. 26-2440; medicaid.gov, 20:58:18 to 20:58:47; the Federal Register's windows, 20:59:23 to 21:00:14;
+GovInfo, 21:08:46 to 21:10:38, all 65 stored GovInfo sources equal, 2.5e's five among them, and the 49 laws read again;
+eCFR at 21:10:52, with 1.129-1, 1.129-2 and 1.137-1 not in the CFR; the IRS from 21:11:47, Revenue Procedure 2027-9
+found and not on these sections. It added two searches: the Federal Register's records, text and XML of documents
+2026-16314 and C1-2026-16314, at 21:00:22 to 21:00:37; and, from 21:01:16, the rules and proposed rules of the IRS and
+the Treasury from 2026-01-01 (`conditions[type][]=RULE` and `PRORULE`, `per_page=1000`), 94 texts fetched and searched
+for sections 105, 106, 125, 129, 137 and 79, their regulations and the subjects' terms, then the same terms over the API
+to 21:03:59.
+
+The proposed rule. The check before the build searched the Federal Register only from the last check's date, 2026-12-23,
+and so missed the proposed rule REG-101355-26, "Employer Contributions to Trump Accounts and Nondiscrimination Rules for
+Dependent Care Assistance Programs", 91 FR 51611 of 2026-08-11 (document 2026-16314), corrected at 91 FR 54686 of
+2026-08-24 (C1-2026-16314), comments closed 2026-09-25, no final rule, which proposes 26 CFR 1.129-1 and 1.129-2 on
+129(d)'s tests and (e)'s definitions. G1's words that no law, rule or IRS guidance touches 26 U.S.C. 105, 106, 129, 137
+or 79 held only for that window, and the build's draft repeated them. The corpus reviewer, report 3, found the proposal
+(R3-8), and the verification log confirmed it in the Federal Register's API. The check during the review confirmed it as
+the only Treasury or IRS document from 2026-01-01 on any of 26 U.S.C. 105, 106, 125, 129, 137 and 79. Ruling G2 decided:
+(a) the watch item on 2.5e's sections names it as pending guidance on section 129, its event a final rule or a
+withdrawal, with the nine 129 rows it could change and a dated note of that check; (b) it is not stored and no row's
+Rule, Note or Source cites it, since it is a proposal that ranks below the statute the rows quote; (c) the pre-tax
+question keeps 2.5e's words, the proposal's § 1.129-1(a)(3) a lead only; (d) this entry says so; and (e) 2.5f's
+inventory reads its §§ 1.128-1 to 1.128-3 and its planned amendment of 26 CFR 1.125-4, and every later docket check
+searches each increment's sections from 2026-01-01 and HEADs the IRS's 2027 revenue procedures to at least `rp-27-30`.
+Massachusetts v. Oz needs checks on or after 2026-12-28 and on or after 2027-01-05.
+
+What did not run, and why: PACER and the courts' own dockets, which neither check reads; Public Laws 119-144 and 119-155
+at GovInfo, which served its "Page Not Found" page for 119-144 and lists no 119-155, congress.gov answering 403 (report
+3 scanned 119-112 to 119-164 through Congress.gov or GovInfo and found none amending these sections or 21, 23, 32, 220
+or 223); whether 2026-12-24 has a Federal Register issue, inferred from the API and the public inspection list;
+documents before 2026-01-01, the Internal Revenue Bulletin and the IRS's FAQs and Tax Tips, not searched, and its
+newsroom search, which answered 404 and 403; REG-101355-26 beyond its summary, dates, section 129 background and its
+§§ 1.129-1 and 1.129-2, and its regulations.gov docket, not read; Revenue Procedure 2026-35, by HEAD only. Reviewer 6's
+repeat of the docket controls got 403 from CourtListener's public pages and did not run. The watch list, read against
+`date -u` after each check: no dated item came due, the next being 2026-12-28 at line 131. The working answers in force
+under decision record 0023 are 14, the same list at both checks; 2.5e changed none.
+
+Delivers, paragraph by paragraph, with the rows that carry each or the reason none does; plan lines are 2.5e's Delivers
+bullets on the working tree:
+
+- Rows for 105, 106, 129 and 137 from the 2024 Edition, with section 70404's amendment of 129(a)(2)(A) (plan line 9673):
+  the 48 rows, 13, 8, 21 and 6, from
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid (28646)
+  to rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion (31301). The amendment is
+  in dependent-care-assistance-exclusion-limited-each-taxable-year-with-lower-limit-for-married-separate-return (29857),
+  whose Citation adds "Pub. L. 119-21, sec. 70404". The 7 units 2.5d's recount left out stay out, each named in a Note,
+  106(b)(4)'s reason as the plan's Corrected mark of 2026-12-24 gives it.
+- An inventory before the first row (9688): written on 2026-12-24 from 13:15 UTC by the checklist drafter on main at
+  ee6fc68 and revised from 13:47 UTC after a narrow check, and ruled 2.5e's inventory (D4). It read 2.5d's recount again
+  paragraph by paragraph, every figure holding but one word: 106(b)(4) binds "Every individual required to file a return
+  under section 6012", not the employer.
+- The count against 64 (9701): 48, counted before each rows item's first row (0, 13, 21 and 42 before; 13, 21, 42 and 48
+  after). No stop. The sketch gave 35 to 64 and about 40, or about 37 without the eight paragraphs D2 left out.
+- The projection against 800 (9718): it gave 504 to 704 lines for 40 items and 595 to 835 for 48; the file came to 415
+  lines for 48 items after the build and 423 after the fixes, 7.58 lines an item after an opening of 59 lines. Its rule
+  items are shorter than the retirement file's; its group prose, 56 lines in all, is longer than the retirement file's
+  37 and each group's shorter than the 125 group's 27 (report 6, recounted on the working tree).
+- The stops of decision records 0033 and 0034, on D5 (9730): neither came. The split named for a topic-file stop, a
+  second topic "Dependent care and adoption assistance from an employer" for 129 and 137, was not needed. The opening,
+  to be kept under about 40 lines, came to 41 after the build and 46 after the fixes (a deviation, below).
+- The new topic, on D1 (9741): its heading at extract line 28644, after
+  elective-deferral-limit-increased-for-qualified-employees-of-qualified-organizations and before `## How the state
+  verifies`; the topic file, its first line the heading's words after `# `, its four groups at lines 48, 163, 227 and
+  376, in the extract's order; its Topics item at `SKILL.md` lines 96 to 99; its review page; and its key in
+  `ORIENTATION` (`constants.py:1302`), `ORIENTATION_QUESTIONS` (`:3127`) and `START_HERE` (`:3368`, empty). The epic
+  design's sentence naming the records that set each topic's title names the eighteenth, by a Corrected mark of
+  2026-12-24 crediting the owner's answer on D1 after P1, and the fix loop's F-1 removed the "and" the mark's move had
+  left (`design.md:536`).
+- Below, in order: the eight paragraphs left out on D2 (9708), under "The paragraphs"; each provision cited (9754),
+  under "The provisions"; the sources stored and checked for amendments (9685, 9772), under "The sources", the search
+  for any later Act being a deviation; the landed words (9781) and the pre-tax and reservist questions (9693), under
+  "Passages pointed or corrected" and "Rows and questions compared"; and the watch list (9823). The open questions and
+  readings (9795): its sentence on the rows whose limits run for a taxable year was changed by the fix loop (P-1); ten
+  rows, 11, 15, 18, 23 to 25, 27 and 44 to 46 by script, say the stored sources do not say how such a rule applies to
+  one month's income, and name the month question; the plan's sentence lists nine of them "among them", row 44 gaining
+  it in the hand fixes.
+- The start-here rows, on D7 (9820): none. `START_HERE` for the key is `()`.
+
+The paragraphs, each with the rows that carry it or the reason it has none, by the build's script over each new row's
+Citation, read with the inventory's section B tables and the rows items' done notes. Listed by paragraph, the four
+sections come to 76. The inventory's unit script counts 78 because it counts 129(c)(1) and (c)(2), and 137(c)(1) and
+(c)(2), apart, where this list gives 129(c) and 137(c) once each, each pair carried by its one row (reviewer 6's
+reconciliation, R6-1). Line numbers are the rows' headings in the extract.
+
+- 105 (13 rows):
+  - (a): amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid
+    (28646), with "Except as otherwise provided in this section". (b):
+    medical-care-reimbursements-for-taxpayer-spouse-dependents-and-child-under-27-not-in-gross-income (28706), whole.
+    (c), (c)(1) and (c)(2):
+    payments-for-permanent-loss-or-disfigurement-computed-by-nature-of-injury-not-in-gross-income (28766).
+  - (d): no row; repealed (stored 105 line 27), named in the (a) row's Note.
+  - (e), (e)(1) and (e)(2):
+    employee-accident-or-health-plan-or-sickness-and-disability-fund-amounts-treated-as-accident-or-health-insurance
+    (28814), with "For purposes of this section and section 104", renamed by the fix loop (below).
+  - (f): no row; left out under decision record 0015's first exception on the owner's D2, since it reaches only the
+    deduction of section 213(a), which the stored 62(a) does not list (a reading); named in the (a) row's Note and
+    pointed to from the (c) row's.
+  - (g): self-employed-individual-not-an-employee-for-amounts-received-under-accident-and-health-plans (28862).
+  - (h)(1), with (h)(6) folded:
+    excess-reimbursement-to-highly-compensated-individual-under-discriminatory-self-insured-plan-not-excluded (28907).
+    (h)(2), with (h)(4) folded:
+    self-insured-medical-reimbursement-plan-must-not-discriminate-as-to-eligibility-or-benefits (28961). (h)(3), (A) and
+    (B), with (h)(8) folded: self-insured-medical-reimbursement-plan-eligibility-test-and-employees-excluded-from-it
+    (29011). (h)(5), (A) to (C): highly-compensated-individual-defined-for-self-insured-medical-reimbursement-plans
+    (29084), "For purposes of this subsection" kept. (h)(7), (A) and (B):
+    excess-reimbursement-of-highly-compensated-individual-defined (29140). (h)(9): no row; regulations (line 77), named
+    in the (a) row's Note. (h)(10):
+    amount-included-under-self-insured-plan-rules-treated-as-received-in-taxable-year-plan-year-ends (29195).
+  - (i): railroad-unemployment-insurance-sickness-benefits-in-gross-income-except-for-on-the-job-injury (29237), with
+    "Notwithstanding any other provision of law". (j)(1) to (j)(3), (j)(2) and (j)(3) folded:
+    governmental-plan-reimbursements-not-excluded-solely-for-reimbursing-a-deceased-employees-beneficiary (29282).
+- 106 (8 rows):
+  - (a): employer-provided-coverage-under-accident-or-health-plan-not-in-gross-income-of-employee (29349), with "Except
+    as otherwise provided in this section"; its Note names every paragraph of 106 that has no row, with its reason.
+  - (b)(1), with (b)(6) folded:
+    employer-contributions-to-archer-msa-of-eligible-individual-treated-as-employer-provided-coverage-up-to-limit
+    (29421). (b)(2):
+    no-amount-in-gross-income-solely-because-employee-may-choose-archer-msa-or-other-health-plan-contributions (29486).
+  - (b)(3): no row; the employer's own deduction for its contribution to an Archer MSA (line 27), under the first
+    exception on D2. (b)(4): no row; the duty of every individual required to file a return under section 6012 to show
+    employers' Archer MSA contributions on it (line 29), a duty to report on a return. (b)(5): no row; keeps (b)(1) from
+    applying for purposes of section 4980B, which its heading ties to COBRA coverage (lines 30 and 31), under the first
+    exception on D2. (b)(7) and (d)(3): no rows; cross references to 4980E and 4980G (lines 35 and 51).
+  - (c)(1), with (c)(2) folded:
+    employer-provided-long-term-care-coverage-through-flexible-spending-or-similar-arrangement-in-gross-income (29531).
+    (d)(1):
+    employer-contributions-to-health-savings-account-of-eligible-individual-treated-as-employer-provided-coverage
+    (29586). (d)(2): rules-similar-to-archer-msa-rules-apply-to-employer-contributions-to-health-savings-accounts
+    (29645), its Note saying the rules similar to (b)(3) to (b)(5) are left out for those paragraphs' reasons (a
+    reading).
+  - (e)(1) to (e)(5): no rows; a qualified HSA distribution, contributed "before January 1, 2012" (line 58), its testing
+    period ending "on the last day of the 12th month following" (line 71), so none runs past the end of 2012 (a
+    reading); under the first exception on D2.
+  - (f): menstrual-care-products-treated-as-medical-care-for-sections-105-and-106 (29692). (g):
+    small-employer-hra-payments-not-employer-provided-coverage-for-month-without-minimum-essential-coverage (29738).
+
+- 129 (21 rows):
+  - (a)(1): dependent-care-assistance-under-program-subsection-d-describes-not-in-gross-income-of-employee (29792).
+    (a)(2)(A), with (C) folded:
+    dependent-care-assistance-exclusion-limited-each-taxable-year-with-lower-limit-for-married-separate-return (29857).
+    (a)(2)(B): excess-dependent-care-assistance-included-in-taxable-year-services-provided-even-if-paid-later (29929).
+    (a)(2)(D): no row; by its words a rule for a taxable year beginning in 2021 only, named in the (A) row's Note, which
+    the fix loop's R-23a made name decision record 0015's first exception, as the 85(c) row does for the same kind of
+    paragraph (R1b-6); left out by the build's call, beside D2's eight, the orchestrator's to overrule.
+  - (b)(1): dependent-care-assistance-exclusion-limited-to-earned-income-or-lesser-of-employee-and-spouse-earned-income
+    (29975). (b)(2): earned-income-of-spouse-who-is-student-or-incapable-of-self-care-determined-under-section-21d2
+    (30043). (c), (c)(1) and (c)(2):
+    dependent-care-assistance-paid-to-dependent-of-employee-or-spouse-or-employees-child-under-19-not-excluded (30090).
+  - (d)(1), with (d)(5) folded:
+    dependent-care-assistance-program-defined-as-separate-written-plan-for-exclusive-benefit-of-employees (30153).
+    (d)(2): dependent-care-assistance-program-must-not-discriminate-in-favor-of-highly-compensated-employees (30221).
+    (d)(3): dependent-care-assistance-program-must-benefit-nondiscriminatory-classification-of-employees (30271).
+    (d)(4), with (e)(5) folded: not-more-than-25-percent-of-dependent-care-assistance-to-more-than-5-percent-owners
+    (30319).
+  - (d)(6): dependent-care-assistance-program-must-notify-eligible-employees-of-availability-and-terms (30376). (d)(7):
+    dependent-care-assistance-plan-must-furnish-employee-statement-of-amounts-by-january-31 (30418). Each a condition of
+    a program under (d)(1), not a duty to report, as the inventory reads them.
+  - (d)(8), (A) and (B): dependent-care-assistance-program-benefits-test-of-55-percent-with-salary-reduction-disregard
+    (30462). (d)(9): employees-excluded-from-consideration-for-dependent-care-assistance-eligibility-and-benefits-tests
+    (30525).
+  - (e)(1): dependent-care-assistance-defined-as-services-that-would-be-employment-related-expenses (30576). (e)(2):
+    earned-income-defined-for-dependent-care-assistance-without-employer-dependent-care-assistance (30627). (e)(3) and
+    (e)(4): self-employed-individual-is-employee-and-sole-proprietor-or-partnership-is-employer-for-dependent-care
+    (30672). (e)(6): dependent-care-assistance-program-not-failed-merely-because-of-utilization-rates (30725). (e)(7):
+    no-deduction-or-credit-for-dependent-care-assistance-excluded-from-gross-income (30769). (e)(8):
+    onsite-facility-dependent-care-assistance-based-on-utilization-and-value-of-services (30817). (e)(9):
+    dependent-care-assistance-not-excluded-unless-provider-identified-on-return-or-due-diligence-shown (30864). Each of
+    (e)(1) to (e)(9) cites (e)'s lead-in, "For purposes of this section".
+- 137 (6 rows):
+  - (a)(1), with (d) folded:
+    qualified-adoption-expenses-paid-by-employer-under-adoption-assistance-program-not-in-gross-income-of-employee
+    (30923). (a)(2):
+    qualified-adoption-expenses-for-adoption-of-child-with-special-needs-increased-by-excess-over-actual-expenses
+    (31013). (b)(1): adoption-assistance-exclusion-dollar-limitation-for-all-taxable-years-for-adoption-of-a-child
+    (31084). (b)(2) and (b)(3):
+    adoption-assistance-exclusion-reduced-for-adjusted-gross-income-over-threshold-determined-under-b3 (31141).
+  - (c), (c)(1) and (c)(2):
+    adoption-assistance-program-defined-as-separate-written-plan-with-armed-forces-and-coast-guard-programs (31235),
+    quoting the printed "section 541" of title 14 and the edition's note that Public Law 115-282 redesignated it section
+    2903. (e): rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion (31301).
+  - (f)(1) and (f)(2): no rows; the yearly adjustment of the $10,000, $10,000 and $150,000, under decision record 0015's
+    second exception, named in the (a)(1) row's Note with the stored Revenue Procedure 2025-32's lines, no figure
+    stated, and a sentence in each row carrying a printed figure ((a)(2), (b)(1), (b)(2)) that the figure is adjusted
+    and no row states a year's figure.
+
+The provisions the four sections cite, each with the destination the inventory's section D gave it, under the owner's
+call of 2026-11-14 in the plan's Standing constraints and his answer on 2.5c's D4. Each "not stored" was searched for a
+section head (`&sect;<n>.` or `§<n>.`) across `docs/domain/sources/` and for a `-usc-<n>-` file, 0 each, and in the
+stored Public Laws 119-21 and 119-111, every hit read by the rows item that wrote it:
+
+- Pointers, named in a Note with no rows: 213, 213(a) and 213(d), not stored, 213(d)'s words printed in part at
+  `pub-l-119-21-2026-12-01.html:16707`, named; 152, 152(e) and 152(f)(1), stored; 401(c)(1), stored; 318, 414(b), (c),
+  (m) and (q), 911(d)(2) and 861(a)(3), not stored; 501(a), (c)(3) and (c)(9), stored; 220 and 220(b)(1), 4980B, 4980E,
+  4980G and 7702B(c), not stored; 223(b), (c)(1), (d), (d)(2)(D) and (f)(5), not stored, whose amending words sections
+  71306 to 71308 of Public Law 119-21 print at its lines 16651 to 16752, named; 72(m)(7) and 9831(d), not stored;
+  5000A(f), stored; 21(b)(2), (d)(2), (e)(3) and (e)(4), not stored, whose 21(a)(2) section 70405 amends; 151(c),
+  stored; 410(a)(3) and (b)(4), 32(c)(2) and 1563, not stored; 85(c) and 86, stored; 931, 933 and 469, not stored; 10
+  U.S.C. 1052 and 14 U.S.C. 541, redesignated 2903 by Public Law 115-282 as the edition's note says, not stored; 23(d),
+  (e), (f) and (g), not stored, which sections 70402 and 70403 amend, their words printed at lines 9228 to 9281, named;
+  and 1(f)(3), not stored.
+- Named by the existing rows that state them: 104(a)(3), in the 105(e) row's Note, by
+  accident-or-health-insurance-amounts-for-injuries-or-sickness-not-in-gross-income-unless-employer-paid; 6012, with
+  106(b)(4), by return-required-of-individual-with-gross-income-at-or-over-exemption-amount; 219, 221 and 911, by the
+  62(a) and 36B rows that state the deduction or add-back.
+- A Note only: 115, cited by 105(j)(2)(B), left out of part III under decision record 0015's first exception as income
+  accruing to a State, as decision record 0033 has it; not stored.
+- Later increments, quoted in a Note once their rows exist: 127(b), 2.5f's, named in the 137(c) row; 135, 2.5i's, named
+  in the 137(b)(2) row. Neither stored. This increment's rows: 105, which 106 cites.
+- Stored with no rows, under decision record 0015's second exception, on the orchestrator's ruling D9: section 2(a) of
+  the Railroad Unemployment Insurance Act, 45 U.S.C. 352, whose benefits for days of sickness 105(i) puts in gross
+  income, quoted at its lines 33 and 34 in the 105(i) row.
+- Section 79, group-term life insurance purchased for employees, which 125(f)(1) brings in: rows in increment 2.5f on
+  the owner's D3, not stored here. The landed 125(d)(2) and 125(j) rows' sentences naming 79 as a pointer were left
+  unmarked, true until 2.5f rows it.
+- The eight first-exception paragraphs, on D2, and the seven no-candidate units, 105(d), 105(h)(9), 106(b)(4),
+  106(b)(7), 106(d)(3), 137(f)(1) and (f)(2): each above with its reason. Questions on the employer's deduction, on
+  COBRA coverage and on those HSA distributions stay unanswered by HourKeep.
+
+The text of other topics, quoted or named in 2.5e's Notes and never rowed again here, by the build's script over the 48
+Notes: every one of the 48 carries the chain sentence labeled "(a reading)", naming
+monthly-income-determined-from-magi-based-household-income and
+seasonal-average-income-determined-from-magi-based-household-income (2.5a's, on § 435.552(f)(2) and (g)(2),
+`2026-11094.xml:3612` and `:3618`), modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts
+(36B(d)(2)(B), `:216`) and gross-income-is-all-income-from-whatever-source-derived (61(a), `:20`), with 62(a) quoted at
+its line 20; and every one ends "no later Act was searched." (both by script on the working tree). The ledger,
+`docs/domain/research/2026-10-16-policy/ledger.md`, searched with one `-e` each for 'dependent care', 'adoption',
+'health savings', 'flexible spending', 'cafeteria', 'accident', 'health plan', 'employer-provided', 'life insurance' and
+'income': 3 lines, all on 'income' (L4-19, L4-20 and the Colorado wording note at line 223), none on these subjects, so
+none applied; section 12 of `what-matters-most.md` at a83dfce names nothing on these provisions, so `START_HERE` stays
+empty (D7).
+
+The sources, each fetched once by the sources item from 17:25:26 to 17:25:46 UTC with the command of the manifest's
+entry for `26-usc-104-2024-edition-2026-12-13.html`, through
+`https://www.govinfo.gov/link/uscode/<title>/<n>?type=usc&year=2024&link-type=html`, each 200, text/html, one redirect,
+served under `https://www.govinfo.gov/content/pkg/`, each identical by `cmp` to the drafter's fetch and its hash and
+size equal to the inventory's section J (the sources item); each hash recomputed on the working tree by script equals
+its manifest entry's:
+
+- `26-usc-105-2024-edition-2026-12-24.html`, 36,684 bytes, 212 lines, SHA-256 75cad2a16bef...: its note names the
+  edition's `currentthrough:20250106` at line 11 and each subsection by line.
+- `26-usc-106-2024-edition-2026-12-24.html`, 26,189 bytes, 174 lines, a76b844e7583...: the same form.
+- `26-usc-129-2024-edition-2026-12-24.html`, 37,032 bytes, 222 lines, 671fd18744df...: the same form, saying the edition
+  "stands but for" section 70404 (`pub-l-119-21-2026-12-01.html:9289` to `:9293`).
+- `26-usc-137-2024-edition-2026-12-24.html`, 21,562 bytes, 152 lines, 113e37c2c5e2...: the same form, naming sections
+  70402 and 70403 as amending section 23 and not 137.
+- `45-usc-352-2024-edition-2026-12-24.html`, 74,286 bytes, 269 lines, 0d7e12c1d3f8...: section 2 of the Railroad
+  Unemployment Insurance Act, its comment at line 8, its source credit at line 97, its latest amendment Public Law
+  117-2, and its subsection (e), on taxation of benefits, named by lines 89 and 90 only.
+
+The manifest gained the 5 entries in path order and main's 203 are unchanged and in order (the build's script); no new
+command names `.agents/`. Three of main's entries, the two Code for America blueprint PDFs and `2026-11094.xml`, record
+refetch commands of increment 1 whose `-o` names a path under `.agents/`; they are named here and not fixed. The search
+of the stored Public Laws 119-21 and 119-111 for each section, by number, citation and subject words, found section
+70404 the one amendment of the four. Not stored, as planned: 79 and 127 (2.5f's) and the pointers above. The links item
+found every Citation form the rows use linking to its own stored copy's served address, and no U.S.C. citation in prose
+linked, as for every earlier increment; 45 U.S.C. 352 stays text, title 45 not being in `USC_PART`.
+
+Passages pointed or corrected, every other word kept:
+
+- The extract, 13 landed rows, each in its Note only, by the landed-rows item:
+  gross-income-is-all-income-from-whatever-source-derived (61(a), line 17337), a Corrected field of 2026-12-24 for "no
+  other section of part III is stored as a section of the Code, and no row says what it excludes", naming the four
+  stored sections and the 129(a)(2)(A) row;
+  accident-or-health-insurance-amounts-for-injuries-or-sickness-not-in-gross-income-unless-employer-paid (104(a)(3),
+  21749), a Corrected field for its "not stored" for 106 and an Added mark naming the 105 and 106 rows;
+  qualified-benefit-defined-for-cafeteria-plans-with-health-flexible-spending-arrangement-limit (125(f), 22996), three
+  Added marks, on the 106(b) rows, on section 79 going to 2.5f and on part III's provisions;
+  simple-cafeteria-plan-of-eligible-small-employer-treated-as-meeting-nondiscrimination-requirements (125(j), 23224),
+  two, naming the 105(h) and 129(d) rows; and one Added mark each, naming 2.5e's rows on the provisions that leave each
+  qualified benefit out, in the rows at 22470, 22562, 22664, 22780, 22892, 23124, 23404, 23509 and 23628 (the 125(a),
+  (b), (c) and (g), (d), (e) and (h) rows, and the 402(e)(3), 402(g)(1) and 401(k)(2) rows). Read and left:
+  workers-compensation-for-injury-or-sickness-not-in-gross-income and
+  gifts-and-inheritances-not-in-gross-income-but-income-from-them-is, whose marks give part III to 2.5e to 2.5j, true as
+  history. No Rule changed, so no rule item restates a changed word.
+- The extract, one 2.5e row: the Note of
+  employer-provided-long-term-care-coverage-through-flexible-spending-or-similar-arrangement-in-gross-income gained ";
+  no stored source defines a similar arrangement, which (c)(2) does not.", the orchestrator's edit under ruling Q1,
+  between the open-questions and topic-file items. The build's draft took it to be the orchestrator's by inference; the
+  orchestrator confirms it.
+- `docs/domain/open-questions.md`: the questions below. `docs/domain/supporting-regs/README.md`: 3 pointers re-pointed
+  with no mark under 2.6c's ruling (b2), by the open-questions item, the fix loop's pointers-and-analysis item and the
+  hand fixes, `:93` and `:123` to `open-questions.md:3373` and `:108` to `:3436`, each landing on the heading its own
+  mark quotes.
+- The topic files: `what-else-counts-as-income.md`, two Added marks, in its opening and in its pre-tax group's prose,
+  naming the new topic and that "the rest of part III is increments 2.5f to 2.5j's"; `household-income.md`, the same
+  mark; `pay-put-into-a-retirement-plan.md`, no mark, under ruling L1. `SKILL.md`: the new Topics item, 44 words; its
+  front matter unchanged.
+- The watch list: the eCFR item at line 607 gained a dated "Rows also" sentence for 2.5d's 58 rows, 10 in household
+  income and 48 in the retirement topic, and 2.5e's 48 (W-1, line 640), so 231 rows name that check; the item on 2.5c's
+  sections at line 761 gained a dated note naming the row that carries 129(a)(2)(A) (line 790); and the new item at
+  lines 864 to 929. Its event is an Act amending 26 U.S.C. 105, 106, 129 or 137 or 45 U.S.C. 352, a later edition of the
+  Code, or Treasury or IRS guidance on the four sections, the regulations under 105 and 106 named; its rows the 48,
+  every one's Recheck naming it; 137(f)'s yearly figures named as figures no row states, with Revenue Procedure
+  2025-32's lines and 2026-35 named as not stored; the 220(b)(1) and 223(b) limitations, with rows 15 and 18 (W-2);
+  REG-101355-26 (W-3, ruling (b)); and a closing mark naming D12, G1 and, for the proposal, G2 (hand fix 6).
+- `scripts/review_pages/constants.py`: the new key's `ORIENTATION`, 32 paragraphs, 272 sentences, 4,365 words, grade
+  10.2 whole, its highest paragraph 11.8 and its longest sentence 30 words, by the checker's own functions as the fix
+  loop and the hand fixes measured it, paragraph 20 at 8.8 after hand fix 5; `ORIENTATION_QUESTIONS`, 8 titles, each
+  paired in order with its "open question" phrase (R2-2, read by hand); `START_HERE`, empty. The what-else and
+  retirement orientations' paragraph 1 each gained a sentence naming the new page, and "2.5e" became "2.5f" in
+  "increments 2.5f to 2.5j's", with no mark, as orientations take none. No line of the file passes 120 characters.
+- The plan: 2.5e's section by Added marks and one Corrected mark, with P1's, L1's and P-1's edits; 2.5f's Delivers and
+  Needs from you, an Added mark each on D3 with its floor of 6 and full count of 94, P-2's estimate of about 28 to 66
+  and P-3's mark on REG-101355-26, "and its planned amendment of 26 CFR 1.125-4" added by hand fix 13; 2.5d's Done
+  entry's call 10, a Corrected and an Added mark, and 2.5d's sentence that 0034 gives section 79 "to no increment", an
+  Added mark naming 2.5f, both under P1. The epic design: the Formats' sentence on topic titles, above.
+- The analysis files, `docs/domain/cms-2454-ifc/rule-extract.md`, `state-options.md`,
+  `docs/domain/hr1/HR1-Impact-Summary.md` and `supporting-regs/README.md`, searched by the pointers-and-corrections item
+  for the topic's words: 15 lines with a hit, each read, none stating a rule 2.5e's rows carry, so no pointer added; the
+  HR1 summary's lines on sections 71306 and 71307 amend 223, a pointer.
+
+Rows and questions compared, corrected or left:
+
+- The 48 rows, each read by its rows item against its stored lines. The fix loop's final-checks item checked 762
+  quotations in new or changed fields against their stored lines' raw bytes: 676 matched, 36 were titles matching a
+  heading, 7 old words in marks that main holds, and 43 were read by hand, 1 of them a miss, the pre-tax question's
+  "$10,500 (half such dollar amount" after a Public Law pointer, fixed by hand fix 7. Of 112 bare `:<line>` pointers in
+  the 48 Notes, 2 had no path before them, row 29's, fixed by hand fix 8. The hand fixes' 18 checks of their own changed
+  fields found 0 bad.
+- "Is pay a person elects to put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income
+  tested for community engagement?" (line 2907): narrowed under decision record 0022, not answered, by five "Narrowed on
+  2026-12-24" sentences, on 106(a), 105(b), 129(a)(1), 137(a)(1) and 125(f)(1). What stays open: whether pay elected
+  through a cafeteria plan is an amount "paid or incurred by the employer" or "employer-provided coverage" (a reading),
+  section 79, 125(f)(1)'s "any other benefit permitted under regulations", the retirement half's other parts and the
+  step to the income tested. Its Why it is open took an Added mark, lost the frame "among the cases section 106 provides
+  otherwise" (Q-N1) and gained the 129 path before the $10,500 quotation; its Summary's fifth sentence reads "Employer
+  health cover, dependent care and adoption aid are left out in part; a policy person could settle if pay chosen
+  counts." (Q-S1, 22 words, the field at grade 11.6); its Raised gained 21 of 2.5e's rows, 12 by the build and 9 by
+  Q-R1; its Note's last mark gained (d)(8)(B)'s pointer (Q-N2). Rows 14, 22 and 43 name it by title under ruling (a).
+- "Is a qualified reservist distribution under 26 U.S.C. 125(h) in gross income?" (3207): its "not stored" corrected by
+  a Corrected mark naming the stored 105(a), 105(b) and 106(a), and that whether 105(a) or (b) reaches such a
+  distribution is a reading no stored line settles; left open; Raised gained 4 rows, the renamed identifier among them;
+  Why it is open rewrapped (Q-W).
+- "Is income counted for a month assessed for community engagement in the month it is earned or in the month it is
+  received?" (3259): its Raised gained the 10 rows above, 2 by the build, 7 by Q-R3 and row 44 by hand fix 12. Its plain
+  fields do not restate Raised and hold.
+- "Who is highly compensated under 26 U.S.C. 125(e)(1)(C), which section 125 does not define?" (3171): read against
+  105(h)(5) and 129(d)(2), each defining its term for its own provision only; left as it is.
+- Q-a (4469): Why it is open gained, on the owner's D6, a dated sentence that 7703(a) also applies only for the purposes
+  it names, quoting stored 7703 line 18; its Raised gained
+  marital-status-determined-at-close-of-taxable-year-or-at-spouse-death (Q-R2). Plain fields unchanged.
+- Q-1 to Q-4 (4541 to 4638), each raised by one row with "2026-12-24, by row", under decision record 0028's plain
+  fields, by `reading_level` as the checker measures: Q-1's plain question 10.0 and Summary 11.7; Q-2's 11.8 and 9.4;
+  Q-3's 11.7 and 10.3 after hand fix 3; Q-4's 10.0 and 11.6 after hand fix 1. Each title is quoted exactly in its row,
+  the topic file's opening and `ORIENTATION_QUESTIONS` (fix check Opus).
+
+The rename of row 4's identifier, R1a-2:
+amounts-under-employee-accident-or-health-plan-or-state-sickness-fund-treated-as-accident-or-health-insurance became
+employee-accident-or-health-plan-or-sickness-and-disability-fund-amounts-treated-as-accident-or-health-insurance (112
+characters), since stored 105 line 31 reads "a sickness and disability fund for employees maintained under the law of a
+State or the District of Columbia". Every place was this branch's words, so it changed in place with no mark: its
+heading, the Notes of the 104(a)(3) row and of rows 1, 14 and 21, the reservist question's Raised, the topic file's rule
+item, `constants.py`, split across two literals, and the generated pages. `git grep --untracked` outside `.agents/`
+finds the old identifier 0 times.
+
+The sweeps, each by script on the working tree, by this entry unless named:
+
+- Widths and dashes, over every line `git diff main -U0` adds and every line of the two new text files, 4,959 lines in
+  17 files, the stored HTML kept as served: no em or en dash. Past 120 characters, only the kinds main excepts: 124
+  Source lines of rows, 12 Source lines and 3 headings of open questions, 19 one-line manifest JSON fields, the
+  `SKILL.md` Topics link, which the checker's `TOPIC_LINK` needs whole, and generated review-page lines (224 on the new
+  page, 31 on the open-questions page, 1 each on the landing, what-else and retirement pages).
+- Headings: one blank line on each side of every heading in the extract (936), the open questions (111) and the watch
+  list, code fences skipped (the fix loop's final-checks item).
+- Decision record 0023's sweep over the same lines for 'call', 'vendor', 'understood', 'CMS said', 'CMS was', 'November
+  24', 'December 2', 'mitigation', 'attendee', 'written answers', 'heard' and 'gap': 50 hits, all of the 'call' family:
+  33 "the owner's call of 2026-11-14", 6 the owner's answers on 2.5e's calls D3 and D6, 2 "also called community
+  engagement", 2 "SPECIFICALLY" in part III's heading as a stored page prints it, and 7 verbs or the six calls put to
+  the owner. None reports what CMS said. Every other string 0.
+- `git grep --untracked -c -F '2.5e'` outside `.agents/`: 126 lines in 11 files, the plan 54, the extract 36, the watch
+  list 7, decision record 0034 7, `open-questions.md` 7 and its review page 3, the manifest 5, the what-else topic file
+  3, the household and retirement topic files 1 each, the epic design 2. The build read its 124 against the inventory's
+  section K; the 2 more are the fix loop's marks.
+- The words each fix replaced, by `git grep --untracked -n -F` outside `.agents/`: 0 hits for the old identifier, "left
+  out within limits", "not any payment for child care", "now section 2903", "State sickness and disability fund" and
+  "the term is the Code's and not its everyday sense"; the fix loop's and the hand fixes' own sweeps found each phrase
+  they replaced 0 times, lines joined and in the constants tables, but for decided words.
+- "not stored" on lines the build added: 60 lines, each read by the build's last item, every section named so having no
+  stored file or section head. Renumbered cross references: 137(c)'s "section 541" of title 14, quoted as printed with
+  the edition's note, and 129(a)(2)(A) and 23(d)(3) as sections 70404 and 70403 amend them.
+
+Where 2.5e ends. It rows health coverage, dependent care and adoption assistance from an employer, 48 rows, and stores
+45 U.S.C. 352 with none. Increment 2.5f takes 26 U.S.C. 119, 127, 128, 132 and 139J, and section 79 on D3, its floor 6
+and full count 94 to be read again by its own inventory, which also reads REG-101355-26's §§ 1.128-1 to 1.128-3 and its
+planned amendment of 26 CFR 1.125-4; 127(b), which the 137(c) row names, is 2.5f's, and 135, which the 137(b)(2) row
+names, is 2.5i's. Increments 2.5g to 2.5j take the rest of part III, in decision record 0034's order, all before
+increment 3.
+
+Deviations from the plan, each once:
+
+- The inventory was checked and revised before the owner was asked. A narrow check of the inventory and the checklist
+  note found 2 blocking, 3 should fix and 1 note, each confirmed by the orchestrator; the revision, from 13:47 UTC, gave
+  all 40 cited provisions a destination, rewrote D2, D5, D6 and D11, and left the counts unchanged; the expected
+  answer's check went from 34 entries to 45, all OK. The orchestrator then corrected D11's labels, making the reach of
+  the $7,500 and $3,750 limits Deferred, not Conditional, before the six calls went to the owner.
+- Ruling P1. Plan-and-record ended on `blocked` set to 'plan-review'; the light plan review's 2 blocking findings and 1
+  should fix were fixed by the orchestrator by hand, with one mark beyond them. P1's first scripted rewrap ran into
+  main's lines below one edit and merged the design's "No two topic files share a title." onto the line above; `diff`
+  against copies taken before caught it, the plan was restored, the edits made again and the design line split back, the
+  same day.
+- Ruling Q1. The open-questions item stopped with 'question' on three silences after doing its other parts; no question
+  was raised at the build, and the 106(c)(1) row's Note gained Q1's words by the orchestrator's edit, which no item's
+  done note records.
+- Ruling L1. The skill item stopped with 'lines-800': the plan's mark on the retirement file's sentence giving part III
+  to 2.5e to 2.5j would have taken that file to 801 lines. No mark was made, the sentence staying true; the plan's
+  landed-words bullet records it.
+- The review's four new questions, raised at the fix stage under Q1's rule, a silence two reviewers anchored to
+  different sources read; the plan said no new question was planned and the inventory recommended none.
+- The docket account. G1's words that no law, rule or IRS guidance touches the four sections, which the build's draft
+  repeated, held only for the Federal Register window that check searched; REG-101355-26 was found by the review, and
+  ruling G2 replaced the account, as above.
+- "and any later Act" (plan line 9686, R4-7): no build item searched an Act after Public Law 119-111, and all 48 Notes
+  end "no later Act was searched". The search was the G1 and G2 checks', 49 laws read by search of their text, 119-144
+  and 119-155 unread, and report 3's scan of 119-112 to 119-164.
+- The rows, landed-rows and open-questions items' tasks said both checkers must exit 0; each exited 1 on failures only a
+  later item could clear, 48 rows with no rule item until the topic-file item among them. From the skill item on, both
+  exit 0. No suite ran until the checks-and-draft item; none before it was asked.
+- The topic file's opening, to be kept under about 40 lines, is 41 lines after the build and 46 after the fix loop's T-6
+  named the four new questions; the Topics item is 44 words, against about 25 to 40.
+- Slips caught and undone by their items: plan-and-record batched calls meant to run one at a time; the sources item's
+  first manifest write escaped main's non-ASCII characters on 31 lines, then restored; rows-105 left a doubled blank
+  line; the skill item's first run stopped on its own assertion; the watch-list item's first wrap left a word alone on a
+  line.
+- Left without marks, each true until a later increment or outside 2.5e: the 125(d)(2) and 125(j) rows' sentences naming
+  section 79 a pointer; and three of main's manifest entries whose refetch commands write under `.agents/`.
+
+Still unverified, each an observable gap:
+
+- No person with Medicaid or tax policy expertise has read the rows, the topic file, the orientation or the four new
+  questions. Every check in this entry was made by an AI agent.
+- Sections 21, 23, 220, 223, 414 and 7702B, which rows point to, are not stored, nor are 32, 127, 213, 1563, 4980B and
+  9831, 10 U.S.C. 1052 and 14 U.S.C. 2903. What employment-related expenses, earned income under 32(c)(2), qualified
+  long-term care services, the Archer MSA and HSA limits, a highly compensated employee under 414(q), qualified adoption
+  expenses and a child with special needs are was read against no stored text.
+- The statutes were read from GovInfo's 2024 Edition, current through 2025-01-06, with the stored Public Laws 119-21 and
+  119-111. No later amendment was checked beyond the docket and watch checks and report 3's scan, and Public Laws
+  119-144 and 119-155 were not read at GovInfo.
+- REG-101355-26 was read in part only: its summary, dates, section 129 background and its proposed §§ 1.129-1 and
+  1.129-2. Its §§ 1.128 text, most of its regulatory analysis and its regulations.gov docket were not read, and whether
+  its hearing was held is not known.
+- The Treasury regulations under 105, 106, 125, 129 and 137 are not stored. R4-21's 2007 proposed rule at 26
+  CFR 1.125-1(r) is the reviewer's recall, not checked.
+- Revenue Procedures 2026-35 and 2026-24 were not read, so no row or this entry checks 137's or 223's figures for 2027;
+  nor were the Railroad Retirement Board's standards on an on-the-job injury, or 45 U.S.C. 352 beyond the lines the
+  105(i) row quotes.
+- Whether GovInfo's linked addresses resolve, and how the pages render on GitHub, by anchor and to a screen reader.
+- Report 2 counted 870 quotations by its own rule against the build's 886; neither is recounted here. Report 2's link
+  and anchor counts are its own.
+- Decision records 0006, 0009, 0013, 0016, 0023, 0028, 0033 and 0034 were taken by most items and both fix checks as
+  their briefs restate them.
+- No copy of the tree from before the fix loop survives, so no reviewer diffed the loop's changes against one; fix check
+  Opus checked each decided change on the tree.
+- This entry recounted on the working tree the counts it gives as its own; it did not read the rows against their stored
+  sources, and its choice of the rows that cost a person most is a reading.
+
+Judgment calls made without asking (decision record 0009), grouped by step, each said once, counted from each step's own
+list in its scratch file or done note, which go after the merge, so each call is restated here.
+
+The inventory, 14: (1) written to serve as 2.5e's inventory, ruled D4; (2) the 7 units 2.5d's recount left out kept out,
+106(b)(4)'s reason an individual's duty; (3) eight first-exception candidates kept in the full count for the owner; (4)
+129(d)(6) and (d)(7) read as conditions of a program, not duties to report; (5) a row sketch beside 0034's 0.3 to 0.7,
+each an estimate; (6) the projection at three rates with a 49-line opening, the 125 group's rate from its first item;
+(7) section 79 counted and recommended to 2.5f, against its landed status as a pointer; (8) 45 U.S.C. 352 recommended
+for storing with no rows, as 2.5d stored 231b; (9) the title the plan's, with no colon, and the key its words whole;
+(10) the rows ordered 105, 106, 129, 137, with a fallback split named; (11) the fresh-session question written for a
+parent with dependent care and health coverage; (12) 42 CFR 435.119(c) left out of the expected answer; (13) the
+125(e)(1)(C) question read and left; (14) no new question recommended.
+
+The checklist note, 14, its call 4 being the inventory's (1): (1) the branch name; (2) sixteen items, four of them rows
+items; (3) D5's option 1 assumed, plan-and-record blocking 'redraft' otherwise; (5) row counts per item from the sketch,
+"about"; (6) line numbers as main's, each to be found again; (7) the 64 gate counting every new `### ` heading under any
+heading; (8) State election no throughout, an employer's election no State's; (9) Error direction guided toward
+dangerous; (10) the heading and the Topics item after the retirement topic's; (11) the opening under about 40 lines;
+(12) the watch brief adapted from 2.5d's; (13) "no two items one file" read as no two items editing one part of a file;
+(14) the expected answer drafted for plan-and-record to write; (15) no decision record for D3's option 1.
+
+The revision after the narrow check, 12, its (1) to (10) being the inventory's section Q items 15 to 24: (1) 115 given
+Note only; (2) a sixth destination, This increment, for 106's references to 105; (3) 85(c) and 86 given Pointer, and
+219, 221 and 911 Existing row; (4) 1(f)(3) given Pointer; (5) section 2(a) of the Railroad Unemployment Insurance Act
+added, though the check did not list it; (6) the expected answer's 105 payout sentence dropped; (7) $7,500 and $3,750
+labeled Conditional; (8) conditions restored beyond those the check named, and a list of what the answer does not state;
+(9) the edition's "$5,000 ($2,500" left out of the answer, and its item on 129(c)(2) removed; (10) "themself" where the
+statute says "himself"; (11) D6 quoting 7703(a)'s whole phrase; (12) the 14 destinations carried into the rows items one
+sentence each.
+
+The orchestrator before the build, 9, each ruled under the owner's approval of 2026-12-24T16:37:22Z and his to overrule;
+D1, D2, D3, D5, D6 and D11 are his own, not calls made without asking: (1) D4, the inventory serves; (2) D7, no
+start-here row; (3) D8, a docket check before plan-and-record, and on or after 2026-12-28 and 2027-01-05; (4) D9, 45
+U.S.C. 352 stored with no rows; (5) D10, the branch cut from ee6fc68, with main's counts; (6) D12, the watch list's new
+item and its note; (7) D13, about 700 to 1,000 lines for this entry; (8) D14, put to him in this entry; (9) D11's labels
+corrected, the reach of the $7,500 and $3,750 limits Deferred.
+
+The orchestrator during the build, 7: (1) G1, 17:04:31 UTC, the check from 16:39:19 the gate for edits begun by
+2026-12-25T04:39Z; (2) P1, 17:23:40, the plan review's three findings fixed by hand in its own words; (3) P1, 2.5d's
+sentence giving section 79 "to no increment" an Added mark naming 2.5f, beyond the findings; (4) Q1, 18:39:46, no new
+question at the build, the review's briefs to name the three silences; (5) Q1, the 106(c)(1) Note's added words; (6) L1,
+19:14:12, no mark on the retirement file's sentence; (7) L1, the plan's dated Added mark saying so.
+
+The build, 129, by item:
+
+- plan-and-record, 11: (1) Added marks in Deliberately not and Why this shape; (2) Delivers bullets for the watch list
+  and section D, compressed, "each not stored unless named as stored" once; (3) the 106(b)(4) Corrected mark after its
+  sentence, paraphrasing line 29; (4) the expected answer's departures from section N, (d)(1)'s "a failure to meet the
+  requirements of 129(d)" among them; (5) D6's sentence as "7703(a), on who is married, also applies only for the
+  purposes it names"; (6) 2.5f's Needs from you mark with his turn's time and words; (7) 2.5f's Deliberately not and
+  2.5d's sentence on 79 left; (8) 704 and 835 from 180 / 11, the inventory's 703 and 834 named; (9) the search counting
+  the section numbers where they stand alone, Done entries skipped; (10) D4, D7 to D10 and D12 to D14 described as ruled
+  under his approval; (11) no decision record.
+- sources, 7: (1) the width rule not applied to the manifest's JSON fields; (2) the searches widened to catch a number
+  opening a line, subject words added; (3) 137's entry naming 70402 and 70403 as amending 23, not 137; (4) 352's (e)
+  named by lines only; (5) 129's "stands but for" section 70404; (6) each copy said to match the drafter's scratch
+  fetch, not kept; (7) the retrieval time the `date -u` just before each `curl`.
+- links, 4: (1) control forms 104(a)(3) and 10 added; (2) the Note forms run through `links.cite` as well; (3) 125
+  unlinked in prose judged no defect; (4) no suite run, no file having changed.
+- rows-105, 11: (1) thirteen rows, (h)(4), (h)(6), (h)(8), (j)(2) and (j)(3) folded; (2) 105(f) named in the (a) row's
+  Note with (d) and (h)(9), pointed to from (c)'s; (3) (h)(8)'s scope and its reach to (h)(5)(C) named in (h)(3)'s row;
+  (4) the month sentence only in the (h)(10) row; (5) the (h)(5) row naming the 125(e)(1)(C) question as one it does not
+  answer; (6) "part-time or seasonal employees" read as a plan's count, not § 435.552(g)'s seasonal individual; (7) a
+  word split by line 49's page mark quoted as two Sources; (8) each Note repeating the chain and edition sentences; (9)
+  the (e), (g) and (h) rows' errors written as two directions, each dangerous; (10) the (h)(1) row's sentence on (a)(2)
+  labeled a reading; (11) the (i) row saying 105(i) does not reach days of unemployment.
+- rows-106, 11: (1) eight rows, (b)(6) and (c)(2) folded; (2) every left-out paragraph in the (a) row's Note; (3)
+  (b)(4)'s reason a duty to report on a return, naming no exception; (4) 4980B described only by its heading's tie to
+  COBRA coverage; (5) the (b)(1) and (d)(1) rows saying an excess is not treated as employer-provided coverage (a
+  reading), none saying it is in gross income; (6) the (d)(2) row stating only the rule similar to (b)(2); (7) the (g)
+  row's reading through 105(e), its month the month of care; (8) no row on coverage paid by salary reduction, and the
+  pre-tax question not named; (9) the (c)(1) row silent on what a similar arrangement is, left for the fix stage; (10)
+  the (f) row saying (f) itself excludes nothing; (11) each Note repeating the chain and edition sentences.
+- rows-129, 12: (1) 21 rows, (a)(2)(C), (d)(5), (d)(8)(B), (e)(4) and (e)(5) folded, (a)(2)(B), (b)(2), (d)(6) and
+  (d)(7) rows of their own; (2) the (a)(2)(A) row stating both periods' figures, its Citation adding section 70404; (3)
+  (a)(2)(D) named in that row's Note naming no exception; (4) the (a)(2)(B) row naming the month question; (5) the
+  (b)(1) row saying it gives no rule of its own on who is married, no question raised; (6) the (a)(1) row's cafeteria
+  plan reading, the pre-tax question not named; (7) highly compensated employees in 414(q)'s meaning (a reading); (8) a
+  shared error sentence for the plan-test rows; (9) the (e)(7) row saying a credit is not among 62(a)'s deductions (a
+  reading); (10) the (d)(7) row saying the statement names no month; (11) the (c) row's chain sentence in the included
+  form; (12) (d)(9)(B)'s printed words kept as printed.
+- rows-137, 12: (1) six rows, (b)(2) and (b)(3) one, (d) folded, (e) its own; (2) identifiers with no dollar figure; (3)
+  each row with a printed figure saying (f) adjusts it; (4) the (a)(1) row locating the 2026 amounts in Revenue
+  Procedure 2025-32 without stating them; (5) the (b)(2) row on 2025-32's "modified adjusted gross income" (a reading);
+  (6) the (a)(2) and (e) rows naming their silences, no question raised; (7) the (a)(1) row's cafeteria plan sentences,
+  the pre-tax question not named; (8) (b)(1) read as applying to each adoption apart (a reading); (9) the (b)(2) row
+  naming Public Law 119-21's uses of 219(e), 219(f)(3), 469(h), 931 and 933; (10) the (c) row on 127(b) and section
+  70412; (11) Sources split at footnote marks, lead-ins without their `&mdash;`; (12) the Recheck keeping rows-129's
+  eCFR line.
+
+- landed-rows, 8: (1) `blocked` left empty though the checkers could not exit 0 until later items; (2) the 104(a)(3)
+  row's corrected words saying 106 "is stored"; (3) the 61(a) row's one Corrected field naming the 129(a)(2)(A) row; (4)
+  Corrected fields citing the inventory's section K; (5) the mark naming the 48 rows by first and last identifier; (6)
+  the 125(j) mark saying 105(h)'s rows cover all but (h)(9); (7) the 125(d)(2) and 125(j) sentences on 79 left unmarked;
+  (8) number hits inside longer numbers counted, not read one by one.
+- open-questions, 9: (1) its other parts done before stopping; (2) the checkers' exit 1 accepted; (3) the pre-tax Why it
+  is open given an Added mark, not a Corrected one; (4) five narrowed sentences, one per line, 129(a)(2)(D)'s 2021
+  figure kept as a limit; (5) Raised gaining 12 rows, not 48; (6) the Summary's sentence at the 22-word limit; (7) the
+  reservist correction stating the reading in words; (8) Q-a's Raised not given the 7703(a) row; (9)
+  `supporting-regs/README.md` re-pointed, a file the task does not list.
+- topic-file, 7: (1) the opening at 41 lines read as within about 40; (2) the opening naming four questions, not D6's;
+  (3) group prose kept to what the items restate, what has no item, pointers, readings and silences; (4) 105's prose
+  saying no item says what 213(d) defines as medical care; (5) links in the opening on one line each; (6) no Note
+  addition under Q1, the row already saying it; (7) "in short form" kept.
+- orientation, 8: (1) writing around words the checker takes for identifiers; (2) plain paraphrases where the 30-word
+  limit or the grade needed them; (3) the 129 paragraphs ordered by subject, 137(f)'s figures before 137(a)(2)'s; (4)
+  the Notes' words carried in; (5) "2.5e" changed to "2.5f" in the what-else and retirement orientations; (6) paragraph
+  1 naming only 125 of the what-else page; (7) `ORIENTATION_QUESTIONS` the topic file's four; (8) `START_HERE` empty.
+- skill, 6: (1) a stop rather than a mark not naming the topic or a file past 800; (2) the topic named by its title
+  words, with no link, in the three marks; (3) the what-else and household marks adding "the rest of part III is
+  increments 2.5f to 2.5j's"; (4) a mark in what-else's pre-tax group prose; (5) the Topics item at 44 words; (6) the
+  household mark between the old mark and "CMS's guidance on MAGI".
+- watch-list, 6: (1) the note on the 2.5c item after its 2.5d mark; (2) the new item after 2.5d's, modelled on it; (3)
+  Treasury guidance named by the regulations the G1 check read; (4) the two landed rows and the 105(i) row named as an
+  inference; (5) 2025-32's lines given and 2026-35 named as not stored; (6) no yearly figure named for 106's Archer MSA
+  or HSA limits.
+- pointers-and-corrections, 4: (1) hits on sections 2.5e does not row read as needing no pointer; (2) "Technology
+  adoption" read as the everyday word; (3) the HR1 summary's lines on 71306 and 71307 read as on 223, a pointer; (4) a
+  wider search run, changing nothing.
+- review-pages, 4: (1) group headings read against the topic file, row headings against the extract; (2) a From line's
+  further paragraphs counted as part of one linked citation; (3) the generated long lines, as on main, not a problem;
+  (4) each page change's cause named from the diff.
+- checks-and-draft, 9: (1) the stored HTML not width-checked, the excepted long lines named; (2) changed rows counted
+  with `## ` lines set aside; (3) each "not stored" read by the numbers near it; (4) the '2.5e' search run with `-F`;
+  (5) the Q1 Note edit taken to be the orchestrator's, which it was; (6) the 76 against 78 left unreconciled; (7) the
+  three ledger hits rejected; (8) the recommendation on D14; (9) slots left for the orchestrator.
+
+The review-brief writer listed no calls under that name; its changes from 2.5d's templates are in the review account
+below. Ruling G2, 21:19:09 UTC, 5: its (a) to (e), as the docket account above gives them.
+
+The verification log, 12: (1) Q-S1's "left out in part", to keep who could settle within 22 words; (2) row 4's new
+identifier naming the fund by its kind and no government; (3) every checklist item started held, for order; (4) Q-3
+raised under Q1's rule though Q1 does not name it; (5) no question for a yearly limit read for one month, one reviewer
+reading it, the rows 11 and 24 sentence copied instead; (6) R2-5 taken though report 2 required none, R1b-7 changing the
+orientation and prose and not the Rule, and R4-12 in part, the Error direction kept; (7) R4-11 naming Revenue Procedure
+2026-35 on G1's record; (8) W-2 naming no revenue procedure for 220 or 223; (9) R3-8's option A recommended; (10) D11's
+words left as approved (R4-8, R4-9); (11) R3-3's naming half merged into R1b-11; (12) line counts after the fixes given
+as estimates.
+
+The orchestrator's rulings on the review, 4, at 21:39:25 UTC: (a) rows 14, 22 and 43 name the pre-tax question by title,
+since 29 of 2.5d's rows in the same Raised do; (b) REG-101355-26 under option A, W-3's rows the nine the check named,
+since the proposal proposes no rule under (d)(5) to (d)(7) and speaks to (e)(1), (e)(3) and (e)(4), and the text's URL
+named; (c) the log's entries that change nothing recorded in this entry; (d) G2 the gate to 2026-12-25T08:48Z, winning
+over G1.
+
+The fix loop, 37, by item:
+
+- rows, 4: (1) row 34's "where it does not, or where" left, right as rows 29 and 31 are; (2) R-28's quotation with no
+  pointer before it; (3) each Note rewrapped from the change to the first natural break, "§" left at a line's end; (4)
+  no rebuild after the generator refused.
+- open-questions, 4: (1) Q-a's new Raised row placed between its neighbours, main's four kept in their order; (2) greedy
+  rewraps at 120; (3) the four new questions in `fix-words.md`'s wrapping; (4) the $10,500 quotation left as a lead.
+- topic-files, 3: (1) greedy rewraps from the line before each change; (2) 422 lines against the log's about 424, named;
+  (3) no rebuild after the generator refused.
+- skill-and-watch-list, 5: (1) ruling (b)'s URL in the item's one closing mark; (2) G2(a)'s dated note read as met by
+  "fetched 2026-12-24"; (3) W-3's Rows opened "the 9 rows on section 129 it speaks to"; (4) W-1 to W-3 each on a new
+  line; (5) W-3's facts taken from G2, ruling (b), the log and the check, not fetched.
+- constants-and-code, 5: (1) no suite run, the task saying no code changes; (2) the identifier split after its last
+  hyphen within 120; (3) a greedy wrapper that reproduces the orientation's lines; (4) paragraph 18's short line left;
+  (5) the draft's line numbers left for the orchestrator.
+- pointers-and-analysis, 3: (1) the pointers re-pointed to the headings their own marks quote, not those the task named;
+  (2) the pointer in 2.8c's How you know it worked that names its commit, a83dfce, treated as a record; (3) the build
+  brief read only for three line numbers, the content standard not read.
+- plan-and-formats, 5: (1) P-3 as drafted, without G2(e)'s detail; (2) P-3 on its own line after P-2's mark; (3) P-1's
+  sentence before the bullet's existing mark; (4) F-1's line keeping its break; (5) the 59 plan pointers in landed Done
+  entries left as records.
+- final-checks, 8: (1) quotations checked in new or changed fields only; (2) unpaired ones read by hand, the retired
+  file at e9f27f9; (3) bare pointers checked to land inside their file; (4) old words checked against main with lines
+  joined; (5) widths and dashes on every added line, the build's included; (6) the epic design's heading layout checked
+  too; (7) O-2's sentence read by eye and the 3 hits reported, not 2; (8) the content standard not read.
+
+The orchestrator after the fix checks, 14: 13 decided fixes, each on a finding it confirmed in the files, with its
+words: (1) Opus 1 with Opus 9's second half, Q-4's Summary; (2) Opus 2, row 44's clause; (3) Opus 3, Q-3's fields; (4)
+Opus 4, Q-1's Why it is open; (5) Opus 5, O-6; (6) Sol 4 with Opus 6, W-3's closing mark; (7) Sol 1 with Opus 7, the
+$10,500 path; (8) Sol 2 with Opus 7, row 29's path; (9) Opus 7, the watch item's 137 path; (10) Opus 8, the 21(b)(2)
+parenthetical; (11) Opus 9's first half, section 70403's heading; (12) Opus 10, row 44's month sentence; (13) Opus 11,
+1.125-4 in 2.5f's mark; and (14) Sol 3 rejected, since Q-a's path follows its quotation at once, in the file's form for
+quotations, with no nearer pointer to another file between them.
+
+The hand fixes, 7: (1) fix 6's words, "its ruling G1 of 2026-12-24 and, for the proposal, its ruling G2 ..."; (2) fix
+11's words, the heading paraphrased and only line 9273 quoted; (3) fix 12's opening clause adapted to 137(a)(2), the
+rest row 45's bytes; (4) fix 10's parenthetical unquoted; (5) the README's three pointers re-pointed; (6) the rewraps
+run to their paragraphs' ends; (7) fix 2's sweep limited to a claim about a child with special needs.
+
+This entry, 7: (1) the rows that cost a person most, by its reading; (2) the counting here, the note's call 4 once, P1,
+Q1 and L1 two each and G2 five; (3) the review-brief writer's template changes not counted as calls; (4) the opening's
+46 lines named a deviation; (5) the docket queries grouped by endpoint; (6) 2.5d's call 1 taken as answered by "you are
+good to push"; (7) the fresh-session runs restated from the orchestrator's scoring, not scored again.
+
+In all: 14, 14, 12, 9, 7, 129, 5, 12, 4, 37, 14, 7 and 7, which is 271.
+
+A script over this entry counted the numbered calls of each group above and compared each count with the list in its
+source, the build's and the fix loop's item by item: each of the 33 numbered groups matched, 262 calls; the rulings'
+four letters and G2's five parts were counted by hand.
+
+Calls a later step reversed, each with what reversed it:
+
+- The build's instruction not to name the pre-tax question in rows 14, 22 and 43 (rows-106's call 8, rows-129's call 6,
+  rows-137's call 7): reversed by ruling (a).
+- The drafted Rows of W-3, "the 8 rows on 129(d)": changed by ruling (b) to the nine 129 rows the check during the
+  review names.
+- Row 44's clause that the term "child with special needs" is the Code's and not its everyday sense, the build's words,
+  which the fix loop's R-44 kept: removed by hand fix 2 (fix check Opus 2), since it picked a side of Q-4's silence. No
+  step listed it as a call.
+- rows-129's call 3, (a)(2)(D) named with no exception: reversed by R-23a, which names decision record 0015's first
+  exception (R1b-6).
+- The silences left with no question by rows-106's call 9, rows-129's call 5 and rows-137's call 6, and the inventory's
+  call 14 recommending no new question: reversed in part by Q-1, Q-2 and Q-4, with Q-3 beside them.
+- The revision's call 7, Conditional for $7,500 and $3,750: reversed by the orchestrator's correction of D11.
+- open-questions' call 6, the Summary's sentence with "left out within limits": replaced by Q-S1 (R1a-1); its call 8,
+  Q-a's Raised without the 7703(a) row: reversed by Q-R2 (R3-4).
+- watch-list's call 6, no yearly figure named for 106's limits: reversed in part by W-2, which names the 220(b)(1) and
+  223(b) limitations as an event and states no figure.
+- checks-and-draft's call 6, the 76 against 78 left unreconciled: reconciled under R6-1; and the draft's words that the
+  group prose ran shorter, replaced under R6-2.
+- The fix loop's skill-and-watch-list call 2, plan-and-formats call 1 and open-questions call 4: reversed by hand fixes
+  6, 13 (in part) and 7; and the log's decided words for Q-4's Summary, Q-3's fields, Q-1's Why it is open and O-6:
+  changed by hand fixes 1, 3, 4 and 5.
+
+The owner's calls, each in a plain sentence with what turns on it and a recommendation:
+
+1. The four new questions, Q-1 to Q-4, raised at the fix stage, which he may withdraw: each holds a silence a person's
+   exclusion turns on, what a similar arrangement is, who is married for 129(b)(1), whether 129(e)(9) reaches a person
+   who files no return, and what a child with special needs is for 137(a)(2), and withdrawing one leaves its rows naming
+   a question that does not exist. Recommended: keep all four.
+2. The rename of row 4's identifier, so it names a sickness and disability fund as stored 105 line 31 does: every place
+   it sat was this branch's words, so it changed with no mark. Recommended: keep it.
+3. Ruling G2 on REG-101355-26: the proposal is named in the watch list, not stored and cited by no row, so a final rule
+   changes nothing until a later check reads it. Recommended: keep G2, and store the rule only once it is final.
+4. Rulings Q1 and L1: Q1 raised no question at the build and left the silences to the review, which raised three of them
+   and a fourth; L1 left the retirement file's sentence unmarked at 799 lines, so any mark there needs a split or a cut.
+   Recommended: keep both.
+5. The rulings (a) to (d): (a) rows 14, 22 and 43 name the pre-tax question; (b) the proposal under option A; (c) the
+   review's entries that change nothing recorded here; (d) G2 the gate for the fixes. Recommended: keep all four.
+6. R4-14: a sentence for `docs/design.md:158`, which reviewer 4 offers as "Whether a person counts as married can differ
+   from one tax rule to another, as for a person legally separated or living apart from a spouse, so HourKeep asks the
+   question and the state decides what it means for each rule." It would change the design's product sections, and it
+   joins 2.5d's call 11 on the same line. Recommended, as 2.5d's log did for call 11: decide both when increment 3
+   writes the screens.
+7. R4-16 with D14: decision record 0034's order of increments 2.5e to 2.5j, 2.5d's call 13, put to him again with 2.5e's
+   figures. 2.5e wrote 48 rows against an estimate of about 21 to 50 and a sketch of 35 to 64, and its topic file came
+   to 423 lines against a projection of 595 to 835 for 48 items, with no stop. Reviewer 4 notes that the cafeteria half
+   stayed open and that the dependent care rows reach mostly people likely to be excluded, which weighs toward 0034's
+   first alternative, and would not overturn the order on that alone. Recommended: keep 0034's order, 2.5f next with
+   section 79 in its count.
+8. R2-1, joining 2.8c's call 11 on the mechanism reviewer's gaps: a 26 U.S.C. citation with no stored copy prints
+   unlinked on a page and the checker passes. Recommended, as the log does: report 2's one test, beside 2.8c's R2-1
+   test.
+9. R4-8 and R4-9, joining D11: the expected answer's item 4 puts all marital status under 21(e), and its item 6 leaves
+   out the monthly income row. Recommended, as the log does: leave D11's words, Q-2 holding (b)(1)'s silence.
+10. R4-15 with R5-8 and L-9, and R5-7, joining D7: the new topic names no route for a parent or caregiver and has no
+    reading route before its 48 rows, and both fresh sessions missed the caretaker relative and family caregiver
+    exclusions. Recommended, as the log does: no change, D7 standing, the misses recorded and not tuned for.
+11. R4-21, joining 2.5d's call 12, its R4-19, on storing Treasury regulations and Public Laws: Treasury regulations
+    under 125 and 129 may settle the cafeteria half of the pre-tax question, and none is stored or read. Recommended, as
+    the log does: a research lead, stored only if he widens the scope.
+
+His answers in this increment, as his words, in the turn whose first command's `date -u` printed 2026-12-24T16:37:22Z.
+The orchestrator's reply after the revision, at about 14:05 UTC, put to him D1, D2, D3, D5, D6 and D11, each with a
+recommendation, and said "Yes to all six" gives his go and takes them. He wrote, his spelling kept: "yes to all dix, and
+you are good to push. And honestly, I am pretty much going to go with your recommendations and you are approved to push,
+all the way through the end of increment 2.x, so just keep on working, following our best practices, using handoff, and
+all that. Does that work for you? You can still pause and ping me if you need me, but otherwise, keep on working." So
+D1, the topic's title, heading, place, file, key and four groups; D2, the eight paragraphs left out, each named above
+with its reason; D3, section 79 given rows in 2.5f; D5, the build whole with the stops, and the split named for a
+topic-file stop; D6, the sentence on 7703(a), dated; and D11, the fresh-session question and its expected answer, with
+the orchestrator's correction of its labels. Of 2.5d's calls for him, D3 answered call 10, D6 answered call 15, and "you
+are good to push" answered call 1, the push made at 16:37:28 to 16:37:35 UTC (d428dd1..ee6fc68). The orchestrator
+replied that his approval works for it, and named when it would still stop and ask him: a stop under decision record
+0007, a finding no source settles, a source that needs his browser, a change to a landed decision beyond what he
+approved in kind, anything outside increment 2, and a red check on main. He has written nothing since. Under that
+approval the orchestrator pushes 2.5e after this entry lands and the branch merges, then checks the runs with `gh run
+list` and the remote's main with `git ls-remote`. These calls go to him again in the orchestrator's message after the
+push and in one recap at the end of increment 2. 2.5d's other calls for him, and his calls in earlier entries, stand and
+are not repeated.
+
+The review.
+
+Before the build: the narrow check of the inventory, GPT-5.6 Sol, wf_3c2779d305c0f34c, `bundled://investigate`, 2
+blocking, 3 should fix and 1 note, each confirmed and taken by the revision, wf_63072637ed1526f6, `agent://wf-coder`,
+Claude Opus 5.5. The light plan review of plan-and-record's work, Sol, wf_6f7a1904ba95a084, `bundled://investigate`: 2
+blocking and 1 should fix, each confirmed and fixed by the orchestrator by hand under P1.
+
+The review-brief writer, wf_958f5943f5d5babb, `agent://wf-coder`, Opus, from 19:54 UTC, wrote a common brief and one for
+each reviewer from 2.5d's templates, giving each of Q1's silences to two reviewers anchored to different sources, and
+left ten leads, L-1 to L-10. The seven reviewers, each with its anchor, model, run and counts as blocking, should fix
+and note:
+
+- 1a, rows: rows 1 to 21, D2's eight paragraphs, Q1's third silence and 9 landed rows, against the stored 105 and 106;
+  Sol, wf_298fa94f75a9a8a1, `bundled://investigate`; 1, 3 and 0.
+- 1b, rows: rows 22 to 48, Q1's first and second silences, the 137 footnote marks, 4 landed rows and the fresh-session
+  runs, against the stored 129 and 137; Opus, wf_8cdd7b11ca97134b, `bundled://investigate`; 0, 5 and 8.
+- 2, mechanism: the checker under both Pythons, the links, the generator, the pages against the topic file and the line
+  counts, in a clone; Opus, wf_3b3c779165db5a48, `agent://wf-coder`; 0, 0 and 5.
+- 3, the rest of the corpus: the questions, the plan's marks against the P1 and L1 copies, the topic file's prose, the
+  other topic files, the watch list and a published-source search; Sol, wf_57377f23789459de, `bundled://investigate`; 2,
+  9 and 0, with 5 leads of its own rejected.
+- 4, red team: a person, a policy expert and a systems analyst, the decisions and rulings, the count and the docket
+  gate; Opus, wf_cd3bd3b161ec0cbf, `bundled://investigate`; 2, 5 and 15, four of them marked for the owner.
+- 5, cold reader: the new page whole from its Markdown, then the topic file's opening, the changed questions and the
+  draft's summary; Sol, wf_386ca54e4f8f0090, `bundled://investigate`; 1, 5 and 2.
+- 6, do it: the plan's How you know it worked carried out literally, in a clone, both suites run; Sol,
+  wf_d9e783984793a741, `agent://wf-coder`; 0, 2 and 0.
+
+The verification log, wf_884f4b80086d0764, `agent://wf-coder`, Opus, from 21:17:49 UTC: 65 findings by the reports'
+numbered lists, 6 blocking, 29 should fix and 30 notes, each report's list matching its header, and 10 leads. This
+entry's recount from the reports' headers agrees: 4, 13, 5, 11, 22, 8 and 2 findings. Merged, 21 findings and 7 leads,
+each with the one it joined: R3-1, R4-2, R5-1 and L-1 into R1a-1; L-2 into R1a-2; R3-7, R4-5's second half and R5-6 into
+R1a-3; R3-2, R4-1, R5-2 and L-4 into R1b-2; R3-5, R4-4, R4-13 and R5-4 into R1b-3; R3-6, R4-5's first half and R5-5 into
+R1b-4; R4-6 into R1b-5; R3-11, R4-20 and L-3 into R1b-8; R3-3 into R1b-11; R3-9's watch-list half into R1b-12; L-7 into
+R2-4; L-8 into R3-4; and R5-8 and L-9 into R4-15. Rejected, 2 leads: L-5, since the reservist question's opening still
+holds and reports 3 and 5 found its fields right; and L-10, since report 2 explained the tables' entry counts of 17, 16
+and 18. No finding was rejected. Taken in part, 3: R1b-7, R4-3 and R4-12. Of the 44 entries: 27 decided fixes and L-6's;
+R1b-11 decided in its Raised half; R3-8 held for G2; R2-2 a check by hand; 5 to this entry only; and 9 with no change in
+this increment. No reviewer questioned D1 to D14 or G1, P1, Q1 or L1 with a source that supports a change.
+
+The rulings (a) to (d), at 21:39:25 UTC, above. The fix loop, wf_d846e95780ad693c, eight items of wf-coder steps on Opus
+under G2, from 21:41:36 to its final checks from 22:47:31, made every decided fix and the rulings' changes, each item
+changing only its own files and the pages the rebuild writes; no Rule, Citation or Source changed and no row was added,
+removed or combined. It left five leads for the orchestrator.
+
+The two fix checks, independent, each `bundled://investigate`, both from 2026-12-24 23:09:58 UTC on snapshot
+0b6d410d1142e9f3, unmoved through both. Sol, wf_9f918e0daecc23b5: 0 blocking, 4 should fix and 0 notes, three of them
+the fix loop's pointer leads (the $10,500 quotation's path, row 29's path and Q-a's quotation before its path) and the
+fourth W-3's closing mark crediting G1. Opus, wf_d6ed725903354a0d: 2 blocking, Q-4's Summary dropping "for qualified
+adoption expenses" and row 44's clause on the Code's sense of the term; and 4 should fix and 5 notes, each taken by one
+of the 13 decided fixes listed among the judgment calls above, as were Sol's 1, 2 and 4.
+
+The hand fixes after the fix checks, wf_4e7f91dfa6c7e100, `agent://wf-coder`, Opus, on the orchestrator's decided words,
+from 23:29:03 to 23:51:46 UTC: the 13 fixes listed among the judgment calls, each quotation checked, with the pages
+rebuilt, both checkers and both suites passing as above. Sol 3 was rejected by the orchestrator, since Q-a's path
+follows its quotation at once, in the file's form for quotations, with no nearer pointer to another file between them.
+In all the review rejected 3 items, L-5, L-10 and Sol 3, each with its reason above.
+
+A narrow check, GPT-5.6 Sol, wf_e2504818da9c53e0, `bundled://investigate`, read this entry, the commit message, the hand
+fixes after the fix checks and the record of the fresh-session runs after the fixes: 2 blocking, 0 should fix and 0
+notes, both confirmed in the files and fixed by the orchestrator. The first: this entry cited a line of the plan past
+2.5e's section by its number, which placing the entry moves; it names that line by what it says. The second: the commit
+message said "A fix loop applied them" of the review's 65 findings, where 5 went to this entry only and 9 changed
+nothing; it says the loop made every decided fix and the rulings' changes. The orchestrator also changed this entry's
+"the hand-off", in the fix loop's pointers item's calls, to "the build brief", the file that item read. These words are
+the orchestrator's, three judgment calls made without asking after the count above.
 
 ## 2.5f Fringe benefits, meals and lodging, educational assistance and Trump accounts
 
@@ -9749,6 +11056,15 @@ accounts. It is built after increment 2.5e and before increment 2.5g, all before
   them at a floor of 5 and a full count of 78: 119 at 1 and 12, 127 at 1 and 15, 128 at 1 and 3, 132 at 1 and 46, and
   139J at 1 and 2, leaving out 127's cross reference, 132(f)(8) and 132(o), on regulations. About 23 to 55 rows are
   expected, an estimate. (Added 2026-12-24; decision record 0034; 2.5d's recount of 2026-12-24, sections B and G.)
+  (Added 2026-12-24: increment 2.5e's inventory of 2026-12-24 gives this increment 26 U.S.C. 79, group-term life
+  insurance purchased for employees, which 26 U.S.C. 125(f)(1) brings in, a floor of 1 and a full count of 16, so this
+  increment's floor is 6 and its full count 94, against 78 above, which its own inventory reads again before any row and
+  counts against 64 with section 79 included; at the shares that gave about 23 to 55 rows of 78, 94 gives about 28 to
+  66, an estimate whose top passes 64; the owner's answer on D3 of 2026-12-24; decision record 0034.)
+  (Added 2026-12-24: the Treasury and the IRS proposed regulations on employer contributions to Trump accounts, and on
+  the nondiscrimination rules for dependent care assistance programs, in REG-101355-26, 91 FR 51611 of 2026-08-11,
+  corrected at 91 FR 54686 of 2026-08-24, a proposed rule with no effective date, which this increment's inventory reads
+  before any row on section 128 and its planned amendment of 26 CFR 1.125-4; full review 2026-12-24, corpus R3-8.)
 - Each section of the 2024 Edition stored as GovInfo serves it, with a manifest entry and the command that fetched it,
   and checked for amendments since the edition served, in the stored Public Laws 119-21 and 119-111 and any later Act;
   128 and 139J quoted from the stored Public Law 119-21. (Added 2026-12-24; decision record 0034; 2.5d's recount of
@@ -9794,6 +11110,10 @@ G.)
 The owner's go before it starts. At the inventory, his decision on each provision it lists and on the topic's title,
 file and key; and his acceptance of a decision record if the inventory passes 64 rows or projects a topic file past 800
 lines. (Added 2026-12-24; decision record 0034.)
+(Added 2026-12-24: increment 2.5e's inventory of 2026-12-24 gives this increment 26 U.S.C. 79, group-term life insurance
+purchased for employees, which 26 U.S.C. 125(f)(1) brings in, a floor of 1 and a full count of 16; the owner's answer on
+D3 of 2026-12-24, in the turn whose first command's `date -u` printed 2026-12-24T16:37:22Z, taking the six calls that
+increment 2.5e's Needs from you records, "yes to all dix"; decision record 0034.)
 
 ## 2.5g Pay and benefits for military and public service
 

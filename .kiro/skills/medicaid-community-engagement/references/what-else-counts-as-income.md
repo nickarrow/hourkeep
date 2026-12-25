@@ -17,7 +17,9 @@ the Code's other exclusions from gross income, is increment 2.5d's, as decision 
 restates it. (Added 2026-12-24: decision record 0034 gives the rest of part III to increments 2.5e to 2.5j, and
 increment 2.5d rows filing status under 26 U.S.C. 2(a), (b) and (c) and 7703 in the household income topic, and pay put
 into a retirement plan under 26 U.S.C. 403(b), 457 and 402A in
-[the topic on pay put into a retirement plan](pay-put-into-a-retirement-plan.md); decision record 0034.)
+[the topic on pay put into a retirement plan](pay-put-into-a-retirement-plan.md); decision record 0034.) (Added
+2026-12-24: increment 2.5e rows 26 U.S.C. 105, 106, 129 and 137 in the topic on health coverage, dependent care and
+adoption assistance from an employer, and the rest of part III is increments 2.5f to 2.5j's; decision record 0034.)
 [The household income topic](household-income.md) holds modified adjusted gross income under 26 U.S.C. 36B(d)(2)(B),
 gross income under 61, unemployment compensation under 85, the social security benefit under 86(d), gifts
 and inheritances under 102, workers' compensation under 104(a)(1), and who must file a tax return under 6012(a)(1), with
@@ -491,7 +493,9 @@ decision record 0034.) The provisions that leave each qualified benefit out of g
 row says whether a deferral under a plan of section 457(b) counts, which that open question leaves open too. (Added
 2026-12-24: increment 2.5d's rows on 26 U.S.C. 457 say for which taxable year an amount deferred under a plan of 457 is
 in gross income, and that open question still leaves open whether it counts in the income tested; decision record
-0034.) The items state no dollar amount for
+0034.) (Added 2026-12-24: increment 2.5e rows 26 U.S.C. 105, 106, 129 and 137, of part III, in the topic on health
+coverage, dependent care and adoption assistance from an employer; decision record 0034.) The items state no dollar
+amount for
 402(g)(1) or 125(i), as their rows state none. Whether a person's plan or arrangement is one these sections reach, and
 what is in their gross income, are the agency's determination.
 - Under 26 U.S.C. 125(a), except as provided in subsection (b), no amount shall be included in the gross income of a

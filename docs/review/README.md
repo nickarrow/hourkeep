@@ -95,6 +95,7 @@ HourKeep is not part of any government. It cannot see or change anyone's Medicai
 - [Household income: whose income counts, and what counts as income](household-income.md)
 - [What else counts as income: adjusted gross income, the Code's exclusions, and the Medicaid statute's disregards](what-else-counts-as-income.md)
 - [Pay put into a retirement plan: 403(b) annuities, 457 deferred compensation and Roth contributions](pay-put-into-a-retirement-plan.md)
+- [Health coverage, dependent care and adoption assistance from an employer](health-coverage-dependent-care-and-adoption-assistance-from-an-employer.md)
 - [How the state verifies: reliable information first, then what a person sends](how-the-state-verifies.md)
 - [What a person may be asked for](what-a-person-may-be-asked-for.md)
 - [The state's data sources and its verification plan](state-data-sources-and-verification-plan.md)

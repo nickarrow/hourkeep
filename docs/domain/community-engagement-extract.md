@@ -17383,8 +17383,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   it adds, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:7413 "SEC. 128.", :7458 "SEC. 139J.", :9495 "SEC.
   139K." and :11322 "SEC. 139L.", and its amendments of 108(f)(5), 127, 129(a)(2)(A), 132(f) and 132(g)(2), :6246
   "Section 108(f)(5) is amended", :9530 "Section 127 is amended", :9289 "Section 129(a)(2)(A) is amended", :6048
-  "Section 132(f) is amended" and :6098 "Section 132(g)(2) is", no other section of part III is stored as a section of
-  the Code, and no row says what it excludes, the topic leaving it to increment 2.5c, as decision record 0024 decides.
+  "Section 132(f) is amended" and :6098 "Section 132(g)(2) is", and 26 U.S.C. 105, 106, 129 and 137 are stored, at
+  docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html,
+  docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html,
+  docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html and
+  docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html, and rowed in the topic on health coverage,
+  dependent care and adoption assistance from an employer, the amendment of 129(a)(2)(A) in
+  dependent-care-assistance-exclusion-limited-each-taxable-year-with-lower-limit-for-married-separate-return; no section
+  of part III not named here is stored as a section of the Code, and no row says what one excludes, the topic leaving it
+  to increment 2.5c, as decision record 0024 decides.
   (Added 2026-12-23: decision record 0033 gives increment 2.5c, of the rest of part III, 103, 104 beyond (a)(1), 125 and
   131, rowed in the topic on what else counts as income, 103 in
   interest-on-state-or-local-bond-not-in-gross-income-except-bonds-subsection-b-names, 104 from
@@ -17469,6 +17476,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:7413, :7458, :9495 and :11322, and its amendments of
   108(f)(5), 127, 129(a)(2)(A), 132(f) and 132(g)(2), at :6246, :9530, :9289, :6048 and :6098; this increment's recount
   of 2026-12-23, sections C and K.
+- Corrected: 2026-12-24: the Note said "no other section of part III is stored as a section of the Code, and no row says
+  what it excludes"; increment 2.5e stored 26 U.S.C. 105 at
+  docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html, 106 at
+  docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html, 129 at
+  docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html and 137 at
+  docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html, rowed in the topic on health coverage, dependent
+  care and adoption assistance from an employer, where
+  dependent-care-assistance-exclusion-limited-each-taxable-year-with-lower-limit-for-married-separate-return carries the
+  amendment of 129(a)(2)(A); decision record 0034; increment 2.5e's inventory of 2026-12-24, section K.
 
 ### tips-are-income-to-the-recipient
 
@@ -21766,8 +21782,18 @@ that person met it, is the agency's decision, and nothing here decides it.
   Whether an amount (a)(3) leaves out of its exclusion is excluded by another section of part III no row says: the rest
   of part III is increment 2.5d's (decision record 0033), and 104(d)(1) points to one such section,
   docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:61 "(1) For exclusion from employee's gross income
-  of employer contributions to accident and health plans, see section 106.", which is not stored. (Added 2026-12-24:
-  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j, and section 106 to increment 2.5e;
+  of employer contributions to accident and health plans, see section 106.", which is stored,
+  docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html. (Added 2026-12-24: decision record 0034 gives the
+  rest of part III to increments 2.5e to 2.5j, and section 106 to increment 2.5e; decision record 0034.) (Added
+  2026-12-24: of the rest of part III, increment 2.5e rows 26 U.S.C. 105 and 106, in the topic on health coverage,
+  dependent care and adoption assistance from an employer, 105 from
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid to
+  governmental-plan-reimbursements-not-excluded-solely-for-reimbursing-a-deceased-employees-beneficiary and 106 from
+  employer-provided-coverage-under-accident-or-health-plan-not-in-gross-income-of-employee to
+  small-employer-hra-payments-not-employer-provided-coverage-for-month-without-minimum-essential-coverage; among them is
+  105(e), in
+  employee-accident-or-health-plan-or-sickness-and-disability-fund-amounts-treated-as-accident-or-health-insurance,
+  docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:29 "For purposes of this section and section 104";
   decision record 0034.) Sections 401(c)(1) and 401(a), 501(a), 403(a) and 404 are each a pointer under the owner's call
   of 2026-11-14 in the plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and
   gets no rows of its own (decision record 0033 and the orchestrator's ruling D4 of 2026-12-23); 401, 403 and 501 are
@@ -21813,6 +21839,10 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-24: the Note said "is of title 10"; the stored law's section 403 is of title 37,
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:2773 "notwithstanding section 403 of title" and :2774 "37,
   United States Code;"; fix check 2026-12-24, opus 1.
+- Corrected: 2026-12-24: the Note said ""(1) For exclusion from employee's gross income of employer contributions to
+  accident and health plans, see section 106.", which is not stored"; increment 2.5e stored 26 U.S.C. 106 at
+  docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html; decision record 0034; increment 2.5e's inventory
+  of 2026-12-24, section K.
 
 ### armed-forces-pension-for-injuries-or-sickness-not-in-gross-income-for-individuals-subsection-b-describes
 
@@ -22494,7 +22524,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
   annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
   section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
-  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) (Added 2026-12-24:
+  increment 2.5e rows 26 U.S.C. 105, 106, 129 and 137, of part III, from
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid to
+  rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion, in the topic on health
+  coverage, dependent care and adoption assistance from an employer; decision record 0034.) Neither 125 nor 402
   uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
   amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the gross income of a
   participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
@@ -22591,7 +22625,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
   annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
   section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
-  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) (Added 2026-12-24:
+  increment 2.5e rows 26 U.S.C. 105, 106, 129 and 137, of part III, from
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid to
+  rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion, in the topic on health
+  coverage, dependent care and adoption assistance from an employer; decision record 0034.) Neither 125 nor 402
   uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
   amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the gross income of a
   participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
@@ -22704,7 +22742,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
   annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
   section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
-  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) (Added 2026-12-24:
+  increment 2.5e rows 26 U.S.C. 105, 106, 129 and 137, of part III, from
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid to
+  rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion, in the topic on health
+  coverage, dependent care and adoption assistance from an employer; decision record 0034.) Neither 125 nor 402
   uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
   amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the gross income of a
   participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
@@ -22812,7 +22854,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
   annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
   section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
-  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) (Added 2026-12-24:
+  increment 2.5e rows 26 U.S.C. 105, 106, 129 and 137, of part III, from
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid to
+  rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion, in the topic on health
+  coverage, dependent care and adoption assistance from an employer; decision record 0034.) Neither 125 nor 402
   uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
   amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the gross income of a
   participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
@@ -22912,7 +22958,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
   annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
   section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
-  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) (Added 2026-12-24:
+  increment 2.5e rows 26 U.S.C. 105, 106, 129 and 137, of part III, from
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid to
+  rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion, in the topic on health
+  coverage, dependent care and adoption assistance from an employer; decision record 0034.) Neither 125 nor 402
   uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
   amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the gross income of a
   participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
@@ -22993,11 +23043,22 @@ that person met it, is the agency's decision, and nothing here decides it.
   provision of the chapter leaves out of gross income, so 125 does not itself say which benefits are left out; those
   provisions, part III's among them, are given to increment 2.5d by decision record 0033 or are pointers (a reading of
   (f)(1)). (Added 2026-12-24: decision record 0034 gives increment 2.5d filing status and pay put into a retirement
-  plan, and the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Sections 106(b), 117, 127, 132 and
-  79, and sections 1301(a), 1311 and 1312(f)(2) of the Patient Protection and Affordable Care Act, which (f) cites, are
+  plan, and the rest of part III to increments 2.5e to 2.5j; decision record 0034.) (Added 2026-12-24: increment 2.5e
+  rows 26 U.S.C. 105, 106, 129 and 137, of part III, from
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid to
+  rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion, in the topic on health
+  coverage, dependent care and adoption assistance from an employer; decision record 0034.) Sections 106(b), 117, 127,
+  132 and 79, and sections 1301(a), 1311 and 1312(f)(2) of the Patient Protection and Affordable Care Act, which (f)
+  cites, are
   each a pointer under the owner's call of 2026-11-14 in the plan's Standing constraints, that a provision a topic only
   points to is cited in a row's Note and gets no rows of its own (decision record 0033 and the orchestrator's ruling D4
-  of 2026-12-23), and no row says what they provide. (h) and (j)(3)(D)(i) speak of a health flexible spending
+  of 2026-12-23), and no row says what they provide. (Added 2026-12-24: increment 2.5e rows 106(b)(1), (b)(2) and
+  (b)(6), in
+  employer-contributions-to-archer-msa-of-eligible-individual-treated-as-employer-provided-coverage-up-to-limit and
+  no-amount-in-gross-income-solely-because-employee-may-choose-archer-msa-or-other-health-plan-contributions, in the
+  topic on health coverage, dependent care and adoption assistance from an employer, and section 79 gets rows in
+  increment 2.5f, on the owner's answer on 2.5e's call D3 of 2026-12-24, recorded in the plan's 2.5e section; decision
+  record 0034.) (h) and (j)(3)(D)(i) speak of a health flexible spending
   arrangement and of a salary reduction contribution, in
   cafeteria-plan-not-disqualified-by-qualified-reservist-distributions and
   simple-cafeteria-plan-of-eligible-small-employer-treated-as-meeting-nondiscrimination-requirements. The rows
@@ -23025,7 +23086,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
   annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
   section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
-  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) (Added 2026-12-24:
+  increment 2.5e rows 26 U.S.C. 105, 106, 129 and 137, of part III, from
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid to
+  rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion, in the topic on health
+  coverage, dependent care and adoption assistance from an employer; decision record 0034.) Neither 125 nor 402
   uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
   amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the gross income of a
   participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
@@ -23121,7 +23186,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
   annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
   section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
-  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) (Added 2026-12-24:
+  increment 2.5e rows 26 U.S.C. 105, 106, 129 and 137, of part III, from
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid to
+  rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion, in the topic on health
+  coverage, dependent care and adoption assistance from an employer; decision record 0034.) Neither 125 nor 402
   uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
   amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the gross income of a
   participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
@@ -23266,7 +23335,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   414(n), (o), (q) and (s) and 416(i), which (j) cites, are each a pointer under the owner's call of 2026-11-14 in the
   plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and gets no rows of its
   own (decision record 0033 and the orchestrator's ruling D4 of 2026-12-23); section 416 is not stored, and no row says
-  what any of them provides. The rows gross-income-is-all-income-from-whatever-source-derived and
+  what any of them provides. (Added 2026-12-24: increment 2.5e rows 105(h) and 129(d), in the topic on health coverage,
+  dependent care and adoption assistance from an employer, 105(h) from
+  excess-reimbursement-to-highly-compensated-individual-under-discriminatory-self-insured-plan-not-excluded to
+  amount-included-under-self-insured-plan-rules-treated-as-received-in-taxable-year-plan-year-ends, every paragraph but
+  (h)(9), on regulations, and 129(d) from
+  dependent-care-assistance-program-defined-as-separate-written-plan-for-exclusive-benefit-of-employees to
+  employees-excluded-from-consideration-for-dependent-care-assistance-eligibility-and-benefits-tests; decision record
+  0034.) The rows gross-income-is-all-income-from-whatever-source-derived and
   modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts name the question
   docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement plan or a cafeteria
   plan, and the rows on 26 U.S.C. 125, 402(e)(3), 402(g)(1) and 401(k)(2) narrow it and do not answer it. What they
@@ -23290,7 +23366,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
   annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
   section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
-  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) (Added 2026-12-24:
+  increment 2.5e rows 26 U.S.C. 105, 106, 129 and 137, of part III, from
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid to
+  rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion, in the topic on health
+  coverage, dependent care and adoption assistance from an employer; decision record 0034.) Neither 125 nor 402
   uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
   amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the gross income of a
   participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
@@ -23385,7 +23465,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
   annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
   section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
-  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) (Added 2026-12-24:
+  increment 2.5e rows 26 U.S.C. 105, 106, 129 and 137, of part III, from
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid to
+  rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion, in the topic on health
+  coverage, dependent care and adoption assistance from an employer; decision record 0034.) Neither 125 nor 402
   uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
   amount taken out of pay before tax is left out of income. Where 402(e)(3) or 402(g)(1) keeps an amount out of the
   gross income of an employee, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
@@ -23501,7 +23585,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
   annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
   section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
-  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) (Added 2026-12-24:
+  increment 2.5e rows 26 U.S.C. 105, 106, 129 and 137, of part III, from
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid to
+  rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion, in the topic on health
+  coverage, dependent care and adoption assistance from an employer; decision record 0034.) Neither 125 nor 402
   uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
   amount taken out of pay before tax is left out of income. Where 402(e)(3) or 402(g)(1) keeps an amount out of the
   gross income of an employee, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
@@ -23629,7 +23717,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. (Added 2026-12-24: increment 2.5d rows 403(b) from
   annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
   section-403b-hardship-withdrawal-amounts-and-no-loan-requirement, in the topic on pay put into a retirement plan, and
-  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) Neither 125 nor 402
+  decision record 0034 gives the rest of part III to increments 2.5e to 2.5j; decision record 0034.) (Added 2026-12-24:
+  increment 2.5e rows 26 U.S.C. 105, 106, 129 and 137, of part III, from
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid to
+  rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion, in the topic on health
+  coverage, dependent care and adoption assistance from an employer; decision record 0034.) Neither 125 nor 402
   uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
   amount taken out of pay before tax is left out of income. Where 402(e)(3) or 402(g)(1) keeps an amount out of the
   gross income of an employee, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
@@ -28548,6 +28640,2710 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/pub-l-119-111-2026-12-23.html, for the section and for elective deferral and excess
   deferral (0 lines each), found no amendment of section 402, so the 2024 Edition stands for it (an inference from the
   searches).
+
+## Health coverage, dependent care and adoption assistance from an employer
+
+### amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid
+
+- Rule: Under 26 U.S.C. 105(a), except as otherwise provided in this section, amounts received by an employee through
+  accident or health insurance for personal injuries or sickness shall be included in gross income to the extent such
+  amounts (1) are attributable to contributions by the employer which were not includible in the gross income of the
+  employee, or (2) are paid by the employer.
+- Citation: 26 U.S.C. 105(a); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:20 "Except as otherwise provided in this section, amounts received by an employee through accident or health insurance for personal injuries or sickness shall be included in gross income to the extent such amounts (1) are attributable to contributions by the employer which were not includible in the gross income of the employee, or (2) are paid by the employer."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 105 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told that amounts they received through accident or health
+  insurance for an injury or sickness are left out of gross income, where they are attributable to contributions by the
+  employer that were not includible in the employee's gross income, or are paid by the employer, may leave out income
+  that counts and look for hours they do not need; and an employee told such amounts count, where they are attributable
+  to the employee's own contributions, or where (b), (c) or (j) excludes them, may rest on income the State does not
+  count and not meet the requirement. (a) opens with "Except as otherwise provided in this section", and the Rule keeps
+  it: (b) and (c) exclude amounts referred to in (a), within their limits, in
+  medical-care-reimbursements-for-taxpayer-spouse-dependents-and-child-under-27-not-in-gross-income and
+  payments-for-permanent-loss-or-disfigurement-computed-by-nature-of-injury-not-in-gross-income; (h)(1) takes (b) away
+  from an excess reimbursement, in
+  excess-reimbursement-to-highly-compensated-individual-under-discriminatory-self-insured-plan-not-excluded; and (j) is
+  governmental-plan-reimbursements-not-excluded-solely-for-reimbursing-a-deceased-employees-beneficiary. (e) treats
+  amounts received under an accident or health plan for employees, and from a sickness and disability fund for employees
+  maintained under the law of a State or the District of Columbia, as received through accident or health insurance, in
+  employee-accident-or-health-plan-or-sickness-and-disability-fund-amounts-treated-as-accident-or-health-insurance, and
+  (g) leaves a self-employed individual out of employee, in
+  self-employed-individual-not-an-employee-for-amounts-received-under-accident-and-health-plans. Increment 2.5c's row
+  accident-or-health-insurance-amounts-for-injuries-or-sickness-not-in-gross-income-unless-employer-paid states
+  104(a)(3), which leaves out of its exclusion the amounts (a) names. Left out, each with its reason: 105(d), printed as
+  repealed, docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:27 "Repealed. Pub. L. 98"; 105(h)(9), on
+  regulations, :77 "The Secretary shall prescribe such regulations as may be necessary to carry out the provisions of
+  this section."; and 105(f), :35 "amounts excluded from gross income under subsection (c) shall not be considered as
+  compensation (by insurance or otherwise) for expenses paid for medical care.", which applies only for purposes of
+  section 213(a), a deduction the stored 62(a) does not list, so it cannot change the income tested (a reading), left
+  out under decision record 0015's first exception on the owner's answer on D2 of 2026-12-24. Section 213 is a pointer
+  under the owner's call of 2026-11-14 in the plan's Standing constraints, that a provision a topic only points to is
+  cited in a row's Note and gets no rows of its own; it is not stored. 26 U.S.C. 61(a), except as otherwise provided in
+  subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (a) includes in gross income is in
+  the MAGI-based income those paragraphs test unless a deduction of 62(a) takes it out (a reading). Whether a person's
+  or a household member's insurance or plan is one (a) describes, whether what they received is attributable to their
+  employer's contributions or paid by the employer, whether an amount is in their gross income, and which of their
+  income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current
+  through 2025-01-06, docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:11 "currentthrough:20250106",
+  which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 105, so the 2024 Edition stands for it (an inference from the
+  searches); no later Act was searched.
+
+### medical-care-reimbursements-for-taxpayer-spouse-dependents-and-child-under-27-not-in-gross-income
+
+- Rule: Under 26 U.S.C. 105(b), except in the case of amounts attributable to (and not in excess of) deductions allowed
+  under section 213 (relating to medical, etc., expenses) for any prior taxable year, gross income does not include
+  amounts referred to in subsection (a) if such amounts are paid, directly or indirectly, to the taxpayer to reimburse
+  the taxpayer for expenses incurred by him for the medical care (as defined in section 213(d)) of the taxpayer, his
+  spouse, his dependents (as defined in section 152, determined without regard to subsections (b)(1), (b)(2), and
+  (d)(1)(B) thereof), and any child (as defined in section 152(f)(1)) of the taxpayer who as of the end of the taxable
+  year has not attained age 27. Any child to whom section 152(e) applies shall be treated as a dependent of both parents
+  for purposes of this subsection.
+- Citation: 26 U.S.C. 105(b); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:22 "Except in the case of amounts attributable to (and not in excess of) deductions allowed under section 213 (relating to medical, etc., expenses) for any prior taxable year, gross income does not include amounts referred to in subsection (a) if such amounts are paid, directly or indirectly, to the taxpayer to reimburse the taxpayer for expenses incurred by him for the medical care (as defined in section 213(d)) of the taxpayer, his spouse, his dependents (as defined in section 152, determined without regard to subsections (b)(1), (b)(2), and (d)(1)(B) thereof), and any child (as defined in section 152(f)(1)) of the taxpayer who as of the end of the taxable year has not attained age 27."
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:22 "Any child to whom section 152(e) applies shall be treated as a dependent of both parents for purposes of this subsection."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 105 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee reimbursed under an employer's accident or health plan for
+  medical care told the reimbursement counts, where (b) leaves it out, may rest on income the State does not count and
+  not meet the requirement; and an employee told every reimbursement is left out, where it is attributable to deductions
+  allowed under section 213 for a prior taxable year, pays for something other than medical care, pays for the care of
+  someone the paragraph does not name, such as a child who had attained age 27 by the end of the taxable year, or is an
+  excess reimbursement (h)(1) takes (b) away from, may leave out income that counts and look for hours they do not need.
+  The exclusion reaches only amounts referred to in (a), only amounts paid to reimburse expenses for medical care, and
+  only the care of the taxpayer, the spouse, dependents as section 152 defines them without (b)(1), (b)(2) and
+  (d)(1)(B), and a child under 27 at the end of the taxable year; its exception for amounts attributable to prior years'
+  deductions under section 213 is in the same sentence. (h)(1) keeps (b) from applying to an excess reimbursement of a
+  highly compensated individual under a discriminatory self-insured plan, in
+  excess-reimbursement-to-highly-compensated-individual-under-discriminatory-self-insured-plan-not-excluded, and (j)(1)
+  keeps some governmental plans' amounts within (b), in
+  governmental-plan-reimbursements-not-excluded-solely-for-reimbursing-a-deceased-employees-beneficiary. Sections 213
+  and 213(d), on medical expenses and medical care, are each a pointer under the owner's call of 2026-11-14 in the
+  plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and gets no rows of its
+  own; 213 is not stored, and the stored Public Law 119-21 uses 213(d) without amending it,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:16707 "213(d)) consisting solely of primary", so no row says
+  which expenses are medical care. Section 152 is stored,
+  docs/domain/sources/govinfo/26-usc-152-2024-edition-2026-11-14.html, and is a pointer here: its (b)(1) at :25, (b)(2)
+  at :27, (d)(1)(B) at :72, (e) at :110 "(e) Special rule for divorced parents, etc." and (f)(1) at :147 "(1) Child
+  defined". 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross income all income from whatever
+  source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income
+  from whatever source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted
+  gross income from it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the
+  following deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (b) keeps out of gross income is
+  kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions adds it back (a
+  reading). Whether an amount a person or a household member received reimburses medical care, whose care it was,
+  whether someone is their dependent or child, whether a prior year's deduction reaches it, whether an amount is in
+  their gross income, and which of their income counts are each the agency's determination. Quoted from govinfo's United
+  States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 105, so the 2024 Edition stands for it (an inference from the searches);
+  no later Act was searched.
+
+### payments-for-permanent-loss-or-disfigurement-computed-by-nature-of-injury-not-in-gross-income
+
+- Rule: Under 26 U.S.C. 105(c), gross income does not include amounts referred to in subsection (a) to the extent such
+  amounts (1) constitute payment for the permanent loss or loss of use of a member or function of the body, or the
+  permanent disfigurement, of the taxpayer, his spouse, or a dependent (as defined in section 152, determined without
+  regard to subsections (b)(1), (b)(2), and (d)(1)(B) thereof), and (2) are computed with reference to the nature of the
+  injury without regard to the period the employee is absent from work.
+- Citation: 26 U.S.C. 105(c), (c)(1) and (c)(2); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:24 "Gross income does not include amounts referred to in subsection (a) to the extent such amounts"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:25 "(1) constitute payment for the permanent loss or loss of use of a member or function of the body, or the permanent disfigurement, of the taxpayer, his spouse, or a dependent (as defined in section 152, determined without regard to subsections (b)(1), (b)(2), and (d)(1)(B) thereof), and"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:26 "(2) are computed with reference to the nature of the injury without regard to the period the employee is absent from work."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 105 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee paid under an employer's accident or health plan for the
+  permanent loss or loss of use of a member or function of the body, or a permanent disfigurement, computed by the
+  nature of the injury, told the payment counts, may rest on income the State does not count and not meet the
+  requirement; and an employee told any payment for an injury is left out, where it is computed with reference to the
+  time they are absent from work, or is not for a permanent loss, loss of use or disfigurement of the taxpayer, the
+  spouse or a dependent, may leave out income that counts and look for hours they do not need. The exclusion needs both
+  conditions, joined by "and" at the end of (c)(1): payment for the permanent loss, loss of use or disfigurement, and an
+  amount computed with reference to the nature of the injury without regard to the period absent from work. It reaches
+  only amounts referred to in (a), in
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid. 105(f),
+  on amounts (c) excludes, is left out with its reason, named in that row's Note. Section 152 is stored,
+  docs/domain/sources/govinfo/26-usc-152-2024-edition-2026-11-14.html, and is a pointer here, its (b)(1) at :25, (b)(2)
+  at :27 and (d)(1)(B) at :72. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross income all
+  income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross
+  income means all income from whatever source derived", in gross-income-is-all-income-from-whatever-source-derived;
+  62(a) defines adjusted gross income from it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20
+  "gross income minus the following deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (c) keeps out of gross income is
+  kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions adds it back (a
+  reading). Whether a payment a person or a household member received is for a permanent loss, loss of use or
+  disfigurement, how it was computed, whether someone is their dependent, whether an amount is in their gross income,
+  and which of their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024
+  Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 105, so the 2024 Edition stands
+  for it (an inference from the searches); no later Act was searched.
+
+### employee-accident-or-health-plan-or-sickness-and-disability-fund-amounts-treated-as-accident-or-health-insurance
+
+- Rule: Under 26 U.S.C. 105(e), for purposes of this section and section 104, (1) amounts received under an accident or
+  health plan for employees, and (2) amounts received from a sickness and disability fund for employees maintained under
+  the law of a State or the District of Columbia, shall be treated as amounts received through accident or health
+  insurance.
+- Citation: 26 U.S.C. 105(e), (e)(1) and (e)(2); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:29 "For purposes of this section and section 104"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:30 "(1) amounts received under an accident or health plan for employees, and"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:31 "(2) amounts received from a sickness and disability fund for employees maintained under the law of a State or the District of Columbia,"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:33 "shall be treated as amounts received through accident or health insurance."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 105 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told amounts they received under an employer's accident or health
+  plan, or from a sickness and disability fund for employees maintained under the law of a State or the District of
+  Columbia, are outside sections 104 and 105 because they were not paid by an insurer, may count amounts (b) or (c)
+  leaves out and rest on income the State does not count, or leave out amounts (a) includes and look for hours they do
+  not need. (e) applies "For purposes of this section and section 104", so amounts from such a plan or fund come within
+  the words accident or health insurance in 105(a), in
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid, and in
+  104(a)(3), whose exclusion leaves out amounts received by an employee to the extent attributable to employer
+  contributions not includible in the employee's gross income or paid by the employer, in increment 2.5c's row
+  accident-or-health-insurance-amounts-for-injuries-or-sickness-not-in-gross-income-unless-employer-paid. (e) says what
+  is treated as received through accident or health insurance and by itself puts no amount in or out of gross income;
+  the sections it applies to do that. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross income
+  all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross
+  income means all income from whatever source derived", in gross-income-is-all-income-from-whatever-source-derived;
+  62(a) defines adjusted gross income from it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20
+  "gross income minus the following deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 104(a)(3), 105(b) or 105(c) keeps
+  out of gross income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three
+  additions adds it back (a reading). Whether a person's or a household member's plan is an accident or health plan for
+  employees, whether a fund is a sickness and disability fund for employees maintained under the law of a State or the
+  District of Columbia, whether an amount is in their gross income, and which of their income counts are each the
+  agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 105, so the 2024 Edition stands for it (an inference from the searches);
+  no later Act was searched.
+
+### self-employed-individual-not-an-employee-for-amounts-received-under-accident-and-health-plans
+
+- Rule: Under 26 U.S.C. 105(g), for purposes of this section, the term employee does not include an individual who is an
+  employee within the meaning of section 401(c)(1) (relating to self-employed individuals).
+- Citation: 26 U.S.C. 105(g); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:37 "For purposes of this section, the term "
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:37 " does not include an individual who is an employee within the meaning of section 401(c)(1) (relating to self-employed individuals)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 105 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a self-employed individual told (a) and (b) treat amounts they receive
+  through accident or health insurance as an employee's may count or leave out those amounts on a rule that does not
+  reach them, and so rest on income the State does not count and not meet the requirement, or leave out income that
+  counts and look for hours they do not need. The stored line quotes the defined term,
+  docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:37 "employee", and the Sources quote the words
+  beside it. (a) and (b) speak of amounts received by an employee, so for an individual who is an employee only within
+  the meaning of section 401(c)(1), they reach no amount, and what 104(a)(3) excludes for such an individual is in
+  increment 2.5c's row
+  accident-or-health-insurance-amounts-for-injuries-or-sickness-not-in-gross-income-unless-employer-paid, with its
+  sentence on paragraph (3) for self-employed individuals (a reading). Section 401(c)(1) is stored,
+  docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:460 "(1) Self-employed individual treated as
+  employee", and is a pointer under the owner's call of 2026-11-14 in the plan's Standing constraints, that a provision
+  a topic only points to is cited in a row's Note and gets no rows of its own. 26 U.S.C. 61(a), except as otherwise
+  provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 104(a)(3) keeps out of gross income
+  is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions adds it back
+  (a reading). Whether a person or a household member is a self-employed individual within 401(c)(1), whether an amount
+  is in their gross income, and which of their income counts are each the agency's determination. Quoted from govinfo's
+  United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 105, so the 2024 Edition stands for it (an inference from the searches);
+  no later Act was searched.
+
+### excess-reimbursement-to-highly-compensated-individual-under-discriminatory-self-insured-plan-not-excluded
+
+- Rule: Under 26 U.S.C. 105(h)(1), in the case of amounts paid to a highly compensated individual under a self-insured
+  medical reimbursement plan which does not satisfy the requirements of paragraph (2) for a plan year, subsection (b)
+  shall not apply to such amounts to the extent they constitute an excess reimbursement of such highly compensated
+  individual. Under (h)(6), the term self-insured medical reimbursement plan means a plan of an employer to reimburse
+  employees for expenses referred to in subsection (b) for which reimbursement is not provided under a policy of
+  accident and health insurance.
+- Citation: 26 U.S.C. 105(h)(1) and (h)(6); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:40 "In the case of amounts paid to a highly compensated individual under a self-insured medical reimbursement plan which does not satisfy the requirements of paragraph (2) for a plan year, subsection (b) shall not apply to such amounts to the extent they constitute an excess reimbursement of such highly compensated individual."
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:65 "The term "
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:65 " means a plan of an employer to reimburse employees for expenses referred to in subsection (b) for which reimbursement is not provided under a policy of accident and health insurance."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 105 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a highly compensated individual reimbursed under a self-insured medical
+  reimbursement plan that fails (h)(2) for the plan year, told the whole reimbursement is left out by (b), may leave out
+  an excess reimbursement that counts and look for hours they do not need; and an employee told a reimbursement counts
+  under (h)(1), where they are not a highly compensated individual, the plan is insured rather than self-insured, the
+  plan satisfies (h)(2), or the amount is not an excess reimbursement, may rest on income the State does not count and
+  not meet the requirement. (h)(1) reaches only amounts paid to a highly compensated individual, only under a
+  self-insured plan failing (h)(2) for a plan year, and only to the extent of the excess reimbursement. The stored line
+  quotes the defined term, docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:65 "self-insured medical
+  reimbursement plan", and the Sources quote the words beside it. (h)(6) is folded here, since it defines the plan
+  (h)(1) names. The tests of (h)(2) to (h)(4) and (h)(8) are
+  self-insured-medical-reimbursement-plan-must-not-discriminate-as-to-eligibility-or-benefits and
+  self-insured-medical-reimbursement-plan-eligibility-test-and-employees-excluded-from-it; highly compensated individual
+  is highly-compensated-individual-defined-for-self-insured-medical-reimbursement-plans; excess reimbursement is
+  excess-reimbursement-of-highly-compensated-individual-defined; and the taxable year an amount included is treated as
+  received in is amount-included-under-self-insured-plan-rules-treated-as-received-in-taxable-year-plan-year-ends. An
+  amount (b) does not exclude is one received through accident or health insurance, under (e), and paid by the employer,
+  so (a) includes it in gross income (a reading of (a), (b), (e) and (h)(1) together). 26 U.S.C. 61(a), except as
+  otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (a) and (h)(1) includes in gross
+  income is in the MAGI-based income those paragraphs test unless a deduction of 62(a) takes it out (a reading). Whether
+  a person or a household member is a highly compensated individual, whether their employer's plan is self-insured and
+  satisfies (h)(2), how much of a reimbursement is an excess reimbursement, whether an amount is in their gross income,
+  and which of their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024
+  Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 105, so the 2024 Edition stands
+  for it (an inference from the searches); no later Act was searched.
+
+### self-insured-medical-reimbursement-plan-must-not-discriminate-as-to-eligibility-or-benefits
+
+- Rule: Under 26 U.S.C. 105(h)(2), a self-insured medical reimbursement plan satisfies the requirements of this
+  paragraph only if (A) the plan does not discriminate in favor of highly compensated individuals as to eligibility to
+  participate; and (B) the benefits provided under the plan do not discriminate in favor of participants who are highly
+  compensated individuals. Under (h)(4), a self-insured medical reimbursement plan does not meet the requirements of
+  subparagraph (B) of paragraph (2) unless all benefits provided for participants who are highly compensated individuals
+  are provided for all other participants.
+- Citation: 26 U.S.C. 105(h)(2) and (h)(4); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:42 "A self-insured medical reimbursement plan satisfies the requirements of this paragraph only if"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:43 "(A) the plan does not discriminate in favor of highly compensated individuals as to eligibility to participate; and"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:44 "(B) the benefits provided under the plan do not discriminate in favor of participants who are highly compensated individuals."
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:58 "A self-insured medical reimbursement plan does not meet the requirements of subparagraph (B) of paragraph (2) unless all benefits provided for participants who are highly compensated individuals are provided for all other participants."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 105 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a highly compensated individual told their employer's self-insured plan does
+  not discriminate, where it fails (h)(2), may leave out an excess reimbursement that counts and look for hours they do
+  not need; and one told it discriminates, where it meets (h)(2), may count a reimbursement (b) leaves out, rest on
+  income the State does not count and not meet the requirement. The plan satisfies (h)(2) only if both (A) and (B) hold,
+  joined by "and"; (h)(3) says when (A) is not met, in
+  self-insured-medical-reimbursement-plan-eligibility-test-and-employees-excluded-from-it, and (h)(4), folded here, when
+  (B) is not met. A plan failing (h)(2) for a plan year loses (b) only for a highly compensated individual's excess
+  reimbursement, in
+  excess-reimbursement-to-highly-compensated-individual-under-discriminatory-self-insured-plan-not-excluded; the other
+  participants keep (b), in
+  medical-care-reimbursements-for-taxpayer-spouse-dependents-and-child-under-27-not-in-gross-income (a reading of
+  (h)(1), which names only amounts paid to a highly compensated individual). These are tests of the employer's plan. 26
+  U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (a) and (h)(1) includes in gross
+  income is in the MAGI-based income those paragraphs test unless a deduction of 62(a) takes it out (a reading). Whether
+  a person's or a household member's employer's plan satisfies (h)(2), whether they are a highly compensated individual,
+  whether an amount is in their gross income, and which of their income counts are each the agency's determination.
+  Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 105, so the 2024 Edition stands for it (an inference from the searches);
+  no later Act was searched.
+
+### self-insured-medical-reimbursement-plan-eligibility-test-and-employees-excluded-from-it
+
+- Rule: Under 26 U.S.C. 105(h)(3)(A), a self-insured medical reimbursement plan does not satisfy the requirements of
+  subparagraph (A) of paragraph (2) unless such plan benefits (i) 70 percent or more of all employees, or 80 percent or
+  more of all the employees who are eligible to benefit under the plan if 70 percent or more of all employees are
+  eligible to benefit under the plan; or (ii) such employees as qualify under a classification set up by the employer
+  and found by the Secretary not to be discriminatory in favor of highly compensated individuals. Under (h)(3)(B), for
+  purposes of subparagraph (A), there may be excluded from consideration (i) employees who have not completed 3 years of
+  service; (ii) employees who have not attained age 25; (iii) part-time or seasonal employees; (iv) employees not
+  included in the plan who are included in a unit of employees covered by an agreement between employee representatives
+  and one or more employers which the Secretary finds to be a collective bargaining agreement, if accident and health
+  benefits were the subject of good faith bargaining between such employee representatives and such employer or
+  employers; and (v) employees who are nonresident aliens and who receive no earned income (within the meaning of
+  section 911(d)(2)) from the employer which constitutes income from sources within the United States (within the
+  meaning of section 861(a)(3)). Under (h)(8), all employees who are treated as employed by a single employer under
+  subsection (b), (c), or (m) of section 414 shall be treated as employed by a single employer for purposes of this
+  section.
+- Citation: 26 U.S.C. 105(h)(3), (h)(3)(A) and (B), and (h)(8); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:47 "A self-insured medical reimbursement plan does not satisfy the requirements of subparagraph (A) of paragraph (2) unless such plan benefits"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:48 "(i) 70 percent or more of all employees, or 80 percent or more of all the employees who are eligible to benefit under the plan if 70 percent or more of all employees are eligible to benefit under the plan; or"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:49 "(ii) such employees as qualify under a classification set up by the employer and found by the Secretary not to be discrimi"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:49 "natory in favor of highly compensated individuals."
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:51 "For purposes of subparagraph (A), there may be excluded from consideration"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:52 "(i) employees who have not completed 3 years of service;"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:53 "(ii) employees who have not attained age 25;"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:54 "(iii) part-time or seasonal employees;"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:55 "(iv) employees not included in the plan who are included in a unit of employees covered by an agreement between employee representatives and one or more employers which the Secretary finds to be a collective bargaining agreement, if accident and health benefits were the subject of good faith bargaining between such employee representatives and such employer or employers; and"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:56 "(v) employees who are nonresident aliens and who receive no earned income (within the meaning of section 911(d)(2)) from the employer which constitutes income from sources within the United States (within the meaning of section 861(a)(3))."
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:75 "All employees who are treated as employed by a single employer under subsection (b), (c), or (m) of section 414 shall be treated as employed by a single employer for purposes of this section."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 105 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a highly compensated individual told their employer's self-insured plan does
+  not discriminate, where it fails (h)(2)(A), may leave out an excess reimbursement that counts and look for hours they
+  do not need; and one told it discriminates, where it meets (h)(2)(A), may count a reimbursement (b) leaves out, rest
+  on income the State does not count and not meet the requirement. (h)(3)(A) gives two ways to meet (h)(2)(A), joined by
+  "or", and its 80 percent test applies only if 70 percent or more of all employees are eligible; (h)(3)(B) lets a plan
+  leave the five kinds of employee out of the count, the fourth only if accident and health benefits were the subject of
+  good faith bargaining. Line 49 breaks the word discriminatory with the page mark PDFPage:540, so it is quoted in two
+  Sources, one on each side of the mark. Part-time or seasonal employees here are employees a plan may leave out of its
+  count, and the words do not define the seasonal individual of § 435.552(g), in
+  seasonal-average-income-determined-from-magi-based-household-income. (h)(8), folded here, applies for purposes of the
+  whole section, and so to the counts of (h)(3) and (h)(5)(C). Sections 911(d)(2), 861(a)(3) and 414(b), (c) and (m) are
+  each a pointer under the owner's call of 2026-11-14 in the plan's Standing constraints, that a provision a topic only
+  points to is cited in a row's Note and gets no rows of its own; none is stored, and the stored Public Laws 119-21 and
+  119-111 amend none of them (searches of both for each section; the hits in Public Law 119-21 are uses of 911 and
+  414(m) in other provisions, and of section 1861 of the Social Security Act). Section 911 itself is named by
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, which adds back amounts 911
+  excludes. (h)(2) is in self-insured-medical-reimbursement-plan-must-not-discriminate-as-to-eligibility-or-benefits;
+  what a plan failing them loses is in
+  excess-reimbursement-to-highly-compensated-individual-under-discriminatory-self-insured-plan-not-excluded. 26 U.S.C.
+  61(a), except as otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (a) and (h)(1) includes in gross
+  income is in the MAGI-based income those paragraphs test unless a deduction of 62(a) takes it out (a reading). Whether
+  a person's or a household member's employer's plan meets (h)(3), which employees it may leave out of its count,
+  whether an amount is in their gross income, and which of their income counts are each the agency's determination.
+  Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 105, so the 2024 Edition stands for it (an inference from the searches);
+  no later Act was searched.
+
+### highly-compensated-individual-defined-for-self-insured-medical-reimbursement-plans
+
+- Rule: Under 26 U.S.C. 105(h)(5), for purposes of this subsection, the term highly compensated individual means an
+  individual who is (A) one of the 5 highest paid officers, (B) a shareholder who owns (with the application of section
+  318) more than 10 percent in value of the stock of the employer, or (C) among the highest paid 25 percent of all
+  employees (other than employees described in paragraph (3)(B) who are not participants).
+- Citation: 26 U.S.C. 105(h)(5), (h)(5)(A) to (C); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:60 "For purposes of this subsection, the term "
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:60 " means an individual who is"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:61 "(A) one of the 5 highest paid officers,"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:62 "(B) a shareholder who owns (with the application of section 318) more than 10 percent in value of the stock of the employer, or"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:63 "(C) among the highest paid 25 percent of all employees (other than employees described in paragraph (3)(B) who are not participants)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 105 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told they are a highly compensated individual, who is none of the
+  three, may count a reimbursement (b) leaves out, rest on income the State does not count and not meet the requirement;
+  and an employee told they are not, who is one of them, may leave out an excess reimbursement that counts and look for
+  hours they do not need. The stored line quotes the defined term,
+  docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:60 "highly compensated individual", and the
+  Sources quote the words beside it. The definition applies "For purposes of this subsection", 105(h), and to no other
+  section: it does not define the words highly compensated in 26 U.S.C. 125(e)(1)(C), so it does not answer the question
+  docs/domain/open-questions.md holds, "Who is highly compensated under 26 U.S.C. 125(e)(1)(C), which section 125 does
+  not define?"; section 125's own highly compensated individual is in
+  highly-compensated-participant-and-highly-compensated-individual-defined-for-cafeteria-plans. (C) leaves out of its 25
+  percent the employees (h)(3)(B) describes who are not participants, in
+  self-insured-medical-reimbursement-plan-eligibility-test-and-employees-excluded-from-it. Section 318 is a pointer
+  under the owner's call of 2026-11-14 in the plan's Standing constraints, that a provision a topic only points to is
+  cited in a row's Note and gets no rows of its own; it is not stored, and the stored Public Law 119-21 uses 318(a)(3)
+  and 318(a)(2) in other provisions without amending section 318,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:8946 "of section 318(a)(3)" and :12278 "318(a)(2) shall apply
+  for purposes of determining". The rows that use the term are
+  excess-reimbursement-to-highly-compensated-individual-under-discriminatory-self-insured-plan-not-excluded,
+  self-insured-medical-reimbursement-plan-must-not-discriminate-as-to-eligibility-or-benefits and
+  excess-reimbursement-of-highly-compensated-individual-defined. 26 U.S.C. 61(a), except as otherwise provided in
+  subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (a) and (h)(1) includes in gross
+  income is in the MAGI-based income those paragraphs test unless a deduction of 62(a) takes it out (a reading). Whether
+  a person or a household member is a highly compensated individual, whether an amount is in their gross income, and
+  which of their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024
+  Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 105, so the 2024 Edition stands
+  for it (an inference from the searches); no later Act was searched.
+
+### excess-reimbursement-of-highly-compensated-individual-defined
+
+- Rule: Under 26 U.S.C. 105(h)(7), for purposes of this section, the excess reimbursement of a highly compensated
+  individual which is attributable to a self-insured medical reimbursement plan is (A) in the case of a benefit
+  available to highly compensated individuals but not to all other participants (or which otherwise fails to satisfy the
+  requirements of paragraph (2)(B)), the amount reimbursed under the plan to the employee with respect to such benefit,
+  and (B) in the case of benefits (other than benefits described in subparagraph (A)) paid to a highly compensated
+  individual by a plan which fails to satisfy the requirements of paragraph (2), the total amount reimbursed to the
+  highly compensated individual for the plan year multiplied by a fraction (i) the numerator of which is the total
+  amount reimbursed to all participants who are highly compensated individuals under the plan for the plan year, and
+  (ii) the denominator of which is the total amount reimbursed to all employees under the plan for such plan year. In
+  determining the fraction under subparagraph (B), there shall not be taken into account any reimbursement which is
+  attributable to a benefit described in subparagraph (A).
+- Citation: 26 U.S.C. 105(h)(7), (h)(7)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:67 "For purposes of this section, the excess reimbursement of a highly compensated individual which is attributable to a self-insured medical reimbursement plan is"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:68 "(A) in the case of a benefit available to highly compensated individuals but not to all other participants (or which otherwise fails to satisfy the requirements of paragraph (2)(B)), the amount reimbursed under the plan to the employee with respect to such benefit, and"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:69 "(B) in the case of benefits (other than benefits described in subparagraph (A)) paid to a highly compensated individual by a plan which fails to satisfy the requirements of paragraph (2), the total amount reimbursed to the highly compensated individual for the plan year multiplied by a fraction"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:70 "(i) the numerator of which is the total amount reimbursed to all participants who are highly compensated individuals under the plan for the plan year, and"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:71 "(ii) the denominator of which is the total amount reimbursed to all employees under the plan for such plan year."
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:73 "In determining the fraction under subparagraph (B), there shall not be taken into account any reimbursement which is attributable to a benefit described in subparagraph (A)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 105 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a highly compensated individual told the whole of what a discriminatory plan
+  reimbursed them is an excess reimbursement, where (B)'s fraction reaches only part of it, may count a reimbursement
+  (b) leaves out, rest on income the State does not count and not meet the requirement; and one told only part is, where
+  (A) makes the whole amount for a benefit not available to all other participants an excess reimbursement, may leave
+  out income that counts and look for hours they do not need. (A) reaches the amount reimbursed for a benefit available
+  to highly compensated individuals but not to all other participants, or one otherwise failing (h)(2)(B); (B) reaches
+  the other benefits paid by a plan failing (h)(2), by the fraction its (i) and (ii) give, with (A)'s reimbursements
+  left out of the fraction. No row computes an excess reimbursement or gives a figure for one. The excess is what (h)(1)
+  takes (b) away from, in
+  excess-reimbursement-to-highly-compensated-individual-under-discriminatory-self-insured-plan-not-excluded, and highly
+  compensated individual is highly-compensated-individual-defined-for-self-insured-medical-reimbursement-plans. 26
+  U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (a) and (h)(1) includes in gross
+  income is in the MAGI-based income those paragraphs test unless a deduction of 62(a) takes it out (a reading). Whether
+  a person or a household member received an excess reimbursement, and how much, whether an amount is in their gross
+  income, and which of their income counts are each the agency's determination. Quoted from govinfo's United States
+  Code, 2024 Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 105, so the 2024 Edition stands
+  for it (an inference from the searches); no later Act was searched.
+
+### amount-included-under-self-insured-plan-rules-treated-as-received-in-taxable-year-plan-year-ends
+
+- Rule: Under 26 U.S.C. 105(h)(10), any amount paid for a plan year that is included in income by reason of this
+  subsection shall be treated as received or accrued in the taxable year of the participant in which the plan year ends.
+- Citation: 26 U.S.C. 105(h)(10); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:79 "Any amount paid for a plan year that is included in income by reason of this subsection shall be treated as received or accrued in the taxable year of the participant in which the plan year ends."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 105 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a participant told an excess reimbursement counts in the taxable year it was
+  paid, where the plan year ends in a later taxable year, may count it in a year (h)(10) does not put it in, rest on
+  income the State does not count for that year and not meet the requirement; and one told it counts only in the taxable
+  year it was paid, where the plan year ends in that year or a later one, may leave it out of the year (h)(10) puts it
+  in and look for hours they do not need. (h)(10) reaches only an amount paid for a plan year and included in income by
+  reason of 105(h), the excess reimbursement of
+  excess-reimbursement-to-highly-compensated-individual-under-discriminatory-self-insured-plan-not-excluded and
+  excess-reimbursement-of-highly-compensated-individual-defined. The Code speaks of a taxable year; the months whose
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income, and the stored
+  sources do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month
+  income counts in is the open question "Is income counted for a month assessed for community engagement in the month it
+  is earned or in the month it is received?", and this row does not answer it. 26 U.S.C. 61(a), except as otherwise
+  provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (a) and (h)(1) includes in gross
+  income is in the MAGI-based income those paragraphs test unless a deduction of 62(a) takes it out (a reading). Whether
+  a person or a household member received such an amount, when their plan year ends, whether an amount is in their gross
+  income, and which of their income counts are each the agency's determination. Quoted from govinfo's United States
+  Code, 2024 Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 105, so the 2024 Edition stands
+  for it (an inference from the searches); no later Act was searched.
+
+### railroad-unemployment-insurance-sickness-benefits-in-gross-income-except-for-on-the-job-injury
+
+- Rule: Under 26 U.S.C. 105(i), notwithstanding any other provision of law, gross income includes benefits paid under
+  section 2(a) of the Railroad Unemployment Insurance Act for days of sickness; except to the extent such sickness (as
+  determined in accordance with standards prescribed by the Railroad Retirement Board) is the result of on-the-job
+  injury.
+- Citation: 26 U.S.C. 105(i); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:81 "Notwithstanding any other provision of law, gross income includes benefits paid under section 2(a) of the Railroad Unemployment Insurance Act for days of sickness; except to the extent such sickness (as determined in accordance with standards prescribed by the Railroad Retirement Board) is the result of on-the-job injury."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 105 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person paid sickness benefits under section 2(a) of the Railroad
+  Unemployment Insurance Act told they are left out of gross income, as amounts received for sickness, may leave out
+  income that counts and look for hours they do not need; and one told they count, where the sickness is the result of
+  on-the-job injury as the Railroad Retirement Board's standards determine, may rest on income the State does not count
+  and not meet the requirement. (i) applies "Notwithstanding any other provision of law", so neither 104 nor the rest of
+  105 keeps these benefits out (a reading of those words), and it reaches only benefits for days of sickness, not the
+  Act's benefits for days of unemployment, and not to the extent the sickness is the result of on-the-job injury.
+  Section 2(a) of the Act is 45 U.S.C. 352(a), stored under decision record 0015's second exception with no rows, on the
+  orchestrator's ruling D9 of 2026-12-24, docs/domain/sources/govinfo/45-usc-352-2024-edition-2026-12-24.html:33
+  "Payment of Sickness Benefits." and :34 "benefits shall be payable to any qualified employee for each day of sickness
+  after the 4th consecutive day of sickness"; no row says who is a qualified employee or how much the Board pays, which
+  are the Board's. Whether the sickness is the result of on-the-job injury is determined by the Board's standards, which
+  are not stored. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross income all income from
+  whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all
+  income from whatever source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines
+  adjusted gross income from it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income
+  minus the following deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (i) includes in gross income is in
+  the MAGI-based income those paragraphs test unless a deduction of 62(a) takes it out (a reading). Whether a person or
+  a household member was paid such benefits, whether the Board determined their sickness the result of on-the-job
+  injury, whether an amount is in their gross income, and which of their income counts are each the agency's
+  determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 105, so the 2024 Edition stands for it (an inference from the searches);
+  no later Act was searched.
+
+### governmental-plan-reimbursements-not-excluded-solely-for-reimbursing-a-deceased-employees-beneficiary
+
+- Rule: Under 26 U.S.C. 105(j)(1), for purposes of subsection (b), amounts paid (directly or indirectly) to a qualified
+  taxpayer from an accident or health plan described in paragraph (2) shall not fail to be excluded from gross income
+  solely because such plan, on or before January 1, 2008, provides for reimbursements of health care expenses of a
+  deceased employee's beneficiary (other than an individual described in paragraph (3)(B)). Under (j)(2), an accident or
+  health plan is described in this paragraph if such plan is funded by a medical trust that is established in connection
+  with a public retirement system or established by or on behalf of a State or political subdivision thereof and that
+  (A) has been authorized by a State legislature, or (B) has received a favorable ruling from the Internal Revenue
+  Service that the trust's income is not includible in gross income under section 115 or 501(c)(9). Under (j)(3), for
+  purposes of paragraph (1), with respect to an accident or health plan described in paragraph (2), the term qualified
+  taxpayer means a taxpayer who is (A) an employee, or (B) the spouse, dependent (as defined for purposes of subsection
+  (b)), or child (as defined for purposes of such subsection) of an employee.
+- Citation: 26 U.S.C. 105(j)(1) to (j)(3); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:84 "For purposes of subsection (b), amounts paid (directly or indirectly) to a qualified taxpayer from an accident or health plan described in paragraph (2) shall not fail to be excluded from gross income solely because such plan, on or before January 1, 2008, provides for reimbursements of health care expenses of a deceased employee's beneficiary (other than an individual described in paragraph (3)(B))."
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:86 "An accident or health plan is described in this paragraph if such plan is funded by a medical trust that is established in connection with a public retirement system or established by or on behalf of a State or political subdivision thereof and that"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:87 "(A) has been authorized by a State legislature, or"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:88 "(B) has received a favorable ruling from the Internal Revenue Service that the trust's income is not includible in gross income under section 115 or 501(c)(9)."
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:90 "For purposes of paragraph (1), with respect to an accident or health plan described in paragraph (2), the term "
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:90 " means a taxpayer who is"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:91 "(A) an employee, or"
+- Source: docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:92 "(B) the spouse, dependent (as defined for purposes of subsection (b)), or child (as defined for purposes of such subsection) of an employee."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 105 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee, or an employee's spouse, dependent or child, reimbursed under a
+  governmental plan (j)(2) describes, told the reimbursement counts because the plan also reimburses a deceased
+  employee's beneficiary, may rest on income the State does not count and not meet the requirement; and one told (j)
+  keeps every reimbursement out, where the plan is not one (j)(2) describes, the amount was paid to someone who is not a
+  qualified taxpayer, or (b) excludes it for no other reason, may leave out income that counts and look for hours they
+  do not need. (j)(1) applies only for purposes of (b), only to amounts paid to a qualified taxpayer from a plan (j)(2)
+  describes, and only to keep the plan's provision for a deceased employee's beneficiary, other than an individual
+  described in (j)(3)(B), from defeating the exclusion "solely because" of it; the Rule keeps its words "on or before
+  January 1, 2008". The amounts must still meet (b), in
+  medical-care-reimbursements-for-taxpayer-spouse-dependents-and-child-under-27-not-in-gross-income. The stored line
+  quotes the defined term, docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:90 "qualified taxpayer",
+  and the Sources quote the words beside it. Section 115, on income of a State or political subdivision, is left out of
+  part III under decision record 0015's first exception, as income accruing to a State (decision record 0033), and is
+  named here with that reason; it is not stored, and the stored Public Laws 119-21 and 119-111 do not amend it (searches
+  of both; the one hit, in Public Law 119-111, is a use of a section 115 in a provision on duties on imported goods).
+  Section 501(c)(9), on voluntary employees' beneficiary associations, is a pointer under the owner's call of 2026-11-14
+  in the plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and gets no rows
+  of its own; it is printed in the stored docs/domain/sources/govinfo/26-usc-501-2024-edition-2026-12-01.html:43 "(9)
+  Voluntary employees", as
+  adjusted-gross-income-subtracts-required-repayments-of-supplemental-unemployment-compensation-benefits already calls
+  it. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross income all income from whatever source
+  derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from
+  whatever source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross
+  income from it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the
+  following deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (b), with (j)(1), keeps out of gross
+  income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions adds
+  it back (a reading). Whether a person's or a household member's plan is one (j)(2) describes, whether they are a
+  qualified taxpayer, whether an amount is in their gross income, and which of their income counts are each the agency's
+  determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 105, so the 2024 Edition stands for it (an inference from the searches);
+  no later Act was searched.
+
+### employer-provided-coverage-under-accident-or-health-plan-not-in-gross-income-of-employee
+
+- Rule: Under 26 U.S.C. 106(a), except as otherwise provided in this section, gross income of an employee does not
+  include employer-provided coverage under an accident or health plan.
+- Citation: 26 U.S.C. 106(a); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:20 "Except as otherwise provided in this section, gross income of an employee does not include employer-provided coverage under an accident or health plan."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 106 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told the employer-provided coverage they have under an accident
+  or health plan counts as income, where (a) leaves it out, may rest on income the State does not count and not meet the
+  requirement; and an employee told every amount tied to such coverage is left out, where (c)(1) includes long-term care
+  coverage provided through a flexible spending or similar arrangement, where an employer's contribution to an Archer
+  MSA or a health savings account exceeds what (b)(1) or (d)(1) treats as employer-provided coverage, or where (g) keeps
+  a payment from being treated as paid under employer-provided coverage for a month, may leave out income that counts
+  and look for hours they do not need. (a) opens with "Except as otherwise provided in this section", and the Rule keeps
+  it: (b)(1) and (d)(1) treat an employer's contributions to an Archer MSA and to a health savings account as
+  employer-provided coverage only to the extent of a limit, in
+  employer-contributions-to-archer-msa-of-eligible-individual-treated-as-employer-provided-coverage-up-to-limit and
+  employer-contributions-to-health-savings-account-of-eligible-individual-treated-as-employer-provided-coverage; (c)(1)
+  puts in gross income long-term care coverage provided through a flexible spending or similar arrangement, in
+  employer-provided-long-term-care-coverage-through-flexible-spending-or-similar-arrangement-in-gross-income; and (g) is
+  small-employer-hra-payments-not-employer-provided-coverage-for-month-without-minimum-essential-coverage. (a) reaches
+  the coverage; amounts an employee later receives under an accident or health plan are section 105's, in
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid,
+  employee-accident-or-health-plan-or-sickness-and-disability-fund-amounts-treated-as-accident-or-health-insurance and
+  medical-care-reimbursements-for-taxpayer-spouse-dependents-and-child-under-27-not-in-gross-income. Left out, each with
+  its reason. 106(b)(3), docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:27 "shall be allowed only
+  for the taxable year in which paid.", is the employer's own deduction for its contribution to an Archer MSA, and
+  106(b)(5), :31 "Paragraph (1) shall not apply for purposes of section 4980B.", whose heading, :30 "MSA contributions
+  not part of COBRA coverage", ties section 4980B to COBRA coverage; each is left out under decision record 0015's first
+  exception on the owner's answer on D2 of 2026-12-24. 106(e)(1) to (e)(5), :54 to :84, on a qualified HSA distribution
+  from a health flexible spending arrangement or health reimbursement arrangement, reach only a distribution contributed
+  to a health savings account :58 "before January 1, 2012.", whose testing period ends :71 "on the last day of the 12th
+  month following such month.", so that none runs past the end of 2012 (a reading); they are left out under the same
+  exception on the same answer. 106(b)(4), :29 "Every individual required to file a return under section 6012 for the
+  taxable year shall include on such return the aggregate amount contributed by employers to the Archer MSAs of such
+  individual or such individual's spouse for such taxable year.", is a duty to report on a return, not a rule on what is
+  in gross income, and is left out as the plan's 2.5e section and the inventory of 2026-12-24, section C, leave it; who
+  must file under section 6012 is return-required-of-individual-with-gross-income-at-or-over-exemption-amount.
+  106(b)(7), :35 "see section 4980E.", and 106(d)(3), :51 "see section 4980G.", are cross references to penalties on an
+  employer and are left out. Sections 4980B, 4980E and 4980G, with 4980G(b) and (d), named at :82 and :84, and 72(m)(7),
+  named at :67, are each a pointer under the owner's call of 2026-11-14 in the plan's Standing constraints, that a
+  provision a topic only points to is cited in a row's Note and gets no rows of its own; none is stored. Sections
+  223(c)(1), named at :73, and 223(f)(5), named at :75, are pointers, named with the rest of section 223 in
+  employer-contributions-to-health-savings-account-of-eligible-individual-treated-as-employer-provided-coverage. No
+  stored source says whether coverage an employee pays for with pay they elect to put in through a cafeteria plan is
+  employer-provided coverage under (a); that it is would be a reading, and whether such pay counts is part of the open
+  question "Is pay a person elects to put before tax into a retirement plan or a cafeteria plan counted in the
+  MAGI-based income tested for community engagement?", which this row does not answer. 26 U.S.C. 61(a), except as
+  otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (a) keeps out of gross income is
+  kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions adds it back (a
+  reading). Whether a person's or a household member's coverage is employer-provided coverage under an accident or
+  health plan, whether an amount is in their gross income, and which of their income counts are each the agency's
+  determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 106, so the 2024 Edition stands for it (an inference from the searches);
+  no later Act was searched.
+
+### employer-contributions-to-archer-msa-of-eligible-individual-treated-as-employer-provided-coverage-up-to-limit
+
+- Rule: Under 26 U.S.C. 106(b)(1), in the case of an employee who is an eligible individual, amounts contributed by such
+  employee's employer to any Archer MSA of such employee shall be treated as employer-provided coverage for medical
+  expenses under an accident or health plan to the extent such amounts do not exceed the limitation under section
+  220(b)(1) (determined without regard to this subsection) which is applicable to such employee for such taxable year.
+  Under 106(b)(6), for purposes of subsection (b), the terms eligible individual and Archer MSA have the respective
+  meanings given to such terms by section 220.
+- Citation: 26 U.S.C. 106(b)(1) and (b)(6); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:23 "In the case of an employee who is an eligible individual, amounts contributed by such employee's employer to any Archer MSA of such employee shall be treated as employer-provided coverage for medical expenses under an accident or health plan to the extent such amounts do not exceed the limitation under section 220(b)(1) (determined without regard to this subsection) which is applicable to such employee for such taxable year."
+- Source: docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:33 "For purposes of this subsection, the terms"
+- Source: docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:33 "have the respective meanings given to such terms by section 220."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 106 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee who is an eligible individual told an employer's contribution to
+  their Archer MSA counts as income, where it is within the limitation under section 220(b)(1) and so treated as
+  employer-provided coverage that (a) leaves out, may rest on income the State does not count and not meet the
+  requirement; and an employee told every such contribution is left out, where it exceeds that limitation for the
+  taxable year, or where they are not an eligible individual, may leave out income that counts and look for hours they
+  do not need. (b)(1) reaches only an employee who is an eligible individual, only amounts the employer contributes to
+  the employee's Archer MSA, and only to the extent they do not exceed the limitation applicable to the employee for the
+  taxable year; it treats them as employer-provided coverage, which
+  employer-provided-coverage-under-accident-or-health-plan-not-in-gross-income-of-employee leaves out of gross income,
+  and an amount beyond the limitation is not so treated by (b)(1), so (a) does not leave it out by reason of (b)(1) (a
+  reading). (b)(6) is folded here, since it gives the meanings of the two terms (b)(1) uses. Sections 220 and 220(b)(1),
+  on Archer MSAs, eligible individuals and the limitation, are each a pointer under the owner's call of 2026-11-14 in
+  the plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and gets no rows of
+  its own; 220 is not stored, so no row says who is an eligible individual, what an Archer MSA is or what the limitation
+  is for a year. (b)(2) is
+  no-amount-in-gross-income-solely-because-employee-may-choose-archer-msa-or-other-health-plan-contributions; (b)(3),
+  (b)(4), (b)(5) and (b)(7) are named, each with its reason, in
+  employer-provided-coverage-under-accident-or-health-plan-not-in-gross-income-of-employee; and (d)(2) applies rules
+  similar to (b)(2) to (b)(5) to health savings accounts, in
+  rules-similar-to-archer-msa-rules-apply-to-employer-contributions-to-health-savings-accounts. Section 125(f)(1),
+  stated in qualified-benefit-defined-for-cafeteria-plans-with-health-flexible-spending-arrangement-limit, leaves 106(b)
+  out of the provisions whose exclusions make a qualified benefit of a cafeteria plan,
+  docs/domain/sources/govinfo/26-usc-125-2024-edition-2026-12-23.html:64 "(other than section 106(b), 117, 127, or
+  132)". The Code speaks of a taxable year; the months whose income is counted are § 435.603(h)'s, in
+  applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. The month income counts in is the open question "Is
+  income counted for a month assessed for community engagement in the month it is earned or in the month it is
+  received?", and this row does not answer it. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (b)(1) with (a) keeps out of gross
+  income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions adds
+  it back (a reading). Whether a person or a household member is an eligible individual, whether an account is an Archer
+  MSA, whether an amount is within the limitation, whether an amount is in their gross income, and which of their income
+  counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through
+  2025-01-06, docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which
+  predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 106, so the 2024 Edition stands for it (an inference from the
+  searches); no later Act was searched.
+
+### no-amount-in-gross-income-solely-because-employee-may-choose-archer-msa-or-other-health-plan-contributions
+
+- Rule: Under 26 U.S.C. 106(b)(2), no amount shall be included in the gross income of any employee solely because the
+  employee may choose between the contributions referred to in paragraph (1) and employer contributions to another
+  health plan of the employer.
+- Citation: 26 U.S.C. 106(b)(2); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:25 "No amount shall be included in the gross income of any employee solely because the employee may choose between the contributions referred to in paragraph (1) and employer contributions to another health plan of the employer."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 106 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told that being able to choose between an employer's
+  contributions to an Archer MSA and the employer's contributions to another health plan puts an amount in their gross
+  income, where (b)(2) says no amount is included solely because of that choice, may rest on income the State does not
+  count and not meet the requirement; and an employee told (b)(2) leaves out every amount, where an amount is included
+  for a reason other than the choice, such as a contribution beyond what (b)(1) treats as employer-provided coverage,
+  may leave out income that counts and look for hours they do not need. (b)(2) reaches only the choice between the
+  contributions (b)(1) refers to and employer contributions to another health plan of the employer, and it keeps an
+  amount out of gross income only where the choice alone would put it in, its "solely because". (b)(1) is
+  employer-contributions-to-archer-msa-of-eligible-individual-treated-as-employer-provided-coverage-up-to-limit, and
+  (d)(2) applies a rule similar to (b)(2) to health savings accounts, in
+  rules-similar-to-archer-msa-rules-apply-to-employer-contributions-to-health-savings-accounts. Increment 2.5c's row
+  cafeteria-plan-choice-alone-puts-no-amount-in-gross-income-except-as-subsection-b-provides states 125(a), a rule of
+  its own for a participant's choice under a cafeteria plan. 26 U.S.C. 61(a), except as otherwise provided in subtitle
+  A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (b)(2) keeps out of gross income is
+  kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions adds it back (a
+  reading). Whether a person or a household member had such a choice, whether an amount is included for another reason,
+  whether an amount is in their gross income, and which of their income counts are each the agency's determination.
+  Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 106, so the 2024 Edition stands for it (an inference from the searches);
+  no later Act was searched.
+
+### employer-provided-long-term-care-coverage-through-flexible-spending-or-similar-arrangement-in-gross-income
+
+- Rule: Under 26 U.S.C. 106(c)(1), gross income of an employee shall include employer-provided coverage for qualified
+  long-term care services (as defined in section 7702B(c)) to the extent that such coverage is provided through a
+  flexible spending or similar arrangement. Under 106(c)(2), for purposes of subsection (c), a flexible spending
+  arrangement is a benefit program which provides employees with coverage under which (A) specified incurred expenses
+  may be reimbursed (subject to reimbursement maximums and other reasonable conditions), and (B) the maximum amount of
+  reimbursement which is reasonably available to a participant for such coverage is less than 500 percent of the value
+  of such coverage. In the case of an insured plan, the maximum amount reasonably available shall be determined on the
+  basis of the underlying coverage.
+- Citation: 26 U.S.C. 106(c)(1) and (c)(2); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:38 "Gross income of an employee shall include employer-provided coverage for qualified long-term care services (as defined in section 7702B(c)) to the extent that such coverage is provided through a flexible spending or similar arrangement."
+- Source: docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:40 "For purposes of this subsection, a flexible spending arrangement is a benefit program which provides employees with coverage under which"
+- Source: docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:41 "(A) specified incurred expenses may be reimbursed (subject to reimbursement maximums and other reasonable conditions), and"
+- Source: docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:42 "(B) the maximum amount of reimbursement which is reasonably available to a participant for such coverage is less than 500 percent of the value of such coverage."
+- Source: docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:44 "In the case of an insured plan, the maximum amount reasonably available shall be determined on the basis of the underlying coverage."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 106 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told employer-provided coverage for qualified long-term care
+  services is left out of gross income, where it is provided through a flexible spending or similar arrangement, may
+  leave out income that counts and look for hours they do not need; and an employee told such coverage counts, where it
+  is not provided through such an arrangement and (a) leaves it out, may rest on income the State does not count and not
+  meet the requirement. (c)(1) reaches only employer-provided coverage, only coverage for qualified long-term care
+  services, and only to the extent that the coverage is provided through a flexible spending or similar arrangement; it
+  is one of the cases (a)'s "Except as otherwise provided in this section" names, in
+  employer-provided-coverage-under-accident-or-health-plan-not-in-gross-income-of-employee. (c)(2) is folded here, since
+  it defines the flexible spending arrangement (c)(1) names, with both (A) and (B), joined by "and", and its sentence on
+  an insured plan; no stored source defines a similar arrangement, which (c)(2) does not; what one is is the open
+  question "What is a similar arrangement under 26 U.S.C. 106(c)(1), which section 106 does not define?", and this row
+  does not answer it. Section 7702B(c), on qualified long-term care services, is a pointer under the owner's call of
+  2026-11-14 in the plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and
+  gets no rows of its own; it is not stored, so no row says which services are qualified long-term care services. 26
+  U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (c)(1) includes in gross income is
+  in the MAGI-based income those paragraphs test unless a deduction of 62(a) takes it out (a reading). Whether a
+  person's or a household member's coverage is for qualified long-term care services, whether it is provided through a
+  flexible spending or similar arrangement, whether an amount is in their gross income, and which of their income counts
+  are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through
+  2025-01-06, docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which
+  predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 106, so the 2024 Edition stands for it (an inference from the
+  searches); no later Act was searched.
+
+### employer-contributions-to-health-savings-account-of-eligible-individual-treated-as-employer-provided-coverage
+
+- Rule: Under 26 U.S.C. 106(d)(1), in the case of an employee who is an eligible individual (as defined in section
+  223(c)(1)), amounts contributed by such employee's employer to any health savings account (as defined in section
+  223(d)) of such employee shall be treated as employer-provided coverage for medical expenses under an accident or
+  health plan to the extent such amounts do not exceed the limitation under section 223(b) (determined without regard to
+  this subsection) which is applicable to such employee for such taxable year.
+- Citation: 26 U.S.C. 106(d)(1); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:47 "In the case of an employee who is an eligible individual (as defined in section 223(c)(1)), amounts contributed by such employee's employer to any health savings account (as defined in section 223(d)) of such employee shall be treated as employer-provided coverage for medical expenses under an accident or health plan to the extent such amounts do not exceed the limitation under section 223(b) (determined without regard to this subsection) which is applicable to such employee for such taxable year."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 106 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee who is an eligible individual told an employer's contribution to
+  their health savings account counts as income, where it is within the limitation under section 223(b) and so treated
+  as employer-provided coverage that (a) leaves out, may rest on income the State does not count and not meet the
+  requirement; and an employee told every such contribution is left out, where it exceeds that limitation for the
+  taxable year, or where they are not an eligible individual, may leave out income that counts and look for hours they
+  do not need. (d)(1) reaches only an employee who is an eligible individual as section 223(c)(1) defines one, only
+  amounts the employer contributes to the employee's health savings account, and only to the extent they do not exceed
+  the limitation applicable to the employee for the taxable year; it treats them as employer-provided coverage, which
+  employer-provided-coverage-under-accident-or-health-plan-not-in-gross-income-of-employee leaves out of gross income,
+  and an amount beyond the limitation is not so treated by (d)(1), so (a) does not leave it out by reason of (d)(1) (a
+  reading). (d)(2) is rules-similar-to-archer-msa-rules-apply-to-employer-contributions-to-health-savings-accounts.
+  Sections 223(b), 223(c)(1) and 223(d), on the limitation, the eligible individual and the health savings account, and
+  223(d)(2)(D) and 223(f)(5), which (f) and (e)(4) name, are each a pointer under the owner's call of 2026-11-14 in the
+  plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and gets no rows of its
+  own. Section 223 is not stored, so no row says who is an eligible individual, what a health savings account is or what
+  the limitation is for a year. Public Law 119-21 amends section 223 in three sections,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:16651 "SEC. 71306. PERMANENT EXTENSION OF SAFE HARBOR FOR
+  ABSENCE OF", :16668 "SEC. 71307. ALLOWANCE OF BRONZE AND CATASTROPHIC PLANS IN" and :16686 "SEC. 71308. TREATMENT OF
+  DIRECT PRIMARY CARE SERVICE ARRANGEMENTS.", which amend 223(c)(1), (c)(2), (d)(2)(C) and (g)(1), as at :16688 "Section
+  223(c)(1) is amended" and :16744 "Section 223(d)(2)(C) is amended"; none amends section 106. The Code speaks of a
+  taxable year; the months whose income is counted are § 435.603(h)'s, in
+  applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. The month income counts in is the open question "Is
+  income counted for a month assessed for community engagement in the month it is earned or in the month it is
+  received?", and this row does not answer it. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (d)(1) with (a) keeps out of gross
+  income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions adds
+  it back (a reading). Whether a person or a household member is an eligible individual, whether an account is a health
+  savings account, whether an amount is within the limitation, whether an amount is in their gross income, and which of
+  their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition,
+  current through 2025-01-06, docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 106, so the 2024 Edition stands
+  for it (an inference from the searches); no later Act was searched.
+
+### rules-similar-to-archer-msa-rules-apply-to-employer-contributions-to-health-savings-accounts
+
+- Rule: Under 26 U.S.C. 106(d)(2), rules similar to the rules of paragraphs (2), (3), (4), and (5) of subsection (b)
+  shall apply for purposes of subsection (d).
+- Citation: 26 U.S.C. 106(d)(2); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:49 "Rules similar to the rules of paragraphs (2), (3), (4), and (5) of subsection (b) shall apply for purposes of this subsection."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 106 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told that being able to choose between an employer's
+  contributions to a health savings account and the employer's contributions to another health plan puts an amount in
+  their gross income, where a rule similar to (b)(2) says no amount is included solely because of that choice, may rest
+  on income the State does not count and not meet the requirement; and an employee told (d)(2) leaves out every amount,
+  where an amount is included for a reason other than the choice, such as a contribution beyond what (d)(1) treats as
+  employer-provided coverage, may leave out income that counts and look for hours they do not need. (d)(2) brings into
+  subsection (d) rules similar to four paragraphs of (b): (b)(2), on the employee's choice, in
+  no-amount-in-gross-income-solely-because-employee-may-choose-archer-msa-or-other-health-plan-contributions; and
+  (b)(3), the employer's deduction, (b)(4), the duty to show employers' contributions on a return, and (b)(5), on
+  section 4980B, each left out of the rows with its reason in
+  employer-provided-coverage-under-accident-or-health-plan-not-in-gross-income-of-employee. So the rule similar to
+  (b)(2) is that no amount is included in an employee's gross income solely because the employee may choose between the
+  employer's contributions to a health savings account (d)(1) refers to and employer contributions to another health
+  plan of the employer, and the rules similar to (b)(3) to (b)(5) are left out of the rows for the reasons those
+  paragraphs are (a reading). (d)(1) is
+  employer-contributions-to-health-savings-account-of-eligible-individual-treated-as-employer-provided-coverage. 26
+  U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (d)(2) with (d)(1) and (a) keeps out
+  of gross income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three
+  additions adds it back (a reading). Whether a person or a household member had such a choice, whether an amount is
+  included for another reason, whether an amount is in their gross income, and which of their income counts are each the
+  agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 106, so the 2024 Edition stands for it (an inference from the searches);
+  no later Act was searched.
+
+### menstrual-care-products-treated-as-medical-care-for-sections-105-and-106
+
+- Rule: Under 26 U.S.C. 106(f), for purposes of this section and section 105, expenses incurred for menstrual care
+  products (as defined in section 223(d)(2)(D)) shall be treated as incurred for medical care.
+- Citation: 26 U.S.C. 106(f); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:86 "For purposes of this section and section 105, expenses incurred for menstrual care products"
+- Source: docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:86 "(as defined in section 223(d)(2)(D)) shall be treated as incurred for medical care."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 106 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee reimbursed under an employer's accident or health plan for
+  menstrual care products told the reimbursement counts, where (f) treats the expenses as incurred for medical care and
+  105(b) leaves the reimbursement out, may rest on income the State does not count and not meet the requirement; and an
+  employee told every such reimbursement is left out, where it falls outside 105(b)'s other limits, such as amounts
+  attributable to deductions allowed under section 213 for a prior taxable year or an excess reimbursement 105(h)(1)
+  takes 105(b) away from, may leave out income that counts and look for hours they do not need. (f) applies "For
+  purposes of this section and section 105", and the Rule keeps it; it treats the expenses as incurred for medical care
+  and does not itself exclude an amount, which 105(b) does, within its limits, in
+  medical-care-reimbursements-for-taxpayer-spouse-dependents-and-child-under-27-not-in-gross-income, and
+  excess-reimbursement-to-highly-compensated-individual-under-discriminatory-self-insured-plan-not-excluded takes 105(b)
+  away from an excess reimbursement. A page mark of the edition falls inside the sentence on line 86, so it is quoted as
+  two Sources on either side of it. Section 223(d)(2)(D), on menstrual care products, is a pointer under the owner's
+  call of 2026-11-14 in the plan's Standing constraints, that a provision a topic only points to is cited in a row's
+  Note and gets no rows of its own; section 223 is not stored, so no row says which products are menstrual care
+  products. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross income all income from whatever
+  source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income
+  from whatever source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted
+  gross income from it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the
+  following deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (f) with 105(b) keeps out of gross
+  income is kept out of the MAGI-based income those paragraphs test, since none of 36B(d)(2)(B)'s three additions adds
+  it back (a reading). Whether an expense of a person or a household member was incurred for menstrual care products,
+  whether a reimbursement is one 105(b) reaches, whether an amount is in their gross income, and which of their income
+  counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through
+  2025-01-06, docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which
+  predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 106, so the 2024 Edition stands for it (an inference from the
+  searches); no later Act was searched.
+
+### small-employer-hra-payments-not-employer-provided-coverage-for-month-without-minimum-essential-coverage
+
+- Rule: Under 26 U.S.C. 106(g), for purposes of this section and section 105, payments or reimbursements from a
+  qualified small employer health reimbursement arrangement (as defined in section 9831(d)) of an individual for medical
+  care (as defined in section 213(d)) shall not be treated as paid or reimbursed under employer-provided coverage for
+  medical expenses under an accident or health plan if for the month in which such medical care is provided the
+  individual does not have minimum essential coverage (within the meaning of section 5000A(f)).
+- Citation: 26 U.S.C. 106(g); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:88 "For purposes of this section and section 105, payments or reimbursements from a qualified small employer health reimbursement arrangement (as defined in section 9831(d)) of an individual for medical care (as defined in section 213(d)) shall not be treated as paid or reimbursed under employer-provided coverage for medical expenses under an accident or health plan if for the month in which such medical care is provided the individual does not have minimum essential coverage (within the meaning of section 5000A(f))."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 106 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an individual told payments or reimbursements for medical care from a
+  qualified small employer health reimbursement arrangement are left out of gross income, where for the month in which
+  the medical care was provided they did not have minimum essential coverage, may leave out income that counts and look
+  for hours they do not need; and an individual told such payments count, where they had minimum essential coverage for
+  that month and (a) and 105(b) leave the payments out, may rest on income the State does not count and not meet the
+  requirement. (g) applies "For purposes of this section and section 105", and the Rule keeps it, with its condition,
+  "if for the month in which such medical care is provided the individual does not have minimum essential coverage".
+  Payments (g) reaches are not treated as paid or reimbursed under employer-provided coverage, so neither
+  employer-provided-coverage-under-accident-or-health-plan-not-in-gross-income-of-employee nor, through 105(e),
+  medical-care-reimbursements-for-taxpayer-spouse-dependents-and-child-under-27-not-in-gross-income leaves them out by
+  reason of that coverage, and they are in gross income unless another provision leaves them out (a reading). The month
+  (g) names is the month in which the medical care is provided, whose minimum essential coverage it tests; (g) says
+  nothing of the months a State assesses. Section 9831(d), on the qualified small employer health reimbursement
+  arrangement, and section 213(d), on medical care, are each a pointer under the owner's call of 2026-11-14 in the
+  plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and gets no rows of its
+  own; neither is stored. Section 5000A(f), on minimum essential coverage, is a pointer too, and section 5000A is
+  stored, docs/domain/sources/govinfo/26-usc-5000a-2024-edition-2026-12-02.html:124 "(f) Minimum essential coverage".
+  105(e) is
+  employee-accident-or-health-plan-or-sickness-and-disability-fund-amounts-treated-as-accident-or-health-insurance. 26
+  U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So a payment (g) keeps from being treated as paid
+  under employer-provided coverage, and that no other provision leaves out, is in the MAGI-based income those paragraphs
+  test unless a deduction of 62(a) takes it out (a reading). Whether an arrangement is a qualified small employer health
+  reimbursement arrangement, whether a person or a household member had minimum essential coverage for a month, whether
+  an amount is in their gross income, and which of their income counts are each the agency's determination. Quoted from
+  govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 106, so the 2024 Edition stands for it (an inference from the searches);
+  no later Act was searched.
+
+### dependent-care-assistance-under-program-subsection-d-describes-not-in-gross-income-of-employee
+
+- Rule: Under 26 U.S.C. 129(a)(1), gross income of an employee does not include amounts paid or incurred by the employer
+  for dependent care assistance provided to such employee if the assistance is furnished pursuant to a program which is
+  described in subsection (d).
+- Citation: 26 U.S.C. 129(a)(1); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:21 "Gross income of an employee does not include amounts paid or incurred by the employer for dependent care assistance provided to such employee if the assistance is furnished pursuant to a program which is described in subsection (d)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told amounts their employer paid or incurred for dependent care
+  assistance provided to them count as income, where the assistance is furnished pursuant to a program (d) describes and
+  the amounts are within the limits of (a)(2), (b), (c) and (e)(9), may rest on income the State does not count and not
+  meet the requirement; and an employee told every such amount is left out, where the plan is not a program (d)
+  describes, the amount exceeds the limit of (a)(2) or the earned income limit of (b), it was paid or incurred to an
+  individual (c) names, or the information (e)(9) requires is not on the return and no due diligence is shown, may leave
+  out income that counts and look for hours they do not need. (a)(1) reaches only amounts paid or incurred by the
+  employer, only for dependent care assistance, which (e)(1) defines by the employment-related expenses of section
+  21(b)(2), in dependent-care-assistance-defined-as-services-that-would-be-employment-related-expenses, only assistance
+  provided to the employee, and only if it is furnished pursuant to a program (d) describes, in
+  dependent-care-assistance-program-defined-as-separate-written-plan-for-exclusive-benefit-of-employees; it does not
+  reach every payment for child care. Its limits are (a)(2), in
+  dependent-care-assistance-exclusion-limited-each-taxable-year-with-lower-limit-for-married-separate-return and
+  excess-dependent-care-assistance-included-in-taxable-year-services-provided-even-if-paid-later; (b), in
+  dependent-care-assistance-exclusion-limited-to-earned-income-or-lesser-of-employee-and-spouse-earned-income and
+  earned-income-of-spouse-who-is-student-or-incapable-of-self-care-determined-under-section-21d2; (c), in
+  dependent-care-assistance-paid-to-dependent-of-employee-or-spouse-or-employees-child-under-19-not-excluded; and
+  (e)(9), in dependent-care-assistance-not-excluded-unless-provider-identified-on-return-or-due-diligence-shown. (e)(3)
+  and (e)(4) make a self-employed individual an employee, treat a sole proprietor as his own employer and treat a
+  partnership as the employer of each partner who is an employee, in
+  self-employed-individual-is-employee-and-sole-proprietor-or-partnership-is-employer-for-dependent-care. Increment
+  2.5c's rows cafeteria-plan-choice-alone-puts-no-amount-in-gross-income-except-as-subsection-b-provides and
+  qualified-benefit-defined-for-cafeteria-plans-with-health-flexible-spending-arrangement-limit state 125(a) and
+  125(f)(1). That dependent care assistance (a)(1) excludes is a qualified benefit of a cafeteria plan, since 125(f)(1)
+  leaves out only the exclusions of docs/domain/sources/govinfo/26-usc-125-2024-edition-2026-12-23.html:64 "(other than
+  section 106(b), 117, 127, or 132)", is an inference from those words (a reading). That pay an employee elects to put
+  in through a cafeteria plan counts as an amount paid or incurred by the employer, so that (a)(1) reaches it, no stored
+  source says in those words; (d)(8)(B), which speaks of benefits provided through a salary reduction agreement, in
+  dependent-care-assistance-program-benefits-test-of-55-percent-with-salary-reduction-disregard, points that way (a
+  reading). Whether such pay counts is part of the open question "Is pay a person elects to put before tax into a
+  retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?", and this row
+  does not answer it. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross income all income from
+  whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all
+  income from whatever source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines
+  adjusted gross income from it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income
+  minus the following deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person's or a household member's employer's
+  plan is a dependent care assistance program, whether an amount was paid or incurred by the employer for dependent care
+  assistance provided to them, whether an amount is in their gross income, and which of their income counts are each the
+  agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found one amendment of section 129, section 70404 of Public Law 119-21, which amends 129(a)(2)(A) for
+  taxable years beginning after December 31, 2025, so the 2024 Edition stands but for it (an inference from the
+  searches); no later Act was searched.
+
+### dependent-care-assistance-exclusion-limited-each-taxable-year-with-lower-limit-for-married-separate-return
+
+- Rule: Under 26 U.S.C. 129(a)(2)(A), as section 70404 of Public Law 119-21 amends it for taxable years beginning after
+  December 31, 2025, the amount which may be excluded under paragraph (1) for dependent care assistance with respect to
+  dependent care services provided during a taxable year shall not exceed $7,500 ($3,750 in the case of a separate
+  return by a married individual); for earlier taxable years the 2024 Edition's words are $5,000 ($2,500 in the case of
+  a separate return by a married individual). Under 129(a)(2)(C), for purposes of this paragraph, marital status shall
+  be determined under the rules of paragraphs (3) and (4) of section 21(e).
+- Citation: 26 U.S.C. 129(a)(2)(A) and (C); United States Code, 2024 Edition; Pub. L. 119-21, sec. 70404
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:24 "The amount which may be excluded under paragraph (1) for dependent care assistance with respect to dependent care services provided during a taxable year shall not exceed $5,000 ($2,500 in the case of a separate return by a married individual)."
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:9289 "Section 129(a)(2)(A) is amended by striking"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:9290 "``$5,000 ($2,500'' and inserting ``$7,500 ($3,750''."
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:9292 "by this section shall apply to taxable years beginning after December"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:9293 "31, 2025."
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:28 "For purposes of this paragraph, marital status shall be determined under the rules of paragraphs (3) and (4) of section 21(e)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told the whole of the dependent care assistance their employer
+  provided for services during a taxable year is left out, where it exceeds the limit of (A) for that year, may leave
+  out the excess, which (B) includes in gross income, and look for hours they do not need; and an employee told the
+  lower limit for a separate return by a married individual reaches them, where they do not file a separate return or
+  are not married under the rules of 21(e)(3) and (4), or told the edition's limits of $5,000 and $2,500 reach a taxable
+  year beginning after December 31, 2025, may count as income an amount (a)(1) leaves out, rest on income the State does
+  not count and not meet the requirement. The limit is for dependent care services provided during a taxable year, and
+  the Rule gives the figures of (A) for each period: section 70404 strikes the edition's words,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:9290 "$5,000 ($2,500", inserts :9290 "$7,500 ($3,750" and
+  applies the amendment to taxable years beginning after December 31, 2025, :9292 and :9293. The figures are the
+  statute's words, and this row states no IRS figure for a year. The excess is included in the taxable year the services
+  were provided, in excess-dependent-care-assistance-included-in-taxable-year-services-provided-even-if-paid-later. (C)
+  applies, docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:28 "For purposes of this paragraph", so
+  its rule on marital status reaches (a)(2) only, and the Rule keeps it; paragraphs (3) and (4) of section 21(e) are
+  each a pointer under the owner's call of 2026-11-14 in the plan's Standing constraints, that a provision a topic only
+  points to is cited in a row's Note and gets no rows of its own. Section 21 is not stored; the stored Public Law
+  119-21's section 70405 amends 21(a)(2) only, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:9296 "Paragraph
+  (2) of section 21(a) is amended to read", and prints no other paragraph of section 21. So no row says who is married
+  under those rules. (a)(2)(D), docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:30 "In the case of
+  any taxable year beginning after December 31, 2020, and before January 1, 2022, subparagraph (A) shall be applied by
+  substituting", by its words reaches only a taxable year beginning in 2021, and is named here and not stated in the
+  Rule; it is left out under decision record 0015's first exception, since no month assessed for community engagement
+  falls in such a year, the requirement coming from Public Law 119-21 of 2025-07-04 (an inference from the dates). The
+  earned income limit of (b) applies as well, in
+  dependent-care-assistance-exclusion-limited-to-earned-income-or-lesser-of-employee-and-spouse-earned-income. The Code
+  speaks of a taxable year; the months whose income is counted are § 435.603(h)'s, in
+  applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. The month income counts in is the open question "Is
+  income counted for a month assessed for community engagement in the month it is earned or in the month it is
+  received?", and this row does not answer it. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person or a household member is married
+  under 21(e)(3) and (4), whether they file a separate return, in which taxable year the services were provided, whether
+  an amount is within the limit, whether an amount is in their gross income, and which of their income counts are each
+  the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found one amendment of section 129, section 70404 of Public Law 119-21, which amends 129(a)(2)(A) for
+  taxable years beginning after December 31, 2025, so the 2024 Edition stands but for it (an inference from the
+  searches); no later Act was searched.
+
+### excess-dependent-care-assistance-included-in-taxable-year-services-provided-even-if-paid-later
+
+- Rule: Under 26 U.S.C. 129(a)(2)(B), the amount of any excess under subparagraph (A) shall be included in gross income
+  in the taxable year in which the dependent care services were provided (even if payment of dependent care assistance
+  for such services occurs in a subsequent taxable year).
+- Citation: 26 U.S.C. 129(a)(2)(B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:26 "The amount of any excess under subparagraph (A) shall be included in gross income in the taxable year in which the dependent care services were provided (even if payment of dependent care assistance for such services occurs in a subsequent taxable year)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told an excess over the limit of (A) counts in the taxable year
+  the dependent care assistance was paid, where the services were provided in an earlier taxable year, may count it in a
+  year (B) does not put it in, rest on income the State does not count for that year and not meet the requirement; and
+  an employee told the excess counts only in the taxable year it is paid, or not at all, where the services were
+  provided in an earlier taxable year, may leave it out of the year (B) puts it in and look for hours they do not need.
+  (B) reaches only the amount of an excess under (A), in
+  dependent-care-assistance-exclusion-limited-each-taxable-year-with-lower-limit-for-married-separate-return, and keeps
+  its parenthetical: the year of inclusion is the year the services were provided even if payment for them occurs in a
+  subsequent taxable year. The Code speaks of a taxable year; the months whose income is counted are § 435.603(h)'s, in
+  applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. The month income counts in is the open question "Is
+  income counted for a month assessed for community engagement in the month it is earned or in the month it is
+  received?", and this row does not answer it. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (B) includes in gross income is in
+  the MAGI-based income those paragraphs test unless a deduction of 62(a) takes it out (a reading). Whether a person or
+  a household member had an excess, in which taxable year the services were provided, whether an amount is in their
+  gross income, and which of their income counts are each the agency's determination. Quoted from govinfo's United
+  States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found one amendment of section 129, section 70404 of Public Law 119-21, which amends 129(a)(2)(A) for
+  taxable years beginning after December 31, 2025, so the 2024 Edition stands but for it (an inference from the
+  searches); no later Act was searched.
+
+### dependent-care-assistance-exclusion-limited-to-earned-income-or-lesser-of-employee-and-spouse-earned-income
+
+- Rule: Under 26 U.S.C. 129(b)(1), the amount excluded from the income of an employee under subsection (a) for any
+  taxable year shall not exceed (A) in the case of an employee who is not married at the close of such taxable year, the
+  earned income of such employee for such taxable year, or (B) in the case of an employee who is married at the close of
+  such taxable year, the lesser of (i) the earned income of such employee for such taxable year, or (ii) the earned
+  income of the spouse of such employee for such taxable year.
+- Citation: 26 U.S.C. 129(b)(1); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:33 "The amount excluded from the income of an employee under subsection (a) for any taxable year shall not exceed"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:34 "(A) in the case of an employee who is not married at the close of such taxable year, the earned income of such employee for such taxable year, or"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:35 "(B) in the case of an employee who is married at the close of such taxable year, the lesser of"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:36 "(i) the earned income of such employee for such taxable year, or"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:37 "(ii) the earned income of the spouse of such employee for such taxable year."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told the whole of their dependent care assistance within the
+  limit of (a)(2) is left out, where it exceeds their earned income for the taxable year, or, if they are married at its
+  close, the lesser of their earned income and their spouse's, may leave out income that counts and look for hours they
+  do not need; and an employee told a spouse's lower earned income limits them, where they are not married at the close
+  of the taxable year, or told the limit is their pay, where their earned income as (e)(2) defines it is higher, may
+  count as income an amount (a) leaves out, rest on income the State does not count and not meet the requirement. (b)(1)
+  has two cases, both in the Rule: an employee not married at the close of the taxable year, limited by their own earned
+  income, and an employee married at its close, limited by the lesser of their own and their spouse's. Earned income has
+  the meaning (e)(2) gives it, the meaning of section 32(c)(2) less amounts an employer pays or incurs for dependent
+  care assistance, in earned-income-defined-for-dependent-care-assistance-without-employer-dependent-care-assistance,
+  and is not the same as pay. (b)(2) applies section 21(d)(2) to the earned income of a spouse who is a student or
+  incapable of caring for himself, in
+  earned-income-of-spouse-who-is-student-or-incapable-of-self-care-determined-under-section-21d2. (a)(2)(C)'s rule on
+  marital status applies "For purposes of this paragraph", that is (a)(2), in
+  dependent-care-assistance-exclusion-limited-each-taxable-year-with-lower-limit-for-married-separate-return, and (b)(1)
+  gives no rule of its own on who is married at the close of the taxable year. Section 7703(a), in
+  marital-status-determined-at-close-of-taxable-year-or-at-spouse-death, applies
+  docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:18 "For purposes of part V of subchapter B of
+  chapter 1 and those provisions of this title which refer to this subsection", and section 129 is in
+  docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:8 "PART III - ITEMS SPECIFICALLY EXCLUDED FROM
+  GROSS INCOME" and does not refer to section 7703, so 7703(a) does not reach (b)(1) by its own words (a reading). Who
+  is married at the close of the taxable year for (b)(1), for an employee legally separated from a spouse or living
+  apart from one, is the open question "Is an employee who is legally separated from a spouse, or lives apart from one,
+  married at the close of the taxable year under 26 U.S.C. 129(b)(1), which gives no rule of its own on marital
+  status?", and this row does not answer it. The Code speaks of a taxable year; the months whose income is counted are §
+  435.603(h)'s, in applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of
+  how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
+  question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
+  is received?", and this row does not answer it. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person or a household member is married at
+  the close of the taxable year, what their earned income and their spouse's are, whether an amount is in their gross
+  income, and which of their income counts are each the agency's determination. Quoted from govinfo's United States
+  Code, 2024 Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both
+  stored laws, recorded in the section's manifest entry, found one amendment of section 129, section 70404 of Public Law
+  119-21, which amends 129(a)(2)(A) for taxable years beginning after December 31, 2025, so the 2024 Edition stands but
+  for it (an inference from the searches); no later Act was searched.
+
+### earned-income-of-spouse-who-is-student-or-incapable-of-self-care-determined-under-section-21d2
+
+- Rule: Under 26 U.S.C. 129(b)(2), for purposes of paragraph (1), the provisions of section 21(d)(2) shall apply in
+  determining the earned income of a spouse who is a student or incapable of caring for himself.
+- Citation: 26 U.S.C. 129(b)(2); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:39 "For purposes of paragraph (1), the provisions of section 21(d)(2) shall apply in determining the earned income of a spouse who is a student or incapable of caring for himself."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee whose spouse is a student or incapable of caring for himself told
+  the spouse's earned income is only what the spouse earned, where section 21(d)(2) applies in determining it, may take
+  the lesser of (b)(1)(B) as lower than it is, count as income an amount (a) leaves out, rest on income the State does
+  not count and not meet the requirement; and an employee told 21(d)(2) applies to their spouse, where the spouse is
+  neither a student nor incapable of caring for himself, may take the limit as higher than it is, leave out income that
+  counts and look for hours they do not need. (b)(2) applies "For purposes of paragraph (1)", and the Rule keeps it, so
+  it reaches only the limit of (b)(1), in
+  dependent-care-assistance-exclusion-limited-to-earned-income-or-lesser-of-employee-and-spouse-earned-income, and only
+  a spouse who is a student or incapable of caring for himself. Section 21(d)(2) is a pointer under the owner's call of
+  2026-11-14 in the plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and
+  gets no rows of its own. Section 21 is not stored; the stored Public Law 119-21's section 70405 amends 21(a)(2) only,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:9296 "Paragraph (2) of section 21(a) is amended to read", and
+  prints no other paragraph of section 21. So no row says what earned income 21(d)(2) gives such a spouse, who is a
+  student or who is incapable of caring for himself. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person's or a household member's spouse is
+  a student or incapable of caring for himself, what earned income 21(d)(2) gives the spouse, whether an amount is in
+  their gross income, and which of their income counts are each the agency's determination. Quoted from govinfo's United
+  States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found one amendment of section 129, section 70404 of Public Law 119-21, which amends 129(a)(2)(A) for
+  taxable years beginning after December 31, 2025, so the 2024 Edition stands but for it (an inference from the
+  searches); no later Act was searched.
+
+### dependent-care-assistance-paid-to-dependent-of-employee-or-spouse-or-employees-child-under-19-not-excluded
+
+- Rule: Under 26 U.S.C. 129(c), no amount paid or incurred during the taxable year of an employee by an employer in
+  providing dependent care assistance to such employee shall be excluded under subsection (a) if such amount was paid or
+  incurred to an individual (1) with respect to whom, for such taxable year, a deduction is allowable under section
+  151(c) (relating to personal exemptions for dependents) to such employee or the spouse of such employee, or (2) who is
+  a child of such employee (within the meaning of section 152(f)(1)) under the age of 19 at the close of such taxable
+  year.
+- Citation: 26 U.S.C. 129(c); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:41 "No amount paid or incurred during the taxable year of an employee by an employer in providing dependent care assistance to such employee shall be excluded under subsection (a) if such amount was paid or incurred to an individual"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:42 "(1) with respect to whom, for such taxable year, a deduction is allowable under section 151(c) (relating to personal exemptions for dependents) to such employee or the spouse of such employee, or"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:43 "(2) who is a child of such employee (within the meaning of section 152(f)(1)) under the age of 19 at the close of such taxable year."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told an amount their employer paid or incurred to a relative who
+  provides the care is left out, where the relative is an individual for whom a deduction under section 151(c) is
+  allowable to the employee or their spouse for the taxable year, or is the employee's child under the age of 19 at the
+  close of the taxable year, may leave out income that counts and look for hours they do not need; and an employee told
+  every amount paid or incurred to a relative counts, where the relative is neither, may count as income an amount (a)
+  leaves out, rest on income the State does not count and not meet the requirement. (c) names two individuals, both in
+  the Rule: one for whom a deduction under 151(c) is allowable, for that taxable year, to the employee or the employee's
+  spouse, and a child of the employee, within the meaning of 152(f)(1), under the age of 19 at the close of the taxable
+  year. Section 151(c) is a pointer under the owner's call of 2026-11-14 in the plan's Standing constraints, that a
+  provision a topic only points to is cited in a row's Note and gets no rows of its own; it is stored,
+  docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:24 "An exemption of the exemption amount for each
+  individual who is a dependent (as defined in section 152) of the taxpayer for the taxable year." 151(d)(5)(A) makes
+  the exemption amount zero, :43 "In the case of a taxable year beginning after December 31, 2017, and before January 1,
+  2026" and :45 "means zero.", and section 70103 of Public Law 119-21 strikes that end date,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5639 "Section 151(d)(5) is amended" and :5642 "and before
+  January 1, 2026", for taxable years beginning after December 31, 2024, :5710 and :5711. 151(d)(5)(B) says the
+  reduction to zero docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:47 "shall not be taken into
+  account in determining whether a deduction is allowed or allowable", so a deduction under 151(c) can be allowable for
+  (c)(1) though the exemption amount is zero (a reading). Section 152(f)(1) is a pointer as well, stored,
+  docs/domain/sources/govinfo/26-usc-152-2024-edition-2026-11-14.html:147 "(1) Child defined", so no row here says who
+  is a child or a dependent. The Code speaks of a taxable year; the months whose income is counted are § 435.603(h)'s,
+  in applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. The month income counts in is the open question "Is
+  income counted for a month assessed for community engagement in the month it is earned or in the month it is
+  received?", and this row does not answer it. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount (c) keeps (a) from excluding stays
+  in gross income, and so in the MAGI-based income those paragraphs test, unless another provision excludes it or a
+  deduction of 62(a) takes it out (a reading). Whether a deduction under 151(c) is allowable to a person or their spouse
+  for an individual, whether a provider is their child under 19, whether an amount is in their gross income, and which
+  of their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition,
+  current through 2025-01-06, docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both
+  stored laws, recorded in the section's manifest entry, found one amendment of section 129, section 70404 of Public Law
+  119-21, which amends 129(a)(2)(A) for taxable years beginning after December 31, 2025, so the 2024 Edition stands but
+  for it (an inference from the searches); no later Act was searched.
+
+### dependent-care-assistance-program-defined-as-separate-written-plan-for-exclusive-benefit-of-employees
+
+- Rule: Under 26 U.S.C. 129(d)(1), for purposes of this section a dependent care assistance program is a separate
+  written plan of an employer for the exclusive benefit of his employees to provide such employees with dependent care
+  assistance which meets the requirements of paragraphs (2) through (8) of this subsection. If any plan would qualify as
+  a dependent care assistance program but for a failure to meet the requirements of this subsection, then,
+  notwithstanding such failure, such plan shall be treated as a dependent care assistance program in the case of
+  employees who are not highly compensated employees. Under 129(d)(5), a program referred to in paragraph (1) is not
+  required to be funded.
+- Citation: 26 U.S.C. 129(d)(1) and (d)(5); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:46 "For purposes of this section a dependent care assistance program is a separate written plan of an employer for the exclusive benefit of his employees to provide such employees with dependent care assistance which meets the requirements of paragraphs (2) through (8) of this subsection."
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:46 "If any plan would qualify as a dependent care assistance program but for a failure to meet the requirements of this subsection, then, notwithstanding such failure, such plan shall be treated as a dependent care assistance program in the case of employees who are not highly compensated employees."
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:54 "A program referred to in paragraph (1) is not required to be funded."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told amounts under their employer's plan are left out, where the
+  plan is not a separate written plan of the employer for the exclusive benefit of employees, or where it fails a
+  requirement of (d)(2) to (d)(8) and they are a highly compensated employee, may leave out income that counts and look
+  for hours they do not need; and an employee who is not a highly compensated employee told the amounts count because
+  the plan fails a requirement of (d), where the second sentence of (d)(1) still treats it as a dependent care
+  assistance program for them, or told it fails because it is not funded, where (d)(5) requires no funding, may rest on
+  income the State does not count and not meet the requirement. (d)(1) opens with "For purposes of this section", and
+  the Rule keeps it and both of its sentences; (d)(5) is folded here, since it speaks of a program referred to in
+  (d)(1). The requirements are (d)(2), in
+  dependent-care-assistance-program-must-not-discriminate-in-favor-of-highly-compensated-employees; (d)(3), in
+  dependent-care-assistance-program-must-benefit-nondiscriminatory-classification-of-employees; (d)(4), in
+  not-more-than-25-percent-of-dependent-care-assistance-to-more-than-5-percent-owners; (d)(6), in
+  dependent-care-assistance-program-must-notify-eligible-employees-of-availability-and-terms; (d)(7), in
+  dependent-care-assistance-plan-must-furnish-employee-statement-of-amounts-by-january-31; and (d)(8), in
+  dependent-care-assistance-program-benefits-test-of-55-percent-with-salary-reduction-disregard. (d)(9), in
+  employees-excluded-from-consideration-for-dependent-care-assistance-eligibility-and-benefits-tests, and (e)(6), in
+  dependent-care-assistance-program-not-failed-merely-because-of-utilization-rates, shape how they are tested. (d)(2)
+  gives highly compensated employees the meaning of section 414(q), which is a pointer under the owner's call of
+  2026-11-14 in the plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and
+  gets no rows of its own; 414 is not stored, so no row says who is a highly compensated employee. The term is not the
+  highly compensated individual 105(h)(5) defines for 105(h) only, in
+  highly-compensated-individual-defined-for-self-insured-medical-reimbursement-plans. The first error above reads "the
+  requirements of this subsection" in the second sentence of (d)(1) as the requirements of paragraphs (2) through (8),
+  so that the sentence does not save a plan that is not a separate written plan of the employer for the exclusive
+  benefit of employees (a reading). That the second sentence of (d)(1) uses highly compensated employees in the meaning
+  (d)(2) gives them is an inference from the two paragraphs' words (a reading). (a)(1), in
+  dependent-care-assistance-under-program-subsection-d-describes-not-in-gross-income-of-employee, excludes assistance
+  furnished pursuant to a program (d) describes. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes
+  gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person's or a household member's employer's
+  plan is a dependent care assistance program, whether it meets (d)(2) to (d)(8), whether they are a highly compensated
+  employee, whether an amount is in their gross income, and which of their income counts are each the agency's
+  determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found one amendment of section 129, section 70404 of Public Law 119-21, which amends 129(a)(2)(A) for
+  taxable years beginning after December 31, 2025, so the 2024 Edition stands but for it (an inference from the
+  searches); no later Act was searched.
+
+### dependent-care-assistance-program-must-not-discriminate-in-favor-of-highly-compensated-employees
+
+- Rule: Under 26 U.S.C. 129(d)(2), the contributions or benefits provided under the plan shall not discriminate in favor
+  of employees who are highly compensated employees (within the meaning of section 414(q)) or their dependents.
+- Citation: 26 U.S.C. 129(d)(2); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:48 "The contributions or benefits provided under the plan shall not discriminate in favor of employees who are highly compensated employees (within the meaning of section 414(q)) or their dependents."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a highly compensated employee told amounts their employer paid or incurred
+  for dependent care assistance under a plan are left out of gross income, where the plan discriminates in its
+  contributions or benefits in favor of highly compensated employees or their dependents and so is not a dependent care
+  assistance program for them under (d)(1), may leave out income that counts and look for hours they do not need; and an
+  employee told such amounts count because the plan discriminates in its contributions or benefits in favor of highly
+  compensated employees or their dependents, where it does not, or where they are not a highly compensated employee and
+  (d)(1)'s second sentence still treats the plan as a dependent care assistance program for them, may rest on income the
+  State does not count and not meet the requirement. (d)(2) is one of the requirements of (d)(1), in
+  dependent-care-assistance-program-defined-as-separate-written-plan-for-exclusive-benefit-of-employees, and reaches the
+  contributions or benefits, in favor of highly compensated employees or their dependents. (d)(2) gives highly
+  compensated employees the meaning of section 414(q), which is a pointer under the owner's call of 2026-11-14 in the
+  plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and gets no rows of its
+  own; 414 is not stored, so no row says who is a highly compensated employee. The term is not the highly compensated
+  individual 105(h)(5) defines for 105(h) only, in
+  highly-compensated-individual-defined-for-self-insured-medical-reimbursement-plans. The stored Public Law 119-21 does
+  not amend 414(q): it names no 414(q), and its two uses of section 414, at
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14033 and :14185, name subsections (m) and (o); the stored
+  Public Law 119-111 names no section 414. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person's or a household member's employer's
+  plan discriminates, whether they are a highly compensated employee, whether an amount is in their gross income, and
+  which of their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024
+  Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both
+  stored laws, recorded in the section's manifest entry, found one amendment of section 129, section 70404 of Public Law
+  119-21, which amends 129(a)(2)(A) for taxable years beginning after December 31, 2025, so the 2024 Edition stands but
+  for it (an inference from the searches); no later Act was searched.
+
+### dependent-care-assistance-program-must-benefit-nondiscriminatory-classification-of-employees
+
+- Rule: Under 26 U.S.C. 129(d)(3), the program shall benefit employees who qualify under a classification set up by the
+  employer and found by the Secretary not to be discriminatory in favor of employees described in paragraph (2), or
+  their dependents.
+- Citation: 26 U.S.C. 129(d)(3); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:50 "The program shall benefit employees who qualify under a classification set up by the employer and found by the Secretary not to be discriminatory in favor of employees described in paragraph (2), or their dependents."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a highly compensated employee told amounts their employer paid or incurred
+  for dependent care assistance under a plan are left out of gross income, where the plan does not benefit employees who
+  qualify under a classification set up by the employer and found by the Secretary not to be discriminatory and so is
+  not a dependent care assistance program for them under (d)(1), may leave out income that counts and look for hours
+  they do not need; and an employee told such amounts count because the plan does not benefit employees who qualify
+  under a classification set up by the employer and found by the Secretary not to be discriminatory, where it does, or
+  where they are not a highly compensated employee and (d)(1)'s second sentence still treats the plan as a dependent
+  care assistance program for them, may rest on income the State does not count and not meet the requirement. (d)(3) is
+  one of the requirements of (d)(1), in
+  dependent-care-assistance-program-defined-as-separate-written-plan-for-exclusive-benefit-of-employees; the employees
+  described in (d)(2) are highly compensated employees, in
+  dependent-care-assistance-program-must-not-discriminate-in-favor-of-highly-compensated-employees, and (d)(9) excludes
+  some employees from consideration for (d)(3), in
+  employees-excluded-from-consideration-for-dependent-care-assistance-eligibility-and-benefits-tests. The finding is the
+  Secretary's, and no stored source holds one. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person's or a household member's employer's
+  program meets (d)(3), whether they are a highly compensated employee, whether an amount is in their gross income, and
+  which of their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024
+  Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both
+  stored laws, recorded in the section's manifest entry, found one amendment of section 129, section 70404 of Public Law
+  119-21, which amends 129(a)(2)(A) for taxable years beginning after December 31, 2025, so the 2024 Edition stands but
+  for it (an inference from the searches); no later Act was searched.
+
+### not-more-than-25-percent-of-dependent-care-assistance-to-more-than-5-percent-owners
+
+- Rule: Under 26 U.S.C. 129(d)(4), not more than 25 percent of the amounts paid or incurred by the employer for
+  dependent care assistance during the year may be provided for the class of individuals who are shareholders or owners
+  (or their spouses or dependents), each of whom (on any day of the year) owns more than 5 percent of the stock or of
+  the capital or profits interest in the employer. Under 129(e)(5), for purposes of this section, (A) ownership of stock
+  in a corporation shall be determined in accordance with the rules provided under subsections (d) and (e) of section
+  1563 (without regard to section 1563(e)(3)(C)), and (B) the interest of an employee in a trade or business which is
+  not incorporated shall be determined in accordance with regulations prescribed by the Secretary, which shall be based
+  on principles similar to the principles which apply in the case of subparagraph (A).
+- Citation: 26 U.S.C. 129(d)(4), (e) and (e)(5); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:52 "Not more than 25 percent of the amounts paid or incurred by the employer for dependent care assistance during the year may be provided for the class of individuals who are shareholders or owners (or their spouses or dependents), each of whom (on any day of the year) owns more than 5 percent of the stock or of the capital or profits interest in the employer."
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:69 "For purposes of this section"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:80 "Ownership of stock in a corporation shall be determined in accordance with the rules provided under subsections (d) and (e) of section 1563 (without regard to section 1563(e)(3)(C))."
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:82 "The interest of an employee in a trade or business which is not incorporated shall be determined in accordance with regulations prescribed by the Secretary, which shall be based on principles similar to the principles which apply in the case of subparagraph (A)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told amounts under their employer's plan are left out, where more
+  than 25 percent of the amounts the employer paid or incurred for dependent care assistance during the year went to the
+  class of shareholders or owners, or their spouses or dependents, each owning more than 5 percent, so that the plan
+  fails (d)(4) and is not a dependent care assistance program for them unless they are not a highly compensated
+  employee, may leave out income that counts and look for hours they do not need; and an employee told such amounts
+  count because the plan fails (d)(4), where it does not, or where they are not a highly compensated employee and
+  (d)(1)'s second sentence still treats the plan as a program for them, may rest on income the State does not count and
+  not meet the requirement. (d)(4) is one of the requirements of (d)(1), in
+  dependent-care-assistance-program-defined-as-separate-written-plan-for-exclusive-benefit-of-employees; its 25 percent
+  and 5 percent are the statute's words. (e)(5) is folded here, with (e)'s "For purposes of this section", since it says
+  how the ownership (d)(4) tests is determined; (e)(6) keeps utilization rates from failing a program on any requirement
+  of (d) other than (4) and (8), in dependent-care-assistance-program-not-failed-merely-because-of-utilization-rates.
+  Section 1563, with 1563(d), (e) and (e)(3)(C), is a pointer under the owner's call of 2026-11-14 in the plan's
+  Standing constraints, that a provision a topic only points to is cited in a row's Note and gets no rows of its own; it
+  is not stored, and neither stored Public Law 119-21 nor 119-111 names section 1563, so no row says how stock ownership
+  is attributed. The Secretary's regulations under (e)(5)(B) are not stored. 26 U.S.C. 61(a), except as otherwise
+  provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person's or a household member's employer's
+  program meets (d)(4), who owns more than 5 percent, whether an amount is in their gross income, and which of their
+  income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current
+  through 2025-01-06, docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11 "currentthrough:20250106",
+  which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the
+  section's manifest entry, found one amendment of section 129, section 70404 of Public Law 119-21, which amends
+  129(a)(2)(A) for taxable years beginning after December 31, 2025, so the 2024 Edition stands but for it (an inference
+  from the searches); no later Act was searched.
+
+### dependent-care-assistance-program-must-notify-eligible-employees-of-availability-and-terms
+
+- Rule: Under 26 U.S.C. 129(d)(6), reasonable notification of the availability and terms of the program shall be
+  provided to eligible employees.
+- Citation: 26 U.S.C. 129(d)(6); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:56 "Reasonable notification of the availability and terms of the program shall be provided to eligible employees."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a highly compensated employee told amounts their employer paid or incurred
+  for dependent care assistance under a plan are left out of gross income, where the plan does not provide eligible
+  employees reasonable notification of the availability and terms of the program and so is not a dependent care
+  assistance program for them under (d)(1), may leave out income that counts and look for hours they do not need; and an
+  employee told such amounts count because the plan does not provide eligible employees reasonable notification of the
+  availability and terms of the program, where it does, or where they are not a highly compensated employee and (d)(1)'s
+  second sentence still treats the plan as a dependent care assistance program for them, may rest on income the State
+  does not count and not meet the requirement. (d)(6) is one of the requirements of (d)(1), in
+  dependent-care-assistance-program-defined-as-separate-written-plan-for-exclusive-benefit-of-employees, which (d)(1)
+  names among paragraphs (2) through (8), so it is a condition of the program and not a duty to report. 26 U.S.C. 61(a),
+  except as otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person's or a household member's employer's
+  program meets (d)(6), whether they are a highly compensated employee, whether an amount is in their gross income, and
+  which of their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024
+  Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both
+  stored laws, recorded in the section's manifest entry, found one amendment of section 129, section 70404 of Public Law
+  119-21, which amends 129(a)(2)(A) for taxable years beginning after December 31, 2025, so the 2024 Edition stands but
+  for it (an inference from the searches); no later Act was searched.
+
+### dependent-care-assistance-plan-must-furnish-employee-statement-of-amounts-by-january-31
+
+- Rule: Under 26 U.S.C. 129(d)(7), the plan shall furnish to an employee, on or before January 31, a written statement
+  showing the amounts paid or expenses incurred by the employer in providing dependent care assistance to such employee
+  during the previous calendar year.
+- Citation: 26 U.S.C. 129(d)(7); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:58 "The plan shall furnish to an employee, on or before January 31, a written statement showing the amounts paid or expenses incurred by the employer in providing dependent care assistance to such employee during the previous calendar year."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a highly compensated employee told amounts their employer paid or incurred
+  for dependent care assistance under a plan are left out of gross income, where the plan does not furnish the written
+  statement (d)(7) requires on or before January 31 and so is not a dependent care assistance program for them under
+  (d)(1), may leave out income that counts and look for hours they do not need; and an employee told such amounts count
+  because the plan does not furnish the written statement (d)(7) requires on or before January 31, where it does, or
+  where they are not a highly compensated employee and (d)(1)'s second sentence still treats the plan as a dependent
+  care assistance program for them, may rest on income the State does not count and not meet the requirement. (d)(7) is
+  one of the requirements of (d)(1), in
+  dependent-care-assistance-program-defined-as-separate-written-plan-for-exclusive-benefit-of-employees, so it is a
+  condition of the program and not a duty to report. The statement shows the amounts for the previous calendar year; it
+  does not say which month any of them is income for, and no row says what a person's statement shows. 26 U.S.C. 61(a),
+  except as otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person's or a household member's employer's
+  plan meets (d)(7), what amounts it paid or incurred for them, whether an amount is in their gross income, and which of
+  their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition,
+  current through 2025-01-06, docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both
+  stored laws, recorded in the section's manifest entry, found one amendment of section 129, section 70404 of Public Law
+  119-21, which amends 129(a)(2)(A) for taxable years beginning after December 31, 2025, so the 2024 Edition stands but
+  for it (an inference from the searches); no later Act was searched.
+
+### dependent-care-assistance-program-benefits-test-of-55-percent-with-salary-reduction-disregard
+
+- Rule: Under 26 U.S.C. 129(d)(8)(A), a plan meets the requirements of this paragraph if the average benefits provided
+  to employees who are not highly compensated employees under all plans of the employer is at least 55 percent of the
+  average benefits provided to highly compensated employees under all plans of the employer. Under 129(d)(8)(B), for
+  purposes of subparagraph (A), in the case of any benefits provided through a salary reduction agreement, a plan may
+  disregard any employees whose compensation is less than $25,000; for purposes of this subparagraph, the term
+  compensation has the meaning given such term by section 414(q)(4), except that, under rules prescribed by the
+  Secretary, an employer may elect to determine compensation on any other basis which does not discriminate in favor of
+  highly compensated employees.
+- Citation: 26 U.S.C. 129(d)(8)(A) and (B); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:61 "A plan meets the requirements of this paragraph if the average benefits provided to"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:61 "employees who are not highly compensated employees under all plans of the employer is at least 55 percent of the average benefits provided to highly compensated employees under all plans of the employer."
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:63 "For purposes of subparagraph (A), in the case of any benefits provided through a salary reduction agreement, a plan may disregard any employees whose compensation is less than $25,000."
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:63 "has the meaning given such term by section 414(q)(4), except that, under rules prescribed by the Secretary, an employer may elect to determine compensation on any other basis which does not discriminate in favor of highly compensated employees."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a highly compensated employee told amounts their employer paid or incurred
+  for dependent care assistance under a plan are left out of gross income, where the plan fails the 55 percent benefits
+  test of (d)(8) and so is not a dependent care assistance program for them under (d)(1), may leave out income that
+  counts and look for hours they do not need; and an employee told such amounts count because the plan fails the 55
+  percent benefits test of (d)(8), where it does not, or where they are not a highly compensated employee and (d)(1)'s
+  second sentence still treats the plan as a dependent care assistance program for them, may rest on income the State
+  does not count and not meet the requirement. (d)(8) is one of the requirements of (d)(1), in
+  dependent-care-assistance-program-defined-as-separate-written-plan-for-exclusive-benefit-of-employees. (A) compares
+  average benefits under all plans of the employer; (B) lets a plan disregard, for benefits provided through a salary
+  reduction agreement, any employees whose compensation is less than $25,000, a figure stated as the statute writes it,
+  which 129 does not adjust; and (d)(9) excludes some employees from consideration, in
+  employees-excluded-from-consideration-for-dependent-care-assistance-eligibility-and-benefits-tests. Line 61's page
+  mark splits (A)'s sentence, so two Sources on either side. The election under (B) to determine compensation on another
+  basis is the employer's, under rules prescribed by the Secretary, and not a State's. Section 414(q)(4), on
+  compensation, is a pointer under the owner's call of 2026-11-14 in the plan's Standing constraints, that a provision a
+  topic only points to is cited in a row's Note and gets no rows of its own; 414 is not stored. (d)(2) gives highly
+  compensated employees the meaning of section 414(q), which is a pointer under the owner's call of 2026-11-14 in the
+  plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and gets no rows of its
+  own; 414 is not stored, so no row says who is a highly compensated employee. The term is not the highly compensated
+  individual 105(h)(5) defines for 105(h) only, in
+  highly-compensated-individual-defined-for-self-insured-medical-reimbursement-plans. 26 U.S.C. 61(a), except as
+  otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person's or a household member's employer's
+  plans meet (d)(8), whether they are a highly compensated employee, what their compensation is, whether an amount is in
+  their gross income, and which of their income counts are each the agency's determination. Quoted from govinfo's United
+  States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found one amendment of section 129, section 70404 of Public Law 119-21, which amends 129(a)(2)(A) for
+  taxable years beginning after December 31, 2025, so the 2024 Edition stands but for it (an inference from the
+  searches); no later Act was searched.
+
+### employees-excluded-from-consideration-for-dependent-care-assistance-eligibility-and-benefits-tests
+
+- Rule: Under 26 U.S.C. 129(d)(9), for purposes of paragraphs (3) and (8), there shall be excluded from consideration
+  (A) subject to rules similar to the rules of section 410(b)(4), employees who have not attained the age of 21 and
+  completed 1 year of service (as defined in section 410(a)(3)), and (B) employees not included in a dependent care
+  assistance program who are included in a unit of employees covered by an agreement which the Secretary finds to be a
+  collective bargaining agreement between employee representatives and 1 or more employees, if there is evidence that
+  dependent care benefits were the subject of good faith bargaining between such employee representatives and such
+  employer or employers.
+- Citation: 26 U.S.C. 129(d)(9); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:65 "For purposes of paragraphs (3) and (8), there shall be excluded from consideration"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:66 "(A) subject to rules similar to the rules of section 410(b)(4), employees who have not attained the age of 21 and completed 1 year of service (as defined in section 410(a)(3)), and"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:67 "(B) employees not included in a dependent care assistance program who are included in a unit of employees covered by an agreement which the Secretary finds to be a collective bargaining agreement between employee representatives and 1 or more employees, if there is evidence that dependent care benefits were the subject of good faith bargaining between such employee representatives and such employer or employers."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a highly compensated employee told the plan meets (d)(3) or (d)(8) by leaving
+  out employees (d)(9) does not exclude from consideration may take amounts as left out where the plan fails, leave out
+  income that counts and look for hours they do not need; and an employee told the plan fails (d)(3) or (d)(8) by
+  counting employees (d)(9) excludes may count as income an amount (a)(1) leaves out, rest on income the State does not
+  count and not meet the requirement. (d)(9) applies "For purposes of paragraphs (3) and (8)" only, and the Rule keeps
+  it and both of its groups, with (A)'s "subject to rules similar to the rules of section 410(b)(4)" and (B)'s condition
+  of evidence of good faith bargaining. The Rule keeps the printed words "between employee representatives and 1 or more
+  employees". (d)(3) is dependent-care-assistance-program-must-benefit-nondiscriminatory-classification-of-employees and
+  (d)(8) is dependent-care-assistance-program-benefits-test-of-55-percent-with-salary-reduction-disregard. Sections
+  410(a)(3) and 410(b)(4) are each a pointer under the owner's call of 2026-11-14 in the plan's Standing constraints,
+  that a provision a topic only points to is cited in a row's Note and gets no rows of its own; 410 is not stored, and
+  neither stored Public Law 119-21 nor 119-111 names section 410, so no row says what a year of service is. 26 U.S.C.
+  61(a), except as otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person's or a household member's employer's
+  plan meets (d)(3) and (d)(8), which employees are excluded from consideration, whether an amount is in their gross
+  income, and which of their income counts are each the agency's determination. Quoted from govinfo's United States
+  Code, 2024 Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both
+  stored laws, recorded in the section's manifest entry, found one amendment of section 129, section 70404 of Public Law
+  119-21, which amends 129(a)(2)(A) for taxable years beginning after December 31, 2025, so the 2024 Edition stands but
+  for it (an inference from the searches); no later Act was searched.
+
+### dependent-care-assistance-defined-as-services-that-would-be-employment-related-expenses
+
+- Rule: Under 26 U.S.C. 129(e)(1), for purposes of this section, the term dependent care assistance means the payment
+  of, or provision of, those services which if paid for by the employee would be considered employment-related expenses
+  under section 21(b)(2) (relating to expenses for household and dependent care services necessary for gainful
+  employment).
+- Citation: 26 U.S.C. 129(e) and (e)(1); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:69 "For purposes of this section"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:71 "means the payment of, or provision of, those services which if paid for by the employee would be considered employment-related expenses under section 21(b)(2) (relating to expenses for household and dependent care services necessary for gainful employment)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told any child care their employer pays for is dependent care
+  assistance that (a)(1) leaves out, where the services would not be employment-related expenses under section 21(b)(2)
+  if the employee paid for them, may leave out income that counts and look for hours they do not need; and an employee
+  told the payment or provision of such services is not dependent care assistance, where they would be
+  employment-related expenses under 21(b)(2), may count as income an amount (a)(1) leaves out, rest on income the State
+  does not count and not meet the requirement. (e) opens with "For purposes of this section", and the Rule keeps it.
+  Dependent care assistance is the payment of, or provision of, only those services that would be employment-related
+  expenses under 21(b)(2), which the paragraph's own parenthetical relates to expenses for household and dependent care
+  services necessary for gainful employment; not all child care is dependent care assistance. Section 21(b)(2) is a
+  pointer under the owner's call of 2026-11-14 in the plan's Standing constraints, that a provision a topic only points
+  to is cited in a row's Note and gets no rows of its own. Section 21 is not stored; the stored Public Law 119-21's
+  section 70405 amends 21(a)(2) only, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:9296 "Paragraph (2) of
+  section 21(a) is amended to read", and prints no other paragraph of section 21. So no row says which services are
+  employment-related expenses. (a)(1) is
+  dependent-care-assistance-under-program-subsection-d-describes-not-in-gross-income-of-employee. 26 U.S.C. 61(a),
+  except as otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether the services a person's or a household
+  member's employer pays for or provides would be employment-related expenses under 21(b)(2), whether an amount is in
+  their gross income, and which of their income counts are each the agency's determination. Quoted from govinfo's United
+  States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found one amendment of section 129, section 70404 of Public Law 119-21, which amends 129(a)(2)(A) for
+  taxable years beginning after December 31, 2025, so the 2024 Edition stands but for it (an inference from the
+  searches); no later Act was searched.
+
+### earned-income-defined-for-dependent-care-assistance-without-employer-dependent-care-assistance
+
+- Rule: Under 26 U.S.C. 129(e)(2), for purposes of this section, the term earned income shall have the meaning given
+  such term in section 32(c)(2), but such term shall not include any amounts paid or incurred by an employer for
+  dependent care assistance to an employee.
+- Citation: 26 U.S.C. 129(e) and (e)(2); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:69 "For purposes of this section"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:73 "shall have the meaning given such term in section 32(c)(2), but such term shall not include any amounts paid or incurred by an employer for dependent care assistance to an employee."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told their earned income for the limit of (b)(1) includes what
+  their employer paid or incurred for dependent care assistance may take the limit as higher than it is, leave out
+  income that counts and look for hours they do not need; and an employee told their earned income is lower than the
+  meaning (e)(2) gives it would make it may take the limit as lower than it is, count as income an amount (a) leaves
+  out, rest on income the State does not count and not meet the requirement. (e) opens with "For purposes of this
+  section", and the Rule keeps it, so the meaning reaches 129 only, the limit of (b)(1) in
+  dependent-care-assistance-exclusion-limited-to-earned-income-or-lesser-of-employee-and-spouse-earned-income among its
+  uses. Earned income has 32(c)(2)'s meaning less amounts paid or incurred by an employer for dependent care assistance,
+  and is not the same as pay. Section 32(c)(2) is a pointer under the owner's call of 2026-11-14 in the plan's Standing
+  constraints, that a provision a topic only points to is cited in a row's Note and gets no rows of its own; 32 is not
+  stored, and neither stored Public Law 119-21 nor 119-111 names section 32, so no row says what 32(c)(2) counts. 26
+  U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person's or a household member's earned
+  income is a figure (e)(2) describes, whether an amount is in their gross income, and which of their income counts are
+  each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found one amendment of section 129, section 70404 of Public Law 119-21, which amends 129(a)(2)(A) for
+  taxable years beginning after December 31, 2025, so the 2024 Edition stands but for it (an inference from the
+  searches); no later Act was searched.
+
+### self-employed-individual-is-employee-and-sole-proprietor-or-partnership-is-employer-for-dependent-care
+
+- Rule: Under 26 U.S.C. 129(e)(3), for purposes of this section, the term employee includes, for any year, an individual
+  who is an employee within the meaning of section 401(c)(1) (relating to self-employed individuals). Under 129(e)(4),
+  an individual who owns the entire interest in an unincorporated trade or business shall be treated as his own
+  employer, and a partnership shall be treated as the employer of each partner who is an employee within the meaning of
+  paragraph (3).
+- Citation: 26 U.S.C. 129(e), (e)(3) and (e)(4); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:69 "For purposes of this section"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:75 "includes, for any year, an individual who is an employee within the meaning of section 401(c)(1) (relating to self-employed individuals)."
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:77 "An individual who owns the entire interest in an unincorporated trade or business shall be treated as his own employer."
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:77 "A partnership shall be treated as the employer of each partner who is an employee within the meaning of paragraph (3)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: a self-employed individual told amounts their own trade or business, or their
+  partnership, paid or incurred for dependent care assistance count as income because they are not an employee, where
+  (e)(3) and (e)(4) make them an employee and treat the business or partnership as their employer, may rest on income
+  the State does not count and not meet the requirement; and one told every such amount is left out, where the plan is
+  not a program (d) describes or the amount is outside the limits of (a)(2), (b), (c) or (e)(9), may leave out income
+  that counts and look for hours they do not need. (e) opens with "For purposes of this section", and the Rule keeps it,
+  so (e)(3) and (e)(4) reach 129 only; (e)(4) is folded here, since it uses the employee of (e)(3). For 105, 105(g)
+  leaves a self-employed individual out of employee, in
+  self-employed-individual-not-an-employee-for-amounts-received-under-accident-and-health-plans, and the two sections
+  differ by their own words. Section 401(c)(1) is a pointer under the owner's call of 2026-11-14 in the plan's Standing
+  constraints, that a provision a topic only points to is cited in a row's Note and gets no rows of its own; it is
+  stored, docs/domain/sources/govinfo/26-usc-401-2024-edition-2026-12-23.html:460 "(1) Self-employed individual treated
+  as employee" and :462 "includes, for any taxable year, an individual who is a self-employed individual for such
+  taxable year.", so no row here says who is a self-employed individual. 26 U.S.C. 61(a), except as otherwise provided
+  in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person or a household member is an employee
+  under (e)(3), whether they own the entire interest in a trade or business or are a partner, whether an amount is in
+  their gross income, and which of their income counts are each the agency's determination. Quoted from govinfo's United
+  States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found one amendment of section 129, section 70404 of Public Law 119-21, which amends 129(a)(2)(A) for
+  taxable years beginning after December 31, 2025, so the 2024 Edition stands but for it (an inference from the
+  searches); no later Act was searched.
+
+### dependent-care-assistance-program-not-failed-merely-because-of-utilization-rates
+
+- Rule: Under 26 U.S.C. 129(e)(6), for purposes of this section, a dependent care assistance program shall not be held
+  or considered to fail to meet any requirements of subsection (d) (other than paragraphs (4) and (8) thereof) merely
+  because of utilization rates for the different types of assistance made available under the program.
+- Citation: 26 U.S.C. 129(e) and (e)(6); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:69 "For purposes of this section"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:84 "A dependent care assistance program shall not be held or considered to fail to meet any requirements of subsection (d) (other than paragraphs (4) and (8) thereof) merely because of utilization rates for the different types of assistance made available under the program."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told their employer's program fails a requirement of (d) merely
+  because of utilization rates for the different types of assistance, where (e)(6) says it does not, may count as income
+  an amount (a)(1) leaves out, rest on income the State does not count and not meet the requirement; and a highly
+  compensated employee told utilization rates can never fail the program, where they bear on (d)(4) or (d)(8), which
+  (e)(6) leaves out of its reach, may take amounts as left out where the plan fails, leave out income that counts and
+  look for hours they do not need. (e) opens with "For purposes of this section", and the Rule keeps it with (e)(6)'s
+  parenthetical "other than paragraphs (4) and (8) thereof" and its "merely because of". (d)(4) is
+  not-more-than-25-percent-of-dependent-care-assistance-to-more-than-5-percent-owners and (d)(8) is
+  dependent-care-assistance-program-benefits-test-of-55-percent-with-salary-reduction-disregard; the program is
+  dependent-care-assistance-program-defined-as-separate-written-plan-for-exclusive-benefit-of-employees. 26 U.S.C.
+  61(a), except as otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person's or a household member's employer's
+  program meets (d), what its utilization rates show, whether an amount is in their gross income, and which of their
+  income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current
+  through 2025-01-06, docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11 "currentthrough:20250106",
+  which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the
+  section's manifest entry, found one amendment of section 129, section 70404 of Public Law 119-21, which amends
+  129(a)(2)(A) for taxable years beginning after December 31, 2025, so the 2024 Edition stands but for it (an inference
+  from the searches); no later Act was searched.
+
+### no-deduction-or-credit-for-dependent-care-assistance-excluded-from-gross-income
+
+- Rule: Under 26 U.S.C. 129(e)(7), for purposes of this section, no deduction or credit shall be allowed to the employee
+  under any other section of this chapter for any amount excluded from the gross income of the employee by reason of
+  this section.
+- Citation: 26 U.S.C. 129(e) and (e)(7); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:69 "For purposes of this section"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:86 "No deduction or credit shall be allowed to the employee under any other section of this chapter for any amount excluded from the gross income of the employee by reason of this section."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told they may also take a deduction for an amount 129 excludes
+  may subtract it twice, take their adjusted gross income as lower than it is, and look for hours they do not need; and
+  an employee told (e)(7) bars a deduction for an amount 129 does not exclude, such as an excess (a)(2)(B) includes, may
+  leave out a deduction 62(a) allows, take their income as higher than it is, rest on income the State does not count
+  and not meet the requirement. (e)(7) reaches only an amount excluded by reason of 129, and bars a deduction or credit
+  under any other section of chapter 1; it does not itself limit the exclusion, whose limits are
+  dependent-care-assistance-exclusion-limited-each-taxable-year-with-lower-limit-for-married-separate-return,
+  dependent-care-assistance-exclusion-limited-to-earned-income-or-lesser-of-employee-and-spouse-earned-income,
+  dependent-care-assistance-paid-to-dependent-of-employee-or-spouse-or-employees-child-under-19-not-excluded and
+  dependent-care-assistance-not-excluded-unless-provider-identified-on-return-or-due-diligence-shown. A credit is not
+  among the deductions 62(a) lists, and adjusted gross income is gross income minus those deductions,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:",
+  so of the two only a deduction 62(a) lists can change the income tested (a reading). The stored 62(a) does not use the
+  words dependent care, and no row names a deduction it lists for such an amount. 26 U.S.C. 61(a), except as otherwise
+  provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether a deduction 62(a) lists is allowed to a
+  person or a household member for an amount, whether an amount is in their gross income, and which of their income
+  counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through
+  2025-01-06, docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which
+  predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the
+  section's manifest entry, found one amendment of section 129, section 70404 of Public Law 119-21, which amends
+  129(a)(2)(A) for taxable years beginning after December 31, 2025, so the 2024 Edition stands but for it (an inference
+  from the searches); no later Act was searched.
+
+### onsite-facility-dependent-care-assistance-based-on-utilization-and-value-of-services
+
+- Rule: Under 26 U.S.C. 129(e)(8), for purposes of this section, in the case of an onsite facility maintained by an
+  employer, except to the extent provided in regulations, the amount of dependent care assistance provided to an
+  employee excluded with respect to any dependent shall be based on (A) utilization of the facility by a dependent of
+  the employee, and (B) the value of the services provided with respect to such dependent.
+- Citation: 26 U.S.C. 129(e) and (e)(8); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:69 "For purposes of this section"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:88 "In the case of an onsite facility maintained by an employer, except to the extent provided in regulations, the amount of dependent care assistance provided to an employee excluded with respect to any dependent shall be based on"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:89 "(A) utilization of the facility by a dependent of the employee, and"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:90 "(B) the value of the services provided with respect to such dependent."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee whose dependent uses an onsite facility their employer maintains
+  told the amount excluded is the facility's whole cost, or a share of it not based on their dependent's use, where
+  (e)(8) bases it on the dependent's utilization and the value of the services provided to that dependent, may take the
+  amount as higher or lower than it is: taken higher against the limits of (a)(2) and (b), it may make them count an
+  excess (a)(2)(B) does not include, rest on income the State does not count and not meet the requirement; and taken
+  lower, it may make them leave out an excess that counts and look for hours they do not need. (e)(8) keeps "except to
+  the extent provided in regulations" and both of its bases, joined by "and"; the regulations are the Secretary's and
+  are not stored. The limits are
+  dependent-care-assistance-exclusion-limited-each-taxable-year-with-lower-limit-for-married-separate-return and
+  dependent-care-assistance-exclusion-limited-to-earned-income-or-lesser-of-employee-and-spouse-earned-income. 26 U.S.C.
+  61(a), except as otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person's or a household member's dependent
+  used an onsite facility, what value the services had, whether an amount is in their gross income, and which of their
+  income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current
+  through 2025-01-06, docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11 "currentthrough:20250106",
+  which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the
+  section's manifest entry, found one amendment of section 129, section 70404 of Public Law 119-21, which amends
+  129(a)(2)(A) for taxable years beginning after December 31, 2025, so the 2024 Edition stands but for it (an inference
+  from the searches); no later Act was searched.
+
+### dependent-care-assistance-not-excluded-unless-provider-identified-on-return-or-due-diligence-shown
+
+- Rule: Under 26 U.S.C. 129(e)(9), for purposes of this section, no amount paid or incurred by an employer for dependent
+  care assistance provided to an employee shall be excluded from the gross income of such employee unless (A) the name,
+  address, and taxpayer identification number of the person performing the services are included on the return to which
+  the exclusion relates, or (B) if such person is an organization described in section 501(c)(3) and exempt from tax
+  under section 501(a), the name and address of such person are included on the return to which the exclusion relates.
+  In the case of a failure to provide the information required under the preceding sentence, the preceding sentence
+  shall not apply if it is shown that the taxpayer exercised due diligence in attempting to provide the information so
+  required.
+- Citation: 26 U.S.C. 129(e) and (e)(9); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:69 "For purposes of this section"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:92 "No amount paid or incurred by an employer for dependent care assistance provided to an employee shall be excluded from the gross income of such employee unless"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:93 "(A) the name, address, and taxpayer identification number of the person performing the services are included on the return to which the exclusion relates, or"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:94 "(B) if such person is an organization described in section 501(c)(3) and exempt from tax under section 501(a), the name and address of such person are included on the return to which the exclusion relates."
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:96 "In the case of a failure to provide the information required under the preceding sentence, the preceding sentence shall not apply if it is shown that the taxpayer exercised due diligence in attempting to provide the information so required."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 129 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told their dependent care assistance is left out, where the
+  information (A) or (B) requires is not on the return to which the exclusion relates and due diligence in attempting to
+  provide it is not shown, may leave out income that counts and look for hours they do not need; and an employee told
+  the assistance counts because the information is missing, where it is shown that they exercised due diligence in
+  attempting to provide it, or told an organization described in 501(c)(3) and exempt under 501(a) needs its taxpayer
+  identification number on the return, where (B) asks only its name and address, may count as income an amount (a)
+  leaves out, rest on income the State does not count and not meet the requirement. (e)(9) has two cases, both in the
+  Rule, and its sentence on due diligence, which keeps the bar from applying where due diligence is shown. Sections
+  501(a) and 501(c)(3) are each a pointer under the owner's call of 2026-11-14 in the plan's Standing constraints, that
+  a provision a topic only points to is cited in a row's Note and gets no rows of its own; 501 is stored,
+  docs/domain/sources/govinfo/26-usc-501-2024-edition-2026-12-01.html:19 "(a) Exemption from taxation" and :33 "(3)
+  Corporations, and any community chest, fund, or foundation", so no row here says which organizations they describe.
+  (e)(9) speaks of the return to which the exclusion relates; no row says what a person's return holds, and no stored
+  source says how (e)(9) applies to an employee who files no return, the open question "Does 26 U.S.C. 129(e)(9), which
+  excludes no dependent care assistance unless the person performing the services is identified on the return to which
+  the exclusion relates, reach an employee who files no return?", which this row does not answer. 26 U.S.C. 61(a),
+  except as otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 129(a)(1) keeps out of gross income,
+  within the limits of (a)(2), (b), (c) and (e)(9), is kept out of the MAGI-based income those paragraphs test, since
+  none of 36B(d)(2)(B)'s three additions adds it back (a reading). Whether the information is on a person's or a
+  household member's return, whether due diligence is shown, whether a provider is an organization 501(c)(3) describes,
+  whether an amount is in their gross income, and which of their income counts are each the agency's determination.
+  Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found one amendment of section 129, section 70404 of Public Law 119-21, which amends 129(a)(2)(A) for
+  taxable years beginning after December 31, 2025, so the 2024 Edition stands but for it (an inference from the
+  searches); no later Act was searched.
+
+### qualified-adoption-expenses-paid-by-employer-under-adoption-assistance-program-not-in-gross-income-of-employee
+
+- Rule: Under 26 U.S.C. 137(a)(1), gross income of an employee does not include amounts paid or expenses incurred by the
+  employer for qualified adoption expenses in connection with the adoption of a child by an employee if such amounts are
+  furnished pursuant to an adoption assistance program. Under 137(d), for purposes of this section, the term qualified
+  adoption expenses has the meaning given such term by section 23(d) (determined without regard to reimbursements under
+  this section).
+- Citation: 26 U.S.C. 137(a)(1) and (d); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:21 "Gross income of an employee does not include amounts paid or expenses incurred by the employer for qualified adoption expenses in connection with the adoption of a child by an employee if such amounts are furnished pursuant to an adoption assistance program."
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:42 "For purposes of this section, the term"
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:42 "has the meaning given such term by section 23(d) (determined without regard to reimbursements under this section)."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 137 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told amounts their employer paid or expenses it incurred for the
+  adoption of a child by the employee count as income, where they are for qualified adoption expenses, are furnished
+  pursuant to an adoption assistance program and are within the limits of (b)(1) and (b)(2), may rest on income the
+  State does not count and not meet the requirement; and an employee told every such amount is left out, where it is not
+  for qualified adoption expenses, is not furnished pursuant to an adoption assistance program, or exceeds the dollar
+  limitation of (b)(1) or the income limitation of (b)(2), may leave out income that counts and look for hours they do
+  not need. (a)(1) reaches only amounts paid or expenses incurred by the employer, only for qualified adoption expenses,
+  only in connection with the adoption of a child by an employee, and only if they are furnished pursuant to an adoption
+  assistance program, which (c) defines, in
+  adoption-assistance-program-defined-as-separate-written-plan-with-armed-forces-and-coast-guard-programs; it does not
+  reach all help with an adoption. (a)(2) increases the qualified adoption expenses for the adoption of a child with
+  special needs, in
+  qualified-adoption-expenses-for-adoption-of-child-with-special-needs-increased-by-excess-over-actual-expenses; the
+  limits are (b)(1), in adoption-assistance-exclusion-dollar-limitation-for-all-taxable-years-for-adoption-of-a-child,
+  and (b)(2) with (b)(3), in
+  adoption-assistance-exclusion-reduced-for-adjusted-gross-income-over-threshold-determined-under-b3; and (e) applies
+  rules similar to those of 23(e), (f) and (g), in
+  rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion. (d) is folded into this row:
+  it gives, for purposes of this section, the meaning of the term (a)(1) uses, and (a)(1) cannot be applied without it,
+  so the Rule keeps its "For purposes of this section" and its parenthetical. Section 23(d), which gives qualified
+  adoption expenses their meaning, is a pointer under the owner's call of 2026-11-14 in the plan's Standing constraints,
+  that a provision a topic only points to is cited in a row's Note and gets no rows of its own; no row says which
+  expenses are qualified adoption expenses. Section 23 is not stored. The stored Public Law 119-21 amends it by sections
+  70402 and 70403, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:9228 "SEC. 70402. ENHANCEMENT OF ADOPTION
+  CREDIT." and :9273 "SEC. 70403. RECOGNIZING INDIAN TRIBAL GOVERNMENTS FOR PURPOSES OF", and prints only what they add
+  or change: 23(a)(4), :9230 "Section 23(a) is amended by adding at the end the", and 23(h), :9237 "Section 23(h) is
+  amended to read as", whole; the words struck from and put into 23(c)(1), :9267 "Section 23(c)(1) is amended by
+  striking"; and the words put into 23(d)(3)(A) and (B), :9278 "Section 23(d)(3) is amended". It prints no other part of
+  section 23. 137(f), on adjustments for inflation, is left out under decision record 0015's second exception, as a
+  provision naming a figure a public body publishes: in the case of a taxable year beginning after December 31, 2002,
+  docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:46 "each of the dollar amounts in subsection
+  (a)(2) and paragraphs (1) and (2)(A) of subsection (b) shall be increased" by the cost-of-living adjustment determined
+  under section 1(f)(3), :48, and an increased amount that is not a multiple of $10 is rounded to the nearest multiple
+  of $10, :50. So the $10,000 of (a)(2), the $10,000 of (b)(1) and the $150,000 of (b)(2)(A) are the statute's words,
+  adjusted for each taxable year beginning after December 31, 2002, and no row states a year's figure; the $40,000 of
+  (b)(2)(B) is not adjusted and is stated. The IRS's amounts for taxable years beginning in 2026 are in the stored
+  Revenue Procedure 2025-32, docs/domain/sources/irs/rp-25-32.txt:572 "Adoption Assistance Programs. For taxable years
+  beginning in 2026, under", and no row restates them; Revenue Procedure 2026-35, the IRS's adjusted items for taxable
+  years beginning in 2027, which the docket and watch check of 2026-12-24 found served, is not stored; the edition's
+  note, docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:58 "see Revenue Procedures listed in a table
+  under section 1 of this title", points to them. Section 1(f)(3) is a pointer under the owner's call of 2026-11-14 in
+  the plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and gets no rows of
+  its own; it is not stored as a section of the Code, and the stored Public Law 119-21 amends section 1(j) and uses
+  1(f)(3) without amending it, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5597 "Section 1(j) is amended".
+  Increment 2.5c's rows cafeteria-plan-choice-alone-puts-no-amount-in-gross-income-except-as-subsection-b-provides and
+  qualified-benefit-defined-for-cafeteria-plans-with-health-flexible-spending-arrangement-limit state 125(a) and
+  125(f)(1). That adoption assistance (a)(1) excludes is a qualified benefit of a cafeteria plan, since 125(f)(1) leaves
+  out only the exclusions of docs/domain/sources/govinfo/26-usc-125-2024-edition-2026-12-23.html:64 "(other than section
+  106(b), 117, 127, or 132)", is an inference from those words (a reading). That pay an employee elects to put in
+  through a cafeteria plan counts as an amount paid or expense incurred by the employer, so that (a)(1) reaches it, no
+  stored source says in those words, and 137 says nothing of it; whether such pay counts is part of the open question
+  "Is pay a person elects to put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income
+  tested for community engagement?", which this row does not answer. 26 U.S.C. 61(a), except as otherwise provided in
+  subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 137(a) keeps out of gross income,
+  within the limits of (b)(1) and (b)(2), is kept out of the MAGI-based income those paragraphs test, since none of
+  36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person's or a household member's employer's plan is
+  an adoption assistance program, whether an amount was paid or incurred by the employer for qualified adoption expenses
+  in connection with their adoption of a child, whether an amount is in their gross income, and which of their income
+  counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current through
+  2025-01-06, docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which
+  predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 137, so the 2024 Edition stands for it (an inference from the
+  searches); no later Act was searched.
+
+### qualified-adoption-expenses-for-adoption-of-child-with-special-needs-increased-by-excess-over-actual-expenses
+
+- Rule: Under 26 U.S.C. 137(a)(2), in the case of an adoption of a child with special needs which becomes final during a
+  taxable year, the qualified adoption expenses with respect to such adoption for such year shall be increased by an
+  amount equal to the excess (if any) of $10,000 over the actual aggregate qualified adoption expenses with respect to
+  such adoption during such taxable year and all prior taxable years.
+- Citation: 26 U.S.C. 137(a)(2); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:23 "In the case of an adoption of a child with special needs which becomes final during a taxable year, the qualified adoption expenses with respect to such adoption for such year shall be increased by an amount equal to the excess (if any) of $10,000 over the actual aggregate qualified adoption expenses with respect to such adoption during such taxable year and all prior taxable years."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 137 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told the exclusion for the adoption of a child with special needs
+  reaches no more than the qualified adoption expenses actually paid or incurred, where (a)(2) increases them for the
+  taxable year in which the adoption becomes final, or told the printed $10,000 is the amount for a later year, may
+  count as income an amount (a)(1) leaves out, rest on income the State does not count and not meet the requirement; and
+  an employee told (a)(2)'s increase reaches any adoption, or any taxable year, where the child is not a child with
+  special needs or the adoption did not become final during that taxable year, may leave out income that counts and look
+  for hours they do not need. (a)(2) reaches only an adoption of a child with special needs, only one which becomes
+  final during a taxable year, and only the qualified adoption expenses for such year; the increase is the excess, "(if
+  any)", of the dollar amount over the actual aggregate qualified adoption expenses during such taxable year and all
+  prior taxable years. The increased expenses are excluded under (a)(1), in
+  qualified-adoption-expenses-paid-by-employer-under-adoption-assistance-program-not-in-gross-income-of-employee, within
+  (b)(1), which limits what may be taken into account under subsection (a), in
+  adoption-assistance-exclusion-dollar-limitation-for-all-taxable-years-for-adoption-of-a-child, and (b)(2), which
+  reduces the amount excludable under subsection (a), in
+  adoption-assistance-exclusion-reduced-for-adjusted-gross-income-over-threshold-determined-under-b3. The $10,000 is the
+  figure the statute prints, which 137(f) increases for each taxable year beginning after December 31, 2002,
+  docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:46 "each of the dollar amounts in subsection
+  (a)(2) and paragraphs (1) and (2)(A) of subsection (b) shall be increased", so the printed figure is not the amount
+  for a later year; no row states a year's figure, as
+  qualified-adoption-expenses-paid-by-employer-under-adoption-assistance-program-not-in-gross-income-of-employee says.
+  137 does not define a child with special needs, and (d) borrows from section 23(d) only the term qualified adoption
+  expenses. The heading of section 70403 of the stored Public Law 119-21,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:9273 to :9276, speaks of determining whether a child has
+  special needs for purposes of the adoption credit, :9273 "SEC. 70403. RECOGNIZING INDIAN TRIBAL GOVERNMENTS FOR
+  PURPOSES OF"; the section's text, :9278 to :9282, amends 23(d)(3), :9278 "Section 23(d)(3) is amended", and prints
+  only the words it inserts, :9279 "in subparagraph (A), by inserting" and :9281 "in subparagraph (B), by inserting";
+  section 23 is not stored. So no stored source says whether the meaning 23(d)(3) gives reaches 137(a)(2), and no row
+  says who is a child with special needs. Whether that meaning reaches 137(a)(2) is the open question "Does the meaning
+  26 U.S.C. 23(d)(3) gives a child with special needs reach 26 U.S.C. 137(a)(2), which uses the words and does not
+  define them?", and this row does not answer it. Section 23(d)(3) is a pointer under the owner's call of 2026-11-14 in
+  the plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and gets no rows of
+  its own. 137(a)(2) speaks of an adoption which becomes final during a taxable year and of the qualified adoption
+  expenses for such year; the months whose income is counted are § 435.603(h)'s, in
+  applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. The month income counts in is the open question "Is
+  income counted for a month assessed for community engagement in the month it is earned or in the month it is
+  received?", and this row does not answer it. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 137(a) keeps out of gross income,
+  within the limits of (b)(1) and (b)(2), is kept out of the MAGI-based income those paragraphs test, since none of
+  36B(d)(2)(B)'s three additions adds it back (a reading). Whether a child a person or a household member adopted is a
+  child with special needs, when the adoption became final, what the actual aggregate qualified adoption expenses were,
+  whether an amount is in their gross income, and which of their income counts are each the agency's determination.
+  Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 137, so the 2024 Edition stands for it (an inference from the searches);
+  no later Act was searched.
+
+### adoption-assistance-exclusion-dollar-limitation-for-all-taxable-years-for-adoption-of-a-child
+
+- Rule: Under 26 U.S.C. 137(b)(1), the aggregate of the amounts paid or expenses incurred which may be taken into
+  account under subsection (a) for all taxable years with respect to the adoption of a child by the taxpayer shall not
+  exceed $10,000.
+- Citation: 26 U.S.C. 137(b)(1); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:26 "The aggregate of the amounts paid or expenses incurred which may be taken into account under subsection (a) for all taxable years with respect to the adoption of a child by the taxpayer shall not exceed $10,000."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 137 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told every amount their employer paid or incurred for qualified
+  adoption expenses is left out, where the aggregate taken into account under (a) for all taxable years with respect to
+  the adoption of that child exceeds the dollar limitation, or told the limitation applies to each taxable year apart,
+  may leave out the part over it, which counts, and look for hours they do not need; and an employee told the limitation
+  is reached for one adoption by amounts for the adoption of another child, or told the printed $10,000 is the
+  limitation for a later year, may count as income an amount (a) leaves out, rest on income the State does not count and
+  not meet the requirement. (b)(1) limits the aggregate for all taxable years, and not each year, and is with respect to
+  the adoption of a child by the taxpayer, so by its words "the adoption of a child" it applies to each adoption apart
+  (a reading). It limits what may be taken into account under subsection (a), which holds (a)(1), in
+  qualified-adoption-expenses-paid-by-employer-under-adoption-assistance-program-not-in-gross-income-of-employee, and
+  (a)(2), in
+  qualified-adoption-expenses-for-adoption-of-child-with-special-needs-increased-by-excess-over-actual-expenses; (b)(2)
+  then reduces the amount excludable for a taxable year, in
+  adoption-assistance-exclusion-reduced-for-adjusted-gross-income-over-threshold-determined-under-b3. The $10,000 is the
+  figure the statute prints, which 137(f) increases for each taxable year beginning after December 31, 2002,
+  docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:46 "each of the dollar amounts in subsection
+  (a)(2) and paragraphs (1) and (2)(A) of subsection (b) shall be increased", so the printed figure is not the amount
+  for a later year; no row states a year's figure, as
+  qualified-adoption-expenses-paid-by-employer-under-adoption-assistance-program-not-in-gross-income-of-employee says.
+  The Code speaks of a taxable year; the months whose income is counted are § 435.603(h)'s, in
+  applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. The month income counts in is the open question "Is
+  income counted for a month assessed for community engagement in the month it is earned or in the month it is
+  received?", and this row does not answer it. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 137(a) keeps out of gross income,
+  within the limits of (b)(1) and (b)(2), is kept out of the MAGI-based income those paragraphs test, since none of
+  36B(d)(2)(B)'s three additions adds it back (a reading). Whether what a person's or a household member's employer paid
+  or incurred with respect to the adoption of a child in all taxable years, whether the aggregate exceeds the
+  limitation, whether an amount is in their gross income, and which of their income counts are each the agency's
+  determination. Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 137, so the 2024 Edition stands for it (an inference from the searches);
+  no later Act was searched.
+
+### adoption-assistance-exclusion-reduced-for-adjusted-gross-income-over-threshold-determined-under-b3
+
+- Rule: Under 26 U.S.C. 137(b)(2), the amount excludable from gross income under subsection (a) for any taxable year
+  shall be reduced (but not below zero) by an amount which bears the same ratio to the amount so excludable (determined
+  without regard to this paragraph but with regard to paragraph (1)) as (A) the amount (if any) by which the taxpayer's
+  adjusted gross income exceeds $150,000, bears to (B) $40,000. Under 137(b)(3), for purposes of paragraph (2), adjusted
+  gross income shall be determined (A) without regard to this section and sections 85(c) 221, 911, 931, and 933, and (B)
+  after the application of sections 86, 135, 219, and 469.
+- Citation: 26 U.S.C. 137(b)(2) and (3); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:28 "The amount excludable from gross income under subsection (a) for any taxable year shall be reduced (but not below zero) by an amount which bears the same ratio to the amount so excludable (determined without regard to this paragraph but with regard to paragraph (1)) as"
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:29 "(A) the amount (if any) by which the taxpayer's adjusted gross income exceeds $150,000, bears to"
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:30 "(B) $40,000."
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:32 "For purposes of paragraph (2), adjusted gross income shall be determined"
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:33 "(A) without regard to this section and sections 85(c)"
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:33 "221, 911, 931, and 933, and"
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:34 "(B) after the application of sections 86, 135, 219, and 469."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 137 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told the whole amount (a) would exclude is left out, where the
+  taxpayer's adjusted gross income, determined under (b)(3), exceeds the amount of (b)(2)(A), may leave out the part
+  (b)(2) takes away, which counts, and look for hours they do not need; and an employee told the exclusion is reduced,
+  where that adjusted gross income does not exceed the amount of (b)(2)(A), or is reduced by more than the ratio gives,
+  or below zero, or told the printed $150,000 is the amount for a later year, may count as income an amount (a) leaves
+  out, rest on income the State does not count and not meet the requirement. (b)(2) reduces the amount excludable under
+  subsection (a) for any taxable year, "(but not below zero)", by the ratio the amount (if any) by which the taxpayer's
+  adjusted gross income exceeds $150,000 bears to $40,000; the amount so excludable is determined with regard to (b)(1),
+  in adoption-assistance-exclusion-dollar-limitation-for-all-taxable-years-for-adoption-of-a-child, and without regard
+  to (b)(2). The $150,000 is the figure the statute prints, which 137(f) increases for each taxable year beginning after
+  December 31, 2002, docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:46 "each of the dollar amounts
+  in subsection (a)(2) and paragraphs (1) and (2)(A) of subsection (b) shall be increased", so the printed figure is not
+  the amount for a later year; no row states a year's figure, as
+  qualified-adoption-expenses-paid-by-employer-under-adoption-assistance-program-not-in-gross-income-of-employee says.
+  The $40,000 of (b)(2)(B) is not among the amounts (f) names, and the Rule states it as written. The adjusted gross
+  income (b)(2) tests is the taxpayer's, determined as (b)(3) says: without regard to 137 and the five sections of
+  (b)(3)(A), and after the application of the four sections of (b)(3)(B). It is not the modified adjusted gross income
+  of 26 U.S.C. 36B(d)(2)(B), in modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts, nor
+  the MAGI-based income of § 435.552(f)(2) (a reading). The stored Revenue Procedure 2025-32 calls it modified adjusted
+  gross income, docs/domain/sources/irs/rp-25-32.txt:579 "to phase out under § 137(b)(2)(A) for taxpayers with modified
+  adjusted gross income in", a term 137 does not use. (b)(3)(A) prints,
+  docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:33 "85(c)", with no comma before "221", and the
+  edition's footnote 1 says so, docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:146 "So in original.
+  Probably should be followed by a comma."; the Rule quotes the words as printed. Section 85 is stored,
+  docs/domain/sources/govinfo/26-usc-85-2024-edition-2026-12-13.html, and 85(c) is a pointer under the owner's call of
+  2026-11-14 in the plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and
+  gets no rows of its own; the existing row unemployment-compensation-is-in-gross-income leaves 85(c) out under decision
+  record 0015's first exception, since by its words it reaches only a taxable year beginning in 2020,
+  docs/domain/sources/govinfo/26-usc-85-2024-edition-2026-12-13.html:25 "In the case of any taxable year beginning in
+  2020". Section 221 is not stored; its deduction is 62(a)(17)'s, in
+  adjusted-gross-income-subtracts-interest-on-education-loans-deduction. Section 911 is not stored; the add-back of
+  amounts it excludes is 36B(d)(2)(B)'s, in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts. Sections 931 and 933 are each a
+  pointer under the owner's call of 2026-11-14 in the plan's Standing constraints, that a provision a topic only points
+  to is cited in a row's Note and gets no rows of its own; neither is stored, and what each says is not read here; the
+  stored Public Law 119-21 uses them in new definitions without amending them,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5677 "gross income under section 911, 931, or". Section 86 is
+  stored, docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html, and is a pointer here;
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts says why 86(a) to (c), (e) and (f)
+  have no rows. Section 135 is increment 2.5i's under decision record 0034; it is not stored, and is already a pointer
+  in adjusted-gross-income-subtracts-expenses-of-an-eligible-educator-up-to-the-amount-62a2d-allows; the stored Public
+  Law 119-21's only section 135 is the Clean Air Act's, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5409
+  "section 135 of the Clean Air Act". Section 219 is not stored; its deduction is 62(a)(7)'s, in
+  adjusted-gross-income-subtracts-retirement-savings-deduction, and the stored Public Law 119-21 uses 219(e) and
+  219(f)(3) in the provisions it adds, :6170 "(as defined in section 219(e))" and :7149 "Section 219(f)(3) shall not".
+  Section 469 is a pointer under the owner's call of 2026-11-14 in the plan's Standing constraints, that a provision a
+  topic only points to is cited in a row's Note and gets no rows of its own; it is not stored, and what it says is not
+  read here; the stored Public Law 119-21 uses 469(h), :5830 "469(h)).". So no row computes the adjusted gross income
+  (b)(2) tests. The Code speaks of a taxable year; the months whose income is counted are § 435.603(h)'s, in
+  applicants-budget-period-current-monthly-household-income, and the stored sources do not say more of how a rule the
+  Code writes for a taxable year applies to one month's income. The month income counts in is the open question "Is
+  income counted for a month assessed for community engagement in the month it is earned or in the month it is
+  received?", and this row does not answer it. 26 U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross
+  income all income from whatever source derived, docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20
+  "gross income means all income from whatever source derived", in
+  gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from it,
+  docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:";
+  36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So the part of an amount (b)(2) takes away from
+  the exclusion stays in gross income, and so in the MAGI-based income those paragraphs test, unless a deduction of
+  62(a) takes it out (a reading). Whether what a person's or a household member's adjusted gross income is under (b)(3),
+  whether it exceeds the amount of (b)(2)(A), what amount (b)(2) takes away, whether an amount is in their gross income,
+  and which of their income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024
+  Edition, current through 2025-01-06, docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:11
+  "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both
+  stored laws, recorded in the section's manifest entry, found no amendment of section 137, so the 2024 Edition stands
+  for it (an inference from the searches); no later Act was searched.
+
+### adoption-assistance-program-defined-as-separate-written-plan-with-armed-forces-and-coast-guard-programs
+
+- Rule: Under 26 U.S.C. 137(c), for purposes of this section, an adoption assistance program is a separate written plan
+  of an employer for the exclusive benefit of such employer's employees (1) under which the employer provides such
+  employees with adoption assistance, and (2) which meets requirements similar to the requirements of paragraphs (2),
+  (3), (5), and (6) of section 127(b). An adoption reimbursement program operated under section 1052 of title 10, United
+  States Code (relating to armed forces) or section 541 of title 14, United States Code (relating to members of the
+  Coast Guard) shall be treated as an adoption assistance program for purposes of this section.
+- Citation: 26 U.S.C. 137(c); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:36 "For purposes of this section, an adoption assistance program is a separate written plan of an employer for the exclusive benefit of such employer's employees"
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:37 "(1) under which the employer provides such employees with adoption assistance, and"
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:38 "(2) which meets requirements similar to the requirements of paragraphs (2), (3), (5), and (6) of section 127(b)."
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:40 "An adoption reimbursement program operated under section 1052 of title 10, United States Code (relating to armed forces) or section 541"
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:40 "of title 14, United States Code (relating to members of the Coast Guard) shall be treated as an adoption assistance program for purposes of this section."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 137 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told amounts their employer paid or incurred for qualified
+  adoption expenses are left out, where the plan is not a separate written plan of the employer for the exclusive
+  benefit of its employees, does not provide adoption assistance or does not meet requirements similar to those of
+  127(b)(2), (3), (5) and (6), and is not a program the closing sentence names, may leave out income that counts and
+  look for hours they do not need; and an employee told such amounts count because the plan is not an adoption
+  assistance program, where it meets (c), or where it is an adoption reimbursement program operated under 10 U.S.C. 1052
+  for the armed forces or under section 541 of title 14 for members of the Coast Guard, which the closing sentence
+  treats as one, may rest on income the State does not count and not meet the requirement. (c) applies "For purposes of
+  this section", and the Rule keeps it, both paragraphs, joined by "and", and the closing sentence. An amount (a)(1)
+  excludes must be furnished pursuant to an adoption assistance program, in
+  qualified-adoption-expenses-paid-by-employer-under-adoption-assistance-program-not-in-gross-income-of-employee.
+  Paragraphs (2), (3), (5) and (6) of section 127(b) are increment 2.5f's under decision record 0034, and their words
+  are for that increment's rows, quoted here under decision record 0015's third exception once they are written; section
+  127 is not stored, so no row says what those requirements are. The stored Public Law 119-21's section 70412 amends
+  127(c)(1)(B), redesignates 127(d) as (e) and inserts a new 127(d),
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:9528 "Section 127(c)(1)(B) is amended by striking", :9530
+  "Section 127 is amended" and :9531 "(1) by redesignating subsection (d) as subsection (e), and", and prints no part of
+  127(b). The closing sentence prints, docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:40 "section
+  541", of title 14 with footnote 2, docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:149 "See
+  References in Text note below.", and the edition's References in Text note says, :66 "Section 541 of title 14,
+  referred to in subsec. (c), was redesignated section 2903 of title 14 by Pub. L. 115", that is Public Law 115-282, and
+  :66 "references to section 541 of title 14 deemed to refer to such redesignated section"; the Rule keeps the printed
+  words. Section 1052 of title 10 and section 541 of title 14, redesignated section 2903 of title 14 by Public Law
+  115-282, are each a pointer under the owner's call of 2026-11-14 in the plan's Standing constraints, that a provision
+  a topic only points to is cited in a row's Note and gets no rows of its own; neither is stored, and neither stored law
+  names either, so no row says what either program is. 26 U.S.C. 61(a), except as otherwise provided in subtitle A,
+  makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 137(a) keeps out of gross income,
+  within the limits of (b)(1) and (b)(2), is kept out of the MAGI-based income those paragraphs test, since none of
+  36B(d)(2)(B)'s three additions adds it back (a reading). Whether a person's or a household member's employer's plan is
+  an adoption assistance program, whether a program is operated under 10 U.S.C. 1052 or section 541 of title 14, whether
+  an amount is in their gross income, and which of their income counts are each the agency's determination. Quoted from
+  govinfo's United States Code, 2024 Edition, current through 2025-01-06,
+  docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:11 "currentthrough:20250106", which predates
+  Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the section's
+  manifest entry, found no amendment of section 137, so the 2024 Edition stands for it (an inference from the searches);
+  no later Act was searched.
+
+### rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion
+
+- Rule: Under 26 U.S.C. 137(e), rules similar to the rules of subsections (e), (f), and (g) of section 23 shall apply
+  for purposes of this section.
+- Citation: 26 U.S.C. 137(e); United States Code, 2024 Edition
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:44 "Rules similar to the rules of subsections (e), (f), and (g) of section 23 shall apply for purposes of this section."
+- Tier: statute
+- State election: no
+- Verified: 2026-12-24, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending 26 U.S.C. 137 or a later edition of the Code that shows one; eCFR
+  amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
+- Note: Could go either way, so dangerous: an employee told (e) changes nothing, where rules similar to those of 23(e),
+  (f) and (g), applied for purposes of 137, keep an amount from being excluded, or from being excluded in a taxable
+  year, may leave out income that counts and look for hours they do not need; and an employee told those rules keep an
+  amount from being excluded, where they do not reach it, may count as income an amount (a) leaves out, rest on income
+  the State does not count and not meet the requirement. (e) applies rules similar to, not the same as, the rules of
+  23(e), (f) and (g), and only for purposes of this section, to the exclusion of (a)(1), in
+  qualified-adoption-expenses-paid-by-employer-under-adoption-assistance-program-not-in-gross-income-of-employee, and
+  its limits. Subsections (e), (f) and (g) of section 23 are each a pointer under the owner's call of 2026-11-14 in the
+  plan's Standing constraints, that a provision a topic only points to is cited in a row's Note and gets no rows of its
+  own; what each says is not read here. Section 23 is not stored. The stored Public Law 119-21 amends it by sections
+  70402 and 70403, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:9228 "SEC. 70402. ENHANCEMENT OF ADOPTION
+  CREDIT." and :9273 "SEC. 70403. RECOGNIZING INDIAN TRIBAL GOVERNMENTS FOR PURPOSES OF", and prints only what they add
+  or change: 23(a)(4), :9230 "Section 23(a) is amended by adding at the end the", and 23(h), :9237 "Section 23(h) is
+  amended to read as", whole; the words struck from and put into 23(c)(1), :9267 "Section 23(c)(1) is amended by
+  striking"; and the words put into 23(d)(3)(A) and (B), :9278 "Section 23(d)(3) is amended". It prints no other part of
+  section 23. So no row says what those rules are, or which amounts or taxable years a rule similar to them reaches. 26
+  U.S.C. 61(a), except as otherwise provided in subtitle A, makes gross income all income from whatever source derived,
+  docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever
+  source derived", in gross-income-is-all-income-from-whatever-source-derived; 62(a) defines adjusted gross income from
+  it, docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following
+  deductions:"; 36B(d)(2)(B) defines modified adjusted gross income from that,
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by", in
+  modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; and § 435.552(f)(2) and (g)(2)
+  test the MAGI-based income, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their
+  MAGI-based household, as defined at", in monthly-income-determined-from-magi-based-household-income and
+  seasonal-average-income-determined-from-magi-based-household-income. So an amount 137(a) keeps out of gross income,
+  within the limits of (b)(1) and (b)(2), is kept out of the MAGI-based income those paragraphs test, since none of
+  36B(d)(2)(B)'s three additions adds it back (a reading). Whether a rule similar to those of 23(e), (f) or (g) reaches
+  an amount a person or a household member received, whether an amount is in their gross income, and which of their
+  income counts are each the agency's determination. Quoted from govinfo's United States Code, 2024 Edition, current
+  through 2025-01-06, docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:11 "currentthrough:20250106",
+  which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; searches of both stored laws, recorded in the
+  section's manifest entry, found no amendment of section 137, so the 2024 Edition stands for it (an inference from the
+  searches); no later Act was searched.
 
 ## How the state verifies: reliable information first, then what a person sends
 

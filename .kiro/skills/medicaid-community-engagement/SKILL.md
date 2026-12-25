@@ -93,6 +93,10 @@ cross-check.
   emergency savings account, when the Code counts it, or a payment from it, as gross income, rollovers, the tests of a
   qualified cash or deferred arrangement under 401(k)(3), and the limits on elective deferrals. Read it before answering
   those.
+- [Health coverage, dependent care and adoption assistance from an employer](references/health-coverage-dependent-care-and-adoption-assistance-from-an-employer.md):
+  amounts received under an accident or health plan, an employer's contributions to health coverage, an Archer MSA or a
+  health savings account, and dependent care and adoption assistance, when the Code counts each as gross income, and
+  their limits. Read it before answering those.
 - [How the state verifies: reliable information first, then what a person sends](references/how-the-state-verifies.md):
   how a state checks its records before asking a person, when it may ask, what documents it may require before and
   from 2028, what else it must accept, and the order of checks. Read it before answering those.

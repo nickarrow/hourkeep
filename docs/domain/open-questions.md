@@ -2912,8 +2912,8 @@ answer where it holds a working answer; they restate its title and fields for po
   pay over a yearly limit. They leave out some employers' 403(b) contributions and other additions within a limit when
   five conditions hold, a church spared one. Pay deferred into some plans counts only for the year it is paid out or,
   for some employers' plans, made available. If such a plan fails the rules, deferred pay counts once it can no longer
-  be lost, outside six exceptions. Other pay, such as cafeteria plan benefits, turns on laws HourKeep lacks; a policy
-  person could settle whether it counts.
+  be lost, outside six exceptions. Employer health cover, dependent care and adoption aid are left out in part; a policy
+  person could settle if pay chosen counts.
 - Why it is open: the answer may be in a provision the corpus has not stored. 26 U.S.C. 61(a) makes gross income all
   income from whatever source derived, and 62(a) makes adjusted gross income gross income minus the deductions it lists;
   whether pay a person elects to put before tax into a retirement plan or a cafeteria plan is in gross income turns on
@@ -2921,7 +2921,16 @@ answer where it holds a working answer; they restate its title and fields for po
   on the provisions that leave each qualified benefit of a cafeteria plan out of gross income, which no row states.
   (Corrected 2026-12-23: said "26 U.S.C. 125 and 402(e)(3), which are not stored."; increment 2.5c stored both, decision
   record 0033.) (Corrected 2026-12-24: said "and on 26 U.S.C. 403(b), which is not stored and which decision record 0033
-  gives to increment 2.5d,"; increment 2.5d stored 403 and 457, decision record 0034.) Narrowed on 2026-12-23 by
+  gives to increment 2.5d,"; increment 2.5d stored 403 and 457, decision record 0034.) (Added 2026-12-24: increment 2.5e
+  rows 26 U.S.C. 105, 106, 129 and 137, from
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid to
+  rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion, in the topic on health
+  coverage, dependent care and adoption assistance from an employer, and the narrowed sentences of 2026-12-24 on 106(a),
+  105(b), 129(a)(1), 137(a)(1) and 125(f)(1) read the question against them; that a benefit one of those sections leaves
+  out of gross income is a qualified benefit of a cafeteria plan is a reading, and no row states a provision for
+  group-term life insurance includible in gross income only because it exceeds the dollar limitation of section 79,
+  which increment 2.5f rows on the owner's answer on 2.5e's call D3 of 2026-12-24, or for any other benefit permitted
+  under regulations, which no stored source names; decision record 0034.) Narrowed on 2026-12-23 by
   docs/domain/sources/govinfo/26-usc-402-2024-edition-2026-12-23.html:167: 26 U.S.C. 402(e)(3) reaches only
   contributions made by an employer on behalf of an employee to a trust which is a part of a qualified cash or deferred
   arrangement, or which is part of a salary reduction agreement under section 403(b), and does not treat them as
@@ -2957,7 +2966,74 @@ answer where it holds a working answer; they restate its title and fields for po
   docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:22: under 26 U.S.C. 402A(a)(1), if an applicable
   retirement plan includes a qualified Roth contribution program (line 21), any designated Roth contribution made by an
   employee pursuant to the program is treated as an elective deferral for purposes of chapter 1, except that it is not
-  excludable from gross income.
+  excludable from gross income. Narrowed on 2026-12-24 by
+  docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:20: under 26 U.S.C. 106(a), except as otherwise
+  provided in section 106, gross income of an employee does not include employer-provided coverage under an accident or
+  health plan; (b)(1) and (d)(1) treat amounts an employer contributes to an Archer MSA or a health savings account of
+  an employee who is an eligible individual as employer-provided coverage for medical expenses under an accident or
+  health plan only to the extent they do not exceed the limitation under section 220(b)(1) or 223(b) applicable to the
+  employee for the taxable year (lines 23 and 47), (c)(1) includes in gross income employer-provided coverage for
+  qualified long-term care services to the extent that it is provided through a flexible spending or similar arrangement
+  (line 38), and (g) does not treat payments or reimbursements for medical care from a qualified small employer health
+  reimbursement arrangement as paid or reimbursed under employer-provided coverage if for the month in which the medical
+  care is provided the individual does not have minimum essential coverage (line 88). Narrowed on 2026-12-24 by
+  docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:22: under 26 U.S.C. 105(b), except in the case of
+  amounts attributable to (and not in excess of) deductions allowed under section 213 for any prior taxable year, gross
+  income does not include amounts referred to in subsection (a), amounts received by an employee through accident or
+  health insurance for personal injuries or sickness to the extent they are attributable to contributions by the
+  employer which were not includible in the gross income of the employee or are paid by the employer (line 20), if they
+  are paid, directly or indirectly, to the taxpayer to reimburse the taxpayer for expenses incurred for the medical care
+  (as defined in section 213(d)) of the taxpayer, the spouse, dependents (as defined in section 152, determined without
+  regard to subsections (b)(1), (b)(2), and (d)(1)(B) thereof), and any child (as defined in section 152(f)(1)) of the
+  taxpayer who as of the end of the taxable year has not attained age 27, any child to whom section 152(e) applies being
+  treated as a dependent of both parents; under 105(h)(1), (b) does not apply to amounts paid to a highly compensated
+  individual under a self-insured medical reimbursement plan which does not satisfy the requirements of (h)(2) for a
+  plan year, to the extent they constitute an excess reimbursement of that individual (line 40). Narrowed on 2026-12-24
+  by docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:21: under 26 U.S.C. 129(a)(1), gross income of
+  an employee does not include amounts paid or incurred by the employer for dependent care assistance provided to the
+  employee if the assistance is furnished pursuant to a program which is described in subsection (d), within these
+  limits: (a)(2)(A) caps the amount excluded for dependent care assistance with respect to dependent care services
+  provided during a taxable year at $5,000 ($2,500 in the case of a separate return by a married individual) in the 2024
+  Edition (line 24), and at $7,500 ($3,750 in the case of a separate return by a married individual) for taxable years
+  beginning after December 31, 2025, as section 70404 of Public Law 119-21 amends it
+  (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:9289 to :9293), with
+  docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:30 "$10,500 (half such dollar amount" for a
+  taxable year beginning after December 31, 2020, and before January 1, 2022, under (a)(2)(D), marital status for (a)(2)
+  being determined under the rules of paragraphs (3) and (4) of section 21(e) (line 28); (a)(2)(B) includes any excess
+  in gross income in the taxable year in which the dependent care services were provided, even if payment of dependent
+  care assistance for them occurs in a subsequent taxable year (line 26); (b)(1) limits the amount excluded for any
+  taxable year to the earned income of an employee who is not married at the close of the taxable year, and, for an
+  employee who is married at its close, to the lesser of the employee's earned income and the spouse's (lines 33 to 37),
+  earned income having the meaning of section 32(c)(2) without any amount paid or incurred by an employer for dependent
+  care assistance (line 73), and (b)(2) applying section 21(d)(2) to the earned income of a spouse who is a student or
+  incapable of caring for himself (line 39); (c) excludes no amount paid or incurred to an individual for whom a
+  deduction is allowable under section 151(c) to the employee or the spouse for the taxable year, or who is a child of
+  the employee (within the meaning of section 152(f)(1)) under the age of 19 at the close of the taxable year (lines 41
+  to 43); and (e)(9) excludes no amount unless the name, address and taxpayer identification number of the person
+  performing the services, or, for an organization described in section 501(c)(3) and exempt from tax under section
+  501(a), its name and address, are included on the return to which the exclusion relates, which does not apply if it is
+  shown that the taxpayer exercised due diligence in attempting to provide the information (lines 92 to 96); a plan that
+  would qualify but for a failure to meet the requirements of (d) is treated as a dependent care assistance program in
+  the case of employees who are not highly compensated employees (line 46). Narrowed on 2026-12-24 by
+  docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:21: under 26 U.S.C. 137(a)(1), gross income of an
+  employee does not include amounts paid or expenses incurred by the employer for qualified adoption expenses, which (d)
+  gives the meaning of section 23(d) determined without regard to reimbursements under section 137 (line 42), in
+  connection with the adoption of a child by an employee if such amounts are furnished pursuant to an adoption
+  assistance program; (a)(2) increases the qualified adoption expenses for the adoption of a child with special needs
+  which becomes final during a taxable year by the excess (if any) of $10,000 over the actual aggregate qualified
+  adoption expenses for it during that and all prior taxable years (line 23); (b)(1) limits the amounts taken into
+  account for all taxable years with respect to the adoption of a child to $10,000 (line 26); and (b)(2) reduces the
+  amount excludable for any taxable year, but not below zero, by the same ratio to it as the amount (if any) by which
+  the taxpayer's adjusted gross income, determined as (b)(3) provides, exceeds $150,000 bears to $40,000 (lines 28 to
+  34). The $10,000 of (a)(2) and of (b)(1), and the $150,000, are the figures the statute prints, which 137(f) increases
+  for each taxable year beginning after December 31, 2002 (line 46), and no row states a year's figure. Narrowed on
+  2026-12-24 by docs/domain/sources/govinfo/26-usc-125-2024-edition-2026-12-23.html:64: 26 U.S.C. 125(f)(1) makes a
+  qualified benefit one not includible in the gross income of the employee by reason of an express provision of chapter
+  1 other than section 106(b), 117, 127, or 132, so a benefit section 106(b) keeps out of gross income is not a
+  qualified benefit; under 106(b)(1), in the case of an employee who is an eligible individual, amounts contributed by
+  the employer to any Archer MSA of the employee are treated as employer-provided coverage for medical expenses under an
+  accident or health plan to the extent they do not exceed the limitation under section 220(b)(1) applicable to the
+  employee for the taxable year (docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:23).
 - Who can answer: a policy person
 - Raised: 2026-12-13, by rows gross-income-is-all-income-from-whatever-source-derived and
   modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts; 2026-12-23, by rows
@@ -2998,8 +3074,29 @@ answer where it holds a working answer; they restate its title and fields for po
   section-457-participant-beneficiary-performance-of-service-and-includible-compensation-defined,
   compensation-deferred-under-ineligible-457-plan-in-gross-income-when-no-substantial-risk-of-forfeiture,
   ineligible-457-plan-rule-does-not-apply-to-qualified-plans-403-annuities-and-other-exceptions,
-  governmental-457b-plan-assets-held-in-trust-for-participants and
-  governmental-457b-plan-trust-amounts-in-gross-income-only-as-457-provides
+  governmental-457b-plan-assets-held-in-trust-for-participants,
+  governmental-457b-plan-trust-amounts-in-gross-income-only-as-457-provides,
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid,
+  medical-care-reimbursements-for-taxpayer-spouse-dependents-and-child-under-27-not-in-gross-income,
+  excess-reimbursement-to-highly-compensated-individual-under-discriminatory-self-insured-plan-not-excluded,
+  employer-provided-coverage-under-accident-or-health-plan-not-in-gross-income-of-employee,
+  employer-contributions-to-archer-msa-of-eligible-individual-treated-as-employer-provided-coverage-up-to-limit,
+  employer-provided-long-term-care-coverage-through-flexible-spending-or-similar-arrangement-in-gross-income,
+  employer-contributions-to-health-savings-account-of-eligible-individual-treated-as-employer-provided-coverage,
+  small-employer-hra-payments-not-employer-provided-coverage-for-month-without-minimum-essential-coverage,
+  dependent-care-assistance-under-program-subsection-d-describes-not-in-gross-income-of-employee,
+  dependent-care-assistance-exclusion-limited-each-taxable-year-with-lower-limit-for-married-separate-return,
+  excess-dependent-care-assistance-included-in-taxable-year-services-provided-even-if-paid-later,
+  dependent-care-assistance-exclusion-limited-to-earned-income-or-lesser-of-employee-and-spouse-earned-income,
+  earned-income-of-spouse-who-is-student-or-incapable-of-self-care-determined-under-section-21d2,
+  dependent-care-assistance-paid-to-dependent-of-employee-or-spouse-or-employees-child-under-19-not-excluded,
+  dependent-care-assistance-program-defined-as-separate-written-plan-for-exclusive-benefit-of-employees,
+  earned-income-defined-for-dependent-care-assistance-without-employer-dependent-care-assistance,
+  dependent-care-assistance-not-excluded-unless-provider-identified-on-return-or-due-diligence-shown,
+  qualified-adoption-expenses-paid-by-employer-under-adoption-assistance-program-not-in-gross-income-of-employee,
+  qualified-adoption-expenses-for-adoption-of-child-with-special-needs-increased-by-excess-over-actual-expenses,
+  adoption-assistance-exclusion-dollar-limitation-for-all-taxable-years-for-adoption-of-a-child and
+  adoption-assistance-exclusion-reduced-for-adjusted-gross-income-over-threshold-determined-under-b3
 - Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever source derived"
 - Source: docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:"
 - Note: § 435.603(e)'s exceptions do not name such pay (docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml lines 21
@@ -3048,7 +3145,28 @@ answer where it holds a working answer; they restate its title and fields for po
   section-457b-deferral-ceiling-and-catch-up-for-last-three-years-and-age-50. No row says whether a person's employer,
   contract or plan is one these sections reach, which is the agency's determination. The provisions that leave a
   qualified benefit of a cafeteria plan out of gross income stay unrowed, among them sections 105, 106, 129 and 137,
-  which decision record 0034 gives to increment 2.5e.)
+  which decision record 0034 gives to increment 2.5e.) (Added 2026-12-24: increment 2.5e rows 26 U.S.C. 105 from
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid to
+  governmental-plan-reimbursements-not-excluded-solely-for-reimbursing-a-deceased-employees-beneficiary, 106 from
+  employer-provided-coverage-under-accident-or-health-plan-not-in-gross-income-of-employee to
+  small-employer-hra-payments-not-employer-provided-coverage-for-month-without-minimum-essential-coverage, 129 from
+  dependent-care-assistance-under-program-subsection-d-describes-not-in-gross-income-of-employee to
+  dependent-care-assistance-not-excluded-unless-provider-identified-on-return-or-due-diligence-shown, and 137 from
+  qualified-adoption-expenses-paid-by-employer-under-adoption-assistance-program-not-in-gross-income-of-employee to
+  rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion, in the topic on health
+  coverage, dependent care and adoption assistance from an employer; decision record 0034. They narrow the question and
+  do not answer it. No stored source says whether pay a person elects to put in through a cafeteria plan is an amount
+  paid or incurred by the employer, under 129(a)(1) or 137(a)(1), or employer-provided coverage, under 106(a), as the
+  rows on 129(a)(1) and 137(a)(1) say; 129(d)(8)(B), which speaks of benefits provided through a salary reduction
+  agreement, in dependent-care-assistance-program-benefits-test-of-55-percent-with-salary-reduction-disregard, points
+  that way (a reading), as the row on 129(a)(1) says; that it is, and that a benefit one of these sections leaves out of
+  gross income is a qualified benefit of a cafeteria plan under 125(f)(1), are each a reading. Group-term life insurance
+  includible in gross income only because it exceeds the dollar limitation of section 79, which increment 2.5f rows on
+  the owner's answer on 2.5e's call D3 of 2026-12-24, and any other benefit permitted under regulations, which no stored
+  source names, stay open, and so do the parts of the retirement half that the rows of increments 2.5c and 2.5d leave
+  open; that an amount kept out of gross income is kept out of the income 42 CFR 435.552(f)(2) and (g)(2) test stays a
+  reading. Whether a person's plan is a cafeteria plan, whether their coverage is employer-provided or their program one
+  these sections describe, and whether an amount is in their gross income, are the agency's determination.)
 
 ### Who is highly compensated under 26 U.S.C. 125(e)(1)(C), which section 125 does not define?
 
@@ -3100,10 +3218,28 @@ answer where it holds a working answer; they restate its title and fields for po
   or health flexible spending arrangement, or as an accident or health plan, merely because it provides for qualified
   reservist distributions, and says nothing of whether such a distribution is in gross income; 26 U.S.C. 61(a) makes
   gross income all income from whatever source derived, and no stored source says whether a qualified reservist
-  distribution is in it. Sections 105 and 106, which decision record 0034 places with health coverage from an
-  employer, are not stored and are increment 2.5e's.
+  distribution is in it. Sections 105 and 106 are stored,
+  docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html and
+  docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html, and rowed in the topic on health coverage,
+  dependent care and adoption assistance from an employer: 105(a) reaches amounts received by an employee through
+  accident or health insurance for personal injuries or sickness
+  (docs/domain/sources/govinfo/26-usc-105-2024-edition-2026-12-24.html:20), 105(b) leaves such amounts out of gross
+  income only if they are paid to reimburse the taxpayer for expenses incurred for the medical care of the taxpayer, the
+  spouse, dependents as section 152 defines them without regard to (b)(1), (b)(2) and (d)(1)(B), and any child of the
+  taxpayer, as 152(f)(1) defines one, who has not attained age 27 by the end of the taxable year, except amounts
+  attributable to deductions allowed under section 213 for a prior taxable year (:22), and 106(a) reaches
+  employer-provided coverage under an accident or health plan
+  (docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:20), while a qualified reservist distribution is
+  a distribution of all or a portion of the balance in the employee's account; whether 105(a) or (b) reaches such a
+  distribution is a reading, and no stored line settles it. (Corrected 2026-12-24: said "Sections 105 and 106, which
+  decision record 0034 places with health coverage from an employer, are not stored and are increment 2.5e's.";
+  increment 2.5e stored and rowed both, decision record 0034.)
 - Who can answer: a policy person
-- Raised: 2026-12-24, by row cafeteria-plan-not-disqualified-by-qualified-reservist-distributions
+- Raised: 2026-12-24, by rows cafeteria-plan-not-disqualified-by-qualified-reservist-distributions,
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid,
+  medical-care-reimbursements-for-taxpayer-spouse-dependents-and-child-under-27-not-in-gross-income,
+  employee-accident-or-health-plan-or-sickness-and-disability-fund-amounts-treated-as-accident-or-health-insurance and
+  employer-provided-coverage-under-accident-or-health-plan-not-in-gross-income-of-employee
 - Source: docs/domain/sources/govinfo/26-usc-125-2024-edition-2026-12-23.html:92 "merely because such arrangement provides for qualified reservist distributions."
 - Source: docs/domain/sources/govinfo/26-usc-125-2024-edition-2026-12-23.html:94 " means any distribution to an individual of all or a portion of the balance in the employee's account under such arrangement if"
 - Source: docs/domain/sources/govinfo/26-usc-61-2024-edition-2026-12-13.html:20 "gross income means all income from whatever source derived"
@@ -3204,8 +3340,18 @@ answer where it holds a working answer; they restate its title and fields for po
   pension-linked-emergency-savings-account-contribution-limit-and-automatic-contribution-arrangement,
   pension-linked-emergency-savings-account-withdrawals-treated-as-qualified-distributions,
   pension-linked-emergency-savings-account-balance-after-termination-and-excess-deferrals-distributed-first,
-  excess-deferrals-distributed-by-april-15-not-in-gross-income-except-income-on-them and
-  elective-deferral-limit-increased-for-qualified-employees-of-qualified-organizations
+  excess-deferrals-distributed-by-april-15-not-in-gross-income-except-income-on-them,
+  elective-deferral-limit-increased-for-qualified-employees-of-qualified-organizations,
+  amount-included-under-self-insured-plan-rules-treated-as-received-in-taxable-year-plan-year-ends,
+  employer-contributions-to-archer-msa-of-eligible-individual-treated-as-employer-provided-coverage-up-to-limit,
+  employer-contributions-to-health-savings-account-of-eligible-individual-treated-as-employer-provided-coverage,
+  dependent-care-assistance-exclusion-limited-each-taxable-year-with-lower-limit-for-married-separate-return,
+  excess-dependent-care-assistance-included-in-taxable-year-services-provided-even-if-paid-later,
+  dependent-care-assistance-exclusion-limited-to-earned-income-or-lesser-of-employee-and-spouse-earned-income,
+  dependent-care-assistance-paid-to-dependent-of-employee-or-spouse-or-employees-child-under-19-not-excluded,
+  qualified-adoption-expenses-for-adoption-of-child-with-special-needs-increased-by-excess-over-actual-expenses,
+  adoption-assistance-exclusion-dollar-limitation-for-all-taxable-years-for-adoption-of-a-child and
+  adoption-assistance-exclusion-reduced-for-adjusted-gross-income-over-threshold-determined-under-b3
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:21 "(1) An amount received as a lump sum is counted as income only in the month received."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:676 "we decided to apply the requirement to use “current monthly household income and family size” in"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:676 "to the month that the State is evaluating for the purpose of community engagement, rather than to the month of application or renewal."
@@ -4334,9 +4480,16 @@ answer where it holds a working answer; they restate its title and fields for po
   (b)(1) to (3) are met, (3) being that during the last 6 months of the taxable year the individual's spouse is not a
   member of the household; 26 U.S.C. 6012(a)(1)(A)(i) decides who is not married by applying section 7703, and 26 U.S.C.
   63 determines marital status under section 7703, each naming no subsection, and no stored source says whether their
-  words take in (b).
+  words take in (b). 26 U.S.C. 7703(a) carries the same limiting words, applying "For purposes of part V of subchapter B
+  of chapter 1 and those provisions of this title which refer to this subsection"
+  (docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:18), and the corpus reads it as reaching
+  6012(a)(1)(A)(i) and 63, which name the section and not the subsection (a reading, in
+  marital-status-determined-at-close-of-taxable-year-or-at-spouse-death), so an answer on (b) may answer whether their
+  words take in (a) as well. (Added 2026-12-24: fix check Opus 7 of 2026-12-24, in increment 2.5d's review, and the
+  owner's answer on 2.5e's call D6 of 2026-12-24, recorded in the plan's 2.5e section.)
 - Who can answer: a policy person
 - Raised: 2026-12-24, by rows married-individual-living-apart-treated-as-not-married-for-part-i,
+  marital-status-determined-at-close-of-taxable-year-or-at-spouse-death,
   married-individual-living-apart-with-child-not-considered-married,
   unmarried-individual-not-required-to-file-below-exemption-plus-basic-standard-deduction and
   standard-deduction-marital-status-determined-under-section-7703
@@ -4384,3 +4537,133 @@ answer where it holds a working answer; they restate its title and fields for po
   untaxed part the State does not add back, rest on it and not meet the requirement; and one told it is not, where it
   is, may leave out a part that counts and look for hours they do not need. Whether a person receives an annuity under
   the Act, its amount and a household's income are the agency's determination.
+
+### What is a similar arrangement under 26 U.S.C. 106(c)(1), which section 106 does not define?
+
+- Plain question: Under the tax rule on long-term care cover from an employer, what counts as a plan like a flexible
+  spending plan?
+- Summary: Employer coverage for qualified long-term care counts in gross income to the extent it comes through a
+  flexible spending or similar arrangement. The law defines a flexible spending arrangement but not a similar one, and
+  no source HourKeep holds says what one is. The answer can decide whether such coverage counts in the income the work
+  requirement tests. A policy person could settle it.
+- Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. 26 U.S.C.
+  106(c)(1) includes in the gross income of an employee employer-provided coverage for qualified long-term care
+  services, as section 7702B(c) defines them, to the extent that such coverage is provided through a flexible spending
+  or similar arrangement, and 106(c)(2), for purposes of subsection (c), defines a flexible spending arrangement as a
+  benefit program which provides employees with coverage under which specified incurred expenses may be reimbursed,
+  subject to reimbursement maximums and other reasonable conditions, and the maximum amount of reimbursement which is
+  reasonably available to a participant for such coverage is less than 500 percent of its value, the maximum amount
+  reasonably available under an insured plan determined on the basis of the underlying coverage; no stored source
+  defines a similar arrangement, and section 7702B is not stored.
+- Who can answer: a policy person
+- Raised: 2026-12-24, by row
+  employer-provided-long-term-care-coverage-through-flexible-spending-or-similar-arrangement-in-gross-income
+- Source: docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:38 "to the extent that such coverage is provided through a flexible spending or similar arrangement."
+- Source: docs/domain/sources/govinfo/26-usc-106-2024-edition-2026-12-24.html:40 "For purposes of this subsection, a flexible spending arrangement is a benefit program which provides employees with coverage under which"
+- Note: Getting it wrong could go either way: an employee told their employer-provided coverage for qualified long-term
+  care services is left out of gross income, where it is provided through an arrangement similar to a flexible spending
+  arrangement, may leave out income that counts and look for hours they do not need; and one told it counts, where it is
+  not provided through such an arrangement and 106(a) leaves it out, may rest on income the State does not count and not
+  meet the requirement. Whether a person's or a household member's coverage is for qualified long-term care services,
+  whether it is provided through a flexible spending or similar arrangement, and their income are the agency's
+  determination.
+
+### Is an employee who is legally separated from a spouse, or lives apart from one, married at the close of the taxable year under 26 U.S.C. 129(b)(1), which gives no rule of its own on marital status?
+
+- Plain question: For the dependent care cap, is a worker who is legally separated or lives apart from a spouse married
+  at tax year's end?
+- Summary: Dependent care help an employer pays is left out of gross income only up to the worker's earned income for
+  the year. For a worker married at tax year's end, the cap is the lower of their earned income and their spouse's. No
+  source HourKeep holds says whether a worker legally separated or living apart from a spouse counts as married for this
+  cap. Where the spouse has no earned income, the answer can decide whether all of the help counts for the work
+  requirement. A policy person could settle it.
+- Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. 26 U.S.C.
+  129(b)(1) limits the amount excluded under subsection (a) for any taxable year to the earned income of an employee who
+  is not married at the close of the taxable year and, for an employee who is married at its close, to the lesser of the
+  employee's earned income and the spouse's; 129(a)(2)(C) determines marital status under the rules of paragraphs (3)
+  and (4) of section 21(e) for purposes of (a)(2) only, and section 21 is not stored; and 26 U.S.C. 7703(a), under which
+  an individual legally separated from a spouse under a decree of divorce or of separate maintenance is not considered
+  as married, applies for purposes of part V of subchapter B of chapter 1 and those provisions of title 26 which refer
+  to it, while section 129 is in part III and does not refer to section 7703. No stored source says how 129(b)(1) treats
+  an employee legally separated from a spouse, or living apart from one.
+- Who can answer: a policy person
+- Raised: 2026-12-24, by row
+  dependent-care-assistance-exclusion-limited-to-earned-income-or-lesser-of-employee-and-spouse-earned-income
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:35 "(B) in the case of an employee who is married at the close of such taxable year, the lesser of"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:28 "For purposes of this paragraph, marital status shall be determined under the rules of paragraphs (3) and (4) of section 21(e)."
+- Source: docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:18 "For purposes of part V of subchapter B of chapter 1 and those provisions of this title which refer to this subsection"
+- Source: docs/domain/sources/govinfo/26-usc-7703-2024-edition-2026-12-24.html:20 "(2) an individual legally separated from his spouse under a decree of divorce or of separate maintenance shall not be considered as married."
+- Note: Section 129 is in part III, docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:8 "PART III -
+  ITEMS SPECIFICALLY EXCLUDED FROM GROSS INCOME", and the corpus reads 7703(a) as not reaching 129(b)(1) by its own
+  words (a reading, in
+  dependent-care-assistance-exclusion-limited-to-earned-income-or-lesser-of-employee-and-spouse-earned-income); the open
+  question "Do 26 U.S.C. 6012(a)(1)(A)(i) and 63, which determine marital status under section 7703, take in 7703(b),
+  which applies only to provisions that refer to that subsection?" asks a like question of 7703(b) for other provisions.
+  Getting it wrong could go either way: an employee legally separated or living apart from a spouse who has no earned
+  income, told the spouse's earned income limits them, where 129(b)(1) does not treat them as married, may count as
+  income an amount (a) leaves out, rest on income the State does not count and not meet the requirement; and one told
+  only their own earned income limits them, where 129(b)(1) treats them as married, may leave out income that counts and
+  look for hours they do not need. Whether a person or a household member is married at the close of the taxable year,
+  their earned income and their spouse's, and their income are the agency's determination.
+
+### Does 26 U.S.C. 129(e)(9), which excludes no dependent care assistance unless the person performing the services is identified on the return to which the exclusion relates, reach an employee who files no return?
+
+- Plain question: Does the rule that the return must identify the dependent care provider reach a worker who files no
+  tax return?
+- Summary: Employer dependent care help is left out of gross income only if the return identifies the provider as the
+  law requires. The rule does not apply if it is shown the worker tried with due diligence to give that information. No
+  source HourKeep holds says how the rule applies to a worker who files no return. The answer can decide whether all of
+  that help counts for the work requirement, and a policy person could settle it.
+- Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. 26 U.S.C.
+  129(e)(9) excludes from the gross income of an employee no amount paid or incurred by an employer for dependent care
+  assistance provided to the employee unless the name, address, and taxpayer identification number of the person
+  performing the services are included on the return to which the exclusion relates, or, if such person is an
+  organization described in section 501(c)(3) and exempt from tax under section 501(a), its name and address, and the
+  bar does not apply if it is shown that the taxpayer exercised due diligence in attempting to provide the information;
+  no stored source says how (e)(9) applies to an employee who files no return.
+- Who can answer: a policy person
+- Raised: 2026-12-24, by row
+  dependent-care-assistance-not-excluded-unless-provider-identified-on-return-or-due-diligence-shown
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:92 "No amount paid or incurred by an employer for dependent care assistance provided to an employee shall be excluded from the gross income of such employee unless"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:93 "(A) the name, address, and taxpayer identification number of the person performing the services are included on the return to which the exclusion relates, or"
+- Source: docs/domain/sources/govinfo/26-usc-129-2024-edition-2026-12-24.html:96 "the preceding sentence shall not apply if it is shown that the taxpayer exercised due diligence in attempting to provide the information so required."
+- Note: 42 CFR 435.603(f)(3) sets the household of individuals who do not expect to file a Federal tax return and do not
+  expect to be claimed as a tax dependent, in household-of-nonfiler-is-individual-and-relatives-living-with-them.
+  Getting it wrong could go either way: an employee who files no return, told their dependent care assistance is left
+  out, where (e)(9) bars the exclusion for them, may leave out income that counts and look for hours they do not need;
+  and one told all of it counts, where (e)(9) does not reach a person who files no return, may rest on income the State
+  does not count and not meet the requirement. Whether a person or a household member files a return, whether the
+  information is on it, whether due diligence is shown, and their income are the agency's determination.
+
+### Does the meaning 26 U.S.C. 23(d)(3) gives a child with special needs reach 26 U.S.C. 137(a)(2), which uses the words and does not define them?
+
+- Plain question: Does the adoption credit's meaning of a child with special needs apply to the rule on adoption help
+  from an employer?
+- Summary: Adoption help an employer pays for qualified adoption expenses under a program is left out of gross income,
+  within limits. When adopting a child with special needs becomes final, the expenses counted over all years are at
+  least $10,000, raised yearly. The rule does not define a child with special needs, and no source HourKeep holds says
+  whether the adoption credit's meaning applies. The answer can change how much adoption help counts for the work
+  requirement, and a policy person could settle it.
+- Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. 26 U.S.C.
+  137(a)(2) increases the qualified adoption expenses for the adoption of a child with special needs which becomes final
+  during a taxable year by the excess (if any) of $10,000 over the actual aggregate qualified adoption expenses for it
+  during that and all prior taxable years; section 137 does not define a child with special needs, and 137(d) borrows
+  from section 23(d) only the term qualified adoption expenses, determined without regard to reimbursements under
+  section 137. Section 23 is not stored, and the heading of section 70403 of Public Law 119-21 speaks of determining
+  whether a child has special needs for purposes of the adoption credit, while the section's text amends 23(d)(3) only
+  by inserting the words it prints; no stored source says whether the meaning 23(d)(3) gives reaches 137(a)(2).
+- Who can answer: a policy person
+- Raised: 2026-12-24, by row
+  qualified-adoption-expenses-for-adoption-of-child-with-special-needs-increased-by-excess-over-actual-expenses
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:23 "In the case of an adoption of a child with special needs which becomes final during a taxable year"
+- Source: docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:42 "has the meaning given such term by section 23(d) (determined without regard to reimbursements under this section)."
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:9273 "SEC. 70403. RECOGNIZING INDIAN TRIBAL GOVERNMENTS FOR PURPOSES OF"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:9278 "Section 23(d)(3) is amended"
+- Note: The $10,000 is the figure the statute prints, which 137(f) increases for each taxable year beginning after
+  December 31, 2002, docs/domain/sources/govinfo/26-usc-137-2024-edition-2026-12-24.html:46 "each of the dollar amounts
+  in subsection (a)(2)", and no row states a year's figure. Getting it wrong could go either way: an employee told
+  137(a)(2)'s increase reaches the adoption of a child who is not a child with special needs as 137(a)(2) uses the term
+  may leave out income that counts and look for hours they do not need; and one told it does not reach a child who is
+  may count as income an amount (a)(1) leaves out, rest on income the State does not count and not meet the requirement.
+  Whether a child is a child with special needs, when an adoption became final, and a person's income are the agency's
+  determination.
