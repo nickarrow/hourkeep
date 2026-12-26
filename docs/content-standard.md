@@ -106,6 +106,13 @@ HourKeep does not say whether the rule applies to a person or whether they have 
 - If a person skips an exclusion, save and print nothing about it (Proposed).
 - Do not ask a person to say they are not meeting the requirement. The state can use that answer against them
   (`docs/design.md`, "What may mean the rule does not apply"; Proposed).
+- Never invite a casual negative self-report. Before any question whose answer could show the requirement not met, say
+  what the answer is used for, and show first what may mean the rule does not apply: an exclusion, an exception, and
+  what the state can check in its own records (the retired `what-matters-most.md` at a83dfce, line 955). The preamble
+  says that at application a State may accept an applicant's declaration under penalty of perjury on the application
+  that they did not meet the requirement during the review period of 42 CFR 435.556(a)(1), with no further check, as
+  verified noncompliance (row `accept-applicant-declaration-of-noncompliance`). (Added 2026-12-26; decision record
+  0036.)
 - Give every number one of the three labels in `docs/design.md`:
   - Computed: show the formula and the citation, such as `38 + 41 + 6 = 85`.
   - Conditional: name the state's choice the number depends on.
@@ -278,6 +285,9 @@ HourKeep will have Spanish at launch. Write every string so it can be translated
 - On the open questions page, each plain question, summary and plain working answer aims at grade 10 and comes to at
   most grade 12 by the checker's measure, for policy readers. HourKeep's screens still aim at the sixth to eighth grade
   that "Voice and tone" sets. (Added 2026-12-16; decision record 0028.)
+- Each orientation on a topic's review page aims at grade 10 and comes to at most grade 12 by the same measure, each of
+  its paragraphs too, and no sentence in it runs past 30 words, as the Formats in
+  `docs/epics/0001-policy-corpus/design.md` set. (Added 2026-12-26; decision record 0036.)
 
 ## Check your copy
 

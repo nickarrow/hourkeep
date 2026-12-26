@@ -148,6 +148,9 @@ Checked 2026-10-16:
 - Treasury regulations under title 26, 26 CFR part 1, are named in a row's Note where they define a term the row uses,
   and none is stored, for every section decision record 0034 gave increments 2.5f to 2.5j; 26 CFR 1.61-2, stored before,
   stays stored. (Added 2026-12-25; decided by the owner.)
+  (Added 2026-12-26: and for 26 U.S.C. 125 and 129, whose rows increments 2.5c and 2.5e wrote; decision record 0036.)
+- Each Done entry opens with a plain summary of a few sentences, before its reading route. (Added 2026-12-26; the
+  owner's answer to 2.11a's call 7 and 2.11b's call 2; decision record 0036.)
 - Each increment changes what HourKeep will say, so each gets the full review: a reviewer against the sources, one
   against the mechanism, a cold reader, a red team, and one who carries out the instructions.
 - Each topic is sized under decision record 0015 before its first row: every provision its paragraphs bring in, how each
@@ -557,6 +560,126 @@ also takes the state's part of each open question that waits on a choice a state
 facts, marked `not published`; any part about the federal rule stays an open question. Before the rows for 42 CFR
 435.554 and 435.557(f) are written, check the docket in Massachusetts v. Oz, D. Mass. 1:26-cv-12962, for whether its
 summary judgment hearing, set for 2026-10-22 as the skill's watch list says, was held, and what followed.)
+
+(Added 2026-12-26: increment 2's last part, 2.5f, was done on 2026-12-26. That day the owner answered the recap of the
+calls its Done entries had left him, and decision record 0036 records how his answer is read and what it changes. The
+close-out that carries it out lands in four commits, the records, the corpus and review pages, the checker, and the
+docket check on or after 2026-12-28, each recorded below with its review. The recap's 64 calls follow, as an AI agent
+merged them by reading from the entries' lists, each with its outcome under 0036 and the calls it joins, "2.5b #8"
+meaning item 8 of the list headed "The owner's calls" in 2.5b's Done entry. "Kept" changes no file.)
+
+1. 28 CFR 35.108 rowed but for its five paragraphs on title II claims, remedies and purpose: Kept (2.1's Done entry,
+   Deviations).
+2. How each topic page's start-here rows are chosen: Changes in the corpus commit, by 0036's rule (2.3a's and 2.3b's
+   Still unverified; 2.7b-1 #3; 2.5b #6; 2.6a #10; 2.11b #7; 2.6d #8; 2.8a #9, #12; 2.8b #11; 2.8c #8; 2.5c #16; 2.5d
+   #14).
+3. The checker gaps reviewers found by hand since 2026-12-02: Changes in the checker commit (2.7b-1 #5; 2.7b-2 #1, #2;
+   2.5a #3, #4; 2.9 #4, #6; 2.5b #1, #2, #3; 2.6a #3, #4; 2.6c #3, #4; 2.6b #7; 2.6d #3; 2.8a #7; 2.8b #14; offers in
+   2.3a, 2.3b, 2.4 and 2.7a).
+4. Whether the reading that a State's months before its start date are not reviewed belongs in the rule items: Kept; no
+   recommendation (2.7a's Done entry, fresh-session handling).
+5. Shortening the 19 open questions whose Why it is open runs past two sentences: Kept; no recommendation (2.7a's Done
+   entry).
+6. Manifest notes naming content addresses or scratch paths: Kept as dated records, the latest entry's recommendation
+   (2.7a's Done entry; 2.6a #11; 2.5c #11).
+7. One letter that is more than one kind, in `docs/design.md`'s "The letter": Changes in the records commit (2.7b-1 #2;
+   2.7b-2 #3; 2.8a #11; 2.8b #4).
+8. No field for the hold harmless period in `state-options.md`: Increment 4, in its pointer pass (2.7b-1 #4).
+9. An orientation for the notices topic: Changes in the corpus commit (2.7b-1 #6; 2.6b #5).
+10. A context-free fresh session in a new chat: His, when he chooses; its result a dated note here (2.7b-1 #7; 2.7b-2
+    #6; 2.5a #5; 2.9 #9; 2.5b #21; 2.6a #14).
+11. The design's list of when each topic's errors were corrected: Changes in the records commit (2.7b-1 #8).
+12. Wording left as built after a fresh-session miss or a reviewer's wish: Kept (2.7b-1 #1; 2.7b-2 #4; 2.5b #15; 2.6a
+    #7, #8; 2.6c #5; 2.11a #4, #6; 2.11b #9; 2.6d #7; 2.8b #9, #10; 2.8c #6; 2.5e #9, #10).
+13. What "Proof, month by month" and nearby product sections say: Parked for the epic that builds the screens, in the
+    design's Open questions (2.5a #6; 2.9 #8; 2.5b #10; 2.6a #9; 2.6c #6; 2.6b #6; 2.5c #14).
+14. A label for a fixed published figure such as the $580 threshold: Parked (2.5a #7; 2.5b #11).
+15. The blueprint's "Earning more than $580 per month" error: Kept for increment 3, with the blueprints' other errors
+    (2.5a #9).
+16. Dates on the open questions page written month first: Changes in the corpus commit (2.9 #2; 2.10 #8).
+17. No tier shown in the open questions page's answered group: Kept (2.9 #3).
+18. `docs/review/*.md text eol=lf` in `.gitattributes`: Changes in the checker commit (2.9 #7).
+19. The 19 open questions raised since 2026-12-09 that he may withdraw: Kept; the two on coverage after a denial go to
+    CMS in his email (2.9 #12; 2.8b #2; 2.8c #2; 2.5c #2; 2.5d #2; 2.5e #1; 2.5f #2).
+20. Questions narrowed, retitled, dropped, joined or not raised by rulings: Kept (2.5a #8; 2.9 #10, #11, #13; 2.5b #18;
+    2.6b #2, #3, #4; 2.6d #9; 2.8b #5, #7; 2.5c #5, #6, #13; 2.5f #2).
+21. The open questions page and working answers as built: Kept; the page's opening sentence changes when the last
+    working answer is withdrawn (2.10 #1, #4, #5, #7, #11, #12).
+22. A link from each topic page to a row's open question: Changes in the corpus commit (2.10 #3).
+23. Expert sign-off before a screen uses a next step; a State's own reading displacing a working answer for that State
+    only; the watch item's "the person's own state": Kept; the sign-off parked, the State-fact change to increment 4,
+    the watch item's words in the corpus commit (2.10 #6).
+24. Next steps that open with a condition, and the line for a notice with no hearing date: Changes in the corpus commit
+    in the words 0036 quotes; the later sentences drafted for his read (2.10 #9, #10).
+25. SMD 26-006's re-made file: Kept, not stored (2.10 #13).
+26. Other checker and test gaps: Changes in the checker commit (2.9 #1, #5; 2.10 #2; 2.5b #12; 2.6a #6; 2.6d #4; 2.8a
+    #6, #8; 2.8c #11; 2.5c #10; 2.5e #8; 2.5f #9).
+27. A Citation's edition year matched before a second stored copy takes its links: Changes in the checker commit (2.5b
+    #4).
+28. The orientations' size and home: His to schedule, the latest entries' recommendation (2.5b #7; 2.6d #5; 2.11b #6;
+    2.5f #9).
+29. The State election on 42 CFR 435.603(f)(1), which reaches only (f)(5)'s case: Changes in the corpus commit (2.5b
+    #8).
+30. That a person reports the income the agency asks for: Parked (2.5b #9).
+31. Decision record 0024's second Consequences paragraph as placed: Confirmed (2.5b #13).
+32. 2.5b's rulings on the Revenue Procedure, CMS's FAQs and the pre-tax question's Who can answer: Kept (2.5b #16, #17,
+    #20).
+33. Statute rows with no `statute amendment` Recheck trigger: Changes in the corpus commit, with their watch items (2.5b
+    #19).
+34. Working answers that need his words: The guardian's in the substance approved; drafts for his read; Colorado's hold
+    harmless words confirmed (2.5b #22; 2.6a #13; 2.6d #2; a83dfce's judgment calls).
+35. Read-ins inside dated fields: Kept as history, with a Formats sentence in the corpus commit (2.6a #5).
+36. Formats sentences, and a Recheck trigger for a CMS determination or request: The sentences in the corpus and checker
+    commits; the trigger his (2.6c #2; 2.11a #5; 2.6a #6; 2.8a #4).
+37. Fix-check briefs that test the open questions' heading positions: Later, for each such brief (2.6a #12).
+38. 2.6a's and 2.6c's rulings: Kept (2.6a #16; 2.6c #7).
+39. A plain summary at the top of each Done entry: Kept, in the Standing constraints (2.11a #7; 2.11b #2).
+40. Two lines for `docs/content-standard.md`; the upper bound on hours from household income: The lines in the records
+    commit; the bound nowhere until a row carries it (2.11b #3; 2.8c #5).
+41. The reading measure: citation tokens, identifiers and "Md.": Later, an item of its own (2.11b #4, #5, #11; 2.6b
+    #12).
+42. A fresh-session test of an orientation: His, if he wants it (2.11b #8).
+43. The Department of Education's letters on the National Student Clearinghouse: Later, stored before anyone narrows
+    that question (2.6b #8).
+44. A pointer to the question on when education and VA data reached the Hub; Colorado's version 12775 of 8.100; an
+    orientation paragraph without a contract clause: the pointer and the version to increment 4, the paragraph kept
+    (2.6b #10, #11).
+45. The package's doctor's note tag and signature line: Parked (2.6d #6).
+46. Row placements and ratings in 2.8a and 2.8b: Kept (2.8a #5; 2.8b #6, #8).
+47. The preamble's "must receive" read as the State's duty: Kept, labeled a reading on the review page (2.8b #12).
+48. Ruling W1 and the row on 42 CFR 435.119(c): Kept (2.8c #3).
+49. The manifest note naming the IRS PDF's "SBU" label: Kept (2.8c #4).
+50. Storing 42 U.S.C. 1396c: Increment 3 (2.8c #7).
+51. Twelve phrases saying a State's report decides nothing on a person's case: Labeled a reading in the corpus commit
+    (2.8c #9).
+52. Storing Massachusetts v. Oz docket entry 152: At the check on or after 2026-12-28 (2.8c #10).
+53. Entries 153 and 154 read as no new stop: Kept (2.5c #3).
+54. 2.5c's rows on 217, adjusted base amounts and 104(c)(2): Kept (2.5c #8, #9, #12).
+55. 2.5d's rulings on identifiers and folds: Kept (2.5d #3, #5, #9).
+56. IRS and Treasury documents named and not stored, and IRS Notice 2025-68 stored: Kept (2.5d #4; 2.5e #3; 2.5f #6,
+    #7).
+57. The corrected expected answer naming 26 U.S.C. 457(f)(2)'s six exceptions: Confirmed (2.5d #6).
+58. 26 U.S.C. 401(k)(4) and 402(g)(2)(A), (g)(2)(D) and (g)(6): No row now (2.5d #7, #8).
+59. Marriage, and "does this amount count", in `docs/design.md`: Parked (2.5d #11; 2.5e #6; 2.5f #8).
+60. Public Law 117-328, division T, section 334; Treasury regulations under 26 U.S.C. 125 and 129: The law later, with
+    the first increment that rows 401(a); the regulations named in Notes in the corpus commit (2.5d #12; 2.5e #11).
+61. The month-by-month income row named beside the older one: Changes in the corpus commit (2.5d #16).
+62. 2.5e's rulings: Kept (2.5e #2, #4, #5).
+63. 2.5f's rulings: Kept (2.5f #1, #3, #4, #5, #9).
+64. The four choices of the fix on 26 U.S.C. 104: Kept (b995ad6's message).
+
+(Done 2026-12-26, on the branch records-owner-answers-to-increment-2-recap: decision record 0036; its dated marks in
+`docs/design.md`, `docs/content-standard.md`, decision record 0006's Status and this plan; and the list above. Three
+reviewers ran, each read-only and anchored to its own source: against the sources, GPT-5.6 Sol, 0 blocking, 5 should
+fix; the red team, Claude Opus 5.5, 1 blocking, 12 should fix and 7 notes; the cold reader, Sol, 2 blocking and 6 should
+fix. Of the 33 findings, 5 pairs were the same finding. Rejected: the design's count of 39 findings, which counts those
+on passages in the corpus, Ledger A's 43 less the 4 outside it; a record of its own for the start-here rule, since
+0006's Status names this one; and, in part, that 0036 alone must let an agent act, since a record holds decisions and
+this list and the build's brief hold the targets. Every other finding was confirmed in the files and fixed. Of the three
+blocking, the start-here rule, applied in each entry's order to 20, cut every good faith effort and hold harmless row
+from the page on which months are checked, and is rewritten; the 64 calls stood only in a working file, now the list
+above; and the third is the one rejected in part. A fix check, Sol, found 1 should fix, this list's item 44 dropping
+half of 2.6b's call 10, fixed. Every check was made by an AI agent.)
 
 ### Needs from you
 
@@ -9630,6 +9753,9 @@ The owner's calls, each in a plain sentence with what turns on it and a recommen
     named it, and the owner's answer on its D3 gives it rows in increment 2.5f.)
 11. R4-18: `docs/design.md:158` reads "It asks whether the person is married", where 7703 decides it at the close of the
     taxable year. The log's recommendation: his call when increment 3 writes the screens.
+    (Added 2026-12-26: increment 3 writes no screens and builds no package, since this epic's Standing constraints say
+    "No app code"; the owner's answer of 2026-12-26 parks the call for the epic that builds the screens, in
+    `docs/design.md`'s Open questions; decision record 0036.)
 12. R4-19: storing Public Law 117-328, division T, section 334, whose amendments three rows read from the edition's
     notes. The log's recommendation: store it in a later increment that rows 401(a) or reads part I's amendments, ruling
     (b)'s words standing meanwhile.
@@ -11026,6 +11152,9 @@ The owner's calls, each in a plain sentence with what turns on it and a recommen
    question and the state decides what it means for each rule." It would change the design's product sections, and it
    joins 2.5d's call 11 on the same line. Recommended, as 2.5d's log did for call 11: decide both when increment 3
    writes the screens.
+   (Added 2026-12-26: increment 3 writes no screens and builds no package, since this epic's Standing constraints say
+   "No app code"; the owner's answer of 2026-12-26 parks the call for the epic that builds the screens, in
+   `docs/design.md`'s Open questions; decision record 0036.)
 7. R4-16 with D14: decision record 0034's order of increments 2.5e to 2.5j, 2.5d's call 13, put to him again with 2.5e's
    figures. 2.5e wrote 48 rows against an estimate of about 21 to 50 and a sketch of 35 to 64, and its topic file came
    to 423 lines against a projection of 595 to 835 for 48 items, with no stop. Reviewer 4 notes that the cafeteria half
@@ -12438,6 +12567,9 @@ The owner's calls, each in a plain sentence with what turns on it and a recommen
    is the state's call (Deferred), and says that logging hours stays the safe next step while their household's income
    may be near the threshold." It would change the design's product sections, and it joins 2.5d's call 11 and 2.5e's
    R4-14 on the same passage. Recommended: decide all three when increment 3 writes the screens.
+   (Added 2026-12-26: increment 3 writes no screens and builds no package, since this epic's Standing constraints say
+   "No app code"; the owner's answer of 2026-12-26 parks the call for the epic that builds the screens, in
+   `docs/design.md`'s Open questions; decision record 0036.)
 9. The review's entries for the orchestrator that change nothing, ruling (g): R2-4, no check of a row's Tier against its
    Source, joining 2.8c's call 11; R2-7 and R4-14, `constants.py` at 4,616 lines and two orientations over 7,000 words,
    with report 4's suggestion that later topics keep short orientations; and R4-13, no row saying in which month a
@@ -18260,6 +18392,9 @@ repeated here; 2.6b's, 2.11b's and 2.10's open calls stay open.
    identifying information a State may not require (row 21), and its plain signature line may not be what a State takes
    where its process asks for a statement under penalty of perjury. Recommended: revise those lines before increment 3
    builds the package, saying the State's process decides.
+   (Added 2026-12-26: increment 3 writes no screens and builds no package, since this epic's Standing constraints say
+   "No app code"; the owner's answer of 2026-12-26 parks the call for the epic that builds the screens, in
+   `docs/design.md`'s Open questions; decision record 0036.)
 7. Decision record 0029's Consequences say nothing of a review fix that would pass 800 lines (R4-16); decision record
    0016 already governs it. Recommended: no change.
 8. The reading route and Start here (R5-6), joining D13 and decision record 0006: the landing page links only the one
@@ -30217,6 +30352,9 @@ under both Pythons with 3 warnings, and `measure-orientations.py --compare` prin
 name for the statute's terms, stored and read against 42 CFR 438.58(b)'s MCO, PIHP and PAHP, with a question raised if
 they differ, which is increment 3's; full review 2026-12-19, corpus R3-4.)
 
+(Added 2026-12-26: 42 U.S.C. 1396c, section 1904 of the Act, stored from GovInfo, which a reviewer of increment 2.8c
+quoted unstored as giving the hearing "to the State agency"; the owner's answer to 2.8c's call 7; decision record 0036.)
+
 ### Deliberately not
 
 New SNAP rules, and extracts of the parts of Public Law 119-21 that HourKeep does not rely on.
@@ -30344,6 +30482,14 @@ outside the repository at `.agents/policy-research-2026-10-16/scratch-L5/rule-de
 moves. This increment stores the deck as a source, from that copy or fetched again.) It is stored as
 `docs/domain/sources/colorado/hcpf-rule-deck-2026-09-28.pdf`, with its text extraction beside it (decision record
 0006).
+
+(Added 2026-12-26: the owner's answers of 2026-12-26 give this increment a pointer from `rule-extract.md`'s Unverified
+July 2026 claim to the open question "When did federal education enrollment information and VA disability data first
+become available through the Federal Data Services Hub, which starts the 12 months of 42 CFR 435.557(e)(1)?" (2.6b's
+call 10); Colorado's version 12775 of 10 CCR 2505-10 8.100, read from the Code's own PDF against
+reschedule-2027-renewals-to-six-months and the two open questions on Colorado's renewals (2.6b's call 11); in the
+pointer pass for `state-options.md`, the hold harmless period's rows named there (2.7b-1's call 4); and a State fact
+that displaces a working answer for that State only (2.10's call 6); decision record 0036.)
 
 ### Deliberately not
 

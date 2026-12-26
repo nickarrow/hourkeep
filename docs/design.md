@@ -102,7 +102,10 @@ People hold other letters as well: outreach letters that start no clock, renewal
 information, status messages, and denial or termination notices (research L6-8, L6-9). The 30 days start only with a
 notice of noncompliance, whatever the state calls it, and a denial or termination starts the time to ask for a
 hearing, so HourKeep's first questions about a letter work out which kind it is. The rules for the other letters are a
-later topic of the corpus epic.
+later topic of the corpus epic. One letter may be more than one kind: an outreach notice may come inside a renewal or
+other eligibility notice, or with an advance notice (42 CFR 435.561(b)(3)(iv), (e)(1)), and each kind keeps what its own
+rules require. An advance notice, for one, is sent at least 10 days before the date of action, except where 431.213 and
+431.214 allow less, and explains the right to a hearing (431.211, 431.210(d)). (Added 2026-12-26; decision record 0036.)
 
 If the state denies or ends coverage, the person can ask for a fair hearing, usually within a time limit their letter
 gives, up to 90 days from the date the notice of action is mailed (42 CFR 431.220(a)(1), 431.221(d)). Asked before
@@ -286,10 +289,15 @@ secondary, a news report for one and a KFF brief for three, and confirmed 36, co
 notices of noncompliance and fair hearings were corrected on 2026-10-17 to 2026-10-19, when that topic's rows landed
 (epic 0001, increment 1), those on who the requirement applies to on 2026-10-23, when that topic's rows landed
 (increment 2.1), those on people who are medically frail on 2026-10-29 to 2026-11-04, when theirs landed (increment
-2.2), and those on the mandatory exceptions on 2026-11-13 to 2026-11-14, when theirs landed (increment 2.3a). Ahead
-of the other topics, a fix before increment 2.1 corrected, on 2026-10-23, the ones the research
-ledger rates dangerous and those about an event or a publication that no topic covers (decision record 0006); the rest
-wait for their own topics. Before HourKeep tells anyone anything, `docs/domain/` becomes one verified extract, files of
+2.2), those on the mandatory exceptions on 2026-11-13 to 2026-11-14, when theirs landed (increment 2.3a), and those on
+the later topics they concerned as each topic's rows landed, from 2026-12-01 to 2026-12-22 (increments 2.3b to 2.8b in
+the order they were built), each of those Done entries naming the findings it applied. Ahead of the other topics, a fix
+before increment 2.1 corrected, on 2026-10-23, the ones the research ledger rates dangerous and those about an event or
+a publication that no topic covers (decision record 0006); the rest wait for increments 3 and 4 of the corpus epic,
+which move, retire or point the files that still hold them. (Corrected 2026-12-26: said "and those on the mandatory
+exceptions on 2026-11-13 to 2026-11-14, when theirs landed (increment 2.3a)." and "the rest wait for their own topics.";
+decision record 0036.)
+Before HourKeep tells anyone anything, `docs/domain/` becomes one verified extract, files of
 state facts each with its source and date, and a HourKeep domain skill, the instructions AI agents working on HourKeep
 load. The skill lists each rule with its citation and points to its row in the extract, which carries the date it was
 verified, the direction an error would cost a person, and what should trigger a recheck. It also lists each working
@@ -378,6 +386,16 @@ Each says when it has to be answered.
   `docs/decisions/0005-publish-the-policy-rows-for-open-review.md` records. (Decided, 2026-10-21.)
 - How much of the corpus a person must have reviewed before a screen that uses it ships. When the first screens are
   ready.
+- What the screens and the package say where the corpus reviews found the product sections above silent or thin, which
+  decision record 0036 parks for the epic that builds the screens: in "Proof, month by month", that hours worked out
+  from income are the state's to count, that a seasonal worker's month may be met by a 6-month average, that a pay stub
+  showing hours is documentation, back coverage, whose pay stubs to gather, that gross pay is not the income tested,
+  whether each month is framed as needing proof attached, a letter from a plan or contractor, and a school's check that
+  needs the student's consent; how a fixed published figure such as the $580 threshold is labeled; that a person reports
+  the income the agency asks for and the agency decides what counts; what the package's doctor's note tag may carry and
+  what its signature line stands for; and how HourKeep asks about marriage and answers whether an amount counts. No
+  screen uses a working answer's next step before a Medicaid policy expert signs it off. Before the screens that use
+  them are written. (Added 2026-12-26; decision record 0036.)
 - Who reads the Spanish, and which organization tries HourKeep first. Before launch; the owner can find an
   organization once there is something to try.
 - Which states follow Colorado. After Colorado's facts are in.
