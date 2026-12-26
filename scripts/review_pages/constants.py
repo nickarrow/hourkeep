@@ -927,6 +927,8 @@ ORIENTATION = {
         "of a household. "
         "It also determines whether the income is enough to meet the requirement."
     ),
+    # (Added 2026-12-26: paragraph 5 gains its sentence on Public Law 119-155, division C, section 3001, after the
+    # row on 104(a)(2); read in docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9913.)
     "what-else-counts-as-income": (
         "This page holds what else counts as income, or is left out of it, beyond the page on household income. It "
         "covers adjusted gross income under 26 U.S.C. 62(a). It covers the standard deduction under 26 U.S.C. 63(c), "
@@ -1001,7 +1003,9 @@ ORIENTATION = {
         "allowed under section 213 for any prior taxable year. Apart from those amounts, under 104(a)(2), gross "
         "income does not include damages, other than punitive damages, received on account of personal physical "
         "injuries or physical sickness. That is in "
-        "damages-for-personal-physical-injuries-or-physical-sickness-not-in-gross-income. Emotional distress is not "
+        "damages-for-personal-physical-injuries-or-physical-sickness-not-in-gross-income. Public Law 119-155 also "
+        "leaves out such damages on account of a sexual act or sexual contact, for decisions and agreements after "
+        "December 3, 2026, as the row sets out. Emotional distress is not "
         "treated as a physical injury or physical sickness, except for damages up to the amount paid for medical care "
         "attributable to it. Under "
         "104(a)(3), gross income does not include amounts received through accident or health insurance for personal "

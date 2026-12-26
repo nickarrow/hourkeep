@@ -4,31 +4,33 @@ Security Act count as income, or leave out of it, beyond the household income to
 gross income under 26 U.S.C. 62(a), each paragraph in force with the definitions 62(b) to (e) give them; the standard
 deduction under 26 U.S.C. 63(c), (f) and (g), as far as the filing test of 26 U.S.C. 6012(a)(1) brings it in, with
 63(c)(7) as section 70102 of Public Law 119-21 amends it; interest on State and local bonds under 26 U.S.C. 103; damages
-for personal physical injuries or physical sickness, accident or health insurance, armed forces pensions, disability
-income from terroristic or military action and public safety officer survivor benefits under 26 U.S.C. 104(a)(2) to
-(a)(6), (b) and (c); qualified foster care payments under 26 U.S.C. 131; cafeteria plans under 26 U.S.C. 125; employer
-contributions under a qualified cash or deferred arrangement under 26 U.S.C. 402(e)(3); and the Medicaid statute's
-disregards, SSA 1902(e)(14)(J) on parent mentor compensation, (K) on qualified lottery winnings and qualified lump sum
-income from gambling, and 1902(e)(15) on compensation for participation in a clinical trial. With them, as the owner
-decided for this topic, are 26 U.S.C. 401(k)(2), which 402(e)(3) brings in for its definition of a qualified cash or
-deferred arrangement; 26 U.S.C. 402(g)(1), which limits 402(e)(3) by name; and 42 U.S.C. 1382a(b)(26), which sets the
-requirements a clinical trial must meet for 1902(e)(15). The rest of part III of subchapter B of chapter 1 of the Code,
-the Code's other exclusions from gross income, is increment 2.5d's, as decision record 0033 decides, and no item here
-restates it. (Added 2026-12-24: decision record 0034 gives the rest of part III to increments 2.5e to 2.5j, and
-increment 2.5d rows filing status under 26 U.S.C. 2(a), (b) and (c) and 7703 in the household income topic, and pay put
-into a retirement plan under 26 U.S.C. 403(b), 457 and 402A in
-[the topic on pay put into a retirement plan](pay-put-into-a-retirement-plan.md); decision record 0034.) (Added
+for personal physical injuries or physical sickness and, under decisions made and agreements entered into after December
+3, 2026, for a sexual act or sexual contact (Added 2026-12-26: Public Law 119-155, division C, section 3001, amends
+104(a)(2); read in docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9913.), accident or health
+insurance, armed forces pensions, disability income from terroristic or military action and public safety officer
+survivor benefits under 26 U.S.C. 104(a)(2) to (a)(6), (b) and (c); qualified foster care payments under 26 U.S.C. 131;
+cafeteria plans under 26 U.S.C. 125; employer contributions under a qualified cash or deferred arrangement under 26
+U.S.C. 402(e)(3); and the Medicaid statute's disregards, SSA 1902(e)(14)(J) on parent mentor compensation, (K) on
+qualified lottery winnings and qualified lump sum income from gambling, and 1902(e)(15) on compensation for
+participation in a clinical trial. With them, as the owner decided for this topic, are 26 U.S.C. 401(k)(2), which
+402(e)(3) brings in for its definition of a qualified cash or deferred arrangement; 26 U.S.C. 402(g)(1), which limits
+402(e)(3) by name; and 42 U.S.C. 1382a(b)(26), which sets the requirements a clinical trial must meet for 1902(e)(15).
+The rest of part III of subchapter B of chapter 1 of the Code, the Code's other exclusions from gross income, is
+increment 2.5d's, as decision record 0033 decides, and no item here restates it. (Added 2026-12-24: decision record 0034
+gives the rest of part III to increments 2.5e to 2.5j, and increment 2.5d rows filing status under 26 U.S.C. 2(a), (b)
+and (c) and 7703 in the household income topic, and pay put into a retirement plan under 26 U.S.C. 403(b), 457 and 402A
+in [the topic on pay put into a retirement plan](pay-put-into-a-retirement-plan.md); decision record 0034.) (Added
 2026-12-25: decision record 0035 gives increment 2.5f the provisions decision record 0034 gave increments 2.5f to 2.5j,
 and increment 2.5f rows all of them but 139G, which it leaves out on its own words, in [the topic on other exclusions
 from gross income](other-exclusions-from-gross-income.md), [the topic on death benefits, injury payments and disaster
 relief](death-benefits-injury-payments-and-disaster-relief.md) and [the topic on more exclusions from gross
-income](more-exclusions-from-gross-income.md); decision record 0035.) (Added
-2026-12-24: increment 2.5e rows 26 U.S.C. 105, 106, 129 and 137 in the topic on health coverage, dependent care and
-adoption assistance from an employer, and the rest of part III is increments 2.5f to 2.5j's; decision record 0034.)
-(Added 2026-12-25: decision record 0035 gives increment 2.5f the provisions decision record 0034 gave increments 2.5f to
-2.5j, and increment 2.5f rows all of them but 139G, which it leaves out on its own words, in [the topic on other
-exclusions from gross income](other-exclusions-from-gross-income.md), [the topic on death benefits, injury payments and
-disaster relief](death-benefits-injury-payments-and-disaster-relief.md) and [the topic on more exclusions from gross
+income](more-exclusions-from-gross-income.md); decision record 0035.) (Added 2026-12-24: increment 2.5e rows 26 U.S.C.
+105, 106, 129 and 137 in the topic on health coverage, dependent care and adoption assistance from an employer, and the
+rest of part III is increments 2.5f to 2.5j's; decision record 0034.) (Added 2026-12-25: decision record 0035 gives
+increment 2.5f the provisions decision record 0034 gave increments 2.5f to 2.5j, and increment 2.5f rows all of them but
+139G, which it leaves out on its own words, in [the topic on other exclusions from gross
+income](other-exclusions-from-gross-income.md), [the topic on death benefits, injury payments and disaster
+relief](death-benefits-injury-payments-and-disaster-relief.md) and [the topic on more exclusions from gross
 income](more-exclusions-from-gross-income.md); decision record 0035.)
 [The household income topic](household-income.md) holds modified adjusted gross income under 26 U.S.C. 36B(d)(2)(B),
 gross income under 61, unemployment compensation under 85, the social security benefit under 86(d), gifts
@@ -375,12 +377,19 @@ received is an open question named at the start of this file, and no item here p
 - Under 26 U.S.C. 104(a), except in the case of amounts attributable to (and not in excess of) deductions allowed under
   section 213 (relating to medical, etc., expenses) for any prior taxable year, gross income does not include, under
   (a)(2), the amount of any damages (other than punitive damages) received (whether by suit or agreement and whether as
-  lump sums or as periodic payments) on account of personal physical injuries or physical sickness; for purposes of
-  paragraph (2), emotional distress shall not be treated as a physical injury or physical sickness, and that sentence
-  shall not apply to an amount of damages not in excess of the amount paid for medical care (described in subparagraph
-  (A) or (B) of section 213(d)(1)) attributable to emotional distress.
-  [damages-for-personal-physical-injuries-or-physical-sickness-not-in-gross-income] 26 U.S.C. 104(a), (a)(2); United
-  States Code, 2024 Edition
+  lump sums or as periodic payments) on account of personal physical injuries or physical sickness; and, for amounts
+  received pursuant to decisions made, and agreements entered into, after December 3, 2026, the date of the enactment of
+  Public Law 119-155, which amends (a)(2), on account of (A) personal physical injuries or physical sickness, or (B) any
+  sexual act (as defined in paragraph (2) of section 2246 of title 18, United States Code, as in effect on that date) or
+  sexual contact (as defined in paragraph (3) of such section, as so in effect), whether or not there are medical
+  records or observable injuries of such act or contact, a decision being treated as made after that date if the first
+  payment pursuant to it is received after that date, and an agreement not being treated as entered into after that date
+  if it replaces, supersedes, or revises an agreement entered into on or before that date; for purposes of paragraph
+  (2), emotional distress shall not be treated as a physical injury or physical sickness, and that sentence shall not
+  apply to an amount of damages not in excess of the amount paid for medical care (described in subparagraph (A) or (B)
+  of section 213(d)(1)) attributable to emotional distress.
+  [damages-for-personal-physical-injuries-or-physical-sickness-not-in-gross-income] 26 U.S.C. 104(a), (a)(2); Pub. L.
+  119-155, div. C, sec. 3001; United States Code, 2024 Edition
 - Under 26 U.S.C. 104(c), the phrase (other than punitive damages) shall not apply to punitive damages awarded in a
   civil action (1) which is a wrongful death action, and (2) with respect to which applicable State law (as in effect on
   September 13, 1995 and without regard to any modification after such date) provides, or has been construed to provide

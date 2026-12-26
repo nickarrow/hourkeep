@@ -742,6 +742,12 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   orchestrator on GovInfo at 2026-12-13T20:08Z, not stored, and in the manifest entry of
   docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html.)
   (Added 2026-12-26: see the note of 2026-12-25 on Public Law 119-155 in the 2.5c item; fix check 2026-12-26, Opus 7.)
+  (Added 2026-12-26: for 104(a) the event occurred on 2026-12-03, with Public Law 119-155, division C, section 3001,
+  which amends 104(a)(2), as the 2.5c item's note of 2026-12-26 says;
+  `workers-compensation-for-injury-or-sickness-not-in-gross-income`, on (a)(1), gains a dated addition and keeps its
+  words, and no other row this item names changes; read in
+  docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9913 and
+  docs/domain/sources/govinfo/billstatus-119hr2347-2026-12-26.xml:256 and :257.)
 - The IRS's amounts for each taxable year that set the filing thresholds of 26 U.S.C. 6012(a)(1): the exemption amount,
   which (a)(1)(D)(ii) gives the meaning of 26 U.S.C. 151(d), and the standard deduction, basic standard deduction and
   additional standard deduction, which (a)(1)(D)(i) gives the meanings of 26 U.S.C. 63(c). Section 63 is stored, in
@@ -840,7 +846,32 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   2026-12-23.)
   (Added 2026-12-25: the full review of 2026-12-25, corpus reviewer, read the official list of Public Laws to 119-164
   and the text of Public Law 119-155, and reported that Public Law 119-155 amends section 104; this was not read against
-  the rows on 104, which a check before their next change reads; full review 2026-12-25, corpus R3-3.)
+  the rows on 104, which a check before their next change reads; full review 2026-12-25, corpus R3-3.) (Added
+  2026-12-26: the event occurred for 104 on 2026-12-03, when H.R. 2347 became Public Law 119-155,
+  docs/domain/sources/govinfo/billstatus-119hr2347-2026-12-26.xml:256 and :257. Its division C, section 3001, amends
+  104(a)(2) for amounts received pursuant to decisions made, and agreements entered into, after that date, inserts a
+  subsection (d), on burden of proof, and redesignates (d) as (e), read in the enrolled bill,
+  docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9929, stored because GovInfo served no slip
+  law on 2026-12-26; the stored 2024 Edition does not show it. It changed
+  `damages-for-personal-physical-injuries-or-physical-sickness-not-in-gross-income`, whose Rule states (a)(2) as
+  amended, and `punitive-damages-in-certain-wrongful-death-actions-under-prior-state-law-not-in-gross-income`, whose
+  Note no longer reads (a)(2) as reaching physical injuries or physical sickness only, each with a Corrected field. The
+  Notes of `accident-or-health-insurance-amounts-for-injuries-or-sickness-not-in-gross-income-unless-employer-paid` and
+  `armed-forces-pension-for-injuries-or-sickness-not-in-gross-income-for-individuals-subsection-b-describes` gain dated
+  additions that 104(d)(1) and (d)(2) are now (e)(1) and (e)(2) (a reading of 3001(b) and (c)), and those of
+  `combat-related-injury-defined-for-armed-forces-pension-exclusion`,
+  `armed-forces-pension-exclusion-not-less-than-veterans-disability-compensation`,
+  `disability-income-from-injuries-of-terroristic-or-military-action-not-in-gross-income` and
+  `public-safety-officer-survivor-benefits-not-in-gross-income-for-line-of-duty-deaths` a dated addition that the law
+  changes no word they quote. Two events are added to this item. GovInfo serves the slip law, PLAW-119publ155, at
+  https://www.govinfo.gov/content/pkg/PLAW-119publ155/html/PLAW-119publ155.htm: it is then stored, and the Sources that
+  quote the enrolled bill are repointed to it, which changes
+  `damages-for-personal-physical-injuries-or-physical-sickness-not-in-gross-income`. Treasury or IRS guidance under
+  section 3001(e), :9923 to :9929, which has the Secretary of the Treasury conduct a program to promote public awareness
+  of the exclusion of 104(a)(2)(B), or guidance on 104(a)(2) or (d) as amended: it could change
+  `damages-for-personal-physical-injuries-or-physical-sickness-not-in-gross-income` (an inference); read in
+  docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9929 and
+  docs/domain/sources/govinfo/billstatus-119hr2347-2026-12-26.xml:256 and :257.)
 - An amendment of a section increment 2.5d rows: 26 U.S.C. 2 and 7703, on filing status, and 26 U.S.C. 403(b), 457 and
   402A, with 401(k)(3) and 402(g)(2)(C), (g)(5) and (g)(7), on pay put into a retirement plan, each stored as the United
   States Code, 2024 Edition, current through 2025-01-06, which predates Public Law 119-21, under

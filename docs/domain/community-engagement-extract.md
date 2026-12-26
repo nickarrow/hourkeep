@@ -17918,11 +17918,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   current through 2025-01-06, docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:11
   "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04; a search of the stored law,
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, found no amendment of section 104 (the section's manifest
-  entry). § 435.603(e) brings 26 U.S.C. 36B(d)(2)(B) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as
-  defined in section 36B(d)(2)(B) of the Code", in
-  magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods, and § 435.552(f)(2) and (g)(2) bring §
-  435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's average monthly
-  income, based on the individual's MAGI-based income for their MAGI-based household,
+  entry). (Added 2026-12-26: Public Law 119-155, division C, section 3001, enacted 2026-12-03, amends 104(a)(2) and adds
+  a subsection (d), redesignating (d) as (e); it changes no word this row quotes; read in
+  docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9913 and
+  docs/domain/sources/govinfo/billstatus-119hr2347-2026-12-26.xml:256 and :257.) § 435.603(e) brings 26 U.S.C.
+  36B(d)(2)(B) in, docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:20 "as defined in section 36B(d)(2)(B) of the
+  Code", in magi-based-income-calculated-by-36b-modified-adjusted-gross-income-methods, and § 435.552(f)(2) and (g)(2)
+  bring § 435.603 into community engagement: the agency determines the monthly income, and a seasonal worker's average
+  monthly income, based on the individual's MAGI-based income for their MAGI-based household,
   docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based income, for their MAGI-based household, as defined
   at" § 435.603, in monthly-income-determined-from-magi-based-household-income and
   seasonal-average-income-determined-from-magi-based-household-income. Whether an amount a person receives is workers'
@@ -21683,28 +21686,59 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Rule: Under 26 U.S.C. 104(a), except in the case of amounts attributable to (and not in excess of) deductions allowed
   under section 213 (relating to medical, etc., expenses) for any prior taxable year, gross income does not include,
   under (a)(2), the amount of any damages (other than punitive damages) received (whether by suit or agreement and
-  whether as lump sums or as periodic payments) on account of personal physical injuries or physical sickness; for
+  whether as lump sums or as periodic payments) on account of personal physical injuries or physical sickness; and, for
+  amounts received pursuant to decisions made, and agreements entered into, after December 3, 2026, the date of the
+  enactment of Public Law 119-155, which amends (a)(2), on account of (A) personal physical injuries or physical
+  sickness, or (B) any sexual act (as defined in paragraph (2) of section 2246 of title 18, United States Code, as in
+  effect on that date) or sexual contact (as defined in paragraph (3) of such section, as so in effect), whether or not
+  there are medical records or observable injuries of such act or contact, a decision being treated as made after that
+  date if the first payment pursuant to it is received after that date, and an agreement not being treated as entered
+  into after that date if it replaces, supersedes, or revises an agreement entered into on or before that date; for
   purposes of paragraph (2), emotional distress shall not be treated as a physical injury or physical sickness, and that
   sentence shall not apply to an amount of damages not in excess of the amount paid for medical care (described in
   subparagraph (A) or (B) of section 213(d)(1)) attributable to emotional distress.
-- Citation: 26 U.S.C. 104(a), (a)(2); United States Code, 2024 Edition
+- Citation: 26 U.S.C. 104(a), (a)(2); Pub. L. 119-155, div. C, sec. 3001; United States Code, 2024 Edition
 - Source: docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:20 "Except in the case of amounts attributable to (and not in excess of) deductions allowed under section 213 (relating to medical, etc., expenses) for any prior taxable year, gross income does not include"
 - Source: docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:22 "(2) the amount of any damages (other than punitive damages) received (whether by suit or agreement and whether as lump sums or as periodic payments) on account of personal physical injuries or physical sickness;"
 - Source: docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:32 "For purposes of paragraph (2), emotional distress shall not be treated as a physical injury or physical sickness."
 - Source: docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:32 "The preceding sentence shall not apply to an amount of damages not in excess of the amount paid for medical care (described in subparagraph (A) or (B) of section 213(d)(1)) attributable to emotional distress."
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 "(a) In General.--Section 104(a)(2) of the Internal Revenue Code of"
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9877 "1986 is amended by striking ``on account of personal physical injuries"
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9878 "or physical sickness;'' and inserting ``on account of--"
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9879 "``(A) personal physical injuries or physical sickness, or"
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9880 "``(B) any sexual act (as defined in paragraph (2) of"
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9881 "section 2246 of title 18, United States Code, as in effect on"
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9882 "the date of the enactment of this subparagraph) or sexual"
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9883 "contact (as defined in paragraph (3) of such section, as so in"
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9884 "effect), whether or not there are medical records or observable"
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9885 "injuries of such act or contact;''."
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9902 "apply to amounts received pursuant to decisions made, and"
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9903 "agreements entered into, after the date of the enactment of this"
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9906 "a decision shall be treated as made after the date of the enactment"
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9907 "of this Act if the first payment pursuant to such decision is"
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9908 "received after such date."
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9910 "(1), an agreement shall not be treated as entered into after the"
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9911 "date of the enactment of this Act if such agreement replaces,"
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9912 "supersedes, or revises an agreement entered into on or before such"
+- Source: docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9913 "date."
+- Source: docs/domain/sources/govinfo/billstatus-119hr2347-2026-12-26.xml:256 "<actionDate>2026-12-03</actionDate>"
+- Source: docs/domain/sources/govinfo/billstatus-119hr2347-2026-12-26.xml:257 "Became Public Law No: 119-155."
 - Tier: statute
 - State election: no
-- Verified: 2026-12-23, read in source
+- Verified: 2026-12-26, read in source
 - Error direction: dangerous
 - Recheck: statute amendment: an Act amending 26 U.S.C. 104 or a later edition of the Code that shows one; eCFR
   amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; final rule; CMS guidance
 - Note: Could go either way, so dangerous: a person who received damages on account of a physical injury or physical
-  sickness, told they count, may rest on income that is not in gross income and not meet the requirement; and a person
-  told all damages from a case about an injury are left out, punitive damages, damages for emotional distress beyond the
-  medical care (a)'s closing words name, or an amount attributable to an earlier year's medical deduction among them,
-  may leave out income that counts and look for hours they do not need. (a)'s lead-in, line 20, binds this paragraph,
-  and the Rule carries it: the exclusion does not reach amounts attributable to, and not in excess of, deductions
-  allowed under section 213 for any prior taxable year. The two sentences on paragraph (2), written after (a)(6),
+  sickness or, under decisions made and agreements entered into after December 3, 2026, on account of a sexual act or
+  sexual contact (Added 2026-12-26: Public Law 119-155, division C, section 3001, amends 104(a)(2); read in
+  docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9913.), told they count, may rest on income
+  that is not in gross income and not meet the requirement; and a person told all damages from a case about an injury
+  are left out, punitive damages, damages for emotional distress beyond the medical care (a)'s closing words name, or an
+  amount attributable to an earlier year's medical deduction among them, may leave out income that counts and look for
+  hours they do not need. (a)'s lead-in, line 20, binds this paragraph, and the Rule carries it: the exclusion does not
+  reach amounts attributable to, and not in excess of, deductions allowed under section 213 for any prior taxable year.
+  The two sentences on paragraph (2), written after (a)(6),
   docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:32, bind (a)(2) by name, and the Rule carries
   them. Punitive damages in some wrongful death actions are left out under (c), in
   punitive-damages-in-certain-wrongful-death-actions-under-prior-state-law-not-in-gross-income. (a)(2) leaves out the
@@ -21740,9 +21774,50 @@ that person met it, is the agency's decision, and nothing here decides it.
   through 2025-01-06, docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:11 "currentthrough:20250106",
   which predates Public Law 119-21 of 2025-07-04; a search of the stored law,
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, recorded in the section's manifest entry, found no amendment
-  of section 104, so the 2024 Edition stands (an inference from the search). Whether an amount a person or a household
-  member receives is damages received on account of personal physical injuries or physical sickness, and which of their
-  income counts, are the agency's determination.
+  of section 104, so the 2024 Edition stands (an inference from the search). (Added 2026-12-26: Public Law 119-155,
+  division C, section 3001, amends (a)(2) as the Rule states, and the 2024 Edition does not show it; the Rule and its
+  Sources quote the enrolled bill, docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html, since GovInfo served
+  no slip law on 2026-12-26, and H.R. 2347 became Public Law 119-155 on 2026-12-03,
+  docs/domain/sources/govinfo/billstatus-119hr2347-2026-12-26.xml:256 "<actionDate>2026-12-03</actionDate>" and :257
+  "Became Public Law No: 119-155". Section 3001(b) inserts a subsection (d),
+  docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9890 "``(d) Burden of Proof", under which, for amounts
+  section 3001(c) reaches, where a decision or agreement states that damages received from it are on account of a sexual
+  act or sexual contact referred to in (a)(2)(B), the statement is treated as credible evidence that they are,
+  :9896 "such damages are so on account for purposes of section 7491(a), and", and the taxpayer as having met the
+  requirements of section 7491(a)(2), :9897 and :9898; and it redesignates (d) as (e),
+  :9888 "by redesignating subsection (d) as subsection (e)". Section 3001(c) applies the amendments the section makes,
+  the new (d) among them, :9901 "The amendments made by this section shall", to amounts received pursuant to decisions
+  made, and agreements entered into, after December 3, 2026, a decision being treated as made after that date if the
+  first payment pursuant to it is received after that date, and an agreement not being treated as entered into after
+  that date if it replaces, supersedes, or revises an agreement entered into on or before that date, :9900 to :9913. The
+  new (d) has no row, under decision record 0015's first exception, since it governs proof under section 7491(a) and not
+  what (a)(2) leaves out of gross income (a reading). Section 3001(d) says: :9916 "No inference may be drawn from the",
+  :9917 "amendment made by subsection (a) (or from section 104(a)(2)(B) of the",
+  :9918 "Internal Revenue Code of 1986, as amended by subsection (a)) with",
+  :9919 "respect to whether the term ``personal physical injuries or physical",
+  :9920 "sickness'' as used in section 104(a)(2) of such Code includes injuries",
+  :9921 "or sickness with respect to which there are no medical records or" and :9922 "observable injuries". The two
+  sentences on paragraph (2), line 32 of the stored 104, which the Rule carries, reach (A) and not (B): they say what is
+  not treated as a physical injury or physical sickness, and (B) asks for no physical injury or physical sickness (a
+  reading of line 32 with the amended (a)(2)). 18 U.S.C. 2246, whose paragraphs (2) and (3), as in effect on December 3,
+  2026, define sexual act and sexual contact for (B), and 26 U.S.C. 7491, which the new (d) names, are each a pointer
+  under the owner's call of 2026-11-14 in the plan's Standing constraints, that a provision a topic only points to is
+  cited in a row's Note and gets no rows of its own (decision record 0033 and the orchestrator's ruling D4 of
+  2026-12-23); neither is stored, so no row says what a sexual act or sexual contact is; read in
+  docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9922 and
+  docs/domain/sources/govinfo/billstatus-119hr2347-2026-12-26.xml:256 and :257.) Whether an amount a person or a
+  household member receives is damages received on account of personal physical injuries or physical sickness or, under
+  decisions made and agreements entered into after December 3, 2026, on account of a sexual act or sexual contact (Added
+  2026-12-26: Public Law 119-155, division C, section 3001, amends 104(a)(2); read in
+  docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9913.), and which of their income counts, are
+  the agency's determination.
+- Corrected: 2026-12-26: the Rule said "on account of personal physical injuries or physical sickness; for purposes of
+  paragraph (2)", the Citation said "26 U.S.C. 104(a), (a)(2); United States Code, 2024 Edition" and Verified said
+  "2026-12-23, read in source"; Public Law 119-155, division C, section 3001, amends (a)(2) for amounts received
+  pursuant to decisions made, and agreements entered into, after December 3, 2026, and the Rule, the Citation and 21 new
+  Sources follow it, every Source read on 2026-12-26; full review 2026-12-25, corpus R3-3; read in
+  docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9913 and
+  docs/domain/sources/govinfo/billstatus-119hr2347-2026-12-26.xml:256 and :257.
 
 ### punitive-damages-in-certain-wrongful-death-actions-under-prior-state-law-not-in-gross-income
 
@@ -21772,8 +21847,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   not reach the action or has ceased to provide the treatment, may leave out income that counts and look for hours they
   do not need. The phrase (c) names is (a)(2)'s, docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:22
   "(other than punitive damages)", in damages-for-personal-physical-injuries-or-physical-sickness-not-in-gross-income,
-  so where (c) applies, the punitive damages come within (a)(2), on account of personal physical injuries or physical
-  sickness, and (a)'s lead-in on deductions allowed under section 213 binds them as it binds (a)(2) (a reading of (c)'s
+  so where (c) applies, the punitive damages come within (a)(2), on account of what (a)(2) names, as Public Law 119-155
+  amends it, and (a)'s lead-in on deductions allowed under section 213 binds them as it binds (a)(2) (a reading of (c)'s
   words with (a)). (c) is a row of its own, not folded into the (a)(2) row: it turns on a State's law of a date and a
   court's decision, which (a)(2) does not. Whether a State's law provides, or has been construed to provide, that only
   punitive damages may be awarded in a wrongful death action, and when it ceased to, are facts of that State's law no
@@ -21802,8 +21877,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:11 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04; a search of the stored law, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html,
   recorded in the section's manifest entry, found no amendment of section 104, so the 2024 Edition stands (an inference
-  from the search). Whether an amount a person or a household member receives is punitive damages that (c) brings within
-  (a)(2), and which of their income counts, are the agency's determination.
+  from the search). (Added 2026-12-26: Public Law 119-155, division C, section 3001, enacted 2026-12-03, amends
+  104(a)(2) and adds a subsection (d), redesignating (d) as (e); it changes no word this row quotes; read in
+  docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9913 and
+  docs/domain/sources/govinfo/billstatus-119hr2347-2026-12-26.xml:256 and :257.) Whether an amount a person or a
+  household member receives is punitive damages that (c) brings within (a)(2), and which of their income counts, are the
+  agency's determination.
+- Corrected: 2026-12-26: the Note said "on account of personal physical injuries or physical sickness"; Public Law
+  119-155, division C, section 3001, amends (a)(2), which names, for amounts received pursuant to decisions made, and
+  agreements entered into, after December 3, 2026, any sexual act or sexual contact beside personal physical injuries or
+  physical sickness; full review 2026-12-25, corpus R3-3; read in
+  docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9913.
 
 ### accident-or-health-insurance-amounts-for-injuries-or-sickness-not-in-gross-income-unless-employer-paid
 
@@ -21900,9 +21984,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   2025-01-06, docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:11 "currentthrough:20250106", which
   predates Public Law 119-21 of 2025-07-04; a search of the stored law,
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, recorded in the section's manifest entry, found no amendment
-  of section 104, so the 2024 Edition stands (an inference from the search). Whether an amount a person or a household
-  member receives is received through accident or health insurance, whether it is attributable to the employer's
-  contributions or paid by the employer, and which of their income counts, are the agency's determination.
+  of section 104, so the 2024 Edition stands (an inference from the search). (Added 2026-12-26: Public Law 119-155,
+  division C, section 3001, enacted 2026-12-03, amends 104(a)(2) and adds a subsection (d), redesignating (d) as (e), so
+  104(d)(1) is now 104(e)(1) (a reading of 3001(b) and (c)); it changes no word this row quotes; read in
+  docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9913 and
+  docs/domain/sources/govinfo/billstatus-119hr2347-2026-12-26.xml:256 and :257.) Whether an amount a person or a
+  household member receives is received through accident or health insurance, whether it is attributable to the
+  employer's contributions or paid by the employer, and which of their income counts, are the agency's determination.
 - Corrected: 2026-12-24: the Note said "401 and 501 are stored" and "and 403 and 404 are not,"; increment 2.5d stored 26
   U.S.C. 403 at docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html, its (a) named in Notes only, and
   section 404 stays unstored; decision record 0034; increment 2.5d's search of the extract for "not stored", 2026-12-24.
@@ -22008,7 +22096,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   2025-01-06, docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:11 "currentthrough:20250106", which
   predates Public Law 119-21 of 2025-07-04; a search of the stored law,
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, recorded in the section's manifest entry, found no amendment
-  of section 104, so the 2024 Edition stands (an inference from the search). Whether an individual is described in
+  of section 104, so the 2024 Edition stands (an inference from the search). (Added 2026-12-26: Public Law 119-155,
+  division C, section 3001, enacted 2026-12-03, amends 104(a)(2) and adds a subsection (d), redesignating (d) as (e), so
+  104(d)(2) is now 104(e)(2) (a reading of 3001(b) and (c)); it changes no word this row quotes; read in
+  docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9913 and
+  docs/domain/sources/govinfo/billstatus-119hr2347-2026-12-26.xml:256 and :257.) Whether an individual is described in
   (b)(2), whether an amount is received by reason of a combat-related injury, what the Department of Veterans Affairs
   would pay on application, and which of a person's or a household member's income counts, are the agency's
   determination, with what the armed forces and that Department hold.
@@ -22063,8 +22155,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:11 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04; a search of the stored law, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html,
   recorded in the section's manifest entry, found no amendment of section 104, so the 2024 Edition stands (an inference
-  from the search). Whether an injury or sickness is combat-related, and which of a person's or a household member's
-  income counts, are the agency's determination, with what the armed forces and the Department of Veterans Affairs hold.
+  from the search). (Added 2026-12-26: Public Law 119-155, division C, section 3001, enacted 2026-12-03, amends
+  104(a)(2) and adds a subsection (d), redesignating (d) as (e); it changes no word this row quotes; read in
+  docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9913 and
+  docs/domain/sources/govinfo/billstatus-119hr2347-2026-12-26.xml:256 and :257.) Whether an injury or sickness is
+  combat-related, and which of a person's or a household member's income counts, are the agency's determination, with
+  what the armed forces and the Department of Veterans Affairs hold.
 
 ### armed-forces-pension-exclusion-not-less-than-veterans-disability-compensation
 
@@ -22116,8 +22212,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:11 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04; a search of the stored law, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html,
   recorded in the section's manifest entry, found no amendment of section 104, so the 2024 Edition stands (an inference
-  from the search). Whether an individual is described in (b)(2), what the Department of Veterans Affairs would pay them
-  on application, and which of a person's or a household member's income counts, are the agency's determination.
+  from the search). (Added 2026-12-26: Public Law 119-155, division C, section 3001, enacted 2026-12-03, amends
+  104(a)(2) and adds a subsection (d), redesignating (d) as (e); it changes no word this row quotes; read in
+  docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9913 and
+  docs/domain/sources/govinfo/billstatus-119hr2347-2026-12-26.xml:256 and :257.) Whether an individual is described in
+  (b)(2), what the Department of Veterans Affairs would pay them on application, and which of a person's or a household
+  member's income counts, are the agency's determination.
 
 ### disability-income-from-injuries-of-terroristic-or-military-action-not-in-gross-income
 
@@ -22172,9 +22272,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   2025-01-06, docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:11 "currentthrough:20250106", which
   predates Public Law 119-21 of 2025-07-04; a search of the stored law,
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, recorded in the section's manifest entry, found no amendment
-  of section 104, so the 2024 Edition stands (an inference from the search). Whether an amount a person or a household
-  member receives is disability income attributable to injuries incurred as a direct result of a terroristic or military
-  action, and which of their income counts, are the agency's determination.
+  of section 104, so the 2024 Edition stands (an inference from the search). (Added 2026-12-26: Public Law 119-155,
+  division C, section 3001, enacted 2026-12-03, amends 104(a)(2) and adds a subsection (d), redesignating (d) as (e); it
+  changes no word this row quotes; read in docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9913
+  and docs/domain/sources/govinfo/billstatus-119hr2347-2026-12-26.xml:256 and :257.) Whether an amount a person or a
+  household member receives is disability income attributable to injuries incurred as a direct result of a terroristic
+  or military action, and which of their income counts, are the agency's determination.
 
 ### public-safety-officer-survivor-benefits-not-in-gross-income-for-line-of-duty-deaths
 
@@ -22244,9 +22347,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   2025-01-06, docs/domain/sources/govinfo/26-usc-104-2024-edition-2026-12-13.html:11 "currentthrough:20250106", which
   predates Public Law 119-21 of 2025-07-04; a search of the stored law,
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, recorded in the section's manifest entry, found no amendment
-  of section 104, so the 2024 Edition stands (an inference from the search). Whether an amount a person or a household
-  member receives is received pursuant to section 1201 or a State program (B) describes, whether it would have been
-  payable had the death occurred otherwise, and which of their income counts, are the agency's determination.
+  of section 104, so the 2024 Edition stands (an inference from the search). (Added 2026-12-26: Public Law 119-155,
+  division C, section 3001, enacted 2026-12-03, amends 104(a)(2) and adds a subsection (d), redesignating (d) as (e); it
+  changes no word this row quotes; read in docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9913
+  and docs/domain/sources/govinfo/billstatus-119hr2347-2026-12-26.xml:256 and :257.) Whether an amount a person or a
+  household member receives is received pursuant to section 1201 or a State program (B) describes, whether it would have
+  been payable had the death occurred otherwise, and which of their income counts, are the agency's determination.
   (Added 2026-12-25: a survivor annuity under a governmental plan on account of the death of a public safety officer
   killed in the line of duty is in
   survivor-annuity-on-account-of-death-of-public-safety-officer-killed-in-line-of-duty-excluded-from-gross-income, under
@@ -22576,10 +22682,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   qualified-benefit-defined-for-cafeteria-plans-with-health-flexible-spending-arrangement-limit (a reading of (a) with
   (f)(1)). Cafeteria plan is defined in cafeteria-plan-defined-excluding-deferred-compensation-plans-with-exceptions.
   (k), :172 "For reporting and recordkeeping requirements, see section 6039D.", is a cross reference and states no rule,
-  as the recount reads 104(d) and 102(c)(2); section 6039D is not stored. (l), :174 "The Secretary shall prescribe such
-  regulations as may be necessary to carry out the provisions of this section.", directs the Secretary and states no
-  rule a person meets, so it has no row under decision record 0015's first exception; no regulation under 125 is stored,
-  and no row says what one provides. The rows gross-income-is-all-income-from-whatever-source-derived and
+  as the recount reads 104(d) and 102(c)(2); section 6039D is not stored. (Added 2026-12-26: the 2024 Edition's 104(d)
+  is 104(e) after Public Law 119-155, division C, section 3001(b), and the new 104(d) states a rule; read in
+  docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9886 to :9899.) (l), :174 "The Secretary shall
+  prescribe such regulations as may be necessary to carry out the provisions of this section.", directs the Secretary
+  and states no rule a person meets, so it has no row under decision record 0015's first exception; no regulation under
+  125 is stored, and no row says what one provides. The rows gross-income-is-all-income-from-whatever-source-derived and
   modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts name the question
   docs/domain/open-questions.md holds on pay a person elects to put before tax into a retirement plan or a cafeteria
   plan, and the rows on 26 U.S.C. 125, 402(e)(3), 402(g)(1) and 401(k)(2) narrow it and do not answer it. What they
@@ -22616,13 +22724,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   amounts-received-under-life-insurance-contract-paid-by-reason-of-death-of-insured-excluded-from-gross-income to
   interest-received-from-federal-government-in-action-to-recover-property-seized-by-internal-revenue-service-excluded,
   in the topic on death benefits, injury payments and disaster relief, and from
-  discharge-of-indebtedness-in-title-11-case-or-when-taxpayer-is-insolvent-excluded-from-gross-income
-  to scholarship-for-qualified-elementary-or-secondary-education-expenses-of-eligible-student-excluded, in the topic on
+  discharge-of-indebtedness-in-title-11-case-or-when-taxpayer-is-insolvent-excluded-from-gross-income to
+  scholarship-for-qualified-elementary-or-secondary-education-expenses-of-eligible-student-excluded, in the topic on
   more exclusions from gross income: cancelled debts, a home sold, scholarships and tribal benefits; decision record
-  0035.) Neither 125 nor 402
-  uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and no row says that every
-  amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the gross income of a
-  participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
+  0035.) Neither 125 nor 402 uses the words before tax or pre-tax (a search of the stored sections, 0 lines each), and
+  no row says that every amount taken out of pay before tax is left out of income. Where (a) keeps an amount out of the
+  gross income of a participant, it is out of adjusted gross income, which 26 U.S.C. 62(a) defines from gross income,
   docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html:20 "gross income minus the following deductions:",
   and out of the modified adjusted gross income of 26 U.S.C. 36B(d)(2)(B),
   docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:216 "means adjusted gross income increased by",

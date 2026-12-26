@@ -12189,7 +12189,9 @@ The sweeps, each by script on the working tree by this entry unless named:
 Where 2.5f ends. It rows the rest of part III that decision record 0034 gave increments 2.5f to 2.5j, 59 rows under
 three topics, stores 30 sections and one notice, and raises three questions; increments 2.5g to 2.5j are not built.
 Increment 3 comes next, after the orchestrator has Public Law 119-155 read against the landed rows on 26 U.S.C. 104
-before increment 2 ends, under ruling (f); that reading is planned and not done.
+before increment 2 ends, under ruling (f); that reading is planned and not done. (Added 2026-12-26: the reading was made
+on 2026-12-26, and a fix outside an increment corrects the rows on 104 for Public Law 119-155, division C, section 3001;
+read in docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9929.)
 
 Deviations from the plan, each once:
 
@@ -12226,6 +12228,9 @@ Still unverified, each an observable gap:
   119-111; no later amendment was checked beyond the docket and watch checks' searches of 49 laws by their text and
   report 3's reading of the list to 119-164.
 - Public Law 119-155's amendment of section 104 was reported by report 3 and not read against the landed 104 rows.
+  (Added 2026-12-26: it was read against them on 2026-12-26, after 2.5f landed, and a fix outside an increment corrects
+  them for Public Law 119-155, division C, section 3001; read in
+  docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9929.)
 - Each of B3's 252 readings, an AI agent's on the part III copy, and that no Rule drops a condition of its section
   beyond the places the reviewers read; reviewer 4 read 22 of the 59 rows and not B3's readings.
 - The pointers not stored, among them 7702B, 692, 1860D-22, 9501, 220, 25F beyond the lines quoted, the Higher Education
