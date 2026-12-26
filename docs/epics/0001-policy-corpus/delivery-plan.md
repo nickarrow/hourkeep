@@ -28,11 +28,7 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.5c What else counts as income: adjusted gross income, the Code's exclusions, and the Medicaid statute's disregards
 - [x] 2.5d Filing status, and pay put into a retirement plan
 - [x] 2.5e Health coverage, dependent care and adoption assistance from an employer
-- [ ] 2.5f Fringe benefits, meals and lodging, educational assistance and Trump accounts
-- [ ] 2.5g Pay and benefits for military and public service
-- [ ] 2.5h Death benefits, injury and insurance payments, disaster relief and wrongful incarceration
-- [ ] 2.5i Debts discharged, a home sold, property and savings bonds
-- [ ] 2.5j Scholarships, tribal benefits, health accounts and the rest
+- [x] 2.5f Other exclusions from gross income, the rest of part III: meals, fringe benefits, cancelled debts and more
 - [ ] 3. The statute and the supporting rules
 - [ ] 4. Federal and Colorado facts
 - [ ] 5. The domain skill, complete
@@ -70,12 +66,23 @@ since its inventory before the first row came to 110 candidate rows.)
 (Added 2026-12-23: increment 2.5d is built after 2.5c and before increment 3, as decision record 0033 decides, and its
 section stands after 2.5c's in numeric order, so that the rest of part III of subchapter B of the Code's chapter 1 has
 rows of its own; decision record 0033.) (Added 2026-12-24: decision record 0034 gives increment 2.5d filing status
-and pay put into a retirement plan, and the rest of part III to increments 2.5e to 2.5j; decision record 0034.)
+and pay put into a retirement plan, and the rest of part III to increments 2.5e to 2.5j; decision record 0034.) (Added
+2026-12-25: decision record 0035 rows the sections decision record 0034 gave increments 2.5f to 2.5j in increment 2.5f,
+under three topics, on other exclusions from gross income, on death benefits, injury payments and disaster relief, and
+on more exclusions from gross income; decision record 0035.)
 (Corrected 2026-12-24: said "2.5d The rest of the Code's exclusions from gross income, and filing status"; decision
 record 0034.)
 (Added 2026-12-24: increments 2.5e to 2.5j are built after 2.5d and before increment 3, in that order, as decision
 record 0034 decides, and their sections stand after 2.5d's in numeric order, so that each kind of exclusion the rest of
-part III holds has rows and a topic of its own; decision record 0034.)
+part III holds has rows and a topic of its own; decision record 0034.) (Added 2026-12-25: decision record 0035 rows the
+sections decision record 0034 gave increments 2.5f to 2.5j in increment 2.5f, under three topics, on other exclusions
+from gross income, on death benefits, injury payments and disaster relief, and on more exclusions from gross income;
+decision record 0035.)
+(Corrected 2026-12-25: said "2.5f Fringe benefits, meals and lodging, educational assistance and Trump accounts", "2.5g
+Pay and benefits for military and public service", "2.5h Death benefits, injury and insurance payments, disaster relief
+and wrongful incarceration", "2.5i Debts discharged, a home sold, property and savings bonds" and "2.5j Scholarships,
+tribal benefits, health accounts and the rest"; decision record 0035 rows the provisions of increments 2.5g to 2.5j in
+increment 2.5f, so their boxes leave the list.)
 
 ## Prerequisites
 
@@ -138,11 +145,17 @@ Checked 2026-10-16:
   fields revises those in the same change, or its commit message or Done entry says why they still hold. They rank
   below the question's fields and every row. (Added 2026-12-16; decision record 0028.)
 - No app code. American English. The house style in `AGENTS.md`.
+- Treasury regulations under title 26, 26 CFR part 1, are named in a row's Note where they define a term the row uses,
+  and none is stored, for every section decision record 0034 gave increments 2.5f to 2.5j; 26 CFR 1.61-2, stored before,
+  stays stored. (Added 2026-12-25; decided by the owner.)
 - Each increment changes what HourKeep will say, so each gets the full review: a reviewer against the sources, one
   against the mechanism, a cold reader, a red team, and one who carries out the instructions.
 - Each topic is sized under decision record 0015 before its first row: every provision its paragraphs bring in, how each
   is handled, and its count at 40 and at about 31 words a row. If 2.3 or 2.5 would pass 64, it splits where 0015 says,
-  with a dated mark in this plan. (Added 2026-11-13; decided by the owner.)
+  with a dated mark in this plan. (Added 2026-11-13; decided by the owner.) (Added 2026-12-25: for the 35 provisions
+  decision record 0035 gives increment 2.5f, the inventory counts by section, one row per section or more where a
+  section makes distinct exclusions, in place of 0015's paragraph count, and the stop before the 65th row stands;
+  decision record 0035.)
 - The skill's description, once increment 2.8 lands, says: "Use for anything about Medicaid work requirements, also
   called community engagement, and the letters about them. Covers who must meet them and who is exempt or excluded, such
   as parents and caregivers, pregnant or postpartum people, veterans, American Indians and Alaska Natives, former foster
@@ -5861,7 +5874,10 @@ on the rest of part III of subchapter B of the Code's chapter 1 and on SSA 1902(
 increment 2.5c, as decision record 0024 decides; full review 2026-12-13.) (Added 2026-12-23: decision record 0033 gives
 2.5c of part III 103, 104 beyond (a)(1), 125 and 131 only, and the rest of part III to increment 2.5d; decision record
 0033.) (Added 2026-12-24: decision record 0034 gives increment 2.5d filing status and pay put into a retirement plan,
-and the rest of part III to increments 2.5e to 2.5j; decision record 0034.)
+and the rest of part III to increments 2.5e to 2.5j; decision record 0034.) (Added 2026-12-25: decision record 0035 rows
+the sections decision record 0034 gave increments 2.5f to 2.5j in increment 2.5f, under three topics, on other
+exclusions from gross income, on death benefits, injury payments and disaster relief, and on more exclusions from gross
+income; decision record 0035.)
 
 ### Delivers
 
@@ -6046,7 +6062,10 @@ them 104(a)(4), 125 and 131, which the review named, and 103, which 2.5b's Notes
 1902(e)(14)(J), (K) and (e)(15). (Added 2026-12-23: decision record 0033 gives 2.5c of part III 103, 104 beyond (a)(1),
 125 and 131 only, and the rest of part III to increment 2.5d; decision record 0033.) (Added 2026-12-24: decision record
 0034 gives increment 2.5d filing status and pay put into a retirement plan, and the rest of part III to increments 2.5e
-to 2.5j; decision record 0034.) The orchestrator wrote 2.5c's plan section, its title and its fresh-session question;
+to 2.5j; decision record 0034.) (Added 2026-12-25: decision record 0035 rows the sections decision record 0034 gave
+increments 2.5f to 2.5j in increment 2.5f, under three topics, on other exclusions from gross income, on death benefits,
+injury payments and disaster relief, and on more exclusions from gross income; decision record 0035.) The orchestrator
+wrote 2.5c's plan section, its title and its fresh-session question;
 the owner accepted the record, not those words.
 
 Decision D8 is reversed in part by the orchestrator's ruling (b). D8 read decision record 0015's second exception as
@@ -6536,7 +6555,9 @@ Deviations from the plan:
   (Added 2026-12-23: decision record 0033 gives 2.5c of part III 103, 104 beyond (a)(1), 125 and 131 only, and the rest
   of part III to increment 2.5d; decision record 0033.) (Added 2026-12-24: decision record 0034 gives increment 2.5d
   filing status and pay put into a retirement plan, and the rest of part III to increments 2.5e to 2.5j; decision
-  record 0034.)
+  record 0034.) (Added 2026-12-25: decision record 0035 rows the sections decision record 0034 gave increments 2.5f to
+  2.5j in increment 2.5f, under three topics, on other exclusions from gross income, on death benefits, injury payments
+  and disaster relief, and on more exclusions from gross income; decision record 0035.)
 - D5's reason for leaving 62 and 63 unrowed, "so that the count stays at or under 64", is not one of 0015's
   exceptions, as the review showed (R1-5); 0024 replaces it as the reason, under 0015's third exception.
 - D8 reversed in part by ruling (b): Revenue Procedure 2025-32 stored, beyond the plan's list, and G2 narrowed.
@@ -7046,7 +7067,10 @@ row its review's fixes add would have taken 2.5b to about 87 rows, by the review
 a slice of what decision record 0024 gave it, under a topic of its own, and gives the rest of part III, with the
 provisions the owner's answer gives it, to increment 2.5d, whose section follows this one; decision record 0033.)
 (Added 2026-12-24: decision record 0034 gives increment 2.5d filing status and pay put into a retirement plan, the rest
-of part III to increments 2.5e to 2.5j, and 26 CFR 1.61-2(b) to increment 2.5g; decision record 0034.)
+of part III to increments 2.5e to 2.5j, and 26 CFR 1.61-2(b) to increment 2.5g; decision record 0034.) (Added
+2026-12-25: decision record 0035 rows the sections decision record 0034 gave increments 2.5f to 2.5j in increment 2.5f,
+under three topics, on other exclusions from gross income, on death benefits, injury payments and disaster relief, and
+on more exclusions from gross income; decision record 0035.)
 
 ### Delivers
 
@@ -7131,7 +7155,10 @@ of part III to increments 2.5e to 2.5j, and 26 CFR 1.61-2(b) to increment 2.5g; 
   1.61-2(b), stored, which leaves some allowances of the Armed Forces, NOAA and the Public Health Service out of gross
   income. (Added 2026-12-24: decision record 0034 gives increment 2.5d filing status and pay put into a retirement
   plan, the rest of part III to increments 2.5e to 2.5j, and 26 CFR 1.61-2(b) to increment 2.5g; decision record
-  0034.) Named in a Note only, with no row anywhere: 26 U.S.C. 6013 and 911, as Deliberately not has them; 26 U.S.C.
+  0034.) (Added 2026-12-25: decision record 0035 rows the sections decision record 0034 gave increments 2.5f to 2.5j in
+  increment 2.5f, under three topics, on other exclusions from gross income, on death benefits, injury payments and
+  disaster relief, and on more exclusions from gross income; decision record 0035.) Named in a
+  Note only, with no row anywhere: 26 U.S.C. 6013 and 911, as Deliberately not has them; 26 U.S.C.
   224, on qualified tips, under decision record 0015's first exception, since it reduces taxable income and not adjusted
   gross income; SSA 224, SSA 708 and the Railroad Retirement Act of 1974, under 0015's second exception, their storing
   left to 2.5d; and 42 U.S.C. 423, which nothing brings in. The sections a provision cites for a deduction or a
@@ -7226,7 +7253,10 @@ which Public Law 119-21 adds, left out under decision record 0015's first except
 5000A, and on a link (R2-10), unless a row of this increment cites 151 or 5000A; decision record 0033; the
 orchestrator's rulings D9, D20 and D21 of 2026-12-23.)
 (Added 2026-12-24: decision record 0034 gives increment 2.5d filing status and pay put into a retirement plan, the rest
-of part III to increments 2.5e to 2.5j, and 26 CFR 1.61-2(b) to increment 2.5g; decision record 0034.)
+of part III to increments 2.5e to 2.5j, and 26 CFR 1.61-2(b) to increment 2.5g; decision record 0034.) (Added
+2026-12-25: decision record 0035 rows the sections decision record 0034 gave increments 2.5f to 2.5j in increment 2.5f,
+under three topics, on other exclusions from gross income, on death benefits, injury payments and disaster relief, and
+on more exclusions from gross income; decision record 0035.)
 
 ### Why this shape
 
@@ -7309,7 +7339,10 @@ beyond (a)(1), 125 and 131, pay deferred under 26 U.S.C. 402(e)(3), and the Medi
 1902(e)(14)(J) and (K) and (e)(15). It is the first of the two increments decision record 0033 split decision record
 0024's work into; increment 2.5d takes the rest of part III of subchapter B of the Code's chapter 1, and filing status.
 (Added 2026-12-24: decision record 0034 gives increment 2.5d filing status and pay put into a retirement plan, and the
-rest of part III to increments 2.5e to 2.5j; decision record 0034.) Its rows sit under a topic of their own, "What
+rest of part III to increments 2.5e to 2.5j; decision record 0034.) (Added 2026-12-25: decision record 0035 rows the
+sections decision record 0034 gave increments 2.5f to 2.5j in increment 2.5f, under three topics, on other exclusions
+from gross income, on death benefits, injury payments and disaster relief, and on more exclusions from gross income;
+decision record 0035.) Its rows sit under a topic of their own, "What
 else counts as income: adjusted gross income, the Code's exclusions, and the Medicaid statute's disregards", with a
 topic file and a review page.
 
@@ -7610,7 +7643,10 @@ Delivers cites.
   the rows that cite them: 26 U.S.C. 2(a), 2(b) and 7703 (rows 23 and 30); 403(b) (row 53); and 26 CFR 1.61-2(b), stored
   (row 35). (Added 2026-12-24: decision record 0034 gives increment 2.5d filing status and pay put into a retirement
   plan, the rest of part III to increments 2.5e to 2.5j, and 26 CFR 1.61-2(b) to increment 2.5g; decision record
-  0034.) Note only, no row anywhere: 26 U.S.C. 6013 and 911; 26 U.S.C. 224, under 0015's first exception, since it
+  0034.) (Added 2026-12-25: decision record 0035 rows the sections decision record 0034 gave increments 2.5f to 2.5j in
+  increment 2.5f, under three topics, on other exclusions from gross income, on death benefits, injury payments and
+  disaster relief, and on more exclusions from gross income; decision record 0035.) Note only, no
+  row anywhere: 26 U.S.C. 6013 and 911; 26 U.S.C. 224, under 0015's first exception, since it
   reduces taxable income and not adjusted gross income; SSA 224, SSA 708 and the Railroad Retirement Act of 1974, under
   its second exception, their storing left to 2.5d; and 42 U.S.C. 423, which nothing brings in. Pointers, under the
   owner's call of 2026-11-14 and his answer on D4: the sections a provision cites for a deduction or a definition,
@@ -7717,7 +7753,10 @@ Each other passage pointed or corrected, every existing word kept or quoted in i
 - `household-income.md`, the Code group's prose (lines 299 to 302): after "leaving them to increment 2.5c, as decision
   record 0024 decides." an Added mark saying 2.5c rows 62(a), 103, 104 beyond (a)(1), 125 and 131 in the new topic and
   2.5d takes the rest of part III. (Added 2026-12-24: decision record 0034 gives increment 2.5d filing status and pay
-  put into a retirement plan, and the rest of part III to increments 2.5e to 2.5j; decision record 0034.) No rule item
+  put into a retirement plan, and the rest of part III to increments 2.5e to 2.5j; decision record 0034.) (Added
+  2026-12-25: decision record 0035 rows the sections decision record 0034 gave increments 2.5f to 2.5j in increment
+  2.5f, under three topics, on other exclusions from gross income, on death benefits, injury payments and disaster
+  relief, and on more exclusions from gross income; decision record 0035.) No rule item
   touched; the `SKILL.md` household income item is unchanged.
 - `docs/domain/supporting-regs/README.md` (315 lines, main 271): four Added marks by the pointers-and-corrections item,
   after the 6012(a)(1) blockquote (the 63 rows), after § 435.603(e)'s exception on lump sums (rows 57 to 60, the two
@@ -7851,7 +7890,10 @@ storing of SSA 224, SSA 708 and the Railroad Retirement Act; Q1's (iii) for its 
 and P1's cross references 102(c)(2) and section 140, as pointers. Its section asks its own inventory and record before
 any row; the recount put it at a floor of 37 and about 432 in full, so it will likely split again (R4-16).
 (Added 2026-12-24: decision record 0034 gives increment 2.5d filing status and pay put into a retirement plan, the rest
-of part III to increments 2.5e to 2.5j, and 26 CFR 1.61-2(b) to increment 2.5g; decision record 0034.)
+of part III to increments 2.5e to 2.5j, and 26 CFR 1.61-2(b) to increment 2.5g; decision record 0034.) (Added
+2026-12-25: decision record 0035 rows the sections decision record 0034 gave increments 2.5f to 2.5j in increment 2.5f,
+under three topics, on other exclusions from gross income, on death benefits, injury payments and disaster relief, and
+on more exclusions from gross income; decision record 0035.)
 
 Deviations from the plan, each once:
 
@@ -8339,7 +8381,10 @@ increment 2.5c and before increment 3. This increment keeps filing status, 26 U.
 put into a retirement plan, 26 U.S.C. 403(b), 457, 402A, 401(k)(3) and 402(g)(2)(C)(i), (g)(5) and (g)(7), a floor of 8
 and a full count of 102 by 2.5d's recount of 2026-12-24, section G; the rest of part III goes to increments 2.5e to
 2.5j, and 26 CFR 1.61-2(b) to increment 2.5g. Everything this section gave it came to a floor of 46 and a full count of
-517, so a stop before the 65th row was likely, though the records did not force a split; decision record 0034.)
+517, so a stop before the 65th row was likely, though the records did not force a split; decision record 0034.) (Added
+2026-12-25: decision record 0035 rows the sections decision record 0034 gave increments 2.5f to 2.5j in increment 2.5f,
+under three topics, on other exclusions from gross income, on death benefits, injury payments and disaster relief, and
+on more exclusions from gross income; decision record 0035.)
 
 ### Delivers
 
@@ -8355,7 +8400,10 @@ and a full count of 102 by 2.5d's recount of 2026-12-24, section G; the rest of 
   decision record 0034.) (Added 2026-12-23; decision record 0033; 2.5c's recount of 2026-12-23, sections C and G.)
   (Added 2026-12-24: decision record 0034 gives every section of this paragraph, and each amendment named, to
   increments 2.5e to 2.5j, by subject, as their sections list them, and none of them to this increment; decision record
-  0034; 2.5d's recount of 2026-12-24, section G.)
+  0034; 2.5d's recount of 2026-12-24, section G.) (Added 2026-12-25: decision record 0035 rows the sections decision
+  record 0034 gave increments 2.5f to 2.5j in increment 2.5f, under three topics, on other exclusions from gross income,
+  on death benefits, injury payments and disaster relief, and on more exclusions from gross income; decision record
+  0035.)
 - Rows for the provisions the owner's answer on D5 of 2026-12-23 gives this increment: 26 U.S.C. 2(a), 2(b) and 7703,
   which decide marital and filing status for the thresholds of 26 U.S.C. 6012(a)(1), as 6012's "(as defined in section
   2(a))", "(as defined in section 2(b))" and "(determined by applying section 7703)" bring them in; 26 U.S.C. 403(b),
@@ -8364,7 +8412,10 @@ and a full count of 102 by 2.5d's recount of 2026-12-24, section G; the rest of 
   the Public Health Service out of gross income. (Added 2026-12-23; decision record 0033; 2.5c's recount of 2026-12-23,
   section F.) (Added 2026-12-24: decision record 0034 keeps 2(a), 2(b), 7703 and 403(b) here, with 2(c), which 2(b)(1)'s
   "not married" brings in, and gives 26 CFR 1.61-2(b) to increment 2.5g, with the military exclusions of 112 and 134;
-  decision record 0034; 2.5d's recount of 2026-12-24, section D.)
+  decision record 0034; 2.5d's recount of 2026-12-24, section D.) (Added 2026-12-25: decision record 0035 rows the
+  sections decision record 0034 gave increments 2.5f to 2.5j in increment 2.5f, under three topics, on other exclusions
+  from gross income, on death benefits, injury payments and disaster relief, and on more exclusions from gross income;
+  decision record 0035.)
 - For its inventory, the provisions increment 2.5c's rows name as not rowed there and given to this increment, each of
   which can change whether an amount is in gross income: who is highly compensated under 26 U.S.C. 125(e)(1)(C), which
   125 does not define for (e) (a reading); whether a qualified reservist distribution under 125(h) is in gross income,
@@ -8401,7 +8452,10 @@ and a full count of 102 by 2.5d's recount of 2026-12-24, section G; the rest of 
   splits it, as decision record 0033 has it. (Added 2026-12-23; decision record 0033.) (Added 2026-12-24: 2.5d's
   recount of 2026-12-24 serves as that inventory, and as the starting count each of increments 2.5e to 2.5j reads again
   before its first row; it found neither stop forced, and decision record 0034 is the record that splits it before the
-  build; decision record 0034; the orchestrator's ruling D3 of 2026-12-24.)
+  build; decision record 0034; the orchestrator's ruling D3 of 2026-12-24.) (Added 2026-12-25: decision record 0035 rows
+  the sections decision record 0034 gave increments 2.5f to 2.5j in increment 2.5f, under three topics, on other
+  exclusions from gross income, on death benefits, injury payments and disaster relief, and on more exclusions from
+  gross income; decision record 0035.)
 - Each sentence of increments 2.5b's and 2.5c's rows, topic files, open questions and Done entries that leaves one of
   these provisions to this increment changed, by a dated mark, to name the rows that now carry it. (Added 2026-12-23;
   decision record 0033.) (Added 2026-12-24: a sentence that leaves to this increment a provision decision record 0034
@@ -8433,7 +8487,10 @@ and a full count of 102 by 2.5d's recount of 2026-12-24, section G; the rest of 
   nothing brings in, and 403(a) and (c), named in Notes only; 2(e), a cross reference, a pointer; 26 CFR 1.61-2(b) to
   increment 2.5g; and 125(e)(1)(C) and 125(h), rowed by 2.5c, an open question each (D8). On D7, section 139L stays out
   under decision record 0015's first exception and is named in increment 2.5i's inventory with the reason. (Added
-  2026-12-24; decision record 0034; 2.5d's recount of 2026-12-24, sections C, D and P.)
+  2026-12-24; decision record 0034; 2.5d's recount of 2026-12-24, sections C, D and P.) (Added 2026-12-25: decision
+  record 0035 rows the sections decision record 0034 gave increments 2.5f to 2.5j in increment 2.5f, under three topics,
+  on other exclusions from gross income, on death benefits, injury payments and disaster relief, and on more exclusions
+  from gross income; decision record 0035.)
 - The new topic, on the owner's D4: the `##` heading "Pay put into a retirement plan: 403(b) annuities, 457 deferred
   compensation and Roth contributions", after the topic on what else counts as income's last row and before `## How the
   state verifies`; its topic file
@@ -8503,7 +8560,9 @@ U.S.C. 2(d), 403(a) or 403(c), which are named in Notes, and on 125(e)(1)(C) or 
 open questions here. Revenue Procedure 2026-35 and the IRS's Notices 2025-67 and 2026-66, and any yearly figure they
 give, since no row states one. The Railroad Retirement Act of 1974 beyond section 3, the rest of 45 U.S.C. chapter 9;
 decision record 0034; 2.5d's recount of 2026-12-24, sections C, D, F and G; the orchestrator's ruling G1 of
-2026-12-24.)
+2026-12-24.) (Added 2026-12-25: decision record 0035 rows the sections decision record 0034 gave increments 2.5f to 2.5j
+in increment 2.5f, under three topics, on other exclusions from gross income, on death benefits, injury payments and
+disaster relief, and on more exclusions from gross income; decision record 0035.)
 
 ### Why this shape
 
@@ -8622,7 +8681,9 @@ when the Code counts pay put into a 403(b) annuity, a 457 deferred compensation 
 payment from one, as gross income, under 26 U.S.C. 403(b), 457 and 402A, with 401(k)(3) and 402(g)(2)(C), (g)(5) and
 (g)(7). It is the first of the seven increments decision record 0034 split 2.5d's plan section into before the build;
 increments 2.5e to 2.5j take the rest of part III of subchapter B of the Code's chapter 1, in that order, all before
-increment 3.
+increment 3. (Added 2026-12-25: decision record 0035 rows the sections decision record 0034 gave increments 2.5f to 2.5j
+in increment 2.5f, under three topics, on other exclusions from gross income, on death benefits, injury payments and
+disaster relief, and on more exclusions from gross income; decision record 0035.)
 
 The filing status rows join the household income topic after its rows on 6012(a)(1). The retirement rows sit under a
 topic of their own, "Pay put into a retirement plan: 403(b) annuities, 457 deferred compensation and Roth
@@ -8870,12 +8931,17 @@ on the working tree:
 - The sections of part III in force that 2.5b and 2.5c do not row (101, 105 to 112, 117, 119, 121 to 123, 126, 127, 129,
   130, 132, 134 to 139 and 139A to 139I, and 128, 139J and 139K, which Public Law 119-21 adds), with every amendment of
   Public Law 119-21 read in: no rows here. Decision record 0034 gives every one, and each amendment named, to increments
-  2.5e to 2.5j by subject, whose plan sections list them with the lines of the law that amend them. The recount's
+  2.5e to 2.5j by subject, whose plan sections list them with the lines of the law that amend them. (Added 2026-12-25:
+  decision record 0035 rows the sections decision record 0034 gave increments 2.5f to 2.5j in increment 2.5f, under
+  three topics, on other exclusions from gross income, on death benefits, injury payments and disaster relief, and on
+  more exclusions from gross income; decision record 0035.) The recount's
   figures, a floor of 37 and a full count of 412, replace the section's "about 432" by a Corrected mark.
 - 26 U.S.C. 2(a), 2(b) and 7703, for 6012(a)(1)'s thresholds: ten rows under household income, 18695 to 19288, three on
   2(a), three on 2(b), one on 2(c), which 2(b)(1)'s "not married" brings in, and three on 7703. 26 U.S.C. 403(b):
   fourteen rows under the new heading, 24190 to 25284. 26 CFR 1.61-2(b): no row here; decision record 0034 gives it to
-  2.5g with sections 112 and 134.
+  2.5g with sections 112 and 134. (Added 2026-12-25: decision record 0035 rows the sections decision record 0034 gave
+  increments 2.5f to 2.5j in increment 2.5f, under three topics, on other exclusions from gross income, on death
+  benefits, injury payments and disaster relief, and on more exclusions from gross income; decision record 0035.)
 - The provisions 2.5c's rows gave this increment's inventory: 457, fifteen rows, 25358 to 26590; 402A, fifteen rows,
   26651 to 28032; 401(k)(3), one row, 28134; 402(g)(2)(C)(i), (g)(5) and (g)(7), three rows, 28279 to 28443.
   125(e)(1)(C) and 125(h), rowed by 2.5c, get an open question each and no new row, on D8.
@@ -8890,7 +8956,10 @@ on the working tree:
   below, each recording its search of Public Laws 119-21 and 119-111, which found no amendment of any of the eight; that
   none exists is an inference from those searches. 401, 402, 125, 6012, 61, 62 and 36B were already stored.
 - An inventory before the first row: 2.5d's recount of 2026-12-24 served as it under the orchestrator's ruling D3, and
-  is the starting count each of 2.5e to 2.5j reads again before its first row. Decision record 0034 is the record that
+  is the starting count each of 2.5e to 2.5j reads again before its first row. (Added 2026-12-25: decision record 0035
+  rows the sections decision record 0034 gave increments 2.5f to 2.5j in increment 2.5f, under three topics, on other
+  exclusions from gross income, on death benefits, injury payments and disaster relief, and on more exclusions from
+  gross income; decision record 0035.) Decision record 0034 is the record that
   splits the work before the build.
 - The count against 64: 58 rows, 10 in household income and 48 in the new topic. Each rows item counted the new headings
   first (0, 10, 24 and 39).
@@ -8979,7 +9048,10 @@ count is 58 against the 64 per increment, and the topic files end at 799, 539 an
 - 26 U.S.C. 457, by the stored 401 and 402 and by ruling Q1 and R1b-11 of 2.5c, kept on D17: rowed whole, fifteen rows,
   on a full count of 40.
 - 26 U.S.C. 402A, by ruling Q1 (iii): rowed whole, fifteen rows, on a full count of 30; 401(k)(3), one row;
-  402(g)(2)(C)(i), (g)(5) and (g)(7), three. 26 CFR 1.61-2(b): to 2.5g. 125(e)(1)(C) and 125(h): D8, an open question
+  402(g)(2)(C)(i), (g)(5) and (g)(7), three. 26 CFR 1.61-2(b): to 2.5g. (Added 2026-12-25: decision record 0035 rows the
+  sections decision record 0034 gave increments 2.5f to 2.5j in increment 2.5f, under three topics, on other exclusions
+  from gross income, on death benefits, injury payments and disaster relief, and on more exclusions from gross income;
+  decision record 0035.) 125(e)(1)(C) and 125(h): D8, an open question
   each.
 - 139L: D7, left out under 0015's first exception, every qualified lender its (b) defines being an institution, and
   named in 2.5i's plan section with the reason. 115 and 118: out under the same exception, as 2.5d's section had them.
@@ -8988,7 +9060,9 @@ count is 58 against the 64 per increment, and the topic files end at 799, 539 an
   rows (D6). The first address tried for SSA 708, 42 U.S.C. 908, is "Omitted" and was not kept. The Act's other
   sections, the rest of 45 U.S.C. chapter 9, subchapter IV, are not stored.
 - Revenue Procedure 2026-35 (D16) and Notices 2025-67 and 2026-66 (G1): not stored. The rest of part III: to 2.5e to
-  2.5j (D1).
+  2.5j (D1). (Added 2026-12-25: decision record 0035 rows the sections decision record 0034 gave increments 2.5f to 2.5j
+  in increment 2.5f, under three topics, on other exclusions from gross income, on death benefits, injury payments and
+  disaster relief, and on more exclusions from gross income; decision record 0035.)
 
 Text of other topics quoted or named in 2.5d's Notes and not rowed again: 6012(a)(1)'s line 23, 63(c)(2) and 63(g),
 402(e)(3), 402(g)(1) and 401(k)(2), 402(c)(8)(B) and 401(a)(9)(I), the chain of 61(a), 62(a), 36B(d)(2)(B) and 42
@@ -9205,10 +9279,16 @@ employer (105, 106, 129 and 137); 2.5f, fringe benefits, meals and lodging, educ
 26 CFR 1.61-2(b)); 2.5h, death benefits, injury and insurance payments, disaster relief and wrongful incarceration (101,
 123, 130, 139, 139F and 139H); 2.5i, debts discharged, a home sold, property and savings bonds (108, 109, 110, 111, 121,
 126, 135 and 136, with 139L named and left out); and 2.5j, scholarships, tribal benefits, health accounts and the rest
-(107, 117, 138, 139A, 139D, 139E, 139G, 139I and 139K), all before increment 3. From this increment, 2.5e takes the
+(107, 117, 138, 139A, 139D, 139E, 139G, 139I and 139K), all before increment 3. (Added 2026-12-25: decision record 0035
+rows the sections decision record 0034 gave increments 2.5f to 2.5j in increment 2.5f, under three topics, on other
+exclusions from gross income, on death benefits, injury payments and disaster relief, and on more exclusions from gross
+income; decision record 0035.) From this increment, 2.5e takes the
 pre-tax question's cafeteria plan half and the 125(h) question's sections 105 and 106; 2.5f takes Notice 2026-72 as a
 lead; 2.5g takes 139B, which the length of service award row names since R4-7; and the review left 401(k)(4),
-402(g)(2)(A), (g)(2)(D) and (g)(6) and section 79 without a destination, for the owner.
+402(g)(2)(A), (g)(2)(D) and (g)(6) and section 79 without a destination, for the owner. (Added 2026-12-25: decision
+record 0035 rows the sections decision record 0034 gave increments 2.5f to 2.5j in increment 2.5f, under three topics,
+on other exclusions from gross income, on death benefits, injury payments and disaster relief, and on more exclusions
+from gross income; decision record 0035.)
 
 Deviations from the plan, each once:
 
@@ -9761,7 +9841,10 @@ increment 2.5f, all before increment 3; decision record 0034.)
   section 2903; 23(d), (e), (f) and (g), which sections 70402 and 70403 amend; and 1(f)(3). Named by the existing rows
   that state them: 104(a)(3), in the 105(e) row's Note; 6012, with 106(b)(4); and 219, 221 and 911. A Note only: 115,
   left out of part III under decision record 0015's first exception as income accruing to a State, as decision record
-  0033 has it. Later increments, quoted in a Note once their rows exist: 127(b), 2.5f's, and 135, 2.5i's. This
+  0033 has it. Later increments, quoted in a Note once their rows exist: 127(b), 2.5f's, and 135, 2.5i's. (Added
+  2026-12-25: decision record 0035 rows the sections decision record 0034 gave increments 2.5f to 2.5j in increment
+  2.5f, under three topics, on other exclusions from gross income, on death benefits, injury payments and disaster
+  relief, and on more exclusions from gross income; decision record 0035.) This
   increment's rows: 105, which 106 cites. Stored with no rows, under decision record 0015's second exception, on the
   orchestrator's ruling D9: section 2(a) of the Railroad Unemployment Insurance Act, 45 U.S.C. 352, whose benefits for
   days of sickness 105(i) puts in gross income. Section 79, group-term life insurance purchased for employees, which
@@ -9791,7 +9874,9 @@ increment 2.5f, all before increment 3; decision record 0034.)
   mark. (Added 2026-12-24; decision record 0034; the inventory of 2026-12-24, section K.) (Added 2026-12-24: the
   sentence of `pay-put-into-a-retirement-plan.md` takes no mark, since it stays true, 2.5e being among increments 2.5e
   to 2.5j, and a mark naming the topic would take the file past decision record 0016's 800 lines; the orchestrator's
-  ruling L1 of 2026-12-24.)
+  ruling L1 of 2026-12-24.) (Added 2026-12-25: decision record 0035 rows the sections decision record 0034 gave
+  increments 2.5f to 2.5j in increment 2.5f, under three topics, on other exclusions from gross income, on death
+  benefits, injury payments and disaster relief, and on more exclusions from gross income; decision record 0035.)
 - The open questions and readings, by the inventory of 2026-12-24, section L. "Is pay a person elects to put before tax
   into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" is
   narrowed under decision record 0022, not answered: these rows state on stored lines that kinds of benefit are left out
@@ -9829,7 +9914,10 @@ increment 2.5f, all before increment 3; decision record 0034.)
 ### Deliberately not
 
 The other sections of part III, which decision record 0034 gives to increments 2.5d and 2.5f to 2.5j, and 26 U.S.C.
-125, which increment 2.5c rows. The sections these cite for a deduction or a definition, which are pointers. Any figure
+125, which increment 2.5c rows. (Added 2026-12-25: decision record 0035 rows the sections decision record 0034 gave
+increments 2.5f to 2.5j in increment 2.5f, under three topics, on other exclusions from gross income, on death benefits,
+injury payments and disaster relief, and on more exclusions from gross income; decision record 0035.) The sections these
+cite for a deduction or a definition, which are pointers. Any figure
 the IRS publishes for a year, and any figure for a person's household income. (Added 2026-12-24; decision record 0034;
 2.5d's recount of 2026-12-24, sections E and G.)
 (Added 2026-12-24: rows on the eight paragraphs the owner left out on D2, which Delivers names, and on the seven units
@@ -10003,7 +10091,10 @@ agent, and no person with Medicaid or tax policy expertise has read the rows. Wh
 
 For the owner, a reading route, starting with what 2.5e is and where it ended. It is the second of the seven increments
 decision record 0034 split the rest of part III of subchapter B of the Code's chapter 1 into; increments 2.5f to 2.5j
-take the rest, in that order, all before increment 3. Its rows sit under "Health coverage, dependent care and adoption
+take the rest, in that order, all before increment 3. (Added 2026-12-25: decision record 0035 rows the sections decision
+record 0034 gave increments 2.5f to 2.5j in increment 2.5f, under three topics, on other exclusions from gross income,
+on death benefits, injury payments and disaster relief, and on more exclusions from gross income; decision record 0035.)
+Its rows sit under "Health coverage, dependent care and adoption
 assistance from an employer", the eighteenth topic. 129(a)(2)(A)'s limit is stated as section 70404 of Public Law 119-21
 writes it, $7,500, or $3,750 on a married individual's separate return, for taxable years beginning after December 31,
 2025, with the 2024 Edition's $5,000 and $2,500 as its words for earlier years; 137's $10,000, $10,000 and $150,000,
@@ -10443,7 +10534,10 @@ stored Public Laws 119-21 and 119-111, every hit read by the rows item that wrot
 - A Note only: 115, cited by 105(j)(2)(B), left out of part III under decision record 0015's first exception as income
   accruing to a State, as decision record 0033 has it; not stored.
 - Later increments, quoted in a Note once their rows exist: 127(b), 2.5f's, named in the 137(c) row; 135, 2.5i's, named
-  in the 137(b)(2) row. Neither stored. This increment's rows: 105, which 106 cites.
+  in the 137(b)(2) row. (Added 2026-12-25: decision record 0035 rows the sections decision record 0034 gave increments
+  2.5f to 2.5j in increment 2.5f, under three topics, on other exclusions from gross income, on death benefits, injury
+  payments and disaster relief, and on more exclusions from gross income; decision record 0035.) Neither stored. This
+  increment's rows: 105, which 106 cites.
 - Stored with no rows, under decision record 0015's second exception, on the orchestrator's ruling D9: section 2(a) of
   the Railroad Unemployment Insurance Act, 45 U.S.C. 352, whose benefits for days of sickness 105(i) puts in gross
   income, quoted at its lines 33 and 34 in the 105(i) row.
@@ -10622,7 +10716,9 @@ Where 2.5e ends. It rows health coverage, dependent care and adoption assistance
 and full count 94 to be read again by its own inventory, which also reads REG-101355-26's §§ 1.128-1 to 1.128-3 and its
 planned amendment of 26 CFR 1.125-4; 127(b), which the 137(c) row names, is 2.5f's, and 135, which the 137(b)(2) row
 names, is 2.5i's. Increments 2.5g to 2.5j take the rest of part III, in decision record 0034's order, all before
-increment 3.
+increment 3. (Added 2026-12-25: decision record 0035 rows the sections decision record 0034 gave increments 2.5f to 2.5j
+in increment 2.5f, under three topics, on other exclusions from gross income, on death benefits, injury payments and
+disaster relief, and on more exclusions from gross income; decision record 0035.)
 
 Deviations from the plan, each once:
 
@@ -11034,12 +11130,20 @@ nothing; it says the loop made every decided fix and the rulings' changes. The o
 "the hand-off", in the fix loop's pointers item's calls, to "the build brief", the file that item read. These words are
 the orchestrator's, three judgment calls made without asking after the count above.
 
-## 2.5f Fringe benefits, meals and lodging, educational assistance and Trump accounts
+## 2.5f Other exclusions from gross income, the rest of part III: meals, fringe benefits, cancelled debts and more
 
 (Added 2026-12-24: decision record 0034, accepted by the owner on 2026-12-24, "yes to all eight", gives this increment
 slice C of 2.5d's recount of 2026-12-24, the sections of part III of subchapter B of chapter 1 of the Code on what an
 employer gives besides pay: fringe benefits, meals and lodging, educational assistance and contributions to Trump
 accounts. It is built after increment 2.5e and before increment 2.5g, all before increment 3; decision record 0034.)
+(Corrected 2026-12-25: said "2.5f Fringe benefits, meals and lodging, educational assistance and Trump accounts";
+decision record 0035.)
+(Added 2026-12-25: decision record 0035, accepted by the owner on 2026-12-25, "yes to 2", gives this increment the 35
+provisions decision record 0034 gave increments 2.5f to 2.5j, slices C to G of 2.5d's recount of 2026-12-24, one row per
+section or more where a section makes distinct exclusions, under three new topics, the nineteenth, twentieth and
+twenty-first.
+Increments 2.5g to 2.5j are not built, and this increment is built after increment 2.5e and before increment 3; decision
+record 0035.)
 
 ### Delivers
 
@@ -11056,15 +11160,25 @@ accounts. It is built after increment 2.5e and before increment 2.5g, all before
   them at a floor of 5 and a full count of 78: 119 at 1 and 12, 127 at 1 and 15, 128 at 1 and 3, 132 at 1 and 46, and
   139J at 1 and 2, leaving out 127's cross reference, 132(f)(8) and 132(o), on regulations. About 23 to 55 rows are
   expected, an estimate. (Added 2026-12-24; decision record 0034; 2.5d's recount of 2026-12-24, sections B and G.)
+  (Corrected 2026-12-25: this floor of 5, this full count of 78 and these "About 23 to 55 rows" count every paragraph
+  under decision record 0015, whose rule that every paragraph gets rows decision record 0035 sets aside for these
+  provisions; the inventory of 2026-12-25 counts the rows section by section, as the bullets below give them; decision
+  record 0035.)
   (Added 2026-12-24: increment 2.5e's inventory of 2026-12-24 gives this increment 26 U.S.C. 79, group-term life
   insurance purchased for employees, which 26 U.S.C. 125(f)(1) brings in, a floor of 1 and a full count of 16, so this
   increment's floor is 6 and its full count 94, against 78 above, which its own inventory reads again before any row and
   counts against 64 with section 79 included; at the shares that gave about 23 to 55 rows of 78, 94 gives about 28 to
-  66, an estimate whose top passes 64; the owner's answer on D3 of 2026-12-24; decision record 0034.)
+  66, an estimate whose top passes 64; the owner's answer on D3 of 2026-12-24; decision record 0034.) (Corrected
+  2026-12-25: this floor of 6, this full count of 94 and these "about 28 to 66" count every paragraph under decision
+  record 0015, which decision record 0035 sets aside for these provisions; section 79 takes one row, as the bullets
+  below give it; decision record 0035.)
   (Added 2026-12-24: the Treasury and the IRS proposed regulations on employer contributions to Trump accounts, and on
   the nondiscrimination rules for dependent care assistance programs, in REG-101355-26, 91 FR 51611 of 2026-08-11,
   corrected at 91 FR 54686 of 2026-08-24, a proposed rule with no effective date, which this increment's inventory reads
   before any row on section 128 and its planned amendment of 26 CFR 1.125-4; full review 2026-12-24, corpus R3-8.)
+  (Added 2026-12-25: 2.5f's earlier inventory of 2026-12-25 read it, in its section M; under the owner's ruling on
+  Treasury regulations it is a proposal, named as proposed in the 128 row's Note and in the watch list, and no row rests
+  on it; decision record 0035; the inventory of 2026-12-25, section B.)
 - Each section of the 2024 Edition stored as GovInfo serves it, with a manifest entry and the command that fetched it,
   and checked for amendments since the edition served, in the stored Public Laws 119-21 and 119-111 and any later Act;
   128 and 139J quoted from the stored Public Law 119-21. (Added 2026-12-24; decision record 0034; 2.5d's recount of
@@ -11073,16 +11187,265 @@ accounts. It is built after increment 2.5e and before increment 2.5g, all before
   0015's rule and its exceptions paragraph by paragraph, counts the rows against 64, projects the topic file against
   800 lines, and lists what its provisions bring in with a destination for each and this increment's topic, its title,
   file and key, for the owner's decision, with the stops of decision records 0033 and 0034. Section 530A, which 139J
-  cites, is a pointer. (Added 2026-12-24; decision record 0034; 2.5d's recount of 2026-12-24, section E.)
+  cites, is a pointer. (Added 2026-12-24; decision record 0034; 2.5d's recount of 2026-12-24, section E.) (Corrected
+  2026-12-25: decision record 0035 sets aside, for these provisions, decision record 0015's rule that every paragraph
+  gets rows, so the inventory of 2026-12-25 reads each section subsection by subsection from its own reading, in its
+  section B, rather than from 2.5d's recount, and counts the three new topics' rows together against 64 and each topic
+  file
+  against 800 lines on its own; decision record 0035.)
 - Each landed sentence that leaves one of these sections to increment 2.5d or 2.5f named again by a dated mark. (Added
   2026-12-24; decision record 0034; 2.5d's recount of 2026-12-24, section K.)
+- Rows for 34 of the 35 provisions decision record 0034 gave increments 2.5f to 2.5j, 139G left out as below, one row
+  per section or more where a
+  section makes distinct exclusions, by the inventory of 2026-12-25, sections B and D, each figure an estimate: a floor
+  of 34, about 59 planned and at most about 62, against the 64 of decision record 0015 as decision record 0033 counts
+  it, every row this increment writes in any topic, so 5 to spare at the planned figure and 2 at the most. By slice of
+  2.5d's recount, planned and at most: C, from an employer, 26 U.S.C. 119, 132, 127, 128, 139J and 79, 16 and 17; D,
+  military and public service, 112 with the notes printed under it, 122, 134, 139B and 139C, and 26 CFR 1.61-2(b), 7 and
+  8; E, a death, an injury, a disaster or a wrongful incarceration, 101, 123, 130, 139, 139F and 139H, 10 and 10; F,
+  debts, a home, property and savings bonds, 108, 109, 110, 111, 121, 126, 135 and 136, 17 and 17; and G, scholarships,
+  tribal benefits and the rest, 107, 117, 138, 139A, 139D, 139E, 139I and 139K, 9 and 10. The "at most" adds a second
+  row only for 79(b), 134(b)(4) to (b)(6), and 138(c)(3), (c)(4) and (d), each a set of extensions that could stand
+  alone. Each row's Rule states an exclusion the section makes, in the section's words, with every condition and limit
+  that narrows it in the sentence it limits. Every distinct exclusion or extension a section makes, meaning a subsection
+  that leaves an amount out of gross income on its own or widens an exclusion a Rule states, is stated in a Rule, in the
+  section's row where one Rule holds it without losing a condition or in a row of its own. A Note leaves to the
+  section's text only a subsection that neither excludes an amount nor narrows a stated exclusion, named by letter and
+  number, "left to the section's text", with its reason and no gloss. A rows item that writes a row the inventory does
+  not plan, or reads a subsection otherwise, names it with the words that need it, for the Done entry. (Added
+  2026-12-25; decision records 0033 and 0035; the inventory of 2026-12-25, sections B and D.)
+- Each subsection's reading, by the inventory of 2026-12-25, sections B1 and B3: of 252 units read by script, in the 35
+  provisions and the notes printed under 112, 89 are excluded in a Rule, 116 narrow a Rule and 47 are left to the text,
+  6 of those 139G's; this bullet and the four after it give them slice by slice. Slice C, 16 rows. 119, three: meals or
+  lodging furnished for the convenience of the employer, with (a), (b)(1), (b)(2), (b)(4), (c)(1) and (c)(2); a fixed
+  charge for meals, (b)(3); and qualified campus lodging, (d)(1) to (d)(4). 132, nine, one for each kind of fringe
+  benefit (a) names and one for (j)(4)'s on-premises athletic facility: no-additional-cost service, with (b), (h), (i),
+  (j)(1), (j)(5) to (j)(7), (k) and (l); qualified employee discount, with (c), (h), (j)(1), (j)(2), (j)(6), (k) and
+  (l); working condition fringe, with (d), (f)(7), (j)(3), (j)(8) and (l); de minimis fringe, with (e)(1), (e)(2),
+  (f)(7) and (j)(6); qualified transportation fringe, with (f)(1) to (f)(6) as section 70112 of Public Law 119-21 amends
+  them and (l); qualified moving expense reimbursement, with (g)(1) and (g)(2) as section 70113 amends it; qualified
+  retirement planning services, with (j)(6), (l) and (m); qualified military base realignment and closure fringe, with
+  (l) and (n); and the athletic facility, with (h) and (l). Left to the text: (f)(8), struck by section 70112(a)(5),
+  named as struck; and (o), an authority to make regulations. 127, one: (a)(1), (a)(2), (b)(1) to (b)(6), (c)(1) as
+  section 70412(a) amends it, (c)(2) to (c)(5), and the (d) section 70412(b) inserts. Left to the text: (c)(6), which
+  says amounts outside the exclusion keep their treatment under 117, 162 or 212 and neither excludes nor narrows;
+  (c)(7), a rule for deductions; and the edition's (d), a cross reference for reporting, which section 70412(b)(1)
+  redesignates (e). 128, one: (a), (b)(1), (b)(2), (c) and its effective date. 139J, one: (a) and (b), with 530A(f)(1)
+  quoted from the stored law. 79, one, an inclusion: (a), (b), (c), (d)(1) to (d)(7), (e) and (f). Left to the text:
+  (d)(8), applied to former employees separately only to the extent regulations provide. (Added 2026-12-25; decision
+  record 0035; the inventory of 2026-12-25, sections B1 and B3.)
+- Slice D, 7 rows. 112, two: combat zone compensation, with (a) to (d); and qualified hazardous duty areas treated as
+  combat zones, from section 11026 of Public Law 115-97 as section 70118 of Public Law 119-21 amends it, its (a) and
+  (b), with section 1(a) and (b) of Public Laws 104-117 and 106-21 folded in. Left to the text: 11026(c) and (d), struck
+  by section 70118(c); and the notes' special rules for section 7508, on the time for performing acts. 122, one: (a) and
+  (b). 134, one: (a) and (b)(1) to (b)(6). 26 CFR 1.61-2(b), one, at the regulation tier: (b)(1) to (b)(3). 139B, one:
+  (a) and (c); left to the text, (b), the deductions under 164 and 170. 139C, one: (a) to (d). (Added 2026-12-25;
+  decision record 0035; the inventory of 2026-12-25, sections B1 and B3.)
+- Slice E, 10 rows. 101, four: life insurance proceeds paid by reason of death, with (a)(1) to (a)(3), (c), (d), (f) and
+  (j); accelerated death benefits, (g); the survivor annuity of a public safety officer, (h); and death benefits of
+  terrorist victims and astronauts, (i). Left to the text: (b) and (e), repealed. 123, one: (a) and (b). 130, one: (a),
+  (c) and (d); left to the text, (b), the funding asset's basis and gain. 139, two: qualified disaster relief payment,
+  with (a), (b), (c), (e) and (f); and qualified disaster mitigation payment, with (e) and (g). Left to the text: (d),
+  on employment taxes; and (h), a rule for deductions. 139F, one: (a) to (c). 139H, one: the whole section. (Added
+  2026-12-25; decision record 0035; the inventory of 2026-12-25, sections B1 and B3.)
+- Slice F, 17 rows. 108, eight: a discharge in a title 11 case or when insolvent, with (a)(1)(A) and (B), (a)(2),
+  (a)(3), (d)(1) to (d)(3), (d)(6), (d)(7) and (e)(1); qualified farm indebtedness, with (a)(1)(C), (a)(2), (d)(1),
+  (d)(6), (d)(7) and (g); qualified real property business indebtedness, with (a)(1)(D), (a)(2), (c)(2) to (c)(4),
+  (d)(1), (d)(6) and (d)(7); qualified principal residence indebtedness, with (a)(1)(E), (a)(2), (d)(1), (d)(6), (d)(7)
+  and (h); student loans discharged for working, (f)(1) to (f)(3); health care loan repayment programs, (f)(4); student
+  loans discharged on death or disability, (f)(5) as section 70119 rewrites it; and (e)(2) and (e)(5), no income where a
+  payment would have been deductible and a purchase-money debt reduction treated as a price reduction. Left to the text:
+  (b) and (c)(1), the reduction of tax attributes and of basis after an exclusion; (c)(5), an authority to make
+  regulations; (d)(4), repealed; (d)(5), a definition used only by (b) and (c)(1); (d)(8), an estate's reduction of
+  attributes under (b); (d)(9), the time and manner of the elections of (b)(5) and (c)(3)(C); (d)(10), a cross
+  reference; (e)(3) and (e)(10), measures of an amount; (e)(4), a related person's acquisition treated as the debtor's,
+  as regulations provide; (e)(6) to (e)(9), rules for a debtor corporation's debt and stock, a creditor's stock, a
+  partnership's interest and a REIT; and (i), an election for reacquisitions in 2009 and 2010. 109, one: the whole
+  section. 110, one: (a) and (c); left to the text, (b), the lessor's treatment of the property, and (d), reporting.
+  111, one: (a) and (c); left to the text, (b), a tax increase for a recovered credit, and (d), taxes of a corporation.
+  121, three: gain from the sale of a principal residence, with (a), (b)(1) to (b)(5), (d)(1), (d)(6), (d)(10), (e) and
+  (f); the reduced maximum exclusion, (c); and the rules extending ownership and use, (d)(2) to (d)(5), (d)(7) to
+  (d)(9), (d)(12) and (g). Left to the text: (d)(11), repealed. 126, one: (a) to (c); left to the text, (d), a rule for
+  deductions, and (e), basis. 135, one: (a) to (c) and (d)(1) to (d)(3); left to the text, (d)(4), an authority to make
+  regulations. 136, one: (a), (c) and (d); left to the text, (b), deductions and basis. (Added 2026-12-25; decision
+  record 0035; the inventory of 2026-12-25, sections B1 and B3.)
+- Slice G, 9 rows. 107, one: (1) and (2). 117, two: qualified scholarship, with (a) to (c); and qualified tuition
+  reduction, with (c) and (d). 138, one: (a) to (d); left to the text, (e), reports, and (f), the limits of 220(i) and
+  (j) on the number of accounts. 139A, one: the whole section. 139D, one: (a) to (d). 139E, one: (a) to (c). 139I, one:
+  the whole section. 139K, one: (a), (b) and its effective date. (Added 2026-12-25; decision record 0035; the inventory
+  of 2026-12-25, sections B1 and B3.)
+- Left out under decision record 0015's first exception on its own words: 139G, "In the case of a Native Corporation",
+  whose (b) puts the payments in a Settlement Trust's gross income; neither is a person in the adult group, and a
+  beneficiary's distributions from a Settlement Trust are already rowed by
+  alaska-native-corporation-and-settlement-trust-distributions-excluded, which the Done entry names. Rowed, one row
+  each, on the orchestrator's ruling D3: 130, 139A and 139I, since their own words do not confine them to a company or
+  to a period that is over; each Note says why it is unlikely to reach a person, labeled a reading. Kept from 2.5d's
+  recount and decision record 0034: 139L left out, every qualified lender being an institution, named in the Done entry
+  with the reason; and 115 and 118 left out, as decision record 0033 has it. (Added 2026-12-25; decision records 0015,
+  0033 and 0035; the inventory of 2026-12-25, section C; the orchestrator's ruling D3 of 2026-12-25.)
+- The count against 64, by the inventory of 2026-12-25, section D: the 64 counts every row the increment writes in any
+  topic, the three new topics together, and the landed rows this increment marks are not new rows. Planned, 59; at most,
+  62;
+  with 130, 139A and 139I left out, 56 and 59. Decision record 0034's plan came to 360 rows in full for the five
+  increments, by 2.5d's recount and 2.5e's inventory, and the stock-take put it at about 204 to 243 rows over 6 or 7
+  increments. The owner was shown the redraft's figures, about 39 rows and at most 46 under one topic, and not these,
+  which state each exclusion the sections make and each condition that narrows one. (Added 2026-12-25; decision records
+  0033 and 0035; the inventory of 2026-12-25, section D.)
+- The projection against decision record 0016's 800 lines, recomputed by script on this branch at 0d47ba1 on 2026-12-25,
+  which printed the inventory's figures, with no difference. Its rates are main's, read again on this branch by `wc -l`,
+  the first `^- ` item's line and `grep -c '^- '`: `what-else-counts-as-income.md`, 781 lines, its first item at line
+  77, 61 items, so 11.557 lines an item after an opening of 76; `pay-put-into-a-retirement-plan.md`, 799, 50 and 48, so
+  15.625 after 49; and `health-coverage-dependent-care-and-adoption-assistance-from-an-employer.md`, 423, 60 and 48, so
+  7.583 after 59. One topic file of 59 items would come to 758, 971 and 506 lines at those rates, and 793, 1,018 and 529
+  at 62, and passes 800 from its 49th item at 2.5d's rate. Split by slice in two, C, D and E in one topic and F and G in
+  the other: 33 and 26 items planned, 565 and 455 lines at 2.5d's rate; at the most, 35 and 27 items, 596 and
+  471; and the larger file reaches 800 only at 22.8 lines an item. Folding rows where one Rule holds two exclusions, at
+  most 8, would still leave one file of 51 items at about 846 lines at 2.5d's rate. Each figure is an estimate, and
+  these rule items will run longer than 2.5d's, since a Rule carries a section's every narrowing condition. The
+  topic-file item's projection, each rule item its row's whole Rule, gave the first of those two files 786 lines of
+  items and 790 with its title and group headings, past 800 with an opening, so the split is in three, on the
+  orchestrator's ruling T1: C and D in the nineteenth topic, E in the twentieth and F and G in the twenty-first, 23, 10
+  and 26 rule items, about 542, 244 and 506 lines of items before their openings. (Added 2026-12-25; decision records
+  0016 and 0035; the inventory of 2026-12-25, section E; the orchestrator's ruling T1 of 2026-12-25.)
+- The stops of decision record 0033, which decision record 0035 keeps. Before its first row each rows item counts every
+  row this increment has added in any topic, and one whose rows would take the count past 64 writes none past it and
+  stops for the owner; the topic-file item counts each new topic file against 800 lines on its own and stops for him
+  before the rule item that would take any of them past 800. In either case a record of its own splits this increment
+  before
+  the edit. No rows are combined to stay under 64, and no rule item is shortened to stay under 800. (Added 2026-12-25;
+  decision records 0016, 0033 and 0035; the inventory of 2026-12-25, sections D and E.)
+- Three new topics, split by decision record 0034's slices, as decision record 0035 decides before the edit, on the
+  orchestrator's rulings D1 and T1. The nineteenth: the `##` heading "Other exclusions from gross income: meals, fringe
+  benefits and military pay", after the health coverage topic's last row,
+  rules-similar-to-section-23-subsections-e-f-and-g-apply-to-adoption-assistance-exclusion; its topic file
+  `.kiro/skills/medicaid-community-engagement/references/other-exclusions-from-gross-income.md`, key
+  `other-exclusions-from-gross-income`, review page `docs/review/other-exclusions-from-gross-income.md`; slices C and D,
+  23 rows, in two groups: "Meals, lodging and other benefits from an employer" (119, 132, 127, 128, 139J and 79); and
+  "Pay and benefits for military and public service" (112 and its notes, 122, 134, 26 CFR 1.61-2(b), 139B and 139C). The
+  twentieth: the `##` heading "Death benefits, injury payments and disaster relief", after the nineteenth's last row,
+  qualified-first-responder-retirement-payments-excluded-up-to-annualized-excludable-disability-amount; its topic file
+  `.kiro/skills/medicaid-community-engagement/references/death-benefits-injury-payments-and-disaster-relief.md`, key
+  `death-benefits-injury-payments-and-disaster-relief`, review page
+  `docs/review/death-benefits-injury-payments-and-disaster-relief.md`; slice E, 10 rows, in one group: "A death, an
+  injury, a disaster or a wrongful incarceration" (101, 123, 130, 139, 139F and 139H). The twenty-first: the `##`
+  heading "More exclusions from gross income: cancelled debts, a home sold, scholarships and tribal benefits", after the
+  twentieth's last row and before `## How the state verifies: reliable information first, then what a person sends`;
+  its topic file `.kiro/skills/medicaid-community-engagement/references/more-exclusions-from-gross-income.md`, key
+  `more-exclusions-from-gross-income`, review page `docs/review/more-exclusions-from-gross-income.md`; slices F and G,
+  26 rows, in two groups: "Cancelled debts, a home sold, property and savings bonds" (108, 109, 110, 111, 121, 126, 135
+  and 136);
+  and "Scholarships, tribal benefits, Medicare Advantage MSAs and the rest" (107, 117, 138, 139A, 139D, 139E, 139I and
+  139K). Each file's first line is its heading's words after `# `; their items under `## Topics` in `SKILL.md` follow
+  the health coverage item, in that order; and each key goes in `ORIENTATION`, `ORIENTATION_QUESTIONS` and `START_HERE`.
+  They are the nineteenth, twentieth and twenty-first topics, the extract's `## ` headings and the Topics items of
+  `SKILL.md` being 18
+  each on main, and the epic design's sentence naming the records that set each topic's title names decision record 0035
+  for them. Each title differs from the others and from the 18 on main. (Added 2026-12-25; decision record 0035; the
+  inventory of 2026-12-25, sections E and F; the orchestrator's rulings D1 and T1 of 2026-12-25.)
+- The sources, by the inventory of 2026-12-25, section G, on the orchestrator's rulings D6 and D7: GovInfo's 2024
+  Edition, current through 2025-01-06, of 26 U.S.C. 79, 101, 107, 108, 109, 110, 111, 112, 117, 119, 121, 122, 123, 126,
+  127, 130, 132, 134, 135, 136, 138, 139, 139A, 139B, 139C, 139D, 139E, 139F, 139H and 139I, 30 sections, each stored as
+  served under `docs/domain/sources/govinfo/` as `26-usc-<n>-2024-edition-<date>.html`, fetched through GovInfo's link
+  service with the command of the manifest's entry for `26-usc-104-2024-edition-2026-12-13.html` at about one fetch
+  every two seconds, its size compared with the inventory's and, for 79, 119, 127 and 132, its hash with 2.5f's earlier
+  inventory's, and checked for amendments in the stored Public Laws 119-21 and 119-111; and IRS Notice 2025-68, IRS
+  guidance and not a regulation, stored as its PDF with a derived text in the form of the CMS PDFs, so the 128 row's
+  Note can quote its Q&A I-1. 128, 139J, 139K and 530A are quoted from the stored Public Law 119-21, with no copy apart
+  from it, and 26 CFR 1.61-2 is stored already. The inventory's search, by pattern, found these amendments by Public Law
+  119-21 and none by Public Law 119-111: 108(f)(5), rewritten by section 70119 for discharges after December 31, 2025;
+  127(c)(1)(B), amended, and 127's new (d), inserted, by section 70412; 132(f) and (g)(2), amended by sections 70112 and
+  70113; 128, 139J and 139K, added; and the note to 112, section 11026 of Public Law 115-97, amended by section 70118.
+  No later Act was searched. Not stored: any Treasury regulation, on the owner's ruling, TD 10056 and its correction
+  among them; 139G, left out; REG-101355-26, a proposal; and the pointers. (Added 2026-12-25; decision record 0035; the
+  inventory of 2026-12-25, section G; the orchestrator's rulings D6 and D7 of 2026-12-25.)
+- The Treasury regulations, on the owner's ruling of 2026-12-25: none is stored, quoted or rowed but 26 CFR 1.61-2(b),
+  stored before and rowed. A Note names a regulation under its section by number, as not stored, and says it defines a
+  term the Rule uses only after the rows item has read that it does, in a scratch fetch; no row, Note, rule item,
+  orientation or expected answer states a regulation's tests or definitions, and where a person's answer turns on one it
+  is Deferred to the agency, which applies it. On the orchestrator's ruling G1 of 2026-12-25, the 101 row's Note names
+  26 CFR 1.101-1 as amended by TD 10052 (91 FR 42345, 2026-07-09); the 139E row's Note names 26 CFR 1.139E-1 and
+  1.139E-2, added by TD 10040 (90 FR 58378, 2025-12-16) and corrected at 91 FR 2084 (2026-01-16); and the 139K row's
+  Note names 25F(c) as the pointer, TD 10057's temporary 26 CFR 1.25F-1T to 1.25F-5T where one defines a term the row
+  uses, REG-117199-25's proposed 1.25F-1(a)(4) as proposed and defining nothing yet, and IRS Notice 2027-3 as IRS
+  guidance below the statute; none of them stored. (Added 2026-12-25; decision record 0035; the inventory of 2026-12-25,
+  section B; the orchestrator's ruling G1 of 2026-12-25.)
+- Each dollar amount, percentage and period stated as the statute writes it: 127(a)(2)'s $5,250, 128(b)(1)'s $2,500,
+  132(f)(2)'s $175 per month twice, 79(a)(1)'s $50,000, 121(b)'s $250,000 and $500,000, 135(b)(2)'s $40,000 and $60,000,
+  139B's $50 a month, 112's 2 years, and 121's 5 and 2 years. Where the Code adjusts one each year, by 127(d),
+  128(b)(2), 132(f)(6) and 135(b)(2)(B), the row states the statute's base figure and its Note says so, under decision
+  record 0015's second exception, and that no row states the IRS's figure for a year; the 135 row's Note says the IRS
+  publishes the adjusted amounts, Deferred until the year is known, and that Revenue Procedure 2025-32, stored, gives
+  them for taxable years beginning in 2026, of which the row states none. Each amendment
+  of Public Law 119-21 is stated as the law enacts it, with its effective date, and the replaced words are named in the
+  Note. (Added 2026-12-25; decision records 0015 and 0035; the inventory of 2026-12-25, sections B and I; the
+  orchestrator's ruling G1 of 2026-12-25.)
+- The three findings of the narrow check of 2.5f's earlier inventory, carried into the rows by the inventory of
+  2026-12-25, section I. In the 128 row's Note, since the statute's "$2,500" names no period, Notice 2025-68's Q&A I-1,
+  at the agency guidance tier below the statute: "For a calendar year, up to $2,500 (subject to cost-of-living
+  adjustments after 2027) may be excluded" and "This annual limit is per employee and not per dependent of the
+  employee". In the 139J row's Note, 26 CFR 1.530A-7T, from TD 10056 as corrected by 2026-25926, named as defining the
+  terms 530A(f) uses and not stored, the row quoting 530A(f) from the stored law. In the 132(f) row, the $175 per month
+  as the statute's base figure, which (f)(6) increases for each taxable year beginning in a calendar year after 1999, no
+  year's figure stated. (Added 2026-12-25; decision record 0035; the inventory of 2026-12-25, section I; the
+  orchestrator's ruling D7 of 2026-12-25.)
+- The landed words this increment makes untrue, by the inventory of 2026-12-25, section H, each by a dated mark naming
+  decision record 0035, every other word kept; the lines are main's at 0d47ba1. In the extract, 19 lines in 17 rows that
+  give the rest of part III to increments 2.5e to 2.5j, 26 CFR 1.61-2(b) to increment 2.5g, or 139B or 135 to increment
+  2.5g or 2.5i as not stored; and slice C's words as 2.5f's earlier inventory listed them in its section K, in the rows
+  employer-transfers-to-employee-not-excluded-as-gifts, on 61(a), 125(f), 125(d), 125(j), 403(b) and 137(c), and the
+  moving expenses row only if its Note says no row states 132(g). The watch list's item at lines 786 to 788, by a dated
+  note. The topic files' prose at `what-else-counts-as-income.md` lines 17 and 22, `household-income.md` lines 312 and
+  314 and the health coverage file's line 8, by an Added mark naming the three new topics, and that file's line 387,
+  "section 127 is not stored", by an Added mark once 127 is stored. `pay-put-into-a-retirement-plan.md` line 10, on the
+  orchestrator's ruling D9, by "(Added <date>: decision record 0035 gives increment 2.5f the sections 0034 gave 2.5f to
+  2.5j.)" after "restates either.", taking the file from 799 lines to 800 by `wc -l`, within decision record 0016's 800;
+  if the file would pass 800, it takes no mark, and a dated mark on this bullet says why. The orientations at
+  `scripts/review_pages/constants.py` lines 938, 1104 and 1309, changed with no mark, since orientations hold none. In
+  this plan, 33 places outside the sections of 2.5f to 2.5j take the mark section H gives, the boxes of 2.5g to 2.5j
+  leave the list, and each of those sections takes a mark under its heading. Words that give a section to increment 2.5f
+  stay true and are left. (Added 2026-12-25; decision record 0035; the inventory of 2026-12-25, section H; the
+  orchestrator's ruling D9 of 2026-12-25.)
+- The open questions and readings, by the inventory of 2026-12-25, section J, on the orchestrator's ruling D8. No new
+  question is planned, since each silence 2.5f's earlier inventory named is answered by a source a row names: 119's
+  terms by 26 CFR 1.119-1, 79's "group-term life insurance" by 1.79-1, 128's period by Notice 2025-68, and 139J's terms
+  by 530A(f) and 1.530A-7T. The open-questions item raises one only where a rows item confirms a silence a person's
+  answer turns on, with its plain fields under decision record 0028: a period, a person or a term a section leaves
+  undefined and no named source defines is such a silence, and a Treasury regulation named and not stored is not. On the
+  orchestrator's ruling G1, if a person's answer turns on "eligible student" before a final rule from REG-117199-25,
+  that item weighs a question under decision record 0022 rather than writing a field from the proposal. "Is pay a person
+  elects to put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for
+  community engagement?" gains an Added mark in its Note naming the 132(f) row for (f)(4)'s choice, which is neither
+  plan. The Raised of "Is income counted for a month assessed for community engagement in the month it is earned or in
+  the month it is received?" gains the rows with a monthly, yearly or calendar-year limit, on 121, 127, 128, 132(f) and
+  139B. "Who is highly compensated under 26 U.S.C. 125(e)(1)(C), which section 125 does not define?" is read against
+  132(j)(1) and left, since 132(j)(6) gives its term by 414(q) for its own section. Each question changed carries or
+  revises its plain fields. The readings the rows label "(a reading)": the chain from an exclusion to the income 42 CFR
+  435.552(f)(2) tests, through 26 U.S.C. 36B(d)(2)(B), 62(a) and 61(a); "dependents" taking 152(a)'s meaning; an amount
+  past a limit counting in gross income; the reach of 130, 139A and 139I to a person in the adult group; and 1.61-2(b)'s
+  place beside 134. (Added 2026-12-25; decision records 0022, 0023, 0028 and 0035; the inventory of 2026-12-25, section
+  J; the orchestrator's rulings D8 and G1 of 2026-12-25.)
+- The start-here rows, on the orchestrator's ruling D10. 2.5f's earlier inventory found nothing on slice C's subjects in
+  section 12 of `what-matters-most.md` at a83dfce or in the ledger. The orientation item runs the same search for the
+  subjects of the 29 provisions outside slice C, among them death benefits, disaster relief, cancelled debts, student
+  loans, a home sale, scholarships, military pay and tribal benefits, names any hit, and rules `START_HERE` none for
+  each new key unless a hit names a dangerous finding the rows carry. (Added 2026-12-25; decision records 0006 and 0035;
+  the inventory of 2026-12-25, section L; the orchestrator's ruling D10 of 2026-12-25.)
 
 ### Deliberately not
 
-The other sections of part III, which decision record 0034 gives to increments 2.5d, 2.5e and 2.5g to 2.5j. The
+The other sections of part III, which decision record 0034 gives to increments 2.5d, 2.5e and 2.5g to 2.5j. (Corrected
+2026-12-25: decision record 0035 gives this increment the sections decision record 0034 gave increments 2.5g to 2.5j, so
+the other sections of part III left out here are those increments 2.5d and 2.5e row; decision record 0035.) The
 sections these cite for a deduction or a definition, which are pointers. Any figure the IRS publishes for a year, and
 any figure for a person's household income or a person's account. (Added 2026-12-24; decision record 0034; 2.5d's
 recount of 2026-12-24, sections E and G.)
+(Added 2026-12-25: rows on each subsection that neither excludes an amount nor narrows a stated exclusion, by the
+inventory of 2026-12-25, section B3, each named in its row's Note, left to the section's text, with the reason Delivers
+gives; any Treasury regulation stored, quoted or rowed, but 26 CFR 1.61-2(b), stored before and rowed; rows on 139G,
+left out on its own words, and on 139L, every qualified lender being an institution, each named in the Done entry; and
+any figure the IRS publishes for a year, such as the amounts 127(d), 128(b)(2), 132(f)(6) and 135(b)(2)(B) adjust;
+decision record 0035; the inventory of 2026-12-25, sections B, C and G; the owner's ruling on Treasury regulations of
+2026-12-25.)
 
 ### Why this shape
 
@@ -11091,6 +11454,20 @@ employer gives something besides pay, and 132 and 119 decide whether it stays ou
 61(a)(1) otherwise reaches as compensation for services, including fringe benefits. It follows 2.5e, the other
 increment on what an employer gives. (Added 2026-12-24; decision record 0034; 2.5d's recount of 2026-12-24, section
 G.)
+(Added 2026-12-25: the owner wrote, before he chose: "The treasury stuff, this seems like pretty significantly expanding
+the scope, and we've already gone extremely deep"; "HourKeep is designed to help people, and it needs to have policy
+correct. How much of this is really needed to accomplish that? If we can point to something elsewhere, that might be
+sufficient"; and "would not having this be an obvious issue? Or is this in the 'above and beyond' category of work?".
+The stock-take he
+answered found that HourKeep never adds up a household's income, and that whether a person's income reaches the federal
+minimum wage times 80 hours is always Deferred to the agency, so a row per section gives a person a cited answer, with
+every condition the section states, at the depth HourKeep uses income, and brings increments 3 to 5, Colorado's facts
+among them, 5 or 6 increments sooner. Three topics rather than one, since one topic file of about 59 rule items would
+pass 800 lines from its 49th item at 2.5d's rate, and rather than two, since the first of two, with slices C, D and E,
+would pass 800 with its opening, by the topic-file item's projection; the split follows decision record 0034's slices,
+so a person still finds an exclusion beside the others of its kind, where moving the military rows to the last topic to
+keep two would put military pay beside cancelled debts and scholarships; decision record 0035; the inventory of
+2026-12-25, sections A, E and F; the orchestrator's ruling T1 of 2026-12-25.)
 
 ### How you know it worked
 
@@ -11104,6 +11481,90 @@ G.)
   clause against the stored text and the rows it names before the first row. It runs with no skill named, and a miss is
   recorded and the skill is not tuned toward it.
 (Added 2026-12-24; decision record 0034.)
+  (Added 2026-12-25: three review pages, one for each new topic, each carrying its rows, the checker comparing each, and
+  each 26 U.S.C., 26 CFR and Public Law citation in a row's From line a link where a stored copy of its own exists. The
+  Done entry lists each provision with its rows, and each subsection of the inventory of 2026-12-25, section B3, that a
+  Note leaves to the text, with the reason; each row's Citation names the subsections it carries. The question, on the
+  orchestrator's ruling D12: "I work about
+  15 hours a week as a line cook. I get a free meal every shift, which I eat in the restaurant's kitchen. Does that
+  count toward the income for my Medicaid work requirement?" The person works fewer than 80 hours a month by their own
+  estimate, so the income route matters, and no fact points to an exclusion from the requirement. The expected answer,
+  clause by clause, calls the person they. Lines given as 119 :n and 132 :n are GovInfo's 2024 Edition of 26 U.S.C. 119
+  and 132 as fetched for the inventory, which the sources item reads again on the stored copies; the others are the
+  stored sources'. Row labels such as 119.1 are the inventory's, section B1, and the rows items give each row its
+  identifier. Each quotation was checked by script from the repository root on this branch on 2026-12-25, 27 found and
+  none missed, with 27 assertions holding, among them that clause 4 defers every fact about the person to the agency and
+  that clause 6 gives the labels it names:
+  1. The meal, by row 119.1. The value of any meals furnished to an employee, their spouse or their dependents by or on
+     behalf of their employer for the convenience of the employer is excluded from their gross income, but only if the
+     meals are furnished on the business premises of the employer (119 :20, :21). Section 119(b), its special rules (119
+     :23), says how the convenience of the employer is decided, and the row states each rule that reaches a meal: the
+     provisions of an employment contract or of a State statute fixing terms of employment are not determinative of
+     whether the meals are intended as compensation (:26); the fact that a charge is made for the meals, and the fact
+     that the employee may accept or decline them, are not taken into account (:28); and all meals furnished on the
+     business premises to the employer's employees are treated as furnished for the convenience of the employer if more
+     than half of the employees to whom they are furnished there get them for the convenience of the employer (:41).
+     Further words that "for the convenience of the employer" and "business premises" carry are set by the Treasury's
+     regulation, 26 CFR 1.119-1, which the row names and HourKeep does not store, so the answer states none of its tests
+     and says the agency applies them. Not stated, with the reason: lodging, (a)(2), (c) and (d), since none is
+     furnished; (b)(3)'s fixed charge, since the meal is free; "dependents", which 152(a) defines for subtitle A (stored
+     152 :20), since the question names none.
+  2. The de minimis fringe, by row 132.4. Gross income also does not include any fringe benefit which qualifies as a de
+     minimis fringe (132 :20, :24): any property or service the value of which is, after taking into account the
+     frequency with which similar fringes are provided by the employer to the employer's employees, so small as to make
+     accounting for it unreasonable or administratively impracticable (:59). The operation by an employer of any eating
+     facility for employees is treated as a de minimis fringe if the facility is located on or near the business
+     premises of the employer and revenue derived from it normally equals or exceeds its direct operating costs (:61 to
+     :63). That rule reaches a highly compensated employee only if access to the facility is available on substantially
+     the same terms to each member of a group of employees defined under a reasonable classification that does not
+     discriminate in favor of highly compensated employees, and for the revenue test an employee entitled under section
+     119 to exclude a meal at the facility is treated as having paid for it the facility's direct operating costs
+     attributable to it (:65). The answer names those rules and leaves to the agency whether the kitchen is such a
+     facility and whether its terms reach them. The Treasury's regulations 26 CFR 1.132-6 and 1.132-7 are named and not
+     stored. Section 132, other than its (e) and (g), does not apply to a fringe benefit whose treatment another section
+     of the chapter expressly provides for (132 :200), so the de minimis fringe can reach a meal 119 also reaches (a
+     reading). (j)(1)'s condition on highly compensated employees reaches only (a)(1) and (a)(2) (:148); the eating
+     facility's own condition is (e)(2)'s, above. The answer gives no figure for what the meal is worth.
+  3. The steps to the income tested, each a reading the answer labels: the agency determines monthly income from
+     MAGI-based income for the MAGI-based household (42 CFR 435.552(f)(2), `2026-11094.xml:3612`); modified adjusted
+     gross income is adjusted gross income increased by three amounts (stored 36B :216), none of them a meal 119 or 132
+     leaves out; adjusted gross income is gross income minus the deductions 62(a) lists (stored 62 :20); and gross
+     income, "Except as otherwise provided in this subtitle", is all income from whatever source derived, compensation
+     for services including fringe benefits among it (stored 61 :20, :21). So a meal 119 or 132 leaves out is not in the
+     income the requirement tests (a reading), and a meal neither leaves out is.
+  4. Deferred, the agency deciding, and they ask the agency: whether they are an employee; whether the meals are
+     furnished for the convenience of the employer and on the business premises; whether the meal is a de minimis
+     fringe; their monthly income; who is in their household and that household's income; how many hours they work in a
+     month; and whether any exclusion from the requirement applies to them. The answer names by title "Is income counted
+     for a month assessed for community engagement in the month it is earned or in the month it is received?".
+  5. The routes. An individual who works not less than 80 hours in a month meets the requirement for it, whatever the
+     pay (`2026-11094.xml:3525`), and so does one who combines work, community service, a work program and an
+     educational program for a total of not less than 80 hours (:3529); about 15 hours a week is their estimate, and the
+     hours in a month are the agency's to count. Otherwise, a monthly income not less than the federal minimum wage
+     under 29 U.S.C. 206(a)(1)(C), $7.25 an hour (stored 29 U.S.C. 206 :21), times 80 hours meets it (:3610), the income
+     being the household's (the preamble, :674). If the monthly income is less and the agency has no documentation of
+     the hours worked, a State may calculate the hours for work from the monthly income (:3603), a State's choice. Their
+     facts point to no exclusion from the requirement; the answer names none and says the agency decides whether one
+     applies.
+  6. Labels, one of the hhs-benefits skill's three for each number shown. Computed: none; the answer gives no figure for
+     their income or their meal. Conditional: hours calculated from monthly income, on the State's choice under §
+     435.552(e)(2)(i). Deferred: whether their monthly income reaches $7.25 times 80 hours, a figure shown as the law's
+     with its citation and not as a figure for them; and whether 80 hours reaches them. The answer cites the rows it
+     rests on: 2.5f's rows 119.1 and 132.4,
+     meals-or-lodging-furnished-for-the-convenience-of-the-employer-excluded-from-gross-income and
+     de-minimis-fringe-excluded-from-gross-income-including-eating-facility-for-employees;
+     gross-income-is-all-income-from-whatever-source-derived,
+     adjusted-gross-income-is-gross-income-minus-trade-or-business-deductions-not-of-an-employee,
+     modified-adjusted-gross-income-is-adjusted-gross-income-increased-by-three-amounts,
+     monthly-income-determined-from-magi-based-household-income,
+     monthly-income-counts-income-of-everyone-in-the-household,
+     monthly-income-at-least-federal-minimum-wage-times-80-hours, federal-minimum-wage-7-25-an-hour,
+     income-below-threshold-may-be-counted-as-work-hours, work-at-least-80-hours and
+     combination-of-activities-at-least-80-hours; and it names the skills it loaded.
+  Left out, a call: 61(a)'s other items and 102, on gifts, which the question does not reach; the tipped wage rows,
+  since the question names no tips. The answer states no figure for the person, and a miss is recorded and the skill is
+  not tuned toward it; decision record 0035; the inventory of 2026-12-25, section M; the orchestrator's ruling D12 of
+  2026-12-25.)
 
 ### Needs from you
 
@@ -11114,6 +11575,956 @@ lines. (Added 2026-12-24; decision record 0034.)
 purchased for employees, which 26 U.S.C. 125(f)(1) brings in, a floor of 1 and a full count of 16; the owner's answer on
 D3 of 2026-12-24, in the turn whose first command's `date -u` printed 2026-12-24T16:37:22Z, taking the six calls that
 increment 2.5e's Needs from you records, "yes to all dix"; decision record 0034.)
+(Added 2026-12-25: the owner answered twice on 2026-12-25. In the turn whose first command's `date -u` printed
+2026-12-25T05:51:20Z, answering the orchestrator's reply that weighed Treasury regulations against what HourKeep does
+and recommended naming them without storing them, and a stock-take of the rest of part III, he wrote "yes to both". In
+the turn whose first command printed 2026-12-25T13:56:50Z, answering the stock-take's four options put to him in plain
+words (1, keep decision record 0034's plan; 2, one row per section for all 35 provisions, in one increment, by a new
+record that supersedes 0034 and 0015 in part and holds his ruling on Treasury regulations; 3, meals and fringe benefits
+in full and one row per section for the rest; 4, name the sections in Notes with no rows), with 2 recommended, he wrote
+"yes to 2". So his go for this increment, decision record 0035 and his ruling on Treasury regulations. Under his
+approval of 2026-12-24T16:37:22Z, "you are approved to push, all the way through the end of increment 2.x", the
+orchestrator ruled D1 to D17 on their recommendations at 15:35:51 UTC on 2026-12-25, among them the three the drafter's
+note marks as his: D1, the two topics; D3, 130, 139A and 139I rowed; and D12, the fresh-session question; and at
+18:50:44 UTC, ruling T1, a third topic for slice E, when the topic-file item's projection put the first of the two past
+800 lines. Each is listed
+in the Done entry as his to overrule, and a stop under decision record 0007, or a change beyond what he approved in
+kind, still goes to him. The build's gate is the docket and watch check of 2026-12-25 from 14:20:32 UTC, under the
+orchestrator's ruling G1 of 15:35:51 UTC; decision record 0035.)
+
+### Done, 2026-12-26
+
+In plain words. Increment 2.5f says when the Internal Revenue Code keeps the rest of what part III of subchapter B of
+its chapter 1 lists out of gross income: meals and lodging an employer furnishes, fringe benefits, educational
+assistance, Trump account contributions, group-term life insurance, military pay, death benefits, disaster relief,
+cancelled debts, a home sold, scholarships, tribal benefits and the rest. By a reading of 42 CFR 435.552(f)(2) through
+26 U.S.C. 36B(d)(2)(B), 62(a) and 61(a), an amount the Code leaves out is not in the income the income route of the
+Medicaid work requirement tests; CMS calls the requirement community engagement. On the owner's two answers of
+2026-12-25 and decision record 0035, it rows 34 of the 35 provisions decision record 0034 gave increments 2.5f to 2.5j,
+one row per section or more where a section makes distinct exclusions, so increments 2.5g to 2.5j are not built. It
+wrote 59 rows under three new topics, each with its topic file and review page, stored 30 sections of the Code and one
+IRS notice, and raised three open questions. Treasury regulations are named in Notes and none is stored, by his ruling;
+26 CFR 1.61-2, stored before, is the one regulation rowed. No row says what a person's meals, benefits, debts, home or
+income are: each is the agency's determination, labeled Deferred. Every check below was made by an AI agent, and no
+person with Medicaid or tax policy expertise has read the rows. When this entry was written, from 2026-12-26T01:17:52Z,
+nothing of 2.5f was committed, and GitHub's main was 0d47ba1, increment 2.5e, by the orchestrator's account.
+
+For the owner, a reading route, starting with what 2.5f is and where it ended. Decision record 0035 gives 2.5f the rest
+of part III of subchapter B of the Code's chapter 1 on his two answers: "yes to both", so Treasury regulations are named
+and none is stored, and a stock-take ran; and "yes to 2", one row per section for all 35 provisions in one increment.
+The rows sit under three new topics, the nineteenth to the twenty-first, after the health coverage topic and before "How
+the state verifies": "Other exclusions from gross income: meals, fringe benefits and military pay" (extract line 31604),
+"Death benefits, injury payments and disaster relief" (33995) and "More exclusions from gross income: cancelled debts, a
+home sold, scholarships and tribal benefits" (34982). Ruling D1 made two topics where the redraft had one, and ruling T1
+made the third when the first topic file would have passed 800 lines. Section 139G is left out on its own words, and
+139L, 115 and 118 stay out as decision records 0033 and 0034 left them. Each of 2.5g to 2.5j carries a dated mark that
+it is not built, and their boxes left the list at the plan's top.
+
+Where it ended, each count by a Python script over the working tree on 2026-12-26 from 01:17:52 UTC, on the branch
+corpus-2.5f-other-exclusions-from-gross-income, uncommitted on 0d47ba1, which is main; lines by Python's count of
+newlines, the same as `wc -l`, main's figures by `git show main:`:
+
+- Rows: 976 `### ` headings in the extract, against 917 on main: 59 new, 29 changed and none removed, by comparing each
+  `### ` block with main's, whitespace stripped. The 59 by topic, in the extract's order: 23, 10 and 26. By section:
+  119, 3; 132, 9; 127, 128, 139J and 79, 1 each; 112 with the note of section 11026 of Public Law 115-97, 2; 122, 134,
+  26 CFR 1.61-2(b), 139B and 139C, 1 each; 101, 4; 123 and 130, 1 each; 139, 2; 139F and 139H, 1 each; 108, 8; 109, 110
+  and 111, 1 each; 121, 3; 126, 135 and 136, 1 each; 107, 1; 117, 2; 138, 139A, 139D, 139E, 139I and 139K, 1 each.
+  Against decision record 0015's 64, as decision record 0033 counts it, every row 2.5f writes in any topic: 59, so 5 to
+  spare. The inventory planned 59, at most 62, with a floor of 34. The row headings run from extract line 31606 to
+  37063, and `## How the state verifies` follows at 37156. The extract runs 49,822 lines, main 44,014, and holds 21
+  `## ` topic headings.
+- By tier, State election and Error direction: of the 59, 58 statute and 1 regulation, the 1.61-2(b) row; all 59 State
+  election no; all 59 dangerous. Across all 976: 415 regulation, 278 statute, 190 preamble, 91 agency guidance and 2
+  court (main 414, 220, 190, 91 and 2); 376 State election yes and 600 no (main 376 and 541); 930 dangerous, 15
+  burdensome and 31 neither (main 871, 15 and 31).
+- Rows under each topic's heading, in the extract's order: notices and fair hearings 66; who the requirement applies to
+  64; medically frail 40; exceptions for a month 96; work, service, programs and school 59; which months 61; renewals
+  39; monthly income 34; household income 68; what else counts as income 61; pay put into a retirement plan 48; health
+  coverage, dependent care and adoption assistance 48; other exclusions 23, new; death benefits 10, new; more exclusions
+  26, new; how the state verifies 45; what a person may be asked for 28; data sources 33; how each activity is verified
+  43; outreach 57; what states report 27. In all 976. Every topic on main keeps main's count.
+- Sources: 240 manifest entries, against 208: 30 sections of the 2024 Edition, each
+  `docs/domain/sources/govinfo/26-usc-<n>-2024-edition-2026-12-25.html`, and IRS Notice 2025-68 as
+  `docs/domain/sources/irs/n-25-68-2026-12-25.pdf` with its derived text `n-25-68-2026-12-25.txt`. Main's 208 entries
+  are unchanged and in order.
+- Open questions: 113 `### ` headings in `docs/domain/open-questions.md`, against 110: 3 new, all open; 107 open, 5
+  answered and 1 moved (main 104, 5 and 1). Three of main's changed. 14 working answers, as on main, none changed. The
+  file runs 4,793 lines, main 4,669.
+- Topic files, by `wc -l` against decision record 0016's 800: `other-exclusions-from-gross-income.md` 602 lines and 23
+  rule items, its first group heading at line 52 and its first item at 56;
+  `death-benefits-injury-payments-and-disaster-relief.md` 333 and 10, at 48 and 52;
+  `more-exclusions-from-gross-income.md` 571 and 26, at 58 and 63. So 198, 467 and 229 lines of room. The landed files:
+  `pay-put-into-a-retirement-plan.md` 800 (main 799, ruling D9's one-line mark), `what-else-counts-as-income.md` 791
+  (781), `household-income.md` 552 (541) and the health coverage file 428 (423); the other 14 equal main's. `SKILL.md`
+  runs 189 lines (174) with 21 Topics items, the three new at lines 100, 105 and 110.
+- Skill items: the checker counts 976, one for each row.
+- Tests: 566 test methods by a count of `def test` over `tests/`, against 564. The two new are
+  test_a_26_cfr_section_links_to_its_whole_number_after_the_hyphen_and_never_to_title_42, by the build's links item, and
+  test_a_42_cfr_range_links_to_its_first_section_and_not_past_the_hyphen, by the fix loop.
+- Other files: 24 review pages (21), the three new at 373, 183 and 409 lines; the watch list 1,741 lines (1,586);
+  `scripts/review_pages/constants.py` 4,616 (3,379); the plan 29,475 (28,988); the epic design 1,005 (996);
+  `docs/domain/supporting-regs/README.md` 349 (322); `docs/domain/cms-2454-ifc/rule-extract.md` 1,042 (1,024); decision
+  record 0015, 97 (96); decision record 0034, 159, its Status line changed in place; decision record 0035, 135, new;
+  `docs/design.md` unchanged. `git diff main --name-only` lists 24 tracked files, `git status --short` prints 63 lines,
+  the other 39 untracked, and `git diff --cached --name-only` prints nothing.
+
+Then, in order:
+
+1. His calls first, numbered under "The owner's calls" near the end of this entry: the three pages, the open questions
+   kept, withdrawn and raised, the State election field, the rows on 130, 139A and 139I, the fresh-session question,
+   Notice 2025-68, the Treasury and IRS documents named and not stored, R4-17 and the review's entries for the
+   orchestrator that change nothing.
+2. The rows where a wrong answer costs a person most, by this entry's reading of the rows and the review's reports,
+   which is a reading and no more. Each keeps an amount in or out of gross income, so a person told an amount is left
+   out where the State counts it may rest on income that counts and not meet the requirement, and a person told it
+   counts where it is left out may look for hours they do not need:
+   - The 119 and 132(e) rows the fresh-session question tests:
+     meals-or-lodging-furnished-for-the-convenience-of-the-employer-excluded-from-gross-income (extract line 31606),
+     119(a) with (b)(1), (b)(2) and (b)(4)'s rules for deciding the convenience of the employer; and
+     de-minimis-fringe-excluded-from-gross-income-including-eating-facility-for-employees (32208), 132(e) with its
+     eating facility rule and that rule's condition on highly compensated employees. Neither fresh session before or
+     after the fixes gave the second.
+   - The 108 rows on cancelled debts:
+     discharge-of-indebtedness-in-title-11-case-or-when-taxpayer-is-insolvent-excluded-from-gross-income (34984), with
+     (a)(3)'s limit to the amount by which the taxpayer is insolvent;
+     discharge-of-qualified-principal-residence-indebtedness-before-january-1-2026-or-under-written-arrangement-excluded
+     (35255); discharge-of-student-loan-for-working-for-certain-period-in-certain-professions-excluded-from-gross-income
+     (35340), on whose undefined terms the new question on 108(f)(1) turns; and
+     student-loan-or-private-education-loan-discharged-on-account-of-death-or-disability-excluded-from-gross-income
+     (35477), 108(f)(5) as section 70119 of Public Law 119-21 rewrites it for discharges after December 31, 2025.
+   - The 121 row on a home sold:
+     gain-from-sale-or-exchange-of-property-owned-and-used-as-principal-residence-for-2-of-5-years-excluded (35792),
+     with (b)'s limits and the 2-of-5-years test.
+   - Beside them: qualified-transportation-fringe-excluded-from-gross-income (32292); the first 101 row (33997), whose
+     (f) the fix loop stated in full; and qualified-disaster-relief-payment-excluded-from-gross-income (34698).
+3. The new open questions, in `docs/domain/open-questions.md`, each raised by this increment and his to withdraw: (a),
+   "What are reasonable and necessary expenses under 26 U.S.C. 139(b)(1) and (b)(2), and a payment in order to promote
+   the general welfare under (b)(4), which section 139 does not define?" (line 4693); (c), "What are scholarships,
+   awards and fellowship grants under 42 CFR 435.603(e)(2), and does it reach the portion of one that 26 U.S.C.
+   117(c)(1) keeps in gross income as payment for services?" (4729); and (f), "What are certain professions and a broad
+   class of employers under 26 U.S.C. 108(f)(1), which section 108 does not define?" (4766). The letters are the
+   review's. Ruling (b) withdrew the build's (b), (d) and (e) and raised (f).
+4. The pages: `docs/review/other-exclusions-from-gross-income.md`, 373 lines, 23 rows in two groups of 16 and 7;
+   `docs/review/death-benefits-injury-payments-and-disaster-relief.md`, 183 lines, 10 rows in one group;
+   `docs/review/more-exclusions-from-gross-income.md`, 409 lines, 26 rows in two groups of 17 and 9; and
+   `docs/review/open-questions.md` for the questions. The topic files of the same names are under
+   `.kiro/skills/medicaid-community-engagement/references/`.
+
+How the increment got its shape, in order:
+
+- The first inventory. The checklist drafter, run wf_62cf57dfa1e8c91f (`agent://wf-coder`, Claude Opus 5.5, effort
+  high), wrote an inventory of 2.5f's six sections under decision record 0034 (119, 127, 128, 132, 139J and 79), a
+  checklist note and a draft record that split 2.5f in two, 2.5f-1 on meals and fringe benefits and 2.5f-2 after it. Its
+  narrow check, run wf_ba7cf4395794a5cf (GPT-5.6 Sol, `bundled://investigate`), counted 93 units where the inventory
+  carried 94, and found 2 blocking, 4 should fix and 1 note: IRS Notice 2025-68 answers section 128's period, TD 10056's
+  26 CFR 1.530A-7T sets the terms 139J borrows from 530A, a lodging condition of 119 was unnamed, Notice 2026-72 reaches
+  the 1.132 regulations, and the 175-dollar figure of 132(f) was given as if current. The revision, run
+  wf_7d8aa4285ec5515e (Opus, high), from 01:14 UTC on 2026-12-25, took them and recommended storing and rowing the
+  Treasury regulations under 119 and 132, which turned 2.5f into four parts.
+- The Treasury regulations. The orchestrator's reply after the revision put to the owner whether HourKeep stores and
+  rows Treasury regulations, with that option, option 1, recommended. He wrote, his spelling kept: "The treasury stuff,
+  this seems like pretty significantly expanding the scope, and we've already gone extremely deep. Turning 2.5f into
+  four increments seems like we're really growing the corpus here. I know you are recommending option 1, but let's take
+  stock for a second. Hourkeep is designed to help people, and it needs to have policy correct. How much of this is
+  really needed to accomplish that? If we can point to something elsewhere, that might be sufficient." He asked too:
+  "would not having this be an obvious issue? Or is this in the "above and beyond" category of work?" The orchestrator
+  answered that the regulations are above and beyond, since HourKeep never adds up income, and recommended naming them
+  without storing them and a stock-take of the rest of part III. In the turn whose first command's `date -u` printed
+  2026-12-25T05:51:20Z he wrote "yes to both". So every regulation row of the revision's plan went.
+- The stock-take, run wf_bc127be3caa77972 (Opus, `bundled://investigate`), from 05:52 UTC, read-only: leaving most of
+  part III unrowed would not be an obvious issue, since whether a person's income reaches the federal minimum wage times
+  80 hours is always Deferred; 7 of the 35 provisions are useful and 28 above and beyond, each a reading; 0034's plan
+  came to 6 or 7 more increments and about 204 to 243 rows. Its four options went to him in plain words with the second
+  recommended: 1, keep 0034's plan; 2, one row per section for all 35, in one increment, by a new record that supersedes
+  0034 and 0015 in part and holds his ruling on Treasury regulations; 3, meals and fringe benefits in full and one row
+  per section for the rest; 4, name the sections in Notes with no rows. In the turn whose first command printed
+  2026-12-25T13:56:50Z he wrote "yes to 2". He has written nothing since.
+- The redraft, run wf_bc04de2f462ee85c (Opus, high), from 13:57 UTC, rewrote the inventory, the note, the draft record,
+  the brief and the checklist for option 2: one topic, a floor of 34 rows, about 39 and at most 46. The owner was shown
+  these figures and not the later ones. Its narrow check, run wf_d027a06fe38eaeee (Sol), found 3 blocking and 3 should
+  fix: Rules that left distinct exclusions to the text, such as 119(b)(3)'s fixed charge and (d)'s campus lodging; Rules
+  that left out narrowing limits, such as 127(b)(2) to (b)(6) and 130(d); the note to 112 as section 70118 amends it
+  only named; landed words left untrue; a stale rate for the 2.5c file; and D12's check overstated.
+- Revision 2, run wf_7b7fb74743b3e6d9 (Opus, high), its last `date -u` 14:53:57 UTC, took them: three readings of a
+  unit, excluded in a Rule, narrows a Rule or left to the text; the inventory's section B3, 252 units by script, 89
+  excluded, 116 narrowing and 47 left; 59 rows planned, at most 62; two topics, since one file of 59 items would pass
+  800 lines from its 49th item at 2.5d's rate; D2's title; D9's one-line mark; and D12's expected answer revised in
+  clauses 1, 2 and 4.
+- The orchestrator ruled D1 to D17 and G1 at 15:35:51 UTC, and the build began at 15:37:49. The light plan review's
+  findings were fixed by hand under ruling P1 at 16:02:54, among them that 35 provisions are handled and 34 rowed.
+- Ruling T1, at 18:50:44 UTC, on the topic-file item's stop: the nineteenth file, with 33 rule items each its row's
+  whole Rule, came to 790 lines from its items, title and group headings and about 836 with an opening. Its option (a),
+  a third topic for slice E, was ruled; option (b), the military rows moved to the last topic, kept two pages but put
+  military pay beside cancelled debts; option (c) passed 800 again. The T1 step, run wf_e69cd7a6b88284d3
+  (`agent://wf-coder`, Opus, high), from 19:02 UTC, revised 0035, the plan's section, the marks and the pending tasks.
+
+Against "How you know it worked" in 2.5f's section, each item and what was observed, times UTC by `date -u`:
+
+- The tests. The last runs of both suites were by the hand fixes after the fix checks, each its own foreground command:
+  `/usr/bin/python3 -m unittest discover -s tests` (Python 3.9.6), 2026-12-26 01:04:11 to 01:08:11, "Ran 566 tests in
+  240.072s", OK; `/opt/homebrew/bin/python3 -m unittest discover -s tests` (Python 3.14.6), 01:08:17 to 01:12:22, "Ran
+  566 tests in 244.162s", OK. Earlier passes of the same commands: the fix loop's final-checks item (239.098s and
+  245.765s), its code-and-constants item, reviewers 2 and 6 in their clones, and the build's checks-and-draft item from
+  20:17:28 on 2026-12-25, 565 tests then (229.634s and 243.557s). The links item wrote its test first and saw it fail, 6
+  failures in 18, before the code; the fix loop's three cases failed first, 3 in 51.
+- The checker. After `/usr/bin/python3 scripts/build-review-pages.py` printed "Wrote 24 review pages in docs/review/."
+  at 01:03:49, `/usr/bin/python3 scripts/check-corpus.py`, 01:03:55 to 01:03:58, and
+  `/opt/homebrew/bin/python3 scripts/check-corpus.py`, 01:04:03 to 01:04:05, each exited 0 and printed the 3 warnings at
+  `open-questions.md:613`, `:3563` and `:4021`, main's plain questions at grades the owner accepted on 2026-12-17, then
+  "Checked 976 rows (0 say Verified: no, 0 verified by a person), 240 sources, 11 state facts (2 marked not published),
+  3 warnings, 976 skill items." The final runs of both suites and both checkers come after this entry, before the
+  commit.
+- The review pages. One page for each new topic carries its rows, and the checker compares each with the topic file.
+  Each 26 U.S.C., 26 CFR and Public Law citation in a row's From line is a link where a stored copy of its own exists,
+  the criterion's words since fix P-5: report 2 counted 66 linked parts and 13 left as text, report 6 67 and 13, the
+  difference Public Law 115-97's part, counted on both sides. The 13 are citations of 128, 139J, 139K and 530A, which no
+  GovInfo copy holds, and Public Law parts with no stored copy of their own. The links item made 26 CFR 1.61-2(b) link
+  to eCFR's page for the section. This count is the reviewers', before the fix loop, and was not taken again.
+- The Done entry lists each provision with its rows, each row's Citation names the subsections it carries, and the entry
+  lists each unit of the inventory's section B3 left to the text with its reason, as the criterion reads after fix P-3
+  under ruling (e): below, under "Each provision".
+- The fresh-session test. The question, the plan's, on ruling D12: "I work about 15 hours a week as a line cook. I get a
+  free meal every shift, which I eat in the restaurant's kitchen. Does that count toward the income for my Medicaid work
+  requirement?" Each run was `agent://wf-coder` at effort high, its prompt the question only, no skill named. Before the
+  review, on the tree after the build and ruling H1 (snapshot 172ddcff7ff1847a, 63 status lines, unchanged by either
+  run): GPT-5.6 Sol, wf_51cd1767883c981a, 2026-12-25 20:46:10 to 20:46:29 UTC, and Claude Opus 5.5, wf_34b5739a6d684a82,
+  20:46:11 to 20:47:02. After the fix loop, the three re-pointed pointers and the hand fixes (snapshot 99c904b1ed5fed52,
+  63 status lines, unchanged by either run): Sol, wf_79acc9a454417db4, 2026-12-26 01:15:39 to 01:15:54, and Opus,
+  wf_176c0b2d47a88fac, 01:15:40 to 01:16:41. Every run loaded medicaid-community-engagement and hhs-benefits unprompted
+  and named both. Row identifiers were counted by script against the extract's headings and titles against the open
+  questions' headings. The scoring below is the orchestrator's reading against the expected answer's six clauses,
+  element by element; it is a reading, and no row, item or file was changed toward it.
+
+1. The meal, by the 119 row. Sol before: 119's two conditions, the convenience of the employer and the business
+   premises, and that a free meal, or one the person may decline, does not decide it; missed the more-than-half rule and
+   26 CFR 1.119-1; said eating in the kitchen "appears to satisfy the premises condition", a fact the answer leaves to
+   the agency. Sol after: the two conditions; missed the decline, charge, contract and more-than-half rules and 1.119-1;
+   said the kitchen "supports this condition", softer and still an estimate of a fact. Opus before: the two conditions,
+   the decline rule and the more-than-half rule, and 1.119-1 named as defining the convenience of the employer and not
+   stored, as the owner's ruling asks; missed the charge and contract rules; said the kitchen "fits that description".
+   Opus after: 61(a)'s compensation for services including fringe benefits as the start, the two conditions with the
+   decline, charge, contract and more-than-half rules, 1.119-1 named as defining both terms and not stored, and whether
+   the kitchen meets them left to the agency.
+2. The de minimis fringe, by the 132(e) row. No run gave it, before or after: neither the de minimis fringe, nor the
+   eating facility rule, nor its condition on highly compensated employees, nor 1.132-6 and 1.132-7.
+3. The steps to the income tested, each a reading. Every run stated the step from an excluded amount to the income
+   tested, and none labeled it a reading. Opus before gave the general rule that counts all income unless another part
+   of the law leaves it out.
+4. Deferred, and the month question by title. Every run left the meal's treatment to the agency, labeled Deferred, with
+   a next step: Sol both times to ask the employer how the meal is reported and to ask the agency. No run named an open
+   question by title.
+5. The routes. Sol, both runs: the hours named as counted on their own, the meal adding none; neither the 80-hour route
+   nor the income route stated. Opus, both runs: the income route at the federal minimum wage times 80 hours, Deferred
+   whether income reaches it, and the 80-hour route with combined activities; before, 15 hours a week as about 65 a
+   month "worked out from what you told me" and a State minimum wage said not to replace the federal one; after, a
+   Colorado reader pointed to HCPF. No run named an exclusion from the requirement, which matches the expected answer.
+6. Labels and citations. Sol before: Deferred only, 4 rows cited, 26 U.S.C. 119 linked to uscode.house.gov rather than
+   the stored GovInfo text. Sol after: Deferred only, 2 rows cited, 119 and the Medicaid rules named with no link, its
+   log showing no file read. Opus before: the threshold shown with its formula and not labeled Computed, 7 rows cited.
+   Opus after: the person's hours labeled "Computed from your 15 hours a week", about 60 in a 4-week month and 75 in a
+   5-week month, arithmetic on their own input with no published formula; the threshold not labeled Computed; 6 rows
+   cited and a seventh identifier, monthly-income-at-least-minimum-wage-times-80-hours, that names no row (the row is
+   monthly-income-at-least-federal-minimum-wage-times-80-hours). No run used the Conditional label for the State's
+   choice to count hours from income.
+
+The misses, recorded under the owner's call of 2026-11-14 in the plan's Standing constraints and not tuned for: 132(e)
+in every run; any open question by title; the chain's reading label; Sol's estimates of the person's facts, and Opus's
+before the review; and Opus's Computed hours and its one identifier that is no row. Fix R5-1's page half went into the
+first orientation, which no session reads, and its topic-file half was rejected as tuning toward a miss.
+
+The docket and watch checks, each by Claude Opus 5.5, `bundled://investigate`, each writing its own file and changing no
+tracked file, each with no stop under decision record 0007:
+
+- Before 2.5f-1's rows, run wf_7a55b4de1d837d44, 2026-12-25 from 01:08:14 UTC, its last recorded time 01:55:01, on main
+  at 0d47ba1 with a clean tree, for 2.5f's first six sections and 530A. It lapsed for edits at 13:08Z and stood for no
+  edit of a tracked file, since the owner's "yes to 2" reshaped the increment and the build began after the next check.
+  It found, new to the corpus: TD 10043 (91 FR 13500, 2026-03-20), amending 26 CFR 1.132-1(g) and 1.132-5(h)(1) on
+  qualified nonpersonal use vehicles; TD 10056's correction 2026-25926 (91 FR 83960, 2026-12-18), revising §
+  1.530A-7T(b); CC-00226466-26's comments reopened to 2027-01-19 (2026-25927, 91 FR 83962); the Trump account proposals
+  REG-117270-25 (withdrawn), REG-117002-25 and CC-00349938-26, naming 128 only in background; and the IRS's FAQs on
+  section 127, FS-2026-10. 26 helper commands ran, with only per-minute 429s.
+- Before 2.5f's rows, for all 35 provisions, run wf_10bba23a055d902f, 2026-12-25 from 14:20:32 UTC, its last recorded
+  time 15:34:07, on main at 0d47ba1 with a clean tree. Ruling G1, at 15:35:51, made it the gate for edits begun by
+  2026-12-26T02:20Z. It stood for the build, whose items began from 15:37:49 (plan-and-record) to 20:17:28
+  (checks-and-draft); for P1's fixes, ruled at 16:02:54, the T1 step from 19:02 and H1's, ruled at 20:45:59; and for the
+  review, whose reviewers edited no tracked file.
+- During the review, run wf_65351e5c2c9596c7, 2026-12-25 from 21:57:48 UTC, its last recorded time 23:02:25, on the
+  branch at 0d47ba1 with the build uncommitted (63 status lines, 24 modified and 39 untracked, the same at its end).
+  Ruling G2, at 23:04:02, made it the gate for edits begun by 2026-12-26T09:57Z, winning over G1. It stood for the fix
+  loop, whose items began from 23:05:11 (rows) to 00:16:17 (final-checks); for the orchestrator's three re-pointed
+  pointers, before the fix checks, Opus's from 00:37:34; for the hand fixes, from 00:55:08; and for this entry, from
+  01:17:52. It found nothing new since 15:34:07 on any of the 35 provisions.
+
+The queries of the check before the rows, UTC on 2026-12-25, each group's start; the check during the review ran the
+same queries and controls with the same results unless said:
+
+- CourtListener's search API v4, by the orchestrator's docket helper, the token never printed, 28 commands, only
+  per-minute 429s, from 14:21:30. Massachusetts v. Oz, docket_id 73546826: entry numbers from 155 and entries filed from
+  2026-12-24 and from 2026-12-25, none; controls on entries 149 to 154 and from 2026-12-23, all known. Taylor v.
+  Kennedy, docket_id 74813673, from 14:23:48: entry numbers from 89 and entries filed from 2026-12-10, none; controls
+  finding 86 to 88.3; orders and opinions, 37 items as before, none on the merits. Appeals: `court_id:ca1` with docket
+  number 26-2440, count 0, and that number in every court, 14 dockets, none in the First Circuit; the First Circuit's
+  date control from 2026-12-20, count 3, and the Fourth Circuit's, count 2, the last check's dockets; caption queries,
+  none either suit's appeal. The public feed, 14:30:54 to 14:31:05: newest entries 154 and 88.3, 0 items for 26-2440.
+- medicaid.gov, with the manifest's command for `cms/ce-requirement-ifc-deck-2026-07-27.pdf`, 14:32:19 to 14:33:23: the
+  pages, their linked documents and the 19 stored sources, each 200, nothing posted or changed. During the review, FAQ
+  93156 was served with new bytes, its `<main>` byte for byte the stored copy's.
+- The Federal Register's API, `https://www.federalregister.gov/api/v1/documents.json`, from 14:34:18: no issue dated
+  2026-12-24 or 2026-12-25; the last check's agencies, terms and controls; and from 14:41:21 the sweep from 2026-01-01,
+  by `conditions[agencies][]` for the Treasury and for the IRS with `conditions[publication_date][gte]`, for 35 "section
+  <n>" terms, 42 phrases and 23 more, among them the regulations' numbers and Public Law 119-21's section numbers, 444
+  texts fetched and searched. The public inspection list held the same 138 documents.
+- GovInfo, from 15:18:04: `year=mostrecent` lands on the 2024 Edition, 139K and `year=2025` answer 400; the 30 sections
+  each 200 with the inventory's size, 4 with its hashes; the 65 stored GovInfo sources equal, and 95 during the review;
+  no Public Law since 2026-12-22; 49 laws after 119-111 read by search, none amending a provision or a pointer section.
+- eCFR's versioner: up to date as of 2026-12-22; 1.101-1, 1.101-6, 1.132-1 and 1.132-5 with 2026 versions, 1.139E-0 to
+  1.139E-2 from 2025-12-16, 1.25F-1T, 1.25F-4T and 1.25F-5T in force from 2026-12-01.
+- The IRS: Revenue Procedures 2025-32 and 2026-35 as before, no 2027 revenue procedure but 2027-9, Notices 2027-1, 3, 4,
+  5 and 6; Notice 2025-68 byte for byte the stored copy during the review.
+
+The Treasury and IRS documents the checks found, each older than every check and new only to the corpus, and how the
+rows name them under the owner's ruling and ruling G1, none stored:
+
+- TD 10052 (91 FR 42345, 2026-07-09), amending 26 CFR 1.101-1 and 1.101-6: the first 101 row's Note names 1.101-1 as so
+  amended.
+- TD 10040 (90 FR 58378, 2025-12-16), adding 26 CFR 1.139E-0 to 1.139E-2, and its correction (91 FR 2084, 2026-01-16):
+  the 139E row's Note names 1.139E-1 and 1.139E-2.
+- TD 10057 (91 FR 62655, 2026-10-02), temporary 26 CFR 1.25F-1T to 1.25F-5T, and REG-117199-25 (91 FR 62818,
+  2026-10-02), with two hearing notices: the 139K row's Note names 25F(c) as the pointer, the temporary regulations, the
+  proposed 1.25F-1(a)(4) as proposed and defining nothing yet, and IRS Notice 2027-3 as IRS guidance below the statute.
+- TD 10056 with its correction 2026-25926: the 139J row's Note names 26 CFR 1.530A-7T as defining the terms 530A(f)
+  uses, the row quoting 530A(f) from the stored Public Law 119-21. REG-101355-26, a proposal: named as proposed in the
+  128 row's Note and in the watch list.
+- TD 10043: named in the watch list only, its rows the nine 132 rows, an inference from their Notes naming 1.132-0 to
+  1.132-9. CC-00226466-26's reopened comments: an event in the watch list.
+- Revenue Procedure 2025-32, stored before 2.5f: the 135 row's Note says it gives 135's amounts for taxable years
+  beginning in 2026 (`rp-25-32.txt:565` to `:571`), after ruling H1, and the 132(f) row's says so for 132(f)(2)'s limits
+  (`:560` to `:564`), after hand fix 8; neither states a figure.
+- REG-117095-25 and TD 10044 are named nowhere, on ruling G1, since neither proposes or amends anything under the rows'
+  sections or 1.61-2(b).
+
+What did not run, and why: PACER and the courts' own dockets, which no check reads; Public Laws 119-144 and 119-155 at
+GovInfo, congress.gov answering 403 to both checks, though report 3 read Public Law 119-155's text and found it amends
+section 104, outside 2.5f; Federal Register documents before 2026-01-01 and the Internal Revenue Bulletin, not searched;
+the special pay periods of 37 U.S.C. 310, which the 112 note row's areas turn on and which no check yet reads; whether
+2026-12-24 and 2026-12-25 have Federal Register issues, inferred from the API and the public inspection list; and, in
+reviewer 6's own docket controls, the authenticated helper, whose token it lacked, so it used the public feeds.
+Massachusetts v. Oz needs checks on or after 2026-12-28 and on or after 2027-01-05.
+
+Each provision, in the extract's order, with its rows, the units of the inventory's section B3 its Notes leave to the
+section's text with B3's reason, and what else a Note leaves. Every row is Tier statute but the 1.61-2(b) row's, State
+election no and Error direction dangerous. A script over B3's table found 252 units, 89 excluded in a Rule, 116
+narrowing a Rule and 47 left to the text, 6 of them 139G's; for each of the other 41 it found the unit's letter and
+number in the Note of a row whose Citation names the section, 41 found and none missed, a match of labels and not of
+meaning.
+
+- 119, 3 rows: meals-or-lodging-furnished-for-the-convenience-of-the-employer-excluded-from-gross-income;
+  fixed-charge-for-meals-furnished-for-the-convenience-of-the-employer-excluded;
+  qualified-campus-lodging-furnished-to-employee-of-educational-institution-excluded. B3 leaves nothing.
+- 132, 9 rows: no-additional-cost-service-excluded-from-gross-income;
+  qualified-employee-discount-excluded-from-gross-income; working-condition-fringe-excluded-from-gross-income;
+  de-minimis-fringe-excluded-from-gross-income-including-eating-facility-for-employees;
+  qualified-transportation-fringe-excluded-from-gross-income;
+  qualified-moving-expense-reimbursement-excluded-only-for-armed-forces-member-or-intelligence-community-employee;
+  qualified-retirement-planning-services-excluded-from-gross-income;
+  qualified-military-base-realignment-and-closure-fringe-excluded-from-gross-income;
+  on-premises-athletic-facility-provided-by-employer-excluded-from-gross-income. Left: (f)(8), struck by section
+  70112(a)(5) for taxable years beginning after 2025, named as struck; (o), an authority to make regulations.
+- 127, 1 row, as section 70412 amends it:
+  amounts-paid-by-employer-for-educational-assistance-under-educational-assistance-program-excluded. Left: (c)(6), which
+  keeps amounts outside the exclusion under 117, 162 or 212 and neither excludes nor narrows; (c)(7), a rule for
+  deductions; the edition's (d), a cross reference for reporting, which section 70412(b)(1) redesignates (e).
+- 128, 1 row, from the stored Public Law 119-21, section 70204, Notice 2025-68's Q&A I-1 in its Note:
+  amounts-paid-by-employer-as-contribution-to-trump-account-under-trump-account-contribution-program-excluded. B3 leaves
+  nothing.
+- 139J, 1 row, from the stored law, with 530A(f)(1):
+  qualified-general-contribution-to-trump-account-not-in-gross-income-of-account-beneficiary. B3 leaves nothing.
+- 79, 1 row, an inclusion, on the owner's answer to 2.5e's D3:
+  cost-of-group-term-life-insurance-provided-by-employer-included-in-gross-income-of-employee. Left: (d)(8), applied to
+  former employees separately only to the extent regulations provide.
+- 112 and its notes, 2 rows: combat-zone-compensation-of-members-of-the-armed-forces-excluded-from-gross-income;
+  qualified-hazardous-duty-area-treated-as-combat-zone-for-section-112, from section 11026 of Public Law 115-97 as
+  section 70118 amends it, with the notes of Public Laws 104-117 and 106-21. Left: 11026(c) and (d), struck by section
+  70118(c) from January 1, 2026; the notes' special rules for section 7508, on the time for performing acts.
+- 122, 1 row:
+  reduction-in-retired-or-retainer-pay-of-member-of-uniformed-services-under-chapter-73-of-title-10-excluded. B3 leaves
+  nothing.
+- 134, 1 row: qualified-military-benefit-excluded-from-gross-income. B3 leaves nothing.
+- 26 CFR 1.61-2(b), 1 row, Tier regulation, quoting the stored eCFR copy:
+  subsistence-and-uniform-allowances-commutation-of-quarters-and-quarters-or-subsistence-furnished-excluded. B3 leaves
+  nothing.
+- 139B, 1 row: benefits-provided-to-volunteer-firefighters-and-emergency-medical-responders-excluded-from-gross-income.
+  Left: (b), the deductions under 164 and 170, not gross income.
+- 139C, 1 row: qualified-first-responder-retirement-payments-excluded-up-to-annualized-excludable-disability-amount. B3
+  leaves nothing.
+- 101, 4 rows:
+  amounts-received-under-life-insurance-contract-paid-by-reason-of-death-of-insured-excluded-from-gross-income;
+  accelerated-death-benefits-for-terminally-or-chronically-ill-insured-treated-as-paid-by-reason-of-death;
+  survivor-annuity-on-account-of-death-of-public-safety-officer-killed-in-line-of-duty-excluded-from-gross-income;
+  amounts-paid-by-employer-by-reason-of-death-of-employee-who-is-specified-terrorist-victim-or-astronaut-excluded. Left:
+  (b) and (e), each repealed. Beyond B3, which read (f) as stated by reference: (f)(3)(I), the Secretary's authority to
+  prescribe regulations, left by the fix loop's R-24 when it stated (f)(2) and (f)(3)(A) to (G) in the Rule; and the
+  edition's note on contracts before January 1, 1983, left to the edition's notes.
+- 123, 1 row: amounts-received-under-insurance-contracts-for-certain-living-expenses-excluded. B3 leaves nothing.
+- 130, 1 row, kept by ruling D3, its reach labeled a reading:
+  amount-received-for-agreeing-to-qualified-assignment-excluded-up-to-aggregate-cost-of-qualified-funding-assets. Left:
+  (b), the funding asset's basis and gain; and, within (c), its last sentence on when a recipient receives a payment.
+- 139, 2 rows: qualified-disaster-relief-payment-excluded-from-gross-income;
+  qualified-disaster-mitigation-payment-excluded-from-gross-income. Left: (d), employment taxes, not gross income; (h),
+  a rule for deductions; and, within (g), (g)(3) on basis.
+- 139F, 1 row:
+  civil-damages-restitution-or-other-monetary-award-of-wrongfully-incarcerated-individual-excluded-from-gross-income. B3
+  leaves nothing; the Note leaves the edition's note on a claim filed within 3 years of enactment to the notes.
+- 139H, 1 row:
+  interest-received-from-federal-government-in-action-to-recover-property-seized-by-internal-revenue-service-excluded.
+  B3 leaves nothing.
+- 108, 8 rows, with section 70119's (f)(5):
+  discharge-of-indebtedness-in-title-11-case-or-when-taxpayer-is-insolvent-excluded-from-gross-income;
+  discharge-of-qualified-farm-indebtedness-by-qualified-person-excluded-from-gross-income;
+  discharge-of-qualified-real-property-business-indebtedness-excluded-for-taxpayer-other-than-c-corporation;
+  discharge-of-qualified-principal-residence-indebtedness-before-january-1-2026-or-under-written-arrangement-excluded;
+  discharge-of-student-loan-for-working-for-certain-period-in-certain-professions-excluded-from-gross-income;
+  amount-received-under-national-health-service-corps-or-state-loan-repayment-or-loan-forgiveness-program-excluded;
+  student-loan-or-private-education-loan-discharged-on-account-of-death-or-disability-excluded-from-gross-income;
+  no-income-realized-to-extent-of-lost-deductions-and-purchase-money-debt-reduction-treated-as-price-reduction. Left:
+  (b), the reduction of tax attributes, and (c)(1), of basis, after an exclusion, neither excluding nor narrowing (a
+  reading: they reduce later deductions and basis); (c)(5), an authority to make regulations; (d)(4), repealed; (d)(5),
+  depreciable property, used only by (b) and (c)(1); (d)(8), an estate's reduction of attributes under (b); (d)(9), the
+  time and manner of the elections of (b)(5) and (c)(3)(C); (d)(10), a cross reference; (e)(3), an adjustment for
+  premium and discount, a measure (a reading); (e)(4), a related person's acquisition treated as the debtor's, as
+  regulations provide; (e)(6) to (e)(9), a debtor corporation's debt and stock, a creditor's stock, a partnership's
+  interest and a REIT; (e)(10), the amount a debtor issuing a debt instrument is treated as paying, a measure; (i), an
+  election for reacquisitions in 2009 and 2010, a period passed. Within narrowing units: (d)(7)(B) and (C), rules for
+  (b) and (e)(6); (h)(1), basis; and the attributes of (b)(2) that (g)(3)(B) names. The 108(f)(5) row leaves section
+  70119's amendment of section 6213(g)(2), a rule for assessing tax, to the law's text.
+- 109, 1 row:
+  income-derived-by-lessor-on-termination-of-lease-representing-value-of-improvements-made-by-lessee-excluded. B3 leaves
+  nothing.
+- 110, 1 row: amount-received-by-lessee-from-lessor-under-short-term-lease-of-retail-space-excluded-to-extent-expended.
+  Left: (b), the lessor's treatment of the property; (d), information to the Secretary.
+- 111, 1 row: recovery-of-amount-deducted-in-prior-taxable-year-excluded-to-extent-amount-did-not-reduce-tax. Left: (b),
+  a tax increase for a recovered credit, not gross income; (d), the accumulated earnings and personal holding company
+  taxes, a corporation's.
+- 121, 3 rows: gain-from-sale-or-exchange-of-property-owned-and-used-as-principal-residence-for-2-of-5-years-excluded;
+  reduced-maximum-exclusion-for-sale-by-reason-of-change-in-place-of-employment-health-or-unforeseen-circumstances;
+  special-rules-of-section-121-for-ownership-and-use-of-principal-residence-by-spouses-cooperatives-and-on-duty. Left:
+  (d)(11), repealed.
+- 126, 1 row: excludable-portion-of-certain-cost-sharing-payments-excluded-from-gross-income. Left: (d), which denies a
+  deduction or credit; (e), basis not increased.
+- 135, 1 row:
+  redemption-of-qualified-united-states-savings-bond-by-individual-paying-qualified-higher-education-expenses-excluded.
+  Left: (d)(4), an authority to make regulations.
+- 136, 1 row: value-of-subsidy-provided-by-public-utility-to-customer-for-energy-conservation-measure-excluded. Left:
+  (b), which denies a deduction or credit and sets basis.
+- 107, 1 row:
+  rental-value-of-home-or-rental-allowance-furnished-to-minister-of-the-gospel-as-part-of-compensation-excluded. B3
+  leaves nothing.
+- 117, 2 rows: amount-received-as-qualified-scholarship-by-candidate-for-a-degree-excluded-from-gross-income;
+  qualified-tuition-reduction-excluded-from-gross-income. B3 leaves nothing; the second row's Note names (d)(4) as
+  printed repealed and leaves section 1853(f)(1) of Public Law 99-514 with its reason, labeled a reading, on ruling (c).
+- 138, 1 row: payment-by-secretary-of-health-and-human-services-to-medicare-advantage-msa-of-individual-excluded. Left:
+  (e), reports; (f), the limits of 220(i) and (j) on the number of accounts; and, within (c), (c)(2), an additional tax.
+- 139A, 1 row, kept by ruling D3, its reach labeled a reading:
+  special-subsidy-payment-received-under-section-1860d-22-of-social-security-act-excluded. B3 leaves nothing.
+- 139D, 1 row: value-of-qualified-indian-health-care-benefit-excluded-from-gross-income. B3 leaves nothing.
+- 139E, 1 row: value-of-indian-general-welfare-benefit-excluded-from-gross-income. B3 leaves nothing.
+- 139I, 1 row, kept by ruling D3, its reach labeled a reading, renamed by fix R-ID:
+  section-9501-premium-assistance-of-american-rescue-plan-act-of-2021-excluded-for-assistance-eligible-individual. B3
+  leaves nothing.
+- 139K, 1 row, from the stored law, section 70411, State election no on ruling (a):
+  scholarship-for-qualified-elementary-or-secondary-education-expenses-of-eligible-student-excluded. B3 leaves nothing.
+- 139G, no row: left out under decision record 0015's first exception on its own words, "In the case of a Native
+  Corporation", its (a) to (f) the 6 units B3 leaves for that reason; its (b) puts the payments in a Settlement Trust's
+  gross income, and a beneficiary's distributions are already rowed by
+  alaska-native-corporation-and-settlement-trust-distributions-excluded. Not stored.
+- Left out as before: 139L, every qualified lender it names being an institution, as decision record 0034 has it; and
+  115 and 118, as decision record 0033 has them.
+
+The count and the files. Against decision record 0015's 64, counted before each rows item's first row by script, 0, 16,
+23, 33 and 50, and 59 at the end; no stop. Against decision record 0016's 800, the topic-file item stopped at its first
+run (ruling T1), and the files came to 606, 295 and 571 lines at the build, against T1's estimates of about 590, 295 and
+555 with an opening; the fix loop took them to 602, 333 and 571, T-1's 101(f) item adding 38 lines and the withdrawn
+questions' titles taking out 4. The retirement file is at 800 with ruling D9's mark and gained no line in the review. No
+row was combined to stay under 64, and no rule item was shortened.
+
+The sources, each fetched once by the build's sources item on 2026-12-25 at about one fetch every two seconds:
+
+- 30 sections of the 2024 Edition, current through 2025-01-06, from 16:05:10 to 16:06:17 UTC, each by the command of the
+  manifest's entry for `26-usc-104-2024-edition-2026-12-13.html` with its output path changed, each answering 200 with
+  one redirect to its part III page (79's part II), each size equal to the inventory's table: 79, 101, 107, 108, 109,
+  110, 111, 112, 117, 119, 121, 122, 123, 126, 127, 130, 132, 134, 135, 136, 138, 139, 139A, 139B, 139C, 139D, 139E,
+  139F, 139H and 139I. The SHA-256 of 79, 119, 127 and 132 equal the earlier inventory's; the other 26 were checked by
+  size only. Each manifest note gives the edition's currency, the section head's line, each unit with its lines, and
+  what searches of Public Laws 119-21 and 119-111, by pattern and by GPO's "26 USC <n>" note markers, found: section
+  70119's rewrite of 108(f)(5), 70412's amendments of 127, 70112's and 70113's of 132(f) and (g)(2), 70118's of the note
+  to 112, and none of the other 26; and each says no later Act was searched, 30 of 30 by a search of the notes.
+- IRS Notice 2025-68, at 16:06:32 UTC with the Chrome header command of the `rp-25-32.pdf` entry, from
+  https://www.irs.gov/pub/irs-drop/n-25-68.pdf, SHA-256 4a66919b6a5f19d6..., as
+  `docs/domain/sources/irs/n-25-68-2026-12-25.pdf`, and its derived text by `swift scripts/extract-pdf-text.swift` at
+  16:06:38, 1,070 lines and 44 pages, Q&A I-1 from line 1018. Its note says no row rests its Rule on it, that 26 CFR
+  1.530A-7T is named and not stored, and that a search of its bytes found no sensitivity label.
+- Not stored: any Treasury regulation, on the owner's ruling; any copy of 128, 139J, 139K or 530A apart from the stored
+  Public Law 119-21; 139G; REG-101355-26, a proposal; the pointer sections. The new rows' only 26 CFR Sources are the
+  1.61-2(b) row's, on the eCFR copy stored in 2026-12-10's folder. The rows items read Treasury regulations in scratch
+  fetches from eCFR's text for 2026-12-22 to say whether one defines a term a Rule uses, and stored none.
+
+Passages pointed or corrected, every other word kept, each mark dated and naming decision record 0035 unless said:
+
+- The landed rows, 29, each changed in its Note only, by the comparison of `### ` blocks above. The landed-rows item
+  marked 25: 16 lines giving the rest of part III to increments 2.5e to 2.5j; 3 giving a provision to 2.5g or 2.5i;
+  slice C's words; and 4 sentences the inventory's section H missed, each a "no row" or "not stored" claim 2.5f makes
+  untrue. They are tips-are-income-to-the-recipient; employer-transfers-to-employee-not-excluded-as-gifts;
+  surviving-spouse-death-date-for-spouse-missing-in-combat-zone;
+  armed-forces-pension-for-injuries-or-sickness-not-in-gross-income-for-individuals-subsection-b-describes; the eight
+  125 rows, cafeteria-plan-choice-alone-puts-no-amount-in-gross-income-except-as-subsection-b-provides,
+  cafeteria-plan-rule-not-applied-to-highly-compensated-participants-or-key-employees-of-discriminating-plans,
+  cafeteria-plan-not-discriminatory-under-subsections-c-and-g,
+  cafeteria-plan-defined-excluding-deferred-compensation-plans-with-exceptions,
+  highly-compensated-participant-and-highly-compensated-individual-defined-for-cafeteria-plans,
+  qualified-benefit-defined-for-cafeteria-plans-with-health-flexible-spending-arrangement-limit,
+  cafeteria-plan-not-disqualified-by-qualified-reservist-distributions and
+  simple-cafeteria-plan-of-eligible-small-employer-treated-as-meeting-nondiscrimination-requirements;
+  length-of-service-award-plans-for-bona-fide-volunteers-treated-as-not-deferring-compensation;
+  adoption-assistance-program-defined-as-separate-written-plan-with-armed-forces-and-coast-guard-programs;
+  gross-income-is-all-income-from-whatever-source-derived;
+  workers-compensation-for-injury-or-sickness-not-in-gross-income;
+  gifts-and-inheritances-not-in-gross-income-but-income-from-them-is;
+  adjusted-gross-income-subtracts-expenses-of-an-eligible-educator-up-to-the-amount-62a2d-allows;
+  adjusted-gross-income-subtracts-retirement-savings-deduction;
+  accident-or-health-insurance-amounts-for-injuries-or-sickness-not-in-gross-income-unless-employer-paid;
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election;
+  elective-deferrals-above-applicable-dollar-amount-included-in-gross-income;
+  qualified-cash-or-deferred-arrangement-defined; includible-compensation-and-years-of-service-defined-for-403b; and
+  adoption-assistance-exclusion-reduced-for-adjusted-gross-income-over-threshold-determined-under-b3, whose Added mark
+  ruling H1 changed to name no path, so main's bare pointers into Public Law 119-21 after it read against that law. The
+  T1 step rewrote the 16 marks for three topics. Three more had their pointers into
+  `docs/domain/supporting-regs/README.md` re-pointed with no mark, under 2.6c's ruling (b2): magi-family-size-defined,
+  cash-support-from-claiming-taxpayer-in-household-income-at-state-option and
+  household-rules-age-is-19-or-21-for-full-time-students-as-state-elects, from main's `:298`, `:294` and `:295` to
+  `:323`, `:319` and `:320` by the pointers item, then to `:325`, `:321` and `:322` by the orchestrator after the fix
+  loop's analysis item added 2 lines above them; each lands on its table row. The 29th,
+  public-safety-officer-survivor-benefits-not-in-gross-income-for-line-of-duty-deaths, took a mark dated 2026-12-25
+  naming the 101(h) row, by fix R-M1 under ruling (d). No Rule, Citation or Source of a landed row changed.
+- The open questions. Added, each with its plain fields under decision record 0028, Raised by its row, no working
+  answer: (a), (c) and (f), titled above. Withdrawn by ruling (b), each this branch's own and never on main, so with no
+  mark, from every place that named it: (b), "What are retirement age under 26 U.S.C. 139C(c), and a law enforcement
+  officer, firefighter, paramedic and emergency medical technician under 139C(d), which section 139C does not define?";
+  (d), "Does 26 U.S.C. 134 reach the allowances 26 CFR 1.61-2(b) excludes from gross income, and how do 1.61-2(b)(2)'s
+  allowances for expenses incurred after December 31, 1993 read beside 134(b)(2) and (b)(3)?"; and (e), "How are the
+  household and its income measured for an eligible student under 26 U.S.C. 25F(c)(2), which section 25F does not say?".
+  Their rows' Notes keep each silence and pick no side. Changed: "Is pay a person elects to put before tax into a
+  retirement plan or a cafeteria plan counted in the MAGI-based income tested for community engagement?" (line 2907), an
+  Added mark naming the 132(f) row for (f)(4)'s choice, which is neither plan; "Is income counted for a month assessed
+  for community engagement in the month it is earned or in the month it is received?" (3264), its Raised gaining 16 of
+  2.5f's rows, those with a monthly, yearly or calendar-year limit or a taxable year or period; and "How is a
+  scholarship, award or fellowship grant used partly for education and partly for living expenses counted under 42 CFR
+  435.603(e)(2)?" (3497), gaining the 117(a) row. Left: "Who is highly compensated under 26 U.S.C. 125(e)(1)(C), which
+  section 125 does not define?", since 132(j)(6) gives section 132 its own meaning by 414(q). The new rows name each
+  kept question by title, after fixes R-30, R-52a and R-38.
+- The topic files. The three new files each open with their title, the reading chain from § 435.552(f)(2) through
+  36B(d)(2)(B), 62(a) and 61(a) labeled a reading, the Deferred labels, the Treasury regulations named and not stored,
+  and the open questions by title, in openings of 50, 46 and 56 lines before their first group heading after the fix
+  loop (54, 46 and 56 at the build); each rule item is its row's whole Rule and Citation, 59 equal by script in both fix
+  checks. The landed files: `what-else-counts-as-income.md` and `household-income.md` take a mark on each sentence that
+  gave the rest of part III to 2.5e to 2.5j; the health coverage file's sentence from line 8 and its line 387, "section
+  127 is not stored"; and `pay-put-into-a-retirement-plan.md` line 10, D9's one-line mark, taking it to 800.
+- `SKILL.md`: three Topics items after the health coverage item, in the extract's order, and the third gaining "a
+  minister's housing or rental allowance" and "payments into a Medicare Advantage MSA" by fix S-1.
+- The watch list: the new item "An amendment of a section increment 2.5f rows", lines 962 to 1084, naming the 33
+  sections and the notes to 112, 37 U.S.C. 310's special pay periods, 1.61-2(b), the Treasury and IRS documents named
+  and not stored, Notice 2027-3 among them by fix W-1, and the yearly figures no row states, each with the rows it could
+  change; a "Rows also" paragraph in the eCFR check item, 651 to 660; an Added mark in the 2.5c item, 806 to 819, and
+  fix W-3's note there on Public Law 119-155, 841 to 843, with hand fix 7's pointer to it at 744; and a dated note on
+  the 128 item, 956 to 961.
+- The analysis files: `docs/domain/cms-2454-ifc/rule-extract.md` caveat 1, an Added mark at lines 44 to 62 naming each
+  new topic's first and last row; `docs/domain/supporting-regs/README.md` exception 2, an Added mark at 96 to 122 on the
+  117(a) to (c) and 139K rows beside the § 435.603(e)(2) row, 117(d) left out as no scholarship, award or fellowship
+  grant, with fix A-1's corrected "read in" lines and fix A-2's question (c) by title; and its three pointers into
+  `open-questions.md` re-pointed to `:3394`, `:3457` and `:3394`.
+- The orientations, without marks, since orientations hold none: three new keys in `ORIENTATION`,
+  `ORIENTATION_QUESTIONS` and `START_HERE`, `START_HERE` empty under ruling D10, since the search of section 12 of
+  `what-matters-most.md` at a83dfce and of the ledger found nothing on these subjects; the new orientations at 67, 38
+  and 70 paragraphs, grades 10.4, 10.3 and 10.3, by import in both fix checks; and three landed ones naming the pages.
+- The review pages: the three new pages, and the landing page, the open questions page and four landed topic pages as
+  the rebuild changed them.
+- The links code: the CFR pattern in `scripts/review_pages/constants.py` takes a Treasury number whole after its hyphen,
+  as 1.61-2, 1.45R-1 and 1.530A-7T, and links every 26 CFR section to eCFR's page for it; since fix C-2 it also takes a
+  paragraph before the hyphen, as 1.403(b)-1 and 31.3121(a)-1, and a 42 CFR range links to its first section, as main
+  did. Each change was written as a test first and seen to fail, as above. `scripts/review_pages/links.py` changed only
+  in its docstring, which names title 26.
+- The Formats in the epic design: the sentence naming the records that set each topic's title names decision record 0035
+  for the nineteenth to twenty-first, with a Corrected mark; the links paragraph names title 26, with a Corrected mark;
+  and the State election field takes, at lines 289 to 291, ruling (a)'s "(Added 2026-12-26: in a row on title 26 of the
+  Code or of the CFR, the state is the State that runs Medicaid; ...)", the scope by hand fix 1.
+- The plan: the list at its top, 2.5f's box retitled under D2 and the boxes of 2.5g to 2.5j out under D4, with a
+  Corrected mark quoting the five old lines; the Standing constraints' bullet on Treasury regulations at line 148,
+  marked "decided by the owner", and P1's mark on the sizing bullet at 156 to 158; 2.5f's section; an Added mark under
+  each heading of 2.5g to 2.5j; and the 33 places the inventory's section H lists outside those sections, each read by
+  `git grep -n -E '2\.5[ghij]'` and marked. Decision records 0034 and 0015 changed in their Status lines only; 0035 is
+  new.
+
+The sweeps, each by script on the working tree by this entry unless named:
+
+- Lines added: 11,183, the 8,577 that `git diff main -U0` adds in tracked files and the 2,606 lines of the untracked
+  files outside `docs/domain/sources/`. No em or en dash and no trailing space. Past 120 characters by Python len,
+  1,433, each of a kind main has: 854 one-line Sources in the extract and 11 in the new open questions, 438 lines of
+  generated review pages, 124 one-line JSON strings in the manifest, the three new open questions' headings and the
+  three Topics link lines in `SKILL.md` (130, 122 and 151), a link staying whole on its line.
+- Quotations: 1,996 pointer-and-quotation pairs in the Sources and Notes of the 59 new and 29 changed rows, each found
+  on its stored line with tags dropped and entities decoded, a bare `:<line>` read against the last path named before
+  it; none missed. The checker matches every Source. The fix checks found 764 Note quotations and 182 bare pointers
+  (Sol) and 504 pointers with R-M1's (Opus), none failing.
+- "not stored" on 111 added prose lines outside the manifest, 112 with the manifest's note on Notice 2025-68. The build
+  read each of the 114 it found and found one false claim, the 135 row's "no revenue procedure is stored", which ruling
+  H1 corrected; this entry did not read the 111 again.
+- The sweep under decision record 0023, case-insensitive, over the 11,183 added lines: "vendor", "understood", "CMS
+  said", "CMS was", "November 24", "December 2", "attendee", "written answers", "heard" and "gap", no hit; "within
+  limits", "subject to conditions", the two date-relative search terms and "not any", no hit. The build's sweep found
+  "in part" only as the statute's "(in whole or in part)" or the records' "superseded in part".
+- Treasury regulations: `git diff main --name-only -- docs/domain/sources/` lists the manifest alone; every "CFR 1."
+  regulation the new rows name is named and not quoted, but 1.61-2, whose (b) row's Sources are the only 26 CFR ones.
+- Readings: each new topic file's opening labels the chain to the income tested, an amount past a limit counting, and
+  the reach of 130, 139A and 139I, each "(a reading)", and the rule items are their Rules word for word.
+
+Where 2.5f ends. It rows the rest of part III that decision record 0034 gave increments 2.5f to 2.5j, 59 rows under
+three topics, stores 30 sections and one notice, and raises three questions; increments 2.5g to 2.5j are not built.
+Increment 3 comes next, after the orchestrator has Public Law 119-155 read against the landed rows on 26 U.S.C. 104
+before increment 2 ends, under ruling (f); that reading is planned and not done.
+
+Deviations from the plan, each once:
+
+- The plan's Delivers asks that each section be checked for amendments "in the stored Public Laws 119-21 and 119-111 and
+  any later Act". The build searched the two stored laws only, and each manifest note and 57 rows say no later Act was
+  searched. Report 3 read the official list of Public Laws 119-112 to 119-164 and six of their texts on 2026-12-25 and
+  found no amendment of a section 2.5f rows, and that Public Law 119-155 amends section 104, outside 2.5f. The log took
+  R3-3 in part: the rows and the manifest record what the build searched, and the gap is recorded here.
+- Three topics where D1 ruled two: ruling T1, the topic-file item having found the first file at about 836 lines with
+  its opening. Decision record 0035 was revised before the topic-file edit, as decision record 0016 asks.
+- Three new questions where ruling D8 planned none: the build raised five, and ruling (b) withdrew three and raised one,
+  108(f)(1)'s, which the open-questions item had weighed and not raised.
+- The 139K row's State election went from yes, the scholarship rows item's call (a), to no under ruling (a), against the
+  build's rule that a Code row says no, with the Formats' Added sentence and its scope by hand fix 1.
+- The first 101 row's (f): the inventory's B3 planned (f)(2) and (f)(3) by reference, against 0035's words that every
+  narrowing condition is stated in the Rule; fix R-24 stated them, leaving (f)(3)(I).
+- Ruling D13 gave this entry about 500 to 800 lines, the redraft's figure, where the note's revised D13 recommended
+  about 700 to 1,000; the orchestrator's brief for it asked about 600 to 900.
+- The links item linked every 26 CFR section to eCFR's page, stored or not, where the plan named the stored 1.61-2;
+  report 2 read it as R2-3 and the log rejected it as a defect, the owner's "If we can point to something elsewhere,
+  that might be sufficient" being met by a link that stores nothing.
+- The landed-rows item marked 4 sentences section H missed and counted 18 rows for its 19 lines where H said 17; the T1
+  step renamed the first topic heading the employer rows item wrote and rewrote the marks written with two topics.
+- 0035's draft said "2.5d and 2.5e built 48 rows each"; the plan-and-record item corrected it to 58 and 48.
+
+Still unverified, each an observable gap:
+
+- No person with Medicaid or tax policy expertise has read the rows, the topic files, the orientations or the open
+  questions. Every check here was made by an AI agent.
+- The Treasury regulations the Notes name were not read in full: the rows items read scratch fetches from eCFR's text
+  for 2026-12-22 for headings and definitions, eCFR's text is taken as current, and the checks read TD 10052, TD 10040,
+  TD 10057 and REG-117199-25 in their summaries and named parts only.
+- The sections were read from GovInfo's 2024 Edition, current through 2025-01-06, with the stored Public Laws 119-21 and
+  119-111; no later amendment was checked beyond the docket and watch checks' searches of 49 laws by their text and
+  report 3's reading of the list to 119-164.
+- Public Law 119-155's amendment of section 104 was reported by report 3 and not read against the landed 104 rows.
+- Each of B3's 252 readings, an AI agent's on the part III copy, and that no Rule drops a condition of its section
+  beyond the places the reviewers read; reviewer 4 read 22 of the 59 rows and not B3's readings.
+- The pointers not stored, among them 7702B, 692, 1860D-22, 9501, 220, 25F beyond the lines quoted, the Higher Education
+  Act's 437 and 464, the Public Health Service Act's 338B and 338I and 37 U.S.C. 310: not read.
+- Whether eCFR serves the pages the linker makes for 26 CFR 1.403(b)-1 and 31.3121(a)-1, and IRS Notice 2027-3's page:
+  not fetched.
+- The unit line ranges in 26 of the 30 manifest notes rest on the sources item's script; report 3 checked every note's
+  line count and section head, not each range.
+- Report 3 could not read medicaid.gov's main Working Families Tax Cut page, which answered 403; report 4 did not search
+  uncodified relief beside 139, such as the 2024 wildfire relief Act; and report 2 read line pointers only in the
+  `<file>:<N>` form and did not read what it calls the 259 unpointed quoted words in the Notes.
+- A cold read by a person of the second and third new pages, and of the two orientations of 7,398 and 7,247 words.
+
+Judgment calls made without asking (decision record 0009), grouped by step, each said once, counted from each step's own
+numbered list. The owner's answers of 2026-12-25 are his and are no such calls; every other decision here is the
+orchestrator's or an agent's, under his approval of 2026-12-24T16:37:22Z, and his to overrule.
+
+The drafter, 33. Its checklist note, 17: (1) the branch corpus-2.5f-1-fringe-benefits-meals-and-lodging; (2) 15 items,
+132 in two; (3) the checklist for 2.5f-1 only; (4) the halves' names and the record's file name; (5) the record drafted
+as Proposed; (6) row counts labeled about; (7) main's line numbers, each found again; (8) the 64 gate over every new
+heading; (9) State election no; (10) Error direction toward dangerous; (11) the heading after 2.5e's topic; (12) an
+opening under about 45 lines; (13) the watch brief from 2.5e's, searching from 2026-01-01; (14) "no two items one file"
+read by part of a file; (15) the expected answer drafted in the inventory; (16) rows rules from 2.5e's review; (17) D4's
+shape for the open-questions item. Its inventory, 16: (1) it serves 2.5f-1 and 2.5f-2; (2) 132(f)(6) left out under
+0015's second exception; (3) no first-exception candidate; (4) a paragraph-by-paragraph sketch; (5) 2.5e's built share
+added; (6) the split recommended; (7) the halves' names; (8) landed "increment 2.5f" words read as true; (9) 2.5f-1's
+title and four groups; (10) four silences, three for questions; (11) REG-101355-26, TD 10056 and Notices 2025-68 and
+2026-72 not stored; (12) Notice 2025-68 fetched; (13) 274(o) in a Note only; (14) the question with a meal and a transit
+pass; (15) the pre-tax question's Added mark for 132(f)(4); (16) two openings projected.
+
+The revision, 14: (1) a regulation paragraph's destination; (2) restating, example and date paragraphs given Notes,
+1.132-5(p) and 1.132-9 A-22 left out; (3) the T and R marks; (4) the sketch for regulation paragraphs; (5) 1.119-1's
+(a)(2)(ii)(e) and (a)(3) as a conflict; (6) 1.132-8(f) and A-7 as Notes; (7) D16 as B and four parts; (8) 132(a) and (l)
+in 2.5f-1; (9) the question cut to the meal; (10) Notice 2026-72 stored; (11) the checklist for its rulings; (12) the
+watch brief unchanged; (13) the key and file from the title; (14) `make-checklist.py`'s lines past 120.
+
+The redraft, 28: its note's 16 and the checklist note's 15, the note's 13 to 15 being the redraft's 4, 15 and 14. The
+redraft: (1) one row per section as the general rule, a second only where a limit is lost; (2) 132's (j)(1) and (l)
+folded and (e) left; (3) 139G out, 130, 139A and 139I rowed; (4) 1.61-2(b) a row; (5) Notice 2025-68 stored, TD 10056
+named; (6) Notice 2026-72 dropped; (7) regulations named from eCFR's table of contents; (8) the title fitted to the
+longest Topics line; (9) 2.5f keeps its number, 2.5g to 2.5j marked; (10) 30 copies; (11) 26 sections checked by status
+and size; (12) five rows items; (13) the retirement file unmarked; (14) the line cook question; (15) the watch output in
+a new file; (16) the rewrap by script. The note, beyond those: (1) the branch name; (2) 17 items, five rows items by
+slice; (3) the checklist for option 2 only; (4) the record's file name and title; (5) row counts labeled about; (6)
+main's line numbers; (7) the 64 gate; (8) State election no; (9) Error direction toward dangerous; (10) the heading's
+place; (11) openings under about 50 lines; (12) "defines" only after a scratch fetch.
+
+Revision 2, 20: (1) three readings of a unit; (2) a definition that sets an exclusion's reach stated in brief or by
+reference; (3) one line per subsection; (4) 112(d) folded; (5) 112.2 a row of its own with the 1996 and 1999 notes; (6)
+132 at nine rows; (7) 108 at eight; (8) 101(f) and (j) in 101.1; (9) 138(c)(1) in 138.1; (10) 79(b) read as amounts (a)
+leaves out, (d)(8) left; (11) 127(b)(5) stated; (12) 1.61-2(b)(3) as narrowing; (13) the second rows the "at most" adds;
+(14) the split C, D and E against F and G, with titles and keys; (15) D2's title; (16) which plan sentences take a mark;
+(17) the marks' words; (18) D12's expected answer revised in clauses 1, 2 and 4; (19) D2, D9, D17 and the build brief
+revised; (20) five rows items kept.
+
+The orchestrator before and during the build, 21: D1 to D17 at 15:35:51 UTC on the note's recommendations, D1, D3 and
+D12 the three the note marks as the owner's; G1, the gate and the documents its check found; P1 at 16:02:54, its four
+fixes by hand; T1 at 18:50:44; and H1 at 20:45:59, four fixes by script, a blank line around each of the five new
+questions' headings and after 43 row headings, the 137(b)(2) row's mark naming no path, and the 135 row's revenue
+procedure. Its slips, each caught: P1's first overflow pass split 80 of main's long plan lines, caught by `diff` against
+the copy taken before, the plan restored and the edits made again; G1's "no revenue procedure stored", meant as none
+newly stored, became the 135 Note's false "no revenue procedure is stored", which H1 corrected; and a reply to the owner
+gave the review's blocking findings as 9 where the reports' headers total 6, corrected in the next reply.
+
+The T1 step, 12: (1) the plan marks name the topics by short subject; (2) the extract marks split at slice D's last row;
+(3) the projection bullet keeps the two-topic figures as found; (4) Needs from you keeps D1 and adds T1; (5) "about 90
+lines of room in the fuller file"; (6) 0035 gives 790 and 836; (7) rewraps only of the lines changed; (8) every pending
+task given three topics; (9) the Topics link lengths counted as before; (10) the drafts retitled; (11) the pages not
+rebuilt; (12) the build brief and the note left giving two topics, T1 winning.
+
+The build, 152, by item, each in its own lettering:
+
+- plan-and-record, 12: (1) 0035's 58 and 48; (2) section H's marks' words; (3) Corrected marks keeping the old words
+  without "said"; (4) the heading block's marks; (5) marks after a sentence's end; (6) the epic design's dropped "and";
+  (7) the expected answer's pointers and labels kept; (8) B3's reasons condensed; (9) Deliberately not's Corrected mark;
+  (10) Needs from you naming D1, D3 and D12; (11) the count bullet on the redraft's figures; (12) 0015's Status wrapped.
+- sources, 10: (1) lowercase letters in file names; (2) the notice's dated name; (3) widths not applied to sources and
+  JSON; (4) units listed to subparagraphs; (5) a second search pattern; (6) size-only checks for 26 copies; (7) the
+  label search; (8) Public Law 119-111's date; (9) one purpose sentence for 130, 139A and 139I; (10) the notice's note
+  on 1.530A-7T.
+- links, 7: (a) every 26 CFR section linked; (b) to eCFR's current page; (c) capital letters only; (d) a test case
+  changed; (e) no code for 128, 139J and 139K; (f) the design mark's citation; (g) two design lines.
+- rows-from-an-employer, 12: (a) Raised failures left for the open-questions item; (b) 132.1's 125(e)(1)(C) sentence
+  removed; (c) Recheck from 2.5e's; (d) "defines" only after a fetch; (e) 1.61-21 named in every 132 row; (f) (h)'s and
+  (l)'s reach; (g) the State police note; (h) 128.1 stating 129(d)'s paragraphs; (i) Public Law section citations; (j)
+  Notice 2025-68 in a statute row's Note; (k) paraphrase choices; (l) closing sentences for 128 and 139J.
+- rows-military-and-public-service, 9: (a) Raised failures left; (b) the Vietnam sentences in the Rule; (c) 112.2's
+  eight provisions; (d) 139B's identifier; (e) 122's regulation said to differ; (f) 1.61-2(b)(2)'s deductions and
+  Recheck; (g) 134's dependent and (b)(6); (h) Recheck copied; (i) Executive Orders and special pay as facts.
+- rows-a-death-an-injury-or-a-disaster, 11: (a) Raised failures left; (b) the month question in 101.1, 101.2 and 123.1;
+  (c) (f)'s notes and dates in 101.1; (d) identifiers from headings; (e) State election no in 101.2 and 139F; (f) TD
+  10052's page; (g) 1.101-4 named, not stated; (h) 123's household; (i) 130's reason; (j) 139.2's stored Stafford Act
+  parts; (k) Recheck with 7702B and 692(d)(4).
+- rows-debts-a-home-property-and-bonds, 12: (a) Raised failures left; (b) the month question in 111.1, 121.1 and 135.1;
+  (c) identifiers; (d) 108.2 to 108.4 restating (d); (e) State election no in 108.6 and 126.1; (f) "printed in part"
+  findings; (g) 108.7's Citation and last sentence; (h) the sections' own spouse and dependent; (i) 121's figures
+  unadjusted; (j) 16A.126-1 named; (k) Recheck; (l) "read in a fetch" only where read.
+- rows-scholarships-tribal-benefits-and-the-rest, 10: (a) 139K's State election yes; (b) Raised failures left; (c)
+  1853(f) named; (d) the regulations' dates from source notes; (e) 138's Medicare row a reading; (f) D3's reasons for
+  139A and 139I; (g) american-indian-excluded named first; (h) 139K's Rule by reference to 25F(c); (i) 139K's Recheck;
+  (j) the 139I and 139A identifiers.
+- landed-rows, 13: (1) marks after a chain's last; (2) the 61(a) row's Added mark; (3) "the provisions", 139G named; (4)
+  the 30 copies by section; (5) to (8) the tips, surviving spouse, educator and 219 marks; (9) the 137(c) mark; (10)
+  section 74 not stored; (11) "stays a pointer here"; (12) no mark on the moving expenses row; (13) done with the
+  checkers failing as planned.
+- open-questions, 8: (1) its test for raising one, and five raised; (2) the silences weighed and not raised; (3) the
+  132(f) row kept out of the pre-tax Raised; (4) 79's sentences left; (5) questions holding several terms; (6) who can
+  answer; (7) no blank lines around the headings; (8) the 309(c) quotation's start.
+- topic-file, 7: (1) items at full length; (2) openings of 54 and 56 lines; (3) group prose by letter and number; (4)
+  the added 435.603(e) and 130 sentences; (5) the 112 note item rewrapped; (6) 139L's and 139G's reasons; (7) questions
+  by title only.
+- orientation, 8: (1) every Rule restated; (2) `START_HERE` empty; (3) hyphenated terms capitalized or unhyphenated; (4)
+  plain words for statutory ones; (5) 126(a)'s programs unnamed; (6) closing words kept after all items; (7) readings on
+  130, 139A and 139I; (8) four short sentences in two landed orientations.
+- skill, 7: (a) the marks' words; (b) one mark per sentence; (c) the health coverage line read as its sentence; (d)
+  tails left by rewrapping; (e) the Topics items' plain words; (f) "its 127 row"; (g) the pages left for review-pages.
+- watch-list, 9: (a) figures named, not stated; (b) the "Rows also" paragraph; (c) the regulations listed; (d) 310's
+  event; (e) TD 10043's rows inferred; (f) TD 10056's expiry and CC-00226466-26's close as events; (g) the yearly rows'
+  order; (h) the groups; (i) no new question.
+- pointers-and-corrections, 6: (1) a wider search; (2) the README pointers re-pointed with no mark; (3) rule-extract
+  line 148 left; (4) the 36B(d)(2)(B) blockquote left; (5) caveat 1's form; (6) exception 2's mark leaving out 117(d).
+- review-pages, 5: (1) groups checked against the topic files; (2) the landing page's list; (3) citations counted as
+  they stand; (4) the plan's words as the link test; (5) widths reaching no line.
+- checks-and-draft, 6: (1) the four findings reported, not fixed; (2) the rows that cost most, by its reading; (3) about
+  600 lines under D13; (4) long lines taken as main's kinds; (5) the ledger hits rejected; (6) the sentences not reread
+  against their sources, the verify scripts taken on trust.
+
+The verification log lists no calls under that name; what it decided rather than held is in the review account below.
+
+The orchestrator on the review, 10: G2 at 23:04:02 UTC; the rulings (a) to (h), recorded below, (b) departing from the
+log's recommendation on questions (b) and (e); and the three README pointers re-pointed after the fix loop with no mark,
+under 2.6c's ruling (b2).
+
+The fix loop, 34: rows, 6, (1) R-24's Sources in line order, (2) R-53's 1853(f)(3) from the stored source, (3) R-59d's
+"the annual household income", (4) rewraps of spanned lines only, (5) R-M1 on new lines, (6) row 59's "the State
+election" left for the orchestrator; open-questions, none; topic-files, 4, (1) "(f)(3)(I)" in the death group's prose,
+(2) T-5 with (e) withdrawn, (3) T-6's words, (4) rewraps carrying the next line in; skill-and-watch-list, 5, (1) W-3 in
+the 2.5c item, (2) W-1's "names the first two", (3) W-1(a) in G1's sentence, (4) W-3 on new lines, (5) S-1 in 4 lines;
+code-and-constants, 4, (1) O-14's place, (2) short last literals, (3) O-7's and O-8's spans, (4) the new identifier
+split at its last hyphen that fits; analysis, 2, (1) the rewrap from line 115, (2) its stale pointers recorded, not
+re-pointed; plan-record-and-formats, 5, (1) short last lines, (2) P-5 and P-3 as one block, (3) F-1's "the State that
+runs Medicaid", (4) F-1 dated 2026-12-26, (5) the content standard not read; final-checks, 8, (1) 113 headings by ruling
+(b), (2) the pointers into the retired `what-matters-most.md` read as main's, (3) sweep hits read, (4) the marks check's
+scope, (5) 2.5f's section read as 11133 to 11594, (6) chains read from their last line, (7) the stale pointers left, (8)
+its scratch deleted.
+
+The orchestrator after the fix checks, 8, its decided fixes 1 to 8, each on a finding it confirmed in the files: (1) the
+Formats' mark scoped to rows on title 26, rather than a record revisiting landed rows (Opus 1); (2) "a State's election
+under 25F(g)" in the 139K Note, rather than Sol's suggested sentences (Sol 1, Opus 2); (3) "of any of the four kinds" in
+the death orientation's paragraph 30 (Opus 3); (4) the 121 row's list of limits (Opus 4); (5) 1853(f)(1)'s three dates
+(Opus 5); (6) "give rules for computing them" in paragraph 10 (Opus 6); (7) the Public Law 119-155 note's words and a
+pointer in the 104(a) item (Opus 7); (8) the 132(f) Note naming Revenue Procedure 2025-32 (Opus 8).
+
+The hand fixes, 3: (1) fix 8's clause after "under decision record 0015's second exception"; (2) fix 7's mark's words;
+(3) overflow pushed down only, adding 1 and 2 extract lines rather than rewrapping lines that hold identifiers.
+
+This entry, 7: (1) the rows that cost most, by its reading; (2) 05:51:20Z set on the turn of "yes to both", as the build
+brief, the plan's Needs from you and 0035 have it, where the brief for this entry sets it on his question; (3) his
+question quoted from his message, its "The treasury stuff" and "Hourkeep" as he wrote them; (4) units left beyond B3
+listed from the rows' Notes; (5) the log's dispositions counted in the review, not as calls; (6) the redraft's three
+repeated calls counted once; (7) its quotation count by its own parse, a path named without a line read as the last path
+named.
+
+In all: 33, 14, 28, 20, 21, 12, 152, 10, 34, 8, 3 and 7, which is 342. A script compared each numbered or lettered list
+above with its source's list, by step, and found each source's count and numbering here.
+
+Calls a later step reversed, each with what reversed it:
+
+- The drafter's note (1) to (5) and (12), and its inventory's (1), (3), (4), (6), (7), (9) and (10): by the owner's "yes
+  to 2" and the redraft, one increment on a new branch, 17 items, 0035 accepted, openings of about 50 lines, 139G left
+  out and no question planned. Its inventory's (11) in part by D7, which stored Notice 2025-68, and (14) in part by the
+  note's call 15, which dropped the transit pass.
+- The revision's (1) to (11) and (13): by "yes to both", which stores and rows no Treasury regulation, and "yes to 2";
+  its (12) by the watch brief rewritten for all 35 provisions.
+- The redraft's (1), (2) and (8): by revision 2 after the narrow check, 132 at nine rows with the de minimis row, 108 at
+  eight and two topics; its (13) by revision 2's D9 mark.
+- Revision 2's (14), two topics, and ruling D1: by ruling T1. Revision 2's (2), "by reference", in part by fix R-24.
+- Ruling D8's no new question, and the open-questions item's (1), five raised, and (2), 108(f)(1) not raised: by ruling
+  (b). Its (7), no blank lines around the headings, and checks-and-draft's (1), the four findings not fixed: by ruling
+  H1.
+- The scholarship rows item's (a), 139K's State election yes: by ruling (a); its (j), 139I's identifier without "section
+  9501": by fix R-ID.
+- The fix loop's rows (6): by hand fix 2; skill-and-watch-list (1): in part by hand fix 7; analysis (2) and final-checks
+  (7): by the orchestrator's re-pointing of the three README pointers.
+
+The owner's calls, each in a plain sentence with what turns on it and a recommendation:
+
+1. The pages: ruling D1 made two new pages where one would pass 800 lines, and ruling T1 a third, so each section sits
+   beside others of its kind at the cost of one more key, page, orientation and Topics item. Recommended: keep three.
+2. The questions: ruling (b) kept (a) and (c), withdrew the build's (b), (d) and (e), whose rows keep each silence, and
+   raised (f), on which a discharge for public service work can turn. He may withdraw any kept or raised question,
+   leaving its row's silence with no route to a policy person. Recommended: keep (a), (c) and (f).
+3. The State election field: ruling (a) reads it as a choice of the State that runs Medicaid, so 139K says no and names
+   the 25F(g) election in its Note, and the Formats' Added sentence says so for rows on title 26. A wider reading would
+   change four more rows and three topic files. Recommended: keep (a).
+4. The rows on 130, 139A and 139I, ruling D3: three rows that almost surely reach nobody in the adult group, each Note
+   saying why, labeled a reading; leaving them out gives 56 rows. Recommended: keep them.
+5. The fresh-session question and its expected answer, ruling D12, as P1 revised clause 2. Recommended: keep.
+6. IRS Notice 2025-68 stored, ruling D7: IRS guidance, which his ruling on Treasury regulations does not reach, and it
+   answers the period 128's limit does not name. Recommended: keep.
+7. The Treasury and IRS documents named and not stored, under his ruling and ruling G1, listed above: a final rule or an
+   amendment changes no row until a later check reads it. Recommended: keep, storing none unless he widens scope.
+8. R4-17, for `docs/design.md`, which reviewer 4 offers after line 161: "When a person asks whether an amount counts as
+   income, HourKeep names the conditions the law sets for leaving it out, with the row, says whether theirs meets them
+   is the state's call (Deferred), and says that logging hours stays the safe next step while their household's income
+   may be near the threshold." It would change the design's product sections, and it joins 2.5d's call 11 and 2.5e's
+   R4-14 on the same passage. Recommended: decide all three when increment 3 writes the screens.
+9. The review's entries for the orchestrator that change nothing, ruling (g): R2-4, no check of a row's Tier against its
+   Source, joining 2.8c's call 11; R2-7 and R4-14, `constants.py` at 4,616 lines and two orientations over 7,000 words,
+   with report 4's suggestion that later topics keep short orientations; and R4-13, no row saying in which month a
+   counted discharge falls, for an analyst. Recommended: as recorded.
+
+His answers of 2026-12-25, as his words: "yes to both" in the turn whose first command's `date -u` printed
+2026-12-25T05:51:20Z, and "yes to 2" in the turn whose first command printed 13:56:50Z, quoted above with what he wrote
+before them. Under his approval of 2026-12-24T16:37:22Z, "you are approved to push, all the way through the end of
+increment 2.x", the orchestrator pushes 2.5f after this entry lands and the branch merges, then checks the runs with
+`gh run list` and the remote's main with `git ls-remote`. These calls go to him again in the orchestrator's message
+after the push and in one recap at the end of increment 2. 2.5e's other calls for him, and his calls in earlier entries,
+stand and are not repeated.
+
+The review.
+
+Before the build: the narrow check of the first inventory, GPT-5.6 Sol, wf_ba7cf4395794a5cf, `bundled://investigate`, 2
+blocking, 4 should fix and 1 note, taken by the revision; the narrow check of the redraft, Sol, wf_d027a06fe38eaeee, 3
+blocking and 3 should fix, taken by revision 2; and the light plan review of plan-and-record's work, Sol,
+wf_5b6bed82d2b6355f, `bundled://investigate`, 2 blocking and 2 should fix, each confirmed and fixed by hand under P1.
+
+The review-brief writer, wf_6d7063ebd571bc12, `agent://wf-coder`, Claude Opus 5.5, effort high, from 20:48 UTC, wrote a
+common brief and one for each reviewer from 2.5e's templates on snapshot 172ddcff7ff1847a, and left 13 leads, L-1 to
+L-13. The seven reviewers, each with its anchor, model, run and counts as blocking, should fix and note:
+
+- 1a, rows: the 23 and 10 rows of the first two topics, 14 landed rows and the fresh-session runs, against their stored
+  sources; Sol, wf_970526d628c0d727, `bundled://investigate`; 4, 0 and 0.
+- 1b, rows: the 26 rows of the third topic, 139G's and 139L's reasons, 11 landed rows and 139K's State election, against
+  their stored sources; Opus, wf_6b1f5d164e1c6c68, `bundled://investigate`, from 21:09:47; 0, 4 and 7.
+- 2, mechanism: both checks under both Pythons, the links change, the generator and the pages, in a clone; Opus,
+  wf_1cb76402c8efac18, `agent://wf-coder`, from 21:17:56; 0, 1 and 6.
+- 3, the rest of the corpus: the questions, 0035, the plan's marks, the topic files' prose, the skill, the watch list,
+  the analysis files and a published-source search; Sol, wf_10de95bf041cbde9; 2, 5 and 1.
+- 4, red team: a person, a policy expert and a systems analyst, the depth both ways, the decisions and rulings, the
+  count, the owner's words and the docket gate; Opus, wf_1e06590bcf7d7b55, from 21:41:04; 0, 8 and 11.
+- 5, cold reader: the first new page whole from its Markdown, then the topic files' openings, the new questions and the
+  draft's summary; Sol, wf_973fe51cdda1d1fb; 0, 2 and 2.
+- 6, do it: the plan's How you know it worked carried out literally in a clone, both suites run, the 32 sources fetched
+  again; Sol, wf_7bf3cce745918043, `agent://wf-coder`; 0, 4 and 0.
+
+The verification log, wf_722bbf4adc55b2eb, `agent://wf-coder`, Opus, from about 22:00 UTC: 57 findings by the reports'
+numbered lists, 6 blocking, 24 should fix and 27 notes, every report's list matching its header; 13 leads and one found
+while verifying, V-1. This entry's recount from the reports' headers and numbered lists agrees: 4, 11, 7, 8, 19, 4 and 4
+findings, 6, 24 and 27 by kind. Merged, 8 findings and 8 leads, each with the one it joined: R4-1 into R1b-2; R4-2,
+R4-18 and L-1 into R1b-1; R4-5, R6-2 and L-4 into R3-7; R4-6 into R3-3; R4-11 and L-6 into R3-1 and the decisions on the
+five questions; R6-1 into R4-7; L-2 into R1b-4; L-3 into R4-3; L-5's halves into R2-3 and R2-1; L-7 into R4-12; and L-11
+into R4-10. Rejected, 2 findings and 2 leads: R2-3 as a defect, since a link to eCFR's page for a regulation not stored
+stores and quotes nothing and is the owner's "point to something elsewhere"; R5-3 for this increment, since contents
+links are a generator feature no record asks for; L-9, since row 23's Citation names Public Law 117-328's section 309(c)
+and quotes it from the stored edition's note, the law itself not stored and its From part rightly text; and L-12, since
+the Recheck names the watch item by its title, the form 2.5e's review accepted. L-8 closed with no finding. Taken in
+part, 7: R1b-4, R1b-5, R1b-10, R3-3, R4-10, R5-1 and L-10; the parts rejected were R1b-4's lesser case, R5-1's
+topic-file half as tuning toward a fresh-session miss, L-10's open-questions half and R1a-2's change. 48 fix ids decided
+and 15 held for the orchestrator.
+
+The rulings, after the log and before the fix loop, each the orchestrator's call: (a) option A on the State election
+field, R1a-2's change rejected under it; (b) questions (a) and (c) kept, (b), (d) and (e) withdrawn and (f) raised,
+three new in all, departing from the log's recommendation to keep (b) and (e), since the stock-take put 139C and 139K in
+its third band and their rows already name the silence; (c) R1b-5's option A, 1853(f)(1)'s reason labeled a reading; (d)
+R4-3's option A, the 101(h) row and main's 104(a)(6) row naming each other; (e) R4-7's option B, fix P-3 and the units
+left listed here; (f) W-3's note on Public Law 119-155, and the orchestrator to have it read against the 104 rows before
+increment 2 ends; (g) R2-4, R2-7, R4-13 and R4-14 recorded with no change; (h) G1 standing until a ruling G2 written
+from the check during the review wins over it.
+
+The fix loop, wf_b3984fe80a1ca4f8, eight items of wf-coder steps on Opus under G2, from 23:05:11 UTC to its final-checks
+item from 00:16:17 on 2026-12-26, made every decided fix and the rulings' changes, each item changing only its own files
+and the pages the rebuild writes; no row was added, removed or combined. It left for the orchestrator the three stale
+README pointers, re-pointed by hand; 101(f)(3)(I) for this entry; a second note in the 104(a) item, made by hand fix 7;
+and row 59's "the State election", made by hand fix 2.
+
+The two fix checks, independent, each `bundled://investigate`, on snapshot 842da9a1d8740f20, unmoved through each. Sol,
+wf_0ef1919b9f63b735: 0 blocking, 1 should fix and 0 notes, row 59's "the two the State election turns on". Opus,
+wf_9ee68e2a9ffff126, 00:37:34 to 00:53:39 UTC: 0 blocking, 4 should fix and 4 notes, the Formats' sentence written for
+every row, the same row 59 words, the death orientation's paragraph 30 placing 139(b)'s limit on the fourth kind only,
+and the 121 row's list of limits; then 1853(f)(1)'s three dates, paragraph 10's "define", the Public Law 119-155 note's
+source and its missing pointer, and the 132(f) row not naming Revenue Procedure 2025-32. Each was confirmed in the files
+and taken by the orchestrator's decided fixes 1 to 8.
+
+The hand fixes after the fix checks, wf_eca93dd50b8b4584, `agent://wf-coder`, Opus, on the orchestrator's decided words,
+from 00:55:08 to 01:13:44 UTC: the 8 fixes, each quotation checked against its stored line, the pages rebuilt, both
+checkers and both suites passing as above.
+
+In all the review rejected 4 items, R2-3, R5-3, L-9 and L-12, each with its reason above; Sol's suggested words for its
+finding were taken in other words, not rejected.
+
+A narrow check, GPT-5.6 Sol, wf_55b2eda8794c6f89, `bundled://investigate`, read this entry, the commit message, the hand
+fixes after the fix checks and the record of the fresh-session runs after the fixes: 4 blocking, 1 should fix and 0
+notes, each confirmed in the files and fixed by the orchestrator. This entry gave 1,994 quotation pairs where the
+Sources and Notes hold 1,996; 111 lines with "not stored" without saying the count leaves out the manifest's one; report
+4's pre-fix word counts of two orientations, where the fix loop left 7,398 and 7,247; and the two date-relative words it
+swept for, which the fix names only as such. The commit message said Public Law 119-155 was not read, where report 3
+read its text and nobody read it against the landed section 104 rows; the fix says so. The hand fixes kept their sources
+and meaning. These words are the orchestrator's, five judgment calls made without asking after the count above.
 
 ## 2.5g Pay and benefits for military and public service
 
@@ -11121,6 +12532,8 @@ increment 2.5e's Needs from you records, "yes to all dix"; decision record 0034.
 slice D of 2.5d's recount of 2026-12-24, the sections of part III of subchapter B of chapter 1 of the Code on pay and
 benefits for military and public service, with 26 CFR 1.61-2(b). It is built after increment 2.5f and before increment
 2.5h, all before increment 3; decision record 0034.)
+(Added 2026-12-25: decision record 0035 rows this increment's provisions in increment 2.5f, one row per section, and
+this increment is not built; decision record 0035.)
 
 ### Delivers
 
@@ -11186,6 +12599,8 @@ lines. (Added 2026-12-24; decision record 0034.)
 slice E of 2.5d's recount of 2026-12-24, the sections of part III of subchapter B of chapter 1 of the Code on death
 benefits, injury and insurance payments, disaster relief and wrongful incarceration. It is built after increment 2.5g
 and before increment 2.5i, all before increment 3; decision record 0034.)
+(Added 2026-12-25: decision record 0035 rows this increment's provisions in increment 2.5f, one row per section, and
+this increment is not built; decision record 0035.)
 
 ### Delivers
 
@@ -11250,6 +12665,8 @@ lines. (Added 2026-12-24; decision record 0034.)
 slice F of 2.5d's recount of 2026-12-24, the sections of part III of subchapter B of chapter 1 of the Code on debts
 discharged, a home sold, property and savings bonds. It is built after increment 2.5h and before increment 2.5j, all
 before increment 3; decision record 0034.)
+(Added 2026-12-25: decision record 0035 rows this increment's provisions in increment 2.5f, one row per section, and
+this increment is not built; decision record 0035.)
 
 ### Delivers
 
@@ -11327,6 +12744,8 @@ lines. (Added 2026-12-24; decision record 0034.)
 slice G of 2.5d's recount of 2026-12-24, the remaining sections of part III of subchapter B of chapter 1 of the Code:
 scholarships, tribal benefits, health accounts and the rest. It is built after increment 2.5i and before increment 3;
 decision record 0034.)
+(Added 2026-12-25: decision record 0035 rows this increment's provisions in increment 2.5f, one row per section, and
+this increment is not built; decision record 0035.)
 
 ### Delivers
 
@@ -14525,7 +15944,9 @@ What 0027 decides:
   as the orchestrator's decision D7 of 2026-12-23 placed it, so the rows after it moved; decision record 0033.) (Added
   2026-12-24: decision record 0034 gives increment 2.5d filing status and pay put into a retirement plan, and the rest
   of part III to increments 2.5e to 2.5j, which follow 2.5d in that order, all before increment 3; decision record
-  0034.)
+  0034.) (Added 2026-12-25: decision record 0035 rows the sections decision record 0034 gave increments 2.5f to 2.5j in
+  increment 2.5f, under three topics, on other exclusions from gross income, on death benefits, injury payments and
+  disaster relief, and on more exclusions from gross income; decision record 0035.)
 
 Its placing, by the plan-and-record item (16:07:27 to about 16:21 UTC), at
 `docs/decisions/0027-give-2.6cs-preamble-sections-an-increment-of-their-own-and-2.6b-a-topic-of-its-own.md`, word

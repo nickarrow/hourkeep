@@ -7,7 +7,8 @@ deferred arrangement must meet; and 26 U.S.C. 402(g)(2)(C), (g)(5) and (g)(7), o
 group on pay put before tax into a plan in [the topic on what else counts as income](what-else-counts-as-income.md),
 which restates 26 U.S.C. 125, 402(e)(3), 402(g)(1) and 401(k)(2). [The household income topic](household-income.md)
 holds filing status under 26 U.S.C. 2 and 7703, and the rest of part III of subchapter B of chapter 1 of the Code is
-increments 2.5e to 2.5j's, as decision record 0034 decides; no item here restates either.
+increments 2.5e to 2.5j's, as decision record 0034 decides; no item here restates either. (Added 2026-12-25: decision
+record 0035 gives increment 2.5f the sections 0034 gave 2.5f to 2.5j.)
 Each item restates one row of `docs/domain/community-engagement-extract.md` in short form, and where an item and its row
 differ, the row wins. Paths that begin with docs/ are from the repository root, not from this skill's folder. Each item
 ends with its row's identifier in square brackets and the row's citation. In these items, the requirement is the

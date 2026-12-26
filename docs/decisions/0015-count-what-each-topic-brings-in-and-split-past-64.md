@@ -2,7 +2,8 @@
 
 Date: 2026-11-13
 
-Status: Accepted on 2026-11-13, decided by the owner; superseded in part by 0025, for its list for increment 2.6a
+Status: Accepted on 2026-11-13, decided by the owner; superseded in part by 0025, for its list for increment 2.6a;
+and by 0035, for the 35 provisions of part III that 0034 gave increments 2.5f to 2.5j
 
 ## Context
 

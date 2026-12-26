@@ -97,6 +97,21 @@ cross-check.
   amounts received under an accident or health plan, an employer's contributions to health coverage, an Archer MSA or a
   health savings account, and dependent care and adoption assistance, when the Code counts each as gross income, and
   their limits. Read it before answering those.
+- [Other exclusions from gross income: meals, fringe benefits and military pay](references/other-exclusions-from-gross-income.md):
+  meals and lodging an employer furnishes, fringe benefits such as employee discounts and transportation fringes,
+  educational assistance, Trump account contributions, group-term life insurance, and military, volunteer firefighter
+  and first responder pay and benefits, when the Code counts each as gross income, and their limits. Read it before
+  answering those.
+- [Death benefits, injury payments and disaster relief](references/death-benefits-injury-payments-and-disaster-relief.md):
+  life insurance and other death benefits, insurance paid for living expenses when a person loses the use of their home
+  to a casualty or its threat, qualified assignments of personal injury liability, disaster relief, awards to the
+  wrongfully incarcerated and interest on property the IRS seized, when the Code leaves each out of gross income, and
+  their limits. Read it before answering those.
+- [More exclusions from gross income: cancelled debts, a home sold, scholarships and tribal benefits](references/more-exclusions-from-gross-income.md):
+  debts discharged, such as in bankruptcy or insolvency, student loans discharged for certain work or on a death or
+  disability, gain on a principal residence sold, savings bonds used for higher education, a minister's housing or
+  rental allowance, scholarships, payments into a Medicare Advantage MSA, and Indian health care and general welfare
+  benefits, when the Code leaves each out of gross income, and their limits. Read it before answering those.
 - [How the state verifies: reliable information first, then what a person sends](references/how-the-state-verifies.md):
   how a state checks its records before asking a person, when it may ask, what documents it may require before and
   from 2028, what else it must accept, and the order of checks. Read it before answering those.

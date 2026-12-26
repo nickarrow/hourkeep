@@ -286,6 +286,9 @@ The fields, all required, and a field with an empty value counts as missing:
   takes one tier's words for another's. A row may still cite a source of another tier that conflicts with it, as
   "What has to be true of every rule" asks.
 - State election: `no`, or `yes` followed by what the state chooses and what applies where it has not chosen.
+  (Added 2026-12-26: in a row on title 26 of the Code or of the CFR, the state is the State that runs Medicaid; a choice
+  a State makes under another law, such as its law on insurance or a tax credit's list, is named in the Note, with State
+  election no; full review 2026-12-25, rows R1a-2 and R1b-1.)
 - Verified: a date and a method, or `no`. The methods are `read in source`, meaning the quoted words were read at the
   cited place on that date, and `ledger <finding ID>`, meaning the 2026-10-16 verification ledger confirmed it and
   nobody re-read it. A third, `expert review`, means a person with Medicaid policy knowledge reviewed the row from
@@ -534,8 +537,10 @@ a person may be asked for, whose present title decision record 0027 sets, decisi
 state's data sources and its verification plan and on how each activity and exclusion is verified, decision record 0026
 for two more, on outreach about the requirement and on what states report to CMS, decision record 0033 for the
 sixteenth, on what else counts as income, decision record 0034 for the seventeenth, on pay put into a retirement
-plan, and the owner's answer on 2.5e's D1 of 2026-12-24, recorded in the plan's 2.5e section, for the eighteenth, on
-health coverage, dependent care and adoption assistance from an employer, cannot drift between the two.
+plan, the owner's answer on 2.5e's D1 of 2026-12-24, recorded in the plan's 2.5e section, for the eighteenth, on
+health coverage, dependent care and adoption assistance from an employer, and decision record 0035 for the nineteenth,
+twentieth and twenty-first, on other exclusions from gross income, on death benefits, injury payments and disaster
+relief, and on more exclusions from gross income, cannot drift between the two.
 (Corrected 2026-12-04: said "which decision record 0006 sets"; decision record 0019; fix check 2026-12-04,
 FC-O-6.) (Corrected 2026-12-13: said "which decision record 0006 sets for eight topics and decision record 0019 for the
 ninth, on renewals every 6 months,"; decision record 0020.) (Corrected 2026-12-14: said "which decision record 0006 sets
@@ -548,7 +553,9 @@ plan and on how each activity and exclusion is verified,"; decision record 0026.
 decision record 0026 for two more, on outreach about the requirement and on what states report to CMS,"; decision record
 0033.) (Corrected 2026-12-24: said "and decision record 0033 for the sixteenth, on what else counts as income,";
 decision record 0034.) (Corrected 2026-12-24: said "and decision record 0034 for the seventeenth, on pay put into a
-retirement plan,"; the owner's answer on 2.5e's D1 of 2026-12-24.)
+retirement plan,"; the owner's answer on 2.5e's D1 of 2026-12-24.) (Corrected 2026-12-25: said "and the owner's answer
+on 2.5e's D1 of 2026-12-24, recorded in the plan's 2.5e section, for the eighteenth, on health coverage, dependent care
+and adoption assistance from an employer,"; decision record 0035.)
 No two topic files share a title.
 Every `.md` file directly in `references/` is linked from `## Topics`, and every link there names a file that exists.
 Prose may stand under the title or at the start of a group, and holds no rule; it is left to review. Where two sources
@@ -808,14 +815,16 @@ them." for `burdensome`, and "only a citation, a date or context would be off." 
 Verified value in words, such as "2026-10-19 by an AI agent reading the stored text.", and a state fact's `checked`
 value in the same words.
 
-A CFR citation of title 42, 28, 44, 29, 34 or 45 links to its section on eCFR's current section page for that title, so
-`28 CFR 35.108`, which 42 CFR 435.554(a) incorporates, links as a 42 CFR citation does, and so do
-`29 CFR 500.20(s)(1)`, `34 CFR 99.30(a)` and `45 CFR 92.205`; a citation of any other title, such as 26 CFR, stays
-text. (Corrected 2026-12-08: said "title 42, 28
+A CFR citation of title 42, 28, 44, 29, 34, 45 or 26 links to its section on eCFR's current section page for that
+title, so `28 CFR 35.108`, which 42 CFR 435.554(a) incorporates, links as a 42 CFR citation does, and so do
+`29 CFR 500.20(s)(1)`, `34 CFR 99.30(a)`, `45 CFR 92.205` and `26 CFR 1.61-2(b)`, whose section number runs past its
+hyphen; a citation of any other title stays text. (Corrected 2026-12-08: said "title 42, 28
 or 44" and "such as 29 CFR, stays text"; delivery plan, 2.5a's item on the citation links.) (Corrected 2026-12-19: said
 "title 42, 28, 44 or 29", "and so does" and "such as 34 CFR, stays text"; delivery plan, 2.6b's item
 on the links.) (Corrected 2026-12-19: said "title 42, 28, 44, 29 or 34" and "and so do `29 CFR 500.20(s)(1)` and
-`34 CFR 99.30(a)`"; delivery plan, 2.6d's item on the links.) One that names a
+`34 CFR 99.30(a)`"; delivery plan, 2.6d's item on the links.) (Corrected 2026-12-25: said "title 42, 28, 44, 29,
+34 or 45", "and `45 CFR 92.205`" and "any other title, such as 26 CFR, stays text"; delivery plan, 2.5f's item on the
+links.) One that names a
 paragraph, such as `42 CFR 435.558(a)(1)`, links to that paragraph, at the fragment `#p-` followed by the section and
 paragraph percent-encoded: `#p-435.558%28a%29%281%29`. A range links to its first paragraph. (Added 2026-12-14: an item
 of the definitions in 42 CFR 435.557(a), such as `42 CFR 435.557(a)(vii)`, links to (a) itself, `#p-435.557%28a%29`,

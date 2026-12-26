@@ -90,9 +90,36 @@ income under IRC § 36B(d)(2)(B)**, with three exceptions:
    on parent mentor compensation and on lottery and gambling winnings, govern the MAGI-based income tested for community
    engagement where 42 CFR 435.603(e) says otherwise?" in docs/domain/open-questions.md; read in
    docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:510 to :516,
-   docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:21 and docs/domain/open-questions.md:3373.)
+   docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:21 and docs/domain/open-questions.md:3394.)
 2. **Scholarships, awards, and fellowship grants used for education** and not for living expenses are
    **excluded**.
+   (Added 2026-12-25: this exception is in row education-scholarships-awards-and-fellowships-excluded-from-income. The
+   Code's own exclusions of scholarships are in rows of the topic on more exclusions from gross income. In
+   amount-received-as-qualified-scholarship-by-candidate-for-a-degree-excluded-from-gross-income, 26 U.S.C. 117(a)
+   leaves out of gross income any amount received as a qualified scholarship by an individual who is a candidate for a
+   degree at an educational organization described in section 170(b)(1)(A)(ii); under (b)(1) a qualified scholarship is
+   any amount received by an individual as a scholarship or fellowship grant to the extent the individual establishes
+   that, in accordance with the conditions of the grant, such amount was used for qualified tuition and related
+   expenses, which (b)(2) lists; and under (c)(1), except as (c)(2) provides for amounts received under the three
+   programs it names, (a) does not apply to that portion of any amount received which represents payment for teaching,
+   research, or other services by the student required as a condition for receiving the qualified scholarship. In
+   scholarship-for-qualified-elementary-or-secondary-education-expenses-of-eligible-student-excluded, 26 U.S.C. 139K,
+   which section 70411(b) of Public Law 119-21 adds for amounts received after December 31, 2026, in taxable years
+   ending after such date, leaves out of the gross income of an individual any amounts provided to such individual or
+   any dependent of such individual pursuant to a scholarship for qualified elementary or secondary education expenses
+   of an eligible student which is provided by a scholarship granting organization, each term having the meaning section
+   25F(c) gives it; an organization is a scholarship granting organization under 25F(c)(5)(D) only if it is included on
+   the list submitted for the applicable covered State for the applicable year, and whether a State elects under 25F(g)
+   to become a covered State is the State's choice under section 25F and not its Medicaid agency's. § 435.603(e)(2) does
+   not say whether it reaches the portion 117(c)(1) keeps in gross income, no stored source does, and no row picks a
+   meaning, which is the open question "What are scholarships, awards and fellowship grants under 42 CFR 435.603(e)(2),
+   and does it reach the portion of one that 26 U.S.C. 117(c)(1) keeps in gross income as payment for services?"; how a
+   grant used partly for education and partly for living expenses is counted under (e)(2) is the open question "How is a
+   scholarship, award or fellowship grant used partly for education and partly for living expenses counted under 42 CFR
+   435.603(e)(2)?" in docs/domain/open-questions.md; read in
+   docs/domain/sources/govinfo/26-usc-117-2024-edition-2026-12-25.html:20, :24, :31 and :33 to :36,
+   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:9349 to :9353, :9387 to :9389, :9449 to :9464 and :9495 to
+   :9525 and docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:22.)
 3. **Six categories of American Indian / Alaska Native income are excluded**: Alaska Native Corporation and Settlement
    Trust distributions; distributions from restricted trust property; rents, leases, rights of way, royalties, usage
    rights, and natural-resource extraction from such lands or federally protected off-reservation rights; distributions
@@ -105,7 +132,7 @@ income under IRC § 36B(d)(2)(B)**, with three exceptions:
    is the open question "Do the American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3) leave income out
    for anyone who receives it, or only for American Indians and Alaska Natives?" in docs/domain/open-questions.md, which
    CMS's 2012 preamble narrows; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:23 to :33,
-   docs/domain/sources/federal-register/2012-6560.xml:2382 and docs/domain/open-questions.md:3436.) (Corrected
+   docs/domain/sources/federal-register/2012-6560.xml:2382 and docs/domain/open-questions.md:3457.) (Corrected
    2026-12-14: said ":2370", two lines before its question's heading on main; full review 2026-12-14, red team R4-7.)
    (Added 2026-12-23: SSA 1902(e)(14)(J) disregards any nominal amount received by an individual as compensation,
    including a stipend, for participation as a parent mentor, as 42 U.S.C. 1397mm(f)(5) defines one, in an activity or
@@ -120,7 +147,7 @@ income under IRC § 36B(d)(2)(B)**, with three exceptions:
    lottery and gambling winnings, govern the MAGI-based income tested for community engagement where 42 CFR 435.603(e)
    says otherwise?" in docs/domain/open-questions.md, whose Note gives (e)(15) the same question of reach; read in
    docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:508 and :528 and
-   docs/domain/open-questions.md:3373.)
+   docs/domain/open-questions.md:3394.)
 
 > **§ 36B(d)(2)(B) is the ACA premium-tax-credit MAGI definition:** adjusted gross income increased by excluded foreign
 > earned income, tax-exempt interest, and **the portion of Social Security benefits not included in gross income.** That

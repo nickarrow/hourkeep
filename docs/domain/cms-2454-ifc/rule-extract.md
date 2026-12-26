@@ -41,8 +41,26 @@ folded in and for content this extract still omits.
 >    cite the rows of the topic on pay put into a retirement plan, from
 >    annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit to
 >    elective-deferral-limit-increased-for-qualified-employees-of-qualified-organizations; full review 2026-12-24,
->    corpus R3-7.) Anything § 435.603-related in this file is the IFC's *characterization* of § 435.603 and is one
->    source tier down.
+>    corpus R3-7.) (Added 2026-12-25: for a claim on when the Code counts as gross income, or leaves out of it, meals
+>    and lodging an employer furnishes, fringe benefits such as employee discounts and transportation fringes,
+>    educational assistance, Trump account contributions, group-term life insurance, or military, volunteer firefighter
+>    and first responder pay and benefits, cite the rows of the topic on other exclusions from gross income, from
+>    meals-or-lodging-furnished-for-the-convenience-of-the-employer-excluded-from-gross-income to
+>    qualified-first-responder-retirement-payments-excluded-up-to-annualized-excludable-disability-amount; for one on
+>    life insurance and other death benefits, insurance paid for living expenses when a person loses the use of their
+>    home to a casualty or its threat, qualified assignments of personal injury liability, disaster relief, awards to
+>    the wrongfully incarcerated or interest on property the Internal Revenue Service seized, cite the rows of the topic
+>    on death benefits, injury payments and disaster relief, from
+>    amounts-received-under-life-insurance-contract-paid-by-reason-of-death-of-insured-excluded-from-gross-income to
+>    interest-received-from-federal-government-in-action-to-recover-property-seized-by-internal-revenue-service-excluded
+>    in docs/domain/community-engagement-extract.md; and for one on debts discharged, such as in bankruptcy or
+>    insolvency, student loans discharged for certain work or on a death or disability, gain on a principal residence
+>    sold, savings bonds used for higher education, scholarships, Indian health care and general welfare benefits, or
+>    the other exclusions that topic holds, cite the rows of the topic on more exclusions from gross income, from
+>    discharge-of-indebtedness-in-title-11-case-or-when-taxpayer-is-insolvent-excluded-from-gross-income to
+>    scholarship-for-qualified-elementary-or-secondary-education-expenses-of-eligible-student-excluded; decision record
+>    0035.) Anything § 435.603-related in this file is the IFC's *characterization* of § 435.603 and is one source tier
+>    down.
 > 2. Where this document breaks out § 435.603 into `(d)`, `(e)`, `(f)`, that breakdown is **preamble**.
 >    The regulatory text at § 435.552(f)(2) and (g)(2) says only "as defined at § 435.603."
 >    One such gloss — "the total income of everyone in the household" — was **wrong and user-unfavorable**,

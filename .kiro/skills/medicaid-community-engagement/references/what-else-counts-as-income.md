@@ -18,8 +18,18 @@ restates it. (Added 2026-12-24: decision record 0034 gives the rest of part III 
 increment 2.5d rows filing status under 26 U.S.C. 2(a), (b) and (c) and 7703 in the household income topic, and pay put
 into a retirement plan under 26 U.S.C. 403(b), 457 and 402A in
 [the topic on pay put into a retirement plan](pay-put-into-a-retirement-plan.md); decision record 0034.) (Added
+2026-12-25: decision record 0035 gives increment 2.5f the provisions decision record 0034 gave increments 2.5f to 2.5j,
+and increment 2.5f rows all of them but 139G, which it leaves out on its own words, in [the topic on other exclusions
+from gross income](other-exclusions-from-gross-income.md), [the topic on death benefits, injury payments and disaster
+relief](death-benefits-injury-payments-and-disaster-relief.md) and [the topic on more exclusions from gross
+income](more-exclusions-from-gross-income.md); decision record 0035.) (Added
 2026-12-24: increment 2.5e rows 26 U.S.C. 105, 106, 129 and 137 in the topic on health coverage, dependent care and
 adoption assistance from an employer, and the rest of part III is increments 2.5f to 2.5j's; decision record 0034.)
+(Added 2026-12-25: decision record 0035 gives increment 2.5f the provisions decision record 0034 gave increments 2.5f to
+2.5j, and increment 2.5f rows all of them but 139G, which it leaves out on its own words, in [the topic on other
+exclusions from gross income](other-exclusions-from-gross-income.md), [the topic on death benefits, injury payments and
+disaster relief](death-benefits-injury-payments-and-disaster-relief.md) and [the topic on more exclusions from gross
+income](more-exclusions-from-gross-income.md); decision record 0035.)
 [The household income topic](household-income.md) holds modified adjusted gross income under 26 U.S.C. 36B(d)(2)(B),
 gross income under 61, unemployment compensation under 85, the social security benefit under 86(d), gifts
 and inheritances under 102, workers' compensation under 104(a)(1), and who must file a tax return under 6012(a)(1), with

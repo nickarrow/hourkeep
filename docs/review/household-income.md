@@ -442,7 +442,7 @@ Whether a household member is expected to be required to file a tax return turns
 ### tips-are-income-to-the-recipient
 
 - The rule: Under 26 CFR 1.61-2(a)(1), the Treasury's regulation on compensation for services, wages, salaries, commissions paid salesmen, compensation for services on the basis of a percentage of profits, commissions on insurance premiums, tips, bonuses (including Christmas bonuses), termination or severance pay, rewards, jury fees, marriage fees and other contributions received by a clergyman for services, pay of persons in the military or naval forces of the United States, retired pay of employees, pensions, and retirement allowances are income to the recipients unless excluded by law.
-- From: 26 CFR 1.61-2(a)(1); eCFR 2026-12-10
+- From: [26 CFR 1.61-2(a)(1)](https://www.ecfr.gov/current/title-26/section-1.61-2#p-1.61-2%28a%29%281%29); eCFR 2026-12-10
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-13 by an AI agent reading the stored text.

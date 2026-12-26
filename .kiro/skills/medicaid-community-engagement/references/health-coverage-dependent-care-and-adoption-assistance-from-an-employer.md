@@ -6,7 +6,11 @@ to accident and health plans; 129, dependent care assistance programs; and 137, 
 [the retirement topic](pay-put-into-a-retirement-plan.md), it continues the group on pay put before tax into a plan in
 [the topic on what else counts as income](what-else-counts-as-income.md), which restates 26 U.S.C. 125, on cafeteria
 plans. The rest of part III of subchapter B of chapter 1 of the Code is increments 2.5f to 2.5j's, as decision record
-0034 decides, and no item here restates it.
+0034 decides, and no item here restates it. (Added 2026-12-25: decision record 0035 gives increment 2.5f the provisions
+decision record 0034 gave increments 2.5f to 2.5j, and increment 2.5f rows all of them but 139G, which it leaves out on
+its own words, in [the topic on other exclusions from gross income](other-exclusions-from-gross-income.md), [the topic
+on death benefits, injury payments and disaster relief](death-benefits-injury-payments-and-disaster-relief.md) and [the
+topic on more exclusions from gross income](more-exclusions-from-gross-income.md); decision record 0035.)
 Each item restates one row of `docs/domain/community-engagement-extract.md` in short form, and where an item and its row
 differ, the row wins. Paths that begin with docs/ are from the repository root, not from this skill's folder. Each item
 ends with its row's identifier in square brackets and the row's citation. In these items, the requirement is the
@@ -384,7 +388,8 @@ amounts for a later year, and no item gives a year's figure; the $40,000 of (b)(
 names and is stated as written. 137(f)(1) and (f)(2) have no item, under decision record 0015's second exception. The
 section 541 of title 14 that (c) names was redesignated section 2903 of title 14 by Public Law 115-282, as the edition's
 References in Text note says, and the item keeps the printed words. The paragraphs (2), (3), (5) and (6) of section
-127(b) to whose requirements (c)(2) refers are increment 2.5f's, and section 127 is not stored.
+127(b) to whose requirements (c)(2) refers are increment 2.5f's, and section 127 is not stored. (Added 2026-12-25:
+increment 2.5f stores section 127 and states 127(b)(2) to (b)(6) in its 127 row; decision record 0035.)
 - Under 26 U.S.C. 137(a)(1), gross income of an employee does not include amounts paid or expenses incurred by the
   employer for qualified adoption expenses in connection with the adoption of a child by an employee if such amounts are
   furnished pursuant to an adoption assistance program. Under 137(d), for purposes of this section, the term qualified

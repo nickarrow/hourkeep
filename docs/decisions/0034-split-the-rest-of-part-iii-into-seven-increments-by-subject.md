@@ -2,7 +2,7 @@
 
 Date: 2026-12-24
 
-Status: Accepted on 2026-12-24, decided by the owner
+Status: Accepted on 2026-12-24, decided by the owner; superseded in part by 0035, for increments 2.5f to 2.5j
 
 ## Context
 

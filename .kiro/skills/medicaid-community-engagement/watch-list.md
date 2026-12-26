@@ -648,6 +648,16 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   its Recheck; an amendment of § 435.603 could change how the income it counts reaches the sections these rows quote (an
   inference). (Added 2026-12-24; full review 2026-12-24, rows R1b-12 and corpus R3-9; read in the rows' Recheck in
   docs/domain/community-engagement-extract.md.)
+  Rows also: the 58 rows increment 2.5f adds other than
+  `subsistence-and-uniform-allowances-commutation-of-quarters-and-quarters-or-subsistence-furnished-excluded`, 22 in the
+  topic on other exclusions from gross income, 10 in the topic on death benefits, injury payments and disaster relief
+  and 26 in the topic on more exclusions from gross income, which the item on an amendment of a section increment 2.5f
+  rows counts by section. Each names this check in its Recheck; an amendment of § 435.603 could change how the income it
+  counts reaches the sections these rows quote (an inference).
+  `subsistence-and-uniform-allowances-commutation-of-quarters-and-quarters-or-subsistence-furnished-excluded` quotes 26
+  CFR 1.61-2(b) and names an eCFR amendment of 26 CFR 1.61-2 first in its Recheck, so eCFR showing an amendment of
+  1.61-2 is an event of this item for it too. (Added 2026-12-25; read in the rows' Recheck in
+  docs/domain/community-engagement-extract.md; decision record 0035.)
 - The next eCFR check of 42 CFR 431.10, 7 CFR 273.1 and 7 CFR 273.24, stored as of 2026-12-07 in
   docs/domain/sources/ecfr/2026-12-07/. On 2026-12-09 eCFR gave 2026-07-31 as part 431's last amendment and 2025-01-17
   as part 273's. Event: eCFR shows an amendment of any of the three. Rows, each citing its section in its Note: for §
@@ -731,6 +741,7 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   2026-12-23, rows R1a-1 and red team R4-2.) (Added 2026-12-13; full review 2026-12-13, do-it R6-3; read by the
   orchestrator on GovInfo at 2026-12-13T20:08Z, not stored, and in the manifest entry of
   docs/domain/sources/govinfo/26-usc-62-2024-edition-2026-12-13.html.)
+  (Added 2026-12-26: see the note of 2026-12-25 on Public Law 119-155 in the 2.5c item; fix check 2026-12-26, Opus 7.)
 - The IRS's amounts for each taxable year that set the filing thresholds of 26 U.S.C. 6012(a)(1): the exemption amount,
   which (a)(1)(D)(ii) gives the meaning of 26 U.S.C. 151(d), and the standard deduction, basic standard deduction and
   additional standard deduction, which (a)(1)(D)(i) gives the meanings of 26 U.S.C. 63(c). Section 63 is stored, in
@@ -792,7 +803,20 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   item on an amendment of a section increment 2.5e rows holds that row, with its other rows on 26 U.S.C. 105, 106, 129
   and 137, so Treasury or IRS guidance on 129(a)(2)(A) is an event of that item too; read in the row in
   docs/domain/community-engagement-extract.md; decision record 0034; the orchestrator's ruling D12 of
-  2026-12-24.) The IRS's
+  2026-12-24.) (Added 2026-12-25: decision record 0035 gives increment 2.5f the provisions decision record 0034 gave
+  increments 2.5f to 2.5j; of the sections the law adds or amends, increment 2.5f rows 127 in
+  `amounts-paid-by-employer-for-educational-assistance-under-educational-assistance-program-excluded`, 128 in
+  `amounts-paid-by-employer-as-contribution-to-trump-account-under-trump-account-contribution-program-excluded`, 132(f)
+  in `qualified-transportation-fringe-excluded-from-gross-income`, 132(g)(2) in
+  `qualified-moving-expense-reimbursement-excluded-only-for-armed-forces-member-or-intelligence-community-employee` and
+  139J in `qualified-general-contribution-to-trump-account-not-in-gross-income-of-account-beneficiary`, in the topic on
+  other exclusions from gross income, and 108(f)(5) in
+  `student-loan-or-private-education-loan-discharged-on-account-of-death-or-disability-excluded-from-gross-income` and
+  139K in `scholarship-for-qualified-elementary-or-secondary-education-expenses-of-eligible-student-excluded`, in the
+  topic on more exclusions from gross income, each as the law enacts or amends it, and leaves 139L out under decision
+  record 0015's first exception, every qualified lender being an institution. The item on an amendment of a section
+  increment 2.5f rows holds those rows, so Treasury or IRS guidance on those sections is an event of that item too; read
+  in the rows in docs/domain/community-engagement-extract.md; decision record 0035.) The IRS's
   yearly figures, which no row states, are an
   event of this item as well: the eligible educator amount of 62(d), the standard deduction amounts of 63(c)(2), (c)(5),
   (c)(7) and (f), and the health flexible spending arrangement limit of 125(i), which the stored Revenue Procedure
@@ -814,6 +838,9 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   entries of the stored sections, in the stored law at the lines named, in docs/domain/sources/irs/rp-25-32.txt and in
   the rows' Recheck and Notes in docs/domain/community-engagement-extract.md; the orchestrator's ruling D14 of
   2026-12-23.)
+  (Added 2026-12-25: the full review of 2026-12-25, corpus reviewer, read the official list of Public Laws to 119-164
+  and the text of Public Law 119-155, and reported that Public Law 119-155 amends section 104; this was not read against
+  the rows on 104, which a check before their next change reads; full review 2026-12-25, corpus R3-3.)
 - An amendment of a section increment 2.5d rows: 26 U.S.C. 2 and 7703, on filing status, and 26 U.S.C. 403(b), 457 and
   402A, with 401(k)(3) and 402(g)(2)(C), (g)(5) and (g)(7), on pay put into a retirement plan, each stored as the United
   States Code, 2024 Edition, current through 2025-01-06, which predates Public Law 119-21, under
@@ -926,7 +953,135 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   in the Federal Register's records of documents 2026-16314 and C1-2026-16314, fetched 2026-12-24, and in
   https://www.federalregister.gov/documents/full_text/text/2026/08/11/2026-16314.txt, not stored; decision record 0034;
   the orchestrator's ruling D12 of 2026-12-24, its ruling G1 of 2026-12-24 and, for the proposal, its ruling G2 of
-  2026-12-24, on the docket and watch check of 2026-12-24 from 20:48:40 UTC, which found the proposal.)
+  2026-12-24, on the docket and watch check of 2026-12-24 from 20:48:40 UTC, which found the proposal.) (Added
+  2026-12-25: increment 2.5f rows section 128 in
+  `amounts-paid-by-employer-as-contribution-to-trump-account-under-trump-account-contribution-program-excluded`, in the
+  topic on other exclusions from gross income, whose Recheck names a final rule the Treasury and the IRS issue from
+  REG-101355-26, and the item on an amendment of a section increment 2.5f rows holds it with the proposal; read in the
+  row in docs/domain/community-engagement-extract.md; decision record 0035.)
+- An amendment of a section increment 2.5f rows: 26 U.S.C. 119, 132, 127, 128, 139J and 79, on meals, fringe benefits,
+  educational assistance, Trump account contributions and group-term life insurance; 112, 122, 134, 139B and 139C, on
+  military pay and benefits and on volunteer firefighters, emergency medical responders and first responders; 101, 123,
+  130, 139, 139F and 139H, on death benefits, injury payments and disaster relief; 108, 109, 110, 111, 121, 126, 135 and
+  136, on cancelled debts, a home sold, property and savings bonds; and 107, 117, 138, 139A, 139D, 139E, 139I and 139K,
+  on scholarships, tribal benefits and the rest. Thirty of them are stored as the United States Code, 2024 Edition,
+  current through 2025-01-06, which predates Public Law 119-21, as
+  docs/domain/sources/govinfo/26-usc-<section>-2024-edition-2026-12-25.html; 128, 139J and 139K, which that law adds,
+  and 26 U.S.C. 530A, which 139J(b) brings in, are quoted from the stored law,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, from :7413, :7458, :9495 and :7003. The note to 112, section
+  11026 of Public Law 115-97, which section 70118 of Public Law 119-21 amends from January 1, 2026, and the notes of
+  section 1 of Public Laws 104-117 and 106-21 are printed under 112 in the stored edition, and
+  `qualified-hazardous-duty-area-treated-as-combat-zone-for-section-112` folds them in. The manifest entry of each
+  stored section names what searches of Public Laws 119-21 and 119-111 found: section 70119's amendment of 108(f)(5),
+  section 70412's of 127, sections 70112's and 70113's of 132(f) and (g)(2), section 70118's of the note to 112, and no
+  amendment of the other 26; each says no later Act was searched (an inference from the searches). The rows on those
+  amendments state the text as the law enacts or amends it, with its effective date. Event: an Act amending one of them,
+  the note to 112 or the notes of Public Laws 104-117 and 106-21, or one of the sections a row's Recheck names beside
+  them, 26 U.S.C. 129(d), 530A, 402(c)(8)(B), 7702B, 692(d)(4), 220 and 25F(c) or (g); or a later edition of the United
+  States Code that shows one. Rows: the 59 rows increment 2.5f adds, each of whose Recheck names the amendment first but
+  `subsistence-and-uniform-allowances-commutation-of-quarters-and-quarters-or-subsistence-furnished-excluded`, whose
+  Recheck names an eCFR amendment of 26 CFR 1.61-2 first and an Act amending 26 U.S.C. 134 second. In the topic on other
+  exclusions from gross income, the 23 rows from
+  `meals-or-lodging-furnished-for-the-convenience-of-the-employer-excluded-from-gross-income` to
+  `qualified-first-responder-retirement-payments-excluded-up-to-annualized-excludable-disability-amount`: 3 on 119, 9 on
+  132, and 1 each on 127, 128, 139J, 79, 112, the note to 112, 122, 134, 26 CFR 1.61-2(b), 139B and 139C. In the topic
+  on death benefits, injury payments and disaster relief, the 10 rows from
+  `amounts-received-under-life-insurance-contract-paid-by-reason-of-death-of-insured-excluded-from-gross-income` to
+  `interest-received-from-federal-government-in-action-to-recover-property-seized-by-internal-revenue-service-excluded`:
+  4 on 101, 2 on 139, and 1 each on 123, 130, 139F and 139H. In the topic on more exclusions from gross income, the 26
+  rows from `discharge-of-indebtedness-in-title-11-case-or-when-taxpayer-is-insolvent-excluded-from-gross-income` to
+  `scholarship-for-qualified-elementary-or-secondary-education-expenses-of-eligible-student-excluded`: 8 on 108, 3 on
+  121, 2 on 117, and 1 each on 109, 110, 111, 126, 135, 136, 107, 138, 139A, 139D, 139E, 139I and 139K. Section 139G is
+  left out on its own words and has no row.
+  The places and periods for which a member of the Armed Forces is entitled to special pay under section 310 of title
+  37, United States Code (relating to special pay; duty subject to hostile fire or imminent danger), for services
+  performed there, are the fact the qualified hazardous duty areas of
+  `qualified-hazardous-duty-area-treated-as-combat-zone-for-section-112` turn on: each location the row names counts
+  only during such a period. It is a fact a public body sets, so under decision record 0015's second exception no row
+  states it, and section 310 of title 37 is a pointer, not stored. Event: a change in whether, or for which period, any
+  member of the Armed Forces is entitled to that special pay for services performed in a location the row names. Rows:
+  `qualified-hazardous-duty-area-treated-as-combat-zone-for-section-112`.
+  26 CFR 1.61-2(b), of the Treasury's regulation on compensation for services, stored as of 2026-12-10 in
+  docs/domain/sources/ecfr/2026-12-10/26-cfr-1.61-2.xml, which
+  `subsistence-and-uniform-allowances-commutation-of-quarters-and-quarters-or-subsistence-furnished-excluded` quotes.
+  The docket and watch check of 2026-12-25 from 14:20:32 UTC read eCFR's latest amendment of 1.61-2 as 2016-07-26 and
+  found no Treasury or IRS document from 2026-01-01 on (b). Event: a Treasury decision amending 1.61-2(b), or eCFR
+  showing one, an event of the item on the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603 too. Rows:
+  `subsistence-and-uniform-allowances-commutation-of-quarters-and-quarters-or-subsistence-furnished-excluded`.
+  The Treasury regulations under 26 CFR part 1 that the rows' Notes name, each named and not stored, quoted or rowed,
+  under the owner's ruling of 2026-12-25 and decision record 0035: 26 CFR 1.119-1; 1.132-0 to 1.132-9 and 1.61-21;
+  1.127-1 and 1.127-2; the temporary 1.530A-7T; 1.79-0 to 1.79-3; 1.112-1; 1.122-1; 1.62-2; 1.101-1 to 1.101-7; 1.123-1;
+  1.108-2 to 1.108-9 and 1.61-12; 1.109-1; 1.110-1; 1.111-1; 1.121-1 to 1.121-5; 1.107-1; 1.117-1 to 1.117-5; 1.139E-1
+  and 1.139E-2; and the temporary 1.25F-1T, 1.25F-4T and 1.25F-5T. The Notes of the rows on the other sections name no
+  Treasury regulation in force under the section itself. No row states what one of them says, and no row's Recheck names
+  one but the 139J row's, which names 26 CFR 1.530A-7T, and the 139K row's, which names TD 10057's temporary
+  regulations, so but for those two these are texts whose change no row tracks, and a change to one is an event of this
+  item. Event: a Treasury decision amending one of these regulations or adding a regulation under one of the 33
+  sections, or eCFR showing one. Rows: each row whose Note names the regulation; a change moves no Rule's words and
+  could change how the agency applies a term the Rule uses (an inference).
+  The Treasury and IRS documents the last checks found, none stored: TD 10043 (2026-05525, 91 FR 13500, 2026-03-20),
+  final, amending 26 CFR 1.132-1(g) and 1.132-5(h)(1), within the 1.132-0 to 1.132-9 the Notes of the 9 rows on 132
+  name, which no row names by number and the check of 2026-12-25 lists as known to the check before it, with no
+  correction; TD 10056 (2026-20026, 91 FR 61705), the temporary 26 CFR 1.530A-1T and 1.530A-7T, with its correction
+  2026-25926 (91 FR 83960, 2026-12-18), which the Note of
+  `qualified-general-contribution-to-trump-account-not-in-gross-income-of-account-beneficiary` names, and whose
+  temporary regulations expire on 2029-09-30, as that check read them; and its concurrent proposal CC-00226466-26
+  (2026-20027, 91 FR 61812), whose comments 2026-25927 (91 FR 83962) reopened to 2027-01-19, which no row names. By the
+  orchestrator's ruling G1 of 2026-12-25: TD 10052 (2026-13830, 91 FR 42345, 2026-07-09), amending 26 CFR 1.101-1 and
+  1.101-6, which the Note of
+  `amounts-received-under-life-insurance-contract-paid-by-reason-of-death-of-insured-excluded-from-gross-income` names;
+  TD 10040 (2025-22873, 90 FR 58378, 2025-12-16), adding 26 CFR 1.139E-0, 1.139E-1 and 1.139E-2, corrected by 2026-00835
+  (91 FR 2084, 2026-01-16), which the Note of `value-of-indian-general-welfare-benefit-excluded-from-gross-income`
+  names; TD 10057 (2026-20264, 91 FR 62655, 2026-10-02), the temporary 26 CFR 1.25F-1T, 1.25F-4T and 1.25F-5T; and
+  REG-117199-25 (2026-20277, 91 FR 62818, 2026-10-02), proposing 26 CFR 1.25F-0 to 1.25F-5, with no final rule, and IRS
+  Notice 2027-3, IRS guidance below the statute on section 530(b)(3)(A), not stored, on which no row rests, each of
+  which the Note of `scholarship-for-qualified-elementary-or-secondary-education-expenses-of-eligible-student-excluded`
+  names. Event: a final rule, correction or withdrawal of one of them, the close of CC-00226466-26's comments on
+  2027-01-19, a revision, supersession or withdrawal of IRS Notice 2027-3, or the expiry of TD 10056's temporary
+  regulations. Rows: for TD 10043, the 9 rows on 132 (an inference);
+  for TD 10056 and CC-00226466-26,
+  `qualified-general-contribution-to-trump-account-not-in-gross-income-of-account-beneficiary`, whose Recheck names a
+  final rule that replaces 26 CFR 1.530A-7T; for TD 10052,
+  `amounts-received-under-life-insurance-contract-paid-by-reason-of-death-of-insured-excluded-from-gross-income` (an
+  inference); for TD 10040, `value-of-indian-general-welfare-benefit-excluded-from-gross-income` (an inference); and for
+  TD 10057, a final rule from REG-117199-25 and IRS Notice 2027-3,
+  `scholarship-for-qualified-elementary-or-secondary-education-expenses-of-eligible-student-excluded`, whose Recheck
+  names the first two.
+  The Treasury's and the IRS's proposed regulations under section 128 in REG-101355-26, 91 FR 51611 of 2026-08-11,
+  corrected at 91 FR 54686 of 2026-08-24, which the item on an amendment of a section increment 2.5e rows names for its
+  rows on 129; still proposed, with no final rule or withdrawal, at the check of 2026-12-25, and not stored. Event: a
+  final rule from it, or its withdrawal. Rows:
+  `amounts-paid-by-employer-as-contribution-to-trump-account-under-trump-account-contribution-program-excluded`, whose
+  Recheck names a final rule from it.
+  IRS Notice 2025-68, stored under the orchestrator's ruling D7 of 2026-12-25 as
+  docs/domain/sources/irs/n-25-68-2026-12-25.pdf, with its text at docs/domain/sources/irs/n-25-68-2026-12-25.txt, whose
+  Q&A I-1, from :1018, the Note of
+  `amounts-paid-by-employer-as-contribution-to-trump-account-under-trump-account-contribution-program-excluded` quotes
+  as IRS guidance below the statute; no row rests its Rule on it. The docket and watch check of 2026-12-25 found it
+  served with the stored file's size. Event: the IRS revises, supersedes or withdraws it. Rows:
+  `amounts-paid-by-employer-as-contribution-to-trump-account-under-trump-account-contribution-program-excluded`.
+  The IRS's yearly figures, which no row states, are an event of this item as well: the two $5,250 amounts of 127(a)(2),
+  which 127(d), as section 70412 inserts it, increases for each taxable year beginning after 2026; the $2,500 of
+  128(b)(1), which (b)(2) increases for each taxable year beginning after 2027; the two $175 per month amounts of
+  132(f)(2), which (f)(6) increases; and the $40,000 and $60,000 of 135(b)(2), which (b)(2)(B) increases. The stored
+  Revenue Procedure 2025-32 gives the 132(f) and 135 amounts for taxable years beginning in 2026
+  (docs/domain/sources/irs/rp-25-32.txt:560 to :564 and :565 to :571) and no 127 amount, noting section 70412 at :168.
+  Revenue Procedure 2026-35, which gives the 127, 132(f) and 135 amounts for taxable years beginning in 2027 in its
+  sections 3.17, 3.18 and 3.19, as the docket and watch check of 2026-12-25 read it, is not stored, and that check found
+  no IRS amount for 128. Event: the IRS publishes them for a taxable year a month assessed for community engagement
+  falls in. Rows:
+  `redemption-of-qualified-united-states-savings-bond-by-individual-paying-qualified-higher-education-expenses-excluded`
+  on 135(b)(2)(B), and
+  `amounts-paid-by-employer-for-educational-assistance-under-educational-assistance-program-excluded`,
+  `amounts-paid-by-employer-as-contribution-to-trump-account-under-trump-account-contribution-program-excluded` and
+  `qualified-transportation-fringe-excluded-from-gross-income` on 127(d), 128(b)(2) and 132(f)(6), the 4 rows whose Note
+  names one of these increases.
+  (Added 2026-12-25; read in the manifest entries of the stored sections in docs/domain/sources/MANIFEST.json, in the
+  stored sections and law at the lines named, in docs/domain/sources/irs/rp-25-32.txt and
+  docs/domain/sources/irs/n-25-68-2026-12-25.txt, and in the rows' Recheck and Notes in
+  docs/domain/community-engagement-extract.md; decision record 0035; the owner's ruling of 2026-12-25 on Treasury
+  regulations; the orchestrator's ruling D17 of 2026-12-25 and its ruling G1 of 2026-12-25, on the docket and watch
+  check of 2026-12-25 from 14:20:32 UTC, which found TD 10052, TD 10040, TD 10057 and REG-117199-25.)
 - A CMS model notice of noncompliance, which the research found none of (ledger L2-17, research L6 finding 1), or
   further CMS guidance. The seven rows
   for what the notice must say, from `notice-says-how-to-show-compliance` to

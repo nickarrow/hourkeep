@@ -3166,7 +3166,12 @@ answer where it holds a working answer; they restate its title and fields for po
   source names, stay open, and so do the parts of the retirement half that the rows of increments 2.5c and 2.5d leave
   open; that an amount kept out of gross income is kept out of the income 42 CFR 435.552(f)(2) and (g)(2) test stays a
   reading. Whether a person's plan is a cafeteria plan, whether their coverage is employer-provided or their program one
-  these sections describe, and whether an amount is in their gross income, are the agency's determination.)
+  these sections describe, and whether an amount is in their gross income, are the agency's determination.) (Added
+  2026-12-25: increment 2.5f rows 26 U.S.C. 132(f) in qualified-transportation-fringe-excluded-from-gross-income, in the
+  topic on other exclusions from gross income: meals, fringe benefits and military pay;
+  the choice 132(f)(4) speaks of, between a qualified transportation fringe and compensation which would otherwise be
+  includible in gross income, is neither a retirement plan nor a cafeteria plan, so the row neither answers nor narrows
+  the question; decision record 0035.)
 
 ### Who is highly compensated under 26 U.S.C. 125(e)(1)(C), which section 125 does not define?
 
@@ -3351,7 +3356,23 @@ answer where it holds a working answer; they restate its title and fields for po
   dependent-care-assistance-paid-to-dependent-of-employee-or-spouse-or-employees-child-under-19-not-excluded,
   qualified-adoption-expenses-for-adoption-of-child-with-special-needs-increased-by-excess-over-actual-expenses,
   adoption-assistance-exclusion-dollar-limitation-for-all-taxable-years-for-adoption-of-a-child and
-  adoption-assistance-exclusion-reduced-for-adjusted-gross-income-over-threshold-determined-under-b3
+  adoption-assistance-exclusion-reduced-for-adjusted-gross-income-over-threshold-determined-under-b3; 2026-12-25, by
+  rows qualified-campus-lodging-furnished-to-employee-of-educational-institution-excluded,
+  qualified-transportation-fringe-excluded-from-gross-income,
+  amounts-paid-by-employer-for-educational-assistance-under-educational-assistance-program-excluded,
+  amounts-paid-by-employer-as-contribution-to-trump-account-under-trump-account-contribution-program-excluded,
+  cost-of-group-term-life-insurance-provided-by-employer-included-in-gross-income-of-employee,
+  combat-zone-compensation-of-members-of-the-armed-forces-excluded-from-gross-income,
+  reduction-in-retired-or-retainer-pay-of-member-of-uniformed-services-under-chapter-73-of-title-10-excluded,
+  benefits-provided-to-volunteer-firefighters-and-emergency-medical-responders-excluded-from-gross-income,
+  qualified-first-responder-retirement-payments-excluded-up-to-annualized-excludable-disability-amount,
+  amounts-received-under-life-insurance-contract-paid-by-reason-of-death-of-insured-excluded-from-gross-income,
+  accelerated-death-benefits-for-terminally-or-chronically-ill-insured-treated-as-paid-by-reason-of-death,
+  amounts-received-under-insurance-contracts-for-certain-living-expenses-excluded,
+  recovery-of-amount-deducted-in-prior-taxable-year-excluded-to-extent-amount-did-not-reduce-tax,
+  gain-from-sale-or-exchange-of-property-owned-and-used-as-principal-residence-for-2-of-5-years-excluded,
+  redemption-of-qualified-united-states-savings-bond-by-individual-paying-qualified-higher-education-expenses-excluded
+  and scholarship-for-qualified-elementary-or-secondary-education-expenses-of-eligible-student-excluded
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:21 "(1) An amount received as a lump sum is counted as income only in the month received."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:676 "we decided to apply the requirement to use “current monthly household income and family size” in"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:676 "to the month that the State is evaluating for the purpose of community engagement, rather than to the month of application or renewal."
@@ -3485,7 +3506,8 @@ answer where it holds a working answer; they restate its title and fields for po
   for education purposes and not for living expenses, says nothing of one used for both, and defines neither purpose;
   the preamble says nothing of (e)(2).
 - Who can answer: CMS
-- Raised: 2026-12-13, by row education-scholarships-awards-and-fellowships-excluded-from-income
+- Raised: 2026-12-13, by row education-scholarships-awards-and-fellowships-excluded-from-income; 2026-12-25, by row
+  amount-received-as-qualified-scholarship-by-candidate-for-a-degree-excluded-from-gross-income
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:22 "(2) Scholarships, awards, or fellowship grants used for education purposes and not for living expenses are excluded from income."
 - Note: A case-insensitive search of the June 3 printing for "scholarship" and "fellowship" finds nothing. Getting it
   wrong could go either way: a student told the whole of a grant used partly for rent is excluded, where the State
@@ -4667,3 +4689,105 @@ answer where it holds a working answer; they restate its title and fields for po
   may count as income an amount (a)(1) leaves out, rest on income the State does not count and not meet the requirement.
   Whether a child is a child with special needs, when an adoption became final, and a person's income are the agency's
   determination.
+
+### What are reasonable and necessary expenses under 26 U.S.C. 139(b)(1) and (b)(2), and a payment in order to promote the general welfare under (b)(4), which section 139 does not define?
+
+- Plain question: In the tax law on disaster relief, what is a reasonable and necessary cost, and what is the general
+  welfare?
+- Summary: Tax law leaves a qualified disaster relief payment out of gross income, but only for costs nothing else has
+  paid. Among its kinds, one pays reasonable and necessary personal, family, living or funeral costs from a qualified
+  disaster. Another pays such costs to fix a home or replace what was in it, where the disaster caused the need. Another
+  is paid by a government for a qualified disaster, to promote the general welfare. No source HourKeep holds defines
+  these words, which can decide if a payment counts; a policy person could settle it.
+- Why it is open: the sources are silent. 26 U.S.C. 139(a) leaves out of gross income any amount received by an
+  individual as a qualified disaster relief payment, and 139(b), for purposes of section 139, makes one any amount paid
+  to or for the benefit of an individual (1) to reimburse or pay reasonable and necessary personal, family, living, or
+  funeral expenses incurred as a result of a qualified disaster, (2) to reimburse or pay reasonable and necessary
+  expenses incurred for the repair or rehabilitation of a personal residence or repair or replacement of its contents
+  to the extent that the need for such repair, rehabilitation, or replacement is attributable to a qualified disaster,
+  (3) by a person engaged in the furnishing or sale of transportation as a common carrier by reason of the death or
+  personal physical injuries incurred as a result of a qualified disaster, or (4) if such amount is paid by a Federal,
+  State, or local government, or agency or instrumentality thereof, in connection with a qualified disaster in order to
+  promote the general welfare, but only to the extent any expense compensated by such payment is not otherwise
+  compensated for by insurance or otherwise. Section 139 defines neither reasonable and necessary nor in order to
+  promote the general welfare; no Treasury regulation under section 139 is listed in eCFR's table of contents for part
+  1 of title 26, as increment 2.5f's inventory read it for 2026-12-22, and no stored source defines the words.
+- Who can answer: a policy person
+- Raised: 2026-12-25, by row qualified-disaster-relief-payment-excluded-from-gross-income
+- Source: docs/domain/sources/govinfo/26-usc-139-2024-edition-2026-12-25.html:23 "(1) to reimburse or pay reasonable and necessary personal, family, living, or funeral expenses incurred as a result of a qualified disaster,"
+- Source: docs/domain/sources/govinfo/26-usc-139-2024-edition-2026-12-25.html:24 "(2) to reimburse or pay reasonable and necessary expenses incurred for the repair or rehabilitation of a personal residence"
+- Source: docs/domain/sources/govinfo/26-usc-139-2024-edition-2026-12-25.html:26 "in connection with a qualified disaster in order to promote the general welfare,"
+- Source: docs/domain/sources/govinfo/26-usc-139-2024-edition-2026-12-25.html:28 "but only to the extent any expense compensated by such payment is not otherwise compensated for by insurance or otherwise."
+- Note: Getting it wrong could go either way: a person told a disaster payment they or a household member received is
+  left out of gross income, where the agency finds the costs it paid were not reasonable and necessary, or that it was
+  not paid in order to promote the general welfare, may leave out income that counts and look for hours they do not
+  need; and one told it counts, where section 139 leaves it out, may rest on income the State does not count and not
+  meet the requirement. Whether a person or a household member received a qualified disaster relief payment, whether a
+  disaster is a qualified disaster, whether an expense was reasonable and necessary or otherwise compensated for, and
+  their income are the agency's determination.
+
+### What are scholarships, awards and fellowship grants under 42 CFR 435.603(e)(2), and does it reach the portion of one that 26 U.S.C. 117(c)(1) keeps in gross income as payment for services?
+
+- Plain question: In Medicaid's income rule, what is a scholarship, award or fellowship grant, and is the part paid for
+  a student's work left out?
+- Summary: Medicaid leaves out of income scholarships, awards and fellowship grants used for education and not for
+  living expenses. Tax law leaves out the part of a degree candidate's scholarship they show paid tuition and related
+  costs under its terms. But, outside three programs, it keeps in the part paid for teaching, research or other services
+  the grant requires. Medicaid's rule does not define these grants or say whether it leaves out that part, and no source
+  HourKeep holds does. The answer can decide how much of a student's grant counts as income, and CMS could settle it.
+- Why it is open: the sources are silent. 42 CFR 435.603(e)(2) excludes from income scholarships, awards, or
+  fellowship grants used for education purposes and not for living expenses, and defines none of them. 26 U.S.C. 117(a)
+  leaves out of gross income any amount received as a qualified scholarship by an individual who is a candidate for a
+  degree at an educational organization described in section 170(b)(1)(A)(ii), and 117(b)(1) makes a qualified
+  scholarship any amount received by an individual as a scholarship or fellowship grant to the extent the individual
+  establishes that, in accordance with the conditions of the grant, such amount was used for qualified tuition and
+  related expenses; 117(c)(1), except as provided in (c)(2), does not apply (a) and (d) to that portion of any amount
+  received which represents payment for teaching, research, or other services by the student required as a condition
+  for receiving the qualified scholarship or qualified tuition reduction, and (c)(2) does not apply (c)(1) to any amount
+  received by an individual under the three programs it names. No stored source says whether § 435.603(e)(2) reaches
+  the portion (c)(1) keeps in gross income.
+- Who can answer: CMS
+- Raised: 2026-12-25, by row
+  amount-received-as-qualified-scholarship-by-candidate-for-a-degree-excluded-from-gross-income
+- Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:22 "(2) Scholarships, awards, or fellowship grants used for education purposes and not for living expenses are excluded from income."
+- Source: docs/domain/sources/govinfo/26-usc-117-2024-edition-2026-12-25.html:20 "Gross income does not include any amount received as a qualified scholarship by an individual who is a candidate for a degree"
+- Source: docs/domain/sources/govinfo/26-usc-117-2024-edition-2026-12-25.html:24 "to the extent the individual establishes that, in accordance with the conditions of the grant, such amount was used for qualified tuition and related expenses."
+- Source: docs/domain/sources/govinfo/26-usc-117-2024-edition-2026-12-25.html:31 "that portion of any amount received which represents payment for teaching, research, or other services by the student required as a condition for receiving the qualified scholarship or qualified tuition reduction."
+- Source: docs/domain/sources/govinfo/26-usc-117-2024-edition-2026-12-25.html:33 "Paragraph (1) shall not apply to any amount received by an individual under"
+- Note: The open question "How is a scholarship, award or fellowship grant used partly for education and partly for
+  living expenses counted under 42 CFR 435.603(e)(2)?" asks how a grant used for both purposes is counted; this one asks
+  what the words of (e)(2) take in, and whether (e)(2) reaches the portion 117(c)(1) keeps in gross income. Getting it
+  wrong could go either way: a student told the part of a grant paid for teaching, research or other services is left
+  out of income, where the State counts it, may look for hours they do not need; and one told it counts, where the State
+  leaves it out under (e)(2), may rest on income the State does not count and not meet the requirement. Whether a
+  payment is a scholarship, award or fellowship grant, what it was used for, whether part of it represents payment for
+  services, and a household's income are the agency's determination.
+
+### What are certain professions and a broad class of employers under 26 U.S.C. 108(f)(1), which section 108 does not define?
+
+- Plain question: In the tax law on student loans forgiven for work, which jobs and employers count?
+- Summary: The tax law leaves out of gross income a student loan forgiven under the loan's own terms for work. Those
+  terms must forgive it for working a certain period in certain professions, for any of a broad class of employers.
+  The loan must come from a lender the law names. No source HourKeep holds says which professions or employers count,
+  such as for public service work. The answer can decide whether such a forgiven loan counts as income, and a policy
+  person could settle it.
+- Why it is open: the sources are silent. 26 U.S.C. 108(f)(1), in the case of an individual, leaves out of gross
+  income any amount which (but for this subsection) would be includible in gross income by reason of the discharge (in
+  whole or in part) of any student loan if such discharge was pursuant to a provision of such loan under which all or
+  part of the indebtedness of the individual would be discharged if the individual worked for a certain period of time
+  in certain professions for any of a broad class of employers, and (f)(2) names the lenders. Section 108 does not
+  define certain professions or a broad class of employers, and no stored source does. Section 455(m) of the Higher
+  Education Act of 1965, which section 82004 of Public Law 119-21 amends, is printed in the stored law only as that
+  amendment, and no stored source says whether a discharge under it meets those words.
+- Who can answer: a policy person
+- Raised: 2026-12-25, by row
+  discharge-of-student-loan-for-working-for-certain-period-in-certain-professions-excluded-from-gross-income
+- Source: docs/domain/sources/govinfo/26-usc-108-2024-edition-2026-12-25.html:199 "worked for a certain period of time in certain professions for any of a broad class of employers."
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:18223 "SEC. 82004. PUBLIC SERVICE LOAN FORGIVENESS."
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:18225 "Section 455(m)(1)(A) of the Higher Education Act of 1965"
+- Note: 26 CFR 1.108-2 to 1.108-9, the Treasury's regulations under section 108, are named in the row's Note and not
+  stored. Getting it wrong could go either way: a person told a student loan forgiven for their work is left out of
+  gross income, where the agency finds the loan's provision does not meet (f)(1), may leave out income that counts and
+  look for hours they do not need; and one told it counts, where (f)(1) excludes it, may rest on income the State does
+  not count and not meet the requirement. Whether a person's loan was discharged, under what provision, and their
+  income are the agency's determination.

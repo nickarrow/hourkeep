@@ -491,7 +491,14 @@ class CitationLinkTest(unittest.TestCase):
              "[45 CFR 84.68(b)(7)(i)](https://www.ecfr.gov/current/title-45/section-84.68"
              "#p-84.68%28b%29%287%29%28i%29)"),
             ("45 CFR 92.205", "[45 CFR 92.205](https://www.ecfr.gov/current/title-45/section-92.205)"),
-            ("26 CFR 1.61-2(a)(1)", "26 CFR 1.61-2(a)(1)"),
+            ("26 CFR 1.61-2(a)(1)",
+             "[26 CFR 1.61-2(a)(1)](https://www.ecfr.gov/current/title-26/section-1.61-2#p-1.61-2%28a%29%281%29)"),
+            ("26 CFR 1.61-2(b)",
+             "[26 CFR 1.61-2(b)](https://www.ecfr.gov/current/title-26/section-1.61-2#p-1.61-2%28b%29)"),
+            ("26 CFR 1.61-2(b); eCFR 2026-12-10",
+             "[26 CFR 1.61-2(b)](https://www.ecfr.gov/current/title-26/section-1.61-2#p-1.61-2%28b%29); "
+             "eCFR 2026-12-10"),
+            ("126 CFR 1.61-2(b)", "126 CFR 1.61-2(b)"),
             ("134 CFR 99.30(a)", "134 CFR 99.30(a)"),
             ("145 CFR 92.205", "145 CFR 92.205"),
             ("144 CFR 206.32(f)", "144 CFR 206.32(f)"),
@@ -613,6 +620,30 @@ class CitationLinkTest(unittest.TestCase):
             load_generator().links.cite_in_text("45 CFR 84.68(b)(7)(i) and § 92.205 apply."),
             "[45 CFR 84.68(b)(7)(i)](https://www.ecfr.gov/current/title-45/section-84.68#p-84.68%28b%29%287%29%28i%29) "
             "and § 92.205 apply.")
+
+    def test_a_26_cfr_section_links_to_its_whole_number_after_the_hyphen_and_never_to_title_42(self):
+        # A Treasury regulation's number runs past a hyphen, as in 1.61-2, and may carry a letter, as in 1.45R-1.
+        cases = [
+            ("26 CFR 1.45R-1(a)(16)",
+             "[26 CFR 1.45R-1(a)(16)](https://www.ecfr.gov/current/title-26/section-1.45R-1"
+             "#p-1.45R-1%28a%29%2816%29)"),
+            ("26 CFR 1.530A-7T", "[26 CFR 1.530A-7T](https://www.ecfr.gov/current/title-26/section-1.530A-7T)"),
+            ("26 CFR 1.403(b)-1", "[26 CFR 1.403(b)-1](https://www.ecfr.gov/current/title-26/section-1.403(b)-1)"),
+            ("26 CFR 31.3121(a)-1(b)",
+             "[26 CFR 31.3121(a)-1(b)](https://www.ecfr.gov/current/title-26/section-31.3121(a)-1"
+             "#p-31.3121%28a%29-1%28b%29)"),
+        ]
+        for citation, expected in cases:
+            with self.subTest(citation=citation):
+                self.assertLinks(citation, expected)
+        self.assertEqual(
+            load_generator().links.cite_in_text("26 CFR 1.119-1, not stored, and 42 CFR 435.603(e) apply."),
+            "[26 CFR 1.119-1](https://www.ecfr.gov/current/title-26/section-1.119-1), not stored, and "
+            "[42 CFR 435.603(e)](https://www.ecfr.gov/current/title-42/section-435.603#p-435.603%28e%29) apply.")
+
+    def test_a_42_cfr_range_links_to_its_first_section_and_not_past_the_hyphen(self):
+        self.assertLinks("42 CFR 435.557-435.558",
+                         "[42 CFR 435.557-435.558](https://www.ecfr.gov/current/title-42/section-435.557)")
 
     def test_a_part_whose_source_the_manifest_does_not_give_is_left_as_text(self):
         self.assertLinks("CMS SMD 26-001, p. 9", "CMS SMD 26-001, p. 9", manifest={"sources": []})

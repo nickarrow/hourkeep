@@ -119,10 +119,10 @@ def cite(citation: str, manifest: dict) -> str:
 
 
 def cite_in_text(text: str) -> str:
-    """Prose with every 42, 28, 44, 29, 34 or 45 CFR and Federal Register citation in it linked to the official text,
-    as a Citation's are. The bare sections listed straight after a 42 CFR reference link to title 42 too, and so does a
-    section-sign reference where the text names 42 CFR and no other title. A full stop that ends the sentence stays
-    outside the link."""
+    """Prose with every 42, 28, 44, 29, 34, 45 or 26 CFR and Federal Register citation in it linked to the official
+    text, as a Citation's are. The bare sections listed straight after a 42 CFR reference link to title 42 too, and so
+    does a section-sign reference where the text names 42 CFR and no other title. A full stop that ends the sentence
+    stays outside the link."""
     def linked(words: str, address: str) -> str:
         stop = "." if words.endswith(".") else ""
         return "[" + words[:len(words) - len(stop)] + "](" + address + ")" + stop
