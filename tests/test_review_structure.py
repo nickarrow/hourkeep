@@ -44,8 +44,9 @@ class StateChoiceTest(GeneratorTestCase):
 
     def test_a_no_takes_one_line(self):
         page = self.page("fair-hearings.md")
-        section = page[page.index("### notice-response-period\n"):]
-        self.assertIn("- Can a state choose differently? No.\n- If this row were wrong:", section)
+        section = page[page.index("### notice-response-period\n"):page.index("### hearing-request-period\n")]
+        self.assertIn("- Can a state choose differently? No.\n", section)
+        self.assertNotIn("- If the state has not chosen:", section)
 
     def test_links_each_row_identifier_and_the_first_open_question_in_each_line(self):
         election = ("- State election: yes; the state chooses the time allowed, unlike notice-response-period, an "

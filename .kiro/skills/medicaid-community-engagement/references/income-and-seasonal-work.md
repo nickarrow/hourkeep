@@ -272,8 +272,8 @@ documentation of them?".
   work, HourKeep shows hours calculated from income with the division in full, to two places, and adds to a month's
   logged total only the whole hours, rounding down, which gives the 52 hours the preamble's example credits for $380,
   resting on 42 CFR 435.552(e)(2)(ii) and the preamble at 91 FR 33363 alone. Where a part of an hour would decide
-  whether a total reaches 80, it labels the total Conditional and says why. Next step: If your total reaches 80 only
-  with a part of an hour from income, log at least one more hour of another activity for that month if you can, and ask
+  whether a total reaches 80, it labels the total Conditional and says why. Next step: Log at least one more hour of
+  another activity, if you can, for any month whose total reaches 80 only with a part of an hour from income, and ask
   the agency how it counts parts of an hour. Open question: Are the hours for work calculated from income under 42 CFR
   435.552(e)(2)(ii) rounded, and how?
 ## Reasonably predictable changes, and the seasonal average, in the preamble

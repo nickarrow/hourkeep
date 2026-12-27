@@ -38,7 +38,9 @@ what it reaches. Its (e)(3) makes its own exceptions for American Indians and Al
 Indian tribe whether the requirement applies at all turns first on american-indian-excluded, the agency's determination.
 The Treasury's regulations under these sections, in 26 CFR part 1, are named in a row's Note where one defines a term
 the row uses, and none is stored, by the owner's ruling recorded in decision record 0035. The 139K row's Note also names
-REG-117199-25, a proposal that defines nothing yet, and IRS Notice 2027-3, neither stored, and no row rests on either.
+REG-117199-25, a proposal and not a final regulation, and IRS Notice 2027-3, neither stored, and no row rests on
+either. (Corrected 2026-12-26: said "a proposal that defines nothing yet", where the proposal lets taxpayers rely on
+it; decision record 0036.)
 No item states a regulation's tests or definitions; where an answer turns on one, the agency applies it, and the answer
 is Deferred.
 The Code is stored as the United States Code, 2024 Edition, current through 2025-01-06. Public Law 119-21, stored,

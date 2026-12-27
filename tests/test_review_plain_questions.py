@@ -61,7 +61,8 @@ PLAIN_SECTION = "\n".join([
     "- Why it is open: the sources are silent. The rule does not say.",
     "- Who can answer: CMS",
     "- Rows it holds up: [notice-response-period](fair-hearings.md#notice-response-period)",
-    "- HourKeep's working answer, not published by CMS (2026-12-10): HourKeep counts the day the notice is received "
+    "- HourKeep's working answer, not published by CMS (December 10, 2026): HourKeep counts the day the notice is "
+    "received "
     "as day 1.",
     "- If this working answer were wrong: a person on Medicaid could do less than the rules ask of them.",
     "- What HourKeep tells a person to do: Answer by the date printed on the letter.",
@@ -120,7 +121,7 @@ BARE_SECTION = "\n".join([
 ANSWERED_SECTION = "\n".join([
     "### " + ANSWERED_TITLE,
     "",
-    "- Answered on 2026-12-09",
+    "- Answered on December 9, 2026",
     "- Source: [docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3](../domain/sources/ecfr/2026-10-14/"
     '42-cfr-431.221.xml#L3) "not to exceed 90 days"',
     "- Source: [docs/domain/cms-2454-ifc/2026-11094.xml:4](../domain/cms-2454-ifc/2026-11094.xml#L4) "
@@ -209,6 +210,14 @@ class PlainQuestionsPageTest(GeneratorTestCase):
                      clashing("Do the 10 days count weekends?", "When do the days start"))
         with self.assertRaises(ValueError):
             self.pages()
+
+    def test_two_questions_whose_titles_have_one_anchor_stop_the_build_naming_both(self):
+        for other in (BARE_TITLE, "May an appeals entity hear the case!"):
+            with self.subTest(other=other):
+                self.rewrite(BARE_TEXT, BARE_TEXT.replace(BARE_TITLE, other))
+                with self.assertRaises(ValueError) as raised:
+                    self.pages()
+                self.assertIn('"{}" and "{}"'.format(BARE_TITLE, other), str(raised.exception))
 
     def test_distinct_anchors_build(self):
         self.rewrite(clashing("Do the 30 days count weekends?", "When do the 30 days start?"),

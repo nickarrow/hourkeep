@@ -5,16 +5,17 @@ three ways to comment on it."""
 from __future__ import annotations
 
 import re
-from typing import Callable, List, Optional
+from datetime import date
+from typing import Callable, List, Optional, Tuple
 from urllib.parse import quote
 
-from corpus_check.constants import STATE_ELECTION
+from corpus_check.constants import QUOTATION_MARKS, STATE_ELECTION
 
 from .constants import (
     CCR_DRAFT_PART, CCR_DRAFT_SOURCE, CCR_PART, CCR_SOURCE, CFR_DEFINITIONS, CFR_LISTED, CFR_PARAGRAPH, CFR_PART,
     CFR_SECTION_SIGN, CFR_TITLE, CFR_TITLE_42, CFR_URL, COURT_CASES, DOCKET_ENTRY_PART, EMAIL, FAQ_PART, FAQ_SOURCE,
-    FR_PART, FR_URL, GOOGLE_FORM_FOR, GUIDANCE_PART, GUIDANCE_SOURCE, ISSUE_FORM, NOT_RECORDED, PUBLIC_LAW_PART,
-    PUBLIC_LAW_URL, SMD_PART, SMD_SOURCE, SSA_PART, SSA_URL, USC_PART, USC_SOURCE,
+    FR_PART, FR_URL, GOOGLE_FORM_FOR, GUIDANCE_PART, GUIDANCE_SOURCE, ISO_DATE, ISSUE_FORM, MONTHS, NOT_RECORDED,
+    PUBLIC_LAW_PART, PUBLIC_LAW_URL, SMD_PART, SMD_SOURCE, SSA_PART, SSA_URL, USC_PART, USC_SOURCE,
 )
 
 IF_WRONG = {
@@ -145,6 +146,49 @@ def cite_in_text(text: str) -> str:
     if titles == {CFR_TITLE_42}:
         text = CFR_SECTION_SIGN.sub(lambda match: linked(match.group(0), title_42(*match.group(1, 2))), text)
     return FR_PART.sub(lambda match: linked(match.group(0), FR_URL.format(match.group(1), match.group(2))), text)
+
+
+def quotations(text: str) -> List[Tuple[int, int]]:
+    """The start and end of each quotation in `text`, its marks included, in order. The marks are the checker's
+    QUOTATION_MARKS: a curly opening mark runs to the next curly closing mark, and a straight mark to the next
+    straight mark. A straight mark just after a letter or digit, such as the inch mark in 12", opens none, and a mark
+    with nothing to close it opens none, so a stray mark leaves the rest of the text as it is."""
+    spans: List[Tuple[int, int]] = []
+    index = 0
+    while index < len(text):
+        mark = text[index]
+        closing = None
+        if mark == QUOTATION_MARKS[1]:
+            closing = QUOTATION_MARKS[2]
+        elif mark == QUOTATION_MARKS[0] and (index == 0 or not text[index - 1].isalnum()):
+            closing = QUOTATION_MARKS[0]
+        end = -1 if closing is None else text.find(closing, index + 1)
+        if end == -1:
+            index += 1
+            continue
+        spans.append((index, end + 1))
+        index = end + 1
+    return spans
+
+
+def month_first(text: str) -> str:
+    """`text` with each date written YYYY-MM-DD that is a day that exists written month first, with the month spelled
+    out, as docs/content-standard.md writes dates for people: 2026-12-09 becomes December 9, 2026. A date inside a
+    quotation, as quotations finds them, stays as written, and so does one ISO_DATE takes for part of a word, a path
+    or an address, and one that is no day, which the checker reports where its field requires a date."""
+    def spelled(match) -> str:
+        year, month, day = (int(part) for part in match.groups())
+        try:
+            date(year, month, day)
+        except ValueError:
+            return match.group(0)
+        return "{} {}, {}".format(MONTHS[month - 1], day, year)
+    pieces: List[str] = []
+    position = 0
+    for start, end in quotations(text):
+        pieces += [ISO_DATE.sub(spelled, text[position:start]), text[start:end]]
+        position = end
+    return "".join(pieces) + ISO_DATE.sub(spelled, text[position:])
 
 
 def sentence(text: str) -> str:

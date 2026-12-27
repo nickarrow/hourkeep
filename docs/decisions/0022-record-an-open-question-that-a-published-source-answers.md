@@ -2,7 +2,8 @@
 
 Date: 2026-12-08
 
-Status: Accepted on 2026-12-09, decided by the owner
+Status: Accepted on 2026-12-09, decided by the owner; superseded in part by 0036, for how the open questions page writes
+a date
 
 ## Context
 

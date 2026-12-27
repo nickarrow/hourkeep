@@ -1,6 +1,7 @@
 """Tests of the generator of the review pages, scripts/build-review-pages.py and its package, scripts/review_pages/:
 which pages it makes, a topic page's orientation, what each row, open question, moved question and state fact shows,
-a row's source not stored yet, a choice fact's line naming both rows of its pair and the state's choice, how
+a row's source not stored yet, a row's link to each open question still open whose Raised names it, a question's
+dates written month first, a choice fact's line naming both rows of its pair and the state's choice, how
 citations of 42 and 28 CFR are linked, that its output depends only on the corpus, and --check. The fixture is
 corpus_fixture.py's valid corpus, with an open questions file and a second group in its topic file added here. Its
 wording is illustration, not a checked statement of any rule.
@@ -14,6 +15,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from urllib.parse import quote
 
 from corpus_fixture import (
     CHECK_PAIR, COLORADO, RENEWAL_PAIR, TOPIC, TOPIC_HEADING, Corpus, git_environment, with_choice_pairs,
@@ -187,6 +189,8 @@ NOTICE_ROW = "\n".join([
     "- Source, not stored yet: [https://www.federalregister.gov/d/C1-2026-11094]"
     "(https://www.federalregister.gov/d/C1-2026-11094)",
     "- Can a state choose differently? No.",
+    "- Waits on the open question: [Are the 30 days calendar days?](open-questions.md"
+    "#are-the-30-days-calendar-days)",
     "- If this row were wrong: a person on Medicaid could do less than the rules ask of them.",
     "- Checked: not yet.",
     comment_line("notice-response-period"),
@@ -241,6 +245,40 @@ class TopicPageTest(GeneratorTestCase):
         self.assertIn(REAL_CASE + "\n\n## Answering a notice\n",
                       self.page("fair-hearings.md", orientation={"another-topic": "Not this page's."}))
 
+    def test_a_row_links_each_open_question_whose_raised_names_it_by_its_anchor_in_file_order(self):
+        self.corpus.files[OPEN_QUESTIONS] = OPEN_QUESTIONS_TEXT + SECOND_QUESTION_TEXT
+        self.corpus.write(self.root)
+        page = self.page("fair-hearings.md")
+        hearing = page[page.index("### hearing-request-period\n"):]
+        self.assertIn("\n".join([
+            "- If the state has not chosen: 90 days.",
+            "- Waits on the open question: [Are the 30 days calendar days?](open-questions.md"
+            "#are-the-30-days-calendar-days)",
+            "- Waits on the open question: [May an appeals entity hear the case?](open-questions.md"
+            "#may-an-appeals-entity-hear-the-case)",
+            "- If this row were wrong:",
+        ]), hearing)
+        notice = page[page.index("### notice-response-period\n"):page.index("### hearing-request-period\n")]
+        self.assertEqual(notice.count("- Waits on the open question: "), 1)
+
+    def test_the_link_finds_a_question_shown_under_its_plain_question_by_its_titles_anchor(self):
+        self.corpus.files[OPEN_QUESTIONS] = OPEN_QUESTIONS_TEXT.replace(
+            "- Why it is open:", "- Plain question: Do both periods count weekends?\n"
+                                 "- Summary: A synthetic summary. It says nothing.\n- Why it is open:")
+        self.corpus.write(self.root)
+        self.assertIn("- Waits on the open question: [Are the 30 days calendar days?](open-questions.md"
+                      "#are-the-30-days-calendar-days)\n", self.page("fair-hearings.md"))
+        self.assertIn('### <a id="are-the-30-days-calendar-days"></a>Do both periods count weekends?\n',
+                      self.page("open-questions.md"))
+
+    def test_a_row_no_question_still_open_names_has_no_such_line(self):
+        """Pins the output only: a valid corpus gives a moved or answered question no Raised field, so the moved and
+        answered questions here hold none, and the test passes whether or not raised_by keeps to questions still
+        open."""
+        self.corpus.files[OPEN_QUESTIONS] = MOVED_QUESTION_TEXT + ANSWERED_RAISING_TEXT
+        self.corpus.write(self.root)
+        self.assertNotIn("Waits on the open question", self.page("fair-hearings.md"))
+
 
 class NotStoredLinesTest(unittest.TestCase):
     def test_gives_a_line_for_each_source_not_stored_and_none_for_a_stored_one(self):
@@ -254,6 +292,41 @@ class NotStoredLinesTest(unittest.TestCase):
         self.assertEqual(pages.not_stored_lines(row), [
             "- Source, not stored yet: [https://example.org/first](https://example.org/first)",
             "- Source, not stored yet: [https://example.org/second](https://example.org/second)"])
+
+
+class MonthFirstTest(unittest.TestCase):
+    """links.month_first on its own: quotations in the checker's QUOTATION_MARKS, and each guard of ISO_DATE."""
+
+    def setUp(self) -> None:
+        self.month_first = load_generator().links.month_first
+
+    def test_a_date_in_curly_quotes_stays_and_one_after_them_is_written_month_first(self):
+        self.assertEqual(self.month_first("curly \u201cletter of 2026-12-09\u201d said 2026-12-10"),
+                         "curly \u201cletter of 2026-12-09\u201d said December 10, 2026")
+
+    def test_a_date_in_straight_quotes_stays_and_one_after_them_is_written_month_first(self):
+        self.assertEqual(self.month_first('straight "letter of 2026-12-09" said 2026-12-10'),
+                         'straight "letter of 2026-12-09" said December 10, 2026')
+
+    def test_a_stray_inch_mark_opens_no_quotation(self):
+        self.assertEqual(self.month_first('a 12" ruler bought 2026-12-09 and "quoted 2026-12-10"'),
+                         'a 12" ruler bought December 9, 2026 and "quoted 2026-12-10"')
+
+    def test_a_mark_nothing_closes_opens_no_quotation(self):
+        for text, want in (('a " stray mark, then 2026-12-09', 'a " stray mark, then December 9, 2026'),
+                           ("a \u201c stray mark, then 2026-12-09", "a \u201c stray mark, then December 9, 2026")):
+            with self.subTest(text=text):
+                self.assertEqual(self.month_first(text), want)
+
+    def test_a_quotation_at_the_very_start_keeps_its_date(self):
+        self.assertEqual(self.month_first('"quoted 2026-12-09" then 2026-12-10'),
+                         '"quoted 2026-12-09" then December 10, 2026')
+
+    def test_a_date_touching_a_letter_a_hyphen_or_a_full_stop_stays_as_written(self):
+        for text in ("x2026-12-09 x", "v-2026-12-09 x", "a.2026-12-09 x", "x 2026-12-09x", "x 2026-12-09-x",
+                     "x 2026-12-09.txt"):
+            with self.subTest(text=text):
+                self.assertEqual(self.month_first(text), text)
 
 
 class OpenQuestionsPageTest(GeneratorTestCase):
@@ -286,8 +359,37 @@ class OpenQuestionsPageTest(GeneratorTestCase):
             "  notice-response-period.\n")
         self.corpus.write(self.root)
         self.assertIn("- Why it is open: the sources are silent. The rule says calendar days for one period and not "
-                      "for the other. Colorado's part moved on 2026-10-23 to the state fact co: "
+                      "for the other. Colorado's part moved on October 23, 2026 to the state fact co: "
                       "notice-response-period.\n", self.page("open-questions.md"))
+
+    def test_writes_each_date_in_a_questions_text_month_first_and_leaves_quotes_paths_and_titles_as_written(self):
+        self.corpus.files[OPEN_QUESTIONS] = DATED_QUESTION_TEXT
+        self.corpus.write(self.root)
+        page = self.page("open-questions.md")
+        self.assertIn("\n### Was the bulletin of 2026-11-18 the last word?\n", page)
+        self.assertIn("- Why it is open: the sources are silent. CMS's bulletin of November 18, 2026, stored in "
+                      "cib-2026-11-18.txt and docs/2026-11-18/ledger.md, says nothing of it. (Corrected December 9, "
+                      '2026: said "the bulletin of 2026-11-18 settles it".) A date that is no day, 2026-02-30, '
+                      "stays.\n", page)
+        self.assertIn("- Who can answer: CMS, asked on January 5, 2027\n", page)
+        self.assertIn(comment_line(quote("Was the bulletin of 2026-11-18 the last word?", safe=":")), page)
+
+    def test_writes_a_date_month_first_in_each_other_field_the_page_shows(self):
+        self.corpus.files[OPEN_QUESTIONS] = DATED_QUESTION_TEXT
+        self.corpus.write(self.root)
+        page = self.page("open-questions.md")
+        self.assertIn("\nCMS spoke on December 1, 2026 and said nothing more.\n", page)
+        self.assertIn("\nHourKeep's working answer: HourKeep counts from December 2, 2026.", page)
+        self.assertIn("(December 10, 2026, from a call of November 20, 2026, November 2026): ", page)
+        self.assertIn("November 2026): CMS said the period ends on January 31, 2027.\n", page)
+        self.assertIn("- What HourKeep's maintainer understood CMS to say, not published by CMS: said on November 21, "
+                      "2026 by a caller\n", page)
+        self.assertIn("- HourKeep's working answer, not published by CMS (December 10, 2026): HourKeep counts the "
+                      "period as ending on February 28, 2027.\n", page)
+        self.assertIn("- HourKeep's working answer, not published by CMS: from December 12, 2026, HourKeep counts "
+                      "calendar days\n", page)
+        self.assertIn("- What HourKeep tells a person to do: Answer by March 31, 2027 and ask the agency.\n", page)
+        self.assertIn("- Note: Settled by the letter of December 13, 2026.\n", page)
 
 
 # A question whose part moved to the state facts, and the section the open questions page gives it.
@@ -299,10 +401,74 @@ MOVED_QUESTION_TEXT = """
 MOVED_SECTION = "\n".join([
     "### Which path did Colorado take?",
     "",
-    "- Moved on 2026-10-23 to the state fact `co: notice-response-period`",
+    "- Moved on October 23, 2026 to the state fact `co: notice-response-period`",
     comment_line("co:%20notice-response-period"),
     "",
 ])
+# A second open question raised by one of the rows, and an answered question raised by both, which links no row.
+SECOND_QUESTION_TEXT = """
+### May an appeals entity hear the case?
+
+- Why it is open: the sources are silent. The rule does not say.
+- Who can answer: CMS
+- Raised: 2026-10-17, by row hearing-request-period
+- Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3 "not to exceed 90 days"
+"""
+ANSWERED_RAISING_TEXT = """
+### Is the time to ask for a hearing at most 90 days?
+
+- Answered: 2026-12-09
+- Rows: hearing-request-period
+- Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3 "not to exceed 90 days"
+"""
+# A question whose title, Why it is open and Who can answer hold dates: in prose, in a file name and a path, inside a
+# quotation, and one that is no day. Then a bare date in each other field the page shows: a question's Summary and
+# Plain working answer, an understanding's event and text and one not in the checker's form, its Working answer's
+# text, its Next step, a second question's Working answer not in the checker's form, and an answered question's Note.
+DATED_QUESTION_TEXT = """# Open questions
+
+Synthetic questions.
+
+### Was the bulletin of 2026-11-18 the last word?
+
+- Why it is open: the sources are silent. CMS's bulletin of 2026-11-18, stored in cib-2026-11-18.txt and
+  docs/2026-11-18/ledger.md, says nothing of it. (Corrected 2026-12-09: said "the bulletin of 2026-11-18 settles
+  it".) A date that is no day, 2026-02-30, stays.
+- Who can answer: CMS, asked on 2027-01-05
+- Raised: 2026-10-17, by row notice-response-period
+- Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3 "not to exceed 90 days"
+
+### When does the period end?
+
+- Plain question: When does the period end for a person?
+- Summary: CMS spoke on 2026-12-01 and said nothing more.
+- Plain working answer: HourKeep counts from 2026-12-02. This answer is HourKeep's own, not published by CMS, and
+  gives way when CMS or another source publishes an answer.
+- Why it is open: the sources are silent. The rule does not say.
+- Who can answer: CMS
+- Raised: 2026-10-17, by row notice-response-period
+- Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3 "not to exceed 90 days"
+- Understood: 2026-12-10, from a call of 2026-11-20, November 2026: CMS said the period ends on 2027-01-31.
+- Understood: said on 2026-11-21 by a caller
+- Working answer: 2026-12-10: HourKeep counts the period as ending on 2027-02-28.
+- Error direction: burdensome
+- Next step: Answer by 2027-03-31 and ask the agency.
+
+### Does a working answer in no form keep its dates?
+
+- Why it is open: the sources are silent. The rule does not say.
+- Who can answer: CMS
+- Raised: 2026-10-17, by row hearing-request-period
+- Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3 "not to exceed 90 days"
+- Working answer: from 2026-12-12, HourKeep counts calendar days
+
+### Was the period settled?
+
+- Answered: 2026-12-09
+- Rows: hearing-request-period
+- Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3 "not to exceed 90 days"
+- Note: Settled by the letter of 2026-12-13.
+"""
 
 
 class StateFactsPageTest(GeneratorTestCase):

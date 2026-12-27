@@ -681,6 +681,264 @@ from the page on which months are checked, and is rewritten; the 64 calls stood 
 above; and the third is the one rejected in part. A fix check, Sol, found 1 should fix, this list's item 44 dropping
 half of 2.6b's call 10, fixed. Every check was made by an AI agent.)
 
+(Done 2026-12-27, on the branch corpus-close-out-increment-2: the corpus and review-page changes decision record 0036
+lists. 92 rows changed and none added: the State election on 42 CFR 435.603(f)(1), 12 "(a reading)" labels in 7 rows on
+what States report, 42 rows of the retirement plan topic naming
+monthly-income-taken-for-each-month-of-the-review-period, 8 rows on 26 U.S.C. 125 naming the Treasury proposal and 26
+CFR 1.125-4 as not final regulations, and 33 statute rows given a statute amendment trigger, with 5 watch items; the
+139K row's Note on REG-117199-25 corrected the same way. Four next steps in the owner's words of 2026-12-10, and their
+rule items. The review pages: start-here rows on the 17 pages that held fewer than 20, listed below; an orientation for
+the notices topic; month-first dates on the open questions page; 561 links from rows to their open questions; and the
+generator refusing two questions whose titles share an anchor. The Formats say how each is made. Decision record 0022's
+Status names 0036, for how the page writes a date. Nine build steps, Claude Opus 5.5, then five reviewers, each
+read-only and on its own source: against the sources, GPT-5.6 Sol, 2 blocking (the notices orientation made denial sound
+automatic, and left out CMS's approval of the hold harmless period); the mechanism in a clone, Opus, 6 should fix and 4
+notes; the cold reader, Sol, 5 should fix; the red team, Opus, 7 should fix and 6 notes; and do it in a clone, Sol, 1
+should fix. Of the 31, rejected: the length of the opening on the page on which months are checked, a layout change and
+the owner's to schedule; and the undefined "hours" in the next steps, which are his approved words. Left for the checker
+commit: the 20-row cap and two anchor checks. Taken under the red team's finding, against the build: the Notes on 26
+U.S.C. 129 stay as main had them, since 2.5e's ruling G2, which the owner kept, says no row cites the proposal and the
+CFR holds no regulation under 129. A fix pass (Opus) made the 19 decided fixes; two fix checks, Sol and Opus in a clone,
+found 4 should fix and 6 notes, the 4 and 3 of the notes fixed by the orchestrator, and the new tests seen to fail with
+their code broken. Judgment calls made without asking: in the build, rows marked by a Corrected field and rule items
+unmarked; call 16's words "applied by the preamble to the month the State is evaluating"; 2.5d's rows read as the 42 in
+the retirement topic; "a term the row uses" read as a term in the Rule, and 1.125-4 named in 2 rows only; the trigger
+placed last in each Recheck, one watch item for each increment's rows; the next-step marks in their questions' Notes, no
+plain field changed, and six pointers in supporting-regs/README.md and 35 in this plan's Done entries left as history
+though moved 13 lines; month-first dates in the questions' prose only, not titles, quotations, Sources or paths; a link
+for every row a still-open question's Raised names; the start-here rounds by group in the topic file's order and by
+increment across entries, lists named by description read as the identifiers below; the notices orientation's choice of
+its four conflicts and two questions. In the fixes: the stray-mark rule for dates; the anchor refusal reaching answered
+and moved questions; the watch checks' method, from the docket check of 2026-12-26; the revert on 129 rather than a
+question to the owner; "is not a final regulation" in place of "defines nothing yet" and its sweep to the 139K row, its
+topic file and orientation; 0022's Status; and the medically frail orientation's one year-first date written month
+first. Every check was made by an AI agent.)
+
+On 2026-12-26 the corpus commit gives 17 topic pages 166 start-here rows by decision record 0036's rule, after the rows
+each page held. Each row below names the Done entry whose list of the rows where a wrong answer costs a person most
+names it, or the owner's call that adds it, and that list's or call's line in this plan at d4ee4c9. A row a list names
+as one of its items, or beside one with "with", is taken, and a range a list names only as defining another row's terms
+is left out, such as 2.3b's 19 definition rows at lines 3119 to 3120. The pages on notices-and-fair-hearings,
+who-the-requirement-applies-to, medically-frail-or-special-medical-needs and work-service-programs-and-school held 20
+and gain none.
+
+- mandatory-exceptions-and-short-term-hardship: mandatory-group-receiving-cash-assistance (2.3a's list, line 2322),
+  post-release-exception-counts-from-when-incarceration-ended (2.3a's list, line 2327),
+  inmate-held-involuntarily-whatever-the-custody-label (2.3a's list, line 2328),
+  correctional-institutions-include-contracted-and-penal-settings (2.3a's list, line 2328),
+  hardship-exception-not-applied-to-specified-excluded-individuals (2.3b's list, line 3121), tax-dependent-defined
+  (2.3b's list, line 3112), hospital-nursing-facility-icf-or-psychiatric-stay-is-a-hardship-event (2.3b's list, line
+  3119), national-emergency-must-affect-ability-to-meet-the-requirement (2.3b's list, line 3115),
+  stafford-act-exception-lasts-through-the-incident-period (2.3b's list, line 3116),
+  high-unemployment-county-is-a-hardship-event (2.3b's list, line 3117), county-hardship-exception-applied-automatically
+  (2.3b's list, line 3113).
+- which-months-and-when-it-starts: enrollee-review-period-at-renewal-without-more-frequent-checks (2.7a's list, line
+  18634), enrollee-review-period-with-more-frequent-checks (2.7a's list, line 18635),
+  review-period-runs-between-verifications-including-renewal (2.7a's list, line 18637),
+  excluded-status-not-rechecked-between-renewals-without-new-information (2.7a's list, line 18643),
+  review-period-on-becoming-applicable-after-change-in-circumstances (2.7a's list, line 18636),
+  losing-excluded-status-uses-the-change-review-period (2.7a's list, line 18645),
+  eligibility-may-start-first-day-of-month (2.7a's list, line 18654),
+  cms-may-temporarily-exempt-a-state-showing-good-faith-effort (2.7b-1's list, line 19621),
+  good-faith-effort-request-covers-every-criterion (2.7b-1's list, line 19622),
+  good-faith-effort-exemption-expires-by-december-31-2028 (2.7b-1's list, line 19626),
+  initial-good-faith-effort-exemption-at-most-6-months (2.7b-1's list, line 19627),
+  cms-offers-optional-hold-harmless-period-through-june-30-2027 (2.7b-1's list, line 19632),
+  hold-harmless-covers-failure-to-show-compliance-or-exclusion (2.7b-1's list, line 19633).
+- renewals-every-6-months: adult-group-retroactive-coverage-from-month-before-application (2.7b-2's list, line 20672),
+  others-retroactive-coverage-from-second-month-before-application (2.7b-2's list, line 20673),
+  renewal-begins-ex-parte-then-form-with-30-days-to-return (2.7b-2's list, line 20677),
+  renewal-completed-by-end-of-eligibility-period (2.7b-2's list, line 20678),
+  applicants-from-2027-get-6-month-eligibility-period-from-effective-date (2.7b-2's list, line 20664),
+  scheduled-means-when-the-state-initiates-the-renewal (2.7b-2's list, line 20659),
+  first-path-6-month-period-granted-from-date-eligibility-is-renewed (2.7b-2's list, line 20667).
+- income-and-seasonal-work: monthly-income-at-least-minimum-wage-times-80-hours (2.5a's list, line 4810),
+  monthly-income-at-least-federal-minimum-wage-times-80-hours (2.5a's list, line 4811),
+  federal-minimum-wage-7-25-an-hour (2.5a's list, line 4812), monthly-income-determined-from-magi-based-household-income
+  (2.5a's list, line 4820), monthly-income-counts-income-of-everyone-in-the-household (2.5b's call 6, line 7062),
+  applicants-budget-period-current-monthly-household-income (2.5a's list, line 4855),
+  budget-period-may-include-reasonably-predictable-future-income (2.5a's list, line 4835),
+  reasonably-predictable-changes-option-for-monthly-income (2.5a's list, line 4836),
+  work-service-and-program-hours-determined-separately (2.5a's list, line 4845),
+  predictable-changes-method-must-be-used-for-monthly-income-where-elected (2.5a's list, line 4837),
+  income-as-hours-only-below-threshold-without-information-on-hours (2.5a's list, line 4849).
+- household-income: surviving-spouse-defined-for-section-1 (2.5d's list, line 8837), head-of-household-defined (2.5d's
+  list, line 8838), marital-status-determined-at-close-of-taxable-year-or-at-spouse-death (2.5d's list, line 8838),
+  married-individual-living-apart-with-child-not-considered-married (2.5d's list, line 8839).
+- what-else-counts-as-income:
+  adjusted-gross-income-is-gross-income-minus-trade-or-business-deductions-not-of-an-employee (2.5c's list, line 7524),
+  adjusted-gross-income-subtracts-expenses-of-an-eligible-educator-up-to-the-amount-62a2d-allows (2.5c's list, line
+  7526), basic-standard-deduction-limited-where-section-151-deduction-allowable-to-another-taxpayer (2.5c's list, line
+  7529), qualified-foster-care-payments-not-in-gross-income-within-limits-on-number-of-individuals (2.5c's list, line
+  7515), qualified-foster-care-payment-defined (2.5c's list, line 7515), qualified-foster-individual-defined (2.5c's
+  list, line 7515), qualified-foster-care-placement-agency-defined (2.5c's list, line 7515),
+  difficulty-of-care-payments-defined (2.5c's list, line 7515),
+  cafeteria-plan-choice-alone-puts-no-amount-in-gross-income-except-as-subsection-b-provides (2.5c's list, line 7531),
+  qualified-benefit-defined-for-cafeteria-plans-with-health-flexible-spending-arrangement-limit (2.5c's list, line
+  7532),
+  employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election
+  (2.5c's list, line 7533), elective-deferrals-above-applicable-dollar-amount-included-in-gross-income (2.5c's list,
+  line 7534), parent-mentor-compensation-disregarded-for-income-eligibility (2.5c's list, line 7518),
+  qualified-lottery-winnings-or-lump-sum-income-under-80000-counted-in-month-received (2.5c's list, line 7518),
+  qualified-lottery-winnings-or-lump-sum-income-of-80000-or-more-counted-in-equal-monthly-installments (2.5c's list,
+  line 7518), income-over-state-threshold-by-lottery-or-lump-sum-rule-stays-eligible-on-undue-hardship (2.5c's list,
+  line 7518), state-informs-and-assists-individual-losing-eligibility-by-lottery-or-lump-sum-rule (2.5c's list, line
+  7518), first-2000-of-rare-disease-clinical-trial-compensation-disregarded-for-income-eligibility (2.5c's list, line
+  7518).
+- pay-put-into-a-retirement-plan:
+  annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit (2.5d's
+  list, line 8850), compensation-deferred-under-eligible-457b-plan-in-gross-income-only-for-year-paid-or-made-available
+  (2.5d's list, line 8830),
+  compensation-deferred-under-ineligible-457-plan-in-gross-income-when-no-substantial-risk-of-forfeiture (2.5d's list,
+  line 8833), ineligible-457-plan-rule-does-not-apply-to-qualified-plans-403-annuities-and-other-exceptions (2.5d's
+  list, line 8834), designated-roth-contributions-not-excludable-from-gross-income (2.5d's list, line 8848),
+  qualified-cash-or-deferred-arrangement-must-meet-participation-and-actual-deferral-percentage-tests (2.5d's list, line
+  8843).
+- health-coverage-dependent-care-and-adoption-assistance-from-an-employer:
+  amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid (2.5e's
+  list, line 10299), medical-care-reimbursements-for-taxpayer-spouse-dependents-and-child-under-27-not-in-gross-income
+  (2.5e's list, line 10302), employer-provided-coverage-under-accident-or-health-plan-not-in-gross-income-of-employee
+  (2.5e's list, line 10293),
+  employer-provided-long-term-care-coverage-through-flexible-spending-or-similar-arrangement-in-gross-income (2.5e's
+  list, line 10295), dependent-care-assistance-under-program-subsection-d-describes-not-in-gross-income-of-employee
+  (2.5e's list, line 10283),
+  dependent-care-assistance-exclusion-limited-each-taxable-year-with-lower-limit-for-married-separate-return (2.5e's
+  list, line 10285), excess-dependent-care-assistance-included-in-taxable-year-services-provided-even-if-paid-later
+  (2.5e's list, line 10287),
+  dependent-care-assistance-exclusion-limited-to-earned-income-or-lesser-of-employee-and-spouse-earned-income (2.5e's
+  list, line 10288),
+  dependent-care-assistance-paid-to-dependent-of-employee-or-spouse-or-employees-child-under-19-not-excluded (2.5e's
+  list, line 10290), dependent-care-assistance-not-excluded-unless-provider-identified-on-return-or-due-diligence-shown
+  (2.5e's list, line 10291),
+  qualified-adoption-expenses-for-adoption-of-child-with-special-needs-increased-by-excess-over-actual-expenses (2.5e's
+  list, line 10306), adoption-assistance-exclusion-reduced-for-adjusted-gross-income-over-threshold-determined-under-b3
+  (2.5e's list, line 10308).
+- other-exclusions-from-gross-income:
+  meals-or-lodging-furnished-for-the-convenience-of-the-employer-excluded-from-gross-income (2.5f's list, line 11811),
+  de-minimis-fringe-excluded-from-gross-income-including-eating-facility-for-employees (2.5f's list, line 11813),
+  qualified-transportation-fringe-excluded-from-gross-income (2.5f's list, line 11827).
+- death-benefits-injury-payments-and-disaster-relief:
+  amounts-received-under-life-insurance-contract-paid-by-reason-of-death-of-insured-excluded-from-gross-income (2.5f's
+  list, line 11827), qualified-disaster-relief-payment-excluded-from-gross-income (2.5f's list, line 11828).
+- more-exclusions-from-gross-income:
+  discharge-of-indebtedness-in-title-11-case-or-when-taxpayer-is-insolvent-excluded-from-gross-income (2.5f's list, line
+  11817),
+  discharge-of-qualified-principal-residence-indebtedness-before-january-1-2026-or-under-written-arrangement-excluded
+  (2.5f's list, line 11819),
+  discharge-of-student-loan-for-working-for-certain-period-in-certain-professions-excluded-from-gross-income (2.5f's
+  list, line 11820),
+  student-loan-or-private-education-loan-discharged-on-account-of-death-or-disability-excluded-from-gross-income (2.5f's
+  list, line 11822),
+  gain-from-sale-or-exchange-of-property-owned-and-used-as-principal-residence-for-2-of-5-years-excluded (2.5f's list,
+  line 11825).
+- how-the-state-verifies: reliable-information-includes-claims-adjudicated-in-preceding-12-months (2.6a's list, line
+  13229), reliable-information-includes-encounter-data-for-preceding-12-months (2.6a's list, line 13230),
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible (2.6a's list, line
+  13222), before-2028-state-may-require-documentation-or-accept-other-information (2.6a's list, line 13217),
+  from-2028-state-must-require-documentation-whenever-reasonably-available (2.6a's list, line 13218),
+  state-must-accept-other-information-when-no-documentation-is-reasonably-available (2.6a's list, line 13223),
+  no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available (2.6a's list, line 13213),
+  person-must-have-chance-to-furnish-information-before-denial-on-reliable-information (2.6a's list, line 13225),
+  through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available (2.6a's list,
+  line 13219), person-not-required-to-send-documentation-unless-reliable-information-could-not-verify (2.6a's list, line
+  13227), state-must-apply-an-exclusion-whenever-it-has-sufficient-information (2.6a's list, line 13232).
+- what-a-person-may-be-asked-for:
+  data-not-reasonably-compatible-agency-must-seek-additional-information-from-the-individual (2.6c's list, line 15914),
+  other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective (2.6c's
+  list, line 15916), agency-must-provide-a-reasonable-period-to-furnish-additional-information (2.6c's list, line
+  15918),
+  agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-available
+  (2.6c's list, line 15921),
+  state-retains-discretion-to-determine-the-length-of-the-reasonable-period-to-furnish-information (2.6c's list, line
+  15919), no-denial-termination-or-reduction-unless-agency-sought-more-information-and-gave-notice-and-hearing-rights
+  (2.6c's list, line 15923).
+- state-data-sources-and-verification-plan:
+  verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective (2.6b's
+  list, line 14594), rights-and-consent-of-parents-transfer-to-an-eligible-student (2.6b's list, line 14593),
+  only-the-eligible-student-may-consent-to-a-national-student-clearinghouse-check (2.6b's list, line 14593),
+  consent-to-disclose-education-records-must-be-signed-dated-written-and-name-records-purpose-and-recipient (2.6b's
+  list, line 14594), school-may-disclose-designated-directory-information-including-enrollment-status-without-consent
+  (2.6b's list, line 14594),
+  directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn (2.6b's list,
+  line 14594),
+  state-may-not-use-an-mco-pihp-pahp-or-other-contractor-to-determine-compliance-unless-not-one-and-not-tied-to-one
+  (2.6b's list, line 14589),
+  medicaid-agency-may-delegate-eligibility-determinations-only-to-a-government-agency-with-merit-personnel-standards
+  (2.6b's list, line 14590),
+  preamble-says-states-may-use-managed-care-plans-to-educate-enrollees-share-data-and-refer-to-work-programs (2.6b's
+  list, line 14591),
+  preamble-says-states-cannot-delegate-to-plans-tracking-unrelated-to-covered-services-or-formal-notifications (2.6b's
+  list, line 14591), cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans
+  (2.6b's list, line 14592).
+- how-each-activity-and-exclusion-is-verified:
+  state-must-try-income-data-sources-for-work-hours-before-asking-the-person (2.6d's list, line 17341),
+  state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner (2.6d's list, line 17343),
+  information-supporting-community-service-hours-may-include-program-dates-hours-organization-and-contact (2.6d's list,
+  line 17343), state-encouraged-to-use-snap-data-sources-for-work-program-hours-then-must-seek-them-from-the-person
+  (2.6d's list, line 17344), state-procedures-for-work-program-hours-must-produce-an-auditable-record (2.6d's list, line
+  17344),
+  state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person
+  (2.6d's list, line 17345),
+  state-must-seek-credit-or-instruction-hours-from-a-student-enrolled-less-than-half-time-when-no-data-source-has-them
+  (2.6d's list, line 17345),
+  cms-cib-lists-documents-that-could-verify-indian-status-if-the-agency-requires-documentation (2.6d's list, line
+  17345),
+  state-must-identify-parents-and-caregivers-promptly-from-reliable-information-then-seek-information-from-the-person
+  (2.6d's list, line 17346),
+  state-must-verify-the-person-cared-for-is-a-dependent-child-or-disabled-individual-and-the-childs-age (2.6d's list,
+  line 17346),
+  state-must-try-reliable-information-for-the-disability-of-the-person-cared-for-to-the-extent-it-has-their-consent
+  (2.6d's list, line 17346),
+  state-may-not-require-the-cared-for-persons-name-and-without-consent-takes-a-statement-or-screening-tool (2.6d's list,
+  line 17346),
+  state-should-seek-all-caregiver-information-in-a-single-request-and-may-use-plain-language-screening-questions (2.6d's
+  list, line 17346),
+  state-with-no-data-connection-to-va-must-request-documentation-of-a-veterans-total-disability-rating (2.6d's list,
+  line 17345), state-must-have-a-process-to-obtain-information-from-the-tanf-and-snap-agencies (2.6d's list, line
+  17347), state-must-seek-information-from-the-person-when-tanf-or-snap-returns-nothing-or-is-not-reasonably-compatible
+  (2.6d's list, line 17347),
+  state-must-accept-an-attestation-of-pregnancy-or-postpartum-entitlement-unless-not-reasonably-compatible (2.6d's list,
+  line 17347), state-must-use-reliable-information-for-pregnancy-or-postpartum-without-requiring-information (2.6d's
+  list, line 17347), cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration
+  (2.6d's list, line 17343).
+- outreach-about-the-requirement: state-must-notify-those-eligible-for-or-enrolled-in-the-adult-group-of-the-requirement
+  (2.8a's list, line 21958),
+  state-must-notify-demonstration-enrollees-aged-at-least-19-and-under-65-who-meet-the-other-tests (2.8a's list, line
+  21958), state-must-notify-demonstration-enrollees-who-are-not-pregnant-and-meet-the-other-tests (2.8a's list, line
+  21958), state-must-notify-demonstration-enrollees-not-entitled-to-or-enrolled-in-medicare-who-meet-the-other-tests
+  (2.8a's list, line 21958),
+  first-outreach-notice-three-months-plus-the-application-months-before-january-1-2027-or-an-earlier-date (2.8a's list,
+  line 21963), first-outreach-notice-before-a-later-adult-group-or-demonstration-expansion-takes-effect (2.8a's list,
+  line 21964), outreach-notice-upon-enrollment-between-the-first-notice-and-the-start (2.8a's list, line 21964),
+  preamble-says-first-outreach-notices-go-in-the-fourth-fifth-or-sixth-month-before-the-start (2.8a's list, line 21965),
+  outreach-notice-with-the-advance-notice-on-deselection-of-the-short-term-hardship-exception (2.8a's list, line 21967),
+  outreach-notice-with-the-advance-notice-on-the-anticipated-expiration-of-a-short-term-hardship-event (2.8a's list,
+  line 21967), outreach-notice-with-the-advance-notice-on-the-loss-of-specified-excluded-status (2.8a's list, line
+  21967), outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state
+  (2.8b's list, line 23317), outreach-notice-explains-who-is-an-applicable-individual-and-the-exclusions (2.8b's list,
+  line 23317), outreach-notice-gives-the-number-of-months-required-at-renewal (2.8b's list, line 23317),
+  outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual (2.8b's list, line 23321),
+  outreach-notice-in-an-additional-modality-the-individuals-electronic-account (2.8b's list, line 23322),
+  preamble-says-state-must-post-the-outreach-notice-via-the-individuals-preferred-electronic-format (2.8b's list, line
+  23322), outreach-notice-may-be-provided-with-an-eligibility-determination-notice-or-other-communication (2.8b's list,
+  line 23330),
+  outreach-notice-through-mcos-pihps-pahps-pccms-and-pccm-entities-to-their-enrollees-in-the-additional-modalities
+  (2.8b's list, line 23326),
+  preamble-says-states-using-managed-care-plans-are-expected-to-direct-who-gets-the-notice-how-often-and-its-content
+  (2.8b's list, line 23328).
+- what-states-report-to-cms: monitoring-data-include-population-counts-of-those-subject-and-their-compliance (2.8c's
+  list, line 24896),
+  state-agency-may-be-subject-to-corrective-action-when-reported-data-are-not-timely-complete-or-of-sufficient-quality
+  (2.8c's list, line 24896),
+  state-agency-may-be-subject-to-corrective-action-when-data-indicate-substantial-noncompliance-or-need-for-outreach
+  (2.8c's list, line 24896),
+  preamble-says-data-indicating-program-integrity-issues-include-outlier-determination-outcomes-in-a-state (2.8c's list,
+  line 24896), preamble-says-cms-reviews-a-states-data-month-over-month-and-against-other-states (2.8c's list, line
+  24896), preamble-says-cms-gives-reasonable-notice-and-opportunity-for-hearing-before-any-financial-withholding (2.8c's
+  list, line 24896),
+  transcript-says-new-metrics-9-to-13-are-sub-metrics-of-renewal-outcomes-collected-original-and-updated (2.8c's list,
+  line 24896).
+
 ### Needs from you
 
 Approval of the decision record, which covers the retirements and moves in increments 2 to 4. (Approved 2026-10-23:

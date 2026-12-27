@@ -341,10 +341,10 @@ partway count as a month of enrollment?", restated at the end of this group. (Ad
   42 CFR 435.552(c)(2) and (c)(3); 91 FR 33358
 - Working answer, not published: HourKeep does not show the month in which a half-time school term begins partway as
   covered by enrollment alone. It shows that month as one the agency decides and asks for any hours or pay the person
-  has for it, resting on 42 CFR 435.552(a)(4) and (c)(1) alone. Next step: For the month your term starts, gather any
-  pay stubs or hours for that month along with your enrollment record, and tell the agency the date the term began.
-  Where you can, find other hours for that month until the agency says whether it counts. Open question: Does the month
-  in which a student's enrollment status begins partway count as a month of enrollment?
+  has for it, resting on 42 CFR 435.552(a)(4) and (c)(1) alone. Next step: Gather your enrollment record and any pay
+  stubs or hours for the month your term starts, and tell the agency the date the term began. Find other hours for that
+  month where you can, until the agency says whether it counts. Open question: Does the month in which a student's
+  enrollment status begins partway count as a month of enrollment?
 ## School hours when enrollment is less than half-time
 - If an applicable individual is enrolled in an educational program less than half-time, as the school determines, the
   educational program hours are as § 435.552(d) says. For a program that uses credit hours, each credit hour of

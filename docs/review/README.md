@@ -25,8 +25,17 @@ One row helps. If you have a few minutes, start with these rows:
 - [Monthly income, income counted as work hours, and seasonal workers: start here](income-and-seasonal-work.md#start-here)
 - [Household income: whose income counts, and what counts as income: start here](household-income.md#start-here)
 - [What else counts as income: adjusted gross income, the Code's exclusions, and the Medicaid statute's disregards: start here](what-else-counts-as-income.md#start-here)
+- [Pay put into a retirement plan: 403(b) annuities, 457 deferred compensation and Roth contributions: start here](pay-put-into-a-retirement-plan.md#start-here)
+- [Health coverage, dependent care and adoption assistance from an employer: start here](health-coverage-dependent-care-and-adoption-assistance-from-an-employer.md#start-here)
+- [Other exclusions from gross income: meals, fringe benefits and military pay: start here](other-exclusions-from-gross-income.md#start-here)
+- [Death benefits, injury payments and disaster relief: start here](death-benefits-injury-payments-and-disaster-relief.md#start-here)
+- [More exclusions from gross income: cancelled debts, a home sold, scholarships and tribal benefits: start here](more-exclusions-from-gross-income.md#start-here)
 - [How the state verifies: reliable information first, then what a person sends: start here](how-the-state-verifies.md#start-here)
+- [What a person may be asked for: start here](what-a-person-may-be-asked-for.md#start-here)
+- [The state's data sources and its verification plan: start here](state-data-sources-and-verification-plan.md#start-here)
 - [How each activity and exclusion is verified: start here](how-each-activity-and-exclusion-is-verified.md#start-here)
+- [Outreach about the requirement: start here](outreach-about-the-requirement.md#start-here)
+- [What states report to CMS: start here](what-states-report-to-cms.md#start-here)
 
 For each row, check three things:
 

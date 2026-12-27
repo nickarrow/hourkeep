@@ -614,6 +614,14 @@ more than one old string, each in its own quotes, and quoted words stay exactly 
 no old words are corrected, such as a comment explaining a value, is marked
 `(Added YYYY-MM-DD; <finding ID or read in path:line>.)`. A claim that stays with no stored source behind it is marked
 `(Unverified YYYY-MM-DD: no stored source holds this; searched <what>.)` rather than removed.
+A line number in a pointer in `docs/domain/` or the skill, outside a dated mark, such as
+`docs/domain/open-questions.md:<line>`, that changed only because lines before it were added or removed is re-pointed
+without a mark to the line that now holds the same words, since a mark would itself move lines that other pointers name,
+and the Done entry lists each, with the number it replaced. A pointer in the plan's Done entries is history and is not
+re-pointed. (Added 2026-12-26; decision record 0036, which takes 2.6c's call 2 and 2.11a's call 5.) Text inside a dated
+mark, a row's `Corrected:` field among them, is history: its words, its quotes and any `read in <path>:<line>` it gives
+say what stood, or what was read, on its date, and stay as written when a later change moves that line or retires that
+file. (Added 2026-12-26; decision record 0036, which takes 2.6a's call 5.)
 
 ### The checker
 
@@ -801,7 +809,17 @@ have topic files of their own, and a test that reads this repository's skill fai
 who-the-requirement-applies-to it names the page's two terms, applicable individual and specified excluded individual,
 and the rows that define them. Then comes "Start here": one list item for each group of the topic file that holds a
 start-here row, its text the group's `##` heading and a colon, and under it a link to each of those rows, named by its
-identifier with spaces for hyphens. Both follow the topic file's order, and the list adds no heading of its own.
+identifier with spaces for hyphens. Both follow the topic file's order, and the list adds no heading of its own. A
+page with no start-here row has no Start here section. (Added 2026-12-26; decision record 0036, which takes 2.8a's
+call 9.) A topic's start-here rows are at most 20, picked by the rule of decision record 0036, which supersedes
+decision record 0006's in part. First come the rows 0006's rule picks, then any row a call of the owner adds by
+name. Then come rows from the lists, in the Done entries of the increments that wrote the topic's rows, of the rows
+where a wrong answer costs a person most, leaving out a row a list names only because a review changed it: one for
+each of the topic file's groups that has none yet, in the file's order, then a second for each, and so on, until the
+page holds 20 or the lists run out. A group's rows come in increment order, and within an entry in that entry's
+order; a row named twice keeps its first place. A row a list names as one of its items, or beside one with "with", is
+taken, and a range of rows a list names only as defining another row's terms is left out. A row another topic's file
+holds is never one, and the generator refuses it. (Added 2026-12-26; decision record 0036.)
 
 Each row shows its identifier as the heading, the rule, the citation linked to the official text, whether a state can
 choose differently, which way an error would cost a person, who checked it and how, and links to comment on it and to
@@ -809,7 +827,11 @@ the full row in the extract. A row with a Source written `not stored, <URL>` sho
 "Source, not stored yet:" and that address, linked, once for each such Source. Where a state can choose, it takes
 two lines, "Can a state choose differently? Yes. The state chooses ..." and "If the state has not chosen: ...". In
 those two lines every word that is a row's identifier links to that row, and the first "open question" in each
-links to the open questions page; the row's text is unchanged. "If this row were wrong:" says "a person on Medicaid
+links to the open questions page; the row's text is unchanged. After whether a state can choose comes the line
+"Waits on the open question:" and a link to the question, its title as the link's words, at the anchor GitHub gives
+its title on the open questions page, once for each question still open whose Raised names the row, in the order of
+`open-questions.md`; a question moved to the state facts or answered by a published source gives no such line. (Added
+2026-12-26; decision record 0036, which takes 2.10's call 3.) "If this row were wrong:" says "a person on Medicaid
 could do less than the rules ask of them." for `dangerous`, "a person on Medicaid could do more than the rules ask of
 them." for `burdensome`, and "only a citation, a date or context would be off." for `neither`. "Checked:" puts the
 Verified value in words, such as "2026-10-19 by an AI agent reading the stored text.", and a state fact's `checked`
@@ -904,10 +926,14 @@ source answers (Added 2026-12-09; decision record 0022.), then the moved questio
 last, and leaves out a group with no question. Within a group the questions keep the order of `open-questions.md`.
 When the moved group is there, the opening paragraph adds "The last group holds questions whose part moved to the
 state facts, each under its old title.", and the group's sentence is "These were open questions. Each is now a state
-fact, named under its old title, and comments on it go to the fact." When the answered group is there, the opening
+fact, named under its old title, and comments on it go to the fact. The date beside each is the day HourKeep moved it
+to the state facts." (Added 2026-12-26: the sentence on the date; decision record 0036, which takes 2.9's call 2.)
+When the answered group is there, the opening
 paragraph adds, before the moved group's sentence, "A group after the open questions holds questions a published source
 now answers, each under its old title.", and the group's sentence is "These were open questions. A published source now
-answers each, named under its old title." (Added 2026-12-09; decision record 0022.)
+answers each, named under its old title. The date beside each is the day HourKeep marked it answered." (Added
+2026-12-09; decision record 0022.) (Added 2026-12-26: the sentence on the date; decision record 0036, which takes 2.9's
+call 2.)
 When any question holds an understanding or a working answer, the opening paragraph adds, before the answered group's
 sentence, "A group after the other open questions holds those on which HourKeep acts on a working answer until a
 published source settles them, whatever their reasons, so a question whose sources conflict may stand there. A working
@@ -918,13 +944,29 @@ questions holding a working answer has the sentence "These are still open. Until
 HourKeep acts on the working answer shown, which its maintainer approved and CMS has not published." (Added 2026-12-10;
 decision record 0023.)
 
+Every date the page shows in a question's text is written month first, with the month spelled out, as
+`docs/content-standard.md` writes dates for people, so 2026-12-09 becomes December 9, 2026. That reaches Why it is
+open, Who can answer, the summary and the plain working answer, each understanding and its event, the working answer,
+the next step, an answered question's date and Note, and a moved question's date. A question's title, the plain
+question shown as its heading, and a Source's path and quoted words keep their words. So does a date inside double
+quotes, a quotation, straight or curly as the checker's `QUOTATION_MARKS` has them, a curly opening mark closed by a
+curly closing mark, where a straight mark just after a letter or digit, such as an inch mark, or a mark nothing
+closes, opens none; a date with a letter, digit, underscore, hyphen, slash or full stop just before it, or with a
+letter, digit, underscore, hyphen, or a full stop and a letter, digit or underscore, just after it, which is part of a
+word, a path or an address, such as `cib-2026-11-18.txt`; and a date that is no day. (Added 2026-12-26; decision
+record 0036, which takes 2.9's call 2 and 2.10's call 8.)
+
 A moved question shows its old title as its heading and, in place of Why it is open, Who can answer and Rows it holds
-up, the line "Moved on YYYY-MM-DD to the state fact `<state>: <row>`" and three comment links that carry the fact's
+up, the line "Moved on <date> to the state fact `<state>: <row>`", its date written month first (Corrected
+2026-12-26: said "Moved on YYYY-MM-DD"; decision record 0036, which takes 2.9's call 2.), and three comment links that
+carry the fact's
 name, so a comment filed under the old title can still be matched and a new one goes to the fact. The fact's name is
 text and not a link, there and in Why it is open.
 
 An answered question shows its old title as its heading and, in place of Why it is open, Who can answer and Rows it
-holds up, the line "Answered on YYYY-MM-DD"; each Source, its path and line linked to that line of the stored copy and
+holds up, the line "Answered on <date>", its date written month first (Corrected 2026-12-26: said "Answered on
+YYYY-MM-DD"; decision record 0036, which takes 2.9's call 2.); each Source, its path and line linked to that line of
+the stored copy and
 followed by its quoted words; the line "Rows the answer changed or added:" with each row its Rows names linked, or its
 value as it stands where it names no row, such as `none`; its Note, its CFR and Federal Register citations linked as in
 Why it is open; and three comment links that carry its title, so a comment filed under the title still matches. (Added
@@ -933,8 +975,10 @@ Why it is open; and three comment links that carry its title, so a comment filed
 A question holding an understanding or a working answer shows its heading, its plain fields, Why it is open, Who can
 answer and Rows it holds up as any open question does (Corrected 2026-12-16: said "shows its title, Why it is open";
 decision record 0028.), and after them, each on a line of its own: each understanding, in the order it
-stands, after "What HourKeep's maintainer understood CMS to say, not published by CMS (YYYY-MM-DD, from <event>):"; the
-working answer after "HourKeep's working answer, not published by CMS (YYYY-MM-DD):"; "If this working answer were
+stands, after "What HourKeep's maintainer understood CMS to say, not published by CMS (<date>, from <event>):"; the
+working answer after "HourKeep's working answer, not published by CMS (<date>):", each date written month first
+(Corrected 2026-12-26: said "(YYYY-MM-DD, from <event>):" and "(YYYY-MM-DD):"; decision record 0036, which takes
+2.10's call 8.); "If this working answer were
 wrong:" and a row's sentence for its Error direction word, as "If this row were wrong:" gives it; and the next step
 after "What HourKeep tells a person to do:". Their CFR and Federal Register citations are linked as in Why it is open,
 and a value not in the checker's form is shown as it is after its label. Then come three comment links that carry its
@@ -950,7 +994,9 @@ then shows, each a paragraph: "In the record: " and the title, word for word; th
 one, "HourKeep's working answer: " and the plain working answer. Then come the line "The record:" and the fields as the
 page shows them now, through the comment links, which carry the title as before. Where a plain question is the title
 word for word, the page shows the title as the heading, with no anchor and no "In the record:" line. The build stops
-when a plain question's own anchor equals another question's title anchor or plain question anchor. The page's opening
+when a plain question's own anchor equals another question's title anchor or plain question anchor. (Added
+2026-12-26: it stops too when two questions' titles have the same anchor, naming both; decision record 0036, which
+takes 2.10's call 3.) The page's opening
 paragraph says what the plain question, the summary and the plain working answer are, that they rank below the record,
 and that a comment names the question by its record title; the landing page's sentence on an open question's name says
 the same. (Added 2026-12-16; decision record 0028.)

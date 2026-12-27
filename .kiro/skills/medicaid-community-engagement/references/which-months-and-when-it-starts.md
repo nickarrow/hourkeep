@@ -550,10 +550,11 @@ docs/domain/sources/colorado/hcpf-work-requirements-faqs-2026-12-22.html:411.)
   uses the period, and until when, is the state's choice, which HourKeep names and does not guess. Next step: Answer
   every letter by the date printed on it. If a notice denies or ends coverage for community engagement while your state
   says it uses the period, ask for a fair hearing by the date the notice gives, and ask the agency whether the period
-  applies to you. If you are enrolled, ask before the date of action, so your coverage can continue until the hearing
-  decision; if the hearing upholds the state's action, the state may ask you to pay back the cost of services you got
-  only because your coverage continued. Open question: Must a state that elects the hold harmless period suspend every
-  denial and disenrollment the period covers?
+  applies to you. If the notice gives no date, ask the office that sent it how long you have. If you are enrolled, ask
+  before the date of action, so your coverage can continue until the hearing decision; if the hearing upholds the
+  state's action, the state may ask you to pay back the cost of services you got only because your coverage continued.
+  Open question: Must a state that elects the hold harmless period suspend every denial and disenrollment the period
+  covers?
 ## How a State asks for the hold harmless period
 - SMD 26-006 says states that wish to use the hold harmless period should request it as an optional strategy in their
   mitigation plans, which are submitted to Medicaidworks@cms.hhs.gov and their state lead, and CMS will approve use of

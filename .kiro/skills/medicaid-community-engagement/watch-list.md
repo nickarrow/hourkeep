@@ -278,6 +278,10 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   in docs/domain/sources/cms/smd-26-006.txt:76 to :78.)
   CMS saying more about the period is also an event of the item on the open questions that hold a working answer or an
   understanding, the last on this list, where it speaks to one of them. (Added 2026-12-10; decision record 0023.)
+  (Added 2026-12-26: Places: the orientation of the topic on notices of noncompliance and fair hearings, the entry
+  `notices-and-fair-hearings` of `ORIENTATION` in `scripts/review_pages/constants.py`, which says what SMD 26-006 says
+  of the hold harmless period, its end on June 30, 2027 and CMS's approval of its use; decision record 0036, which takes
+  2.7b-1's call 6, and close-out review 2026-12-26, mechanism R2-6.)
 - States' decisions on the hold harmless period of CMS's letter SMD 26-006 and on good faith effort exemptions under 42
   CFR 435.560, and CMS's approvals of them, each an event of its own whenever it comes. Each step is told apart from the
   others: a State's request; its election; CMS's approval, of the period as part of the State's mitigation plan and of
@@ -367,6 +371,10 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   gives the transcript's first reports for a State implementing before or on January 1, 2027, and each Note reads them
   for a State CMS has not exempted under § 435.560(a). (Added 2026-12-22; read in the rows' Rule, Recheck and Note in
   docs/domain/community-engagement-extract.md.)
+  (Added 2026-12-26: Places: the orientation of the topic on notices of noncompliance and fair hearings, the entry
+  `notices-and-fair-hearings` of `ORIENTATION` in `scripts/review_pages/constants.py`, which says what SMD 26-006 says
+  of the hold harmless period, its end on June 30, 2027 and CMS's approval of its use; decision record 0036, which takes
+  2.7b-1's call 6, and close-out review 2026-12-26, mechanism R2-6.)
 - CMS's anticipated five-year lookback, to verify that a person is not in recovery from a substance use disorder for
   5 years or more, notwithstanding the 12-month limit; no row carries it
   (`docs/domain/sources/cms/implementing-medical-frailty-deck-2026-09-08.txt`, lines 755 to 758). Event: guidance or
@@ -598,6 +606,11 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   noncompliance of 42 CFR 435.558 and give its 30 days?" and "During a state's hold harmless period, which governs a
   person who has not shown compliance: the denial and disenrollment of 42 CFR 435.558(d)(2) and the condition of
   eligibility of § 435.559(a), or SMD 26-006's suspension?". (Added 2026-12-10; decision record 0023.)
+  (Added 2026-12-26: Places: the orientation of the topic on notices of noncompliance and fair hearings, the entry
+  `notices-and-fair-hearings` of `ORIENTATION` in `scripts/review_pages/constants.py`, which states 42 CFR 435.558 as
+  the correction of 2026-06-29 prints it, with its 30 calendar days, its 5 days and what follows them, and 42 CFR
+  435.916(a)(1) as the interim final rule reprints it; decision record 0036, which takes 2.7b-1's call 6, and close-out
+  review 2026-12-26, mechanism R2-6.)
 - The next eCFR check of the part 431 sections, read as of 2026-10-15. Every row citing 42 CFR part 431.
   An amendment of a part 431 section that the check finds is also an event of the item on the open questions that hold a
   working answer or an understanding, the last on this list, for "Are the 5 days after which a notice of noncompliance
@@ -1113,6 +1126,123 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   docs/domain/community-engagement-extract.md; decision record 0035; the owner's ruling of 2026-12-25 on Treasury
   regulations; the orchestrator's ruling D17 of 2026-12-25 and its ruling G1 of 2026-12-25, on the docket and watch
   check of 2026-12-25 from 14:20:32 UTC, which found TD 10052, TD 10040, TD 10057 and REG-117199-25.)
+- An amendment of SSA 1614(a), 42 U.S.C. 1382c(a), on blindness and disability, which increment 2.2 rows, stored as the
+  United States Code, 2024 Edition, current through 2025-01-06, as
+  docs/domain/sources/govinfo/42-usc-1382c-2024-edition-2026-10-29.html. Its manifest entry gives the latest amendment
+  as Public Law 108-203, of 2004-03-02, and records that uscode.house.gov's release point through Public Law 119-136
+  gave the same. Event: an Act amending it, or a later edition of the United States Code that shows one. Check: in
+  GovInfo's list of Public Laws, https://www.govinfo.gov/rss/plaw.xml, whose newest item at 2026-12-26T23:33:47Z was
+  posted 2026-12-22 16:12:04 UTC, each law posted after that, at the text link
+  its item gives (its package `PLAW-<congress>publ<number>`), its text searched for "Social
+  Security Act" and "1382c" and each hit read in context; and the edition GovInfo serves as the most recent, at
+  https://www.govinfo.gov/link/uscode/42/1382c?type=usc&year=mostrecent&link-type=html, compared with the stored file;
+  at 2026-12-26T23:33:47Z it served the stored file's bytes, in a fetch not stored. (Added 2026-12-26: the check;
+  close-out review 2026-12-26, do-it R5-1.) Rows: the 8 rows increment 2.2 adds on it in the topic on people who are
+  medically frail, `blind-as-defined-in-section-1614`, `disabled-as-defined-in-section-1614`,
+  `disabling-impairment-medically-demonstrable`, `substantial-gainful-activity-criteria`,
+  `disabled-under-former-state-plan`, `combined-effect-of-impairments-considered`,
+  `title-ii-disability-rules-apply-to-section-1614` and `drug-addiction-or-alcoholism-material-not-disabled`, each of
+  whose Recheck names the amendment last. (Added 2026-12-26; read in the manifest entries of the stored sections in
+  docs/domain/sources/MANIFEST.json and in the rows' Recheck and Notes in docs/domain/community-engagement-extract.md;
+  decision record 0036, which takes 2.5b's call 19.)
+- An amendment of SSA 1902(a)(10)(A)(i)(I) to (V), 42 U.S.C. 1396a(a)(10)(A)(i), on the mandatory groups, which
+  increment 2.3a rows, or of SSA 1905(m), 42 U.S.C. 1396d(m), on a qualified family member, each stored as the United
+  States Code, 2024 Edition, current through 2025-01-06, which predates Public Law 119-21, as
+  docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html and
+  docs/domain/sources/govinfo/42-usc-1396d-2024-edition-2026-11-14.html. Their manifest entries record that a search of
+  Public Law 119-21 found no amendment of the subclauses or of 1905(m), a search for strings and not a reading of the
+  law. Event: an Act amending one of them, or a later edition of the United States Code that shows one. Check: in
+  GovInfo's list of Public Laws, https://www.govinfo.gov/rss/plaw.xml, whose newest item at 2026-12-26T23:33:47Z was
+  posted 2026-12-22 16:12:04 UTC, each law posted after that, at the text link
+  its item gives (its package `PLAW-<congress>publ<number>`), its text searched for "Social
+  Security Act", "1396a" and "1396d" and each hit read in context; and the edition GovInfo serves as the most recent, at
+  https://www.govinfo.gov/link/uscode/42/1396a?type=usc&year=mostrecent&link-type=html and
+  https://www.govinfo.gov/link/uscode/42/1396d?type=usc&year=mostrecent&link-type=html, compared with the stored file;
+  at 2026-12-26T23:33:47Z each served its stored file's bytes, in a fetch not stored. (Added 2026-12-26: the check;
+  close-out review 2026-12-26, do-it R5-1.) Rows: the 5 rows increment 2.3a adds on them in the topic on exceptions for
+  a month, `mandatory-group-receiving-cash-assistance`, `mandatory-group-receiving-ssi-or-qualified-severely-impaired`,
+  `mandatory-group-qualified-pregnant-women-or-children`, `mandatory-group-described-in-subsection-l1a-or-b` and
+  `mandatory-group-qualified-family-members`, each of whose Recheck names the amendment last. (Added 2026-12-26; read in
+  the manifest entries of the stored sections in docs/domain/sources/MANIFEST.json and in the rows' Recheck and Notes in
+  docs/domain/community-engagement-extract.md; decision record 0036, which takes 2.5b's call 19.)
+- An amendment of a section increment 2.4 rows on school and work programs: HEA sec. 101 and 103, 20 U.S.C. 1001 and
+  1003; the Perkins Act's sec. 3, 20 U.S.C. 2302; WIOA sec. 3, 29 U.S.C. 3102; and ESEA sec. 8101, 20 U.S.C. 7801, each
+  stored as the United States Code, 2024 Edition, current through 2025-01-06, which predates Public Law 119-21, as
+  docs/domain/sources/govinfo/20-usc-1001-2024-edition-2026-12-01.html,
+  docs/domain/sources/govinfo/20-usc-1003-2024-edition-2026-12-01.html,
+  docs/domain/sources/govinfo/20-usc-2302-2024-edition-2026-12-01.html,
+  docs/domain/sources/govinfo/29-usc-3102-2024-edition-2026-12-01.html and
+  docs/domain/sources/govinfo/20-usc-7801-2024-edition-2026-12-01.html; and FNA sec. 6, 7 U.S.C. 2015, stored as the
+  2025 Edition, current through 2026-01-23, as docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html,
+  beside the 2024 Edition. The manifest entries of the five sections stored as the 2024 Edition record that a search of
+  Public Law 119-21 as enrolled found no amendment of them, a search for strings and not a reading of the law; the 2025
+  Edition of 7 U.S.C. 2015 shows that law's amendments of (f) and (o), and its manifest entry records (d) unchanged.
+  Event: an Act amending one of them, or a later edition of the United States Code that shows one. Check: in GovInfo's
+  list of Public Laws, https://www.govinfo.gov/rss/plaw.xml, whose newest item at 2026-12-26T23:33:47Z was posted
+  2026-12-22 16:12:04 UTC, each law posted after that, at the text link
+  its item gives (its package `PLAW-<congress>publ<number>`), its text searched for "Higher
+  Education Act of 1965", "Carl D. Perkins", "Workforce Innovation and Opportunity Act", "Elementary and Secondary
+  Education Act of 1965", "Food and Nutrition Act of 2008", "20 U.S.C. 1001", "20 U.S.C. 1003", "20 U.S.C. 2302", "29
+  U.S.C. 3102", "20 U.S.C. 7801" and "7 U.S.C. 2015" and each hit read in context; and the edition GovInfo serves as the
+  most recent, at https://www.govinfo.gov/link/uscode/20/1001?type=usc&year=mostrecent&link-type=html,
+  https://www.govinfo.gov/link/uscode/20/1003?type=usc&year=mostrecent&link-type=html,
+  https://www.govinfo.gov/link/uscode/20/2302?type=usc&year=mostrecent&link-type=html,
+  https://www.govinfo.gov/link/uscode/29/3102?type=usc&year=mostrecent&link-type=html,
+  https://www.govinfo.gov/link/uscode/20/7801?type=usc&year=mostrecent&link-type=html and
+  https://www.govinfo.gov/link/uscode/7/2015?type=usc&year=mostrecent&link-type=html, compared with the stored file; at
+  2026-12-26T23:33:47Z each served its stored file's bytes, for 7 U.S.C. 2015 the 2025 Edition's, in a fetch not stored.
+  (Added 2026-12-26: the check; close-out review 2026-12-26, do-it R5-1.) Rows: the 9 rows increment 2.4 adds on them in
+  the topic on work, community service, work programs and school, `institution-of-higher-education-five-conditions`,
+  `institution-of-higher-education-also-includes`, `nonprofit-institution-under-the-higher-education-act`,
+  `state-under-the-higher-education-act`, `career-and-technical-education-defined`,
+  `recognized-postsecondary-credential-defined`, `high-school-defined`, `workforce-partnership-defined` and
+  `workforce-partnership-certification`, each of whose Recheck names the amendment last. (Added 2026-12-26; read in the
+  manifest entries of the stored sections in docs/domain/sources/MANIFEST.json and in the rows' Recheck and Notes in
+  docs/domain/community-engagement-extract.md; decision record 0036, which takes 2.5b's call 19.)
+- An amendment of 26 U.S.C. 45R(d)(5)(B), on who is a seasonal worker, which increment 2.5a rows, stored as the United
+  States Code, 2024 Edition, current through 2025-01-06, as
+  docs/domain/sources/govinfo/26-usc-45r-2024-edition-2026-12-08.html, whose manifest entry gives its latest amendment
+  as Public Law 115-97, of 2017-12-22; the row's Note records that the stored Public Law 119-21 cites the subparagraph
+  and does not amend it (grep). Event: an Act amending it, or a later edition of the United States Code that shows one.
+  Check: in GovInfo's list of Public Laws, https://www.govinfo.gov/rss/plaw.xml, whose newest item at
+  2026-12-26T23:33:47Z was posted 2026-12-22 16:12:04 UTC, each law posted after that, at the text link
+  its item gives (its package `PLAW-<congress>publ<number>`), its text searched for
+  "Internal Revenue Code" and "45R" and each hit read in context; and the edition GovInfo serves as the most recent, at
+  https://www.govinfo.gov/link/uscode/26/45R?type=usc&year=mostrecent&link-type=html, compared with the stored file; at
+  2026-12-26T23:33:47Z it served the stored file's bytes, in a fetch not stored. (Added 2026-12-26: the check; close-out
+  review 2026-12-26, do-it R5-1.) Rows: `seasonal-worker-defined`, whose Recheck names the amendment last. The other
+  statute row of increment 2.5a, `federal-minimum-wage-7-25-an-hour`, is held by the item on an amendment of the federal
+  minimum wage rate in 29 U.S.C. 206(a)(1), and its Recheck names the amendment last too. (Added 2026-12-26; read in the
+  manifest entries of the stored sections in docs/domain/sources/MANIFEST.json and in the rows' Recheck and Notes in
+  docs/domain/community-engagement-extract.md; decision record 0036, which takes 2.5b's call 19.)
+- An amendment of a provision Public Law 119-21 adds to or amends in the Social Security Act, which rows of increment 1
+  and increment 2.7b-2 quote from the stored law, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html: SSA
+  1902(e)(14)(L), on redeterminations every 6 months, which section 71107(a) adds (from :14699); SSA 1902(a)(34) and
+  1905(a), on how far back coverage reaches, which section 71112 amends (from :14907), with its effective date in
+  section 71112(d); and SSA 1902(xx)(9)(A)(ii)(II), on American Indians and Alaska Natives, which section 71119 adds
+  (:15783 to :15796). The stored 2024 Edition of 42 U.S.C. 1396a predates the law and holds no subsection (xx), as its
+  manifest entry says. Event: an Act amending one of them or one of those sections of the law, or a later edition of the
+  United States Code that shows one. Check: in GovInfo's list of Public Laws, https://www.govinfo.gov/rss/plaw.xml,
+  whose newest item at 2026-12-26T23:33:47Z was posted 2026-12-22 16:12:04 UTC, each law posted after that, at the text
+  link its item gives (its package `PLAW-<congress>publ<number>`), its text searched for "Social
+  Security Act", "Public Law 119-21", "1396a" and "1396d" and each hit read in context; and the edition GovInfo serves
+  as the most recent, at https://www.govinfo.gov/link/uscode/42/1396a?type=usc&year=mostrecent&link-type=html and
+  https://www.govinfo.gov/link/uscode/42/1396d?type=usc&year=mostrecent&link-type=html, compared with the stored file;
+  at 2026-12-26T23:33:47Z each served the stored 2024 Edition's bytes, which predate the law, in a fetch not stored.
+  (Added 2026-12-26: the check; close-out review 2026-12-26, do-it R5-1.) Rows: the 9 rows on them,
+  `six-month-renewals-do-not-apply-to-exempt-american-indians-and-alaska-natives` in the topic on notices of
+  noncompliance and fair hearings, and the 8 the topic on renewals every 6 months holds,
+  `six-month-redeterminations-scheduled-from-first-quarter-after-2026`,
+  `six-month-redeterminations-for-adult-group-enrollees`,
+  `six-month-redeterminations-for-adult-group-under-whole-group-waiver`,
+  `six-month-redeterminations-apply-in-the-50-states-and-dc`,
+  `adult-group-retroactive-coverage-from-month-before-application`,
+  `others-retroactive-coverage-from-second-month-before-application`,
+  `medical-assistance-defined-with-shortened-retroactive-months` and
+  `section-71112-applies-to-applications-from-first-quarter-after-2026`, each of whose Recheck names the amendment last.
+  (Added 2026-12-26; read in the manifest entries of the stored sections in docs/domain/sources/MANIFEST.json and in the
+  rows' Recheck and Notes in docs/domain/community-engagement-extract.md; decision record 0036, which takes 2.5b's call
+  19.)
 - A CMS model notice of noncompliance, which the research found none of (ledger L2-17, research L6 finding 1), or
   further CMS guidance. The seven rows
   for what the notice must say, from `notice-says-how-to-show-compliance` to
@@ -1665,7 +1795,9 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:266 and its manifest entry, in the rows' Recheck in
   docs/domain/community-engagement-extract.md and in the question's Raised in docs/domain/open-questions.md.)
 - A published text, from CMS, a court or a state, that speaks to an open question holding a working answer or an
-  understanding (decision record 0023). Event: such a text on any of these: "Are the 5 days after which a notice of
+  understanding (decision record 0023). (Added 2026-12-26: a text from a state here means one from the person's own
+  State, and it speaks only to that State's people; decision record 0036, which takes 2.10's call 6.)
+  Event: such a text on any of these: "Are the 5 days after which a notice of
   noncompliance or a notice of action counts as received counted as calendar days?", "Is the date a notice of
   noncompliance is received the first of the 30 calendar days to answer it?", "Are the 10 days of advance notice and of
   reinstatement, and the 90 days to ask for a hearing, calendar days?", "Is a notice of noncompliance itself a notice of

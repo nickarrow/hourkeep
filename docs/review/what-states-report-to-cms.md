@@ -50,6 +50,19 @@ The Medicaid agency determines whether the requirement applies to a person, and 
 
 The data are about activities on or after the State's implementation date under § 435.559. That date is January 1, 2027, or an earlier date the State elected under § 435.559(b), for a State CMS has not exempted under § 435.560(a). An answer that turns on that date is Conditional on the State's election, and HourKeep names it. Whether CMS has granted a State a good faith effort exemption is CMS's to decide. An answer that turns on it is Deferred. For a State CMS has exempted, no stored source says from what date its data start or when its first report is due. Whether a State elects the hardship exception of § 435.555 decides whether metric 11 applies to it.
 
+## Start here
+
+- What the data cover:
+  - [monitoring data include population counts of those subject and their compliance](#monitoring-data-include-population-counts-of-those-subject-and-their-compliance)
+- What CMS may do when the data fall short:
+  - [state agency may be subject to corrective action when reported data are not timely complete or of sufficient quality](#state-agency-may-be-subject-to-corrective-action-when-reported-data-are-not-timely-complete-or-of-sufficient-quality)
+  - [state agency may be subject to corrective action when data indicate substantial noncompliance or need for outreach](#state-agency-may-be-subject-to-corrective-action-when-data-indicate-substantial-noncompliance-or-need-for-outreach)
+  - [preamble says data indicating program integrity issues include outlier determination outcomes in a state](#preamble-says-data-indicating-program-integrity-issues-include-outlier-determination-outcomes-in-a-state)
+  - [preamble says cms reviews a states data month over month and against other states](#preamble-says-cms-reviews-a-states-data-month-over-month-and-against-other-states)
+  - [preamble says cms gives reasonable notice and opportunity for hearing before any financial withholding](#preamble-says-cms-gives-reasonable-notice-and-opportunity-for-hearing-before-any-financial-withholding)
+- CMS's guidance on submitting the data:
+  - [transcript says new metrics 9 to 13 are sub metrics of renewal outcomes collected original and updated](#transcript-says-new-metrics-9-to-13-are-sub-metrics-of-renewal-outcomes-collected-original-and-updated)
+
 ## What the State must send CMS, and how the data must be
 
 ### monitoring-data-section-implements-sections-1902-a-6-and-a-75-of-the-act
@@ -180,6 +193,7 @@ The data are about activities on or after the State's implementation date under 
 - The rule: Under § 435.562(d), States must submit data for the following categories for individuals who apply for and are receiving medical assistance, including individuals subject to the requirements of §§ 435.550 through 435.563; among them, in (d)(4), population counts of individuals subject to and their compliance with the requirements of §§ 435.550 through 435.563, including their manner of compliance. The data § 435.562(d) requires are not limited to the individuals subject to those requirements, though the population counts of (d)(4) are of those individuals.
 - From: [42 CFR 435.562(d)](https://www.ecfr.gov/current/title-42/section-435.562#p-435.562%28d%29), (d)(4); [91 FR 33479](https://www.federalregister.gov/citation/91-FR-33479)
 - Can a state choose differently? No.
+- Waits on the open question: [Do the data a State submits to CMS under 42 CFR 435.562 identify the individuals they are about?](open-questions.md#do-the-data-a-state-submits-to-cms-under-42-cfr-435562-identify-the-individuals-they-are-about)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-22 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=monitoring-data-include-population-counts-of-those-subject-and-their-compliance&title=Review:%20monitoring-data-include-population-counts-of-those-subject-and-their-compliance), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=monitoring-data-include-population-counts-of-those-subject-and-their-compliance), [by email](mailto:policy@hourkeep.app?subject=Review:%20monitoring-data-include-population-counts-of-those-subject-and-their-compliance)
@@ -212,6 +226,7 @@ The data are about activities on or after the State's implementation date under 
 - The rule: The agency may be subject to corrective action under section 1904 of the Act, additional data collection, or a requirement to send additional outreach notices under § 435.561(b)(3)(v), when, in (e)(2), reported data or other available information indicate a failure to comply substantially with §§ 435.550 through 435.562, or determination and/or redetermination outcomes indicate a need for increased outreach.
 - From: [42 CFR 435.562(e)](https://www.ecfr.gov/current/title-42/section-435.562#p-435.562%28e%29), (e)(2); [91 FR 33479](https://www.federalregister.gov/citation/91-FR-33479)
 - Can a state choose differently? No.
+- Waits on the open question: [Does a State's failure to send the outreach notice of 42 CFR 435.561 affect a denial or disenrollment for not meeting the requirement?](open-questions.md#does-a-states-failure-to-send-the-outreach-notice-of-42-cfr-435561-affect-a-denial-or-disenrollment-for-not-meeting-the-requirement)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-22 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=state-agency-may-be-subject-to-corrective-action-when-data-indicate-substantial-noncompliance-or-need-for-outreach&title=Review:%20state-agency-may-be-subject-to-corrective-action-when-data-indicate-substantial-noncompliance-or-need-for-outreach), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=state-agency-may-be-subject-to-corrective-action-when-data-indicate-substantial-noncompliance-or-need-for-outreach), [by email](mailto:policy@hourkeep.app?subject=Review:%20state-agency-may-be-subject-to-corrective-action-when-data-indicate-substantial-noncompliance-or-need-for-outreach)

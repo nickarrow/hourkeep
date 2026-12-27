@@ -265,9 +265,9 @@ record 0023.)
   [treatment-program-defined-by-food-and-nutrition-act] Preamble to 42 CFR 435.554(c)(8); 91 FR 33378
 - Working answer, not published: HourKeep reads the household of the SNAP exclusion as the SNAP household, resting on 42
   CFR 435.554(c)(7), the preamble at 91 FR 33370 and 33407, and 7 CFR 273.1. Where a person lives with someone who gets
-  SNAP and is not on that SNAP case, it says the agency decides. Next step: If anyone you live with gets SNAP, tell the
-  agency, even if you are not on their case, and until the agency says whether the exclusion applies to you, keep a
-  record of any hours and, where you can, find hours for each month. Open question: What does household mean in the SNAP
+  SNAP and is not on that SNAP case, it says the agency decides. Next step: Tell the agency if anyone you live with gets
+  SNAP, even if you are not on their case. Keep a record of any hours and, where you can, find hours for each month
+  until the agency says whether the exclusion applies to you. Open question: What does household mean in the SNAP
   exclusion of 42 CFR 435.554(c)(7)?
 
 ## Inmates, and pregnancy and postpartum

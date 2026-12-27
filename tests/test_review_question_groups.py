@@ -1,7 +1,8 @@
 """Tests of how the open questions page groups the questions by why each is open: the five groups in their order,
 each with its sentence, the conflicts first and the questions moved to the state facts last; which group a question
 goes in, decided from a Moved line, then its reasons and then who can answer it; the opening paragraph's sentence on
-the moved group; file order within a group; an empty group left out; and every question shown once. The owner
+the moved group and the date beside a moved question; file order within a group; an empty group left out; and every
+question shown once. Every date the page gives beside a question is written month first. The owner
 decided on 2026-10-22 that conflicts come first. AnsweredGroupTest adds a question a stored source answers, as
 decision record 0022 sets out: its group, after the open groups and before the moved one, with its sentence, the
 opening paragraph's sentence on it, and what an answered question shows. WorkingAnswerGroupTest adds questions holding
@@ -33,7 +34,8 @@ STATE_CHOICE = ("## Waiting on a choice a state has not published\n\nThe federal
                 "stored source says what the state chose. The state's adopted rules, or its Medicaid agency, can "
                 "settle these.\n")
 MOVED = ("## Moved to the state facts\n\nThese were open questions. Each is now a state fact, named under its old "
-         "title, and comments on it go to the fact.\n")
+         "title, and comments on it go to the fact. The date beside each is the day HourKeep moved it to the state "
+         "facts.\n")
 GROUPS = (CONFLICTS, FEDERAL, STATE_RULES, STATE_CHOICE, MOVED)
 # The sentence the opening paragraph gains when a question has moved.
 OPENING_MOVED = "The last group holds questions whose part moved to the state facts, each under its old title."
@@ -201,7 +203,7 @@ ANSWERED_TEXT = """### Is the time to ask for a hearing at most 90 days?
 - Note: The ceiling is in 42 CFR 431.221(d).
 """
 ANSWERED = ("## Answered by a published source\n\nThese were open questions. A published source now answers each, "
-            "named under its old title.\n")
+            "named under its old title. The date beside each is the day HourKeep marked it answered.\n")
 OPENING_ANSWERED = ("A group after the open questions holds questions a published source now answers, each under its "
                     "old title.")
 
@@ -236,7 +238,7 @@ class AnsweredGroupTest(GeneratorTestCase):
         self.assertIn("\n".join([
             "### " + ANSWERED_TITLE,
             "",
-            "- Answered on 2026-12-09",
+            "- Answered on December 9, 2026",
             "- Source: [docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3](../domain/sources/ecfr/2026-10-14/"
             '42-cfr-431.221.xml#L3) "not to exceed 90 days"',
             "- Source: [docs/domain/cms-2454-ifc/2026-11094.xml:4](../domain/cms-2454-ifc/2026-11094.xml#L4) "
@@ -338,13 +340,13 @@ class WorkingAnswerGroupTest(GeneratorTestCase):
             "- Why it is open: the sources conflict. Two rules count differently.",
             "- Who can answer: CMS",
             "- Rows it holds up: [notice-response-period](fair-hearings.md#notice-response-period)",
-            UNDERSTOOD_LABEL + "2026-12-10, from a synthetic call with vendors, November 2026): CMS said the first "
-            "day is the day after the date on the notice.",
-            UNDERSTOOD_LABEL + "2026-12-10, from a synthetic call with vendors, December 2026): CMS said it would not "
-            "change that.",
-            WORKING_ANSWER_LABEL + "2026-12-10): HourKeep counts from the day after the date on the notice, under "
-            "[42 CFR 435.558(a)(2)](https://www.ecfr.gov/current/title-42/section-435.558#p-435.558%28a%29%282%29) "
-            "and [91 FR 39030](https://www.federalregister.gov/citation/91-FR-39030).",
+            UNDERSTOOD_LABEL + "December 10, 2026, from a synthetic call with vendors, November 2026): CMS said the "
+            "first day is the day after the date on the notice.",
+            UNDERSTOOD_LABEL + "December 10, 2026, from a synthetic call with vendors, December 2026): CMS said it "
+            "would not change that.",
+            WORKING_ANSWER_LABEL + "December 10, 2026): HourKeep counts from the day after the date on the notice, "
+            "under [42 CFR 435.558(a)(2)](https://www.ecfr.gov/current/title-42/section-435.558"
+            "#p-435.558%28a%29%282%29) and [91 FR 39030](https://www.federalregister.gov/citation/91-FR-39030).",
             "- If this working answer were wrong: a person on Medicaid could do less than the rules ask of them.",
             "- What HourKeep tells a person to do: Answer by the date printed on the letter, and call the office that "
             "sent it.",
@@ -356,7 +358,7 @@ class WorkingAnswerGroupTest(GeneratorTestCase):
         section = self.section(self.page("open-questions.md"), WORKING)
         self.assertIn("\n".join([
             "- Rows it holds up: [notice-response-period](fair-hearings.md#notice-response-period)",
-            WORKING_ANSWER_LABEL + "2026-12-10): HourKeep treats the notice as a notice of action.",
+            WORKING_ANSWER_LABEL + "December 10, 2026): HourKeep treats the notice as a notice of action.",
             "- If this working answer were wrong: a person on Medicaid could do more than the rules ask of them.",
             "- What HourKeep tells a person to do: Ask for a fair hearing if you disagree with the notice.",
             comment_line(quote(WORKING_FEDERAL_TITLE, safe=":")),
@@ -372,8 +374,8 @@ class WorkingAnswerGroupTest(GeneratorTestCase):
             "- Why it is open: the sources conflict. Two synthetic texts differ.",
             "- Who can answer: CMS",
             "- Rows it holds up: [notice-response-period](fair-hearings.md#notice-response-period)",
-            UNDERSTOOD_LABEL + "2026-12-10, from a synthetic call with vendors, December 2026): CMS said the first "
-            "synthetic text governs.",
+            UNDERSTOOD_LABEL + "December 10, 2026, from a synthetic call with vendors, December 2026): CMS said the "
+            "first synthetic text governs.",
             comment_line(quote(UNDERSTOOD_ONLY_TITLE, safe=":")),
             "",
         ]), conflicts)

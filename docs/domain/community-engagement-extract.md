@@ -1534,7 +1534,7 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-12-01, read in source
 - Error direction: dangerous
-- Recheck: CMS guidance; court ruling
+- Recheck: CMS guidance; court ruling; statute amendment: an Act amending SSA 1902(e)(14)(L) or (xx)(9)(A)(ii)
 - Note: A person told they are in this group when they are not may not expect, or answer, a redetermination that comes
   every 6 months. Subsection (xx) is SSA 1902(xx), added by Pub. L. 119-21, sec. 71119
   (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15411 to :15419). Its paragraph (9)(A)(ii) defines a
@@ -1570,6 +1570,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   five Sources were compared"; GovInfo's text of Public Law 119-21 is now stored, as the plan's 2.7a Delivers gives it,
   and each quote was read at its line, within the passage its old quote gave whole; read in
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14713, :14734, :15784, :15789 and :15793.
+- Corrected: 2026-12-26: the Recheck said "CMS guidance; court ruling"; decision record 0036, which takes 2.5b's call
+  19: every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### reschedule-2027-renewals-to-six-months
 
@@ -4503,7 +4505,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-10-29, read in source
 - Error direction: dangerous
-- Recheck: final rule; court ruling; CMS guidance
+- Recheck: final rule; court ruling; CMS guidance; statute amendment: an Act amending SSA 1614(a) or a later edition of
+  the United States Code that shows one
 - Note: Could go either way, so dangerous: a person whose corrected vision in the better eye is 20/200 or less,
   told only total blindness counts, may meet a requirement that does not apply to them, and a person with a
   lesser loss of vision, told any loss counts, may not meet one that does. The definitions in section 1614(a) are
@@ -4528,6 +4531,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   conditions (lines 18 to 21); (a)(4), on when a recipient of benefits based on disability may be found no longer
   entitled to them (lines 50 to 73); and subsections (b) to (f), on spouses, children, the United States and
   deeming (lines 74 to 92). Whether a person is blind as section 1614 defines it is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule; court ruling; CMS guidance"; decision record 0036, which takes
+  2.5b's call 19: every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### disabled-as-defined-in-section-1614
 
@@ -4552,7 +4557,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-10-29, read in source
 - Error direction: dangerous
-- Recheck: final rule; court ruling; CMS guidance
+- Recheck: final rule; court ruling; CMS guidance; statute amendment: an Act amending SSA 1614(a) or a later edition of
+  the United States Code that shows one
 - Note: Could go either way, so dangerous: a person who cannot do their past work or any other work, told a
   disability must be visible or listed by name to count, may meet a requirement that does not apply to them, and a
   person who could do other work, told any condition that keeps them from their old job counts, may not meet one
@@ -4566,6 +4572,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   medically-frail-disability-impairing-daily-living and the others medically-frail-defined lists. What counts as
   substantial gainful activity is substantial-gainful-activity-criteria. Whether a person is disabled as section 1614
   defines it is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule; court ruling; CMS guidance"; decision record 0036, which takes
+  2.5b's call 19: every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### disabling-impairment-medically-demonstrable
 
@@ -4578,13 +4586,16 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-10-29, read in source
 - Error direction: dangerous
-- Recheck: final rule; court ruling; CMS guidance
+- Recheck: final rule; court ruling; CMS guidance; statute amendment: an Act amending SSA 1614(a) or a later edition of
+  the United States Code that shows one
 - Note: Could go either way, so dangerous: a person told their own account of a condition is enough may send
   nothing more and not meet a requirement that applies to them, and a person told only a laboratory test counts may
   seek one when clinical findings would do. The paragraph defines the impairment that
   disabled-as-defined-in-section-1614 requires, so it binds only the group of an individual who is blind or
   disabled, and not the other four groups of medically-frail-defined. Whether an impairment is medically
   demonstrable is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule; court ruling; CMS guidance"; decision record 0036, which takes
+  2.5b's call 19: every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### substantial-gainful-activity-criteria
 
@@ -4609,7 +4620,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-10-29, read in source
 - Error direction: dangerous
-- Recheck: final rule; court ruling; CMS guidance
+- Recheck: final rule; court ruling; CMS guidance; statute amendment: an Act amending SSA 1614(a) or a later edition of
+  the United States Code that shows one
 - Note: Could go either way, so dangerous: a person who works a little, told any work rules out a disability, may
   meet a requirement that does not apply to them, and a person whose earnings meet the Commissioner's criteria,
   told their work does not matter, may count on being in this group and not meet a requirement that applies to
@@ -4617,6 +4629,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   row gives an amount. The paragraph says when work shows a person is not disabled under section 1614, and nothing
   about the other four groups of medically-frail-defined. Whether a person's work is substantial gainful activity
   is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule; court ruling; CMS guidance"; decision record 0036, which takes
+  2.5b's call 19: every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### disabled-under-former-state-plan
 
@@ -4633,7 +4647,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-10-29, read in source
 - Error direction: dangerous
-- Recheck: final rule; court ruling; CMS guidance
+- Recheck: final rule; court ruling; CMS guidance; statute amendment: an Act amending SSA 1614(a) or a later edition of
+  the United States Code that shows one
 - Note: Could go either way, so dangerous: a person continuously disabled under a former State plan since before
   1974, who received aid under it then, told only the test in disabled-as-defined-in-section-1614 counts, may meet
   a requirement that does not apply to them, and a person told any disability once recognized under a former State
@@ -4642,6 +4657,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   XIV and "this subchapter". This paragraph widens only the group of an individual who is blind or disabled, and
   says nothing about the other four groups of medically-frail-defined. Whether a person was disabled under a former
   State plan and has stayed continuously disabled as it defined the term is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule; court ruling; CMS guidance"; decision record 0036, which takes
+  2.5b's call 19: every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### combined-effect-of-impairments-considered
 
@@ -4658,12 +4675,15 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-10-29, read in source
 - Error direction: dangerous
-- Recheck: final rule; court ruling; CMS guidance
+- Recheck: final rule; court ruling; CMS guidance; statute amendment: an Act amending SSA 1614(a) or a later edition of
+  the United States Code that shows one
 - Note: Could go either way, so dangerous: a person with several conditions, none severe alone, told each must be
   severe by itself, may meet a requirement that does not apply to them, and a person told several mild conditions
   always add up to a disability may not meet one that does. The paragraph names the Commissioner, as section 1614
   does throughout, and the regulation incorporates its definition for the exclusion. Whether a person's
   impairments together are severe enough is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule; court ruling; CMS guidance"; decision record 0036, which takes
+  2.5b's call 19: every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### title-ii-disability-rules-apply-to-section-1614
 
@@ -4685,7 +4705,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-10-29, read in source
 - Error direction: dangerous
-- Recheck: final rule; court ruling; CMS guidance
+- Recheck: final rule; court ruling; CMS guidance; statute amendment: an Act amending SSA 1614(a) or a later edition of
+  the United States Code that shows one
 - Note: Could go either way, so dangerous: a person found disabled as a child, told that finding still stands
   after 18, may not meet a requirement that applies to them once the adult criteria of
   disabled-as-defined-in-section-1614 are applied, and a person told a childhood finding ends at 18 with nothing
@@ -4696,6 +4717,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   months after birth for infants whose low birth weight is material to the finding (lines 42 to 47), concern
   children and are left out. Whether a person is disabled as section 1614 defines it is the agency's
   determination.
+- Corrected: 2026-12-26: the Recheck said "final rule; court ruling; CMS guidance"; decision record 0036, which takes
+  2.5b's call 19: every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### drug-addiction-or-alcoholism-material-not-disabled
 
@@ -4708,7 +4731,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-10-29, read in source
 - Error direction: dangerous
-- Recheck: final rule; court ruling; CMS guidance
+- Recheck: final rule; court ruling; CMS guidance; statute amendment: an Act amending SSA 1614(a) or a later edition of
+  the United States Code that shows one
 - Note: Could go either way, so dangerous: a person whose disability rests on alcoholism or drug addiction, told
   they are therefore in no group, may meet a requirement that does not apply to them, and a person told they are
   disabled under section 1614 when this paragraph rules it out may not meet one that does. This paragraph narrows
@@ -4718,6 +4742,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   participating in a drug addiction or alcoholic treatment and rehabilitation program may also be excluded under
   § 435.554(c)(8), as treatment-program-participant-excluded says. Whether alcoholism or drug addiction is material
   to a finding of disability, and whether a person is in any group, is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule; court ruling; CMS guidance"; decision record 0036, which takes
+  2.5b's call 19: every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### state-may-check-exclusions-in-own-records-first
 
@@ -5176,7 +5202,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   July 16, 1996 apply
 - Verified: 2026-11-13, read in source
 - Error direction: dangerous
-- Recheck: final rule: a change to 42 CFR 435.553(a)(3); CMS guidance
+- Recheck: final rule: a change to 42 CFR 435.553(a)(3); CMS guidance; statute amendment: an Act amending SSA
+  1902(a)(10)(A)(i) or a later edition of the United States Code that shows one
 - Note: Could go either way, so dangerous: a person receiving aid under one of these plans for part of a month,
   told only a full month counts, may gather proof for a month the State must deem met, and a person receiving cash
   assistance under a State program under part A of title IV today, told that alone places them in this subclause,
@@ -5206,6 +5233,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   records that a search of Public Law 119-21 for these subclauses found no amendment, a search for strings and not
   a reading of the law. Whether a person was described in this subclause for part of a month is the agency's
   determination.
+- Corrected: 2026-12-26: the Recheck said "final rule: a change to 42 CFR 435.553(a)(3); CMS guidance"; decision record
+  0036, which takes 2.5b's call 19: every statute row's Recheck names an amendment of the statute, an event the skill's
+  watch list holds.
 
 ### mandatory-group-receiving-ssi-or-qualified-severely-impaired
 
@@ -5225,7 +5255,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-11-13, read in source
 - Error direction: dangerous
-- Recheck: final rule: a change to 42 CFR 435.553(a)(3); CMS guidance
+- Recheck: final rule: a change to 42 CFR 435.553(a)(3); CMS guidance; statute amendment: an Act amending SSA
+  1902(a)(10)(A)(i) or a later edition of the United States Code that shows one
 - Note: Could go either way, so dangerous: a person paid SSI for part of a month, told only a full month counts, may
   gather proof for a month the State must deem met, and a person who applied for SSI and is not paid it, told an
   application is enough, may not meet the requirement. Payment of supplemental security income and a person's
@@ -5249,6 +5280,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   Responsibility and Work Opportunity Reconciliation Act of 1996 is Public Law 104-193 (:45), not stored. The
   statute is quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06 (line 9). Whether a
   person was described in this subclause for part of a month is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule: a change to 42 CFR 435.553(a)(3); CMS guidance"; decision record
+  0036, which takes 2.5b's call 19: every statute row's Recheck names an amendment of the statute, an event the skill's
+  watch list holds.
 
 ### mandatory-group-qualified-pregnant-women-or-children
 
@@ -5266,7 +5300,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   born after September 30, 1983
 - Verified: 2026-11-13, read in source
 - Error direction: dangerous
-- Recheck: final rule: a change to 42 CFR 435.553(a)(3); CMS guidance
+- Recheck: final rule: a change to 42 CFR 435.553(a)(3); CMS guidance; statute amendment: an Act amending SSA
+  1902(a)(10)(A)(i) or a later edition of the United States Code that shows one
 - Note: Could go either way, so dangerous: a person who was pregnant for part of a month, told only a full month
   counts, may gather proof for a month the State must deem met, and a person told any pregnancy in the past counts
   may not meet the requirement. A person who is pregnant is also a specified excluded individual under
@@ -5290,6 +5325,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   stored and cited here and has no row. The statute is quoted from govinfo's United States Code, 2024 Edition,
   current through 2025-01-06 (line 9). Whether a person was described in this subclause for part of a month is the
   agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule: a change to 42 CFR 435.553(a)(3); CMS guidance"; decision record
+  0036, which takes 2.5b's call 19: every statute row's Recheck names an amendment of the statute, an event the skill's
+  watch list holds.
 
 ### mandatory-group-described-in-subsection-l1a-or-b
 
@@ -5316,7 +5354,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   the minimum income level on or after April 1, 1990 is 133 percent
 - Verified: 2026-11-13, read in source
 - Error direction: dangerous
-- Recheck: final rule: a change to 42 CFR 435.553(a)(3); CMS guidance
+- Recheck: final rule: a change to 42 CFR 435.553(a)(3); CMS guidance; statute amendment: an Act amending SSA
+  1902(a)(10)(A)(i) or a later edition of the United States Code that shows one
 - Note: Could go either way, so dangerous: a person in the 60 days after a pregnancy ended, told the group ends with
   the pregnancy, may gather proof for a month the State must deem met, and a person whose family income is above
   the level, told the group reaches every pregnant woman, may not meet the requirement. The subclause's level is the
@@ -5331,6 +5370,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   pregnant-or-postpartum-excluded, which follows section 1902(e)(5) and (16) and runs longer. The statute is quoted
   from govinfo's United States Code, 2024 Edition, current through 2025-01-06 (line 9). Whether a person was
   described in this subclause for part of a month is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule: a change to 42 CFR 435.553(a)(3); CMS guidance"; decision record
+  0036, which takes 2.5b's call 19: every statute row's Recheck names an amendment of the statute, an event the skill's
+  watch list holds.
 
 ### mandatory-group-qualified-family-members
 
@@ -5345,7 +5387,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-11-13, read in source
 - Error direction: dangerous
-- Recheck: final rule: a change to 42 CFR 435.553(a)(3); CMS guidance
+- Recheck: final rule: a change to 42 CFR 435.553(a)(3); CMS guidance; statute amendment: an Act amending SSA
+  1902(a)(10)(A)(i) or 1905(m) or a later edition of the United States Code that shows one
 - Note: Dangerous: a person told they are a qualified family member, or that any family member counts, may not meet
   the requirement. Under section 1905(m)(2) no individual is one for any period after September 30, 1998, so the
   error in the other direction, a qualified family member told they are not one, cannot arise in a month the
@@ -5358,6 +5401,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   record 0015 the definition is stored and cited here and has no row of its own. The statute is quoted from
   govinfo's United States Code, 2024 Edition, current through 2025-01-06 (line 9). Whether a person was described in
   this subclause for part of a month is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule: a change to 42 CFR 435.553(a)(3); CMS guidance"; decision record
+  0036, which takes 2.5b's call 19: every statute row's Recheck names an amendment of the statute, an event the skill's
+  watch list holds.
 
 ### inmate-of-a-public-institution-defined
 
@@ -8599,7 +8645,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   which it is located does not meet paragraph (2)
 - Verified: 2026-12-01, read in source
 - Error direction: dangerous
-- Recheck: final rule; CMS guidance
+- Recheck: final rule; CMS guidance; statute amendment: an Act amending 20 U.S.C. 1001 or a later edition of the United
+  States Code that shows one
 - Note: Could go either way, so dangerous: a student at an accredited public community college told it must award a
   bachelor's degree may do more than the rule asks, since a 2-year program acceptable for full credit toward one meets
   paragraph (3), and a student at a school run for profit, or one with no accreditation or preaccreditation, told it
@@ -8625,6 +8672,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   govinfo's United States Code, 2024 Edition, current through 2025-01-06; a search of Public Law 119-21 as enrolled
   found no amendment of the section (its manifest entry). Whether an institution meets these conditions is a fact the
   institution and the Department of Education hold, and whether a person's school counts is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule; CMS guidance"; decision record 0036, which takes 2.5b's call 19:
+  every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### institution-of-higher-education-also-includes
 
@@ -8649,7 +8698,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   institution not legally authorized within the State in which it is located does not meet 1001(a)(2)
 - Verified: 2026-12-01, read in source
 - Error direction: dangerous
-- Recheck: final rule; CMS guidance
+- Recheck: final rule; CMS guidance; statute amendment: an Act amending 20 U.S.C. 1001 or a later edition of the United
+  States Code that shows one
 - Note: Could go either way, so dangerous: a student in a 1-year program of training for a recognized occupation
   told only a degree program counts may do more than the rule asks, and a student in a short course that is not a
   1-year program, or at a school that does not meet 1001(a)(1), (2), (4) and (5), told it counts may count
@@ -8661,6 +8711,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   chapter, other than subchapter IV" (line 26). Quoted from govinfo's United States Code, 2024 Edition, current
   through 2025-01-06; a search of Public Law 119-21 as enrolled found no amendment of the section (its manifest
   entry). Whether a person's school counts is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule; CMS guidance"; decision record 0036, which takes 2.5b's call 19:
+  every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### nonprofit-institution-under-the-higher-education-act
 
@@ -8675,7 +8727,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-12-01, read in source
 - Error direction: dangerous
-- Recheck: final rule; CMS guidance
+- Recheck: final rule; CMS guidance; statute amendment: an Act amending 20 U.S.C. 1003 or 1001 or a later edition of the
+  United States Code that shows one
 - Note: Could go either way, so dangerous: a student at a private nonprofit college told only a public college
   counts may do more than the rule asks, and a student at a college run for profit told nonprofit means any private
   school may count enrollment 20 U.S.C. 1001(a)(4) does not reach. The definition applies "In this chapter"
@@ -8686,6 +8739,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   Quoted from govinfo's United States Code, 2024 Edition, current through 2025-01-06; a search of Public Law
   119-21 as enrolled found no amendment of the section (its manifest entry). Whether an institution is nonprofit is
   a fact the institution and the Department of Education hold.
+- Corrected: 2026-12-26: the Recheck said "final rule; CMS guidance"; decision record 0036, which takes 2.5b's call 19:
+  every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### state-under-the-higher-education-act
 
@@ -8702,7 +8757,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-12-01, read in source
 - Error direction: dangerous
-- Recheck: final rule; CMS guidance
+- Recheck: final rule; CMS guidance; statute amendment: an Act amending 20 U.S.C. 1003 or 1001 or a later edition of the
+  United States Code that shows one
 - Note: Could go either way, so dangerous: a student enrolled at a university in Puerto Rico or Guam, perhaps
   online, told only a school in one of the 50 States counts may do more than the rule asks, and a student at a
   school outside every place the definition names, told any school anywhere counts, may count enrollment
@@ -8712,6 +8768,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   inference from their words). The definition applies "In this chapter" (line 18). Quoted from govinfo's United
   States Code, 2024 Edition, current through 2025-01-06; a search of Public Law 119-21 as enrolled found no
   amendment of the section (its manifest entry). Whether a person's school counts is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule; CMS guidance"; decision record 0036, which takes 2.5b's call 19:
+  every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### educational-program-career-and-technical-education
 
@@ -8772,7 +8830,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   alignment reaches a program at the secondary level alone
 - Verified: 2026-12-01, read in source
 - Error direction: dangerous
-- Recheck: final rule; CMS guidance
+- Recheck: final rule; CMS guidance; statute amendment: an Act amending 20 U.S.C. 2302 or a later edition of the United
+  States Code that shows one
 - Note: Could go either way, so dangerous: a person in a certificate program for a trade, with hands-on training,
   told only a degree program counts may do more than the rule asks, and a person taking one course, or a course
   that leads to no technical skill proficiency or credential, told it counts may count activities (A) does not
@@ -8789,6 +8848,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   otherwise specified, in this chapter:" (line 16). Quoted from govinfo's United States Code, 2024 Edition, current
   through 2025-01-06; a search of Public Law 119-21 as enrolled found no amendment of the section (its manifest
   entry). Whether a person's program meets the definition is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule; CMS guidance"; decision record 0036, which takes 2.5b's call 19:
+  every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### recognized-postsecondary-credential-defined
 
@@ -8806,7 +8867,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   postsecondary credential only if the Federal Government recognizes it
 - Verified: 2026-12-01, read in source
 - Error direction: dangerous
-- Recheck: final rule; CMS guidance
+- Recheck: final rule; CMS guidance; statute amendment: an Act amending 20 U.S.C. 2302 or 29 U.S.C. 3102 or a later
+  edition of the United States Code that shows one
 - Note: Could go either way, so dangerous: a person in a program that ends in an apprenticeship certificate or a
   State license told only a degree counts may do more than the rule asks, and a person in a program that ends in a
   certificate no industry recognizes told it counts may count a program 20 U.S.C. 2302(5)(A)(ii) does not reach,
@@ -8817,6 +8879,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   citations of 3102(52) in a new provision of title 26 amending neither (the manifest entries and increment 2.4's
   inventory). Whether a credential is recognized is a fact the industry, the State or the Federal Government
   holds, and whether a person's program counts is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule; CMS guidance"; decision record 0036, which takes 2.5b's call 19:
+  every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### educational-program-high-school
 
@@ -8863,7 +8927,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   running the requirement; where it has not chosen, the statute sets no default
 - Verified: 2026-12-01, read in source
 - Error direction: dangerous
-- Recheck: final rule; CMS guidance
+- Recheck: final rule; CMS guidance; statute amendment: an Act amending 20 U.S.C. 7801 or a later edition of the United
+  States Code that shows one
 - Note: Could go either way, so dangerous: a person at a public charter high school told only a traditional public
   school counts may do more than the rule asks, and a person at a school run for profit, or one that grants no
   diploma the State defines, told it counts may count enrollment the definition does not reach. Each "and" binds:
@@ -8879,6 +8944,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   Code, 2024 Edition, current through 2025-01-06; a search of Public Law 119-21 as enrolled found no amendment of
   the section (its manifest entry). The rest of 7801 is left out, because the rule uses no other of its terms (the
   plan's mark of 2026-11-13). Whether a person's school is a high school is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule; CMS guidance"; decision record 0036, which takes 2.5b's call 19:
+  every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### educational-program-state-approved-high-school-equivalency
 
@@ -9233,7 +9300,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   as workforce partnerships; where it has not chosen, a program the Secretary certifies is still one
 - Verified: 2026-12-01, read in source
 - Error direction: dangerous
-- Recheck: final rule; CMS guidance
+- Recheck: final rule; CMS guidance; statute amendment: an Act amending 7 U.S.C. 2015 or a later edition of the United
+  States Code that shows one
 - Note: Could go either way, so dangerous: a person in a certified program run by a nonprofit or a group of
   employers, told only a program the State runs counts, may do more than the rule asks, and a person in an
   employer's training program that no one has certified, told it counts, may count hours a workforce partnership
@@ -9250,6 +9318,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   Amendments note names Public Law 119-21 for subsections (f) and (o) and not (d) (its manifest entry). Whether a
   program is certified is a fact the Secretary and the State agency hold, and whether a person's participation
   counts is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "final rule; CMS guidance"; decision record 0036, which takes 2.5b's call 19:
+  every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### workforce-partnership-certification
 
@@ -9271,7 +9341,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   certification requires it
 - Verified: 2026-12-01, read in source
 - Error direction: dangerous
-- Recheck: final rule; CMS guidance
+- Recheck: final rule; CMS guidance; statute amendment: an Act amending 7 U.S.C. 2015 or a later edition of the United
+  States Code that shows one
 - Note: Could go either way, so dangerous: a person in a certified workforce partnership who works fewer than
   20 hours a week in it, told the program's 20 hours a week are theirs to meet, may do more than the rule asks,
   and a person told a program counts before it is certified may count hours this kind does not reach. The 20 hours
@@ -9294,6 +9365,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   record 0027, which gives the preamble's section II.I.6, on verifying each activity, to increment 2.6d.
 - Corrected: 2026-12-19: the Note said "is cited for increment 2.6d, under decision record 0027, at line 208.";
   increment 2.6d quotes line 208 in that row.
+- Corrected: 2026-12-26: the Recheck said "final rule; CMS guidance"; decision record 0036, which takes 2.5b's call 19:
+  every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### school-determines-enrollment-status
 
@@ -12374,7 +12447,7 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Error direction: dangerous
 - Recheck: CMS guidance: guidance or rulemaking that reconciles 42 CFR 435.916(a)(1) with SSA 1902(e)(14)(L), or that
   revises SMD 26-001, in the skill's watch item on a CMS model notice or further CMS guidance; final rule; correction
-  notice
+  notice; statute amendment: an Act amending SSA 1902(e)(14)(L)
 - Note: Could go either way, so dangerous: a person in a group the clause lists, told eligibility is renewed once a
   year, may not expect or answer a redetermination 6 months on and lose coverage; and a person outside those groups,
   told a redetermination comes every 6 months, may gather proof nobody asks for. The groups are subclause (I),
@@ -12397,6 +12470,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   (lines 14746 to 14751), have no row, since neither can change whether a redetermination applies to a person, whether
   they meet the requirement or what they must do (decision record 0015). Whether a person is in a group the clause
   lists, and when their redetermination is scheduled, is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "CMS guidance: guidance or rulemaking that reconciles 42 CFR 435.916(a)(1)
+  with SSA 1902(e)(14)(L), or that revises SMD 26-001, in the skill's watch item on a CMS model notice or further CMS
+  guidance; final rule; correction notice"; decision record 0036, which takes 2.5b's call 19: every statute row's
+  Recheck names an amendment of the statute, an event the skill's watch list holds.
 
 ### six-month-redeterminations-for-adult-group-enrollees
 
@@ -12412,7 +12489,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Verified: 2026-12-02, read in source
 - Error direction: dangerous
 - Recheck: CMS guidance: guidance or rulemaking that reconciles 42 CFR 435.916(a)(1) with SSA 1902(e)(14)(L), or that
-  revises SMD 26-001, in the skill's watch item on a CMS model notice or further CMS guidance; final rule
+  revises SMD 26-001, in the skill's watch item on a CMS model notice or further CMS guidance; final rule; statute
+  amendment: an Act amending SSA 1902(e)(14)(L)
 - Note: Could go either way, so dangerous: a person enrolled under the subclause, told eligibility is renewed once a
   year, may not answer a redetermination 6 months on; and a person enrolled in another group, told they are in this one,
   may gather proof nobody asks for. The subclause is subject to clause (ii) and to the date in clause (i)'s opening
@@ -12422,6 +12500,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   years of age, not pregnant"), and 42 CFR 435.119 implements it,
   adult-group-eligibility-subject-to-community-engagement; its conditions are that row's, not rowed again here. Whether
   a person is enrolled under the subclause is the agency's determination.
+- Corrected: 2026-12-26: the Recheck said "CMS guidance: guidance or rulemaking that reconciles 42 CFR 435.916(a)(1)
+  with SSA 1902(e)(14)(L), or that revises SMD 26-001, in the skill's watch item on a CMS model notice or further CMS
+  guidance; final rule"; decision record 0036, which takes 2.5b's call 19: every statute row's Recheck names an
+  amendment of the statute, an event the skill's watch list holds.
 
 ### six-month-redeterminations-for-adult-group-under-whole-group-waiver
 
@@ -12454,7 +12536,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Verified: 2026-12-02, read in source
 - Error direction: dangerous
 - Recheck: CMS guidance: guidance or rulemaking that reconciles 42 CFR 435.916(a)(1) with SSA 1902(e)(14)(L), or that
-  revises SMD 26-001, in the skill's watch item on a CMS model notice or further CMS guidance; final rule
+  revises SMD 26-001, in the skill's watch item on a CMS model notice or further CMS guidance; final rule; statute
+  amendment: an Act amending SSA 1902(e)(14)(L)
 - Note: Could go either way, so dangerous: a person covered under a waiver that gives such coverage to the whole group,
   told renewals under a waiver stay yearly, may not answer a redetermination 6 months on; and a person under a waiver
   that does not, told a redetermination comes every 6 months, may gather proof nobody asks for. The subclause's "such
@@ -12484,6 +12567,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   the standard the subclause names. Lines 14720 and 14721 carry GovInfo's margin note, which the Sources leave out.
   Whether a person is described in SSA 1902(a)(10)(A)(i)(VIII) and enrolled under such a waiver is the agency's
   determination.
+- Corrected: 2026-12-26: the Recheck said "CMS guidance: guidance or rulemaking that reconciles 42 CFR 435.916(a)(1)
+  with SSA 1902(e)(14)(L), or that revises SMD 26-001, in the skill's watch item on a CMS model notice or further CMS
+  guidance; final rule"; decision record 0036, which takes 2.5b's call 19: every statute row's Recheck names an
+  amendment of the statute, an event the skill's watch list holds.
 
 ### six-month-redeterminations-apply-in-the-50-states-and-dc
 
@@ -12499,7 +12586,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Verified: 2026-12-02, read in source
 - Error direction: dangerous
 - Recheck: CMS guidance: guidance or rulemaking that reconciles 42 CFR 435.916(a)(1) with SSA 1902(e)(14)(L), or that
-  revises SMD 26-001, in the skill's watch item on a CMS model notice or further CMS guidance
+  revises SMD 26-001, in the skill's watch item on a CMS model notice or further CMS guidance; statute amendment: an Act
+  amending SSA 1902(e)(14)(L)
 - Note: Could go either way, so dangerous: a person in one of the 50 States or the District of Columbia, told the
   redeterminations every 6 months do not reach them, may not answer one; and a person in a territory, told they do, may
   gather proof nobody asks for. The subparagraph is SSA 1902(e)(14)(L), whose heading is on line 14704, and its clause
@@ -12507,6 +12595,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   definition of State uses the same words, requirement-applies-in-the-50-states-and-dc. The clause names no territory,
   and this row names none. The Sources stop before and after the quote marks GovInfo puts around the word State on line
   14737.
+- Corrected: 2026-12-26: the Recheck said "CMS guidance: guidance or rulemaking that reconciles 42 CFR 435.916(a)(1)
+  with SSA 1902(e)(14)(L), or that revises SMD 26-001, in the skill's watch item on a CMS model notice or further CMS
+  guidance"; decision record 0036, which takes 2.5b's call 19: every statute row's Recheck names an amendment of the
+  statute, an event the skill's watch list holds.
 
 ### most-subject-to-community-engagement-also-renewed-every-6-months
 
@@ -12596,7 +12688,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-12-02, read in source
 - Error direction: dangerous
-- Recheck: CMS guidance: the proposed rule on 42 CFR 435.915; final rule; eCFR amendment: 42 CFR 435.915(a)
+- Recheck: CMS guidance: the proposed rule on 42 CFR 435.915; final rule; eCFR amendment: 42 CFR 435.915(a); statute
+  amendment: an Act amending SSA 1902(a)(34)
 - Note: Could go either way, so dangerous: an applicant enrolled under the subclause, told Medicaid reaches back to the
   third month before the month they apply, may count on it to pay for care in a month it does not reach; and one told it
   reaches back no month at all may not ask the State about care in the month before. The amendment applies to
@@ -12639,6 +12732,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   stored in increment 2.9, answers the first question, which is marked answered under decision record 0022, narrows the
   second, gives guidance on section 71112 and names the changes to 42 CFR 435.915 that CMS intends to propose, which is
   the trigger now; read in docs/domain/sources/cms/cib-2026-11-18.txt:647, :516 and :484.
+- Corrected: 2026-12-26: the Recheck said "CMS guidance: the proposed rule on 42 CFR 435.915; final rule; eCFR
+  amendment: 42 CFR 435.915(a)"; decision record 0036, which takes 2.5b's call 19: every statute row's Recheck names an
+  amendment of the statute, an event the skill's watch list holds.
 
 ### others-retroactive-coverage-from-second-month-before-application
 
@@ -12666,7 +12762,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-12-02, read in source
 - Error direction: dangerous
-- Recheck: CMS guidance: the proposed rule on 42 CFR 435.915; final rule; eCFR amendment: 42 CFR 435.915(a)
+- Recheck: CMS guidance: the proposed rule on 42 CFR 435.915; final rule; eCFR amendment: 42 CFR 435.915(a); statute
+  amendment: an Act amending SSA 1902(a)(34)
 - Note: Could go either way, so dangerous: an applicant outside subparagraph (A), told Medicaid reaches back to the
   third month before the month they apply, may count on it to pay for care in a month it does not reach; and one told it
   reaches back only one month, or none, may not ask the State about care in the second month before. Subparagraph (A),
@@ -12718,6 +12815,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   71112 and names the changes to 42 CFR 435.915 that CMS intends to propose, which is the trigger now, and raises the
   open question on an applicant found ineligible for failing to show community engagement; read in
   docs/domain/sources/cms/cib-2026-11-18.txt:647, :651, :516 and :484.
+- Corrected: 2026-12-26: the Recheck said "CMS guidance: the proposed rule on 42 CFR 435.915; final rule; eCFR
+  amendment: 42 CFR 435.915(a)"; decision record 0036, which takes 2.5b's call 19: every statute row's Recheck names an
+  amendment of the statute, an event the skill's watch list holds.
 
 ### medical-assistance-defined-with-shortened-retroactive-months
 
@@ -12741,7 +12841,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-12-02, read in source
 - Error direction: dangerous
-- Recheck: CMS guidance: the proposed rule on 42 CFR 435.915; final rule; eCFR amendment: 42 CFR 435.915(a)
+- Recheck: CMS guidance: the proposed rule on 42 CFR 435.915; final rule; eCFR amendment: 42 CFR 435.915(a); statute
+  amendment: an Act amending SSA 1905(a)
 - Note: Could go either way, so dangerous: an applicant told the definition of medical assistance still reaches the
   third month before the month they apply may count on payment for care in a month it does not reach; and one told it
   reaches no earlier month may not ask the State about care in the months it does reach. The amendment sets SSA
@@ -12782,6 +12883,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   first question, which is marked answered under decision record 0022, narrows the second, gives guidance on section
   71112 and names the changes to 42 CFR 435.915 that CMS intends to propose, which is the trigger now; read in
   docs/domain/sources/cms/cib-2026-11-18.txt:647, :516 and :484.
+- Corrected: 2026-12-26: the Recheck said "CMS guidance: the proposed rule on 42 CFR 435.915; final rule; eCFR
+  amendment: 42 CFR 435.915(a)"; decision record 0036, which takes 2.5b's call 19: every statute row's Recheck names an
+  amendment of the statute, an event the skill's watch list holds.
 
 ### section-71112-applies-to-applications-from-first-quarter-after-2026
 
@@ -12800,7 +12904,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-12-02, read in source
 - Error direction: dangerous
-- Recheck: CMS guidance: the proposed rule on 42 CFR 435.915; final rule; eCFR amendment: 42 CFR 435.915(a)
+- Recheck: CMS guidance: the proposed rule on 42 CFR 435.915; final rule; eCFR amendment: 42 CFR 435.915(a); statute
+  amendment: an Act amending section 71112 of Public Law 119-21
 - Note: Could go either way, so dangerous: an applicant whose application is made on or after that day, told Medicaid
   still reaches back to the third month before the month they apply, may count on payment for care in a month it does
   not reach; and an applicant whose application was made before it, told the shorter months reach them, may not ask the
@@ -12840,6 +12945,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   marked answered under decision record 0022, gives guidance on section 71112 and names the changes to 42 CFR 435.915
   that CMS intends to propose, which is the trigger now; read in docs/domain/sources/cms/cib-2026-11-18.txt:647 and
   :484.
+- Corrected: 2026-12-26: the Recheck said "CMS guidance: the proposed rule on 42 CFR 435.915; final rule; eCFR
+  amendment: 42 CFR 435.915(a)"; decision record 0036, which takes 2.5b's call 19: every statute row's Recheck names an
+  amendment of the statute, an event the skill's watch list holds.
 
 ### states-must-apply-shortened-retroactive-months-before-section-435-915-changes
 
@@ -14378,7 +14486,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-12-08, read in source
 - Error direction: dangerous
-- Recheck: federal minimum wage: an amendment of 29 U.S.C. 206(a)(1)'s rate; final rule; CMS guidance
+- Recheck: federal minimum wage: an amendment of 29 U.S.C. 206(a)(1)'s rate; final rule; CMS guidance; statute
+  amendment: an Act amending 29 U.S.C. 206 or a later edition of the United States Code that shows one
 - Note: Could go either way, so dangerous: a person told a State's higher minimum wage sets the threshold may count
   more income than the rule asks for, and a person told a lower rate does, such as a tipped wage or the $4.25 youth
   wage, may count less. $7.25 times 80 hours is $580, the preamble's arithmetic (2026-11094.xml:631 and :634), not a
@@ -14396,6 +14505,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   so it does not amend this paragraph, and no more current text was found served (uscode.house.gov answered 404 to
   three query forms on 2026-12-08). The preamble's reading of "applicable" is
   applicable-minimum-wage-is-federal-rate-in-effect-when-applied.
+- Corrected: 2026-12-26: the Recheck said "federal minimum wage: an amendment of 29 U.S.C. 206(a)(1)'s rate; final rule;
+  CMS guidance"; decision record 0036, which takes 2.5b's call 19: every statute row's Recheck names an amendment of the
+  statute, an event the skill's watch list holds.
 
 ### applicable-minimum-wage-is-federal-rate-in-effect-when-applied
 
@@ -14612,7 +14724,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-12-08, read in source
 - Error direction: dangerous
-- Recheck: CMS guidance; final rule; eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603
+- Recheck: CMS guidance; final rule; eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; statute
+  amendment: an Act amending 26 U.S.C. 45R or a later edition of the Code that shows one
 - Note: Could go either way, so dangerous: a worker whose work comes at certain seasons of the year told a seasonal
   worker is one who works 6 months a year or less may not use the seasonal average and look for hours they do not need,
   and a worker in steady part-time or short-term work told any such work is seasonal may rest on an average the rule
@@ -14665,6 +14778,9 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-15: the Note said "for increments 2.6b and 2.6c to check, the preamble's section II.I.6 being
   2.6c's under decision record 0025,"; decision record 0027, which gives the preamble's section II.I.6 to increment
   2.6d.
+- Corrected: 2026-12-26: the Recheck said "CMS guidance; final rule; eCFR amendment: the next eCFR check of 29 CFR
+  500.20 and 42 CFR 435.603"; decision record 0036, which takes 2.5b's call 19: every statute row's Recheck names an
+  amendment of the statute, an event the skill's watch list holds.
 
 ### seasonal-basis-defined
 
@@ -16629,7 +16745,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Tier: regulation
 - State election: yes; the state chooses the procedures it adopts in accordance with § 435.956(f), by which a taxpayer
   may establish that another individual is their tax dependent, which decides under (f)(5) whether that individual is in
-  the taxpayer's household; where it has not chosen, (f)(5) names no procedure, and this row names no default
+  the taxpayer's household, and the State's choice reaches only the case of (f)(5)'s procedures and not the rest of
+  (f)(1)'s rule; where it has not chosen, (f)(5) names no procedure, and this row names no default
 - Verified: 2026-12-13, read in source
 - Error direction: dangerous
 - Recheck: eCFR amendment: the next eCFR check of 29 CFR 500.20 and 42 CFR 435.603; state plan amendment; CMS guidance
@@ -16675,6 +16792,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   2.6c stored § 435.956 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.956.xml, and decision record 0027, which keeps
   § 435.956(e) and (f) in increment 2.6c, has its paragraph (f) rowed in
   agency-may-verify-date-of-birth-and-household-under-section-435-945a-or-other-reasonable-procedures.
+- Corrected: 2026-12-26: the State election said "which decides under (f)(5) whether that individual is in the
+  taxpayer's household" and did not say how far the choice reaches; decision record 0036, which takes 2.5b's call 8: the
+  State's choice reaches only the case of (f)(5)'s procedures.
 
 ### household-of-individual-claimed-as-tax-dependent-is-claiming-taxpayers
 
@@ -22755,7 +22875,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, recorded in the section's manifest entry, found no amendment
   of section 125, so the 2024 Edition stands (an inference from the search). Whether a person or a household member is a
   participant in a cafeteria plan, what they chose, and whether an amount is in their gross income, and which of a
-  person's or a household member's income counts, are the agency's determination.
+  person's or a household member's income counts, are the agency's determination. (Added 2026-12-26: REG-142695-05
+  (72 FR 43938, 2007-08-06) proposes 26 CFR 1.125-0, 1.125-1, 1.125-2 and 1.125-5 to 1.125-7, which the CFR does not
+  hold, among them a 1.125-1(a) on the cafeteria plan, as a fetch of its Federal Register text on 2026-12-26 read it. It
+  is a proposal, is not a final regulation, is not stored, and no row rests on it; decision record 0036.)
 
 ### cafeteria-plan-rule-not-applied-to-highly-compensated-participants-or-key-employees-of-discriminating-plans
 
@@ -22869,7 +22992,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   of section 125, so the 2024 Edition stands (an inference from the search). Whether a person or a household member is a
   highly compensated participant or a key employee, whether their plan discriminates or passes 25 percent, and whether a
   benefit is in their gross income, and which of a person's or a household member's income counts, are the agency's
-  determination.
+  determination. (Added 2026-12-26: REG-142695-05 (72 FR 43938, 2007-08-06) proposes 26 CFR 1.125-0, 1.125-1, 1.125-2
+  and 1.125-5 to 1.125-7, which the CFR does not hold, among them a 1.125-1(a) on the qualified benefit and a 1.125-7(a)
+  on the highly compensated participant, the highly compensated individual and the key employee, as a fetch of its
+  Federal Register text on 2026-12-26 read it. It is a proposal, is not a final regulation, is not stored, and no row
+  rests on it; decision record 0036.)
 
 ### cafeteria-plan-not-discriminatory-under-subsections-c-and-g
 
@@ -22997,7 +23124,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, recorded in the section's manifest entry, found no amendment
   of section 125, so the 2024 Edition stands (an inference from the search). Whether a person's or a household member's
   plan discriminates or meets (c) or (g), and which of a person's or a household member's income counts, are the
-  agency's determination.
+  agency's determination. (Added 2026-12-26: REG-142695-05 (72 FR 43938, 2007-08-06) proposes 26 CFR 1.125-0, 1.125-1,
+  1.125-2 and 1.125-5 to 1.125-7, which the CFR does not hold, among them a 1.125-1(a) on the cafeteria plan and the
+  qualified benefit and a 1.125-7(a) on the highly compensated participant, compensation, the collectively bargained
+  plan and the year of employment, as a fetch of its Federal Register text on 2026-12-26 read it. It is a proposal,
+  is not a final regulation, is not stored, and no row rests on it; decision record 0036.)
 
 ### cafeteria-plan-defined-excluding-deferred-compensation-plans-with-exceptions
 
@@ -23125,7 +23256,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, recorded in the section's manifest entry, found no amendment
   of section 125, so the 2024 Edition stands (an inference from the search). Whether a plan a person or a household
   member is in is a cafeteria plan, and which of a person's or a household member's income counts, are the agency's
-  determination.
+  determination. (Added 2026-12-26: REG-142695-05 (72 FR 43938, 2007-08-06) proposes 26 CFR 1.125-0, 1.125-1, 1.125-2
+  and 1.125-5 to 1.125-7, which the CFR does not hold, among them a 1.125-1(a) on the cafeteria plan, cash and the
+  qualified benefit and a 1.125-1(g) on the employee, as a fetch of its Federal Register text on 2026-12-26 read it. It
+  is a proposal, is not a final regulation, is not stored, and no row rests on it; decision record 0036.)
 
 ### highly-compensated-participant-and-highly-compensated-individual-defined-for-cafeteria-plans
 
@@ -23241,7 +23375,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, recorded in the section's manifest entry, found no amendment
   of section 125, so the 2024 Edition stands (an inference from the search). Whether a person or a household member is a
   highly compensated participant or a highly compensated individual, and which of a person's or a household member's
-  income counts, are the agency's determination.
+  income counts, are the agency's determination. (Added 2026-12-26: REG-142695-05 (72 FR 43938, 2007-08-06) proposes
+  26 CFR 1.125-0, 1.125-1, 1.125-2 and 1.125-5 to 1.125-7, which the CFR does not hold, among them a 1.125-7(a) on the
+  highly compensated participant, the highly compensated individual, the officer and the term highly compensated, as a
+  fetch of its Federal Register text on 2026-12-26 read it. It is a proposal, is not a final regulation, is not stored,
+  and no row rests on it; decision record 0036.)
 
 ### qualified-benefit-defined-for-cafeteria-plans-with-health-flexible-spending-arrangement-limit
 
@@ -23402,7 +23540,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, recorded in the section's manifest entry, found no amendment
   of section 125, so the 2024 Edition stands (an inference from the search). Whether a benefit a person or a household
   member chose is a qualified benefit, and which of a person's or a household member's income counts, are the agency's
-  determination.
+  determination. (Added 2026-12-26: REG-142695-05 (72 FR 43938, 2007-08-06) proposes 26 CFR 1.125-0, 1.125-1, 1.125-2
+  and 1.125-5 to 1.125-7, which the CFR does not hold, among them a 1.125-1(a) on the cafeteria plan and the qualified
+  benefit and a 1.125-5(a) on the flexible spending arrangement, as a fetch of its Federal Register text on 2026-12-26
+  read it. It is a proposal, is not a final regulation, is not stored, and no row rests on it. 26 CFR 1.125-4, the
+  Treasury's final regulation on permitted election changes, not stored, defines the term health FSA among those in its
+  (i), for purposes of that section only, as a fetch of eCFR's text for 2026-12-22 read it on 2026-12-26. None of it is
+  quoted, and this row states none of its tests; decision record 0036.)
 
 ### cafeteria-plan-not-disqualified-by-qualified-reservist-distributions
 
@@ -23514,7 +23658,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, recorded in the section's manifest entry, found no amendment
   of section 125, so the 2024 Edition stands (an inference from the search). Whether a person or a household member
   received a qualified reservist distribution, and whether their plan is a cafeteria plan, and which of a person's or a
-  household member's income counts, are the agency's determination.
+  household member's income counts, are the agency's determination. (Added 2026-12-26: REG-142695-05 (72 FR 43938,
+  2007-08-06) proposes 26 CFR 1.125-0, 1.125-1, 1.125-2 and 1.125-5 to 1.125-7, which the CFR does not hold, among them
+  a 1.125-1(a) on the cafeteria plan and a 1.125-5(a) on the flexible spending arrangement, as a fetch of its Federal
+  Register text on 2026-12-26 read it. It is a proposal, is not a final regulation, is not stored, and no row rests on
+  it. 26 CFR 1.125-4, the Treasury's final regulation on permitted election changes, not stored, defines the term health
+  FSA among those in its (i), for purposes of that section only, as a fetch of eCFR's text for 2026-12-22 read it on
+  2026-12-26. None of it is quoted, and this row states none of its tests; decision record 0036.)
 
 ### simple-cafeteria-plan-of-eligible-small-employer-treated-as-meeting-nondiscrimination-requirements
 
@@ -23710,7 +23860,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, recorded in the section's manifest entry, found no amendment
   of section 125, so the 2024 Edition stands (an inference from the search). Whether a person's or a household member's
   employer is an eligible employer, and whether their plan is a simple cafeteria plan that meets (j), and which of a
-  person's or a household member's income counts, are the agency's determination.
+  person's or a household member's income counts, are the agency's determination. (Added 2026-12-26: REG-142695-05
+  (72 FR 43938, 2007-08-06) proposes 26 CFR 1.125-0, 1.125-1, 1.125-2 and 1.125-5 to 1.125-7, which the CFR does not
+  hold, among them a 1.125-1(a) on the cafeteria plan and the qualified benefit and a 1.125-1(g) on the employee, as a
+  fetch of its Federal Register text on 2026-12-26 read it. It is a proposal, is not a final regulation, is not stored,
+  and no row rests on it; decision record 0036.)
 
 ### employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-election
 
@@ -24717,7 +24871,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
   words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
   into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
-  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources
   do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
   counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
   earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
@@ -24727,6 +24883,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### amounts-distributed-under-403b-annuity-contract-taxable-in-year-distributed-under-section-72
 
@@ -24783,7 +24942,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
   words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
   into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
-  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources
   do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
   counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
   earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
@@ -24793,6 +24954,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
   stored laws, recorded in the section's manifest entry, found no amendment of section 403, so the 2024 Edition stands
   for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### includible-compensation-and-years-of-service-defined-for-403b
 
@@ -24873,7 +25037,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
   words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
   into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
-  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources
   do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
   counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
   earned or in the month it is received?", and this row does not answer it. What a person's or a household member's
@@ -24883,6 +25049,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### custodial-account-payments-treated-as-contributions-for-403b-annuity-contract
 
@@ -24987,7 +25156,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
   words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
   into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
-  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources
   do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
   counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
   earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
@@ -24997,6 +25168,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
   section's manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the
   search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### eligible-rollover-distribution-from-403b-annuity-not-in-gross-income-to-extent-transferred
 
@@ -25061,7 +25235,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
   words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
   into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
-  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources
   do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
   counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
   earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
@@ -25071,6 +25247,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
   stored laws, recorded in the section's manifest entry, found no amendment of section 403, so the 2024 Edition stands
   for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### church-retirement-income-account-treated-as-403b-annuity-contract
 
@@ -25132,7 +25311,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
   words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
   into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
-  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources
   do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
   counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
   earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
@@ -25142,6 +25323,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### section-403b-applies-only-if-distribution-and-death-benefit-requirements-met
 
@@ -25201,7 +25385,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
   words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
   into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
-  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources
   do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
   counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
   earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
@@ -25211,6 +25397,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
   section's manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the
   search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### section-403b-salary-reduction-distributions-limited-to-age-severance-death-disability-or-hardship
 
@@ -25300,7 +25489,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
   words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
   into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
-  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources
   do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
   counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
   earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
@@ -25310,6 +25501,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
   section's manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the
   search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### section-403b-nondiscrimination-requirements-for-contributions
 
@@ -25390,7 +25584,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
   words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
   into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
-  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources
   do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
   counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
   earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
@@ -25400,6 +25596,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### section-403b-nondiscrimination-church-governmental-plan-and-part-time-employee-rules
 
@@ -25470,7 +25669,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
   words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
   into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
-  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources
   do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
   counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
   earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
@@ -25480,6 +25681,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### trustee-to-trustee-transfer-from-403b-for-permissive-service-credit-not-in-gross-income
 
@@ -25532,7 +25736,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
   words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
   into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
-  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources
   do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
   counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
   earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
@@ -25541,6 +25747,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### section-403b-applies-to-annuity-under-multiple-employer-plan
 
@@ -25600,7 +25809,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
   words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
   into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
-  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources
   do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
   counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
   earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
@@ -25610,6 +25821,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### safe-harbor-deferral-only-plan-treated-as-meeting-403b-nondiscrimination-requirements
 
@@ -25712,7 +25926,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
   words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
   into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
-  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources
   do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
   counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
   earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
@@ -25722,6 +25938,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-403-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 403, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### section-403b-hardship-withdrawal-amounts-and-no-loan-requirement
 
@@ -25786,7 +26005,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/open-questions.md, which turns in part on 403(b), and does not answer it: section 403 does not use the
   words before tax or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts
   into a plan before tax is left out of income. Section 403 speaks of the taxable year, the Code's, and the months whose
-  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources
+  income is counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources
   do not say more of how a rule the Code writes for a taxable year applies to one month's income. The month income
   counts in is the open question "Is income counted for a month assessed for community engagement in the month it is
   earned or in the month it is received?", and this row does not answer it. Whether a person's or a household member's
@@ -25796,6 +26017,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
   stored laws, recorded in the section's manifest entry, found no amendment of section 403, so the 2024 Edition stands
   for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### compensation-deferred-under-eligible-457b-plan-in-gross-income-only-for-year-paid-or-made-available
 
@@ -25871,7 +26095,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
   or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
   before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
-  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not
   say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
   the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
   month it is received?", and this row does not answer it. Whether a person's or a household member's employer is an
@@ -25881,6 +26107,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
   stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
   for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### eligible-deferred-compensation-plan-defined-for-457
 
@@ -25992,7 +26221,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
   or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
   before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
-  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not
   say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
   the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
   month it is received?", and this row does not answer it. Whether a person's or a household member's employer is an
@@ -26002,6 +26233,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
   stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
   for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### section-457b-deferral-ceiling-and-catch-up-for-last-three-years-and-age-50
 
@@ -26099,7 +26333,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
   or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
   before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
-  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not
   say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
   the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
   month it is received?", and this row does not answer it. Whether a person's or a household member's employer is an
@@ -26109,6 +26345,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
   stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
   for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### section-457b-plan-distribution-requirements
 
@@ -26214,7 +26453,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
   or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
   before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
-  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not
   say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
   the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
   month it is received?", and this row does not answer it. Whether a person's plan meets the distribution requirements,
@@ -26224,6 +26465,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
   stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
   for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### transfers-and-rollovers-from-457b-plan-not-in-gross-income
 
@@ -26307,7 +26551,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
   or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
   before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
-  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not
   say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
   the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
   month it is received?", and this row does not answer it. Whether a person's or a household member's employer is an
@@ -26317,6 +26563,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
   stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
   for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### tax-exempt-organization-457b-plan-amounts-not-made-available-by-certain-elections
 
@@ -26390,7 +26639,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
   or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
   before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
-  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not
   say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
   the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
   month it is received?", and this row does not answer it. Whether a person's or a household member's employer is an
@@ -26400,6 +26651,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
   stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
   for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### leave-severance-disability-and-death-benefit-plans-treated-as-not-deferring-compensation
 
@@ -26473,7 +26727,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
   or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
   before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
-  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not
   say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
   the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
   month it is received?", and this row does not answer it. Whether a person's or a household member's plan is one (A)(i)
@@ -26482,6 +26738,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 457, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### length-of-service-award-plans-for-bona-fide-volunteers-treated-as-not-deferring-compensation
 
@@ -26569,7 +26828,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
   or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
   before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
-  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not
   say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
   the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
   month it is received?", and this row does not answer it. Whether a person is a bona fide volunteer and their plan one
@@ -26578,6 +26839,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 457, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### section-457-does-not-apply-to-nonelective-deferred-compensation-of-nonemployees
 
@@ -26630,7 +26894,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
   or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
   before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
-  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not
   say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
   the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
   month it is received?", and this row does not answer it. Whether a person's services are performed as an employee and
@@ -26640,6 +26906,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
   section's manifest entry, found no amendment of section 457, so the 2024 Edition stands for it (an inference from the
   search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### eligible-employer-defined-for-457-excluding-churches
 
@@ -26704,7 +26973,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
   or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
   before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
-  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not
   say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
   the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
   month it is received?", and this row does not answer it. Whether a person's or a household member's employer is a
@@ -26715,6 +26986,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
   stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
   for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### section-457-participant-beneficiary-performance-of-service-and-includible-compensation-defined
 
@@ -26780,7 +27054,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
   or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
   before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
-  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not
   say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
   the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
   month it is received?", and this row does not answer it. Whether a person is a participant or a beneficiary, performs
@@ -26790,6 +27066,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
   stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
   for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### compensation-deferred-under-ineligible-457-plan-in-gross-income-when-no-substantial-risk-of-forfeiture
 
@@ -26857,7 +27136,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
   or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
   before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
-  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not
   say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
   the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
   month it is received?", and this row does not answer it. Whether a person's plan is a plan of an eligible employer and
@@ -26868,6 +27149,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
   section's manifest entry, found no amendment of section 457, so the 2024 Edition stands for it (an inference from the
   search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### ineligible-457-plan-rule-does-not-apply-to-qualified-plans-403-annuities-and-other-exceptions
 
@@ -26958,7 +27242,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
   or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
   before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
-  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not
   say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
   the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
   month it is received?", and this row does not answer it. Whether a person's plan is one (f)(2) names, or a portion of
@@ -26968,6 +27254,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 457, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### governmental-457b-plan-assets-held-in-trust-for-participants
 
@@ -27023,7 +27312,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
   or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
   before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
-  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not
   say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
   the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
   month it is received?", and this row does not answer it. Whether a person's plan holds its assets in trust as (g)(1)
@@ -27033,6 +27324,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-457-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 457, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### governmental-457b-plan-trust-amounts-in-gross-income-only-as-457-provides
 
@@ -27084,7 +27378,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement?" in docs/domain/open-questions.md, and does not answer it: section 457 does not use the words before tax
   or pre-tax (a search of the stored section, 0 lines), and no row says that every amount a person puts into a plan
   before tax is left out of income. Section 457 speaks of the taxable year, the Code's, and the months whose income is
-  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not
+  counted are § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income,
+  applied by the preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not
   say more of how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is
   the open question "Is income counted for a month assessed for community engagement in the month it is earned or in the
   month it is received?", and this row does not answer it. Whether a person's or a household member's employer is an
@@ -27094,6 +27390,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   "currentthrough:20250106", which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both
   stored laws, recorded in the section's manifest entry, found no amendment of section 457, so the 2024 Edition stands
   for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### designated-roth-contributions-not-excludable-from-gross-income
 
@@ -27180,7 +27479,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
   stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
   income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
-  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income, applied by the
+  preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not say more of
   how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
   question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
   is received?", and this row does not answer it. Whether a person's or a household member's plan includes a qualified
@@ -27190,6 +27491,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### qualified-roth-contribution-program-defined-with-separate-designated-roth-accounts
 
@@ -27272,7 +27576,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
   stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
   income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
-  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income, applied by the
+  preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not say more of
   how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
   question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
   is received?", and this row does not answer it. Whether a person's or a household member's plan has a qualified Roth
@@ -27281,6 +27587,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### designated-roth-contribution-defined-with-designation-limit
 
@@ -27364,7 +27673,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
   stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
   income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
-  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income, applied by the
+  preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not say more of
   how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
   question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
   is received?", and this row does not answer it. Whether a contribution of a person or a household member is a
@@ -27374,6 +27685,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
   section's manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the
   search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### rollover-from-designated-roth-account-only-to-another-designated-roth-account-or-roth-ira
 
@@ -27446,7 +27760,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
   stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
   income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
-  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income, applied by the
+  preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not say more of
   how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
   question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
   is received?", and this row does not answer it. Whether a payment from a person's or a household member's designated
@@ -27456,6 +27772,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
   section's manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the
   search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### taxable-rollover-to-designated-roth-account-included-in-gross-income-as-if-not-rolled-over
 
@@ -27560,7 +27879,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
   stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
   income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are §
-  435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of how
+  435.603(h)'s, in applicants-budget-period-current-monthly-household-income, applied by the preamble
+  to the month the State is evaluating, in monthly-income-taken-for-each-month-of-the-review-period;
+  the stored sources do not say more of how
   a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
   question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
   is received?", and this row does not answer it. Whether an amount of a person or a household member was moved into a
@@ -27570,6 +27891,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
   section's manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the
   search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### qualified-distribution-from-designated-roth-account-not-in-gross-income
 
@@ -27659,7 +27983,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
   stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
   income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
-  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income, applied by the
+  preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not say more of
   how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
   question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
   is received?", and this row does not answer it. Whether a payment to a person or a household member is a qualified
@@ -27668,6 +27994,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### roth-excess-deferral-not-distributed-by-april-15-included-in-gross-income-when-distributed
 
@@ -27741,7 +28070,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
   stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
   income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
-  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income, applied by the
+  preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not say more of
   how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
   question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
   is received?", and this row does not answer it. Whether a person's or a household member's excess deferral was
@@ -27751,6 +28082,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
   section's manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the
   search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### designated-roth-account-not-subject-to-required-distribution-rules-before-death
 
@@ -27935,7 +28269,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
   stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
   income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
-  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income, applied by the
+  preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not say more of
   how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
   question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
   is received?", and this row does not answer it. Whether a person's or a household member's plan includes such an
@@ -27945,6 +28281,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   which predates Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the
   section's manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the
   search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### pension-linked-emergency-savings-account-contribution-limit-and-automatic-contribution-arrangement
 
@@ -28052,7 +28391,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
   stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
   income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
-  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income, applied by the
+  preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not say more of
   how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
   question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
   is received?", and this row does not answer it. Whether a person or a household member was enrolled under such an
@@ -28061,6 +28402,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### pension-linked-emergency-savings-account-notice-to-participants
 
@@ -28370,7 +28714,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
   stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
   income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
-  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income, applied by the
+  preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not say more of
   how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
   question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
   is received?", and this row does not answer it. Whether a payment to a person or a household member was a withdrawal
@@ -28379,6 +28725,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### pension-linked-emergency-savings-account-balance-after-termination-and-excess-deferrals-distributed-first
 
@@ -28466,7 +28815,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
   stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
   income. Section 402A speaks of the taxable year, the Code's, and the months whose income is counted are
-  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of
+  § 435.603(h)'s, in applicants-budget-period-current-monthly-household-income, applied by the
+  preamble to the month the State is evaluating, in
+  monthly-income-taken-for-each-month-of-the-review-period; the stored sources do not say more of
   how a rule the Code writes for a taxable year applies to one month's income. The month income counts in is the open
   question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
   is received?", and this row does not answer it. Whether amounts of a person or a household member were transferred or
@@ -28475,6 +28826,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/26-usc-402a-2024-edition-2026-12-24.html:12 "currentthrough:20250106", which predates
   Public Law 119-21 of 2025-07-04 and Public Law 119-111; a search of both stored laws, recorded in the section's
   manifest entry, found no amendment of section 402A, so the 2024 Edition stands for it (an inference from the search).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### applicable-retirement-plan-elective-deferral-and-matching-contribution-defined-for-402a
 
@@ -28802,7 +29156,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
   stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
   income. Section 402 speaks of the taxable year, the Code's, and the months whose income is counted are § 435.603(h)'s,
-  in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of how a rule the
+  in applicants-budget-period-current-monthly-household-income, applied by the preamble to the
+  month the State is evaluating, in monthly-income-taken-for-each-month-of-the-review-period;
+  the stored sources do not say more of how a rule the
   Code writes for a taxable year applies to one month's income. The month income counts in is the open question "Is
   income counted for a month assessed for community engagement in the month it is earned or in the month it is
   received?", and this row does not answer it. Whether a person's or a household member's deferrals passed the limit and
@@ -28814,6 +29170,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/pub-l-119-111-2026-12-23.html, for the section and for elective deferral and excess
   deferral (0 lines each), found no amendment of section 402, so the 2024 Edition stands for it (an inference from the
   searches).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ### elective-deferral-limit-applied-without-regard-to-community-property-laws
 
@@ -28983,7 +29342,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   which rests on a reading. Sections 402A, 401 and 402 do not use the words before tax or pre-tax (a search of the
   stored sections, 0 lines each), and no row says that every amount a person puts into a plan before tax is left out of
   income. Section 402 speaks of the taxable year, the Code's, and the months whose income is counted are § 435.603(h)'s,
-  in applicants-budget-period-current-monthly-household-income; the stored sources do not say more of how a rule the
+  in applicants-budget-period-current-monthly-household-income, applied by the preamble to the
+  month the State is evaluating, in monthly-income-taken-for-each-month-of-the-review-period;
+  the stored sources do not say more of how a rule the
   Code writes for a taxable year applies to one month's income. The month income counts in is the open question "Is
   income counted for a month assessed for community engagement in the month it is earned or in the month it is
   received?", and this row does not answer it. Whether a person or a household member is a qualified employee of a
@@ -28995,6 +29356,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/pub-l-119-111-2026-12-23.html, for the section and for elective deferral and excess
   deferral (0 lines each), found no amendment of section 402, so the 2024 Edition stands for it (an inference from the
   searches).
+- Corrected: 2026-12-26: the Note said "§ 435.603(h)'s, in applicants-budget-period-current-monthly-household-income"
+  and named no row beside it; decision record 0036, which takes 2.5d's call 16 and names
+  monthly-income-taken-for-each-month-of-the-review-period beside it.
 
 ## Health coverage, dependent care and adoption assistance from an employer
 
@@ -37235,8 +37599,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   names, read in a fetch of eCFR's text for 2026-12-22 made for this increment, in which 1.25F-2T and 1.25F-3T answered
   404; none is quoted, and this row states none of their tests. REG-117199-25 (91 FR 62818, 2026-10-02) proposes 26 CFR
   1.25F-0 to 1.25F-5, among them a 1.25F-1(a)(4) on the eligible student, as this increment's docket and watch check
-  read it; it is a proposal, defines nothing yet, is not stored, and no row rests on it. "Dependent" in (a) takes the
-  meaning 26 U.S.C. 152(a) gives the term for purposes of subtitle A,
+  read it; it is a proposal, is not a final regulation, is not stored, and no row rests on it. "Dependent" in (a) takes
+  the meaning 26 U.S.C. 152(a) gives the term for purposes of subtitle A,
   docs/domain/sources/govinfo/26-usc-152-2024-edition-2026-11-14.html:20 "For purposes of this subtitle, the term" (a
   reading). § 435.603(e)(2) makes its own exception to the methodologies of MAGI-based income for scholarships used for
   education purposes and not for living expenses, in education-scholarships-awards-and-fellowships-excluded-from-income;
@@ -37259,6 +37623,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   reading). Whether a person or a household member, or their dependent, received such amounts, when, from whom and for
   what, whether a State is a covered State and an organization on its list, whether a student is an eligible student,
   whether an amount is in their gross income, and which of their income counts are each the agency's determination.
+- Corrected: 2026-12-26: the Note said "it is a proposal, defines nothing yet, is not stored"; decision record 0036, and
+  close-out review 2026-12-26, red team R4-2: REG-117199-25 lets taxpayers, organizations and States rely on it for
+  qualified contributions made on or after January 1, 2027, in taxable years ending before its final regulations are
+  published, in its section VI, Proposed Applicability Date, as a fetch of its Federal Register text,
+  https://www.federalregister.gov/documents/full_text/text/2026/10/02/2026-20277.txt, read it on 2026-12-26.
 
 ## How the state verifies: reliable information first, then what a person sends
 
@@ -49177,7 +49546,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   what states report to CMS
 - Note: Neither, written both ways first: a person told their State reports the outcome of each eligibility decision, or
   told it does not, has nothing different to do, since the outcomes are data the State reports to CMS, and a report
-  changes no decision on a person's case. The rule does not say whether the data a State sends identify a person, and
+  changes no decision on a person's case (a reading). The rule does
+  not say whether the data a State sends identify a person, and
   the row says nothing of a person's record either way. The preamble gives the category as
   docs/domain/cms-2454-ifc/2026-11094.xml:2395 "(3) outcomes of determinations and redeterminations eligibility;" (91 FR
   33425, the words as printed), and its collection of information requirements as :2475 "Outcomes determinations and
@@ -49204,6 +49574,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   33425, after the page marker on line 2391, and line 2475 on 91 FR 33427, after the page marker on line 2454. Whether a
   person is eligible, and whether the requirement applies to them and they met it, are the agency's determinations, and
   the outcomes a State has reported are a fact CMS and the State hold.
+- Corrected: 2026-12-26: the Note said "changes no decision on a person's case."; decision record 0036, which takes
+  2.8c's call 9 and labels the clause a reading, as the open question "Do the data a State submits to CMS under 42 CFR
+  435.562 identify the individuals they are about?" labels it.
 
 ### monitoring-data-include-population-counts-of-those-subject-and-their-compliance
 
@@ -49610,7 +49983,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   earlier, or a later, month, or is due on an earlier, or a later, date than the transcript gives has nothing different
   to do, since the reporting periods and due dates are CMS's for the State's reports to CMS and set no date a person
   meets. No date in this row is a deadline for a person: the deadline a person meets is the one printed on their letter,
-  as docs/design.md decides under "The letter", and a State's report changes no decision on a person's case. The
+  as docs/design.md decides under "The letter", and a State's
+  report changes no decision on a person's case (a reading). The
   transcript is CMS's, its first page giving its title as docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:2
   "SDIS Eligibility Processing Data Portal Updates: Medicaid Community Engagement" and :3 "Transcript", and it opens :5
   "Hello, and thank you for reviewing this video"; its manifest entry gives it as CMS's transcript of that video, of 8
@@ -49641,6 +50015,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   205 on page 6, which begins on line 173; lines 4124 and 4139 are on 91 FR 33479, after the page marker on line 4061.
   Which report a State began with, and when it submitted it, are facts CMS and the State hold; the State's
   implementation date is the State's, and whether the requirement applies to a person is the agency's determination.
+- Corrected: 2026-12-26: the Note said "changes no decision on a person's case."; decision record 0036, which takes
+  2.8c's call 9 and labels the clause a reading, as the open question "Do the data a State submits to CMS under 42 CFR
+  435.562 identify the individuals they are about?" labels it.
 
 ### transcript-says-new-metrics-9-to-13-are-sub-metrics-of-renewal-outcomes-collected-original-and-updated
 
@@ -49729,7 +50106,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   data portal updates, CMS's Eligibility Processing Data specifications, or OMB's approval of CMS-10434 #66, in the
   skill's watch item on what states report to CMS
 - Note: Neither, written both ways first: a person told their State counts them in this metric, or does not, has nothing
-  different to do, since the metric is a count a State reports to CMS and decides nothing on a person's case. Whether a
+  different to do, since the metric is a count a State reports to
+  CMS and decides nothing on a person's case (a reading). Whether a
   person is a specified excluded individual is the agency's determination, and the rows of the topic on who the
   requirement applies to give the rule, among them specified-excluded-individual-not-subject-to-community-engagement.
   The transcript is CMS's, its first page giving its title as
@@ -49745,7 +50123,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   person, and the row says nothing of either; the rows on § 435.562(d) give its categories. The transcript's determined
   is the State's determination at renewal. Lines 79 to 84 are on page 3, which begins on line 69. Whether a person is a
   specified excluded individual is the agency's determination, and the count a State reports is a fact CMS and the State
-  hold; a State's report changes no decision on a person's case.
+  hold; a State's report changes no decision on a person's case (a reading).
+- Corrected: 2026-12-26: the Note said "decides nothing on a person's case." and "changes no decision on a person's
+  case."; decision record 0036, which takes 2.8c's call 9 and labels each clause a reading, as the open question "Do the
+  data a State submits to CMS under 42 CFR 435.562 identify the individuals they are about?" labels it.
 
 ### transcript-defines-metric-10-as-renewed-applicable-individuals-who-demonstrated-or-met-a-mandatory-exception
 
@@ -49770,7 +50151,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   data portal updates, CMS's Eligibility Processing Data specifications, or OMB's approval of CMS-10434 #66, in the
   skill's watch item on what states report to CMS
 - Note: Neither, written both ways first: a person told their State counts them in this metric, or does not, has nothing
-  different to do, since the metric is a count a State reports to CMS and decides nothing on a person's case. Whether a
+  different to do, since the metric is a count a State reports to
+  CMS and decides nothing on a person's case (a reading). Whether a
   person is an applicable individual, demonstrated community engagement or meets a mandatory exception is the agency's
   determination, and the rows give the rules, among them applicable-individual-defined and
   mandatory-exception-deemed-to-have-met-the-requirement-for-the-month. The transcript is CMS's, its first page giving
@@ -49788,7 +50170,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   exception, and counts those deemed by a short-term hardship exception in metric 11; the row says nothing more of how a
   State sorts a person between them. Lines 79 to 88 are on page 3, which begins on line 69. Whether a person met the
   requirement, or meets a mandatory exception, is the agency's determination, and the count a State reports is a fact
-  CMS and the State hold; a State's report changes no decision on a person's case.
+  CMS and the State hold; a State's report changes no decision on a person's case (a reading).
+- Corrected: 2026-12-26: the Note said "decides nothing on a person's case." and "changes no decision on a person's
+  case."; decision record 0036, which takes 2.8c's call 9 and labels each clause a reading, as the open question "Do the
+  data a State submits to CMS under 42 CFR 435.562 identify the individuals they are about?" labels it.
 
 ### transcript-defines-metric-11-as-renewed-applicable-individuals-deemed-by-a-short-term-hardship-exception
 
@@ -49817,7 +50202,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   skill's watch item on what states report to CMS; state plan amendment: the State's election of the short-term hardship
   exception
 - Note: Neither, written both ways first: a person told their State counts them in this metric, or does not, has nothing
-  different to do, since the metric is a count a State reports to CMS and decides nothing on a person's case. The
+  different to do, since the metric is a count a State reports
+  to CMS and decides nothing on a person's case (a reading). The
   transcript is CMS's, its first page giving its title as docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:2
   "SDIS Eligibility Processing Data Portal Updates: Medicaid Community Engagement" and :3 "Transcript", and it opens :5
   "Hello, and thank you for reviewing this video"; its manifest entry gives it as CMS's transcript of that video, of 8
@@ -49838,7 +50224,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   adds no rule a person meets, so it folds here. Lines 79 to 93 are on page 3, which begins on line 69, and lines 217 to
   219 on page 7, which begins on line 207. Whether a State elected the exception is the State's, and whether a person
   meets it is the agency's determination, and the count a State reports is a fact CMS and the State hold; a State's
-  report changes no decision on a person's case.
+  report changes no decision on a person's case (a reading).
+- Corrected: 2026-12-26: the Note said "decides nothing on a person's case." and "changes no decision on a person's
+  case."; decision record 0036, which takes 2.8c's call 9 and labels each clause a reading, as the open question "Do the
+  data a State submits to CMS under 42 CFR 435.562 identify the individuals they are about?" labels it.
 
 ### transcript-defines-metric-12-as-renewals-determined-ineligible-for-not-meeting-the-requirement-after-notice
 
@@ -49860,7 +50249,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   data portal updates, CMS's Eligibility Processing Data specifications, or OMB's approval of CMS-10434 #66, in the
   skill's watch item on what states report to CMS
 - Note: Neither, written both ways first: a person told their State counts them in this metric, or does not, has nothing
-  different to do, since the metric is a count a State reports to CMS and decides nothing on a person's case. The
+  different to do, since the metric is a count a State reports
+  to CMS and decides nothing on a person's case (a reading). The
   transcript is CMS's, its first page giving its title as docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:2
   "SDIS Eligibility Processing Data Portal Updates: Medicaid Community Engagement" and :3 "Transcript", and it opens :5
   "Hello, and thank you for reviewing this video"; its manifest entry gives it as CMS's transcript of that video, of 8
@@ -49882,7 +50272,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   preamble-says-information-returned-during-reconsideration-is-treated-as-an-application, whatever a State counts. Lines
   94 to 99 are on page 3, which begins on line 69. Whether a person met the requirement, and whether they are eligible,
   are the agency's determinations, and the count a State reports is a fact CMS and the State hold; a State's report
-  changes no decision on a person's case.
+  changes no decision on a person's case (a reading).
+- Corrected: 2026-12-26: the Note said "decides nothing on a person's case." and "changes no decision on a person's
+  case."; decision record 0036, which takes 2.8c's call 9 and labels each clause a reading, as the open question "Do the
+  data a State submits to CMS under 42 CFR 435.562 identify the individuals they are about?" labels it.
 
 ### transcript-defines-metric-13-as-procedural-disenrollments-after-a-notice-of-noncompliance
 
@@ -49904,7 +50297,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   data portal updates, CMS's Eligibility Processing Data specifications, or OMB's approval of CMS-10434 #66, in the
   skill's watch item on what states report to CMS
 - Note: Neither, written both ways first: a person told their State counts them in this metric, or does not, has nothing
-  different to do, since the metric is a count a State reports to CMS and decides nothing on a person's case. The
+  different to do, since the metric is a count a State reports
+  to CMS and decides nothing on a person's case (a reading). The
   transcript is CMS's, its first page giving its title as docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:2
   "SDIS Eligibility Processing Data Portal Updates: Medicaid Community Engagement" and :3 "Transcript", and it opens :5
   "Hello, and thank you for reviewing this video"; its manifest entry gives it as CMS's transcript of that video, of 8
@@ -49926,4 +50320,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   preamble-says-information-returned-during-reconsideration-is-treated-as-an-application, whatever a State counts. Lines
   100 and 101 are on page 3, which begins on line 69, and lines 105 to 107 on page 4, which begins on line 104. Whether
   a person met the requirement, and whether they stay enrolled, are the agency's determinations, and the count a State
-  reports is a fact CMS and the State hold; a State's report changes no decision on a person's case.
+  reports is a fact CMS and the State hold; a State's report changes no decision on a person's case (a reading).
+- Corrected: 2026-12-26: the Note said "decides nothing on a person's case." and "changes no decision on a person's
+  case."; decision record 0036, which takes 2.8c's call 9 and labels each clause a reading, as the open question "Do the
+  data a State submits to CMS under 42 CFR 435.562 identify the individuals they are about?" labels it.

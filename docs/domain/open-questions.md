@@ -667,14 +667,18 @@ answer where it holds a working answer; they restate its title and fields for po
   CFR 435.554(c)(7), the preamble at 91 FR 33370 and 33407, and 7 CFR 273.1. Where a person lives with someone who gets
   SNAP and is not on that SNAP case, it says the agency decides.
 - Error direction: burdensome
-- Next step: If anyone you live with gets SNAP, tell the agency, even if you are not on their case, and until the agency
-  says whether the exclusion applies to you, keep a record of any hours and, where you can, find hours for each month.
+- Next step: Tell the agency if anyone you live with gets SNAP, even if you are not on their case. Keep a record of any
+  hours and, where you can, find hours for each month until the agency says whether the exclusion applies to you.
 - Note: The line on the SNAP household (91 FR 33370) comes in the preamble's discussion of the dependent child, and
   the line on SNAP agency data (91 FR 33407) in its discussion of verification. Research L2 labels the meaning open
   and reads it as the SNAP household as the SNAP agency determined it, not the MAGI household of § 435.603
   (docs/domain/research/2026-10-16-policy/L2-cms-guidance.md:33 and :171), a research record, so it is named here
   rather than cited as a Source. Getting it wrong is dangerous: a person who shares a home with SNAP recipients but
-  is not on their SNAP case, told they are excluded, may not meet a requirement that applies to them.
+  is not on their SNAP case, told they are excluded, may not meet a requirement that applies to them. (Corrected
+  2026-12-26: the next step said "If anyone you live with gets SNAP, tell the agency, even if you are not on their case,
+  and until the agency says whether the exclusion applies to you, keep a record of any hours and, where you can, find
+  hours for each month."; the owner approved new words for it that open with what to do; decision record 0036, which
+  takes 2.10's call 9.)
 
 ### Does the vacatur of the impairment words in the definition of medically frail reach the states that did not sue, in CMS's practice?
 
@@ -1343,15 +1347,18 @@ answer where it holds a working answer; they restate its title and fields for po
   covered by enrollment alone. It shows that month as one the agency decides and asks for any hours or pay the person
   has for it, resting on 42 CFR 435.552(a)(4) and (c)(1) alone.
 - Error direction: burdensome
-- Next step: For the month your term starts, gather any pay stubs or hours for that month along with your enrollment
-  record, and tell the agency the date the term began. Where you can, find other hours for that month until the agency
-  says whether it counts.
+- Next step: Gather your enrollment record and any pay stubs or hours for the month your term starts, and tell the
+  agency the date the term began. Find other hours for that month where you can, until the agency says whether it
+  counts.
 - Note: 42 CFR 435.555(a), at line 3700, lets a State deem a person to have met the requirement for a month in which,
   for all or part of such month, they experience a short-term hardship event; § 435.552 has no such words. Lines 3523
   to 3582 are on 91 FR 33470 and line 3700 on 91 FR 33472. Getting it wrong could go either way: a student whose
   half-time term starts on August 21, told August counts, may not work the hours August needs, and a student told it
   does not count may look for hours they do not need. Whether a person was enrolled in a month is the agency's
-  determination.
+  determination. (Corrected 2026-12-26: the next step said "For the month your term starts, gather any pay stubs or
+  hours for that month along with your enrollment record, and tell the agency the date the term began. Where you can,
+  find other hours for that month until the agency says whether it counts."; the owner approved new words for it that
+  open with what to do; decision record 0036, which takes 2.10's call 9.)
 
 ### Does a student enrolled less than half-time before a school break count their credit hours in a break month?
 
@@ -2229,9 +2236,10 @@ answer where it holds a working answer; they restate its title and fields for po
 - Error direction: dangerous
 - Next step: Answer every letter by the date printed on it. If a notice denies or ends coverage for community engagement
   while your state says it uses the period, ask for a fair hearing by the date the notice gives, and ask the agency
-  whether the period applies to you. If you are enrolled, ask before the date of action, so your coverage can continue
-  until the hearing decision; if the hearing upholds the state's action, the state may ask you to pay back the cost of
-  services you got only because your coverage continued.
+  whether the period applies to you. If the notice gives no date, ask the office that sent it how long you have. If you
+  are enrolled, ask before the date of action, so your coverage can continue until the hearing decision; if the hearing
+  upholds the state's action, the state may ask you to pay back the cost of services you got only because your coverage
+  continued.
 - Note: The letter's word for a state that elects the option is "may suspend" (smd-26-006.txt:51), and it says CMS
   "will not take enforcement action if a state suspends eligibility denials and disenrollments" based on an
   individual's failure to show compliance or an exclusion (lines 61 to 64). It does not say whether a state that
@@ -2241,7 +2249,9 @@ answer where it holds a working answer; they restate its title and fields for po
   of noncompliance and be denied or disenrolled where the state suspends only some, and a person told the state may
   still deny or disenroll them may give up coverage the state keeps. Whether a State uses the period, and how, turns on
   its choice and on CMS's approval; whether a person's denial or disenrollment is suspended is the agency's
-  determination.
+  determination. (Added 2026-12-26: the next step's sentence "If the notice gives no date, ask the office that sent it
+  how long you have.", after "ask the agency whether the period applies to you."; the step had no line for a notice that
+  gives no date to ask for a hearing; decision record 0036, which takes 2.10's call 10.)
 
 ### Under SMD 26-001's first transition path, on what date does the new 6-month eligibility period begin for a person whose 12-month period began more than 6 months before January 1, 2027?
 
@@ -2503,15 +2513,18 @@ answer where it holds a working answer; they restate its title and fields for po
   credits for $380, resting on 42 CFR 435.552(e)(2)(ii) and the preamble at 91 FR 33363 alone. Where a part of an hour
   would decide whether a total reaches 80, it labels the total Conditional and says why.
 - Error direction: burdensome
-- Next step: If your total reaches 80 only with a part of an hour from income, log at least one more hour of another
-  activity for that month if you can, and ask the agency how it counts parts of an hour.
+- Next step: Log at least one more hour of another activity, if you can, for any month whose total reaches 80 only with
+  a part of an hour from income, and ask the agency how it counts parts of an hour.
 - Note: $380 divided by $7.25 is 52.41 to two places, which is HourKeep's arithmetic; 52 is the preamble's. Rounding
   52.41 down and rounding it to the nearest hour both give 52, so the example does not tell the two apart. Lines 3604
   and 3606 of the rule's XML are on 91 FR 33471 and line 700 on 91 FR 33363. Adding the hours is
   hours-added-together-for-the-total. Getting it wrong could go either way: a person credited with 52.41 hours from
   income who has 27.75 hours of community service, told the fraction counts, may stop at a total of 80.16 where a State
   that rounds down counts 79.75, and one told the hours are rounded down may look for hours they do not need. How many
-  hours a person is credited with is the agency's determination.
+  hours a person is credited with is the agency's determination. (Corrected 2026-12-26: the next step said "If your
+  total reaches 80 only with a part of an hour from income, log at least one more hour of another activity for that
+  month if you can, and ask the agency how it counts parts of an hour."; the owner approved new words for it that open
+  with what to do; decision record 0036, which takes 2.10's call 9.)
 
 ### May a State calculate work hours from income when it has information on the hours a person worked but no documentation of them?
 

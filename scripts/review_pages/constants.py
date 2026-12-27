@@ -73,10 +73,22 @@ QUESTION_GROUPS = (
                          "state's adopted rules, or its Medicaid agency, can settle these."),
     (WORKING_ANSWER_GROUP, "These are still open. Until a published source settles each, HourKeep acts on the working "
                            "answer shown, which its maintainer approved and CMS has not published."),
-    (ANSWERED_GROUP, "These were open questions. A published source now answers each, named under its old title."),
+    (ANSWERED_GROUP, "These were open questions. A published source now answers each, named under its old title. "
+                     "The date beside each is the day HourKeep marked it answered."),
     (MOVED_GROUP, "These were open questions. Each is now a state fact, named under its old title, and comments on "
-                  "it go to the fact."),
+                  "it go to the fact. The date beside each is the day HourKeep moved it to the state facts."),
 )
+# A date written YYYY-MM-DD in the open questions page's text, which the page writes month first, as
+# docs/content-standard.md writes dates for people (2.9's call 2 and 2.10's call 8, decision record 0036). One with a
+# letter, digit, underscore, hyphen, slash or full stop just before it, or with a letter, digit, underscore, hyphen,
+# or a full stop and a letter, digit or underscore, just after it, is part of a word, a path or an address, such as
+# cib-2026-11-18.txt, and stays as written.
+ISO_DATE = re.compile(r"(?<![\w/.-])(\d{4})-(\d{2})-(\d{2})(?![\w-]|\.\w)")
+MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+          "November", "December")
+# On a topic page, the line before the link to each question still open whose Raised names the row, at its anchor on
+# the open questions page (2.10's call 3, decision record 0036).
+WAITS_ON_LABEL = "- Waits on the open question: "
 # The two reasons of the Formats that decide a group, as corpus_check's OPEN_REASONS writes them.
 CONFLICT_REASON = "the sources conflict"
 STATE_CHOICE_REASON = "it turns on a choice the state has not published"
@@ -197,6 +209,49 @@ ORIENTATION_SENTENCE_MAX_WORDS = 30
 # ORIENTATION_GRADE_CEILING, and each of its sentences must have at most ORIENTATION_SENTENCE_MAX_WORDS words, an
 # identifier counting as one; a paragraph with no words, or an orientation over either, stops the build.
 ORIENTATION = {
+    "notices-and-fair-hearings": (
+        "This page holds the notice of noncompliance of 42 CFR 435.558. A State must send it when it is unable to "
+        "verify that a person the requirement applies to met it or is deemed to have met it. That is "
+        "send-notice-of-noncompliance. The page holds when the notice comes at application, at renewal and between "
+        "renewals. It holds what the notice must say, the 30 days to answer it, and what follows when they end. It "
+        "also holds fair hearing rights, the notice of action and keeping coverage during an appeal, from 42 CFR part "
+        "431. And it holds CMS letter SMD 26-001 on renewals already scheduled in 2027.\n\n"
+        "A State makes two separate choices about when the notice comes. One is at renewal. The other is for checks "
+        "between renewals, if it makes them. Which choice applies at renewal, where a State's plan records none, is an "
+        "open question. Which applies to checks between renewals, where the plan records none, is another open "
+        "question.\n\n"
+        "The person has 30 calendar days to make a satisfactory showing. The days begin on the date they receive the "
+        "notice, as notice-response-period sets out. The notice counts as received 5 days after the date on it. That "
+        "is so unless the person shows they did not receive it within those 5 days. Without a satisfactory showing, "
+        "the State must first consider every other basis of eligibility. If it then finds the person ineligible on "
+        "every basis, it denies an application with written notice and fair hearing rights. It disenrolls a person "
+        "already enrolled after advance written notice and fair hearing rights.\n\n"
+        "Two sources conflict on what follows the 30 days. Under 42 CFR 435.558(d)(2), as the June 29, 2026 correction "
+        "prints it, the State denies or disenrolls a person found ineligible after no satisfactory showing. CMS letter "
+        "SMD 26-006 says a State with CMS's approval of its hold harmless period, through June 30, 2027 or a shorter "
+        "period, may suspend those denials and disenrollments. The rows are coverage-continues-during-noncompliance, "
+        "deny-application-with-notice-and-hearing-rights and disenroll-with-advance-notice-and-hearing-rights. Which "
+        "governs during the period is an open question.\n\n"
+        "Two sources also conflict on applying again. The rule at 42 CFR 435.558(e) bars restricting a person's "
+        "ability to apply again, or to be covered if found eligible, because of a denial for noncompliance. That is "
+        "no-restriction-on-reapplying. CMS's bulletin of November 18, 2026 says retroactive eligibility would be "
+        "prohibited for any month in which an applicant applied and was found ineligible for any reason. That is "
+        "no-retroactive-coverage-for-a-month-of-a-denied-application, on the page on renewals every 6 months. Whether "
+        "a person found eligible on applying again gets coverage for the month of the denied application is an open "
+        "question.\n\n"
+        "Two sources conflict on renewals already scheduled in 2027 too. The rule at 42 CFR 435.916(a)(1), as the "
+        "interim final rule reprints it, renews eligibility on MAGI-based income once every 12 months and no more "
+        "often. The statute, at SSA 1902(e)(14)(L), has the State redetermine eligibility once every 6 months for the "
+        "adult expansion group, for redeterminations scheduled from 2027. It exempts some American Indians and Alaska "
+        "Natives. The rows are reschedule-2027-renewals-to-six-months, keep-scheduled-2027-renewals and "
+        "first-path-period-not-shorter-than-six-months. Which governs is an open question.\n\n"
+        "In Colorado, two sources conflict on keeping coverage during an appeal. Colorado's rule reinstates services "
+        "back to the date of action where the member requests a hearing not more than 10 days after it. HCPF's appeals "
+        "page has the Office of Administrative Courts get the request no later than 10 days after the date of action. "
+        "The federal row is agency-may-reinstate-within-10-days-after-action. Whether the 10 days run to the member's "
+        "request or to the court's receipt of it is an open question. Whether a person made a satisfactory showing, "
+        "and when they received a notice, are the agency's determinations."
+    ),
     "who-the-requirement-applies-to": (
         "Two terms run through this page. A person the requirement applies to is what the rule calls an applicable "
         "individual, as applicable-individual-defined sets out. A person the rule excludes from it is a specified "
@@ -205,9 +260,10 @@ ORIENTATION = {
         "determination."
     ),
     "medically-frail-or-special-medical-needs": (
-        "On 2026-10-29, in Massachusetts v. Oz, a federal court vacated and set aside some words of the definition of "
-        "medically frail. They are the words that require a condition to significantly impair a person's ability to "
-        "comply. To vacate and set aside words of a rule is to cancel them. The court also enjoined the defendants "
+        "On October 29, 2026, in Massachusetts v. Oz, a federal court vacated and set aside some words of the "
+        "definition of medically frail. They are the words that require a condition to significantly impair a "
+        "person's ability to comply. To vacate and set aside words of a rule is to cancel them. The court also "
+        "enjoined the defendants "
         "from applying those words to the states that sued, Colorado among them. To enjoin is to order someone not to "
         "do something. The enjoined side is the defendants, CMS and HHS and the officials heading them in their "
         "official capacities. It is also their agents, employees, appointees, successors and anyone acting in concert "
@@ -2396,8 +2452,9 @@ ORIENTATION = {
         "section's text. Each row's Note names those parts by letter and number, with the reason. The Treasury's "
         "regulations under these sections, in 26 CFR part 1, are named in a row's Note where one defines a term the "
         "row uses. None is stored, by the owner's ruling recorded in decision record 0035. The row on 139K also names "
-        "REG-117199-25, a proposal that defines nothing yet, and IRS Notice 2027-3. Neither is stored, and no row "
-        "rests on either. No row states a regulation's tests or definitions. Where an answer turns on one, the agency "
+        "REG-117199-25, a proposal and not a final regulation, and IRS Notice 2027-3. Neither is stored, and no "
+        "row rests on either. No row states a regulation's tests or definitions. Where an answer turns on one, "
+        "the agency "
         "applies it, and the answer is Deferred.\n\n"
         "The rows quote the United States Code, 2024 Edition, current through January 6, 2025. Public Law 119-21 "
         "rewrites 108(f)(5) by its section 70119 and adds 139K by its section 70411. Each of those rows states the "
@@ -4202,6 +4259,19 @@ ORIENTATION = {
 # question" stand in the orientation; each of those links to its question's heading on the open questions page. An
 # orientation not keyed here links its first "open question" to the page.
 ORIENTATION_QUESTIONS = {
+    "notices-and-fair-hearings": (
+        "Which renewal option applies where a state's plan records no choice?",
+        "Which option applies to checks between renewals where a state's plan records no choice?",
+        "During a state's hold harmless period, which governs a person who has not shown compliance: the denial and "
+        "disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's "
+        "suspension?",
+        "Does a person found eligible on applying again after a denial for noncompliance get retroactive coverage for "
+        "the month of the denied application?",
+        "For the adult expansion group from 2027, which governs how often eligibility is renewed: the regulation's 12 "
+        "months or the statute's 6?",
+        "In Colorado, do the 10 days for keeping coverage on appeal run to the member's request or to the Office of "
+        "Administrative Courts' receipt of it?",
+    ),
     "medically-frail-or-special-medical-needs": (
         "Does the vacatur of the impairment words in the definition of medically frail reach the states that did not "
         "sue, in CMS's practice?",
@@ -4525,12 +4595,23 @@ START_HERE = {
         "mandatory-exception-deemed-to-have-met-the-requirement-for-the-month",
         "under-19-for-part-of-the-month-is-a-mandatory-exception",
         "medicare-part-a-or-b-is-a-mandatory-exception",
+        "mandatory-group-receiving-cash-assistance",
         "inmate-in-the-3-months-before-the-month-is-a-mandatory-exception",
+        "post-release-exception-counts-from-when-incarceration-ended",
         "inmate-of-a-public-institution-defined",
         "public-institution-defined",
+        "inmate-held-involuntarily-whatever-the-custody-label",
+        "correctional-institutions-include-contracted-and-penal-settings",
+        "hardship-exception-not-applied-to-specified-excluded-individuals",
         "hardship-dependent-minor-child-living-with-the-individual",
         "hardship-dependent-tax-dependent",
         "hardship-dependent-person-the-individual-is-guardian-for",
+        "tax-dependent-defined",
+        "hospital-nursing-facility-icf-or-psychiatric-stay-is-a-hardship-event",
+        "national-emergency-must-affect-ability-to-meet-the-requirement",
+        "stafford-act-exception-lasts-through-the-incident-period",
+        "high-unemployment-county-is-a-hardship-event",
+        "county-hardship-exception-applied-automatically",
     ),
     "work-service-programs-and-school": (
         "educational-program-at-least-half-time",
@@ -4558,10 +4639,23 @@ START_HERE = {
         "applicant-shows-one-to-three-consecutive-months-before-application",
         "enrollee-shows-one-or-more-months-whether-or-not-consecutive",
         "state-may-not-require-consecutive-or-specific-months",
+        "enrollee-review-period-at-renewal-without-more-frequent-checks",
+        "enrollee-review-period-with-more-frequent-checks",
+        "review-period-runs-between-verifications-including-renewal",
+        "excluded-status-not-rechecked-between-renewals-without-new-information",
+        "review-period-on-becoming-applicable-after-change-in-circumstances",
+        "losing-excluded-status-uses-the-change-review-period",
         "state-may-implement-before-january-1-2027",
         "enrollee-first-checked-at-first-renewal-initiated-on-or-after-start",
         "renewal-initiated-when-ex-parte-review-begins",
         "eligibility-effective-up-to-third-month-before-application",
+        "eligibility-may-start-first-day-of-month",
+        "cms-may-temporarily-exempt-a-state-showing-good-faith-effort",
+        "good-faith-effort-request-covers-every-criterion",
+        "good-faith-effort-exemption-expires-by-december-31-2028",
+        "initial-good-faith-effort-exemption-at-most-6-months",
+        "cms-offers-optional-hold-harmless-period-through-june-30-2027",
+        "hold-harmless-covers-failure-to-show-compliance-or-exclusion",
     ),
     "renewals-every-6-months": (
         "six-month-redeterminations-scheduled-from-first-quarter-after-2026",
@@ -4569,25 +4663,43 @@ START_HERE = {
         "six-month-redeterminations-for-adult-group-under-whole-group-waiver",
         "six-month-redeterminations-apply-in-the-50-states-and-dc",
         "most-subject-to-community-engagement-also-renewed-every-6-months",
+        "adult-group-retroactive-coverage-from-month-before-application",
+        "others-retroactive-coverage-from-second-month-before-application",
         "community-engagement-not-assessed-for-retroactive-months",
         "six-month-renewals-under-demonstration-covering-whole-adult-group",
         "no-six-month-renewals-where-adult-group-not-wholly-covered",
         "six-month-renewals-begin-with-renewals-scheduled-from-january-1-2027",
         "other-groups-keep-renewals-every-12-months",
+        "renewal-begins-ex-parte-then-form-with-30-days-to-return",
+        "renewal-completed-by-end-of-eligibility-period",
+        "applicants-from-2027-get-6-month-eligibility-period-from-effective-date",
+        "scheduled-means-when-the-state-initiates-the-renewal",
+        "first-path-6-month-period-granted-from-date-eligibility-is-renewed",
         "move-from-12-month-to-6-month-group-needs-advance-notice",
         "postpartum-move-to-adult-group-notice-before-effective-date-then-6-months",
         "state-plan-amendment-for-six-month-renewals-by-march-31-2027",
     ),
     "income-and-seasonal-work": (
+        "monthly-income-at-least-minimum-wage-times-80-hours",
+        "monthly-income-at-least-federal-minimum-wage-times-80-hours",
+        "federal-minimum-wage-7-25-an-hour",
         "seasonal-worker-average-income-at-least-federal-minimum-wage-times-80-hours",
         "seasonal-worker-defined",
         "seasonal-basis-defined",
+        "monthly-income-determined-from-magi-based-household-income",
         "monthly-income-not-only-earned-income",
+        "monthly-income-counts-income-of-everyone-in-the-household",
+        "applicants-budget-period-current-monthly-household-income",
+        "budget-period-may-include-reasonably-predictable-future-income",
+        "reasonably-predictable-changes-option-for-monthly-income",
+        "work-service-and-program-hours-determined-separately",
         "income-below-threshold-may-be-counted-as-work-hours",
         "income-as-work-hours-is-income-divided-by-federal-minimum-wage",
+        "predictable-changes-method-must-be-used-for-monthly-income-where-elected",
         "seasonal-average-is-the-6-months-before-the-month-assessed",
         "seasonal-average-at-renewal-taken-for-each-month-assessed",
         "income-credited-as-work-hours-combined-with-other-activities",
+        "income-as-hours-only-below-threshold-without-information-on-hours",
     ),
     "household-income": (
         "child-income-not-in-household-income-when-not-required-to-file",
@@ -4597,24 +4709,172 @@ START_HERE = {
         "gross-income-is-all-income-from-whatever-source-derived",
         "unemployment-compensation-is-in-gross-income",
         "social-security-benefit-is-title-ii-monthly-benefit-or-tier-1-railroad-retirement-benefit",
+        "surviving-spouse-defined-for-section-1",
+        "head-of-household-defined",
+        "marital-status-determined-at-close-of-taxable-year-or-at-spouse-death",
+        "married-individual-living-apart-with-child-not-considered-married",
     ),
     "what-else-counts-as-income": (
+        "adjusted-gross-income-is-gross-income-minus-trade-or-business-deductions-not-of-an-employee",
+        "adjusted-gross-income-subtracts-expenses-of-an-eligible-educator-up-to-the-amount-62a2d-allows",
         "adjusted-gross-income-subtracts-deductions-attributable-to-rents-and-royalties",
+        "basic-standard-deduction-limited-where-section-151-deduction-allowable-to-another-taxpayer",
         "interest-on-state-or-local-bond-not-in-gross-income-except-bonds-subsection-b-names",
+        "qualified-foster-care-payments-not-in-gross-income-within-limits-on-number-of-individuals",
+        "qualified-foster-care-payment-defined",
+        "qualified-foster-individual-defined",
+        "qualified-foster-care-placement-agency-defined",
+        "difficulty-of-care-payments-defined",
+        "cafeteria-plan-choice-alone-puts-no-amount-in-gross-income-except-as-subsection-b-provides",
+        "qualified-benefit-defined-for-cafeteria-plans-with-health-flexible-spending-arrangement-limit",
+        "employer-contributions-under-qualified-cash-or-deferred-arrangement-not-treated-as-distributed-because-of-"
+        "election",
+        "elective-deferrals-above-applicable-dollar-amount-included-in-gross-income",
+        "parent-mentor-compensation-disregarded-for-income-eligibility",
+        "qualified-lottery-winnings-or-lump-sum-income-under-80000-counted-in-month-received",
+        "qualified-lottery-winnings-or-lump-sum-income-of-80000-or-more-counted-in-equal-monthly-installments",
+        "income-over-state-threshold-by-lottery-or-lump-sum-rule-stays-eligible-on-undue-hardship",
+        "state-informs-and-assists-individual-losing-eligibility-by-lottery-or-lump-sum-rule",
+        "first-2000-of-rare-disease-clinical-trial-compensation-disregarded-for-income-eligibility",
     ),
-    "pay-put-into-a-retirement-plan": (),
-    "health-coverage-dependent-care-and-adoption-assistance-from-an-employer": (),
-    "other-exclusions-from-gross-income": (),
-    "death-benefits-injury-payments-and-disaster-relief": (),
-    "more-exclusions-from-gross-income": (),
+    "pay-put-into-a-retirement-plan": (
+        "annuity-contributions-by-501c3-or-public-school-employer-excluded-from-gross-income-within-section-415-limit",
+        "compensation-deferred-under-eligible-457b-plan-in-gross-income-only-for-year-paid-or-made-available",
+        "compensation-deferred-under-ineligible-457-plan-in-gross-income-when-no-substantial-risk-of-forfeiture",
+        "ineligible-457-plan-rule-does-not-apply-to-qualified-plans-403-annuities-and-other-exceptions",
+        "designated-roth-contributions-not-excludable-from-gross-income",
+        "qualified-cash-or-deferred-arrangement-must-meet-participation-and-actual-deferral-percentage-tests",
+    ),
+    "health-coverage-dependent-care-and-adoption-assistance-from-an-employer": (
+        "amounts-received-through-accident-or-health-insurance-in-gross-income-to-extent-employer-contributed-or-paid",
+        "medical-care-reimbursements-for-taxpayer-spouse-dependents-and-child-under-27-not-in-gross-income",
+        "employer-provided-coverage-under-accident-or-health-plan-not-in-gross-income-of-employee",
+        "employer-provided-long-term-care-coverage-through-flexible-spending-or-similar-arrangement-in-gross-income",
+        "dependent-care-assistance-under-program-subsection-d-describes-not-in-gross-income-of-employee",
+        "dependent-care-assistance-exclusion-limited-each-taxable-year-with-lower-limit-for-married-separate-return",
+        "excess-dependent-care-assistance-included-in-taxable-year-services-provided-even-if-paid-later",
+        "dependent-care-assistance-exclusion-limited-to-earned-income-or-lesser-of-employee-and-spouse-earned-income",
+        "dependent-care-assistance-paid-to-dependent-of-employee-or-spouse-or-employees-child-under-19-not-excluded",
+        "dependent-care-assistance-not-excluded-unless-provider-identified-on-return-or-due-diligence-shown",
+        "qualified-adoption-expenses-for-adoption-of-child-with-special-needs-increased-by-excess-over-actual-expenses",
+        "adoption-assistance-exclusion-reduced-for-adjusted-gross-income-over-threshold-determined-under-b3",
+    ),
+    "other-exclusions-from-gross-income": (
+        "meals-or-lodging-furnished-for-the-convenience-of-the-employer-excluded-from-gross-income",
+        "de-minimis-fringe-excluded-from-gross-income-including-eating-facility-for-employees",
+        "qualified-transportation-fringe-excluded-from-gross-income",
+    ),
+    "death-benefits-injury-payments-and-disaster-relief": (
+        "amounts-received-under-life-insurance-contract-paid-by-reason-of-death-of-insured-excluded-from-gross-income",
+        "qualified-disaster-relief-payment-excluded-from-gross-income",
+    ),
+    "more-exclusions-from-gross-income": (
+        "discharge-of-indebtedness-in-title-11-case-or-when-taxpayer-is-insolvent-excluded-from-gross-income",
+        "discharge-of-qualified-principal-residence-indebtedness-before-january-1-2026-or-under-written-arrangement-"
+        "excluded",
+        "discharge-of-student-loan-for-working-for-certain-period-in-certain-professions-excluded-from-gross-income",
+        "student-loan-or-private-education-loan-discharged-on-account-of-death-or-disability-excluded-from-gross-"
+        "income",
+        "gain-from-sale-or-exchange-of-property-owned-and-used-as-principal-residence-for-2-of-5-years-excluded",
+    ),
     "how-the-state-verifies": (
+        "reliable-information-includes-claims-adjudicated-in-preceding-12-months",
+        "reliable-information-includes-encounter-data-for-preceding-12-months",
+        "state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible",
+        "before-2028-state-may-require-documentation-or-accept-other-information",
+        "from-2028-state-must-require-documentation-whenever-reasonably-available",
+        "state-must-accept-other-information-when-no-documentation-is-reasonably-available",
+        "no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available",
+        "person-must-have-chance-to-furnish-information-before-denial-on-reliable-information",
+        "through-2027-state-may-require-documentation-or-accept-other-information-even-if-reasonably-available",
+        "person-not-required-to-send-documentation-unless-reliable-information-could-not-verify",
+        "state-must-apply-an-exclusion-whenever-it-has-sufficient-information",
         "burden-estimate-56-percent-due-for-renewal-verified-ex-parte-and-8-8-million-provide-information",
     ),
-    "what-a-person-may-be-asked-for": (),
-    "state-data-sources-and-verification-plan": (),
-    "how-each-activity-and-exclusion-is-verified": (
-        "state-should-verify-monthly-income-with-the-data-sources-it-uses-for-financial-eligibility",
+    "what-a-person-may-be-asked-for": (
+        "data-not-reasonably-compatible-agency-must-seek-additional-information-from-the-individual",
+        "other-information-may-include-documentation-only-where-electronic-data-not-available-and-match-not-effective",
+        "agency-must-provide-a-reasonable-period-to-furnish-additional-information",
+        "agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-"
+        "available",
+        "state-retains-discretion-to-determine-the-length-of-the-reasonable-period-to-furnish-information",
+        "no-denial-termination-or-reduction-unless-agency-sought-more-information-and-gave-notice-and-hearing-rights",
     ),
-    "outreach-about-the-requirement": (),
-    "what-states-report-to-cms": (),
+    "state-data-sources-and-verification-plan": (
+        "verification-plan-supplement-state-requiring-paper-documentation-explains-why-electronic-data-not-effective",
+        "rights-and-consent-of-parents-transfer-to-an-eligible-student",
+        "only-the-eligible-student-may-consent-to-a-national-student-clearinghouse-check",
+        "consent-to-disclose-education-records-must-be-signed-dated-written-and-name-records-purpose-and-recipient",
+        "school-may-disclose-designated-directory-information-including-enrollment-status-without-consent",
+        "directory-information-disclosure-requires-public-notice-and-opt-out-and-consent-if-identified-by-ssn",
+        "state-may-not-use-an-mco-pihp-pahp-or-other-contractor-to-determine-compliance-unless-not-one-and-not-tied-"
+        "to-one",
+        "medicaid-agency-may-delegate-eligibility-determinations-only-to-a-government-agency-with-merit-personnel-"
+        "standards",
+        "preamble-says-states-may-use-managed-care-plans-to-educate-enrollees-share-data-and-refer-to-work-programs",
+        "preamble-says-states-cannot-delegate-to-plans-tracking-unrelated-to-covered-services-or-formal-notifications",
+        "cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans",
+    ),
+    "how-each-activity-and-exclusion-is-verified": (
+        "state-must-try-income-data-sources-for-work-hours-before-asking-the-person",
+        "state-must-have-procedures-to-verify-community-service-hours-in-an-auditable-manner",
+        "information-supporting-community-service-hours-may-include-program-dates-hours-organization-and-contact",
+        "state-encouraged-to-use-snap-data-sources-for-work-program-hours-then-must-seek-them-from-the-person",
+        "state-procedures-for-work-program-hours-must-produce-an-auditable-record",
+        "state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-"
+        "the-person",
+        "state-must-seek-credit-or-instruction-hours-from-a-student-enrolled-less-than-half-time-when-no-data-source-"
+        "has-them",
+        "state-should-verify-monthly-income-with-the-data-sources-it-uses-for-financial-eligibility",
+        "cms-cib-lists-documents-that-could-verify-indian-status-if-the-agency-requires-documentation",
+        "state-must-identify-parents-and-caregivers-promptly-from-reliable-information-then-seek-information-from-the-"
+        "person",
+        "state-must-verify-the-person-cared-for-is-a-dependent-child-or-disabled-individual-and-the-childs-age",
+        "state-must-try-reliable-information-for-the-disability-of-the-person-cared-for-to-the-extent-it-has-their-"
+        "consent",
+        "state-may-not-require-the-cared-for-persons-name-and-without-consent-takes-a-statement-or-screening-tool",
+        "state-should-seek-all-caregiver-information-in-a-single-request-and-may-use-plain-language-screening-"
+        "questions",
+        "state-with-no-data-connection-to-va-must-request-documentation-of-a-veterans-total-disability-rating",
+        "state-must-have-a-process-to-obtain-information-from-the-tanf-and-snap-agencies",
+        "state-must-seek-information-from-the-person-when-tanf-or-snap-returns-nothing-or-is-not-reasonably-compatible",
+        "state-must-accept-an-attestation-of-pregnancy-or-postpartum-entitlement-unless-not-reasonably-compatible",
+        "state-must-use-reliable-information-for-pregnancy-or-postpartum-without-requiring-information",
+        "cms-functional-requirements-list-community-service-and-work-program-hours-by-self-declaration",
+    ),
+    "outreach-about-the-requirement": (
+        "state-must-notify-those-eligible-for-or-enrolled-in-the-adult-group-of-the-requirement",
+        "state-must-notify-demonstration-enrollees-aged-at-least-19-and-under-65-who-meet-the-other-tests",
+        "state-must-notify-demonstration-enrollees-who-are-not-pregnant-and-meet-the-other-tests",
+        "state-must-notify-demonstration-enrollees-not-entitled-to-or-enrolled-in-medicare-who-meet-the-other-tests",
+        "first-outreach-notice-three-months-plus-the-application-months-before-january-1-2027-or-an-earlier-date",
+        "first-outreach-notice-before-a-later-adult-group-or-demonstration-expansion-takes-effect",
+        "outreach-notice-upon-enrollment-between-the-first-notice-and-the-start",
+        "preamble-says-first-outreach-notices-go-in-the-fourth-fifth-or-sixth-month-before-the-start",
+        "outreach-notice-with-the-advance-notice-on-deselection-of-the-short-term-hardship-exception",
+        "outreach-notice-with-the-advance-notice-on-the-anticipated-expiration-of-a-short-term-hardship-event",
+        "outreach-notice-with-the-advance-notice-on-the-loss-of-specified-excluded-status",
+        "outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state",
+        "outreach-notice-explains-who-is-an-applicable-individual-and-the-exclusions",
+        "outreach-notice-gives-the-number-of-months-required-at-renewal",
+        "outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual",
+        "outreach-notice-in-an-additional-modality-the-individuals-electronic-account",
+        "preamble-says-state-must-post-the-outreach-notice-via-the-individuals-preferred-electronic-format",
+        "outreach-notice-may-be-provided-with-an-eligibility-determination-notice-or-other-communication",
+        "outreach-notice-through-mcos-pihps-pahps-pccms-and-pccm-entities-to-their-enrollees-in-the-additional-"
+        "modalities",
+        "preamble-says-states-using-managed-care-plans-are-expected-to-direct-who-gets-the-notice-how-often-and-its-"
+        "content",
+    ),
+    "what-states-report-to-cms": (
+        "monitoring-data-include-population-counts-of-those-subject-and-their-compliance",
+        "state-agency-may-be-subject-to-corrective-action-when-reported-data-are-not-timely-complete-or-of-sufficient-"
+        "quality",
+        "state-agency-may-be-subject-to-corrective-action-when-data-indicate-substantial-noncompliance-or-need-for-"
+        "outreach",
+        "preamble-says-data-indicating-program-integrity-issues-include-outlier-determination-outcomes-in-a-state",
+        "preamble-says-cms-reviews-a-states-data-month-over-month-and-against-other-states",
+        "preamble-says-cms-gives-reasonable-notice-and-opportunity-for-hearing-before-any-financial-withholding",
+        "transcript-says-new-metrics-9-to-13-are-sub-metrics-of-renewal-outcomes-collected-original-and-updated",
+    ),
 }

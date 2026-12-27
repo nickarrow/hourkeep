@@ -22,7 +22,7 @@ from .constants import (
 )
 from .corpus import read_manifest, read_questions, read_rows, read_states, read_topics
 from .landing import landing_page
-from .pages import questions_page, state_facts_page, topic_page
+from .pages import questions_page, raised_by, state_facts_page, topic_page
 
 __all__ = ["REVIEW", "START_HERE", "build", "links"]
 
@@ -48,13 +48,14 @@ def build(root: Path, start_here: Optional[Mapping[str, Sequence[str]]] = None,
     headings = {question.heading for question in questions
                 if MOVED_FIELD not in question.fields and ANSWERED_FIELD not in question.fields}
     pages = {identifier: topic.name for topic in topics for _, group in topic.groups for identifier in group}
+    waits_on = raised_by(questions, rows)
     texts = {LANDING_PAGE: landing_page(topics, start_here)}
     for topic in topics:
         if topic.name + ".md" in (LANDING_PAGE, OPEN_QUESTIONS_PAGE, STATE_FACTS_PAGE):
             raise ValueError("the topic file {}.md has the name of another review page".format(topic.name))
         texts[topic.name + ".md"] = topic_page(topic, rows, start_here.get(topic.name, ()), manifest, pages,
                                                orientation.get(topic.name, ""),
-                                               orientation_questions.get(topic.name, ()), headings)
+                                               orientation_questions.get(topic.name, ()), headings, waits_on)
     texts[OPEN_QUESTIONS_PAGE] = questions_page(questions, rows, pages)
     texts[STATE_FACTS_PAGE] = state_facts_page(read_states(root), pages, manifest)
     return {REVIEW + name: text.encode("utf-8") for name, text in sorted(texts.items())}

@@ -1,11 +1,12 @@
-"""The text of each review page but the landing page: one per topic file, the open questions, with those holding a
-working answer after the other open ones, the questions a published source answers after them and those moved to the
-state facts last, and the state facts, with a choice fact's line for which of its two rows applies."""
+"""The text of each review page but the landing page: one per topic file, each row linking every question still open
+whose Raised names it; the open questions, with those holding a working answer after the other open ones, the
+questions a published source answers after them and those moved to the state facts last, every date in their text
+written month first; and the state facts, with a choice fact's line for which of its two rows applies."""
 
 from __future__ import annotations
 
 import re
-from typing import Dict, List, Sequence, Set
+from typing import Dict, List, Optional, Sequence, Set
 
 from corpus_check.constants import (
     ANSWERED_FIELD, CHOICE_KEY, CHOICE_PAIRS, DOMAIN, IDENTIFIER_SHAPED, MOVED, MOVED_FIELD, NEXT_STEP_FIELD,
@@ -22,7 +23,8 @@ from .constants import (
     FEDERAL_GROUP, IF_WORKING_ANSWER_WRONG, IN_THE_RECORD_LABEL, LANDING_PAGE, MOVED_GROUP, MOVED_OPENING,
     NEXT_STEP_LABEL, NOT_STORED_ADDRESS, OPEN_QUESTIONS_PAGE, ORIENTATION_GRADE_CEILING, ORIENTATION_SENTENCE_MAX_WORDS,
     PLAIN_ANSWER_LABEL, PLAIN_OPENING, QUESTION_GROUPS, STATE_CHOICE_GROUP, STATE_CHOICE_REASON, STATE_RULES_GROUP,
-    THE_RECORD_LABEL, UNDERSTOOD_LABEL, WORKING_ANSWER_GROUP, WORKING_ANSWER_LABEL, WORKING_ANSWER_OPENING,
+    THE_RECORD_LABEL, UNDERSTOOD_LABEL, WAITS_ON_LABEL, WORKING_ANSWER_GROUP, WORKING_ANSWER_LABEL,
+    WORKING_ANSWER_OPENING,
 )
 from .corpus import Question, Topic
 
@@ -118,7 +120,18 @@ def not_stored_lines(row: Row) -> List[str]:
     return ["- Source, not stored yet: [{0}]({0})".format(address) for address in addresses]
 
 
-def row_section(row: Row, manifest: dict, rows: Dict[str, Row], pages: Dict[str, str]) -> List[str]:
+def waits_on_lines(titles: Sequence[str]) -> List[str]:
+    """A line for each of `titles`, the questions still open whose Raised names a row, linking it by the anchor GitHub
+    gives its title on the open questions page, which a heading showing its plain question carries too."""
+    return [WAITS_ON_LABEL + "[{}]({}#{})".format(title, OPEN_QUESTIONS_PAGE, links.heading_anchor(title))
+            for title in titles]
+
+
+def row_section(row: Row, manifest: dict, rows: Dict[str, Row], pages: Dict[str, str],
+                waits_on: Sequence[str] = ()) -> List[str]:
+    """A row: its identifier as the heading, its rule, citation and sources not stored yet, whether a state can choose,
+    a line for each of `waits_on`, the questions still open whose Raised names it, then which way an error would cost
+    a person, who checked it, the comment links and the link to the full row."""
     identifier = row.identifier
     return [
         "### " + identifier,
@@ -126,7 +139,7 @@ def row_section(row: Row, manifest: dict, rows: Dict[str, Row], pages: Dict[str,
         "- The rule: " + first(row, "Rule"),
         "- From: " + links.cite(first(row, "Citation"), manifest),
     ] + not_stored_lines(row) + links.state_choice(
-        first(row, "State election"), lambda text: linked_words(text, rows, pages)) + [
+        first(row, "State election"), lambda text: linked_words(text, rows, pages)) + waits_on_lines(waits_on) + [
         "- If this row were wrong: " + links.if_wrong(first(row, "Error direction")),
         "- Checked: " + links.checked(first(row, "Verified")),
         "- Comment: " + links.comment_links(identifier),
@@ -149,10 +162,13 @@ def start_here_section(topic: Topic, start_here: Sequence[str]) -> List[str]:
 
 
 def topic_page(topic: Topic, rows: Dict[str, Row], start_here: Sequence[str], manifest: dict,
-               pages: Dict[str, str], orientation: str, questions: Sequence[str], headings: Set[str]) -> str:
+               pages: Dict[str, str], orientation: str, questions: Sequence[str], headings: Set[str],
+               waits_on: Optional[Dict[str, List[str]]] = None) -> str:
     """A topic page: its header, its orientation if it has one, Start here if it has start-here rows, then each
     group of the topic file with its rows. `questions` are the titles of the open questions the orientation names,
-    each of which must be in `headings`, the titles of the questions still open on the open questions page."""
+    each of which must be in `headings`, the titles of the questions still open on the open questions page.
+    `waits_on` gives each row the titles of the questions still open whose Raised names it, as raised_by makes it."""
+    waits_on = {} if waits_on is None else waits_on
     in_topic = [identifier for _, identifiers in topic.groups for identifier in identifiers]
     missing = [identifier for identifier in start_here if identifier not in in_topic]
     if missing:
@@ -167,7 +183,7 @@ def topic_page(topic: Topic, rows: Dict[str, Row], start_here: Sequence[str], ma
         lines += ["## " + heading, ""]
         for identifier in identifiers:
             if identifier in rows:
-                lines += row_section(rows[identifier], manifest, rows, pages)
+                lines += row_section(rows[identifier], manifest, rows, pages, waits_on.get(identifier, ()))
     return "\n".join(lines)
 
 
@@ -204,8 +220,9 @@ def plain_lines(question: Question) -> List[str]:
     plain question as the heading, with an empty anchor inside it carrying the anchor GitHub gives the title, then
     IN_THE_RECORD_LABEL and the title as text, unless the plain question is the title word for word, when the title
     is the heading alone; the summary; PLAIN_ANSWER_LABEL and the plain working answer where it holds one, each CFR
-    and Federal Register citation in those two linked; then THE_RECORD_LABEL. A question holding none of them has
-    its title as its heading, as before."""
+    and Federal Register citation in those two linked and every date in them written month first; then
+    THE_RECORD_LABEL. The heading and the title keep their words. A question holding none of them has its title as its
+    heading, as before."""
     if not any(name in question.fields for name in PLAIN_FIELDS):
         return ["### " + question.heading, ""]
     plain = question.fields.get(PLAIN_QUESTION_FIELD, question.heading)
@@ -215,24 +232,42 @@ def plain_lines(question: Question) -> List[str]:
         lines = ['### <a id="{}"></a>{}'.format(links.heading_anchor(question.heading), plain), "",
                  IN_THE_RECORD_LABEL + question.heading, ""]
     if SUMMARY_FIELD in question.fields:
-        lines += [links.cite_in_text(question.fields[SUMMARY_FIELD]), ""]
+        lines += [links.cite_in_text(links.month_first(question.fields[SUMMARY_FIELD])), ""]
     if PLAIN_WORKING_ANSWER_FIELD in question.fields:
-        lines += [PLAIN_ANSWER_LABEL + links.cite_in_text(question.fields[PLAIN_WORKING_ANSWER_FIELD]), ""]
+        answer = links.month_first(question.fields[PLAIN_WORKING_ANSWER_FIELD])
+        lines += [PLAIN_ANSWER_LABEL + links.cite_in_text(answer), ""]
     return lines + [THE_RECORD_LABEL, ""]
+
+
+def held_up(question: Question, rows: Dict[str, Row]) -> List[str]:
+    """The rows a question's Raised names, each once, in the order it names them."""
+    named: List[str] = []
+    for word in IDENTIFIER_WORD.findall(question.fields.get("Raised", "")):
+        if word in rows and word not in named:
+            named.append(word)
+    return named
+
+
+def raised_by(questions: List[Question], rows: Dict[str, Row]) -> Dict[str, List[str]]:
+    """Each row a question still open names in its Raised, with the titles of those questions in the file's order.
+    A question moved to the state facts or answered by a published source names none here (2.10's call 3, decision
+    record 0036)."""
+    found: Dict[str, List[str]] = {}
+    for question in filter(still_open, questions):
+        for identifier in held_up(question, rows):
+            found.setdefault(identifier, []).append(question.heading)
+    return found
 
 
 def question_section(question: Question, rows: Dict[str, Row], pages: Dict[str, str]) -> List[str]:
     """An open question: its heading and the plain layer it holds, as plain_lines gives them, then why it is open,
     who can answer it, the rows it holds up, each linked, then any understandings and working answer it holds,
-    labeled, and the comment links carrying its title."""
-    held_up: List[str] = []
-    for word in IDENTIFIER_WORD.findall(question.fields.get("Raised", "")):
-        if word in rows and word not in held_up:
-            held_up.append(word)
+    labeled, and the comment links carrying its title. Every date in its text is written month first, as
+    links.month_first writes it."""
     return plain_lines(question) + [
-        "- Why it is open: " + links.cite_in_text(question.fields.get("Why it is open", "")),
-        "- Who can answer: " + links.cite_in_text(question.fields.get("Who can answer", "")),
-        "- Rows it holds up: " + ", ".join(row_link(identifier, pages) for identifier in held_up),
+        "- Why it is open: " + links.cite_in_text(links.month_first(question.fields.get("Why it is open", ""))),
+        "- Who can answer: " + links.cite_in_text(links.month_first(question.fields.get("Who can answer", ""))),
+        "- Rows it holds up: " + ", ".join(row_link(identifier, pages) for identifier in held_up(question, rows)),
     ] + working_answer_lines(question) + [
         "- Comment: " + links.comment_links(question.heading),
         "",
@@ -242,14 +277,14 @@ def question_section(question: Question, rows: Dict[str, Row], pages: Dict[str, 
 def moved_section(question: Question) -> List[str]:
     """A question whose part moved to the state facts: its old title, the date and the fact's name as text, and the
     comment links carrying the fact's name. A Moved value not in the checker's form is shown as it is, and its
-    comment links carry the title."""
+    comment links carry the title. The date is written month first."""
     value = question.fields[MOVED_FIELD]
     match = MOVED.match(value)
     if match is None:
         return ["### " + question.heading, "", "- Moved: " + value,
                 "- Comment: " + links.comment_links(question.heading), ""]
     date, name = match.groups()
-    return ["### " + question.heading, "", "- Moved on {} to the state fact `{}`".format(date, name),
+    return ["### " + question.heading, "", "- Moved on {} to the state fact `{}`".format(links.month_first(date), name),
             "- Comment: " + links.comment_links(name), ""]
 
 
@@ -267,8 +302,9 @@ def source_link(value: str) -> str:
 def answered_section(question: Question, rows: Dict[str, Row], pages: Dict[str, str]) -> List[str]:
     """A question a stored source answers, as decision record 0022 sets out: its old title, the date it was
     answered, every Source linked to the stored copy, the rows its Rows names that exist, each linked, or its value
-    as it is when it names none, such as none, its Note, and the comment links carrying its title."""
-    lines = ["### " + question.heading, "", "- Answered on " + question.fields[ANSWERED_FIELD]]
+    as it is when it names none, such as none, its Note, and the comment links carrying its title. Its date, and every
+    date in its Note, is written month first; a Source's path and quoted words stay as written."""
+    lines = ["### " + question.heading, "", "- Answered on " + links.month_first(question.fields[ANSWERED_FIELD])]
     lines += ["- Source: " + source_link(source) for source in question.sources]
     if ROWS_FIELD in question.fields:
         named: List[str] = []
@@ -279,31 +315,35 @@ def answered_section(question: Question, rows: Dict[str, Row], pages: Dict[str, 
                                                                    for identifier in named)
                                                          or question.fields[ROWS_FIELD]))
     if "Note" in question.fields:
-        lines.append("- Note: " + links.cite_in_text(question.fields["Note"]))
+        lines.append("- Note: " + links.cite_in_text(links.month_first(question.fields["Note"])))
     return lines + ["- Comment: " + links.comment_links(question.heading), ""]
 
 
 def working_answer_lines(question: Question) -> List[str]:
     """What an open question holds under decision record 0023, each labeled as not published by CMS: every
     understanding, in order, with its date and event, then the working answer with its date, the error direction's
-    sentence, as a row's is, and the next step, each CFR and Federal Register citation linked as in Why it is open. A
-    value not in the checker's form, which the checker reports, is shown as it is after its label."""
+    sentence, as a row's is, and the next step, each CFR and Federal Register citation linked as in Why it is open and
+    every date written month first. A value not in the checker's form, which the checker reports, is shown as it is
+    after its label, its dates written month first too."""
     lines: List[str] = []
     for value in question.understood:
         match = UNDERSTOOD.match(value)
-        lines.append("- {} ({}, from {}): {}".format(UNDERSTOOD_LABEL, match.group(1), match.group(2),
-                                                     links.cite_in_text(match.group(3))) if match
-                     else "- {}: {}".format(UNDERSTOOD_LABEL, links.cite_in_text(value)))
+        lines.append("- {} ({}, from {}): {}".format(
+            UNDERSTOOD_LABEL, links.month_first(match.group(1)), links.month_first(match.group(2)),
+            links.cite_in_text(links.month_first(match.group(3)))) if match
+            else "- {}: {}".format(UNDERSTOOD_LABEL, links.cite_in_text(links.month_first(value))))
     if WORKING_ANSWER_FIELD not in question.fields:
         return lines
     value = question.fields[WORKING_ANSWER_FIELD]
     match = WORKING_ANSWER.match(value)
-    lines.append("- {} ({}): {}".format(WORKING_ANSWER_LABEL, match.group(1), links.cite_in_text(match.group(2)))
-                 if match else "- {}: {}".format(WORKING_ANSWER_LABEL, links.cite_in_text(value)))
+    lines.append("- {} ({}): {}".format(WORKING_ANSWER_LABEL, links.month_first(match.group(1)),
+                                        links.cite_in_text(links.month_first(match.group(2))))
+                 if match else "- {}: {}".format(WORKING_ANSWER_LABEL, links.cite_in_text(links.month_first(value))))
     if "Error direction" in question.fields:
         lines.append("- {} {}".format(IF_WORKING_ANSWER_WRONG, links.if_wrong(question.fields["Error direction"])))
     if NEXT_STEP_FIELD in question.fields:
-        lines.append("- {} {}".format(NEXT_STEP_LABEL, links.cite_in_text(question.fields[NEXT_STEP_FIELD])))
+        lines.append("- {} {}".format(NEXT_STEP_LABEL,
+                                      links.cite_in_text(links.month_first(question.fields[NEXT_STEP_FIELD]))))
     return lines
 
 
@@ -312,12 +352,16 @@ def still_open(question: Question) -> bool:
 
 
 def check_plain_anchors(questions: List[Question]) -> None:
-    """Raises ValueError, naming both titles, when the anchor GitHub gives a plain question shown as a heading, one
-    of a question still open that differs from its title, equals another question's title anchor or another such
-    plain question's anchor, since a link to either would then find the wrong question (decision record 0028)."""
+    """Raises ValueError, naming both titles, when two questions' titles have the same anchor, or when the anchor
+    GitHub gives a plain question shown as a heading, one of a question still open that differs from its title,
+    equals another question's title anchor or another such plain question's anchor, since a link to either would then
+    find the wrong question (decision record 0028; for two titles, 2.10's call 3, decision record 0036)."""
     titles: Dict[str, List[str]] = {}
     for question in questions:
         titles.setdefault(links.heading_anchor(question.heading), []).append(question.heading)
+    for anchor, named in titles.items():
+        if len(named) > 1:
+            raise ValueError('the titles of "{}" and "{}" have the same anchor, {}'.format(named[0], named[1], anchor))
     plains: Dict[str, str] = {}
     for question in filter(still_open, questions):
         plain = question.fields.get(PLAIN_QUESTION_FIELD)
@@ -339,7 +383,7 @@ def questions_page(questions: List[Question], rows: Dict[str, Row], pages: Dict[
     with no question is left out. The opening paragraph says what the plain layer of decision record 0028 is when any
     question still open holds a plain question, what the labels of decision record 0023 mean when any question holds
     an understanding or a working answer, and names the answered group and the moved group when each is there.
-    Raises ValueError when a plain question's anchor clashes, as check_plain_anchors says."""
+    Raises ValueError when two titles' anchors or a plain question's anchor clash, as check_plain_anchors says."""
     check_plain_anchors(questions)
     opening = ("Each open question is a policy question only CMS, a state or a policy person can answer, and the rows "
                "it names wait on the answer. They are grouped by why they are open, with conflicts first, since each "

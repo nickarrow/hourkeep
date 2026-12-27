@@ -214,8 +214,9 @@ picks an answer to any of them.
   taxpayer and, subject to paragraph (f)(5), all persons whom such individual expects to claim as a tax dependent. Both
   conditions bind: the individual expects to file, and does not expect to be claimed. The State chooses the procedures
   by which a taxpayer may establish that another individual is their tax dependent, which decide under (f)(5) whether
-  that individual is in the taxpayer's household; where it has not chosen, (f)(5) names no procedure, and no default is
-  named. [household-of-taxpayer-not-claimed-as-tax-dependent] 42 CFR 435.603(f)(1); eCFR 2026-12-04
+  that individual is in the taxpayer's household, and its choice reaches only the case of (f)(5)'s procedures and not
+  the rest of (f)(1)'s rule; where it has not chosen, (f)(5) names no procedure, and no default is named.
+  [household-of-taxpayer-not-claimed-as-tax-dependent] 42 CFR 435.603(f)(1); eCFR 2026-12-04
 - Under § 435.603(f)(2), the basic rule for individuals claimed as a tax dependent, in the case of an individual who
   expects to be claimed as a tax dependent by another taxpayer for the taxable year in which an initial determination or
   renewal of eligibility is being made, the household is the household of the taxpayer claiming such individual as a tax

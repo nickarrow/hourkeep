@@ -89,6 +89,7 @@ Two sources conflict on community service. The rule defines it, in [community-se
 - The rule: An applicable individual who is enrolled in an educational program at least half-time demonstrates community engagement for the month. The paragraph sets no number of hours for that enrollment.
 - From: [42 CFR 435.552(a)(4)](https://www.ecfr.gov/current/title-42/section-435.552#p-435.552%28a%29%284%29); [91 FR 33470](https://www.federalregister.gov/citation/91-FR-33470)
 - Can a state choose differently? No.
+- Waits on the open question: [Does the month in which a student's enrollment status begins partway count as a month of enrollment?](open-questions.md#does-the-month-in-which-a-students-enrollment-status-begins-partway-count-as-a-month-of-enrollment)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-01 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=educational-program-at-least-half-time&title=Review:%20educational-program-at-least-half-time), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=educational-program-at-least-half-time), [by email](mailto:policy@hourkeep.app?subject=Review:%20educational-program-at-least-half-time)
@@ -151,6 +152,7 @@ Two sources conflict on community service. The rule defines it, in [community-se
 - The rule: The third kind of work is unpaid work, other than community service as § 435.552(b) defines it. Community service is a way to meet the requirement of its own, under § 435.552(a)(2).
 - From: [42 CFR 435.552(b)](https://www.ecfr.gov/current/title-42/section-435.552#p-435.552%28b%29); [91 FR 33470](https://www.federalregister.gov/citation/91-FR-33470)
 - Can a state choose differently? No.
+- Waits on the open question: [Does unpaid help given to a specific individual outside any organization, or through a group that is neither public nor nonprofit, count as unpaid work?](open-questions.md#does-unpaid-help-given-to-a-specific-individual-outside-any-organization-or-through-a-group-that-is-neither-public-nor-nonprofit-count-as-unpaid-work)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-01 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=unpaid-work-other-than-community-service&title=Review:%20unpaid-work-other-than-community-service), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=unpaid-work-other-than-community-service), [by email](mailto:policy@hourkeep.app?subject=Review:%20unpaid-work-other-than-community-service)
@@ -171,6 +173,7 @@ Two sources conflict on community service. The rule defines it, in [community-se
 - The rule: The preamble says the definition of work does not require that a person be paid for duties or activities performed for the benefit of another individual or entity, and covers unpaid work including, but not limited to, unpaid work as part of a trial period when applying for a job, and unpaid work, such as an internship, to gain experience for a job or industry. Unlike community service, unpaid work can benefit an individual or private entity and does not need to benefit the community.
 - From: Preamble to [42 CFR 435.552(b)](https://www.ecfr.gov/current/title-42/section-435.552#p-435.552%28b%29); [91 FR 33355](https://www.federalregister.gov/citation/91-FR-33355)
 - Can a state choose differently? No.
+- Waits on the open question: [Does unpaid help given to a specific individual outside any organization, or through a group that is neither public nor nonprofit, count as unpaid work?](open-questions.md#does-unpaid-help-given-to-a-specific-individual-outside-any-organization-or-through-a-group-that-is-neither-public-nor-nonprofit-count-as-unpaid-work)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-01 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=unpaid-internships-and-job-trial-periods-are-work&title=Review:%20unpaid-internships-and-job-trial-periods-are-work), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=unpaid-internships-and-job-trial-periods-are-work), [by email](mailto:policy@hourkeep.app?subject=Review:%20unpaid-internships-and-job-trial-periods-are-work)
@@ -183,6 +186,8 @@ Two sources conflict on community service. The rule defines it, in [community-se
 - The rule: For § 435.552, community service means unpaid work, completed voluntarily or because of a mandate by court order, with a structured program, that is completed for the direct benefit of the community under the auspices of public or nonprofit organizations. It includes embedded activities of the program that allow a person to develop skills necessary to complete the community service. What the organizations include, and what they must do, is § 435.552(b)'s community service (i) and (ii).
 - From: [42 CFR 435.552(b)](https://www.ecfr.gov/current/title-42/section-435.552#p-435.552%28b%29); [91 FR 33470](https://www.federalregister.gov/citation/91-FR-33470)
 - Can a state choose differently? No.
+- Waits on the open question: [Does community service required by a mandate other than a court order count?](open-questions.md#does-community-service-required-by-a-mandate-other-than-a-court-order-count)
+- Waits on the open question: [Does unpaid help given to a specific individual outside any organization, or through a group that is neither public nor nonprofit, count as unpaid work?](open-questions.md#does-unpaid-help-given-to-a-specific-individual-outside-any-organization-or-through-a-group-that-is-neither-public-nor-nonprofit-count-as-unpaid-work)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-01 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=community-service-defined&title=Review:%20community-service-defined), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=community-service-defined), [by email](mailto:policy@hourkeep.app?subject=Review:%20community-service-defined)
@@ -254,6 +259,7 @@ Two sources conflict on community service. The rule defines it, in [community-se
 - The rule: The preamble says the statute does not require a person to volunteer for community service, and that community service completed voluntarily or because of a mandate, such as court-ordered community service, still benefits the community. It reads community service activities completed to fulfill a court order or other mandate as countable hours toward meeting the requirement.
 - From: Preamble to [42 CFR 435.552(b)](https://www.ecfr.gov/current/title-42/section-435.552#p-435.552%28b%29); [91 FR 33356](https://www.federalregister.gov/citation/91-FR-33356)
 - Can a state choose differently? No.
+- Waits on the open question: [Does community service required by a mandate other than a court order count?](open-questions.md#does-community-service-required-by-a-mandate-other-than-a-court-order-count)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-01 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=court-ordered-or-other-mandated-service-counts&title=Review:%20court-ordered-or-other-mandated-service-counts), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=court-ordered-or-other-mandated-service-counts), [by email](mailto:policy@hourkeep.app?subject=Review:%20court-ordered-or-other-mandated-service-counts)
@@ -297,6 +303,7 @@ Two sources conflict on community service. The rule defines it, in [community-se
 - The rule: The fourth kind of work program is a program of employment and training for veterans operated by the Department of Labor or the Department of Veterans Affairs. For this paragraph, any employment and training program of the Department of Labor or Veterans Affairs that serves veterans must be an approved work program.
 - From: [42 CFR 435.552(b)](https://www.ecfr.gov/current/title-42/section-435.552#p-435.552%28b%29); [91 FR 33470](https://www.federalregister.gov/citation/91-FR-33470)
 - Can a state choose differently? No.
+- Waits on the open question: [Does a work program for veterans need the approval of the Secretary of Agriculture?](open-questions.md#does-a-work-program-for-veterans-need-the-approval-of-the-secretary-of-agriculture)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-01 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=work-program-for-veterans-dol-or-va&title=Review:%20work-program-for-veterans-dol-or-va), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=work-program-for-veterans-dol-or-va), [by email](mailto:policy@hourkeep.app?subject=Review:%20work-program-for-veterans-dol-or-va)
@@ -524,6 +531,7 @@ Two sources conflict on community service. The rule defines it, in [community-se
 - The rule: The individual's enrollment status begins on the first day of the school term for the educational program.
 - From: [42 CFR 435.552(c)(1)](https://www.ecfr.gov/current/title-42/section-435.552#p-435.552%28c%29%281%29); [91 FR 33470](https://www.federalregister.gov/citation/91-FR-33470)
 - Can a state choose differently? No.
+- Waits on the open question: [Does the month in which a student's enrollment status begins partway count as a month of enrollment?](open-questions.md#does-the-month-in-which-a-students-enrollment-status-begins-partway-count-as-a-month-of-enrollment)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-01 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=enrollment-begins-first-day-of-term&title=Review:%20enrollment-begins-first-day-of-term), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=enrollment-begins-first-day-of-term), [by email](mailto:policy@hourkeep.app?subject=Review:%20enrollment-begins-first-day-of-term)
@@ -534,6 +542,8 @@ Two sources conflict on community service. The rule defines it, in [community-se
 - The rule: The enrollment status continues through normal periods of attendance, vacation and recess. During vacation and recess, the enrollment status is based on the individual's status just before the school break.
 - From: [42 CFR 435.552(c)(2)](https://www.ecfr.gov/current/title-42/section-435.552#p-435.552%28c%29%282%29); [91 FR 33470](https://www.federalregister.gov/citation/91-FR-33470)
 - Can a state choose differently? No.
+- Waits on the open question: [Does a student enrolled less than half-time before a school break count their credit hours in a break month?](open-questions.md#does-a-student-enrolled-less-than-half-time-before-a-school-break-count-their-credit-hours-in-a-break-month)
+- Waits on the open question: [By when must a student be registered for the next school term for their enrollment status to continue?](open-questions.md#by-when-must-a-student-be-registered-for-the-next-school-term-for-their-enrollment-status-to-continue)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-01 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=enrollment-continues-through-vacation-and-recess&title=Review:%20enrollment-continues-through-vacation-and-recess), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=enrollment-continues-through-vacation-and-recess), [by email](mailto:policy@hourkeep.app?subject=Review:%20enrollment-continues-through-vacation-and-recess)
@@ -544,6 +554,7 @@ Two sources conflict on community service. The rule defines it, in [community-se
 - The rule: The enrollment status ends at the end of the month in which the student is expelled, withdraws, completes the school term and is not registered for the next school term (optional terms such as winter or summer sessions excluded), or graduates, unless the student is enrolled in another educational program.
 - From: [42 CFR 435.552(c)(3)](https://www.ecfr.gov/current/title-42/section-435.552#p-435.552%28c%29%283%29); [91 FR 33470](https://www.federalregister.gov/citation/91-FR-33470)
 - Can a state choose differently? No.
+- Waits on the open question: [By when must a student be registered for the next school term for their enrollment status to continue?](open-questions.md#by-when-must-a-student-be-registered-for-the-next-school-term-for-their-enrollment-status-to-continue)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-01 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=enrollment-ends-at-end-of-month-of-leaving&title=Review:%20enrollment-ends-at-end-of-month-of-leaving), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=enrollment-ends-at-end-of-month-of-leaving), [by email](mailto:policy@hourkeep.app?subject=Review:%20enrollment-ends-at-end-of-month-of-leaving)
@@ -555,6 +566,7 @@ Two sources conflict on community service. The rule defines it, in [community-se
 - From: Preamble to [42 CFR 435.552(c)(2)](https://www.ecfr.gov/current/title-42/section-435.552#p-435.552%28c%29%282%29) and (c)(3); [91 FR 33358](https://www.federalregister.gov/citation/91-FR-33358)
 - Can a state choose differently? Yes. The state chooses in its State plan how many consecutive months before the month of application, from 1 to 3, a person must show, and the example's State chooses 1.
 - If the state has not chosen: § 435.556(a)(1) sets no default, and increment 2.7a writes its rows.
+- Waits on the open question: [By when must a student be registered for the next school term for their enrollment status to continue?](open-questions.md#by-when-must-a-student-be-registered-for-the-next-school-term-for-their-enrollment-status-to-continue)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-01 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=school-break-keeps-the-status-before-the-break&title=Review:%20school-break-keeps-the-status-before-the-break), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=school-break-keeps-the-status-before-the-break), [by email](mailto:policy@hourkeep.app?subject=Review:%20school-break-keeps-the-status-before-the-break)
@@ -567,6 +579,7 @@ Two sources conflict on community service. The rule defines it, in [community-se
 - The rule: If an applicable individual is enrolled in an educational program less than half-time, as the school determines, the educational program hours are as § 435.552(d) says. For a program that uses credit hours, each credit hour of instruction is multiplied by 3 to get the education hours in a week.
 - From: [42 CFR 435.552(d)](https://www.ecfr.gov/current/title-42/section-435.552#p-435.552%28d%29), (d)(1) and (d)(1)(i); [91 FR 33470](https://www.federalregister.gov/citation/91-FR-33470)
 - Can a state choose differently? No.
+- Waits on the open question: [Does a student enrolled less than half-time before a school break count their credit hours in a break month?](open-questions.md#does-a-student-enrolled-less-than-half-time-before-a-school-break-count-their-credit-hours-in-a-break-month)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-01 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=less-than-half-time-credit-hour-times-3-a-week&title=Review:%20less-than-half-time-credit-hour-times-3-a-week), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=less-than-half-time-credit-hour-times-3-a-week), [by email](mailto:policy@hourkeep.app?subject=Review:%20less-than-half-time-credit-hour-times-3-a-week)
