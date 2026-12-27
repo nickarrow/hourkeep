@@ -7,7 +7,9 @@ MovedQuestionTest covers a question whose part moved to the state facts, as deci
 state fact named in Why it is open. AnsweredQuestionTest covers a question a stored source answers, and
 NarrowedSentenceTest the sentence that ends Why it is open where a stored source answers part of a question, both as
 decision record 0022 sets out. WorkingAnswerLinesTest covers the understandings and working answers decision record
-0023 adds.
+0023 adds. OpenFormSourceTest covers a Source of a question in the open form, checked as a row's is, and
+NarrowedSentenceTest the narrowed sentence's line and its place at the end of Why it is open, as decision record 0036
+adds them.
 """
 
 from __future__ import annotations
@@ -15,9 +17,9 @@ from __future__ import annotations
 import unittest
 
 from corpus_fixture import (
-    ERROR_DIRECTION_LINE, NEXT_STEP_LINE, OPEN_QUESTIONS, OPEN_QUESTIONS_TEXT, OPEN_TITLE, UNDERSTOOD_LINE,
-    WORKING_ANSWER_ITEM, WORKING_ANSWER_LINE, WORKING_ANSWER_LINES, Corpus, CorpusTestCase, run_checker,
-    with_working_answer,
+    ERROR_DIRECTION_LINE, NEXT_STEP_LINE, OPEN_QUESTIONS, OPEN_QUESTIONS_TEXT, OPEN_TITLE, PDF, PDF_EXTRACTION,
+    UNDERSTOOD_LINE, WORKING_ANSWER_ITEM, WORKING_ANSWER_LINE, WORKING_ANSWER_LINES, Corpus, CorpusTestCase,
+    run_checker, with_pdf_extraction, with_working_answer,
 )
 
 HEADING = 5
@@ -114,6 +116,16 @@ class OpenQuestionsTest(CorpusTestCase):
                                                               "Synthetic fixture text.\n\nMore prose.\n")))
         self.assertFails(self.check_questions(questions_with(NOTE, NOTE + "\nA stray paragraph.\n")),
                          OPEN_QUESTIONS, 18, "only blank lines and headings come between questions")
+
+    def test_a_heading_without_a_blank_line_before_and_after_it_fails(self):
+        # Formats: every heading has a blank line before it, but on line 1, and one after it (decision record 0036,
+        # which takes 2.5a's call 3 and the calls joined to it).
+        for line, side, old, new in ((1, "after", "questions\n\nQuestions", "questions\nQuestions"),
+                                     (4, "before", "text.\n\n### Are", "text.\n### Are"),
+                                     (HEADING, "after", "calendar days?\n\n- Plain", "calendar days?\n- Plain")):
+            with self.subTest(line=line, side=side):
+                self.assertFails(self.check_questions(questions_with(old, new)), OPEN_QUESTIONS, line,
+                                 "a heading needs a blank line {} it".format(side))
 
 
 # A question whose part moved to the state facts, after the valid one: its heading is line 18 and its Moved line 20.
@@ -258,7 +270,7 @@ class AnsweredQuestionTest(CorpusTestCase):
     def test_an_answered_question_passes(self):
         second = '- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4 "30 calendar days"\n'
         for lines in (ANSWERED + ROWS + STORED_SOURCE + ANSWER_NOTE, ANSWERED + ROWS + STORED_SOURCE,
-                      ANSWERED + STORED_SOURCE, ANSWERED + "- Rows: none\n" + STORED_SOURCE,
+                      ANSWERED + "- Rows: none\n" + STORED_SOURCE,
                       ANSWERED + ROWS + STORED_SOURCE + second + ANSWER_NOTE):
             with self.subTest(lines=lines):
                 self.assertPasses(self.check_questions(with_answered(lines)))
@@ -297,6 +309,16 @@ class AnsweredQuestionTest(CorpusTestCase):
         result = self.check_questions(with_answered(ANSWERED + ROWS + ANSWER_NOTE))
         self.assertFails(result, OPEN_QUESTIONS, ANSWERED_HEADING, "{!r} lacks the Source field".format(ANSWERED_TITLE))
         self.assertNotIn("lacks the Why it is open field", result.stdout)
+
+    def test_an_answered_question_without_rows_fails_at_its_heading(self):
+        # Formats: an answered question holds Rows once, none allowed (decision record 0036, which takes 2.9's
+        # call 1). Before, a question with no Rows passed. An empty Rows is told it is empty, and not also that it
+        # is missing.
+        result = self.check_questions(with_answered(ANSWERED + STORED_SOURCE + ANSWER_NOTE))
+        self.assertFails(result, OPEN_QUESTIONS, ANSWERED_HEADING, "{!r} lacks the Rows field".format(ANSWERED_TITLE))
+        result = self.check_questions(with_answered(ANSWERED + "- Rows:\n" + STORED_SOURCE))
+        self.assertFails(result, OPEN_QUESTIONS, ROWS_LINE, "Rows is empty, which counts as missing")
+        self.assertNotIn("lacks the Rows field", result.stdout)
 
     def test_an_answered_value_not_in_the_date_form_fails(self):
         for bad in ("December 9, 2026", "2026-12-9", "2026-12-09, by the bulletin"):
@@ -351,6 +373,47 @@ class AnsweredQuestionTest(CorpusTestCase):
                          "Rows is a field of an answered question only")
 
 
+# The valid question's first Source, line 14, which OpenFormSourceTest replaces.
+FIRST_SOURCE = '- Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3 "not to exceed 90 days"\n'
+FIRST_SOURCE_LINE = 14
+
+
+class OpenFormSourceTest(CorpusTestCase):
+    """Each Source of a question in the open form is checked as a row's is, as an answered question's already was:
+    a source not stored in its form, or a path with a manifest entry, not a PDF, a line that exists and the quoted
+    words on it, its continuation lines joined as a row's are (decision record 0036, which takes 2.7b-2's call 2).
+    Before, only the superseded lines were checked."""
+
+    def test_an_open_questions_source_that_fails_as_a_rows_does_fails_naming_its_line(self):
+        path = "docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml"
+        cases = (
+            (FIRST_SOURCE.replace("431.221.xml", "431.222.xml"),
+             "Source: docs/domain/sources/ecfr/2026-10-14/42-cfr-431.222.xml has no manifest entry"),
+            (FIRST_SOURCE.replace(":3 ", ":9 "), "Source: line 9 does not exist in " + path),
+            (FIRST_SOURCE.replace("90 days", "60 days"),
+             "Source: the quoted words 'not to exceed 60 days' are not on line 3 of " + path),
+            ("- Source: " + path + " line 3\n", "is not 'path:line \"words\"'"),
+            ("- Source: not stored at https://www.ecfr.gov/current/title-42/section-431.221\n",
+             "Source: a source not stored is written 'not stored, <URL>'"),
+        )
+        for source, words in cases:
+            with self.subTest(source=source):
+                self.assertFails(run_checker_on(questions_with(FIRST_SOURCE, source)), OPEN_QUESTIONS,
+                                 FIRST_SOURCE_LINE, words)
+
+    def test_an_open_questions_source_on_a_pdf_fails(self):
+        corpus = with_pdf_extraction()
+        corpus.files[OPEN_QUESTIONS] = questions_with(FIRST_SOURCE, '- Source: ' + PDF + ':2 "Some words"\n')
+        self.assertFails(run_checker(corpus), OPEN_QUESTIONS, FIRST_SOURCE_LINE,
+                         "Source: {} is a PDF, and a PDF is cited by line through its text extraction".format(PDF))
+
+    def test_a_source_not_stored_and_words_run_onto_a_continuation_line_pass(self):
+        for source in ("- Source: not stored, https://www.ecfr.gov/current/title-42/section-431.221\n",
+                       FIRST_SOURCE.replace("not to exceed 90", "not to exceed\n  90")):
+            with self.subTest(source=source):
+                self.assertPasses(run_checker_on(questions_with(FIRST_SOURCE, source)))
+
+
 # A narrowed sentence citing the fixture's stored eCFR section.
 NARROWED = ("Narrowed on 2026-12-09 by docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml:3: the ceiling is 90 "
             "days.")
@@ -381,6 +444,53 @@ class NarrowedSentenceTest(CorpusTestCase):
         path = "docs/domain/sources/ecfr/2026-10-14/42-cfr-431.222.xml"
         self.assertFails(self.check_questions(why_with(NARROWED.replace("431.221.xml", "431.222.xml"))),
                          OPEN_QUESTIONS, 10, "the narrowed sentence's path {} has no manifest entry".format(path))
+
+    def test_a_narrowed_sentence_citing_a_line_that_does_not_exist_fails(self):
+        # Decision record 0036, which takes 2.6a's call 3 and 2.9's call 4: the line is checked as a Source's is,
+        # and its words, which say what the sentence settles, are not compared.
+        path = "docs/domain/sources/ecfr/2026-10-14/42-cfr-431.221.xml"
+        for line in ("9", "0"):
+            with self.subTest(line=line):
+                self.assertFails(self.check_questions(why_with(NARROWED.replace(".xml:3:", ".xml:{}:".format(line)))),
+                                 OPEN_QUESTIONS, 10, "the narrowed sentence's source: line {} does not exist in {}, "
+                                 "which has 4 lines".format(line, path))
+
+    def test_a_narrowed_sentence_citing_a_pdf_fails(self):
+        corpus = with_pdf_extraction()
+        corpus.files[OPEN_QUESTIONS] = why_with("Narrowed on 2026-12-09 by {}:2: some words are settled.".format(PDF))
+        self.assertFails(run_checker(corpus), OPEN_QUESTIONS, 10, "the narrowed sentence's source: {} is a PDF, and a "
+                         "PDF is cited by line through its text extraction".format(PDF))
+
+    def test_a_narrowed_sentence_citing_a_page_line_of_a_pdf_extraction_passes(self):
+        corpus = with_pdf_extraction()
+        corpus.files[OPEN_QUESTIONS] = why_with("Narrowed on 2026-12-09 by {}:1: page 1 settles it.".format(
+            PDF_EXTRACTION))
+        self.assertPasses(run_checker(corpus))
+
+    def test_a_sentence_after_the_last_narrowed_sentence_fails(self):
+        # Decision record 0036, which takes 2.9's call 4: the narrowed sentences end Why it is open, by the sentence
+        # split reading_level.split_sentences makes.
+        self.assertFails(self.check_questions(why_with(NARROWED + " The rule says more.")), OPEN_QUESTIONS, 10,
+                         "a narrowed sentence ends Why it is open; 'The rule says more.' comes after the last one")
+
+    def test_a_narrowed_sentence_citing_with_an_abbreviation_passes(self):
+        # The close-out's third review, A-2: the cut after the last narrowed sentence ends no sentence at a citation
+        # abbreviation, such as a month's, Sec. or et al., which the measure's split would end one at.
+        for settled in ("CMS's deck of Nov. 18, 2026 on inmates settles it", "how Sec. 435.916(a)(1) reads is settled",
+                        "Sept. 3 and Secs. 1 and 2 of 135 Stat. 4 settle it", "Smith et al. and No. 5 settle it",
+                        "pp. 4-5 of Ch. 3, pt. 2 and subch. B settle it", "how (Sec. 435.916(a)(1)) reads is settled",
+                        "CMS (Nov. 18, 2026) settles it"):
+            with self.subTest(settled=settled):
+                self.assertPasses(self.check_questions(why_with(NARROWED.replace("the ceiling is 90 days", settled))))
+
+    def test_a_sentence_after_a_narrowed_sentence_citing_with_an_abbreviation_fails(self):
+        narrowed = NARROWED.replace("the ceiling is 90 days", "CMS's deck of Nov. 18, 2026 settles it")
+        self.assertFails(self.check_questions(why_with(narrowed + " The rule says more.")), OPEN_QUESTIONS, 10,
+                         "a narrowed sentence ends Why it is open; 'The rule says more.' comes after the last one")
+
+    def test_two_narrowed_sentences_ending_why_it_is_open_pass(self):
+        second = NARROWED.replace("2026-12-09", "2026-12-10").replace("the ceiling is 90 days", "the state sets it")
+        self.assertPasses(self.check_questions(why_with(NARROWED + " " + second)))
 
     def test_a_narrowed_sentence_not_in_its_form_fails(self):
         for bad in ("Narrowed on 2026-12-09 by CMS's bulletin: the ceiling is 90 days.",

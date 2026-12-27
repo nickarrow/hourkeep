@@ -42,6 +42,8 @@ NOT_STORED_SOURCE = re.compile(r"^not stored, \S+$")
 
 # A Source: a path, a colon, a line number counted from 1, a space, and quoted words with no double quote inside.
 SOURCE = re.compile(r'^([^"\s][^"]*?):(\d+) "([^"]+)"$')
+# An eCFR date a Citation names, the day the stored eCFR text was read (decision record 0036).
+ECFR_DATE = re.compile(r"\beCFR (\d{4}-\d{2}-\d{2})\b")
 
 # A citation's checks. The tiers whose citation must name a section by its number; a section number is digits, a
 # period and digits, such as 435.558 or 8.057, or a number after the section sign, the word section, SSA or U.S.C.
@@ -118,7 +120,8 @@ RULE_DATE = "2026-06-03"
 # The pairs of rows a state chooses between, as decision record 0006 names them, each pair's first row in the
 # extract's order first, each row beside the words that say which of the two the state takes. A later topic that
 # writes such a choice adds its pair; the checker fails, at CHOICE_PAIRS_FILE, a pair whose two rows are one, a row
-# in two pairs, and a pair the extract holds only one row of or holds second row first. A state's choice is one
+# in two pairs, and a pair the extract holds only one row of or holds second row first, and, at the field in the
+# extract, a pair's row whose State election is no (decision record 0036). A state's choice is one
 # fact, on the pair's first row, and only that fact holds CHOICE_KEY, whose value is one of its pair's identifiers
 # or one of CHOICE_WORDS. NOT_PUBLISHED_KEYS are the keys but status that may be `not published`; each so written,
 # like a choice of `not applicable`, needs a note.
@@ -185,7 +188,9 @@ FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,})")
 # Why it is open starts with one or more of OPEN_REASONS, separated by semicolons, before its first full stop.
 # A question whose part moved to the state facts holds MOVED_FIELD alone, in MOVED's form, and none of the others.
 # A question a stored source answers, as decision record 0022 sets out, holds ANSWERED_FIELDS in their order,
-# Answered, Rows and Note once at most and Source at least once, and none of the others; Rows is its field alone.
+# Answered and Note once at most, Rows exactly once and Source at least once, and none of the others; Rows is its
+# field alone, and is `none` or ROWS_LIST, row identifiers separated by ROWS_SEPARATOR, a comma, "and" or a semicolon,
+# alone or with "and" after it (decision record 0036, which takes 2.9's calls 1 and 5).
 # A question in the open form may hold, after its last Source and before its Note, WORKING_ANSWER_FIELDS in their
 # order, as decision record 0023 sets out: one or more Understood lines, in UNDERSTOOD's form, then a Working answer,
 # in WORKING_ANSWER's form, with an Error direction of ERROR_DIRECTIONS and a Next step after it, each once. An
@@ -272,6 +277,11 @@ PLAIN_FIELDS_OVER_GRADE_FILE = "scripts/corpus_check/constants.py"
 # field added here needs a list there.
 REPEATING_QUESTION_FIELDS = ("Source", UNDERSTOOD_FIELD)  # each may repeat, in a run
 ANSWERED_FIELDS = (ANSWERED_FIELD, ROWS_FIELD, "Source", "Note")
+ROWS_NONE = "none"
+ROWS_LIST = re.compile(r"^[a-z][a-z0-9]*(?:-[a-z0-9]+)*"
+                       r"(?:(?:, and |, |; and |; | and )[a-z][a-z0-9]*(?:-[a-z0-9]+)*)*$")
+ROWS_SEPARATOR = re.compile(r", and |, |; and |; | and ")
+ROWS_FORM = "'none' or row identifiers separated by commas, 'and' or semicolons"
 ANSWERED_FORM = "YYYY-MM-DD"
 # The event ends with its month, spelled out, and its year, such as ", November 2026".
 UNDERSTOOD = re.compile(r"^(\d{4}-\d{2}-\d{2}), from ([^:]+?, (?:January|February|March|April|May|June|July|August"
@@ -291,6 +301,15 @@ WORKING_ANSWER_TITLE = "Open question: "
 NARROWED_START = re.compile(r"\bNarrowed on\b")
 NARROWED = re.compile(r"Narrowed on (\S+) by ([^\s:]+):(\d+): \S")
 NARROWED_FORM = "Narrowed on YYYY-MM-DD by <stored source path>:<line>: <what it settles>."
+# The narrowed sentences end Why it is open: the text from the last NARROWED_START on is one sentence, cut where a
+# token ends in a full stop, question mark or exclamation mark, with any closing quotation marks or brackets after
+# it, as reading_level.split_sentences cuts them, except that no token in reading_level.ABBREV or in
+# NARROWED_ABBREVIATIONS ends one, so a settled clause may cite (decision record 0036, which takes 2.9's call 4, and
+# the close-out's third review, A-2). May, June and July are written whole, so "May." ends a sentence.
+NARROWED_ABBREVIATIONS = frozenset((
+    "Jan.", "Feb.", "Mar.", "Apr.", "Jun.", "Jul.", "Aug.", "Sep.", "Sept.", "Oct.", "Nov.", "Dec.",
+    "Sec.", "Secs.", "Stat.", "No.", "Nos.", "al.", "Cir.", "Ch.", "pt.", "subch.", "pp.",
+))
 MOVED = re.compile(r"^(\d{4}-\d{2}-\d{2}), to the state fact ((?:federal|[a-z]{2}): [a-z0-9]+(?:-[a-z0-9]+)*)\.$")
 MOVED_FORM = "YYYY-MM-DD, to the state fact <state>: <row>."
 # A state fact named in a Moved line or in Why it is open, by its name `<state>: <row>`, which must exist. "The" may
@@ -313,3 +332,16 @@ OPEN_QUESTION_WORDS = re.compile(r"\bopen question", re.IGNORECASE)
 HEADING = re.compile(r"^(#+) (.*)$")
 IDENTIFIER = re.compile(r"^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$")
 FIELD = re.compile(r"^- ([A-Za-z][A-Za-z ]*):(?: (.*))?$")
+# Words quoted outside a Source (decision record 0036, which takes 2.3a's and 2.4's offers, 2.5a's call 3, 2.5b's
+# call 2, 2.7b-1's call 5, 2.7b-2's call 2 and 2.9's call 6). QUOTED_LINE is a `path:line "words"` in a row's Note or
+# in an open question's field other than Source, its path in docs/domain/ and touching no letter, digit, full stop,
+# slash or hyphen before it; one whose path has a manifest entry has its words on that line. QUOTED_TITLE is a title
+# in straight or curly double quotes after "open question" or "open questions", in any case, a comma and "titled" or
+# "named" allowed between; it is the ### heading of a question in OPEN_QUESTIONS, a comma or a full stop at its end
+# inside the quotes allowed. A DATED_MARK opens a mark, `(Corrected YYYY-MM-DD:`, `(Added YYYY-MM-DD;`,
+# `(Added YYYY-MM-DD,` and the like, a colon, semicolon or comma after the date (the comma by the close-out's third
+# review, A-5); the mark runs to the parenthesis that closes it, or to the text's end. Text inside one is history, as
+# the Formats say under "Pointers and dated corrections", and is not read for either.
+QUOTED_LINE = re.compile(r'(?<![A-Za-z0-9./-])(docs/domain/[^\s"]+?):(\d+) "([^"]+)"')
+QUOTED_TITLE = re.compile(r'\bopen questions?,? (?:titled |named )?["\u201c]([^"\u201d]+)["\u201d]', re.IGNORECASE)
+DATED_MARK = re.compile(r"\((?:Corrected|Added|Unverified|Withdrawn) \d{4}-\d{2}-\d{2}[:;,]")

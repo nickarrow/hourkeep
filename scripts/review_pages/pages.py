@@ -15,6 +15,7 @@ from corpus_check.constants import (
 )
 from corpus_check import reading_level
 from corpus_check.questions import open_reasons
+from corpus_check.quotes import unknown_titles
 from corpus_check.rows import Row
 
 from . import links
@@ -22,8 +23,8 @@ from .constants import (
     ANSWERED_GROUP, ANSWERED_OPENING, CONFLICT_GROUP, CONFLICT_REASON, DOMAIN_FROM_REVIEW, EXTRACT_FROM_REVIEW,
     FEDERAL_GROUP, IF_WORKING_ANSWER_WRONG, IN_THE_RECORD_LABEL, LANDING_PAGE, MOVED_GROUP, MOVED_OPENING,
     NEXT_STEP_LABEL, NOT_STORED_ADDRESS, OPEN_QUESTIONS_PAGE, ORIENTATION_GRADE_CEILING, ORIENTATION_SENTENCE_MAX_WORDS,
-    PLAIN_ANSWER_LABEL, PLAIN_OPENING, QUESTION_GROUPS, STATE_CHOICE_GROUP, STATE_CHOICE_REASON, STATE_RULES_GROUP,
-    THE_RECORD_LABEL, UNDERSTOOD_LABEL, WAITS_ON_LABEL, WORKING_ANSWER_GROUP, WORKING_ANSWER_LABEL,
+    PLAIN_ANSWER_LABEL, PLAIN_OPENING, QUESTION_GROUPS, START_HERE_MAX_ROWS, STATE_CHOICE_GROUP, STATE_CHOICE_REASON,
+    STATE_RULES_GROUP, THE_RECORD_LABEL, UNDERSTOOD_LABEL, WAITS_ON_LABEL, WORKING_ANSWER_GROUP, WORKING_ANSWER_LABEL,
     WORKING_ANSWER_OPENING,
 )
 from .corpus import Question, Topic
@@ -33,6 +34,7 @@ from .corpus import Question, Topic
 # the check only has to find misspellings without taking dates and numbers for identifiers.
 IDENTIFIER_WORD = re.compile(r"(?<![a-z0-9-])[a-z0-9]+(?:-[a-z0-9]+)*(?![a-z0-9-])")
 OPEN_QUESTION = re.compile(r"\bopen question\b")
+PAGE_TITLE = "Open questions"  # the open questions page's title, whose anchor no question's may share
 GENERATED = ("This page is generated from HourKeep's policy rows and is not edited by hand. "
              "[How to review and comment](" + LANDING_PAGE + ").")
 REAL_CASE = "Never post or send anything about a real person's case."
@@ -77,7 +79,9 @@ def check_orientation(name: str, orientation: str, rows: Dict[str, Row], questio
                       headings: Set[str]) -> None:
     """Raises ValueError when the orientation of the topic file `name` holds a word shaped like an identifier that is
     no row's; names questions, by title, other than those in `headings`, the open questions still open on the page;
-    names more or fewer questions than it holds words 'open question'; or holds more than one and names none. Then
+    names more or fewer questions than it holds words 'open question'; holds more than one and names none; or quotes
+    a title after "open question", as the checker's quotes.py reads one, that is not in `headings` (decision record
+    0036). Then
     it raises ValueError when a paragraph of it, a part between blank lines, has no words, before anything is
     measured. Then, with each word shaped like an identifier that is a row's counted as one word of one syllable, it
     raises ValueError when the orientation's grade, rounded to one decimal place, is over ORIENTATION_GRADE_CEILING,
@@ -94,6 +98,10 @@ def check_orientation(name: str, orientation: str, rows: Dict[str, Row], questio
     if missing:
         raise ValueError("the orientation of {}.md names questions that are not open questions on the open questions "
                          "page: {}".format(name, "; ".join(missing)))
+    quoted = unknown_titles(orientation, headings)
+    if quoted:
+        raise ValueError("the orientation of {}.md quotes {!r} after 'open question', and it is not an open question "
+                         "on the open questions page".format(name, quoted[0][1]))
     paragraphs = orientation.split("\n\n")
     for number, paragraph in enumerate(paragraphs, 1):
         if not reading_level.words(paragraph):
@@ -167,8 +175,17 @@ def topic_page(topic: Topic, rows: Dict[str, Row], start_here: Sequence[str], ma
     """A topic page: its header, its orientation if it has one, Start here if it has start-here rows, then each
     group of the topic file with its rows. `questions` are the titles of the open questions the orientation names,
     each of which must be in `headings`, the titles of the questions still open on the open questions page.
-    `waits_on` gives each row the titles of the questions still open whose Raised names it, as raised_by makes it."""
+    `waits_on` gives each row the titles of the questions still open whose Raised names it, as raised_by makes it.
+    Raises ValueError when `start_here` holds more than START_HERE_MAX_ROWS rows, names one more than once or names
+    one the topic file does not hold."""
     waits_on = {} if waits_on is None else waits_on
+    if len(start_here) > START_HERE_MAX_ROWS:
+        raise ValueError("the topic file {}.md has {} start-here rows, over the limit of {}".format(
+            topic.name, len(start_here), START_HERE_MAX_ROWS))
+    repeated = sorted({identifier for identifier in start_here if list(start_here).count(identifier) > 1})
+    if repeated:
+        raise ValueError("start-here rows named more than once for the topic file {}.md: {}".format(
+            topic.name, ", ".join(repeated)))
     in_topic = [identifier for _, identifiers in topic.groups for identifier in identifiers]
     missing = [identifier for identifier in start_here if identifier not in in_topic]
     if missing:
@@ -355,10 +372,18 @@ def check_plain_anchors(questions: List[Question]) -> None:
     """Raises ValueError, naming both titles, when two questions' titles have the same anchor, or when the anchor
     GitHub gives a plain question shown as a heading, one of a question still open that differs from its title,
     equals another question's title anchor or another such plain question's anchor, since a link to either would then
-    find the wrong question (decision record 0028; for two titles, 2.10's call 3, decision record 0036)."""
+    find the wrong question (decision record 0028; for two titles, 2.10's call 3, decision record 0036). Raises it too,
+    naming both, when a title or such a plain question has the anchor of one of the page's own headings, its title
+    and the headings of QUESTION_GROUPS, shown or not (the close-out's second review, decision record 0036)."""
+    page_headings = {links.heading_anchor(heading): heading
+                     for heading in [PAGE_TITLE] + [group for group, _ in QUESTION_GROUPS]}
     titles: Dict[str, List[str]] = {}
     for question in questions:
-        titles.setdefault(links.heading_anchor(question.heading), []).append(question.heading)
+        anchor = links.heading_anchor(question.heading)
+        if anchor in page_headings:
+            raise ValueError('the title of "{}" has the anchor {}, which the open questions page\'s heading "{}" has '
+                             'too'.format(question.heading, anchor, page_headings[anchor]))
+        titles.setdefault(anchor, []).append(question.heading)
     for anchor, named in titles.items():
         if len(named) > 1:
             raise ValueError('the titles of "{}" and "{}" have the same anchor, {}'.format(named[0], named[1], anchor))
@@ -368,6 +393,9 @@ def check_plain_anchors(questions: List[Question]) -> None:
         if plain is None or plain == question.heading:
             continue
         anchor = links.heading_anchor(plain)
+        if anchor in page_headings:
+            raise ValueError('the plain question of "{}" has the anchor {}, which the open questions page\'s heading '
+                             '"{}" has too'.format(question.heading, anchor, page_headings[anchor]))
         others = [title for title in titles.get(anchor, []) if title != question.heading]
         if others:
             raise ValueError('the plain question of "{}" has the anchor {}, which the title of "{}" has too'.format(
@@ -396,7 +424,7 @@ def questions_page(questions: List[Question], rows: Dict[str, Row], pages: Dict[
         opening += " " + ANSWERED_OPENING
     if any(question_group(question) == MOVED_GROUP for question in questions):
         opening += " " + MOVED_OPENING
-    lines = header("Open questions") + [opening, ""]
+    lines = header(PAGE_TITLE) + [opening, ""]
     for group, sentence in QUESTION_GROUPS:
         in_group = [question for question in questions if question_group(question) == group]
         if in_group:

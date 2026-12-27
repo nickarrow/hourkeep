@@ -9,7 +9,9 @@ question still open either. After those checks, increment 2.11b holds each orien
 ceiling: one over grade 12.0, rounded to one decimal place, by scripts/corpus_check/reading_level.py with each row
 identifier counted as one word of one syllable, stops the build, and so does a sentence of more than 30 words, the
 limit the owner set on 2026-12-17. Each paragraph, a part between blank lines, is held to the ceiling too, as the
-owner decided on 2026-12-18, and a paragraph with no words stops the build before it is measured. The fixture is
+owner decided on 2026-12-18, and a paragraph with no words stops the build before it is measured. A title the
+orientation quotes after "open question" that is not an open question still open on the page stops the build too,
+as decision record 0036 adds. The fixture is
 test_review_pages.py's, with a second open question, a question moved to the state facts and an answered question
 added here. Each grade in a comment was worked by hand.
 """
@@ -117,6 +119,20 @@ class OrientationTest(GeneratorTestCase):
         for questions in ((FIRST,), (FIRST, SECOND, FIRST)):
             with self.subTest(questions=questions):
                 self.assertStops(TWO_QUESTIONS, questions, "names {} questions".format(len(questions)))
+
+    def test_a_title_quoted_after_open_question_that_is_no_open_question_on_the_page_stops_the_build(self):
+        # Decision record 0036, which takes 2.7b-1's call 5 and the calls joined to it: a title an orientation
+        # quotes after "open question" is that of a question still open on the page, as a named question's is.
+        for title in ("Are the 30 days business days?", MOVED, ANSWERED):
+            with self.subTest(title=title):
+                self.assertStops('The time to answer is the open question "{}".'.format(title), None,
+                                 "the orientation of fair-hearings.md quotes {!r} after 'open question', and it is "
+                                 "not an open question on the open questions page".format(title))
+
+    def test_a_title_quoted_after_open_question_that_is_an_open_question_passes(self):
+        orientation = 'The time to answer is the open question \u201c{}\u201d.'.format(FIRST)
+        self.assertIn("The time to answer is the [open question](open-questions.md) \u201c" + FIRST + "\u201d.",
+                      self.topic_page(orientation))
 
     def test_a_word_shaped_like_an_identifier_that_names_no_row_stops_the_build(self):
         self.assertStops("As notice-response-period and notice-responce-period say.", None, "notice-responce-period")

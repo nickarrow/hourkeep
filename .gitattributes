@@ -32,3 +32,6 @@ docs/domain/states/*.json text eol=lf
 .kiro/skills/medicaid-community-engagement/SKILL.md text eol=lf
 .kiro/skills/medicaid-community-engagement/watch-list.md text eol=lf
 .kiro/skills/medicaid-community-engagement/references/*.md text eol=lf
+# The checker compares each review page byte for byte with what the generator makes, whose lines end in LF, so the
+# pages stay LF too (2.9's call 7, decision record 0036).
+docs/review/*.md text eol=lf

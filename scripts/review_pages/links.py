@@ -6,16 +6,17 @@ from __future__ import annotations
 
 import re
 from datetime import date
-from typing import Callable, List, Optional, Tuple
+from typing import Callable, List, Optional, Sequence, Tuple
 from urllib.parse import quote
 
 from corpus_check.constants import QUOTATION_MARKS, STATE_ELECTION
 
 from .constants import (
-    CCR_DRAFT_PART, CCR_DRAFT_SOURCE, CCR_PART, CCR_SOURCE, CFR_DEFINITIONS, CFR_LISTED, CFR_PARAGRAPH, CFR_PART,
-    CFR_SECTION_SIGN, CFR_TITLE, CFR_TITLE_42, CFR_URL, COURT_CASES, DOCKET_ENTRY_PART, EMAIL, FAQ_PART, FAQ_SOURCE,
-    FR_PART, FR_URL, GOOGLE_FORM_FOR, GUIDANCE_PART, GUIDANCE_SOURCE, ISO_DATE, ISSUE_FORM, MONTHS, NOT_RECORDED,
-    PUBLIC_LAW_PART, PUBLIC_LAW_URL, SMD_PART, SMD_SOURCE, SSA_PART, SSA_URL, USC_PART, USC_SOURCE,
+    ANY_EDITION, CCR_DRAFT_PART, CCR_DRAFT_SOURCE, CCR_PART, CCR_SOURCE, CFR_DEFINITIONS, CFR_LISTED, CFR_PARAGRAPH,
+    CFR_PART, CFR_SECTION_SIGN, CFR_TITLE, CFR_TITLE_42, CFR_URL, COURT_CASES, DOCKET_ENTRY_PART, EMAIL, FAQ_PART,
+    FAQ_SOURCE, FR_PART, FR_URL, GOOGLE_FORM_FOR, GUIDANCE_PART, GUIDANCE_SOURCE, ISO_DATE, ISSUE_FORM, MONTHS,
+    NOT_RECORDED, PUBLIC_LAW_PART, PUBLIC_LAW_URL, SMD_PART, SMD_SOURCE, SSA_PART, SSA_URL, USC_EDITION, USC_PART,
+    USC_SOURCE,
 )
 
 IF_WRONG = {
@@ -80,10 +81,12 @@ def cfr_address(match) -> str:
     return section_address(*match.group(1, 2, 3))
 
 
-def cite_part(part: str, manifest: dict, entries: Optional[str] = None) -> str:
+def cite_part(part: str, manifest: dict, entries: Optional[str] = None, editions: Sequence[str] = ()) -> str:
     """One part of a citation, the words its pattern matches linked to the official text, or the part as it is.
     `entries` is the path of the stored entries of the case the citation names, with {} for the entry's number, or
-    None when it names no such case."""
+    None when it names no such case. `editions` are the years of the United States Code the citation names, of which
+    a U.S.C. part links only a stored copy; where it names none, the copy last in the manifest is linked."""
+    edition = "(?:" + "|".join(editions) + ")" if editions else ANY_EDITION
     linkers = (
         (CFR_PART, cfr_address),
         (FR_PART, lambda match: FR_URL.format(match.group(1), match.group(2))),
@@ -97,7 +100,7 @@ def cite_part(part: str, manifest: dict, entries: Optional[str] = None) -> str:
         (SSA_PART, lambda match: SSA_URL[match.group(1)]),
         (PUBLIC_LAW_PART, lambda match: PUBLIC_LAW_URL),
         (USC_PART, lambda match: source_address(manifest, re.compile(
-            USC_SOURCE.format(re.escape(match.group(1)), re.escape(match.group(2).lower()))).match)),
+            USC_SOURCE.format(re.escape(match.group(1)), re.escape(match.group(2).lower()), edition)).match)),
         (DOCKET_ENTRY_PART,
          lambda match: entry_address(manifest, entries.format(match.group(1))) if entries is not None else None),
     )
@@ -114,9 +117,11 @@ def cite_part(part: str, manifest: dict, entries: Optional[str] = None) -> str:
 
 def cite(citation: str, manifest: dict) -> str:
     """A Citation, each part, separated by '; ', linked where the pages know its official text. A docket entry links
-    only where the citation names the docket number of a case in COURT_CASES, which a later part may leave out."""
+    only where the citation names the docket number of a case in COURT_CASES, which a later part may leave out, and
+    a U.S.C. section only to a stored copy of an edition the citation names, USC_EDITION, where it names one."""
     entries = next((path for number, path in COURT_CASES.items() if number in citation), None)
-    return "; ".join(cite_part(part, manifest, entries) for part in citation.split("; "))
+    editions = USC_EDITION.findall(citation)
+    return "; ".join(cite_part(part, manifest, entries, editions) for part in citation.split("; "))
 
 
 def cite_in_text(text: str) -> str:

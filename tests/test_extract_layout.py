@@ -70,6 +70,30 @@ class ExtractLayoutTest(CorpusTestCase):
             "# Another topic\n\n## Answering a notice\n\n" + NOTICE_ITEM)
         self.assertPasses(run_checker(corpus))
 
+    def test_a_topic_heading_used_twice_fails(self):
+        # Formats: the extract has one ## heading per topic (decision record 0036, which takes 2.6a's call 6).
+        result = self.check_extract(extract_with("### notice-response-period", "## {}\n\n### notice-response-period"
+                                                 .format("Notices of noncompliance and fair hearings")))
+        self.assertFails(result, EXTRACT, 20, "the topic heading 'Notices of noncompliance and fair hearings' is "
+                         "used twice; it was first used at line 5")
+
+    def test_a_second_title_in_the_introduction_fails(self):
+        # Formats: the extract has one # title, its first line (decision record 0036, which takes 2.5b's call 2).
+        result = self.check_extract(extract_with("one rule per row.\n", "one rule per row.\n\n# Another title\n"))
+        self.assertFails(result, EXTRACT, 5, "the extract has one # title, on its first line")
+
+    def test_a_heading_without_a_blank_line_before_and_after_it_fails(self):
+        # Formats: every heading has a blank line before it, but on line 1, and one after it (decision record 0036,
+        # which takes 2.5a's call 3 and the calls joined to it).
+        for line, side, old, new in (
+                (1, "after", "extract\n\nThe rows", "extract\nThe rows"),
+                (5, "after", "hearings\n\n### hearing", "hearings\n### hearing"),
+                (19, "before", "fixture row.\n\n### notice", "fixture row.\n### notice"),
+                (20, "after", "### notice-response-period\n\n", "### notice-response-period\n")):
+            with self.subTest(line=line, side=side):
+                self.assertFails(self.check_extract(extract_with(old, new)), EXTRACT, line,
+                                 "a heading needs a blank line {} it".format(side))
+
     def test_another_heading_level_after_the_introduction_fails(self):
         result = self.check_extract(extract_with("### notice-response-period", "#### notice-response-period"))
         self.assertFails(result, EXTRACT, 20, "only ## topics and ### rows")

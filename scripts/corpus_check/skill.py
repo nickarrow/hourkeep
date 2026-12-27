@@ -1,8 +1,9 @@
 """The skill, .kiro/skills/medicaid-community-engagement/: its main file, SKILL.md, with its frontmatter, length,
 headings, links to its topic files and link to its watch list file, watch-list.md, which must exist; and each topic
 file in references/, with its title, which is the ## heading of a topic in the extract and no other topic file's
-title, its length, its groups, and each rule item's identifier, citation and numbers, and that the item's row stands
-under the topic the file's title names. An item that restates an open question's working answer is checked against
+title, linked in the order of those headings, its length, its groups, and each rule item's identifier, citation and
+numbers, each in its row's Rule or State election, and that the item's row stands under the topic the file's title
+names. An item that restates an open question's working answer is checked against
 the working answers instead, each of which has exactly one such item (decision record 0023)."""
 
 from __future__ import annotations
@@ -133,6 +134,25 @@ def check_watch_list(root: Path, files: Optional[List[str]], stripped: List[str]
             return
     problems.append(Problem(SKILL, start, "{} does not link {}".format(WATCH_LIST_HEADING,
                                                                        WATCH_LIST[len(SKILL_FOLDER):])))
+def check_topic_order(target: str, number: int, data: bytes, topics: List[str], last: Optional[Tuple[int, str]],
+                      problems: List[Problem]) -> Optional[Tuple[int, str]]:
+    """A topic file linked from ## Topics at line `number`, whose title must come after `last`'s among `topics`, the
+    extract's ## headings, so the links keep the extract's order (decision record 0036, which takes 2.5b's call 2 and
+    2.5c's call 10). Returns its place and title, or `last` when its title is no topic's, which is reported where
+    the title stands."""
+    lines = decoded_lines(data)
+    title = lines[0][2:].strip() if lines and TOPIC_TITLE.match(lines[0]) else ""
+    if title not in topics:
+        return last
+    place = topics.index(title)
+    if last is not None and place < last[0]:
+        problems.append(Problem(SKILL, number, "the topic link {} is out of order; {} links the topic files in the "
+                                "order of the extract's ## headings, and its title, {!r}, comes before {!r} "
+                                "there".format(target, TOPICS_HEADING, title, last[1])))
+        return last
+    return place, title
+
+
 def reference_files(root: Path, files: Optional[List[str]]) -> List[str]:
     """Every .md file directly in references/, as git lists them, or from the disk when git could not list them."""
     if files is not None:
@@ -212,10 +232,14 @@ def check_rule_item(path: str, text: str, first: int, by_identifier: Dict[str, R
         problems.append(Problem(path, first, "the citation {!r} is not {}'s citation, {!r}".format(
             citation, identifier, row_citation)))
         matched = False
-    in_rule = set(NUMBER.findall(CITATION_PARAGRAPH.sub(" ", " ".join(row.values("Rule")))))
+    # A number may stand in the row's State election too, such as a paragraph the state's choice turns on (decision
+    # record 0036, which takes 2.5b's call 12).
+    in_rule = set(NUMBER.findall(CITATION_PARAGRAPH.sub(" ", " ".join(row.values("Rule")
+                                                                      + row.values("State election")))))
     for number in NUMBER.findall(CITATION_PARAGRAPH.sub(" ", before)):
         if number not in in_rule:
-            problems.append(Problem(path, first, "the number {} is not in {}'s Rule".format(number, identifier)))
+            problems.append(Problem(path, first, "the number {} is not in {}'s Rule or State election".format(
+                number, identifier)))
             matched = False
     if matched:
         counts.skill_items += 1
@@ -323,6 +347,7 @@ def check_skill(root: Path, files: Optional[List[str]], rows: List[Row], topics:
     # an unlinked topic file is reported and still has its rule items checked and counted.
     topic_files: List[Tuple[str, bytes]] = []
     linked = set()
+    last: Optional[Tuple[int, str]] = None  # the place in the extract and the title of the last linked topic file
     for target, number in links:
         path = SKILL_FOLDER + target
         if path in linked:
@@ -338,6 +363,7 @@ def check_skill(root: Path, files: Optional[List[str]], rows: List[Row], topics:
             problems.append(Problem(SKILL, number, "the topic link {} names no file".format(target)))
         else:
             topic_files.append((path, topic))
+            last = check_topic_order(target, number, topic, topics, last, problems)
     for path in reference_files(root, files):
         if path in linked:
             continue

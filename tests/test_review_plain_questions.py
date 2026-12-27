@@ -219,6 +219,38 @@ class PlainQuestionsPageTest(GeneratorTestCase):
                     self.pages()
                 self.assertIn('"{}" and "{}"'.format(BARE_TITLE, other), str(raised.exception))
 
+    def test_an_answered_or_moved_questions_title_sharing_an_open_titles_anchor_stops_the_build(self):
+        # The close-out's second review, 2026-12-26: every question's title is a heading on the page, so an answered
+        # or moved question's title clashes with an open question's as two open titles do (decision record 0036).
+        for closed, title in ((ANSWERED_TEXT, ANSWERED_TITLE), (MOVED_QUESTION_TEXT, "Which path did Colorado take?")):
+            with self.subTest(title=title):
+                other = title.rstrip("?") + "!"
+                self.rewrite(BARE_TEXT.replace(BARE_TITLE, other), closed)
+                with self.assertRaises(ValueError) as raised:
+                    self.pages()
+                self.assertIn(other, str(raised.exception))
+                self.assertIn(title, str(raised.exception))
+
+    def test_a_title_sharing_an_anchor_with_one_of_the_pages_own_headings_stops_the_build(self):
+        # The close-out's second review, 2026-12-26: the page's # title and its ## group headings have anchors too,
+        # and a link to a question whose title shares one would find the heading first (decision record 0036).
+        for heading in ("Open questions", "Questions about the federal rule", "Moved to the state facts"):
+            for closed in ("", ANSWERED_TEXT.replace(ANSWERED_TITLE, heading + "?")):
+                with self.subTest(heading=heading, answered=bool(closed)):
+                    texts = (BARE_TEXT, closed) if closed else (BARE_TEXT.replace(BARE_TITLE, heading + "?"),)
+                    self.rewrite(*texts)
+                    with self.assertRaises(ValueError) as raised:
+                        self.pages()
+                    self.assertIn('"{}?"'.format(heading), str(raised.exception))
+                    self.assertIn('"{}"'.format(heading), str(raised.exception))
+
+    def test_a_plain_question_sharing_an_anchor_with_one_of_the_pages_own_headings_stops_the_build(self):
+        self.rewrite(clashing("Do the 30 days count weekends?", "Where the sources conflict?"))
+        with self.assertRaises(ValueError) as raised:
+            self.pages()
+        self.assertIn('"Do the 30 days count weekends?"', str(raised.exception))
+        self.assertIn('"Where the sources conflict"', str(raised.exception))
+
     def test_distinct_anchors_build(self):
         self.rewrite(clashing("Do the 30 days count weekends?", "When do the 30 days start?"),
                      clashing("Do the 10 days count weekends?", "When do the 10 days start?"), BARE_TEXT)

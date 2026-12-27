@@ -163,7 +163,13 @@ question. A question about a state's own choice is not marked answered, and an a
 count. A question a source answers in part stays in the open form, and its Why it is open ends, after its one or two
 sentences, with a sentence in the form `Narrowed on YYYY-MM-DD by <stored source path>:<line>: <what it settles>.`, as a
 question whose state's part moved ends with its sentence, so the review page says what was settled and where. (Added
-2026-12-09; decision record 0022.)
+2026-12-09; decision record 0022.) An answered question holds `Rows` exactly once, and its value is `none` or row
+identifiers separated by commas, `and` or semicolons, which the checker enforces. Where Why it is open holds more than
+one narrowed sentence, the last of them is its last sentence; the checker fails a sentence after it. It counts a
+sentence as ending at a word that ends in a full stop, question mark or exclamation mark, with any closing quotation
+marks or brackets after it, unless the word is an abbreviation it lists, the measure's and those a citation uses,
+such as `Nov.`, `Sept.`, `Sec.`, `Stat.`, `No.`, `et al.`, `Cir.`, `Ch.`, `pt.`, `subch.` and `pp.`. (Added
+2026-12-27; decision record 0036, which takes 2.9's calls 1, 4 and 5, and the close-out's third review, A-2.)
 
 An open question may also hold two kinds of line, as decision record 0023 sets out, after its last `Source` and before
 its `Note`. Both are the owner's, in words he approves. Neither answers or narrows the question, which keeps the open
@@ -271,7 +277,10 @@ The fields, all required, and a field with an empty value counts as missing:
 - Citation: the provision down to the paragraph, then the Federal Register page of the printing that governs it: for
   §§ 435.557 and 435.558, the June 29 correction; for the rest of the interim final rule, the June 3 printing. A
   provision older than the rule cites its CFR paragraph and the eCFR date it was read on instead, because eCFR's
-  source notes do not say which of several documents set a given paragraph. A statute or regulation citation names a
+  source notes do not say which of several documents set a given paragraph. Each eCFR date a Citation names, as
+  `eCFR YYYY-MM-DD`, is the date of eCFR text one of the row's Sources rests on: a file in
+  `docs/domain/sources/ecfr/<date>/`, or one whose manifest entry gives that `ecfr_date`. (Added 2026-12-27; decision
+  record 0036, which takes 2.6b's call 7.) A statute or regulation citation names a
   section by its number. Any other names the document and, where the document has them, its page, section or docket
   entry. The parts are separated by `; `, a semicolon and one space, as in `42 CFR 435.558(a)(2); 91 FR 39030`.
 - Source: a stored file with a manifest entry, a line in it, and a few words in quotes that appear on that line.
@@ -318,6 +327,11 @@ The checker reads a row this way:
 - The extract's first line is its `#` title, at least one line of introduction follows, and prose is allowed only
   there, before the first `##` heading. Each topic is a `##` heading that holds only rows. This increment's is
   `## Notices of noncompliance and fair hearings`.
+- The extract has one `#` title, its first line, and one `##` heading per topic, which the checker enforces: a second
+  `#` line, or a `##` heading whose text an earlier one has, fails. Every heading of the extract has a blank line
+  before it, unless it is on line 1, and one after it, unless it is the file's last line, and so does every heading of
+  `open-questions.md`; the topic files keep no such rule, since most have none after their title. (Added 2026-12-27;
+  decision record 0036, which takes 2.6a's call 6, 2.5b's call 2 and 2.5a's call 3.)
 - An identifier is one or more words of lowercase letters and digits, joined by single hyphens, and starts with a
   letter. (Added 2026-12-24: and starts with a letter; full review 2026-12-24, mechanism R2-1.)
 - Each field is a list item, `- Name: value`. The required fields come in the order listed above, each once, except
@@ -340,8 +354,9 @@ The checker reads a row this way:
 - A Source is a path, a colon, a line number counted from 1, a space, and at least one character of quoted words in
   straight double quotes. The file is read as bytes and split on `\n` only, so line N is the line `grep -n` numbers N,
   and the quoted words, encoded as UTF-8, must occur within that line's bytes. The file must have a manifest entry, so
-  a row cannot rest on an analysis file. A row with any `not stored` Source says `Verified: no`, even when another of
-  its sources is stored.
+  a row cannot rest on an analysis file. The line is never one of the `[[page N]]` lines a PDF's text extraction adds
+  to mark where a page starts. (Added 2026-12-27; decision record 0036, which takes 2.8c's call 11.) A row with any
+  `not stored` Source says `Verified: no`, even when another of its sources is stored.
 - A continuation line starts with exactly two spaces, here and in the skill, and a value that continues is read with
   its lines joined by single spaces.
 
@@ -360,7 +375,14 @@ can be. A fresh copy identical to the old file adds its URL and date to the old 
 stored under `docs/domain/sources/` as a source of its own. The June 3 text with its `[[FR p.33348]]` page markers,
 the copies of Public Law 119-21 in `hr1/`, `SECTION-INDEX.txt` and the two text files in `supporting-regs/` are
 derived copies and are listed that way. The manifest, and not the file, marks the June 3 printing as superseded for
-§§ 435.557 and 435.558, because a mark in the file would change its hash.
+§§ 435.557 and 435.558, because a mark in the file would change its hash. A row's Source, and an open question's,
+never stands on lines a superseded item marks: for each section number the item's `scope` names, the lines from each
+line of the file that is the section's heading, a section sign and the number alone once any markup is taken off, to
+the line before the next section's heading or to the file's end. The checker fails a Source on one of them, so no row
+or question rests on the June 3 text of §§ 435.557 and 435.558; a Note may still cite it. A section the file holds no
+heading for marks no lines, and the checker warns of it, naming the item, the section and the file, since no Source is
+then checked against that section. (Added 2026-12-27; decision record 0036, which takes 2.6a's call 3 and the calls
+joined to it, and the close-out's third review, A-4.)
 
 The hash proves a stored copy has not been edited since it was stored. It says nothing about whether the source has
 changed since; recheck triggers cover that. A `.gitattributes` file at the repository root marks every stored source
@@ -368,6 +390,9 @@ changed since; recheck triggers cover that. A `.gitattributes` file at the repos
 and one line for each older source, which shares its folder with analysis files. It marks the corpus's own files that
 the checker parses, the extract, the open questions, the state files and the skill, `text eol=lf`, so a checkout that
 converts line endings, as Git for Windows does by default, still gives the checker lines that end in a bare newline.
+It marks the review pages, `docs/review/*.md`, `text eol=lf` too, since the checker compares each byte for byte with
+what the generator makes, and a test that reads this repository fails when git does not answer `text: set` and
+`eol: lf` for each page. (Added 2026-12-27; decision record 0036, which takes 2.9's call 7.)
 
 `MANIFEST.json` is a JSON object whose one key, `sources`, holds the entries, sorted by path. Every entry has these
 keys, each a string unless it says otherwise:
@@ -481,7 +506,10 @@ A state file holds at most one fact per row, so a fact's name, `<state>: <row>`,
 fact's `row`, names one fact. Where the federal rule lets a state choose between two rows, the choice is one fact, on
 the first row of the pair in the extract's order whatever the state chooses, so its name never moves; no fact is on
 the second row of a pair. The pairs are listed in `CHOICE_PAIRS` in `scripts/corpus_check/constants.py`, and a later
-topic that writes such a choice adds its pair there. Decision record 0006 set three:
+topic that writes such a choice adds its pair there. Each row of a pair says `State election: yes`, since the state
+chooses between the two, and one that says `no` fails. The checker passes a pair the extract holds neither row of, as
+the tests' small corpora need, so a test that reads this repository's extract fails when it holds neither row of a
+pair. (Added 2026-12-27; decision record 0036, which takes 2.5a's call 3.) Decision record 0006 set three:
 renewal-notice-with-renewal-form with renewal-notice-after-renewal-form-period;
 more-frequent-check-notice-after-data-check with more-frequent-check-notice-after-information-request; and
 reschedule-2027-renewals-to-six-months with keep-scheduled-2027-renewals. A fact on the first row of a pair has the
@@ -558,6 +586,8 @@ on 2.5e's D1 of 2026-12-24, recorded in the plan's 2.5e section, for the eightee
 and adoption assistance from an employer,"; decision record 0035.)
 No two topic files share a title.
 Every `.md` file directly in `references/` is linked from `## Topics`, and every link there names a file that exists.
+`## Topics` links the topic files in the order of the extract's `##` headings. (Added 2026-12-27; decision record 0036,
+which takes 2.5b's call 2 and 2.5c's call 10.)
 Prose may stand under the title or at the start of a group, and holds no rule; it is left to review. Where two sources
 conflict on a row, prose at the start of the row's group says so, names what each says and picks no side, and the
 question goes in `docs/domain/open-questions.md`. Rule items sit under `##` group headings named in plain words for what
@@ -573,12 +603,14 @@ its lines joined by single spaces. It ends with the row's identifier in square b
 Citation exactly as the row gives it:
 `- ... beginning on the day they receive it. [notice-response-period] 42 CFR 435.558(a)(2); 91 FR 39030`. A number
 is a run of digits, with any comma or decimal point inside it, so `30`, `8.8` and `1,000` are numbers. Each number in
-a rule item before its identifier must equal a number in the row's Rule, whole against whole, so a `3` does not match
-inside a `30`. A number in parentheses that follows a letter, a digit or a closing parenthesis with no space between,
-as in `(c)(4)` or `1902(e)(14)`, is part of a citation and counts on neither side, while one after a space, as in
-`sixty (60)`, still counts. Anywhere in `SKILL.md`, `watch-list.md` or a topic file, frontmatter and fences included, a
-word in square brackets that has the shape of an identifier and is not followed by `(` must name a row, so `[x]` fails
-too. (Corrected 2026-12-09: said "Anywhere in `SKILL.md` or a topic file"; decision record 0021.) A line inside a fenced
+a rule item before its identifier must equal a number in the row's Rule or its State election, whole against whole,
+so a `3` does not match inside a `30`. (Corrected 2026-12-27: said "must equal a number in the row's Rule, whole
+against whole"; decision record 0036, which takes 2.5b's call 12.) A number in parentheses that follows a letter, a
+digit or a closing parenthesis with no space between, as in `(c)(4)` or `1902(e)(14)`, is part of a citation and
+counts on neither side, while one after a space, as in `sixty (60)`, still counts. Anywhere in `SKILL.md`,
+`watch-list.md` or a topic file, frontmatter and fences included, a word in square brackets that has the shape of an
+identifier and is not followed by `(` must name a row, so `[x]` fails too.
+(Corrected 2026-12-09: said "Anywhere in `SKILL.md` or a topic file"; decision record 0021.) A line inside a fenced
 code block is neither a heading nor a rule item, so a fence cannot stand in for a heading. Numbers written as words are
 left to review.
 
@@ -621,7 +653,10 @@ and the Done entry lists each, with the number it replaced. A pointer in the pla
 re-pointed. (Added 2026-12-26; decision record 0036, which takes 2.6c's call 2 and 2.11a's call 5.) Text inside a dated
 mark, a row's `Corrected:` field among them, is history: its words, its quotes and any `read in <path>:<line>` it gives
 say what stood, or what was read, on its date, and stay as written when a later change moves that line or retires that
-file. (Added 2026-12-26; decision record 0036, which takes 2.6a's call 5.)
+file. (Added 2026-12-26; decision record 0036, which takes 2.6a's call 5.) A dated mark opens with `(Corrected`,
+`(Added`, `(Unverified` or `(Withdrawn`, a space and the date, and a colon, semicolon or comma may follow the date, as
+in `(Added YYYY-MM-DD, <what>; <finding ID>.)`. (Added 2026-12-27; decision record 0036, and the close-out's third
+review, A-5.)
 
 ### The checker
 
@@ -661,7 +696,13 @@ anything git ignores, and fails, naming each problem, when:
   a `Source` that is not stored or that fails as a row's Source does, read with its continuation lines joined to it as a
   row's are. A question holding neither fails if it holds `Rows`. A sentence in Why it is open that starts `Narrowed on`
   fails if it is not in the narrowed sentence's form, if its date is no day that exists or if its path has no manifest
-  entry; its line and words are not checked (Added 2026-12-09; decision record 0022.)
+  entry, or, where its path has one, if that path is a PDF or its line does not exist; its words, which say what it
+  settles and quote nothing, are not checked (Added 2026-12-09; decision record 0022.) (Corrected 2026-12-27: said
+  "its line and words are not checked"; decision record 0036, which takes 2.6a's call 3 and 2.9's call 4.) A sentence
+  after the last narrowed sentence of Why it is open fails, as does an answered question without `Rows` or whose
+  `Rows` is neither `none` nor row identifiers separated by commas, `and` or semicolons, and a question in the open
+  form whose `Source` fails as a row's Source does (Added 2026-12-27; decision record 0036, which takes 2.7b-2's call
+  2 and 2.9's calls 1, 4 and 5.)
 - an open question in the open form holds an `Understood` value not in its form,
   `YYYY-MM-DD, from <event>, <Month> <YYYY>: <what the owner understood CMS to say>`, or, in a message of its own, whose
   date is no day that exists, or one holding a double quotation mark, straight or curly, where an apostrophe passes; a
@@ -708,16 +749,44 @@ anything git ignores, and fails, naming each problem, when:
   letter, is made of lowercase letters and digits joined by hyphens, has at least one hyphen and has no letter, digit or
   hyphen touching it, so a date, a number such as 12-month, a docket number such as 1:26-cv-12962 and a finding such as
   L1-4 are not taken for one, and a hyphenated word such as self-attestation is, and fails
+- a row's Source rests on a CMS document that `GUIDANCE_SOURCE` or `SMD_SOURCE` in
+  `scripts/review_pages/constants.py` keys, or on a file the manifest derives from it, such as its text extraction,
+  the manifest gives that document an address, and the row's Citation does not link it, reported once for each
+  document, as is a row resting so on any other stored document in `docs/domain/sources/cms/` that the manifest gives
+  an address, which no key names (Added 2026-12-27: the documents no key names; the close-out's third review.); a
+  part of a Citation names a page after such a key, as in `p. 3`, `pp. 4, 8` or `pp. 2 and 5-6`, that is not one of
+  the `[[page N]]` pages of the stored copy's text extraction; or a CMS FAQ's address in a Citation,
+  `medicaid.gov/faq/<date>/<number>`, is not the address the manifest gives the stored copy of that number, where one
+  is stored (Added 2026-12-27; decision record 0036, which takes 2.6b's call 7, 2.6c's call 3, 2.6d's call 3, 2.8a's
+  call 8 and 2.8c's call 11.)
 - `CHOICE_PAIRS` gives one pair the same row twice or puts a row in two pairs, or the extract holds one row of a
   pair and not the other, or holds the pair's second row first; each is reported at
-  `scripts/corpus_check/constants.py`, where the pairs are kept
+  `scripts/corpus_check/constants.py`, where the pairs are kept; or a row of a pair says `State election: no`,
+  reported at that field (Added 2026-12-27; decision record 0036.)
+- the extract has a second `#` line or a `##` heading whose text an earlier one has; a heading of the extract or of
+  `open-questions.md` has no blank line before it, off line 1, or after it, off the last line; a row's Citation names
+  an eCFR date that no Source of the row was read on; or a Source of a row or of an open question, in any form, stands
+  on lines the manifest marks superseded, or a row's on a `[[page N]]` line of a PDF's text extraction (Added
+  2026-12-27; decision record 0036, which takes 2.5a's call 3, 2.5b's call 2, 2.6a's calls 3 and 6, 2.6b's call 7 and
+  2.8c's call 11.)
+- a row's Note, or an open question's field other than `Source`, holds a quote `path:line "words"`, outside a dated
+  mark, whose path has a manifest entry, and that path is a PDF, its line does not exist or the words are not on it, as
+  a Source's would fail, a `[[page N]]` line allowed; or a title quoted in straight or curly double quotes after "open
+  question" or "open questions", in any case, outside a dated mark, in the extract's fields but `Source` and
+  `Corrected`, in the open questions' fields but `Source`, or anywhere in the skill's main file, its watch list and its
+  topic files, is no question's `###` heading, a comma or full stop at its end inside the quotes allowed. A bare
+  `:line "words"` that leans on a path named earlier, and a title quoted after other words, are not read (Added
+  2026-12-27; decision record 0036, which takes 2.3a's and 2.4's offers, 2.5a's call 3, 2.5b's call 2, 2.7b-1's call 5,
+  2.7b-2's call 2 and 2.9's call 6.)
 - the skill's description passes 1,024 characters, or a topic file's title is not the `##` heading of a topic in the
   extract or is the title of another topic file too
 - the skill's main file passes 500 lines or a topic file passes 800 (Corrected 2026-12-01: said "the skill's main file
   or a topic file passes 500 lines"; decision record 0016.), a topic file is missing, not linked or holds no rule item,
   a row has no rule item or more than one, or a rule item names a row that does not exist, gives it a different
-  citation, sits in a topic file whose title is not the `##` heading its row stands under, or states a number its row's
-  Rule does not
+  citation, sits in a topic file whose title is not the `##` heading its row stands under, or states a number neither
+  its row's Rule nor its State election holds (Corrected 2026-12-27: said "or states a number its row's Rule does
+  not"; decision record 0036, which takes 2.5b's call 12.), or `## Topics` links a topic file out of the order of the
+  extract's `##` headings (Added 2026-12-27; decision record 0036.)
 - the skill's watch list file, `watch-list.md`, is missing, or the text under `## Watch list` in `SKILL.md`, up to the
   next `#` or `##` heading and outside fenced code blocks, holds no Markdown link to it, link text in square brackets
   and the target written exactly `watch-list.md`, an image being no link (Added 2026-12-09; decision record 0021.)
@@ -730,17 +799,25 @@ anything git ignores, and fails, naming each problem, when:
   does not make, or the generator cannot make the pages, as when a start-here row is not in its topic file or an
   orientation names a row or an open question that does not exist, or an orientation or a paragraph of it is over grade
   12.0, a paragraph of it holds no word, or it has a sentence of more than 30 words (Added 2026-12-18: an orientation or
-  its paragraph over the ceiling, an empty paragraph, or a sentence over the limit; decision record 0028.)
+  its paragraph over the ceiling, an empty paragraph, or a sentence over the limit; decision record 0028.), or a topic
+  has more than 20 start-here rows or names one twice, or two questions' anchors clash or one clashes with a heading of
+  the open questions page (Added 2026-12-27; decision record 0036.), or an orientation quotes a title after "open
+  question", read as the quotes above are, that is not a question still open on the page (Added 2026-12-27; decision
+  record 0036, which takes 2.7b-1's call 5.)
 
 It prints how many rows it checked, how many of them say `Verified: no` and how many a person verified, and how many
 sources, state facts, facts marked `not published`, warnings and skill items it matched. If the skill is absent it
 says so and checks the rest, since deleting a skill is allowed. If `docs/review/` is absent, it says so on a line of
-its own and checks the rest. It checks no part of an open question's Source in the open form, not its path, its line or
-its words, as it checks an answered question's. (Added 2026-12-09; decision record 0022.) It
-does not check the words a row's Note quotes either, though decision record 0015 puts in a Note the citation of a
+its own and checks the rest. It checks an open question's Source in the open form as it checks a row's and an answered
+question's, and fails one on lines the manifest marks superseded. (Added 2026-12-09; decision record 0022.) (Corrected
+2026-12-27: said "It checks no part of an open question's Source in the open form, not its path, its line or its words,
+as it checks an answered question's."; decision record 0036, which takes 2.7b-2's call 2.) It checks the words a row's
+Note quotes as `path:line "words"`, as the list above says, and decision record 0015 puts in a Note the citation of a
 provision that names a fact the state holds or a public body publishes, and the words a topic relies on from a
-provision another increment owns. (Added 2026-11-14: the Note's quotes; full review 2026-11-14, mechanism R2-3.) It
-cannot tell whether a skill item's words match its row's meaning; review does that.
+provision another increment owns. (Added 2026-11-14: the Note's quotes; full review 2026-11-14, mechanism R2-3.)
+(Corrected 2026-12-27: said "It does not check the words a row's Note quotes either, though decision record 0015
+puts"; decision record 0036, which takes 2.3a's offer and the calls joined to it.) It cannot tell whether a skill
+item's words match its row's meaning; review does that.
 It does not check whether an understanding says what CMS said, adds or drops a condition, or names no one, nor whether
 a working answer's words carry its scope and rest on the question's Sources; review does those. (Added 2026-12-10;
 decision record 0023.)
@@ -768,8 +845,10 @@ nobody has added passes here and is missing in a clone. It keeps the list of the
 this increment that is the extract, `open-questions.md`, every `.json` file directly in `states/`,
 `sources/MANIFEST.json`, `supporting-regs/README.md`, and the five analysis files named under "Stored sources and the
 manifest", so a README anywhere else in `docs/domain/` outside `research/` fails as unlisted. (Corrected 2026-12-22:
-said "the six analysis files"; increment 2.8c retired `what-matters-most.md`; decision record 0026.) The count of
-sources it prints is the number of manifest entries.
+said "the six analysis files"; increment 2.8c retired `what-matters-most.md`; decision record 0026.) A test fails when
+a pattern of that constant is matched neither by the tests' own list of those files nor by a file their valid corpus
+holds. (Added 2026-12-27; decision record 0036, which takes 2.8c's call 11.) The count of sources it prints is the
+number of manifest entries.
 
 ### The review pages
 
@@ -796,7 +875,9 @@ An orientation that names no questions may hold one "open question", which links
 names no row, a title that is not a question still open on the page, which a question moved to the state facts is not,
 nor is one a published source answers (Added 2026-12-09; decision record 0022.),
 more or fewer titles than the orientation has "open question", or more than one with none named stops the build.
-(Corrected 2026-12-18: said "than the paragraph has"; full review 2026-12-18, mechanism R2-2.) Each orientation,
+(Corrected 2026-12-18: said "than the paragraph has"; full review 2026-12-18, mechanism R2-2.) So does a title quoted
+in straight or curly double quotes after "open question" or "open questions" that is not a question still open on the
+page. (Added 2026-12-27; decision record 0036, which takes 2.7b-1's call 5.) Each orientation,
 measured alone by the measure of the open questions' plain fields, with each word shaped like an identifier that is a
 row's counted as one word of one syllable, comes to at most grade 12.0, and so does each of its paragraphs, the parts of
 it that a blank line separates, each measured alone the same way; each aims at about grade 10. A paragraph with no word
@@ -819,7 +900,10 @@ each of the topic file's groups that has none yet, in the file's order, then a s
 page holds 20 or the lists run out. A group's rows come in increment order, and within an entry in that entry's
 order; a row named twice keeps its first place. A row a list names as one of its items, or beside one with "with", is
 taken, and a range of rows a list names only as defining another row's terms is left out. A row another topic's file
-holds is never one, and the generator refuses it. (Added 2026-12-26; decision record 0036.)
+holds is never one, and the generator refuses it. (Added 2026-12-26; decision record 0036.) The build stops when a
+topic names more than 20 start-here rows or names one twice, `START_HERE_MAX_ROWS` in
+`scripts/review_pages/constants.py` holding the 20. (Added 2026-12-27; decision record 0036, and the close-out's
+second review, R2-4.)
 
 Each row shows its identifier as the heading, the rule, the citation linked to the official text, whether a state can
 choose differently, which way an error would cost a person, who checked it and how, and links to comment on it and to
@@ -855,7 +939,9 @@ R2-1.) A Citation naming stored CMS guidance by the words `GUIDANCE_SOURCE` in `
 such as "CMS MAGI Verification Plan Supplement for community engagement", links, as a CMS letter does, to the address
 the manifest cites for its stored copy, or, where it cites none, to the first address it records the copy as served
 from; a document not keyed there, or keyed to a path with no manifest entry, stays text. (Added 2026-12-19; delivery
-plan, 2.6b's item on the links.)
+plan, 2.6b's item on the links.) So does a key followed by a letter, digit, underscore or hyphen, and a letter's
+number followed by one, since those are other words, and a test that reads this repository's manifest fails a key
+whose path has no entry there. (Added 2026-12-27; decision record 0036, which takes 2.8a's call 8.)
 Every CFR and Federal Register citation in an open question's text is linked the same way. So is a
 section of title 42's parts 400 to 499 listed bare straight after a 42 CFR reference, and not after a 28 CFR one, as
 431.221 and 431.231 are in "42 CFR 431.211, 431.221 and 431.231", and a section-sign reference to such a section, such
@@ -879,9 +965,12 @@ copy of section 1396a. A section's number may carry a letter, lower case or capi
 number in lower case, as the stored copies' names give it, so `26 U.S.C. 45R(d)(5)(B)` links to the stored copy of
 section 45R. (Added 2026-12-08; delivery plan, 2.5a's item on the citation links.) A section not stored, or a citation
 of another title, stays text, and so does a U.S.C. citation
-in an open question's text, as a Social Security Act citation does. Where the manifest holds more than one edition of
-a section, the one last in the manifest's path order, the latest, is linked. (Added 2026-12-01; full review 2026-12-01,
-mechanism R2-6.) In a citation
+in an open question's text, as a Social Security Act citation does. Where a citation names an edition, "United States
+Code, <year> Edition", a U.S.C. part links only a stored copy of that edition, and stays text where that edition of
+its section is not stored; where it names none and the manifest holds more than one edition of a section, the one last
+in the manifest's path order, the latest, is linked. (Added 2026-12-01; full review 2026-12-01, mechanism R2-6.)
+(Corrected 2026-12-27: said "Where the manifest holds more than one edition of a section, the one last in the
+manifest's path order, the latest, is linked."; decision record 0036, which takes 2.5b's call 4.) In a citation
 that names the docket number of Massachusetts v. Oz, 1:26-cv-12962, each `docket entry <n>` links to the address its
 RECAP copy in `docs/domain/sources/courts/`, the copy the rows cite, was fetched from, that copy's manifest
 `served_url`, since the address the manifest cites for each RECAP copy is the case's docket page; govinfo's copy of
@@ -996,7 +1085,10 @@ page shows them now, through the comment links, which carry the title as before.
 word for word, the page shows the title as the heading, with no anchor and no "In the record:" line. The build stops
 when a plain question's own anchor equals another question's title anchor or plain question anchor. (Added
 2026-12-26: it stops too when two questions' titles have the same anchor, naming both; decision record 0036, which
-takes 2.10's call 3.) The page's opening
+takes 2.10's call 3.) It stops too, naming both, when a question's title, an answered or moved question's among them,
+or a plain question shown as a heading has the anchor of one of the page's own headings, its title, "Open questions",
+and the group headings, shown or not. (Added 2026-12-27; decision record 0036, and the close-out's second review.)
+The page's opening
 paragraph says what the plain question, the summary and the plain working answer are, that they rank below the record,
 and that a comment names the question by its record title; the landing page's sentence on an open question's name says
 the same. (Added 2026-12-16; decision record 0028.)

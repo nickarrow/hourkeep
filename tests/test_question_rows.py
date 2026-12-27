@@ -2,8 +2,9 @@
 docs/epics/0001-policy-corpus/design.md says under "The checker": every word in a question's Raised shaped like an
 identifier names a row, and every row whose Rule or Note says "open question" is named in some question's Raised, so
 a question deleted while its rows still wait on it fails. Full review 2026-10-29, mechanism note 3. Every word in an
-answered question's Rows shaped like an identifier names a row too, as decision record 0022 sets out. The fixture is
-corpus_fixture.py's valid corpus, whose one question raises both rows.
+answered question's Rows shaped like an identifier names a row too, as decision record 0022 sets out, and Rows is
+`none` or row identifiers separated by commas, "and" or semicolons, each naming a row, as decision record 0036 adds.
+The fixture is corpus_fixture.py's valid corpus, whose one question raises both rows.
 """
 
 from __future__ import annotations
@@ -116,6 +117,42 @@ class AnsweredRowsTest(CorpusTestCase):
         corpus.files[OPEN_QUESTIONS] = with_answered("hearing-request-period, notice-responce-period")
         self.assertFails(run_checker(corpus), OPEN_QUESTIONS, ANSWERED_ROWS_LINE,
                          "Rows: notice-responce-period names no row")
+
+    def test_rows_listing_identifiers_with_commas_and_or_semicolons_pass(self):
+        for rows in ("hearing-request-period and notice-response-period",
+                     "hearing-request-period, and notice-response-period",
+                     "hearing-request-period; notice-response-period"):
+            with self.subTest(rows=rows):
+                corpus = Corpus()
+                corpus.files[OPEN_QUESTIONS] = with_answered(rows)
+                self.assertPasses(run_checker(corpus))
+
+    def test_rows_listing_identifiers_with_a_semicolon_and_and_pass(self):
+        # The close-out's third review, A-3: "; and " separates identifiers too, as the Formats' "separated by
+        # commas, and or semicolons" allows; an identifier of one word after it is still read as one.
+        corpus = Corpus()
+        corpus.files[OPEN_QUESTIONS] = with_answered("hearing-request-period; and notice-response-period")
+        self.assertPasses(run_checker(corpus))
+        corpus = Corpus()
+        corpus.files[OPEN_QUESTIONS] = with_answered("hearing-request-period; and timing")
+        self.assertFails(run_checker(corpus), OPEN_QUESTIONS, ANSWERED_ROWS_LINE, "Rows: timing names no row")
+
+    def test_rows_holding_anything_but_identifiers_or_none_fails_at_its_line(self):
+        # Formats: Rows is none or row identifiers separated by commas, "and" or semicolons (decision record 0036,
+        # which takes 2.9's call 5). Before, only the words shaped like an identifier were read.
+        for rows in ("hearing-request-period (changed)", "none, hearing-request-period", "hearing-request-period.",
+                     "the row hearing-request-period", "None"):
+            with self.subTest(rows=rows):
+                corpus = Corpus()
+                corpus.files[OPEN_QUESTIONS] = with_answered(rows)
+                self.assertFails(run_checker(corpus), OPEN_QUESTIONS, ANSWERED_ROWS_LINE,
+                                 "Rows is 'none' or row identifiers separated by commas, 'and' or semicolons; {!r} "
+                                 "is not".format(rows))
+
+    def test_a_rows_identifier_of_one_word_that_names_no_row_fails(self):
+        corpus = Corpus()
+        corpus.files[OPEN_QUESTIONS] = with_answered("hearing-request-period and timing")
+        self.assertFails(run_checker(corpus), OPEN_QUESTIONS, ANSWERED_ROWS_LINE, "Rows: timing names no row")
 
     def test_a_row_saying_open_question_named_only_in_rows_still_fails(self):
         corpus = raising_first_row()

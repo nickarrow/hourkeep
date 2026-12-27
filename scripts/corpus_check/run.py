@@ -7,9 +7,12 @@ import sys
 from pathlib import Path
 from typing import List, Optional, Tuple
 
+from .citation_links import check_citation_links
 from .files import list_files
 from .manifest import check_manifest, check_unlisted_files
 from .questions import check_open_questions
+from .quoted_titles import check_quoted_titles
+from .quotes import check_note_quotes
 from .report import Counts, Problem
 from .review import check_review_pages
 from .rows import check_extract
@@ -27,9 +30,12 @@ def check(root: Path) -> Tuple[List[Problem], List[Problem], Counts]:
     rows, topics = check_extract(root, files, problems, counts)
     check_manifest(root, files, problems, counts)
     check_unlisted_files(root, files, problems)
+    check_citation_links(root, rows, files, problems)
+    check_note_quotes(root, rows, files, problems)
     facts = check_state_facts(root, rows, files, problems, warnings, counts)
     answers = check_open_questions(root, files, problems, facts, rows, manifest_paths(root, files), warnings)
     counts.warnings = len(warnings)  # the state facts' and the open questions' (decision record 0028)
+    check_quoted_titles(root, files, rows, problems)
     check_skill(root, files, rows, topics, problems, counts, answers)
     check_review_pages(root, files, problems)
     return problems, warnings, counts

@@ -1,28 +1,49 @@
 """The rows of the extract, docs/domain/community-engagement-extract.md: where prose, topics and rows
-may go, each row's fields and their order, each field's value, and each Source."""
+may go, its one # title and one ## heading per topic, the blank lines around its headings, each row's fields and their
+order, each field's value, each Source, never on lines the manifest marks superseded, and each eCFR date a Citation
+names, the date of eCFR text a Source rests on."""
 
 from __future__ import annotations
 
+import bisect
 from pathlib import Path
-from typing import List, Optional, Tuple
+from typing import Dict, List, Optional, Tuple
 
 from .constants import (
-    CITATION_SEPARATOR, CORRECTED, ERROR_DIRECTIONS, EXTRACT, FIELD, HEADING, IDENTIFIER, NOT_STORED, OPTIONAL_FIELDS,
-    PLACEHOLDER, RECHECK_TRIGGERS, REQUIRED_FIELDS, SECTION_NUMBER, SECTION_TIERS, STATE_ELECTION, TIERS, VERIFIED,
+    CITATION_SEPARATOR, CORRECTED, ECFR_DATE, ECFR_FOLDER, ERROR_DIRECTIONS, EXTRACT, FIELD, HEADING, IDENTIFIER,
+    NOT_STORED, OPTIONAL_FIELDS, PLACEHOLDER, RECHECK_TRIGGERS, REQUIRED_FIELDS, SECTION_NUMBER, SECTION_TIERS, SOURCE,
+    STATE_ELECTION, TIERS, VERIFIED,
 )
 from .dates import is_date
 from .files import read_listed, split_lines
+from .headings import check_heading_spacing
 from .report import Counts, Problem
-from .sources import manifest_paths, source_problem
+from .sources import manifest_entries, manifest_paths, source_problem
+from .superseded import superseded_lines, superseded_problem
 
 
 class Field:
-    """One field of a row: `- Name: value`, its continuation lines joined to the value by single spaces."""
+    """One field of a row: `- Name: value`, its continuation lines joined to the value by single spaces. `starts`
+    holds where each of its lines starts in the value and `lines` that line's number, so a problem found inside the
+    value is reported at the line it is on."""
 
     def __init__(self, name: str, value: str, line: int) -> None:
         self.name = name
         self.value = value
         self.line = line
+        self.starts = [0]
+        self.lines = [line]
+
+    def add_line(self, text: str, line: int) -> None:
+        """A continuation line's text, stripped, joined to the value by a single space, and where it starts."""
+        joined = (self.value + " " + text).strip()
+        self.starts.append(len(joined) - len(text))
+        self.lines.append(line)
+        self.value = joined
+
+    def line_at(self, offset: int) -> int:
+        """The line of the file that holds the character at `offset` in the value."""
+        return self.lines[bisect.bisect_right(self.starts, offset) - 1]
 
 
 class Row:
@@ -54,6 +75,7 @@ def parse_extract(lines: List[bytes], problems: List[Problem], topics: Optional[
     introduction = False
     row: Optional[Row] = None
     topic = ""  # the text of the last ## topic heading
+    headings: Dict[str, int] = {}  # each ## topic heading's text -> its first line
     for number, raw in enumerate(lines, start=1):
         try:
             line = raw.decode("utf-8")
@@ -71,6 +93,11 @@ def parse_extract(lines: List[bytes], problems: List[Problem], topics: Optional[
             if place == "introduction" and not introduction:
                 problem(problems, number, "the extract needs a short introduction before the first ## topic")
             topic = heading.group(2).strip()
+            if topic in headings:
+                problem(problems, number, "the topic heading {!r} is used twice; it was first used at line {}".format(
+                    topic, headings[topic]))
+            else:
+                headings[topic] = number
             if topics is not None:
                 topics.append(topic)
             place, row = "topic", None
@@ -90,6 +117,8 @@ def parse_extract(lines: List[bytes], problems: List[Problem], topics: Optional[
             rows.append(row)
             place = "heading"
         elif place == "introduction":
+            if heading and heading.group(1) == "#" and number > 1:
+                problem(problems, number, "the extract has one # title, on its first line")
             introduction = introduction or number > 1
         elif heading:
             problem(problems, number, "only ## topics and ### rows follow the introduction")
@@ -111,7 +140,7 @@ def parse_extract(lines: List[bytes], problems: List[Problem], topics: Optional[
             if line[2:].startswith("- "):
                 problem(problems, number, "a continuation line never begins with '- '")
             elif row is not None and row.fields:
-                row.fields[-1].value = (row.fields[-1].value + " " + line[2:].strip()).strip()
+                row.fields[-1].add_line(line[2:].strip(), number)
         elif place == "fields":
             problem(problems, number, "a continuation line is indented two spaces")
         else:
@@ -196,13 +225,43 @@ def citation_problem(citation: str, tier: str) -> Optional[str]:
 
 
 def check_sources(root: Path, rows: List[Row], files: Optional[List[str]], problems: List[Problem]) -> None:
+    """Each Source, as a stored source or a source not stored, and never on lines the manifest marks superseded; and
+    each eCFR date the Citation names, the date of eCFR text a Source rests on."""
     listed = manifest_paths(root, files)
+    superseded = superseded_lines(root, files)
+    ecfr_dates = {entry["path"]: entry["ecfr_date"] for entry in manifest_entries(root, files)
+                  if isinstance(entry.get("path"), str) and isinstance(entry.get("ecfr_date"), str)}
     for row in rows:
         for field in row.fields:
             if field.name == "Source" and field.value != "":
-                reason = source_problem(root, field.value, listed)
+                reason = source_problem(root, field.value, listed) or superseded_problem(field.value, superseded)
                 if reason is not None:
                     problem(problems, field.line, "Source: {}".format(reason))
+        check_ecfr_dates(row, ecfr_dates, problems)
+
+
+def check_ecfr_dates(row: Row, ecfr_dates: Dict[str, str], problems: List[Problem]) -> None:
+    """Each `eCFR YYYY-MM-DD` the row's Citation names is the date of eCFR text one of its Sources rests on: a file in
+    ECFR_FOLDER/<date>/, or one whose manifest entry, in `ecfr_dates` by path, gives that ecfr_date. The date is the
+    day the stored text was read, as the Formats' Citation bullet says (decision record 0036)."""
+    read_on = set()
+    for value in row.values("Source"):
+        match = SOURCE.match(value)
+        if match is None:
+            continue
+        path = match.group(1)
+        if path.startswith(ECFR_FOLDER):
+            read_on.add(path[len(ECFR_FOLDER):].split("/")[0])
+        if path in ecfr_dates:
+            read_on.add(ecfr_dates[path])
+    for field in row.fields:
+        if field.name != "Citation":
+            continue
+        for date in dict.fromkeys(ECFR_DATE.findall(field.value)):
+            if date not in read_on:
+                problem(problems, field.line, "Citation: names eCFR {}, and no Source of {} is eCFR text of that "
+                        "date, in {}{}/ or with that ecfr_date in the manifest".format(date, row.identifier,
+                                                                                       ECFR_FOLDER, date))
 
 
 def check_field_values(row: Row, problems: List[Problem]) -> None:
@@ -260,6 +319,7 @@ def check_extract(root: Path, files: Optional[List[str]], problems: List[Problem
         problem(problems, 1, "the extract opens with a # title")
     topics: List[str] = []
     rows = parse_extract(lines, problems, topics)
+    check_heading_spacing(EXTRACT, lines, problems)
     check_sources(root, rows, files, problems)
     counts.rows = len(rows)
     counts.unverified_rows = sum(1 for row in rows if row.values("Verified") == ["no"])

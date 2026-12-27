@@ -11,7 +11,7 @@ import unittest
 
 from corpus_fixture import (
     CHECK_PAIR, CHECKER, COLORADO, COUNTS_LINE, EXTRACT, RENEWAL_PAIR, TOPIC, Corpus, CorpusTestCase, fact_line,
-    pair_item, pair_row, run_checker, with_choice_pairs,
+    load_checker, pair_item, pair_row, run_checker, with_choice_pairs,
 )
 
 
@@ -220,6 +220,34 @@ class ChoicePairsTest(CorpusTestCase):
                              *RENEWAL_PAIR))
         self.assertFails(run_checker(with_pair_rows(RENEWAL_PAIR[0])), CHOICE_PAIRS_FILE, 0,
                          "the extract holds no row {!r}".format(RENEWAL_PAIR[1]))
+
+    def test_a_row_of_a_pair_whose_state_election_is_no_fails(self):
+        # Formats: each row of a pair says State election yes, since the state chooses between the two (decision
+        # record 0036, which takes 2.5a's call 3). The second pair row's State election is line 48 of the extract.
+        corpus = with_pair_rows(*RENEWAL_PAIR)
+        election = ("- State election: yes; the state chooses which of the two rows applies; where it has not chosen, "
+                    "neither\n")
+        first, second = corpus.files[EXTRACT].rsplit(election, 1)
+        corpus.files[EXTRACT] = first + "- State election: no\n" + second
+        self.assertFails(run_checker(corpus), EXTRACT, 48, "{} is a row of a pair in CHOICE_PAIRS, which a state "
+                         "chooses between, so its State election is 'yes; the state chooses <what>; where it has not "
+                         "chosen, <what applies>', not 'no'".format(RENEWAL_PAIR[1]))
+
+
+class ChoicePairsInThisRepositoryTest(unittest.TestCase):
+    """Decision record 0036, which takes 2.5a's call 3: the checker passes a pair the extract holds neither row of, as
+    the fixtures' corpora need, so a pair whose rows were renamed in this repository's extract would switch its checks
+    off without a sound. This test reads the extract of the repository it is in, and fails then."""
+
+    def test_this_repositorys_extract_holds_a_row_of_every_pair(self):
+        rows = load_checker().parse_extract
+        constants = importlib.import_module("corpus_check.constants")
+        extract = CHECKER.parent.parent / constants.EXTRACT
+        identifiers = {row.identifier for row in rows(extract.read_bytes().split(b"\n"), [])}
+        for (first, _), (second, _) in constants.CHOICE_PAIRS:
+            with self.subTest(pair=first):
+                self.assertTrue(first in identifiers or second in identifiers, "{} holds neither {} nor {}, which "
+                                "CHOICE_PAIRS pairs".format(constants.EXTRACT, first, second))
 
 
 if __name__ == "__main__":

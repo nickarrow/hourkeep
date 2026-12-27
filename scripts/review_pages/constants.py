@@ -138,13 +138,15 @@ SMD_SOURCE = {
     "26-001": "docs/domain/sources/cms/smd-26-001.pdf",
     "26-006": "docs/domain/sources/cms/smd-26-006.pdf",
 }
-SMD_PART = re.compile(r"CMS SMD (" + "|".join(re.escape(letter) for letter in SMD_SOURCE) + r")(?!\d)")
+SMD_PART = re.compile(r"CMS SMD (" + "|".join(re.escape(letter) for letter in SMD_SOURCE) + r")(?![\w-])")
 # Other CMS guidance a Citation names links, as a letter does, to the address the manifest cites for its stored copy,
 # keyed by the words the Citation names it by: the verification plan supplement, the sample FERPA consent form and
 # FAQs, the informational bulletins of 2025-12-08, 2026-11-18 and 2026-12-18, the key functional requirements for
-# community engagement implementation, the slide deck on the interim final rule of 2026-07-27, and the transcript of
-# CMS's video on its eligibility processing data portal updates, cited by page, as "p. 3". A document not keyed, or
-# not in the manifest, stays text.
+# community engagement implementation, the slide deck on the interim final rule of 2026-07-27, the transcript of
+# CMS's video on its eligibility processing data portal updates, cited by page, as "p. 3", and, keyed by the
+# close-out's third review in the words their rows' Citations use, CMS's letter SHO 16-007, its decks on medical
+# frailty of 2026-09-08 and on section 71107 of 2026-04-03, and chapter 3 of the State Medicaid Manual, whose stored
+# copy is the zip its text file is derived from. A document not keyed, or not in the manifest, stays text.
 GUIDANCE_SOURCE = {
     "CMS MAGI Verification Plan Supplement for community engagement":
         "docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.pdf",
@@ -158,8 +160,16 @@ GUIDANCE_SOURCE = {
     "CMS IFC overview slide deck of 2026-07-27": "docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.pdf",
     "CMS eligibility processing data portal updates transcript of 2026-11-20":
         "docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.pdf",
+    "CMS SHO 16-007": "docs/domain/sources/cms/sho-16-007.pdf",
+    "CMS, Implementing Medical Frailty Under Community Engagement":
+        "docs/domain/sources/cms/implementing-medical-frailty-deck-2026-09-08.pdf",
+    "CMS section 71107 overview slide deck of 2026-04-03":
+        "docs/domain/sources/cms/elig-redet-section-71107-deck-2026-04-03.pdf",
+    "State Medicaid Manual, Chapter 3": "docs/domain/sources/cms/smm-chapter-3-p45_03.zip",
 }
-GUIDANCE_PART = re.compile("(" + "|".join(re.escape(name) for name in GUIDANCE_SOURCE) + r")(?!\d)")
+# A key followed by a letter, digit, underscore or hyphen names other words and stays text, as does a letter's number
+# followed by one (2.8a's call 8, R2-11, decision record 0036).
+GUIDANCE_PART = re.compile("(" + "|".join(re.escape(name) for name in GUIDANCE_SOURCE) + r")(?![\w-])")
 # A CMS Medicaid and CHIP FAQ's address, medicaid.gov/faq/<path>/<number>, links to the address the manifest cites for
 # its stored copy in cms/, found by the FAQ's number, which FAQ_SOURCE takes; a FAQ not stored stays text.
 FAQ_PART = re.compile(r"medicaid\.gov/faq/\d{4}-\d{2}-\d{2}/(\d+)")
@@ -184,9 +194,14 @@ PUBLIC_LAW_URL = "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-1
 # whatever paragraph it names. A U.S.C. part's groups are its title, 42, 50, 26, 7, 20 or 29 so far, and its section,
 # such as 1396a, 1396a-1, 1320a-7b, 45R or 5000A, and the copy is found by both: USC_SOURCE takes them, escaped, the
 # section in lower case, as the stored copies' names give it. A section not stored, or another title, stays text, and
-# a number before the title, as in 142 U.S.C., is not read as 42.
+# a number before the title, as in 142 U.S.C., is not read as 42. USC_SOURCE's third field is the edition's year, and
+# where a Citation names "United States Code, <year> Edition", USC_EDITION, only a copy of a year it names is linked,
+# so a year not stored stays text; a Citation naming no edition links the copy last in the manifest (2.5b's call 4,
+# decision record 0036).
 USC_PART = re.compile(r"\b(42|50|26|7|20|29) U\.S\.C\. (\d+[A-Za-z]*(?:-\d+[A-Za-z]*)?)[^\s;,]*")
-USC_SOURCE = r"^docs/domain/sources/govinfo/{}-usc-{}-\d{{4}}-edition-[^/]*\.html$"
+USC_SOURCE = r"^docs/domain/sources/govinfo/{}-usc-{}-{}-edition-[^/]*\.html$"
+USC_EDITION = re.compile(r"\bUnited States Code, (\d{4}) Edition\b")
+ANY_EDITION = r"\d{4}"
 # A docket entry, "docket entry <n>", in a citation that names the number of a case whose entries are stored, links to
 # the address its RECAP copy in courts/, the copy the rows cite, was fetched from: that copy's manifest served_url,
 # since the address the manifest cites for each RECAP copy is the case's docket page. Each case's RECAP copies, keyed
@@ -4523,7 +4538,10 @@ ORIENTATION_QUESTIONS = {
     ),
 }
 
-# The rows a reviewer with little time starts from, keyed by topic file, in the order each topic page lists them.
+# The rows a reviewer with little time starts from, keyed by topic file, in the order each topic page lists them. A
+# topic holds at most START_HERE_MAX_ROWS, each named once, or the build stops (decision record 0036; the close-out's
+# second review, R2-4).
+START_HERE_MAX_ROWS = 20
 START_HERE = {
     "notices-and-fair-hearings": (
         "notice-says-how-to-show-compliance",

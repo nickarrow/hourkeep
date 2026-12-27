@@ -241,6 +241,22 @@ class SkillMainFileTest(CorpusTestCase):
         self.assertPasses(result)
         self.assertEqual(skill_items(result), "2", result.stdout)
 
+    def test_topic_links_out_of_the_order_of_the_extracts_headings_fail(self):
+        # Formats: ## Topics links the topic files in the order of the extract's ## headings (decision record 0036,
+        # which takes 2.5b's call 2 and 2.5c's call 10). With the second topic's link put first, at line 10, the first
+        # topic's link, line 11, is the one out of order.
+        corpus = Corpus()
+        corpus.files[EXTRACT] = TWO_TOPICS_EXTRACT
+        corpus.files[TOPIC] = topic_with(NOTICE_ITEM, "")
+        corpus.files[REFERENCES + "notices.md"] = "# " + SECOND_TOPIC + "\n\n## The 30 days\n\n" + NOTICE_ITEM
+        link = "- [Notices](references/notices.md): the 30 days. Read it first.\n"
+        corpus.files[SKILL] = skill_with("\n## Precedence", link + "\n## Precedence")
+        self.assertPasses(run_checker(corpus))
+        corpus.files[SKILL] = skill_with("## Topics\n\n", "## Topics\n\n" + link)
+        self.assertFails(run_checker(corpus), SKILL, 11, "the topic link references/fair-hearings.md is out of order; "
+                         "## Topics links the topic files in the order of the extract's ## headings, and its title, "
+                         "'{}', comes before '{}' there".format(TOPIC_HEADING, SECOND_TOPIC))
+
     def test_list_items_in_skill_md_are_not_rule_items(self):
         result = self.check_skill(skill_with("## Precedence\n", "## Precedence\n\n- 1 regulation outranks 2 pages.\n"))
         self.assertPasses(result)
@@ -472,6 +488,18 @@ class TopicFileTest(CorpusTestCase):
         self.assertFails(result, TOPIC, 9, "the number 31 is not in notice-response-period's Rule")
         result = self.check_topic(self.notice_item("You have thirty (30) calendar days to respond."))
         self.assertPasses(result)
+
+    def test_a_number_in_the_row_state_election_passes(self):
+        # Formats: a number in a rule item may be in its row's Rule or its State election (decision record 0036,
+        # which takes 2.5b's call 12). The second row's State election is no, so its 45 is in neither.
+        corpus = Corpus()
+        corpus.files[EXTRACT] = extract_with("where it has not chosen, 90 days", "where it has not chosen, 45 days")
+        corpus.files[TOPIC] = topic_with("never more than 90 days.", "never more than 90 days, and 45 where it has "
+                                         "not chosen.")
+        self.assertPasses(run_checker(corpus))
+        corpus.files[TOPIC] = self.notice_item("You have 30 calendar days, or 45, to respond.")
+        self.assertFails(run_checker(corpus), TOPIC, 9, "the number 45 is not in notice-response-period's Rule or "
+                         "State election")
 
     def test_numbers_after_the_identifier_are_not_checked(self):
         self.assertPasses(self.check_topic(TOPIC_TEXT))  # the citation holds 42, 431.221 and 2026, not in the Rule

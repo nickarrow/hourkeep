@@ -1,7 +1,8 @@
 """The state facts, every docs/domain/states/*.json git lists, federal.json and co.json required: each
 file's name and shape, each fact's keys and values, its row, at most one fact per row in a file, a choice between the
 two rows of a pair, the keys that may be `not published`, its checked value in a row's Verified vocabulary less `no`,
-its citation and each of its sources. And CHOICE_PAIRS, the pairs, against the extract's rows."""
+its citation and each of its sources. And CHOICE_PAIRS, the pairs, against the extract's rows, each of a pair's rows
+saying State election yes."""
 
 from __future__ import annotations
 
@@ -10,9 +11,10 @@ from pathlib import Path
 from typing import Dict, List, Optional, Sequence, Set, Tuple
 
 from .constants import (
-    ADDRESS, CHOICE_KEY, CHOICE_PAIRS, CHOICE_PAIRS_FILE, CHOICE_WORDS, FACT_KEYS, FACT_SOURCE_KEYS, FEDERAL_NAME,
-    FEDERAL_STATE, NOTE_STATUSES, NOT_APPLICABLE, NOT_PUBLISHED, NOT_PUBLISHED_KEYS, NOT_STATED, RULE_DATE,
-    STATES_FOLDER, STATE_FILES, STATE_KEYS, STATE_NAME, STATE_SHAPE, STATUSES, TIERS, VERIFIED, WARNING_TIERS,
+    ADDRESS, CHOICE_KEY, CHOICE_PAIRS, CHOICE_PAIRS_FILE, CHOICE_WORDS, EXTRACT, FACT_KEYS, FACT_SOURCE_KEYS,
+    FEDERAL_NAME, FEDERAL_STATE, NOTE_STATUSES, NOT_APPLICABLE, NOT_PUBLISHED, NOT_PUBLISHED_KEYS, NOT_STATED,
+    RULE_DATE, STATES_FOLDER, STATE_FILES, STATE_KEYS, STATE_NAME, STATE_SHAPE, STATUSES, TIERS, VERIFIED,
+    WARNING_TIERS,
 )
 from .dates import is_date
 from .files import entry_lines, read_listed
@@ -85,6 +87,19 @@ def choice_pair_problems(pairs: Sequence[Tuple[Tuple[str, str], Tuple[str, str]]
             reasons.append("CHOICE_PAIRS puts {!r} first in its pair, and the extract has {!r} before it; a pair's "
                            "first row comes first in the extract".format(first, second))
     return reasons
+
+
+def choice_pair_election_problems(pairs: Sequence[Tuple[Tuple[str, str], Tuple[str, str]]],
+                                  rows: List[Row]) -> List[Problem]:
+    """Each row of a pair in `pairs`, shaped as CHOICE_PAIRS is, whose State election is `no`, reported at that field
+    in the extract: the state chooses between a pair's two rows, so each says `yes` (decision record 0036, which takes
+    2.5a's call 3)."""
+    paired = {identifier for pair in pairs for identifier, _ in pair}
+    return [Problem(EXTRACT, field.line, "{} is a row of a pair in CHOICE_PAIRS, which a state chooses between, so its "
+                    "State election is 'yes; the state chooses <what>; where it has not chosen, <what applies>', not "
+                    "'no'".format(row.identifier))
+            for row in rows if row.identifier in paired
+            for field in row.fields if field.name == "State election" and field.value == "no"]
 
 
 def fact_row(fact: dict) -> Optional[str]:
@@ -235,6 +250,7 @@ def check_state_facts(root: Path, rows: List[Row], files: Optional[List[str]], p
     identifiers = {row.identifier for row in rows}
     problems.extend(Problem(CHOICE_PAIRS_FILE, 0, reason)
                     for reason in choice_pair_problems(CHOICE_PAIRS, [row.identifier for row in rows]))
+    problems.extend(choice_pair_election_problems(CHOICE_PAIRS, rows))
     listed = manifest_paths(root, files)
     names: Set[str] = set()
     for name in state_files(files):

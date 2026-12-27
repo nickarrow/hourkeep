@@ -939,6 +939,24 @@ and gain none.
   transcript-says-new-metrics-9-to-13-are-sub-metrics-of-renewal-outcomes-collected-original-and-updated (2.8c's list,
   line 24896).
 
+(Done 2026-12-27, on the branch checker-close-out-increment-2: the checker change decision record 0036 sets, each check
+test first. Of a list of 45 gaps the Done entries name, 30 are closed by checks, among them `docs/review/*.md text
+eol=lf` in `.gitattributes`, the review pages linking only the stored edition a Citation names, at most 20 start-here
+rows a page with none repeated, one `##` heading a topic in the extract, the quotes in Notes and open questions read
+against their stored lines, no Source on the June 3 printing's superseded lines, each quoted open-question title matched
+to a heading, each guidance Citation linking its stored document, with four CMS documents given keys, and two questions'
+titles sharing an anchor with the page's own headings refused. 5 are left out because the corpus on main fails them; a
+reviewer read their places as false alarms, but for 3 skill items that may say more than their rows, at
+income-and-seasonal-work.md:117, renewals-every-6-months.md:277 and mandatory-exceptions-and-short-term-hardship.md:75,
+which the change that lands the owner's working answers checks. 10 cannot be checked by script without guessing, each
+with its reason in the commit message. No row, item or rule changed; three review pages gained links. Review: the
+mechanism in a clone, Claude Opus 5.5, 0 blocking, 2 should fix and 6 notes, after 49 breaks of the corpus and 29 of the
+code; do it in a clone, GPT-5.6 Sol, 1 blocking, rejected as the review brief's own error, since a fresh clone has no
+local main, and its rerun found nothing. Six fixes and the four keys were made test first (Opus); a fix check (Sol)
+found 1 should fix, a parenthesized citation ending a narrowed sentence, fixed test first by the orchestrator. Left,
+changing no behavior: module seams and reading the manifest once. Judgment calls made without asking are in the commit
+message. Every check was made by an AI agent.)
+
 ### Needs from you
 
 Approval of the decision record, which covers the retirements and moves in increments 2 to 4. (Approved 2026-10-23:

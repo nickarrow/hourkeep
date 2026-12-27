@@ -6,7 +6,7 @@ from __future__ import annotations
 import subprocess
 import unittest
 
-from corpus_fixture import Corpus, CorpusTestCase, EXTRACT, TOPIC, extract_with, run_checker, topic_with
+from corpus_fixture import Corpus, CorpusTestCase, ECFR_SOURCE, EXTRACT, TOPIC, extract_with, run_checker, topic_with
 
 
 class FieldValuesTest(CorpusTestCase):
@@ -139,6 +139,11 @@ class CitationTest(CorpusTestCase):
     def cite(self, citation: str, tier: str = "regulation") -> subprocess.CompletedProcess:
         text = extract_with(self.CITATION, "- Citation: " + citation + "\n" if citation else "- Citation:\n")
         text = text.replace(self.TIER, "- Tier: " + tier + "\n- State election: no", 1)
+        if "eCFR 2026-10-14" in citation:
+            # An eCFR date a Citation names is the date of eCFR text a Source rests on (decision record 0036), so
+            # the row's Source, line 24, becomes the eCFR text of that date.
+            text = text.replace("- Source: not stored, https://www.federalregister.gov/d/C1-2026-11094\n",
+                                '- Source: {}:3 "not to exceed 90 days"\n'.format(ECFR_SOURCE), 1)
         corpus = Corpus()
         corpus.files[EXTRACT] = text
         # The row's rule item gives the row's Citation exactly, so it follows the change.

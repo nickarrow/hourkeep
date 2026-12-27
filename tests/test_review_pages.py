@@ -136,6 +136,27 @@ class PagesTest(GeneratorTestCase):
             self.pages(start_here={"fair-hearings": ["no-such-row"]})
         self.assertIn("no-such-row", str(raised.exception))
 
+    def test_more_than_20_start_here_rows_stop_the_build(self):
+        # Decision record 0036: a topic's start-here rows are at most 20 (the close-out's second review, R2-4).
+        rows = ["row-{}".format(number) for number in range(21)]
+        with self.assertRaises(ValueError) as raised:
+            self.pages(start_here={"fair-hearings": rows})
+        self.assertIn("fair-hearings.md has 21 start-here rows, over the limit of 20", str(raised.exception))
+
+    def test_a_start_here_row_named_twice_stops_the_build(self):
+        rows = ["hearing-request-period", "notice-response-period", "hearing-request-period"]
+        with self.assertRaises(ValueError) as raised:
+            self.pages(start_here={"fair-hearings": rows})
+        self.assertIn("start-here rows named more than once for the topic file fair-hearings.md: "
+                      "hearing-request-period", str(raised.exception))
+
+    def test_20_start_here_rows_each_named_once_pass_the_cap(self):
+        # Twenty rows not in the topic file stop the build for that alone, so the cap lets 20 through.
+        rows = ["row-{}".format(number) for number in range(20)]
+        with self.assertRaises(ValueError) as raised:
+            self.pages(start_here={"fair-hearings": rows})
+        self.assertIn("start-here rows not in the topic file fair-hearings.md", str(raised.exception))
+
 
 class CommandLineTest(GeneratorTestCase):
     def test_writes_the_pages_and_two_runs_give_identical_bytes(self):
@@ -744,6 +765,32 @@ class CitationLinkTest(unittest.TestCase):
         self.assertLinks("7 U.S.C. 2015(o)(2)", "[7 U.S.C. 2015(o)(2)](https://example.gov/2025/sec2015.htm)",
                          manifest=manifest)
 
+    def test_a_usc_section_links_to_the_stored_edition_its_citation_names(self):
+        # 2.5b's call 4, decision record 0036: a Citation naming "United States Code, <year> Edition" links that
+        # edition's stored copy, and stays text where that edition is not stored.
+        manifest = {"sources": [
+            {"path": "docs/domain/sources/govinfo/7-usc-2015-2024-edition-2026-12-01.html",
+             "cited_url": "https://example.gov/2024/sec2015.htm",
+             "retrievals": [{"served_url": "https://example.gov/2024/2015.htm"}]},
+            {"path": "docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html",
+             "cited_url": "https://example.gov/2025/sec2015.htm",
+             "retrievals": [{"served_url": "https://example.gov/2025/2015.htm"}]},
+        ]}
+        cases = [
+            ("7 U.S.C. 2015(o)(2); United States Code, 2024 Edition",
+             "[7 U.S.C. 2015(o)(2)](https://example.gov/2024/sec2015.htm); United States Code, 2024 Edition"),
+            ("7 U.S.C. 2015(o)(2); United States Code, 2025 Edition, current through 2026-01-23",
+             "[7 U.S.C. 2015(o)(2)](https://example.gov/2025/sec2015.htm); United States Code, 2025 Edition, current "
+             "through 2026-01-23"),
+            ("7 U.S.C. 2015(o)(2); United States Code, 2023 Edition",
+             "7 U.S.C. 2015(o)(2); United States Code, 2023 Edition"),
+            ("7 U.S.C. 2015(o)(2); United States Code, 20245 Edition",
+             "[7 U.S.C. 2015(o)(2)](https://example.gov/2025/sec2015.htm); United States Code, 20245 Edition"),
+        ]
+        for citation, expected in cases:
+            with self.subTest(citation=citation):
+                self.assertLinks(citation, expected, manifest=manifest)
+
     def test_a_number_before_the_usc_title_is_not_read_as_title_42(self):
         self.assertLinks("142 U.S.C. 1396a", "142 U.S.C. 1396a")
 
@@ -853,9 +900,22 @@ class CitationLinkTest(unittest.TestCase):
             ("CMS Key Functional Requirements for Community Engagement Implementation, updated August 2026, p. 8",
              "[CMS Key Functional Requirements for Community Engagement Implementation](https://example.gov/kfr.pdf), "
              "updated August 2026, p. 8"),
+            # Keyed by the close-out's third review; before, no key named it and it stayed text, as a document no key
+            # names still does.
             ("CMS section 71107 overview slide deck of 2026-04-03, slides 17-18",
-             "CMS section 71107 overview slide deck of 2026-04-03, slides 17-18"),
+             "[CMS section 71107 overview slide deck of 2026-04-03](https://example.gov/71107-deck.pdf), slides 17-18"),
+            ("CMS overview slide deck of 2026-04-03, slides 17-18",
+             "CMS overview slide deck of 2026-04-03, slides 17-18"),
             ("CMS CIB of 2026-11-180, slide 26", "CMS CIB of 2026-11-180, slide 26"),
+            # 2.8a's call 8 (R2-11), decision record 0036: a letter, an underscore or a hyphen after the key makes
+            # other words, as a digit does.
+            ("CMS CIB of 2026-11-18a, slide 26", "CMS CIB of 2026-11-18a, slide 26"),
+            ("CMS CIB of 2026-11-18-1, slide 26", "CMS CIB of 2026-11-18-1, slide 26"),
+            ("CMS CIB of 2026-11-18_1, slide 26", "CMS CIB of 2026-11-18_1, slide 26"),
+            ("CMS Sample FERPA Consent Form and FAQsX, p. 3", "CMS Sample FERPA Consent Form and FAQsX, p. 3"),
+            ("CMS SMD 26-001a, p. 2", "CMS SMD 26-001a, p. 2"),
+            ("CMS SMD 26-001-A, p. 2", "CMS SMD 26-001-A, p. 2"),
+            ("CMS SMD 26-001_A, p. 2", "CMS SMD 26-001_A, p. 2"),
         ]
         for citation, expected in cases:
             with self.subTest(citation=citation):

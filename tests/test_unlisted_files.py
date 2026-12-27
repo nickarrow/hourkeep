@@ -3,7 +3,9 @@ is corpus_fixture.py."""
 
 from __future__ import annotations
 
+import importlib
 import os
+import re
 import tempfile
 import unittest
 from pathlib import Path
@@ -11,7 +13,7 @@ from unittest import mock
 
 from corpus_fixture import (
     Corpus, CorpusTestCase, MANIFEST, ManifestTestCase, OLDER_SOURCE, PDF, PDF_DERIVATION, PDF_EXTRACTION, TEXAS,
-    add_entry, add_stored_source, entry_line, run_checker, valid_texas,
+    add_entry, add_stored_source, entry_line, load_checker, run_checker, valid_texas,
 )
 
 
@@ -19,7 +21,8 @@ UNLISTED = "neither in the manifest nor one of the corpus's own files"
 
 
 # The corpus's own files besides those the valid corpus already has, as the Formats section's checker paragraph and
-# "Stored sources and the manifest" name them.
+# "Stored sources and the manifest" name them. OwnFilesMirrorTest fails when a pattern of the checker's OWN_FILES is
+# matched neither here nor by a file the valid corpus holds.
 OWN_FILES = (
     "docs/domain/open-questions.md",
     TEXAS,
@@ -116,6 +119,23 @@ class UnlistedFileTest(CorpusTestCase):
         add_entry(corpus, extraction, b"[[page 1]]\n", kind="derived", retrievals=[], derived_from=path,
                   derivation=PDF_DERIVATION.replace(PDF, path).replace(PDF_EXTRACTION, extraction))
         self.assertPasses(run_checker(corpus))
+
+
+class OwnFilesMirrorTest(unittest.TestCase):
+    """2.8c's call 11 (R2-1), decision record 0036: the list above and the checker's OWN_FILES cannot drift apart."""
+
+    def test_every_pattern_of_the_checkers_own_files_is_tried_here_or_held_by_the_valid_corpus(self):
+        load_checker()  # puts scripts/ on the path
+        patterns = importlib.import_module("corpus_check.constants").OWN_FILES
+        corpus = Corpus()
+        tried = set(OWN_FILES) | set(corpus.files) | set(corpus.states) | {MANIFEST}
+        for pattern in patterns:
+            with self.subTest(pattern=pattern):
+                # As the checker's OWN_FILE reads a pattern: `*` is any characters but a slash, `**/` any folders.
+                shape = re.compile("^{}$".format(
+                    re.escape(pattern).replace(r"\*\*/", "(?:[^/]*/)*").replace(r"\*", "[^/]*")))
+                self.assertTrue(any(shape.match(path) for path in tried),
+                                "no path in OWN_FILES or the valid corpus matches " + pattern)
 
 
 if __name__ == "__main__":

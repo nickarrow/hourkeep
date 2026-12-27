@@ -256,7 +256,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 ### inmate-held-involuntarily-whatever-the-custody-label
 
 - The rule: CMS letter SHO 16-007, on the exclusion of Medicaid payment for services to inmates, says CMS considers an individual of any age to be an inmate if they are in custody and held involuntarily through operation of law enforcement authorities in a public institution, other than a child care institution, a publicly operated community residence that serves no more than 16 residents, or a public educational or vocational training institution for purposes of securing educational or vocational training. It reads child care institutions and publicly operated community residences as a separate category, not public institutions for identifying who is an inmate. Whatever label is attached to a custody status, an important consideration of whether an individual is an inmate is their legal ability to exercise personal freedom.
-- From: CMS SHO 16-007, Q1, p. 3
+- From: [CMS SHO 16-007](https://www.medicaid.gov/federal-policy-guidance/downloads/sho16007.pdf), Q1, p. 3
 - Can a state choose differently? No.
 - Waits on the open question: [Which places are not public institutions for the inmate exclusion and the post-release exception: those 42 CFR 435.1010 lists, or those the preamble names?](open-questions.md#which-places-are-not-public-institutions-for-the-inmate-exclusion-and-the-post-release-exception-those-42-cfr-4351010-lists-or-those-the-preamble-names)
 - Waits on the open question: [Do the readings of CMCS SHO letter #16-007, written for the Medicaid payment exclusion, decide who is an inmate for the inmate exclusion and the post-release exception where they go beyond 42 CFR 435.1010?](open-questions.md#do-the-readings-of-cmcs-sho-letter-16-007-written-for-the-medicaid-payment-exclusion-decide-who-is-an-inmate-for-the-inmate-exclusion-and-the-post-release-exception-where-they-go-beyond-42-cfr-4351010)
@@ -268,7 +268,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 ### correctional-institutions-include-contracted-and-penal-settings
 
 - The rule: CMS letter SHO 16-007 says a public institution includes a correctional institution. Correctional institutions include facilities operated by, or under contract with, the United States, a state, a territory, a political subdivision of a state or territory, or an Indian tribe for the confinement or rehabilitation of persons charged with or convicted of a criminal offense or other persons held involuntarily in lawful custody through operation of law enforcement authorities. They include state or federal prisons, local jails, detention facilities, or other penal settings, such as boot camps and wilderness camps. Correctional institutions may provide medical and related services, but they are organized for the primary purpose of involuntary confinement, so they are never medical institutions.
-- From: CMS SHO 16-007, Q1, p. 3
+- From: [CMS SHO 16-007](https://www.medicaid.gov/federal-policy-guidance/downloads/sho16007.pdf), Q1, p. 3
 - Can a state choose differently? No.
 - Waits on the open question: [Do the readings of CMCS SHO letter #16-007, written for the Medicaid payment exclusion, decide who is an inmate for the inmate exclusion and the post-release exception where they go beyond 42 CFR 435.1010?](open-questions.md#do-the-readings-of-cmcs-sho-letter-16-007-written-for-the-medicaid-payment-exclusion-decide-who-is-an-inmate-for-the-inmate-exclusion-and-the-post-release-exception-where-they-go-beyond-42-cfr-4351010)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
@@ -279,7 +279,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 ### parole-probation-or-pretrial-release-is-not-being-an-inmate
 
 - The rule: CMS letter SHO 16-007 says individuals who are on parole, probation, or have been released to the community pending trial, including those under pre-trial supervision, are not considered inmates, and so are not subject to the prohibition on providing Medicaid covered services to inmates.
-- From: CMS SHO 16-007, Q2, p. 4
+- From: [CMS SHO 16-007](https://www.medicaid.gov/federal-policy-guidance/downloads/sho16007.pdf), Q2, p. 4
 - Can a state choose differently? No.
 - Waits on the open question: [Do the readings of CMCS SHO letter #16-007, written for the Medicaid payment exclusion, decide who is an inmate for the inmate exclusion and the post-release exception where they go beyond 42 CFR 435.1010?](open-questions.md#do-the-readings-of-cmcs-sho-letter-16-007-written-for-the-medicaid-payment-exclusion-decide-who-is-an-inmate-for-the-inmate-exclusion-and-the-post-release-exception-where-they-go-beyond-42-cfr-4351010)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
@@ -290,7 +290,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 ### halfway-house-residents-need-freedom-of-movement-and-association
 
 - The rule: CMS letter SHO 16-007 says FFP is available for covered services for Medicaid-eligible individuals living in state or local corrections-related supervised community residential facilities, whether operated by a governmental entity or a private entity, unless the individual does not have freedom of movement and association while residing there. For FFP to be available, the facility would have to operate so that residents have that freedom under three tenets: residents are not precluded from working outside the facility in employment available to individuals who are not under justice system supervision; residents can use community resources, such as libraries, grocery stores, recreation and education, at will; and residents can seek health care treatment in the broader community to the same or similar extent as other Medicaid enrollees in the state. At will is consistent with house rules, such as a residence closed or locked during certain hours or residents required to report at certain times and sign in and out, and a person's supervisory requirements may restrict travelling to or frequenting certain locations. The state Medicaid agency must ensure that the facility meets these requirements.
-- From: CMS SHO 16-007, Q3, p. 4
+- From: [CMS SHO 16-007](https://www.medicaid.gov/federal-policy-guidance/downloads/sho16007.pdf), Q3, p. 4
 - Can a state choose differently? No.
 - Waits on the open question: [Do the readings of CMCS SHO letter #16-007, written for the Medicaid payment exclusion, decide who is an inmate for the inmate exclusion and the post-release exception where they go beyond 42 CFR 435.1010?](open-questions.md#do-the-readings-of-cmcs-sho-letter-16-007-written-for-the-medicaid-payment-exclusion-decide-who-is-an-inmate-for-the-inmate-exclusion-and-the-post-release-exception-where-they-go-beyond-42-cfr-4351010)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
@@ -301,7 +301,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 ### residential-reentry-center-residents-receive-no-benefits
 
 - The rule: CMS letter SHO 16-007 says FFP is not available for Medicaid-covered services to individuals residing in federal Residential Reentry Centers, because the Department of Justice's Bureau of Prisons retains responsibility for payment of their health care services. Residents previously enrolled in their state Medicaid program would have benefits suspended while serving a duly adjudicated term of incarceration in a federal facility or a Residential Reentry Center. Residents not previously enrolled could apply to their intended release state of residency for an eligibility determination while incarcerated, but would not be eligible to receive Medicaid benefits until their status changed to home confinement, parole, probation, or full-term release.
-- From: CMS SHO 16-007, Q4, pp. 4-5
+- From: [CMS SHO 16-007](https://www.medicaid.gov/federal-policy-guidance/downloads/sho16007.pdf), Q4, pp. 4-5
 - Can a state choose differently? No.
 - Waits on the open question: [Do the readings of CMCS SHO letter #16-007, written for the Medicaid payment exclusion, decide who is an inmate for the inmate exclusion and the post-release exception where they go beyond 42 CFR 435.1010?](open-questions.md#do-the-readings-of-cmcs-sho-letter-16-007-written-for-the-medicaid-payment-exclusion-decide-who-is-an-inmate-for-the-inmate-exclusion-and-the-post-release-exception-where-they-go-beyond-42-cfr-4351010)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
@@ -312,7 +312,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 ### home-confinement-is-not-a-public-institution
 
 - The rule: CMS letter SHO 16-007 says an individual's private place of residence generally would not meet the definition of a public institution, despite the involuntary nature of home confinement, and FFP is available for covered Medicaid benefits furnished to eligible individuals living at home under home confinement.
-- From: CMS SHO 16-007, Q6, p. 5
+- From: [CMS SHO 16-007](https://www.medicaid.gov/federal-policy-guidance/downloads/sho16007.pdf), Q6, p. 5
 - Can a state choose differently? No.
 - Waits on the open question: [Do the readings of CMCS SHO letter #16-007, written for the Medicaid payment exclusion, decide who is an inmate for the inmate exclusion and the post-release exception where they go beyond 42 CFR 435.1010?](open-questions.md#do-the-readings-of-cmcs-sho-letter-16-007-written-for-the-medicaid-payment-exclusion-decide-who-is-an-inmate-for-the-inmate-exclusion-and-the-post-release-exception-where-they-go-beyond-42-cfr-4351010)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
@@ -323,7 +323,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 ### voluntary-temporary-stay-in-a-public-institution-is-not-being-an-inmate
 
 - The rule: CMS letter SHO 16-007 says an individual is not considered an inmate when residing in a public institution voluntarily. In its example, an individual living voluntarily in a detention center for a temporary period after their case has been adjudicated, while arrangements are made for their transfer to a community residence, is not an inmate. The voluntary nature of the residence is critical: an individual would be considered an inmate during temporary involuntary residence in a public institution imposed by the justice system, for example when confined pending trial, but not when free to leave and residing in a public institution for a temporary period pending other arrangements appropriate to their needs, consistent with 42 CFR 435.1010.
-- From: CMS SHO 16-007, Q7, p. 5
+- From: [CMS SHO 16-007](https://www.medicaid.gov/federal-policy-guidance/downloads/sho16007.pdf), Q7, p. 5
 - Can a state choose differently? No.
 - Waits on the open question: [Do the readings of CMCS SHO letter #16-007, written for the Medicaid payment exclusion, decide who is an inmate for the inmate exclusion and the post-release exception where they go beyond 42 CFR 435.1010?](open-questions.md#do-the-readings-of-cmcs-sho-letter-16-007-written-for-the-medicaid-payment-exclusion-decide-who-is-an-inmate-for-the-inmate-exclusion-and-the-post-release-exception-where-they-go-beyond-42-cfr-4351010)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
@@ -334,7 +334,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 ### involuntary-residential-treatment-facility-is-a-correctional-institution
 
 - The rule: CMS letter SHO 16-007 says FFP is not available for mental health or substance use disorder services, furnished exclusively to inmates, in a residential treatment facility for inmates who are involuntarily residing there by operation of law enforcement authorities, since the facility would be a correctional institution, even if a private entity operated it under contract.
-- From: CMS SHO 16-007, Q8, pp. 5-6
+- From: [CMS SHO 16-007](https://www.medicaid.gov/federal-policy-guidance/downloads/sho16007.pdf), Q8, pp. 5-6
 - Can a state choose differently? No.
 - Waits on the open question: [Do the readings of CMCS SHO letter #16-007, written for the Medicaid payment exclusion, decide who is an inmate for the inmate exclusion and the post-release exception where they go beyond 42 CFR 435.1010?](open-questions.md#do-the-readings-of-cmcs-sho-letter-16-007-written-for-the-medicaid-payment-exclusion-decide-who-is-an-inmate-for-the-inmate-exclusion-and-the-post-release-exception-where-they-go-beyond-42-cfr-4351010)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
@@ -345,7 +345,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 ### medical-institution-serving-mainly-inmates-is-a-correctional-institution
 
 - The rule: CMS letter SHO 16-007 says hospitals, nursing facilities, or other medical institutions operated primarily or exclusively to serve inmates are considered correctional institutions, and FFP would not be available for their services. Medical institutions under the exception to the general exclusion must be operated as medical institutions generally available to the public, be organized primarily for the provision of medical care, meet federal requirements, and meet the additional requirements of the definition of medical institution at 42 CFR 435.1010.
-- From: CMS SHO 16-007, Q27, pp. 12-13
+- From: [CMS SHO 16-007](https://www.medicaid.gov/federal-policy-guidance/downloads/sho16007.pdf), Q27, pp. 12-13
 - Can a state choose differently? No.
 - Waits on the open question: [Do the readings of CMCS SHO letter #16-007, written for the Medicaid payment exclusion, decide who is an inmate for the inmate exclusion and the post-release exception where they go beyond 42 CFR 435.1010?](open-questions.md#do-the-readings-of-cmcs-sho-letter-16-007-written-for-the-medicaid-payment-exclusion-decide-who-is-an-inmate-for-the-inmate-exclusion-and-the-post-release-exception-where-they-go-beyond-42-cfr-4351010)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
@@ -1084,7 +1084,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 ### undue-hardship-is-more-than-inconvenience
 
 - The rule: The State Medicaid Manual says that, for the undue hardship exceptions to the transfer of assets and trust provisions, undue hardship exists when applying those provisions would deprive the individual of medical care such that their health or their life would be endangered, or would deprive them of food, clothing, shelter, or other necessities of life. Undue hardship does not exist when applying them merely causes the individual inconvenience, or might restrict their lifestyle but would not put them at risk of serious deprivation.
-- From: State Medicaid Manual, Chapter 3, sections 3258.10.C.5 and 3259.8.A
+- From: [State Medicaid Manual, Chapter 3](https://www.cms.gov/regulations-and-guidance/guidance/manuals/paper-based-manuals-items/cms021927), sections 3258.10.C.5 and 3259.8.A
 - Can a state choose differently? Yes. The state chooses the standard for a community under § 435.555(d)(4) that this reading informs, by the preamble's reading.
 - If the state has not chosen: this row names no default.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.

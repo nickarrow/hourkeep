@@ -120,7 +120,7 @@ On October 29, 2026, in Massachusetts v. Oz, a federal court vacated and set asi
 ### stable-recovery-read-as-five-consecutive-years
 
 - The rule: CMS's frailty deck reads the exclusion of individuals in stable recovery from the substance use disorder group of 42 CFR 435.554(c)(5)(i)(B) as meaning that an individual who is in recovery from a substance use disorder for 5 or more consecutive years would not be considered medically frail under that group. The regulation says an individual who is in recovery for 5 or more years.
-- From: CMS, Implementing Medical Frailty Under Community Engagement, slide 31
+- From: [CMS, Implementing Medical Frailty Under Community Engagement](https://www.medicaid.gov/resources-for-states/working-families-tax-cut-legislation/community-engagement/ImplementingMedicalFrailtyDeck.pdf), slide 31
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-10-29 by an AI agent reading the stored text.
@@ -338,7 +338,7 @@ On October 29, 2026, in Massachusetts v. Oz, a federal court vacated and set asi
 ### state-may-check-exclusions-in-own-records-first
 
 - The rule: CMS's frailty deck says States may wish to first look at exclusions for which reliable information is readily available in the State's system, such as status as a parent of a dependent child 13 years of age or under, pregnancy status or American Indian status, before evaluating qualification for exclusions that require other data sources or are more likely to require documentation, which may include medical frailty. It encourages States to design their process in a way that minimizes administrative burden, considering factors such as the availability of data and the likelihood that an individual has documentation reasonably available if data are not available.
-- From: CMS, Implementing Medical Frailty Under Community Engagement, slide 10
+- From: [CMS, Implementing Medical Frailty Under Community Engagement](https://www.medicaid.gov/resources-for-states/working-families-tax-cut-legislation/community-engagement/ImplementingMedicalFrailtyDeck.pdf), slide 10
 - Can a state choose differently? Yes. The state chooses the order in which it evaluates the exclusions.
 - If the state has not chosen: the deck sets no order.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
@@ -381,7 +381,7 @@ On October 29, 2026, in Massachusetts v. Oz, a federal court vacated and set asi
 ### documents-state-may-seek-for-frailty
 
 - The rule: CMS's frailty deck says the type of documentation a State may seek from an individual to verify whether the individual qualifies as medically frail may include, but is not limited to: health records such as medical history, treatment records, progress notes, discharge paperwork, medication lists, and lab or other diagnostic test results; provider documentation or certification; managed care plan care management information; and level of care or functional assessment information that is not in a State's administrative data.
-- From: CMS, Implementing Medical Frailty Under Community Engagement, slide 20
+- From: [CMS, Implementing Medical Frailty Under Community Engagement](https://www.medicaid.gov/resources-for-states/working-families-tax-cut-legislation/community-engagement/ImplementingMedicalFrailtyDeck.pdf), slide 20
 - Can a state choose differently? Yes. The state chooses which documentation it seeks.
 - If the state has not chosen: the deck names no default and its list is not limited.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
