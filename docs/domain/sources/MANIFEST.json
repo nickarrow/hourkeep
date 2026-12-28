@@ -1042,6 +1042,58 @@
       "note": "Made at 2026-12-28T20:17:05Z; 2 pages, each opened by a line [[page N]]. PDFKit can separate a paragraph's label from its text, so read the cited paragraph on the rendered page. Each page's first line is the court's header, such as Case 1:26-cv-12962-RGS Document 152 Filed 12/22/26 Page 1 of 2. Its bytes match, by SHA-256, the extraction the docket and watch check of 2026-12-28 made from its own copy of the PDF."
     },
     {
+      "path": "docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.pdf",
+      "sha256": "62ba86131d2c6b2312893bc278633392ee3a3a6ed67a11e49edec79bdae1bedf",
+      "kind": "verbatim",
+      "cited_url": "https://www.courtlistener.com/docket/74813673/taylor-v-kennedy-jr/",
+      "retrievals": [
+        {
+          "served_url": "https://storage.courtlistener.com/recap/gov.uscourts.mdd.613845/gov.uscourts.mdd.613845.89.0.pdf",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Safari/605.1.15' -D .agents/taylor-v-kennedy-leads/e89-headers.txt -o docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.pdf -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://storage.courtlistener.com/recap/gov.uscourts.mdd.613845/gov.uscourts.mdd.613845.89.0.pdf'",
+          "retrieved": "2026-12-28T22:26:47Z"
+        }
+      ],
+      "superseded": [],
+      "note": "Entry 89 on the docket of Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, the Memorandum Opinion, entered December 28, 2026 and filed 12/28/26 (extraction lines 2, 17 and 1524). 57 pages. The cited address is CourtListener's RECAP copy of the docket, and the served address is RECAP's archive copy of the entry, which answered 200 application/pdf, 407,510 bytes, with no redirect, Last-Modified Mon, 28 Dec 2026 21:16:03 GMT and ETag \"3a30135a465fd327aef236822e774671\"; the headers went to a scratch file. The bytes match, by SHA-256, the copy fetched from the same address by the docket helper at about 2026-12-28T22:16:05Z for the docket and watch check of that evening. At 19:21 UTC that day RECAP listed the entry as not available; by 22:14:51 UTC it was. GovInfo's package USCOURTS-mdd-1_26-cv-03705 answered 500 at 22:22 UTC, and its District of Maryland opinions feed held no item for the case, so GovInfo had not published it. When it does, its copy is a second retrieval if its bytes match, or a source of its own if they differ, as decision record 0013 says."
+    },
+    {
+      "path": "docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt",
+      "sha256": "2a7c23ebddded9a3bcd679560bf277ba1515bf2124b58f45508bb3b45b785ea3",
+      "kind": "derived",
+      "cited_url": "not recorded",
+      "retrievals": [],
+      "superseded": [],
+      "derived_from": "docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.pdf",
+      "derivation": "swift scripts/extract-pdf-text.swift docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.pdf > docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt, run from the repository root; script SHA-256 acc232701cc1f8e2858dcc4615960e1af322ebad22ed61c1d9848c423996d577; macOS 26.7.5 (25G450); Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)",
+      "note": "Made at 2026-12-28T22:27:00Z; 57 pages, each opened by a line [[page N]]. PDFKit can separate a paragraph's label from its text, and it runs each footnote into the body text near its marker, so read the cited passage on the rendered page. Each page's first line is the court's header, such as Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 1 of 57. Its bytes match, by SHA-256, the extraction made from the helper's copy of the PDF at about 2026-12-28T22:17Z."
+    },
+    {
+      "path": "docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.pdf",
+      "sha256": "bacc66b6a364841deb3da670f3e2cb2e52c7a1146b87652894723cfb07f0ef42",
+      "kind": "verbatim",
+      "cited_url": "https://www.courtlistener.com/docket/74813673/taylor-v-kennedy-jr/",
+      "retrievals": [
+        {
+          "served_url": "https://storage.courtlistener.com/recap/gov.uscourts.mdd.613845/gov.uscourts.mdd.613845.90.0.pdf",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Safari/605.1.15' -D .agents/taylor-v-kennedy-leads/e90-headers.txt -o docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.pdf -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://storage.courtlistener.com/recap/gov.uscourts.mdd.613845/gov.uscourts.mdd.613845.90.0.pdf'",
+          "retrieved": "2026-12-28T22:26:43Z"
+        }
+      ],
+      "superseded": [],
+      "note": "Entry 90 on the docket of Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, the Order of December 28, 2026, filed 12/28/26 (extraction lines 2, 17 to 19). 2 pages. The cited address is CourtListener's RECAP copy of the docket, and the served address is RECAP's archive copy of the entry, which answered 200 application/pdf, 98,552 bytes, with no redirect, Last-Modified Mon, 28 Dec 2026 21:19:39 GMT and ETag \"cd542e6d2219672a47f8434df29c2590\"; the headers went to a scratch file. The bytes match, by SHA-256, the copy fetched from the same address by the docket helper at about 2026-12-28T22:15:25Z for the docket and watch check of that evening. At 19:21 UTC that day RECAP listed the entry as not available, and the corpus recorded it from the clerk's docket text; by 22:14:51 UTC it was available."
+    },
+    {
+      "path": "docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt",
+      "sha256": "547850e9bfc55a52eda74486f8af62512e3dfde6266169ffe6eef7ad5f2b0baf",
+      "kind": "derived",
+      "cited_url": "not recorded",
+      "retrievals": [],
+      "superseded": [],
+      "derived_from": "docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.pdf",
+      "derivation": "swift scripts/extract-pdf-text.swift docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.pdf > docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt, run from the repository root; script SHA-256 acc232701cc1f8e2858dcc4615960e1af322ebad22ed61c1d9848c423996d577; macOS 26.7.5 (25G450); Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)",
+      "note": "Made at 2026-12-28T22:26:59Z; 2 pages, each opened by a line [[page N]]. PDFKit can separate a paragraph's label from its text, so read the cited paragraph on the rendered page. Each page's first line is the court's header, such as Case 1:26-cv-03705-GLR Document 90 Filed 12/28/26 Page 1 of 2. Its bytes match, by SHA-256, the extraction made from the helper's copy of the PDF at about 2026-12-28T22:17Z."
+    },
+    {
       "path": "docs/domain/sources/ecfr/2026-10-15/42-cfr-431.206.xml",
       "sha256": "560f30b8ecabf0b4511c9c0ba7ecd12f96cac385af52d89705d5abee872a4793",
       "kind": "verbatim",

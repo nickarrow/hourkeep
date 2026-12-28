@@ -1,0 +1,1528 @@
+[[page 1]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 1 of 57
+IN THE UNITED STATES DISTRICT COURT
+FOR THE DISTRICT OF MARYLAND
+*
+SONYA TAYLOR, et al.,
+Plaintiffs,
+*
+*
+v.
+Civil Action No. GLR-26-3705
+ROBERT F. KENNEDY, JR., et al.,
+Defendants.
+*
+*
+***
+MEMORANDUM OPINION
+THIS MATTER is before the Court on Plaintiffs Sonya Taylor, Contonnia M.
+Turner, Jr., Rob Bricken, Emily Byrd, Lauren Bush, (collectively, “Individual Plaintiffs”),
+American College of Physicians, American Academy of Pediatrics, Society for Adolescent
+Health and Medicine, Doctors for America, New Hampshire Medical Society, New
+Hampshire Chapter of the American Academy of Pediatrics, (collectively “Organizational
+Plaintiffs”) and City of Columbus’s (“Columbus” or “the City”) (all together,
+“Plaintiffs”)
+Motion for Summary Judgment (ECF No. 29) and Defendants Robert F. Kennedy, Jr., in
+his official capacity as Secretary of Health and Human Services, Mehmet Oz, in his official
+capacity as Administrator of the Centers for Medicare and Medicaid Services, the United
+States Department of Health and Human Services (“HHS”), and the Centers for Medicare
+and Medicaid Services’s (“CMS”) (altogether, “Defendants” or the “Government”) Cross
+Motion to Dismiss or, in the Alternative, for Summary Judgment (ECF No. 74).0 F
+1 The
+1 Also pending before the Court are various motions for leave to file amicus briefs.
+(ECF Nos. 30, 48, 63, 70, 79, 85). “There is no Federal Rule of Civil Procedure that applies
+[[page 2]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 2 of 57
+Motion is ripe for disposition, and no hearing is necessary. See Local Rule 105.6 (D.Md.
+2025). For the reasons set forth below, the Court will grant Plaintiffs’ Motion for Summary
+Judgment and deny Defendants’ Motion to Dismiss, or in the Alternative, for Summary
+Judgment.
+I. BACKGROUND
+This lawsuit arises from CMS’s promulgation of an Interim Final Rule (“IFR”)
+implementing the work, study, and community engagement requirements (the “community
+engagement requirements” or “work requirements”) of H.R.1—also known as the “One
+Big Beautiful Bill”
+—which President Donald J. Trump signed into law on July 4, 2025.
+(Compl. ¶¶ 56–69, ECF No. 1); One Big Beautiful Bill Act, Pub. L. No. 119-21, §§ 71101–
+71121, 139 Stat. 72 (2025). H.R.1 requires community engagement as a condition of
+receiving Medicaid coverage, but it excludes certain individuals from this requirement,
+to motions for leave to appear as amicus curiae in a federal district court.” Am. Humanist
+Ass’n v. Md.-Nat’l Cap. Park & Plan. Comm’n, 303 F.R.D. 266, 269 (D.Md. 2014).
+Accordingly, district courts have discretion to permit amicus briefs and often look to Rule
+29 of the Federal Rules of Appellate Procedure, which applies to amicus briefs at the
+federal appeals level, for guidance. Id. Rule 29 indicates that amici should state “the reason
+why an amicus brief is desirable and why the matters asserted are relevant to the disposition
+of the case.” Fed.R.App.P. 29(a)(3)(B). District courts have granted leave to file when
+amicus curie “provide helpful analysis of the law, they have a special interest in the subject
+matter of the suit, or existing counsel is in need of assistance.” Am. Humanist Ass’n, 303
+F.R.D. at 269 (quotation omitted). On the other hand, if the Court does not find the
+“proffered information timely and useful,” the motion “should not be granted.” Id.
+(quotation omitted). Here, the Court finds that the proposed briefs are relevant and helpful
+and will grant the Motions as to ECF Nos. 30, 48, 63, 70, 79. Paragon Health Institute’s
+proposed amicus brief (ECF No. 85), however, is untimely, because it was filed on
+December 3, 2026—one month after Defendants’ opening brief, filed on November 3,
+2026—and thus violates Local Rule 105.12(e) (D.Md. 2025). Therefore, the Court will
+deny the Motion as to ECF No. 85.
+2
+[[page 3]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 3 of 57
+including those who are “medically frail or otherwise ha[ve] special medical needs” (the
+“medically frail exclusion”). Pub. L. No. 119-21, § 71119(a)(xx)(9)(A)(ii)(V), 139 Stat. at
+312. The statute directed Robert F. Kennedy, Jr., as the Secretary of HHS, to promulgate
+an IFR implementing the community engagement requirements by no later than June 1,
+2026. Id. § 71119(d), 139 Stat. at 314. The statute notes that “[a]ny action taken to
+implement” the community engagement requirements “shall not be subject to the
+provisions of” 5 U.S.C. § 553, which governs regular notice-and-comment rulemaking.
+Pub. L. No. 119-21, § 71119(d), 139 Stat. at 314. On June 3, 2026, Kennedy, acting through
+CMS, issued an IFR titled Medicaid Program; Community Engagement Requirement for
+Certain Individuals. 91 Fed. Reg. 33348 (June 3, 2026).
+Plaintiffs challenge four specific provisions of the IFR: (1) CMS’s definition of
+“medically frail,” which requires both that an individual fall within one of the five
+categories enumerated by Congress and that the individual demonstrate that their “physical,
+mental, or other behavioral health condition significantly impairs the individual’s ability
+to comply with the community engagement requirement” (the “Significant Impairment
+Requirement”) to be exempt from H.R.1’s community engagement requirement, (Compl.
+¶¶ 190(a), 195(a)); 42 C.F.R. § 435.554(c)(5)(i); (2) CMS’s definition of an individual with
+“a substance use disorder,” which eliminates individuals who have been in stable recovery
+(i.e., those who have been in recovery for five or more years, according to CMS) from the
+medically frail exception, (Compl. ¶¶ 190(b), 195(b)); see 42 C.F.R. § 435.554(c)(5)(i)(B);
+(3) the prohibition on the use of claims and encounter data older than twelve months to
+verify medically frail status, (Compl. ¶ 195(c)); see 42 C.F.R. §§ 435.557(a)(vii)–(viii),
+3
+[[page 4]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 4 of 57
+(f)(1); 91 Fed. Reg. at 33405; and (4) the limits on the use of self-attestation beginning
+January 1, 2028, to verify medically frail status, (Compl. ¶ 195(d)); see 42 C.F.R.
+§ 435.557(f)(1)(ii) (collectively, the “challenged provisions”).
+A. Statutory and Regulatory Framework
+1. The Medicaid Act
+Title XIX of the Social Security Act, also known as the Medicaid Act, 42 U.S.C.
+§§ 1396, et seq., established Medicaid, an assistance program jointly administered and
+funded by the states and the federal government, see id. § 1396b(a), to provide low-income
+individuals and individuals with disabilities access to medical care and other rehabilitative
+services, see id. § 1396a(a)(10). Although states are not required to participate in the
+Medicaid program, they all do. See Three Lower Ctys. Cmty. Health Servs., Inc. v.
+Maryland, 498 F.3d 294, 297 (4th Cir. 2007); (Compl. ¶ 34). To receive federal funding, a
+participating state must submit a plan for approval to the Secretary of HHS, who exercises
+his authority under the Medicaid statute through CMS. See generally 42 U.S.C. § 1396a;
+see also id. § 1301(a)(6). If the Secretary approves the plan submitted by the state, the state
+must operate its Medicaid program in accordance with the approved plan to receive federal
+funds for a percentage of the money it spends in providing medical care to eligible
+individuals. Id. § 1396b(a)(1).
+In 2010, Congress enacted the Affordable Care Act (“ACA”), which amended the
+Medicaid Act to expand coverage to additional individuals—low-income individuals aged
+nineteen to sixty-five—who are otherwise not eligible for Medicare or another Medicaid
+eligibility group (the “expansion group” or “expansion population”). See Patient Protection
+4
+[[page 5]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 5 of 57
+and Affordable Care Act, Pub. L. No. 111-148, § 2001, 124 Stat. 119, 271 (2010) (adding
+42 U.S.C. § 1396a(a)(10)(A)(i)(VIII)). To date, forty states and the District of Columbia
+have extended Medicaid coverage to the expansion group. (Compl. ¶ 40).
+2. The One Big Beautiful Bill Act
+On July 4, 2025, President Trump signed into law the One Big Beautiful Bill Act,
+which conditions Medicaid eligibility for “applicable individuals,” including those in the
+expansion group, on compliance with community engagement requirements beginning
+January 1, 2027. Pub. L. No. 119-21, § 71119(a), 139 Stat. at 306–14 (codified at 42 U.S.C.
+§ 1396a(xx)); 42 U.S.C. §§ 1396a(xx)(1), (9)(A). The Act defines an “applicable
+individual” as an individual “other than a specified excluded individual . . . as defined in
+[§ 1396a(xx)(9)(A)(ii)],” who is eligible to enroll or is currently enrolled in the Medicaid
+expansion program as part of the state plan. 42 U.S.C §§ 1396a(xx)(9)(A)(i)–(ii).
+Applicable individuals can demonstrate compliance with the community engagement
+requirement each month by (1) working or performing community service for at least
+eighty hours; (2) enrolling at least half-time in an educational program, id. § 1396a(xx)(2);
+(3) engaging “in any combination of” working, performing community service, or
+enrolling at least half-time in an educational program for at least eighty hours; (4) having
+“a monthly income that is not less than the applicable minimum wage requirement under”
+29 U.S.C. § 206 “multiplied by [eighty] hours”; or (5) having “an average monthly income
+over the preceding six months that is not less than the applicable minimum wage
+requirement under” 29 U.S.C. § 206 “multiplied by [eighty] hours,” and being “a seasonal
+5
+[[page 6]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 6 of 57
+worker, as described in section 45R(d)(5)(B) of the Internal Revenue Code of 1986.” 42
+U.S.C. §§ 1396a(xx)(2)(A)–(G).
+As noted above, the Act excludes certain individuals (“specified excluded
+individuals”) from the definition of “applicable individuals,
+” id. § 1396a(xx)(9)(A)(ii),
+including—as relevant here—individuals who are “medically frail or otherwise [have]
+special medical needs (as defined by the Secretary),” id. § 1396a(xx)(9)(A)(ii)(V).1 F
+2 Of
+importance here, the Act specifies five categories of individuals who fall within the
+medically frail exclusion: individuals (1) who are “blind or disabled (as defined in [42
+U.S.C. § 1382c])”; (2) “with a substance use disorder” (“SUD”); (3) “with a disabling
+mental disorder”; (4) “with a physical, intellectual or developmental disability that
+significantly impairs their ability to perform 1 or more activities of daily living”; and
+(5) “with a serious or complex medical condition.” Id. §§ 1396a(xx)(9)(A)(ii)(V)(aa)–(ee).
+In H.R.1, Congress directed the Secretary to promulgate an IFR to implement the
+community engagement requirements by June 1, 2026. Pub. L. No. 119-21, § 7111(d), 139
+Stat. at 314.
+2 Other categories of individuals included in the definition of specified excluded
+individuals are: former foster care children, as described in 42 U.S.C.
+§ 1396a(10)(A)(i)(IX); an American Indian; the parent, guardian, caretaker relative, or
+family caregiver of a child under age fourteen or a disabled individual; a veteran with a
+total disability; an individual who in compliance with the Temporary Assistance for Needy
+Families work requirement of a member of a household that receives Supplemental
+Nutrition Assistance Program (“SNAP”) benefits and is not exempt from the SNAP work
+requirement; an individual participating in a drug addiction or alcoholic treatment and
+rehabilitation program, as defined in 7 U.S.C. § 2012(h); an inmate of a public institution;
+and an individual who is pregnant or entitled to postpartum Medicaid coverage. 42 U.S.C.
+§§ 1396a(xx)(9)(A)(ii)(I–IV), (VI–IX).
+6
+[[page 7]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 7 of 57
+On June 3, 2026, the Secretary, through CMS, published the IFR, Medicaid
+Program; Community Engagement Requirement for Certain Individuals, 91 Fed. Reg.
+33348 (June 3, 2026) (codified in relevant part at 42 C.F.R. §§ 435.550–435.563);
+Medicaid Program; Community Engagement Requirement for Certain Individuals, 91 Fed.
+Reg. 39028 (June 29, 2026) (correcting 42 C.F.R. §§ 435.557, 435.558). The IFR became
+effective on July 31, 2026. 91 Fed. Reg. at 33348. At issue are four provisions of the IFR.
+(See Compl. ¶¶ 190(a)–(b), 195(a)–(d)).
+a. Definition of the Medically Frail Exclusion
+In the IFR, CMS defines “[a]n individual who is medically frail or otherwise has
+special needs” as someone who (1) falls within one of the five enumerated subcategories
+as defined by Congress, and (2) “whose physical, mental, or other behavioral health
+condition significantly impairs the individual’s ability to comply with the community
+engagement requirement.” 42 C.F.R. § 435.554(c)(5)(i).
+b. Definition of Substance Use Disorder Within the Medically Frail
+Exclusion
+As noted above, Congress enumerated five categories of individuals that fall within
+the medically frail exclusion, including individuals with an SUD. 42 U.S.C.
+§ 1396a(xx)(9)(A)(ii)(V)(bb). In the IFR, CMS defines individuals with an SUD to exclude
+individuals in “stable recovery,” which CMS defines as “in recovery for 5 or more years.”
+42 C.F.R. § 435.554(c)(5)(i)(B). In other words, under the IFR, individuals with SUDs who
+otherwise “meet[] the criteria [for the medically frail exclusion]” will nevertheless be
+excluded from the medically frail exclusion, and by extension, required to demonstrate
+7
+[[page 8]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 8 of 57
+compliance with the community engagement requirements, if they “are in stable recovery.”
+Id. §§ 435.554(b), (c)(5)(i)(B); see also 91 Fed. Reg. at 33374.
+c. Limitation on the Use of Self-Attestation to Verify Medically Frail
+Status
+The IFR further restricts individuals’ ability to use self-attestation to verify
+medically frail status after January 1, 2028. See id. § 435.557(f)(1)(ii). Before January 1,
+2028, individuals may self-attest—under penalty of perjury—as to their medically frail
+status “each time the State verifies an individual’s medical frailty” “when there is no
+reliable information available to the State or the reliable information is not reasonably
+compatible with information provided by . . . the individual.” Id. § 435.557(f)(1)(i).
+Beginning January 1, 2028, however, a state may accept an individual’s self-attestation to
+verify their medically frail status only once during the individual’s “period of enrollment,”
+id. § 435.557(f)(1)(ii), which CMS defines as “a continuous period of enrollment in
+coverage under the State plan or waiver without the individual being disenrolled, regardless
+of the number of consecutive eligibility periods, of redeterminations or renewals, or of
+transitions between eligibility groups,” id. § 435.557(a).
+d. Prohibition on the Use of Claims and Encounter Data Older than
+Twelve Months to Verify Medically Frail Status
+H.R.1 requires states to verify “that an individual is a specified excluded
+individual . . . in accordance with standards established by the Secretary” by
+“establish[ing] processes and us[ing] reliable information available to the State,” such as
+“payroll data or payments or encounter data . . . without requiring, where possible, the
+applicable individual to submit additional information.” 42 U.S.C. § 1396a(xx)(5). CMS
+8
+[[page 9]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 9 of 57
+implemented this statutory directive by requiring states to verify individuals’ medically
+frail status “using reliable information available to the State, including claim(s) relevant to
+the individual that have been adjudicated in the preceding 12 months, including those that
+have been paid, pended or denied, and encounter data, as relevant to the individual.” 42
+C.F.R. § 435.557(f)(1); see also id. §§ 435.557(a)(i)–(viii) (providing non-exhaustive list
+of “[r]eliable information available to the State”). The IFR expressly prohibits states from
+“consider[ing] information older than 12 months when verifying” individuals’ medically
+frail status because, according to CMS, “older information may not reflect the individual’s
+current condition.
+” 91 Fed. Reg. at 33405.
+B. The Plaintiffs
+Plaintiffs are five individuals, six organizations, and a city. (See Compl. ¶¶ 16–27).
+Each Individual Plaintiff is enrolled in Medicaid through the expansion population and has
+one or more medical conditions that would render them medically frail under the statute.
+(See Bush Decl. ¶¶ 4–9, ECF No. 29-4; Taylor Decl. ¶¶ 5–16, 27, ECF No. 29-5; Turner
+Decl. ¶¶ 4–8, 13, ECF No. 29-6; Bricken Decl. ¶¶ 5–15, 22, ECF No. 29-7; Byrd Decl.
+¶¶ 2, 5–13, 25, ECF No. 29-8). Organizational Plaintiffs are “medical provider
+organizations whose missions involve supporting medical professionals and improving
+health outcomes for patients.” (Pls.’ Mem. Supp. Mot. Summ. J. [“Pls.’ Mot.”] at 24, ECF
+No. 29-1 (citing declarations from representatives of Organizational Plaintiffs)).2 F
+3 Finally,
+Columbus is “the largest city in . . . Ohio,” and it provides “a wide range of” healthcare
+3 Unless otherwise specified, citations to page numbers refer to the pagination
+assigned by the Court’s Case Management/Electronic Case Files (“CM/ECF”) system.
+9
+[[page 10]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 10 of 57
+and emergency services to “vulnerable, uninsured, and underinsured” Columbus residents
+and visitors. (Id. at 26; Johnson Decl. ¶¶ 8, 10, 17–25, ECF No. 29-21).
+C. Procedural History
+Plaintiffs filed a Complaint in this Court on September 18, 2026, alleging that
+(1) the definitions of “medically frail” and an “individual with [an SUD]” in the IFR, 42
+C.F.R. §§ 435.554(c)(5)(i), (c)(5)(i)(B), are not in accordance with the Medicaid Act, 42
+U.S.C. §§ 1396a(xx)(9)(A)(ii)(V), (xx)(9)(A)(ii)(V)(bb), and, thus violate Section
+706(2)(A) of the Administrative Procedure Act (“APA”), 5 U.S.C. §§ 500, et seq. (Count
+I); and (2) the definition of medically frail, the definition of an individual with an SUD, the
+prohibition on the use of claims and encounter data older than twelve months to verify
+medically frail status, and the limits on the use of self-attestation to verify medically frail
+status are arbitrary and capricious (Count II). (Compl. ¶¶ 187–97).
+Plaintiffs ask the Court to (1) declare the challenged provisions arbitrary and
+capricious, without observance of proper procedure, or otherwise not in accordance with
+law under the APA; (2) stay the effective date of the challenged provisions under 5 U.S.C.
+§ 705; (3) vacate the challenged provisions under the APA; (4) preliminarily and
+permanently enjoin Defendants from implementing the challenged provisions; and
+(5) award Plaintiffs their costs, attorneys’ fees and other disbursements for this action.
+(Compl. at 42).
+On October 20, 2026, Plaintiffs filed the instant Motion for Summary Judgment.
+(ECF No. 29). Defendants filed their Opposition and Cross-Motion to Dismiss or, in the
+Alternative, for Summary Judgment on November 3, 2026. (ECF No. 74). Plaintiffs filed
+10
+[[page 11]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 11 of 57
+their Reply and Opposition to Defendants’ Motion on November 17, 2026, (ECF No. 83),
+and Defendants filed their Reply on December 2, 2026, (ECF No. 84).
+II. DISCUSSION
+A. Standard of Review
+Before the Court are Plaintiffs’ Motions for Summary Judgment and Defendants’
+Motion to Dismiss, or in the Alternative, for Summary Judgment. (ECF Nos. 29, 74).
+1. Conversion
+Defendants’ Motion is styled as a Motion to Dismiss under Federal Rules of Civil
+Procedure 12(b)(1) and 12(h)(3) or, in the Alternative, for Summary Judgment under
+Federal Rule of Civil Procedure 56. (ECF No. 74). A motion styled in this manner
+implicates the Court’s discretion under Federal Rule of Civil Procedure 12(d). See
+Kensington Volunteer Fire Dep’t, Inc. v. Montgomery Cnty., 788 F.Supp.2d 431, 436–37
+(D.Md. 2011), aff’d, 684 F.3d. 462 (4th Cir. 2012). Under Rule 12(d), “[c]onversion of a
+motion to dismiss to one for summary judgment . . . is permissible where [the parties have]
+‘actual notice’ that the motion may be disposed of as one for summary judgment.” Cochran
+v. United States, No. SAG-24-2082, 2025 WL 2418541, at *3 (D.Md. Aug. 21, 2025)
+(quoting Laughlin v. Metro. Wash. Airports Auth., 149 F.3d 253, 260–61 (4th Cir. 1998)),
+appeal dismissed, No. 25-2160, 2026 WL 893045 (4th Cir. Jan. 8, 2026). Where, as here,
+“the movant expressly captions its motion ‘in the alternative’ as one for summary judgment
+and submits matters outside the pleadings for a court’s consideration, the parties are
+deemed to be on notice that conversion under Rule 12(d) may occur.” Id.; Laughlin, 149
+F.3d at 261 (noting that the court “does not have an obligation to notify parties of the
+11
+[[page 12]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 12 of 57
+obvious”). This Rule provides that when “matters outside the pleadings are presented to
+and not excluded by the court, the [Rule 12(b)(6)] motion must be treated as one for
+summary judgment under Rule 56.” Fed.R.Civ.P. 12(d).
+The United States Court of Appeals for the Fourth Circuit has articulated two
+requirements for proper conversion of a Rule 12(b)(6) motion to a Rule 56 motion: notice
+and a reasonable opportunity for discovery. See Greater Balt. Ctr. for Pregnancy Concerns,
+Inc. v. Mayor of Balt., 721 F.3d 264, 281 (4th Cir. 2013). When the movant expressly
+captions its motion “in the alternative” as one for summary judgment and submits matters
+outside the pleadings for the court’s consideration, the parties are deemed to be on notice
+that conversion under Rule 12(d) may occur. See Moret v. Harvey, 381 F.Supp.2d 458, 464
+(D.Md. 2005) (citing Laughlin, 149 F.3d at 260–61 ).
+Ordinarily, however, summary judgment is inappropriate when “the parties have not
+had an opportunity for reasonable discovery.” E.I. du Pont de Nemours & Co. v. Kolon
+Indus., Inc., 637 F.3d 435, 448 (4th Cir. 2011). Yet, “the party opposing summary judgment
+‘cannot complain that summary judgment was granted without discovery unless that party
+had made an attempt to oppose the motion on the grounds that more time was needed for
+discovery.’” Harrods Ltd. v. Sixty Internet Domain Names, 302 F.3d 214, 244 (4th Cir.
+2002) (quoting Evans v. Techs. Applications & Serv. Co., 80 F.3d 954, 961 (4th Cir.
+1996)). To raise sufficiently the issue that more discovery is needed, the non-movant must
+typically file an affidavit or declaration under Rule 56(d), explaining the “specified
+reasons” why “it cannot present facts essential to justify its opposition.” Fed.R.Civ.P.
+56(d). “The Fourth Circuit places ‘great weight’ on the affidavit requirement.” Nautilus
+12
+[[page 13]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 13 of 57
+Ins. Co. v. REMAC Am., Inc., 956 F.Supp.2d 674, 683 (D.Md. 2013) (quoting Evans, 80
+F.3d at 961). However, non-compliance may be excused “if the nonmoving party has
+adequately informed the district court that the motion is premature and that more discovery
+is necessary.” Harrods, 302 F.3d at 244. Courts place greater weight on the need for
+discovery “when the relevant facts are exclusively in the control of the opposing party,”
+such as “complex factual questions about intent and motive.” Id. (internal quotation marks
+omitted) (quoting 10B Wright, Miller & Kane, Federal Practice & Procedure § 2741, at
+419 (3d ed. 1998)).
+After Defendants styled their motion as a Motion to Dismiss, or, in the Alternative,
+for Summary Judgment, Plaintiffs were on notice that the Court could treat the motion as
+one for summary judgment, and they filed a response attaching an additional exhibit of
+their own. (See generally Guyer Decl., ECF No. 83-1). In addition, Plaintiffs have not
+opposed conversion on grounds that additional time for discovery is required. (See
+generally Pls.’ Reply Supp. Mot. Summ. J. & Resp. Opp’n Defs.’ Cross-Mot. Dismiss Alt.
+Summ. J. [“Pls.’ Reply”], ECF No. 83). In fact, the Parties agreed on a briefing schedule
+for “summary judgment motions,” (Jt. Mot. Briefing Schedule at 1, ECF No. 27), and the
+Administrative Record at issue is before the Court. Therefore, the Court will treat
+Defendants’ Motion as one for summary judgment.
+2. Summary Judgment
+Summary Judgment is appropriate under Federal Rule of Civil Procedure 56 when
+the pleadings and the evidence demonstrate that “there is no genuine dispute as to any
+material fact and the movant is entitled to judgment as a matter of law.” Fed.R.Civ.P.56(a).
+13
+[[page 14]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 14 of 57
+In a case involving review of a final agency action under the APA,3 F
+4 however, the standard
+set forth in Rule 56 “does not apply because of the limited role of a court in reviewing the
+administrative record.” Taylor v. U.S. Dep’t of Educ., 841 F.Supp.3d 926, 933 (D.Md.
+2026) (quoting Hospira, Inc. v. Burwell, No. GJH-14-2662, 2014 WL 4406901, at *9
+(D.Md. Sep. 5, 2014)). Rather, when a case is brought under the APA, the district court
+“sit[s] as an appellate tribunal,” Marshall Cnty. Health Care Auth. v. Shalala, 988 F.2d
+1221, 1222 (D.C.Cir. 1993), to decide “as a matter of law [whether] the agency action is
+supported by the administrative record and is otherwise consistent with the APA standard
+of review” and the governing statute, Coal. for Common Sense in Gov’t Procurement v.
+United States, 821 F.Supp.2d 275, 280 (D.D.C. 2011), aff’d, 707 F.3d 311 (D.C.Cir. 2013).
+B. Analysis
+Plaintiffs argue that the IFR’s (1) definition of “medically frail” is contrary to the
+medically frail exclusion created by Congress in 42 U.S.C. § 1396a(xx)(9)(A)(ii)(V) and
+arbitrary and capricious; (2) definition of “an individual . . . with [an SUD]” within the
+medically frail exclusion is contrary to law and arbitrary and capricious; (3) restrictions on
+the use of self-attestation to verify medically frail status are arbitrary and capricious; and
+(4) limit on the use of claims and encounter data older than twelve months to verify
+medically frail status is arbitrary and capricious. (Pls.’ Mot. at 30–50). Defendants disagree
+and further contend that Plaintiffs lack standing. (Defs.’ Comb. Mem. Supp. Cross-Mot.
+4 The Parties do not dispute that the IFR constitutes final agency action that is
+subject to judicial review by this Court under 5 U.S.C. § 704. (See generally Pls.’ Mem.
+Supp. Mot. Summ. J. [“Pls.’ Mot.”], ECF No. 29-1; Defs.’ Comb. Mem. Supp. Cross-Mot.
+Dismiss or Alt. Summ. J. & Opp’n Pls.’ Mot. Summ. J. [“Defs.’ Mot.”], ECF No. 74-1).
+14
+[[page 15]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 15 of 57
+Dismiss or Alt. Summ. J. & Opp’n Pls.’ Mot. Summ. J. [“Defs.’ Mot.”] at 16–49, ECF No.
+74-1). Because Defendants’ standing-related argument implicates this Court’s subject
+matter jurisdiction, that is where the Court will begin its analysis.
+1. Standing
+Article III of the Constitution of the United States limits federal jurisdiction to
+“[c]ases” and “[c]ontroversies,” U.S. Const. art. III, § 2, so plaintiffs in federal civil actions
+must demonstrate standing “for each claim [they] seek[] to press.” DaimlerChrysler Corp.
+v. Cuno, 547 U.S. 332, 352 (2006). The “irreducible constitutional minimum”
+requirements of standing consist of three elements: (1) “the plaintiff must have suffered an
+‘injury in fact’”; (2) the injury must be “fairly . . . trace[able] to the challenged action of
+the defendant”; and (3) it must be “likely” that the injury will be “redressed by a favorable
+decision.” Lujan v. Defs. of Wildlife, 504 U.S. 555, 560–61 (1992) (alterations in original)
+(first quoting Allen v. Wright, 468 U.S. 737, 756 (1984); and then quoting Simon v. E. Ky.
+Welfare Rts. Org., 426 U.S. 26, 38, 41 (1976)). “The plaintiff bears the burden of
+establishing standing to sue as of the time he commenced the litigation,” and where
+plaintiffs lack Article III standing, federal court does not have subject matter jurisdiction
+over their claims. Ali v. Hogan, 26 F.4th 587, 595–96 (4th Cir. 2022).
+“In cases where each plaintiff seeks identical relief, ‘the presence of one party with
+standing is sufficient to satisfy Article III’s case-or-controversy requirement.” Elrod v.
+WakeMed, No. 21-2203, 2023 WL 1256601, at *3 (4th Cir. Jan. 31, 2023) (quoting
+Rumsfeld v. F. for Acad. & Institutional Rts., Inc., 547 U.S. 47, 52 n.2 (2006)). Once it has
+been established “that a single [plaintiff] ha[s] standing,” and the relief sought is such that
+15
+[[page 16]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 16 of 57
+“it ma[kes] no difference to the resolution of [the] case whether any other party ha[s]
+standing,” the Court need not consider whether the remaining plaintiffs also have standing.
+Wikimedia Found. v. Nat’l Sec. Agency, 857 F.3d 193, 217 (4th Cir. 2017) (citations
+omitted); see also City of Columbus v. Kennedy, 796 F.Supp.3d 123, 141 (D.Md. 2025)
+(“Only one [p]laintiff must have standing for the case to proceed.”), appeal dismissed, No.
+25-2012, 2026 WL 2057411 (4th Cir. June 23, 2026). Where “plaintiffs seek to recover
+individual relief such as individual damages,” however, “each plaintiff must establish
+standing.” Elrod, 2023 WL 1256601, at *3 (first citing TransUnion LLC v. Ramirez, 594
+U.S. 413, 431 (2021); and then citing Wikimedia Found., 857 F.3d at 217). For reasons
+explained below, the Court concludes that the American College of Physicians (“ACP”)
+has standing.
+b. Organizational Standing
+An organization or association has standing to sue on behalf of its members. See S.
+Walk at Broadlands Homeowner’s Ass’n, Inc. v. OpenBand at Broadlands, LLC, 713 F.3d
+175, 183–84 (4th Cir. 2013). To demonstrate organizational standing, a plaintiff
+organization must demonstrate: that “(a) its members would otherwise have standing to sue
+in their own right; (b) the interests [the organization] seeks to protect are germane to the
+organization’s purpose; and (c) neither the claim asserted nor the relief requested requires
+the participation of individual members in the lawsuit.” Students for Fair Admissions, Inc.
+v. President & Fellows of Harvard Coll., 600 U.S. 181, 199 (2023) (quoting Hunt v. Wash.
+State Apple Advert. Comm’n, 432 U.S. at 333, 343 (1977)). To establish organizational
+standing when an organization is suing in a representative capacity on behalf of its
+16
+[[page 17]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 17 of 57
+members (“representational standing”), “it must establish that ‘at least one identified
+member ha[s] suffered or would suffer harm’ from the defendant’s conduct,” and thus
+would have standing to sue in their own right. Moss v. Spartanburg Cnty. Sch. Dist. Seven,
+683 F.3d 599, 606 (4th Cir. 2012) (emphasis added) (quoting Summers v. Earth Island
+Inst., 555 U.S. 488, 498 (2009)). Here, the Court concludes that Dr. Susan Y. Lee, who is
+a member of ACP, has standing to sue in her own right; therefore, ACP has representational
+standing.
+ACP “is a nonpartisan, not-for-profit, 501(c)(3) . . . . medical specialty
+organization” whose “membership includes . . . internal medicine physicians, related
+subspecialists, and medical students.” (Hicks Decl. ¶ 3, ECF No. 29-9). “ACP’s advocacy
+focuses on policy issues impacting internal medicine physicians and the health and health
+care of their patients.” (Id. ¶ 4). Dr. Lee is “a board-certified Internal Medicine physician,”
+(Lee Decl. ¶ 2, ECF No. 29-15), a member of ACP, (Compl. ¶ 183), and the current
+“Medical Director of a large faculty practice at SUNY Stony Brook,” (Lee Decl. ¶ 3). Dr.
+Lee’s practice “is the sole safety net health system and hospital for Suffolk County [in]
+Long Island,” New York. (Id.). Dr. Lee alleges financial harm in the form of reduced
+compensation from providing uncompensated care to her patients who are at risk of losing
+coverage from the challenged provisions. (Id. ¶ 7).
+The Court will address each element of standing as to Dr. Lee in turn before turning
+to organizational standing for ACP.
+17
+[[page 18]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 18 of 57
+i. Injury in Fact
+Defendants argue that Organizational Plaintiffs have not demonstrated an injury-in-
+fact because: (1) their assertions of coverage loss from the challenged provisions is
+speculative where the IFR is yet to go into effect;4 F
+5 and (2) Organizational Plaintiffs’
+5 Defendants object to Plaintiffs’ reliance on a report prepared by Manatt Health (a
+division of the law firm Manatt, Phelps, & Phillips, LLP), entitled “CMS’ Medicaid Work
+Requirements Rule: A 50-State Analysis of Additional Coverage Losses, FFY 2027–
+2034,” (see Manatt Report at 2, ECF No. 29-3; Guyer Decl. ¶ 1, ECF No. 83-1), to
+demonstrate significant coverage losses due to the challenged provisions, (Defs.’ Comb.
+Mem. Supp. Cross-Mot. Dismiss or Alt. Summ. J. & Opp’n Pls.’ Mot. Summ. J. [“Defs.’
+Mot.”] at 22–25, ECF No. 74-1; Defs.’ Reply Supp. Cross-Mot. Dismiss or Alt. Summ. J.
+[“Defs.’ Reply”] at 12, ECF No. 84; see also Pls.’ Mem. Supp. Mot. Summ. J. at 20–21,
+ECF No. 29-1). Defendants insist that this report constitutes inadmissible hearsay because
+it is “an out of court statement adduced for the truth of the matters asserted within it (as
+opposed to something submitted to the agency for consideration and included in the
+administrative record).” (Defs.’ Mot. at 23). Defendants separately object that the report
+should be excluded because it “concerns topics that are properly the domain of expert
+testimony despite no individual being qualified to testify as an expert witness” in the case.
+(Id.; see also Defs.’ Reply at 13). Finally, Defendants claim that any purported expert
+disclosure is untimely and prejudicial. (Defs.’ Reply at 13). In response to Defendants’
+hearsay concerns and to attest to the accuracy of the report, Plaintiffs submit a sworn
+declaration of Jocelyn A. Guyer, a Senior Managing Director at Manatt Health who was
+involved in the preparation of the report and development of the model used in the report
+to analyze the impact of the IFR on Medicaid coverage, (Guyer Decl. ¶¶ 1–3); however,
+Plaintiffs do not address Defendants’ argument that the contents of the report constitute
+impermissible expert testimony and that Plaintiffs failed to timely designate an expert
+witness, except by stating that the “Court may in its discretion consider the Guyer
+Declaration and Manatt Report under Fed. R. Evid. 702.” (Pls.’ Reply Supp. Mot. Summ.
+J. & Resp. Opp’n Defs.’ Cross-Mot. Dismiss Alt. Summ. J. [“Pls.’ Reply”] at 13 n.1, ECF
+No. 83). The Court concludes that the Manatt Report and the Guyer Declaration constitute
+expert reports. Because Plaintiffs have failed to timely designate an expert witness and
+have failed to show that these untimely disclosures were “substantially justified
+or . . . harmless,” or “make any effort to explain or justify the noncompliance with the
+expert report requirement,” the Court will exclude the Manatt report and the Guyer
+declaration. See Simmons v. Rite Aid of S.C., Inc., No. 9:23-2290-RMG, 2024 WL
+3459458, at *1–2 (D.S.C. July 3, 2024) (quoting Fed.R.Civ.P. 37(c)(1)), reinstated by, No.
+9:23-CV-2290-RMG, 2024 WL 4772464 (D.S.C. Aug. 19, 2024).
+18
+[[page 19]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 19 of 57
+members’ fears of financial harm from providing uncompensated care to individuals
+rendered uninsured by the IFR are self-inflicted because Dr. Lee and other members of
+Organizational Plaintiffs can avoid any financial harm and reduced compensation by
+choosing to simply not provide care to uninsured individuals. (Defs.’ Mot at 18–19). As to
+Dr. Lee specifically, Defendants also contend that her declaration does not establish that
+she “personally will be uncompensated for care [she provides] in the course of [her]
+employment.” (Defs.’ Reply Supp. Cross-Mot. Dismiss or Alt. Summ. J. [“Defs.’ Reply”]
+at 10, ECF No. 84).
+The Supreme Court of the United States has defined the injury-in-fact requirement
+as “an invasion of a legally protected interest” that is “concrete and particularized” and
+“actual or imminent, not conjectural or hypothetical.” Spokeo, Inc. v. Robins, 578 U.S.
+330, 339 (2016) (quoting Lujan, 504 U.S. at 560). The injury-in-fact requirement ensures
+that plaintiffs have a “personal stake in the outcome of the controversy.” Summers, 555
+U.S. at 493 (quoting Warth v. Seldin, 422 U.S. 490, 498 (1975)). “An allegation of future
+injury may suffice if the threatened injury is ‘certainly impending,’ or [if] there is a
+‘“substantial risk” that the harm will occur.’” Susan B. Anthony List v. Driehaus, 573 U.S.
+149, 158 (2014) (quoting Clapper v. Amnesty Int’l USA, 568 U.S. 398, 414 n.5 (2013));
+see also Adams v. Watson, 10 F.3d 915, 921 (1st Cir. 1993) (“[I]t could hardly be thought
+that administrative action likely to cause harm cannot be challenged until it is too late.”
+(quoting Rental Hous. Ass’n of Greater Lynn, Inc. v. Hills, 548 F.2d 388, 389 (1st Cir.
+1977))). Moreover, it is well-established that “financial harm is a classic and paradigmatic
+19
+[[page 20]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 20 of 57
+form of injury in fact.” Air Evac EMS, Inc. v. Cheatham, 910F.3d 751, 760 (4th Cir. 2018)
+(quoting Cottrell v. Alcon Lab’ys, 874 F.3d 154, 163 (3d Cir. 2017)).
+Here, Defendants first argue that any assertion by Plaintiffs that the challenged
+provisions will result in coverage losses is speculative. (Defs.’ Mot. at 18). This argument,
+however, is unsupported by the record. To begin, there is evidence in the record that when
+community engagement requirements similar to those in the challenged provisions were
+implemented in Arkansas, New Hampshire, and Michigan, “even individuals . . . who had
+serious health needs, and therefore should have been eligible for exemptions, lost coverage
+or were at risk of losing coverage because of complicated administrative and paperwork
+requirements.” (Admin. R. II at 0941–44, ECF No. 88-1; see also Admin. R. IV at 4192–
+93, ECF No. 88-3 (“Administrative barriers lead to eligible people losing coverage. An
+estimated 95 percent of the people who previously lost coverage in Arkansas nevertheless
+had met the work requirement or were exempt and therefore should have remained
+enrolled. . . . Forcing enrollees to repeatedly establish and reestablish medical frailty status
+not only increases the likelihood for errors and people losing coverage, but it increases
+administrative burdens for individuals and state agencies.”); id. at 4190–91 (explaining that
+“Arkansas’s data matching program was supposed to exempt people who were known to
+be . . . disabled, but failed to identify many of these individuals for exemptions” and that
+although “New Hampshire attempted to automatically exempt individuals identified by the
+state through data matching as disabled or medically frail,” this resulted in “only 1,951
+medically frail individuals [being exempted],” as “compared to 10,700 who previously”
+qualified for a medical frailty exception by self-attestation)). The record also includes
+20
+[[page 21]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 21 of 57
+correspondence from various medical professionals and patient-advocacy organizations
+predicting the likely impacts of paperwork and other administrative burdens associated
+with the community engagement requirements on medically frail individuals (Id. at 4464
+(“Identifying individuals who are medically frail will be particularly challenging for states,
+and . . . overly burdensome or confusing processes will drive inappropriate coverage
+losses.”); id. at 4796–97 (“Tying medical frailty to an inability to work will prevent many
+people impacted by cancer from using this exemption – meaning they will have to find a
+way to work or volunteer for 80 hours per month, or they will lose their Medicaid
+coverage.”)).5 F
+6
+Evidence in the record also suggests that using a mandatory twelve-month lookback
+period to verify medical frailty could result in greater coverage losses. (See id. at 4847–48
+(noting that while 34.5% individuals were exempt under a two-year lookback period, and
+39.3% were exempt during a three-year lookback period, those numbers fell to 26.9%
+under a one-year lookback period)). Defendants contend that New Hampshire’s restrictions
+on self-attestation were “much more severe” than the those in the IFR and argue that “the
+IFR allows self-attestations, even in the medical frailty context, without restriction until
+January 1, 2028, and even after that date still allows medical frailty self-attestations” once
+per enrollment period. (Defs.’ Mot. at 25). But that only delays the substantial risk of
+coverage loss from the IFR’s restriction on self-attestation in the medical frailty context
+until January 1, 2028, for individuals continuously enrolled; it does not eliminate it.
+6 Citations to page numbers in the Administrative Record refer to the pagination
+assigned by Plaintiffs.
+21
+[[page 22]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 22 of 57
+And language in the IFR bolsters this conclusion. The IFR itself estimates that 2.3
+million individuals in 2027 and between 3.1 to 3.3 million individuals annually thereafter
+will lose Medicaid coverage nationwide as a result of the community engagement
+requirements, either because “they would not be able to meet the requirement,” or because
+they “would meet the requirement or qualify for an exception, and would not successfully
+demonstrate their compliance or exception.” 91 Fed. Reg. at 33461. In addition, the IFR
+acknowledges that coverage losses and denial of enrolments (for new applicants) may
+occur due to “administrative or procedural reasons,” such as individuals “not responding
+to verification requests[,] . . . submitting insufficient documentation,” or “procedural
+processing errors.” 91 Fed. Reg. at 33460. Indeed, the IFR notes that such barriers to
+verification could result from mail delivery delays, difficulties faced by applicants in
+“understanding or completing the requirement paperwork,” or, at least in part, from
+“procedural processing errors at the State level.” Id. It is axiomatic, then, that the IFR’s
+definition of medical frailty—that requires increased paperwork and verification in the
+form of not only demonstrating a diagnosis that would qualify an individual as medically
+frail but also requiring that individual to provide additional verification that the diagnosis
+significantly impairs the individual’s ability to comply with the community engagement
+requirement—will result in coverage loss because at least some individuals that qualify for
+the medically frail exception will not successfully demonstrate their inability to comply
+with the work requirements due to some of the administrative and procedural barriers
+discussed in the IFR and noted above.
+22
+[[page 23]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 23 of 57
+Dr. Lee’s declaration further confirms what is evident from the record and the IFR:
+patients “frequently struggle with administrative processes that require forms, online
+submissions, verification of eligibility, or ongoing reporting obligations,
+” and the
+challenged provisions “increase[] administrative burdens associated with claiming”
+exemptions from work requirements, such as the medical frailty exemption, by “impos[ing]
+more onerous conditions on eligibility for exemptions.” (Lee Decl. ¶ 6). According to Dr.
+Lee, “[e]ven when patients qualify for exemptions, navigating complex reporting and
+documentation requirements can be difficult.” (Id. ¶ 5). Thus, because of the challenged
+provisions, “many eligible individuals are likely to lose coverage not because they fail to
+meet the requirements, but because they are unable to successfully navigate the
+administrative process.” (Id. ¶ 6).6 F
+7 Therefore, the record establishes that there is a
+7 In their reply, Defendants contend that Dr. Lee’s “declaration[] . . . speculatively
+presuppose[s] the challenged IFR provisions will cause coverage losses without providing
+any foundation or admissible evidence to support that speculative presupposition” when
+Plaintiffs “make no attempt to qualify [Dr. Lee] as [an] expert on Medicaid Enrollment
+issues.” (Defs.’ Reply at 9). Yet, Defendants provide no authority to support their argument
+that a member of an Organizational Plaintiff, who is a physician and treats Medicaid
+recipients and is testifying from “personal knowledge of the facts and information in [her]
+declaration,” her “professional experience caring for Medicaid beneficiaries,” and her
+“understanding of the practical realities facing patients and primary care physicians,” must
+be qualified as an expert to provide such testimony. (Lee Decl. ¶¶ 1–4, 14; see generally
+Defs.’ Reply); see Henderson v. Corelogic Nat’l Background Data, LLC, No. 3:12CV97,
+2016 WL 354751, at *2 (E.D.Va. Jan. 27, 2016) (explaining that “lay testimony results
+from a process of reasoning familiar in everyday life, while expert testimony results from
+a process of reasoning which can be mastered only by specialists in the field,” and that
+“testimony may qualify as lay witness testimony even where the subject matter is
+‘specialized’ or ‘technical,’ as long as the testimony: (1) is based on the layperson’s
+personal knowledge, typically in the form of industry experience; and (2) ‘results from a
+process of reasoning familiar in everyday life’” (first quoting Fed.R.Evid. 701 advisory
+committee’s notes (2000); then quoting Fed.R.Evid. 701; and then citing Buckman v.
+Bombardier Corp., 893 F.Supp. 546, 561 (E.D.N.C. 1995))); Burlington N. R. Co. v.
+23
+[[page 24]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 24 of 57
+substantial risk of imminent coverage loss from the challenged provisions, three of which
+go into effect on January 1, 2027, and one on January 1, 2028. 91 Fed. Reg. at 33348,
+33406.
+That the challenged provisions have not yet taken effect does not change the Court’s
+analysis because Plaintiffs are “not required to prove . . . actual injury before filing suit,”
+Kennedy, 796 F.Supp.3d at 144 (citing Adams, 10 F.3d at 921 (“[I]t could hardly be
+thought that administrative action that is likely to cause harm cannot be challenged until it
+is too late.”)), only that that there is a “substantial risk” that the injury will occur
+imminently, Driehaus, 573 U.S. at 158; see also Massachusetts v. U.S. Dep’t of Health &
+Hum. Servs., 923 F.3d 209, 225 (1st Cir. 2019) (“[A] plaintiff need not ‘demonstrate that
+it is literally certain that the harms they identify will come about.’” (quoting Clapper, 568
+U.S. at 414 n.5)).
+Having concluded that there is a substantial risk of coverage loss for individuals in
+the expansion group due to the challenged provisions, the Court must next determine
+whether the harm is “particularized” to Dr. Lee. See Spokeo, Inc., 578 U.S. at 339.
+Nebraska, 802 F.2d 994, 1004 (8th Cir. 1986) (explaining that a “district court has broad
+discretion in determining whether to admit opinion testimony,” that “[a] lay witness’
+testimony in the form of opinions or inferences need only be rationally based on perception
+and helpful to a determination of a fact in issue,” and that “[p]ersonal knowledge or
+perception acquired through . . . perceptions based on industry experience, is a sufficient
+foundation for lay opinion testimony” (citations omitted)). Because Dr. Lee’s declaration
+results from both personal knowledge and from industry experience as an internal medicine
+physician who has been practicing since 1994 and treats Medicaid beneficiaries (Lee Decl.
+¶¶ 2, 3–4), the Court is unpersuaded by Defendants’ argument that Plaintiffs needed to
+qualify her as an expert to attest to coverage losses resulting from the challenged provisions
+based on her personal and industry experience treating Medicaid beneficiaries.
+24
+[[page 25]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 25 of 57
+Dr. Lee’s declaration establishes that she has “a personal stake in the outcome of
+the controversy.” See Summers, 555 U.S. at 493 (quoting Warth, 422 U.S. at 500).
+Defendants respond that any financial harm that Organizational Plaintiffs’ members may
+suffer will be self-inflicted because they can choose not to provide care to uninsured
+individuals. (Defs.’ Mot. at 19 (contending that Organizational Plaintiffs’ members do not
+allege that they “must provide uncompensated care, only that they will do so,” but that
+decision “may be the result of their own choices” or the “choices of their members’
+patients, who must decide whether to comply with the challenged IFR provisions or not
+and thereby retain their Medicaid coverage”); Defs.’ Reply at 10 (arguing that
+“[O]rganizational [P]laintiffs’ members ultimately can choose to whether to provide
+uncompensated care and thus receive loser compensation,” but their declarations do not
+show that their “‘members include providers of last resort’ who lack this choice” (quoting
+Pls.’ Reply at 11))). Furthermore, Defendants argue that—even assuming Dr. Lee worked
+for providers of last resort who are legally obligated to care for patients regardless of ability
+to pay and insurance coverage—her declaration does not establish that “[she] personally
+will be uncompensated for care [she] provide[s] in the course of [her] employment.” (Defs.’
+Reply at 10). This, however, is an inaccurate reading of Dr. Lee’s declaration.
+As noted above, Dr. Lee has stated that the practice she works for is “the sole safety
+net health system and hospital in Suffolk County on Long Island.
+” (Lee Decl. ¶ 3). The
+Court concludes that this means that she works for a provider of last resort. Furthermore,
+Dr. Lee’s practice “serve[s] a significant number of patients who rely on Medicaid for
+access to essential medical services, prescriptions, preventative care, durable medical
+25
+[[page 26]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 26 of 57
+equipment[,] and management of chronic diseases.
+” (Id.). Approximately 20% of Dr. Lee’s
+existing patients are on Medicaid, and the majority of them have coverage through the
+ACA expansion. (Id. ¶ 4). Specifically, she attests that “[w]hen [her] patients lose Medicaid
+coverage, [she] will treat more patients who lack health coverage,” but she “will not be
+compensated for this care” because her “medical practice will lose revenue as a result, and
+[her] compensation therefore will decrease.” (Id.). Accordingly, because Dr. Lee works for
+a provider of last resort, she will treat more patients that lose coverage due to the challenged
+provisions; this will result not only in reduced revenue for the hospital but also in reduced
+compensation for Dr. Lee.
+Even reading Dr. Lee’s declaration the way Defendants do—as stating that Dr. Lee
+is herself not a provider of last resort—that reading is immaterial where, as here, her
+compensation is tied to that of her employer. (See id. ¶ 7). Indeed, contrary to Defendants’
+assertion, Dr. Lee’s declaration does establish that her compensation is directly tied to the
+practice’s revenue. (See id.). Indeed, Dr. Lee attests that “many patients who lose health
+coverage stop seeking medical care, or they seek medical care less frequently,” thus also
+resulting in “lower compensation both for [her] medical practice and herself,” personally.
+(Id. (emphasis added)). These statements show that coverage losses from the challenged
+provisions will financially harm Dr. Lee personally in addition to harming her practice, not
+just in the form of providing uncompensated care, but also in the form of reduced patients
+who will either “stop seeking medical care,” or will “seek care less frequently.” (Id.).
+26
+[[page 27]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 27 of 57
+For these reasons, the Court concludes that Dr. Lee has demonstrated an injury-in-
+fact. The Court will now turn to the remaining elements of standing as to Dr. Lee:
+traceability and redressability.
+ii. Traceability
+As noted above, in addition to demonstrating an injury-in-fact, Plaintiffs must also
+show that Dr. Lee’s injuries are “fairly traceable” to Defendants’ actions. Lujan, 504 U.S.
+at 560 (citation modified). “[F]or an injury to be ‘fairly traceable’ to the defendant, the
+defendant’s actions need not be ‘the very last step in the chain of causation.’” Am. Acad.
+of Pediatrics v. Food & Drug Admin., 379 F.Supp.3d 461, 478 (D.Md. 2019) (quoting
+Kravitz v. U.S. Dep’t of Com., 336 F.Supp.3d 545, 559 (D.Md. 2018)). Rather, “the
+causation element of standing is satisfied . . . where the plaintiff suffers an injury that is
+‘produced by [the] determinative or coercive effect’ of the defendants’ conduct ‘upon the
+action of someone else.’” Id. at 479 (alterations in original) (quoting Kravitz, 336
+F.Supp.3d at 559). Indeed, plaintiffs can establish causation even if Defendants’ actions
+are not “the sole or even immediate cause of the injury.” Sierra Club v. U.S. Dep’t of the
+Interior, 899 F.3d 260, 284 (4th Cir. 2018).
+Defendants seem to assert the same argument against traceability as against injury-
+in-fact: that harm to Dr. Lee from providing uncompensated care and any resulting reduced
+compensation “will likely be a result of the choices of [her] . . . patients, who must decide
+whether to comply with the challenged IFR provisions or not and thereby retain their
+Medicaid coverage or not.” (Defs.’ Mot at 18–20; Defs.’ Reply at 9–10). Defendants
+further argue that the members’ injuries cannot be traced to the IFR because they depend
+27
+[[page 28]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 28 of 57
+on the actions States take in implementing the IFR, and States are not a party to this lawsuit.
+(Id.). The Court finds both arguments unpersuasive.
+As to Defendants’ first argument, that loss of compensation will be the result of
+patients choosing not to comply with the challenged provisions, (Defs.’ Mot. at 19; Defs.’
+Reply at 9–10), the IFR itself and Dr. Lee’s declaration recognize that many individuals
+will lose coverage not because they choose not to comply with challenged provisions, but
+because of administrative and procedural burdens such as increased paperwork, mail
+delivery delays, and difficulty in understanding and completing paperwork. 91 Fed. Reg.
+at 33460; (Lee Decl. ¶¶ 5–6). And, as explained above, record evidence from previous
+implementation of similar community engagement requirements corroborates that
+recognition. (See Admin. R. II at 0941–44; see also Admin. R. IV at 4190–93).
+Defendants’ second argument, that implementation of the challenged provisions—
+and any resulting coverage losses—depends on the decisions of state agencies who are not
+before this Court, (Defs.’ Mot at 19–20; Defs.’ Reply at 10), likewise misses the mark. The
+IFR—enacted by CMS, a federal agency—mandates that States implement the provisions
+from which Plaintiffs are alleging harm. 91 Fed. Reg. at 33348. Therefore, the fact that the
+state agencies tasked with implementing the IFR are not parties to this lawsuit does not
+change the outcome of this analysis because any implementation decisions that the state
+agencies take will be “inextricably intertwined with” a federal rule issued by Defendants
+that requires the agencies to implement the challenged provisions. Tex. Child.’s Hosp. v.
+Azar, 315 F.Supp.3d 322, 336 (D.D.C. 2018). Regardless of any discretionary additions
+state agencies may or may not make in their implementation of CMS’s mandatory
+28
+[[page 29]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 29 of 57
+minimum requirements, CMS—through the IFR—sets the floor on those mandatory
+minimum requirements, and it is those requirements that threaten financial harm to Dr.
+Lee. Because Dr. Lee’s financial injury is “produced by [the] . . . coercive effect” of
+Defendants’ interpretation and mandatory implementation of the IFR, Plaintiffs’ injury is
+fairly traceable to the challenged provisions. Am. Fed’n of State, Cnty. & Mun. Emps.,
+AFL-CIO v. Soc. Sec. Admin., 771 F.Supp.3d 717, 767 (D.Md. 2025) (quoting Lansdowne
+on the Potomac Homeowner’s Ass’n, Inc. v. OpenBand & Lansdowne, LLC, 713 F.3d 187,
+197 (4th Cir. 2013)).
+iii. Redressability
+Defendants do not appear to challenge redressability, (see Defs.’ Mot. at 18–20;
+Defs.’ Reply at 8–10), and the Court is satisfied that the type of relief sought here—vacatur
+and declaratory and injunctive relief, (Compl. at 42)—would redress Plaintiffs’ injuries by
+“ameliorating the predictable results of Defendants’ challenged actions,” Kennedy, 796
+F.Supp.3d at 145 (quoting City of Columbus v. Trump, 453 F.Supp.3d 770, 792 (D.Md.
+2020)). Therefore, Dr. Lee has standing to sue.
+The Court will briefly address the remaining elements of representational
+standing—whether ACP’s interests in this litigation are germane to its purpose and whether
+the claims asserted or relief requested requires participation of individual members—
+neither of which are in dispute.
+29
+[[page 30]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 30 of 57
+iv. Interests Germane to the ACP’s Purpose and Individual
+Member Participation
+There is no dispute that the interests that the ACP seeks to protect are germane to
+the organization’s purpose. (See generally Pls.’ Mot; Defs.’ Mot.). As the Court notes
+above, ACP submitted a declaration from Dr. LeRoi Hicks, the Executive Vice President
+and Chief Executive Officer of ACP, attesting to ACP’s interests in this litigation. (See
+Hicks Decl. ¶¶ 3–4). Dr. Hicks states in his declaration that ACP’s “advocacy focuses on
+policy issues impacting internal medicine physicians and the health and health care of their
+patients.” (Id. ¶ 4). The Court is satisfied that ACP seeks to protect physicians like Dr.
+Lee—who is a member of the ACP—from the negative compensation and patient-care-
+related effects of the IFR.
+Finally, there is no dispute that “neither the claim asserted nor the relief requested
+requires the participation of individual members in the lawsuit.” Students for Fair
+Admissions, Inc., 600 U.S. at 199; (see generally Defs.’ Mot.; Pls.’ Reply). Where, as here,
+an organization seeks declaratory or “prospective . . . relief for its members,” instead of
+damages,
+“‘[i]ndividual participation’ is not normally necessary.” United Food & Com.
+Workers Union Loc. 751 v. Brown Grp., Inc., 517 U.S. 544, 546 (1996) (quoting Hunt,
+432 U.S. at 343). That is because “it can reasonably be supposed that the remedy, if granted,
+will inure to the benefit of those members of the association actually injured.” Am. Fed’n
+of State, Cnty. & Mun. Emps., AFL-CIO, 771 F.Supp.3d at 783 (quoting Warth, 422 U.S.
+at 515). Because ACP seeks such prospective relief and not monetary damages for its
+30
+[[page 31]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 31 of 57
+members, (see Compl. at 42), the participation of individual members is not necessary to
+resolve the issues before the Court.
+In sum, because: (1) Dr. Lee would have standing to sue in her own right for the
+financial injuries that she is at a substantial risk of suffering from the IFR, (2) ACP’s
+interests in this litigation are germane to its purpose, and (3) the claims asserted or the relief
+requested do not require individual member participation, the Court finds that—viewing
+the facts in the light most favorable to Plaintiffs, the non-movants—the ACP has
+representational standing to sue on behalf of its members. Having reached this conclusion,
+“the Court need not reach the question of standing for [the remaining Plaintiffs] because
+only one Plaintiff must have standing for the case to proceed.” Kennedy, 796 F.Supp.3d at
+141 (citing Outdoor Amusement Bus. Ass’n, Inc. v. Dep’t of Homeland Sec., 983 F.3d
+671, 681 (4th Cir. 2020), overruled in part on other grounds by, Corner Post, Inc. v. Bd. of
+Governors of Fed. Rsrv. Sys., 603 U.S. 799 (2024)).
+2. APA
+Having established that Plaintiffs have standing, the Court will now turn to the
+merits of Plaintiffs’ APA claims. “Congress enacted the APA to provide a general
+authorization for review of agency action in the district courts.” Elev8 Balt., Inc. v. Corp.
+for Nat’l & Cmty. Serv., 804 F.Supp.3d 524, 560 (D.Md. 2025) (quoting Bowen v.
+Massachusetts, 487 U.S. 879, 903 (1988)). Plaintiffs “legally wronged, adversely affected,
+or aggrieved by agency action may contest the action ‘on the ground that the agency has
+neglected to follow the statutory directives of Congress.’” Id. (quoting Webster v. Doe,
+486 U.S. 592, 599 (1988)). The APA requires courts reviewing agency action to “hold
+31
+[[page 32]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 32 of 57
+unlawful and set aside agency action . . . found to be . . . arbitrary, capricious, an abuse of
+discretion, or otherwise not in accordance with law.” 5 U.S.C. § 706(2)(A).
+a. Definitions of Medically Frail and an Individual with an SUD as
+Contrary to Law
+Agency action that “does not comport with governing statutes . . . is ‘not in
+accordance with law’ and must be set aside.” Id. at 561 (quoting Maryland v. Corp. for
+Nat’l & Cmty. Serv., 785 F.Supp.3d 68, 111 (D.Md. 2025)). This inquiry obligates courts
+to “examine the administrative record to ascertain if the . . . agency has exceeded the scope
+of its statutory authority,” Ellis v. Ritchie, 803 F.Supp.1097, 1101 (E.D.Va. 1992), by
+“‘decid[ing] all relevant questions of law’ and ‘interpret[ing] constitutional and statutory
+provisions,’” Elev8 Balt., Inc., 804 F.Supp. 3d at 561 (quoting Perez v. Cuccinelli, 949
+F.3d 865, 872 (4th Cir. 2020)). “The APA thus codifies for agency cases the unremarkable,
+yet elemental proposition reflected by judicial practice dating back to Marbury: that courts
+decide legal questions by applying their own judgment.” Loper Bright Enters. v.
+Raimondo, 603 U.S. 369, 391–92 (2024).
+The inquiry begins with interpreting the governing statute—H.R.1—and the
+“starting point is the text of the statute itself.” Shaiban v. Jaddou, 97 F.4th 263, 265 (4th
+Cir. 2024), cert. denied, 145 S.Ct. 1046 (2025). Absent clear indication to the contrary,
+courts assume the words in a statute have “their ordinary plain meaning in view of the
+text’s context and statute’s structure.” Cumbie v. Meink, No. CDA-24-2505, 2025 WL
+2772004, at *10 (D.Md. Sep. 26, 2025) (quoting Zalmai v. Josephs-Conway, No. 1:24-CV-
+497 (PTG/WBP), 2025 WL 938619, at *3 (E.D.Va. Mar. 27, 2025)); Dwoskin v. Bank of
+32
+[[page 33]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 33 of 57
+Am., N.A., 888 F.3d 117, 119 (4th Cir. 2018) (“In interpreting this statute, like any other,
+‘we look first to its language, giving the words used their ordinary meaning.’” (quoting
+Roberts v. Sea-Land Servs., Inc., 566 U.S. 93, 100 (2012))).
+Here, 42 U.S.C. § 1396a(xx)(9)(A)(i)—which falls under the subsection regarding
+the IFR’s new community engagement requirements—defines an “applicable individual”
+as an “individual (other than a specified excluded individual (as defined in clause (ii))).
+”
+Section 1396a(xx)(9)(A)(ii), in turn, lists categories of “specified excluded individuals”
+who are exempted from the statute’s community engagement requirements and defines
+individuals who are excluded on grounds of medical frailty as:
+[A]n individual, as determined by the State (in accordance with
+standards specified by the Secretary) . . .
+(V) who is medically frail or otherwise has special medical
+needs (as defined by the Secretary), including an individual—
+(aa) who is blind or disabled (as defined in section 1382c of
+this title);
+(bb) with a substance use disorder;
+(cc) with a disabling mental disorder;
+(dd) with a physical, intellectual or developmental disability
+that significantly impairs their ability to perform 1 or more
+activities of daily living; or
+(ee) with a serious or complex medical condition.
+The Parties do not dispute that the plain text of the statute gives the Secretary of
+HHS discretion to define “medically frail or otherwise has special needs.” (Pls.’ Reply at
+14; Defs.’ Mot. at 12). Rather, the dispute hinges on whether the delegated discretion
+permits CMS to define the medically frail exclusion or any categories included therein in
+a manner that is narrower than the plain language of the statute—as in the case of CMS’s
+definition of individuals with an SUD—or impose an additional requirement—namely, the
+33
+[[page 34]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 34 of 57
+Significant Impairment Requirement—that Congress did not include in the plain language
+of the statute. (Pls.’ Mot. at 30–34, 41–42; Defs.’ Mot. at 27–34).
+Plaintiffs argue that the statute gives the Secretary discretion to define or further add
+to the existing categories of individuals who would fall under the “medically frail or
+otherwise has special medical needs” exclusion in addition to the five enumerated
+categories that Congress included in the plain text of the statute. (Pls.’ Reply at 17).
+According to Plaintiffs, those five categories “set a floor” and must be included, and CMS
+exceeded its authority when it added the Significant Impairment Requirement and
+narrowed the definition of an individual with an SUD (by excluding individuals of who
+have been in stable recovery, which CMS defines as in recovery for five or more years) in
+a manner that would exclude individuals who would qualify under Congress’s writing of
+the statute. (Pls.’ Mot. at 29–32; Pls.’ Reply at 17). The Court agrees.
+The Significant Impairment Requirement and CMS’s definition of an individual
+with an SUD are contrary to law because they “re-write the text of the statute” and,
+notwithstanding Congress’s supplied definition, “re-define that term in a conflicting way,”
+Ortiz-Santiago v. Barr, 924 F.3d 956, 961 (7th Cir. 2019), and in a manner that is
+“narrower” than the definition provided by Congress, California v. U.S. Dep’t of Educ.,
+No. 25-CV-10548-AK, 2026 WL 2754968, at *26 n.8 (D.Mass. Sep. 17, 2026); see also
+United States v. Hinton, 222 F.3d 664, 670 (9th Cir. 2000) (declining to “impute a
+narrowed definition where Congress has not provided for one.”). “Agencies are not free to
+‘adopt . . . unreasonable interpretations of statutory provisions and then edit other statutory
+provisions to mitigate the unreasonableness.’” Util. Air Regul. Grp. v. EPA, 573 U.S. 302,
+34
+[[page 35]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 35 of 57
+328 (2014) (quoting Coal. for Responsible Regul., Inc. v. EPA, No. 09-1322, 2012 WL
+6621785, at *16 (D.C.Cir. Dec. 20, 2012) (Kavanaugh, J., dissenting)). That is because
+even “[w]here a statute grants an agency discretion, ‘that discretion may only be exercised
+within the bounds of the statutory definition itself,’” Scholl v. Mnuchin, 489 F.Supp.3d
+1008, 1033 n.8 (N.D.Cal. 2020) (quoting Safer Chems., Healthy Families v. U.S. Env’t
+Prot. Agency, 943 F.3d 397, 425 (9th Cir. 2019)), and this Court must “police the outer
+statutory boundaries of those delegations,” Loper Bright, 603 U.S. at 404.
+Here, the plain text of the statute, its structure, and its context cabin the discretion
+afforded to the Secretary. First, the statute uses the word “including” before enumerating
+five subcategories of individuals who must be included within any conceivable definition
+of “medically frail or otherwise has special medical needs.” See 42 U.S.C.
+§ 1396a(xx)(9)(A)(ii)(V). “Include” means “[t]o contain as a part of something,
+” “typically
+indicates a partial list,
+” Include, Black’s Law Dictionary (12th ed. 2024),7 F
+8 and is used to
+“introduce[] examples,” Hincapie-Zapata v. U.S. Att’y Gen., 977 F.3d 1197, 1201 (11th
+Cir. 2020) (quoting Antonin Scalia & Bryan A. Garner, Reading Law: The Interpretation
+of Legal Texts § 15, at 132 (2012)). A partial list of examples following “includes” is
+illustrative of what falls into a category or definition preceding the word “includes.” See
+Fed. Land Bank of St. Paul v. Bismarck Lumber Co., 314 U.S. 95, 100 (1941) (“[T]he term
+‘including’ is not one of all embracing definition, but connotes simply an illustrative
+8 See also Include, Merriam-Webster, https://www.merriam-
+webster.com/dictionary/include (last visited Dec. 21, 2026) (defining include as “to take in
+or comprise as a part of a whole or group”).
+35
+[[page 36]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 36 of 57
+application of the general principle.”); see also Anderson v. Diamondback Inv. Grp., LLC,
+117 F.4th 165, 192 n.4 (4th Cir. 2024) (Richardson, J., concurring in part) (discussing that
+“‘including’ phrases list items that are part of the defined class”).
+To be sure, the list of categories following “including” need not be exhaustive; the
+grant of discretion to the Secretary indicates that he could add categories of individuals that
+are similar in nature to the types of categories Congress provided for in the exemption. It
+appears that CMS also understood the grant of discretion in this manner. See 91 Fed. Reg.
+at 33373 (“We are not using our authority at section 1902(xx)(9)(A)(ii)(V) of the Act to
+add additional categories to the definition of medically frail, as we have not identified any
+other populations that we believe could reasonably be considered medically frail outside
+of the five categories identified at section 1902(xx)(9)(A)(ii)(V) of the Act” (i.e., 42 U.S.C.
+§ 1396a(xx)(9)(A)(ii)(V)).). The types of categories that follow “includes” in
+§ 1396a(xx)(9)(A)(ii)(V) are all examples of types of medical and health conditions that
+would qualify an individual as “medically frail or otherwise has special medical needs.”
+See 42 U.S.C. § 1396a(xx)(9)(A)(ii)(V). These categories “serve as examples of what
+Congress meant as ‘medically frail.’” Massachusetts v. Oz, No. CV 26-12962-RGS, 2026
+WL 3257397, at *3 (D.Mass. Oct. 29, 2026).
+At least two other United States Courts of Appeals have interpreted “including” in
+a similar manner when it precedes a list of categories. See Epsilon Elecs., Inc. v. U.S. Dep’t
+of Treasury, Off. of Foreign Assets Control, 857 F.3d 913, 922 (D.C.Cir. 2017) (“Whatever
+follows the word ‘including’ is a subset of whatever comes before; any conduct that comes
+within the ‘including’ clause comes, by definition, within the preceding clause as well.”).
+36
+[[page 37]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 37 of 57
+Epsilon Electronics, Inc., 857 F.3d at 922, provides an example that this Court finds
+illustrative of the ordinary use of “including” in a similar context:
+[I]magine a regulation [or statute] that reads: “All disruptive
+activity is prohibited in the park, including the playing of loud
+music.” The word “including” indicates that “playing of loud
+music” is part of the broader category of “disruptive activity.”
+And if a court (or an agency) adopted a definition of
+“disruptive activity” that excluded “playing of loud music” in
+many circumstances, that court (or agency) would distort the
+plain meaning of the regulation.
+Id.
+Similarly, in Hincapie-Zapata v. United States Attorney General, the statute at issue
+stated: “Any alien who . . . has engaged in a terrorist activity . . . is inadmissible.” 977 F.3d
+at 1200 (alterations in original) (quoting 18 U.S.C. § 1182(a)(3)(B)(i)(I)). The statute
+further defined “the term ‘engage in terrorist activity’” to mean “in an individual capacity
+or as a member of an organization—
+. . . to commit an act that the actor knows, or
+reasonably should know, affords material support, including a safe house, transportation,
+communications, funds . . . .” Id. (alterations in original) (quoting
+§ 1182(a)(3)(B)(iv)(VI)). The United States Court of Appeals for the Eleventh Circuit held
+that a plain reading of the statute “establishes that any provision of funds categorically
+qualifies as material support” because “although the ‘including’ clause does not list
+everything that qualifies as ‘material support,’ it lists examples that do qualify,” and thus,
+“the provision of ‘funds’” constituted an example of “material support.” Id. at 1201–02;
+see also Massachusetts v. EPA., 549 U.S. 497, 556 (2007) (Scalia., J., dissenting)
+(“[A]nything that follows the word ‘including’ must necessarily be a subset of whatever
+37
+[[page 38]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 38 of 57
+precedes it.”); Berniger v. Meadow Green-Wildcat Corp., 945 F.2d 4, 7–8 (1st Cir. 1991)
+(explaining that the phrase “include but are not limited to” in a New Hampshire state statute
+that cites a list of “specific examples of the types of risks, dangers and hazards that a skier
+must assume as a matter of law . . . extends the statute’s provisions to everything embraced
+in that class”).
+Although Defendants rely on Hincapie-Zapata for the proposition that “the use of
+‘including’ does not always mean that ‘anything that follows’ it ‘must necessarily be a
+subset of whatever precedes it,’” (Defs.’ Mot. at 29 (quoting Hincapie-Zapata, 977 F.3d at
+1202)), the portion of the opinion that Defendants cite characterizes that definition of
+“including” as the exception to a general rule that applies only when “the listed examples
+‘are broader than the general category’ and need to be ‘limited in [the] light of that
+category,’” and that did not apply to a similarly phrased statute at issue in that case.
+Hincapie-Zapata, 977 F.3d at 1200–02 (quoting Massachusetts v. EPA, 549 U.S. at 556–
+57) (explaining that “[t]he rule, not the exception applies[d]” because “[t]he listed
+examples of ‘material support’ [were] not overbroad”).
+The statutory definition of “medically frail or otherwise has special medical needs”
+at issue here clearly falls under the rule and not the limited exception because the listed
+examples following “included”
+—being blind or disabled; having an SUD; having a
+disabling mental disorder; having “a physical, intellectual or developmental disability that
+significantly impairs [one’s] ability to perform 1 or more activities of daily living”; or
+having “a serious or complex medical condition,” 42 U.S.C.
+§§ 1396a(xx)(9)(A)(ii)(V)(aa)–(ee)—are not broader than the general category (i.e., the
+38
+[[page 39]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 39 of 57
+term “medically frail or otherwise has special medical needs”) and, as such, need not be
+limited in light of that category. Cf. Hincapie-Zapata, 977 F.3d at 1200–02. A plain reading
+of the text establishes that Congress unambiguously provided non-exhaustive examples of
+categories that must fall within the medically frail category; it gave the Secretary discretion
+to add to those categories or further define them, but not in a manner that excludes
+individuals who would otherwise be included under the plain language of the statute and
+thus is “narrower” and “more limited” than the definition provided by Congress. See
+California v. U.S. Dep’t of Educ., 2026 WL 2754968, at *26 n.8; see also Hinton, 222 F.3d
+at 670. That is precisely what the Significant Impairment Requirement does; it excludes
+individuals who would qualify under Congress’s definition of medically frail but not under
+CMS’s.
+CMS’s definition of individuals with an SUD, which excludes individuals in stable
+recovery (defined by CMS as individuals who have been in recovery for five or more years)
+is foreclosed by the text of the statute for the same reason—it is narrower than Congress’s
+supplied definition. Notably, the IFR itself acknowledges that “under current clinical
+standards SUDs are chronic diseases and . . . individuals in recovery are considered to have
+an SUD.”8 F
+9 Thus, because Congress included individuals with SUDs in the medically frail
+exclusion, see 42 U.S.C. § 1396a(xx)(9)(A)(ii)(V)(bb), and the IFR acknowledged that
+9 91 Fed. Reg. 33348, 33374 (June 3, 2026) (emphasis added) (citing Treatment and
+Recovery, Nat’l Inst. on Drug Abuse (last modified July 2020),
+https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/treatment-
+recovery).
+39
+[[page 40]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 40 of 57
+“individuals in recovery are considered to have an SUD,”9 F
+10 it therefore follows that
+individuals in recovery must be included under Congress’s broader definition. If Congress
+believed it was appropriate to exclude only certain individuals who have an SUD and not
+others, it would have added such a qualification, as it did with the other categories within
+the medically frail exclusion discussed below. But where such qualifications are absent
+from the plain text of the statute, the agency is not at liberty to ignore Congress’s command
+and implant it onto the statute anyway. CMS is not free to “rewrite clear statutory terms to
+suit its own sense of how the statute should operate.” Kennedy, 796 F.Supp.3d at 150
+(quoting Util. Air Regul. Grp., 573 U.S. at 328).
+The context of the statute and the fact that Congress defined an “applicable
+individual” to whom the community engagement requirements do apply in relation to
+“specified excluded individuals” to whom the community engagement requirements
+categorically do not apply also is revealing. See 42 U.S.C. § 1396a(xx)(9)(A)(i) (defining
+an “applicable individual” as an “individual (other than a specified excluded individual (as
+defined in clause (ii))”); see also 91 Fed. Reg. at 33379 (“States are prohibited from
+requiring specified excluded individuals to demonstrate community engagement or be
+deemed to have demonstrated community engagement as a condition of eligibility.”). The
+Significant Impairment Requirement, by excluding individuals who fall into one of the five
+categories under § 1396a(xx)(9)(A)(ii) only if they also show that they are unable to
+comply with the community engagement requirement, would expand the categories of
+10 See 91 Fed. Reg. at 33374 (citing Treatment and Recovery, supra note 13).
+40
+[[page 41]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 41 of 57
+individuals who would now have to provide additional paperwork to claim an exemption
+from work requirements that Congress categorically exempted them from by
+impermissibly narrowing the definitions of individuals excluded on grounds of medical
+frailty. Indeed, no exemption from the community engagement requirement created by
+Congress contains language even remotely similar to the Significant Impairment
+Requirement. See 42 U.S.C. §§ 1396a(xx)(9)(A)(ii)(I–IX); Massachusetts v. Oz, 2026 WL
+3257397, at *4 (“Every other exemption from the community engagement requirement
+created by Congress operates categorically, without reference to any requirement that the
+individual be unable to comply with the community engagement requirement.”).
+Moreover, as noted above, where Congress wanted to impose functional or other
+limitations on the categories within the medically frail exclusion, it did so clearly. See
+Massachusetts v. Oz, 2026 WL 3257397, at *4 (“[T]he court finds it equally significant
+that Congress did impose a functionality-based limitation elsewhere” in the medical frailty
+categories.”). For instance, only individuals who are blind or disabled “as defined in [42
+U.S.C. § ]1382c” or whose mental disorder is disabling qualify for the medically frail
+exclusion. Id. §§ 1396a(xx)(9)(A)(ii)(V)(aa), (cc). Similarly, individuals “with a physical,
+intellectual, or developmental disability” fall within the medically frail exclusion only if
+their condition “significantly impairs their ability to perform 1 or more activities of daily
+living.” Id. § 1396a(xx)(9)(A)(ii)(V)(dd). Had Congress wanted to impose an overarching
+qualification, such as the Significant Impairment Requirement, or a functional limitation,
+such as the stable recovery limitation on those with SUDs, it would have done so. See
+Massachusetts v. Oz, 2026 WL 3257397, at *4 (“Congress clearly knew how to qualify
+41
+[[page 42]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 42 of 57
+classifications and did so where it wished.”); California v. U.S. Dep’t of Educ., 2026 WL
+2754968, at *26 n.8 (“[A]n agency may not adopt a narrower, more limited definition of a
+term where the statute does not allow such discretion, as doing so effectively overwrites
+the statutory language.”).
+Finally, legislative history and “contemporaneous statements by [t]hree different
+senators and one Representative,”1 0 F
+11 also support an expansive reading of the statute, in line
+with Congressional intent to exclude “the five listed subcategories as qualifying” for the
+“medically frail’ exclusion without further elaboration.” Massachusetts v. Oz, 2026 WL
+3257397, at *4,
+*4 n.6. For instance, according to the House Committee Report,
+the term “medically frail” “includes, but is not limited to,
+individuals who are blind or disabled, who have a chronic
+substance use disorder, who have a serious and complex
+medical condition, or who have a condition, as defined by the
+State and approved by the Secretary, as meeting the definition
+of medically frail.”
+Id. at *4 (quoting H.R. Rep. No. 119-106, pt. 1, at 620 (2025)).
+Therefore, the Court concludes that the Significant Impairment Requirement and
+CMS’s definition of an individual with an SUD are both contrary to law.1 1 F
+12
+11 See Massachusetts v. Oz, No. CV 26-12962-RGS, 2026 WL 3257397, at *4 n.6
+(D.Mass. Oct. 29, 2026) (explaining that “Representative Brett Guthrie was even more
+explicit, stating that an individual is “exempt if you’re medically frail, which includes
+anyone who’s blind, disabled, battling a chronic substance-use disorder or living with a
+serious and complex medical condition like cancer”).
+12 Because the Court finds the definition of “medically frail” and additional
+limitation on the definition of an individual with an SUD to be contrary to law, it need not
+determine whether they also are arbitrary and capricious.
+42
+[[page 43]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 43 of 57
+b. Limits on Self-Attestation and Requirement that States Only Use
+Claims and Encounter Data from the Preceding Twelve Months
+as Arbitrary and Capricious
+“The APA’s arbitrary-and-capricious standard requires that agency action be
+reasonable and reasonably explained.” Fed. Commc’ns Comm’n v. Prometheus Radio
+Project, 592 U.S. 414, 423 (2021). When reviewing agency action under this standard,
+courts must evaluate whether the agency:
+relied on factors which Congress has not intended it to
+consider, entirely failed to consider an important aspect of the
+problem, offered an explanation for its decision that runs
+counter to the evidence before the agency, or is so implausible
+that it could not be ascribed to a difference in view or the
+product of agency expertise.
+Sierra Club, 899 F.3d at 293 (quoting Motor Vehicle Mfrs. Ass’n of the U.S. v. State Farm
+Mut. Auto. Ins. Co., 463 U.S. 29, 43 (1983)). Judicial review under the arbitrary and
+capricious standard is “highly deferential, with a presumption in favor of finding the
+agency action valid,” Casa De Md. v. U.S. Dep’t of Homeland Sec., 924 F.3d 684, 703 (4th
+Cir. 2019) (quoting Friends of Back Bay v. U.S. Army Corps of Eng’rs, 681 F.3d 581, 587
+(4th Cir. 2012)), and “a court may not substitute its judgment for that of the agency,” Ohio
+v. Env’t Prot. Agency, 603 U.S. 279, 292 (2024) (citation modified), “supply a reasoned
+basis for the agency’s action that the agency itself has not given,” Taylor, 841 F.Supp.3d
+at 934 (quoting Mallinckrodt ARD LLC v. Verma, 444 F.Supp.3d 150, 170 (D.D.C. 2020)),
+or assess “whether a regulatory decision is the best one possible or . . . whether it is better
+than the alternatives,” Fed. Energy Regul. Comm’n v. Elec. Power Supply Ass’n, 577 U.S.
+260, 292 (2016), as revised (Jan. 28, 2016). To survive a challenge, the “agency’s
+43
+[[page 44]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 44 of 57
+decision . . . need not ‘be a model of analytic precision.’” Taylor, 841 F.Supp.3d at 934
+(quoting Verma, 444 F.Supp.3d at 170).
+“Courts will ‘uphold a decision of less than ideal
+clarity if the agency’s path may reasonably be discerned.’” Id. This deferential standard,
+however, “does not reduce judicial review to a” mere “rubber stamp of agency action.”
+Casa De Md., 924 F.3d at 703 (quoting Friends of Back Bay, 681 F.3d at 587).
+“To comply with § 706(2)(A), an agency ‘must examine the relevant data and
+articulate a satisfactory explanation for its action including a rational connection between
+the facts found and a choice made.’” Id. (quoting State Farm Mut. Auto. Ins., 463 U.S. at
+43). Indeed, a “basic procedural requirement[] of administrative rulemaking” is that the
+agency provide “adequate reasons” for its decision. Id. (quoting Encino Motorcars, LLC v.
+Navarro, 579 U.S. 211, 221 (2016)). Failure to provide “enough clarity that [the agency’s]
+‘path may reasonably be discerned’” renders the agency action arbitrary and capricious. Id.
+(first quoting Jimenez-Cedillo v. Sessions, 885 F.3d 292, 297 (4th Cir. 2018); and then
+(citing Encino Motorcars, 579 U.S. at 221).
+Plaintiffs argue that the limits on use of self-attestation beginning January 1, 2028,
+are arbitrary and capricious because: (1) CMS’s explanation that “its self-attestation policy
+‘will motivate individuals to access care’” “runs counter to the evidence in the record,”
+because nothing in the record shows that individuals “need any additional motivation to
+seek necessary health care”; and (2) contrary to CMS’s explanation, claims and encounter
+data will not “save individuals from needing to use self-attestation a second time” because
+comments submitted to Defendants prior to the publication of the IFR—which are a part
+of the Administrative Record)—
+“explained that Medicaid beneficiaries often cannot access
+44
+[[page 45]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 45 of 57
+necessary care quickly” and “[i]ndividuals sometimes wait months or even years to see a
+health care provider and get an accurate diagnosis.” (Pls.’ Mot. at 46).
+As to Plaintiffs’ first argument, Defendants respond that “[t]he APA imposes no
+general obligation on agencies to produce empirical evidence” and that CMS gave a
+“reasoned explanation” for the self-attestation policy—namely that “[i]f an individual has
+claimed under penalty of perjury to be medically frail but knows that will not suffice in the
+future, that will naturally motivate them to get treatment and generate claims and encounter
+data that can be used to verify their condition in the future.” (Defs.’ Mot. at 47 (first
+alteration in original) (quoting Stilwell v. Off. of Thrift Supervision, 569 F.3d 514, 519
+(D.C.Cir. 2009))). The Court agrees with Plaintiff.
+In the IFR, CMS justifies the restrictions on self-attestations beginning January 1,
+2028, on its belief:
+that requiring verification of medical frailty to confirm an
+individual’s specified excluded status using data or other
+documentation . . . provided under penalty of perjury . . . will
+motivate individuals to access care. Requiring States to verify
+an individual’s medically frail status using reliable information
+available to the State or, beginning on January 1, 2028,
+documentation after the State has verified that exclusion using
+a statement or other information provided under penalty of
+perjury (such as using a screening tool) is reasonable, because
+once an individual is enrolled in coverage or once an enrolled
+beneficiary experiences a new or worsening condition that
+could result in qualifying for the medical frailty exclusion, the
+beneficiary is able to receive covered services to address their
+health condition . . . . When beneficiaries access covered
+services, their receipt of services will appear (with some degree
+of lag) in adjudicated claims or encounter data (as applicable),
+which constitutes reliable information available to the State.
+Thus, once a beneficiary has enrolled in coverage and started
+receiving covered services to address their health condition, we
+45
+[[page 46]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 46 of 57
+expect States will be able to reverify their continued
+qualification for the medical frailty exclusion (as applicable)
+on an ex parte basis using information contained in State
+systems.
+91 Fed. Reg. at 33406–07. This justification, however, does not explain how CMS came to
+the conclusion that individuals who fall within the categories delineated under the medical
+frailty exclusion—including individuals who have a disabling mental condition or a serious
+or complex medical condition—need motivation to access care in the first place. See id.
+Because this justification does not provide “enough clarity that [CMS’s] ‘path may
+reasonably be discerned,
+’” Casa De Md., 924 F.3d at 703 (quoting Jimenez-Cedillo, 885
+F.3d at 297), it amounts to a conclusory statement, which will not do, see City of Columbus
+v. Kennedy, 839 F.Supp.3d 353, 375 (D.Md. 2026) (finding agency’s reasoning
+“conclusory and unsupported by evidence” where “[t]here [was] no data to back up [the
+agency’s] claim and reasoning that coverage would become ‘more affordable’ over time”);
+League of Women Voters of the U.S. v. U.S. Citizenship & Immigr. Servs., 839 F.Supp.3d
+292, 346 (D.Md. 2026) (concluding that government’s justification for regulation that
+amounted to “a conclusory statement . . . without any factual basis [was] insufficient” (first
+citing State Farm Mut. Auto. Ins., 463 U.S. at 43; and then citing Whole Woman’s Health
+All. v. U.S. Food & Drug Admin., 841 F.Supp.3d 325, 358 (W.D.Va. 2026))); Mayor &
+City Council of Balt. v. Consumer Fin. Prot. Bureau, 775 F.Supp.3d 921, 937 (D.Md. 2025)
+(explaining that although “[t]he APA imposes no general obligation on agencies to produce
+46
+[[page 47]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 47 of 57
+empirical evidence[,]’
+. . .
+‘an agency has to justify its rule with a reasoned explanation”
+(quoting Stilwell, 569 F.3d at 519)).1 2 F
+13
+As to Plaintiffs second point, Defendants’ response appears to be that CMS
+“balanced concerns about ‘abdication of the [medical frailty] determination to the very
+person whose eligibility is at issue’ with concerns, provided in other feedback” that
+categorically “prohibiting self-attestations . . . could put new or newly medically frail
+applicants ‘in a Catch-22,’ unable to generate supporting clinical data without coverage
+and rendering them unable to prove Medicaid eligibility.” (Defs.’ Mot. at 45–46).
+13 Defendants note in their Motion that “CMS was not bound to consider or respond
+to” “unsolicited comments in the record” because Congress, in H.R.1, directed CMS to
+promulgate the IFR and excepted it from the requirements of 5 U.S.C. § 553, which
+governs notice-and-comment rulemaking. (Defs.’ Mot. at 10, 34, 42, 47–48, 50; Defs.’
+Reply at 22, 27–28 (citing One Big Beautiful Bill Act, Pub. L. No. 119-21 § 71119(d), 139
+Stat. 72, 314, (2025))). Defendants, however, do not identify, and the Court could not
+locate, any case law supporting this argument. Defendants cite to Bowman Transportation,
+Inc. v. Arkansas-Best Freight System, Inc., 419 U.S. 281 (1974), when asking the Court to
+“be mindful of these limits on CMS’s rulemaking process in applying the ‘narrow’ arbitrary
+and capricious standard,” even if the Court finds CMS’s decision to be one of “less than
+ideal clarity,” (Defs.’ Mot. at 34 (quoting Bowman Transp., 419 U.S. at 286)). That case,
+however, does not discuss IFRs (or other similar procedural mechanisms) at all, let alone
+an agency’s obligation to consider prepublication comments in the context of IFRs. See
+generally Bowman Transp., 419 U.S. 281. And the page Defendants cite to discusses only
+the general standards for judicial review of agency action under the arbitrary and capricious
+standard. See id. at 286. “The [C]ourt has no obligation to fashion arguments for a party or
+to further develop a party’s argument when it is . . . unexplained[] and unadorned with
+citation to [relevant] legal authority,
+” Navient Sols., LLC v. L. Offs. of Jeffrey Lohman,
+No. 119CV461LMBTCB, 2020 WL 1867939, at *7 (E.D.Va. Apr. 14, 2020) (quoting
+Clayton v. Nationwide Mut. Ins. Co., 260 F.Supp.3d 514, 521 (D.S.C. 2017)), and the
+Court will not do so here.
+In any event, as explained above, because the Court cannot reasonably discern
+CMS’s path to the conclusion that individuals who qualify as medically frail need
+motivation to access care from the record before it, the Court concludes that its actions
+were arbitrary and capricious.
+47
+[[page 48]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 48 of 57
+The IFR, however, is devoid of any such balancing exercise and entirely silent on
+how the limit on self-attestation will account for Medicaid beneficiaries who “cannot
+access care quickly,” despite comments in the Administrative Record indicating that
+“[i]ndividuals sometimes wait months or even years to see a health care provider and get
+an accurate diagnosis,” not because they do not want to, but because of access issues. (Pls.’
+Mot. at 46 (citing Admin. R. IV at 4008–09, 4036, 4395, 4460, 6544–45, 4775, 4785,
+4797–98)). Such access issues include a limited supply of in-network providers for those
+subject to managed care networks, shortage of providers, including specialists, in rural
+communities, and delays in getting appointments. (Id.). Because there is no such weighing
+or balancing language in the IFR or the Administrative Record explaining CMS’s
+reasoning and the path to its conclusion, “the [C]ourt[] may not accept . . . counsel’s post-
+hoc rationalizations for agency action.” State Farm Mut. Auto. Ins., 463 U.S. at 50.1 3 F
+14
+To be sure, in the IFR, CMS “recognize[s] that some States may need to make
+system and process changes to implement these documentation requirements,” and delays
+implementation of the limits on self-attestation till January 1, 2028, to give States time to
+put in place systems to conduct the verification and account for any lags in claims and
+encounter data “particularly in cases where [medically frail] individuals recently obtained
+a diagnosis and medical services, but the claims data is lagging.” 91 Fed. Reg. at 33406–
+33407. Again, however, this explanation does not address or acknowledge that
+14 Indeed, the IFR does not cite to any source demonstrating what studies, data, or
+comments CMS did or did not consider in its now-claimed balancing exercise. See 91 Fed.
+Reg. at 33406–07.
+48
+[[page 49]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 49 of 57
+beneficiaries may struggle to get timely medical care and services necessary to generate
+any claims and encounters data that CMS mandates States rely on after a beneficiary has
+self-attested once in the first place. (Pls.’ Mot. at 46 (citing Admin. R. IV at 4008–09, 4036,
+4395, 4460, 6544–45, 4775, 4785, 4797–98)).
+For instance, the IFR states:
+For individuals who were enrolled or last verified based on
+information provided under penalty of
+perjury, . . . § 435.557(f)(1)(ii)(A) requires, beginning January
+1, 2028, that the individual’s medical frailty status must be
+reverified at the next regular renewal, which could be 6 months
+from the individual’s last verification even in a State that
+otherwise elects to reverify medical frailty status every 12
+months. States must attempt this verification and each
+verification thereafter using adjudicated claims or encounter
+data as relevant to the individual for the preceding 12 months,
+before requesting documentation from the individual. We
+expect that after individuals are enrolled and gain access to
+coverage, States generally will be able to reverify on an ex
+parte basis using reliable information available to the State.
+91 Fed. Reg. at 33407. The IFR then elaborates on the above-mentioned limitation on self-
+attestation beginning January 1, 2028, by providing an example:
+[I]f the State accepts a statement provided under penalty of
+perjury to verify a new applicant is medically frail because
+there is no reliable information available to the State in
+February 2028, the State must verify that person’s medical
+frailty status using reliable information available to the State or
+documentation submitted by or on behalf of the individual
+when renewing their eligibility in August. If the individual
+remains continuously enrolled and later declares medical
+frailty status on another basis, the State may not accept the
+individual’s statement or other information of provided under
+penalty of perjury as verification that the individual is
+medically frail since the individual’s prior status was verified
+using a statement provided under penalty of perjury. To verify
+the individual’s medical frailty status on this new basis, the
+49
+[[page 50]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 50 of 57
+State must use reliable information available to the State or
+documentation submitted by or on behalf of the individual.
+Id. at 33406. But this explanation “entirely fail[s] to consider an important aspect of the
+problem,
+” State Farm Mut. Auto. Ins., 463 U.S. at 43—namely, that individuals who
+struggle to access timely medical appointments and services will not be able to generate
+the claims and encounter data necessary for the ex parte verification that CMS envisions;
+therefore, after they self-attest once, they are simply out of luck, (see Pls.’ Reply at 27–
+28); see Spirit Airlines, Inc. v. U.S. Dep’t of Transp. & Fed. Aviation Admin., 997 F.3d
+1247, 1255 (D.C.Cir. 2021) (explaining that judicial review under the arbitrary and
+capricious standard, albeit deferential, “is not satisfied by an agency decision that ignores
+an important aspect of the problem before it or relies upon a threadbare explanation” (citing
+Am. Wild Horse Pres. Campaign v. Perdue, 873 F.3d 914, 923 (D.C.Cir. 2017))).
+Defendants also argue that limits on self-attestation and “exclu[sion] [of] older
+‘claims data’ does not necessarily mean an individual will not be designated as ‘medically
+frail,’” because 42 C.F.R. § 435.557(a) lists six other types of data that qualify as “reliable
+information available to the state” that States can utilize to determine medical frailty.
+(Defs.’ Reply at 45–46). But neither this argument nor the IFR addresses how those other
+data sources will receive information for individuals that struggle to get medical
+appointments and services in the first place.
+The IFR’s prohibition on using claims data older than twelve months is arbitrary
+and capricious for the same reasons: the IFR provides no discernable path from which this
+Court can determine how CMS reached the decision that “States may not consider
+50
+[[page 51]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 51 of 57
+information older than 12 months when verifying medical frailty or other special medical
+needs” beyond a singular conclusory statement that “older information may not reflect the
+individual’s current condition.” 91 Fed. Reg. at 33405.
+Defendants attempt to justify the mandatory twelve-month lookback period in their
+briefing to this Court by pointing to studies in the Administrative Record that they claim
+to have considered when issuing the IFR and explaining why they believe one study was
+more accurate than the other. (Defs.’ Mot at 42–43; 45–46; Defs.’ Reply at 23–25). In
+addition, Defendants elucidate that states may rely on other types of reliable data to verify
+medically frail status ex parte—such as Social Security Disability Insurance data—even in
+the absence of “data on claims processed within the last twelve months.” (Id.). Neither the
+IFR nor the Administrative Record, however, contain the reasoned judgments or balancing
+arguments that Defendants provide to this Court post-hoc, beyond the above-mentioned
+statement. See Washington v. U.S. Dep’t of Transp., No. 2:25-CV-00848-TL, 2026 WL
+183584, at *12 (W.D.Wash. Jan. 23, 2026) (“It is one thing to point out that such evidence
+exists. It is another thing entirely to show that such evidence actually informed a
+decision.”).
+Defendants also do not provide any support for the justification they do provide in
+the IFR for the twelve-month lookback limit. See 91 Fed. Reg. at 33405. For instance, they
+do not cite any studies or data that CMS claims to have relied on before settling on the
+twelve-month lookback period. (See id.; Defs.’ Mot. at 42–22; Defs.’ Reply at 23–25); see
+Appalachian Voices v. U.S. Dep’t of Interior, 25 F.4th 259, 274 (4th Cir. 2022) (concluding
+that because the opinion issued by the Fish and Wildlife Service “never sa[id] that [the
+51
+[[page 52]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 52 of 57
+agency was] relying on” the models it later claimed it relied on in its briefing to the court,
+its explanations amounted to “no more than impermissible post hoc rationalizations” (citing
+Dow AgroSciences LLC v. Nat’l Marine Fisheries Serv., 707 F.3d 462, 467–68 (4th Cir.
+2013))); Dow AgroSciences LLC, 707 F.3d at 467–68 (“[A] reviewing court may look only
+to these contemporaneous justifications in reviewing the agency action.”); Gresham v.
+Azar, 363 F.Supp.3d 165, 179 (D.D.C. 2019) (concluding that a “single sentence”
+justifying final agency action was “conclusory” and “unsupported” and did “not satisfy the
+agency’s obligation to engage in reasoned decisionmaking” (quoting McDonnell Douglas
+Corp. v. U.S. Dep’t of the Air Force, 375 F.3d 1182, 1187 (D.C.Cir. 2004), overruled in
+part on other grounds by, Food Mktg. Inst. v. Argus Leader Media, 588 U.S. 427 (2019),
+and superseded by statute on other grounds, Dodd-Frank Wall Street Reform and
+Consumer Protection Act, Pub. L. No. 111-203, 124 Stat. 1376 (2010))), aff’d, 950 F.3d
+93 (D.C.Cir. 2020), vacated and remanded sub nom. on other grounds, Becerra v. Gresham,
+596 U.S. 922 (2022), and vacated and remanded sub nom. on other grounds, Arkansas v.
+Gresham, 596 U.S. 922 (2022); Ctr. for Biological Diversity v. Zinke, 900 F.3d 1053, 1069
+(9th Cir. 2018) (The Fish and Wildlife Service “cannot rely on its briefing in this case to
+explain why [it] relied on” one study “rather than” the other study.); Greater Yellowstone
+Coal., Inc. v. Servheen, 665 F.3d 1015, 1027 n.4 (9th Cir. 2021) (“If the Service relied on
+this study in making its determination, it did not adequately connect the dots in the Rule
+such that its ‘path may reasonably be discerned.’” (quoting State Farm Mut. Auto. Ins., 463
+U.S. at 43)).
+52
+[[page 53]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 53 of 57
+In sum, the Court concludes that because Defendants did not engage in reasoned
+decision-making with respect to the limits on self-attestation to verify medical frailty
+beginning January 1, 2028, and the requirement that states use claims and encounter data
+only from the preceding twelve months when verifying medical frailty, those portions of
+the IFR are arbitrary and capricious.
+3. Remedy
+“Vacatur is the normal remedy under the APA, which provides that a reviewing
+court ‘shall . . . set aside’ unlawful agency action.” Sierra Club v. Nat’l Marine Fisheries
+Serv., 797 F.Supp.3d 440, 493 (D.Md. 2024) (alteration in original) (quoting Long Island
+Power Auth. v. FERC, 27 F.4th 705, 717 (D.C.Cir. 2022)), amended, No. DLB-20-3060,
+2024 WL 6817999 (D.Md. Oct. 21, 2024); 5 U.S.C. § 706(2)(A) (requiring reviewing court
+to “hold unlawful and set aside agency action . . . found to be . . . arbitrary, capricious, an
+abuse of discretion, or otherwise not in accordance with law”); City of Columbus v.
+Cochran, 523 F.Supp.3d 731, 772 (D.Md. 2021) (explaining that “[w]here agency action
+is found contrary to law, it is clear that vacatur is required”); Am. Hosp. Ass’n v. Becerra,
+No. CV 18-2084 (RC), 2022 WL 4534617, at *2 (D.D.C. Sep. 28, 2022) (“When a rule is
+contrary to law, the ‘ordinary practice is to vacate’ it.” (quoting Am. Bankers Ass’n v. Nat’l
+Credit Union Admin., 934 F.3d 649, 673 (D.C.Cir. 2019))).
+Defendants acknowledge that “relevant circuit caselaw identifies vacatur as an
+available remedy for a successful APA challenge to a regulation,” but nonetheless argue
+that remand without vacatur is the appropriate remedy here because “the disruptive
+consequences of vacatur would be severe” given that the IFR must be implemented by
+53
+[[page 54]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 54 of 57
+January 1, 2027. (Defs.
+’ Mot. at 49–50 (first citing Sierra Club v. U.S. Army Corps of
+Eng’rs, 909 F.3d 635, 655 (4th Cir. 2018); and then citing 42 U.S.C. § 1396a(xx)(1)). The
+Court disagrees with Defendants.
+First, given that the Significant Impairment Requirement and the limitation on the
+definition of individuals with an SUD are contrary to law, the Court concludes that vacatur
+of those provisions is “warranted here” because “[t]he text” of those provisions “can easily
+be excised from the IFR without otherwise impacting the validity of” the IFR as a whole.
+Massachusetts v. Oz, 2026 WL 3257397, at *6.
+Second, even as to the provisions limiting the use of self-attestation and mandating
+a twelve-month lookback period for claims and encounters data, “[v]acatur is the normal
+remedy under the APA, which provides that a reviewing court ‘shall . . . set aside’ unlawful
+agency action.” Am. Fed’n of Gov’t Emps. Loc. 1410 v. U.S. Dep’t of Def., No. SAG-26-
+02653, 2026 WL 3836127, at *10 (D.Md. Dec. 11, 2026) (citations omitted). The Court
+agrees with Plaintiffs that vacatur is the appropriate remedy given the seriousness of the
+deficiencies in the agency’s explanations that rendered the two above-mentioned
+provisions arbitrary and capricious. See id. (vacating agency action that was arbitrary and
+capricious).
+Even if the Court were to engage in D.C. Circuit’s two-factor test (which the Fourth
+Circuit has not adopted) to determine whether Defendants’ desired remedy—remand
+without vacatur—is appropriate as to the limits on self-attestation and the mandatory
+twelve-month lookback period for claims and encounters data, (Defs.’ Mot. at 49–51;
+Defs.’ Reply at 29–30), that this Court found arbitrary and capricious, Defendants’ request
+54
+[[page 55]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 55 of 57
+would not pass muster. Under the D.C. Circuit’s test, the decision to vacate agency action
+depends on: (1) “the seriousness of the order’s deficiencies” and (2) “the disruptive
+consequences” of a vacatur.” Allied-Signal, Inc. v. U.S. Nuclear Regul. Comm’n, 988 F.2d
+146, 150 (D.C.Cir. 1993).
+As to the first factor, as noted above, the agency fails to explain how it concluded
+that limits of self-attestation will motivate individuals to receive care and that a mandatory
+twelve-month lookback period will provide accurate information about medically frail
+individuals’ current conditions. These are serious deficiencies that CMS has failed to
+explain in the IFR.
+And as to the second factor, the Court concludes that Defendants can mitigate any
+disruptive consequences of vacatur via tools like the Hold Harmless Policy they put into
+effect,1 4 F
+15 and they point to no case law or authority foreclosing that avenue. Cf. Cochran,
+523 F.Supp.3d at 773 (vacating rule where “any disruptive consequences caused by vacatur
+may be mitigated by the agency’s exercise of its power to issue interim rules during the
+transition period”). Indeed, the limits on self-attestation do not go into effect until January
+15 On November 13, 2026, CMS announced that it will offer states an “Optional
+Hold Harmless” period through June 30, 2027. (Pls.’ Reply at 31; Defs.’ Reply at 29–30).
+The offer states that “[i]f a state chooses to use the hold harmless period, CMS will not
+take enforcement action against” the state if it “suspends eligibility denials and
+disenrollments based on an individual’s failure to show either that they meet the
+community engagement requirement through qualifying activities or an exception . . . or
+that they qualify for an exclusion from the requirement.” Letter from Daniel Brillman,
+CMS Deputy Adm’r. & Dir., to State Medicaid Dirs. 2 (Nov. 13, 2026),
+https://www.medicaid.gov/Federal-Policy-Guidance/Downloads/smd26006.pdf (on file
+with Plaintiffs’ Reply and Defendants do not challenge its authenticity).
+55
+[[page 56]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 56 of 57
+1, 2028, 91 Fed. Reg. at 33406; therefore, Defendants and states should have plenty of time
+to develop alternate methods of verification.
+Furthermore, as to the requirement that states use claims and encounter data from
+only the preceding twelve months, CMS has demonstrated that it is perfectly capable of
+expanding the lookback window to determine medical frailty because it has already done
+so for individuals with an SUD. (See CMS September 2026 Guidance Medically Frail
+Identification at 32, ECF No. 74-2 (explaining that “CMS anticipates allowing states to
+verify than an individual is not in recovery from an SUD for 5 years or more by using
+claims and encounter data from the preceding 5 years, notwithstanding the requirement
+that adjudicated claims and encounter data be from the preceding 12 months”)).
+Furthermore, Defendants’ allegations of disruptions “must be balanced against the harms
+that Plaintiffs and persons like them will experience” if that provision goes into effect. See
+Gresham, 363 F.Supp.3d at 184 (vacating similar community engagement requirements in
+Arkansas post-implementation). Accordingly, the Court will vacate all the challenged
+provisions of the IFR.
+56
+[[page 57]]
+Case 1:26-cv-03705-GLR Document 89 Filed 12/28/26 Page 57 of 57
+III. CONCLUSION
+For the foregoing reasons, Plaintiffs’ Motion for Summary Judgment (ECF No. 29)
+is GRANTED, Defendants’ Motion to Dismiss, or in the Alternative, for Summary
+Judgment (ECF No. 74) is DENIED, Amicus Paragon Health Institute’s Motion for Leave
+to File Amicus Curiae Brief in Support of Defendants (ECF No. 85) is DENIED, and the
+remaining Motions for Leave to File Amicus Briefs (ECF Nos. 30, 48, 63, 70, 79) are
+GRANTED. A separate Order follows.
+Entered this 28th day of December, 2026.
+/s/
+George L. Russell, III
+Chief United States District Judge
+57
