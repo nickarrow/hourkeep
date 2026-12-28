@@ -55,7 +55,11 @@ only to provisions that refer to that subsection?" and "Does the monthly annuity
 Railroad Retirement Act of 1974, which 26 U.S.C. 86(d)(4)(B) names, mean the paragraph the stored 45 U.S.C. 231b numbers
 (f)(2)?"; full review 2026-12-24, rows R1a-2 and R1a-3.) They also raise "While the personal exemption amount is zero,
 is a person someone's tax dependent under 42 CFR 435.4?", which rows of the topic on exceptions for a month raised
-first. None of these questions holds a working answer. The questions this topic's rows raised on supplemental security
+first. Of these, the first three and the seventh to the thirteenth hold a working answer, which a session uses as
+`SKILL.md` and decision record 0023 set out, each restated in this file but the first, which
+`income-and-seasonal-work.md` restates; none of the others holds one. (Corrected 2026-12-28: said "None of these
+questions holds a working answer."; decision record 0036, whose drafts of these working answers the owner approved on
+2026-12-28.) The questions this topic's rows raised on supplemental security
 income, on child support received, on a workers' compensation benefit beyond the part 26 U.S.C. 86(d)(3) treats as a
 social security benefit, and on whether the age in § 435.603(f)(3)(iii) limits the parents are answered by stored
 sources, and docs/domain/open-questions.md keeps them under their old titles.
@@ -109,6 +113,13 @@ who the requirement applies to, `who-the-requirement-applies-to.md`.
   include that support (an inference from its "may, at State option, also include"). What amount is nominal is an open
   question named at the start of this file. [cash-support-from-claiming-taxpayer-in-household-income-at-state-option] 42
   CFR 435.603(d)(3); eCFR 2026-12-04
+- Working answer, not published: In a State that includes a tax dependent's cash support under 42 CFR 435.603(d)(3),
+  HourKeep takes no side on what amount of support is nominal, and says the agency decides, resting on (d)(3) alone.
+  Whether a State takes the option is its own choice, which HourKeep names and does not guess. Next step: Tell the
+  agency about any cash support you get from the person who claims you as a tax dependent, even a small amount, with how
+  much and how often. Keep a record of any hours, and find hours where you can, for any month in which you count on your
+  income to meet the work requirement. Keep doing so until the agency says whether your income meets it. Open question:
+  In a State that includes a tax dependent's cash support under 42 CFR 435.603(d)(3), what amount of support is nominal?
 - Under § 435.603(d)(4), effective January 1, 2014, in determining the eligibility of an individual using MAGI-based
   income, a state must subtract an amount equivalent to 5 percentage points of the Federal poverty level for the
   applicable family size only to determine the eligibility of an individual for medical assistance under the eligibility
@@ -142,11 +153,27 @@ otherwise?".
   received as a lump sum is counted as income only in the month received. § 435.603 does not define a lump sum, an open
   question named at the start of this file. [lump-sum-counted-as-income-only-in-month-received] 42 CFR 435.603(e),
   (e)(1); eCFR 2026-12-04
+- Working answer, not published: HourKeep takes no side on what a lump sum is under 42 CFR 435.603(e)(1), or what a
+  reservation and near mean under (e)(3)(iv)(A), and says the agency decides, resting on (e)(1) and (e)(3)(iv) alone. It
+  does not tell a person that a payment is a lump sum, or that property is on or near a reservation. Next step: Tell the
+  agency about any one-time payment, with the date you got it, and about any payment from land or natural resources on
+  or near a reservation, with where the land is. Keep a record of any hours, and find hours where you can, for any month
+  in which you count on your income to meet the work requirement. Keep doing so until the agency says whether your
+  income meets it. Open question: What are a lump sum under 42 CFR 435.603(e)(1), and a reservation and near under
+  (e)(3)(iv)(A)?
 - Under § 435.603(e)(2), one of the exceptions § 435.603(e) makes to the methodologies of MAGI-based income,
   scholarships, awards, or fellowship grants used for education purposes and not for living expenses are excluded from
   income. Both conditions bind: used for education purposes, and not for living expenses. How one used partly for each
   is counted is an open question named at the start of this file.
   [education-scholarships-awards-and-fellowships-excluded-from-income] 42 CFR 435.603(e), (e)(2); eCFR 2026-12-04
+- Working answer, not published: HourKeep takes no side on how scholarships, awards or fellowship grants used partly for
+  education and partly for living expenses are counted under 42 CFR 435.603(e)(2), and says the agency decides, resting
+  on (e)(2) alone. It does not tell a person what part of such a grant counts. Next step: Tell the agency about any
+  scholarship, award or fellowship grant, and keep records of how much went to school costs, such as tuition, and how
+  much to living costs, such as rent. Keep a record of any hours, and find hours where you can, for any month in which
+  you count on your income to meet the work requirement. Keep doing so until the agency says whether your income meets
+  it. Open question: How is a scholarship, award or fellowship grant used partly for education and partly for living
+  expenses counted under 42 CFR 435.603(e)(2)?
 ## American Indian and Alaska Native exceptions
 § 435.603(e)(3) is headed American Indian/Alaska Native exceptions. Whether its exceptions leave income out for anyone
 who receives it, or only for American Indians and Alaska Natives, is the open question "Do the American Indian and
@@ -172,6 +199,14 @@ the question and does not answer it. No item here picks an answer.
   open question as for (e)(3)(ii), named at the start of this file.
   [payments-from-rights-in-trust-or-former-reservation-lands-excluded] 42 CFR 435.603(e), (e)(3), (e)(3)(iii),
   (e)(3)(iii)(A); eCFR 2026-12-04
+- Working answer, not published: HourKeep takes no side on which conditions of 42 CFR 435.603(e)(3)(ii) property must
+  meet for distributions from it, or payments under (e)(3)(iii)(A) from rights in such lands, to be excluded, and says
+  the agency decides, resting on (e)(3)(ii) and (iii) alone. It does not tell a person that such a payment is excluded,
+  or that it counts. Next step: Tell the agency about any payment anyone in your household gets from land or a trust
+  tied to a tribe, a reservation or the Bureau of Indian Affairs, and keep any papers that describe it. Keep any papers
+  that describe the property. Keep a record of any hours, and find hours where you can, for any month in which you count
+  on your income to meet the work requirement. Keep doing so until the agency says whether your income meets it. Open
+  question: Which conditions must property meet for distributions from it to be excluded under 42 CFR 435.603(e)(3)(ii)?
 - Under § 435.603(e)(3)(iii)(B), one of the exceptions § 435.603(e) makes to the methodologies of MAGI-based income,
   headed American Indian/Alaska Native exceptions, distributions and payments from rents, leases, rights of way,
   royalties, usage rights, or natural resource extraction and harvest from federally protected rights regarding
@@ -201,6 +236,16 @@ the question and does not answer it. No item here picks an answer.
   American Indian/Alaska Native exceptions, student financial assistance provided under the Bureau of Indian Affairs
   education programs is excluded from income. [bureau-of-indian-affairs-student-financial-assistance-excluded] 42 CFR
   435.603(e), (e)(3), (e)(3)(vi); eCFR 2026-12-04
+- Working answer, not published: HourKeep takes no side on whether the income 42 CFR 435.603(e)(3) lists is excluded for
+  a person who receives it and is not an American Indian or Alaska Native, and says the agency decides, resting on
+  (e)(3), the 2012 preamble at 77 FR 17195 and CMS's bulletin of 2026-12-18 alone. It does not tell such a person that
+  the income is excluded, or that it counts. Next step: Tell the agency about any payment anyone in your household gets
+  from an Alaska Native Corporation, from land held in trust, or of another kind on the rule's American Indian and
+  Alaska Native list. Say who gets each one, and whether they are American Indian or Alaska Native. Keep a record of any
+  hours, and find hours where you can, for any month in which you count on your income to meet the work requirement.
+  Keep doing so until the agency says whether your income meets it. Open question: Do the American Indian and Alaska
+  Native exceptions of 42 CFR 435.603(e)(3) leave income out for anyone who receives it, or only for American Indians
+  and Alaska Natives?
 ## Whose household a person is in
 § 435.603(f) does not define living with, living together, married, spouse, non-custodial parent, most nights or
 full-time student, and what they mean is an open question named at the start of this file. Whether a person is someone's
@@ -294,6 +339,22 @@ picks an answer to any of them.
   included in the household of the other spouse, regardless of whether they expect to file a joint tax return under
   section 6013 of the Code or whether one spouse expects to be claimed as a tax dependent by the other spouse.
   [married-couple-living-together-each-in-other-spouses-household] 42 CFR 435.603(f)(4); eCFR 2026-12-04
+- Working answer, not published: HourKeep takes no side on what the words of the household rules in 42 CFR 435.603(f)
+  that the section does not define mean, and says the agency decides, resting on 42 CFR 435.603(b) and (f) and the
+  preamble at 91 FR 33362 alone. It does not tell a person who is in their household. Next step: Tell the agency who
+  lives with you, who is away part of the time, such as at school or for work, and about how many nights each spends
+  with you. Tell it about any marriage or separation, and whether anyone is a full-time student. Keep a record of any
+  hours, and find hours where you can, for any month in which you count on your income to meet the work requirement.
+  Keep doing so until the agency says whether your income meets it. Open question: What do the words of the household
+  rules in 42 CFR 435.603(f) that the section does not define mean: living with, living together, married, spouse,
+  non-custodial parent, most nights and full-time student?
+- Working answer, not published: HourKeep takes no side on whether a spouse on a joint tax return who does not live with
+  the individual is in the individual's household under 42 CFR 435.603(f)(1), and says the agency decides, resting on
+  (f)(1) and (f)(4) alone. It does not tell a person whether that spouse's income counts. Next step: Tell the agency if
+  you file a joint tax return with a spouse who does not live with you, and give it their income if it asks. Keep a
+  record of any hours, and find hours where you can, for any month in which you count on your income to meet the work
+  requirement. Keep doing so until the agency says whether your income meets it. Open question: Is a spouse on a joint
+  tax return who does not live with the individual in the individual's household under 42 CFR 435.603(f)(1)?
 - Under § 435.603(f)(5), for purposes of paragraph (f)(1), if, consistent with the procedures adopted by the State in
   accordance with § 435.956(f), a taxpayer cannot reasonably establish that another individual is a tax dependent of the
   taxpayer for the tax year in which Medicaid is sought, the inclusion of such individual in the household of the
@@ -478,6 +539,15 @@ which test 6012(a)(1) applies; no item here states the amounts or picks an answe
   such term by section 151(d), and in the case of an individual described in section 151(d)(2), the exemption amount is
   zero. [filing-exemption-amount-has-section-151d-meaning-and-is-zero-for-151d2-individual] 26 U.S.C. 6012(a)(1)(D)(ii);
   United States Code, 2024 Edition
+- Working answer, not published: HourKeep takes no side on which test and which amounts decide whether a child or tax
+  dependent is expected to be required to file under 26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, and says
+  the agency decides, resting on 42 CFR 435.603(d)(2), 26 U.S.C. 6012 and 151(d)(5) and Pub. L. 119-21 alone. It does
+  not tell a person whether a household member's income is left out of household income under (d)(2). Next step: Tell
+  the agency the income of each child and tax dependent in your household, and whether each expects to file a tax return
+  for the year the agency asks about. Keep a record of any hours, and find hours where you can, for any month in which
+  you count on your income to meet the work requirement. Keep doing so until the agency says whether your income meets
+  it. Open question: Which test and which amounts decide whether a person is required to file a tax return under 26
+  U.S.C. 6012(a)(1) for a taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses it?
 - Under 26 U.S.C. 2(a)(1), for purposes of section 1, the term surviving spouse means a taxpayer (A) whose spouse died
   during either of his two taxable years immediately preceding the taxable year, and (B) who maintains as his home a
   household which constitutes for the taxable year the principal place of abode (as a member of such household) of a
@@ -551,3 +621,12 @@ which test 6012(a)(1) applies; no item here states the amounts or picks an answe
   taxable year, such individual's spouse is not a member of such household, such individual is not considered as
   married. All three conditions bind. [married-individual-living-apart-with-child-not-considered-married] 26 U.S.C.
   7703(b); United States Code, 2024 Edition
+- Working answer, not published: HourKeep takes no side on which taxable year 42 CFR 435.603(d)(2) and (f) use for a
+  month assessed that falls in an earlier taxable year than the determination, and says the agency decides, resting on
+  42 CFR 435.603(d)(2), (f) and (h) and the preamble at 91 FR 33361 alone. It does not tell a person who is in their
+  household, or whose income counts, for such a month. Next step: Tell the agency about any change to your household or
+  tax filing since the months it asks about, such as a marriage, a move or a new tax dependent. Keep a record of any
+  hours, and find hours where you can, for any month in which you count on your income to meet the work requirement.
+  Keep doing so until the agency says whether your income meets it. Open question: For a month assessed for community
+  engagement that falls in an earlier taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2)
+  and (f) use?

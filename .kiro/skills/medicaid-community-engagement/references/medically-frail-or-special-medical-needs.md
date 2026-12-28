@@ -21,14 +21,35 @@ names each. On 2026-12-22 the defendants filed a notice of appeal to the First C
 memorandum order and opinion entered on October 29, 2026, ECF No. 147; the order of vacatur and enjoinment entered on
 October 29, 2026, ECF No. 148; the final judgment entered on October 29, 2026, ECF No. 149; and from all previous
 rulings in this case", read from RECAP at
-https://storage.courtlistener.com/recap/gov.uscourts.mad.302893/gov.uscourts.mad.302893.152.0.pdf and not stored; at the
-docket and watch check of 2026-12-23 RECAP held no entry after it, no request to stay and no First Circuit docket. Under
+https://storage.courtlistener.com/recap/gov.uscourts.mad.302893/gov.uscourts.mad.302893.152.0.pdf, the address of the
+copy stored on 2026-12-28 as docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-152.pdf, whose text holds the
+quoted words at docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-152.txt:16 to :18; at the docket and watch
+check of 2026-12-23 RECAP held no entry after it, no request to stay and no First Circuit docket. (Corrected 2026-12-28:
+said "and not stored"; decision record 0036.) Under
 decision record 0013 the order governs within its reach until it is stayed, reversed or vacated, so the items still say
 the definition is in force without the vacated words in the states that sued. (Added 2026-12-23; the orchestrator's
 rulings A1 and G2 of 2026-12-23.)
 On whether the vacatur reaches the states that did not sue, HourKeep holds a working answer, restated at the end of the
 group on what the court ordered, under the open question "Does the vacatur of the impairment words in the definition of
 medically frail reach the states that did not sue, in CMS's practice?". (Added 2026-12-10; decision record 0023.)
+On 2026-12-28 a second court, in Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated "the challenged provisions of the
+Interim Final Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1), 435.557(f)(1)(ii),
+435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405", as the clerk wrote it in the docket text of entry 90, which the
+skill's watch list quotes. HourKeep has read only that docket text, and neither the order nor the memorandum opinion,
+entry 89, is stored. No State is a party: the plaintiffs are five enrollees, six doctors' groups and medical societies,
+and the City of Columbus, by research L3's account, docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:125
+to :127. Whether the order reaches anyone beyond its parties, in Colorado or elsewhere, and whether it is stayed, are
+not known, so the items still give § 435.554(c)(5)(i) and (c)(5)(i)(B), § 435.557(f)(1) and (f)(1)(ii) and the preamble
+at 91 FR 33405 as printed, and the definition as Massachusetts v. Oz left it. The owner's working assumption, which
+rests on no statement by CMS about this ruling, is that the order reaches every state, and until the order is read a
+session tells no one that a provision is gone in their state. A session says HourKeep has not read the order and gives
+the person these next steps: if their condition is one the definition's five groups list, a substance use disorder among
+them even in recovery for 5 years or more, claim the medically frail exclusion; send the agency any record of the
+condition, whatever its age, and ask it to use the record; ask the agency to confirm the exclusion by the date on any
+letter; and until it does, keep a record of any hours and, where they can, find hours for each month. (Added 2026-12-28;
+docket text of Taylor v. Kennedy, entry 90, at the docket and watch check of 2026-12-28 from 19:18:13 UTC, not stored;
+research L3 on the parties; the owner's ruling of 2026-12-28; the close-out's review of 2026-12-28, red team findings 1
+to 4; decision record 0036.)
 
 ## The exclusion and its definition
 

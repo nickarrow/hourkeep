@@ -42,6 +42,24 @@ Policy Decisions)". That the document is CMS's rests on that page and on its add
 restates govern over it. Its page 13 gives the definition of medically frail with, in its own words, the condition the
 order of 2026-10-29 in Massachusetts v. Oz vacated and set aside in the plaintiff states, and the topic on people who
 are medically frail says what is in force.
+On 2026-12-28 a second court, in Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated "the challenged provisions of the
+Interim Final Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1), 435.557(f)(1)(ii),
+435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405", as the clerk wrote it in the docket text of entry 90, which the
+skill's watch list quotes. HourKeep has read only that docket text, and neither the order nor the memorandum opinion,
+entry 89, is stored. 91 FR 33405 holds passages on screening for a family caregiver, on a veteran's total disability
+rating and on medical frailty, and which of its words the order vacates is not known. No State is a party: the
+plaintiffs are five enrollees, six doctors' groups and medical societies, and the City of Columbus, by research L3's
+account, docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:125 to :127. Whether the order reaches anyone
+beyond its parties, in Colorado or elsewhere, and whether it is stayed, are not known, so the items still give the
+preamble as printed. The owner's working assumption, which rests on no statement by CMS about this ruling, is that the
+order reaches every state, and until the order is read a session tells no one that a provision is gone in their state. A
+session says HourKeep has not read the order and gives the person these next steps: if their condition is one the
+definition's five groups list, a substance use disorder among them even in recovery for 5 years or more, claim the
+medically frail exclusion; send the agency any record of the condition, whatever its age, and ask it to use the record;
+ask the agency to confirm the exclusion by the date on any letter; and until it does, keep a record of any hours and,
+where they can, find hours for each month. (Added 2026-12-28; docket text of Taylor v. Kennedy, entry 90, at the docket
+and watch check of 2026-12-28 from 19:18:13 UTC, not stored; research L3 on the parties; the owner's ruling of
+2026-12-28; the close-out's review of 2026-12-28, red team findings 1 to 4 and 11; decision record 0036.)
 The rest of verification is elsewhere. Increment 2.6a's topic, how the state verifies, `how-the-state-verifies.md`,
 holds § 435.557(a) to (c) and the preamble's sections II.I.1 to II.I.4 on them: reliable information available to the
 State, the data sources the State identifies and its verification plan, when the State must seek more from the person,
@@ -128,8 +146,11 @@ individual of the caregiver exclusion?", "Is a person's own statement informatio
 435.557(b)(2), and must it be made under penalty of perjury?" and "What does household mean in the SNAP exclusion of 42
 CFR 435.554(c)(7)?", which other topics raised first. Of these, "Which criteria must a family caregiver meet under 42
 CFR 435.554(c)(3), which cites paragraphs that do not exist?" and "What does household mean in the SNAP exclusion of 42
-CFR 435.554(c)(7)?" hold a working answer, which a session uses as `SKILL.md` and decision record 0023 set out; none of
-the others holds one.
+CFR 435.554(c)(7)?" hold a working answer, which a session uses as `SKILL.md` and decision record 0023 set out; so do
+"Before 2028, must a State require a court order or other legal instrument to verify a guardian for the caregiver
+exclusion, or may it accept other information under 42 CFR 435.557(b)(2)(i)?" and "What makes documentation reasonably
+available under 42 CFR 435.557(b)(2)?", and none of the others holds one. (Corrected 2026-12-28: said "set out; none of
+the others holds one."; decision record 0036, whose drafts of these working answers the owner approved on 2026-12-28.)
 ## Verifying hours of work and caregiving
 The preamble gives a family caregiver's criteria as established at § 435.554(c)(3)(i)(A) through (C), while
 § 435.554(c)(3) as the June 3 printing gives it cites paragraphs (c)(1)(i)(A) through (C), and paragraph (c)(1) is one
@@ -461,6 +482,13 @@ other legal instrument to verify a guardian for the caregiver exclusion, or may 
   an individual's responses.
   [state-should-seek-all-caregiver-information-in-a-single-request-and-may-use-plain-language-screening-questions]
   Preamble to 42 CFR 435.557(b); 91 FR 33403-33405
+- Working answer, not published: HourKeep does not say whether documentation is reasonably available to a person, and
+  says the agency decides, resting on 42 CFR 435.557(b)(2)(ii) and (iii) and the preamble at 91 FR 33395 alone. It gives
+  the preamble's example, paystubs to verify work hours or income, and says that where no documentation is reasonably
+  available the agency must accept information other than documentation. Next step: Send the agency the papers you have,
+  such as pay stubs, by the date on its request. Tell the agency right away about any paper it asks for that you cannot
+  get, and why, and ask what else it will take. Open question: What makes documentation reasonably available under 42
+  CFR 435.557(b)(2)?
 - The preamble says that the State must also verify the individual's relationship to the dependent child or disabled
   individual to confirm the individual is the dependent child's or disabled individual's parent, guardian, caretaker
   relative, or family caregiver (as defined at § 435.554(a) and implemented at § 435.554(c)(3)); and that States should
@@ -468,6 +496,14 @@ other legal instrument to verify a guardian for the caregiver exclusion, or may 
   an individual is a parent or a caretaker relative whenever possible.
   [state-must-verify-a-caregivers-relationship-and-should-use-household-data-for-a-parent-or-caretaker-relative]
   Preamble to 42 CFR 435.557(b); 91 FR 33404
+- Working answer, not published: HourKeep tells a guardian that, before January 1, 2028, the State may ask for the court
+  order or other legal instrument that makes them a guardian, and to send it if asked, resting on 42 CFR
+  435.557(b)(2)(i) and the preamble at 91 FR 33404. It does not say whether the State may take other information in its
+  place, since those two sources conflict. Next step: Send the agency the court order or other legal paper that makes
+  you a guardian if it asks for one, by the date on its request. Tell the agency right away if you cannot get it by that
+  date, and why. Find out now where you would get a copy, in case you do not have one. Open question: Before 2028, must
+  a State require a court order or other legal instrument to verify a guardian for the caregiver exclusion, or may it
+  accept other information under 42 CFR 435.557(b)(2)(i)?
 - The preamble says that verifying whether an individual resides with or is related to the dependent child or disabled
   individual for whom he or she provides assistance is critical to determining if an individual meets the definition of
   a family caregiver at § 435.554(a) and qualifies as a specified excluded individual under the family caregiver

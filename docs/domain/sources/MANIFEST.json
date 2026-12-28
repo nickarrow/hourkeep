@@ -1016,6 +1016,32 @@
       "note": "Made at 2026-10-29T21:46:59Z; 1 page, opened by a line [[page 1]]. PDFKit can separate a paragraph's label from its text, so read the cited paragraph on the rendered page. The page's first line is the court's header, Case 1:26-cv-12962-RGS Document 149 Filed 10/29/26 Page 1 of 1."
     },
     {
+      "path": "docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-152.pdf",
+      "sha256": "088755c7493c63b86df80cc5474152565e13135ce5b8637c57d3bd75ae203988",
+      "kind": "verbatim",
+      "cited_url": "https://www.courtlistener.com/docket/73546826/commonwealth-of-massachusetts-v-oz/",
+      "retrievals": [
+        {
+          "served_url": "https://storage.courtlistener.com/recap/gov.uscourts.mad.302893/gov.uscourts.mad.302893.152.0.pdf",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Safari/605.1.15' -D .agents/close-out-2026-12-26/piece-4/e152-headers.txt -o docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-152.pdf -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://storage.courtlistener.com/recap/gov.uscourts.mad.302893/gov.uscourts.mad.302893.152.0.pdf'",
+          "retrieved": "2026-12-28T20:17:00Z"
+        }
+      ],
+      "superseded": [],
+      "note": "Entry 152 on the docket of Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962, the defendants' Notice of Appeal to the United States Court of Appeals for the First Circuit, dated December 22, 2026 and filed 12/22/26 (extraction lines 2, 14 and 44). 2 pages. The cited address is CourtListener's RECAP copy of the docket, and the served address is RECAP's archive copy of the entry, which answered 200 application/pdf, 124,820 bytes, with no redirect, Last-Modified Wed, 23 Dec 2026 00:15:57 GMT and ETag \"884b12cffba6f00c6621228b6b721a20\"; the headers went to a scratch file. The bytes match, by SHA-256, the copy fetched from the same address at 2026-12-28T19:25:12Z for the docket and watch check of 2026-12-28, which recorded the same SHA-256, size, Last-Modified and ETag. The docket and watch check of 2026-12-23 read the same address at 06:08:20 UTC, 124,820 bytes by the delivery plan's record, and did not store it. Stored under decision record 0036, which takes 2.8c's call 10."
+    },
+    {
+      "path": "docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-152.txt",
+      "sha256": "6afab0ba0a44f21551c69d259de90b1b5b22a70ebd4f801d800ac45fe1626ee0",
+      "kind": "derived",
+      "cited_url": "not recorded",
+      "retrievals": [],
+      "superseded": [],
+      "derived_from": "docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-152.pdf",
+      "derivation": "swift scripts/extract-pdf-text.swift docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-152.pdf > docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-152.txt, run from the repository root; script SHA-256 acc232701cc1f8e2858dcc4615960e1af322ebad22ed61c1d9848c423996d577; macOS 26.7.5 (25G450); Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)",
+      "note": "Made at 2026-12-28T20:17:05Z; 2 pages, each opened by a line [[page N]]. PDFKit can separate a paragraph's label from its text, so read the cited paragraph on the rendered page. Each page's first line is the court's header, such as Case 1:26-cv-12962-RGS Document 152 Filed 12/22/26 Page 1 of 2. Its bytes match, by SHA-256, the extraction the docket and watch check of 2026-12-28 made from its own copy of the PDF."
+    },
+    {
       "path": "docs/domain/sources/ecfr/2026-10-15/42-cfr-431.206.xml",
       "sha256": "560f30b8ecabf0b4511c9c0ba7ecd12f96cac385af52d89705d5abee872a4793",
       "kind": "verbatim",

@@ -27,15 +27,21 @@ Deferred. Whether a person's monthly income or average monthly income meets the 
 seasonal worker, and how many hours of work a person is credited from income are the agency's determination. A person's
 own monthly income, and any hours figured from it, are Deferred, as `SKILL.md` says: they come from the agency's
 determination of household income under § 435.603, which turns on the options the State chose. This topic's rows raise
-five open questions, in `docs/domain/open-questions.md`: "In a State that bases a current beneficiary's eligibility on
+six open questions, in `docs/domain/open-questions.md`: "In a State that bases a current beneficiary's eligibility on
 projected annual household income, which income is used for a month assessed for community engagement?", "Are the hours
 for work calculated from income under 42 CFR 435.552(e)(2)(ii) rounded, and how?", "May a State calculate work hours
 from income when it has information on the hours a person worked but no documentation of them?", "Is a worker outside
-agriculture and holiday retail whose work comes only at certain seasons a seasonal worker under 26 U.S.C. 45R(d)(5)(B)?"
-and "In a State with a reasonably predictable changes methodology, which income is a seasonal worker's for a month
-assessed, where the prorated income of that month and the average of the prorated incomes of the 6 months before it
-differ, or where the methodology does not reach their income?".
-HourKeep holds a working answer on the second, restated at the end of the group on income counted as hours of work.
+agriculture and holiday retail whose work comes only at certain seasons a seasonal worker under 26 U.S.C.
+45R(d)(5)(B)?", "In a State with a reasonably predictable changes methodology, which income is a seasonal worker's for a
+month assessed, where the prorated income of that month and the average of the prorated incomes of the 6 months before
+it differ, or where the methodology does not reach their income?" and "Does the subtraction of 5 percentage points of
+the federal poverty level in 42 CFR 435.603(d)(4) apply to the monthly income tested for community engagement?", which
+the topic on household income raises too. (Corrected 2026-12-28: said "five open questions" and named five, before "Does
+the subtraction"; its question gained a working answer on 2026-12-28 and two of this topic's rows raise it; the
+close-out's review of 2026-12-28, red team finding 5; decision record 0036.) HourKeep holds working answers on the
+second, restated at the end of the group on income counted as hours of work, and on the sixth, restated in the group on
+how monthly income is determined. (Corrected 2026-12-28: said "HourKeep holds a working answer on the second, restated";
+decision record 0036, whose drafts of these working answers the owner approved on 2026-12-28.)
 (Added 2026-12-10; decision record 0023.)
 ## The federal minimum wage times 80 hours
 - An applicable individual demonstrates community engagement for a month if the individual has a monthly income that is
@@ -135,6 +141,14 @@ later rows will carry"; full review 2026-12-13, do-it R6-1 and R6-2.)
   if § 435.603(d)(4)'s subtraction for the applicable family size applies to this paragraph's income, its option under
   (b) on counting a pregnant woman in the family size of others in her household, with the same result where it has not
   chosen. [seasonal-average-income-determined-from-magi-based-household-income] 42 CFR 435.552(g)(2); 91 FR 33471
+- Working answer, not published: HourKeep takes no side on whether the subtraction in 42 CFR 435.603(d)(4) reaches the
+  monthly income tested under 42 CFR 435.552(f)(2) and (g)(2), and says the agency decides, resting on those sections
+  and SSA 1902(e)(14)(B) and (I) alone. It does not tell a person that the subtraction applies to their income, or that
+  it does not. Next step: Answer the agency's questions about your household's income by the date on its request. Keep a
+  record of any hours, and find hours where you can, for any month in which you count on your income to meet the work
+  requirement. Keep doing so until the agency says whether your income meets it. Open question: Does the subtraction of
+  5 percentage points of the federal poverty level in 42 CFR 435.603(d)(4) apply to the monthly income tested for
+  community engagement?
 - The preamble says the statute refers to an individual's monthly income and average monthly income but does not further
   define how States should calculate monthly income for these purposes, and that, for § 435.552(f) and (g), CMS defines
   monthly income to be the same as the individual's household income used for financial eligibility for Medicaid. The

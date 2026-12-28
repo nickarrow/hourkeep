@@ -957,6 +957,81 @@ found 1 should fix, a parenthesized citation ending a narrowed sentence, fixed t
 changing no behavior: module seams and reading the manifest once. Judgment calls made without asking are in the commit
 message. Every check was made by an AI agent.)
 
+On 2026-12-28 the owner approved, with the other drafts put to him under decision record 0036, four working answers that
+cannot land yet, so their words stand here as approved. H4 and H5 wait for a split of
+`pay-put-into-a-retirement-plan.md`, and H6 for a split of `what-else-counts-as-income.md`, under decision record 0016,
+since each one's rule item goes in that file, which stands at 800 lines. G-3 waits for the order of Taylor v. Kennedy,
+D. Md. 1:26-cv-03705, to say whether 42 CFR 435.557(f)(1)(i) falls with (f)(1), since its question's Note compares that
+paragraph; its rule item would go in `what-a-person-may-be-asked-for.md`. H4, on the question "Is pay a person elects to
+put before tax into a retirement plan or a cafeteria plan counted in the MAGI-based income tested for community
+engagement?": working answer "2026-12-28: HourKeep takes no side on whether pay a person elects to put before tax into a
+retirement plan or a cafeteria plan is counted in the MAGI-based income tested for community engagement, and says the
+agency decides, resting on 26 U.S.C. 61(a), 62(a), 125, 402(e)(3) and (g)(1), 403(b), 457 and 402A alone. It does not
+tell a person that the amount they put in counts toward their income, or that it is left out."; error direction
+burdensome; next step "Tell the agency how much of your pay you put before tax into a retirement plan or a cafeteria
+plan, and keep the pay stubs that show it. Keep a record of any hours, and find hours where you can, for any month in
+which you count on your income to meet the work requirement. Keep doing so until the agency says whether your income
+meets it."; plain working answer "HourKeep takes no side on whether pay a person chooses to put pretax into a retirement
+or cafeteria plan counts. It says the agency decides whether that pay counts in the income tested. This answer is
+HourKeep's own, not published by CMS, and gives way when CMS or another source publishes an answer.". H5, on the
+question "Is income counted for a month assessed for community engagement in the month it is earned or in the month it
+is received?": working answer "2026-12-28: HourKeep takes no side on whether income for a month assessed is counted in
+the month earned or in the month received, and says the agency decides, resting on 42 CFR 435.603(e)(1) and (h) and the
+preamble at 91 FR 33361 to 33363 alone. It does not tell a person which month pay for work in one month that arrives in
+the next counts for."; error direction burdensome; next step "Keep pay stubs that show the dates you worked and the date
+you were paid, and give the agency both when it asks about your income. Keep a record of any hours, and find hours where
+you can, for any month in which you count on your income to meet the work requirement. Keep doing so until the agency
+says whether your income meets it."; plain working answer "HourKeep takes no side on whether income counts in the month
+it is earned or the month it is received. It says the agency decides. This answer is HourKeep's own, not published by
+CMS, and gives way when CMS or another source publishes an answer.". H6, on the question "Do SSA 1902(e)(14)(J) and (K),
+on parent mentor compensation and on lottery and gambling winnings, govern the MAGI-based income tested for community
+engagement where 42 CFR 435.603(e) says otherwise?": working answer "2026-12-28: HourKeep takes no side on whether SSA
+1902(e)(14)(J) and (K) govern the MAGI-based income tested for community engagement where 42 CFR 435.603(e) says
+otherwise, and says the agency decides, resting on those provisions and 42 CFR 435.552(f)(2) and (g)(2) alone. It does
+not tell a person that parent mentor compensation is disregarded, or in which months lottery or gambling winnings at or
+above the amount (K) sets count."; error direction burdensome; next step "Tell the agency about any parent mentor pay
+and any lottery or gambling winnings in your household, with the date and amount of each. Keep a record of any hours,
+and find hours where you can, for any month in which you count on your income to meet the work requirement. Keep doing
+so until the agency says whether your income meets it."; plain working answer "HourKeep takes no side on whether the law
+or the rule sets how parent mentor pay and lottery and gambling winnings count. It says the agency decides. This answer
+is HourKeep's own, not published by CMS, and gives way when CMS or another source publishes an answer.". G-3, on the
+question "Is a person's own statement information other than documentation under 42 CFR 435.557(b)(2), and must it be
+made under penalty of perjury?": working answer "2026-12-28: Before January 1, 2028, HourKeep says a State may accept a
+person's own statement under penalty of perjury as other information, which CMS's overview deck gives as an example on
+its slides 33 and 34, resting on 42 CFR 435.557(b)(2)(i) and that deck. It does not say that a State must accept a
+statement, or that one not made under penalty of perjury will do, and from 2028 it says the agency decides; the agency
+may set what a statement must hold to be sufficient, resting on 42 CFR 435.557(b)(2)(iii)(B)."; error direction
+dangerous; next step "Send the agency the papers you have, by the date on its request. Ask the agency whether it will
+take your own statement for anything you cannot show with papers, and what the statement must say. Make any statement in
+the form the agency asks for, such as one signed under penalty of perjury."; plain working answer "Before 2028, HourKeep
+says a state may accept a person's own statement under penalty of perjury as other proof. It does not say a state must,
+and says the agency decides what a statement must hold. This answer is HourKeep's own, not published by CMS, and gives
+way when CMS or another source publishes an answer.".
+
+(Done 2026-12-28, on the branch fix-close-out-appeal-notice-and-working-answers, a fix outside an increment:
+Massachusetts v. Oz docket entry 152, the notice of appeal, stored under docs/domain/sources/courts/ with its text, and
+every quote of it pointed at the stored copy; the watch list's 2026-12-28 item recording that the docket held nothing
+after entry 154 that day; Taylor v. Kennedy's order of 2026-12-28 recorded from its docket text alone in the watch list,
+the open questions on the vacatur's reach and on the 12 months of claims and encounter data, SKILL.md's Precedence,
+three topic files, three orientations and docs/design.md, with no row's Rule, State election or Sources changed; 12
+working answers the owner approved on 2026-12-28, with their rule items, taking the working answers from 14 to 26; the
+four held above; and the sentences of the rule item six-month-renewals-begin-with-renewals-scheduled-from-january-1-2027
+that said more than its row moved into its group's opening. The docket and watch check of 2026-12-28, Claude Opus 5.5,
+found Taylor v. Kennedy's order a stop under decision record 0007. The owner ruled the same day, in the turn whose first
+command printed 2026-12-28T20:12:46Z: record it and proceed, and treat its vacatur as reaching every state, "as an
+HourKeep working assumption". The notes give that as his and HourKeep's, resting on no statement by CMS about this
+ruling, and a session tells no one that a provision is gone in their state until the order is read. Review: against the
+sources, GPT-5.6 Sol, no finding; the red team and cold reader, Opus, 6 should fix and 8 notes, of which the four on his
+approved words went to him and he took them in the turn whose first command printed 2026-12-28T21:50:29Z ("Yes to all on
+the A through F small changes to wording"), and the rest fixed, but for state-options.md's sentence and the renewal
+group's repeated sentence, left for the later fix on Taylor v. Kennedy; a fix check, Sol, 1 should fix, fixed. Judgment
+calls made without asking: the plaintiffs named by research L3's account; a person with a substance use disorder told to
+claim the exclusion even in recovery 5 years or more, with hours kept; the same next steps in all three topic files; the
+working assumption written in the notes, not as a working answer; the rows' Notes saying Taylor v. Kennedy still
+challenges a provision left for the later fix; the preamble page's rows not named; G-4's plain working answer reworded
+after his change D took it to 12.3, to "when a person can get no papers", within the checker's grade, sentence and word
+limits; and the moved renewal sentences' joining words. Every check was made by an AI agent.)
+
 ### Needs from you
 
 Approval of the decision record, which covers the retirements and moves in increments 2 to 4. (Approved 2026-10-23:

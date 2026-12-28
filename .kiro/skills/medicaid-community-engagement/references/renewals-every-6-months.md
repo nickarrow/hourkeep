@@ -247,7 +247,18 @@ keys on the date renewals for the cohort are initiated rather than the date a pe
 renewal initiated before January 1, 2027 would no longer be a renewal scheduled on or after that date, which leaves
 them out. Each row's Note names both, and which governs is the open question "For a person in the adult expansion group
 whose renewal is initiated before January 1, 2027 and completed on or after it, is the new eligibility period 6 months
-or 12?". No side is picked.
+or 12?". No side is picked. For a person in either group whose renewal is initiated before January 1, 2027 and
+completed on or after it, the letter's words on page 4 reach them while its reading of scheduled leaves them out;
+which governs is the open question on that person named above, and no side is picked. CMS's letter on the hold
+harmless period says that period applies only to the requirement at section 1902(xx)(1) of the Act and the regulation
+to condition initial or continued eligibility on demonstration of community engagement,
+hold-harmless-applies-only-to-conditioning-eligibility. The good faith effort exemption reaches, in the statute's
+words, the requirements of subsection (xx) of SSA 1902, and, in the interim final rule's, the requirement to implement
+the community engagement sections other than the exemption's own in accordance with the section that makes community
+engagement a condition of eligibility, cms-may-temporarily-exempt-a-state-showing-good-faith-effort. Neither names SSA
+1902(e)(14)(L). (Corrected 2026-12-28: said "the letter's words here" and "that the start of this group names", in
+the rule item six-month-renewals-begin-with-renewals-scheduled-from-january-1-2027, from which the four sentences
+before this mark moved, since that row's Rule and State election do not hold them; decision record 0036.)
 - SMD 26-001 says that section 71107 of Public Law 119-21 adds SSA 1902(e)(14)(L), which requires states to conduct
   renewals of eligibility once every 6 months, instead of once every 12 months, for two groups of beneficiaries whose
   financial eligibility is determined using MAGI methodologies, and that the first is almost all individuals enrolled
@@ -279,16 +290,7 @@ or 12?". No side is picked.
   6 months, beginning with renewals scheduled on or after January 1, 2027, and that this means that, unless otherwise
   exempt from the requirement, persons who are determined or redetermined eligible in either of these two groups on or
   after January 1, 2027, will have their eligibility renewed every 6 months. For renewals already scheduled in 2027, the
-  letter gives a State two paths and sets no default between them. For a person in either group whose renewal is
-  initiated before January 1, 2027 and completed on or after it, the letter's words here reach them while its reading
-  of scheduled leaves them out; which governs is the open question on that person that the start of this group names,
-  and no side is picked. CMS's letter on the hold harmless period says that period applies only to the requirement at
-  section 1902(xx)(1) of the Act and the regulation to condition initial or continued eligibility on demonstration of
-  community engagement, hold-harmless-applies-only-to-conditioning-eligibility. The good faith effort exemption
-  reaches, in the statute's words, the requirements of subsection (xx) of SSA 1902, and, in the interim final rule's,
-  the requirement to implement the community engagement sections other than the exemption's own in accordance with the
-  section that makes community engagement a condition of eligibility,
-  cms-may-temporarily-exempt-a-state-showing-good-faith-effort. Neither names SSA 1902(e)(14)(L).
+  letter gives a State two paths and sets no default between them.
   [six-month-renewals-begin-with-renewals-scheduled-from-january-1-2027] CMS SMD 26-001, p. 4
 - SMD 26-001 says the 6-month renewal requirement in SSA 1902(e)(14)(L) does not apply to individuals enrolled in other
   MAGI-based eligibility groups or to individuals enrolled in non-MAGI-based eligibility groups, and that, in accordance

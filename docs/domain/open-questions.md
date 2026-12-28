@@ -766,7 +766,20 @@ answer where it holds a working answer; they restate its title and fields for po
   watch check of 2026-12-23 and is not stored, so it is named here rather than cited as a Source. RECAP then held no
   entry after it, no request to stay and no First Circuit docket for the appeal. The working answer stands: under
   decision record 0013, entry 148 governs within its reach until it is stayed, reversed or vacated; the orchestrator's
-  rulings A1 and G2 of 2026-12-23.)
+  rulings A1 and G2 of 2026-12-23.) (Added 2026-12-28: entry 152 is stored, as
+  docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-152.pdf, the copy RECAP serves at the address above,
+  and the words quoted above stand in its text at
+  docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-152.txt:16 to :18; decision record 0036.)
+  (Added 2026-12-28: on 2026-12-28, in Taylor v. Kennedy, D. Md. 1:26-cv-03705, docket entry 90 vacated, by its docket
+  text at https://www.courtlistener.com/docket/74813673/90/taylor-v-kennedy-jr/, "the challenged provisions of the
+  Interim Final Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1), 435.557(f)(1)(ii),
+  435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405"; the order and its memorandum opinion, entry 89, are not stored
+  and HourKeep has not read them, so whether it vacates the words this question names, and whether its vacatur reaches
+  beyond the parties, are not known. The owner's working assumption, and HourKeep's, is that it reaches every state, as
+  the working answer above treats entry 148. It rests on no statement by CMS about this ruling, and until the order is
+  read a session acts on it only as the topic files' sentences on Taylor v. Kennedy say, telling no one that a provision
+  is gone in their state. The working answer and the plain fields stand as they are until the order is read; the owner's
+  ruling of 2026-12-28; decision record 0036.)
 
 ### Which describes the six months in Massachusetts v. Oz: the order's bar on penalties for errors or delays in implementing the rule, or the memorandum's stay of enforcement for decisions on medical frailty?
 
@@ -2705,6 +2718,9 @@ answer where it holds a working answer; they restate its title and fields for po
   times 80 hours. No source HourKeep holds says whether the subtraction reaches that test, and CMS's explanation of the
   rule does not speak to it. The answer can change whether a person's income is enough for a month, and CMS could settle
   it.
+- Plain working answer: HourKeep takes no side on whether a state takes 5 percentage points of the poverty level off the
+  income it tests. It says the agency decides. This answer is HourKeep's own, not published by CMS, and gives way when
+  CMS or another source publishes an answer.
 - Why it is open: the sources are silent. 42 CFR 435.603(d)(4) has a state subtract an amount equivalent to 5 percentage
   points of the federal poverty level only to determine eligibility under the eligibility group with the highest income
   standard, and § 435.552(f)(2) and (g)(2) take the individual's MAGI-based income for their MAGI-based household as
@@ -2720,6 +2736,14 @@ answer where it holds a working answer; they restate its title and fields for po
 - Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:482 "Subject to subparagraph (I), no type of expense, block, or other income disregard shall be applied by a State to determine income eligibility for medical assistance under the State plan or under any waiver of such plan or for any other purpose applicable under the plan or waiver for which a determination of income is required."
 - Source: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:504 "For purposes of determining the income eligibility of an individual for medical assistance whose eligibility is determined based on the application of modified adjusted gross income under subparagraph (A), the State shall"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:671 "we are interpreting section 1902(xx)(2)(F) and (G) of the Act in a manner that is consistent with section 1902(e)(14) of the Act."
+- Working answer: 2026-12-28: HourKeep takes no side on whether the subtraction in 42 CFR 435.603(d)(4) reaches the
+  monthly income tested under 42 CFR 435.552(f)(2) and (g)(2), and says the agency decides, resting on those sections
+  and SSA 1902(e)(14)(B) and (I) alone. It does not tell a person that the subtraction applies to their income, or that
+  it does not.
+- Error direction: burdensome
+- Next step: Answer the agency's questions about your household's income by the date on its request. Keep a record of
+  any hours, and find hours where you can, for any month in which you count on your income to meet the work requirement.
+  Keep doing so until the agency says whether your income meets it.
 - Note: SSA 1902(e)(14)(B) bars any income disregard to determine income eligibility or for any other purpose for which
   a determination of income is required, subject to subparagraph (I), and (I) has the State reduce the modified adjusted
   gross income by the dollar equivalent of 5 percentage points of the poverty line for purposes of determining income
@@ -2743,6 +2767,9 @@ answer where it holds a working answer; they restate its title and fields for po
   before January 1, 2026. A later tax law keeps the exemption amount that test uses at zero from 2026 on. Nothing
   HourKeep holds says outright which test applies for 2026, and the IRS gives that year's amounts without saying. The
   answer decides whose income counts in a household, and CMS could settle it.
+- Plain working answer: HourKeep takes no side on which test decides whether a child or tax dependent must file a tax
+  return for 2026. It does not say whether their income is left out of the household's. This answer is HourKeep's own,
+  not published by CMS, and gives way when CMS or another source publishes an answer.
 - Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. 42 CFR
   435.603(d)(2) leaves out of household income the MAGI-based income of a child or tax dependent not expected to be
   required to file under section 6012(a)(1), and section 6012(f), which displaces (a)(1), reaches only taxable years
@@ -2791,6 +2818,15 @@ answer where it holds a working answer; they restate its title and fields for po
 - Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5709 "Effective Date.--The amendments made"
 - Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5710 "by this section shall apply to taxable years beginning after December"
 - Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5711 "31, 2024."
+- Working answer: 2026-12-28: HourKeep takes no side on which test and which amounts decide whether a child or tax
+  dependent is expected to be required to file under 26 U.S.C. 6012(a)(1) for a taxable year beginning in 2026, and says
+  the agency decides, resting on 42 CFR 435.603(d)(2), 26 U.S.C. 6012 and 151(d)(5) and Pub. L. 119-21 alone. It does
+  not tell a person whether a household member's income is left out of household income under (d)(2).
+- Error direction: burdensome
+- Next step: Tell the agency the income of each child and tax dependent in your household, and whether each expects to
+  file a tax return for the year the agency asks about. Keep a record of any hours, and find hours where you can, for
+  any month in which you count on your income to meet the work requirement. Keep doing so until the agency says whether
+  your income meets it.
 - Note: Read with section 151(d)(5), whose stored 2024 Edition makes the exemption amount zero for a taxable year
   beginning after December 31, 2017, and before January 1, 2026 (line 43), and with section 70103 of Pub. L. 119-21
   (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5636 to :5711), which strikes ", and before January 1, 2026"
@@ -2830,6 +2866,9 @@ answer where it holds a working answer; they restate its title and fields for po
   family size to the month being checked. That month can fall in an earlier tax year than the decision, such as a
   December checked at a decision in January. No source HourKeep holds says which tax year those rules use in that case.
   The answer can change who is in the household and whose income counts for the month, and CMS could settle it.
+- Plain working answer: A month checked can fall in an earlier tax year than the decision. HourKeep takes no side on
+  which tax year the household and income rules then use, and says the agency decides. This answer is HourKeep's own,
+  not published by CMS, and gives way when CMS or another source publishes an answer.
 - Why it is open: the sources are silent. 42 CFR 435.603(d)(2) asks whether a child or tax dependent is expected to be
   required to file for the taxable year in which eligibility for Medicaid is being determined, and (f)(1) to (f)(3) ask
   what an individual expects for the taxable year in which an initial determination or renewal of eligibility is being
@@ -2865,6 +2904,15 @@ answer where it holds a working answer; they restate its title and fields for po
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:10 "means the number of persons counted as members of an individual's household."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:676 "we decided to apply the requirement to use “current monthly household income and family size” in"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:676 "to the month that the State is evaluating for the purpose of community engagement, rather than to the month of application or renewal."
+- Working answer: 2026-12-28: HourKeep takes no side on which taxable year 42 CFR 435.603(d)(2) and (f) use for a month
+  assessed that falls in an earlier taxable year than the determination, and says the agency decides, resting on 42 CFR
+  435.603(d)(2), (f) and (h) and the preamble at 91 FR 33361 alone. It does not tell a person who is in their household,
+  or whose income counts, for such a month.
+- Error direction: burdensome
+- Next step: Tell the agency about any change to your household or tax filing since the months it asks about, such as a
+  marriage, a move or a new tax dependent. Keep a record of any hours, and find hours where you can, for any month in
+  which you count on your income to meet the work requirement. Keep doing so until the agency says whether your income
+  meets it.
 - Note: Family size, which § 435.603(h) pairs with household income, is the number of persons counted as members of the
   individual's household (line 10), and (f) sets the household. The question arises where the month assessed and the
   determination fall in different taxable years, such as a month in December assessed at a determination made in
@@ -3475,6 +3523,9 @@ answer where it holds a working answer; they restate its title and fields for po
   American Indians and Alaska Natives. A 2026 CMS bulletin has applications ask each household member if they are one,
   to work out this income. Neither says if the income is left out for a person who gets it and is not one. The answer
   decides whether such income counts in a household's income, and CMS could settle it.
+- Plain working answer: Some income on the American Indian and Alaska Native list may go to a person who is not one.
+  HourKeep takes no side on whether it is left out for that person, and says the agency decides. This answer is
+  HourKeep's own, not published by CMS, and gives way when CMS or another source publishes an answer.
 - Why it is open: the sources are silent. 42 CFR 435.603(e)(3) is headed American Indian/Alaska Native exceptions and
   its lead-in excludes the income its items list without naming a person; § 435.603 defines neither American Indian nor
   Alaska Native and cites no definition, and the 2026 preamble says nothing of (e)(3). Narrowed on 2026-12-13 by
@@ -3500,6 +3551,16 @@ answer where it holds a working answer; they restate its title and fields for po
 - Source: docs/domain/sources/cms/cib-2026-12-18.txt:470 "The application must ask each household member (applicants and non-applying household"
 - Source: docs/domain/sources/cms/cib-2026-12-18.txt:471 "members) if they are an American Indian (AI) or an Alaska Native (AN) to determine MAGI-based"
 - Source: docs/domain/sources/cms/cib-2026-12-18.txt:472 "income at 42 CFR § 435.603(e)(3)"
+- Working answer: 2026-12-28: HourKeep takes no side on whether the income 42 CFR 435.603(e)(3) lists is excluded for a
+  person who receives it and is not an American Indian or Alaska Native, and says the agency decides, resting on (e)(3),
+  the 2012 preamble at 77 FR 17195 and CMS's bulletin of 2026-12-18 alone. It does not tell such a person that the
+  income is excluded, or that it counts.
+- Error direction: burdensome
+- Next step: Tell the agency about any payment anyone in your household gets from an Alaska Native Corporation, from
+  land held in trust, or of another kind on the rule's American Indian and Alaska Native list. Say who gets each one,
+  and whether they are American Indian or Alaska Native. Keep a record of any hours, and find hours where you can, for
+  any month in which you count on your income to meet the work requirement. Keep doing so until the agency says whether
+  your income meets it.
 - Note: A case-insensitive search of the June 3 printing for "Alaska Native Corporation", "Settlement Trust", "Secretary
   of the Interior", "Tribal Law" and "Bureau of Indian Affairs" finds nothing. Whether a person is excluded from the
   requirement as an American Indian or Alaska Native is the topic on who the requirement applies to; this question is on
@@ -3515,6 +3576,9 @@ answer where it holds a working answer; they restate its title and fields for po
   expenses. The rule says nothing of one used for both, and does not say what counts as either purpose. CMS's
   explanation of the new rule does not speak to it. The answer decides how much of such a grant counts as income, and
   CMS could settle it.
+- Plain working answer: HourKeep takes no side on how a scholarship, award or fellowship grant used partly for school
+  and partly for living costs counts. It says the agency decides. This answer is HourKeep's own, not published by CMS,
+  and gives way when CMS or another source publishes an answer.
 - Why it is open: the sources are silent. 42 CFR 435.603(e)(2) excludes scholarships, awards and fellowship grants used
   for education purposes and not for living expenses, says nothing of one used for both, and defines neither purpose;
   the preamble says nothing of (e)(2).
@@ -3522,6 +3586,14 @@ answer where it holds a working answer; they restate its title and fields for po
 - Raised: 2026-12-13, by row education-scholarships-awards-and-fellowships-excluded-from-income; 2026-12-25, by row
   amount-received-as-qualified-scholarship-by-candidate-for-a-degree-excluded-from-gross-income
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:22 "(2) Scholarships, awards, or fellowship grants used for education purposes and not for living expenses are excluded from income."
+- Working answer: 2026-12-28: HourKeep takes no side on how scholarships, awards or fellowship grants used partly for
+  education and partly for living expenses are counted under 42 CFR 435.603(e)(2), and says the agency decides, resting
+  on (e)(2) alone. It does not tell a person what part of such a grant counts.
+- Error direction: burdensome
+- Next step: Tell the agency about any scholarship, award or fellowship grant, and keep records of how much went to
+  school costs, such as tuition, and how much to living costs, such as rent. Keep a record of any hours, and find hours
+  where you can, for any month in which you count on your income to meet the work requirement. Keep doing so until the
+  agency says whether your income meets it.
 - Note: A case-insensitive search of the June 3 printing for "scholarship" and "fellowship" finds nothing. Getting it
   wrong could go either way: a student told the whole of a grant used partly for rent is excluded, where the State
   counts the part used for living expenses, may look for hours they do not need, and one told the whole counts where the
@@ -3537,6 +3609,9 @@ answer where it holds a working answer; they restate its title and fields for po
   borders, or otherwise overseen by the Interior Secretary. The rule does not say which must each be true, or which ones
   the words "or otherwise" are an alternative to. A part on rents, royalties and the like from such lands turns on the
   same reading. The answer decides whether such payments count in a household's income, and CMS could settle it.
+- Plain working answer: HourKeep takes no side on which conditions property must meet for payments from it to be left
+  out of income. It says the agency decides. This answer is HourKeep's own, not published by CMS, and gives way when CMS
+  or another source publishes an answer.
 - Why it is open: the sources are silent. 42 CFR 435.603(e)(3)(ii) excludes distributions from property held in trust,
   subject to Federal restrictions, located within the most recent boundaries of a prior Federal reservation, or
   otherwise under the supervision of the Secretary of the Interior, and does not say which of these must each be true or
@@ -3545,6 +3620,15 @@ answer where it holds a working answer; they restate its title and fields for po
 - Raised: 2026-12-13, by rows federally-restricted-trust-property-distributions-excluded and
   payments-from-rights-in-trust-or-former-reservation-lands-excluded
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:25 "(ii) Distributions from any property held in trust, subject to Federal restrictions, located within the most recent boundaries of a prior Federal reservation, or otherwise under the supervision of the Secretary of the Interior;"
+- Working answer: 2026-12-28: HourKeep takes no side on which conditions of 42 CFR 435.603(e)(3)(ii) property must meet
+  for distributions from it, or payments under (e)(3)(iii)(A) from rights in such lands, to be excluded, and says the
+  agency decides, resting on (e)(3)(ii) and (iii) alone. It does not tell a person that such a payment is excluded, or
+  that it counts.
+- Error direction: burdensome
+- Next step: Tell the agency about any payment anyone in your household gets from land or a trust tied to a tribe, a
+  reservation or the Bureau of Indian Affairs, and keep any papers that describe it. Keep any papers that describe the
+  property. Keep a record of any hours, and find hours where you can, for any month in which you count on your income to
+  meet the work requirement. Keep doing so until the agency says whether your income meets it.
 - Note: (e)(3)(iii)(A) reaches rights of ownership or possession in any lands described in (e)(3)(ii) (line 27), so its
   reach turns on the same reading. Getting it wrong could go either way: a household told a distribution is excluded
   where the State reads (ii)'s conditions as all binding and counts it may look for hours they do not need, and one told
@@ -3560,12 +3644,23 @@ answer where it holds a working answer; they restate its title and fields for po
   support that is actually available and above nominal, or token, amounts, and nothing HourKeep holds says what is
   nominal. The answer decides whether small amounts of support count in a person's income in such a state. CMS, or
   Colorado's HCPF for Colorado, could settle it.
+- Plain working answer: HourKeep takes no side on what cash support from the person claiming someone as a tax dependent
+  is too small to count. Whether a state counts such support is its choice. This answer is HourKeep's own, not published
+  by CMS, and gives way when CMS or another source publishes an answer.
 - Why it is open: the sources are silent. 42 CFR 435.603(d)(3) lets a State include in household income actually
   available cash support, exceeding nominal amounts, provided by the person claiming the individual as a tax dependent,
   and no stored source says what amount is nominal; the preamble does not use the word.
 - Who can answer: CMS, or Colorado's HCPF for Colorado
 - Raised: 2026-12-13, by row cash-support-from-claiming-taxpayer-in-household-income-at-state-option
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:18 "household income may, at State option, also include actually available cash support, exceeding nominal amounts, provided by the person claiming such individual as a tax dependent."
+- Working answer: 2026-12-28: In a State that includes a tax dependent's cash support under 42 CFR 435.603(d)(3),
+  HourKeep takes no side on what amount of support is nominal, and says the agency decides, resting on (d)(3) alone.
+  Whether a State takes the option is its own choice, which HourKeep names and does not guess.
+- Error direction: burdensome
+- Next step: Tell the agency about any cash support you get from the person who claims you as a tax dependent, even a
+  small amount, with how much and how often. Keep a record of any hours, and find hours where you can, for any month in
+  which you count on your income to meet the work requirement. Keep doing so until the agency says whether your income
+  meets it.
 - Note: Whether a State takes the option is its own choice, which this topic does not store for any State. Getting it
   wrong could go either way: in a State that takes the option, a person told support they receive counts where the State
   finds it nominal may rest on it and not meet the requirement, and one told it is nominal where the State counts it may
@@ -3580,6 +3675,9 @@ answer where it holds a working answer; they restate its title and fields for po
   The rule defines none of them, and does not say over what period most nights are counted. Federal tax law defines
   custodial parent, non-custodial parent and student for its own use, and so does not settle this. The answer decides
   who is in a person's household, and CMS could settle it.
+- Plain working answer: HourKeep takes no side on what living with, living together, married, spouse, non-custodial
+  parent, most nights and full-time student mean. It says the agency decides. This answer is HourKeep's own, not
+  published by CMS, and gives way when CMS or another source publishes an answer.
 - Why it is open: the sources are silent. 42 CFR 435.603(b) defines child, parent, sibling, tax dependent and family
   size and none of these words, (f) cites no definition of them, and (f)(2)(iii)(B) does not say over what period most
   nights are counted; the preamble does not read (f)'s paragraphs.
@@ -3606,6 +3704,14 @@ answer where it holds a working answer; they restate its title and fields for po
 - Source: docs/domain/sources/govinfo/26-usc-152-2024-edition-2026-11-14.html:138 "means the parent having custody for the greater portion of the calendar year."
 - Source: docs/domain/sources/govinfo/26-usc-152-2024-edition-2026-11-14.html:140 "means the parent who is not the custodial parent."
 - Source: docs/domain/sources/govinfo/26-usc-152-2024-edition-2026-11-14.html:157 "means an individual who during each of 5 calendar months during the calendar year in which the taxable year of the taxpayer begins"
+- Working answer: 2026-12-28: HourKeep takes no side on what the words of the household rules in 42 CFR 435.603(f) that
+  the section does not define mean, and says the agency decides, resting on 42 CFR 435.603(b) and (f) and the preamble
+  at 91 FR 33362 alone. It does not tell a person who is in their household.
+- Error direction: burdensome
+- Next step: Tell the agency who lives with you, who is away part of the time, such as at school or for work, and about
+  how many nights each spends with you. Tell it about any marriage or separation, and whether anyone is a full-time
+  student. Keep a record of any hours, and find hours where you can, for any month in which you count on your income to
+  meet the work requirement. Keep doing so until the agency says whether your income meets it.
 - Note: The preamble means States to use the methodologies they already use for financial eligibility (line 681), so
   whatever a State reads these words to mean for a person's Medicaid income is what it uses for community engagement; no
   stored source says what they mean. A case-insensitive search of the June 3 printing finds "435.603(f)" only at lines
@@ -3629,6 +3735,9 @@ answer where it holds a working answer; they restate its title and fields for po
   dependent. Another rule puts each spouse of a married couple living together in the other's household, whatever return
   they expect to file. Nothing HourKeep holds says if a spouse on a joint return who lives apart is in it, or both are
   the taxpayer. The answer decides whether that spouse's income counts, and CMS could settle it.
+- Plain working answer: HourKeep takes no side on whether a spouse on a joint tax return who lives apart is in a
+  person's household. It says the agency decides. This answer is HourKeep's own, not published by CMS, and gives way
+  when CMS or another source publishes an answer.
 - Why it is open: the sources are silent. 42 CFR 435.603(f)(1) puts in the household of an individual who expects to
   file a tax return and not to be claimed as a tax dependent the taxpayer and all persons the individual expects to
   claim as a tax dependent, and (f)(4) puts each spouse of a married couple living together in the household of the
@@ -3640,6 +3749,13 @@ answer where it holds a working answer; they restate its title and fields for po
   married-couple-living-together-each-in-other-spouses-household
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:34 "the household consists of the taxpayer and, subject to paragraph (f)(5) of this section, all persons whom such individual expects to claim as a tax dependent."
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:48 "In the case of a married couple living together, each spouse will be included in the household of the other spouse, regardless of whether they expect to file a joint tax return under section 6013 of the Code"
+- Working answer: 2026-12-28: HourKeep takes no side on whether a spouse on a joint tax return who does not live with
+  the individual is in the individual's household under 42 CFR 435.603(f)(1), and says the agency decides, resting on
+  (f)(1) and (f)(4) alone. It does not tell a person whether that spouse's income counts.
+- Error direction: burdensome
+- Next step: Tell the agency if you file a joint tax return with a spouse who does not live with you, and give it their
+  income if it asks. Keep a record of any hours, and find hours where you can, for any month in which you count on your
+  income to meet the work requirement. Keep doing so until the agency says whether your income meets it.
 - Note: A case-insensitive search of the stored 2012 rule, docs/domain/sources/federal-register/2012-6560.xml, for
   "joint" finds nothing on a spouse on a joint return who does not live with the individual: line 385 reports commenters
   on spouses who do not file a joint tax return, lines 576 and 2384 speak of children, 579 and 583 of joint custody,
@@ -3671,6 +3787,9 @@ answer where it holds a working answer; they restate its title and fields for po
   and improvements. Those must be on or near a reservation, or inside the latest borders of a former federal
   reservation. The rule defines none of lump sum, reservation or near. The answer decides in which month some payments
   count, and whether others count at all, and CMS could settle it.
+- Plain working answer: HourKeep takes no side on what counts as a lump sum, or what reservation and near a reservation
+  mean. It says the agency decides. This answer is HourKeep's own, not published by CMS, and gives way when CMS or
+  another source publishes an answer.
 - Why it is open: the sources are silent. 42 CFR 435.603(e)(1) counts an amount received as a lump sum only in the month
   received, and (e)(3)(iv)(A) excludes distributions from real property ownership interests related to natural resources
   and improvements located on or near a reservation, and § 435.603 defines neither lump sum, reservation nor near; the
@@ -3680,6 +3799,14 @@ answer where it holds a working answer; they restate its title and fields for po
   natural-resource-property-distributions-on-or-near-reservation-excluded
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:21 "(1) An amount received as a lump sum is counted as income only in the month received."
 - Source: docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:30 "(A) Located on or near a reservation or within the most recent boundaries of a prior Federal reservation; or"
+- Working answer: 2026-12-28: HourKeep takes no side on what a lump sum is under 42 CFR 435.603(e)(1), or what a
+  reservation and near mean under (e)(3)(iv)(A), and says the agency decides, resting on (e)(1) and (e)(3)(iv) alone. It
+  does not tell a person that a payment is a lump sum, or that property is on or near a reservation.
+- Error direction: burdensome
+- Next step: Tell the agency about any one-time payment, with the date you got it, and about any payment from land or
+  natural resources on or near a reservation, with where the land is. Keep a record of any hours, and find hours where
+  you can, for any month in which you count on your income to meet the work requirement. Keep doing so until the agency
+  says whether your income meets it.
 - Note: A case-insensitive search of the June 3 printing for "lump" and "reservation" finds nothing. Getting it wrong
   could go either way: a person told a payment is a lump sum, counted only in the month received, where the State counts
   it otherwise may look for hours in a month the State counts it, or rest on it in a month the State does not; and a
@@ -3730,6 +3857,13 @@ answer where it holds a working answer; they restate its title and fields for po
   they count back from the check may gather proof the State's records already hold. Lines 29, 37 and 38 are on 91 FR
   39028, line 1748 on 91 FR 33394 and lines 1931 and 1952 on 91 FR 33405. Whether a claim or an encounter falls within
   the 12 months, and what it shows, is the agency's determination.
+  (Added 2026-12-28: on 2026-12-28, in Taylor v. Kennedy, D. Md. 1:26-cv-03705, docket entry 90 vacated, by its docket
+  text at https://www.courtlistener.com/docket/74813673/90/taylor-v-kennedy-jr/, "the challenged provisions of the
+  Interim Final Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1), 435.557(f)(1)(ii),
+  435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405", the clerk's "435.557(a)(vii), (viii)" read as the paragraphs this
+  question names; HourKeep has not read the order, whose reach is not known, so this question and its fields stand until
+  it is read, and the topic file on how the state verifies says what a session does until then; the owner's ruling of
+  2026-12-28; the close-out's review of 2026-12-28, red team finding 13; decision record 0036.)
 
 ### What makes the State's reliable information reasonably compatible with what a person says under 42 CFR 435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?
 
@@ -3859,6 +3993,9 @@ answer where it holds a working answer; they restate its title and fields for po
   papers reasonably available. CMS's explanation of the rule gives examples, such as paystubs, and cases with none, such
   as a housefire, but no test. The answer decides whether a person must get papers or may give other information, and
   CMS could settle it.
+- Plain working answer: HourKeep does not say whether papers are reasonably available to a person, and says the agency
+  decides. It gives paystubs as an example, and says the agency must take other proof when a person can get no papers.
+  This answer is HourKeep's own, not published by CMS, and gives way when CMS or another source publishes an answer.
 - Why it is open: the sources are silent. 42 CFR 435.557(b)(2)(ii) and (iii) turn on whether documentation is
   reasonably available and do not say what makes it so, and the preamble gives examples, such as paystubs, and
   circumstances in which there is none, such as a family caregiver's help to a parent or a housefire, and no standard.
@@ -3882,6 +4019,13 @@ answer where it holds a working answer; they restate its title and fields for po
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:53 "(A) Accept information other than documentation to verify an individual's eligibility when there is no reasonably available documentation; and"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1757 "Examples of reasonably available documentation include paystubs to verify work hours or income"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1758 "However, there will be circumstances in which no documentation exists, or documentation is not reasonably available."
+- Working answer: 2026-12-28: HourKeep does not say whether documentation is reasonably available to a person, and says
+  the agency decides, resting on 42 CFR 435.557(b)(2)(ii) and (iii) and the preamble at 91 FR 33395 alone. It gives the
+  preamble's example, paystubs to verify work hours or income, and says that where no documentation is reasonably
+  available the agency must accept information other than documentation.
+- Error direction: dangerous
+- Next step: Send the agency the papers you have, such as pay stubs, by the date on its request. Tell the agency right
+  away about any paper it asks for that you cannot get, and why, and ask what else it will take.
 - Note: The preamble's examples of circumstances are docs/domain/cms-2454-ifc/2026-11094.xml:1758 "an individual who
   lives with and provides regular assistance to their disabled parents may qualify for an exclusion on the basis of
   being a family caregiver" and :1758 "such as a housefire or flood". It says States should document their policies on
@@ -4239,6 +4383,9 @@ answer where it holds a working answer; they restate its title and fields for po
   CMS's explanation of the rule says a state must require a court order or other legal paper to verify a guardian. It
   names no date, and no source HourKeep holds says how the two fit together. The answer decides whether a state may take
   other proof from a guardian before 2028, and CMS could settle it.
+- Plain working answer: Before 2028, HourKeep tells a guardian the state may ask for their court order or other legal
+  paper. It tells them to send it if asked, and does not say whether the state may take other proof instead. This answer
+  is HourKeep's own, not published by CMS, and gives way when CMS or another source publishes an answer.
 - Why it is open: the sources conflict. 42 CFR 435.557(b)(2)(i), in the correction, lets the agency require
   documentation or accept other information before January 1, 2028 when there is no reliable information available to
   the State or it is not reasonably compatible, and the preamble says that, because the definition of guardian depends
@@ -4250,6 +4397,14 @@ answer where it holds a working answer; they restate its title and fields for po
   state-must-verify-a-caregivers-relationship-and-should-use-household-data-for-a-parent-or-caretaker-relative
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:50 "(i) Before January 1, 2028, the agency may require documentation or accept other information as provided in"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1877 "Because the definition is dependent on the legal status as determined by a court, the State must require a court order or other legal instrument in accordance with applicable State law to verify an individual's status as a guardian."
+- Working answer: 2026-12-28: HourKeep tells a guardian that, before January 1, 2028, the State may ask for the court
+  order or other legal instrument that makes them a guardian, and to send it if asked, resting on 42 CFR
+  435.557(b)(2)(i) and the preamble at 91 FR 33404. It does not say whether the State may take other information in its
+  place, since those two sources conflict.
+- Error direction: dangerous
+- Next step: Send the agency the court order or other legal paper that makes you a guardian if it asks for one, by the
+  date on its request. Tell the agency right away if you cannot get it by that date, and why. Find out now where you
+  would get a copy, in case you do not have one.
 - Note: For the travel hardship, the preamble says the latitude to accept other information
   docs/domain/cms-2454-ifc/2026-11094.xml:2008 "does not apply to verifying guardianship status." and :2008 "If the
   applicable individual is the dependent's legal guardian, a court order or other legal instrument is required to verify

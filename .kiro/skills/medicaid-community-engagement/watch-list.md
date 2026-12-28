@@ -128,6 +128,33 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   increment 2.8a adds in the topic on outreach about the requirement, whose Recheck names a ruling in this case, or an
   appeal, a stay or a new order in Massachusetts v. Oz, on 42 CFR 435.554(c)(5). (Added 2026-12-21; full review
   2026-12-21, red team R4-10.)
+  On 2026-12-28 the docket gained entries 89 and 90, both filed that day and neither in RECAP: entry 89, "MEMORANDUM
+  OPINION. Signed by Chief Judge George Levi Russell, III on 12/28/2026.", and entry 90, whose docket text at
+  https://www.courtlistener.com/docket/74813673/90/taylor-v-kennedy-jr/ reads "ORDER granting 29 Motion for Summary
+  Judgment; denying 74 Cross MOTION to Dismiss or, in the Alternative, for Summary Judgment; denying as untimely 85
+  Motion for Leave to File Amicus Curiae Brief in Support of Defendants; directing that the remaining amici curiae's
+  Motions for Leave to File Briefs in Support of Plaintiffs' and Defendants' Cross-Motions for Summary Judgment (ECF
+  Nos. 30, 48, 63, 70, 79 ) are granted; directing that the the challenged provisions of the Interim Final Rule at 42
+  C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1), 435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91
+  Fed. Reg. at 33405 are vacated; directing the Clerk to close this case. Signed by Chief Judge George Levi Russell, III
+  on 12/28/2026." Entry 29 is the plaintiffs' motion and entry 74 the government's cross-motion, by the notes above.
+  HourKeep has not read the order or the opinion, and neither is stored, so which words the order vacates, its reach,
+  any stay and any separate judgment are not known; "435.557(a)(vii), (viii)" is as the clerk typed it, read as
+  § 435.557(a)'s items (vii) and (viii). The event of this item, an order on a challenged provision, has happened. The
+  owner ruled on 2026-12-28 that no row's Rule, State election or Sources changes until the order is read; the rows this
+  item names, and every row on these provisions, are read against the order then, and the item stays until they are. His
+  working assumption, and HourKeep's, is that this vacatur reaches every state and not only the parties, as HourKeep's
+  working answer on "Does the vacatur of the impairment words in the definition of medically frail reach the states that
+  did not sue, in CMS's practice?" treats the vacatur in Massachusetts v. Oz. It rests on no statement by CMS about this
+  ruling, and until the order is read a session acts on it only as the topic files' sentences on Taylor v. Kennedy say,
+  telling no one that a provision is gone in their state. The assumption becomes a working answer under decision record
+  0023 only once the order is read and shows which words it vacates. If the judgment was entered on 2026-12-28, any
+  party, the federal defendants among them, may file a notice of appeal within 60 days after it under Federal Rule of
+  Appellate Procedure 4(a)(1)(B), so by 2027-02-26 (an inference, from the rule as this list's items on Massachusetts v.
+  Oz read it; the rule was not re-read); a check on or after that day records what the docket held and does not say the
+  ruling can no longer be appealed, as decision record 0014 has it for Massachusetts v. Oz. (Added 2026-12-28; docket
+  text of Taylor v. Kennedy, entry 90, at the docket and watch check of 2026-12-28 from 19:18:13 UTC, not stored; the
+  owner's ruling of 2026-12-28; decision record 0036.)
 - 2026-12-28: the time to appeal Massachusetts v. Oz ends for any party, 60 days after the judgment under Federal
   Rule of Appellate Procedure 4(a)(1)(B), unless another party's notice of appeal, a motion, an extension or a
   reopening gives more, so a check on or after that day records what the docket held and does not say the ruling
@@ -152,8 +179,11 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   2026, ECF No. 148; the final judgment entered on October 29, 2026, ECF No. 149; and from all previous rulings in this
   case", dated December 22, 2026; it names no count. At the docket and watch check of 2026-12-23 from 06:07:01 UTC,
   which read it from RECAP at
-  https://storage.courtlistener.com/recap/gov.uscourts.mad.302893/gov.uscourts.mad.302893.152.0.pdf, not stored, RECAP
-  held no entry after 152 and no First Circuit docket for the appeal. Under Federal Rule of Appellate Procedure 4(a)(3),
+  https://storage.courtlistener.com/recap/gov.uscourts.mad.302893/gov.uscourts.mad.302893.152.0.pdf, the address of
+  the copy stored on 2026-12-28 as docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-152.pdf, whose text
+  holds the quoted words at docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-152.txt:16 to :18, RECAP held
+  no entry after 152 and no First Circuit docket for the appeal. (Corrected 2026-12-28: said "not stored,"; decision
+  record 0036.) Under Federal Rule of Appellate Procedure 4(a)(3),
   as a check read it and not stored, another party may file a notice of appeal within 14 days after the first one, to
   2027-01-05, or within the time this item gives if that ends later; so a check on or after 2026-12-28 and one on or
   after 2027-01-05 record who else appealed, from what, and any cross-appeal, and neither says the ruling can no longer
@@ -168,6 +198,24 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   4(a)(4)(A), no request to stay and no order, and no First Circuit docket for No. 26-2440. The note above gives the
   docket as the check from 06:07:01 UTC read it. No row changes. (Added 2026-12-23; RECAP docket check of 2026-12-23
   from 15:00:44 UTC, not stored; the orchestrator's ruling G1 of 2026-12-23.)
+  At the docket and watch check of 2026-12-28 from 19:18:13 UTC, the day this item names, RECAP held after entry 151:
+  entry 152, the notice of appeal of 2026-12-22, now stored as
+  docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-152.pdf; entry 153, of 2026-12-23, the clerk's
+  transmission of the abbreviated electronic record on appeal; entry 154, of 2026-12-23, the court of appeals' case
+  number, 26-2440, for entry 152; and an unnumbered entry of that case number. It held no entry after 154: no second
+  notice of appeal, no cross-appeal, no motion under Federal Rule of Civil Procedure 59(e) or Federal Rule of Appellate
+  Procedure 4(a)(4)(A), no request to stay and no order, and no First Circuit docket for No. 26-2440. RECAP can lag
+  the court's own docket, which the check did not read. This records what the docket held and does not say the ruling
+  can no longer be appealed (decision record 0014): another party's notice of appeal may still come by 2027-01-05
+  under Federal Rule of Appellate Procedure 4(a)(3), as the note on entry 152 above reads it, so this item stays until
+  the check on or after 2027-01-05. No row changes. (Added 2026-12-28; RECAP docket check of 2026-12-28 from 19:18:13
+  UTC, not stored; decision record 0036.)
+  On the same day, by the docket text the item on Taylor v. Kennedy above quotes, the court in Taylor v. Kennedy, D. Md.
+  1:26-cv-03705, vacated provisions that include § 435.557(f)(1) and (f)(1)(ii) and § 435.557(a)(vii) and (a)(viii),
+  whose limits entry 147 here upheld on Count II, so the two courts' rulings now differ on them. Under decision record
+  0013 an order that vacates a provision governs within its reach, and that order's reach is not known until it is read;
+  no row changes until then. (Added 2026-12-28; docket text of Taylor v. Kennedy, entry 90, at the docket and watch
+  check of 2026-12-28 from 19:18:13 UTC, not stored; the owner's ruling of 2026-12-28; decision record 0036.)
 - A motion to alter or amend the judgment in Massachusetts v. Oz under Federal Rule of Civil Procedure 59(e), due by
   2026-11-27, since the 28 days after the judgment end on Thanksgiving Day, or another motion that Federal Rule of
   Appellate Procedure 4(a)(4)(A) lists. A timely one would have the time to appeal run from the order disposing of the
@@ -1812,7 +1860,24 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   send the notice of noncompliance of 42 CFR 435.558 and give its 30 days?", "How long does a person whose denial or
   disenrollment was suspended in the hold harmless period stay enrolled?", "Must a state that elects the hold harmless
   period suspend every denial and disenrollment the period covers?" and "Are the hours for work calculated from income
-  under 42 CFR 435.552(e)(2)(ii) rounded, and how?". When one answers a question, the question takes decision record
+  under 42 CFR 435.552(e)(2)(ii) rounded, and how?". (Added 2026-12-28: and the 12 questions whose working answers the
+  owner approved on that day: "Before 2028, must a State require a court order or other legal instrument to verify a
+  guardian for the caregiver exclusion, or may it accept other information under 42 CFR 435.557(b)(2)(i)?", "What makes
+  documentation reasonably available under 42 CFR 435.557(b)(2)?", "Does the subtraction of 5 percentage points of the
+  federal poverty level in 42 CFR 435.603(d)(4) apply to the monthly income tested for community engagement?", "Which
+  test and which amounts decide whether a person is required to file a tax return under 26 U.S.C. 6012(a)(1) for a
+  taxable year beginning in 2026, as 42 CFR 435.603(d)(2) uses it?", "For a month assessed for community engagement that
+  falls in an earlier taxable year than the determination, which taxable year do 42 CFR 435.603(d)(2) and (f) use?", "Do
+  the American Indian and Alaska Native exceptions of 42 CFR 435.603(e)(3) leave income out for anyone who receives it,
+  or only for American Indians and Alaska Natives?", "How is a scholarship, award or fellowship grant used partly for
+  education and partly for living expenses counted under 42 CFR 435.603(e)(2)?", "Which conditions must property meet
+  for distributions from it to be excluded under 42 CFR 435.603(e)(3)(ii)?", "In a State that includes a tax dependent's
+  cash support under 42 CFR 435.603(d)(3), what amount of support is nominal?", "What do the words of the household
+  rules in 42 CFR 435.603(f) that the section does not define mean: living with, living together, married, spouse,
+  non-custodial parent, most nights and full-time student?", "Is a spouse on a joint tax return who does not live with
+  the individual in the individual's household under 42 CFR 435.603(f)(1)?" and "What are a lump sum under 42 CFR
+  435.603(e)(1), and a reservation and near under (e)(3)(iv)(A)?"; decision record 0036.) When one answers a question,
+  the question takes decision record
   0022's answered form, its working answer and any understanding leave it, and its Note says whether the published
   answer matched them; when one narrows a question or contradicts its working answer, the working answer is corrected
   with its date or withdrawn. Rows: those each question's Raised names. Each docket and watch check lists the working

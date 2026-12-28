@@ -161,9 +161,16 @@ When two sources disagree, this is the order. It comes from the epic design,
   states, Colorado among them, and call its reach elsewhere an open question, on which HourKeep holds a working answer,
   restated in the topic on people who are medically frail; the injunctions, limited to the plaintiff states, say nothing
   of the vacatur's reach elsewhere and do not displace it; for a state using the hold harmless period, SMD 26-006
-  narrows the question (Added 2026-12-10; full review 2026-12-10, red team R4-8 and rows R1-3.). Where an order does not
-  state its reach, or an order and its memorandum differ, the row quotes each and picks no side, and the question goes
-  in `docs/domain/open-questions.md`. A ruling that upholds a provision changes no row.
+  narrows the question (Added 2026-12-10; full review 2026-12-10, red team R4-8 and rows R1-3.). On 2026-12-28, in
+  Taylor v. Kennedy, D. Md. 1:26-cv-03705, docket entry 90 vacated, by its docket text, "the challenged provisions of
+  the Interim Final Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1), 435.557(f)(1)(ii),
+  435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405"; HourKeep has not read the order, whose reach is not known, and
+  the opening prose of the topic files on people who are medically frail, on how the state verifies and on how each
+  activity and exclusion is verified says what a session does until it is read (Added 2026-12-28; docket text of entry
+  90 at the docket and watch check of 2026-12-28, not stored; the close-out's review of 2026-12-28, red team finding 13;
+  decision record 0036.). Where an order does not state its reach, or an order and its memorandum differ, the row quotes
+  each and picks no side, and the question goes in `docs/domain/open-questions.md`. A ruling that upholds a provision
+  changes no row.
 - Where federal law lets a state choose, the state's own rule governs within the federal limit. Colorado's 60
   calendar days to ask for a hearing sit inside the 90-day ceiling of 42 CFR 431.221(d), and Colorado's rule makes
   the reinstatement that 42 CFR 431.231(a) leaves optional a must. Both are in `docs/domain/states/co.json`. A

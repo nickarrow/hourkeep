@@ -306,8 +306,10 @@ list: Massachusetts v. Oz (research L1-11), in which the court on October 29, 20
 the medically frail definition requiring that a condition significantly impair a person's ability to comply, enjoined
 CMS from applying them to the states that sued, Colorado among them, and dismissed the case, with the time to appeal
 running to December 28, 2026 by default (Corrected 2026-11-04: said "with the time to appeal running to December 28,
-2026"; decision record 0014.); Taylor v. Kennedy in Maryland (L1-12), still challenging the medically
-frail rules (Corrected 2026-10-29: said "the Massachusetts v. Oz summary judgment hearing on October 22, 2026
+2026"; decision record 0014.); Taylor v. Kennedy in Maryland (L1-12), in which the court on December 28, 2026 vacated
+provisions on medical frailty and on verification, by its docket text, in an order HourKeep has not read (Corrected
+2026-12-28: said "still challenging the medically frail rules"; the owner's ruling of 2026-12-28; decision record 0036.)
+(Corrected 2026-10-29: said "the Massachusetts v. Oz summary judgment hearing on October 22, 2026
 (research L1-11), and Taylor v. Kennedy in Maryland (L1-12), both challenging the medically frail rules"; decision
 record 0013; read in docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 and :29 and
 docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-149.txt:20.); an IRS proposed rule on the tax credit bar,
