@@ -2441,6 +2441,8 @@ ORIENTATION = {
         "a seizure. It also determines what the person's income is, and whether it is enough to meet the requirement. "
         "Each of these is Deferred."
     ),
+    # (Corrected 2026-12-29: paragraph 69 said "No row here picks an answer to any of these questions, and none
+    # of them holds a working answer."; decision record 0036.)
     "more-exclusions-from-gross-income": (
         "This page holds what the Internal Revenue Code leaves out of gross income when a debt is discharged or a home "
         "is sold. It also holds property, savings bonds, scholarships and tribal benefits. And it holds the rest of "
@@ -2907,8 +2909,8 @@ ORIENTATION = {
         "awards and fellowship grants are under 435.603(e)(2) is another open question. It also asks whether (e)(2) "
         "reaches the part of one that 117(c)(1) keeps in gross income as payment for services.\n\n"
         "What certain professions and a broad class of employers are under 108(f)(1), which section 108 does not "
-        "define, is another open question. No row here picks an answer to any of these questions, and none of them "
-        "holds a working answer.\n\n"
+        "define, is another open question. No row here picks an answer to any of these questions. Only the one on a "
+        "grant used partly for living expenses holds a working answer.\n\n"
         "Whether an amount counts in a person's income is the agency's determination. So is whether a person or a "
         "household member had a debt discharged or was insolvent. So is whether they owned and used a home as a "
         "principal residence, or received an amount these rows name. The agency also determines whether a lender, an "

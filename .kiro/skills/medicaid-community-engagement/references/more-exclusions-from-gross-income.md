@@ -55,8 +55,9 @@ month assessed for community engagement in the month it is earned or in the mont
 scholarship, award or fellowship grant used partly for education and partly for living expenses counted under 42 CFR
 435.603(e)(2)?", "What are scholarships, awards and fellowship grants under 42 CFR 435.603(e)(2), and does it reach the
 portion of one that 26 U.S.C. 117(c)(1) keeps in gross income as payment for services?" and "What are certain
-professions and a broad class of employers under 26 U.S.C. 108(f)(1), which section 108 does not define?". None holds a
-working answer, and no item here picks an answer to any.
+professions and a broad class of employers under 26 U.S.C. 108(f)(1), which section 108 does not define?". The second
+holds a working answer, restated in the topic on household income; the others hold none, and no item here picks an
+answer to any. (Corrected 2026-12-29: said "None holds a working answer"; decision record 0036.)
 ## Cancelled debts, a home sold, property and savings bonds
 These items restate 26 U.S.C. 108, 109, 110, 111, 121, 126, 135 and 136. Left to the section's text, each named with its
 reason in its row's Note: 108(b), (c)(1), (c)(5), (d)(4), (d)(5), (d)(7)(B) and (C), (d)(8), (d)(9), (d)(10), (e)(3),

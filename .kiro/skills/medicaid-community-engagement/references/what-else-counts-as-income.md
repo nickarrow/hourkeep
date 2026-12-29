@@ -70,7 +70,7 @@ income counted for a month assessed for community engagement in the month it is 
 and "Do SSA 1902(e)(14)(J) and (K), on parent mentor compensation and on lottery and gambling winnings, govern the
 MAGI-based income tested for community engagement where 42 CFR 435.603(e) says otherwise?". The group on the Medicaid
 statute's disregards names four more, each of which matters only where (J), (K) or (e)(15) reaches the income tested.
-None of these questions holds a working answer, and no item here picks an answer to any of them.
+Only the first two hold a working answer; no item picks an answer. (Corrected 2026-12-29: said none did; record 0036.)
 ## Adjusted gross income
 Adjusted gross income is where 26 U.S.C. 36B(d)(2)(B) starts modified adjusted gross income, so each deduction below
 reduces the income 42 CFR 435.603(e) counts (a reading, through 36B(d)(2)(B)). Each item carries 62(a)'s lead-in. The
