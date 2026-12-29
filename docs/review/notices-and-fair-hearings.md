@@ -56,7 +56,7 @@ In Colorado, two sources conflict on keeping coverage during an appeal. Colorado
 - Can a state choose differently? No.
 - Waits on the open question: [Does an applicant whose own declaration of noncompliance is accepted still get a notice of noncompliance?](open-questions.md#does-an-applicant-whose-own-declaration-of-noncompliance-is-accepted-still-get-a-notice-of-noncompliance)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-17 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=send-notice-of-noncompliance&title=Review:%20send-notice-of-noncompliance), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=send-notice-of-noncompliance), [by email](mailto:policy@hourkeep.app?subject=Review:%20send-notice-of-noncompliance)
 - Full row, with its sources and notes: [send-notice-of-noncompliance in the rule extract](../domain/community-engagement-extract.md#send-notice-of-noncompliance)
 
@@ -222,7 +222,7 @@ In Colorado, two sources conflict on keeping coverage during an appeal. Colorado
 - Can a state choose differently? Yes. The state chooses whether it offers the short-term hardship exception under § 435.555, the number of months required under its State plan within the limits of § 435.556(a), whether to verify more often than at renewal under § 435.557(d), which sets the period an enrollee's months are assessed in, and what § 435.552 and the provisions it brings in leave to it, such as which activities qualify as community service, as the State election fields of the rows on § 435.552 and § 435.556(a) name.
 - If the state has not chosen: the statement covers deeming as specified at § 435.553, this paragraph sets no number of months, an enrollee's months are assessed in the period [enrollee-review-period-at-renewal-without-more-frequent-checks](which-months-and-when-it-starts.md#enrollee-review-period-at-renewal-without-more-frequent-checks) gives, and what applies under § 435.552 is what those rows say.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-17 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=notice-says-how-to-show-compliance&title=Review:%20notice-says-how-to-show-compliance), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=notice-says-how-to-show-compliance), [by email](mailto:policy@hourkeep.app?subject=Review:%20notice-says-how-to-show-compliance)
 - Full row, with its sources and notes: [notice-says-how-to-show-compliance in the rule extract](../domain/community-engagement-extract.md#notice-says-how-to-show-compliance)
 
@@ -232,7 +232,7 @@ In Colorado, two sources conflict on keeping coverage during an appeal. Colorado
 - From: [42 CFR 435.558(c)(1)(ii)](https://www.ecfr.gov/current/title-42/section-435.558#p-435.558%28c%29%281%29%28ii%29); [91 FR 39031](https://www.federalregister.gov/citation/91-FR-39031)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-17 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=notice-says-how-to-show-not-applicable&title=Review:%20notice-says-how-to-show-not-applicable), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=notice-says-how-to-show-not-applicable), [by email](mailto:policy@hourkeep.app?subject=Review:%20notice-says-how-to-show-not-applicable)
 - Full row, with its sources and notes: [notice-says-how-to-show-not-applicable in the rule extract](../domain/community-engagement-extract.md#notice-says-how-to-show-not-applicable)
 
@@ -272,7 +272,7 @@ In Colorado, two sources conflict on keeping coverage during an appeal. Colorado
 - From: [42 CFR 435.558(c)(1)(vi)](https://www.ecfr.gov/current/title-42/section-435.558#p-435.558%28c%29%281%29%28vi%29); [91 FR 39031](https://www.federalregister.gov/citation/91-FR-39031)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-17 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=notice-says-how-to-reapply&title=Review:%20notice-says-how-to-reapply), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=notice-says-how-to-reapply), [by email](mailto:policy@hourkeep.app?subject=Review:%20notice-says-how-to-reapply)
 - Full row, with its sources and notes: [notice-says-how-to-reapply in the rule extract](../domain/community-engagement-extract.md#notice-says-how-to-reapply)
 
@@ -316,7 +316,7 @@ In Colorado, two sources conflict on keeping coverage during an appeal. Colorado
 - Can a state choose differently? No.
 - Waits on the open question: [Is the date a notice of noncompliance is received the first of the 30 calendar days to answer it?](open-questions.md#is-the-date-a-notice-of-noncompliance-is-received-the-first-of-the-30-calendar-days-to-answer-it)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-19 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=notice-response-period&title=Review:%20notice-response-period), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=notice-response-period), [by email](mailto:policy@hourkeep.app?subject=Review:%20notice-response-period)
 - Full row, with its sources and notes: [notice-response-period in the rule extract](../domain/community-engagement-extract.md#notice-response-period)
 
@@ -349,7 +349,7 @@ In Colorado, two sources conflict on keeping coverage during an appeal. Colorado
 - Can a state choose differently? Yes. The state chooses whether it offers the short-term hardship exception under § 435.555, and the number of months required under its State plan.
 - If the state has not chosen: the showing is of compliance, or of being deemed to have demonstrated community engagement under § 435.553, and this paragraph sets no number of months.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-17 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=showing-of-compliance-or-exception&title=Review:%20showing-of-compliance-or-exception), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=showing-of-compliance-or-exception), [by email](mailto:policy@hourkeep.app?subject=Review:%20showing-of-compliance-or-exception)
 - Full row, with its sources and notes: [showing-of-compliance-or-exception in the rule extract](../domain/community-engagement-extract.md#showing-of-compliance-or-exception)
 
@@ -359,7 +359,7 @@ In Colorado, two sources conflict on keeping coverage during an appeal. Colorado
 - From: [42 CFR 435.558(a)(2)(ii)](https://www.ecfr.gov/current/title-42/section-435.558#p-435.558%28a%29%282%29%28ii%29); [91 FR 39030](https://www.federalregister.gov/citation/91-FR-39030)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-17 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=showing-requirement-does-not-apply&title=Review:%20showing-requirement-does-not-apply), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=showing-requirement-does-not-apply), [by email](mailto:policy@hourkeep.app?subject=Review:%20showing-requirement-does-not-apply)
 - Full row, with its sources and notes: [showing-requirement-does-not-apply in the rule extract](../domain/community-engagement-extract.md#showing-requirement-does-not-apply)
 
@@ -382,7 +382,7 @@ In Colorado, two sources conflict on keeping coverage during an appeal. Colorado
 - From: [42 CFR 435.558(d)(1)](https://www.ecfr.gov/current/title-42/section-435.558#p-435.558%28d%29%281%29); [91 FR 39031](https://www.federalregister.gov/citation/91-FR-39031)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-17 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=consider-all-other-bases-before-denial&title=Review:%20consider-all-other-bases-before-denial), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=consider-all-other-bases-before-denial), [by email](mailto:policy@hourkeep.app?subject=Review:%20consider-all-other-bases-before-denial)
 - Full row, with its sources and notes: [consider-all-other-bases-before-denial in the rule extract](../domain/community-engagement-extract.md#consider-all-other-bases-before-denial)
 
@@ -393,7 +393,7 @@ In Colorado, two sources conflict on keeping coverage during an appeal. Colorado
 - Can a state choose differently? No.
 - Waits on the open question: [During a state's hold harmless period, which governs a person who has not shown compliance: the denial and disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's suspension?](open-questions.md#during-a-states-hold-harmless-period-which-governs-a-person-who-has-not-shown-compliance-the-denial-and-disenrollment-of-42-cfr-435558d2-and-the-condition-of-eligibility-of--435559a-or-smd-26-006s-suspension)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-18 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=deny-application-with-notice-and-hearing-rights&title=Review:%20deny-application-with-notice-and-hearing-rights), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=deny-application-with-notice-and-hearing-rights), [by email](mailto:policy@hourkeep.app?subject=Review:%20deny-application-with-notice-and-hearing-rights)
 - Full row, with its sources and notes: [deny-application-with-notice-and-hearing-rights in the rule extract](../domain/community-engagement-extract.md#deny-application-with-notice-and-hearing-rights)
 
@@ -404,7 +404,7 @@ In Colorado, two sources conflict on keeping coverage during an appeal. Colorado
 - Can a state choose differently? No.
 - Waits on the open question: [During a state's hold harmless period, which governs a person who has not shown compliance: the denial and disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's suspension?](open-questions.md#during-a-states-hold-harmless-period-which-governs-a-person-who-has-not-shown-compliance-the-denial-and-disenrollment-of-42-cfr-435558d2-and-the-condition-of-eligibility-of--435559a-or-smd-26-006s-suspension)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-18 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=disenroll-with-advance-notice-and-hearing-rights&title=Review:%20disenroll-with-advance-notice-and-hearing-rights), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=disenroll-with-advance-notice-and-hearing-rights), [by email](mailto:policy@hourkeep.app?subject=Review:%20disenroll-with-advance-notice-and-hearing-rights)
 - Full row, with its sources and notes: [disenroll-with-advance-notice-and-hearing-rights in the rule extract](../domain/community-engagement-extract.md#disenroll-with-advance-notice-and-hearing-rights)
 
@@ -426,7 +426,7 @@ In Colorado, two sources conflict on keeping coverage during an appeal. Colorado
 - From: [42 CFR 435.558(d)(2)(iv)](https://www.ecfr.gov/current/title-42/section-435.558#p-435.558%28d%29%282%29%28iv%29); [91 FR 39031](https://www.federalregister.gov/citation/91-FR-39031)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-18 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=check-other-insurance-affordability-programs&title=Review:%20check-other-insurance-affordability-programs), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=check-other-insurance-affordability-programs), [by email](mailto:policy@hourkeep.app?subject=Review:%20check-other-insurance-affordability-programs)
 - Full row, with its sources and notes: [check-other-insurance-affordability-programs in the rule extract](../domain/community-engagement-extract.md#check-other-insurance-affordability-programs)
 

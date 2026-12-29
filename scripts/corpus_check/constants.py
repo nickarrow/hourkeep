@@ -93,9 +93,8 @@ OWN_FILES = (
     # The analysis files still in use, named under "Stored sources and the manifest".
     "docs/domain/cms-2454-ifc/rule-extract.md",
     "docs/domain/cms-2454-ifc/state-options.md",
-    "docs/domain/hr1/HR1-Impact-Summary.md",
-    "docs/domain/medicaid-work-requirements-cfa-service-blueprint.md",
-    "docs/domain/snap-work-requirements-cfa-service-blueprint.md",
+    "docs/domain/prior-art/medicaid-work-requirements-cfa-service-blueprint.md",
+    "docs/domain/prior-art/snap-work-requirements-cfa-service-blueprint.md",
 )
 OWN_FILE = re.compile("^(?:{})$".format("|".join(
     re.escape(pattern).replace(r"\*\*/", "(?:[^/]*/)*").replace(r"\*", "[^/]*") for pattern in OWN_FILES)))

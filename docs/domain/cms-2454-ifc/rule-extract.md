@@ -255,7 +255,7 @@ docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:34 to :49.)
 
   > ⚠ **Source tier.** An earlier version of this line read "the total income of everyone in the household."
   > That is **CMS's preamble gloss** (91 FR 33348, at `2026-11094.txt:674`), **not the regulation**, and it
-  > overstates income — the user-unfavorable direction, and exactly the error ADR-0003 exists to prevent. The
+  > overstates income — the user-unfavorable direction, and exactly the error `docs/design.md` rules out. The
   > regulatory text is extracted at
   > [`../supporting-regs/README.md` § 1.1](../supporting-regs/README.md). **Cite the rows of the topic on household
   > income, from magi-child-defined to taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules in
@@ -266,7 +266,7 @@ docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:34 to :49.)
   > docs/domain/cms-2454-ifc/2026-11094.txt:658 and :678 and docs/domain/cms-2454-ifc/rule-extract.md:7.)
   >
   > This is also why HourKeep must not compute a household figure: the blocker is **eliciting** the user's
-  > tax filing structure, not summing. See ADR-0003.
+  > tax filing structure, not summing. See `docs/design.md`.
 
 ### 2.7 Seasonal workers — § 435.552(g)
 
@@ -956,7 +956,7 @@ These are the axes for HourKeep's policy-profile module.
   `emmy-api` last pushed 2026-08-03). CMS's Emmy page, read 2026-10-16, says the CE modules are piloting in one
   State, with more pilots possible in 2027, and says nothing of discontinuing Emmy. (Corrected 2026-10-23: said
   "**But there are credible reports it may be discontinued**, and active development right up to cancellation is
-  the normal shape of a cancelled pilot."; L2-18, L8-17.) Read its schema; do not build on it. See ADR-0006.
+  the normal shape of a cancelled pilot."; L2-18, L8-17.) Read its schema; do not build on it.
 - **Outreach notices: most States send September 2026.** § 435.561(b)(1)(i) counts 3 months plus the application
   lookback back from January 1, 2027, and the preamble reads that as 1-month States sending in **September**, 2-month in
   August, 3-month in July; about 36 States check 1 month. (Corrected 2026-12-21: said "§ 435.561(b) requires 3 months
@@ -1046,3 +1046,7 @@ These are the axes for HourKeep's policy-profile module.
    L6-2.)
 6. **Per-State elections.** The consolidated parameter list in § 10 needs per-State values; only
    partial data exists today via KFF.
+
+(Corrected 2026-12-29: three lines named decision records of v1, which are on the branch experiment-1 and not in this
+tree. The ones on the source tier and on computing a household figure now point at `docs/design.md`, and the pointer
+after Emmy's schema is dropped; git history keeps the old words at 697e2d1; decision records 0001 and 0037.)

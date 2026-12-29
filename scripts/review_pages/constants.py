@@ -4113,6 +4113,8 @@ ORIENTATION = {
         "on such a choice, the row's State election says so. An answer that turns on it is Conditional on that choice, "
         "and HourKeep names the choice."
     ),
+    # (Corrected 2026-12-29: paragraph 3 said "Section 1904 of the Act, which paragraph (e) names, is not stored.";
+    # increment 3a stored it; decision record 0037.)
     "what-states-report-to-cms": (
         "This page holds what States report to the federal Centers for Medicare and Medicaid Services, CMS, under "
         "42 CFR 435.562. That section has States submit data for monitoring the Medicaid work requirements, also "
@@ -4133,7 +4135,7 @@ ORIENTATION = {
         "Act. That is in monitoring-data-section-implements-sections-1902-a-6-and-a-75-of-the-act. The row's note "
         "quotes both provisions from the stored United States Code. They have no rows of their own, since neither "
         "can change whether the requirement applies to a person, whether they meet it or what they must do. Section "
-        "1904 of the Act, which paragraph (e) names, is not stored.\n\n"
+        "1904 of the Act, which paragraph (e) names, is stored as 42 U.S.C. 1396c and has no row.\n\n"
         "Paragraph (b) defines three terms as used in the section: timely, complete and of sufficient quality. Timely "
         "means that all data for required data elements are submitted according to the cadence and not later than the "
         "deadline specified by CMS. That is in timely-monitoring-data-defined. Complete means that all data for "

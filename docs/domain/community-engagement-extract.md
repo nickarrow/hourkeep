@@ -19,15 +19,22 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.558(a)(1); 91 FR 39030
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:135 "Provide such individual with the notice of noncompliance described in paragraph (c) of this section"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:5 "Provide such individual with the notice of noncompliance described in paragraph (c) of this section"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:636 "provide such individual with the notice of noncompliance described in subparagraph (B)"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15612 "provide such individual with the notice"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15613 "of noncompliance described in subparagraph (B)"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-17, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: A person who expects no notice before a denial or a disenrollment may not watch for one or answer it. The
   statute behind this paragraph is SSA 1902(xx)(6)(A)(i), added by Pub. L. 119-21, sec. 71119; the stored copy of the
-  statute is a derived file whose origin was never recorded.
+  statute is GovInfo's text of the law, whose manifest entry records its origin.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 636, and Verified said
+  2026-10-17, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
+- Corrected: 2026-12-29: the Note said "the stored copy of the statute is a derived file whose origin was never
+  recorded."; its Sources now cite GovInfo's text of Public Law 119-21, and increment 3a retires hr1/; decision record
+  0037.
 
 ### notice-response-period
 
@@ -38,10 +45,13 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.558(a)(2); 91 FR 39030
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:136 "a period of 30 calendar days beginning on the date on which such notice of noncompliance is received by the individual"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:6 "a period of 30 calendar days beginning on the date on which such notice of noncompliance is received by the individual"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:638 "a period of 30 calendar days, beginning on the date on which such notice of noncompliance is received by the individual"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15614 "a"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15615 "period of 30 calendar days, beginning on the date"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15616 "on which such notice of noncompliance is received"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15617 "by the individual"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-19, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling
 - Note: A window shown as longer than 30 days, or counted from a later day, leads a person to answer late. The statute
@@ -65,6 +75,9 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-13: the Note said "docs/domain/cms-2454-ifc/what-matters-most.md:770"; read in
   docs/domain/cms-2454-ifc/what-matters-most.md:769, where increment 2.5b made section 12 a pointer, so the Note cites
   the line as committed at e9f27f9.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 638, and Verified said
+  2026-10-19, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### showing-of-compliance-or-exception
 
@@ -74,12 +87,14 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.558(a)(2)(i); 91 FR 39030
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:137 "Of compliance with such requirement"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:7 "Of compliance with such requirement"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:640 "make a satisfactory showing to the State of compliance with such requirement"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15618 "make a satisfactory showing"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15619 "to the State of compliance with such"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15620 "requirement"
 - Tier: regulation
 - State election: yes; the state chooses whether it offers the short-term hardship exception under § 435.555, and the
   number of months required under its State plan; where it has not chosen, the showing is of compliance, or of being
   deemed to have demonstrated community engagement under § 435.553, and this paragraph sets no number of months
-- Verified: 2026-10-17, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; state plan amendment
 - Note: Could go either way, so dangerous: leaving out the deemed route can lead a person who qualifies for an
@@ -97,6 +112,9 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-11-14: the Note said "names deeming under its paragraph (3) and does not name a hardship exception
   in this clause"; read in docs/domain/hr1/119hr1enr-title7-part3.md:640, :590 and :608: the clause names paragraph
   (3), whose subparagraph (B) is the optional exception for short-term hardship events.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 640, and Verified said
+  2026-10-17, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### showing-requirement-does-not-apply
 
@@ -106,15 +124,20 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.558(a)(2)(ii); 91 FR 39030
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:138 "That such requirement does not apply to such individual"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:8 "That such requirement does not apply to such individual"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:642 "make a satisfactory showing to the State that such requirement does not apply to such individual"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15625 "make a satisfactory showing"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15626 "to the State that such requirement does"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15627 "not apply to such individual"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-17, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: A person told they can only show hours may not raise an exclusion that would keep them covered. The statute is
   SSA 1902(xx)(6)(A)(ii)(I)(bb). Whether a person is an applicable individual or a specified excluded individual is
   the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 642, and Verified said
+  2026-10-17, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### coverage-continues-during-noncompliance
 
@@ -130,19 +153,22 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: A person told coverage stops when the notice arrives may stop using care they still have, or treat the case
   as lost and not answer. The statute's own words run only to the 30-day period:
-  docs/domain/hr1/119hr1enr-title7-part3.md:644 "continue to provide such individual with medical assistance during
-  such 30-calendar-day period" (SSA 1902(xx)(6)(A)(ii)(II)). The regulation's words run to the determination of
-  ineligibility under § 435.930(b), which is not stored and was not read for this row. CMS's letter SMD 26-006 says
-  that states that elect its optional hold harmless period, through June 30, 2027 or a shorter period, "may suspend
-  denials of eligibility and disenrollments when applicable individuals do not demonstrate compliance with community
-  engagement" (docs/domain/sources/cms/smd-26-006.txt:51 and :52),
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15636 "continue to provide such individual" and :15637 "with
+  medical assistance during such 30-calendar-" and :15638 "day period" (SSA 1902(xx)(6)(A)(ii)(II)). The regulation's
+  words run to the determination of ineligibility under § 435.930(b), which is not stored and was not read for this row.
+  CMS's letter SMD 26-006 says that states that elect its optional hold harmless period, through June 30, 2027 or a
+  shorter period, "may suspend denials of eligibility and disenrollments when applicable individuals do not demonstrate
+  compliance with community engagement" (docs/domain/sources/cms/smd-26-006.txt:51 and :52),
   cms-offers-optional-hold-harmless-period-through-june-30-2027, where 42 CFR 435.558(d)(2) has the State disenroll a
   beneficiary determined ineligible after making no satisfactory showing,
   disenroll-with-advance-notice-and-hearing-rights. The letter and the rule say different things on a beneficiary who
   has not shown compliance during a state's period, and this row takes no side: which governs is the open question
   "During a state's hold harmless period, which governs a person who has not shown compliance: the denial and
-  disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's
-  suspension?". (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:50 to :52.)
+  disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's suspension?".
+  (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:50 to :52.)
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:644 "continue to provide such
+  individual with medical assistance during such 30-calendar-day period""; the stored slip law of Public Law 119-21
+  holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### unable-to-verify-at-application
 
@@ -546,7 +572,9 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:165 "How to show the individual should be deemed to have demonstrated community engagement"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:20 "How to make a satisfactory showing of compliance with the community engagement requirement, including:"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:21 "Which month(s) will be assessed by the State"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:654 "how such individual may make a satisfactory showing of compliance with such requirement"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15664 "how such individual may make a"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15665 "satisfactory showing of compliance with such"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15666 "requirement"
 - Tier: regulation
 - State election: yes; the state chooses whether it offers the short-term hardship exception under § 435.555, the
   number of months required under its State plan within the limits of § 435.556(a), whether to verify more often
@@ -556,7 +584,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   deeming as specified at § 435.553, this paragraph sets no number of months, an enrollee's months are assessed in
   the period enrollee-review-period-at-renewal-without-more-frequent-checks gives, and what applies under § 435.552
   is what those rows say
-- Verified: 2026-10-17, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; CMS guidance; state plan amendment
 - Note: A person not told which months are assessed may document the wrong months and fail. The statute's notice
@@ -587,6 +615,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   limits and on whether the State verifies more often under § 435.557(d); read in
   docs/domain/sources/federal-register/C1-2026-11094.xml:163 and docs/domain/cms-2454-ifc/2026-11094.xml:3792, :3796,
   :3798 and :3799.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 654, and Verified said
+  2026-10-17, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### notice-says-how-to-show-not-applicable
 
@@ -597,14 +628,18 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.558(c)(1)(ii); 91 FR 39031
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:166 "How to make a satisfactory showing that the community engagement requirement does not apply to the individual"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:24 "How to make a satisfactory showing that the community engagement requirement does not apply to the individual"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:654 "make a satisfactory showing that such requirement does not apply to such individual"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15667 "make a satisfactory showing that such"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15668 "requirement does not apply to such individual"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-17, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; CMS guidance
 - Note: A person not told that an exclusion can be shown may not claim one. The statute is SSA 1902(xx)(6)(B)(i).
   Whether a person is an applicable individual or a specified excluded individual is the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 654, and Verified said
+  2026-10-17, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### notice-states-the-deadline
 
@@ -641,10 +676,12 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; CMS guidance
 - Note: A person told of one route only, such as online, may not send the information when that route fails them.
-  This row carries only the cross-reference and says nothing about which modalities § 435.907(a) lists. A derived copy
-  of § 435.907, eCFR as of 2026-08-13, is stored at docs/domain/supporting-regs/42cfr-supporting-sections.txt from
-  line 359; it was not read for this row. The statute's notice paragraph, SSA 1902(xx)(6)(B), does not name
-  modalities; this item is the regulation's.
+  This row carries only the cross-reference and says nothing about which modalities § 435.907(a) lists. eCFR's text of
+  § 435.907 is stored at docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml, its (a) on line 4; it was not read for
+  this row. The statute's notice paragraph, SSA 1902(xx)(6)(B), does not name modalities; this item is the regulation's.
+- Corrected: 2026-12-29: the Note said "A derived copy of § 435.907, eCFR as of 2026-08-13, is stored at
+  docs/domain/supporting-regs/42cfr-supporting-sections.txt from line 359; it was not read for this row."; increment 3a
+  stores eCFR's XML of § 435.907 and retires the derived copy; decision record 0037.
 
 ### notice-says-consequences-including-premium-tax-credit
 
@@ -663,8 +700,12 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Recheck: final rule; correction notice; eCFR amendment; CMS guidance
 - Note: A person not told they could also lose help paying for Exchange coverage may let the notice go and lose both.
   The statute's notice paragraph, SSA 1902(xx)(6)(B), does not list consequences. The statute's tie to the premium
-  tax credit is SSA 1902(xx)(7)(B): docs/domain/hr1/119hr1enr-title7-part3.md:662 "shall be deemed to be eligible for
-  minimum essential coverage". What that means for any one person's credit is not something this row says.
+  tax credit is SSA 1902(xx)(7)(B): docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15692 "shall be deemed to
+  be eligible for minimum" and :15693 "essential coverage". What that means for any one person's credit is not something
+  this row says.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:662 "shall be deemed to be eligible
+  for minimum essential coverage""; the stored slip law of Public Law 119-21 holds the same words, quoted line by line,
+  and increment 3a retires hr1/; decision record 0037.
 
 ### notice-says-how-to-reapply
 
@@ -674,14 +715,18 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.558(c)(1)(vi); 91 FR 39031
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:170 "How such individual may reapply for medical assistance"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:28 "How such individual may reapply for medical assistance"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:656 "how such individual may reapply for medical assistance under the State plan"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15672 "how such individual may reapply for"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15673 "medical assistance under the State plan"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-17, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; CMS guidance
 - Note: A person who thinks a denial is final may not reapply. Paragraph (e) bars any restriction on reapplying, in
   no-restriction-on-reapplying. The statute is SSA 1902(xx)(6)(B)(ii).
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 656, and Verified said
+  2026-10-17, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### notice-gives-hardship-information-where-elected
 
@@ -778,15 +823,20 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:180 "Consider all other bases of eligibility for medical assistance"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:33 "If no satisfactory showing is made after the 30-calendar day period"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:34 "Consider all other bases of eligibility for medical assistance"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:648 "the State first determines whether, with respect to the individual, there is any other basis for eligibility"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15649 "the State first determines"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15650 "whether, with respect to the individual,"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15651 "there is any other basis for eligibility"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-17, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: A person told the requirement ends coverage outright may not raise another basis of eligibility they have.
   The statute is SSA 1902(xx)(6)(A)(iii)(I). §§ 435.911 and 435.916(f) were not read for this row. Whether a person
   is eligible on another basis is the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 648, and Verified said
+  2026-10-17, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### deny-application-with-notice-and-hearing-rights
 
@@ -800,10 +850,12 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:181 "after considering all bases of eligibility, as applicable:"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:182 "application and provide written notice and fair hearing rights consistent with"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:36 "application and provide written notice and fair hearing rights consistent with"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:650 "the individual is provided written notice and granted an opportunity for a fair hearing"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15656 "the individual is provided"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15657 "written notice and granted an"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15658 "opportunity for a fair hearing"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-18, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling
 - Note: A person not told that a denial carries hearing rights may not ask for a hearing. The statute is
@@ -819,6 +871,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   open question "During a state's hold harmless period, which governs a person who has not shown compliance: the denial
   and disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's
   suspension?". (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:50 to :52 and :94 and :95.)
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 650, and Verified said
+  2026-10-18, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### disenroll-with-advance-notice-and-hearing-rights
 
@@ -834,10 +889,12 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:183 "Disenroll such beneficiary not later than the end of the month following the month in which the 30-calendar day period"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:183 "after the provision of advance written notice and fair hearing rights"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:37 "Disenroll such beneficiary not later than the end of the month following the month in which the 30-calendar day period"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:646 "not later than the end of the month following the month in which such 30-calendar-day period ends"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15646 "not later than the"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15647 "end of the month following the month in which such"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15648 "30-calendar-day period ends"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-18, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling
 - Note: Could go either way, so dangerous: shown as the end of the 30 days, the date makes a person think it is too
@@ -856,6 +913,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   open question "During a state's hold harmless period, which governs a person who has not shown compliance: the denial
   and disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's
   suspension?". (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:50 to :52 and :94 and :95.)
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 646, and Verified said
+  2026-10-18, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### adverse-notice-names-both-failures
 
@@ -923,16 +983,20 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:33 "If no satisfactory showing is made after the 30-calendar day period"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:187 "potential eligibility for other insurance affordability programs"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-435.558.xml:41 "potential eligibility for other insurance affordability programs"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:648 "or for another insurance affordability program"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15653 "or for"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15654 "another insurance affordability program"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-18, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: A person told nothing follows a denial may not look for other coverage they could have. The statute, at
   SSA 1902(xx)(6)(A)(iii)(I), has the State first determine whether there is any other basis for eligibility under
   the State plan or for another insurance affordability program. § 435.1200(e) was not read for this row, and the
   row does not say who decides eligibility for those programs.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 648, and Verified said
+  2026-10-18, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### no-restriction-on-reapplying
 
@@ -948,9 +1012,9 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling
 - Note: A person told of a waiting period or a lockout may not reapply when they could. A search of the stored
-  statute copy, docs/domain/hr1/119hr1enr-title7-part3.md, for "reapply" and "re-apply" found only line 656, the
-  notice item in notice-says-how-to-reapply, so this paragraph rests on the regulation alone. CMS's bulletin of
-  2026-11-18 prohibits retroactive eligibility for any month in which an applicant filed an application but was found
+  slip law, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, for "reapply" and "re-apply" found only line
+  15672, the notice item in notice-says-how-to-reapply, so this paragraph rests on the regulation alone. CMS's bulletin
+  of 2026-11-18 prohibits retroactive eligibility for any month in which an applicant filed an application but was found
   ineligible for any reason, noncompliance with community engagement included,
   no-retroactive-coverage-for-a-month-of-a-denied-application; for a person denied in one month for noncompliance who
   applies again later and is found eligible, the denied month can fall in the new application's retroactive period, and
@@ -958,6 +1022,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   for noncompliance get retroactive coverage for the month of the denied application?", on which this row takes no side.
   (Added 2026-12-09; full review 2026-12-09, red team R4-4; read in docs/domain/sources/cms/cib-2026-11-18.txt:651.)
   Whether a person is eligible on reapplication is the agency's determination.
+- Corrected: 2026-12-29: the Note said "A search of the stored statute copy, docs/domain/hr1/119hr1enr-title7-part3.md,
+  for "reapply" and "re-apply" found only line 656"; the search was run again on the stored slip law of Public Law
+  119-21, and increment 3a retires hr1/; decision record 0037.
 
 ### reconsideration-after-disenrollment
 
@@ -1302,11 +1369,14 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Recheck: eCFR amendment; final rule
 - Note: A person told there is only one way to ask for a hearing may not ask in time by another. The introduction to
   (a)(1) is a lead-in shared with (a)(1)(ii), folded into both Rules; (a)(2) is reserved and gets no row.
-  § 435.907(a), which lists the modalities, was not read for this row: a derived eCFR copy is at
-  docs/domain/supporting-regs/42cfr-supporting-sections.txt:359, and the June 3 printing amends § 435.907 at
+  § 435.907(a), which lists the modalities, was not read for this row: eCFR's text is stored at
+  docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:4, and the June 3 printing amends § 435.907 at
   docs/domain/cms-2454-ifc/2026-11094.xml:4173, where the paragraph shown is (d). §§ 435.923 and 435.1200(i) are not
   stored, so the row does not say who counts as an authorized representative, what the date in § 435.1200(i) is, or
   whether it has passed.
+- Corrected: 2026-12-29: the Note said "a derived eCFR copy is at
+  docs/domain/supporting-regs/42cfr-supporting-sections.txt:359"; increment 3a stores eCFR's XML of § 435.907 and
+  retires the derived copy; decision record 0037.
 
 ### expedited-hearing-request
 
@@ -1904,17 +1974,24 @@ that person met it, is the agency's decision, and nothing here decides it.
   District of Columbia. They do not apply to the territories.
 - Citation: 42 CFR 435.550; 91 FR 33470
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3504 "apply to the 50 States and the District of Columbia. These sections do not apply to the territories"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:744 "The term ‘State’ means 1 of the 50 States or the District of Columbia"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15859 "The term `State' means 1 of the 50"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15860 "States or the District of Columbia"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a person in one of the 50 States or the District of Columbia who is told
   the requirement does not reach them may not meet it, and a person in a territory who is told it does may gather
   proof nobody asks for. The statute's definition of State for the requirement is SSA 1902(xx)(9)(C), added by Pub.
-  L. 119-21, sec. 71119; the stored copy of the statute is a derived file whose origin was never recorded. The
-  section does not list the territories, and the corpus stores no definition of them.
+  L. 119-21, sec. 71119; the stored copy of the statute is GovInfo's text of the law, whose manifest entry records its
+  origin. The section does not list the territories, and the corpus stores no definition of them.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 744, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
+- Corrected: 2026-12-29: the Note said "the stored copy of the statute is a derived file whose origin was never
+  recorded."; its Sources now cite GovInfo's text of Public Law 119-21, and increment 3a retires hr1/; decision record
+  0037.
 
 ### applicable-individual-defined
 
@@ -1922,10 +1999,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   § 435.554 and who is described in paragraph (a) or paragraph (b) of § 435.551.
 - Citation: 42 CFR 435.551 introductory text; 91 FR 33470
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3509 "An applicable individual is an individual who is not a specified excluded individual as defined at"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:688 "The term ‘applicable individual’ means an individual (other than a specified excluded individual"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15745 "The term `applicable"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15746 "individual' means an individual (other than a"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15747 "specified excluded individual"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a person who takes themselves for an applicable individual when an
@@ -1933,9 +2012,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   not meet the requirement. The paragraph's words end in a dash (:3509), and (a) ends "; or" (:3510), so a person
   described in either paragraph is one. The statute is SSA 1902(xx)(9)(A)(i), whose clause (ii) has the State
   determine who is a specified excluded individual, in accordance with standards the Secretary specifies:
-  docs/domain/hr1/119hr1enr-title7-part3.md:698 "as determined by the State (in accordance with standards specified
-  by the Secretary)". Whether a person is an applicable individual, and whether they are a specified excluded
-  individual, are the agency's determinations.
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15778 "as" and :15779 "determined by the State (in accordance
+  with" and :15780 "standards specified by the Secretary)". Whether a person is an applicable individual, and whether
+  they are a specified excluded individual, are the agency's determinations.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 688, and Verified said
+  2026-10-23, read in source; the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:698 "as determined by the State
+  (in accordance with standards specified by the Secretary)""; the stored slip law of Public Law 119-21 holds the same
+  words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### applicable-individual-under-the-state-plan
 
@@ -1943,10 +2026,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   enroll, or are enrolled, under the State plan under § 435.119.
 - Citation: 42 CFR 435.551(a); 91 FR 33470
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3510 "Eligible to enroll or is enrolled under the State plan under"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:690 "who is eligible to enroll (or is enrolled) under the State plan under subsection (a)(10)(A)(i)(VIII)"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15749 "who is eligible to enroll (or"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15750 "is enrolled) under the State plan under"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15751 "subsection (a)(10)(A)(i)(VIII)"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: A person in this group who is told the requirement does not apply to them may not meet it. Paragraph (a)
@@ -1959,6 +2044,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   applicable-individual-under-a-demonstration, and not a specified excluded individual: what-matters-most.md section
   12 lists the error "Age 65+ is exempt", where the correction is that they are outside the group entirely, by a
   different mechanism. Whether a person is eligible under § 435.119 is the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 690, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### applicable-individual-under-a-demonstration
 
@@ -1974,11 +2062,18 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3513 "Not pregnant"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3514 "Not entitled to or enrolled for benefits under part A of title XVIII or enrolled for benefits under part B of title XVIII"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3515 "Not otherwise eligible to enroll under the State plan"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:694 "is otherwise eligible to enroll (or is enrolled) under a waiver of such plan that provides coverage that is equivalent to minimum essential coverage"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:696 "has attained the age of 19 and is under 65 years of age, is not pregnant"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15753 "is otherwise eligible"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15754 "to enroll (or is enrolled) under"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15755 "a waiver of such plan that"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15756 "provides coverage that is"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15757 "equivalent to minimum essential"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15758 "coverage"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15764 "has attained the age"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15765 "of 19 and is under 65 years of"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15766 "age, is not pregnant"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: A person covered through a demonstration who is told the requirement reaches only the State plan's group may
@@ -1998,6 +2093,9 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-21: the Note said "§ 435.4 is not stored and was not read, so the corpus does not say what those
   requirements are."; increment 2.3b stored § 435.4 as of 2026-11-12, and the Note now quotes its definition of minimum
   essential coverage; read in docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml:51.
+- Corrected: 2026-12-29: the 2 Sources cited docs/domain/hr1/119hr1enr-title7-part3.md at lines 694 and 696, and
+  Verified said 2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line
+  by line, and increment 3a retires hr1/; decision record 0037.
 
 ### demonstration-populations-reviewed-for-community-engagement
 
@@ -2088,10 +2186,11 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3639 "father, mother, grandfather, grandmother, brother, sister, stepfather, stepmother, stepbrother, stepsister, uncle, aunt, first cousin, nephew, or niece"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3640 "husband, wife, son, daughter, stepson, stepdaughter, grandson, or granddaughter"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3641 "The spouse of such parent or relative, even after the marriage is terminated by death or divorce"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:710 "who is the parent, guardian, caretaker relative, or family caregiver"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15797 "who is the parent, guardian,"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15798 "caretaker relative, or family caregiver"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a son or daughter who lives with and cares for a disabled parent, and is
@@ -2102,10 +2201,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   disabled individual alone, so it does not reach a dependent child. The preamble builds the definition on § 435.4's,
   which serves the group at § 435.110, and adds the relatives of a disabled individual:
   docs/domain/cms-2454-ifc/2026-11094.xml:790 "based on the relationships listed in the existing definition at"
-  (91 FR 33367). § 435.4 is stored only in the derived copy docs/domain/supporting-regs/42cfr-supporting-sections.txt,
-  and was not read for this row. The relationships a state may add are in
-  caretaker-relative-other-relationships-at-state-option. Whether a person is a caretaker relative, and whether they
-  live with the person and assume primary responsibility for their care, are the agency's determinations.
+  (91 FR 33367). § 435.4 is stored as eCFR's text at docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml, and was not
+  read for this row. The relationships a state may add are in caretaker-relative-other-relationships-at-state-option.
+  Whether a person is a caretaker relative, and whether they live with the person and assume primary responsibility for
+  their care, are the agency's determinations.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 710, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
+- Corrected: 2026-12-29: the Note said "§ 435.4 is stored only in the derived copy
+  docs/domain/supporting-regs/42cfr-supporting-sections.txt, and was not read for this row."; eCFR's XML of § 435.4 was
+  fetched on 2026-11-14 as eCFR's text of 2026-11-12, and increment 3a retires the derived copy; decision record 0037.
 
 ### caretaker-relative-other-relationships-at-state-option
 
@@ -2152,10 +2257,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   care.
 - Citation: 42 CFR 435.554(a), definition of dependent child; 91 FR 33471
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3645 "means a child 13 years of age or under who relies on another individual for care"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:710 "of a dependent child 13 years of age and under or a disabled individual"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15800 "of a dependent"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15801 "child 13 years of age and under or a"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15802 "disabled individual"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a parent of a 14-year-old without a disability who is told the child
@@ -2166,6 +2273,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   :898 "and only for the purpose of determining if a person is a specified excluded individual under section"
   (91 FR 33369). A child of any age who has a disability may be a disabled individual instead; see
   disabled-individual-has-no-age-limit. Whether a child relies on another for care is the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 710, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### disabled-individual-defined
 
@@ -2175,10 +2285,11 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.554(a), definition of disabled individual; 91 FR 33471
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3649 "means an individual who meets the Americans with Disabilities Act definition of disability at 28 CFR 35.108"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3649 "An individual need not be eligible for Medicaid or other Federal programs on the basis of a disability to be a disabled individual under this definition"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:710 "or a disabled individual"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15801 "or a"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15802 "disabled individual"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a caregiver who is told the person they care for must get SSI, SSDI or
@@ -2189,6 +2300,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   definition is stored as eCFR of 2026-10-21, docs/domain/sources/ecfr/2026-10-21/28-cfr-35.108.xml, and rows
   ada-disability-definition, ada-disability-construed-broadly and ada-disability-any-one-or-more-prongs carry its
   paragraph (a). Whether a person meets the ADA definition is the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 710, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### disabled-individual-has-no-age-limit
 
@@ -2691,10 +2805,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   individual as § 435.554 defines both terms.
 - Citation: 42 CFR 435.554(a), definition of family caregiver; 91 FR 33471
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3653 "means an adult family member or other individual who has a significant relationship with, and who provides care within a broad range of assistance to, a dependent child or a disabled individual"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:710 "(as defined in section 2 of the RAISE Family Caregivers Act)"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15799 "(as defined in section 2 of the RAISE"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15800 "Family Caregivers Act)"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a neighbor or friend who gives such care and is told only relatives count
@@ -2705,6 +2820,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   and members of one household: docs/domain/cms-2454-ifc/2026-11094.xml:858 "a family caregiver is not limited to
   legally recognized relatives or members of the same household" (91 FR 33368). Whether a relationship is
   significant and whether care is within a broad range of assistance are the agency's determinations.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 710, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### guardian-defined
 
@@ -2714,10 +2832,11 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.554(a), definition of guardian; 91 FR 33471
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3657 "means an adult appointed by a court to care for and make personal decisions for a dependent child or disabled individual"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3657 "who cannot care for themselves, in accordance with applicable State law"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:710 "who is the parent, guardian, caretaker relative, or family caregiver"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15797 "who is the parent, guardian,"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15798 "caretaker relative, or family caregiver"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; state rule: State guardianship law
 - Note: Could go either way, so dangerous: a person who helps someone without a court's appointment and is told they
@@ -2726,6 +2845,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/cms-2454-ifc/2026-11094.xml:849 "we specify that a guardian has been appointed by a court to care for
   and make personal decisions" (91 FR 33367). Who may be appointed is a matter of State law, not a state election
   under this rule. Whether a person is a guardian is the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 710, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### parent-defined
 
@@ -2734,10 +2856,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   individual, as § 435.554 defines those terms.
 - Citation: 42 CFR 435.554(a), definition of parent; 91 FR 33471
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3661 "means an individual with the legal status of a mother or father, including by adoption, in accordance with applicable State law, who provides some level of care to a dependent child or disabled individual"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:710 "who is the parent, guardian, caretaker relative, or family caregiver"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15797 "who is the parent, guardian,"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15798 "caretaker relative, or family caregiver"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; state rule: State parentage law
 - Note: Could go either way, so dangerous: a parent who gives no care and is told the legal status alone is enough
@@ -2748,6 +2871,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   does not require living with the child or assuming primary responsibility. Who has the legal status is a matter of
   State law, not a state election under this rule. Whether a parent provides some level of care is the agency's
   determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 710, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### specified-excluded-individual-not-subject-to-community-engagement
 
@@ -2757,10 +2883,11 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.554(b); 91 FR 33471
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3663 "is excluded from the definition of an applicable individual as defined at"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3663 "Community engagement is not a condition of eligibility for specified excluded individuals"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:688 "(other than a specified excluded individual"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15746 "(other than a"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15747 "specified excluded individual"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a person who meets a category and is told they must still meet the
@@ -2768,17 +2895,19 @@ that person met it, is the agency's decision, and nothing here decides it.
   meet it. Meeting one category is enough (:3663 "one or more of the categories"). The categories are the ten
   paragraphs of § 435.554(c), which this row does not restate; (c)(5), medical frailty, is increment 2.2's. The
   statute has the State determine who is a specified excluded individual, in accordance with standards the Secretary
-  specifies (docs/domain/hr1/119hr1enr-title7-part3.md:698), and how the State verifies it is § 435.557, which
-  increments 2.2 and 2.6 take. (Added 2026-12-14: § 435.557(a) to (c) are rowed in the topic on how the state verifies,
-  from state-must-verify-from-reliable-information-before-asking-the-person, and the preamble on verifying each
-  exclusion, its section II.I.7, is rowed in the topic on how each activity and exclusion is verified, from
-  state-may-hold-records-to-verify-many-exclusions-and-may-hold-none-for-some on; decision record 0025; full review
-  2026-12-14, corpus R3-9.)
-  Whether a person meets a category is the agency's determination.
+  specifies (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15776 to :15780), and how the State verifies it is
+  § 435.557, which increments 2.2 and 2.6 take. (Added 2026-12-14: § 435.557(a) to (c) are rowed in the topic on how the
+  state verifies, from state-must-verify-from-reliable-information-before-asking-the-person, and the preamble on
+  verifying each exclusion, its section II.I.7, is rowed in the topic on how each activity and exclusion is verified,
+  from state-may-hold-records-to-verify-many-exclusions-and-may-hold-none-for-some on; decision record 0025; full review
+  2026-12-14, corpus R3-9.) Whether a person meets a category is the agency's determination.
 - Corrected: 2026-12-15: the Note said "its section II.I.7, is increment 2.6c's;"; decision record 0027, which gives the
   preamble's section II.I.7 to increment 2.6d.
 - Corrected: 2026-12-19: the Note said "its section II.I.7, is increment 2.6d's under decision record 0027;"; increment
   2.6d rows the preamble's section II.I.7 in the topic on how each activity and exclusion is verified.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 688, and Verified said
+  2026-10-23, read in source; the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:698"; the stored slip law of
+  Public Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### specified-excluded-individual-meets-one-category
 
@@ -2786,10 +2915,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   § 435.554(c), paragraphs (c)(1) to (c)(10).
 - Citation: 42 CFR 435.554(c); 91 FR 33471
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3665 "An individual is a specified excluded individual if he or she meets one of the following:"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:698 "the term ‘specified excluded individual’ means an individual, as determined by the State"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15777 "the term `specified"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15778 "excluded individual' means an individual, as"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15779 "determined by the State"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: burdensome
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: A person who meets one category and is told they must meet more may gather proof nobody can ask of them. The
@@ -2798,6 +2929,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/cms-2454-ifc/2026-11094.xml:760 "We implement this definition at new" § 435.554(c)(1) (91 FR 33365).
   The lead-in is on 91 FR 33471 and the ten paragraphs on 91 FR 33472, by the page marker on line 3666. Paragraph
   (c)(5), medical frailty, is increment 2.2's. Whether a person meets a category is the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 698, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### former-foster-care-child-excluded
 
@@ -2806,10 +2940,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   115-271, regardless of whether they turned age 18 on or after January 1, 2023.
 - Citation: 42 CFR 435.554(c)(1); 91 FR 33472
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3668 "The individual meets the definition of the eligibility group serving former foster care children, described at section 1902(a)(10)(A)(i)(IX) of the Act as amended by Public Law 115-271, regardless of whether the individual turned age 18 on or after January 1, 2023"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:700 "who is described in subsection (a)(10)(A)(i)(IX)"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15781 "who is described in subsection"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15782 "(a)(10)(A)(i)(IX)"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a former foster youth who turned 18 before 2023 and is told the exclusion
@@ -2818,6 +2953,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   preamble reads them are in former-foster-care-criteria-apply-whatever-the-age-18-date. Public Law 115-271 is the
   SUPPORT Act, which is not stored, nor is SSA 1902(a)(10)(A)(i)(IX). Whether a person meets the group's definition is
   the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 700, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### former-foster-care-criteria-apply-whatever-the-age-18-date
 
@@ -2851,11 +2989,14 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Rule: An individual is a specified excluded individual if they meet the definition of Indian at 42 CFR 447.51.
 - Citation: 42 CFR 435.554(c)(2); 91 FR 33472
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3669 "The individual meets the definition of Indian at"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:704 "is an Indian or an Urban Indian"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:706 "is a California Indian described in section 809(a) of such Act"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15784 "is an Indian or an"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15785 "Urban Indian"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15789 "is a California"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15790 "Indian described in section"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15791 "809(a) of such Act"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a California Indian, an Alaska Native or a person eligible for the Indian
@@ -2891,6 +3032,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   preamble's section II.I.7 to increment 2.6d.
 - Corrected: 2026-12-19: the Note said "its section II.I.7, is increment 2.6d's under decision record 0027;"; increment
   2.6d rows the preamble's section II.I.7 in the topic on how each activity and exclusion is verified.
+- Corrected: 2026-12-29: the 2 Sources cited docs/domain/hr1/119hr1enr-title7-part3.md at lines 704 and 706, and
+  Verified said 2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line
+  by line, and increment 3a retires hr1/; decision record 0037.
 
 ### indian-defined-at-447-51
 
@@ -2960,10 +3104,11 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.554(c)(3); 91 FR 33472
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3670 "The individual is a parent, guardian, caretaker relative, or family caregiver, as each is defined in this section, and for family caregivers, meets one of the criteria identified at paragraphs (c)(1)(i)(A) through (C) of this section"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:781 "must also meet certain criteria specified at new"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:710 "who is the parent, guardian, caretaker relative, or family caregiver"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15797 "who is the parent, guardian,"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15798 "caretaker relative, or family caregiver"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a parent, guardian or caretaker relative who is told they must also meet
@@ -2978,6 +3123,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   caretaker-relative-defined, family-caregiver-defined, guardian-defined and parent-defined, each tied to a dependent
   child, 13 or under, or a disabled individual. Whether a person is a parent, guardian, caretaker relative or family
   caregiver is the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 710, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### family-caregiver-excluded-on-one-criterion
 
@@ -3121,10 +3269,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   disability from the Department of Veterans Affairs, rated as 100 percent (total) under 38 U.S.C. 1155.
 - Citation: 42 CFR 435.554(c)(4); 91 FR 33472
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3676 "The individual is a veteran with a temporary or permanent disability from the Department of Veterans Affairs, rated as 100 percent (total) under 38 U.S.C. 1155"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:712 "who is a veteran with a disability rated as total under section 1155 of title 38"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15803 "who is a veteran with a"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15804 "disability rated as total under section"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15805 "1155 of title 38"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a veteran with a temporary total rating who is told only a permanent one
@@ -3135,6 +3285,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   (91 FR 33372). Veterans paid at the total rate for individual unemployability are in
   veteran-paid-at-total-rate-for-unemployability-excluded. 38 U.S.C. 1155 is not stored. Whether a person is a veteran
   with such a rating is the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 712, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### veteran-paid-at-total-rate-for-unemployability-excluded
 
@@ -3177,10 +3330,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   State in accordance with section 407 of the Act.
 - Citation: 42 CFR 435.554(c)(6); 91 FR 33472
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3688 "The individual is compliant with any requirements imposed by the State, in accordance with section 407 of the Act"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:728 "is in compliance with any requirements imposed by the State pursuant to section 407"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15826 "is in compliance with"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15827 "any requirements imposed by the"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15828 "State pursuant to section 407"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; state rule: State TANF work requirements
 - Note: Could go either way, so dangerous: a person in TANF who meets its work requirements and is told they must
@@ -3204,6 +3359,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   § 435.557(b)(2) requires when those data are not available or not reasonably compatible, a reading that keeps each
   source's words; read in docs/domain/cms-2454-ifc/2026-11094.xml:1976 and
   docs/domain/sources/federal-register/C1-2026-11094.xml:49.)
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 728, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### snap-household-member-not-exempt-from-work-requirement-excluded
 
@@ -3212,10 +3370,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   requirement under that Act.
 - Citation: 42 CFR 435.554(c)(7); 91 FR 33472
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3689 "The individual is a member of a household that receives Supplemental Nutrition Assistance Program (SNAP) benefits under 7 U.S.C. 2015 and is not exempt from a work requirement under such Act"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:730 "is a member of a household that receives supplemental nutrition assistance program benefits under the Food and Nutrition Act of 2008 and is not exempt from a work requirement under such Act"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15830 "is a member of a"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15831 "household that receives"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15832 "supplemental nutrition"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15833 "assistance program benefits"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15834 "under the Food and Nutrition Act"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15835 "of 2008 and is not exempt from a"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15836 "work requirement under such Act"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a person in a SNAP household who is subject to SNAP's work rules but not
@@ -3236,6 +3400,9 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-09: the Note said "and it is an open question in docs/domain/open-questions.md."; 7 CFR 273.1,
   stored in increment 2.9, narrows the question under decision record 0022, and it stays open; read in
   docs/domain/sources/ecfr/2026-12-07/7-cfr-273.1.xml:4 and :7.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 730, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### snap-exclusion-covers-general-and-time-limit-work-requirements
 
@@ -3274,12 +3441,14 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.554(c)(8); 91 FR 33472
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3690 "The individual is participating in a drug addiction or alcoholic treatment and rehabilitation program, as defined in section 3(h) of the Food and Nutrition Act of 2008 (7 U.S.C. 2012(h))"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3690 "States may establish a minimum time commitment, consistent with appropriate clinical guidelines, for participation in such a program"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:732 "who is participating in a drug addiction or alcoholic treatment and rehabilitation program"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15837 "who is participating in a"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15838 "drug addiction or alcoholic treatment"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15839 "and rehabilitation program"
 - Tier: regulation
 - State election: yes; the state chooses a minimum time commitment for participation in such a program, consistent
   with appropriate clinical guidelines; where it has not chosen, the rule sets no minimum and the person need only be
   participating
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; state plan amendment
 - Note: Could go either way, so dangerous: a person in a recovery group that is not such a program, told they are
@@ -3291,6 +3460,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   § 435.554(c)(5), which increment 2.2 takes, and the privacy duty of § 435.557(f)(2) for data on this exclusion goes
   with increment 2.2's rows. No state fact records a Colorado minimum. Whether a person is participating is the
   agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 732, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### treatment-program-defined-by-food-and-nutrition-act
 
@@ -3319,10 +3491,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   § 435.1010 defines it.
 - Citation: 42 CFR 435.554(c)(9); 91 FR 33472
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3691 "The individual is an inmate of a public institution, as defined at"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:734 "who is an inmate of a public institution"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15842 "who is an inmate of a"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15843 "public institution"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a person in jail who is told they must still meet the requirement may
@@ -3347,6 +3520,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   person is an inmate"; CMS's deck of December 2026 on community engagement and inmates of a public institution, stored
   in increment 2.9, restates the rule, and the Note now cites it; the Rule is unchanged; read in
   docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt:6 and :114.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 734, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### inmate-means-held-involuntarily-in-custody
 
@@ -3396,10 +3572,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   assistance under section 1902(e)(5) or (16) of the Act.
 - Citation: 42 CFR 435.554(c)(10); 91 FR 33472
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3692 "The individual is pregnant or entitled to postpartum medical assistance under section 1902(e)(5) or (16) of the Act"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:736 "who is pregnant or entitled to postpartum medical assistance under paragraph (5) or (16) of subsection (e)"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15847 "who is pregnant or entitled"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15848 "to postpartum medical assistance under"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15849 "paragraph (5) or (16) of subsection (e)"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a person entitled to postpartum coverage who is told it ended at 60 days
@@ -3412,6 +3590,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   assistance is the agency's determination.
 - Corrected: 2026-12-23: the Note said "SSA 1902(e)(5) and (e)(16) are not stored."; the stored 42 U.S.C. 1396a prints
   (e)(5) at line 361 and (e)(16) from line 529; full review 2026-12-23, rows R1b-10 and corpus R3-1.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 736, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### postpartum-period-runs-from-the-end-of-pregnancy
 
@@ -3449,10 +3630,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement provisions of section 1902(xx) of the Act.
 - Citation: 42 CFR 435.563(a); 91 FR 33479
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4162 "CMS will not approve a section 1115 demonstration project that waives, in whole or in part, the community engagement provisions of section 1902(xx) of the Act"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:748 "Notwithstanding section 1115(a), the provisions of this subsection may not be waived"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15865 "Notwithstanding section 1115(a), the provisions"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15866 "of this subsection may not be waived"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: A person who is told their state has a waiver from the requirement may not meet it. what-matters-most.md
@@ -3470,6 +3652,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   RULE"; § 435.560 carries that exemption, and increment 2.7 takes it."; increment 2.7b-1 wrote the rows on § 435.560,
   and the stored Public Law, a verbatim copy, gives paragraph (11) where the derived copy, whose origin was never
   recorded, gave it in capitals; read in docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15867 to :15870.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 748, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### demonstration-must-meet-every-community-engagement-requirement
 
@@ -3477,10 +3662,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   demonstration authority must ensure compliance with each of the requirements of section 1902(xx) of the Act.
 - Citation: 42 CFR 435.563(b); 91 FR 33479
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4164 "A State implementing the community engagement provisions of section 1902(xx) of the Act through section 1115 demonstration authority must ensure compliance with each of the requirements of section 1902(xx) of the Act"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:564 "or, at the option of the State under a waiver or demonstration project under section 1115 or the State plan"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15423 "or, at the"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15424 "option of the State under a waiver or demonstration project"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15425 "under section 1115 or the State plan"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-23, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: A person in a state that runs the requirement through a demonstration, who is told the demonstration's own
@@ -3489,6 +3676,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   (docs/domain/cms-2454-ifc/2026-11094.xml:3997). The page marker 33480 falls inside the paragraph after its words
   (:4165), so its page is 91 FR 33479. Whether a state's demonstration complies is not a determination about a
   person, and this row does not decide it.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 564, and Verified said
+  2026-10-23, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### adult-group-eligibility-conditions-include-household-income-at-or-below-133-percent-fpl
 
@@ -3570,23 +3760,29 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.554(c)(5); 91 FR 33472
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3677 "The individual is medically frail or otherwise has special medical needs. For purposes of this exclusion:"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3665 "An individual is a specified excluded individual if he or she meets one of the following:"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:714 "who is medically frail or otherwise has special medical needs (as defined by the Secretary), including an individual"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15806 "who is medically frail or"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15807 "otherwise has special medical needs (as"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15808 "defined by the Secretary), including an"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15809 "individual"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-29, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling
 - Note: Could go either way, so dangerous: a person who is medically frail and is told they must still meet the
   requirement may gather proof nobody can ask of them, and a person who is not, told a health condition alone
   excludes them, may not meet it. The statute is SSA 1902(xx)(9)(A)(ii)(V), which leaves the definition to the
-  Secretary and names five groups it includes (docs/domain/hr1/119hr1enr-title7-part3.md:714 to :724); the court in
-  Massachusetts v. Oz read those groups as a floor the definition may not narrow, as
-  medically-frail-impairment-phrase-vacated records. The definition is in medically-frail-defined, its five groups
-  in the five rows after the four court rows, and the State's list of conditions in the four rows after those. How
-  the State verifies the status is § 435.557(f), whose rows follow in this topic. Paragraph (c)(5) is on 91 FR
-  33472, after the page marker on line 3666. Whether a person is medically frail is the agency's determination.
+  Secretary and names five groups it includes (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15806 to
+  :15824); the court in Massachusetts v. Oz read those groups as a floor the definition may not narrow, as
+  medically-frail-impairment-phrase-vacated records. The definition is in medically-frail-defined, its five groups in
+  the five rows after the four court rows, and the State's list of conditions in the four rows after those. How the
+  State verifies the status is § 435.557(f), whose rows follow in this topic. Paragraph (c)(5) is on 91 FR 33472, after
+  the page marker on line 3666. Whether a person is medically frail is the agency's determination.
 - Corrected: 2026-12-29: the Note said "in the five rows after the two court rows"; two court rows on Taylor v. Kennedy
   follow the two on Massachusetts v. Oz; decision record 0013.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 714, and Verified said
+  2026-10-29, read in source; the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:714 to :724"; the stored slip law
+  of Public Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### medically-frail-defined
 
@@ -3612,7 +3808,10 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 "VACATED and SET ASIDE pursuant to 5 U.S.C."
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:29 "enforcing, or otherwise applying this provision to Plaintiff States."
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:15 "State of Colorado"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:714 "who is medically frail or otherwise has special medical needs (as defined by the Secretary), including an individual"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15806 "who is medically frail or"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15807 "otherwise has special medical needs (as"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15808 "defined by the Secretary), including an"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15809 "individual"
 - Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
 - Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
@@ -3643,6 +3842,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   memorandum opinion on 2026-12-28; decision record 0013; read in
   docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
   docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 714, and Verified said
+  2026-12-29, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### medically-frail-impairment-phrase-vacated
 
@@ -3916,7 +4118,9 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3679 "Who is blind or disabled (as defined in section 1614 of the Social Security Act);"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3678 "is defined as an individual whose physical, mental, or other behavioral health condition significantly impairs"
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 "VACATED and SET ASIDE pursuant to 5 U.S.C."
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:716 "who is blind or disabled (as defined in section 1614);"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15810 "who is blind or"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15811 "disabled (as defined in section"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15812 "1614);"
 - Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
 - Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
@@ -3937,6 +4141,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   records.", the Citation said "42 CFR 435.554(c)(5)(i)(A); 91 FR 33472; Massachusetts v. Oz, D. Mass. No.
   1:26-cv-12962, docket entry 148, pp. 1-2" and Verified said "2026-10-29, read in source"; full review 2026-12-29,
   sources S1; decision record 0013; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 716, and Verified said
+  2026-12-29, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### medically-frail-substance-use-disorder
 
@@ -3955,7 +4162,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3680 "With a substance use disorder, excluding an individual in stable recovery (which means, an individual who is in recovery for 5 or more years);"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3678 "is defined as an individual whose physical, mental, or other behavioral health condition significantly impairs"
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 "VACATED and SET ASIDE pursuant to 5 U.S.C."
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:718 "with a substance use disorder;"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15813 "with a substance use"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15814 "disorder;"
 - Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
 - Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
@@ -3967,21 +4175,19 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a person with a substance use disorder in recovery for less than 5
   years, told they are in stable recovery, may meet a requirement that does not apply to them, and a person in
   recovery for 5 or more years, told they are still in the group, may not meet one that does. The statute names the
-  group without the carve-out (docs/domain/hr1/119hr1enr-title7-part3.md:718), and the preamble gives the vacated
-  words as the carve-out's reason: docs/domain/cms-2454-ifc/2026-11094.xml:1030 "since their SUDs are unlikely to
-  significantly impair their ability to comply" (91 FR 33374). The order vacated only the definition's opening
-  words (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:16 to :23), and the States' three
-  challenged provisions did not include the carve-out
+  group without the carve-out (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15813 to :15814), and the
+  preamble gives the vacated words as the carve-out's reason: docs/domain/cms-2454-ifc/2026-11094.xml:1030 "since their
+  SUDs are unlikely to significantly impair their ability to comply" (91 FR 33374). The order vacated only the
+  definition's opening words (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:16 to :23), and the
+  States' three challenged provisions did not include the carve-out
   (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:32 to :36), so that order left it as printed,
   though its memorandum says CMS lacked authority to exclude any subset of individuals in the five groups (:252). Taylor
   v. Kennedy, D. Md. 1:26-cv-03705, vacated the carve-out on 2026-12-28, as
   taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out records. CMS's frailty deck reads stable
-  recovery
-  as 5 or more consecutive years (docs/domain/sources/cms/implementing-medical-frailty-deck-2026-09-08.txt:747,
-  page 31), in an agency guidance row of this topic; the regulation says 5 or more years. A person participating
-  in a treatment program may also be
-  excluded under § 435.554(c)(8), as treatment-program-participant-excluded says. Whether a person has a substance
-  use disorder, and whether they are in stable recovery, is the agency's determination.
+  recovery as 5 or more consecutive years (docs/domain/sources/cms/implementing-medical-frailty-deck-2026-09-08.txt:747,
+  page 31), in an agency guidance row of this topic; the regulation says 5 or more years. A person participating in a
+  treatment program may also be excluded under § 435.554(c)(8), as treatment-program-participant-excluded says. Whether
+  a person has a substance use disorder, and whether they are in stable recovery, is the agency's determination.
 - Corrected: 2026-12-29: the Rule ended "and set aside those words, as medically-frail-impairment-phrase-vacated
   records.", the Citation said "42 CFR 435.554(c)(5)(i)(B); 91 FR 33472; Massachusetts v. Oz, D. Mass. No.
   1:26-cv-12962, docket entry 148, pp. 1-2", Verified said "2026-10-29, read in source" and the Note said "so it stands
@@ -3991,6 +4197,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   Taylor v. Kennedy, D. Md. 1:26-cv-03705, read with its memorandum opinion on 2026-12-28; decision record 0013; read in
   docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
   docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 718, and Verified said
+  2026-12-29, read in source; the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:718"; the stored slip law of
+  Public Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### medically-frail-disabling-mental-disorder
 
@@ -4007,7 +4216,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3681 "With a disabling mental disorder;"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3678 "is defined as an individual whose physical, mental, or other behavioral health condition significantly impairs"
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 "VACATED and SET ASIDE pursuant to 5 U.S.C."
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:720 "with a disabling mental disorder;"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15815 "with a disabling"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15816 "mental disorder;"
 - Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
 - Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
@@ -4028,6 +4238,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   records.", the Citation said "42 CFR 435.554(c)(5)(i)(C); 91 FR 33472; Massachusetts v. Oz, D. Mass. No.
   1:26-cv-12962, docket entry 148, pp. 1-2" and Verified said "2026-10-29, read in source"; full review 2026-12-29,
   sources S1; decision record 0013; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 720, and Verified said
+  2026-12-29, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### medically-frail-disability-impairing-daily-living
 
@@ -4045,7 +4258,10 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3682 "With a physical, intellectual, or developmental disability that significantly impairs their ability to perform one or more activities of daily living; or"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3678 "is defined as an individual whose physical, mental, or other behavioral health condition significantly impairs"
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 "VACATED and SET ASIDE pursuant to 5 U.S.C."
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:722 "that significantly impairs their ability to perform 1 or more activities of daily living"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15819 "that significantly"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15820 "impairs their ability to perform"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15821 "1 or more activities of daily"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15822 "living"
 - Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
 - Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
@@ -4057,18 +4273,21 @@ that person met it, is the agency's decision, and nothing here decides it.
   living, told they must also show it keeps them from meeting the requirement, may meet a requirement that does not
   apply to them, and a person whose disability does not impair an activity of daily living, told any disability
   counts here, may not meet one that does. The test of activities of daily living is the statute's own
-  (docs/domain/hr1/119hr1enr-title7-part3.md:722), and the court read it as showing that Congress knew how to
-  qualify a group and did so here:
+  (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15817 to :15822), and the court read it as showing that
+  Congress knew how to qualify a group and did so here:
   docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:226 "significant that Congress did impose a
   functionality-based limitation" (p. 10). The preamble reads the test as activities of daily living and not
-  instrumental activities of daily living: docs/domain/cms-2454-ifc/2026-11094.xml:1154 "but not IADLs, as IADLs
-  are different from ADLs" (91 FR 33375). Its direction to States to consider the disability's effect on the
-  individual's ability to comply with the requirement (:1154) rests on the vacated words. Whether a person's
-  disability significantly impairs an activity of daily living is the agency's determination.
+  instrumental activities of daily living: docs/domain/cms-2454-ifc/2026-11094.xml:1154 "but not IADLs, as IADLs are
+  different from ADLs" (91 FR 33375). Its direction to States to consider the disability's effect on the individual's
+  ability to comply with the requirement (:1154) rests on the vacated words. Whether a person's disability significantly
+  impairs an activity of daily living is the agency's determination.
 - Corrected: 2026-12-29: the Rule ended "and set aside those words, as medically-frail-impairment-phrase-vacated
   records.", the Citation said "42 CFR 435.554(c)(5)(i)(D); 91 FR 33472; Massachusetts v. Oz, D. Mass. No.
   1:26-cv-12962, docket entry 148, pp. 1-2" and Verified said "2026-10-29, read in source"; full review 2026-12-29,
   sources S1; decision record 0013; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 722, and Verified said
+  2026-12-29, read in source; the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:722"; the stored slip law of
+  Public Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### medically-frail-serious-or-complex-condition
 
@@ -4092,7 +4311,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3683 "or requiring adjustment in non-medical environments"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3678 "is defined as an individual whose physical, mental, or other behavioral health condition significantly impairs"
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 "VACATED and SET ASIDE pursuant to 5 U.S.C."
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:724 "with a serious or complex medical condition;"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15823 "with a serious or"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15824 "complex medical condition;"
 - Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
 - Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
@@ -4115,6 +4335,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   records.", the Citation said "42 CFR 435.554(c)(5)(i)(E); 91 FR 33472; Massachusetts v. Oz, D. Mass. No.
   1:26-cv-12962, docket entry 148, pp. 1-2" and Verified said "2026-10-29, read in source"; full review 2026-12-29,
   sources S1; decision record 0013; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 724, and Verified said
+  2026-12-29, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### state-develops-list-of-frailty-conditions
 
@@ -4243,8 +4466,10 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.557(f)(1); 91 FR 39030; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:106 "The agency must attempt to verify that an individual is a specified excluded individual on the basis that the individual is medically frail or otherwise has special medical needs as defined at"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:106 "using reliable information available to the State, including claim(s) relevant to the individual that have been adjudicated in the preceding 12 months, including those that have been paid, pended or denied, and encounter data, as relevant to the individual."
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:630 "or that an individual is a specified excluded individual under paragraph (9)(A)(ii), the State shall"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:630 "without requiring, where possible, the applicable individual to submit additional information."
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15594 "or that an individual is a specified excluded"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15595 "individual under paragraph (9)(A)(ii), the State shall"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15601 "without requiring, where possible, the applicable"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15602 "individual to submit additional information."
 - Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
 - Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
@@ -4257,25 +4482,25 @@ that person met it, is the agency's decision, and nothing here decides it.
   not answer when it asks them for more, and may not meet a requirement that applies to them, and a person told
   they must prove the status themselves from the start may gather proof the State must first look for. The statute
   has the State use reliable information available to it, without requiring the individual, where possible, to
-  submit additional information (SSA 1902(xx)(5), docs/domain/hr1/119hr1enr-title7-part3.md:630). § 435.557(a)
-  defines reliable information available to the State and lists claims and encounter data among its kinds:
-  docs/domain/sources/federal-register/C1-2026-11094.xml:29 "information necessary for determining eligibility to
-  which the agency has access or should have access", :37 "Claim(s) relevant to the individual that have been
-  adjudicated in the preceding 12 months" and :38 "Encounter data, as relevant to the individual, for the preceding
+  submit additional information (SSA 1902(xx)(5), docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15589 to
+  :15602). § 435.557(a) defines reliable information available to the State and lists claims and encounter data among
+  its kinds: docs/domain/sources/federal-register/C1-2026-11094.xml:29 "information necessary for determining
+  eligibility to which the agency has access or should have access", :37 "Claim(s) relevant to the individual that have
+  been adjudicated in the preceding 12 months" and :38 "Encounter data, as relevant to the individual, for the preceding
   12 months". The States in Massachusetts v. Oz challenged the twelve-month lookback period, which the court's
   memorandum places in § 435.557(a)(vii) and (viii) and whose words this paragraph repeats
-  (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:108 to :110, p. 5), and the court upheld
-  it: :284 to :286, the objections "falling well short of the arbitrary or capricious standard under the APA" (p.
-  12). The States may appeal Count II, on which the judgment gave the defendants partial judgment
+  (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:108 to :110, p. 5), and the court upheld it: :284
+  to :286, the objections "falling well short of the arbitrary or capricious standard under the APA" (p. 12). The States
+  may appeal Count II, on which the judgment gave the defendants partial judgment
   (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-149.txt:19 "partial judgment in favor of" and :20
   "defendants as to Count II."), by 2026-12-28, the time to appeal medically-frail-impairment-phrase-vacated gives.
   Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated the 12-month window on 2026-12-28, as
   taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records; under decision record 0013 that
   vacatur governs within its reach, and the ruling in Massachusetts v. Oz that upholds the window changes no row. The
-  definition this paragraph cites is in medically-frail-defined. Paragraph (f) is on 91 FR 39030, after the page
-  marker on line 100. (Added 2026-12-14: what date the 12 months count back from is the open question "Which date do the
-  12 months of claims and encounter data in 42 CFR 435.557(a)(vii) and (a)(viii) count back from?"; full review
-  2026-12-14, corpus R3-4.) Whether a person is medically frail is the agency's determination.
+  definition this paragraph cites is in medically-frail-defined. Paragraph (f) is on 91 FR 39030, after the page marker
+  on line 100. (Added 2026-12-14: what date the 12 months count back from is the open question "Which date do the 12
+  months of claims and encounter data in 42 CFR 435.557(a)(vii) and (a)(viii) count back from?"; full review 2026-12-14,
+  corpus R3-4.) Whether a person is medically frail is the agency's determination.
 - Corrected: 2026-12-29: the Rule ended "and encounter data, as relevant to the individual.", the Citation said "42 CFR
   435.557(f)(1); 91 FR 39030", Verified said "2026-10-29, read in source" and the Note said "Taylor v. Kennedy, D. Md.
   1:26-cv-03705, still challenges the 12-month window (ledger L1-12), and on 2026-10-29 its docket held no order on a
@@ -4283,6 +4508,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   Md. 1:26-cv-03705, read with its memorandum opinion on 2026-12-28; decision record 0013; read in
   docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
   docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96.
+- Corrected: 2026-12-29: the 2 Sources cited docs/domain/hr1/119hr1enr-title7-part3.md at lines 630 and 630, and
+  Verified said 2026-12-29, read in source; the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:630"; the stored
+  slip law of Public Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision
+  record 0037.
 
 ### frailty-documentation-or-sworn-statement-before-2028
 
@@ -4724,20 +4953,19 @@ that person met it, is the agency's decision, and nothing here decides it.
   proof before the State has looked may gather what it would not have asked for. The regulation has the State
   attempt verification from reliable information first, as frailty-verified-first-from-reliable-information says,
   and the statute has it do so without requiring the individual, where possible, to submit additional information
-  (SSA 1902(xx)(5), docs/domain/hr1/119hr1enr-title7-part3.md:630); this row adds the order, before the person is
-  asked. § 435.557(a) defines reliable information available to the State:
-  docs/domain/sources/federal-register/C1-2026-11094.xml:29 "information necessary for determining eligibility to
-  which the agency has access or should have access". The court upheld the twelve-month lookback period
-  (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:284 to :286, p. 12), and the States may
-  appeal Count II, on which the judgment gave the defendants partial judgment
+  (SSA 1902(xx)(5), docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15589 to :15602); this row adds the order,
+  before the person is asked. § 435.557(a) defines reliable information available to the State:
+  docs/domain/sources/federal-register/C1-2026-11094.xml:29 "information necessary for determining eligibility to which
+  the agency has access or should have access". The court upheld the twelve-month lookback period
+  (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:284 to :286, p. 12), and the States may appeal
+  Count II, on which the judgment gave the defendants partial judgment
   (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-149.txt:19 "partial judgment in favor of" and :20
   "defendants as to Count II."), by 2026-12-28, the time to appeal medically-frail-impairment-phrase-vacated gives.
   Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated the 12-month window on 2026-12-28, as
   taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records; under decision record 0013 that
   vacatur governs within its reach, and the ruling in Massachusetts v. Oz that upholds the window changes no row. Lines
-  1933 and 1952 are on 91 FR 33405 and
-  33407, after the page markers on lines 1884 and 1945. Whether a person is medically frail is the agency's
-  determination.
+  1933 and 1952 are on 91 FR 33405 and 33407, after the page markers on lines 1884 and 1945. Whether a person is
+  medically frail is the agency's determination.
 - Corrected: 2026-12-29: the Rule ended "applications and forms used at application and renewal.", the Citation said
   "Preamble to 42 CFR 435.557(f)(1); 91 FR 33405; 91 FR 33407", Verified said "2026-10-29, read in source" and the Note
   said "Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the 12-month window (ledger L1-12); on 2026-10-29 its
@@ -4745,6 +4973,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   in Taylor v. Kennedy, D. Md. 1:26-cv-03705, read with its memorandum opinion on 2026-12-28; decision record 0013; read
   in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
   docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:630"; the stored slip law of Public
+  Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### missing-claims-cannot-defeat-frailty-exclusion
 
@@ -5353,10 +5583,12 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3623 "for a month if"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3624 "(a) For part or all of that month, the individual was:"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3629 "(b) At any point during the 3-month period ending on the first day of that month, the individual was an inmate of a public institution."
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:592 "The State shall deem an applicable individual to have demonstrated community engagement under paragraph (2) for a month"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15489 "The State shall deem an applicable individual to"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15493 "have demonstrated community engagement under paragraph"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15494 "(2) for a month"
 - Tier: regulation
 - State election: no
-- Verified: 2026-11-13, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a person told an exception covers a month it does not may not meet the
@@ -5371,6 +5603,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   specified-excluded-individual-is-a-mandatory-exception, and the months after release are
   inmate-in-the-3-months-before-the-month-is-a-mandatory-exception. The section is on 91 FR 33471, between the page
   markers on lines 3593 and 3666. Whether a person met an exception for a month is the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 592, and Verified said
+  2026-11-13, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### under-19-for-part-of-the-month-is-a-mandatory-exception
 
@@ -5379,10 +5614,10 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.553(a)(1); 91 FR 33471
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3624 "(a) For part or all of that month, the individual was:"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3625 "(1) Under the age of 19 years;"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:600 "under the age of 19;"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15503 "under the age of 19;"
 - Tier: regulation
 - State election: no
-- Verified: 2026-11-13, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a person who turned 19 during a month, told only months spent wholly
@@ -5400,6 +5635,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   before a person became an applicable individual, and parts of months (an inference). The requirement's own age
   range is in applicable-individual-under-the-state-plan. Whether a person was under 19 for part of a month is the
   agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 600, and Verified said
+  2026-11-13, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### medicare-part-a-or-b-is-a-mandatory-exception
 
@@ -5409,10 +5647,14 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.553(a)(2); 91 FR 33471
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3624 "(a) For part or all of that month, the individual was:"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3626 "(2) Entitled to or enrolled for Medicare benefits under part A or enrolled for benefits under part B of title XVIII of the Act;"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:602 "entitled to, or enrolled for, benefits under part A of title XVIII, or enrolled for benefits under part B of title XVIII"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15504 "entitled to, or"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15505 "enrolled for, benefits under"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15506 "part A of title XVIII, or"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15507 "enrolled for benefits under part"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15508 "B of title XVIII"
 - Tier: regulation
 - State election: no
-- Verified: 2026-11-13, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a person who could enroll in part B and has not, told qualifying is
@@ -5448,6 +5690,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   under part A or B"), so this exception reaches mostly months reviewed before a person became an applicable
   individual, and parts of months (an inference), as under-19-for-part-of-the-month-is-a-mandatory-exception sets
   out. Whether a person was entitled to or enrolled in Medicare for part of a month is the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 602, and Verified said
+  2026-11-13, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### mandatory-coverage-group-is-a-mandatory-exception
 
@@ -5457,10 +5702,12 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.553(a)(3); 91 FR 33471
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3624 "(a) For part or all of that month, the individual was:"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3627 "(3) Described in any mandatory coverage groups in subclauses (I) through (VII) of section 1902(a)(10)(A)(i) of the Act under the Medicaid State plan; or,"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:604 "described in any of subclauses (I) through (VII) of subsection (a)(10)(A)(i)"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15509 "described in any of"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15510 "subclauses (I) through (VII) of"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15511 "subsection (a)(10)(A)(i)"
 - Tier: regulation
 - State election: no
-- Verified: 2026-11-13, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a person described in one of the groups for part of a month, told only
@@ -5479,6 +5726,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   before a person became an applicable individual, and parts of months (an inference), as
   under-19-for-part-of-the-month-is-a-mandatory-exception sets out. Whether a person was described in a group for
   part of a month is the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 604, and Verified said
+  2026-11-13, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### specified-excluded-individual-is-a-mandatory-exception
 
@@ -5487,10 +5737,12 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.553(a)(4); 91 FR 33471
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3624 "(a) For part or all of that month, the individual was:"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3628 "(4) A specified excluded individual as defined at"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:596 "was a specified excluded individual (as defined in paragraph (9)(A)(ii)); or"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15499 "was a specified excluded"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15500 "individual (as defined in paragraph"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15501 "(9)(A)(ii)); or"
 - Tier: regulation
 - State election: no
-- Verified: 2026-11-13, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a person whose exclusion ended partway through the period reviewed, told
@@ -5502,6 +5754,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   person who is a specified excluded individual now is not deemed compliant, as
   specified-excluded-individuals-are-not-deemed-compliant says. Whether a person was a specified excluded
   individual for part of a month is the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 596, and Verified said
+  2026-11-13, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### inmate-in-the-3-months-before-the-month-is-a-mandatory-exception
 
@@ -5510,10 +5765,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   institution.
 - Citation: 42 CFR 435.553(b); 91 FR 33471
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3629 "(b) At any point during the 3-month period ending on the first day of that month, the individual was an inmate of a public institution."
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:606 "at any point during the 3-month period ending on the first day of such month, the individual was an inmate of a public institution"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15512 "at any point during the 3-month period"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15513 "ending on the first day of such month, the"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15514 "individual was an inmate of a public institution"
 - Tier: regulation
 - State election: no
-- Verified: 2026-11-13, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a person released from jail, told the exception covers only the months
@@ -5543,6 +5800,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   was an inmate"; CMS's deck of December 2026 on community engagement and inmates of a public institution, stored in
   increment 2.9, restates the rule and applies it in its scenarios 3 to 5, and the Note now cites it; the Rule is
   unchanged; read in docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt:6 and :130.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 606, and Verified said
+  2026-11-13, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### mandatory-group-receiving-cash-assistance
 
@@ -6484,13 +6744,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   1902(xx)(3)(A) of the Act not to seek further information from the applicable individual.
 - Citation: 42 CFR 435.557(g)(1); 91 FR 39030
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:121 "except that if the individual provided information on an application, renewal or other State form, or when reporting a change in circumstances in accordance with paragraph (b)(4) of this section indicating they qualify for an exception and there is no reliable information available to the State, the State may elect the option under section 1902(xx)(3)(A) of the Act not to seek further information from the applicable individual."
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:592 "and may elect to not require an individual to verify information resulting in such deeming"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15494 "and may elect to not require an"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15495 "individual to verify information resulting in such"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15496 "deeming"
 - Tier: regulation
 - State election: yes; the state chooses whether to elect the option not to seek further information from the
   individual where they indicated on a form or in a change report that they qualify and there is no reliable
   information available to the State; where it has not chosen, § 435.557(b)(2) applies and the agency must seek
   additional information from the individual
-- Verified: 2026-11-13, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; state plan amendment
 - Note: Could go either way, so dangerous: a person in a State that has not elected the option, told their word on
@@ -6504,13 +6766,19 @@ that person met it, is the agency's decision, and nothing here decides it.
   related to the community engagement requirement under this subpart from the individuals and via the modalities
   specified at" § 435.907(a), which increment 3 takes. § 435.557(a) defines reliable information available to the
   State: :29 "information necessary for determining eligibility to which the agency has access or should have
-  access". The statute, SSA 1902(xx)(3)(A), which increment 3 takes, lets the State "elect to not require an
-  individual to verify information resulting in such deeming" (docs/domain/hr1/119hr1enr-title7-part3.md:592); the
-  preamble says CMS interprets it to allow this only where the individual so indicated and there is no reliable
-  information available to the State (docs/domain/cms-2454-ifc/2026-11094.xml:1997, 91 FR 33409). The preamble also
-  says States may require documentation, if it is reasonably available, where there is no reliable information
-  available to the State, and are encouraged to do so (:1997). No state fact records whether Colorado elected the
-  option. Whether a person qualifies for an exception is the agency's determination.
+  access". The statute, SSA 1902(xx)(3)(A), which has no row of its own under decision record 0037, lets the State
+  "elect to not require an individual to verify information resulting in such deeming"
+  (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15488 to :15496); the preamble says CMS interprets it to
+  allow this only where the individual so indicated and there is no reliable information available to the State
+  (docs/domain/cms-2454-ifc/2026-11094.xml:1997, 91 FR 33409). The preamble also says States may require documentation,
+  if it is reasonably available, where there is no reliable information available to the State, and are encouraged to do
+  so (:1997). No state fact records whether Colorado elected the option. Whether a person qualifies for an exception is
+  the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 592, and Verified said
+  2026-11-13, read in source; the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:592"; the stored slip law of
+  Public Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
+- Corrected: 2026-12-29: the Note said "The statute, SSA 1902(xx)(3)(A), which increment 3 takes,"; decision record 0037
+  gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### mandatory-exception-covers-a-reviewed-month-after-an-exclusion-ends
 
@@ -6679,11 +6947,15 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.555(a); 91 FR 33472
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3700 "At State option, the agency may provide that an applicable individual"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3700 "for a month in which, for all or part of such month, the individual experiences any one of the short-term hardship events described in paragraph (d) of this section."
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:610 "The State plan (or waiver of such plan) may provide, in the case of an applicable individual who experiences a short-term hardship event during a month"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15517 "The"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15518 "State plan (or waiver of such plan) may provide,"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15519 "in the case of an applicable individual who"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15520 "experiences a short-term hardship event during a"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15521 "month"
 - Tier: regulation
 - State election: yes; the state chooses whether to provide the short-term hardship exception; where it has not
   chosen, no short-term hardship event deems a month met
-- Verified: 2026-11-14, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; state plan amendment
 - Note: Could go either way, so dangerous: a person in a State that has not elected the exception, told a hospital
@@ -6699,6 +6971,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   mandatory-exception-deemed-to-have-met-the-requirement-for-the-month, this one exists only where the State
   elects it. Colorado's election is a Colorado fact, which increment 4 writes. Whether a person experienced a
   short-term hardship event in a month is the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 610, and Verified said
+  2026-11-14, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### hardship-dependent-minor-child-living-with-the-individual
 
@@ -6787,13 +7062,15 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a person in the hospital whose spouse is told only the person can ask for
   the exception may lose the month, and a friend with no standing, told anyone may ask, may send a request the State
   need not accept. The term is used where an individual acting on behalf may request the exception, in
-  § 435.555(c)(2)(i) and (v) and (d). § 435.907(a) is increment 3's and is not stored. The preamble lists the
-  individuals it describes: "the applicable individual; an adult in the applicable individual's household, as
-  defined in" § 435.603(f), "or family, as defined in section 36B(d)(1) of the Code; an authorized representative of
-  the applicable individual; or, if the" applicable individual is a minor or incapacitated, "someone acting
-  responsibly" on their behalf (docs/domain/cms-2454-ifc/2026-11094.xml:1410 and :1412, 91 FR 33381-33382). That
-  list is the preamble's, not the regulation's. Whether a person may act on another's behalf is the agency's
-  determination.
+  § 435.555(c)(2)(i) and (v) and (d). § 435.907(a) is increment 3's and is stored at
+  docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:4. The preamble lists the individuals it describes: "the
+  applicable individual; an adult in the applicable individual's household, as defined in" § 435.603(f), "or family, as
+  defined in section 36B(d)(1) of the Code; an authorized representative of the applicable individual; or, if the"
+  applicable individual is a minor or incapacitated, "someone acting responsibly" on their behalf
+  (docs/domain/cms-2454-ifc/2026-11094.xml:1410 and :1412, 91 FR 33381-33382). That list is the preamble's, not the
+  regulation's. Whether a person may act on another's behalf is the agency's determination.
+- Corrected: 2026-12-29: the Note said "§ 435.907(a) is increment 3's and is not stored."; increment 3a stores eCFR's
+  XML of § 435.907; decision record 0037.
 
 ### hardship-procedures-part-of-noncompliance-procedures
 
@@ -6819,8 +7096,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   provisions (:1370) and cites section 1917 and the Deficit Reduction Act of 2005 in footnotes 85 and 88 (:1356,
   :1389), none stored except the manual's Chapter 3, which the rule adopts in its own words here, so the manual's
   procedures get no rows of their own. The statute leaves the procedures to the State "in accordance with standards
-  specified by the Secretary" (docs/domain/hr1/119hr1enr-title7-part3.md:610). Whether a State followed them for a
-  person is the agency's determination.
+  specified by the Secretary" (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15517 to :15529). Whether a
+  State followed them for a person is the agency's determination.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:610"; the stored slip law of Public
+  Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### notice-that-the-state-offers-a-hardship-exception
 
@@ -6963,12 +7242,14 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.555(d) introductory text; 91 FR 33473
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3738 "A short-term hardship event exists when, for all or part of a month, and subject to a request in the circumstances described in paragraphs (d)(1) and (4) of this section by an applicable individual or an individual acting on behalf of the applicable individual"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3738 "the criteria for any of the following circumstances are met:"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:610 "upon the request of such individual, a short-term hardship event described in subclause (I) or (III) of clause (ii)"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:612 "for part or all of such month"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15525 "upon the request of such individual,"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15526 "a short-term hardship event described in subclause"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15527 "(I) or (III) of clause (ii)"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15533 "for part or all of such month"
 - Tier: regulation
 - State election: yes; the state chooses whether to provide the short-term hardship exception; where it has not
   chosen, no short-term hardship event deems a month met
-- Verified: 2026-11-14, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; state plan amendment
 - Note: Could go either way, so dangerous: a person in the hospital for two days of a month, told the stay must last
@@ -6981,6 +7262,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   91 FR 33382), as individual-acting-on-behalf-defined sets out. The circumstances are
   hospital-nursing-facility-icf-or-psychiatric-stay-is-a-hardship-event and the rows after it. Whether the
   criteria are met for a month is the agency's determination.
+- Corrected: 2026-12-29: the 2 Sources cited docs/domain/hr1/119hr1enr-title7-part3.md at lines 610 and 612, and
+  Verified said 2026-11-14, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line
+  by line, and increment 3a retires hr1/; decision record 0037.
 
 ### hospital-nursing-facility-icf-or-psychiatric-stay-is-a-hardship-event
 
@@ -6996,12 +7280,18 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3741 "services in an intermediate care facility for individuals with intellectual disabilities as defined at"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3741 "or inpatient psychiatric hospital services including the services defined at"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3741 "for individuals under the age of 21 without regard to whether such services are in an institution for mental diseases; or"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:614 "such individual receives inpatient hospital services, nursing facility services, services in an intermediate care facility for individuals with intellectual disabilities, inpatient psychiatric hospital services"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15534 "such individual receives"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15535 "inpatient hospital services, nursing"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15536 "facility services, services in an"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15537 "intermediate care facility for"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15538 "individuals with intellectual"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15539 "disabilities, inpatient psychiatric"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15540 "hospital services"
 - Tier: regulation
 - State election: yes; the state chooses whether to provide the short-term hardship exception, and what it counts as
   inpatient psychiatric hospital services beyond those § 440.160 defines; where it has not chosen, no stay deems a month
   met
-- Verified: 2026-11-14, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; state plan amendment
 - Note: Could go either way, so dangerous: a person in a nursing facility for part of a month, told only a hospital
@@ -7018,6 +7308,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   a person receiving these services may be a specified excluded individual as medically frail (:1418), in which case
   the exception does not reach them (§ 435.555(f)). Whether a person received the services in a month is the
   agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 614, and Verified said
+  2026-11-14, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### critical-access-hospital-stay-is-a-hardship-event
 
@@ -7027,11 +7320,15 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3740 "(1) The applicable individual receives:"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3742 "(ii) Other services of similar acuity, including:"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3743 "(A) Inpatient services furnished in a critical access hospital consistent with"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:614 "or such other services of similar acuity (including outpatient care relating to other services specified in this subclause) as the Secretary determines appropriate;"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15540 "or such other"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15541 "services of similar acuity (including"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15542 "outpatient care relating to other"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15543 "services specified in this subclause) as"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15544 "the Secretary determines appropriate;"
 - Tier: regulation
 - State election: yes; the state chooses whether to provide the short-term hardship exception; where it has not
   chosen, no stay deems a month met
-- Verified: 2026-11-14, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; state plan amendment
 - Note: Could go either way, so dangerous: a person admitted to a small rural hospital, told only a full hospital
@@ -7044,6 +7341,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   language (docs/domain/cms-2454-ifc/2026-11094.xml:1426, 91 FR 33383), and that a person may receive
   Medicaid-covered inpatient services in a critical access hospital "in States that cover such services" (:1427).
   Whether a person received the services in a month is the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 614, and Verified said
+  2026-11-14, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### emergency-hospital-stay-is-a-hardship-event
 
@@ -7136,11 +7436,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   ask, and a person receiving ordinary outpatient care, told any care counts, may not meet the requirement. The
   test is that, without the services, the person would likely receive one of the services the paragraph lists,
   (d)(1)(i) and (d)(1)(ii)(A) to (D); (E) itself is not among them. The statute names "outpatient care relating to
-  other services specified in this subclause" (docs/domain/hr1/119hr1enr-title7-part3.md:614); that (E) is how the
-  regulation carries it is an inference. The preamble's reading of how a State identifies these services is at
-  docs/domain/cms-2454-ifc/2026-11094.xml:1457 to :1464, and its footnotes 89 and 90 cite CMS material on
-  rebalancing long-term services and supports as background (:1432 to :1447), not stored, on which no reading
-  rests. Whether services would likely have led to a stay is the agency's determination.
+  other services specified in this subclause" (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15534 to
+  :15544); that (E) is how the regulation carries it is an inference. The preamble's reading of how a State identifies
+  these services is at docs/domain/cms-2454-ifc/2026-11094.xml:1457 to :1464, and its footnotes 89 and 90 cite CMS
+  material on rebalancing long-term services and supports as background (:1432 to :1447), not stored, on which no
+  reading rests. Whether services would likely have led to a stay is the agency's determination.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:614"; the stored slip law of Public
+  Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### inpatient-as-defined-at-440-2
 
@@ -7174,12 +7476,20 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.555(d)(2) introductory text; 91 FR 33473
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3750 "(2) The applicable individual resides in a county or equivalent unit of local government in which there exists an emergency or disaster declared by the President pursuant to the National Emergencies Act"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3752 "or the Robert T. Stafford Disaster and Emergency Assistance Act"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:616 "such individual resides in a county (or equivalent unit of local government)"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:618 "in which there exists an emergency or disaster declared by the President pursuant to the National Emergencies Act or the Robert T. Stafford Disaster Relief and Emergency Assistance Act; or"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15545 "such individual resides in a"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15546 "county (or equivalent unit of local"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15547 "government)"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15548 "in which there exists"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15549 "an emergency or disaster"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15550 "declared by the President"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15551 "pursuant to the National"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15552 "Emergencies Act or the Robert T."
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15553 "Stafford Disaster Relief and"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15554 "Emergency Assistance Act; or"
 - Tier: regulation
 - State election: yes; the state chooses whether to provide the short-term hardship exception; where it has not
   chosen, no declared emergency or disaster deems a month met
-- Verified: 2026-11-14, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; state plan amendment; court ruling
 - Note: Could go either way, so dangerous: a person in a county under a declared major disaster, told they must
@@ -7188,20 +7498,24 @@ that person met it, is the agency's decision, and nothing here decides it.
   reaches. The person makes no request (§ 435.555(e), no-request-needed-for-county-hardship-events), and the State
   applies the exception without asking for information (county-hardship-exception-applied-automatically). The
   regulation names the "Robert T. Stafford Disaster and Emergency Assistance Act" (:3752), without the "Relief" of
-  the statute's name for it (docs/domain/hr1/119hr1enr-title7-part3.md:618) and of the preamble's
-  (docs/domain/cms-2454-ifc/2026-11094.xml:1337, 91 FR 33379); the citation it gives, 42 U.S.C. 5121 et seq., is
-  the same Act. Both kinds of declaration are facts a public body publishes, so under decision record 0015 they are
-  cited here, not rowed: a national emergency is declared by proclamation, which "shall immediately be transmitted
-  to the Congress and published in the Federal Register"
-  (docs/domain/sources/govinfo/50-usc-1621-2024-edition-2026-11-14.html:17, 50 U.S.C. 1621(a)), and the Stafford
-  Act defines an emergency and a major disaster each by "the determination of the President"
-  (docs/domain/sources/govinfo/42-usc-5122-2024-edition-2026-11-14.html:18 and :19, 42 U.S.C. 5122(1) and (2)).
-  Decision record 0007 says the Massachusetts v. Oz complaint names § 435.555(d)(2)(i) and (iv) and its motion does
-  not press them; the research says the States dropped the emergency-declaration claim, citing docket entry 103
-  (docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:18), and ledger L3-3 records that as confirmed,
-  "ECF 103 n.1 citing ¶¶ 213, 220(e), V" (docs/domain/research/2026-10-16-policy/ledger.md:135). (Unverified
-  2026-11-14: no stored source holds this; searched docs/domain/sources/courts/.) Whether a person resides in such
-  a county is the agency's determination.
+  the statute's name for it (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15548 to :15554) and of the
+  preamble's (docs/domain/cms-2454-ifc/2026-11094.xml:1337, 91 FR 33379); the citation it gives, 42 U.S.C. 5121 et seq.,
+  is the same Act. Both kinds of declaration are facts a public body publishes, so under decision record 0015 they are
+  cited here, not rowed: a national emergency is declared by proclamation, which "shall immediately be transmitted to
+  the Congress and published in the Federal Register"
+  (docs/domain/sources/govinfo/50-usc-1621-2024-edition-2026-11-14.html:17, 50 U.S.C. 1621(a)), and the Stafford Act
+  defines an emergency and a major disaster each by "the determination of the President"
+  (docs/domain/sources/govinfo/42-usc-5122-2024-edition-2026-11-14.html:18 and :19, 42 U.S.C. 5122(1) and (2)). Decision
+  record 0007 says the Massachusetts v. Oz complaint names § 435.555(d)(2)(i) and (iv) and its motion does not press
+  them; the research says the States dropped the emergency-declaration claim, citing docket entry 103
+  (docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:18), and ledger L3-3 records that as confirmed, "ECF
+  103 n.1 citing ¶¶ 213, 220(e), V" (docs/domain/research/2026-10-16-policy/ledger.md:135). (Unverified 2026-11-14: no
+  stored source holds this; searched docs/domain/sources/courts/.) Whether a person resides in such a county is the
+  agency's determination.
+- Corrected: 2026-12-29: the 2 Sources cited docs/domain/hr1/119hr1enr-title7-part3.md at lines 616 and 618, and
+  Verified said 2026-11-14, read in source; the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:618"; the stored
+  slip law of Public Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision
+  record 0037.
 
 ### national-emergency-must-affect-ability-to-meet-the-requirement
 
@@ -7232,21 +7546,22 @@ that person met it, is the agency's decision, and nothing here decides it.
   to :20, 50 U.S.C. 1622(a)), and otherwise "shall terminate on the anniversary of the declaration" unless the
   President publishes in the Federal Register a notice that it continues (:37, 50 U.S.C. 1622(d)). The statute's
   event is a county "in which there exists an emergency or disaster declared by the President pursuant to the
-  National Emergencies Act" (docs/domain/hr1/119hr1enr-title7-part3.md:618), with no words on the emergency's
-  effect; the preamble reads section 1902(xx)(3)(B)(ii)(II) of the Act "as describing circumstances that affect an
-  individual's ability to demonstrate community engagement" (docs/domain/cms-2454-ifc/2026-11094.xml:1515) and sets
-  the test of effect "Consistent with our authority to specify standards for the procedures established by States
+  National Emergencies Act" (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15548 to :15554), with no words on
+  the emergency's effect; the preamble reads section 1902(xx)(3)(B)(ii)(II) of the Act "as describing circumstances that
+  affect an individual's ability to demonstrate community engagement" (docs/domain/cms-2454-ifc/2026-11094.xml:1515) and
+  sets the test of effect "Consistent with our authority to specify standards for the procedures established by States
   for short-term hardship under section 1902(xx)(3)(B)(i) of the Act" (:1522, 91 FR 33385). Whether the test, as the
-  preamble reads the statute, is within the statute's event is
-  the open question "Is the test of an emergency's effect in 42 CFR 435.555(d)(2)(i) within the statute's event?"
-  in docs/domain/open-questions.md. The rule does not say who decides whether an emergency affects that ability,
-  beyond the State's notice of its plan to CMS and CMS's review of its use (:3761, :3762), and any reading of who
-  decides is an inference. That the Massachusetts v. Oz complaint names this paragraph and its motion does not press
-  it rests on decision record 0007, the research (docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:18)
-  and ledger L3-3 (docs/domain/research/2026-10-16-policy/ledger.md:135), as
-  declared-emergency-or-disaster-in-the-county-is-a-hardship-event says. (Unverified 2026-11-14: no stored source
-  holds this; searched docs/domain/sources/courts/.) Whether a person resides in the county is the agency's
-  determination.
+  preamble reads the statute, is within the statute's event is the open question "Is the test of an emergency's effect
+  in 42 CFR 435.555(d)(2)(i) within the statute's event?" in docs/domain/open-questions.md. The rule does not say who
+  decides whether an emergency affects that ability, beyond the State's notice of its plan to CMS and CMS's review of
+  its use (:3761, :3762), and any reading of who decides is an inference. That the Massachusetts v. Oz complaint names
+  this paragraph and its motion does not press it rests on decision record 0007, the research
+  (docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:18) and ledger L3-3
+  (docs/domain/research/2026-10-16-policy/ledger.md:135), as
+  declared-emergency-or-disaster-in-the-county-is-a-hardship-event says. (Unverified 2026-11-14: no stored source holds
+  this; searched docs/domain/sources/courts/.) Whether a person resides in the county is the agency's determination.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:618"; the stored slip law of Public
+  Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### state-notifies-cms-of-a-national-emergency-exception
 
@@ -7328,14 +7643,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   FEMA's term into this paragraph (:1527, :1530), and FEMA's definition is incident-period-defined. The preamble's
   account rests on a Congressional Research Service product, IN12106, at its footnote 94 (:1538), a secondary
   source, not stored. The regulation names the "Robert T. Stafford Disaster and Emergency Assistance Act" (:3764),
-  without the "Relief" of the statute's name for it (docs/domain/hr1/119hr1enr-title7-part3.md:618) and of the
-  preamble's (:1337). That the Massachusetts v. Oz complaint names this paragraph and its motion does not press it
-  rests on decision record 0007, the research (docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:18)
-  and ledger L3-3 (docs/domain/research/2026-10-16-policy/ledger.md:135), as
-  declared-emergency-or-disaster-in-the-county-is-a-hardship-event says. (Unverified 2026-11-14: no stored source
-  holds this; searched docs/domain/sources/courts/.) Which months a declaration's incident
-  period covers is a fact FEMA publishes, and whether a person resides in the declared area is the agency's
-  determination.
+  without the "Relief" of the statute's name for it (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15548 to
+  :15554) and of the preamble's (:1337). That the Massachusetts v. Oz complaint names this paragraph and its motion does
+  not press it rests on decision record 0007, the research
+  (docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:18) and ledger L3-3
+  (docs/domain/research/2026-10-16-policy/ledger.md:135), as
+  declared-emergency-or-disaster-in-the-county-is-a-hardship-event says. (Unverified 2026-11-14: no stored source holds
+  this; searched docs/domain/sources/courts/.) Which months a declaration's incident period covers is a fact FEMA
+  publishes, and whether a person resides in the declared area is the agency's determination.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:618"; the stored slip law of Public
+  Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### stafford-act-exception-extended-where-barriers-persist
 
@@ -7377,12 +7694,14 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3768 "that the applicable individual resides in a county or equivalent unit of local government in which the unemployment rate is at or above the lesser of"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3769 "(i) 8 percent; or"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3770 "(ii) 1.5 times the national unemployment rate."
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:620 "subject to a request from the State to the Secretary"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15555 "subject to a"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15556 "request from the State to the"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15557 "Secretary"
 - Tier: regulation
 - State election: yes; the state chooses whether to provide the short-term hardship exception and whether to request
   the unemployment exception for a county, which CMS must determine meets the threshold; where it has not chosen,
   high unemployment deems no month met
-- Verified: 2026-11-14, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; state plan amendment
 - Note: Could go either way, so dangerous: a person in a county where unemployment has passed 8 percent, told the
@@ -7400,6 +7719,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   request (no-request-needed-for-county-hardship-events). Whether CMS has approved the exception for a county, and
   for which months, is a fact CMS and the State hold; whether a person resides there is the agency's
   determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 620, and Verified said
+  2026-11-14, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### travel-for-medical-care-is-a-hardship-event
 
@@ -7410,12 +7732,17 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.555(d)(4) introductory text; 91 FR 33473
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3771 "(4) The applicable individual, or the dependent of such individual, must travel outside of their community of residence for an extended period of time (which could be for part or all of a month or longer) to receive medical services necessary to treat a serious or complex medical condition, as defined at"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3771 "that are not available within their community of residence."
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:626 "such individual or their dependent must travel outside of their community for an extended period of time to receive medical services necessary to treat a serious or complex medical condition"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15570 "such individual or their"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15571 "dependent must travel outside of their"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15572 "community for an extended period of time"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15573 "to receive medical services necessary to"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15574 "treat a serious or complex medical"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15575 "condition"
 - Tier: regulation
 - State election: yes; the state chooses whether to provide the short-term hardship exception, and, by the preamble's
   reading, what counts as a community, an extended period of time and services not available within the community;
   where it has not chosen, no travel deems a month met
-- Verified: 2026-11-14, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; state plan amendment; court ruling
 - Note: Could go either way, so dangerous: a parent whose child must spend two weeks at an out-of-state cancer
@@ -7433,6 +7760,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   preamble's. Only the months in which the travel happens are reached (:1613, 91 FR 33387). Where the applicable
   individual does not travel with the dependent, individual-not-traveling-with-dependent-shows-leave-taken applies.
   Whether a person or their dependent had to travel, and for what, is the agency's determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 626, and Verified said
+  2026-11-14, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### individual-not-traveling-with-dependent-shows-leave-taken
 
@@ -7472,23 +7802,28 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.555(e); 91 FR 33473
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3779 "Request from applicable individual not required."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3780 "A State must not require an applicable individual, or an individual acting on behalf of the applicable individual, to make a request for the circumstances described in paragraphs (d)(2) and (3) of this section."
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:610 "upon the request of such individual, a short-term hardship event described in subclause (I) or (III) of clause (ii)"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15525 "upon the request of such individual,"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15526 "a short-term hardship event described in subclause"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15527 "(I) or (III) of clause (ii)"
 - Tier: regulation
 - State election: yes; the state chooses whether to provide the short-term hardship exception, and for high
   unemployment whether to request the exception from CMS; where it has not chosen, there is no county exception to
   request
-- Verified: 2026-11-14, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; state plan amendment
 - Note: Could go either way, so dangerous: a person in a declared disaster county, told they must file a request,
   may spend days gathering proof the State cannot ask for, and a person told no request is ever needed may not ask
   for the exception for a hospital stay or travel for care, which need one
   (hardship-event-for-part-of-a-month-subject-to-request). The statute ties the request to subclauses (I) and (III),
-  the stay and the travel (docs/domain/hr1/119hr1enr-title7-part3.md:610), and the preamble says the State applies
-  an automatic exception for the duration of the circumstances, "without requiring applicable individuals to make
-  such a request" (docs/domain/cms-2454-ifc/2026-11094.xml:1580, 91 FR 33386). The State applies it as
-  county-hardship-exception-applied-automatically says. Whether a person resides in such a county is the agency's
+  the stay and the travel (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15517 to :15529), and the preamble
+  says the State applies an automatic exception for the duration of the circumstances, "without requiring applicable
+  individuals to make such a request" (docs/domain/cms-2454-ifc/2026-11094.xml:1580, 91 FR 33386). The State applies it
+  as county-hardship-exception-applied-automatically says. Whether a person resides in such a county is the agency's
   determination.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 610, and Verified said
+  2026-11-14, read in source; the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:610"; the stored slip law of
+  Public Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### hardship-exception-not-applied-to-specified-excluded-individuals
 
@@ -7538,12 +7873,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   "beginning after December 31, 2017, and before January 1, 2026"
   (docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:43 and :45), and Pub. L. 119-21, sec. 70103,
   strikes ", and before January 1, 2026" for taxable years beginning after December 31, 2024
-  (docs/domain/hr1/119hr1enr.md:3633 and :3665). Its (B) says the zero is not taken into account in determining
-  whether a deduction is allowed, but only "For purposes of any other provision of this title" (151 :47), title 26.
-  No stored source says whether, for § 435.4, a person claims a deduction for a personal exemption while the amount
-  is zero; that is the open question on tax dependents while the exemption amount is zero. The term is used in this
-  topic by hardship-dependent-tax-dependent. Whether a person is another's tax dependent is the agency's
-  determination.
+  (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5642 and :5709 to :5711). Its (B) says the zero is not taken
+  into account in determining whether a deduction is allowed, but only "For purposes of any other provision of this
+  title" (151 :47), title 26. No stored source says whether, for § 435.4, a person claims a deduction for a personal
+  exemption while the amount is zero; that is the open question on tax dependents while the exemption amount is zero.
+  The term is used in this topic by hardship-dependent-tax-dependent. Whether a person is another's tax dependent is the
+  agency's determination.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr.md:3633 and :3665"; the stored slip law of Public Law
+  119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### inpatient-defined-24-hours
 
@@ -8550,10 +8887,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   period, may not meet the requirement for that month. The regulation's own words, "which could be for part or all
   of a month or longer" (docs/domain/cms-2454-ifc/2026-11094.xml:3771), are in
   travel-for-medical-care-is-a-hardship-event; the bar on requiring a full month is the preamble's reading of the
-  statute's "for part or all of such month" (docs/domain/hr1/119hr1enr-title7-part3.md:612). Only the months in
-  which the travel happens are reached (docs/domain/cms-2454-ifc/2026-11094.xml:1613, 91 FR 33387). Line 1639 is on
-  91 FR 33388, after the page marker on line 1624. A State's standard is a State fact, which for Colorado increment
-  4 writes. Whether a person's travel lasted an extended period of time is the agency's determination.
+  statute's "for part or all of such month" (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15530 to :15533).
+  Only the months in which the travel happens are reached (docs/domain/cms-2454-ifc/2026-11094.xml:1613, 91 FR 33387).
+  Line 1639 is on 91 FR 33388, after the page marker on line 1624. A State's standard is a State fact, which for
+  Colorado increment 4 writes. Whether a person's travel lasted an extended period of time is the agency's
+  determination.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:612"; the stored slip law of Public
+  Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### hardship-stay-or-travel-documentation-from-2028
 
@@ -8684,16 +9024,21 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a person told they must meet more than one condition, such as working
   and going to school, may do more than the rule asks, and a person told that hours spread over several months add
   up to one month's may do less in a month than it asks. The statute says the same, with the criteria the Secretary
-  sets: docs/domain/hr1/119hr1enr-title7-part3.md:574 "an applicable individual demonstrates community engagement
-  under this paragraph for a month if such individual meets 1 or more of the following conditions with respect to
-  such month, as determined in accordance with criteria established by the Secretary through regulation". The
-  conditions on income, (a)(6) and (a)(7), are increment 2.5's, and which months are reviewed, § 435.556, is
-  increment 2.7a's. Applicable individual is applicable-individual-defined. Line 3523 is on 91 FR 33470, after the
-  page marker on line 3493. Whether a person meets a condition for a month is the agency's determination. The
-  conditions on income are monthly-income-at-least-minimum-wage-times-80-hours and
+  sets: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15462 "an applicable individual demonstrates community
+  engagement under" and :15463 "this paragraph for a month if such individual meets 1 or more of" and :15464 "the
+  following conditions with respect to such month, as" and :15465 "determined in accordance with criteria established by
+  the" and :15466 "Secretary through regulation". The conditions on income, (a)(6) and (a)(7), are increment 2.5's, and
+  which months are reviewed, § 435.556, is increment 2.7a's. Applicable individual is applicable-individual-defined.
+  Line 3523 is on 91 FR 33470, after the page marker on line 3493. Whether a person meets a condition for a month is the
+  agency's determination. The conditions on income are monthly-income-at-least-minimum-wage-times-80-hours and
   seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours, in the topic on monthly income, income
   counted as work hours, and seasonal workers. (Added 2026-12-08; read in docs/domain/cms-2454-ifc/2026-11094.xml:3530
   and :3531.)
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:574 "an applicable individual
+  demonstrates community engagement under this paragraph for a month if such individual meets 1 or more of the following
+  conditions with respect to such month, as determined in accordance with criteria established by the Secretary through
+  regulation""; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and increment 3a
+  retires hr1/; decision record 0037.
 
 ### work-at-least-80-hours
 
@@ -8708,10 +9053,13 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a person told they need 80 hours a week, or a full-time job, may do more
   than the rule asks, and a person told that a few hours less than 80 in the month will do may do less. The statute
-  says the same: docs/domain/hr1/119hr1enr-title7-part3.md:576 "(A) The individual works not less than 80 hours."
-  What counts as work is § 435.552(b)'s definition of work, in this topic. Hours of work may also be combined with
-  other activities under § 435.552(a)(5), combination-of-activities-at-least-80-hours. Whether a person worked 80
+  says the same: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15467 "(A) The individual works not less than
+  80 hours." What counts as work is § 435.552(b)'s definition of work, in this topic. Hours of work may also be combined
+  with other activities under § 435.552(a)(5), combination-of-activities-at-least-80-hours. Whether a person worked 80
   hours in a month is the agency's determination.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:576 "(A) The individual works not less
+  than 80 hours.""; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and increment 3a
+  retires hr1/; decision record 0037.
 
 ### community-service-at-least-80-hours
 
@@ -8727,9 +9075,13 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a person told they need more than 80 hours, or that volunteering counts
   only beside a job, may do more than the rule asks, and a person told that fewer hours will do may do less. The
-  statute says the same: docs/domain/hr1/119hr1enr-title7-part3.md:578 "(B) The individual completes not less than
-  80 hours of community service." What counts as community service is community-service-defined and the three rows
-  after it. Whether a person completed 80 hours of community service in a month is the agency's determination.
+  statute says the same: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15468 "(B) The individual completes
+  not less than 80" and :15469 "hours of community service." What counts as community service is
+  community-service-defined and the three rows after it. Whether a person completed 80 hours of community service in a
+  month is the agency's determination.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:578 "(B) The individual completes not
+  less than 80 hours of community service.""; the stored slip law of Public Law 119-21 holds the same words, quoted line
+  by line, and increment 3a retires hr1/; decision record 0037.
 
 ### work-program-at-least-80-hours
 
@@ -8745,10 +9097,13 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Recheck: final rule; correction notice; eCFR amendment
 - Note: Could go either way, so dangerous: a person told a work program needs more than 80 hours may do more than
   the rule asks, and a person told that fewer hours will do may do less. The statute says the same:
-  docs/domain/hr1/119hr1enr-title7-part3.md:580 "(C) The individual participates in a work program for not less
-  than 80 hours." The statute gives work program the meaning of section 6(o)(1) of the Food and Nutrition Act of
-  2008, at :746, and § 435.552(b) defines it with five kinds of program, in this topic. Whether a person took part
-  in a work program for 80 hours in a month is the agency's determination.
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15470 "(C) The individual participates in a work program" and
+  :15471 "for not less than 80 hours." The statute gives work program the meaning of section 6(o)(1) of the Food and
+  Nutrition Act of 2008, at :746, and § 435.552(b) defines it with five kinds of program, in this topic. Whether a
+  person took part in a work program for 80 hours in a month is the agency's determination.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:580 "(C) The individual participates
+  in a work program for not less than 80 hours.""; the stored slip law of Public Law 119-21 holds the same words, quoted
+  line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### educational-program-at-least-half-time
 
@@ -8768,12 +9123,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   correction is that enrollment at least half-time meets the requirement for the month on its own, with no number of
   hours, and States are not permitted to combine its hours with another activity's,
   no-combining-school-hours-when-at-least-half-time. The statute says the same:
-  docs/domain/hr1/119hr1enr-title7-part3.md:582 "(D) The individual is
-  enrolled in an educational program at least half-time." The enrollment status is determined by the school or
-  institution under § 435.552(c), at docs/domain/cms-2454-ifc/2026-11094.xml:3578 "is determined by the school or
-  institution", and what counts as an educational program is § 435.552(b)'s definition, both in this topic.
-  Enrollment less than half-time counts as hours under § 435.552(d) and (e). Whether a person is enrolled at least
-  half-time is the school's to determine, and whether they met the requirement is the agency's determination.
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15472 "(D) The individual is enrolled in an educational" and
+  :15473 "program at least half-time." The enrollment status is determined by the school or institution under
+  § 435.552(c), at docs/domain/cms-2454-ifc/2026-11094.xml:3578 "is determined by the school or institution", and what
+  counts as an educational program is § 435.552(b)'s definition, both in this topic. Enrollment less than half-time
+  counts as hours under § 435.552(d) and (e). Whether a person is enrolled at least half-time is the school's to
+  determine, and whether they met the requirement is the agency's determination.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:582 "(D) The individual is enrolled in
+  an educational program at least half-time.""; the stored slip law of Public Law 119-21 holds the same words, quoted
+  line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### combination-of-activities-at-least-80-hours
 
@@ -8793,11 +9151,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   12 lists the error "Each activity needs 80 hours"; the correction is that the 80 hours are a total for the month that
   any combination of the four activities may reach, though school hours are not combined when enrollment is at least
   half-time, no-combining-school-hours-when-at-least-half-time. The statute says the
-  same: docs/domain/hr1/119hr1enr-title7-part3.md:584 "(E) The individual engages in any combination of the
-  activities described in subparagraphs (A) through (D), for a total of not less than 80 hours." How the hours are
-  added up is § 435.552(e), in this topic. (e)(2)'s hours for work, community service and a work program, determined
-  separately, are work-service-and-program-hours-determined-separately; where the State takes the option of (e)(2)(i),
-  hours for work calculated from monthly income are income-below-threshold-may-be-counted-as-work-hours and
+  same: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15474 "(E) The individual engages in any combination
+  of" and :15475 "the activities described in subparagraphs (A) through" and :15476 "(D), for a total of not less than
+  80 hours." How the hours are added up is § 435.552(e), in this topic. (e)(2)'s hours for work, community service and a
+  work program, determined separately, are work-service-and-program-hours-determined-separately; where the State takes
+  the option of (e)(2)(i), hours for work calculated from monthly income are
+  income-below-threshold-may-be-counted-as-work-hours and
   income-as-work-hours-is-income-divided-by-federal-minimum-wage, and the preamble's reading that hours so calculated
   combine with hours of other activities is income-credited-as-work-hours-combined-with-other-activities, all in the
   topic on monthly income, income counted as work hours, and seasonal workers. Whether a person's combined hours reach
@@ -8806,6 +9165,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   § 435.552(e)(2) written in increment 2.5a show that (e)(2) determines the hours of each activity separately, and
   that its (i) lets the agency, at the State's option, calculate hours for work from monthly income; read in
   docs/domain/cms-2454-ifc/2026-11094.xml:3602 and :3603.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:584 "(E) The individual engages in any
+  combination of the activities described in subparagraphs (A) through (D), for a total of not less than 80 hours."";
+  the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/;
+  decision record 0037.
 
 ### no-combining-school-hours-when-at-least-half-time
 
@@ -8824,13 +9187,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   toward 80"; the correction is that such enrollment meets § 435.552(a)(4) on its own and its hours are not combined
   with another activity's. Told the other way, that the school hours may be combined, the student would
   do no less, since the enrollment meets § 435.552(a)(4) on its own (an inference from (a)(4) and (a)(5)). The
-  statute's subparagraph (E) has no such clause (docs/domain/hr1/119hr1enr-title7-part3.md:584), and its
-  paragraph (2) has the conditions met "as determined in accordance with criteria established by the Secretary
-  through regulation" (:574). § 435.552(e)(1) says the same from the other side:
-  docs/domain/cms-2454-ifc/2026-11094.xml:3601 "need only be combined with educational program hours if the
-  individual is enrolled in an educational program less than half-time". Whether a person is enrolled at least
-  half-time is the school's to determine under § 435.552(c), and whether they met the requirement is the agency's
-  determination.
+  statute's subparagraph (E) has no such clause (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15474 to
+  :15476), and its paragraph (2) has the conditions met "as determined in accordance with criteria established by the
+  Secretary through regulation" (:574). § 435.552(e)(1) says the same from the other side:
+  docs/domain/cms-2454-ifc/2026-11094.xml:3601 "need only be combined with educational program hours if the individual
+  is enrolled in an educational program less than half-time". Whether a person is enrolled at least half-time is the
+  school's to determine under § 435.552(c), and whether they met the requirement is the agency's determination.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:584"; the stored slip law of Public
+  Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### community-service-defined
 
@@ -8858,13 +9222,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   activities qualify as community service under the definition at" § 435.552(b) (91 FR 33356), is a row of its own,
   state-decides-which-activities-are-community-service. The definition is modeled on TANF's community service programs
   at 45 CFR 261.2(h) (:459 and :462, 91 FR 33355), not stored, https://www.ecfr.gov/current/title-45/section-261.2. The
-  statute does not define community service (docs/domain/hr1/119hr1enr-title7-part3.md:578 names it only). The opening
-  words "For purposes of this section" make the definition § 435.552's. The preamble's example of an embedded activity
-  is a computer training class taken to give tech tutoring to seniors, which "would count towards an individual's
-  community service hours" (:475, 91 FR 33356). The preamble reads service done "to fulfill a court order or other
-  mandate" as countable (:479), where the definition names "a mandate by court order", and which governs for another
-  mandate is an open question, court-ordered-or-other-mandated-service-counts. Line 3539 is on 91 FR 33470, after the
-  page marker on line 3493. Whether an activity is community service for a person is the agency's determination.
+  statute does not define community service (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15468 to :15469
+  names it only). The opening words "For purposes of this section" make the definition § 435.552's. The preamble's
+  example of an embedded activity is a computer training class taken to give tech tutoring to seniors, which "would
+  count towards an individual's community service hours" (:475, 91 FR 33356). The preamble reads service done "to
+  fulfill a court order or other mandate" as countable (:479), where the definition names "a mandate by court order",
+  and which governs for another mandate is an open question, court-ordered-or-other-mandated-service-counts. Line 3539
+  is on 91 FR 33470, after the page marker on line 3493. Whether an activity is community service for a person is the
+  agency's determination.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:578"; the stored slip law of Public
+  Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### community-service-organizations-include-501c3-and-others
 
@@ -8970,13 +9337,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   told any college counts may count enrollment this kind does not reach. Section 101 has two subsections that define the
   term, rowed as institution-of-higher-education-five-conditions and institution-of-higher-education-also-includes, and
   a third, (c), on the list of accrediting agencies, cited in the first of those rows' Note. The statute names this kind
-  first: docs/domain/hr1/119hr1enr-title7-part3.md:740 "(i) an institution of higher education (as defined in section
-  101 of the Higher Education Act of 1965); and". The statute's definition "includes" its two kinds (:738), and the
-  preamble reads it as "not exclusive" and adds a high school and a high school equivalency program
-  (docs/domain/cms-2454-ifc/2026-11094.xml:503, 91 FR 33357); the regulation's list, "one of the following", has the
-  statute's two kinds and those two. The State election comes from 1001(a)(2), the law of the State in which the
-  institution is located. Line 3547 is on 91 FR 33470, after the page marker on line 3493. Whether a person's school is
-  an institution of higher education is the agency's determination.
+  first: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15852 "(i) an institution of higher education (as" and
+  :15853 "defined in section 101 of the Higher Education Act" and :15854 "of 1965); and". The statute's definition
+  "includes" its two kinds (:738), and the preamble reads it as "not exclusive" and adds a high school and a high school
+  equivalency program (docs/domain/cms-2454-ifc/2026-11094.xml:503, 91 FR 33357); the regulation's list, "one of the
+  following", has the statute's two kinds and those two. The State election comes from 1001(a)(2), the law of the State
+  in which the institution is located. Line 3547 is on 91 FR 33470, after the page marker on line 3493. Whether a
+  person's school is an institution of higher education is the agency's determination.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:740 "(i) an institution of higher
+  education (as defined in section 101 of the Higher Education Act of 1965); and""; the stored slip law of Public Law
+  119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### institution-of-higher-education-five-conditions
 
@@ -9126,13 +9496,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   online, told only a school in one of the 50 States counts may do more than the rule asks, and a student at a
   school outside every place the definition names, told any school anywhere counts, may count enrollment
   20 U.S.C. 1001 does not reach. The statute's own definition of State for the requirement, "1 of the 50 States or
-  the District of Columbia" (docs/domain/hr1/119hr1enr-title7-part3.md:744), says which States run the
-  requirement, and this one says where an institution of higher education may be; the two do not meet (an
-  inference from their words). The definition applies "In this chapter" (line 18). Quoted from govinfo's United
-  States Code, 2024 Edition, current through 2025-01-06; a search of Public Law 119-21 as enrolled found no
-  amendment of the section (its manifest entry). Whether a person's school counts is the agency's determination.
+  the District of Columbia" (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15859 to :15860), says which
+  States run the requirement, and this one says where an institution of higher education may be; the two do not meet (an
+  inference from their words). The definition applies "In this chapter" (line 18). Quoted from govinfo's United States
+  Code, 2024 Edition, current through 2025-01-06; a search of Public Law 119-21 as enrolled found no amendment of the
+  section (its manifest entry). Whether a person's school counts is the agency's determination.
 - Corrected: 2026-12-26: the Recheck said "final rule; CMS guidance"; decision record 0036, which takes 2.5b's call 19:
   every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:744"; the stored slip law of Public
+  Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### educational-program-career-and-technical-education
 
@@ -9153,12 +9525,17 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a person in a welding or nursing assistant program at a technical
   school told only a college counts may do more than the rule asks, and a person in a single course that is not a
   sequence of courses, told it counts, may count a program 20 U.S.C. 2302(5) does not reach. The statute names this
-  kind second, citing section 3 as a whole: docs/domain/hr1/119hr1enr-title7-part3.md:742 "(ii) a program of
-  career and technical education (as defined in section 3 of the Carl D. Perkins Career and Technical Education Act
-  of 2006)". The regulation cites section 3(5), the paragraph that defines the term, as the preamble does
-  (docs/domain/cms-2454-ifc/2026-11094.xml:505, 91 FR 33357). The preamble reads the definition as reaching only
-  those secondary education programs that provide technical skills proficiency (:503). Line 3548 is on 91 FR 33470,
-  after the page marker on line 3493. Whether a person's program is one is the agency's determination.
+  kind second, citing section 3 as a whole: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15855 "(ii) a
+  program of career and technical" and :15856 "education (as defined in section 3 of the Carl D." and :15857 "Perkins
+  Career and Technical Education Act of" and :15858 "2006)". The regulation cites section 3(5), the paragraph that
+  defines the term, as the preamble does (docs/domain/cms-2454-ifc/2026-11094.xml:505, 91 FR 33357). The preamble reads
+  the definition as reaching only those secondary education programs that provide technical skills proficiency (:503).
+  Line 3548 is on 91 FR 33470, after the page marker on line 3493. Whether a person's program is one is the agency's
+  determination.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:742 "(ii) a program of career and
+  technical education (as defined in section 3 of the Carl D. Perkins Career and Technical Education Act of 2006)""; the
+  stored slip law of Public Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/;
+  decision record 0037.
 
 ### career-and-technical-education-defined
 
@@ -9362,16 +9739,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   gives working as work in exchange for money, work in exchange for goods or services, unpaid work verified under
   standards established by the State agency, or any combination of them
   (docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:4 and :10 to :14). The statute does not define work
-  (docs/domain/hr1/119hr1enr-title7-part3.md:576 names it
-  only). Line 3559 is on 91 FR 33470, after the page marker on line 3493. Whether a person's hours are work is the
-  agency's determination. Income as its own way to meet the requirement is
-  monthly-income-at-least-minimum-wage-times-80-hours and
+  (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15467 names it only). Line 3559 is on 91 FR 33470, after the
+  page marker on line 3493. Whether a person's hours are work is the agency's determination. Income as its own way to
+  meet the requirement is monthly-income-at-least-minimum-wage-times-80-hours and
   seasonal-worker-average-monthly-income-at-least-minimum-wage-times-80-hours, in the topic on monthly income, income
   counted as work hours, and seasonal workers. (Added 2026-12-08; read in docs/domain/cms-2454-ifc/2026-11094.xml:3530
   and :3531.)
 - Corrected: 2026-12-09: the Note said "SNAP's definition of working at 7 CFR 273.24, not stored,
   https://www.ecfr.gov/current/title-7/section-273.24"; 7 CFR 273.24 is stored in increment 2.9; read in
   docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:10 to :14.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:576"; the stored slip law of Public
+  Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### work-for-goods-or-services
 
@@ -9459,14 +9837,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   program is a work program when it is one of the five kinds § 435.552(b) lists, and
   work-program-state-employment-and-training says why the third kind is open within its words. The statute
   gives work program the meaning of section 6(o)(1) of the Food and Nutrition Act of 2008
-  (docs/domain/hr1/119hr1enr-title7-part3.md:746), whose first kind is the same:
-  docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:306 "(A) a program under title I of the
-  Workforce Innovation and Opportunity Act". The preamble says the regulation incorporates that definition "with
-  one modification" (docs/domain/cms-2454-ifc/2026-11094.xml:482, 91 FR 33356). Title I is the program's own
-  authority, cited here and not rowed (the plan's mark of 2026-11-13); its first section, 29 U.S.C. 3111, on State
-  workforce development boards, is stored (docs/domain/sources/govinfo/29-usc-3111-2024-edition-2026-12-01.html:16),
-  and the rest of title I is not. Whether a program is one under title I is a fact the program and the Department
-  of Labor hold, and whether a person's participation counts is the agency's determination.
+  (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15861 to :15863), whose first kind is the same:
+  docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:306 "(A) a program under title I of the Workforce
+  Innovation and Opportunity Act". The preamble says the regulation incorporates that definition "with one modification"
+  (docs/domain/cms-2454-ifc/2026-11094.xml:482, 91 FR 33356). Title I is the program's own authority, cited here and not
+  rowed (the plan's mark of 2026-11-13); its first section, 29 U.S.C. 3111, on State workforce development boards, is
+  stored (docs/domain/sources/govinfo/29-usc-3111-2024-edition-2026-12-01.html:16), and the rest of title I is not.
+  Whether a program is one under title I is a fact the program and the Department of Labor hold, and whether a person's
+  participation counts is the agency's determination.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:746"; the stored slip law of Public
+  Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### work-program-trade-act-section-236
 
@@ -9565,10 +9945,12 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Citation: 42 CFR 435.552(b); 91 FR 33470
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3573 "(iv) A program of employment and training for veterans operated by the Department of Labor or the Department of Veterans Affairs. For the purposes of this paragraph, any employment and training program of the Department of Labor or Veterans Affairs that serves veterans must be an approved work program; and"
 - Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:309 "(D) a program of employment and training for veterans operated by the Department of Labor or the Department of Veterans Affairs, and approved by the Secretary; and"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:746 "has the meaning given such term in section 6(o)(1) of the Food and Nutrition Act of 2008."
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15861 "has the"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15862 "meaning given such term in section 6(o)(1) of the Food"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15863 "and Nutrition Act of 2008."
 - Tier: regulation
 - State election: no
-- Verified: 2026-12-01, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; CMS guidance
 - Note: Could go either way, so dangerous: a veteran in a Department of Labor or Veterans Affairs program for
@@ -9597,6 +9979,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   increment 2.9, which narrows the open question "Does a work program for veterans need the approval of the Secretary of
   Agriculture?" and does not answer it, since that rule governs over neither text (decision record 0022); full review
   2026-12-09, rows R1-4; read in docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:19.
+- Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 746, and Verified said
+  2026-12-01, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
+  increment 3a retires hr1/; decision record 0037.
 
 ### work-program-workforce-partnership
 
@@ -9757,15 +10142,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   state-must-try-reliable-information-such-as-school-or-clearinghouse-data-for-enrollment-then-seek-it-from-the-person,
   in the topic on how each activity and exclusion is verified, writes. The statute says "at least half-time" and does
   not say who decides
-  (docs/domain/hr1/119hr1enr-title7-part3.md:582). Line 3578 is on 91 FR 33470, after the page marker on line
-  3493. A person's enrollment status is a fact the school or institution holds, and whether their enrollment meets
-  the requirement is the agency's determination.
+  (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15472 to :15473). Line 3578 is on 91 FR 33470, after the
+  page marker on line 3493. A person's enrollment status is a fact the school or institution holds, and whether their
+  enrollment meets the requirement is the agency's determination.
 - Corrected: 2026-12-14: the Note said "which increment 2.6a writes."; decision record 0025, which gives the
   preamble's section II.I.6, on verifying each activity, to increment 2.6c.
 - Corrected: 2026-12-15: the Note said "which increment 2.6c writes under decision record 0025."; decision record 0027,
   which gives the preamble's section II.I.6, on verifying each activity, to increment 2.6d.
 - Corrected: 2026-12-19: the Note said "which increment 2.6d writes under decision record 0027."; increment 2.6d rows
   the preamble's section II.I.6.d, with the National Student Clearinghouse as a data source, in that row.
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:582"; the stored slip law of Public
+  Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### enrollment-begins-first-day-of-term
 
@@ -9904,14 +10291,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   non-credit-programs-count-hands-on-lab-and-clinical-hours. The preamble says SNAP and TANF use similar standards
   (docs/domain/cms-2454-ifc/2026-11094.xml:582 and footnote 37 at :592, 91 FR 33359), citing 7 CFR 273.24(a)(1)
   and (a)(3) and 273.7(e)(4)(i) (:585). 7 CFR 273.24 is stored
-  (docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:5 and :15), and 273.7 is not stored,
-  https://www.ecfr.gov/current/title-7/section-273.7. Line 3592
-  is on 91 FR 33470 and line 3594 on 91 FR 33471, either side of the page marker on line 3593. A person's hours are
-  the agency's determination.
+  (docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:5 and :15), and 273.7 is stored at
+  docs/domain/sources/ecfr/2026-12-23/7-cfr-273.7.xml. Line 3592 is on 91 FR 33470 and line 3594 on 91 FR 33471, either
+  side of the page marker on line 3593. A person's hours are the agency's determination.
 - Corrected: 2026-12-09: the Note said "citing 7 CFR 273.24(a)(1) and (a)(3) and 273.7(e)(4)(i) (:585), not stored,
   https://www.ecfr.gov/current/title-7/section-273.7", whose "not stored" followed all three paragraphs and so read as
   covering 7 CFR 273.24 too; 7 CFR 273.24 is stored in increment 2.9 and 273.7 is not; read in
   docs/domain/sources/ecfr/2026-12-07/7-cfr-273.24.xml:5 and :15.
+- Corrected: 2026-12-29: the Note said "and 273.7 is not stored, https://www.ecfr.gov/current/title-7/section-273.7.";
+  increment 3a stores it; decision record 0037.
 
 ### combination-of-activities-defined
 
@@ -9933,11 +10321,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   § 435.552(a)(5) says, combination-of-activities-at-least-80-hours; each paragraph has its own row because each
   takes its own text (decision record 0006). (e)(1) to (e)(4) say how the hours are combined; (e)(2), the hours
   for work, community service and a work program determined separately, with its (i) and (ii), is increment 2.5's.
-  The statute: docs/domain/hr1/119hr1enr-title7-part3.md:584. Line 3599 is on 91 FR 33471, after the page marker
-  on line 3593. A person's total is the agency's determination. (e)(2) and its (i) and (ii) are
+  The statute: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15474 to :15476. Line 3599 is on 91 FR 33471,
+  after the page marker on line 3593. A person's total is the agency's determination. (e)(2) and its (i) and (ii) are
   work-service-and-program-hours-determined-separately, income-below-threshold-may-be-counted-as-work-hours and
-  income-as-work-hours-is-income-divided-by-federal-minimum-wage, in the topic on monthly income, income counted as
-  work hours, and seasonal workers. (Added 2026-12-08; read in docs/domain/cms-2454-ifc/2026-11094.xml:3602 to :3604.)
+  income-as-work-hours-is-income-divided-by-federal-minimum-wage, in the topic on monthly income, income counted as work
+  hours, and seasonal workers. (Added 2026-12-08; read in docs/domain/cms-2454-ifc/2026-11094.xml:3602 to :3604.)
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:584"; the stored slip law of Public
+  Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### school-hours-combined-only-when-less-than-half-time
 
@@ -10698,14 +11088,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   their eligibility period, told the month they move counts, may rely on a month this period ends before, and a person
   told months before their last renewal's effective date count may gather proof for months the State does not assess.
   The period ends with the month before the person becomes an applicable individual, so that month is not in it. The
-  redetermination on a change in circumstances is § 435.916(d), increment 3's to row, which the interim final rule
-  reprints from line 4232; the preamble describes it as the State's duty to "promptly act on any changes in
-  circumstances that may affect eligibility" (docs/domain/cms-2454-ifc/2026-11094.xml:1696, 91 FR 33391). The preamble
-  applies this period both to a person who moves into the adult group or a section 1115 demonstration subject to the
-  requirement (:1699, 91 FR 33391) and to a person who loses their status as a specified excluded individual (:1707, 91
-  FR 33392). Having been a specified excluded individual for all or part of a month deems that month met, under §
-  435.553(a)(4), specified-excluded-individual-is-a-mandatory-exception. Decision record 0007 says the Massachusetts v.
-  Oz complaint names § 435.556(a)(1) and (2) and the States' motion does not press them, as
+  redetermination on a change in circumstances is § 435.916(d), which increment 3b names and does not row under decision
+  record 0037, which the interim final rule reprints from line 4232; the preamble describes it as the State's duty to
+  "promptly act on any changes in circumstances that may affect eligibility"
+  (docs/domain/cms-2454-ifc/2026-11094.xml:1696, 91 FR 33391). The preamble applies this period both to a person who
+  moves into the adult group or a section 1115 demonstration subject to the requirement (:1699, 91 FR 33391) and to a
+  person who loses their status as a specified excluded individual (:1707, 91 FR 33392). Having been a specified
+  excluded individual for all or part of a month deems that month met, under § 435.553(a)(4),
+  specified-excluded-individual-is-a-mandatory-exception. Decision record 0007 says the Massachusetts v. Oz complaint
+  names § 435.556(a)(1) and (2) and the States' motion does not press them, as
   applicant-shows-one-to-three-consecutive-months-before-application says. The preamble ends the period with the month
   before the month in which the individual enrolls in coverage in a group subject to the requirement,
   change-review-period-counts-the-lesser-number-of-months, and the open question "Does the review period after a change
@@ -10715,6 +11106,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   specified excluded individual is losing-excluded-status-uses-the-change-review-period. Line 3800 is on 91 FR 33474,
   after the page marker on line 3795. Whether and when a person became an applicable individual is the agency's
   determination.
+- Corrected: 2026-12-29: the Note said "circumstances is § 435.916(d), increment 3's to row,"; decision record 0037
+  gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### no-more-months-than-the-review-period
 
@@ -10801,10 +11194,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   under § 431.210(a) and (b) are increment 1's notice-of-action-states-action-and-effective-date and
   notice-of-action-states-specific-reasons, and § 431.211's 10 days is advance-notice-at-least-10-days. §§ 435.917 and
   435.918 and § 431.201 are increment 3's, not stored; the rest of part 431, subpart E is increment 1's or increment
-  3's, as the plan's increment 3 Delivers gives it. What the notice must specify is
-  eligibility-notice-says-whether-specified-excluded and
+  3b's, as the plan's increment 3b Delivers gives it, increment 3b naming the rest under decision record 0037. What the
+  notice must specify is eligibility-notice-says-whether-specified-excluded and
   eligibility-notice-says-whether-applicable-and-whether-months-met. Line 3803 is on 91 FR 33474, after the page marker
   on line 3795. Whether a person is eligible is the agency's determination.
+- Corrected: 2026-12-29: the Note said "is increment 1's or increment 3's, as the plan's increment 3 Delivers gives it";
+  decision record 0037 gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### eligibility-notice-says-whether-specified-excluded
 
@@ -10984,15 +11379,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   determination or redetermination of eligibility"; 42 CFR 435.556(a)(2)(i) and (iii) say "most recent determination or
   redetermination at renewal, as applicable", enrollee-review-period-at-renewal-without-more-frequent-checks. The
   preamble's reason for leaving out a redetermination of one factor is that it could shorten the review period for a
-  change unrelated to community engagement. § 435.916(a) and (d) are increment 3's to row, and the interim final rule
-  reprints the section from line 4232. The 6-month renewal of SSA 1902(e)(14)(L) is increment 2.7b's. §
-  435.916(d)(1)(ii), as the interim final rule prints it at line 4272, says "If the agency has enough information
-  available to it to renew eligibility with respect to all eligibility criteria, the agency may begin a new 12-month
-  renewal period under paragraph (a) or (b) of this section.", and where the review period starts after such a
-  redetermination is the open question "Where does the review period start after a redetermination on a change in
-  circumstances that begins a new renewal period?". A person who becomes an applicable individual through a change in
-  circumstances has the period of review-period-on-becoming-applicable-after-change-in-circumstances. Decision record
-  0007's account of the Massachusetts v. Oz complaint, which names § 435.556(a)(1) and (2), is in
+  change unrelated to community engagement. § 435.916(a) is increment 3b's to row in part and (d) is named, and not
+  rowed, in increment 3b under decision record 0037, and the interim final rule reprints the section from line 4232. The
+  6-month renewal of SSA 1902(e)(14)(L) is increment 2.7b's. § 435.916(d)(1)(ii), as the interim final rule prints it at
+  line 4272, says "If the agency has enough information available to it to renew eligibility with respect to all
+  eligibility criteria, the agency may begin a new 12-month renewal period under paragraph (a) or (b) of this section.",
+  and where the review period starts after such a redetermination is the open question "Where does the review period
+  start after a redetermination on a change in circumstances that begins a new renewal period?". A person who becomes an
+  applicable individual through a change in circumstances has the period of
+  review-period-on-becoming-applicable-after-change-in-circumstances. Decision record 0007's account of the
+  Massachusetts v. Oz complaint, which names § 435.556(a)(1) and (2), is in
   applicant-shows-one-to-three-consecutive-months-before-application. Line 1678 is on 91 FR 33390, after the page marker
   on line 1675. The 6-month renewal of SSA 1902(e)(14)(L) is
   six-month-redeterminations-scheduled-from-first-quarter-after-2026, and SMD 26-001's reminder that the state must
@@ -11000,6 +11396,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   is in the Note of renewal-steps-unchanged-by-six-month-renewals. (Added 2026-12-03; read in
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14712 and docs/domain/sources/cms/smd-26-001.txt:309 to
   :312.) When a person's last renewal took effect is the agency's determination.
+- Corrected: 2026-12-29: the Note said "§ 435.916(a) and (d) are increment 3's to row"; decision record 0037 gives
+  increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### review-period-runs-between-verifications-including-renewal
 
@@ -11071,11 +11469,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   individual. The months checked are those of review-period-on-becoming-applicable-after-change-in-circumstances, and
   how many is change-review-period-counts-the-lesser-number-of-months. An applicable individual, and a section 1115
   demonstration that covers one, are applicable-individual-defined, in the topic on who the requirement applies to.
-  Redetermining eligibility on a change is § 435.916(d), increment 3's to row, which the interim final rule reprints
-  from line 4232. Decision record 0007's account of the Massachusetts v. Oz complaint, which names § 435.556(a)(1) and
-  (2), is in applicant-shows-one-to-three-consecutive-months-before-application. Line 1698 is on 91 FR 33391, after the
-  page marker on line 1689. Whether a person is an applicable individual, and whether they met the requirement, is the
-  agency's determination.
+  Redetermining eligibility on a change is § 435.916(d), which increment 3b names and does not row under decision record
+  0037, which the interim final rule reprints from line 4232. Decision record 0007's account of the Massachusetts v. Oz
+  complaint, which names § 435.556(a)(1) and (2), is in
+  applicant-shows-one-to-three-consecutive-months-before-application. Line 1698 is on 91 FR 33391, after the page marker
+  on line 1689. Whether a person is an applicable individual, and whether they met the requirement, is the agency's
+  determination.
+- Corrected: 2026-12-29: the Note said "change is § 435.916(d), increment 3's to row,"; decision record 0037 gives
+  increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### change-review-period-counts-the-lesser-number-of-months
 
@@ -11151,12 +11552,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   is a child 13 years of age or under, dependent-child-defined, and the parent's exclusion is
   parent-guardian-caretaker-relative-or-family-caregiver-excluded, both in the topic on who the requirement applies to.
   Here the preamble uses the regulation's period, review-period-on-becoming-applicable-after-change-in-circumstances.
-  Acting on an anticipated change is § 435.916(d), increment 3's to row, which the interim final rule reprints from
-  line 4232. The State's notice of the change is losing-excluded-status-is-an-action-with-advance-notice. Decision
-  record 0007's account of the Massachusetts v. Oz complaint, which names § 435.556(a)(1) and (2), is in
+  Acting on an anticipated change is § 435.916(d), which increment 3b names and does not row under decision record 0037,
+  which the interim final rule reprints from line 4232. The State's notice of the change is
+  losing-excluded-status-is-an-action-with-advance-notice. Decision record 0007's account of the Massachusetts v. Oz
+  complaint, which names § 435.556(a)(1) and (2), is in
   applicant-shows-one-to-three-consecutive-months-before-application. Line 1703 is on 91 FR 33391, and lines 1705 and
   1707 on 91 FR 33392, after the page marker on line 1704. Whether a person is still a specified excluded individual is
   the agency's determination.
+- Corrected: 2026-12-29: the Note said "change is § 435.916(d), increment 3's to row,"; decision record 0037 gives
+  increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### losing-excluded-status-is-an-action-with-advance-notice
 
@@ -11420,12 +11824,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   changed"; the preamble adds information that the person may be losing it to an anticipated change. § 435.916(d)(2), in
   the interim final rule's text of that section, has the agency, where it "has information about anticipated changes in
   a beneficiary's circumstances that may affect his or her eligibility", redetermine eligibility "at the appropriate
-  time based on such changes" (line 4273); § 435.916 is increment 3's to row. The preamble's "section II.H.d.2." is the
-  passage headed Changes in an Individual's Status as a Specified Excluded Individual (lines 1701 to 1708), whose
-  example is a parent whose dependent child turns age 14 (lines 1703 and 1705), carried by
-  losing-excluded-status-uses-the-change-review-period. The passage does not say which status turning age 19 ends. Line
-  1788 is on 91 FR 33397, after the page marker on line 1781. Whether a person is losing the status is the agency's
-  determination.
+  time based on such changes" (line 4273); § 435.916(d)(2) is named, and not rowed, in increment 3b under decision
+  record 0037. The preamble's "section II.H.d.2." is the passage headed Changes in an Individual's Status as a Specified
+  Excluded Individual (lines 1701 to 1708), whose example is a parent whose dependent child turns age 14 (lines 1703 and
+  1705), carried by losing-excluded-status-uses-the-change-review-period. The passage does not say which status turning
+  age 19 ends. Line 1788 is on 91 FR 33397, after the page marker on line 1781. Whether a person is losing the status is
+  the agency's determination.
+- Corrected: 2026-12-29: the Note said "§ 435.916 is increment 3's to row."; decision record 0037 has increment 3b row
+  only the paragraphs its plan lists.
 
 ### requirement-is-a-condition-of-eligibility-from-january-1-2027
 
@@ -12838,19 +13244,21 @@ that person met it, is the agency's decision, and nothing here decides it.
   435.916(a)(1), as the interim final rule reprints it, says the eligibility of Medicaid beneficiaries whose financial
   eligibility is determined using MAGI-based income "must be renewed once every 12 months, and no more frequently than
   once every 12 months", except as its paragraph (d) provides (docs/domain/cms-2454-ifc/2026-11094.xml:4237, 91 FR
-  33480), a section increment 3 rows under decision record 0015. Which governs for the adult expansion group from 2027
-  is the open question "For the adult expansion group from 2027, which governs how often eligibility is renewed: the
-  regulation's 12 months or the statute's 6?", and this row takes no side. The two paths SMD 26-001 gives a State for
-  renewals already scheduled in 2027 are reschedule-2027-renewals-to-six-months and keep-scheduled-2027-renewals. Line
-  14706 carries GovInfo's margin note, and the lines carry its quote marks, which the Sources leave out. Section
-  71107(b), on the guidance CMS shall issue within 180 days of enactment (lines 14740 to 14744), and (c), on funding
-  (lines 14746 to 14751), have no row, since neither can change whether a redetermination applies to a person, whether
-  they meet the requirement or what they must do (decision record 0015). Whether a person is in a group the clause
-  lists, and when their redetermination is scheduled, is the agency's determination.
+  33480), a section increment 3b rows by the paragraphs its plan lists under decision record 0037. Which governs for the
+  adult expansion group from 2027 is the open question "For the adult expansion group from 2027, which governs how often
+  eligibility is renewed: the regulation's 12 months or the statute's 6?", and this row takes no side. The two paths SMD
+  26-001 gives a State for renewals already scheduled in 2027 are reschedule-2027-renewals-to-six-months and
+  keep-scheduled-2027-renewals. Line 14706 carries GovInfo's margin note, and the lines carry its quote marks, which the
+  Sources leave out. Section 71107(b), on the guidance CMS shall issue within 180 days of enactment (lines 14740 to
+  14744), and (c), on funding (lines 14746 to 14751), have no row, since neither can change whether a redetermination
+  applies to a person, whether they meet the requirement or what they must do (decision record 0015). Whether a person
+  is in a group the clause lists, and when their redetermination is scheduled, is the agency's determination.
 - Corrected: 2026-12-26: the Recheck said "CMS guidance: guidance or rulemaking that reconciles 42 CFR 435.916(a)(1)
   with SSA 1902(e)(14)(L), or that revises SMD 26-001, in the skill's watch item on a CMS model notice or further CMS
   guidance; final rule; correction notice"; decision record 0036, which takes 2.5b's call 19: every statute row's
   Recheck names an amendment of the statute, an event the skill's watch list holds.
+- Corrected: 2026-12-29: the Note said "a section increment 3 rows under decision record 0015"; decision record 0037
+  gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### six-month-redeterminations-for-adult-group-enrollees
 
@@ -13911,15 +14319,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   months, and no more frequently than once every 12 months, for beneficiaries whose financial eligibility is determined
   using MAGI-based methodologies, and at least once every 12 months for individuals in non-MAGI groups
   (docs/domain/sources/cms/smd-26-001.txt:80 to :86, page 3). The 2023 text of § 435.916 is not stored, so its words
-  here are the letter's; increment 3 rows § 435.916 under decision record 0015. 42 CFR 435.916(a)(1), as the interim
-  final rule reprints it, says MAGI-based eligibility "must be renewed once every 12 months, and no more frequently than
-  once every 12 months", except as its paragraph (d) provides (docs/domain/cms-2454-ifc/2026-11094.xml:4237, 91 FR
-  33480). For the adult expansion group from 2027 which governs is the open question "For the adult expansion group from
-  2027, which governs how often eligibility is renewed: the regulation's 12 months or the statute's 6?"; this row is on
-  the groups outside it and takes no side. The letter's "neither requires ... nor provides an option" is said of other
-  MAGI-based groups, and for non-MAGI groups the letter says at least once every 12 months; the row adds nothing on
-  either. Whether a person is enrolled in a MAGI-based or a non-MAGI-based group, and in which, is the agency's
-  determination.
+  here are the letter's; increment 3b rows § 435.916 by the paragraphs its plan lists under decision record 0037. 42 CFR
+  435.916(a)(1), as the interim final rule reprints it, says MAGI-based eligibility "must be renewed once every 12
+  months, and no more frequently than once every 12 months", except as its paragraph (d) provides
+  (docs/domain/cms-2454-ifc/2026-11094.xml:4237, 91 FR 33480). For the adult expansion group from 2027 which governs is
+  the open question "For the adult expansion group from 2027, which governs how often eligibility is renewed: the
+  regulation's 12 months or the statute's 6?"; this row is on the groups outside it and takes no side. The letter's
+  "neither requires ... nor provides an option" is said of other MAGI-based groups, and for non-MAGI groups the letter
+  says at least once every 12 months; the row adds nothing on either. Whether a person is enrolled in a MAGI-based or a
+  non-MAGI-based group, and in which, is the agency's determination.
+- Corrected: 2026-12-29: the Note said "increment 3 rows § 435.916 under decision record 0015"; decision record 0037
+  gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### six-month-renewals-whether-or-not-subject-to-community-engagement
 
@@ -13988,26 +14398,30 @@ that person met it, is the agency's decision, and nothing here decides it.
   (docs/domain/sources/cms/smd-26-001.txt:100 to :108, page 3). Section 71102 is in the stored law from line 14364 of
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html. The 2023 text is not stored, and the rule's reprint of §
   435.916 (docs/domain/cms-2454-ifc/2026-11094.xml:4230) is the section as the rule amends it, not the 2023 one, so the
-  words here are the letter's; increment 3 rows § 435.916 under decision record 0015. Footnote 5 says the letter uses
-  renewal for a periodic renewal under § 435.916(a) and (b) (2023), and redetermination more generally, for changes in
-  circumstances under § 435.916(c) and (d) (2023) as well as renewals (lines 113 to 115). The steps the letter goes on
-  to name for MAGI-based groups (lines 184 to 196) are renewal-begins-ex-parte-then-form-with-30-days-to-return. Page
-  6's sentence that states must consider eligibility on all bases prior to making a determination of ineligibility,
-  citing § 435.916(f)(1) (2023) in footnote 14, and provide a minimum of 10 days advance notice and fair hearing rights
-  prior to termination or other adverse action, under §§ 435.917 and 435.918 and 42 CFR part 431 subpart E (lines 209 to
-  211, footnote 14 on line 245), has no row: the 10 days and the hearing rights are increment 1's
-  advance-notice-at-least-10-days, hearing-rights-at-denial-or-action and hearing-required-on-request, all bases is, for
-  a person who has not shown compliance, consider-all-other-bases-before-denial, and §§ 435.916(f), 435.917 and 435.918
-  are increment 3's, so a row here would row those rules twice. The next sentence, that for individuals who fail to
-  demonstrate community engagement at renewal states must follow the procedures and notice requirements for
-  noncompliance at SSA 1902(xx)(6) (lines 212 to 215), is increment 1's rows on 42 CFR 435.558. Page 8's reminder, that
-  regardless of when a beneficiary transitions to a 6-month renewal schedule the state must redetermine eligibility
-  between regular renewals when someone experiences a change in circumstances that potentially affects eligibility, as
-  further described in § 435.916(d) (2023) (lines 309 to 312), has no row either: § 435.916(d) is increment 3's, its
-  2023 text is not stored, and the words here are the letter's; 2.7a's
+  words here are the letter's; increment 3b rows § 435.916 by the paragraphs its plan lists under decision record 0037.
+  Footnote 5 says the letter uses renewal for a periodic renewal under § 435.916(a) and (b) (2023), and redetermination
+  more generally, for changes in circumstances under § 435.916(c) and (d) (2023) as well as renewals (lines 113 to 115).
+  The steps the letter goes on to name for MAGI-based groups (lines 184 to 196) are
+  renewal-begins-ex-parte-then-form-with-30-days-to-return. Page 6's sentence that states must consider eligibility on
+  all bases prior to making a determination of ineligibility, citing § 435.916(f)(1) (2023) in footnote 14, and provide
+  a minimum of 10 days advance notice and fair hearing rights prior to termination or other adverse action, under
+  §§ 435.917 and 435.918 and 42 CFR part 431 subpart E (lines 209 to 211, footnote 14 on line 245), has no row: the 10
+  days and the hearing rights are increment 1's advance-notice-at-least-10-days, hearing-rights-at-denial-or-action and
+  hearing-required-on-request, all bases is, for a person who has not shown compliance,
+  consider-all-other-bases-before-denial, and §§ 435.916(f), 435.917 and 435.918 are increment 3's, so a row here would
+  row those rules twice. The next sentence, that for individuals who fail to demonstrate community engagement at renewal
+  states must follow the procedures and notice requirements for noncompliance at SSA 1902(xx)(6) (lines 212 to 215), is
+  increment 1's rows on 42 CFR 435.558. Page 8's reminder, that regardless of when a beneficiary transitions to a
+  6-month renewal schedule the state must redetermine eligibility between regular renewals when someone experiences a
+  change in circumstances that potentially affects eligibility, as further described in § 435.916(d) (2023) (lines 309
+  to 312), has no row either: § 435.916(d) is named, and not rowed, in increment 3b under decision record 0037, its 2023
+  text is not stored, and the words here are the letter's; 2.7a's
   review-period-on-becoming-applicable-after-change-in-circumstances and
   redetermination-means-periodic-renewal-not-change-in-circumstances carry what a change in circumstances does to the
   months checked. Whether a person's renewal follows each step is the agency's determination.
+- Corrected: 2026-12-29: the Note said "increment 3 rows § 435.916 under decision record 0015" and "row either:
+  § 435.916(d) is increment 3's"; decision record 0037 gives increment 3 no statute topic and has increment 3b row only
+  the paragraphs its plan lists.
 
 ### renewal-begins-ex-parte-then-form-with-30-days-to-return
 
@@ -14481,18 +14895,20 @@ that person met it, is the agency's decision, and nothing here decides it.
   and this row takes no side. The next paragraph (lines 426 to 429) says that if the beneficiary whose eligibility is
   being renewed provides information that affects the eligibility of other household members, such as a change in income
   or household composition, the state must promptly act on that information for the affected household member and
-  redetermine eligibility per 42 CFR 435.916(d) (2023). It restates § 435.916(d), increment 3's, so it is folded here
-  and gets no row of its own, as renewal-steps-unchanged-by-six-month-renewals gives the letter's account of a change in
-  circumstances. SSA 1902(e)(8), which the letter names, lets a State provide for determinations that a person is a
-  qualified Medicare beneficiary more often than every 12 months:
-  docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:368 "but not more frequently than once every 6
-  months for an individual". It gets no row, under decision record 0015's first exception: the adult expansion group of
-  SSA 1902(a)(10)(A)(i)(VIII) leaves out anyone entitled to Part A,
+  redetermine eligibility per 42 CFR 435.916(d) (2023). It restates § 435.916(d), which increment 3b names and does not
+  row under decision record 0037, so it is folded here and gets no row of its own, as
+  renewal-steps-unchanged-by-six-month-renewals gives the letter's account of a change in circumstances. SSA 1902(e)(8),
+  which the letter names, lets a State provide for determinations that a person is a qualified Medicare beneficiary more
+  often than every 12 months: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:368 "but not more
+  frequently than once every 6 months for an individual". It gets no row, under decision record 0015's first exception:
+  the adult expansion group of SSA 1902(a)(10)(A)(i)(VIII) leaves out anyone entitled to Part A,
   docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:51 "not entitled to, or enrolled for, benefits
   under part A of subchapter XVIII", so the election cannot change whether the requirement applies to a person in that
   group, whether they meet it or what they must do. It stays in State election because the letter names it for
   households, whose members may be in other groups. Which group each member of a household is in, and when each member's
   renewal is, are the agency's determination.
+- Corrected: 2026-12-29: the Note said "It restates § 435.916(d), increment 3's,"; decision record 0037 gives increment
+  3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### all-bases-considered-at-renewal-and-new-group-period-applies
 
@@ -14530,18 +14946,20 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement for the new group; and a person moving into a group the requirement does not reach, told every move
   brings a check of community engagement, may gather proof the new group does not ask for. Footnote 20 (line 461),
   whose marker was read on the rendered page 11, cites section 1902(a)(10) of the Act and 42 CFR 435.916(f)(1) (2023)
-  and 435.911(c)(2) and (d)(1) (2023), increment 3's to row, given here in the letter's words only, under decision
-  record 0015's third exception. The rule's own words for considering other bases are 42 CFR 435.558(d)(1),
-  consider-all-other-bases-before-denial, which applies after no satisfactory showing is made; the preamble's steps
-  before a beneficiary is moved into a group subject to the requirement on a change in circumstances are
-  steps-before-moving-into-a-group-subject-to-the-requirement. This row is the letter's, at renewal, and is set beside
-  both rather than merged with either. The last sentence, on the new group's eligibility period (lines 447 to 449),
-  closes the paragraph whose notice rule is move-from-12-month-to-6-month-group-needs-advance-notice; it is put here,
-  with the move it follows from, and gets no row of its own. The 6-month period sits beside 42 CFR 435.916(a)(1)'s 12
-  months, and which governs is the open question "For the adult expansion group from 2027, which governs how often
-  eligibility is renewed: the regulation's 12 months or the statute's 6?"; this row takes no side. Whether a person is
-  eligible on another basis, which group they move to and whether the requirement applies to them are the agency's
-  determination.
+  and 435.911(c)(2) and (d)(1) (2023), of which increment 3b rows § 435.916(f) under decision record 0037, given here in
+  the letter's words only, under decision record 0015's third exception. The rule's own words for considering other
+  bases are 42 CFR 435.558(d)(1), consider-all-other-bases-before-denial, which applies after no satisfactory showing is
+  made; the preamble's steps before a beneficiary is moved into a group subject to the requirement on a change in
+  circumstances are steps-before-moving-into-a-group-subject-to-the-requirement. This row is the letter's, at renewal,
+  and is set beside both rather than merged with either. The last sentence, on the new group's eligibility period (lines
+  447 to 449), closes the paragraph whose notice rule is move-from-12-month-to-6-month-group-needs-advance-notice; it is
+  put here, with the move it follows from, and gets no row of its own. The 6-month period sits beside 42 CFR
+  435.916(a)(1)'s 12 months, and which governs is the open question "For the adult expansion group from 2027, which
+  governs how often eligibility is renewed: the regulation's 12 months or the statute's 6?"; this row takes no side.
+  Whether a person is eligible on another basis, which group they move to and whether the requirement applies to them
+  are the agency's determination.
+- Corrected: 2026-12-29: the Note said "435.911(c)(2) and (d)(1) (2023), increment 3's to row,"; decision record 0037
+  gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### move-from-12-month-to-6-month-group-needs-advance-notice
 
@@ -14570,19 +14988,22 @@ that person met it, is the agency's decision, and nothing here decides it.
   shortened-renewal-period-needs-advance-notice gives for a State on reschedule-2027-renewals-to-six-months, a
   reduction in the length of an eligibility period; this row's event is a move between groups at renewal, so it is a
   row of its own. The 10 days are those of advance-notice-at-least-10-days, and hearing rights at an action are
-  hearing-rights-at-denial-or-action. §§ 435.917 and 435.918 and part 431 subpart E are increment 3's to row, named
-  here in the letter's words under decision record 0015's third exception, and § 431.201 is not stored. The sentence's
-  footnote 21 (line 462), whose marker was read on the rendered page 11, reads, as printed, "See Footnote 17 above".
-  Footnote 17 (lines 292 and 293) says that when a state determines an individual eligible for Medicaid and grants a
-  new eligibility period, the state is considered to have scheduled the initiation date for the next renewal,
-  scheduled-means-when-the-state-initiates-the-renewal. Footnote 18 (lines 372 to 376), on page 9's reduction of an
-  eligibility period, likens it to a move from the parents and other caretaker relatives group to transitional medical
-  assistance. This row quotes footnote 21 as printed and does not say which footnote the letter meant. Example 6
-  (lines 450 to 460) gives the notice before the effective date of the change,
+  hearing-rights-at-denial-or-action. §§ 435.917 and 435.918, and the paragraphs of part 431 subpart E that the plan's
+  increment 3b section lists, are increment 3b's to row under decision record 0037, which names the rest of subpart E
+  and rows none of it, and all are named here in the letter's words under decision record 0015's third exception, and
+  § 431.201 is not stored. The sentence's footnote 21 (line 462), whose marker was read on the rendered page 11, reads,
+  as printed, "See Footnote 17 above". Footnote 17 (lines 292 and 293) says that when a state determines an individual
+  eligible for Medicaid and grants a new eligibility period, the state is considered to have scheduled the initiation
+  date for the next renewal, scheduled-means-when-the-state-initiates-the-renewal. Footnote 18 (lines 372 to 376), on
+  page 9's reduction of an eligibility period, likens it to a move from the parents and other caretaker relatives group
+  to transitional medical assistance. This row quotes footnote 21 as printed and does not say which footnote the letter
+  meant. Example 6 (lines 450 to 460) gives the notice before the effective date of the change,
   postpartum-move-to-adult-group-notice-before-effective-date-then-6-months. The 6-month period sits beside 42 CFR
   435.916(a)(1)'s 12 months, and which governs is the open question "For the adult expansion group from 2027, which
   governs how often eligibility is renewed: the regulation's 12 months or the statute's 6?"; this row takes no side.
   Whether a person moved between groups, and when a notice was received, are the agency's determination.
+- Corrected: 2026-12-29: the Note said "§§ 435.917 and 435.918 and part 431 subpart E are increment 3's to row, named
+  here"; decision record 0037 has increment 3b row only the paragraphs its plan lists.
 
 ### postpartum-move-to-adult-group-notice-before-effective-date-then-6-months
 
@@ -16383,7 +16804,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   in topic 2.5's applicants-budget-period-current-monthly-household-income,
   current-beneficiaries-budget-period-current-monthly-or-projected-annual and
   budget-period-may-include-reasonably-predictable-future-income. The option is listed among § 435.603's State options
-  in docs/domain/supporting-regs/README.md:325. § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement:
+  in docs/domain/supporting-regs/README.md:326. § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement:
   the agency determines the monthly income, and a seasonal worker's average monthly income, based on the individual's
   MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based
   income, for their MAGI-based household, as defined at" § 435.603, in
@@ -16559,7 +16980,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   2026-11094.xml for "nominal" finds nothing); in a State that chooses the option, a person's status can turn on it.
   This is the open question "In a State that includes a tax dependent's cash support under 42 CFR 435.603(d)(3), what
   amount of support is nominal?" in docs/domain/open-questions.md, which this row does not answer. The option is listed
-  among § 435.603's State options in docs/domain/supporting-regs/README.md:321, and topic 2.5's
+  among § 435.603's State options in docs/domain/supporting-regs/README.md:322, and topic 2.5's
   monthly-income-determined-from-magi-based-household-income names it in its State election. Tax dependent is
   magi-tax-dependent-has-meaning-in-435-4. § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement: the
   agency determines the monthly income, and a seasonal worker's average monthly income, based on the individual's
@@ -17633,7 +18054,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   educational programs and not on (iv), and no row applies it here. This is the open question "What do the words of the
   household rules in 42 CFR 435.603(f) that the section does not define mean: living with, living together, married,
   spouse, non-custodial parent, most nights and full-time student?" in docs/domain/open-questions.md, which this row
-  does not answer. The option is listed among § 435.603's State options in docs/domain/supporting-regs/README.md:322,
+  does not answer. The option is listed among § 435.603's State options in docs/domain/supporting-regs/README.md:323,
   and no State's election is stored in this topic. § 435.552(f)(2) and (g)(2) bring § 435.603 into community engagement:
   the agency determines the monthly income, and a seasonal worker's average monthly income, based on the individual's
   MAGI-based income for their MAGI-based household, docs/domain/cms-2454-ifc/2026-11094.xml:3612 and :3618 "MAGI-based
@@ -38597,7 +39018,7 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a person told the State looks in its own records only at renewal may gather
   proof at application, or at a check between renewals, that the State must first look for, and a person told the State
   never asks may not answer when it does, and may not meet a requirement that applies to them. The statute, SSA
-  1902(xx)(5), is increment 3's; the stored Public Law reads,
+  1902(xx)(5), has no row of its own under decision record 0037; the stored Public Law reads,
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15590 "verifications.--For purposes of verifying that an
   applicable", :15596 "accordance with standards established by the Secretary,", :15597 "establish processes and use
   reliable information available to", :15598 "the State (such as payroll data or payments or encounter data", :15601
@@ -38612,8 +39033,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   state-must-provide-reasonable-modifications-where-necessary-to-avoid-discrimination-on-the-basis-of-disability, in the
   topic on how each activity and exclusion is verified, quotes the sentences on reasonable modifications of the
   regulations under title II of the ADA, section 504 and section 1557, 28 CFR 35.130, 45 CFR 84.68 and 45 CFR 92.205,
-  which increment 2.6d stored. The regulation's
-  paragraph is
+  which increment 2.6d stored. The regulation's paragraph is
   state-must-verify-from-reliable-information-before-asking-the-person. Lines 1720 to 1725 are on 91 FR 33392 and lines
   1727 to 1737 on 91 FR 33393, after the page marker on line 1726. Whether reliable information verifies a person's
   compliance or status is the agency's determination.
@@ -38623,6 +39043,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-19: the Note said "whether those Acts get rows is for increment 2.6d under decision record 0027,
   whose plan section records the owner's answer."; the owner answered on 2026-12-15 that the three regulations are
   stored and quoted with no rows, and increment 2.6d stored them and quotes them in that row.
+- Corrected: 2026-12-29: the Note said "The statute, SSA 1902(xx)(5), is increment 3's"; decision record 0037 gives
+  increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### state-checks-excluded-status-first-where-possible-without-a-required-order
 
@@ -39192,19 +39614,21 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Recheck: final rule; correction notice; eCFR amendment: an amendment of 42 CFR 435.907(a)
 - Note: Could go either way, so dangerous: a person told only they may send information, or only by one means, may miss
   a deadline that a family member or another channel could have met, and a person told anyone may send it by any means
-  may rely on a sender or a channel § 435.907(a) does not name. § 435.907(a) is increment 3's and is not stored, so this
-  row does not say which individuals or modalities it names, nor whether it leaves a State any choice; State election is
-  no on the paragraph's own words. The preamble's list of who may submit and how is who-may-submit-information-and-how,
-  and the preamble's list for the short-term hardship request is in individual-acting-on-behalf-defined, which also
-  names § 435.907(a) as not stored. The preamble says there docs/domain/cms-2454-ifc/2026-11094.xml:1412 "Section
-  435.907(a) requires that States accept from the particular individuals described in that regulation" any documentation
-  required to establish eligibility. (Added 2026-12-15: the 2012 preamble's words at
-  docs/domain/sources/federal-register/2012-6560.xml:1678 "individuals must be able to submit documents needed for
-  verification purposes in the same manner as the application" are quoted in
-  agency-must-provide-a-reasonable-period-to-furnish-additional-information; decision record 0027.) Paragraph (b)(4) is
-  also named by § 435.557(g)(1), on a change report, in
+  may rely on a sender or a channel § 435.907(a) does not name. § 435.907(a) is increment 3's and is stored at
+  docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:4, but was not read for this row, so this row does not say
+  which individuals or modalities it names, nor whether it leaves a State any choice; State election is no on the
+  paragraph's own words. The preamble's list of who may submit and how is who-may-submit-information-and-how, and the
+  preamble's list for the short-term hardship request is in individual-acting-on-behalf-defined, which also names
+  § 435.907(a). The preamble says there docs/domain/cms-2454-ifc/2026-11094.xml:1412 "Section 435.907(a) requires that
+  States accept from the particular individuals described in that regulation" any documentation required to establish
+  eligibility. (Added 2026-12-15: the 2012 preamble's words at docs/domain/sources/federal-register/2012-6560.xml:1678
+  "individuals must be able to submit documents needed for verification purposes in the same manner as the application"
+  are quoted in agency-must-provide-a-reasonable-period-to-furnish-additional-information; decision record 0027.)
+  Paragraph (b)(4) is also named by § 435.557(g)(1), on a change report, in
   state-may-elect-not-to-seek-more-on-a-mandatory-exception. Line 56 is on 91 FR 39028. Whether a given person may
   submit for another is the agency's determination.
+- Corrected: 2026-12-29: the Note said "§ 435.907(a) is increment 3's and is not stored, so this row" and "which also
+  names § 435.907(a) as not stored."; increment 3a stores eCFR's XML of § 435.907; decision record 0037.
 
 ### documentation-generally-reasonably-available-such-as-paystubs
 
@@ -39403,7 +39827,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a person told only they may send information, or only by mail, may miss a
   deadline a household adult or another channel could have met, and a person told anyone may send it may rely on a
   sender the list does not name. Every item of the passage's two lists is in the Rule. The list is the preamble's; the
-  regulation names "the individuals" and "the modalities" of § 435.907(a), which is increment 3's and is not stored, in
+  regulation names "the individuals" and "the modalities" of § 435.907(a), which is increment 3's and is stored at
+  docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml, in
   state-must-accept-information-from-the-individuals-and-by-the-modalities-of-the-application. The household of
   § 435.603(f) is rowed in the topic on household income, from household-of-taxpayer-not-claimed-as-tax-dependent to
   taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules, under decision record 0015's third
@@ -39416,6 +39841,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   incapacitated", and this passage says "if the individual is incapacitated"; this row keeps this passage's words and
   picks no reading. Lines 1764 and 1766 are on 91 FR 33395 and 33396, around the page marker on line 1765. Whether a
   person may submit for another is the agency's determination.
+- Corrected: 2026-12-29: the Note said "of § 435.907(a), which is increment 3's and is not stored, in"; increment 3a
+  stores eCFR's XML of § 435.907; decision record 0037.
 
 ### state-must-not-limit-reliable-information-checked-and-must-check-until-verified
 
@@ -40239,10 +40666,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   gets none: it names one more occasion on which the section applies and adds no condition to any of its paragraphs, and
   for community engagement § 435.557(b) already reaches every time the State verifies,
   ex-parte-verification-applies-every-time-the-state-verifies. The response's sentences before it, on how often a State
-  runs data matches between renewals, are on § 435.916, and its last sentence, on § 435.916(d), is increment 3's;
-  § 435.916(d) is printed in the stored interim final rule, at docs/domain/cms-2454-ifc/2026-11094.xml:4267, with no
-  row. Line 1402 is on 77 FR 17174, after the page marker on line 1390. Whether information can be obtained
-  electronically, and whether it is reasonably compatible, is the agency's determination.
+  runs data matches between renewals, are on § 435.916, and its last sentence, on § 435.916(d), is named, and not rowed,
+  in increment 3b under decision record 0037; § 435.916(d) is printed in the stored interim final rule, at
+  docs/domain/cms-2454-ifc/2026-11094.xml:4267, with no row. Line 1402 is on 77 FR 17174, after the page marker on line
+  1390. Whether information can be obtained electronically, and whether it is reasonably compatible, is the agency's
+  determination.
 - Corrected: 2026-12-18: the Note said "§ 435.945 is increment 2.6b's under decision record 0027, not stored, and this
   row states no rule of it; the interim final rule amends its paragraph (j)," and "§ 435.949 is increment 2.6b's under
   decision record 0027, not stored."; increment 2.6b stored § 435.945 at
@@ -40252,6 +40680,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   states-must-obtain-eligibility-information-through-the-secretarys-electronic-service.
 - Corrected: 2026-12-23: the Note said "§ 435.916(d) is not stored."; the interim final rule revises § 435.916 in full
   at docs/domain/cms-2454-ifc/2026-11094.xml:4230, its paragraph (d) at :4267; fix check 2026-12-23, Opus 1.
+- Corrected: 2026-12-29: the Note said "sentence, on § 435.916(d), is increment 3's"; decision record 0037 gives
+  increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### income-or-resource-data-reasonably-compatible-if-both-on-the-same-side-of-the-standard
 
@@ -40675,13 +41105,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   "individuals must be able to submit documents needed for verification purposes in the same manner as the application."
   and :1678 "We have revised" § 435.907(a) "accordingly." That response is folded into this row and gets none: it says
   how a person sends what this paragraph gives them time to furnish and adds no condition to the period; § 435.907(a) is
-  increment 3's and not stored, and for community engagement § 435.557(b)(4),
-  docs/domain/sources/federal-register/C1-2026-11094.xml:56 "The agency must accept information and documentation
-  related to the community engagement requirement under this subpart from the individuals and via the modalities
-  specified at" § 435.907(a), is rowed as
+  increment 3's and stored at docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml, and for community engagement
+  § 435.557(b)(4), docs/domain/sources/federal-register/C1-2026-11094.xml:56 "The agency must accept information and
+  documentation related to the community engagement requirement under this subpart from the individuals and via the
+  modalities specified at" § 435.907(a), is rowed as
   state-must-accept-information-from-the-individuals-and-by-the-modalities-of-the-application. Line 1678 is on 77 FR
   17179, after the page marker on line 1643. Whether a period given to a person is reasonable is the agency's
   determination.
+- Corrected: 2026-12-29: the Note said "§ 435.907(a) is increment 3's and not stored, and"; increment 3a stores eCFR's
+  XML of § 435.907; decision record 0037.
 
 ### agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-available
 
@@ -40713,14 +41145,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15601 "without requiring, where possible, the applicable"
   :15602 "individual to submit additional information.", and section 71119, lines 15411 to 15992 of the stored law,
   holds no form of the word "document" (a grep); so on its words SSA 1902(xx) does not specifically require
-  documentation for the requirement (a reading). SSA 1902(xx)(5) is increment 3's, quoted under decision record 0015's
-  third exception. The 2012 final rule printed no paragraph (c)(3), and its (d) follows (c)(2)(iii),
-  docs/domain/sources/federal-register/2012-6560.xml:3752 "(d) The agency may not deny or terminate eligibility"; the
-  stored sources do not show which later amendment added (c)(3), and no preamble of it is stored. § 435.952 speaks of
-  Medicaid eligibility in general, as written in 2012 and later amended. § 435.557 brings in two of its paragraphs:
-  before January 1, 2028, (b)(2)(i), docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the agency may require
-  documentation or accept other information as provided in" § 435.952(c), and (b)(3), :55 "The agency must comply with
-  the requirements at" §§ 435.558 and 435.952(d); their rows are
+  documentation for the requirement (a reading). SSA 1902(xx)(5) has no row of its own under decision record 0037,
+  quoted under decision record 0015's third exception. The 2012 final rule printed no paragraph (c)(3), and its (d)
+  follows (c)(2)(iii), docs/domain/sources/federal-register/2012-6560.xml:3752 "(d) The agency may not deny or terminate
+  eligibility"; the stored sources do not show which later amendment added (c)(3), and no preamble of it is stored.
+  § 435.952 speaks of Medicaid eligibility in general, as written in 2012 and later amended. § 435.557 brings in two of
+  its paragraphs: before January 1, 2028, (b)(2)(i), docs/domain/sources/federal-register/C1-2026-11094.xml:50 "the
+  agency may require documentation or accept other information as provided in" § 435.952(c), and (b)(3), :55 "The agency
+  must comply with the requirements at" §§ 435.558 and 435.952(d); their rows are
   before-2028-state-may-require-documentation-or-accept-other-information and
   person-must-have-chance-to-furnish-information-before-denial-on-reliable-information, in the topic on how the state
   verifies, under decision record 0015's third exception. Paragraph (c), which (b)(2)(i) names, holds this paragraph.
@@ -40729,13 +41161,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   sources read here do not say whether this paragraph governs a request under § 435.557(b)(2)(ii) and (iii) from that
   date, which is the open question "From 2028, do 42 CFR 435.952(c)(2) and (c)(3) govern what a State may ask for under
   42 CFR 435.557(b)(2)(ii) and (iii)?", and this row picks no side. For community engagement, § 435.557(b)(2)(iii) has
-  the agency accept information other
-  than documentation when there is no reasonably available documentation,
+  the agency accept information other than documentation when there is no reasonably available documentation,
   state-must-accept-other-information-when-no-documentation-is-reasonably-available, and not deny or terminate
   eligibility solely because the individual is unable to produce documentation where none exists or is reasonably
   available, no-denial-solely-for-lack-of-documentation-where-none-exists-or-is-reasonably-available. Whether
   documentation exists or is reasonably available, and whether a person's case falls within the exception, is the
   agency's determination.
+- Corrected: 2026-12-29: the Note said "(a reading). SSA 1902(xx)(5) is increment 3's"; decision record 0037 gives
+  increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### states-may-but-are-not-mandated-to-accept-self-attestation-unless-the-statute-requires-other-procedures
 
@@ -41029,21 +41462,24 @@ that person met it, is the agency's decision, and nothing here decides it.
   be added to it, docs/domain/sources/federal-register/2012-6560.xml:1696 "We have provided additional guidance at
   redesignated" § 435.912 "regarding the timeliness standards which States are required to establish." and :1698
   "already provide that any time standards adopted by the State agency may not be used as a waiting period to delay
-  eligibility."; § 435.912 is increment 3's, printed in the stored interim final rule at 91 FR 33480, with no row. To
-  comments that the protection of the deleted § 435.955(f) be kept, :1706 "The language cited by the commenters is
-  maintained in" § 435.952(d) and :1706 "of that subpart contains the protection at issue in the comment.", the subpart
-  being subpart E of part 431 and the section named § 431.211 (written "Section" and then the section sign, as printed),
-  stored as docs/domain/sources/ecfr/2026-10-15/42-cfr-431.211.xml and rowed by increment 1 as
-  advance-notice-at-least-10-days. To comments that a person who does not respond be suspended rather than terminated,
-  :1714 "We do not believe it is appropriate to require States to suspend rather than terminate Medicaid eligibility
-  once timely and appropriate notice has been provided." and :1714 "If a beneficiary seeks a timely hearing, benefits
-  are continued in accordance with" § 431.230, stored as docs/domain/sources/ecfr/2026-10-15/42-cfr-431.230.xml and
-  rowed by increment 1 as services-maintained-when-hearing-requested-before-action, whose conditions are § 431.230(a)'s.
-  Line 1696 is on 77 FR 17179, after the page marker on line 1643, and lines 1698 to 1714 on 77 FR 17180, after the page
-  marker on line 1697. Whether the agency has sought additional information as paragraph (c) provides, whether notice
-  and hearing rights were proper and whether eligibility is denied or terminated are the agency's determination.
+  eligibility."; § 435.912 is increment 3b's only in its (c)(3), under decision record 0037, printed in the stored
+  interim final rule at 91 FR 33480, with no row. To comments that the protection of the deleted § 435.955(f) be kept,
+  :1706 "The language cited by the commenters is maintained in" § 435.952(d) and :1706 "of that subpart contains the
+  protection at issue in the comment.", the subpart being subpart E of part 431 and the section named § 431.211 (written
+  "Section" and then the section sign, as printed), stored as docs/domain/sources/ecfr/2026-10-15/42-cfr-431.211.xml and
+  rowed by increment 1 as advance-notice-at-least-10-days. To comments that a person who does not respond be suspended
+  rather than terminated, :1714 "We do not believe it is appropriate to require States to suspend rather than terminate
+  Medicaid eligibility once timely and appropriate notice has been provided." and :1714 "If a beneficiary seeks a timely
+  hearing, benefits are continued in accordance with" § 431.230, stored as
+  docs/domain/sources/ecfr/2026-10-15/42-cfr-431.230.xml and rowed by increment 1 as
+  services-maintained-when-hearing-requested-before-action, whose conditions are § 431.230(a)'s. Line 1696 is on 77 FR
+  17179, after the page marker on line 1643, and lines 1698 to 1714 on 77 FR 17180, after the page marker on line 1697.
+  Whether the agency has sought additional information as paragraph (c) provides, whether notice and hearing rights were
+  proper and whether eligibility is denied or terminated are the agency's determination.
 - Corrected: 2026-12-23: the Note said "§ 435.912 is increment 3's and not stored."; the interim final rule revises
   § 435.912 in full at docs/domain/cms-2454-ifc/2026-11094.xml:4197; full review 2026-12-22, rows R1b-1.
+- Corrected: 2026-12-29: the Note said "delay eligibility."; § 435.912 is increment 3's"; decision record 0037 gives
+  increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### no-denial-or-termination-on-data-matches-without-an-opportunity-to-validate-or-dispute
 
@@ -41476,15 +41912,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   requested clarification that a determination may be made based on self-attested information subject to a later request
   for further information if financial information cannot otherwise be verified." The parenthetical "(including
   documentation from the individual)" and the condition "subject to timeliness standards established in accordance with"
-  § 435.912 are kept; § 435.912 is increment 3's, printed in the stored interim final rule at 91 FR 33480, with no row.
-  The response goes on, :1353 "permits States to accept self-attestation of most elements of Medicaid eligibility", of
-  § 435.945(a), and :1353 "provides that States must request and use information relevant to determining eligibility in
-  accordance with" §§ 435.948 through 435.956, of § 435.945(b); § 435.945 is increment 2.6b's under decision record
-  0027, stored as of 2026-12-10 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, with (a) and (b) rowed as
+  § 435.912 are kept; § 435.912 is increment 3b's only in its (c)(3), under decision record 0037, printed in the stored
+  interim final rule at 91 FR 33480, with no row. The response goes on, :1353 "permits States to accept self-attestation
+  of most elements of Medicaid eligibility", of § 435.945(a), and :1353 "provides that States must request and use
+  information relevant to determining eligibility in accordance with" §§ 435.948 through 435.956, of § 435.945(b);
+  § 435.945 is increment 2.6b's under decision record 0027, stored as of 2026-12-10 at
+  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, with (a) and (b) rowed as
   agency-may-accept-attestation-except-where-the-law-requires-other-procedures and
   agency-must-request-and-use-information-in-accordance-with-sections-435-948-to-435-956, and this row states no rule of
-  it.
-  The usefulness the response names is the State's choice in
+  it. The usefulness the response names is the State's choice in
   agency-must-request-financial-information-from-other-agencies-and-programs-to-the-extent-it-is-useful and
   states-decide-when-financial-data-are-useful-and-no-denial-simply-because-wage-data-may-not-be-up-to-date. The
   preamble speaks of financial eligibility and of Medicaid eligibility in general in 2012 and does not name community
@@ -41513,6 +41949,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   and agency-must-request-and-use-information-in-accordance-with-sections-435-948-to-435-956.
 - Corrected: 2026-12-23: the Note said "§ 435.912 is increment 3's, not stored."; the interim final rule revises
   § 435.912 in full at docs/domain/cms-2454-ifc/2026-11094.xml:4197; full review 2026-12-22, rows R1b-1.
+- Corrected: 2026-12-29: the Note said "are kept; § 435.912 is increment 3's"; decision record 0037 gives increment 3 no
+  statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible
 
@@ -43498,25 +43936,26 @@ that person met it, is the agency's decision, and nothing here decides it.
   financial relationship :18 "as defined at" § 411.354(a), not stored; § 438.58(b) looks to neither, and this row gives
   its words no meaning beyond their own. The paragraph implements Public Law 119-21 § 71119(c),
   docs/domain/cms-2454-ifc/2026-11094.xml:2353 "To implement this prohibition, we are amending" § 438.58. The stored
-  statute, increment 3's, reads docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15936 "Interest.--A State shall
-  not use a Medicaid managed care entity or other" :15937 "specified entity (as such terms are defined in section
-  1903(m)(9)(D))," :15938 "or other contractor to determine beneficiary compliance under such" :15939 "section unless
-  the contractor has no direct or indirect financial" :15940 "relationship with any Medicaid managed care entity or
-  other specified" :15941 "entity that is responsible for providing or arranging for coverage of" :15942 "medical
-  assistance for individuals enrolled with the entity pursuant to" :15943 "a contract with such State.", quoted under
-  decision record 0015's third exception and not rowed here. Section 1903(m)(9)(D) of the Act, on which the statute's
-  terms rest and which the preamble's footnote 118 names, docs/domain/cms-2454-ifc/2026-11094.xml:2358 "Section
-  1903(m)(9)(D) of the Act.", is not stored. The stored sources do not say whether the regulation's MCO, PIHP and PAHP
-  reach every entity the statute's Medicaid managed care entity or other specified entity reaches, and this row picks no
-  side; storing section 1903(m)(9)(D) and reading it against the regulation's terms is left to increment 3, which stores
-  the statute, as the plan's 2.6b section says; the Rule gives the regulation's words, whose exception says "the entity
-  is not, and" where the statute's says "the contractor". The preamble's paragraph on the amendment, :2350 to :2353,
-  folds into this row: it restates the paragraph, with :2353 "of this title" for its "of this subchapter", and adds
-  :2353 "This provision is consistent with conflict-of-interest protections applied to enrollment brokers and their
-  subcontractors as specified at" § 438.810(b)(2)(i), not stored and named under decision record 0015's first exception,
-  and that CMS believes the prohibition :2353 "an important safeguard to prevent program integrity concerns in the
-  implementation of the community engagement requirement."; none of it adds a condition. Its last sentence, on § 431.10,
-  is medicaid-agency-may-delegate-eligibility-determinations-only-to-a-government-agency-with-merit-personnel-standards;
+  statute, which has no row of its own under decision record 0037, reads
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15936 "Interest.--A State shall not use a Medicaid managed
+  care entity or other" :15937 "specified entity (as such terms are defined in section 1903(m)(9)(D))," :15938 "or other
+  contractor to determine beneficiary compliance under such" :15939 "section unless the contractor has no direct or
+  indirect financial" :15940 "relationship with any Medicaid managed care entity or other specified" :15941 "entity that
+  is responsible for providing or arranging for coverage of" :15942 "medical assistance for individuals enrolled with
+  the entity pursuant to" :15943 "a contract with such State.", quoted under decision record 0015's third exception and
+  not rowed here. Section 1903(m)(9)(D) of the Act, on which the statute's terms rest and which the preamble's footnote
+  118 names, docs/domain/cms-2454-ifc/2026-11094.xml:2358 "Section 1903(m)(9)(D) of the Act.", is not stored. The stored
+  sources do not say whether the regulation's MCO, PIHP and PAHP reach every entity the statute's Medicaid managed care
+  entity or other specified entity reaches, and this row picks no side; storing section 1903(m)(9)(D) and reading it
+  against the regulation's terms is left to increment 3b, as the plan's 2.6b section says and its 3b section keeps under
+  decision record 0037; the Rule gives the regulation's words, whose exception says "the entity is not, and" where the
+  statute's says "the contractor". The preamble's paragraph on the amendment, :2350 to :2353, folds into this row: it
+  restates the paragraph, with :2353 "of this title" for its "of this subchapter", and adds :2353 "This provision is
+  consistent with conflict-of-interest protections applied to enrollment brokers and their subcontractors as specified
+  at" § 438.810(b)(2)(i), not stored and named under decision record 0015's first exception, and that CMS believes the
+  prohibition :2353 "an important safeguard to prevent program integrity concerns in the implementation of the community
+  engagement requirement."; none of it adds a condition. Its last sentence, on § 431.10, is
+  medicaid-agency-may-delegate-eligibility-determinations-only-to-a-government-agency-with-merit-personnel-standards;
   the preamble does not say how that paragraph and this one's "unless" sit together, the open question "May a State use
   a contractor that is not, and has no direct or indirect financial relationship with, an MCO, PIHP or PAHP to determine
   compliance with the community engagement requirement, given 42 CFR 431.10(c)(2)?", and this row picks no side. CMS's
@@ -43524,13 +43963,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   cms-deck-says-no-prohibition-on-states-delegating-some-support-activities-to-managed-care-plans, and the regulation's
   words govern (the skill's Precedence). docs/domain/cms-2454-ifc/what-matters-most.md section 11, "Scope, and hard
   limits on States", said, as its dated correction keeps, "a State may not use an MCO or contractor to determine
-  compliance unless that entity has no
-  financial relationship with an MCO serving its enrollees.", which leaves out PIHPs and PAHPs, "direct or indirect",
-  "the entity is not, and" and "responsible for providing or arranging for covered services for individuals enrolled
-  with it under its contract with the State". Line 4339 is on 91 FR 33482, after the page marker on line 4336, and lines
-  2350 to 2353 on 33423, after the marker on line 2337. Whether an entity is an MCO, PIHP or PAHP, whether a contractor
-  has a direct or indirect financial relationship with one, and whether a person complies with the requirement, are the
-  agency's determination.
+  compliance unless that entity has no financial relationship with an MCO serving its enrollees.", which leaves out
+  PIHPs and PAHPs, "direct or indirect", "the entity is not, and" and "responsible for providing or arranging for
+  covered services for individuals enrolled with it under its contract with the State". Line 4339 is on 91 FR 33482,
+  after the page marker on line 4336, and lines 2350 to 2353 on 33423, after the marker on line 2337. Whether an entity
+  is an MCO, PIHP or PAHP, whether a contractor has a direct or indirect financial relationship with one, and whether a
+  person complies with the requirement, are the agency's determination.
+- Corrected: 2026-12-29: the Note said "438.58. The stored statute, increment 3's,"; decision record 0037 gives
+  increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
+- Corrected: 2026-12-29: the Note said "is left to increment 3, which stores the statute, as the plan's 2.6b section
+  says"; decision record 0037 gives increment 3 no statute topic.
 
 ### medicaid-agency-may-delegate-eligibility-determinations-only-to-a-government-agency-with-merit-personnel-standards
 
@@ -43552,17 +43994,18 @@ that person met it, is the agency's decision, and nothing here decides it.
   delegated to, and lose coverage. Paragraph (c)(1) opens docs/domain/sources/ecfr/2026-12-07/42-cfr-431.10.xml:16 "(1)
   Subject to the requirement in paragraph (c)(2) of this section, the Medicaid agency" and lists at :17 to :22 the
   agencies to which the approved state plan may delegate authority to determine eligibility, among them :22 "The
-  Exchange."; its (c)(1)(ii), on fair hearings delegated to an Exchange, is increment 3's and is named in
-  hearing-before-agency-instead-of-exchange, in the topic on notices and fair hearings. (b)(3), :15 "The single State
-  agency is responsible for determining eligibility for all individuals applying for or receiving benefits in accordance
-  with regulations in part 435 of this chapter", is cited for the State election and not rowed here. The preamble's
-  reminder folds into this row: docs/domain/cms-2454-ifc/2026-11094.xml:2353 "Additionally, we remind States that under
-  sections 1902(a)(4) and (a)(5) of the Act and implementing regulations in" § 431.10 :2353 "determining Medicaid
-  eligibility may be delegated only to governmental agencies that maintain personnel standards on a merit basis."
-  restates this paragraph for eligibility, leaving out fair hearings, and adds no condition. Sections 1902(a)(4) and
-  (a)(5) of the Act, which the section says it implements, docs/domain/sources/ecfr/2026-12-07/42-cfr-431.10.xml:4 "This
-  section implements section 1902(a)(4) and (5) of the Act.", are increment 3's statute, named and not rowed here. The
-  preamble sets the reminder at the end of its paragraph on § 438.58(b),
+  Exchange."; its (c)(1)(ii), on fair hearings delegated to an Exchange, has no row of its own under decision record
+  0037 and is named in hearing-before-agency-instead-of-exchange, in the topic on notices and fair hearings. (b)(3), :15
+  "The single State agency is responsible for determining eligibility for all individuals applying for or receiving
+  benefits in accordance with regulations in part 435 of this chapter", is cited for the State election and not rowed
+  here. The preamble's reminder folds into this row: docs/domain/cms-2454-ifc/2026-11094.xml:2353 "Additionally, we
+  remind States that under sections 1902(a)(4) and (a)(5) of the Act and implementing regulations in" § 431.10 :2353
+  "determining Medicaid eligibility may be delegated only to governmental agencies that maintain personnel standards on
+  a merit basis." restates this paragraph for eligibility, leaving out fair hearings, and adds no condition. Sections
+  1902(a)(4) and (a)(5) of the Act, which the section says it implements,
+  docs/domain/sources/ecfr/2026-12-07/42-cfr-431.10.xml:4 "This section implements section 1902(a)(4) and (5) of the
+  Act.", are the statute's, which has no row of its own under decision record 0037, and are named and not rowed here.
+  The preamble sets the reminder at the end of its paragraph on § 438.58(b),
   state-may-not-use-an-mco-pihp-pahp-or-other-contractor-to-determine-compliance-unless-not-one-and-not-tied-to-one,
   whose "unless" clause, read alone, does not bar an entity that is not, and has no direct or indirect financial
   relationship with, an MCO, PIHP or PAHP from determining compliance, while this paragraph lets eligibility
@@ -43570,11 +44013,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   the two sit together, and the stored sources do not say whether determining a person's compliance with the community
   engagement requirement is making an eligibility determination under this paragraph, the open question "May a State use
   a contractor that is not, and has no direct or indirect financial relationship with, an MCO, PIHP or PAHP to determine
-  compliance with the community engagement requirement, given 42 CFR 431.10(c)(2)?"; this row picks no side. The
-  section is stored as eCFR served it for 2026-12-07, its source note :38 "[44 FR 17930, Mar. 23, 1979, as amended at 77
-  FR 17202, Mar. 23, 2012; 78 FR 42300, July 15, 2013; 89 FR 22865, Apr. 2, 2024]". Whether a body is a government
-  agency that maintains personnel standards on a merit basis, and whether the Medicaid agency has delegated to it, are
-  facts the State holds, and whether a person is eligible is the agency's determination.
+  compliance with the community engagement requirement, given 42 CFR 431.10(c)(2)?"; this row picks no side. The section
+  is stored as eCFR served it for 2026-12-07, its source note :38 "[44 FR 17930, Mar. 23, 1979, as amended at 77 FR
+  17202, Mar. 23, 2012; 78 FR 42300, July 15, 2013; 89 FR 22865, Apr. 2, 2024]". Whether a body is a government agency
+  that maintains personnel standards on a merit basis, and whether the Medicaid agency has delegated to it, are facts
+  the State holds, and whether a person is eligible is the agency's determination.
+- Corrected: 2026-12-29: the Note said "is increment 3's and is named in" and "are increment 3's statute, named and not
+  rowed here"; decision record 0037 gives increment 3 no statute topic and has increment 3b row only the paragraphs its
+  plan lists.
 
 ### preamble-says-states-may-use-managed-care-plans-to-educate-enrollees-share-data-and-refer-to-work-programs
 
@@ -44135,17 +44581,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   compatible with the information provided by or on behalf of the individual
   (docs/domain/sources/federal-register/C1-2026-11094.xml:49), a difference of wording in a lower tier. Work program has
   the meaning of section 6(o)(1) of the Food and Nutrition Act of 2008, as the statute says at
-  docs/domain/hr1/119hr1enr-title7-part3.md:746 and as work-program-at-least-80-hours, in the topic on work, community
-  service, work programs and school, cites it; § 435.552(b) defines work program with five kinds of program, which are
-  work-program-wioa-title-i (whose Note quotes the first kind of section 6(o)(1)), work-program-trade-act-section-236,
-  work-program-state-employment-and-training, work-program-for-veterans-dol-or-va and
-  work-program-workforce-partnership, in that topic, and this row adds how the State verifies the hours. For a workforce
-  partnership, workforce-partnership-certification, in that topic, names among the reporting a workforce partnership may
-  be asked for docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:208 "(IV) providing sufficient
-  information, on request by the State agency, for the State agency to verify that a participant is fulfilling any
-  applicable work requirements under this subsection or subsection (o)."; the State agency there is the one that Act
-  names, and this row reads nothing from the line about the Medicaid agency. The row applies, in the topic on how the
-  state verifies, state-must-verify-from-reliable-information-before-asking-the-person (§ 435.557(b)),
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15861 to :15863 and as work-program-at-least-80-hours, in the
+  topic on work, community service, work programs and school, cites it; § 435.552(b) defines work program with five
+  kinds of program, which are work-program-wioa-title-i (whose Note quotes the first kind of section 6(o)(1)),
+  work-program-trade-act-section-236, work-program-state-employment-and-training, work-program-for-veterans-dol-or-va
+  and work-program-workforce-partnership, in that topic, and this row adds how the State verifies the hours. For a
+  workforce partnership, workforce-partnership-certification, in that topic, names among the reporting a workforce
+  partnership may be asked for docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:208 "(IV) providing
+  sufficient information, on request by the State agency, for the State agency to verify that a participant is
+  fulfilling any applicable work requirements under this subsection or subsection (o)."; the State agency there is the
+  one that Act names, and this row reads nothing from the line about the Medicaid agency. The row applies, in the topic
+  on how the state verifies, state-must-verify-from-reliable-information-before-asking-the-person (§ 435.557(b)),
   state-must-identify-data-sources-of-reliable-information (§ 435.557(b)(1)(i)) and
   state-must-use-existing-sources-and-other-agencies-data-such-as-snap-tanf-jail-and-school. The paragraph's last
   sentence, on an auditable record, is state-procedures-for-work-program-hours-must-produce-an-auditable-record. Line
@@ -44154,6 +44600,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   whether documentation is reasonably available is the agency's determination. The stored sources give no standard for
   when documentation is reasonably available, the open question "What makes documentation reasonably available under 42
   CFR 435.557(b)(2)?".
+- Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:746"; the stored slip law of Public
+  Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 
 ### state-procedures-for-work-program-hours-must-produce-an-auditable-record
 
@@ -45409,12 +45857,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   points to a page of the HHS Office for Civil Rights on 42 CFR part 2 and is not rowed. One candidate folds into this
   row: the paragraph's last sentence, :1960 "In addition, States must comply with notice requirements at § 435.917(a)
   and must provide assistance to individuals seeking help with the application or renewal process in accordance with"
-  § 435.908(a), reminds States of duties §§ 435.917(a) and 435.908(a) set, which are increment 3's under decision record
-  0015's third exception and are not stored, and adds no rule of its own. The paragraph reaches applicable individuals
-  who do not qualify for an exclusion or exception, so it adds to no row on an exclusion or an exception. Lines 1957 and
-  1960 are on 91 FR 33407, after the page marker on line 1945; line 1958 is the footnote number and lines 1956 and 1961
-  are blank. Whether a person has a disability under any of these laws and whether a modification is reasonable and
-  necessary are the agency's determinations.
+  § 435.908(a), reminds States of duties §§ 435.917(a) and 435.908(a) set, which are not stored, and of which increment
+  3b rows § 435.917(a) and names § 435.908(a) under decision record 0037, and adds no rule of its own. The paragraph
+  reaches applicable individuals who do not qualify for an exclusion or exception, so it adds to no row on an exclusion
+  or an exception. Lines 1957 and 1960 are on 91 FR 33407, after the page marker on line 1945; line 1958 is the footnote
+  number and lines 1956 and 1961 are blank. Whether a person has a disability under any of these laws and whether a
+  modification is reasonable and necessary are the agency's determinations.
+- Corrected: 2026-12-29: the Note said "set, which are increment 3's under decision record 0015's third exception and
+  are not stored,"; decision record 0037 gives increment 3 no statute topic and has increment 3b row only the paragraphs
+  its plan lists.
 
 ### state-must-have-a-process-to-obtain-information-from-the-tanf-and-snap-agencies
 
@@ -45982,11 +46433,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   from-2028-state-must-require-documentation-whenever-reasonably-available and
   state-must-accept-other-information-when-no-documentation-is-reasonably-available. Line 31 does not say "whenever
   documentation is reasonably available", and the regulation's words govern over the supplement (the skill's
-  Precedence). Line 21 prints "requires", and the Rule reads "require"; section 1902(xx)(5) of the Act is increment 3's,
-  and § 435.557(b) is state-must-verify-from-reliable-information-before-asking-the-person. This row qualifies that row
-  and state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, in the topic on
-  how the state verifies, adding the form in which a State records, factor by factor, its process and whether it
-  requires documentation. It lists the factors of the rows on the activities, work-at-least-80-hours,
+  Precedence). Line 21 prints "requires", and the Rule reads "require"; section 1902(xx)(5) of the Act has no row of its
+  own under decision record 0037, and § 435.557(b) is
+  state-must-verify-from-reliable-information-before-asking-the-person. This row qualifies that row and
+  state-must-seek-more-from-the-person-when-no-reliable-information-or-not-reasonably-compatible, in the topic on how
+  the state verifies, adding the form in which a State records, factor by factor, its process and whether it requires
+  documentation. It lists the factors of the rows on the activities, work-at-least-80-hours,
   community-service-at-least-80-hours, work-program-at-least-80-hours and educational-program-at-least-half-time, in the
   topic on work, community service, work programs and school; on income,
   monthly-income-at-least-minimum-wage-times-80-hours, seasonal-worker-defined and
@@ -46016,6 +46468,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   compatible with what a person says, are the open questions "What makes documentation reasonably available under 42 CFR
   435.557(b)(2)?" and "What makes the State's reliable information reasonably compatible with what a person says under
   42 CFR 435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?".
+- Corrected: 2026-12-29: the Note said "1902(xx)(5) of the Act is increment 3's"; decision record 0037 gives increment 3
+  no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### verification-plan-supplement-has-the-state-say-if-it-accepts-auditable-self-declarations-for-mandatory-exceptions
 
@@ -47008,12 +47462,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   state-must-notify-those-eligible-for-or-enrolled-in-the-adult-group-of-the-requirement and the four rows after it; the
   regulation's words govern who is notified (the skill's Precedence), and the two fit, since the preamble gives the
   reason for not limiting the notice to applicable individuals and does not narrow the regulation's group (a reading).
-  The statute's words are SSA 1902(xx)(8)(A)'s, increment 3's, quoted here under decision record 0015:
-  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15711 "the State shall notify" :15712 "applicable individuals
-  enrolled under a State plan (or" :15713 "waiver) under this title of the requirement to"; the preamble restates them
-  at docs/domain/cms-2454-ifc/2026-11094.xml:2266 "requires States, to notify enrolled applicable individuals of the
-  requirement to demonstrate community engagement in accordance with standards specified by the Secretary." (91 FR
-  33419), which folds here. CMS's informational bulletin of 2025-12-08, dated
+  The statute's words are SSA 1902(xx)(8)(A)'s, which has no row of its own under decision record 0037, quoted here
+  under decision record 0015: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15711 "the State shall notify"
+  :15712 "applicable individuals enrolled under a State plan (or" :15713 "waiver) under this title of the requirement
+  to"; the preamble restates them at docs/domain/cms-2454-ifc/2026-11094.xml:2266 "requires States, to notify enrolled
+  applicable individuals of the requirement to demonstrate community engagement in accordance with standards specified
+  by the Secretary." (91 FR 33419), which folds here. CMS's informational bulletin of 2025-12-08, dated
   docs/domain/sources/cms/cib-2025-12-08.txt:7 "DATE: December 8, 2025", before the rule, uses the statute's group: :92
   "effectuating the community engagement requirement, states must engage in outreach to" :93 "applicable individuals to
   inform them of the requirement" (page 3) and :331 "periodically thereafter, states are required to notify
@@ -47035,9 +47489,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   preamble-says-outreach-notices-must-help-people-understand-if-they-qualify-for-an-exception-or-are-excluded and
   preamble-says-states-must-tell-excluded-individuals-no-additional-actions-are-required-at-that-time, the preamble's
   rows on § 435.561(c)(1), the second of which names this row; full review 2026-12-21, red team R4-7.) Line 2269 is on
-  91 FR 33419,
-  after the page marker on line 2260. Whether a person is an applicable individual, a specified excluded individual or
-  one who qualifies for an exception is the agency's determination.
+  91 FR 33419, after the page marker on line 2260. Whether a person is an applicable individual, a specified excluded
+  individual or one who qualifies for an exception is the agency's determination.
+- Corrected: 2026-12-29: the Note said "words are SSA 1902(xx)(8)(A)'s, increment 3's,"; decision record 0037 gives
+  increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### preamble-says-not-everyone-who-gets-an-outreach-notice-must-comply
 
@@ -47098,17 +47553,18 @@ that person met it, is the agency's decision, and nothing here decides it.
   and this row reads it as that requirement (a reading). The web page sentence is the rule's own example and folds into
   this Rule. The words "such requirements" follow the statute's words the preamble quotes,
   docs/domain/cms-2454-ifc/2026-11094.xml:2271 "the State shall notify applicable individuals enrolled under a State
-  plan (or waiver) under this title of the requirement to demonstrate community engagement." SSA 1902(xx)(8)(A) is
-  increment 3's, quoted under decision record 0015, and
+  plan (or waiver) under this title of the requirement to demonstrate community engagement." SSA 1902(xx)(8)(A) has no
+  row of its own under decision record 0037, quoted under decision record 0015, and
   preamble-says-outreach-goes-to-everyone-in-the-group-not-only-applicable-individuals says why the notice is not
   limited to applicable individuals. The reason given is :2273 "This targeted approach ensures that affected individuals
   are aware of the applicability of the community engagement requirement." The preamble also says :2273 "States must
   also provide information on eligibility requirements, including community engagement, to all other individuals who
-  request it per" § 435.905(a), which, with the sentence on § 435.905(a) at :2271, folds here: § 435.905(a) is increment
-  3's and not stored, and this row quotes none of it. CMS's deck on the rule says the same of the person,
-  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:675 "States must provide beneficiary-specific
-  outreach", and CMS's bulletin of 2025-12-08 has States docs/domain/sources/cms/cib-2025-12-08.txt:331 "notify
-  beneficiaries", each folding here. The State's website must still carry information on the requirement,
+  request it per" § 435.905(a), which, with the sentence on § 435.905(a) at :2271, folds here: § 435.905(a) is named,
+  and not rowed, in increment 3b under decision record 0037 and not stored, and this row quotes none of it. CMS's deck
+  on the rule says the same of the person, docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:675 "States
+  must provide beneficiary-specific outreach", and CMS's bulletin of 2025-12-08 has States
+  docs/domain/sources/cms/cib-2025-12-08.txt:331 "notify beneficiaries", each folding here. The State's website must
+  still carry information on the requirement,
   preamble-says-state-website-must-include-information-on-community-engagement; the two fit, since the website informs
   the public and does not take the place of the notice (a reading). Who must be sent the notice is in
   state-must-notify-those-eligible-for-or-enrolled-in-the-adult-group-of-the-requirement and the four rows after it, and
@@ -47117,8 +47573,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   them outreach-notice-in-an-additional-modality-by-other-commonly-available-electronic-means and
   preamble-says-the-internet-website-modality-means-the-individuals-electronic-account-not-the-public-website, each of
   which names this row; full review 2026-12-21, red team R4-7.) Line 2271 is on 91 FR 33419 and line 2273 on 91 FR
-  33420, after the
-  page marker on line 2272. Whether and when a State sent a person a notice is a fact the State holds.
+  33420, after the page marker on line 2272. Whether and when a State sent a person a notice is a fact the State holds.
+- Corrected: 2026-12-29: the Note said "community engagement." SSA 1902(xx)(8)(A) is increment 3's" and "folds here:
+  § 435.905(a) is increment 3's"; decision record 0037 gives increment 3 no statute topic and has increment 3b row only
+  the paragraphs its plan lists.
 
 ### preamble-says-state-website-must-include-information-on-community-engagement
 
@@ -47280,14 +47738,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   programs and school, and state-must-offer-every-way-to-meet-the-requirement quotes the sentence on new work programs.
   The sentence does not say who "certain individuals" are; the individuals notified are those of § 435.561(a),
   state-must-notify-those-eligible-for-or-enrolled-in-the-adult-group-of-the-requirement and the four rows after it (a
-  reading). Section 1902(xx)(8)(A)(i) is the statute's content of the notice, increment 3's, and § 435.561(c)(1), which
-  says what the notice must explain of how to comply, is increment 2.8b's to come; the row is here because decision
-  record 0026 counts it with § 435.561(a) and (b). (Added 2026-12-22: § 435.561(c)(1) is rowed in
+  reading). Section 1902(xx)(8)(A)(i) is the statute's content of the notice, which has no row of its own under decision
+  record 0037, and § 435.561(c)(1), which says what the notice must explain of how to comply, is increment 2.8b's to
+  come; the row is here because decision record 0026 counts it with § 435.561(a) and (b). (Added 2026-12-22:
+  § 435.561(c)(1) is rowed in
   outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state and the three
   rows after it, on (c)(1)(i) to (iv), and the preamble's words on how to comply in
   preamble-says-how-to-comply-includes-how-to-demonstrate-compliance-and-the-activities-that-count, which names this
-  row; full review 2026-12-21, red team R4-7.) Line 499 is on 91 FR 33357, after the page marker on line 485.
-  Whether a program a person takes part in is a work program is the agency's determination.
+  row; full review 2026-12-21, red team R4-7.) Line 499 is on 91 FR 33357, after the page marker on line 485. Whether a
+  program a person takes part in is a work program is the agency's determination.
+- Corrected: 2026-12-29: the Note said "content of the notice, increment 3's,"; decision record 0037 gives increment 3
+  no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### first-outreach-notice-three-months-plus-the-application-months-before-january-1-2027-or-an-earlier-date
 
@@ -47336,20 +47797,20 @@ that person met it, is the agency's decision, and nothing here decides it.
   community engagement requirement becomes effective in the State plus the number of months specified by the State for
   applicants to demonstrate compliance with the community engagement requirement under" § 435.556(a)(1), folds here too,
   and is the premise of preamble-says-first-outreach-notices-go-in-the-fourth-fifth-or-sixth-month-before-the-start. The
-  statute, SSA 1902(xx)(8)(A), increment 3's, quoted here under decision record 0015, counts from another day:
-  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15706 "Secretary, beginning not later than the date that"
-  :15707 "precedes December 31, 2026 (or, if the State elects" :15708 "under paragraph (1) to specify an earlier date,
-  such" :15709 "earlier date) by the number of months specified by the" :15710 "State under paragraph (1)(A) plus 3
-  months, and", which the preamble quotes at :2266 (91 FR 33419). The statute counts back from December 31, 2026, and
-  the rule from "Prior to January 1, 2027", so the two counts end a day apart; the sources conflict, which is the open
-  question "Does a State starting on January 1, 2027 send its first outreach notice by the date the statute counts back
-  from December 31, 2026, or the one the rule counts back from January 1, 2027?", and this row quotes each and picks no
-  side, its Rule keeping the rule's words. CMS's informational bulletin of 2025-12-08, before the rule, gives the count,
-  docs/domain/sources/cms/cib-2025-12-08.txt:345 "requirements on a timeframe that is based on the state’s
-  implementation date (i.e., either January" :346 "1, 2027, or an earlier date selected by the state)" and :348 "number
-  of months prior to initial implementation that outreach is required in a particular state is" :349 "determined by
-  adding three months to the number of months a state requires an applicable" (page 10), which folds here; its group,
-  applicable individuals, is the statute's, as
+  statute, SSA 1902(xx)(8)(A), which has no row of its own under decision record 0037, quoted here under decision record
+  0015, counts from another day: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15706 "Secretary, beginning
+  not later than the date that" :15707 "precedes December 31, 2026 (or, if the State elects" :15708 "under paragraph (1)
+  to specify an earlier date, such" :15709 "earlier date) by the number of months specified by the" :15710 "State under
+  paragraph (1)(A) plus 3 months, and", which the preamble quotes at :2266 (91 FR 33419). The statute counts back from
+  December 31, 2026, and the rule from "Prior to January 1, 2027", so the two counts end a day apart; the sources
+  conflict, which is the open question "Does a State starting on January 1, 2027 send its first outreach notice by the
+  date the statute counts back from December 31, 2026, or the one the rule counts back from January 1, 2027?", and this
+  row quotes each and picks no side, its Rule keeping the rule's words. CMS's informational bulletin of 2025-12-08,
+  before the rule, gives the count, docs/domain/sources/cms/cib-2025-12-08.txt:345 "requirements on a timeframe that is
+  based on the state’s implementation date (i.e., either January" :346 "1, 2027, or an earlier date selected by the
+  state)" and :348 "number of months prior to initial implementation that outreach is required in a particular state is"
+  :349 "determined by adding three months to the number of months a state requires an applicable" (page 10), which folds
+  here; its group, applicable individuals, is the statute's, as
   preamble-says-outreach-goes-to-everyone-in-the-group-not-only-applicable-individuals says. CMS's Key Functional
   Requirements for Community Engagement Implementation lists, on page 11,
   docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:383 "Add a new outreach notice (initial and periodic)
@@ -47365,8 +47826,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   CMCS Data and Systems Group.", and on its address. It is agency guidance, and the rows on the regulation it restates
   govern over it. Under § 435.560(a), CMS "temporarily may exempt a State from the requirement to implement" §§ 435.550
   through 435.559 and 435.561 through 435.563 (docs/domain/cms-2454-ifc/2026-11094.xml:4006, 91 FR 33478),
-  cms-may-temporarily-exempt-a-state-showing-good-faith-effort, so a State CMS exempts is exempt from implementing §
-  435.561, this paragraph among it, for the exemption. § 435.561(b)(1) names only January 1, 2027, a State's earlier
+  cms-may-temporarily-exempt-a-state-showing-good-faith-effort, so a State CMS exempts is exempt from implementing
+  § 435.561, this paragraph among it, for the exemption. § 435.561(b)(1) names only January 1, 2027, a State's earlier
   date under § 435.559(b) and a later expansion's effective date, and no stored source says whether or by what date a
   State whose exemption ends after January 1, 2027 sends its first notice; that is the open question "When a State's
   good faith effort exemption ends after January 1, 2027, must it send the first outreach notice of 42 CFR
@@ -47378,6 +47839,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   4053 to 4058 are on 91 FR 33478, after the page marker on line 3976. Whether a State is granted an exemption is CMS's
   determination, and whether or when a State notified a person, and whether the requirement applies to them, are the
   agency's determinations.
+- Corrected: 2026-12-29: the Note said "The statute, SSA 1902(xx)(8)(A), increment 3's,"; decision record 0037 gives
+  increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### first-outreach-notice-before-a-later-adult-group-or-demonstration-expansion-takes-effect
 
@@ -48038,13 +48501,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   their coverage unless reported at once may give up coverage or report what they need not. The preamble says "should",
   and the row keeps it. The line begins docs/domain/cms-2454-ifc/2026-11094.xml:1696 "As a reminder, States are required
   to have procedures in place to ensure individuals make timely and accurate reports of any changes that may affect
-  eligibility, in accordance with" § 435.916(c), increment 3's to row, and goes on "individuals who are enrolled in an
-  eligibility group subject to the community engagement requirement must receive outreach about the community engagement
-  requirement, including information on how to report changes", which folds into
-  state-must-notify-those-eligible-for-or-enrolled-in-the-adult-group-of-the-requirement, the words on how to report
-  changes being § 435.561(c)'s and increment 2.8b's. (Added 2026-12-22: § 435.561(c)(3), on how to report a change in
-  status, is rowed in outreach-notice-says-how-to-report-a-status-change-for-an-exception and the two rows after it;
-  outreach-notice-says-how-to-report-a-status-change-for-an-exception and
+  eligibility, in accordance with" § 435.916(c), which increment 3b names and does not row under decision record 0037,
+  and goes on "individuals who are enrolled in an eligibility group subject to the community engagement requirement must
+  receive outreach about the community engagement requirement, including information on how to report changes", which
+  folds into state-must-notify-those-eligible-for-or-enrolled-in-the-adult-group-of-the-requirement, the words on how to
+  report changes being § 435.561(c)'s and increment 2.8b's. (Added 2026-12-22: § 435.561(c)(3), on how to report a
+  change in status, is rowed in outreach-notice-says-how-to-report-a-status-change-for-an-exception and the two rows
+  after it; outreach-notice-says-how-to-report-a-status-change-for-an-exception and
   preamble-says-a-reported-change-in-status-is-not-necessarily-a-change-in-circumstances-affecting-eligibility name this
   row; full review 2026-12-21, red team R4-7.) It also says "State decisions on how many months individuals must
   demonstrate compliance with community engagement in the review period and the individual's circumstances will
@@ -48055,6 +48518,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   or not it turns out to affect eligibility. The row says what the State should have, not what a person must report. An
   outreach notice starts no clock (docs/design.md, "The letter"). Line 1696 is on 91 FR 33391, after the page marker on
   line 1689. Whether a change affects a person's eligibility is the agency's determination.
+- Corrected: 2026-12-29: the Note said "accordance with" § 435.916(c), increment 3's to row,"; decision record 0037
+  gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### preamble-says-periodic-outreach-each-time-an-eligibility-determination-notice-is-provided
 
@@ -48200,25 +48665,26 @@ that person met it, is the agency's decision, and nothing here decides it.
   page marker on line 2777), and says at :2286 "we require that outreach notices must be provided in a manner consistent
   with" § 435.905(b) ", to align with requirements for all other program information and notices." and that the content
   is to :2286 "ensure that individuals are notified of their rights and responsibilities in accordance with" §
-  435.905(a), also increment 3's and not stored (91 FR 33421); each restates the paragraph or gives its reason, so each
-  folds here. The notice of noncompliance is held to the same manner by notice-follows-section-435-905b, in the topic on
-  notices of noncompliance and fair hearings. The exceptions are § 435.553's,
-  mandatory-exception-deemed-to-have-met-the-requirement-for-the-month and the rows after it on each, in the topic on
-  exceptions for a month, and the short-term hardship exception is state-may-elect-the-short-term-hardship-exception and
-  the rows after it, in the same topic, where notice-that-the-state-offers-a-hardship-exception has an electing State
-  give notice as § 435.561(b)(3)(ii) describes. What this row adds to them is that every outreach notice is given in
-  that manner and explains the exceptions, and, where the State elected them, the short-term hardship exceptions, as
-  part of how to comply. The preamble restates the paragraph at :2287 "(1) an explanation of the exceptions, including
-  short-term hardship exceptions, if elected by the State;" (91 FR 33421), and says at :1408 "In States that have
-  elected the short-term hardship exception, such notices would therefore necessarily include information on the
-  existence of the short-term hardship exception." (91 FR 33381, after the page marker on line 1369); each adds no rule,
-  so each folds here. The statute's words, SSA 1902(xx)(8)(A)(i), are increment 3's, quoted here under decision record
-  0015's third exception: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15716 "how to comply with such
-  requirement," :15717 "including an explanation of the exceptions to such" :15718 "requirement under paragraph (3) and
-  the definition" :15719 "of the term `applicable individual' under" :15720 "paragraph (9)(A);". The rule asks more than
-  the statute's words, naming the short-term hardship exceptions if elected and, in (c)(1)(ii) to (iv), the exclusions,
-  the months at renewal and the frequency of more frequent checks, and the rule's words govern what the notice includes
-  (a reading). CMS's informational bulletin of 2025-12-08, which came before the rule, says
+  435.905(a), also named, and not rowed, in increment 3b under decision record 0037 and not stored (91 FR 33421); each
+  restates the paragraph or gives its reason, so each folds here. The notice of noncompliance is held to the same manner
+  by notice-follows-section-435-905b, in the topic on notices of noncompliance and fair hearings. The exceptions are
+  § 435.553's, mandatory-exception-deemed-to-have-met-the-requirement-for-the-month and the rows after it on each, in
+  the topic on exceptions for a month, and the short-term hardship exception is
+  state-may-elect-the-short-term-hardship-exception and the rows after it, in the same topic, where
+  notice-that-the-state-offers-a-hardship-exception has an electing State give notice as § 435.561(b)(3)(ii) describes.
+  What this row adds to them is that every outreach notice is given in that manner and explains the exceptions, and,
+  where the State elected them, the short-term hardship exceptions, as part of how to comply. The preamble restates the
+  paragraph at :2287 "(1) an explanation of the exceptions, including short-term hardship exceptions, if elected by the
+  State;" (91 FR 33421), and says at :1408 "In States that have elected the short-term hardship exception, such notices
+  would therefore necessarily include information on the existence of the short-term hardship exception." (91 FR 33381,
+  after the page marker on line 1369); each adds no rule, so each folds here. The statute's words, SSA
+  1902(xx)(8)(A)(i), have no row of their own under decision record 0037, quoted here under decision record 0015's third
+  exception: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15716 "how to comply with such requirement,"
+  :15717 "including an explanation of the exceptions to such" :15718 "requirement under paragraph (3) and the
+  definition" :15719 "of the term `applicable individual' under" :15720 "paragraph (9)(A);". The rule asks more than the
+  statute's words, naming the short-term hardship exceptions if elected and, in (c)(1)(ii) to (iv), the exclusions, the
+  months at renewal and the frequency of more frequent checks, and the rule's words govern what the notice includes (a
+  reading). CMS's informational bulletin of 2025-12-08, which came before the rule, says
   docs/domain/sources/cms/cib-2025-12-08.txt:332 "This outreach notice must include" :335 "information on how to comply
   with the community engagement requirements, including an" :336 "explanation of the definition of an “applicable
   individual” and the exceptions;" (pages 9 and 10); it names the definition and the exceptions and leaves out the
@@ -48250,6 +48716,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   noncompliance and fair hearings. Lines 4077 to 4088 are on 91 FR 33479, after the page marker on line 4061. Whether a
   State has elected the short-term hardship exception is a fact its State plan sets, and whether a person qualifies for
   an exception, and whether or when a State notified them, are the agency's determinations.
+- Corrected: 2026-12-29: the Note said "accordance with" § 435.905(a), also increment 3's" and "statute's words, SSA
+  1902(xx)(8)(A)(i), are increment 3's"; decision record 0037 gives increment 3 no statute topic and has increment 3b
+  row only the paragraphs its plan lists.
 
 ### outreach-notice-explains-who-is-an-applicable-individual-and-the-exclusions
 
@@ -48418,8 +48887,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   the paragraph at docs/domain/cms-2454-ifc/2026-11094.xml:2288 "2. The consequences of noncompliance with the community
   engagement requirement on eligibility for Medicaid and for APTC and PTC used to pay for coverage on a Health Insurance
   Exchange." (91 FR 33421), whose "on" a Health Insurance Exchange the row reads as the rule's "through" one, the same
-  coverage, and keeps the rule's words (a reading), so it folds here. The statute's SSA 1902(xx)(8)(A)(ii), increment
-  3's, quoted under decision record 0015's third exception, says
+  coverage, and keeps the rule's words (a reading), so it folds here. The statute's SSA 1902(xx)(8)(A)(ii), which has no
+  row of its own under decision record 0037, quoted under decision record 0015's third exception, says
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15721 "the consequences of noncompliance with" :15722 "such
   requirement; and", and CMS's informational bulletin of 2025-12-08, before the rule,
   docs/domain/sources/cms/cib-2025-12-08.txt:336 "the consequences" :337 "of non-compliance;" (page 10); neither names
@@ -48444,6 +48913,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   noncompliance of § 435.558, send-notice-of-noncompliance and notice-response-period. Line 4084 is on 91 FR 33479,
   after the page marker on line 4061. Whether a person has complied, and what follows for their Medicaid, are the
   agency's determinations.
+- Corrected: 2026-12-29: the Note said "The statute's SSA 1902(xx)(8)(A)(ii), increment 3's,"; decision record 0037
+  gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### outreach-notice-says-how-to-report-a-status-change-for-an-exception
 
@@ -48479,17 +48950,18 @@ that person met it, is the agency's decision, and nothing here decides it.
   to report to the State any change in the individual's status that could result in someone qualifying or no longer
   qualifying for an exception, short-term hardship, or being considered a specified excluded individual described at" §
   435.554 (91 FR 33421), whose "someone" the row reads as the rule's individual (a reading), so it folds here and into
-  the two rows after this one. The statute's SSA 1902(xx)(8)(A)(iii), increment 3's, quoted under decision record 0015's
-  third exception, says docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15723 "how to report to the State any
-  change" :15724 "in the individual's status that could result in--" :15725 "the applicability of an" :15726 "exception
-  under paragraph (3) (or the" :15727 "end of the applicability of such an" :15728 "exception); or", whose applicability
-  of an exception, or the end of it, the row reads as the rule's qualifying or no longer qualifying (a reading). CMS's
-  informational bulletin of 2025-12-08, before the rule, says docs/domain/sources/cms/cib-2025-12-08.txt:337 "and how to
-  report a change in status that could result in the individual" :338 "qualifying as a specified excluded individual,
-  meeting an exception, or being subject to the" :339 "community engagement requirement after an exclusion or exception
-  ends." (page 10); CMS's deck on the rule, slide 45, docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:699
-  "How to report changes in status relating to exceptions, including short-term hardship" :700 "exceptions, if elected
-  by the state, or exclusions."; and CMS's Key Functional Requirements for Community Engagement Implementation, page 12,
+  the two rows after this one. The statute's SSA 1902(xx)(8)(A)(iii), which has no row of its own under decision record
+  0037, quoted under decision record 0015's third exception, says
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15723 "how to report to the State any change" :15724 "in the
+  individual's status that could result in--" :15725 "the applicability of an" :15726 "exception under paragraph (3) (or
+  the" :15727 "end of the applicability of such an" :15728 "exception); or", whose applicability of an exception, or the
+  end of it, the row reads as the rule's qualifying or no longer qualifying (a reading). CMS's informational bulletin of
+  2025-12-08, before the rule, says docs/domain/sources/cms/cib-2025-12-08.txt:337 "and how to report a change in status
+  that could result in the individual" :338 "qualifying as a specified excluded individual, meeting an exception, or
+  being subject to the" :339 "community engagement requirement after an exclusion or exception ends." (page 10); CMS's
+  deck on the rule, slide 45, docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:699 "How to report changes
+  in status relating to exceptions, including short-term hardship" :700 "exceptions, if elected by the state, or
+  exclusions."; and CMS's Key Functional Requirements for Community Engagement Implementation, page 12,
   docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:437 "how to report changes". Each restates the paragraph
   and adds none, the bulletin's change after an exclusion or exception ends being the rule's no longer qualifying (a
   reading), so each folds here and into the two rows after this one. The document's authorship and its own words that it
@@ -48504,6 +48976,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   outreach notice starts no clock (docs/design.md, "The letter"). Line 4085 is on 91 FR 33479, after the page marker on
   line 4061. Whether a change makes a person qualify, or no longer qualify, for an exception is the agency's
   determination.
+- Corrected: 2026-12-29: the Note said "The statute's SSA 1902(xx)(8)(A)(iii), increment 3's,"; decision record 0037
+  gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### outreach-notice-says-how-to-report-a-status-change-for-a-short-term-hardship-exception-if-elected
 
@@ -48570,23 +49044,25 @@ that person met it, is the agency's decision, and nothing here decides it.
   losing-excluded-status-is-an-action-with-advance-notice, in the topic on which months are checked. What this row adds
   is that every outreach notice says how to report a change bearing on whether a person qualifies, or no longer
   qualifies, as a specified excluded individual. The row says what the notice must include, not that a person must
-  report a change, or by when. The statute's SSA 1902(xx)(8)(A)(iii)(II), increment 3's, quoted under decision record
-  0015's third exception, says docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15729 "the individual qualifying
-  as" :15730 "a specified excluded individual under" :15731 "paragraph (9)(A)(ii).", without the rule's "or no longer
-  qualifying", which (c)(3)'s words before its subparagraphs give each of (i) to (iii); the rule asks more than the
-  statute's words, and SSA 1902(xx)(8)(A) opens :15705 "In accordance with standards specified by the" :15706
-  "Secretary,", so the row reads the two as fitting, the rule's words governing what the notice includes (a reading).
-  CMS's informational bulletin of 2025-12-08, before the rule, names both,
-  docs/domain/sources/cms/cib-2025-12-08.txt:338 "qualifying as a specified excluded individual, meeting an exception,
-  or being subject to the" :339 "community engagement requirement after an exclusion or exception ends.", and the
-  preamble at docs/domain/cms-2454-ifc/2026-11094.xml:2289 and CMS's deck on the rule, slide 45, at
-  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:699 to :700 restate the paragraph, each quoted in
-  outreach-notice-says-how-to-report-a-status-change-for-an-exception and folding here. What the preamble says the
-  notice tells a person who qualifies as a specified excluded individual is
+  report a change, or by when. The statute's SSA 1902(xx)(8)(A)(iii)(II), which has no row of its own under decision
+  record 0037, quoted under decision record 0015's third exception, says
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15729 "the individual qualifying as" :15730 "a specified
+  excluded individual under" :15731 "paragraph (9)(A)(ii).", without the rule's "or no longer qualifying", which
+  (c)(3)'s words before its subparagraphs give each of (i) to (iii); the rule asks more than the statute's words, and
+  SSA 1902(xx)(8)(A) opens :15705 "In accordance with standards specified by the" :15706 "Secretary,", so the row reads
+  the two as fitting, the rule's words governing what the notice includes (a reading). CMS's informational bulletin of
+  2025-12-08, before the rule, names both, docs/domain/sources/cms/cib-2025-12-08.txt:338 "qualifying as a specified
+  excluded individual, meeting an exception, or being subject to the" :339 "community engagement requirement after an
+  exclusion or exception ends.", and the preamble at docs/domain/cms-2454-ifc/2026-11094.xml:2289 and CMS's deck on the
+  rule, slide 45, at docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:699 to :700 restate the paragraph,
+  each quoted in outreach-notice-says-how-to-report-a-status-change-for-an-exception and folding here. What the preamble
+  says the notice tells a person who qualifies as a specified excluded individual is
   preamble-says-states-must-tell-excluded-individuals-no-additional-actions-are-required-at-that-time. An outreach
   notice starts no clock (docs/design.md, "The letter"). Line 4088 is on 91 FR 33479, after the page marker on line
   4061. Whether a person is a specified excluded individual, and whether a change ends that status, are the agency's
   determinations.
+- Corrected: 2026-12-29: the Note said "The statute's SSA 1902(xx)(8)(A)(iii)(II), increment 3's,"; decision record 0037
+  gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### preamble-says-how-to-comply-includes-how-to-demonstrate-compliance-and-the-activities-that-count
 
@@ -48612,7 +49088,7 @@ that person met it, is the agency's decision, and nothing here decides it.
   after it. The community service in the sentence is the preamble's example, "such as", and the types of activities are
   all those that demonstrate community engagement. Section II.C. of the preamble is headed
   docs/domain/cms-2454-ifc/2026-11094.xml:424 "C. Demonstrating Community Engagement". The statute's SSA 1902(xx)(2),
-  increment 3's, quoted under decision record 0015's third exception, says
+  which has no row of its own under decision record 0037, quoted under decision record 0015's third exception, says
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15462 "an applicable individual demonstrates community
   engagement under" :15463 "this paragraph for a month if such individual meets 1 or more of" :15464 "the following
   conditions with respect to such month, as" :15465 "determined in accordance with criteria established by the" :15466
@@ -48628,6 +49104,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   engagement reach, among the rest, the work programs that row names, so neither widens the other (a reading). An
   outreach notice starts no clock (docs/design.md, "The letter"). Line 2290 is on 91 FR 33421, after the page marker on
   line 2282. Whether an activity a person takes part in counts is the agency's determination.
+- Corrected: 2026-12-29: the Note said "The statute's SSA 1902(xx)(2), increment 3's,"; decision record 0037 gives
+  increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### preamble-says-outreach-notices-must-help-people-understand-if-they-qualify-for-an-exception-or-are-excluded
 
@@ -48728,11 +49206,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/cms-2454-ifc/2026-11094.xml:1695 "d. Processing Certain Changes in Circumstances" (91 FR 33391, after the
   page marker on line 1689), and its words that States should have procedures for beneficiaries to report such changes
   are preamble-says-states-should-have-procedures-for-reporting-changes-a-person-may-not-know-affect-eligibility, whose
-  Note quotes its words on § 435.916(c), increment 3's; the redetermination on a change is
-  review-period-on-becoming-applicable-after-change-in-circumstances, in the topic on which months are checked. The row
-  says what the preamble reminds States, not what a person must report. An outreach notice starts no clock
-  (docs/design.md, "The letter"). Line 2291 is on 91 FR 33421, after the page marker on line 2282. Whether a change
-  affects a person's eligibility is the agency's determination.
+  Note quotes its words on § 435.916(c), which increment 3b names and does not row under decision record 0037; the
+  redetermination on a change is review-period-on-becoming-applicable-after-change-in-circumstances, in the topic on
+  which months are checked. The row says what the preamble reminds States, not what a person must report. An outreach
+  notice starts no clock (docs/design.md, "The letter"). Line 2291 is on 91 FR 33421, after the page marker on line
+  2282. Whether a change affects a person's eligibility is the agency's determination.
+- Corrected: 2026-12-29: the Note said "words on § 435.916(c), increment 3's;"; decision record 0037 gives increment 3
+  no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### preamble-says-states-must-accept-updated-information-the-same-way-even-if-it-does-not-affect-eligibility
 
@@ -48800,37 +49280,40 @@ that person met it, is the agency's decision, and nothing here decides it.
   that paper notices are :2644 "the default modality for agency communications to applicants and beneficiaries unless an
   individual elects to receive electronic notices as described in" § 435.918 (91 FR 33436, after the page marker on line
   2637), each in its estimate of what the rule asks of States. Each restates the paragraph and adds no rule, so each
-  folds here. The statute's words, SSA 1902(xx)(8)(B)(i), are increment 3's, quoted here under decision record 0015's
-  third exception: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15733 "outreach notice.--A notice required
-  under subparagraph" :15734 "(A) shall be delivered" :15735 "by regular mail (or, if" :15736 "elected by the
-  individual, in an electronic" :15737 "format); and". The rule adds that the electronic format be consistent with §
-  435.918, and its words govern (a reading). CMS's informational bulletin of 2025-12-08, before the rule, says
-  docs/domain/sources/cms/cib-2025-12-08.txt:340 "States must provide this outreach notice to the beneficiary by mail
-  (or in an electronic format, if" :341 "elected by the individual), and one or more additional formats." (page 10);
-  CMS's deck on the rule, slide 45, says docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:701 "States must
-  send notices by mail or, if elected by the individual, an electronic format, and"; and CMS's Key Functional
-  Requirements for Community Engagement Implementation, page 12, says
-  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:410 "Notices must be delivered by mail unless" :411
-  "electronic delivery is elected" and :420 "Deliver notices by regular mail unless the individual has opted for
-  electronic communication". Each restates the paragraph, so each folds here. The same page of the document says :412
-  "Where possible, depending on modality, all required outreach should be logged" :413 "for either audit or reporting
-  purposes" and :423 "Log outreach events and delivery methods for audit and compliance tracking", and has systems :413
-  "allow workers to view notice history and confirm delivery" :414 "prior to adverse action." and :425 "Display outreach
-  history and contact preferences in worker portals to confirm notices are issued before adverse action"; each describes
-  what a State's systems record and show its workers and adds no rule on what the State must send, so each folds here.
-  No stored line says that a State's failure to send an outreach notice, or to send it in an additional modality,
-  changes a denial or a disenrollment for not meeting the requirement. The document's :408 "Outreach Enhance outreach
-  and communication functionality" feature has systems let workers confirm delivery prior to adverse action (:413 to
-  :414) and confirm notices are issued before adverse action (:425), which this row reads as the feature's own outreach
-  notices (a reading); each is a system function in an optional tool and says nothing of what follows when a notice was
-  not sent, and this row says neither that such a failure changes a denial nor that it does not; that is the open
-  question "Does a State's failure to send the outreach notice of 42 CFR 435.561 affect a denial or disenrollment for
-  not meeting the requirement?". The document's authorship and its own words that it is an optional tool are as
-  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state gives them;
-  it is agency guidance, and the rows on the regulation it restates govern over it. The row says what the State must
-  send and how, not that a person will get the notice in any of these ways. An outreach notice starts no clock
-  (docs/design.md, "The letter"). Lines 4091 to 4099 are on 91 FR 33479, after the page marker on line 4061. Whether a
-  person elected electronic notices, and whether and how a State sent them a notice, are facts the State holds.
+  folds here. The statute's words, SSA 1902(xx)(8)(B)(i), have no row of their own under decision record 0037, quoted
+  here under decision record 0015's third exception: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15733
+  "outreach notice.--A notice required under subparagraph" :15734 "(A) shall be delivered" :15735 "by regular mail (or,
+  if" :15736 "elected by the individual, in an electronic" :15737 "format); and". The rule adds that the electronic
+  format be consistent with § 435.918, and its words govern (a reading). CMS's informational bulletin of 2025-12-08,
+  before the rule, says docs/domain/sources/cms/cib-2025-12-08.txt:340 "States must provide this outreach notice to the
+  beneficiary by mail (or in an electronic format, if" :341 "elected by the individual), and one or more additional
+  formats." (page 10); CMS's deck on the rule, slide 45, says
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:701 "States must send notices by mail or, if elected by
+  the individual, an electronic format, and"; and CMS's Key Functional Requirements for Community Engagement
+  Implementation, page 12, says docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:410 "Notices must be
+  delivered by mail unless" :411 "electronic delivery is elected" and :420 "Deliver notices by regular mail unless the
+  individual has opted for electronic communication". Each restates the paragraph, so each folds here. The same page of
+  the document says :412 "Where possible, depending on modality, all required outreach should be logged" :413 "for
+  either audit or reporting purposes" and :423 "Log outreach events and delivery methods for audit and compliance
+  tracking", and has systems :413 "allow workers to view notice history and confirm delivery" :414 "prior to adverse
+  action." and :425 "Display outreach history and contact preferences in worker portals to confirm notices are issued
+  before adverse action"; each describes what a State's systems record and show its workers and adds no rule on what the
+  State must send, so each folds here. No stored line says that a State's failure to send an outreach notice, or to send
+  it in an additional modality, changes a denial or a disenrollment for not meeting the requirement. The document's :408
+  "Outreach Enhance outreach and communication functionality" feature has systems let workers confirm delivery prior to
+  adverse action (:413 to :414) and confirm notices are issued before adverse action (:425), which this row reads as the
+  feature's own outreach notices (a reading); each is a system function in an optional tool and says nothing of what
+  follows when a notice was not sent, and this row says neither that such a failure changes a denial nor that it does
+  not; that is the open question "Does a State's failure to send the outreach notice of 42 CFR 435.561 affect a denial
+  or disenrollment for not meeting the requirement?". The document's authorship and its own words that it is an optional
+  tool are as outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state
+  gives them; it is agency guidance, and the rows on the regulation it restates govern over it. The row says what the
+  State must send and how, not that a person will get the notice in any of these ways. An outreach notice starts no
+  clock (docs/design.md, "The letter"). Lines 4091 to 4099 are on 91 FR 33479, after the page marker on line 4061.
+  Whether a person elected electronic notices, and whether and how a State sent them a notice, are facts the State
+  holds.
+- Corrected: 2026-12-29: the Note said "statute's words, SSA 1902(xx)(8)(B)(i), are increment 3's"; decision record 0037
+  gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### outreach-notice-in-an-additional-modality-the-individuals-electronic-account
 
@@ -48869,13 +49352,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   preamble-says-the-additional-modality-cannot-be-the-same-electronic-modality-the-individual-elected; and says that for
   individuals who do not have an electronic account the State must use a different modality,
   preamble-says-without-an-electronic-account-the-state-must-use-a-different-additional-modality. The statute's SSA
-  1902(xx)(8)(B)(ii), increment 3's, quoted under decision record 0015's third exception, names
-  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15738 "in 1 or more additional forms, which" :15739 "may
-  include telephone, text message, an internet" :15740 "website, other commonly available electronic" :15741 "means, and
-  such other forms as the Secretary" :15742 "determines appropriate.", and CMS's informational bulletin of 2025-12-08,
-  before the rule, names docs/domain/sources/cms/cib-2025-12-08.txt:342 "telephone, text message, an internet website,
-  other commonly available electronic means, and" (page 10). Where they have an internet website, the rule has the
-  individual's electronic account, and the preamble reads the first as the second,
+  1902(xx)(8)(B)(ii), which has no row of its own under decision record 0037, quoted under decision record 0015's third
+  exception, names docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15738 "in 1 or more additional forms, which"
+  :15739 "may include telephone, text message, an internet" :15740 "website, other commonly available electronic" :15741
+  "means, and such other forms as the Secretary" :15742 "determines appropriate.", and CMS's informational bulletin of
+  2025-12-08, before the rule, names docs/domain/sources/cms/cib-2025-12-08.txt:342 "telephone, text message, an
+  internet website, other commonly available electronic means, and" (page 10). Where they have an internet website, the
+  rule has the individual's electronic account, and the preamble reads the first as the second,
   preamble-says-the-internet-website-modality-means-the-individuals-electronic-account-not-the-public-website, so the
   two fit (a reading) and the rule's words govern. CMS's deck on the rule, slide 45, names
   docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:702 "through one or more additional modalities
@@ -48898,6 +49381,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   their account. An outreach notice starts no clock (docs/design.md, "The letter"). Line 4096 is on 91 FR 33479, after
   the page marker on line 4061. Whether a person has an electronic account, and which modalities a State uses, are facts
   the State holds.
+- Corrected: 2026-12-29: the Note said "The statute's SSA 1902(xx)(8)(B)(ii), increment 3's,"; decision record 0037
+  gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### outreach-notice-in-an-additional-modality-by-telephone
 
@@ -48919,11 +49404,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   call when the State uses another additional modality. Paragraphs (d) and (d)(2) fold into this row as they do into
   outreach-notice-in-an-additional-modality-the-individuals-electronic-account, their words kept in the Rule, and the
   preamble's reading of (d)(2) and the guidance on its modalities are quoted there. The statute's SSA
-  1902(xx)(8)(B)(ii), increment 3's, names docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15739 "may include
-  telephone, text message, an internet"; CMS's informational bulletin of 2025-12-08 names
-  docs/domain/sources/cms/cib-2025-12-08.txt:342 "telephone, text message, an internet website, other commonly available
-  electronic means, and"; and CMS's deck on the rule, slide 45, names
-  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:702 "through one or more additional modalities
+  1902(xx)(8)(B)(ii), which has no row of its own under decision record 0037, names
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15739 "may include telephone, text message, an internet";
+  CMS's informational bulletin of 2025-12-08 names docs/domain/sources/cms/cib-2025-12-08.txt:342 "telephone, text
+  message, an internet website, other commonly available electronic means, and"; and CMS's deck on the rule, slide 45,
+  names docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:702 "through one or more additional modalities
   (electronic portal, telephone, text message, or other". Each restates the paragraph, so each folds here. CMS's Key
   Functional Requirements for Community Engagement Implementation, page 3, says
   docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:89 "and treat the call center" :90 "as an auditable
@@ -48933,6 +49418,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   and the rows on the regulation govern over it. The row says what the State must send and how, not that a person will
   get a call. An outreach notice starts no clock (docs/design.md, "The letter"). Line 4097 is on 91 FR 33479, after the
   page marker on line 4061. Which modalities a State uses is a fact the State holds.
+- Corrected: 2026-12-29: the Note said "The statute's SSA 1902(xx)(8)(B)(ii), increment 3's,"; decision record 0037
+  gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### outreach-notice-in-an-additional-modality-by-text-message
 
@@ -48954,15 +49441,18 @@ that person met it, is the agency's decision, and nothing here decides it.
   one when the State uses another additional modality. Paragraphs (d) and (d)(2) fold into this row as they do into
   outreach-notice-in-an-additional-modality-the-individuals-electronic-account, their words kept in the Rule, and the
   preamble's reading of (d)(2) and the guidance on its modalities are quoted there. The paragraph's "; or" makes the
-  list one of alternatives, of which the State uses one or more. The statute's SSA 1902(xx)(8)(B)(ii), increment 3's,
-  names docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15739 "may include telephone, text message, an
-  internet"; CMS's informational bulletin of 2025-12-08 names docs/domain/sources/cms/cib-2025-12-08.txt:342 "telephone,
-  text message, an internet website, other commonly available electronic means, and"; and CMS's deck on the rule, slide
-  45, names docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:702 "through one or more additional
-  modalities (electronic portal, telephone, text message, or other". Each restates the paragraph, so each folds here.
-  The row says what the State must send and how, not that a person will get a text message. An outreach notice starts no
-  clock (docs/design.md, "The letter"). Line 4098 is on 91 FR 33479, after the page marker on line 4061. Which
-  modalities a State uses, and whether it holds a person's number for texts, are facts the State holds.
+  list one of alternatives, of which the State uses one or more. The statute's SSA 1902(xx)(8)(B)(ii), which has no row
+  of its own under decision record 0037, names docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15739 "may
+  include telephone, text message, an internet"; CMS's informational bulletin of 2025-12-08 names
+  docs/domain/sources/cms/cib-2025-12-08.txt:342 "telephone, text message, an internet website, other commonly available
+  electronic means, and"; and CMS's deck on the rule, slide 45, names
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:702 "through one or more additional modalities
+  (electronic portal, telephone, text message, or other". Each restates the paragraph, so each folds here. The row says
+  what the State must send and how, not that a person will get a text message. An outreach notice starts no clock
+  (docs/design.md, "The letter"). Line 4098 is on 91 FR 33479, after the page marker on line 4061. Which modalities a
+  State uses, and whether it holds a person's number for texts, are facts the State holds.
+- Corrected: 2026-12-29: the Note said "The statute's SSA 1902(xx)(8)(B)(ii), increment 3's,"; decision record 0037
+  gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### outreach-notice-in-an-additional-modality-by-other-commonly-available-electronic-means
 
@@ -48991,21 +49481,24 @@ that person met it, is the agency's decision, and nothing here decides it.
   2294), which restates that the rule names no particular means and adds no rule, so it folds here; no stored line names
   a means that counts, and the Recheck names guidance that could. That a general web page does not satisfy the outreach
   requirement is preamble-says-outreach-notice-goes-to-the-affected-individual-and-a-web-page-does-not-satisfy-it. The
-  statute's SSA 1902(xx)(8)(B)(ii), increment 3's, quoted under decision record 0015's third exception, names
-  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15740 "website, other commonly available electronic" :15741
-  "means, and such other forms as the Secretary" :15742 "determines appropriate.", and CMS's informational bulletin of
-  2025-12-08, before the rule, docs/domain/sources/cms/cib-2025-12-08.txt:342 "other commonly available electronic
-  means, and" :343 "other formats the Secretary determines appropriate." (page 10). The rule's list closes at
-  (d)(2)(iv), and the preamble prescribes no additional modalities (docs/domain/cms-2454-ifc/2026-11094.xml:2295 above),
-  so the statute's and the bulletin's other forms fit the rule (a reading), no stored line naming one the Secretary has
-  determined appropriate, and the rule's words govern. CMS's deck on the rule, slide 45, says
-  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:702 "through one or more additional modalities
-  (electronic portal, telephone, text message, or other" :703 "commonly available means).", without the rule's
-  "electronic"; the rule's words govern (a reading), so it folds here. The functional requirements document's words on
-  the additional channel are quoted in outreach-notice-in-an-additional-modality-the-individuals-electronic-account. The
-  row says what the State must send and how, not that a person will get the notice by any such means. An outreach notice
-  starts no clock (docs/design.md, "The letter"). Line 4099 is on 91 FR 33479, after the page marker on line 4061. Which
-  modalities a State uses is a fact the State holds.
+  statute's SSA 1902(xx)(8)(B)(ii), which has no row of its own under decision record 0037, quoted under decision record
+  0015's third exception, names docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15740 "website, other commonly
+  available electronic" :15741 "means, and such other forms as the Secretary" :15742 "determines appropriate.", and
+  CMS's informational bulletin of 2025-12-08, before the rule, docs/domain/sources/cms/cib-2025-12-08.txt:342 "other
+  commonly available electronic means, and" :343 "other formats the Secretary determines appropriate." (page 10). The
+  rule's list closes at (d)(2)(iv), and the preamble prescribes no additional modalities
+  (docs/domain/cms-2454-ifc/2026-11094.xml:2295 above), so the statute's and the bulletin's other forms fit the rule (a
+  reading), no stored line naming one the Secretary has determined appropriate, and the rule's words govern. CMS's deck
+  on the rule, slide 45, says docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:702 "through one or more
+  additional modalities (electronic portal, telephone, text message, or other" :703 "commonly available means).",
+  without the rule's "electronic"; the rule's words govern (a reading), so it folds here. The functional requirements
+  document's words on the additional channel are quoted in
+  outreach-notice-in-an-additional-modality-the-individuals-electronic-account. The row says what the State must send
+  and how, not that a person will get the notice by any such means. An outreach notice starts no clock (docs/design.md,
+  "The letter"). Line 4099 is on 91 FR 33479, after the page marker on line 4061. Which modalities a State uses is a
+  fact the State holds.
+- Corrected: 2026-12-29: the Note said "The statute's SSA 1902(xx)(8)(B)(ii), increment 3's,"; decision record 0037
+  gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 
 ### preamble-says-state-must-post-the-outreach-notice-via-the-individuals-preferred-electronic-format
 
@@ -49132,24 +49625,28 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a person told the State's public website is one of the ways the outreach
   notice reaches them may take a web page for their notice and not look for the one addressed to them, and a person told
   a website can never carry the notice may not look in their electronic account on it and miss what it says. The
-  statute's SSA 1902(xx)(8)(B)(ii), increment 3's, quoted under decision record 0015's third exception, names
-  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15739 "may include telephone, text message, an internet"
-  :15740 "website, other commonly available electronic", and CMS's informational bulletin of 2025-12-08, before the
-  rule, names docs/domain/sources/cms/cib-2025-12-08.txt:342 "telephone, text message, an internet website, other
-  commonly available electronic means, and" (page 10), where the rule has docs/domain/cms-2454-ifc/2026-11094.xml:4096
-  "The individual's electronic account;". The preamble, the agency's own account of the rule, reads the statute's
-  website as that account, so the two fit (a reading) and the rule's words govern. The rule's paragraph is
-  outreach-notice-in-an-additional-modality-the-individuals-electronic-account, and what this row adds is the preamble's
-  reading that the statute's website is that account and not the State agency's public facing website. The same
-  paragraph says :2297 "As stated earlier in this section, we interpret that the outreach notices required by section
-  1902(xx)(8) of the Act must be targeted to the individual rather than the general public.", which
-  preamble-says-outreach-notice-goes-to-the-affected-individual-and-a-web-page-does-not-satisfy-it carries, and :2297
-  "States are reminded that general program information, including the community engagement requirement, must be
-  separately posted to the State agency's websites in accordance with" § 435.905(a), which
+  statute's SSA 1902(xx)(8)(B)(ii), which has no row of its own under decision record 0037, quoted under decision record
+  0015's third exception, names docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15739 "may include telephone,
+  text message, an internet" :15740 "website, other commonly available electronic", and CMS's informational bulletin of
+  2025-12-08, before the rule, names docs/domain/sources/cms/cib-2025-12-08.txt:342 "telephone, text message, an
+  internet website, other commonly available electronic means, and" (page 10), where the rule has
+  docs/domain/cms-2454-ifc/2026-11094.xml:4096 "The individual's electronic account;". The preamble, the agency's own
+  account of the rule, reads the statute's website as that account, so the two fit (a reading) and the rule's words
+  govern. The rule's paragraph is outreach-notice-in-an-additional-modality-the-individuals-electronic-account, and what
+  this row adds is the preamble's reading that the statute's website is that account and not the State agency's public
+  facing website. The same paragraph says :2297 "As stated earlier in this section, we interpret that the outreach
+  notices required by section 1902(xx)(8) of the Act must be targeted to the individual rather than the general
+  public.", which preamble-says-outreach-notice-goes-to-the-affected-individual-and-a-web-page-does-not-satisfy-it
+  carries, and :2297 "States are reminded that general program information, including the community engagement
+  requirement, must be separately posted to the State agency's websites in accordance with" § 435.905(a), which
   preamble-says-state-website-must-include-information-on-community-engagement carries, both in this topic; § 435.905(a)
-  is increment 3's and not stored, and this row quotes none of it. Each restates a rule another row holds, so each folds
-  here. An outreach notice starts no clock (docs/design.md, "The letter"). Line 2297 is on 91 FR 33422, after the page
-  marker on line 2294. Whether a person has an electronic account is a fact the State holds.
+  is named, and not rowed, in increment 3b under decision record 0037 and not stored, and this row quotes none of it.
+  Each restates a rule another row holds, so each folds here. An outreach notice starts no clock (docs/design.md, "The
+  letter"). Line 2297 is on 91 FR 33422, after the page marker on line 2294. Whether a person has an electronic account
+  is a fact the State holds.
+- Corrected: 2026-12-29: the Note said "The statute's SSA 1902(xx)(8)(B)(ii), increment 3's," and "this topic;
+  § 435.905(a) is increment 3's"; decision record 0037 gives increment 3 no statute topic and has increment 3b row only
+  the paragraphs its plan lists.
 
 ### preamble-says-without-an-electronic-account-the-state-must-use-a-different-additional-modality
 
@@ -49922,35 +50419,38 @@ that person met it, is the agency's decision, and nothing here decides it.
   in this row is a deadline for a person, and none sets how long the State has to decide their case. The rule does not
   say whether the data a State sends identify a person, and the row says nothing of a person's record either way. The
   rule names no section for the timeliness standards, and the row brings none in; § 435.912, on timely determination of
-  eligibility, is increment 3's and has no row, and this row does not read it into (d)(2); the interim final rule
-  revises it at docs/domain/cms-2454-ifc/2026-11094.xml:4197 "10. Section 435.912 is revised to read as follows:" (91 FR
-  33480); its (a)(1), :4202 "Timeliness standards refer to the maximum period of time in which every applicant is
-  entitled to a determination of eligibility, subject to the exceptions in paragraph (e) of this section.", defines the
-  term for purposes of § 435.912, and its (e)(3), :4221 "When
-  the agency is unable to meet the standards for applicants who are provided a notice of noncompliance to demonstrate
-  community engagement", is increment 3's too, both on 91 FR 33480, and the row reads neither into (d)(2). The preamble
-  gives the category as :2395 "(2) application and renewal processing, timeliness, and backlogs;" (91 FR 33425), and its
-  collection of information requirements as :2474 "Application and renewal processing timeliness, and backlogs." (91 FR
-  33427). CMS's deck on the rule, slide 50, lists docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:762
-  "Application and renewal processing, timeliness, and backlogs;". Backlogs is the preamble's and the deck's word; the
-  rule's words, including information, if relevant, about pending applications and renewals that exceed the timeliness
-  standards, govern, and the row reads backlogs as those pending applications and renewals, with the rule's "if
-  relevant" kept (a reading). CMS's Key Functional Requirements for Community Engagement Implementation, page 6, lists
-  among the required reporting categories a State system's reporting fields roll up to
-  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:217 "Application and renewal processing and timeliness",
-  without the rule's words on pending applications and renewals; the rule's words govern. Each restatement adds no rule,
-  so each folds here; the restatements of (d)'s opening words fold into monitoring-data-include-enrollment-totals. The
-  document is CMS's :2 "Key Functional Requirements for Community Engagement Implementation", as the rows of the topic
-  on how each activity and exclusion is verified cite it: its face names no author, each page's footer gives only :28
-  "Updated Aug. 2026" and the page's number, it says of itself :24 "Completion of all items does not guarantee CMS
-  policy" :25 "compliance or systems approval; it is intended as an optional tool", and that it is CMS's rests on the
-  page that hosts it, docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:657 "This site is
-  maintained by the CMCS Data and Systems Group.", and on its address. It is agency guidance, and the rows on the
-  regulation it restates govern over it. Lines 4144 and 4147 are on 91 FR 33479, after the page marker on line 4061, and
-  line 4197 on 91 FR 33480, after the page marker on line 4165; line 2395 is on 91 FR 33425, after the page marker on
-  line 2391, and line 2474 on 91 FR 33427, after the page marker on line 2454. How a State processed a person's
-  application or renewal, and how long it took, are facts the State holds, and whether a State's data are timely is
-  CMS's determination.
+  eligibility, is increment 3b's only in its (c)(3), under decision record 0037 and has no row, and this row does not
+  read it into (d)(2); the interim final rule revises it at docs/domain/cms-2454-ifc/2026-11094.xml:4197 "10. Section
+  435.912 is revised to read as follows:" (91 FR 33480); its (a)(1), :4202 "Timeliness standards refer to the maximum
+  period of time in which every applicant is entitled to a determination of eligibility, subject to the exceptions in
+  paragraph (e) of this section.", defines the term for purposes of § 435.912, and its (e)(3), :4221 "When the agency is
+  unable to meet the standards for applicants who are provided a notice of noncompliance to demonstrate community
+  engagement", is likewise named, and not rowed, in increment 3b under decision record 0037, both on 91 FR 33480, and
+  the row reads neither into (d)(2). The preamble gives the category as :2395 "(2) application and renewal processing,
+  timeliness, and backlogs;" (91 FR 33425), and its collection of information requirements as :2474 "Application and
+  renewal processing timeliness, and backlogs." (91 FR 33427). CMS's deck on the rule, slide 50, lists
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:762 "Application and renewal processing, timeliness,
+  and backlogs;". Backlogs is the preamble's and the deck's word; the rule's words, including information, if relevant,
+  about pending applications and renewals that exceed the timeliness standards, govern, and the row reads backlogs as
+  those pending applications and renewals, with the rule's "if relevant" kept (a reading). CMS's Key Functional
+  Requirements for Community Engagement Implementation, page 6, lists among the required reporting categories a State
+  system's reporting fields roll up to docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:217 "Application
+  and renewal processing and timeliness", without the rule's words on pending applications and renewals; the rule's
+  words govern. Each restatement adds no rule, so each folds here; the restatements of (d)'s opening words fold into
+  monitoring-data-include-enrollment-totals. The document is CMS's :2 "Key Functional Requirements for Community
+  Engagement Implementation", as the rows of the topic on how each activity and exclusion is verified cite it: its face
+  names no author, each page's footer gives only :28 "Updated Aug. 2026" and the page's number, it says of itself :24
+  "Completion of all items does not guarantee CMS policy" :25 "compliance or systems approval; it is intended as an
+  optional tool", and that it is CMS's rests on the page that hosts it,
+  docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:657 "This site is maintained by the
+  CMCS Data and Systems Group.", and on its address. It is agency guidance, and the rows on the regulation it restates
+  govern over it. Lines 4144 and 4147 are on 91 FR 33479, after the page marker on line 4061, and line 4197 on 91 FR
+  33480, after the page marker on line 4165; line 2395 is on 91 FR 33425, after the page marker on line 2391, and line
+  2474 on 91 FR 33427, after the page marker on line 2454. How a State processed a person's application or renewal, and
+  how long it took, are facts the State holds, and whether a State's data are timely is CMS's determination.
+- Corrected: 2026-12-29: the Note said "timely determination of eligibility, is increment 3's" and "community
+  engagement", is increment 3's too"; decision record 0037 gives increment 3 no statute topic and has increment 3b row
+  only the paragraphs its plan lists.
 
 ### monitoring-data-include-outcomes-of-determinations-and-redeterminations
 
@@ -50128,18 +50628,19 @@ that person met it, is the agency's decision, and nothing here decides it.
   preamble glosses section 1904 at :2387 "Under section 1904 of the Act, the Secretary may take corrective action to
   limit Federal payments, after reasonable notice and opportunity for hearing, based on findings that the State failed
   to comply substantially with section 1902 of the Act in the administration of the plan." (91 FR 33424); section 1904
-  of the Social Security Act is not stored. The preamble says when a State granted a good faith effort exemption is not
-  subject to corrective action under section 1904 and when it may be, in
+  of the Act, 42 U.S.C. 1396c, is stored at docs/domain/sources/govinfo/42-usc-1396c-2024-edition-2026-12-29.html, which
+  begins it on line 17. The preamble says when a State granted a good faith effort exemption is not subject to
+  corrective action under section 1904 and when it may be, in
   cms-may-temporarily-exempt-a-state-showing-good-faith-effort and cms-may-end-exemption-early-for-missed-reports, which
   quote lines 2262 and 2264 (91 FR 33419). The rule on the outreach notice a request by CMS brings is
   outreach-notice-upon-request-by-cms-on-monitoring-data-or-a-potential-compliance-issue, under § 435.561(b)(3)(v),
   consistent with (e)(2), and this row does not restate it. (e)'s opening words put a requirement to send additional
   outreach notices among the actions the agency may be subject to under (e)(1) as well, and § 435.561(b)(3)(v) names
   State-reported monitoring data or other information that indicate a need for increased outreach or a potential
-  compliance issue, consistent with § 435.562(e)(2); no stored line says how a request after an (e)(1) finding fits
-  that paragraph, and the row picks no side. The preamble restates (e) at :2396 "We also notify States in" § 435.562(e)
-  :2396 "that failure to submit data or submission of data that indicate compliance issues may result in corrective
-  action under section 1904 of the Act, additional data collection, or additional outreach noticing as described at"
+  compliance issue, consistent with § 435.562(e)(2); no stored line says how a request after an (e)(1) finding fits that
+  paragraph, and the row picks no side. The preamble restates (e) at :2396 "We also notify States in" § 435.562(e) :2396
+  "that failure to submit data or submission of data that indicate compliance issues may result in corrective action
+  under section 1904 of the Act, additional data collection, or additional outreach noticing as described at"
   § 435.561(b), and (e)(1) at :2396 "States may be subject to such actions if reported data are not timely, complete, or
   of sufficient quality (as defined in this section)," (91 FR 33425). Its regulatory impact analysis says :3338 "We also
   outline at" § 435.562(e) :3338 "that failure to submit data or data that indicate compliance issues may be subject to
@@ -50162,6 +50663,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   33419, after the page marker on line 2260. Whether a State's data are timely, complete and of sufficient quality, and
   whether CMS takes corrective action, requires more data or requires more outreach notices, are CMS's to determine;
   whether the requirement applies to a person and whether they met it are the agency's determinations.
+- Corrected: 2026-12-29: the Note said "section 1904 of the Social Security Act is not stored."; increment 3a stores it,
+  the owner's answer to 2.8c's call 7, decision records 0036 and 0037.
 
 ### state-agency-may-be-subject-to-corrective-action-when-data-indicate-substantial-noncompliance-or-need-for-outreach
 
@@ -50195,10 +50698,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   and :4157. The preamble glosses section 1904 at :2387 "Under section 1904 of the Act, the Secretary may take
   corrective action to limit Federal payments, after reasonable notice and opportunity for hearing, based on findings
   that the State failed to comply substantially with section 1902 of the Act in the administration of the plan." (91 FR
-  33424); section 1904 of the Social Security Act is not stored. The preamble says when a State granted a good faith
-  effort exemption is not subject to corrective action under section 1904 and when it may be, in
-  cms-may-temporarily-exempt-a-state-showing-good-faith-effort and cms-may-end-exemption-early-for-missed-reports, which
-  quote lines 2262 and 2264 (91 FR 33419). The rule on the outreach notice a request by CMS brings is
+  33424); section 1904 of the Act, 42 U.S.C. 1396c, is stored at
+  docs/domain/sources/govinfo/42-usc-1396c-2024-edition-2026-12-29.html, which begins it on line 17. The preamble says
+  when a State granted a good faith effort exemption is not subject to corrective action under section 1904 and when it
+  may be, in cms-may-temporarily-exempt-a-state-showing-good-faith-effort and
+  cms-may-end-exemption-early-for-missed-reports, which quote lines 2262 and 2264 (91 FR 33419). The rule on the
+  outreach notice a request by CMS brings is
   outreach-notice-upon-request-by-cms-on-monitoring-data-or-a-potential-compliance-issue, under § 435.561(b)(3)(v),
   consistent with (e)(2), and this row does not restate it. The preamble restates (e)(2) at :2396 "if reported
   monitoring data indicate a failure to comply substantially with section 1902(xx) of the Act, or determination and
@@ -50223,6 +50728,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   affect a denial or disenrollment for not meeting the requirement?". Whether a State failed to comply substantially, or
   its outcomes indicate a need for increased outreach, is CMS's to determine; whether and when a State notified a
   person, whether the requirement applies to them and whether they met it are the agency's determinations.
+- Corrected: 2026-12-29: the Note said "section 1904 of the Social Security Act is not stored."; increment 3a stores it,
+  the owner's answer to 2.8c's call 7, decision records 0036 and 0037.
 
 ### preamble-says-data-indicating-program-integrity-issues-include-outlier-determination-outcomes-in-a-state
 
@@ -50315,14 +50822,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   action under section 1904 and says nothing of notice or a hearing; the preamble's gloss of section 1904 gives both,
   :2387 "Under section 1904 of the Act, the Secretary may take corrective action to limit Federal payments, after
   reasonable notice and opportunity for hearing, based on findings that the State failed to comply substantially with
-  section 1902 of the Act in the administration of the plan." (91 FR 33424). Section 1904 of the Social Security Act is
-  not stored, and the row restates only the preamble. The rows on (e) are
+  section 1902 of the Act in the administration of the plan." (91 FR 33424). Section 1904 of the Act, 42 U.S.C. 1396c,
+  is stored at docs/domain/sources/govinfo/42-usc-1396c-2024-edition-2026-12-29.html, which begins it on line 17, and
+  the row restates only the preamble. The rows on (e) are
   state-agency-may-be-subject-to-corrective-action-when-reported-data-are-not-timely-complete-or-of-sufficient-quality
   and
   state-agency-may-be-subject-to-corrective-action-when-data-indicate-substantial-noncompliance-or-need-for-outreach.
   Line 2396 is on 91 FR 33425, after the page marker on line 2391, and line 2387 on 91 FR 33424, before it. Whether CMS
   withholds funds from a State, and any hearing on it, are matters between CMS and the State, and whether the
   requirement applies to a person and whether they met it are the agency's determinations.
+- Corrected: 2026-12-29: the Note said "Section 1904 of the Social Security Act is not stored."; increment 3a stores it,
+  the owner's answer to 2.8c's call 7, decision records 0036 and 0037.
 
 ### transcript-says-states-subject-to-the-requirement-report-monthly-and-only-they-report-the-new-metrics
 

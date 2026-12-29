@@ -51,7 +51,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 - From: [42 CFR 435.553](https://www.ecfr.gov/current/title-42/section-435.553) introductory text, (a) and (b); [91 FR 33471](https://www.federalregister.gov/citation/91-FR-33471)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-11-13 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=mandatory-exception-deemed-to-have-met-the-requirement-for-the-month&title=Review:%20mandatory-exception-deemed-to-have-met-the-requirement-for-the-month), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=mandatory-exception-deemed-to-have-met-the-requirement-for-the-month), [by email](mailto:policy@hourkeep.app?subject=Review:%20mandatory-exception-deemed-to-have-met-the-requirement-for-the-month)
 - Full row, with its sources and notes: [mandatory-exception-deemed-to-have-met-the-requirement-for-the-month in the rule extract](../domain/community-engagement-extract.md#mandatory-exception-deemed-to-have-met-the-requirement-for-the-month)
 
@@ -63,7 +63,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 - From: [42 CFR 435.553(a)(1)](https://www.ecfr.gov/current/title-42/section-435.553#p-435.553%28a%29%281%29); [91 FR 33471](https://www.federalregister.gov/citation/91-FR-33471)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-11-13 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=under-19-for-part-of-the-month-is-a-mandatory-exception&title=Review:%20under-19-for-part-of-the-month-is-a-mandatory-exception), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=under-19-for-part-of-the-month-is-a-mandatory-exception), [by email](mailto:policy@hourkeep.app?subject=Review:%20under-19-for-part-of-the-month-is-a-mandatory-exception)
 - Full row, with its sources and notes: [under-19-for-part-of-the-month-is-a-mandatory-exception in the rule extract](../domain/community-engagement-extract.md#under-19-for-part-of-the-month-is-a-mandatory-exception)
 
@@ -74,7 +74,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 - Can a state choose differently? No.
 - Waits on the open question: [Is a person enrolled in part B solely for coverage of immunosuppressive drugs enrolled for benefits under part B for the Medicare exception?](open-questions.md#is-a-person-enrolled-in-part-b-solely-for-coverage-of-immunosuppressive-drugs-enrolled-for-benefits-under-part-b-for-the-medicare-exception)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-11-13 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=medicare-part-a-or-b-is-a-mandatory-exception&title=Review:%20medicare-part-a-or-b-is-a-mandatory-exception), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=medicare-part-a-or-b-is-a-mandatory-exception), [by email](mailto:policy@hourkeep.app?subject=Review:%20medicare-part-a-or-b-is-a-mandatory-exception)
 - Full row, with its sources and notes: [medicare-part-a-or-b-is-a-mandatory-exception in the rule extract](../domain/community-engagement-extract.md#medicare-part-a-or-b-is-a-mandatory-exception)
 
@@ -84,7 +84,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 - From: [42 CFR 435.553(a)(3)](https://www.ecfr.gov/current/title-42/section-435.553#p-435.553%28a%29%283%29); [91 FR 33471](https://www.federalregister.gov/citation/91-FR-33471)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-11-13 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=mandatory-coverage-group-is-a-mandatory-exception&title=Review:%20mandatory-coverage-group-is-a-mandatory-exception), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=mandatory-coverage-group-is-a-mandatory-exception), [by email](mailto:policy@hourkeep.app?subject=Review:%20mandatory-coverage-group-is-a-mandatory-exception)
 - Full row, with its sources and notes: [mandatory-coverage-group-is-a-mandatory-exception in the rule extract](../domain/community-engagement-extract.md#mandatory-coverage-group-is-a-mandatory-exception)
 
@@ -94,7 +94,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 - From: [42 CFR 435.553(a)(4)](https://www.ecfr.gov/current/title-42/section-435.553#p-435.553%28a%29%284%29); [91 FR 33471](https://www.federalregister.gov/citation/91-FR-33471)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-11-13 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=specified-excluded-individual-is-a-mandatory-exception&title=Review:%20specified-excluded-individual-is-a-mandatory-exception), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=specified-excluded-individual-is-a-mandatory-exception), [by email](mailto:policy@hourkeep.app?subject=Review:%20specified-excluded-individual-is-a-mandatory-exception)
 - Full row, with its sources and notes: [specified-excluded-individual-is-a-mandatory-exception in the rule extract](../domain/community-engagement-extract.md#specified-excluded-individual-is-a-mandatory-exception)
 
@@ -161,7 +161,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 - From: [42 CFR 435.553(b)](https://www.ecfr.gov/current/title-42/section-435.553#p-435.553%28b%29); [91 FR 33471](https://www.federalregister.gov/citation/91-FR-33471)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-11-13 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=inmate-in-the-3-months-before-the-month-is-a-mandatory-exception&title=Review:%20inmate-in-the-3-months-before-the-month-is-a-mandatory-exception), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=inmate-in-the-3-months-before-the-month-is-a-mandatory-exception), [by email](mailto:policy@hourkeep.app?subject=Review:%20inmate-in-the-3-months-before-the-month-is-a-mandatory-exception)
 - Full row, with its sources and notes: [inmate-in-the-3-months-before-the-month-is-a-mandatory-exception in the rule extract](../domain/community-engagement-extract.md#inmate-in-the-3-months-before-the-month-is-a-mandatory-exception)
 
@@ -408,7 +408,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 - Can a state choose differently? Yes. The state chooses whether to elect the option not to seek further information from the individual where they indicated on a form or in a change report that they qualify and there is no reliable information available to the State.
 - If the state has not chosen: § 435.557(b)(2) applies and the agency must seek additional information from the individual.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-11-13 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=state-may-elect-not-to-seek-more-on-a-mandatory-exception&title=Review:%20state-may-elect-not-to-seek-more-on-a-mandatory-exception), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=state-may-elect-not-to-seek-more-on-a-mandatory-exception), [by email](mailto:policy@hourkeep.app?subject=Review:%20state-may-elect-not-to-seek-more-on-a-mandatory-exception)
 - Full row, with its sources and notes: [state-may-elect-not-to-seek-more-on-a-mandatory-exception in the rule extract](../domain/community-engagement-extract.md#state-may-elect-not-to-seek-more-on-a-mandatory-exception)
 
@@ -431,7 +431,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 - Can a state choose differently? Yes. The state chooses whether to provide the short-term hardship exception.
 - If the state has not chosen: no short-term hardship event deems a month met.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-11-14 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=state-may-elect-the-short-term-hardship-exception&title=Review:%20state-may-elect-the-short-term-hardship-exception), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=state-may-elect-the-short-term-hardship-exception), [by email](mailto:policy@hourkeep.app?subject=Review:%20state-may-elect-the-short-term-hardship-exception)
 - Full row, with its sources and notes: [state-may-elect-the-short-term-hardship-exception in the rule extract](../domain/community-engagement-extract.md#state-may-elect-the-short-term-hardship-exception)
 
@@ -453,7 +453,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 - Can a state choose differently? Yes. The state chooses whether to provide the short-term hardship exception.
 - If the state has not chosen: no short-term hardship event deems a month met.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-11-14 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=hardship-event-for-part-of-a-month-subject-to-request&title=Review:%20hardship-event-for-part-of-a-month-subject-to-request), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=hardship-event-for-part-of-a-month-subject-to-request), [by email](mailto:policy@hourkeep.app?subject=Review:%20hardship-event-for-part-of-a-month-subject-to-request)
 - Full row, with its sources and notes: [hardship-event-for-part-of-a-month-subject-to-request in the rule extract](../domain/community-engagement-extract.md#hardship-event-for-part-of-a-month-subject-to-request)
 
@@ -464,7 +464,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 - Can a state choose differently? Yes. The state chooses whether to provide the short-term hardship exception, and for high unemployment whether to request the exception from CMS.
 - If the state has not chosen: there is no county exception to request.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-11-14 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=no-request-needed-for-county-hardship-events&title=Review:%20no-request-needed-for-county-hardship-events), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=no-request-needed-for-county-hardship-events), [by email](mailto:policy@hourkeep.app?subject=Review:%20no-request-needed-for-county-hardship-events)
 - Full row, with its sources and notes: [no-request-needed-for-county-hardship-events in the rule extract](../domain/community-engagement-extract.md#no-request-needed-for-county-hardship-events)
 
@@ -638,7 +638,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 - Can a state choose differently? Yes. The state chooses whether to provide the short-term hardship exception, and what it counts as inpatient psychiatric hospital services beyond those § 440.160 defines.
 - If the state has not chosen: no stay deems a month met.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-11-14 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=hospital-nursing-facility-icf-or-psychiatric-stay-is-a-hardship-event&title=Review:%20hospital-nursing-facility-icf-or-psychiatric-stay-is-a-hardship-event), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=hospital-nursing-facility-icf-or-psychiatric-stay-is-a-hardship-event), [by email](mailto:policy@hourkeep.app?subject=Review:%20hospital-nursing-facility-icf-or-psychiatric-stay-is-a-hardship-event)
 - Full row, with its sources and notes: [hospital-nursing-facility-icf-or-psychiatric-stay-is-a-hardship-event in the rule extract](../domain/community-engagement-extract.md#hospital-nursing-facility-icf-or-psychiatric-stay-is-a-hardship-event)
 
@@ -649,7 +649,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 - Can a state choose differently? Yes. The state chooses whether to provide the short-term hardship exception.
 - If the state has not chosen: no stay deems a month met.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-11-14 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=critical-access-hospital-stay-is-a-hardship-event&title=Review:%20critical-access-hospital-stay-is-a-hardship-event), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=critical-access-hospital-stay-is-a-hardship-event), [by email](mailto:policy@hourkeep.app?subject=Review:%20critical-access-hospital-stay-is-a-hardship-event)
 - Full row, with its sources and notes: [critical-access-hospital-stay-is-a-hardship-event in the rule extract](../domain/community-engagement-extract.md#critical-access-hospital-stay-is-a-hardship-event)
 
@@ -937,7 +937,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 - Can a state choose differently? Yes. The state chooses whether to provide the short-term hardship exception.
 - If the state has not chosen: no declared emergency or disaster deems a month met.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-11-14 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=declared-emergency-or-disaster-in-the-county-is-a-hardship-event&title=Review:%20declared-emergency-or-disaster-in-the-county-is-a-hardship-event), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=declared-emergency-or-disaster-in-the-county-is-a-hardship-event), [by email](mailto:policy@hourkeep.app?subject=Review:%20declared-emergency-or-disaster-in-the-county-is-a-hardship-event)
 - Full row, with its sources and notes: [declared-emergency-or-disaster-in-the-county-is-a-hardship-event in the rule extract](../domain/community-engagement-extract.md#declared-emergency-or-disaster-in-the-county-is-a-hardship-event)
 
@@ -1017,7 +1017,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 - Can a state choose differently? Yes. The state chooses whether to provide the short-term hardship exception and whether to request the unemployment exception for a county, which CMS must determine meets the threshold.
 - If the state has not chosen: high unemployment deems no month met.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-11-14 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=high-unemployment-county-is-a-hardship-event&title=Review:%20high-unemployment-county-is-a-hardship-event), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=high-unemployment-county-is-a-hardship-event), [by email](mailto:policy@hourkeep.app?subject=Review:%20high-unemployment-county-is-a-hardship-event)
 - Full row, with its sources and notes: [high-unemployment-county-is-a-hardship-event in the rule extract](../domain/community-engagement-extract.md#high-unemployment-county-is-a-hardship-event)
 
@@ -1044,7 +1044,7 @@ Whether a person enrolled in part B only for coverage of immunosuppressive drugs
 - If the state has not chosen: no travel deems a month met.
 - Waits on the open question: [Is a minor child away from home to receive medical care still living with the applicable individual under 42 CFR 435.555(b)(1)(i)?](open-questions.md#is-a-minor-child-away-from-home-to-receive-medical-care-still-living-with-the-applicable-individual-under-42-cfr-435555b1i)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-11-14 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=travel-for-medical-care-is-a-hardship-event&title=Review:%20travel-for-medical-care-is-a-hardship-event), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=travel-for-medical-care-is-a-hardship-event), [by email](mailto:policy@hourkeep.app?subject=Review:%20travel-for-medical-care-is-a-hardship-event)
 - Full row, with its sources and notes: [travel-for-medical-care-is-a-hardship-event in the rule extract](../domain/community-engagement-extract.md#travel-for-medical-care-is-a-hardship-event)
 

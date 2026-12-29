@@ -18,8 +18,9 @@ the rows under decision record 0015's first exception, since neither can change 
 person, whether they meet it or what they must do. So are section 1904 of the Act, which (e) names, and 42 CFR 431.16,
 which the preamble names and the rule does not; neither is stored, and no row quotes either. The timeliness standards of
 (d)(2) cite no section, and no row reads one into them; § 435.912, on timely determination of eligibility, which the
-interim final rule revises in full at `docs/domain/cms-2454-ifc/2026-11094.xml:4197`, is increment 3's and has no row
-here. The Paperwork Reduction Act packages of the three collections the preamble and the deck name, CMS-10398 #35,
+interim final rule revises in full at `docs/domain/cms-2454-ifc/2026-11094.xml:4197`, is increment 3b's only in its
+(c)(3) and has no row here. (Corrected 2026-12-29: said "is increment 3's"; decision record 0037.) The Paperwork
+Reduction Act packages of the three collections the preamble and the deck name, CMS-10398 #35,
 CMS-10434 #66 and CMS-R-284, are not stored. Paragraph (c) brings in § 435.559, on implementation timing for the
 community engagement requirement, and through it § 435.560(a), on the good faith effort exemption; (e) brings in
 § 435.561(b)(3)(v), on the outreach notice the State sends upon request by CMS; and §§ 435.550 through 435.563, the

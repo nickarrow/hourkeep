@@ -1129,15 +1129,21 @@ answer where it holds a working answer; they restate its title and fields for po
 - Source: docs/domain/sources/govinfo/26-usc-152-2024-edition-2026-11-14.html:22 "(2) a qualifying relative."
 - Source: docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:45 "means zero."
 - Source: docs/domain/sources/govinfo/26-usc-151-2024-edition-2026-11-14.html:47 "For purposes of any other provision of this title, the reduction of the exemption amount to zero under subparagraph (A) shall not be taken into account in determining whether a deduction is allowed or allowable, or whether a taxpayer is entitled to a deduction, under this section."
-- Source: docs/domain/hr1/119hr1enr.md:3631 "(1) by striking “2018 through 2025” in the heading and inserting “beginning after 2017”,"
-- Source: docs/domain/hr1/119hr1enr.md:3633 "(2) by striking “, and before January 1, 2026”, and"
-- Source: docs/domain/hr1/119hr1enr.md:3665 "The amendments made by this section shall apply to taxable years beginning after December 31, 2024."
-- Note: Section 70103 of Pub. L. 119-21 (docs/domain/hr1/119hr1enr.md:3628 to :3665) strikes ", and before January
-  1, 2026" from section 151(d)(5) for taxable years beginning after December 31, 2024; the 2024 edition stored
-  predates it. Getting it wrong could go either way: a parent who claims an adult child on their return, told the
-  child is not their tax dependent, may not ask for the travel exception of § 435.555(d)(4), and a person told
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5640 "(1) by striking ``2018 through 2025'' in the heading and"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5641 "inserting ``beginning after 2017'',"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5642 "(2) by striking ``, and before January 1, 2026'', and"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5709 "The amendments made"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5710 "by this section shall apply to taxable years beginning after December"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5711 "31, 2024."
+- Note: Section 70103 of Pub. L. 119-21 (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5636 to :5711) strikes
+  ", and before January 1, 2026" from section 151(d)(5) for taxable years beginning after December 31, 2024; the 2024
+  edition stored predates it. Getting it wrong could go either way: a parent who claims an adult child on their return,
+  told the child is not their tax dependent, may not ask for the travel exception of § 435.555(d)(4), and a person told
   anyone they support is their tax dependent may count on an exception that does not reach them and not meet the
-  requirement.
+  requirement. (Corrected 2026-12-29: the 3 Sources cited "docs/domain/hr1/119hr1enr.md:3631",
+  "docs/domain/hr1/119hr1enr.md:3633", "docs/domain/hr1/119hr1enr.md:3665", and the Note said
+  "docs/domain/hr1/119hr1enr.md:3628 to :3665"; the stored slip law of Public Law 119-21 holds the same words, and
+  increment 3a retires hr1/; decision record 0037.)
 
 ### Is a minor child away from home to receive medical care still living with the applicable individual under 42 CFR 435.555(b)(1)(i)?
 
@@ -1193,13 +1199,21 @@ answer where it holds a working answer; they restate its title and fields for po
 - Who can answer: CMS
 - Raised: 2026-11-14, by rows national-emergency-must-affect-ability-to-meet-the-requirement and
   county-hardship-exception-applied-automatically
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:616 "such individual resides in a county (or equivalent unit of local government)"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:618 "in which there exists an emergency or disaster declared by the President pursuant to the National Emergencies Act"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15545 "such individual resides in a"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15546 "county (or equivalent unit of local"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15547 "government)"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15548 "in which there exists"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15549 "an emergency or disaster"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15550 "declared by the President"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15551 "pursuant to the National"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15552 "Emergencies Act"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3759 "exists when the emergency affects the ability of applicable individuals to demonstrate community engagement in a particular county or other equivalent unit of local government, or multiple counties, or statewide."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1513 "We are concerned, however, that this interpretation would in effect nullify the community engagement requirement for an indefinite period of time in such States"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1515 "we believe it is reasonable to interpret section 1902(xx)(3)(B)(ii)(II) of the Act as describing circumstances that affect an individual's ability to demonstrate community engagement."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1522 "Consistent with our authority to specify standards for the procedures established by States for short-term hardship under section 1902(xx)(3)(B)(i) of the Act"
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:610 "under procedures established by the State (in accordance with standards specified by the Secretary)"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15521 "under procedures"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15522 "established by the State (in accordance with"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15523 "standards specified by the Secretary)"
 - Note: Section 1902(xx)(3)(B)(i) of the Act has the State deem the individual to have demonstrated community
   engagement under procedures it establishes in accordance with standards the Secretary specifies (:610). The
   preamble rests the test on that authority (2026-11094.xml:1522) and on its reading of section
@@ -1209,6 +1223,9 @@ answer where it holds a working answer; they restate its title and fields for po
   either way: a person in a county under a national emergency that has not touched their work or school, told the
   declaration alone excepts the month, may not meet the requirement if the test governs, and a person told the test
   governs may gather proof for a month the statute's words alone would except.
+  (Corrected 2026-12-29: the 3 Sources cited "docs/domain/hr1/119hr1enr-title7-part3.md:616",
+  "docs/domain/hr1/119hr1enr-title7-part3.md:618", "docs/domain/hr1/119hr1enr-title7-part3.md:610"; the stored slip law
+  of Public Law 119-21 holds the same words, and increment 3a retires hr1/; decision record 0037.)
 
 ### Must CMS approve a State's short-term hardship exception for a national emergency before the State applies it?
 
@@ -1321,7 +1338,9 @@ answer where it holds a working answer; they restate its title and fields for po
   for veterans reaches every program that serves veterans.
 - Who can answer: CMS
 - Raised: 2026-12-01, by row work-program-for-veterans-dol-or-va
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:746 "has the meaning given such term in section 6(o)(1) of the Food and Nutrition Act of 2008."
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15861 "has the"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15862 "meaning given such term in section 6(o)(1) of the Food"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15863 "and Nutrition Act of 2008."
 - Source: docs/domain/sources/govinfo/7-usc-2015-2025-edition-2026-12-01.html:309 "(D) a program of employment and training for veterans operated by the Department of Labor or the Department of Veterans Affairs, and approved by the Secretary; and"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3573 "For the purposes of this paragraph, any employment and training program of the Department of Labor or Veterans Affairs that serves veterans must be an approved work program; and"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:482 "and approved by the Secretary of the U.S. Department of Agriculture (USDA)"
@@ -1342,6 +1361,8 @@ answer where it holds a working answer; they restate its title and fields for po
   veteran in a Department of Labor program for veterans, told it counts only with the Secretary of Agriculture's
   approval, may look for other hours the regulation would not ask of them, and a veteran told any such program counts
   may count hours the statute's approval would not reach.
+  (Corrected 2026-12-29: a Source cited "docs/domain/hr1/119hr1enr-title7-part3.md:746"; the stored slip law of Public
+  Law 119-21 holds the same words, and increment 3a retires hr1/; decision record 0037.)
 
 ### Does community service required by a mandate other than a court order count?
 
@@ -1364,7 +1385,8 @@ answer where it holds a working answer; they restate its title and fields for po
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3539 "means unpaid work, completed voluntarily or because of a mandate by court order, with a structured program that is completed for the direct benefit of the community under the auspices of public or nonprofit organizations"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:479 "Whether community service is completed voluntarily or because of a mandate, such as court-ordered community service, the community service still benefits the community."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:479 "we believe it is appropriate to use community service activities completed to fulfill a court order or other mandate as countable hours towards meeting the Medicaid community engagement requirement."
-- Source: docs/domain/hr1/119hr1enr-title7-part3.md:578 "(B) The individual completes not less than 80 hours of community service."
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15468 "(B) The individual completes not less than 80"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15469 "hours of community service."
 - Working answer: 2026-12-10: HourKeep adds to a month's logged total community service a person did voluntarily or
   because a court ordered it. Service another body required, such as a school, it logs and puts in the package as hours
   the agency decides, resting on 42 CFR 435.552(b) and the preamble at 91 FR 33356 alone.
@@ -1375,6 +1397,8 @@ answer where it holds a working answer; they restate its title and fields for po
   example of a mandate and names no other. Getting it wrong could go either way: a person doing service a school
   requires, told it does not count, may look for hours they do not need, and a person told it counts may rely on
   hours the regulation's words do not name.
+  (Corrected 2026-12-29: a Source cited "docs/domain/hr1/119hr1enr-title7-part3.md:578"; the stored slip law of Public
+  Law 119-21 holds the same words, and increment 3a retires hr1/; decision record 0037.)
 
 ### Does unpaid help given to a specific individual outside any organization, or through a group that is neither public nor nonprofit, count as unpaid work?
 
@@ -1629,8 +1653,10 @@ answer where it holds a working answer; they restate its title and fields for po
   evaluates only the factor that changed: they are limited in nature and could shorten a review period. It also calls
   the period between the effective date of the last determination or redetermination of eligibility and the date the
   renewal is due the eligibility period, and says the review period at renewal is the same period of time. Lines 4269
-  and 4272 of the rule's XML are on 91 FR 33481, line 3798 on 91 FR 33474, and lines 1676 and 1678 on 91 FR 33390. §
-  435.916 is increment 3's to row; the interim final rule reprints it, from line 4232. The row is
+  and 4272 of the rule's XML are on 91 FR 33481, line 3798 on 91 FR 33474, and lines 1676 and 1678 on 91 FR 33390.
+  § 435.916(d) is named, and not rowed, in increment 3b under decision record 0037; the interim final rule reprints
+  § 435.916 from line 4232. (Corrected 2026-12-29: said "§ 435.916 is increment 3's to row; the interim final rule
+  reprints it, from line 4232."; decision record 0037.) The row is
   redetermination-means-periodic-renewal-not-change-in-circumstances. Getting it wrong could go either way: an enrollee
   whose State began a new renewal period after a change in their income, told the review period starts at that
   redetermination, may look for hours after it that a month before it would have met, and one told it starts at their

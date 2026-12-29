@@ -305,7 +305,7 @@ Two sources conflict on community service. The rule defines it, in [community-se
 - Can a state choose differently? No.
 - Waits on the open question: [Does a work program for veterans need the approval of the Secretary of Agriculture?](open-questions.md#does-a-work-program-for-veterans-need-the-approval-of-the-secretary-of-agriculture)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-12-01 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=work-program-for-veterans-dol-or-va&title=Review:%20work-program-for-veterans-dol-or-va), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=work-program-for-veterans-dol-or-va), [by email](mailto:policy@hourkeep.app?subject=Review:%20work-program-for-veterans-dol-or-va)
 - Full row, with its sources and notes: [work-program-for-veterans-dol-or-va in the rule extract](../domain/community-engagement-extract.md#work-program-for-veterans-dol-or-va)
 

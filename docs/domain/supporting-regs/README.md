@@ -2,21 +2,26 @@
 
 **Retrieved:** August 16, 2026 from the eCFR API, snapshot date **2026-08-13** (the most recent title issue
 date available).
-**Why this exists:** CMS-2454-IFC repeatedly incorporates pre-existing regulation by reference. The most
-load-bearing is **42 CFR 435.603**, on which the entire income pathway rests. Before this extract, PRD goal
-G1 ("every user-facing claim traces to a citation") was unsatisfiable for the income claims — they traced
-only to the IFC's *characterization* of § 435.603, which is how "the total income of everyone in the
-household" got into the steering doc.
+**Why this exists:** CMS-2454-IFC repeatedly incorporates pre-existing regulation by reference. The most load-bearing is
+**42 CFR 435.603**, on which the entire income pathway rests. (Corrected 2026-12-29: it went on to say why v1 needed
+this extract, naming v1's product requirements and its agent guidance; those notes, the build steps of v1 named in
+sections 1 to 3, and a section 5 on v1's plan are removed, a pointer in section 1.5 to a decision record of v1 now
+points at `docs/design.md`, and git history keeps them at 697e2d1; decision records 0001
+and 0037.)
 
-**Raw text:** `42cfr-supporting-sections.txt` (§§ 435.603, 435.4, 435.907, 435.916, 435.1010, 435.119,
-435.110) · `other-supporting-sections.txt` (28 CFR 35.108, 42 CFR 447.51)
+**Raw text:** eCFR's XML under `docs/domain/sources/ecfr/`: § 435.603 in `2026-12-04/`, § 435.4 in `2026-11-12/`,
+§ 435.1010 in `2026-11-10/`, § 435.119, 28 CFR 35.108 and 42 CFR 447.51 in `2026-10-21/`, and §§ 435.907, 435.916 and
+435.110 in `2026-12-23/`. (Corrected 2026-12-29: said "`42cfr-supporting-sections.txt` (§§ 435.603, 435.4, 435.907,
+435.916, 435.1010, 435.119, 435.110) · `other-supporting-sections.txt` (28 CFR 35.108, 42 CFR 447.51)", two derived text
+files of the 2026-08-13 snapshot, which increment 3a retires; a fresh copy of each section is the XML above; research
+L8-13; decision record 0037.)
 
-> **Caution on §§ 435.907, 435.911(c), 435.912, 435.916.** HR1 § 71102 suspended the 2024 Eligibility &
-> Enrollment rule's amendments to these sections, and CMS-2454-IFC **restores their pre-2024 text through
-> October 1, 2034.** The IFC prints them in full. Where the IFC's printed text and eCFR disagree, **the IFC
-> governs**, except for §§ 435.557 and 435.558, which the June 29 correction (FR Doc. C1-2026-11094,
-> 91 FR 39028 to 39031) republished in full: for those two, the correction governs. (Corrected 2026-10-17: said
-> "Where the IFC's printed text and eCFR disagree, **the IFC governs.**"; research L1, section 3.)
+> **Caution on §§ 435.907, 435.911(c), 435.912, 435.916.** HR1 § 71102 suspended the 2024 Eligibility & Enrollment
+> rule's amendments to these sections, and CMS-2454-IFC **restores their pre-2024 text until October 1, 2034.**
+> (Corrected 2026-12-29: said "through October 1, 2034"; research L8-12.) The IFC prints them in full. Where the IFC's
+> printed text and eCFR disagree, **the IFC governs**, except for §§ 435.557 and 435.558, which the June 29 correction
+> (FR Doc. C1-2026-11094, 91 FR 39028 to 39031) republished in full: for those two, the correction governs. (Corrected
+> 2026-10-17: said "Where the IFC's printed text and eCFR disagree, **the IFC governs.**"; research L1, section 3.)
 
 ---
 
@@ -250,13 +255,10 @@ compatible with other electronic data** obtained by the agency."
 > A user who has recorded six or more months of variable income in HourKeep holds a record that may show one of the
 > three named evidence bases; whether it does is the agency's determination. That reframes seasonal-worker support
 > from "we compute an average for you" to **"you have built a record that may matter under another method. Here it
-> is; ask your agency about reasonably predictable changes."** Consistent with ADR-0003: we present evidence, they
-> decide. (Corrected 2026-12-08: said "is holding one of the three named evidence bases" and "built the record that
+> is; ask your agency about reasonably predictable changes."** Consistent with `docs/design.md`: we present evidence,
+> they decide. (Corrected 2026-12-08: said "is holding one of the three named evidence bases" and "built the record that
 > may qualify you for a more favorable method — here it is, ask your agency about"; read in
 > docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:55 and docs/domain/cms-2454-ifc/2026-11094.xml:693.)
->
-> Fold into W7a (seasonal corrections) and W8a (the export should be able to present a fluctuation history
-> explicitly).
 
 ### 1.6 Where MAGI does not apply — (j)
 
@@ -294,7 +296,7 @@ ada-regarded-as-excludes-transitory-and-minor in docs/domain/community-engagemen
 > (28 CFR 35.108(e)(1) and (f)(1)). (Corrected
 > 2026-10-23: said "because a "record of" or "regarded as" impairment qualifies without any showing that a major
 > life activity is substantially limited."; read in docs/domain/sources/ecfr/2026-10-21/28-cfr-35.108.xml:55 and
-> :59.) Fold into W4.
+> :59.)
 
 ---
 
@@ -308,7 +310,7 @@ docs/domain/community-engagement-extract.md (2026-10-23).
 > can qualify through the urban-center route, and that, for a person who resides in an urban center,
 > **State-recognized** tribes count. (Corrected 2026-10-23: said "and that **State-recognized** tribes count.";
 > read in docs/domain/sources/ecfr/2026-10-21/42-cfr-447.51.xml:14 and :15.) Recall also that States **may not
-> reverify** this status. Fold into W4.
+> reverify** this status.
 
 ---
 
@@ -325,25 +327,3 @@ Found in § 435.603 and not previously in `state-options.md`:
 | Pregnant-woman counting in others' family size | § 435.603(b) | 1 / 2 / herself + expected children (Added 2026-12-13: the State election of magi-family-size-defined and of five-percentage-points-of-fpl-subtracted-for-highest-income-standard-group; read in docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:10.) |
 
 That brings the tracked State-configurable parameter count to **29**.
-
----
-
-## 5. What this changes in the plan
-
-1. **PRD goal G1 is now satisfiable for the income claims.** They trace to § 435.603, extracted here.
-2. **The steering doc's dependent-income correction is confirmed and made precise** — the test is the tax
-   filing requirement, not age.
-3. **Never ask about assets** (§ 435.603(g)).
-4. **The reasonably-predictable-changes opportunity** is the most valuable single finding: HourKeep's income
-   record may itself be evidence for a reasonably predictable changes methodology for seasonal and variable-income
-   workers, whose use and result are the agency's determination. W7a and W8a. (Corrected 2026-12-08: said "record
-   may itself be the evidence that unlocks a more favorable methodology"; read in
-   docs/domain/cms-2454-ifc/2026-11094.xml:693 and docs/domain/sources/ecfr/2026-12-04/42-cfr-435.603.xml:55.)
-5. **The `disabled individual` question needs widening to the ADA's three prongs** with its
-   construe-broadly instruction. W4.
-6. **The `non-MAGI Medicaid` question can be replaced** with concrete circumstances from § 435.603(j).  W4.
-7. **The Indian definition needs Alaska Natives, second-degree descendants, and State-recognized tribes.** W4.
-   42 CFR 447.51 names State recognition only in its urban-center route; whether another route reaches such a
-   person rests on 42 CFR 136.12 and 25 U.S.C. 1603, which are not stored. (Added 2026-10-23; read in
-   docs/domain/sources/ecfr/2026-10-21/42-cfr-447.51.xml:12, :14 and :15.)
-8. **Five more State options** for the policy profile schema.

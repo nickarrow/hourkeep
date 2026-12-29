@@ -145,10 +145,11 @@ When two sources disagree, this is the order. It comes from the epic design,
   `docs/domain/sources/federal-register/C1-2026-11094.xml`, governs over the June 3, 2026 printing of the interim
   final rule. The manifest marks the June 3 printing superseded for those two sections. For the rest of the interim
   final rule, the June 3 printing governs.
-- The extract governs over the older analysis files in `docs/domain/`: `cms-2454-ifc/rule-extract.md`,
-  `cms-2454-ifc/state-options.md` and `hr1/HR1-Impact-Summary.md`. Where one of them says something no row says, it is
-  unverified until a row carries it. (Corrected 2026-12-22: said "`cms-2454-ifc/what-matters-most.md`,"; increment
-  2.8c retired it; decision record 0026.)
+- The extract governs over the older analysis files in `docs/domain/`: `cms-2454-ifc/rule-extract.md` and
+  `cms-2454-ifc/state-options.md`. Where one of them says something no row says, it is unverified until a row
+  carries it. (Corrected 2026-12-22: said "`cms-2454-ifc/what-matters-most.md`,"; increment 2.8c retired it;
+  decision record 0026.) (Corrected 2026-12-29: said "`cms-2454-ifc/state-options.md` and
+  `hr1/HR1-Impact-Summary.md`"; increment 3a retired the summary; decision record 0037.)
 - The stored source a row cites governs over any summary of it, the row's own Rule and this file included. If a
   row's words and its source's words differ, the source wins and the row is corrected, with its date.
 - A row cites the highest source there is: statute and regulation text first, then the preamble, then CMS guidance

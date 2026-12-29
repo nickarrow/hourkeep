@@ -12,7 +12,7 @@ for the policy profile module.
 
 The IFC leaves at least sixteen parameters to State election. HourKeep cannot be correct for a given
 user without knowing their State's choices, but it also cannot block on collecting 44 jurisdictions' worth
-of data. The resolution (ADR-0001) is a `FEDERAL_DEFAULT` profile encoding the least-restrictive
+of data. The resolution is a `FEDERAL_DEFAULT` profile encoding the least-restrictive
 statutory floor, with per-State profiles layered on additively as they become known.
 
 **Every profile must be explicit about its own uncertainty.** A user in a State we have no data for
@@ -64,8 +64,8 @@ export interface PolicyProfile {
   /**
    * § 435.552(d)(1) at 91 FR 33470-33471. Carnegie-Unit conversion for less-than-half-time
    * education: monthly hours = creditHours x hoursPerCreditPerWeek x weeksPerMonth. CMS's
-   * worked example 6 x 3 x 4.33 = 77.94 (91 FR 33359). Added by W6a with its reader,
-   * `src/lib/education.ts`. The 3 comes from the Carnegie Unit, which the preamble says defines 1 unit
+   * worked example 6 x 3 x 4.33 = 77.94 (91 FR 33359). Added in v1 with its reader,
+   * in v1's code. The 3 comes from the Carnegie Unit, which the preamble says defines 1 unit
    * of credit as equal to 3 hours of student work per week, and the 4.33 is the average number of weeks
    * in a month, calculated by dividing the 52 weeks in a year by the 12 months, in its footnote 33, both
    * at 91 FR 33358. (Corrected 2026-12-01: said "The 4.33 here is the Carnegie Unit, NOT the income-side
@@ -75,8 +75,8 @@ export interface PolicyProfile {
    */
   educationCreditHourConversion: { hoursPerCreditPerWeek: number; weeksPerMonth: number };
   //
-  // NO `incomeThreshold` FIELD. Corrected on the W2b dry run, 2026-09-02 — see
-  // `wave-2b-policy-profile.md` § 2.1.1 `[S1]`. This was
+  // NO `incomeThreshold` FIELD. Corrected on a v1 dry run, 2026-09-02, whose
+  // notes are on the branch experiment-1 `[S1]`. This was
   // `readonly incomeThreshold: number` with the comment "Derived: never hardcode 580",
   // which does not do what it says: `readonly` means "not reassignable after
   // construction", not "derived". Nothing stopped a per-State profile from setting it to
@@ -86,8 +86,8 @@ export interface PolicyProfile {
   // --- Review periods (§ 435.556) ---
   /**
    * § 435.556(a)(1). 1 to 3. Deliberately `number` and not `1 | 2 | 3` — corrected on
-   * the W2b dry run, `[S2]`. A literal union is a compile-time check only, and profiles
-   * will be loaded from storage where `tsc` cannot help. W5 chose a runtime bounds check
+   * a v1 dry run, `[S2]`. A literal union is a compile-time check only, and profiles
+   * will be loaded from storage where `tsc` cannot help. v1 chose a runtime bounds check
    * that throws with the statutory range named, and that survives untrusted input.
    */
   applicationLookbackMonths: number;
@@ -182,9 +182,9 @@ export interface PolicyProfile {
    * and :133 to :146.)
    *
    * ALSO the assumed span of a renewal review period, which is what
-   * `renewalReviewPeriodEndingAt` derives its month list from. W5 declared this
+   * `renewalReviewPeriodEndingAt` derives its month list from. v1 first declared this
    * separately as `renewalPeriodMonths`; the two were the same quantity under two names
-   * and were merged on the W2b dry run, 2026-09-02 (`[P6]`).
+   * and were merged on a v1 dry run, 2026-09-02 (`[P6]`).
    *
    * Which months of that span a State assesses when it starts a renewal before the date it is due is the open
    * question "When a State starts a renewal before the date it is due, which months of the review period does it
@@ -204,7 +204,7 @@ export interface PolicyProfile {
    * Its own separate citation, because this one value has a different and WORSE
    * provenance than everything else here and must not travel without the caveat.
    *
-   * From W5. `source` is one citation for the whole profile (ADR-0001); this is the
+   * From v1. `source` is one citation for the whole profile; this is the
    * exception that needed its own, because the figure does not come from CMS-2454-IFC at
    * all. Indexed in `interpretiveRisk` as well, so the UI can hedge from structured data
    * rather than parsing prose — a test asserts the two name the same field.
@@ -257,29 +257,29 @@ Design notes:
   value alone does not come from this rule.
 - `seasonalMethod` is a discriminated union because the two paths produce genuinely different numbers,
   and most States elect the second.
-- **`ReviewPeriodPolicy` is `Pick<PolicyProfile, …>`**, not a separate type. W5 shipped it standalone
-  because `src/lib/policy/` did not exist yet. It now selects `applicationLookbackMonths`,
+- **`ReviewPeriodPolicy` is `Pick<PolicyProfile, …>`**, not a separate type. v1 first shipped it standalone
+  because v1's policy module did not exist yet. It now selects `applicationLookbackMonths`,
   `applicationLookbackBounds`, `renewalMonthsRequired`, `verificationMonthsRequired`,
   `renewalIntervalMonths`, `renewalIntervalMonthsSource` and `source`. A `Pick` rather than a parallel
   interface plus an adapter, so there is one declaration of each field's type and nothing to drift; a
   `PolicyProfile` satisfies it structurally and passes straight in.
 
-> ### Four corrections made on the W2b dry run, 2026-09-02
+> ### Four corrections made on a v1 dry run, 2026-09-02
 >
 > Recorded here because this document is the schema of record and a reader should see what moved.
-> Reasoning in [`../../hr1-readiness/waves/wave-2b-policy-profile.md`](../../hr1-readiness/waves/wave-2b-policy-profile.md)
-> § 2.1.1.
+> Their reasoning is in v1's notes, on the branch experiment-1.
+>
 >
 > 1. **`incomeThreshold` is a function, no field** — `readonly` does not mean derived. `[S1]`
 > 2. **`applicationLookbackMonths` is `number` plus `applicationLookbackBounds`**, not `1 | 2 | 3` — a
 >    literal union cannot check a value loaded from storage. `[S2]`
 > 3. **Three fields added**, all real parameters this tracker should already have carried:
 >    `applicationLookbackBounds`, `verificationMonthsRequired`, `renewalIntervalMonthsSource`. `[S3]`
-> 4. **`renewalIntervalMonths` absorbed W5's `renewalPeriodMonths`** — the same quantity under two
+> 4. **`renewalIntervalMonths` absorbed v1's `renewalPeriodMonths`** — the same quantity under two
 >    names. `[P6]`
 >
 > **The interface declares 33 fields; 35 are implemented** (33, less `incomeThreshold`, plus the three
-> additions). An earlier plan for W2b said 30, which was a slip from "at least sixteen parameters to
+> additions). An earlier v1 plan said 30, which was a slip from "at least sixteen parameters to
 > State election" — a count of *elections*, which is a different quantity from a count of *fields*.
 
 ---
@@ -327,13 +327,13 @@ The least-restrictive statutory floor. Safe to show any user, and honest as long
 > possibility and tells the user to take it to their agency.
 >
 > **Corrected 2026-09-02.** This note previously ended "If a State declines it, the user has lost
-> nothing." That is wrong, and wrong in the direction that costs coverage. ADR-0001 was corrected on
+> nothing." That is wrong, and wrong in the direction that costs coverage. v1's own record was corrected on
 > validation on exactly this point and this document was not: **they lose the hours they didn't go
 > find.** Someone shown "your state may credit 52, you need 28 more", who logs 28 and is then denied
 > because their State declined the option, has lost coverage.
 >
 > Keep the default on, but the copy is belt-and-braces: *if you can reach 80 without counting on this,
-> do — and log the income too.* Per ADR-0003 this is a **Conditional** value, shown with the State
+> do — and log the income too.* As v1 had it, this is a **Conditional** value, shown with the State
 > election named, and § 435.552(e)(2)(i) makes any figure an **upper bound** because the State must
 > allocate hours between household members by a method we cannot know. "Up to", never "about".
 
@@ -421,3 +421,8 @@ territories** (§ 435.550).
 2. Add a profile with `confidence: "state-published"` and a real `source` citation.
 3. Leave anything you cannot source as the federal default. **Do not infer.**
 4. Add a regression test asserting the profile's values, so a later refactor cannot silently change them.
+
+(Corrected 2026-12-29: lines in the schema, its notes and the federal default profile named decision records, build
+steps, a notes file and source paths of v1, which are on the branch experiment-1 and not in this tree; each now says
+what it was, such as a v1 dry run or v1's code, except inside an older dated mark, which keeps its words; git history
+keeps the old words at 697e2d1; decision records 0001 and 0037.)

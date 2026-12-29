@@ -15,9 +15,10 @@ There is no app code in this repository yet. [hourkeep.app](https://hourkeep.app
 ## What is here
 
 - `docs/domain/` holds the law and regulation HourKeep is built on, with analysis written for this project. The rule
-  itself is CMS's interim final rule CMS-2454-IFC, at 42 CFR 435.550 to 435.563. The folder also holds the 42 CFR
-  435.603 household income text, the enrolled text of Public Law 119-21, the 2025 law that created the requirement,
-  and Code for America's service blueprints. Where the analysis and the regulation disagree, the regulation wins. A
+  itself is CMS's interim final rule CMS-2454-IFC, at 42 CFR 435.550 to 435.563. The folder also holds eCFR's text
+  of 42 CFR 435.603 on household income, GovInfo's text of Public Law 119-21, the 2025 law that created the
+  requirement, and, in `prior-art/`, Code for America's summaries of its service blueprints, which predate the
+  rule. Where the analysis and the regulation disagree, the regulation wins. A
   verification pass on 2026-10-16 found errors in the analysis files. They are corrected a topic at a time, as each
   topic's rows land in `docs/domain/community-engagement-extract.md`, which is the authority wherever it has rows;
   notices of noncompliance and fair hearings came first. Ahead of the other topics, a fix before increment 2.1 corrects

@@ -2,6 +2,8 @@
 
 **Last updated:** September 10, 2025
 
+(Added 2026-12-29: this is Code for America's summary of its SNAP service blueprint, dated September 10, 2025, before the interim final rule CMS-2454-IFC of June 3, 2026, so it is prior art and not a source; `docs/domain/community-engagement-extract.md` governs wherever it has rows, and the errors found in it so far carry dated corrections (research L8-14). The blueprint itself is a PDF that states no license, at https://files.codeforamerica.org/2025/09/09204844/SNAP-Work-Requirements-Service-Blueprint-%E2%80%93-Code-for-America-11x17-1.pdf, which answered 200 on 2026-12-29 with the bytes the corpus kept until then, SHA-256 0de415db2ee8f0b2303041b95a56044898f0342c9821bf1f6ae93bda55e91804; decision record 0037 moved this file here from `docs/domain/` and replaced the PDF with this link.)
+
 ## Overview
 
 This service blueprint documents the complete process flow for implementing SNAP (Supplemental Nutrition Assistance Program) work requirements, including application processing, eligibility determination, Employment & Training (E&T) services, and benefits maintenance.

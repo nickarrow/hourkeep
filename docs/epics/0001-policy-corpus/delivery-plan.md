@@ -29,7 +29,7 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.5d Filing status, and pay put into a retirement plan
 - [x] 2.5e Health coverage, dependent care and adoption assistance from an employer
 - [x] 2.5f Other exclusions from gross income, the rest of part III: meals, fringe benefits, cancelled debts and more
-- [ ] 3a Retiring the old copies, and storing what the rows cite
+- [x] 3a Retiring the old copies, and storing what the rows cite
 - [ ] 3b The other letters a person holds, and what follows a denial
 - [ ] 4. Federal and Colorado facts
 - [ ] 5. The domain skill, complete
@@ -30784,6 +30784,129 @@ the decision record.
 Nothing beyond the decision record approved in increment 2, unless Code for America's terms are unclear, in which case
 whether to keep the blueprint PDFs.
 (Added 2026-12-29: the owner chose links on 2026-12-28, so nothing is needed; decision record 0037.)
+
+### Done, 2026-12-29
+
+In plain words. Increment 3a retired the old copies the corpus leaned on before epic 0001: the reformatted copies of
+Public Law 119-21 in `hr1/` with their impact summary, the two eCFR text files in `supporting-regs/` and the two Code
+for America blueprint PDFs. Every quote that cited them now cites a copy stored as served, and no row's Rule changed. It
+stored eCFR's text of 42 CFR 435.907, 435.916, 435.110 and 7 CFR 273.7, and 42 U.S.C. 1396c, and corrected the Notes
+those copies made untrue. It moved the two Code for America summaries to `docs/domain/prior-art/`, each with a note that
+it predates the rule and a link to its blueprint, and took the names of v1's records, build steps and code out of the
+analysis files. It also corrected the Notes that said a provision is increment 3's where decision record 0037 makes that
+untrue.
+
+For the owner, a reading route: his calls first, under "The owner's calls" at the end; then the judgment calls; the rest
+is the record.
+
+What changed, counted by script against 697e2d1:
+- Sources: 248 before, 234 after. Five stored: `docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml`,
+  `42-cfr-435.916.xml`, `42-cfr-435.110.xml` and `7-cfr-273.7.xml`, eCFR's text of 2026-12-23, and
+  `docs/domain/sources/govinfo/42-usc-1396c-2024-edition-2026-12-29.html`, the 2024 Edition. Nineteen retired with their
+  manifest entries and `.gitattributes` lines: the 15 copies in `hr1/`, the two text files in `supporting-regs/` and the
+  two PDFs. Two manifest notes got an Added note: the 26 U.S.C. 151 entry's pointer to section 70103 and the slip law's
+  note that increment 3 would retire the copies.
+- Rows: 978 before and after, none added or removed, no Rule or Citation changed. 136 changed, 133 of them with a dated
+  Corrected field. 58 had their `hr1/` Sources pointed at the stored slip law,
+  `docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html`: their 63 Source lines became 192 one-line spans of it, as
+  the Source lines already citing it are, each row's Verified set to 2026-12-29 with its old Verified kept in the
+  Corrected field. The rest changed in a Note: an `hr1/` pointer or quote (35 in all), a supporting-regs text file (3),
+  section 1904 of the Act said to be unstored (3), § 435.907(a) or 7 CFR 273.7 said to be unstored (6 places in 5 rows),
+  the stored statute called a derived copy (2), and a provision said to be increment 3's (47 places in 39 rows). Three
+  rows' pointers into `supporting-regs/README.md` moved by one line with no mark, since only lines above them moved:
+  magi-family-size-defined from :325 to :326, cash-support-from-claiming-taxpayer-in-household-income-at-state-option
+  from :321 to :322, and household-rules-age-is-19-or-21-for-full-time-students-as-state-elects from :322 to :323.
+- Open questions: 115 before and after. Four had 8 `hr1/` Sources pointed at the slip law (22 spans), and one a sentence
+  on increment 3, each with an inline Corrected mark; their plain fields are unchanged, as the words they rest on are
+  the same.
+- Elsewhere: `SKILL.md`'s Precedence and two sentences in the skill's topic files; the review page on what States report
+  to CMS, whose orientation now says section 1904 is stored, with a comment mark; the epic design's count of the
+  corpus's own files and its checker paragraph, each with a dated mark, and a dated mark on the derived copies 3a
+  retired; `README.md`, "What is here"; the source comment in `public/index.html`, now citing the slip law's lines 15411
+  to 15414; `OWN_FILES` and the tests' list. The review pages are rebuilt.
+
+Each retired or moved file, and where its content went:
+- The 14 reformatted copies of Public Law 119-21 in `hr1/` (`119hr1enr.md`, `119hr1enr-toc.md` and the 12 title files)
+  and its list of HHS sections, `119hr1enr-hhs-sections.md`: their quotes point at GovInfo's text of the law, stored
+  since increment 2.7a; git history keeps them at 697e2d1.
+- `hr1/HR1-Impact-Summary.md`: its claims on the three sections rows rest on, 71107, 71112 and 71119, are carried by
+  rows (the Indian exception to six-month renewals, the one- and two-month retroactive periods with their open
+  questions, and the requirement's pathways, exclusions, verification, notice of noncompliance and good faith
+  exemption). The claims no row covers went with it, each read against the slip law by the review against the sources:
+  on section 10102, the summary's line 19 that the SNAP changes tighten and standardize, which the slip law does not
+  measure, and lines 23 to 33, the Indian exceptions, the unemployment test, the noncontiguous States and the good faith
+  process, true at the slip law's lines 800 to 918, though line 33 puts among what a State shows the quarterly reports
+  owed once an exemption is granted; line 35, state systems the law does not require; on section 71107, line 243, an
+  automated scheduling system the statute does not require, and line 244, a $75 million appropriation, true (lines 14746
+  to 14753); on section 71112, line 295, a $10 million appropriation, true (lines 14977 to 14982); on section 71119,
+  lines 404 and 448, that it is the most comprehensive and most complex requirement ever, which no stored source
+  supports, and lines 450 to 458, systems a State would build, none of them required by the statute. Research L8-11's
+  four claims went with it uncorrected: the six pathways without the combination one (now its lines 409 to 414;
+  combination-of-activities-at-least-80-hours carries the rule), "30% or higher" for section 10105's test (line 105),
+  "doubling" for a share going from 50 to 75 percent (line 130), and a January 1, 2026 date for alien restrictions that
+  section 71301 starts after 2026 (line 721). Its passages on the 33 sections no row rests on went with it too: 10101 to
+  10106 and 10108; 71101 to 71106, 71108, 71109, 71111 and 71113 to 71118; 71120 and 71121; 71301 to 71308; and 71401.
+  It left `OWN_FILES`, the tests' list, the epic design's count and `SKILL.md`'s Precedence.
+- `supporting-regs/42cfr-supporting-sections.txt` and `other-supporting-sections.txt`: eCFR's XML of all nine sections
+  they held is stored, and the three Notes that cited the first now cite the XML. `supporting-regs/README.md` stays: its
+  raw-text line points at the XML, research L8-12's "through October 1, 2034" now reads "until", as the interim final
+  rule says, its v1 notes and its section 5 on v1's plan are gone, and git history keeps them at 697e2d1.
+- The two blueprint PDFs: links in the prior-art notes, as the owner chose on 2026-12-28. Both links answered 200 at
+  2026-12-29T21:24Z with the bytes the corpus held, and the review against the sources found no license text in either.
+- The two Code for America summaries: moved, not retired, to `docs/domain/prior-art/`, with research L8-10's line 214
+  and L3-12's line 277 corrected, now lines 216 and 279.
+
+The v1 pointers: the plan's pattern check over `docs/domain/` outside the stored sources and the research records, run
+by the do-it reviewer, found 18 hits at 697e2d1 and 2 now, neither a v1 name: "W7a" inside a dated mark of 2026-12-01 in
+`cms-2454-ifc/state-options.md`, which keeps its old words, and "the orchestrator's ruling W1" in a row's Note.
+
+The docket and watch check, run by an AI agent from 20:38:44 to 20:57:34 UTC on 2026-12-29 before the build began, found
+no new filing in Taylor v. Kennedy (entry 90 last) or Massachusetts v. Oz (entry 154 last), no CMS response, no stored
+source changed in substance and nothing that bears on 3a. The watch items due were each checked and changed nothing: the
+two dockets' events, a supplemental rule or CMS response on medical frailty, the 29 CFR 500.20 event (2026-26468 still
+on public inspection), Colorado's adoption, and the tax-row items. Its one new lead, IRS final rule TD 10062, is among
+the owner's calls.
+
+Review, against decision record 0037's lighter review for 3a, both by AI agents. Against the sources, GPT-5.6 Sol: 1
+blocking, the five new source files untracked, staged; 3 should fix: two Notes still saying § 435.916 (d)(2) and all of
+part 431 subpart E are increment 3's to row, both fixed; the epic design's historical count rewritten as a current one,
+taken in part, the rewrite undone and the current count added in a dated mark, the original seven not restored since
+that would edit the correction of 2026-12-22; and 1 note, the impact summary's claims, recorded above. Do it, Claude
+Opus 5.5 in a scratch clone: each recorded command reproduced its file, both links their hashes, the pages rebuilt
+unchanged and both suites passed there; 0 blocking, 7 should fix and 6 notes. Fixed: two Notes and the
+what-States-report page saying section 1904 is not stored; five Notes saying § 435.907(a) is not stored and one saying 7
+CFR 273.7 is; two calling the stored statute a derived copy; the Formats' checker paragraph naming five analysis files;
+and a row's and a question's Notes saying § 435.916 is increment 3's to row where they speak of (d), the row the same as
+the sources review's. Taken in part: the v1 replacements keep one dated mark at each file's end, among the judgment
+calls below, and the README's header mark now names its pointer to `docs/design.md`. Of the notes, three led to fixes
+(two manifest notes; "which stores the statute" on section 1903(m)(9)(D); the source-tier line of `rule-extract.md`, now
+pointing at `docs/design.md`), one was settled with the sources review's count finding, and two needed no change: the
+clone's unstaged deletions, which make the checker fail by design until a deletion is staged, and two test fixtures'
+paths. Each finding was opened in the file; none was rejected outright.
+
+Judgment calls made without asking: each `hr1/` quote kept whole as one-line spans of the slip law, some of a single
+word; each repointed row's Verified set to 2026-12-29 on a scripted comparison of its words with the old copy, which the
+review against the sources repeated; one dated mark at the end of `rule-extract.md` and of `state-options.md` for their
+v1 replacements, instead of one at each line, keeping their line counts; the prior-art note inside each summary rather
+than a file of its own, so the corpus gains no own file; "named, and not rowed, in increment 3b" as the wording for a
+provision 3b's list does not take; `README.md` and `public/index.html` changed with no dated mark, since each says what
+is here now; and left as history: `hr1/` paths inside Corrected fields and dated marks, one Note's sentence on the
+comparison of 2026-10-19 "from the derived copy in hr1/", 25 manifest notes that record searches of the old copies, and
+the Note saying section 1903(m)(9)(D) is not stored, which 3a did not change.
+
+The owner's calls:
+- The push. Main holds five commits not on GitHub, 4414df6, 16d933b, c630e9b, 697e2d1 and this one. Recommend pushing
+  them now, then checking GitHub's run.
+- TD 10062, an IRS final rule on public inspection for 2026-12-30, says the one-time $1,000 contribution to a child's
+  Trump account under section 6434 is not gross income. No row covers it, and the two rows on Trump accounts are on
+  other amounts. Recommend no row and no watch item: HourKeep never adds up income, so it changes no step a person
+  takes.
+- The epic design's count of the files in `docs/domain/` when the epic began adds 22 and 6 to 28 where it says 29, since
+  the correction of 2026-12-22. Recommend leaving it, as the history it is.
+
+Checks: both checkers exit 0 under Python 3.9.6 and 3.14.6 (978 rows, 234 sources, 3 accepted warnings), and 651 tests
+pass under both, on runs begun after the last edit, whose times the commit message gives. The checkout's snapshot of its
+changes matched before and after both reviewers. Every check was made by an AI agent.
 
 ## 3b The other letters a person holds, and what follows a denial
 

@@ -2,6 +2,8 @@
 
 **Last updated:** September 10, 2025
 
+(Added 2026-12-29: this is Code for America's summary of its Medicaid service blueprint, dated September 10, 2025, before the interim final rule CMS-2454-IFC of June 3, 2026, so it is prior art and not a source; `docs/domain/community-engagement-extract.md` governs wherever it has rows, and the errors found in it so far carry dated corrections (research L8-14). The blueprint itself is a PDF that states no license, at https://files.codeforamerica.org/2025/09/09205711/Medicaid-Work-Requirements-Service-Blueprint-%E2%80%93-Code-for-America-11x17-1.pdf, which answered 200 on 2026-12-29 with the bytes the corpus kept until then, SHA-256 4b1eb4c7a3e5a357a41a6f320c67b7e6a58a152ae53279c99aaea9792344ebc9; decision record 0037 moved this file here from `docs/domain/` and replaced the PDF with this link.)
+
 ## Overview
 
 This service blueprint documents the complete process flow for implementing Medicaid work requirements, including eligibility determination, verification processes, renewal procedures, and reporting changes.
@@ -211,7 +213,7 @@ Some exemptions likely require the client to submit verification documents, such
 
 **Client Action:** Client gets notice of verifications requested.
 
-**Client Action:** Client submits verification to the agency. States must accept paper copies of verifications, and may optionally accept documents online or faxed.
+**Client Action:** Client submits verification to the agency. The agency must accept information and documentation related to the requirement through the ways § 435.907(a) specifies for an application: the internet Web site, telephone, mail, in person, and other commonly available electronic means (42 CFR 435.557(b)(4)). (Corrected 2026-12-29: said "States must accept paper copies of verifications, and may optionally accept documents online or faxed."; L8-10; read in docs/domain/sources/federal-register/C1-2026-11094.xml:56 and docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:4 to :9.)
 
 > ⚠️ **Pain Point:** Verification submission is a known challenge for benefits access. Some known issues include:
 >
@@ -274,7 +276,7 @@ Some exemptions likely require the client to submit verification documents, such
 
 ### Certification Period Changes
 
-**Policy:** The certification period for Medicaid expansion adults has changed from 12 months to 6 months. Other groups of clients receiving MAGI or non-MAGI Medicaid keep their 12-month certification period. This will take into effect by January 1st, 2027.
+**Policy:** The certification period for Medicaid expansion adults has changed from 12 months to 6 months, except for an individual who is an Indian, an Urban Indian, a California Indian or determined eligible as an Indian for the Indian Health Service (SSA 1902(e)(14)(L)(ii)). (Corrected 2026-12-29: said "has changed from 12 months to 6 months."; L3-12; read in docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14734 and :15784 to :15793.) Other groups of clients receiving MAGI or non-MAGI Medicaid keep their 12-month certification period. This will take into effect by January 1st, 2027.
 
 > ⚠️ **Pain Point:** Clients who have to manually renew will need to submit forms twice as often as they used to in order to keep getting their Medicaid coverage.
 

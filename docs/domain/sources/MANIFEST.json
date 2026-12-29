@@ -1,46 +1,6 @@
 {
   "sources": [
     {
-      "path": "docs/domain/blueprint-pdfs/Medicaid-Work-Requirements-Service-Blueprint-–-Code-for-America-11x17-1.pdf",
-      "sha256": "4b1eb4c7a3e5a357a41a6f320c67b7e6a58a152ae53279c99aaea9792344ebc9",
-      "kind": "verbatim",
-      "cited_url": "not recorded",
-      "retrievals": [
-        {
-          "served_url": "not recorded",
-          "command": "not recorded",
-          "retrieved": "not recorded"
-        },
-        {
-          "served_url": "https://files.codeforamerica.org/2025/09/09205711/Medicaid-Work-Requirements-Service-Blueprint-%E2%80%93-Code-for-America-11x17-1.pdf",
-          "command": "curl -sS --fail -L --max-time 300 -o .agents/corpus-increment-1/sources-step/refetch/medicaid-blueprint-11x17.pdf -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://files.codeforamerica.org/2025/09/09205711/Medicaid-Work-Requirements-Service-Blueprint-%E2%80%93-Code-for-America-11x17-1.pdf'",
-          "retrieved": "2026-10-17T05:56:24Z"
-        }
-      ],
-      "superseded": [],
-      "note": "Added in the initial commit, 341200a (2025-11-01); where it came from was never recorded. Re-fetched on 2026-10-17 from the source_url in Code for America's WordPress media record 14194 (https://codeforamerica.org/wp-json/wp/v2/media?slug=medicaid-work-requirements-service-blueprint-11x17, uploaded 2025-09-10T03:57:00Z): identical bytes. The media page that record links, https://codeforamerica.org/media/medicaid-work-requirements-service-blueprint-11x17/, answered 403 to curl with and without a browser User-Agent."
-    },
-    {
-      "path": "docs/domain/blueprint-pdfs/SNAP-Work-Requirements-Service-Blueprint-–-Code-for-America-11x17-1.pdf",
-      "sha256": "0de415db2ee8f0b2303041b95a56044898f0342c9821bf1f6ae93bda55e91804",
-      "kind": "verbatim",
-      "cited_url": "not recorded",
-      "retrievals": [
-        {
-          "served_url": "not recorded",
-          "command": "not recorded",
-          "retrieved": "not recorded"
-        },
-        {
-          "served_url": "https://files.codeforamerica.org/2025/09/09204844/SNAP-Work-Requirements-Service-Blueprint-%E2%80%93-Code-for-America-11x17-1.pdf",
-          "command": "curl -sS --fail -L --max-time 300 -o .agents/corpus-increment-1/sources-step/refetch/snap-blueprint-11x17.pdf -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://files.codeforamerica.org/2025/09/09204844/SNAP-Work-Requirements-Service-Blueprint-%E2%80%93-Code-for-America-11x17-1.pdf'",
-          "retrieved": "2026-10-17T05:56:27Z"
-        }
-      ],
-      "superseded": [],
-      "note": "Added in the initial commit, 341200a (2025-11-01); where it came from was never recorded. Re-fetched on 2026-10-17 from the source_url in Code for America's WordPress media record 14193 (https://codeforamerica.org/wp-json/wp/v2/media?slug=snap-work-requirements-service-blueprint-11x17, uploaded 2025-09-10T03:48:35Z): identical bytes. The media page that record links, https://codeforamerica.org/media/snap-work-requirements-service-blueprint-11x17/, answered 403 to curl with and without a browser User-Agent."
-    },
-    {
       "path": "docs/domain/cms-2454-ifc/2026-11094.txt",
       "sha256": "731608199872d71485174af0b1bd9d5348bc929d12c95dca8f7a723e60b19d0a",
       "kind": "derived",
@@ -91,171 +51,6 @@
       "derived_from": "not recorded",
       "derivation": "not recorded",
       "note": "Added in commit 7c13f8a (2026-08-17). Each of its 184 entries gives a line number of docs/domain/cms-2454-ifc/2026-11094.txt and the heading found on that line (checked 2026-10-17); no record says how it was made."
-    },
-    {
-      "path": "docs/domain/hr1/119hr1enr-hhs-sections.md",
-      "sha256": "65eb0d29b14ef633eb131381546a55eb415872d7189886881a236628b862fe4d",
-      "kind": "derived",
-      "cited_url": "not recorded",
-      "retrievals": [],
-      "superseded": [],
-      "derived_from": "not recorded",
-      "derivation": "not recorded",
-      "note": "How the file was first made, before the initial commit 341200a (2025-11-01), was never recorded. Commit 7984863 (2025-11-02) then rewrote it: that commit adds Prettier with the package.json script \"format\": \"prettier --write .\" and says \"Format all documentation files for consistency\"."
-    },
-    {
-      "path": "docs/domain/hr1/119hr1enr-title1.md",
-      "sha256": "60d508639f1bb1ab9c41ba72e3b65ed601558a9b8a81b4dbf6507b77fab8fccc",
-      "kind": "derived",
-      "cited_url": "not recorded",
-      "retrievals": [],
-      "superseded": [],
-      "derived_from": "not recorded",
-      "derivation": "not recorded",
-      "note": "How the file was first made, before the initial commit 341200a (2025-11-01), was never recorded. Commit 7984863 (2025-11-02) then rewrote it: that commit adds Prettier with the package.json script \"format\": \"prettier --write .\" and says \"Format all documentation files for consistency\"."
-    },
-    {
-      "path": "docs/domain/hr1/119hr1enr-title10.md",
-      "sha256": "fb8541e25bcb1dcdff21475811424eca626a1418a398e6a7eecf7e7b52c375fb",
-      "kind": "derived",
-      "cited_url": "not recorded",
-      "retrievals": [],
-      "superseded": [],
-      "derived_from": "not recorded",
-      "derivation": "not recorded",
-      "note": "How the file was first made, before the initial commit 341200a (2025-11-01), was never recorded. Commit 7984863 (2025-11-02) then rewrote it: that commit adds Prettier with the package.json script \"format\": \"prettier --write .\" and says \"Format all documentation files for consistency\"."
-    },
-    {
-      "path": "docs/domain/hr1/119hr1enr-title2.md",
-      "sha256": "5bb82f00c8577b05a6e145bf82a88475d74e06ebcb2061389166904756ced5b0",
-      "kind": "derived",
-      "cited_url": "not recorded",
-      "retrievals": [],
-      "superseded": [],
-      "derived_from": "not recorded",
-      "derivation": "not recorded",
-      "note": "How the file was first made, before the initial commit 341200a (2025-11-01), was never recorded. Commit 7984863 (2025-11-02) then rewrote it: that commit adds Prettier with the package.json script \"format\": \"prettier --write .\" and says \"Format all documentation files for consistency\"."
-    },
-    {
-      "path": "docs/domain/hr1/119hr1enr-title3.md",
-      "sha256": "0877385c37c20cfb6aed7b1060bd3768792a1093a2ef4e927feed6f10c723837",
-      "kind": "derived",
-      "cited_url": "not recorded",
-      "retrievals": [],
-      "superseded": [],
-      "derived_from": "not recorded",
-      "derivation": "not recorded",
-      "note": "How the file was first made, before the initial commit 341200a (2025-11-01), was never recorded. Commit 7984863 (2025-11-02) then rewrote it: that commit adds Prettier with the package.json script \"format\": \"prettier --write .\" and says \"Format all documentation files for consistency\"."
-    },
-    {
-      "path": "docs/domain/hr1/119hr1enr-title4.md",
-      "sha256": "aa53dd32853474c2afc5dbbba2cd795a519dd267f616ab00cf5a17b663d95cde",
-      "kind": "derived",
-      "cited_url": "not recorded",
-      "retrievals": [],
-      "superseded": [],
-      "derived_from": "not recorded",
-      "derivation": "not recorded",
-      "note": "How the file was first made, before the initial commit 341200a (2025-11-01), was never recorded. Commit 7984863 (2025-11-02) then rewrote it: that commit adds Prettier with the package.json script \"format\": \"prettier --write .\" and says \"Format all documentation files for consistency\"."
-    },
-    {
-      "path": "docs/domain/hr1/119hr1enr-title5.md",
-      "sha256": "5a348d621f81bef782f92d97473708856e4d11cee3cc918622ff2118cde1b550",
-      "kind": "derived",
-      "cited_url": "not recorded",
-      "retrievals": [],
-      "superseded": [],
-      "derived_from": "not recorded",
-      "derivation": "not recorded",
-      "note": "How the file was first made, before the initial commit 341200a (2025-11-01), was never recorded. Commit 7984863 (2025-11-02) then rewrote it: that commit adds Prettier with the package.json script \"format\": \"prettier --write .\" and says \"Format all documentation files for consistency\"."
-    },
-    {
-      "path": "docs/domain/hr1/119hr1enr-title6.md",
-      "sha256": "5844dd5536cddbc900d1ddbfb6650a347cf4cbf5a6a0a18e287adf9bdbd6afde",
-      "kind": "derived",
-      "cited_url": "not recorded",
-      "retrievals": [],
-      "superseded": [],
-      "derived_from": "not recorded",
-      "derivation": "not recorded",
-      "note": "How the file was first made, before the initial commit 341200a (2025-11-01), was never recorded. Commit 7984863 (2025-11-02) then rewrote it: that commit adds Prettier with the package.json script \"format\": \"prettier --write .\" and says \"Format all documentation files for consistency\"."
-    },
-    {
-      "path": "docs/domain/hr1/119hr1enr-title7-part1.md",
-      "sha256": "8243d8ebd27853beaf007055c75e64c8687a6993549557b2425bb8e762bc0cb5",
-      "kind": "derived",
-      "cited_url": "not recorded",
-      "retrievals": [],
-      "superseded": [],
-      "derived_from": "not recorded",
-      "derivation": "not recorded",
-      "note": "How the file was first made, before the initial commit 341200a (2025-11-01), was never recorded. Commit 7984863 (2025-11-02) then rewrote it: that commit adds Prettier with the package.json script \"format\": \"prettier --write .\" and says \"Format all documentation files for consistency\"."
-    },
-    {
-      "path": "docs/domain/hr1/119hr1enr-title7-part2.md",
-      "sha256": "423d4bd43bec606a60f1069e1227b32feaea5f03d1e3e55e1de05c08726ef384",
-      "kind": "derived",
-      "cited_url": "not recorded",
-      "retrievals": [],
-      "superseded": [],
-      "derived_from": "not recorded",
-      "derivation": "not recorded",
-      "note": "How the file was first made, before the initial commit 341200a (2025-11-01), was never recorded. Commit 7984863 (2025-11-02) then rewrote it: that commit adds Prettier with the package.json script \"format\": \"prettier --write .\" and says \"Format all documentation files for consistency\"."
-    },
-    {
-      "path": "docs/domain/hr1/119hr1enr-title7-part3.md",
-      "sha256": "8cae999ea1a1741ce8150637f490153e75f859e4c9681704fec3112fb041bccd",
-      "kind": "derived",
-      "cited_url": "not recorded",
-      "retrievals": [],
-      "superseded": [],
-      "derived_from": "not recorded",
-      "derivation": "not recorded",
-      "note": "How the file was first made, before the initial commit 341200a (2025-11-01), was never recorded. Commit 7984863 (2025-11-02) then rewrote it: that commit adds Prettier with the package.json script \"format\": \"prettier --write .\" and says \"Format all documentation files for consistency\"."
-    },
-    {
-      "path": "docs/domain/hr1/119hr1enr-title8.md",
-      "sha256": "2799f9d2c019de800f6087685b6f2015290c422eb5d9f1b83ccbb37cf7852d97",
-      "kind": "derived",
-      "cited_url": "not recorded",
-      "retrievals": [],
-      "superseded": [],
-      "derived_from": "not recorded",
-      "derivation": "not recorded",
-      "note": "How the file was first made, before the initial commit 341200a (2025-11-01), was never recorded. Commit 7984863 (2025-11-02) then rewrote it: that commit adds Prettier with the package.json script \"format\": \"prettier --write .\" and says \"Format all documentation files for consistency\"."
-    },
-    {
-      "path": "docs/domain/hr1/119hr1enr-title9.md",
-      "sha256": "2ca8896023c2cec587c31830efa36b03efecc4d734672eb01c9c54cea9a2335e",
-      "kind": "derived",
-      "cited_url": "not recorded",
-      "retrievals": [],
-      "superseded": [],
-      "derived_from": "not recorded",
-      "derivation": "not recorded",
-      "note": "How the file was first made, before the initial commit 341200a (2025-11-01), was never recorded. Commit 7984863 (2025-11-02) then rewrote it: that commit adds Prettier with the package.json script \"format\": \"prettier --write .\" and says \"Format all documentation files for consistency\"."
-    },
-    {
-      "path": "docs/domain/hr1/119hr1enr-toc.md",
-      "sha256": "dbd599cd737dc138fac412fed86f386a37127a09e82851e4b07fb7fe1e2e640b",
-      "kind": "derived",
-      "cited_url": "not recorded",
-      "retrievals": [],
-      "superseded": [],
-      "derived_from": "not recorded",
-      "derivation": "not recorded",
-      "note": "Its first 3 lines are [Congressional Bills 119th Congress], [From the U.S. Government Publishing Office] and [H.R. 1 Enrolled Bill (ENR)]; the address it came from was not recorded. How the file was first made, before the initial commit 341200a (2025-11-01), was never recorded. Commit 7984863 (2025-11-02) then rewrote it: that commit adds Prettier with the package.json script \"format\": \"prettier --write .\" and says \"Format all documentation files for consistency\"."
-    },
-    {
-      "path": "docs/domain/hr1/119hr1enr.md",
-      "sha256": "c7917dce4c13ad66a41995d0485a61d9b8f663b9677a73bb69a9cebc5246a554",
-      "kind": "derived",
-      "cited_url": "not recorded",
-      "retrievals": [],
-      "superseded": [],
-      "derived_from": "not recorded",
-      "derivation": "not recorded",
-      "note": "Its first 3 lines are [Congressional Bills 119th Congress], [From the U.S. Government Publishing Office] and [H.R. 1 Enrolled Bill (ENR)]; the address it came from was not recorded. How the file was first made, before the initial commit 341200a (2025-11-01), was never recorded. Commit 7984863 (2025-11-02) then rewrote it: that commit adds Prettier with the package.json script \"format\": \"prettier --write .\" and says \"Format all documentation files for consistency\"."
     },
     {
       "path": "docs/domain/sources/ccf/datawrapper-iaZrT-index-2026-12-02.html",
@@ -2006,6 +1801,70 @@
       "note": "eCFR date 2026-12-10. In https://www.ecfr.gov/api/versioner/v1/titles.json, read at 2026-12-19T20:45:35Z, before the fetch, title 28's up_to_date_as_of was 2026-12-17, with latest_amended_on 2026-12-14 and latest_issue_date 2026-12-14, and title 45's up_to_date_as_of was 2026-12-17, with latest_amended_on 2026-12-11 and latest_issue_date 2026-12-11; the response's meta said import_in_progress false, with date 2026-12-17. The date 2026-12-10 is kept so that 28 CFR 35.130, 45 CFR 84.68 and 45 CFR 92.205 share one stated eCFR date with the copies of increments 2.6b and 2.6c, as increment 2.6d's plan decides, since no version of any of the three falls between 2026-12-10 and 2026-12-11, the date increment 2.6c's inventory read them. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-45.json?part=92&section=92.205, read at 2026-12-19T20:45:41Z, gave latest_amendment_date 2024-07-05, latest_issue_date 2024-07-05 and three versions, dated 2016-12-30, 2020-08-18 (marked removed) and 2024-07-05, each marked substantive; none after 2024-07-05. The XML names no date of its own (_SUBSTITUTE_DATE_, line 2). It answered 200, text/xml, with no redirect; curl's size_download printed 550, the compressed transfer. Section 92.205, Requirement to make reasonable modifications, in HHS's regulation under section 1557 of the Patient Protection and Affordable Care Act: the section head is line 3, and its one paragraph, line 4, holds the reasonable-modification sentence, 'A covered entity must make reasonable modifications to policies, practices, or procedures in its health programs and activities when such modifications are necessary to avoid discrimination on the basis of disability, unless the covered entity can demonstrate that making the modifications would fundamentally alter the nature of the health program or activity.', and then says the term 'reasonable modifications' 'shall be interpreted in a manner consistent with the term as set forth in the ADA title II regulation at 28 CFR 35.130(b)(7).' The section carries no 'regarded as' limit of its own; the paragraph it names, 28 CFR 35.130(b)(7), carries it at line 24 of docs/domain/sources/ecfr/2026-12-10/28-cfr-35.130.xml. The served section carries no source note. 6 lines by Python's split, 5 by wc -l, no em or en dash. The bytes match by SHA-256 the copy increment 2.6c's inventory read for 2026-12-11 (its section F), e6bec1a495bea58cd2988990687e7d3f882d1214368b6a5f251527b9ec86eda2, 864 bytes. Stored in increment 2.6d for the Note of its row on the interim final rule's preamble paragraph on reasonable modifications (docs/domain/cms-2454-ifc/2026-11094.xml:1957 and :1960, 91 FR 33407), which quotes its reasonable-modification sentences and the 'regarded as' limit; it has no rows of its own, as the owner decided on 2026-12-15 (his option 2). No HourKeep document cites an address for this file. The stored file is 864 bytes."
     },
     {
+      "path": "docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml",
+      "sha256": "35cf594c971d7a5a08a37edb32985c4899d155388c50a6684b551ec67dd0233e",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=435&section=435.907",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=435&section=435.907'",
+          "retrieved": "2026-12-29T21:09:17Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-23",
+      "note": "eCFR date 2026-12-23 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T21:08:59Z, where latest_amended_on was 2026-12-07 and latest_issue_date 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 1935, the compressed transfer. Section 435.907, Application: the section head is line 3; paragraph (a), Basis and implementation, which lists the ways the agency must accept an application, is line 4, its (1) to (5) lines 5 to 9; (d), Prohibition on requiring in-person interviews, line 17; (e), Limits on information, line 18. The source note on line 31 ends with 91 FR 33480, June 3, 2026, the interim final rule. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=435&section=435.907, read at 2026-12-29T21:09:56Z, gave its latest amendment_date as 2026-07-31. Stored by increment 3a so that docs/domain/supporting-regs/42cfr-supporting-sections.txt can retire (decision record 0037)."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-23/42-cfr-435.916.xml",
+      "sha256": "5653ce7d467b115b01a13f0868b01495b42e656afc1ec9a4148bf94127ada88c",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=435&section=435.916",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-23/42-cfr-435.916.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=435&section=435.916'",
+          "retrieved": "2026-12-29T21:09:19Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-23",
+      "note": "eCFR date 2026-12-23 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T21:08:59Z, where latest_amended_on was 2026-12-07 and latest_issue_date 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 2336, the compressed transfer. Section 435.916, Periodic renewal of Medicaid eligibility, as the interim final rule revises it: the section head is line 3; paragraph (a), on renewing individuals whose eligibility is based on MAGI, is line 4; (b) line 16; (c), Procedures for reporting changes, line 19; (d) line 20; (e), Information requests, line 24; (f) line 25; (g), Renewal form and notice format, line 28; (h), Sunset date, line 29. The source note on line 30 is 91 FR 33480, June 3, 2026. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=435&section=435.916, read at 2026-12-29T21:09:58Z, gave its latest amendment_date as 2026-07-31. Stored by increment 3a so that docs/domain/supporting-regs/42cfr-supporting-sections.txt can retire (decision record 0037)."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-23/42-cfr-435.110.xml",
+      "sha256": "51f1f07e2e4098b75c0dc50d2e660e920dc50bb0ad81ba433950b20891f249c4",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=435&section=435.110",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-23/42-cfr-435.110.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=435&section=435.110'",
+          "retrieved": "2026-12-29T21:09:22Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-23",
+      "note": "eCFR date 2026-12-23 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T21:08:59Z, where latest_amended_on was 2026-12-07 and latest_issue_date 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 897, the compressed transfer. Section 435.110, Parents and other caretaker relatives: the section head is line 3; paragraph (a), Basis, is line 4; (b), Scope, line 5; (c), Income standard, line 6. The source note on line 11 ends with 78 FR 42302, July 15, 2013. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=435&section=435.110, read at 2026-12-29T21:10:01Z, gave its latest amendment_date as 2017-01-01. Stored by increment 3a so that docs/domain/supporting-regs/42cfr-supporting-sections.txt can retire (decision record 0037)."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-23/7-cfr-273.7.xml",
+      "sha256": "29b97a61684630b91bf4b70d5c626bd4c4456486296584a0bb0923191d010ae3",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-7.xml?part=273&section=273.7",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-23/7-cfr-273.7.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-7.xml?part=273&section=273.7'",
+          "retrieved": "2026-12-29T21:09:24Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-23",
+      "note": "eCFR date 2026-12-23 is title 7's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T21:08:59Z, where latest_amended_on was 2026-12-21 and latest_issue_date 2026-12-21; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 37874, the compressed transfer. Section 273.7, Work provisions, of the Department of Agriculture's SNAP rules: the section head is line 3, and line 11, paragraph (a)(1)(vii), says a person subject to the work requirements must not voluntarily and without good cause quit a job of 30 or more hours a week or reduce work effort to less than 30 hours a week, in accordance with paragraph (j). The source note begins on line 430. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-7.json?part=273&section=273.7, read at 2026-12-29T21:10:03Z, gave its latest amendment_date as 2025-01-17. Stored by increment 3a, which rows only (a)(1)(vii), in increment 3b (decision record 0037, the owner's answer of 2026-12-28)."
+    },
+    {
       "path": "docs/domain/sources/federal-register/2012-6560.xml",
       "sha256": "7f4e608fa1b9a1fdfbea03a634dc310d32235860cf734fcbbdd6442f7bc9c2ac",
       "kind": "verbatim",
@@ -2753,7 +2612,7 @@
         }
       ],
       "superseded": [],
-      "note": "26 U.S.C. 151, Allowance of deductions for personal exemptions, in the United States Code, 2024 Edition (line 3), whose comment on line 11 gives currentthrough:20250106. Subsection (d), Exemption amount, is line 25; its paragraph (5), headed 'Special rules for taxable years 2018 through 2025', begins on line 42, and its (B), that the reduction to zero is not taken into account in determining whether a deduction is allowed, is line 47. The source credit, line 52, ends with Pub. L. 115-97. The page carries no References in Text note. This edition is not the text in force for (d)(5): Public Law 119-21, section 70103 (docs/domain/hr1/119hr1enr.md:3628 to :3665), strikes '2018 through 2025' from the heading for 'beginning after 2017', strikes ', and before January 1, 2026', and adds a subparagraph (C), for taxable years beginning after December 31, 2024. No consolidated text with that amendment was found: the 2025 edition redirected to an error page, and the Office of the Law Revision Counsel's address https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section151&num=0&edition=prelim answered 404 at 2026-11-14T03:21:48Z. A row citing (d)(5) reads it with section 70103. The address answered 200 text/html, 27960 bytes, with no redirect. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for 'Section 151' and '151(' found section 70103 at line 3629, which amends (d)(5), and line 3663, which names it, a search for strings and not a reading of the law. At 2026-11-14T03:21:20Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title26/html/USCODE-2025-title26-subtitleA-chap1-subchapB-partV-sec151.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 27960 bytes."
+      "note": "26 U.S.C. 151, Allowance of deductions for personal exemptions, in the United States Code, 2024 Edition (line 3), whose comment on line 11 gives currentthrough:20250106. Subsection (d), Exemption amount, is line 25; its paragraph (5), headed 'Special rules for taxable years 2018 through 2025', begins on line 42, and its (B), that the reduction to zero is not taken into account in determining whether a deduction is allowed, is line 47. The source credit, line 52, ends with Pub. L. 115-97. The page carries no References in Text note. This edition is not the text in force for (d)(5): Public Law 119-21, section 70103 (docs/domain/hr1/119hr1enr.md:3628 to :3665), strikes '2018 through 2025' from the heading for 'beginning after 2017', strikes ', and before January 1, 2026', and adds a subparagraph (C), for taxable years beginning after December 31, 2024. No consolidated text with that amendment was found: the 2025 edition redirected to an error page, and the Office of the Law Revision Counsel's address https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section151&num=0&edition=prelim answered 404 at 2026-11-14T03:21:48Z. A row citing (d)(5) reads it with section 70103. The address answered 200 text/html, 27960 bytes, with no redirect. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for 'Section 151' and '151(' found section 70103 at line 3629, which amends (d)(5), and line 3663, which names it, a search for strings and not a reading of the law. At 2026-11-14T03:21:20Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title26/html/USCODE-2025-title26-subtitleA-chap1-subchapB-partV-sec151.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. Stored in increment 2.3b, for the rows on 42 CFR 435.555. No HourKeep document cites an address for this file. The stored file is 27960 bytes. (Added 2026-12-29: increment 3a retired docs/domain/hr1/; section 70103 is at docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:5636 to :5711; decision record 0037.)"
     },
     {
       "path": "docs/domain/sources/govinfo/26-usc-152-2024-edition-2026-11-14.html",
@@ -3341,6 +3200,21 @@
       "note": "42 U.S.C. 909, Delivery of benefit checks, in the United States Code, 2024 Edition, whose comment on line 9 gives currentthrough:20250106, so the edition is current through 2025-01-06. It codifies section 708 of the Social Security Act: its source credit, line 25, opens Aug. 14, 1935, ch. 531, title VII, section 708, as added Pub. L. 95-216, and its latest amendment is Pub. L. 106-169, of 1999-12-14. The section head is line 14. Subsection (a), Saturdays, Sundays, and holidays, is line 17, its text, on mailing benefit checks under subchapter II, VIII or XVI for delivery on the first day before a Saturday, Sunday or legal public holiday that is not one, line 18; subsection (b), Recovery of overpayments, line 19, its text line 20; subsection (c), Early delivery, lines 21 and 22. 55 lines by wc -l. This edition predates Public Law 119-21, of 2025-07-04, and Public Law 119-111. Searches of the stored laws, docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html and docs/domain/sources/govinfo/pub-l-119-111-2026-12-23.html, with grep -c -E, for 'Section 708[(. ]', 'section 708\\b', 'section 708 of the Social Security Act', '42 U.S.C. 909' and '[^0-9.]909\\b' found 0 lines each in each law. So neither law amends the section, and the 2024 Edition stands (an inference from the searches); no later Act was searched. Stored in increment 2.5d under decision record 0015's second exception, with no rows, for the Note of the household income topic's row on 26 U.S.C. 86(d)(5), which names section 708 of the Social Security Act (docs/domain/sources/govinfo/26-usc-86-2024-edition-2026-12-13.html line 74). The command went through GovInfo's link service, which redirected once to the served address and answered 200, text/html, 5704 bytes. The bytes match, by SHA-256 and size, the drafter's copy fetched for increment 2.5d's recount on 2026-12-24, a scratch copy not kept. No HourKeep document cites an address for this file. The stored file is 5704 bytes."
     },
     {
+      "path": "docs/domain/sources/govinfo/42-usc-1396c-2024-edition-2026-12-29.html",
+      "sha256": "1f0fef7951df50c274e42e14b3ddabbe749cda9050cb13172f3cf8f38d2d285e",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396c.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396c.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/42-usc-1396c-2024-edition-2026-12-29.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.govinfo.gov/link/uscode/42/1396c?type=usc&year=2024&link-type=html'",
+          "retrieved": "2026-12-29T21:09:26Z"
+        }
+      ],
+      "superseded": [],
+      "note": "42 U.S.C. 1396c, Operation of State plans, section 1904 of the Social Security Act, in the United States Code, 2024 Edition, whose comment on line 9 gives currentthrough:20250106, so the edition is current through 2025-01-06. It answered 200, text/html, after one redirect to the served address; curl's size_download printed 3165. The section head is line 14. Line 17 begins the section, If the Secretary, after reasonable notice and opportunity for hearing to the State agency administering or supervising the administration of the State plan, finds; lines 18 and 19 give the two findings; line 21 says the Secretary shall notify such State agency that further payments will not be made to the State; line 24 is the source credit, section 1904 as added by Pub. L. 89-97. Stored by increment 3a, the owner's answer to 2.8c's call 7 (decision record 0036), since a reviewer of increment 2.8c quoted it unstored; decision record 0037."
+    },
+    {
       "path": "docs/domain/sources/govinfo/45-usc-231b-2024-edition-2026-12-24.html",
       "sha256": "211f8657b8e1fb839ef01cc2312c49bb8195c863802badb18dfccd9eb28d3810",
       "kind": "verbatim",
@@ -3499,7 +3373,7 @@
         }
       ],
       "superseded": [],
-      "note": "Public Law 119-21, of July 4, 2025 (line 6, and line 10's note), as GovInfo serves it: the text of the Statutes at Large in one <pre> block, in lines of at most 99 characters, with page markers such as [[Page 139 STAT. 296]] on lines of their own, GPO's marginal notes as &lt;&lt;NOTE: ...&gt;&gt;, and quoted matter opened by two backticks and closed by two straight single quotes. A sentence often runs over several lines, so a Source quotes the part on one line. Section 71107, Eligibility redeterminations, is line 14699: its subsection (a) adds SSA 1902(e)(14)(L), whose clause (i) is lines 14706 to 14713, clause (ii) lines 14733 to 14735 and clause (iii) lines 14736 to 14738. Section 71112, Reducing State Medicaid costs, is line 14907. Section 71118, Requiring budget neutrality for Medicaid demonstration projects under section 1115, is line 15366. Section 71119, Requirement for States to establish Medicaid community engagement requirements for certain individuals, is line 15411, and adds SSA 1902(xx) from line 15419; its paragraph (9)(A)(ii), Specified excluded individual, is lines 15776 to 15780, and subclause (II) lines 15783 to 15796. The address answered 200, text/html, 1217741 bytes, with no redirect. The bytes match, by SHA-256, the sizing copy of 2026-11-13 (.agents/sizing-2026-11-13/fetched/2.7/PLAW-119publ21.html, scratch). The 15 files in docs/domain/hr1/ other than HR1-Impact-Summary.md are derived copies of the law or of parts of it, whose origin is not recorded; increment 3 points the Sources that still cite them at this file and retires them. Stored in increment 2.7a, as the epic design's Stored sources and the manifest and decision record 0006 give it to increment 2.7, and cited first by six-month-renewals-do-not-apply-to-exempt-american-indians-and-alaska-natives. The review pages link this address. The stored file is 1217741 bytes."
+      "note": "Public Law 119-21, of July 4, 2025 (line 6, and line 10's note), as GovInfo serves it: the text of the Statutes at Large in one <pre> block, in lines of at most 99 characters, with page markers such as [[Page 139 STAT. 296]] on lines of their own, GPO's marginal notes as &lt;&lt;NOTE: ...&gt;&gt;, and quoted matter opened by two backticks and closed by two straight single quotes. A sentence often runs over several lines, so a Source quotes the part on one line. Section 71107, Eligibility redeterminations, is line 14699: its subsection (a) adds SSA 1902(e)(14)(L), whose clause (i) is lines 14706 to 14713, clause (ii) lines 14733 to 14735 and clause (iii) lines 14736 to 14738. Section 71112, Reducing State Medicaid costs, is line 14907. Section 71118, Requiring budget neutrality for Medicaid demonstration projects under section 1115, is line 15366. Section 71119, Requirement for States to establish Medicaid community engagement requirements for certain individuals, is line 15411, and adds SSA 1902(xx) from line 15419; its paragraph (9)(A)(ii), Specified excluded individual, is lines 15776 to 15780, and subclause (II) lines 15783 to 15796. The address answered 200, text/html, 1217741 bytes, with no redirect. The bytes match, by SHA-256, the sizing copy of 2026-11-13 (.agents/sizing-2026-11-13/fetched/2.7/PLAW-119publ21.html, scratch). The 15 files in docs/domain/hr1/ other than HR1-Impact-Summary.md are derived copies of the law or of parts of it, whose origin is not recorded; increment 3 points the Sources that still cite them at this file and retires them. Stored in increment 2.7a, as the epic design's Stored sources and the manifest and decision record 0006 give it to increment 2.7, and cited first by six-month-renewals-do-not-apply-to-exempt-american-indians-and-alaska-natives. The review pages link this address. The stored file is 1217741 bytes. (Added 2026-12-29: increment 3a did so, pointing 71 Source quotes and 35 Note pointers at this file; decision record 0037.)"
     },
     {
       "path": "docs/domain/sources/govinfo/pub-l-119-111-2026-12-23.html",
@@ -3593,30 +3467,6 @@
       "derived_from": "docs/domain/sources/multistate/good-faith-effort-exemption-request-2026-11-19.pdf",
       "derivation": "swift scripts/extract-pdf-text.swift docs/domain/sources/multistate/good-faith-effort-exemption-request-2026-11-19.pdf > docs/domain/sources/multistate/good-faith-effort-exemption-request-2026-11-19.txt, run from the repository root; script SHA-256 acc232701cc1f8e2858dcc4615960e1af322ebad22ed61c1d9848c423996d577; macOS 26.7.3 (25G342); Apple Swift version 6.2 (swiftlang-6.2.0.19.9 clang-1700.3.19.1)",
       "note": "Made at 2026-12-02T17:58:38Z; 11 pages, each opened by a line [[page N]], 222 lines and 13501 bytes. Page 2 begins on line 46, page 3 on line 68, page 4 on line 82, page 5 on line 91, page 6 on line 99, page 7 on line 139, page 8 on line 181, page 9 on line 206, page 10 on line 215 and page 11 on line 217. The signature blocks are scanned images, and this extraction holds none of their words: pages 2 to 5, 8, 9 and 11 give only the stamp \"Original Signed By\", and page 10 nothing. The signers and dates are in the PDF's entry, read from the rendered pages. Byte-identical by SHA-256 to the extraction made of a scratch copy on 2026-12-01."
-    },
-    {
-      "path": "docs/domain/supporting-regs/42cfr-supporting-sections.txt",
-      "sha256": "82b9986fd74f126797f4aa80e5a9812b39b1cea39b839d9070e13fd5953637d3",
-      "kind": "derived",
-      "cited_url": "not recorded",
-      "retrievals": [],
-      "superseded": [],
-      "derived_from": "not recorded",
-      "derivation": "not recorded",
-      "ecfr_date": "2026-08-13",
-      "note": "docs/domain/supporting-regs/README.md line 3 says the extract was retrieved from the eCFR API, snapshot date 2026-08-13, which is this entry's ecfr_date, and lines 11 and 12 say that this file holds 42 CFR 435.603, 435.4, 435.907, 435.916, 435.1010, 435.119 and 435.110; the addresses were not recorded, and neither was how the file was made. Line 3 also gives the day of the retrieval, in no stated time zone, so its UTC date was not recorded; commit b9b9594 added the file at 2026-08-17T01:48:38Z and says \"Extracted from the eCFR API at snapshot 2026-08-13\". The file puts a \"=====\" banner and a \"## §\" heading around each section."
-    },
-    {
-      "path": "docs/domain/supporting-regs/other-supporting-sections.txt",
-      "sha256": "5c243b6434e16fb4c324f1ba421f6d2fc372c055777079491a69e7e6e40fde75",
-      "kind": "derived",
-      "cited_url": "not recorded",
-      "retrievals": [],
-      "superseded": [],
-      "derived_from": "not recorded",
-      "derivation": "not recorded",
-      "ecfr_date": "2026-08-13",
-      "note": "docs/domain/supporting-regs/README.md line 3 says the extract was retrieved from the eCFR API, snapshot date 2026-08-13, which is this entry's ecfr_date, and line 12 says that this file holds 28 CFR 35.108 and 42 CFR 447.51; the addresses were not recorded, and neither was how the file was made. Line 3 also gives the day of the retrieval, in no stated time zone, so its UTC date was not recorded; commit b9b9594 added the file at 2026-08-17T01:48:38Z and says \"Extracted from the eCFR API at snapshot 2026-08-13\". The file puts a \"=====\" banner and a \"## §\" heading around each section."
     }
   ]
 }

@@ -19,7 +19,8 @@ how it is sent and who may send it, are increment 2.8b's to row, and decision re
 file; whether the file would then pass 800 lines is decided at 2.8b's recount, as decision record 0030 sets out."; full
 review 2026-12-21, red team R4-7.) What States report to CMS, under § 435.562, is a topic of its own, increment 2.8c's.
 How each reaches the requirement is as the rows' Notes say. § 435.561 is the requirement's own section, and implements
-section 1902(xx)(8) of the Act, whose rows are increment 3's. Its (a) brings in § 435.119, the adult group, and
+section 1902(xx)(8) of the Act, which has no row of its own. (Corrected 2026-12-29: said "whose rows are increment 3's";
+decision record 0037.) Its (a) brings in § 435.119, the adult group, and
 demonstration projects under section 1115(a)(2) of the Act with § 435.4's minimum essential coverage, and its (b) brings
 in other sections, each rowed in the topic its row's Note names or to be rowed by a later increment. § 435.1200(f), on
 the State's website, and § 435.905(a) are not stored, and no row quotes them. Nor are § 435.905(b), on accessibility

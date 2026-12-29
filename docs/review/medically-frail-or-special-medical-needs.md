@@ -44,7 +44,7 @@ On October 29, 2026, in Massachusetts v. Oz, a federal court vacated and set asi
 - From: [42 CFR 435.554(c)(5)](https://www.ecfr.gov/current/title-42/section-435.554#p-435.554%28c%29%285%29); [91 FR 33472](https://www.federalregister.gov/citation/91-FR-33472)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-29 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=medically-frail-or-special-medical-needs-excluded&title=Review:%20medically-frail-or-special-medical-needs-excluded), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=medically-frail-or-special-medical-needs-excluded), [by email](mailto:policy@hourkeep.app?subject=Review:%20medically-frail-or-special-medical-needs-excluded)
 - Full row, with its sources and notes: [medically-frail-or-special-medical-needs-excluded in the rule extract](../domain/community-engagement-extract.md#medically-frail-or-special-medical-needs-excluded)
 

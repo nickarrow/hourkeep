@@ -45,7 +45,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.550](https://www.ecfr.gov/current/title-42/section-435.550); [91 FR 33470](https://www.federalregister.gov/citation/91-FR-33470)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=requirement-applies-in-the-50-states-and-dc&title=Review:%20requirement-applies-in-the-50-states-and-dc), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=requirement-applies-in-the-50-states-and-dc), [by email](mailto:policy@hourkeep.app?subject=Review:%20requirement-applies-in-the-50-states-and-dc)
 - Full row, with its sources and notes: [requirement-applies-in-the-50-states-and-dc in the rule extract](../domain/community-engagement-extract.md#requirement-applies-in-the-50-states-and-dc)
 
@@ -89,7 +89,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.551](https://www.ecfr.gov/current/title-42/section-435.551) introductory text; [91 FR 33470](https://www.federalregister.gov/citation/91-FR-33470)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=applicable-individual-defined&title=Review:%20applicable-individual-defined), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=applicable-individual-defined), [by email](mailto:policy@hourkeep.app?subject=Review:%20applicable-individual-defined)
 - Full row, with its sources and notes: [applicable-individual-defined in the rule extract](../domain/community-engagement-extract.md#applicable-individual-defined)
 
@@ -99,7 +99,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.551(a)](https://www.ecfr.gov/current/title-42/section-435.551#p-435.551%28a%29); [91 FR 33470](https://www.federalregister.gov/citation/91-FR-33470)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=applicable-individual-under-the-state-plan&title=Review:%20applicable-individual-under-the-state-plan), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=applicable-individual-under-the-state-plan), [by email](mailto:policy@hourkeep.app?subject=Review:%20applicable-individual-under-the-state-plan)
 - Full row, with its sources and notes: [applicable-individual-under-the-state-plan in the rule extract](../domain/community-engagement-extract.md#applicable-individual-under-the-state-plan)
 
@@ -109,7 +109,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.551(b)](https://www.ecfr.gov/current/title-42/section-435.551#p-435.551%28b%29); [91 FR 33470](https://www.federalregister.gov/citation/91-FR-33470)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=applicable-individual-under-a-demonstration&title=Review:%20applicable-individual-under-a-demonstration), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=applicable-individual-under-a-demonstration), [by email](mailto:policy@hourkeep.app?subject=Review:%20applicable-individual-under-a-demonstration)
 - Full row, with its sources and notes: [applicable-individual-under-a-demonstration in the rule extract](../domain/community-engagement-extract.md#applicable-individual-under-a-demonstration)
 
@@ -141,7 +141,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.554(b)](https://www.ecfr.gov/current/title-42/section-435.554#p-435.554%28b%29); [91 FR 33471](https://www.federalregister.gov/citation/91-FR-33471)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=specified-excluded-individual-not-subject-to-community-engagement&title=Review:%20specified-excluded-individual-not-subject-to-community-engagement), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=specified-excluded-individual-not-subject-to-community-engagement), [by email](mailto:policy@hourkeep.app?subject=Review:%20specified-excluded-individual-not-subject-to-community-engagement)
 - Full row, with its sources and notes: [specified-excluded-individual-not-subject-to-community-engagement in the rule extract](../domain/community-engagement-extract.md#specified-excluded-individual-not-subject-to-community-engagement)
 
@@ -151,7 +151,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.554(c)](https://www.ecfr.gov/current/title-42/section-435.554#p-435.554%28c%29); [91 FR 33471](https://www.federalregister.gov/citation/91-FR-33471)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do more than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=specified-excluded-individual-meets-one-category&title=Review:%20specified-excluded-individual-meets-one-category), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=specified-excluded-individual-meets-one-category), [by email](mailto:policy@hourkeep.app?subject=Review:%20specified-excluded-individual-meets-one-category)
 - Full row, with its sources and notes: [specified-excluded-individual-meets-one-category in the rule extract](../domain/community-engagement-extract.md#specified-excluded-individual-meets-one-category)
 
@@ -164,7 +164,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - Can a state choose differently? No.
 - Waits on the open question: [Which criteria must a family caregiver meet under 42 CFR 435.554(c)(3), which cites paragraphs that do not exist?](open-questions.md#which-criteria-must-a-family-caregiver-meet-under-42-cfr-435554c3-which-cites-paragraphs-that-do-not-exist)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=parent-guardian-caretaker-relative-or-family-caregiver-excluded&title=Review:%20parent-guardian-caretaker-relative-or-family-caregiver-excluded), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=parent-guardian-caretaker-relative-or-family-caregiver-excluded), [by email](mailto:policy@hourkeep.app?subject=Review:%20parent-guardian-caretaker-relative-or-family-caregiver-excluded)
 - Full row, with its sources and notes: [parent-guardian-caretaker-relative-or-family-caregiver-excluded in the rule extract](../domain/community-engagement-extract.md#parent-guardian-caretaker-relative-or-family-caregiver-excluded)
 
@@ -239,7 +239,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.554(a)](https://www.ecfr.gov/current/title-42/section-435.554#p-435.554%28a%29), definition of caretaker relative; [91 FR 33471](https://www.federalregister.gov/citation/91-FR-33471)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=caretaker-relative-defined&title=Review:%20caretaker-relative-defined), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=caretaker-relative-defined), [by email](mailto:policy@hourkeep.app?subject=Review:%20caretaker-relative-defined)
 - Full row, with its sources and notes: [caretaker-relative-defined in the rule extract](../domain/community-engagement-extract.md#caretaker-relative-defined)
 
@@ -261,7 +261,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.554(a)](https://www.ecfr.gov/current/title-42/section-435.554#p-435.554%28a%29), definition of dependent child; [91 FR 33471](https://www.federalregister.gov/citation/91-FR-33471)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=dependent-child-defined&title=Review:%20dependent-child-defined), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=dependent-child-defined), [by email](mailto:policy@hourkeep.app?subject=Review:%20dependent-child-defined)
 - Full row, with its sources and notes: [dependent-child-defined in the rule extract](../domain/community-engagement-extract.md#dependent-child-defined)
 
@@ -272,7 +272,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - Can a state choose differently? No.
 - Waits on the open question: [How does the regarded as prong of 28 CFR 35.108 apply to the disabled individual of the caregiver exclusion?](open-questions.md#how-does-the-regarded-as-prong-of-28-cfr-35108-apply-to-the-disabled-individual-of-the-caregiver-exclusion)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=disabled-individual-defined&title=Review:%20disabled-individual-defined), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=disabled-individual-defined), [by email](mailto:policy@hourkeep.app?subject=Review:%20disabled-individual-defined)
 - Full row, with its sources and notes: [disabled-individual-defined in the rule extract](../domain/community-engagement-extract.md#disabled-individual-defined)
 
@@ -324,7 +324,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.554(a)](https://www.ecfr.gov/current/title-42/section-435.554#p-435.554%28a%29), definition of family caregiver; [91 FR 33471](https://www.federalregister.gov/citation/91-FR-33471)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=family-caregiver-defined&title=Review:%20family-caregiver-defined), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=family-caregiver-defined), [by email](mailto:policy@hourkeep.app?subject=Review:%20family-caregiver-defined)
 - Full row, with its sources and notes: [family-caregiver-defined in the rule extract](../domain/community-engagement-extract.md#family-caregiver-defined)
 
@@ -334,7 +334,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.554(a)](https://www.ecfr.gov/current/title-42/section-435.554#p-435.554%28a%29), definition of guardian; [91 FR 33471](https://www.federalregister.gov/citation/91-FR-33471)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=guardian-defined&title=Review:%20guardian-defined), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=guardian-defined), [by email](mailto:policy@hourkeep.app?subject=Review:%20guardian-defined)
 - Full row, with its sources and notes: [guardian-defined in the rule extract](../domain/community-engagement-extract.md#guardian-defined)
 
@@ -344,7 +344,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.554(a)](https://www.ecfr.gov/current/title-42/section-435.554#p-435.554%28a%29), definition of parent; [91 FR 33471](https://www.federalregister.gov/citation/91-FR-33471)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=parent-defined&title=Review:%20parent-defined), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=parent-defined), [by email](mailto:policy@hourkeep.app?subject=Review:%20parent-defined)
 - Full row, with its sources and notes: [parent-defined in the rule extract](../domain/community-engagement-extract.md#parent-defined)
 
@@ -530,7 +530,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.554(c)(1)](https://www.ecfr.gov/current/title-42/section-435.554#p-435.554%28c%29%281%29); [91 FR 33472](https://www.federalregister.gov/citation/91-FR-33472)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=former-foster-care-child-excluded&title=Review:%20former-foster-care-child-excluded), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=former-foster-care-child-excluded), [by email](mailto:policy@hourkeep.app?subject=Review:%20former-foster-care-child-excluded)
 - Full row, with its sources and notes: [former-foster-care-child-excluded in the rule extract](../domain/community-engagement-extract.md#former-foster-care-child-excluded)
 
@@ -551,7 +551,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.554(c)(2)](https://www.ecfr.gov/current/title-42/section-435.554#p-435.554%28c%29%282%29); [91 FR 33472](https://www.federalregister.gov/citation/91-FR-33472)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=american-indian-excluded&title=Review:%20american-indian-excluded), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=american-indian-excluded), [by email](mailto:policy@hourkeep.app?subject=Review:%20american-indian-excluded)
 - Full row, with its sources and notes: [american-indian-excluded in the rule extract](../domain/community-engagement-extract.md#american-indian-excluded)
 
@@ -583,7 +583,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.554(c)(4)](https://www.ecfr.gov/current/title-42/section-435.554#p-435.554%28c%29%284%29); [91 FR 33472](https://www.federalregister.gov/citation/91-FR-33472)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=veteran-with-total-disability-rating-excluded&title=Review:%20veteran-with-total-disability-rating-excluded), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=veteran-with-total-disability-rating-excluded), [by email](mailto:policy@hourkeep.app?subject=Review:%20veteran-with-total-disability-rating-excluded)
 - Full row, with its sources and notes: [veteran-with-total-disability-rating-excluded in the rule extract](../domain/community-engagement-extract.md#veteran-with-total-disability-rating-excluded)
 
@@ -605,7 +605,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.554(c)(6)](https://www.ecfr.gov/current/title-42/section-435.554#p-435.554%28c%29%286%29); [91 FR 33472](https://www.federalregister.gov/citation/91-FR-33472)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=tanf-work-requirement-compliant-excluded&title=Review:%20tanf-work-requirement-compliant-excluded), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=tanf-work-requirement-compliant-excluded), [by email](mailto:policy@hourkeep.app?subject=Review:%20tanf-work-requirement-compliant-excluded)
 - Full row, with its sources and notes: [tanf-work-requirement-compliant-excluded in the rule extract](../domain/community-engagement-extract.md#tanf-work-requirement-compliant-excluded)
 
@@ -616,7 +616,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - Can a state choose differently? No.
 - Waits on the open question: [What does household mean in the SNAP exclusion of 42 CFR 435.554(c)(7)?](open-questions.md#what-does-household-mean-in-the-snap-exclusion-of-42-cfr-435554c7)
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=snap-household-member-not-exempt-from-work-requirement-excluded&title=Review:%20snap-household-member-not-exempt-from-work-requirement-excluded), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=snap-household-member-not-exempt-from-work-requirement-excluded), [by email](mailto:policy@hourkeep.app?subject=Review:%20snap-household-member-not-exempt-from-work-requirement-excluded)
 - Full row, with its sources and notes: [snap-household-member-not-exempt-from-work-requirement-excluded in the rule extract](../domain/community-engagement-extract.md#snap-household-member-not-exempt-from-work-requirement-excluded)
 
@@ -638,7 +638,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - Can a state choose differently? Yes. The state chooses a minimum time commitment for participation in such a program, consistent with appropriate clinical guidelines.
 - If the state has not chosen: the rule sets no minimum and the person need only be participating.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=treatment-program-participant-excluded&title=Review:%20treatment-program-participant-excluded), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=treatment-program-participant-excluded), [by email](mailto:policy@hourkeep.app?subject=Review:%20treatment-program-participant-excluded)
 - Full row, with its sources and notes: [treatment-program-participant-excluded in the rule extract](../domain/community-engagement-extract.md#treatment-program-participant-excluded)
 
@@ -660,7 +660,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.554(c)(9)](https://www.ecfr.gov/current/title-42/section-435.554#p-435.554%28c%29%289%29); [91 FR 33472](https://www.federalregister.gov/citation/91-FR-33472)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=inmate-of-public-institution-excluded&title=Review:%20inmate-of-public-institution-excluded), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=inmate-of-public-institution-excluded), [by email](mailto:policy@hourkeep.app?subject=Review:%20inmate-of-public-institution-excluded)
 - Full row, with its sources and notes: [inmate-of-public-institution-excluded in the rule extract](../domain/community-engagement-extract.md#inmate-of-public-institution-excluded)
 
@@ -682,7 +682,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.554(c)(10)](https://www.ecfr.gov/current/title-42/section-435.554#p-435.554%28c%29%2810%29); [91 FR 33472](https://www.federalregister.gov/citation/91-FR-33472)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=pregnant-or-postpartum-excluded&title=Review:%20pregnant-or-postpartum-excluded), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=pregnant-or-postpartum-excluded), [by email](mailto:policy@hourkeep.app?subject=Review:%20pregnant-or-postpartum-excluded)
 - Full row, with its sources and notes: [pregnant-or-postpartum-excluded in the rule extract](../domain/community-engagement-extract.md#pregnant-or-postpartum-excluded)
 
@@ -705,7 +705,7 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.563(a)](https://www.ecfr.gov/current/title-42/section-435.563#p-435.563%28a%29); [91 FR 33479](https://www.federalregister.gov/citation/91-FR-33479)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=no-waiver-of-community-engagement&title=Review:%20no-waiver-of-community-engagement), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=no-waiver-of-community-engagement), [by email](mailto:policy@hourkeep.app?subject=Review:%20no-waiver-of-community-engagement)
 - Full row, with its sources and notes: [no-waiver-of-community-engagement in the rule extract](../domain/community-engagement-extract.md#no-waiver-of-community-engagement)
 
@@ -715,6 +715,6 @@ Two terms run through this page. A person the requirement applies to is what the
 - From: [42 CFR 435.563(b)](https://www.ecfr.gov/current/title-42/section-435.563#p-435.563%28b%29); [91 FR 33479](https://www.federalregister.gov/citation/91-FR-33479)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-10-23 by an AI agent reading the stored text.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=demonstration-must-meet-every-community-engagement-requirement&title=Review:%20demonstration-must-meet-every-community-engagement-requirement), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=demonstration-must-meet-every-community-engagement-requirement), [by email](mailto:policy@hourkeep.app?subject=Review:%20demonstration-must-meet-every-community-engagement-requirement)
 - Full row, with its sources and notes: [demonstration-must-meet-every-community-engagement-requirement in the rule extract](../domain/community-engagement-extract.md#demonstration-must-meet-every-community-engagement-requirement)

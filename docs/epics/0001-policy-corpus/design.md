@@ -375,15 +375,16 @@ derived file was made, says `not recorded`; nothing is guessed. Files already in
 can be. A fresh copy identical to the old file adds its URL and date to the old file's entry; one that differs is
 stored under `docs/domain/sources/` as a source of its own. The June 3 text with its `[[FR p.33348]]` page markers,
 the copies of Public Law 119-21 in `hr1/`, `SECTION-INDEX.txt` and the two text files in `supporting-regs/` are
-derived copies and are listed that way. The manifest, and not the file, marks the June 3 printing as superseded for
-§§ 435.557 and 435.558, because a mark in the file would change its hash. A row's Source, and an open question's,
-never stands on lines a superseded item marks: for each section number the item's `scope` names, the lines from each
-line of the file that is the section's heading, a section sign and the number alone once any markup is taken off, to
-the line before the next section's heading or to the file's end. The checker fails a Source on one of them, so no row
-or question rests on the June 3 text of §§ 435.557 and 435.558; a Note may still cite it. A section the file holds no
-heading for marks no lines, and the checker warns of it, naming the item, the section and the file, since no Source is
-then checked against that section. (Added 2026-12-27; decision record 0036, which takes 2.6a's call 3 and the calls
-joined to it, and the close-out's third review, A-4.)
+derived copies and are listed that way. (Added 2026-12-29: increment 3a retired the copies in `hr1/` and the two text
+files in `supporting-regs/`, with their entries; decision record 0037.) The manifest, and not the file, marks the June 3
+printing as superseded for §§ 435.557 and 435.558, because a mark in the file would change its hash. A row's Source, and
+an open question's, never stands on lines a superseded item marks: for each section number the item's `scope` names, the
+lines from each line of the file that is the section's heading, a section sign and the number alone once any markup is
+taken off, to the line before the next section's heading or to the file's end. The checker fails a Source on one of
+them, so no row or question rests on the June 3 text of §§ 435.557 and 435.558; a Note may still cite it. A section the
+file holds no heading for marks no lines, and the checker warns of it, naming the item, the section and the file, since
+no Source is then checked against that section. (Added 2026-12-27; decision record 0036, which takes 2.6a's call 3 and
+the calls joined to it, and the close-out's third review, A-4.)
 
 The hash proves a stored copy has not been edited since it was stored. It says nothing about whether the source has
 changed since; recheck triggers cover that. A `.gitattributes` file at the repository root marks every stored source
@@ -452,7 +453,9 @@ where they came from was never recorded. Nineteen are derived: `cms-2454-ifc/202
 the 15 files in `hr1/` other than `HR1-Impact-Summary.md`, and the two text files in `supporting-regs/`. The other
 six are the corpus's own files: five analysis files, namely `rule-extract.md` and `state-options.md` in
 `cms-2454-ifc/`, `hr1/HR1-Impact-Summary.md` and the two Code for America summaries; and `supporting-regs/README.md`.
-(Corrected 2026-12-22: said "seven are the corpus's own files: six analysis files, namely `rule-extract.md`,
+(Added 2026-12-29: increment 3a retired `hr1/HR1-Impact-Summary.md`, so five are the corpus's own files now, four of
+them analysis files; decision record 0037.) (Corrected 2026-12-22: said "seven are the corpus's own files: six analysis
+files, namely `rule-extract.md`,
 `state-options.md` and `what-matters-most.md` in `cms-2454-ifc/`"; seven was the count when this epic began, before
 increment 2.8c retired `what-matters-most.md`; decision record 0026.)
 
@@ -846,12 +849,13 @@ It finds the repository root from its own path, so it runs from any working dire
 an ignored skill counts as absent. A file counts as present when git lists it, tracked or not yet added, so a source
 nobody has added passes here and is missing in a clone. It keeps the list of the corpus's own files as one constant. In
 this increment that is the extract, `open-questions.md`, every `.json` file directly in `states/`,
-`sources/MANIFEST.json`, `supporting-regs/README.md`, and the five analysis files named under "Stored sources and the
-manifest", so a README anywhere else in `docs/domain/` outside `research/` fails as unlisted. (Corrected 2026-12-22:
-said "the six analysis files"; increment 2.8c retired `what-matters-most.md`; decision record 0026.) A test fails when
-a pattern of that constant is matched neither by the tests' own list of those files nor by a file their valid corpus
-holds. (Added 2026-12-27; decision record 0036, which takes 2.8c's call 11.) The count of sources it prints is the
-number of manifest entries.
+`sources/MANIFEST.json`, `supporting-regs/README.md`, and the four analysis files (Corrected 2026-12-29: said "the five
+analysis files"; increment 3a retired `hr1/HR1-Impact-Summary.md`; decision record 0037.) named under "Stored sources
+and the manifest", so a README anywhere else in `docs/domain/` outside `research/` fails as unlisted. (Corrected
+2026-12-22: said "the six analysis files"; increment 2.8c retired `what-matters-most.md`; decision record 0026.) A test
+fails when a pattern of that constant is matched neither by the tests' own list of those files nor by a file their valid
+corpus holds. (Added 2026-12-27; decision record 0036, which takes 2.8c's call 11.) The count of sources it prints is
+the number of manifest entries.
 
 ### The review pages
 
