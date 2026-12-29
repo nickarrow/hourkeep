@@ -29,7 +29,8 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.5d Filing status, and pay put into a retirement plan
 - [x] 2.5e Health coverage, dependent care and adoption assistance from an employer
 - [x] 2.5f Other exclusions from gross income, the rest of part III: meals, fringe benefits, cancelled debts and more
-- [ ] 3. The statute and the supporting rules
+- [ ] 3a Retiring the old copies, and storing what the rows cite
+- [ ] 3b The other letters a person holds, and what follows a denial
 - [ ] 4. Federal and Colorado facts
 - [ ] 5. The domain skill, complete
 
@@ -83,6 +84,8 @@ Pay and benefits for military and public service", "2.5h Death benefits, injury 
 and wrongful incarceration", "2.5i Debts discharged, a home sold, property and savings bonds" and "2.5j Scholarships,
 tribal benefits, health accounts and the rest"; decision record 0035 rows the provisions of increments 2.5g to 2.5j in
 increment 2.5f, so their boxes leave the list.)
+(Corrected 2026-12-29: said "3. The statute and the supporting rules"; decision record 0037 splits it into 3a and 3b and
+gives increment 3 no statute topic.)
 
 ## Prerequisites
 
@@ -152,13 +155,17 @@ Checked 2026-10-16:
 - Each Done entry opens with a plain summary of a few sentences, before its reading route. (Added 2026-12-26; the
   owner's answer to 2.11a's call 7 and 2.11b's call 2; decision record 0036.)
 - Each increment changes what HourKeep will say, so each gets the full review: a reviewer against the sources, one
-  against the mechanism, a cold reader, a red team, and one who carries out the instructions.
+  against the mechanism, a cold reader, a red team, and one who carries out the instructions. (Added 2026-12-29:
+  increment 3a changes nothing HourKeep says, so its review is the do-it reviewer and one against the sources; decision
+  record 0037.)
 - Each topic is sized under decision record 0015 before its first row: every provision its paragraphs bring in, how each
   is handled, and its count at 40 and at about 31 words a row. If 2.3 or 2.5 would pass 64, it splits where 0015 says,
   with a dated mark in this plan. (Added 2026-11-13; decided by the owner.) (Added 2026-12-25: for the 35 provisions
   decision record 0035 gives increment 2.5f, the inventory counts by section, one row per section or more where a
   section makes distinct exclusions, in place of 0015's paragraph count, and the stop before the 65th row stands;
   decision record 0035.)
+  (Added 2026-12-29: for increment 3b, the inventory counts the paragraphs its section lists, in place of every
+  provision their paragraphs bring in, and the stop before the 65th row stands; decision record 0037.)
 - The skill's description, once increment 2.8 lands, says: "Use for anything about Medicaid work requirements, also
   called community engagement, and the letters about them. Covers who must meet them and who is exempt or excluded, such
   as parents and caregivers, pregnant or postpartum people, veterans, American Indians and Alaska Natives, former foster
@@ -30670,48 +30677,20 @@ orchestrator at 20:26 UTC (paragraph 8 at 11.8, its longest sentence 21 words; t
 "ran two at a time". It rejected none of its own leads. After those edits the pages were rebuilt, the checker exited 0
 under both Pythons with 3 warnings, and `measure-orientations.py --compare` printed no difference from main.
 
-## 3. The statute and the supporting rules
+## 3a Retiring the old copies, and storing what the rows cite
+
+(Added 2026-12-29: decision record 0037 splits 3 into 3a and 3b and gives increment 3 no statute topic; the items below
+that came from 3 keep their words. Its items on the letters, the hearing rules, the sections increment 1 leans on and
+section 1903(m)(9)(D) are 3b's, and its statute extract stands under "Deliberately not".)
 
 ### Delivers
 
-- A short statute extract: Public Law 119-21 sections 71119 and 71107, and section 10102 for the SNAP questions. Its
-  rows are statute rows under a topic of their own, citing GovInfo's text of the law, which increment 2.7 stores
-  (decision record 0006).
-  (Added 2026-11-13: of section 71107, it rows only what increments 1 and 2.7b do not: increment 1 rows clause (ii) of
-  SSA 1902(e)(14)(L), and 2.7b rows clauses (i) and (iii); decision record 0015.)
 - 7 CFR 273.7 and 273.24 stored, so the SNAP questions rest on stored text.
-- The rules for the other letters a person may hold: renewal forms (§ 435.916), what a decision notice must say
-  (§ 435.917), plain language and access for people with limited English or a disability (§ 435.905(b)), and
-  electronic notices (§ 435.918).
-- Besides § 435.916, the other sections the interim final rule amends that increment 1's rows lean on: §§ 435.907,
-  435.911 and 435.912, the removal of § 435.919, and § 435.1200(e)(1), since those rows rest on §§ 435.907(a),
-  435.911, 435.912(e)(3) and 435.1200(e) (decision record 0006).
-  (Added 2026-11-13: § 435.907(a) is rowed here for the rows of increments 2.3 and 2.6a as well, which quote it in a
-  Note until then, for who may act for a person under § 435.555(b)(2) and how a person may send information under
-  § 435.557(b)(4); decision record 0015; read in docs/domain/cms-2454-ifc/2026-11094.xml:3718 and
-  docs/domain/sources/federal-register/C1-2026-11094.xml:56.)
-- The provisions increment 1's rows rely on and nobody has read, stored as eCFR XML and carried as rows: 42 CFR
-  431.201 (definitions, among them the date of action), 431.213 and 431.214 (the exceptions to 10 days' notice, and
-  the 5-day notice), 431.10(c)(1)(ii) (hearings delegated to the Exchange) and 435.930(b) (coverage until a person is
-  found ineligible). (Corrected 2026-11-13: said "435.930(b) (coverage until a person is found ineligible) and
-  435.952(d) (requests for information)"; increment 2.6a rows § 435.952(d) with (c); decision record 0015.)
-  (Added 2026-12-14: under decision record 0025 increment 2.6c rows § 435.952(c) and (d); decision record 0025.)
-  Each row that names one says so in its Note.
-  (Added 2026-10-19; full review 2026-10-19, red team 6.) § 431.213 includes its paragraph (d) as the interim final
-  rule amends it (decision record 0006).
-- The sections of 42 CFR part 431 subpart E that § 435.556(d) brings in, that increment 1 does not row and that can
-  change a person's hearing rights, stored as eCFR XML and carried as rows: §§ 431.205, the hearing system; 431.222,
-  group hearings; 431.223, denial or dismissal of a request; 431.224, expedited appeals; 431.232 and 431.233, appeal
-  after a local hearing; 431.240, conducting the hearing; 431.241(a), the matters it covers; 431.242, the person's
-  procedural rights; 431.244, hearing decisions, less (f)(1)(i), (f)(2) and (f)(3)(ii) and (iii), on appeals about
-  services and managed care; 431.245, notice of the decision; and 431.246, corrective action. Increment 1 rows
-  §§ 431.206, 431.210, 431.211, 431.220, 431.221, 431.230 and 431.231, and the item above takes §§ 431.201, 431.213
-  and 431.214. Left out under decision record 0015's first exception: § 431.200, on what the subpart implements;
-  § 431.202, the State plan's assurance; § 431.243, on which agency takes part in a hearing; § 431.250, on federal
-  payment; and § 431.206(c)(3) and (4), § 431.220(a)(2) to (6) and § 431.241(b) and (c), which increment 1's rows and
-  this item leave out, on nursing facility residents, preadmission screening and managed care enrollees, since no
-  decision under the requirement turns on them. (Added 2026-11-13; decision record 0015; sizing review 2026-11-13;
-  read in docs/domain/cms-2454-ifc/2026-11094.xml:3803.)
+  (Added 2026-12-29: 7 CFR 273.24 was stored on 2026-12-09, as eCFR's text of 2026-12-07, so this increment stores
+  273.7, whose (a)(1)(vii) alone gets a row, in 3b; the owner's answer of 2026-12-28; decision record 0037.)
+- eCFR XML of 42 CFR 435.907, 435.916 and 435.110 stored, the three sections of
+  `supporting-regs/42cfr-supporting-sections.txt` not yet stored as XML, so that the two text files can retire as the
+  item on `hr1/` below says. (Added 2026-12-29; decision record 0037.)
 - `supporting-regs/README.md` without its v1 notes, meaning its section 5 and the lines in its header and section 1
   that name v1's PRD, steering doc and waves, and with a fresh eCFR snapshot. In the same change, L8-12's "until
   October 1, 2034" and L8-13's snapshot age are corrected there. Its sections 1 and 4 stay with the § 435.603
@@ -30730,6 +30709,8 @@ under both Pythons with 3 warnings, and `measure-orientations.py --compare` prin
   list in `tests/test_unlisted_files.py` and the list under "The checker" in the Formats; the names and the counts of
   the corpus's own files under "Stored sources and the manifest" in the Formats lose it; and the skill's Precedence,
   which names it among the older analysis files, drops it.
+  (Added 2026-12-29: with no statute topic, each claim is checked against the rows, and the Done entry lists those no
+  row covers, which go with the file; decision record 0037.)
 - The statute extract made from GovInfo's text of Public Law 119-21, which increment 2.7 stores as served, and the
   other 15 files in `hr1/` retired once this increment has pointed every Source that still cites `hr1/` at GovInfo's
   text: 14 reformatted copies of the law
@@ -30742,10 +30723,15 @@ under both Pythons with 3 warnings, and `measure-orientations.py --compare` prin
   increments 2.1 and 2.5 store four of those sections first (42 CFR 435.119, 28 CFR 35.108, 42 CFR 447.51 and
   42 CFR 435.603), and this increment stores the rest. On 2026-10-22, 2 lines of the extract, neither a Source
   line, named `supporting-regs/42cfr-supporting-sections.txt`.
+  (Added 2026-12-29: no statute extract is made. Each Source line and question that cites `hr1/` is pointed at the
+  stored slip law, `docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html`, in shorter spans that each sit on one of
+  its lines, as the Source lines that already cite it do; the stock-take of 2026-12-28, by an AI agent, counted 71 such
+  quotes; decision record 0037.)
 - The two Code for America blueprint PDFs,
   `blueprint-pdfs/Medicaid-Work-Requirements-Service-Blueprint-–-Code-for-America-11x17-1.pdf` and
   `blueprint-pdfs/SNAP-Work-Requirements-Service-Blueprint-–-Code-for-America-11x17-1.pdf`, replaced by links in the
   prior-art note, unless Code for America's terms allow keeping copies. Neither PDF states a license.
+  (Added 2026-12-29: replaced by links; the owner's answer of 2026-12-28; decision record 0037.)
 - Each stored copy retired here loses its entry in `docs/domain/sources/MANIFEST.json` and its line in
   `.gitattributes` in the same change, and no row, fact or question cites it after.
 - The lines that point at v1's files fixed. Decision record 0001 counted 32 on 2026-10-16; the pattern check below is
@@ -30753,17 +30739,33 @@ under both Pythons with 3 warnings, and `measure-orientations.py --compare` prin
 - `README.md`, "What is here", fixed where this increment makes it untrue: it names the two summaries as prior art,
   and, if the blueprint PDFs give way to links, it no longer says the folder holds Code for America's service
   blueprints.
-
-(Added 2026-12-19: section 1903(m)(9)(D) of the Act, which Public Law 119-21 § 71119(c) and the preamble's footnote 118
-name for the statute's terms, stored and read against 42 CFR 438.58(b)'s MCO, PIHP and PAHP, with a question raised if
-they differ, which is increment 3's; full review 2026-12-19, corpus R3-4.)
+- Each Note, rule item or open question that says a provision is increment 3's, or that increment 3 rows or stores it,
+  checked against this section and 3b's, and given a dated mark where decision record 0037 makes it untrue: a provision
+  3b's list does not take is named and gets no row, and the statute gets no topic. Those 3b takes keep their words until
+  3b rows them. On 2026-12-29 the extract named increment 3 78 times, 4 of them in Corrected fields, which stay as
+  history, the skill 3 times and the open questions once, counted by script across line breaks. (Added 2026-12-29;
+  decision record 0037.)
 
 (Added 2026-12-26: 42 U.S.C. 1396c, section 1904 of the Act, stored from GovInfo, which a reviewer of increment 2.8c
 quoted unstored as giving the hearing "to the State agency"; the owner's answer to 2.8c's call 7; decision record 0036.)
+(Added 2026-12-29: and the Note that says section 1904 of the Act is not stored is given a dated mark naming the stored
+copy; decision record 0037.)
 
 ### Deliberately not
 
 New SNAP rules, and extracts of the parts of Public Law 119-21 that HourKeep does not rely on.
+
+(Added 2026-12-29: decision record 0037 gives increment 3 no statute topic, so the first item of its Delivers as
+written, kept here in its words, is not built. A row that rests on SSA 1902(xx) keeps quoting it beside the regulation,
+and SSA 1902(xx)(7) gets a row in 3b.)
+
+- A short statute extract: Public Law 119-21 sections 71119 and 71107, and section 10102 for the SNAP questions. Its
+  rows are statute rows under a topic of their own, citing GovInfo's text of the law, which increment 2.7 stores
+  (decision record 0006).
+  (Added 2026-11-13: of section 71107, it rows only what increments 1 and 2.7b do not: increment 1 rows clause (ii) of
+  SSA 1902(e)(14)(L), and 2.7b rows clauses (i) and (iii); decision record 0015.)
+
+No row's Rule changes here. (Added 2026-12-29; decision record 0037.)
 
 ### Why this shape
 
@@ -30781,8 +30783,109 @@ the decision record.
 
 Nothing beyond the decision record approved in increment 2, unless Code for America's terms are unclear, in which case
 whether to keep the blueprint PDFs.
+(Added 2026-12-29: the owner chose links on 2026-12-28, so nothing is needed; decision record 0037.)
+
+## 3b The other letters a person holds, and what follows a denial
+
+(Added 2026-12-29: decision record 0037 splits 3 into 3a and 3b; the items below that came from 3 keep their words.)
+
+### Delivers
+
+- Before any row is written or edited, an inventory of the candidate rows on the paragraphs listed below, recorded in
+  the Done entry. It tests each against decision record 0037's measure, whether it changes what a person holding a
+  letter can do next, and records any it drops. If the increment would pass 64 rows, or a topic file 800 lines, a new
+  decision record comes first (decision records 0015 and 0016). (Added 2026-12-29; decision record 0037.)
+- Two new topics, each with its own `##` heading in the extract, its own topic file and its own review page: the other
+  letters a person holds, and what follows a denial. (Added 2026-12-29; decision record 0037.)
+- The paragraphs these topics row, from the stock-take of 2026-12-28, by an AI agent. Each other paragraph of a section
+  listed is named in a row's Note and gets no row. (Added 2026-12-29; decision record 0037.)
+  - The other letters: 42 CFR 435.916(a)(1), on how often renewal comes, against the statute's 6 months; (a)(2), the
+    renewal on information the agency has; (a)(3)(i), the prepopulated form and at least 30 days to respond; (e), the
+    limits on what may be asked; (f), other bases before ineligibility; and (g), an accessible form. Its (a)(3)(iii),
+    the 90-day reconsideration, is rowed already. § 435.917(a), (b)(1)(i) and (iv)(D), (b)(2), (c) and (d), on decision
+    notices. § 435.905(b), on free language help and disability access. § 435.918, on electronic notices and a mailed
+    copy when one fails. § 435.907(a) and (d), on how a person applies and sends, and no interview.
+  - What follows a denial: 42 CFR 431.201's action, date of action, request for a hearing and send; § 431.213, the
+    exceptions to advance notice that can reach a case under the requirement, above all (d), mail returned with no
+    forwarding address; § 431.214, the 5 days; § 435.930(b), coverage until a person is found ineligible;
+    § 435.911(c)(4) as the rule adds it, and § 435.912(c)(3), the 45 days, 90 on disability; § 431.205(e), an accessible
+    hearing system; § 431.223, dismissal on withdrawal or a no-show without good cause; § 431.242, the rights at the
+    hearing; § 431.244(a), (c) and (f)(1), less (f)(1)(i), a decision on the hearing's evidence within 90 days;
+    §§ 431.245 and 431.246, the decision's notice and corrective action; and SSA 1902(xx)(7), on the premium tax credit,
+    one row.
+  - 7 CFR 273.7(a)(1)(vii), which 3a stores, one row, in the topic the inventory names.
+- The rules for the other letters a person may hold: renewal forms (§ 435.916), what a decision notice must say
+  (§ 435.917), plain language and access for people with limited English or a disability (§ 435.905(b)), and
+  electronic notices (§ 435.918).
+  (Added 2026-12-29: of these sections, this increment rows only the paragraphs listed above; decision record 0037.)
+- Besides § 435.916, the other sections the interim final rule amends that increment 1's rows lean on: §§ 435.907,
+  435.911 and 435.912, the removal of § 435.919, and § 435.1200(e)(1), since those rows rest on §§ 435.907(a),
+  435.911, 435.912(e)(3) and 435.1200(e) (decision record 0006).
+  (Added 2026-11-13: § 435.907(a) is rowed here for the rows of increments 2.3 and 2.6a as well, which quote it in a
+  Note until then, for who may act for a person under § 435.555(b)(2) and how a person may send information under
+  § 435.557(b)(4); decision record 0015; read in docs/domain/cms-2454-ifc/2026-11094.xml:3718 and
+  docs/domain/sources/federal-register/C1-2026-11094.xml:56.)
+  (Added 2026-12-29: of these sections, this increment rows only the paragraphs listed above, and names the rest in
+  rows' Notes, § 435.1200(e)(1) and the removal of § 435.919 among them; decision record 0037.)
+- The provisions increment 1's rows rely on and nobody has read, stored as eCFR XML and carried as rows: 42 CFR
+  431.201 (definitions, among them the date of action), 431.213 and 431.214 (the exceptions to 10 days' notice, and
+  the 5-day notice), 431.10(c)(1)(ii) (hearings delegated to the Exchange) and 435.930(b) (coverage until a person is
+  found ineligible). (Corrected 2026-11-13: said "435.930(b) (coverage until a person is found ineligible) and
+  435.952(d) (requests for information)"; increment 2.6a rows § 435.952(d) with (c); decision record 0015.)
+  (Added 2026-12-14: under decision record 0025 increment 2.6c rows § 435.952(c) and (d); decision record 0025.)
+  Each row that names one says so in its Note.
+  (Added 2026-10-19; full review 2026-10-19, red team 6.) § 431.213 includes its paragraph (d) as the interim final
+  rule amends it (decision record 0006).
+  (Added 2026-12-29: of these provisions, this increment rows only the paragraphs listed above; decision record 0037.)
+- The sections of 42 CFR part 431 subpart E that § 435.556(d) brings in, that increment 1 does not row and that can
+  change a person's hearing rights, stored as eCFR XML and carried as rows: §§ 431.205, the hearing system; 431.222,
+  group hearings; 431.223, denial or dismissal of a request; 431.224, expedited appeals; 431.232 and 431.233, appeal
+  after a local hearing; 431.240, conducting the hearing; 431.241(a), the matters it covers; 431.242, the person's
+  procedural rights; 431.244, hearing decisions, less (f)(1)(i), (f)(2) and (f)(3)(ii) and (iii), on appeals about
+  services and managed care; 431.245, notice of the decision; and 431.246, corrective action. Increment 1 rows
+  §§ 431.206, 431.210, 431.211, 431.220, 431.221, 431.230 and 431.231, and the item above takes §§ 431.201, 431.213
+  and 431.214. Left out under decision record 0015's first exception: § 431.200, on what the subpart implements;
+  § 431.202, the State plan's assurance; § 431.243, on which agency takes part in a hearing; § 431.250, on federal
+  payment; and § 431.206(c)(3) and (4), § 431.220(a)(2) to (6) and § 431.241(b) and (c), which increment 1's rows and
+  this item leave out, on nursing facility residents, preadmission screening and managed care enrollees, since no
+  decision under the requirement turns on them. (Added 2026-11-13; decision record 0015; sizing review 2026-11-13;
+  read in docs/domain/cms-2454-ifc/2026-11094.xml:3803.)
+  (Added 2026-12-29: of these sections, this increment rows only those listed above, and names §§ 431.222, 431.224,
+  431.232, 431.233, 431.240 and 431.241(a), the rest of § 431.205 and the rest of § 431.244 in rows' Notes, since a
+  person's next step is the same either way: ask for a hearing by the date and get legal help; decision record 0037.)
+
+(Added 2026-12-19: section 1903(m)(9)(D) of the Act, which Public Law 119-21 § 71119(c) and the preamble's footnote 118
+name for the statute's terms, stored and read against 42 CFR 438.58(b)'s MCO, PIHP and PAHP, with a question raised if
+they differ, which is increment 3's; full review 2026-12-19, corpus R3-4.)
+
+### Deliberately not
+
+A statute topic, and statute rows beyond the one on SSA 1902(xx)(7), under decision record 0037; and every paragraph of
+a listed section that the list above does not name, which a row's Note names instead. (Added 2026-12-29; decision record
+0037.)
+
+### Why this shape
+
+These are the rules for the letters a person brings to HourKeep, and for what follows a denial, which starts the time to
+ask for a hearing. Each row changes what a person can do next, and the rest is named so a reviewer can see what was left
+out (decision record 0037). (Added 2026-12-29; decision record 0037.)
+
+### How you know it worked
+
+`/usr/bin/python3 -m unittest discover -s tests` (3.9.6) and `/opt/homebrew/bin/python3 -m unittest discover -s tests`
+(3.14.6) both pass, each run as its own command, and `scripts/check-corpus.py` exits 0 under both, each by its path.
+Every paragraph listed above has a row, or the Done entry says why the inventory dropped it, and every other paragraph
+of a listed section is named in a row's Note; for 7 CFR 273.7, a Note naming the rest of the section is enough. (Added
+2026-12-29; decision record 0037.)
+
+### Needs from you
+
+Nothing beyond decision record 0037, unless the inventory passes 64 rows or a topic file would pass 800 lines, when a
+decision record comes first. (Added 2026-12-29; decision record 0037.)
 
 ## 4. Federal and Colorado facts
+
+(Added 2026-12-29: increment 4 comes after Colorado adopts its rule; decision record 0037.)
 
 ### Delivers
 

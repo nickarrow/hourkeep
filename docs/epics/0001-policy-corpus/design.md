@@ -71,10 +71,11 @@ checklist. (Added 2026-12-22: `what-matters-most.md` went in increment 2.8c, und
 rows its passages waited on had landed; the claims no row carries were dropped under the orchestrator's rulings D12 and
 W1 of 2026-12-22, and git history keeps the file at a83dfce.) `state-options.md` goes once its federal default profile
 and its tracker's Colorado values are in the state facts files; its v1 schema stays in history on `experiment-1`.
-`hr1/HR1-Impact-Summary.md` gives way to a short extract of the statute sections HourKeep relies on. The two Code for
-America blueprint summaries move to `docs/domain/prior-art/` with a note that they predate the rule, and each error
-already found in them gets a dated correction. Decision record 0006 sets out the whole restructure and where each file
-goes, and the delivery plan lists the passages each increment moves.
+`hr1/HR1-Impact-Summary.md` goes once its claims are checked against the rows, and those no row covers go with it.
+(Corrected 2026-12-29: said "gives way to a short extract of the statute sections HourKeep relies on"; decision record
+0037.) The two Code for America blueprint summaries move to `docs/domain/prior-art/` with a note that they predate the
+rule, and each error already found in them gets a dated correction. Decision record 0006 sets out the whole restructure
+and where each file goes, and the delivery plan lists the passages each increment moves.
 
 Three groups of stored copies go too, each replaced by something verbatim. The copies of Public Law 119-21 in `hr1/`,
 which a formatter rewrote in November 2025, give way to GovInfo's text of the law, stored as served, along with the list
@@ -463,6 +464,8 @@ the four sections of `supporting-regs/` that increments 2.1 and 2.5 store first 
 copy of a source that states no license differs from the stored one, as the blueprint PDFs might, it is not stored:
 the old entry's `note` gives the address, the time and the fresh copy's hash, and increment 3 decides whether copies
 stay at all.
+(Added 2026-12-29: the owner decided on 2026-12-28 that links replace the blueprint PDFs, in increment 3a; decision
+record 0037.)
 
 ### State facts
 
