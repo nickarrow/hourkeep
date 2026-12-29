@@ -174,8 +174,12 @@ every page names the person, the month and the page number, so loose pages still
 A person can also call their Medicaid office and talk the caseworker through the package. (Decided, 2026-10-16.) So
 its first page summarizes it and names the HourKeep release that made it, every page and document is numbered, and
 what the person sees on screen matches the printout page for page. (Proposed, 2026-10-16.) It ends with a plain
-signature and date line, not an attestation, because from 2028 a sworn statement of medical frailty can be accepted
-only once per period of enrollment (42 CFR 435.557(f)(1)(ii)). Before a file with personal details is saved, HourKeep
+signature and date line, not an attestation, because the package states no one's status (Corrected 2026-12-29: said
+"because from 2028 a sworn statement of medical frailty can be accepted only once per period of enrollment (42 CFR
+435.557(f)(1)(ii))"; Taylor v. Kennedy vacated the limit of once per period of enrollment in that paragraph on
+2026-12-28, by HourKeep's reading of its order, and the line stays; the owner's answer of 2026-12-28; full review
+2026-12-29, sources S2 and fix checks S2, N2 and S1.)
+Before a file with personal details is saved, HourKeep
 says what is in it. (Proposed, carried from v1's export decision, ADR-0006 on `experiment-1`.)
 
 ### Keeping records safe
@@ -307,7 +311,12 @@ the medically frail definition requiring that a condition significantly impair a
 CMS from applying them to the states that sued, Colorado among them, and dismissed the case, with the time to appeal
 running to December 28, 2026 by default (Corrected 2026-11-04: said "with the time to appeal running to December 28,
 2026"; decision record 0014.); Taylor v. Kennedy in Maryland (L1-12), in which the court on December 28, 2026 vacated
-provisions on medical frailty and on verification, by its docket text, in an order HourKeep has not read (Corrected
+the definition's impairment words, the stable recovery carve-out, the 12-month limit on the records used to verify
+medical frailty and, from 2028, the limit of one sworn statement per period of enrollment, by HourKeep's reading of its
+order and memorandum opinion, whose reach is an open question, as is whether that last paragraph's permission to accept
+a statement falls with its limit (Corrected 2026-12-29: said "provisions on medical frailty
+and on verification, by its docket text, in an order HourKeep has not read"; read in
+docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40; decision record 0013.) (Corrected
 2026-12-28: said "still challenging the medically frail rules"; the owner's ruling of 2026-12-28; decision record 0036.)
 (Corrected 2026-10-29: said "the Massachusetts v. Oz summary judgment hearing on October 22, 2026
 (research L1-11), and Taylor v. Kennedy in Maryland (L1-12), both challenging the medically frail rules"; decision

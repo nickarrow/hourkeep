@@ -40,8 +40,10 @@ export interface PolicyProfile {
    * Known interpretive risks: the MAGI-household reading of § 435.552(f); the "whether or not consecutive" reading
    * of § 435.556(a)(2); the medically-frail functional-impairment gate, which Massachusetts v. Oz vacated and set
    * aside on 2026-10-29, enjoining CMS from applying it to the plaintiff States, Colorado among them; whether the
-   * vacatur reaches the other States is an open question, and Taylor v. Kennedy, D. Md. 1:26-cv-03705, still
-   * challenges it. (Corrected 2026-10-29: said "the medically-frail functional-impairment gate, under challenge in
+   * vacatur reaches the other States is an open question, and Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated
+   * it on 2026-12-28. (Corrected 2026-12-29: said "still challenges it"; read in
+   * docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40.)
+   * (Corrected 2026-10-29: said "the medically-frail functional-impairment gate, under challenge in
    * Massachusetts v. Oz, whose summary judgment hearing was reset to 2026-10-22 by ECF 143, entered 2026-10-08.";
    * decision record 0013, L1-12; read in docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23
    * and :29, and docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:15.) The hearing was reset
@@ -139,7 +141,10 @@ export interface PolicyProfile {
   /**
    * PER-STATE, not a constant. Federally 2028-01-01 (§ 435.557(b)(2)(ii); for medical frailty, which
    * § 435.557(b)(2) excepts, from that date § 435.557(f)(1)(ii) lets the State accept a statement under penalty of
-   * perjury only once during the period of enrollment). (Corrected 2026-12-14: said "Federally 2028-01-01
+   * perjury only once during the period of enrollment, as printed; Taylor v. Kennedy vacated that limit on
+   * 2026-12-28). (Added 2026-12-29: as printed, and the vacatur; read in
+   * docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40; full review 2026-12-29,
+   * red team S5.) (Corrected 2026-12-14: said "Federally 2028-01-01
    * (§ 435.557(b)(2)(ii)), but"; read in docs/domain/sources/federal-register/C1-2026-11094.xml:49 and :109.) But
    * some States will require medical-frailty documentation from January 2027, and no single source settles which. A
    * list of eight, AR, ID,
@@ -302,7 +307,7 @@ The least-restrictive statutory floor. Safe to show any user, and honest as long
 | `unemploymentHardshipEffectuated` | false | requires State request + CMS approval |
 | `implementationDate` | 2027-01-01 | § 435.559(a) — 91 FR 33478. (b) is the election to go earlier |
 | `renewalInitiationLeadDays` | `{ min: 60, max: 90 }` | **Preamble, 91 FR 33416.** Note which way it cuts: CMS rejected an end-date trigger *because* a 60–90 day process would have pulled January 2027 renewals into review by November 2026. Choosing initiation instead pushes a user's first assessment **later** |
-| `documentationRequiredFrom` | 2028-01-01 | § 435.557(b)(2)(ii); for medical frailty, which § 435.557(b)(2) excepts, § 435.557(f)(1)(ii), which from that date lets the State accept a statement under penalty of perjury only once during the period of enrollment (Corrected 2026-12-14: said "§ 435.557(b)(2)(ii), **but"; read in docs/domain/sources/federal-register/C1-2026-11094.xml:49 and :109.), **but 2027-01-01 in some States, and no single source settles which.** A list of eight rests on one press report; AP names a different six; New Hampshire's RSA 126-AA:6 accepts medical frailty only on a clinician's certification; the tracker gives 2027-01 to nine. See the schema note on `documentationRequiredFrom`. (Corrected 2026-10-23: said "— **but 2027-01-01 in eight States**"; L4-13, L8-6.) |
+| `documentationRequiredFrom` | 2028-01-01 | § 435.557(b)(2)(ii); for medical frailty, which § 435.557(b)(2) excepts, § 435.557(f)(1)(ii), which from that date lets the State accept a statement under penalty of perjury only once during the period of enrollment, as printed, a limit Taylor v. Kennedy vacated on 2026-12-28 (Added 2026-12-29: as printed, and the vacatur; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40; full review 2026-12-29, red team S5.) (Corrected 2026-12-14: said "§ 435.557(b)(2)(ii), **but"; read in docs/domain/sources/federal-register/C1-2026-11094.xml:49 and :109.), **but 2027-01-01 in some States, and no single source settles which.** A list of eight rests on one press report; AP names a different six; New Hampshire's RSA 126-AA:6 accepts medical frailty only on a clinician's certification; the tracker gives 2027-01 to nine. See the schema note on `documentationRequiredFrom`. (Corrected 2026-10-23: said "— **but 2027-01-01 in eight States**"; L4-13, L8-6.) |
 | `goodFaithEffortExemptionThrough` | null | § 435.560. CMS expects ~10 States to request one |
 | `noncomplianceResponseDays` | 30 | § 435.558(a)(2) |
 | `noticeReceiptPresumptionDays` | 5 | § 435.558(c)(4) |

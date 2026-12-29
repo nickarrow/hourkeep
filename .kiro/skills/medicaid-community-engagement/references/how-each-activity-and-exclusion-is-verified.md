@@ -44,22 +44,18 @@ order of 2026-10-29 in Massachusetts v. Oz vacated and set aside in the plaintif
 are medically frail says what is in force.
 On 2026-12-28 a second court, in Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated "the challenged provisions of the
 Interim Final Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1), 435.557(f)(1)(ii),
-435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405", as the clerk wrote it in the docket text of entry 90, which the
-skill's watch list quotes. HourKeep has read only that docket text, and neither the order nor the memorandum opinion,
-entry 89, is stored. 91 FR 33405 holds passages on screening for a family caregiver, on a veteran's total disability
-rating and on medical frailty, and which of its words the order vacates is not known. No State is a party: the
-plaintiffs are five enrollees, six doctors' groups and medical societies, and the City of Columbus, by research L3's
-account, docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:125 to :127. Whether the order reaches anyone
-beyond its parties, in Colorado or elsewhere, and whether it is stayed, are not known, so the items still give the
-preamble as printed. The owner's working assumption, which rests on no statement by CMS about this ruling, is that the
-order reaches every state, and until the order is read a session tells no one that a provision is gone in their state. A
-session says HourKeep has not read the order and gives the person these next steps: if their condition is one the
-definition's five groups list, a substance use disorder among them even in recovery for 5 years or more, claim the
-medically frail exclusion; send the agency any record of the condition, whatever its age, and ask it to use the record;
-ask the agency to confirm the exclusion by the date on any letter; and until it does, keep a record of any hours and,
-where they can, find hours for each month. (Added 2026-12-28; docket text of Taylor v. Kennedy, entry 90, at the docket
-and watch check of 2026-12-28 from 19:18:13 UTC, not stored; research L3 on the parties; the owner's ruling of
-2026-12-28; the close-out's review of 2026-12-28, red team findings 1 to 4 and 11; decision record 0036.)
+435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405", by its order, docket entry 90. Its memorandum opinion, entry 89,
+cites 91 FR 33405 only for the sentence that States may not consider information older than 12 months when verifying
+medical frailty, so, as HourKeep reads the two, the page's passages on screening for a family caregiver and on a
+veteran's total disability rating stand. Whether the vacatur reaches every state, in CMS's practice, is an open
+question, and the topic on people who are medically frail says what is in force. (Corrected 2026-12-29: said "HourKeep
+has read only that docket text, and neither the order nor the memorandum opinion, entry 89, is stored." and "which of
+its words the order vacates is not known"; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38
+to :40 and docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:94, :234, :1372 and :1387; decision record
+0013.)
+(Added 2026-12-28; docket text of Taylor v. Kennedy, entry 90, at the docket and watch check of 2026-12-28 from 19:18:13
+UTC, not stored; research L3 on the parties; the owner's ruling of 2026-12-28; the close-out's review of 2026-12-28, red
+team findings 1 to 4 and 11; decision record 0036.)
 The rest of verification is elsewhere. Increment 2.6a's topic, how the state verifies, `how-the-state-verifies.md`,
 holds § 435.557(a) to (c) and the preamble's sections II.I.1 to II.I.4 on them: reliable information available to the
 State, the data sources the State identifies and its verification plan, when the State must seek more from the person,
@@ -149,7 +145,13 @@ CFR 435.554(c)(3), which cites paragraphs that do not exist?" and "What does hou
 CFR 435.554(c)(7)?" hold a working answer, which a session uses as `SKILL.md` and decision record 0023 set out; so do
 "Before 2028, must a State require a court order or other legal instrument to verify a guardian for the caregiver
 exclusion, or may it accept other information under 42 CFR 435.557(b)(2)(i)?" and "What makes documentation reasonably
-available under 42 CFR 435.557(b)(2)?", and none of the others holds one. (Corrected 2026-12-28: said "set out; none of
+available under 42 CFR 435.557(b)(2)?", and so, since 2026-12-29, does "Is a person's own statement information other
+than documentation under 42 CFR 435.557(b)(2), and must it be made under penalty of perjury?", restated in the topic on
+what a person may be asked for, which concerns § 435.557(b)(2), which excepts medical frailty, and does not answer the
+open question "From January 1, 2028, may a State accept a statement under penalty of perjury to verify medical frailty,
+and how often, where the vacatur of 42 CFR 435.557(f)(1)(ii) reaches?"; none of the others holds one. (Added 2026-12-29:
+the question on a person's own
+statement; full review 2026-12-29, cold reader B1.) (Corrected 2026-12-28: said "set out; none of
 the others holds one."; decision record 0036, whose drafts of these working answers the owner approved on 2026-12-28.)
 ## Verifying hours of work and caregiving
 The preamble gives a family caregiver's criteria as established at § 435.554(c)(3)(i)(A) through (C), while

@@ -56,8 +56,9 @@ cross-check.
   must meet the requirement, who is excluded, such as caregivers, veterans and SNAP households, and that it cannot be
   waived. Read it before answering those questions.
 - [People who are medically frail or have special medical needs](references/medically-frail-or-special-medical-needs.md):
-  who is medically frail after the 2026-10-29 court ruling, the State's list of conditions, and how the State
-  verifies the status. Read it before answering any question about those.
+  who is medically frail after the court rulings of 2026-10-29 and 2026-12-28, the State's list of conditions, and how
+  the State verifies the status. Read it before answering any question about those. (Corrected 2026-12-29: said "after
+  the 2026-10-29 court ruling"; decision record 0013.)
 - [Exceptions for a month: mandatory exceptions, and optional short-term hardship exceptions](references/mandatory-exceptions-and-short-term-hardship.md):
   mandatory exceptions (under 19, on Medicare, recently in jail or prison), optional hardship exceptions (a hospital
   stay, a disaster, high unemployment, medical travel) and how the state checks each. Read it before answering those.
@@ -162,11 +163,18 @@ When two sources disagree, this is the order. It comes from the epic design,
   restated in the topic on people who are medically frail; the injunctions, limited to the plaintiff states, say nothing
   of the vacatur's reach elsewhere and do not displace it; for a state using the hold harmless period, SMD 26-006
   narrows the question (Added 2026-12-10; full review 2026-12-10, red team R4-8 and rows R1-3.). On 2026-12-28, in
-  Taylor v. Kennedy, D. Md. 1:26-cv-03705, docket entry 90 vacated, by its docket text, "the challenged provisions of
-  the Interim Final Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1), 435.557(f)(1)(ii),
-  435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405"; HourKeep has not read the order, whose reach is not known, and
-  the opening prose of the topic files on people who are medically frail, on how the state verifies and on how each
-  activity and exclusion is verified says what a session does until it is read (Added 2026-12-28; docket text of entry
+  Taylor v. Kennedy, D. Md. 1:26-cv-03705, docket entry 90 vacated "the challenged provisions of the Interim Final Rule
+  at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1), 435.557(f)(1)(ii), 435.557(a)(vii), (viii), and
+  91 Fed. Reg. at 33405"; read with its memorandum opinion, entry 89, as HourKeep reads them, the order vacates the
+  impairment words, the stable recovery carve-out, the 12-month limit on claims and encounter data for medical frailty
+  and the limit of one sworn statement per period of enrollment from 2028, leaving open whether that paragraph's
+  permission to accept a statement falls with it, enjoins no one and has no State as a party,
+  so its reach is an open question, on which HourKeep holds a working answer, restated in the topic on people who are
+  medically frail (Corrected 2026-12-29: said "by its docket text," and "HourKeep has not read the order, whose reach is
+  not known, and the opening prose of the topic files on people who are medically frail, on how the state verifies and
+  on how each activity and exclusion is verified says what a session does until it is read"; read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40; decision record 0013.) (Added 2026-12-28;
+  docket text of entry
   90 at the docket and watch check of 2026-12-28, not stored; the close-out's review of 2026-12-28, red team finding 13;
   decision record 0036.). Where an order does not state its reach, or an order and its memorandum differ, the row quotes
   each and picks no side, and the question goes in `docs/domain/open-questions.md`. A ruling that upholds a provision

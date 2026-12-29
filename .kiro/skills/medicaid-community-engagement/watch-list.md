@@ -77,84 +77,100 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   increment 2.8a adds in the topic on outreach about the requirement, whose Recheck names an appeal, a stay or a new
   order in this case, or a ruling in Taylor v. Kennedy, on 42 CFR 435.554(c)(5). (Added 2026-12-21; full review
   2026-12-21, red team R4-10.)
-- Taylor v. Kennedy, Jr., D. Md. 1:26-cv-03705 (ledger L1-12), which challenges the words Massachusetts v. Oz vacated,
-  stable recovery in § 435.554(c)(5)(i)(B), and the 12-month limit and the one sworn statement of § 435.557(f)(1). Under
-  its order of 2026-10-14, entry 28, the government's cross-motion is due 2026-11-03 and the last brief 2026-12-02, with
-  no hearing set and no ruling promised before 2027-01-01
-  (`docs/domain/research/2026-10-16-policy/L3-statute-litigation.md`, lines 135 and 136). The government filed its
-  cross-motion on 2026-11-03 as entry 74, a motion to dismiss with, as entry 74.1, a memorandum in support of a
-  cross-motion to dismiss or for summary judgment; the last brief is still due 2026-12-02. (Added 2026-11-13; RECAP
-  docket check of 2026-11-13, entries 68 to 74 by their descriptions, not stored.) RECAP held no entry after entry 74 on
-  2026-11-14. (Added 2026-11-14; RECAP docket check of 2026-11-14, not stored.) On 2026-12-01 it held entries 75 to 83:
-  a clerk's notice, amicus filings, a motion to appear pro hac vice and the order granting it, all filed from 2026-11-05
-  to 2026-11-12, and the plaintiffs' reply of 2026-11-17, entry 83. None is an order on a challenged provision. (Added
-  2026-12-01; RECAP docket check of 2026-12-01, entries 75 to 83 by their descriptions, not stored.) Event: an order on
-  a challenged provision. Rows: `medically-frail-defined`, `medically-frail-impairment-phrase-vacated`,
-  `medically-frail-substance-use-disorder`, `stable-recovery-read-as-five-consecutive-years` and every row whose Note
-  says Taylor v. Kennedy still challenges its provision. (Corrected 2026-10-29: said "with no ruling promised before
-  2027-01-01 (ledger L1-12). Same reach as Massachusetts v. Oz, by the same inference."; ledger L1-12; decision record
-  0007.) A second check on 2026-12-01, at 21:44 UTC, found no entry after 83 and none filed from 2026-11-18. The only
-  Fourth Circuit docket under the names Taylor and Kennedy was filed on 2023-12-20, before the interim final
-  rule, so it is taken to be another case (an inference from its date; its docket was not opened). (Added 2026-12-01;
-  RECAP docket check of 2026-12-01, not stored.)
-  Rows also: `check-for-a-new-exclusion-before-each-more-frequent-check` and
-  `more-frequent-check-uses-all-reliable-information-before-asking`, on § 435.557(d)(2) and (d)(3), whose Recheck
-  names an order in this case or in Massachusetts v. Oz on § 435.557(a)(vii) or (a)(viii). (Added 2026-12-02; full
-  review 2026-12-01, corpus R3-2.)
-  On 2026-12-04 RECAP held entry 84, filed 2026-12-02, "Reply to Response to Motion", on the day the last brief was
-  due; that it is that brief is an inference from its date and entry 28's order, since RECAP gives no filer. No order
-  on a challenged provision. (Added 2026-12-04; RECAP docket check of 2026-12-04, not stored.)
+- Taylor v. Kennedy, Jr., D. Md. 1:26-cv-03705 (ledger L1-12), which challenged the words Massachusetts v. Oz vacated,
+  stable recovery in § 435.554(c)(5)(i)(B), and the 12-month limit and the one sworn statement of § 435.557(f)(1), and
+  whose order of 2026-12-28 vacated them. (Corrected 2026-12-29: said "which challenges"; read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40.) Under its order of 2026-10-14, entry 28,
+  the government's cross-motion is due 2026-11-03 and the last brief 2026-12-02, with no hearing set and no ruling
+  promised before 2027-01-01 (`docs/domain/research/2026-10-16-policy/L3-statute-litigation.md`, lines 135 and 136). The
+  government filed its cross-motion on 2026-11-03 as entry 74, a motion to dismiss with, as entry 74.1, a memorandum in
+  support of a cross-motion to dismiss or for summary judgment; the last brief is still due 2026-12-02. (Added
+  2026-11-13; RECAP docket check of 2026-11-13, entries 68 to 74 by their descriptions, not stored.) RECAP held no entry
+  after entry 74 on 2026-11-14. (Added 2026-11-14; RECAP docket check of 2026-11-14, not stored.) On 2026-12-01 it held
+  entries 75 to 83: a clerk's notice, amicus filings, a motion to appear pro hac vice and the order granting it, all
+  filed from 2026-11-05 to 2026-11-12, and the plaintiffs' reply of 2026-11-17, entry 83. None is an order on a
+  challenged provision. (Added 2026-12-01; RECAP docket check of 2026-12-01, entries 75 to 83 by their descriptions, not
+  stored.) Event: an order on a challenged provision. Rows: `medically-frail-defined`,
+  `medically-frail-impairment-phrase-vacated`, `medically-frail-substance-use-disorder`,
+  `stable-recovery-read-as-five-consecutive-years` and every row whose Note names Taylor v. Kennedy. (Corrected
+  2026-12-29: said "every row whose Note says Taylor v. Kennedy still challenges its provision"; read in
+  docs/domain/community-engagement-extract.md, whose Notes say so only inside Corrected fields since 2026-12-29.)
+  (Corrected 2026-10-29: said "with no ruling promised before 2027-01-01 (ledger L1-12). Same reach as Massachusetts v.
+  Oz, by the same inference."; ledger L1-12; decision record 0007.) A second check on 2026-12-01, at 21:44 UTC, found no
+  entry after 83 and none filed from 2026-11-18. The only Fourth Circuit docket under the names Taylor and Kennedy was
+  filed on 2023-12-20, before the interim final rule, so it is taken to be another case (an inference from its date; its
+  docket was not opened). (Added 2026-12-01; RECAP docket check of 2026-12-01, not stored.) Rows also:
+  `check-for-a-new-exclusion-before-each-more-frequent-check` and
+  `more-frequent-check-uses-all-reliable-information-before-asking`, on § 435.557(d)(2) and (d)(3), whose Recheck names
+  an order in this case or in Massachusetts v. Oz on § 435.557(a)(vii) or (a)(viii). (Added 2026-12-02; full review
+  2026-12-01, corpus R3-2.) On 2026-12-04 RECAP held entry 84, filed 2026-12-02, "Reply to Response to Motion", on the
+  day the last brief was due; that it is that brief is an inference from its date and entry 28's order, since RECAP
+  gives no filer. No order on a challenged provision. (Added 2026-12-04; RECAP docket check of 2026-12-04, not stored.)
   Such an order is also an event of the item on the open questions that hold a working answer or an understanding, the
   last on this list, for "Does the vacatur of the impairment words in the definition of medically frail reach the states
-  that did not sue, in CMS's practice?". (Added 2026-12-10; decision record 0023.)
-  Research L3 lists the 12-month window of § 435.557(a)(vii) and (a)(viii) among the case's claims, as well as that of
-  § 435.557(f)(1), the only one this item's first sentence names. (Added 2026-12-14; read in
-  docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:132.)
-  Rows also: `reliable-information-includes-claims-adjudicated-in-preceding-12-months`,
+  that did not sue, in CMS's practice?". (Added 2026-12-10; decision record 0023.) Research L3 lists the 12-month window
+  of § 435.557(a)(vii) and (a)(viii) among the case's claims, as well as that of § 435.557(f)(1), the only one this
+  item's first sentence names. (Added 2026-12-14; read in
+  docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:132.) Rows also:
+  `reliable-information-includes-claims-adjudicated-in-preceding-12-months`,
   `reliable-information-includes-encounter-data-for-preceding-12-months` and
-  `state-must-use-payroll-claims-and-encounter-data-even-if-systems-must-be-built`, the rows increment 2.6a adds on
-  § 435.557(a)(vii) and (a)(viii) and the preamble on them, whose Recheck names a ruling in this case on them. (Added
-  2026-12-14; read in the rows' Recheck in docs/domain/community-engagement-extract.md.)
-  On 2026-12-14 RECAP held entries 85 to 88, filed from 2026-12-03 to 2026-12-09: a motion for leave to file an amicus
-  brief, a disclosure statement, a response in opposition to that motion and a notice of administrative-record
-  materials. None is an order on a challenged provision, and RECAP held no entry after 88. (Added 2026-12-14; RECAP
-  docket check of 2026-12-14, entries 85 to 88 by their descriptions, not stored.)
-  Rows also:
+  `state-must-use-payroll-claims-and-encounter-data-even-if-systems-must-be-built`, the rows increment 2.6a adds on §
+  435.557(a)(vii) and (a)(viii) and the preamble on them, whose Recheck names a ruling in this case on them. (Added
+  2026-12-14; read in the rows' Recheck in docs/domain/community-engagement-extract.md.) On 2026-12-14 RECAP held
+  entries 85 to 88, filed from 2026-12-03 to 2026-12-09: a motion for leave to file an amicus brief, a disclosure
+  statement, a response in opposition to that motion and a notice of administrative-record materials. None is an order
+  on a challenged provision, and RECAP held no entry after 88. (Added 2026-12-14; RECAP docket check of 2026-12-14,
+  entries 85 to 88 by their descriptions, not stored.) Rows also:
   `state-must-provide-reasonable-modifications-where-necessary-to-avoid-discrimination-on-the-basis-of-disability`, the
   preamble row increment 2.6d adds on reasonable modifications, whose Recheck names a ruling in this case, or an appeal,
-  a stay or a new order in Massachusetts v. Oz. (Added 2026-12-20; full review 2026-12-19, red team R4-7.)
-  Rows also:
+  a stay or a new order in Massachusetts v. Oz. (Added 2026-12-20; full review 2026-12-19, red team R4-7.) Rows also:
   `preamble-says-state-implementing-medically-frail-exclusion-must-conduct-outreach-under-435-561`, the preamble row
   increment 2.8a adds in the topic on outreach about the requirement, whose Recheck names a ruling in this case, or an
   appeal, a stay or a new order in Massachusetts v. Oz, on 42 CFR 435.554(c)(5). (Added 2026-12-21; full review
-  2026-12-21, red team R4-10.)
-  On 2026-12-28 the docket gained entries 89 and 90, both filed that day and neither in RECAP: entry 89, "MEMORANDUM
-  OPINION. Signed by Chief Judge George Levi Russell, III on 12/28/2026.", and entry 90, whose docket text at
-  https://www.courtlistener.com/docket/74813673/90/taylor-v-kennedy-jr/ reads "ORDER granting 29 Motion for Summary
-  Judgment; denying 74 Cross MOTION to Dismiss or, in the Alternative, for Summary Judgment; denying as untimely 85
-  Motion for Leave to File Amicus Curiae Brief in Support of Defendants; directing that the remaining amici curiae's
-  Motions for Leave to File Briefs in Support of Plaintiffs' and Defendants' Cross-Motions for Summary Judgment (ECF
-  Nos. 30, 48, 63, 70, 79 ) are granted; directing that the the challenged provisions of the Interim Final Rule at 42
-  C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1), 435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91
-  Fed. Reg. at 33405 are vacated; directing the Clerk to close this case. Signed by Chief Judge George Levi Russell, III
-  on 12/28/2026." Entry 29 is the plaintiffs' motion and entry 74 the government's cross-motion, by the notes above.
-  HourKeep has not read the order or the opinion, and neither is stored, so which words the order vacates, its reach,
-  any stay and any separate judgment are not known; "435.557(a)(vii), (viii)" is as the clerk typed it, read as
-  § 435.557(a)'s items (vii) and (viii). The event of this item, an order on a challenged provision, has happened. The
-  owner ruled on 2026-12-28 that no row's Rule, State election or Sources changes until the order is read; the rows this
-  item names, and every row on these provisions, are read against the order then, and the item stays until they are. His
-  working assumption, and HourKeep's, is that this vacatur reaches every state and not only the parties, as HourKeep's
-  working answer on "Does the vacatur of the impairment words in the definition of medically frail reach the states that
-  did not sue, in CMS's practice?" treats the vacatur in Massachusetts v. Oz. It rests on no statement by CMS about this
-  ruling, and until the order is read a session acts on it only as the topic files' sentences on Taylor v. Kennedy say,
-  telling no one that a provision is gone in their state. The assumption becomes a working answer under decision record
-  0023 only once the order is read and shows which words it vacates. If the judgment was entered on 2026-12-28, any
-  party, the federal defendants among them, may file a notice of appeal within 60 days after it under Federal Rule of
-  Appellate Procedure 4(a)(1)(B), so by 2027-02-26 (an inference, from the rule as this list's items on Massachusetts v.
-  Oz read it; the rule was not re-read); a check on or after that day records what the docket held and does not say the
-  ruling can no longer be appealed, as decision record 0014 has it for Massachusetts v. Oz. (Added 2026-12-28; docket
-  text of Taylor v. Kennedy, entry 90, at the docket and watch check of 2026-12-28 from 19:18:13 UTC, not stored; the
-  owner's ruling of 2026-12-28; decision record 0036.)
+  2026-12-21, red team R4-10.) On 2026-12-28 the docket gained entries 89 and 90, both filed that day and neither in
+  RECAP: entry 89, "MEMORANDUM OPINION. Signed by Chief Judge George Levi Russell, III on 12/28/2026.", and entry 90,
+  whose docket text at https://www.courtlistener.com/docket/74813673/90/taylor-v-kennedy-jr/ reads "ORDER granting 29
+  Motion for Summary Judgment; denying 74 Cross MOTION to Dismiss or, in the Alternative, for Summary Judgment; denying
+  as untimely 85 Motion for Leave to File Amicus Curiae Brief in Support of Defendants; directing that the remaining
+  amici curiae's Motions for Leave to File Briefs in Support of Plaintiffs' and Defendants' Cross-Motions for Summary
+  Judgment (ECF Nos. 30, 48, 63, 70, 79 ) are granted; directing that the the challenged provisions of the Interim Final
+  Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1), 435.557(f)(1)(ii), 435.557(a)(vii), (viii),
+  and 91 Fed. Reg. at 33405 are vacated; directing the Clerk to close this case. Signed by Chief Judge George Levi
+  Russell, III on 12/28/2026." Entry 29 is the plaintiffs' motion and entry 74 the government's cross-motion, by the
+  notes above. HourKeep has not read the order or the opinion, and neither is stored, so which words the order vacates,
+  its reach, any stay and any separate judgment are not known; "435.557(a)(vii), (viii)" is as the clerk typed it, read
+  as § 435.557(a)'s items (vii) and (viii). The event of this item, an order on a challenged provision, has happened.
+  The owner ruled on 2026-12-28 that no row's Rule, State election or Sources changes until the order is read; the rows
+  this item names, and every row on these provisions, are read against the order then, and the item stays until they
+  are. His working assumption, and HourKeep's, is that this vacatur reaches every state and not only the parties, as
+  HourKeep's working answer on "Does the vacatur of the impairment words in the definition of medically frail reach the
+  states that did not sue, in CMS's practice?" treats the vacatur in Massachusetts v. Oz. It rests on no statement by
+  CMS about this ruling, and until the order is read a session acts on it only as the topic files' sentences on Taylor
+  v. Kennedy say, telling no one that a provision is gone in their state. The assumption becomes a working answer under
+  decision record 0023 only once the order is read and shows which words it vacates. If the judgment was entered on
+  2026-12-28, any party, the federal defendants among them, may file a notice of appeal within 60 days after it under
+  Federal Rule of Appellate Procedure 4(a)(1)(B), so by 2027-02-26 (an inference, from the rule as this list's items on
+  Massachusetts v. Oz read it; the rule was not re-read); a check on or after that day records what the docket held and
+  does not say the ruling can no longer be appealed, as decision record 0014 has it for Massachusetts v. Oz. (Added
+  2026-12-28; docket text of Taylor v. Kennedy, entry 90, at the docket and watch check of 2026-12-28 from 19:18:13 UTC,
+  not stored; the owner's ruling of 2026-12-28; decision record 0036.) (Added 2026-12-29: entries 89 and 90 were in
+  RECAP by 22:14 UTC on 2026-12-28 and are stored as docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.pdf
+  and -90.pdf, with their text extractions, and read. The order gives the memorandum opinion as its reasons, vacates the
+  challenged provisions the clerk's text names, enjoins no one and states no end date. Read with the memorandum, as
+  HourKeep reads them, it vacates the impairment words, the stable recovery carve-out, the 12-month limit of §
+  435.557(a)(vii), (a)(viii) and (f)(1) for verifying medical frailty, with the preamble's sentence on it at 91 FR
+  33405, and § 435.557(f)(1)(ii),
+  whose permission to accept a statement from 2028 may or may not fall with its limit, an open question, as
+  `taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out` and
+  `taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement` record, and the rows on those provisions
+  say what is in force where it reaches. The working assumption above is now the working answer of "Does the vacatur in
+  Taylor v. Kennedy reach every state, in CMS's practice?", in the owner's words of 2026-12-28. At the docket and watch
+  check of 2026-12-28 from 22:14 UTC the docket held no entry after 90. A federal party's time to appeal runs, by the
+  inference above, to 2027-02-26. Event, from now: a notice of appeal, a motion under Federal Rule of Appellate
+  Procedure 4(a)(4)(A), a request to stay or a new order, or a Fourth Circuit docket for the case. Rows also:
+  `taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out` and
+  `taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement`. Read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:18 and :38 to :41; decision record 0013.)
 - 2026-12-28: the time to appeal Massachusetts v. Oz ends for any party, 60 days after the judgment under Federal
   Rule of Appellate Procedure 4(a)(1)(B), unless another party's notice of appeal, a motion, an extension or a
   reopening gives more, so a check on or after that day records what the docket held and does not say the ruling
@@ -215,7 +231,10 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   whose limits entry 147 here upheld on Count II, so the two courts' rulings now differ on them. Under decision record
   0013 an order that vacates a provision governs within its reach, and that order's reach is not known until it is read;
   no row changes until then. (Added 2026-12-28; docket text of Taylor v. Kennedy, entry 90, at the docket and watch
-  check of 2026-12-28 from 19:18:13 UTC, not stored; the owner's ruling of 2026-12-28; decision record 0036.)
+  check of 2026-12-28 from 19:18:13 UTC, not stored; the owner's ruling of 2026-12-28; decision record 0036.) (Added
+  2026-12-29: the order is stored and read, and the rows on these provisions say what is in force where it reaches, as
+  `taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement` records; whether it reaches every state
+  is an open question; full review 2026-12-29, red team S6; decision record 0013.)
 - A motion to alter or amend the judgment in Massachusetts v. Oz under Federal Rule of Civil Procedure 59(e), due by
   2026-11-27, since the 28 days after the judgment end on Thanksgiving Day, or another motion that Federal Rule of
   Appellate Procedure 4(a)(4)(A) lists. A timely one would have the time to appeal run from the order disposing of the
@@ -428,7 +447,13 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   (`docs/domain/sources/cms/implementing-medical-frailty-deck-2026-09-08.txt`, lines 755 to 758). Event: guidance or
   a rule that allows it. Rows: `medically-frail-substance-use-disorder`,
   `stable-recovery-read-as-five-consecutive-years` and
-  `frailty-verification-uses-no-information-older-than-12-months`.
+  `frailty-verification-uses-no-information-older-than-12-months`. (Added 2026-12-29: on 2026-12-28 Taylor v. Kennedy
+  vacated, by HourKeep's reading of its order with its memorandum opinion, both the stable recovery carve-out this
+  look-back would verify and the 12-month limit it is an exception to, as
+  `taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out` and
+  `taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement` record, and the memorandum cites the
+  deck's look-back as showing that CMS can widen the window; read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:1502 to :1507; full review 2026-12-29, red team S6.)
 - A final rule on the IRS proposed rule at 91 FR 65494 on the premium tax credit bar (ledger L1-9), whose comments
   closed on 2026-11-30. (Corrected 2026-12-01: said "2026-11-30: comments close on the IRS proposed rule"; the date
   passed with no IRS document on the premium tax credit since, by the Federal Register's API, read 2026-12-01, not
@@ -1845,7 +1870,8 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
 - A published text, from CMS, a court or a state, that speaks to an open question holding a working answer or an
   understanding (decision record 0023). (Added 2026-12-26: a text from a state here means one from the person's own
   State, and it speaks only to that State's people; decision record 0036, which takes 2.10's call 6.)
-  Event: such a text on any of these: "Are the 5 days after which a notice of
+  Event: such a text on any of these: "Are the 5 days after which a
+  notice of
   noncompliance or a notice of action counts as received counted as calendar days?", "Is the date a notice of
   noncompliance is received the first of the 30 calendar days to answer it?", "Are the 10 days of advance notice and of
   reinstatement, and the 90 days to ask for a hearing, calendar days?", "Is a notice of noncompliance itself a notice of
@@ -1860,7 +1886,11 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   send the notice of noncompliance of 42 CFR 435.558 and give its 30 days?", "How long does a person whose denial or
   disenrollment was suspended in the hold harmless period stay enrolled?", "Must a state that elects the hold harmless
   period suspend every denial and disenrollment the period covers?" and "Are the hours for work calculated from income
-  under 42 CFR 435.552(e)(2)(ii) rounded, and how?". (Added 2026-12-28: and the 12 questions whose working answers the
+  under 42 CFR 435.552(e)(2)(ii) rounded, and how?". (Added 2026-12-29: and "Does the vacatur in Taylor v. Kennedy reach
+  every state, in CMS's practice?", whose working answer the owner approved on 2026-12-28, and "Is a person's own
+  statement information other than documentation under 42 CFR 435.557(b)(2), and must it be made under penalty of
+  perjury?", whose working answer he approved that day and which landed on 2026-12-29; decision record 0023.) (Added
+  2026-12-28: and the 12 questions whose working answers the
   owner approved on that day: "Before 2028, must a State require a court order or other legal instrument to verify a
   guardian for the caregiver exclusion, or may it accept other information under 42 CFR 435.557(b)(2)(i)?", "What makes
   documentation reasonably available under 42 CFR 435.557(b)(2)?", "Does the subtraction of 5 percentage points of the

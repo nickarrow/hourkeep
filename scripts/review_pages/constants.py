@@ -289,11 +289,17 @@ ORIENTATION = {
         "reaches the states that did not sue is an open question. What the six months in "
         "six-months-without-penalty-for-plaintiff-states cover is another open question, since the order and the "
         "memorandum, the court's written reasons, differ. On December 28, 2026, a second court, in Taylor v. Kennedy, "
-        "vacated provisions on medical frailty by its docket text. HourKeep has not read the order, and its reach is "
-        "not known. Whether a person is medically frail is the agency's determination."
+        "vacated the same words and three more provisions on medical frailty. Its rows, "
+        "taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out and "
+        "taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement, say which, as HourKeep reads the "
+        "order. Whether it reaches every state is an open question. Whether a person is medically frail is the "
+        "agency's determination."
     ),
     # (Added 2026-12-28: paragraph 1 gains its two sentences on Taylor v. Kennedy, before its last; the owner's ruling
     # of 2026-12-28; the close-out's review of 2026-12-28, red team finding 10; decision record 0036.)
+    # (Corrected 2026-12-29: paragraph 1 said "vacated provisions on medical frailty by its docket text. HourKeep has
+    # not read the order, and its reach is not known."; read in
+    # docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40; decision record 0013.)
     "mandatory-exceptions-and-short-term-hardship": (
         "This page holds the mandatory exceptions of 42 CFR 435.553. It also holds the optional hardship exceptions "
         "for a short time of 42 CFR 435.555. It holds the definitions the exceptions bring in, among them "
@@ -2946,9 +2952,11 @@ ORIENTATION = {
         "eligibility system and in the person's case record. It also includes information from electronic data sources "
         "the agency has found to be effective, as documented in its verification plan. It includes information from "
         "Federal agencies and other data sources provided through the electronic service set up by the Secretary. It "
-        "includes claims relevant to the person that were adjudicated in the preceding 12 months. They count whether "
-        "paid, pended or denied. And it includes encounter data, as relevant to the person, for the preceding 12 "
-        "months. These four are in the rows after it. The agency must identify data sources that provide reliable "
+        "includes claims relevant to the person that were adjudicated in the preceding 12 months, as printed. They "
+        "count whether paid, pended or denied. And it includes encounter data, as relevant to the person, for the "
+        "preceding 12 months, as printed. As HourKeep reads a court's order, those 12 months are set aside for medical "
+        "frailty where the order reaches, as a later paragraph says. These four are in the rows after it. The agency "
+        "must identify data sources that provide reliable "
         "information. It must document its policies and procedures for verifying compliance. It does so in its "
         "verification plan under 42 CFR 435.945(j). It must ask for and use information from the data sources it "
         "identifies and documents. These are in state-must-identify-data-sources-of-reliable-information and the rows "
@@ -2981,8 +2989,9 @@ ORIENTATION = {
         "ruling that upholds a provision changes no row. The memorandum describes them as limits for verifying medical "
         "frailty. But the definition's opening words reach every verification under §§ 435.550 through 435.563, and "
         "the rows pick no side on that description. On December 28, 2026, the court in Taylor v. Kennedy, D. Md. "
-        "1:26-cv-03705, vacated (a)(vii) and (a)(viii) by its docket text, and HourKeep has not read the order. Its "
-        "reach is not known. The rows' Notes say where each suit stood at the docket check of December 14, 2026. "
+        "1:26-cv-03705, vacated the 12-month limit of (a)(vii) and (a)(viii) for verifying medical frailty, as "
+        "HourKeep reads its order. Whether it reaches every state is an open question. The rows' Notes say where "
+        "Massachusetts v. Oz stood at the docket check of December 14, 2026. "
         "Which date the 12 months of claims and encounter data count back from is an open question.\n\n"
         "Paragraph (b)(2) names two cases. In the first, there is no reliable information available to the State. In "
         "the second, that information is not reasonably compatible with what was provided by or on behalf of the "
@@ -3076,6 +3085,12 @@ ORIENTATION = {
     # decision record 0027.)
     # (Corrected 2026-12-28: paragraph 5 said "Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the 12
     # months."; the owner's ruling of 2026-12-28; decision record 0036.)
+    # (Corrected 2026-12-29: paragraph 5 said "vacated (a)(vii) and (a)(viii) by its docket text, and HourKeep has not
+    # read the order. Its reach is not known. The rows' Notes say where each suit stood at the docket check of December
+    # 14, 2026."; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40; decision record
+    # 0013.) (Corrected 2026-12-29: paragraph 1 said "adjudicated in the preceding 12 months. They count whether paid,
+    # pended or denied. And it includes encounter data, as relevant to the person, for the preceding 12 months.";
+    # full review 2026-12-29, cold reader S1.)
     "what-a-person-may-be-asked-for": (
         "This page holds the rules on what a person may be asked for when the State verifies Medicaid eligibility. "
         "They are in 42 CFR 435.952(b), (c) and (d). The page also holds § 435.948, on financial information the "
@@ -3644,9 +3659,9 @@ ORIENTATION = {
         "excluded-status-not-rechecked-between-renewals-without-new-information. For a permanent rating, States must "
         "rely on VA's finding that the condition is not likely to improve, in "
         "permanent-total-disability-rating-relied-on-and-not-reverified-once-verified. Once it is verified, they must "
-        "not reverify it. On December 28, 2026, a court in Taylor v. Kennedy vacated provisions at 91 FR 33405, the "
-        "page these veteran rows cite, by its docket text. HourKeep has not read the order, and its reach is not "
-        "known.\n\n"
+        "not reverify it. On December 28, 2026, a court in Taylor v. Kennedy vacated a sentence at 91 FR 33405, the "
+        "page these veteran rows cite. That sentence is on the age of records for medical frailty. As HourKeep reads "
+        "the order, the passages on veterans stand.\n\n"
         "The preamble says federal civil rights rules for people with disabilities must be observed throughout, in "
         "state-must-provide-reasonable-modifications-where-necessary-to-avoid-discrimination-on-the-basis-of-"
         "disability. So must federal privacy protections. It names three laws. They are section 504 of the "
@@ -3810,6 +3825,9 @@ ORIENTATION = {
     ),
     # (Added 2026-12-28: paragraph 20 gains its last two sentences, on Taylor v. Kennedy; the owner's ruling of
     # 2026-12-28; the close-out's review of 2026-12-28, red team finding 10; decision record 0036.)
+    # (Corrected 2026-12-29: paragraph 20 said "vacated provisions at 91 FR 33405, the page these veteran rows cite, by
+    # its docket text. HourKeep has not read the order, and its reach is not known."; read in
+    # docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:94, :234, :1372 and :1387; decision record 0013.)
     "outreach-about-the-requirement": (
         "This page holds outreach about the Medicaid work requirements, also called community engagement. Outreach "
         "here is the notice of the requirement that the State must send under 42 CFR 435.561. The rule calls it an "
@@ -4302,7 +4320,9 @@ ORIENTATION_QUESTIONS = {
         "sue, in CMS's practice?",
         "Which describes the six months in Massachusetts v. Oz: the order's bar on penalties for errors or delays in "
         "implementing the rule, or the memorandum's stay of enforcement for decisions on medical frailty?",
+        "Does the vacatur in Taylor v. Kennedy reach every state, in CMS's practice?",
     ),
+    # (Added 2026-12-29: the third question, which the orientation's paragraph 1 now names; decision record 0013.)
     "mandatory-exceptions-and-short-term-hardship": (
         "Is a person enrolled in part B solely for coverage of immunosuppressive drugs enrolled for benefits under "
         "part B for the Medicare exception?",
@@ -4473,6 +4493,7 @@ ORIENTATION_QUESTIONS = {
         "not define?",
     ),
     "how-the-state-verifies": (
+        "Does the vacatur in Taylor v. Kennedy reach every state, in CMS's practice?",
         "Which date do the 12 months of claims and encounter data in 42 CFR 435.557(a)(vii) and (a)(viii) count back "
         "from?",
         "What makes the State's reliable information reasonably compatible with what a person says under 42 CFR "
@@ -4485,6 +4506,8 @@ ORIENTATION_QUESTIONS = {
         "Until when may a State accept other information to verify a dependent's relationship for the travel hardship "
         "when documentation is reasonably available?",
     ),
+    # (Added 2026-12-29: the first question, which the orientation's paragraph 5 now names first; decision record
+    # 0013.)
     "what-a-person-may-be-asked-for": (
         "What makes the State's reliable information reasonably compatible with what a person says under 42 CFR "
         "435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?",

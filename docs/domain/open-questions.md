@@ -779,7 +779,92 @@ answer where it holds a working answer; they restate its title and fields for po
   the working answer above treats entry 148. It rests on no statement by CMS about this ruling, and until the order is
   read a session acts on it only as the topic files' sentences on Taylor v. Kennedy say, telling no one that a provision
   is gone in their state. The working answer and the plain fields stand as they are until the order is read; the owner's
-  ruling of 2026-12-28; decision record 0036.)
+  ruling of 2026-12-28; decision record 0036.) (Added 2026-12-29: the order and memorandum opinion of Taylor v. Kennedy
+  are stored and read; the order vacates the same words, names no party to which the vacatur is limited and enjoins no
+  one, and whether that vacatur reaches every state is the open question "Does the vacatur in Taylor v. Kennedy reach
+  every state, in CMS's practice?"; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40.)
+
+### Does the vacatur in Taylor v. Kennedy reach every state, in CMS's practice?
+
+- Plain question: Does CMS apply the Maryland court's ruling on the medically frail rules in every state?
+- Summary: People who are medically frail are excluded from the work requirement. In December 2026 a federal court in
+  Maryland set aside four of the rule's provisions on them. They include the words requiring a condition to impair a
+  person's ability to comply, and the 5-year recovery carve-out. They also include a 12-month limit on the records a
+  state checks and the limit on sworn statements from 2028. No state was a party, and CMS could settle whether the
+  ruling applies everywhere.
+- Plain working answer: HourKeep treats the parts of the rule the Maryland court set aside as gone in every state. This
+  answer is HourKeep's own, not published by CMS, and gives way when CMS or another source publishes an answer.
+- Why it is open: the sources are silent. On 2026-12-28, in Taylor v. Kennedy, D. Md. 1:26-cv-03705, docket entry 90
+  vacated the challenged provisions of the rule at 42 CFR 435.554(c)(5)(i) and (c)(5)(i)(B), 435.557(a)(vii), (a)(viii),
+  (f)(1) and (f)(1)(ii) and 91 FR 33405, naming no party to which the vacatur is limited and enjoining no one. No State
+  is a party, and no stored source says how CMS applies the vacatur.
+- Who can answer: CMS
+- Raised: 2026-12-29, by rows taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out,
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement, medically-frail-defined,
+  medically-frail-blind-or-disabled, medically-frail-disabling-mental-disorder,
+  medically-frail-disability-impairing-daily-living, medically-frail-serious-or-complex-condition,
+  medically-frail-substance-use-disorder, stable-recovery-read-as-five-consecutive-years,
+  frailty-verified-first-from-reliable-information, one-sworn-statement-per-period-of-enrollment-from-2028,
+  frailty-verified-at-first-renewal-after-sworn-statement, second-frailty-claim-after-sworn-statement-needs-other-proof,
+  frailty-verification-uses-no-information-older-than-12-months, frailty-checked-in-state-records-before-person-asked,
+  reliable-information-includes-claims-adjudicated-in-preceding-12-months and
+  reliable-information-includes-encounter-data-for-preceding-12-months
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 "IT IS FURTHER ORDERED that the challenged provisions of the Interim Final"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:96 "(collectively, the “challenged provisions”)"
+- Working answer: 2026-12-28: HourKeep treats the provisions Taylor v. Kennedy vacated as gone in every state, as its
+  maintainer decided on 2026-12-28, resting on the order, which limits its vacatur to no party, and on no statement by
+  CMS about this ruling.
+- Error direction: dangerous
+- Next step: If your condition is in one of the five groups, including a substance use disorder in recovery, claim the
+  medically frail exclusion and ask the agency to confirm it by the date on any letter. Send any records of your
+  condition you have, however old, and if they are all more than a year old, also ask your doctor for a current one.
+  Until the agency confirms, keep a record of any hours and, where you can, find hours for each month.
+- Note: The order names paragraphs, and which words of each it vacates is HourKeep's reading of the order with its
+  memorandum opinion, as taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out and
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement say. The plaintiffs are five people
+  enrolled in Medicaid, six medical organizations and the City of Columbus
+  (docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:18 to :24, p. 1). Whether vacatur under 5 U.S.C.
+  706(2) binds CMS as to people and States that were not parties is a legal question this corpus does not answer.
+  Getting it wrong could go either way: a person in one of the five groups, or with a substance use disorder in recovery
+  5 years or more, told the vacated provisions still apply, may meet a requirement that does not apply to them, and one
+  told they are gone, where CMS still applies them, may not meet one that does. The impairment words were also vacated
+  in Massachusetts v. Oz, whose reach is the open question "Does the vacatur of the impairment words in the definition
+  of medically frail reach the states that did not sue, in CMS's practice?". CMS's letter SMD 26-006, of 2026-11-13,
+  predates this order and cites only Massachusetts v. Oz on a portion of the regulations vacated by a court
+  (docs/domain/sources/cms/smd-26-006.txt:86 to :88). The working answer is the owner's words, approved on 2026-12-28,
+  and the next step his, approved on 2026-12-29 with two additions put to him that day. The court in Massachusetts v. Oz
+  upheld the 12-month limit and the limit on statements, and
+  under decision record 0013 a ruling that upholds a provision changes no row. Whether a person is medically frail is
+  the agency's determination.
+
+### From January 1, 2028, may a State accept a statement under penalty of perjury to verify medical frailty, and how often, where the vacatur of 42 CFR 435.557(f)(1)(ii) reaches?
+
+- Plain question: From 2028, may a state still take a sworn statement that someone is medically frail, and how often?
+- Summary: Before 2028 a state may take a sworn statement each time it checks whether a person is medically frail. The
+  rule allowed one from 2028 only once per period of enrollment. In December 2026 a federal court set aside its limits.
+  Neither its order nor its written ruling says whether the permission itself stands. CMS could settle whether, and how
+  often, a state may take one.
+- Why it is open: the sources are silent. Taylor v. Kennedy's order of 2026-12-28 vacates the challenged provisions of
+  the rule at 42 CFR 435.557(f)(1)(ii), which its memorandum opinion describes as the limits on the use of
+  self-attestation beginning January 1, 2028, and neither says whether the paragraph's permission to accept a statement
+  under penalty of perjury from that date falls with its limit. Paragraph (f)(1)(i) speaks only before that date, and §
+  435.557(b)(2) excepts medical frailty.
+- Who can answer: CMS
+- Raised: 2026-12-29, by rows taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement,
+  frailty-documentation-or-sworn-statement-before-2028 and one-sworn-statement-per-period-of-enrollment-from-2028
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:108 "Before January 1, 2028, when there is no reliable information available to the State"
+- Source: docs/domain/sources/federal-register/C1-2026-11094.xml:109 "Beginning on January 1, 2028, the agency may accept a statement or other information provided under penalty of perjury"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:94 "and (4) the limits on the use of self-attestation beginning"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:95 "January 1, 2028, to verify medically frail status"
+- Note: No working answer is held, since 2028 is a year away. § 435.557(b)(2), on documentation and other information,
+  excepts medical frailty, as the open question "Is a person's own statement information other than documentation under
+  42 CFR 435.557(b)(2), and must it be made under penalty of perjury?" notes. The rows quote the order and the
+  memorandum and pick no side. Getting it wrong could go either way: a person told a State may take only one sworn
+  statement, or none, may gather documents it would not ask for, and one told it must take a statement each time may not
+  send what a State asks for. Whether a statement is sufficient is the agency's determination.
 
 ### Which describes the six months in Massachusetts v. Oz: the order's bar on penalties for errors or delays in implementing the rule, or the memorandum's stay of enforcement for decisions on medical frailty?
 
@@ -3863,7 +3948,14 @@ answer where it holds a working answer; they restate its title and fields for po
   435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405", the clerk's "435.557(a)(vii), (viii)" read as the paragraphs this
   question names; HourKeep has not read the order, whose reach is not known, so this question and its fields stand until
   it is read, and the topic file on how the state verifies says what a session does until then; the owner's ruling of
-  2026-12-28; the close-out's review of 2026-12-28, red team finding 13; decision record 0036.)
+  2026-12-28; the close-out's review of 2026-12-28, red team finding 13; decision record 0036.) (Added 2026-12-29: by
+  HourKeep's reading of Taylor v. Kennedy's order of 2026-12-28 with its memorandum opinion, the order vacates the words
+  of (a)(vii) and (a)(viii) that limit claims and encounter data to the preceding 12 months for verifying medical
+  frailty, so where that vacatur reaches there are no 12 months to count back from for medical frailty, and the question
+  stands for every other verification; the question stays open while that reach is the open question "Does
+  the vacatur in Taylor v. Kennedy reach every state, in CMS's practice?"; read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:89 to :96.)
 
 ### What makes the State's reliable information reasonably compatible with what a person says under 42 CFR 435.557, and does the rule for income in 42 CFR 435.952(c)(1) reach hours?
 
@@ -4053,6 +4145,9 @@ answer where it holds a working answer; they restate its title and fields for po
   person's own statement is either kind, or must be made under penalty of perjury. CMS gives such statements as
   examples: its slides before 2028, and its verification template for family caregivers. The answer decides if someone
   with no papers can use their word, and CMS, or Colorado's HCPF for Colorado, could settle it.
+- Plain working answer: Before 2028, HourKeep says a state may accept a person's own statement under penalty of perjury
+  as other proof. It does not say a state must, and says the agency decides what a statement must hold. This answer is
+  HourKeep's own, not published by CMS, and gives way when CMS or another source publishes an answer.
 - Why it is open: the sources are silent. 42 CFR 435.557(b)(2)(i) and (b)(2)(iii)(A) name other information and
   information other than documentation without saying whether a person's own statement is either, and
   (b)(2)(iii)(B) lets the agency set criteria for what is sufficient. Narrowed on 2026-12-14 by
@@ -4080,6 +4175,15 @@ answer where it holds a working answer; they restate its title and fields for po
 - Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:536 "self declaration under penalty of perjury) when there is no reliable information available to the"
 - Source: docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:557 "Prior to 2028, states may accept self declaration under penalty of perjury in"
 - Source: docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:38 "the State may require a statement provided under penalty of perjury that includes the relationship to the person to whom assistance"
+- Working answer: 2026-12-28: Before January 1, 2028, HourKeep says a State may accept a person's own statement under
+  penalty of perjury as other information, which CMS's overview deck gives as an example on its slides 33 and 34,
+  resting on 42 CFR 435.557(b)(2)(i) and that deck. It does not say that a State must accept a statement, or that one
+  not made under penalty of perjury will do, and from 2028 it says the agency decides; the agency may set what a
+  statement must hold to be sufficient, resting on 42 CFR 435.557(b)(2)(iii)(B).
+- Error direction: dangerous
+- Next step: Send the agency the papers you have, by the date on its request. Ask the agency whether it will take your
+  own statement for anything you cannot show with papers, and what the statement must say. Make any statement in the
+  form the agency asks for, such as one signed under penalty of perjury.
 - Note: The deck is agency guidance. Its slides 33 and 34 give the example for the years before 2028, and of the third
   step of its hierarchy slide 34 says docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:559 "States must
   accept other information when no" :560 "documentation is reasonably available (regardless of the year)." with no

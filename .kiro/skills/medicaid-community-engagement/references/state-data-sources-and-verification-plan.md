@@ -90,7 +90,13 @@ information other than documentation under 42 CFR 435.557(b)(2), and must it be 
 the topic on how the state verifies raised first and a line of CMS's verification plan supplement narrowed. They also
 rely on "Before 2028, does the limit on documentation in 42 CFR 435.952(c)(2)(ii) reach a State that requires
 documentation under 42 CFR 435.557(b)(2)(i)?", which the topic on how the state verifies raised first and the
-supplement's question on paper documentation narrowed. None of these questions holds a working answer.
+supplement's question on paper documentation narrowed. Of these, "Is a person's own statement information other than
+documentation under 42 CFR 435.557(b)(2), and must it be made under penalty of perjury?" holds a working answer,
+restated in the topic on what a person may be asked for; that question concerns § 435.557(b)(2), which excepts medical
+frailty, and does not answer the open question "From January 1, 2028, may a State accept a statement under penalty of
+perjury to verify medical frailty, and how often, where the vacatur of 42 CFR 435.557(f)(1)(ii) reaches?". The others
+hold none. (Corrected 2026-12-29: said "None of these questions holds a working answer."; full review 2026-12-29, cold
+reader B1.)
 ## The federal data service
 The stored sources are silent on when information from any source, the National Student Clearinghouse and VA data among
 them, first became available through the service, which starts the 12 months of § 435.557(e)(1), and these items give no

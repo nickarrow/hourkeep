@@ -1032,6 +1032,61 @@ challenges a provision left for the later fix; the preamble page's rows not name
 after his change D took it to 12.3, to "when a person can get no papers", within the checker's grade, sentence and word
 limits; and the moved renewal sentences' joining words. Every check was made by an AI agent.)
 
+(Done 2026-12-29, on the branch fix-taylor-v-kennedy-order, a fix outside an increment: Taylor v. Kennedy, D. Md.
+1:26-cv-03705, read into the rows. Its order of 2026-12-28, docket entry 90, and memorandum opinion, entry 89, reached
+RECAP between 19:21 and 22:14 UTC that day and are stored under docs/domain/sources/courts/ by the branch's first
+commit, 4414df6, after a docket and watch check from 22:14 to 22:23 UTC that found nothing new. The plan for this fix
+went to the owner in the message of 2026-12-28T22:46:55Z, and he answered "yes to all." at 2026-12-28T23:56:13Z, taking
+its six calls on the order as recommended: read the order's list of paragraphs with the memorandum's definition of the
+challenged provisions, labeled as HourKeep's reading, with no open question on which words fall; a new open question,
+"Does the vacatur in Taylor v. Kennedy reach every state, in CMS's practice?", whose working answer is his words of that
+message; an open question on statements under penalty of perjury from 2028, with no working answer, and a dated
+correction of the design's reason for the package's plain signature line, the line kept; the working answer he approved
+on 2026-12-28 on a person's own statement landed; the rows that explain the vacated carve-out and the 12 months kept,
+each Rule marked; and the stored filings committed on their own before the fix. The message also said the fix would get
+the full review. The review raised four calls, put to him at 2026-12-29T01:11:49Z with a
+correction to the second at 01:20:01Z, and he answered "yes to all" at 01:43:06Z: the permission of 42 CFR
+435.557(f)(1)(ii) to accept a statement from 2028 is an open question on which no row picks a side, since the order
+vacates "the challenged provisions" at that paragraph, the memorandum describes them as the limits on self-attestation
+from 2028, and neither says whether the permission falls, which goes past his first call for that one paragraph and
+widens the 2028 question to "From January 1, 2028, may a State accept a statement under penalty of perjury to verify
+medical frailty, and how often, where the vacatur of 42 CFR 435.557(f)(1)(ii) reaches?"; the signature line's reason in
+docs/design.md and docs/content-standard.md is now "because the package states no one's status", the content standard's
+change his under decision record 0012; his next step gains "by the date on any letter" and "and if they are all more
+than a year old, also ask your doctor for a current one"; and three older lines in other topics that say none of their
+questions holds a working answer, when one does, go to a separate fix. In all, 2 court rows were added,
+taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out and
+taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement, and 26 rows changed, 16 of them in their
+Rule, each change in a dated Corrected field; the open-question headings went from 113 to 115 and the working answers
+from 26 to 28. How decision record 0013 was read: where an order lists whole paragraphs and calls what it vacates by its
+memorandum's defined term, the order is read with the memorandum, and that is not a case of an order and its memorandum
+saying different things; the 12-month limit of § 435.557(a)(vii) and (a)(viii) is read as vacated for verifying medical
+frailty only, as the memorandum describes it, the paragraphs standing as printed for any other verification. Review, on
+the uncommitted tree, against the full review's five mandates and then two fix checks: against the sources, GPT-5.6 Sol,
+1 blocking (the once-only row's State election still saying the limit holds) and 3 should fix; against the mechanism,
+GPT-5.6 Sol, 1 blocking (a plain question at grade 13.4, which the orchestrator's own checker runs had hidden by
+filtering their output with a phrase the error also held, so its earlier record that both checkers exited 0 was false)
+and 2 should fix and 1 note; red team, Claude Opus 5.5, 1 blocking (the 12 months struck for every verification), 8
+should fix and 10 notes; cold reader, GPT-5.6 Sol, 2 blocking (introductions saying no listed question holds a working
+answer; the State election again) and 4 should fix and 2 notes; do it, Claude Opus 5.5 in a scratch clone, both checkers
+and both suites green, the extractions and the refetched PDFs matching, 1 should fix and 2 notes; a fix check, Claude
+Opus 5.5, 0 blocking, 6 should fix and 7 notes; and a fix check, GPT-5.6 Sol, 1 blocking (the (f)(1)(ii) call, which
+went to the owner), 2 should fix and 1 note. Every finding was opened in the file; all were fixed but these, each left
+for the reason given: the hardship row's sentence on the 12 months, right once the reading is narrowed to medical
+frailty; a swap of start-here rows, since decision record 0036's rule picks them, the two court rows being named in the
+orientation instead; rule-extract.md's list of frailty provisions, whose 12-month window is the frailty one; the
+manifest's fetch commands writing headers into a folder git ignores, a true record of what ran, as entry 152's on main
+is; the Recheck fields that say "a ruling in Taylor v. Kennedy", read as covering a further ruling; the passed date "by
+2026-12-28" in sentences on Massachusetts v. Oz, which predate this fix; and the three stale lines above, for their own
+fix. Judgment calls made without asking: the two new questions' plain questions and summaries, and the reach question's
+plain working answer, in the orchestrator's words; the sentence in renewals-every-6-months.md that the close-out's
+review flagged as repeating the one before it left, as it turns on which groups that question covers and not on this
+order; the four group rows' Rules extended rather than only medically-frail-defined's, from the review; the reach
+question's Raised naming every row whose Rule says the reach is open; and lines rewrapped only by pushing overflow down
+within the edited field, item or paragraph. A narrow check of this entry, the commit message and the edits made after
+the last fix check, GPT-5.6 Sol, found 3 should fix, each opened in the file and fixed: the sixth call above, the
+judgment calls and the fix checks' order in the message. Every check was made by an AI agent.)
+
 ### Needs from you
 
 Approval of the decision record, which covers the retirements and moves in increments 2 to 4. (Approved 2026-10-23:

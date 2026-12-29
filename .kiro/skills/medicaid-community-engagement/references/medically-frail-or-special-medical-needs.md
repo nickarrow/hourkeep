@@ -2,12 +2,13 @@
 
 This file holds the skill's rule items for one topic of the corpus: the exclusion in 42 CFR 435.554(c)(5) for a
 person who is medically frail or otherwise has special medical needs, what a federal court ordered about it on
-2026-10-29, the definitions of blind and disabled in section 1614 of the Social Security Act that it incorporates, the
-State's list of conditions, and how the State verifies the status under 42 CFR 435.557(f). Each item restates one row
-of `docs/domain/community-engagement-extract.md` in short form, and where an item and its row differ, the row wins.
-Paths that begin with docs/ are from the repository root, not from this skill's folder. Each item ends with its row's
-identifier in square brackets and the row's citation. In these items, the requirement is the community engagement
-requirement, and a person the rule excludes from it is what the rule calls a specified excluded individual.
+2026-10-29 and another on 2026-12-28, the definitions of blind and disabled in section 1614 of the Social Security Act
+that it incorporates, the State's list of conditions, and how the State verifies the status under 42 CFR 435.557(f).
+Each item restates one row of `docs/domain/community-engagement-extract.md` in short form, and where an item and its row
+differ, the row wins. Paths that begin with docs/ are from the repository root, not from this skill's folder. Each item
+ends with its row's identifier in square brackets and the row's citation. In these items, the requirement is the
+community engagement requirement, and a person the rule excludes from it is what the rule calls a specified excluded
+individual. (Corrected 2026-12-29: said "what a federal court ordered about it on 2026-10-29"; decision record 0013.)
 
 On 2026-10-29, in Massachusetts v. Oz, a federal court vacated and set aside the words of the definition that require
 a person's condition to significantly impair their ability to comply with the requirement, and enjoined the
@@ -34,24 +35,30 @@ group on what the court ordered, under the open question "Does the vacatur of th
 medically frail reach the states that did not sue, in CMS's practice?". (Added 2026-12-10; decision record 0023.)
 On 2026-12-28 a second court, in Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated "the challenged provisions of the
 Interim Final Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1), 435.557(f)(1)(ii),
-435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405", as the clerk wrote it in the docket text of entry 90, which the
-skill's watch list quotes. HourKeep has read only that docket text, and neither the order nor the memorandum opinion,
-entry 89, is stored. No State is a party: the plaintiffs are five enrollees, six doctors' groups and medical societies,
-and the City of Columbus, by research L3's account, docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:125
-to :127. Whether the order reaches anyone beyond its parties, in Colorado or elsewhere, and whether it is stayed, are
-not known, so the items still give § 435.554(c)(5)(i) and (c)(5)(i)(B), § 435.557(f)(1) and (f)(1)(ii) and the preamble
-at 91 FR 33405 as printed, and the definition as Massachusetts v. Oz left it. The owner's working assumption, which
-rests on no statement by CMS about this ruling, is that the order reaches every state, and until the order is read a
-session tells no one that a provision is gone in their state. A session says HourKeep has not read the order and gives
-the person these next steps: if their condition is one the definition's five groups list, a substance use disorder among
-them even in recovery for 5 years or more, claim the medically frail exclusion; send the agency any record of the
-condition, whatever its age, and ask it to use the record; ask the agency to confirm the exclusion by the date on any
-letter; and until it does, keep a record of any hours and, where they can, find hours for each month. (Added 2026-12-28;
-docket text of Taylor v. Kennedy, entry 90, at the docket and watch check of 2026-12-28 from 19:18:13 UTC, not stored;
-research L3 on the parties; the owner's ruling of 2026-12-28; the close-out's review of 2026-12-28, red team findings 1
-to 4; decision record 0036.)
+435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405", by its order, docket entry 90, which gives its memorandum opinion,
+entry 89, as its reasons. Read with the memorandum, as HourKeep reads them, the order vacates the impairment words, the
+carve-out of people in stable recovery from the substance use disorder group, the 12-month limit on the claims and
+encounter data used to verify medical frailty, and the limit of one statement under penalty of perjury per period of
+enrollment from 2028, and leaves the five groups, § 435.557(f)(1)(i) and (f)(1)(iii); for any verification other than of
+medical frailty the 12 months stand as printed. Whether the permission to accept a statement from 2028 falls with that
+limit is an open question. It enjoins no one, and no State is
+a party. Whether the vacatur reaches every state, in CMS's practice, is an open question, on which HourKeep holds a
+working answer, restated at the end of the group on what the court ordered on 2026-12-28, and the items say what is in
+force where each vacatur reaches. Massachusetts v. Oz upheld the 12-month limit and the limit on statements, and under
+decision record 0013 a ruling that upholds a provision changes no row. (Corrected 2026-12-29: said "HourKeep has read
+only that docket text, and neither the order nor the memorandum opinion, entry 89, is stored.", "so the items still give
+§ 435.554(c)(5)(i) and (c)(5)(i)(B), § 435.557(f)(1) and (f)(1)(ii) and the preamble at 91 FR 33405 as printed, and the
+definition as Massachusetts v. Oz left it" and "until the order is read a session tells no one that a provision is gone
+in their state" and its next steps, among them "ask the agency to confirm the exclusion by the date on any letter"; read
+in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
+docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96; the owner's answer of 2026-12-28; decision
+record 0013.) (Added 2026-12-28; docket text of Taylor v. Kennedy, entry 90, at the docket and watch check of 2026-12-28
+from 19:18:13 UTC, not stored; research L3 on the parties; the owner's ruling of 2026-12-28; the close-out's review of
+2026-12-28, red team findings 1 to 4; decision record 0036.)
 
 ## The exclusion and its definition
+(Added 2026-12-29: the item on the definition gains its last sentence, on the order of 2026-12-28 in Taylor v. Kennedy;
+decision record 0013.)
 
 - A person who is medically frail or otherwise has special medical needs, as § 435.554(c)(5) sets out, is a
   specified excluded individual. Whether they are is the agency's determination.
@@ -62,8 +69,12 @@ to 4; decision record 0036.)
   the officials heading them in their official capacities, their agents, employees, appointees, successors and anyone
   acting in concert or participation with them from applying the words to the states that sued, Colorado among them, so
   in those states a person in one of the five groups is medically frail. Whether the vacatur, which names no party, has
-  the same effect in the states that did not sue, in CMS's practice, is an open question. [medically-frail-defined]
-  42 CFR 435.554(c)(5)(i); 91 FR 33472; Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962, docket entry 148, pp. 1-2
+  the same effect in the states that did not sue, in CMS's practice, is an open question. On 2026-12-28 a second court,
+  in Taylor v. Kennedy, vacated the same words, by an order that enjoins no one and limits its vacatur to no party;
+  where that vacatur reaches, a person in one of the five groups is medically frail, and whether that vacatur reaches
+  every state, in CMS's practice, is an open question. [medically-frail-defined] 42 CFR 435.554(c)(5)(i); 91 FR 33472;
+  Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962, docket entry 148, pp. 1-2; Taylor v. Kennedy, D. Md. No.
+  1:26-cv-03705, docket entry 90, p. 2
 - The preamble says the community engagement exclusion for a person who is medically frail is distinct from the one for
   the Alternative Benefit Plan (ABP) at § 440.315(f), and CMS is not adopting the ABP definition for it: both apply to
   people eligible under the adult group, but the ABP exclusion only impacts which benefit package a person gets, while
@@ -112,32 +123,80 @@ entry 148 and entry 147 on what the six months reach.
   where you can, find hours for each month. Open question: Does the vacatur of the impairment words in the definition of
   medically frail reach the states that did not sue, in CMS's practice?
 
+## What the court ordered on 2026-12-28
+
+- In Taylor v. Kennedy, the federal court in Maryland granted the plaintiffs summary judgment on 2026-12-28 and vacated
+  "the challenged provisions of the Interim Final Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B),
+  435.557(f)(1), 435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405". Among them, by its memorandum
+  opinion, are the definition's impairment words and the carve-out of people in stable recovery, those in recovery for
+  five or more years, from the substance use disorder group, both held contrary to law, since the Secretary may add to
+  the statute's five groups or further define them but not exclude people they include. By HourKeep's reading of the
+  order with the memorandum, the vacatur takes those two parts and leaves the five groups. The order enjoins no one,
+  names
+  no party to which the vacatur is limited and states no end date, and whether that vacatur reaches every state, in
+  CMS's practice, is an open question. [taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out] Taylor
+  v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, pp. 1-2; docket entry 89, pp. 3-4, 39, 42, 54, 56
+- The same order vacates, by the memorandum opinion, the prohibition on using claims and encounter data older than
+  twelve months to verify medical frailty, in § 435.557(a)(vii) and (viii) and (f)(1) and at 91 FR 33405, and the limits
+  on self-attestation beginning January 1, 2028, in § 435.557(f)(1)(ii), both held arbitrary and capricious. By
+  HourKeep's reading of the order with the memorandum, the vacatur takes the 12-month limit for verifying medical
+  frailty, and of (f)(1)(ii) the limit of once per period of enrollment with its (A) and (B); whether the paragraph's
+  permission to accept a statement from 2028 falls too is an open question. Whether
+  that vacatur reaches every state, in CMS's practice, is an open question.
+  [taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement] Taylor v. Kennedy, D. Md. No.
+  1:26-cv-03705, docket entry 90, p. 2; docket entry 89, pp. 3-4, 53, 56
+- Working answer, not published: HourKeep treats the provisions Taylor v. Kennedy vacated as gone in every state, as its
+  maintainer decided on 2026-12-28, resting on the order, which limits its vacatur to no party, and on no statement by
+  CMS about this ruling. Next step: If your condition is in one of the five groups, including a substance use disorder
+  in recovery, claim the medically frail exclusion and ask the agency to confirm it by the date on any letter. Send any
+  records of your condition you have, however old, and if they are all more than a year old, also ask your doctor for a
+  current one. Until the agency confirms, keep a record of any hours and, where you can, find hours for each
+  month. Open question: Does the vacatur in Taylor v. Kennedy reach every state, in CMS's practice?
+
 ## The five groups, and how CMS and the preamble read two of them
+(Added 2026-12-29: each item on a group, and those on CMS's and the preamble's readings of stable recovery, gains a
+sentence on the order of 2026-12-28 in Taylor v. Kennedy; decision record 0013.) (Corrected 2026-12-29: the item on the
+substance use disorder group opened "A person with a substance use disorder is in one of the five groups"; full review
+2026-12-29, red team S8.)
 
 - A person who is blind or disabled, as section 1614 of the Social Security Act defines each, is in one of the five
   groups. The definition's opening binds this group. As printed, it also requires the impairment words, which a
   federal court vacated and set aside on 2026-10-29, as medically-frail-impairment-phrase-vacated records.
+  On 2026-12-28 a second court, in Taylor v. Kennedy, vacated the same words, by HourKeep's reading of its order with
+  its memorandum opinion; whether that vacatur reaches every state, in CMS's practice, is an open question.
   [medically-frail-blind-or-disabled] 42 CFR 435.554(c)(5)(i)(A); 91 FR 33472; Massachusetts v. Oz, D. Mass. No.
-  1:26-cv-12962, docket entry 148, pp. 1-2
-- A person with a substance use disorder is in one of the five groups, except a person in stable recovery, meaning in
+  1:26-cv-12962, docket entry 148, pp. 1-2; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
+- As printed, a person with a substance use disorder is in one of the five groups, except a person in stable recovery,
+  meaning in
   recovery for 5 or more years. The definition's opening binds this group. As printed, it also requires the impairment
   words, which a federal court vacated and set aside on 2026-10-29, as medically-frail-impairment-phrase-vacated
-  records. [medically-frail-substance-use-disorder] 42 CFR 435.554(c)(5)(i)(B); 91 FR 33472; Massachusetts v. Oz,
-  D. Mass. No. 1:26-cv-12962, docket entry 148, pp. 1-2
+  records. On 2026-12-28 a federal court, in Taylor v. Kennedy, vacated the carve-out of people in stable recovery, by
+  HourKeep's reading of its order with its memorandum opinion, so where that vacatur reaches, a person with a substance
+  use disorder is in the group however long their recovery, and whether that vacatur reaches every state, in CMS's
+  practice, is an open question. [medically-frail-substance-use-disorder] 42 CFR 435.554(c)(5)(i)(B); 91 FR 33472;
+  Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962, docket entry 148, pp. 1-2; Taylor v. Kennedy, D. Md. No.
+  1:26-cv-03705, docket entry 90, p. 2
 - CMS's frailty deck reads stable recovery in § 435.554(c)(5)(i)(B) as recovery from a substance use disorder for 5
   or more consecutive years, so such a person would not be medically frail under that group. The regulation says in
-  recovery for 5 or more years. [stable-recovery-read-as-five-consecutive-years] CMS, Implementing Medical Frailty
-  Under Community Engagement, slide 31
+  recovery for 5 or more years. On 2026-12-28 a federal court, in Taylor v. Kennedy, vacated the carve-out the deck
+  reads, by HourKeep's reading of its order with its memorandum opinion; where that vacatur reaches, the deck's reading
+  explains words no longer in force. [stable-recovery-read-as-five-consecutive-years] CMS, Implementing Medical Frailty
+  Under Community Engagement, slide 31; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - The preamble reads the substance use disorder group to apply to a person with a substance use disorder whether or not
   they are in an active treatment program, and to include a person in recovery from one, including early or sustained
   recovery, but not a person in stable recovery, meaning in recovery for 5 or more years. It says that generally, early
   recovery is less than 12 months of recovery and sustained recovery 1 to less than 5 years.
+  On 2026-12-28 a federal court, in Taylor v. Kennedy, vacated the stable recovery carve-out this reading follows, by
+  HourKeep's reading of its order with its memorandum opinion.
   [preamble-reads-sud-group-to-cover-people-not-in-active-treatment-and-in-early-or-sustained-recovery] Preamble to 42
-  CFR 435.554(c)(5)(i)(B); 91 FR 33374
+  CFR 435.554(c)(5)(i)(B); 91 FR 33374; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - A person with a disabling mental disorder is in one of the five groups. The definition's opening binds this group.
   As printed, it also requires the impairment words, which a federal court vacated and set aside on 2026-10-29, as
-  medically-frail-impairment-phrase-vacated records. [medically-frail-disabling-mental-disorder]
-  42 CFR 435.554(c)(5)(i)(C); 91 FR 33472; Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962, docket entry 148, pp. 1-2
+  medically-frail-impairment-phrase-vacated records. On 2026-12-28 a second court, in Taylor v. Kennedy, vacated the
+  same words, by HourKeep's reading of its order with its memorandum opinion; whether that vacatur reaches every state,
+  in CMS's practice, is an open question. [medically-frail-disabling-mental-disorder] 42 CFR 435.554(c)(5)(i)(C); 91 FR
+  33472; Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962, docket entry 148, pp. 1-2; Taylor v. Kennedy, D. Md. No.
+  1:26-cv-03705, docket entry 90, p. 2
 - The preamble says it would be reasonable for States to consider these conditions, when they are disabling and
   significantly impair a person's ability to comply with the requirement, as disabling mental disorders:
   schizophrenia, schizotypal disorder, delusional disorder, other non-mood psychotic disorders, moderate or severe
@@ -152,8 +211,10 @@ entry 148 and entry 147 on what the six months reach.
   perform one or more activities of daily living is in one of the five groups. The definition's opening binds this
   group. As printed, it also requires the impairment words, which a federal court vacated and set aside on
   2026-10-29, as medically-frail-impairment-phrase-vacated records.
-  [medically-frail-disability-impairing-daily-living] 42 CFR 435.554(c)(5)(i)(D); 91 FR 33472; Massachusetts v. Oz,
-  D. Mass. No. 1:26-cv-12962, docket entry 148, pp. 1-2
+  On 2026-12-28 a second court, in Taylor v. Kennedy, vacated the same words, by HourKeep's reading of its order with
+  its memorandum opinion; whether that vacatur reaches every state, in CMS's practice, is an open question.
+  [medically-frail-disability-impairing-daily-living] 42 CFR 435.554(c)(5)(i)(D); 91 FR 33472; Massachusetts v. Oz, D.
+  Mass. No. 1:26-cv-12962, docket entry 148, pp. 1-2; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - A person with a serious or complex medical condition is in one of the five groups. Such a condition is life
   threatening; seriously disabling without necessarily being life threatening; causes significant pain or discomfort
   that can cause serious interruptions to life activities; requires a major time or effort commitment from caregivers
@@ -162,8 +223,11 @@ entry 148 and entry 147 on what the six months reach.
   parameters; requires coordination of multiple specialties; requires treatment that carries a risk of serious
   complications; or requires adjustment in non-medical environments. The definition's opening binds this group. As
   printed, it also requires the impairment words, which a federal court vacated and set aside on 2026-10-29, as
-  medically-frail-impairment-phrase-vacated records. [medically-frail-serious-or-complex-condition]
-  42 CFR 435.554(c)(5)(i)(E); 91 FR 33472; Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962, docket entry 148, pp. 1-2
+  medically-frail-impairment-phrase-vacated records. On 2026-12-28 a second court, in Taylor v. Kennedy, vacated the
+  same words, by HourKeep's reading of its order with its memorandum opinion; whether that vacatur reaches every state,
+  in CMS's practice, is an open question. [medically-frail-serious-or-complex-condition] 42 CFR 435.554(c)(5)(i)(E); 91
+  FR 33472; Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962, docket entry 148, pp. 1-2; Taylor v. Kennedy, D. Md. No.
+  1:26-cv-03705, docket entry 90, p. 2
 
 ## Blind and disabled, as section 1614 of the Social Security Act defines them
 
@@ -243,11 +307,18 @@ not exist, and the preamble's § 435.554(c)(5)(i)(A) through (E).
   [request-consideration-when-condition-not-listed] 42 CFR 435.554(c)(5)(ii)(C); 91 FR 33472
 
 ## How the State verifies medical frailty
+(Added 2026-12-29: the items on § 435.557(f)(1), on the preamble's account of checking the State's records first and on
+information older than 12 months each gain a sentence on the order of 2026-12-28 in Taylor v. Kennedy; decision record
+0013.)
 
 - The agency must first attempt to verify that a person is medically frail from reliable information available to
   the State, including claims relevant to the person adjudicated in the preceding 12 months, whether paid, pended or
   denied, and encounter data, as relevant to them.
-  [frailty-verified-first-from-reliable-information] 42 CFR 435.557(f)(1); 91 FR 39030
+  On 2026-12-28 a federal court, in Taylor v. Kennedy, vacated the limit to claims adjudicated in the preceding 12
+  months, by HourKeep's reading of its order with its memorandum opinion, so where that vacatur reaches, the claims and
+  encounter data the State uses are of no set age, and whether that vacatur reaches every state, in CMS's practice, is
+  an open question. [frailty-verified-first-from-reliable-information] 42 CFR 435.557(f)(1); 91 FR 39030; Taylor v.
+  Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - The preamble says that when a State's initial screening questions identify a person as potentially medically frail,
   the State must attempt to verify it from reliable information available to the State before seeking documentation
   or other information from the person. From January 1, 2028, at the renewal after a status verified by a statement
@@ -255,7 +326,11 @@ not exist, and the preamble's § 435.554(c)(5)(i)(A) through (E).
   encounter data, as relevant to the person, for the preceding 12 months before requesting documentation from them.
   States should consider plain language
   screening questions at application and renewal; a state chooses whether to use them.
-  [frailty-checked-in-state-records-before-person-asked] Preamble to 42 CFR 435.557(f)(1); 91 FR 33405; 91 FR 33407
+  On 2026-12-28 a federal court, in Taylor v. Kennedy, vacated the limit to the preceding 12 months and §
+  435.557(f)(1)(ii), from which the second sentence's verification at renewal comes, by HourKeep's reading of its order
+  with its memorandum opinion, and whether that vacatur reaches every state, in CMS's practice, is an open question.
+  [frailty-checked-in-state-records-before-person-asked] Preamble to 42 CFR 435.557(f)(1); 91 FR 33405; 91 FR 33407;
+  Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - CMS's frailty deck says States may wish to look first at exclusions for which reliable information is readily
   available in the State's system, such as being a parent of a dependent child 13 years of age or under, pregnancy or
   American Indian status, before exclusions that need other data sources or are more likely to need documentation,
@@ -266,7 +341,10 @@ not exist, and the preamble's § 435.554(c)(5)(i)(A) through (E).
   slide 10
 - The preamble says States may not consider information older than 12 months when verifying medical frailty,
   because older information may not reflect the person's current condition.
-  [frailty-verification-uses-no-information-older-than-12-months] Preamble to 42 CFR 435.557(f)(1); 91 FR 33405
+  On 2026-12-28 a federal court, in Taylor v. Kennedy, vacated this statement, by HourKeep's reading of its order, which
+  names 91 FR 33405, with its memorandum opinion, and whether that vacatur reaches every state, in CMS's practice, is an
+  open question. [frailty-verification-uses-no-information-older-than-12-months] Preamble to 42 CFR 435.557(f)(1); 91 FR
+  33405; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - The preamble says the absence of claims or encounter data altogether, or of particular claims or types of claims,
   may not be used to find a person ineligible for the exclusion; a person may not be found not medically frail only
   because their condition or use of care relates to diagnosis codes not on a list; and a State unable to verify the
@@ -298,23 +376,47 @@ not exist, and the preamble's § 435.554(c)(5)(i)(A) through (E).
   435.554(c)(5)(i)(B); 91 FR 33374
 
 ## Statements under penalty of perjury from 2028, and verifying again
+Whether the permission to accept a statement under penalty of perjury from January 1, 2028 stands where Taylor v.
+Kennedy's vacatur reaches is an open question. Its order of 2026-12-28 vacates the challenged provisions at §
+435.557(f)(1)(ii), its memorandum opinion describes that provision as the limits on the use of self-attestation from
+that date, and neither says whether the permission falls; these items pick no side. (Added 2026-12-29: this prose, and
+the last sentence of the
+items on § 435.557(f)(1)(ii), (f)(1)(ii)(A) and (f)(1)(ii)(B); full review 2026-12-29, red team S3 and fix check S1;
+decision record
+0013.) (Corrected 2026-12-29: the item on § 435.557(f)(1)(ii) said "and the limit of once per period of enrollment holds
+whatever it chooses."; full review 2026-12-29, sources B1.)
 
 - Beginning on January 1, 2028, when the State has no reliable information, or it is not reasonably compatible with
   what the person or someone on their behalf provided, the agency may accept a statement or other information under
   penalty of perjury, sufficient as the State determines, to verify the exclusion only once during the person's
   period of enrollment, as § 435.557(a) defines it. A state chooses whether to accept one and what is sufficient,
-  and the limit of once per period of enrollment holds whatever it chooses.
-  [one-sworn-statement-per-period-of-enrollment-from-2028] 42 CFR 435.557(f)(1)(ii); 91 FR 39030
+  and, as printed, the limit of once per period of enrollment holds whatever it chooses.
+  On 2026-12-28 a federal court, in Taylor v. Kennedy, vacated the challenged provisions at this paragraph, which its
+  memorandum opinion describes as the limits on the use of self-attestation from that date, so where that vacatur
+  reaches,
+  no limit of once per period of enrollment applies, and whether the paragraph's permission to accept a statement stands
+  is an open question.
+  [one-sworn-statement-per-period-of-enrollment-from-2028] 42 CFR 435.557(f)(1)(ii); 91 FR 39030; Taylor v. Kennedy, D.
+  Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - From January 1, 2028, at the person's first regularly scheduled redetermination after their status was determined
   from their statement under penalty of perjury or other information, the agency must verify the status from
   reliable information available to the State or, if that is not sufficient, from documentation submitted by or on
-  behalf of the person. [frailty-verified-at-first-renewal-after-sworn-statement] 42 CFR 435.557(f)(1)(ii)(A);
-  91 FR 39030
+  behalf of the person. On 2026-12-28 a federal court, in Taylor v. Kennedy, vacated the challenged provisions at
+  paragraph (f)(1)(ii), which its memorandum opinion describes as the limits on the use of self-attestation from 2028,
+  and this paragraph with them by HourKeep's reading of the order with the memorandum, since it applies that paragraph's
+  limit, and whether that vacatur reaches
+  every state, in CMS's practice, is an open question. [frailty-verified-at-first-renewal-after-sworn-statement] 42 CFR
+  435.557(f)(1)(ii)(A); 91 FR 39030; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - If a person claims the status again during the same period of enrollment, after having sought it on or after
   January 1, 2028 on the basis of a statement under penalty of perjury or other information, the agency must verify
   it from reliable information available to the State or, if that is not sufficient, from documentation submitted by
-  or on behalf of the person. [second-frailty-claim-after-sworn-statement-needs-other-proof]
-  42 CFR 435.557(f)(1)(ii)(B); 91 FR 39030
+  or on behalf of the person. On 2026-12-28 a federal court, in Taylor v. Kennedy, vacated the challenged provisions at
+  paragraph (f)(1)(ii), which its memorandum opinion describes as the limits on the use of self-attestation from 2028,
+  and this paragraph with them by HourKeep's reading of the order with the memorandum, since it applies that
+  paragraph's limit, and whether that vacatur
+  reaches every state, in CMS's practice, is an open question.
+  [second-frailty-claim-after-sworn-statement-needs-other-proof] 42 CFR 435.557(f)(1)(ii)(B); 91 FR 39030; Taylor v.
+  Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - After verifying the status from reliable information available to the State or from documentation, the agency must
   verify it again at least every 12 months. A state may choose to do it more often, such as at each renewal.
   [frailty-reverified-at-least-every-12-months] 42 CFR 435.557(f)(1)(iii); 91 FR 39030

@@ -63,8 +63,15 @@ what a person says under 42 CFR 435.557, and does the rule for income in 42 CFR 
 must it be made under penalty of perjury?". The Note of "What makes documentation reasonably available under 42 CFR
 435.557(b)(2)?" names
 agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-available and
-says its examples give no standard for when documentation is reasonably available. None of these questions holds a
-working answer.
+says its examples give no standard for when documentation is reasonably available. Of these, "Is a person's own
+statement information other than documentation under 42 CFR 435.557(b)(2), and must it be made under penalty of
+perjury?" holds a working answer, restated at the end of the group on what the agency must seek and accept; that
+question
+concerns § 435.557(b)(2), which excepts medical frailty, and does not answer the open question "From January 1, 2028,
+may a State accept a statement under penalty of perjury to verify medical frailty, and how often, where the vacatur of
+42 CFR 435.557(f)(1)(ii) reaches?", and "What makes documentation reasonably available under 42 CFR 435.557(b)(2)?"
+holds one, restated in the topic on how each activity and exclusion is verified. The others hold none. (Corrected
+2026-12-29: said "None of these questions holds a working answer."; full review 2026-12-29, cold reader B1.)
 ## When information is reasonably compatible, and when a person may be asked for more
 The sources are silent on several points here, and these items pick no side. The stored sources read here do not say
 whether § 435.952(b) reaches the community engagement requirement, since no paragraph of §§ 435.557 and 435.558 names
@@ -227,6 +234,15 @@ sources read here do not name IRS data as one of those kinds, and these items pi
   is retaining the discretion afforded States to determine the length of this period.
   [state-retains-discretion-to-determine-the-length-of-the-reasonable-period-to-furnish-information] Preamble to 42 CFR
   435.952(c)(2)(iii); 77 FR 17173, 17179
+- Working answer, not published: Before January 1, 2028, HourKeep says a State may accept a person's own statement under
+  penalty of perjury as other information, which CMS's overview deck gives as an example on its slides 33 and 34,
+  resting on 42 CFR 435.557(b)(2)(i) and that deck. It does not say that a State must accept a statement, or that one
+  not made under penalty of perjury will do, and from 2028 it says the agency decides; the agency may set what a
+  statement must hold to be sufficient, resting on 42 CFR 435.557(b)(2)(iii)(B). Next step: Send the agency the papers
+  you have, by the date on its request. Ask the agency whether it will take your own statement for anything you cannot
+  show with papers, and what the statement must say. Make any statement in the form the agency asks for, such as one
+  signed under penalty of perjury. Open question: Is a person's own statement information other than documentation under
+  42 CFR 435.557(b)(2), and must it be made under penalty of perjury?
 ## Before a denial or termination
 For community engagement, § 435.557(b)(3) has the agency comply with §§ 435.558 and 435.952(d), as
 person-must-have-chance-to-furnish-information-before-denial-on-reliable-information says in the topic on how the state

@@ -3582,9 +3582,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   Secretary and names five groups it includes (docs/domain/hr1/119hr1enr-title7-part3.md:714 to :724); the court in
   Massachusetts v. Oz read those groups as a floor the definition may not narrow, as
   medically-frail-impairment-phrase-vacated records. The definition is in medically-frail-defined, its five groups
-  in the five rows after the two court rows, and the State's list of conditions in the four rows after those. How
+  in the five rows after the four court rows, and the State's list of conditions in the four rows after those. How
   the State verifies the status is § 435.557(f), whose rows follow in this topic. Paragraph (c)(5) is on 91 FR
   33472, after the page marker on line 3666. Whether a person is medically frail is the agency's determination.
+- Corrected: 2026-12-29: the Note said "in the five rows after the two court rows"; two court rows on Taylor v. Kennedy
+  follow the two on Massachusetts v. Oz; decision record 0013.
 
 ### medically-frail-defined
 
@@ -3598,18 +3600,24 @@ that person met it, is the agency's decision, and nothing here decides it.
   appointees, successors and anyone acting in concert or participation with them from applying them to the plaintiff
   states, Colorado among them. In those states the definition is therefore an individual in one of the five groups.
   Whether the vacatur, which names no party, has the same effect for the states that did not sue, in CMS's practice, is
-  an open question.
+  an open question. On 2026-12-28 a second federal court, in Taylor v. Kennedy, vacated the same words, by an order that
+  enjoins no one and names no party to which the vacatur is limited, as
+  taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out records; where that vacatur reaches, the
+  definition is likewise an individual in one of the five groups. Whether that vacatur reaches every state, in CMS's
+  practice, is an open question.
 - Citation: 42 CFR 435.554(c)(5)(i); 91 FR 33472; Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962, docket entry 148,
-  pp. 1-2
+  pp. 1-2; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3678 "An individual who is medically frail or otherwise has special medical needs is defined as an individual whose physical, mental, or other behavioral health condition significantly impairs the individual's ability to comply with the community engagement requirement in this subpart and is an individual:"
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:22 "is DECLARED unlawful, and"
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 "VACATED and SET ASIDE pursuant to 5 U.S.C."
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:29 "enforcing, or otherwise applying this provision to Plaintiff States."
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:15 "State of Colorado"
 - Source: docs/domain/hr1/119hr1enr-title7-part3.md:714 "who is medically frail or otherwise has special medical needs (as defined by the Secretary), including an individual"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-29, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling: an appeal, a stay or a new order in
   Massachusetts v. Oz, D. Mass. 1:26-cv-12962, or a ruling in Taylor v. Kennedy, D. Md. 1:26-cv-03705
@@ -3623,9 +3631,18 @@ that person met it, is the agency's decision, and nothing here decides it.
   printed and cite the order. The June 29 correction republished only §§ 435.557 and 435.558, so the June 3 text
   is the printed text. The government told the court that CMS was likely to reimpose the provisions by a
   supplemental interim final rule if the court vacated them (docket entry 142, ECF page 19, as decision record 0013
-  records); entry 142 is not stored. Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the words (ledger
-  L1-12). The open question on the vacatur's reach is in docs/domain/open-questions.md, and this row
-  picks no side on it. Whether a person is medically frail is the agency's determination.
+  records); entry 142 is not stored. Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated the same words on 2026-12-28, as
+  taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out records. The open questions on each vacatur's
+  reach are in docs/domain/open-questions.md, and this row picks no side on them. Whether a person is medically frail is
+  the agency's determination.
+- Corrected: 2026-12-29: the Rule ended "sue, in CMS's practice, is an open question.", the Citation said "42 CFR
+  435.554(c)(5)(i); 91 FR 33472; Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962, docket entry 148, pp. 1-2", Verified
+  said "2026-10-29, read in source", the Note said "Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the words
+  (ledger L1-12)." and the Note said "The open question on the vacatur's reach is in docs/domain/open-questions.md, and
+  this row picks no side on it."; the order of 2026-12-28 in Taylor v. Kennedy, D. Md. 1:26-cv-03705, read with its
+  memorandum opinion on 2026-12-28; decision record 0013; read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96.
 
 ### medically-frail-impairment-phrase-vacated
 
@@ -3685,9 +3702,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   because each explains words no longer in force in the plaintiff states. Research L2 found CMS's renew-info pages
   list the frailty groups without the vacated words and rated that dangerous (ledger L2-14, research L2 section
   E6); since 2026-10-29, leaving the words out is right in the plaintiff states. The pages are not stored, and
-  whether they match each group's own terms was not checked. Taylor v. Kennedy, D. Md. 1:26-cv-03705, also
-  challenges the words (ledger L1-12), and on 2026-10-29 its docket held no order on a challenged provision, as
-  the delivery plan's section 2.2 records. The time to appeal runs to 2026-12-28, 60 days after the judgment under
+  whether they match each group's own terms was not checked. Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated the same
+  words on 2026-12-28, by an order that enjoins no one, as
+  taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out records. The time to appeal runs to
+  2026-12-28, 60 days after the judgment under
   Federal Rule of Appellate Procedure 4(a)(1)(B), as decision record 0013 records, and that rule gives the 60 days
   to any party when a United States agency or officer is one, so the States may appeal too. Rule 4 is not stored, and a
   timely motion to alter or amend the judgment under Federal Rule of Civil Procedure 59(e), not stored either, would
@@ -3695,6 +3713,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   person is medically frail is the agency's determination.
 - Corrected: 2026-11-04: the Recheck said "date 2026-12-28: the time to appeal ends"; decision record 0014: another
   party's notice, a motion, an extension or a reopening can move the date.
+- Corrected: 2026-12-29: the Note said "Taylor v. Kennedy, D. Md. 1:26-cv-03705, also challenges the words (ledger
+  L1-12), and on 2026-10-29 its docket held no order on a challenged provision, as the delivery plan's section 2.2
+  records."; the order of 2026-12-28 in Taylor v. Kennedy, D. Md. 1:26-cv-03705, read with its memorandum opinion on
+  2026-12-28; decision record 0013; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40
+  and docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96.
 
 ### six-months-without-penalty-for-plaintiff-states
 
@@ -3747,22 +3770,158 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-11-04: the Recheck said "date 2026-12-28: the time to appeal ends"; decision record 0014: another
   party's notice, a motion, an extension or a reopening can move the date.
 
+### taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out
+
+- Rule: On 2026-12-28, in Taylor v. Kennedy, the U.S. District Court for the District of Maryland granted the
+  plaintiffs' motion for summary judgment and ordered that "the challenged provisions of the Interim Final Rule at 42
+  C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1), 435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91
+  Fed. Reg. at 33405 are VACATED". Its memorandum opinion names two of those challenged provisions in § 435.554: the
+  definition's requirement that a person's physical, mental, or other behavioral health condition significantly impairs
+  their ability to comply with the community engagement requirement, in § 435.554(c)(5)(i), and the definition of an
+  individual with a substance use disorder that leaves out individuals in stable recovery, those in recovery for five or
+  more years, in § 435.554(c)(5)(i)(B). It holds both contrary to law: the statute's five groups must fall within the
+  definition, and the Secretary may add to them or further define them, but not in a manner that excludes people the
+  statute's words include. By HourKeep's reading of the order with the memorandum, the vacatur takes those two parts and
+  leaves the five groups. The order enjoins no one, names no party to which the vacatur is limited and states no end
+  date. Whether that vacatur reaches every state, in CMS's practice, is an open question.
+- Citation: Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, pp. 1-2; docket entry 89, pp. 3-4, 39, 42, 54,
+  56
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:18 "For the reasons stated in the foregoing Memorandum Opinion"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:25 "Judgment (ECF No. 29) is GRANTED;"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 "IT IS FURTHER ORDERED that the challenged provisions of the Interim Final"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 "Plaintiffs challenge four specific provisions of the IFR"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:82 "mental, or other behavioral health condition significantly impairs the individual’s ability"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:85 "42 C.F.R. § 435.554(c)(5)(i); (2) CMS’s definition of an individual with"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:86 "which eliminates individuals who have been in stable recovery"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:88 "see 42 C.F.R. § 435.554(c)(5)(i)(B);"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:96 "(collectively, the “challenged provisions”)"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:1021 "categories that must fall within the medically frail category"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:1022 "to add to those categories or further define them, but not in a manner that excludes"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:1023 "individuals who would otherwise be included under the plain language of the statute"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:1112 "Therefore, the Court concludes that the Significant Impairment Requirement and"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:1113 "CMS’s definition of an individual with an SUD are both contrary to law."
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:1512 "Accordingly, the Court will vacate all the challenged"
+- Tier: court
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: court ruling: an appeal, a stay or a new order in Taylor v. Kennedy, D. Md. 1:26-cv-03705; date 2027-02-26:
+  the time for a federal party to appeal ends, if entry 90 is the judgment's separate document, unless something on the
+  docket moves it, by inference from Federal Rule of
+  Appellate Procedure 4(a)(1)(B); final rule: including a supplemental interim final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person in one of the five groups, or with a substance use disorder in
+  recovery for 5 years or more, told the vacated words still apply, may meet a requirement that does not apply to them,
+  and a person told the ruling ended the requirement, or excluded everyone with a health condition, may not meet one
+  that does. The order names paragraphs and calls what it vacates the challenged provisions, the memorandum's own term
+  for the four it describes (docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96, pp. 3-4), and
+  gives the memorandum as its reasons (docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:18). This row
+  reads the two together, and that is HourKeep's reading: the vacatur takes the impairment words from § 435.554(c)(5)(i)
+  and the stable recovery carve-out from (c)(5)(i)(B), and leaves the five groups, since vacating the whole of (c)(5)(i)
+  would take the definition the memorandum holds the statute requires. The memorandum says the two can easily be excised
+  from the rule without otherwise impacting its validity, quoting Massachusetts v. Oz (:1448 to :1452, p. 54). The words
+  are those printed at docs/domain/cms-2454-ifc/2026-11094.xml:3678 and :3680 (91 FR 33472), which
+  medically-frail-defined and medically-frail-substance-use-disorder quote. The plaintiffs are five people enrolled in
+  Medicaid, six medical organizations and the City of Columbus (:18 to :24, p. 1); no State is a party. The court in
+  Massachusetts v. Oz vacated the same impairment words on 2026-10-29, as medically-frail-impairment-phrase-vacated
+  records, and its order did not reach the carve-out. At the docket and watch check of 2026-12-28 from 22:14 UTC the
+  docket held no entry after the order, so no notice of appeal and no request to stay. A federal party's time to appeal
+  is 60 days, by inference from Federal Rule of Appellate Procedure 4(a)(1)(B), which is not stored, so to 2027-02-26 if
+  entry 90, which directs the clerk to close the case, is the judgment's separate document, which is an inference too.
+  The open question on this vacatur's reach is in docs/domain/open-questions.md, with HourKeep's working answer, and
+  this row picks no side on it. Whether a person is medically frail is the agency's determination.
+
+### taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement
+
+- Rule: On 2026-12-28, in Taylor v. Kennedy, the U.S. District Court for the District of Maryland ordered that "the
+  challenged provisions of the Interim Final Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),
+  435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED". By its memorandum opinion, the
+  challenged provisions include the prohibition on the use of claims and encounter data older than twelve months to
+  verify medically frail status, in § 435.557(a)(vii) and (viii) and (f)(1) and at 91 FR 33405, and the limits on the
+  use of self-attestation beginning January 1, 2028, to verify medically frail status, in § 435.557(f)(1)(ii). It holds
+  both arbitrary and capricious, because CMS did not engage in reasoned decision-making on them. By HourKeep's reading
+  of the order with the memorandum, the vacatur takes the 12-month limit for verifying medical frailty, and of
+  (f)(1)(ii) the limit of once per period of enrollment with its (A) and (B); whether the paragraph's permission to
+  accept a statement from 2028 falls too is an open question. The order enjoins no
+  one, names no party to which the vacatur is limited and states no end date. Whether that vacatur reaches every state,
+  in CMS's
+  practice, is an open question.
+- Citation: Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2; docket entry 89, pp. 3-4, 53, 56
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 "IT IS FURTHER ORDERED that the challenged provisions of the Interim Final"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:89 "(3) the prohibition on the use of claims and encounter data older than twelve months to"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:90 "see 42 C.F.R. §§ 435.557(a)(vii)–(viii),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:94 "(f)(1); 91 Fed. Reg. at 33405; and (4) the limits on the use of self-attestation beginning"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:96 "§ 435.557(f)(1)(ii) (collectively, the “challenged provisions”)"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:1420 "decision-making with respect to the limits on self-attestation to verify medical frailty"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:1421 "beginning January 1, 2028, and the requirement that states use claims and encounter data"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:1422 "only from the preceding twelve months when verifying medical frailty, those portions of"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:1423 "the IFR are arbitrary and capricious."
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:1512 "Accordingly, the Court will vacate all the challenged"
+- Tier: court
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: court ruling: an appeal, a stay or a new order in Taylor v. Kennedy, D. Md. 1:26-cv-03705; date 2027-02-26:
+  the time for a federal party to appeal ends, if entry 90 is the judgment's separate document, unless something on the
+  docket moves it, by inference from Federal Rule of
+  Appellate Procedure 4(a)(1)(B); final rule: including a supplemental interim final rule; CMS guidance
+- Note: Could go either way, so dangerous: a person told records of their condition older than 12 months cannot count
+  may send nothing a State could use, and a person told the limits are gone where a State still applies them may rely on
+  old records or on a second sworn statement it will not accept, and not meet a requirement that applies to them. This
+  row reads the order with its memorandum, as taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out
+  does, and that is HourKeep's reading: the vacatur takes the 12-month limit for verifying medical frailty from §
+  435.557(a)(vii), (a)(viii) and (f)(1), the words "in the preceding 12 months" and "for the preceding 12 months", and
+  the preamble's sentence at 91 FR 33405 that States may not consider information older than 12 months when verifying
+  medical frailty; for any other verification (a)(vii) and (a)(viii) stand as printed, since the memorandum describes
+  the limit only as one on verifying medical frailty
+  (docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:89 to :90 and :1421 to :1423). Of (f)(1)(ii) it
+  takes the limit of once per period of enrollment and its (A) and (B), which apply the limit to "this paragraph
+  (f)(1)(ii)". The order names the challenged provisions at (f)(1)(ii), a paragraph that also permits a State to accept
+  a statement under penalty of perjury from January 1, 2028, and the memorandum describes that provision as the limits
+  on the use of self-attestation beginning on that date; neither says whether the permission falls, this row picks no
+  side on it, and that is the open question "From January 1, 2028, may a State accept a statement under penalty
+  of perjury to verify medical frailty, and how often, where the vacatur of 42 CFR 435.557(f)(1)(ii) reaches?". The
+  order lists (f)(1)(ii) apart from (f)(1), which it would not need to if (f)(1) took in its own subparagraphs, and
+  vacating the whole of (a)(vii) or (a)(viii) would take the claims and encounter data themselves out of reliable
+  information,
+  which the memorandum does not describe. The order does not name (f)(1)(i), on the years before 2028, or (f)(1)(iii),
+  on reverifying at least every 12 months, so both stand. The words are those printed at
+  docs/domain/sources/federal-register/C1-2026-11094.xml:37, :38, :106 and :109 to :111 (91 FR 39028 and 39030) and
+  docs/domain/cms-2454-ifc/2026-11094.xml:1931 (91 FR 33405). The court in Massachusetts v. Oz upheld both limits on
+  2026-10-29 (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:284 to :286, p. 12); under decision
+  record 0013 an order that vacates a provision governs within its reach, and a ruling that upholds one changes no row,
+  so the two rulings leave this row nothing to choose between. The memorandum says CMS can mitigate any disruption from
+  the vacatur through tools such as its hold harmless period
+  (docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:1479 to :1481, p. 55), and that the limits on
+  self-attestation do not begin until January 1, 2028. The time to appeal, and the inference it rests on that entry 90
+  is the judgment's separate document, and the open question on reach are as
+  taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out gives them. Whether a person is medically
+  frail, and whether a record or a statement shows it, is the agency's determination.
+
 ### medically-frail-blind-or-disabled
 
 - Rule: One of the five groups in the definition of an individual who is medically frail or otherwise has special
   medical needs is an individual who is blind or disabled, as defined in section 1614 of the Social Security Act.
   The definition's opening binds this group. As printed, it also requires that the individual's condition
   significantly impair their ability to comply with the community engagement requirement, and on 2026-10-29 a
-  federal court vacated and set aside those words, as medically-frail-impairment-phrase-vacated records.
+  federal court vacated and set aside those words, as medically-frail-impairment-phrase-vacated records. On 2026-12-28 a
+  second federal court, in Taylor v. Kennedy, vacated the same words, by HourKeep's reading of its order with its
+  memorandum opinion, as taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out records; whether that
+  vacatur reaches every state, in CMS's practice, is an open question.
 - Citation: 42 CFR 435.554(c)(5)(i)(A); 91 FR 33472; Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962, docket entry 148,
-  pp. 1-2
+  pp. 1-2; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3679 "Who is blind or disabled (as defined in section 1614 of the Social Security Act);"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3678 "is defined as an individual whose physical, mental, or other behavioral health condition significantly impairs"
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 "VACATED and SET ASIDE pursuant to 5 U.S.C."
 - Source: docs/domain/hr1/119hr1enr-title7-part3.md:716 "who is blind or disabled (as defined in section 1614);"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-29, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling
 - Note: Could go either way, so dangerous: a person who is blind or disabled under section 1614, told they must
@@ -3774,6 +3933,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   and disabled at :1027 (91 FR 33374). The statute's text is stored at
   docs/domain/sources/govinfo/42-usc-1382c-2024-edition-2026-10-29.html, and this topic's rows on SSA 1614(a)(2)
   and (a)(3) carry it. Whether a person is blind or disabled is the agency's determination.
+- Corrected: 2026-12-29: the Rule ended "and set aside those words, as medically-frail-impairment-phrase-vacated
+  records.", the Citation said "42 CFR 435.554(c)(5)(i)(A); 91 FR 33472; Massachusetts v. Oz, D. Mass. No.
+  1:26-cv-12962, docket entry 148, pp. 1-2" and Verified said "2026-10-29, read in source"; full review 2026-12-29,
+  sources S1; decision record 0013; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40.
 
 ### medically-frail-substance-use-disorder
 
@@ -3782,16 +3945,22 @@ that person met it, is the agency's decision, and nothing here decides it.
   means an individual who is in recovery for 5 or more years. The definition's opening binds this group. As
   printed, it also requires that the individual's condition significantly impair their ability to comply with the
   community engagement requirement, and on 2026-10-29 a federal court vacated and set aside those words, as
-  medically-frail-impairment-phrase-vacated records.
+  medically-frail-impairment-phrase-vacated records. On 2026-12-28 a federal court, in Taylor v. Kennedy, vacated the
+  stable recovery carve-out, by HourKeep's reading of its order with its memorandum opinion, as
+  taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out records, so where that vacatur reaches, the
+  group is an individual with a substance use disorder, with no carve-out. Whether that vacatur reaches every state, in
+  CMS's practice, is an open question.
 - Citation: 42 CFR 435.554(c)(5)(i)(B); 91 FR 33472; Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962, docket entry 148,
-  pp. 1-2
+  pp. 1-2; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3680 "With a substance use disorder, excluding an individual in stable recovery (which means, an individual who is in recovery for 5 or more years);"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3678 "is defined as an individual whose physical, mental, or other behavioral health condition significantly impairs"
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 "VACATED and SET ASIDE pursuant to 5 U.S.C."
 - Source: docs/domain/hr1/119hr1enr-title7-part3.md:718 "with a substance use disorder;"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-29, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling: a ruling in Taylor v. Kennedy, D. Md.
   1:26-cv-03705, or an appeal, a stay or a new order in Massachusetts v. Oz
@@ -3803,15 +3972,25 @@ that person met it, is the agency's decision, and nothing here decides it.
   significantly impair their ability to comply" (91 FR 33374). The order vacated only the definition's opening
   words (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:16 to :23), and the States' three
   challenged provisions did not include the carve-out
-  (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:32 to :36), so it stands as printed, though
-  the memorandum says CMS lacked authority to exclude any subset of individuals in the five groups (:252). Taylor v.
-  Kennedy, D. Md. 1:26-cv-03705, challenges the carve-out (ledger L1-12), and on 2026-10-29 its docket held no order
-  on a challenged provision, as the delivery plan's section 2.2 records. CMS's frailty deck reads stable recovery
+  (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:32 to :36), so that order left it as printed,
+  though its memorandum says CMS lacked authority to exclude any subset of individuals in the five groups (:252). Taylor
+  v. Kennedy, D. Md. 1:26-cv-03705, vacated the carve-out on 2026-12-28, as
+  taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out records. CMS's frailty deck reads stable
+  recovery
   as 5 or more consecutive years (docs/domain/sources/cms/implementing-medical-frailty-deck-2026-09-08.txt:747,
   page 31), in an agency guidance row of this topic; the regulation says 5 or more years. A person participating
   in a treatment program may also be
   excluded under § 435.554(c)(8), as treatment-program-participant-excluded says. Whether a person has a substance
   use disorder, and whether they are in stable recovery, is the agency's determination.
+- Corrected: 2026-12-29: the Rule ended "and set aside those words, as medically-frail-impairment-phrase-vacated
+  records.", the Citation said "42 CFR 435.554(c)(5)(i)(B); 91 FR 33472; Massachusetts v. Oz, D. Mass. No.
+  1:26-cv-12962, docket entry 148, pp. 1-2", Verified said "2026-10-29, read in source" and the Note said "so it stands
+  as printed, though the memorandum says CMS lacked authority to exclude any subset of individuals in the five groups
+  (:252). Taylor v. Kennedy, D. Md. 1:26-cv-03705, challenges the carve-out (ledger L1-12), and on 2026-10-29 its docket
+  held no order on a challenged provision, as the delivery plan's section 2.2 records."; the order of 2026-12-28 in
+  Taylor v. Kennedy, D. Md. 1:26-cv-03705, read with its memorandum opinion on 2026-12-28; decision record 0013; read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96.
 
 ### medically-frail-disabling-mental-disorder
 
@@ -3819,16 +3998,21 @@ that person met it, is the agency's decision, and nothing here decides it.
   medical needs is an individual with a disabling mental disorder. The definition's opening binds this group. As
   printed, it also requires that the individual's condition significantly impair their ability to comply with the
   community engagement requirement, and on 2026-10-29 a federal court vacated and set aside those words, as
-  medically-frail-impairment-phrase-vacated records.
+  medically-frail-impairment-phrase-vacated records. On 2026-12-28 a second federal court, in Taylor v. Kennedy, vacated
+  the same words, by HourKeep's reading of its order with its memorandum opinion, as
+  taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out records; whether that vacatur reaches every
+  state, in CMS's practice, is an open question.
 - Citation: 42 CFR 435.554(c)(5)(i)(C); 91 FR 33472; Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962, docket entry 148,
-  pp. 1-2
+  pp. 1-2; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3681 "With a disabling mental disorder;"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3678 "is defined as an individual whose physical, mental, or other behavioral health condition significantly impairs"
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 "VACATED and SET ASIDE pursuant to 5 U.S.C."
 - Source: docs/domain/hr1/119hr1enr-title7-part3.md:720 "with a disabling mental disorder;"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-29, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling
 - Note: Could go either way, so dangerous: a person whose mental disorder is disabling, told they must also show it
@@ -3840,6 +4024,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   the individual's ability to comply rests on the vacated words (:1131). Its examples of disabling mental disorders
   are in a preamble row of this topic. Whether a person's mental disorder is disabling is the agency's
   determination.
+- Corrected: 2026-12-29: the Rule ended "and set aside those words, as medically-frail-impairment-phrase-vacated
+  records.", the Citation said "42 CFR 435.554(c)(5)(i)(C); 91 FR 33472; Massachusetts v. Oz, D. Mass. No.
+  1:26-cv-12962, docket entry 148, pp. 1-2" and Verified said "2026-10-29, read in source"; full review 2026-12-29,
+  sources S1; decision record 0013; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40.
 
 ### medically-frail-disability-impairing-daily-living
 
@@ -3848,16 +4036,21 @@ that person met it, is the agency's decision, and nothing here decides it.
   impairs their ability to perform one or more activities of daily living. The definition's opening binds this
   group. As printed, it also requires that the individual's condition significantly impair their ability to comply
   with the community engagement requirement, and on 2026-10-29 a federal court vacated and set aside those words,
-  as medically-frail-impairment-phrase-vacated records.
+  as medically-frail-impairment-phrase-vacated records. On 2026-12-28 a second federal court, in Taylor v. Kennedy,
+  vacated the same words, by HourKeep's reading of its order with its memorandum opinion, as
+  taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out records; whether that vacatur reaches every
+  state, in CMS's practice, is an open question.
 - Citation: 42 CFR 435.554(c)(5)(i)(D); 91 FR 33472; Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962, docket entry 148,
-  pp. 1-2
+  pp. 1-2; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3682 "With a physical, intellectual, or developmental disability that significantly impairs their ability to perform one or more activities of daily living; or"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3678 "is defined as an individual whose physical, mental, or other behavioral health condition significantly impairs"
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 "VACATED and SET ASIDE pursuant to 5 U.S.C."
 - Source: docs/domain/hr1/119hr1enr-title7-part3.md:722 "that significantly impairs their ability to perform 1 or more activities of daily living"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-29, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling
 - Note: Could go either way, so dangerous: a person whose disability significantly impairs one activity of daily
@@ -3872,6 +4065,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   are different from ADLs" (91 FR 33375). Its direction to States to consider the disability's effect on the
   individual's ability to comply with the requirement (:1154) rests on the vacated words. Whether a person's
   disability significantly impairs an activity of daily living is the agency's determination.
+- Corrected: 2026-12-29: the Rule ended "and set aside those words, as medically-frail-impairment-phrase-vacated
+  records.", the Citation said "42 CFR 435.554(c)(5)(i)(D); 91 FR 33472; Massachusetts v. Oz, D. Mass. No.
+  1:26-cv-12962, docket entry 148, pp. 1-2" and Verified said "2026-10-29, read in source"; full review 2026-12-29,
+  sources S1; decision record 0013; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40.
 
 ### medically-frail-serious-or-complex-condition
 
@@ -3885,17 +4082,22 @@ that person met it, is the agency's decision, and nothing here decides it.
   a risk of serious complications, or requiring adjustment in non-medical environments. The definition's opening
   binds this group. As printed, it also requires that the individual's condition significantly impair their
   ability to comply with the community engagement requirement, and on 2026-10-29 a federal court vacated and set
-  aside those words, as medically-frail-impairment-phrase-vacated records.
+  aside those words, as medically-frail-impairment-phrase-vacated records. On 2026-12-28 a second federal court, in
+  Taylor v. Kennedy, vacated the same words, by HourKeep's reading of its order with its memorandum opinion, as
+  taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out records; whether that vacatur reaches every
+  state, in CMS's practice, is an open question.
 - Citation: 42 CFR 435.554(c)(5)(i)(E); 91 FR 33472; Massachusetts v. Oz, D. Mass. No. 1:26-cv-12962, docket entry 148,
-  pp. 1-2
+  pp. 1-2; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3683 "With a serious or complex medical condition which is a medical condition that is life threatening"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3683 "or requiring adjustment in non-medical environments"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3678 "is defined as an individual whose physical, mental, or other behavioral health condition significantly impairs"
 - Source: docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 "VACATED and SET ASIDE pursuant to 5 U.S.C."
 - Source: docs/domain/hr1/119hr1enr-title7-part3.md:724 "with a serious or complex medical condition;"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-29, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling
 - Note: Could go either way, so dangerous: a person whose condition fits one of the descriptions, told they must
@@ -3909,6 +4111,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   medically frail rests on the vacated words (:1188), and it gives its examples of conditions States may consider
   serious or complex for when they significantly impair that ability (:1190). Whether a person's condition is
   serious or complex is the agency's determination.
+- Corrected: 2026-12-29: the Rule ended "and set aside those words, as medically-frail-impairment-phrase-vacated
+  records.", the Citation said "42 CFR 435.554(c)(5)(i)(E); 91 FR 33472; Massachusetts v. Oz, D. Mass. No.
+  1:26-cv-12962, docket entry 148, pp. 1-2" and Verified said "2026-10-29, read in source"; full review 2026-12-29,
+  sources S1; decision record 0013; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40.
 
 ### state-develops-list-of-frailty-conditions
 
@@ -4028,15 +4234,22 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Rule: The agency must attempt to verify that an individual is a specified excluded individual on the basis that
   they are medically frail or otherwise have special medical needs, as § 435.554(c)(5) defines it, using reliable
   information available to the State, including claims relevant to the individual that have been adjudicated in the
-  preceding 12 months, whether paid, pended or denied, and encounter data, as relevant to the individual.
-- Citation: 42 CFR 435.557(f)(1); 91 FR 39030
+  preceding 12 months, whether paid, pended or denied, and encounter data, as relevant to the individual. On 2026-12-28
+  a federal court, in Taylor v. Kennedy, vacated the paragraph's limit to claims adjudicated in the preceding 12 months,
+  by HourKeep's reading of its order with its memorandum opinion, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records, so where that vacatur reaches, the
+  claims and encounter data the State uses are of no set age. Whether that vacatur reaches every state, in CMS's
+  practice, is an open question.
+- Citation: 42 CFR 435.557(f)(1); 91 FR 39030; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:106 "The agency must attempt to verify that an individual is a specified excluded individual on the basis that the individual is medically frail or otherwise has special medical needs as defined at"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:106 "using reliable information available to the State, including claim(s) relevant to the individual that have been adjudicated in the preceding 12 months, including those that have been paid, pended or denied, and encounter data, as relevant to the individual."
 - Source: docs/domain/hr1/119hr1enr-title7-part3.md:630 "or that an individual is a specified excluded individual under paragraph (9)(A)(ii), the State shall"
 - Source: docs/domain/hr1/119hr1enr-title7-part3.md:630 "without requiring, where possible, the applicable individual to submit additional information."
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-29, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling: a ruling in Taylor v. Kennedy, D. Md.
   1:26-cv-03705, or an appeal, a stay or a new order in Massachusetts v. Oz
@@ -4056,12 +4269,20 @@ that person met it, is the agency's decision, and nothing here decides it.
   12). The States may appeal Count II, on which the judgment gave the defendants partial judgment
   (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-149.txt:19 "partial judgment in favor of" and :20
   "defendants as to Count II."), by 2026-12-28, the time to appeal medically-frail-impairment-phrase-vacated gives.
-  Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the 12-month window (ledger L1-12), and on
-  2026-10-29 its docket held no order on a challenged provision, as the delivery plan's section 2.2 records. The
+  Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated the 12-month window on 2026-12-28, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records; under decision record 0013 that
+  vacatur governs within its reach, and the ruling in Massachusetts v. Oz that upholds the window changes no row. The
   definition this paragraph cites is in medically-frail-defined. Paragraph (f) is on 91 FR 39030, after the page
   marker on line 100. (Added 2026-12-14: what date the 12 months count back from is the open question "Which date do the
   12 months of claims and encounter data in 42 CFR 435.557(a)(vii) and (a)(viii) count back from?"; full review
   2026-12-14, corpus R3-4.) Whether a person is medically frail is the agency's determination.
+- Corrected: 2026-12-29: the Rule ended "and encounter data, as relevant to the individual.", the Citation said "42 CFR
+  435.557(f)(1); 91 FR 39030", Verified said "2026-10-29, read in source" and the Note said "Taylor v. Kennedy, D. Md.
+  1:26-cv-03705, still challenges the 12-month window (ledger L1-12), and on 2026-10-29 its docket held no order on a
+  challenged provision, as the delivery plan's section 2.2 records."; the order of 2026-12-28 in Taylor v. Kennedy, D.
+  Md. 1:26-cv-03705, read with its memorandum opinion on 2026-12-28; decision record 0013; read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96.
 
 ### frailty-documentation-or-sworn-statement-before-2028
 
@@ -4085,8 +4306,9 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a person told a sworn statement will do, in a State that requires
   documentation, may not send what it asks for and may not meet a requirement that applies to them, and a person
   told they need documents, in a State that accepts a statement, may gather proof it does not ask of them. Through
-  2027 a statement may be used each time the State verifies; the limit of one per period of enrollment begins on
-  January 1, 2028, as one-sworn-statement-per-period-of-enrollment-from-2028 says. The preamble gives the reason
+  2027 a statement may be used each time the State verifies; as printed, the limit of one per period of enrollment
+  begins on January 1, 2028, as one-sworn-statement-per-period-of-enrollment-from-2028 says, which also gives the
+  vacatur of 2026-12-28. The preamble gives the reason
   for the two dates, that some States may need to change systems and processes, and says States may require
   documentation or accept other information "(even if documentation is reasonably available)" through December 31,
   2027 (docs/domain/cms-2454-ifc/2026-11094.xml:1950, 91 FR 33407). § 435.557(a) defines reliable information
@@ -4097,10 +4319,20 @@ that person met it, is the agency's decision, and nothing here decides it.
   this paragraph is the rule before the limit begins. The States may appeal Count II, on which the judgment gave
   the defendants partial judgment (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-149.txt:19 "partial
   judgment in favor of" and :20 "defendants as to Count II."), by 2026-12-28, the time to appeal
-  medically-frail-impairment-phrase-vacated gives. Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges
-  the attestation limit (ledger L1-12), and on 2026-10-29 its docket held no order on a challenged provision, as the
-  delivery plan's section 2.2 records. Whether a statement or document is sufficient, and whether the person is
+  medically-frail-impairment-phrase-vacated gives. Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated the limit, §
+  435.557(f)(1)(ii), on 2026-12-28, and its order does not name this paragraph, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records; where that vacatur reaches, what
+  governs statements from 2028 is the open question "From January 1, 2028, may a State accept a statement under penalty
+  of perjury to verify medical frailty, and how often, where the vacatur of 42 CFR 435.557(f)(1)(ii) reaches?" Whether a
+  statement or document is sufficient, and whether the person is
   medically frail, is the agency's determination.
+- Corrected: 2026-12-29: the Note said "Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the attestation limit
+  (ledger L1-12), and on 2026-10-29 its docket held no order on a challenged provision, as the delivery plan's section
+  2.2 records.", and the Note said "the limit of one per period of enrollment begins on January 1, 2028, as
+  one-sworn-statement-per-period-of-enrollment-from-2028 says."; the order of 2026-12-28 in Taylor v. Kennedy, D. Md.
+  1:26-cv-03705, read with its memorandum opinion on
+  2026-12-28; decision record 0013; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40
+  and docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96; full review 2026-12-29, red team S7.
 
 ### one-sworn-statement-per-period-of-enrollment-from-2028
 
@@ -4108,15 +4340,24 @@ that person met it, is the agency's decision, and nothing here decides it.
   information available to the State is not reasonably compatible with the information provided by or on behalf of
   the individual, the agency may accept a statement or other information provided under penalty of perjury that
   provides sufficient information, as determined by the State, to verify qualification for the exclusion only once
-  during the beneficiary's period of enrollment, as § 435.557(a) defines it.
-- Citation: 42 CFR 435.557(f)(1)(ii); 91 FR 39030
+  during the beneficiary's period of enrollment, as § 435.557(a) defines it. On 2026-12-28 a federal court, in Taylor v.
+  Kennedy, vacated the challenged provisions at this paragraph, which its memorandum opinion describes as the limits on
+  the use of self-attestation from that date, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records, so where that vacatur reaches, no
+  limit of once per period of enrollment applies, and whether the paragraph's permission to accept a statement stands is
+  an open question. Whether that vacatur
+  reaches every state, in CMS's practice, is an open question.
+- Citation: 42 CFR 435.557(f)(1)(ii); 91 FR 39030; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:109 "Beginning on January 1, 2028, the agency may accept a statement or other information provided under penalty of perjury that provides sufficient information, as determined by the State, to verify qualification for the exclusion only once during the beneficiary's period of enrollment"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:109 "when there is no reliable information available to the State or the reliable information available to the State is not reasonably compatible with the information provided by or on behalf of the individual."
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
-- State election: yes; the state chooses whether to accept a statement or other information under penalty of
-  perjury, and what information is sufficient; where it has not chosen, the rule names no default, and the limit of
-  once per period of enrollment holds whatever it chooses
-- Verified: 2026-10-29, read in source
+- State election: yes; the state chooses whether to accept a statement or other information under penalty of perjury, as
+  printed, and what information is sufficient; where it has not chosen, the rule names no default, and, as printed,
+  the limit of once per period of enrollment holds whatever it chooses, though where the vacatur of 2026-12-28 reaches,
+  no such limit applies and whether a statement may be accepted at all is an open question
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling: a ruling in Taylor v. Kennedy, D. Md.
   1:26-cv-03705, or an appeal, a stay or a new order in Massachusetts v. Oz; state plan amendment
@@ -4135,10 +4376,22 @@ that person met it, is the agency's decision, and nothing here decides it.
   the court upheld it (:284 to :286, p. 12). The States may appeal Count II, on which the judgment gave the
   defendants partial judgment (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-149.txt:19 "partial
   judgment in favor of" and :20 "defendants as to Count II."), by 2026-12-28, the time to appeal
-  medically-frail-impairment-phrase-vacated gives. Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the
-  attestation limit (ledger L1-12), and on 2026-10-29 its docket held no order on a challenged provision, as the
-  delivery plan's section 2.2 records. Whether a statement is sufficient, and whether the person is medically frail,
-  is the agency's determination.
+  medically-frail-impairment-phrase-vacated gives. Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated the limit on
+  2026-12-28, as taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records; under decision
+  record 0013 that vacatur governs within its reach, and the ruling in Massachusetts v. Oz that upholds the limit
+  changes no row. Whether a statement is sufficient, and whether the person is medically frail,
+  is the agency's determination. Where the vacatur of 2026-12-28 reaches, the error runs the other way as well, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement says. (Added 2026-12-29; full review
+  2026-12-29, red team S2.)
+- Corrected: 2026-12-29: the Rule ended "period of enrollment, as § 435.557(a) defines it.", the Citation said "42 CFR
+  435.557(f)(1)(ii); 91 FR 39030", the State election said "and the limit of once per period of enrollment holds
+  whatever it chooses", Verified said "2026-10-29, read in source" and the Note said "Taylor v. Kennedy, D. Md.
+  1:26-cv-03705, still challenges the attestation limit (ledger L1-12), and on 2026-10-29 its docket held no order on a
+  challenged provision, as the delivery plan's section 2.2 records."; the order of 2026-12-28 in Taylor v. Kennedy, D.
+  Md. 1:26-cv-03705, read with its memorandum opinion on 2026-12-28; decision record 0013; read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96; full review 2026-12-29, sources B1, red
+  team S2 and cold reader B2.
 
 ### frailty-verified-at-first-renewal-after-sworn-statement
 
@@ -4146,14 +4399,21 @@ that person met it, is the agency's decision, and nothing here decides it.
   redetermination after their status was determined using their statement provided under penalty of perjury or
   other information as described in that paragraph, the agency must verify that the individual is medically frail
   or otherwise has special medical needs using reliable information available to the State or, if that
-  information is not sufficient for verification, using documentation submitted by or on behalf of the individual.
-- Citation: 42 CFR 435.557(f)(1)(ii)(A); 91 FR 39030
+  information is not sufficient for verification, using documentation submitted by or on behalf of the individual. On
+  2026-12-28 a federal court, in Taylor v. Kennedy, vacated the challenged provisions at paragraph (f)(1)(ii), which its
+  memorandum opinion describes as the limits on the use of self-attestation from 2028, and this paragraph with them by
+  HourKeep's reading of the order with the memorandum, since it applies that paragraph's limit, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records. Whether that vacatur reaches every
+  state, in CMS's practice, is an open question.
+- Citation: 42 CFR 435.557(f)(1)(ii)(A); 91 FR 39030; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:110 "At the individual's first regularly scheduled redetermination after such status was determined using the individual's statement provided under penalty of perjury or other information as described in this paragraph (f)(1)(ii)"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:110 "the agency must verify that the individual is medically frail or otherwise has special medical needs using reliable information available to the State, or, if reliable information available to the State is not sufficient for verification, using documentation submitted by or on behalf of the individual."
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:109 "Beginning on January 1, 2028, the agency may accept a statement"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-29, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling: a ruling in Taylor v. Kennedy, D. Md.
   1:26-cv-03705, or an appeal, a stay or a new order in Massachusetts v. Oz
@@ -4172,10 +4432,21 @@ that person met it, is the agency's decision, and nothing here decides it.
   to :286, p. 12). The States may appeal Count II, on which the judgment gave the defendants partial judgment
   (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-149.txt:19 "partial judgment in favor of" and :20
   "defendants as to Count II."), by 2026-12-28, the time to appeal medically-frail-impairment-phrase-vacated gives.
-  Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the attestation limit (ledger L1-12), and on 2026-10-29
-  its docket held no order on a challenged provision, as the delivery plan's section 2.2 records. Whether the
+  Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated the limit on 2026-12-28, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records; under decision record 0013 that
+  vacatur governs within its reach, and the ruling in Massachusetts v. Oz that upholds the limit changes no row. Whether
+  the
   State's information or a document is sufficient, and whether the person is medically frail, is the
-  agency's determination.
+  agency's determination. Where the vacatur of 2026-12-28 reaches, the error runs the other way as well, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement says. (Added 2026-12-29; full review
+  2026-12-29, fix check N3.)
+- Corrected: 2026-12-29: the Rule ended "submitted by or on behalf of the individual.", the Citation said "42 CFR
+  435.557(f)(1)(ii)(A); 91 FR 39030", Verified said "2026-10-29, read in source" and the Note said "Taylor v. Kennedy,
+  D. Md. 1:26-cv-03705, still challenges the attestation limit (ledger L1-12), and on 2026-10-29 its docket held no
+  order on a challenged provision, as the delivery plan's section 2.2 records."; the order of 2026-12-28 in Taylor v.
+  Kennedy, D. Md. 1:26-cv-03705, read with its memorandum opinion on 2026-12-28; decision record 0013; read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96.
 
 ### second-frailty-claim-after-sworn-statement-needs-other-proof
 
@@ -4184,13 +4455,20 @@ that person met it, is the agency's decision, and nothing here decides it.
   of a statement provided under penalty of perjury or other information described in paragraph (f)(1)(ii), during
   the same period of enrollment, the agency must verify the status using reliable information available to the
   State or, if that information is not sufficient for verification, using documentation submitted by or on behalf
-  of the individual.
-- Citation: 42 CFR 435.557(f)(1)(ii)(B); 91 FR 39030
+  of the individual. On 2026-12-28 a federal court, in Taylor v. Kennedy, vacated the challenged provisions at paragraph
+  (f)(1)(ii), which its memorandum opinion describes as the limits on the use of self-attestation from 2028, and this
+  paragraph with them by HourKeep's reading of the order with the memorandum, since it applies that paragraph's
+  limit, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records. Whether that vacatur reaches every
+  state, in CMS's practice, is an open question.
+- Citation: 42 CFR 435.557(f)(1)(ii)(B); 91 FR 39030; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:111 "If an enrollee declares specified excluded individual status on the basis of being medically frail or otherwise having special medical needs after having sought such status on or after January 1, 2028, on the basis of a statement provided under penalty of perjury or other information described in this paragraph (f)(1)(ii) during the same period of enrollment"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:111 "the agency must verify that status using reliable information available to the State, or, if reliable information available to the State is not sufficient for verification, using documentation submitted by or on behalf of the individual."
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
 - State election: no
-- Verified: 2026-10-29, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling: a ruling in Taylor v. Kennedy, D. Md.
   1:26-cv-03705, or an appeal, a stay or a new order in Massachusetts v. Oz
@@ -4209,9 +4487,20 @@ that person met it, is the agency's decision, and nothing here decides it.
   to :286, p. 12); this paragraph applies the limit. The States may appeal Count II, on which the judgment gave the
   defendants partial judgment (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-149.txt:19 "partial
   judgment in favor of" and :20 "defendants as to Count II."), by 2026-12-28, the time to appeal
-  medically-frail-impairment-phrase-vacated gives. Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the
-  attestation limit (ledger L1-12), and on 2026-10-29 its docket held no order on a challenged provision, as the
-  delivery plan's section 2.2 records. Whether the person is medically frail is the agency's determination.
+  medically-frail-impairment-phrase-vacated gives. Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated the limit on
+  2026-12-28, as taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records; under decision
+  record 0013 that vacatur governs within its reach, and the ruling in Massachusetts v. Oz that upholds the limit
+  changes no row. Whether the person is medically frail is the agency's determination. Where the vacatur of 2026-12-28
+  reaches, the error runs the other way as well, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement says. (Added 2026-12-29; full review
+  2026-12-29, fix check N3.)
+- Corrected: 2026-12-29: the Rule ended "submitted by or on behalf of the individual.", the Citation said "42 CFR
+  435.557(f)(1)(ii)(B); 91 FR 39030", Verified said "2026-10-29, read in source" and the Note said "Taylor v. Kennedy,
+  D. Md. 1:26-cv-03705, still challenges the attestation limit (ledger L1-12), and on 2026-10-29 its docket held no
+  order on a challenged provision, as the delivery plan's section 2.2 records."; the order of 2026-12-28 in Taylor v.
+  Kennedy, D. Md. 1:26-cv-03705, read with its memorandum opinion on 2026-12-28; decision record 0013; read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96.
 
 ### frailty-reverified-at-least-every-12-months
 
@@ -4237,12 +4526,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   redetermination, or at a more frequent verification, unless the agency has information that the status changed:
   docs/domain/sources/federal-register/C1-2026-11094.xml:91 "The agency may not reverify the specified excluded
   status of an individual between regularly scheduled redeterminations". These 12 months count how often the
-  status is reverified; the 12-month window the court upheld is the one the court's memorandum places in
+  status is reverified; the 12-month window the court in Massachusetts v. Oz upheld, and the court in Taylor v. Kennedy
+  vacated for verifying medical frailty, is the one the Massachusetts v. Oz memorandum places in
   § 435.557(a)(vii) and (viii) (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:110), whose 12
   months for claims paragraph (f)(1) repeats, on how old the information may be. The three provisions
   the States challenged in Massachusetts v. Oz did not include this paragraph
-  (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:32 to :36), and ledger L1-12's list of
-  Taylor v. Kennedy's challenges does not name it. § 435.557(a) defines reliable information available to the
+  (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:32 to :36), and Taylor v. Kennedy's order of
+  2026-12-28 does not name it, as taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records. §
+  435.557(a) defines reliable information available to the
   State: docs/domain/sources/federal-register/C1-2026-11094.xml:29 "information necessary for determining
   eligibility to which the agency has access or should have access". Whether the person is still medically frail
   is the agency's determination.
@@ -4251,6 +4542,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   :110, which places the twelve months in § 435.557(a)(vii) and (viii), as
   reliable-information-includes-claims-adjudicated-in-preceding-12-months and
   reliable-information-includes-encounter-data-for-preceding-12-months say; decision record 0017.
+- Corrected: 2026-12-29: the Note said "and ledger L1-12's list of Taylor v. Kennedy's challenges does not name it.",
+  and the Note said "the 12-month window the court upheld is the one the court's memorandum places";
+  the order of 2026-12-28 in Taylor v. Kennedy, D. Md. 1:26-cv-03705, read with its memorandum opinion on 2026-12-28;
+  decision record 0013; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96; full review 2026-12-29, red team S7.
 
 ### frailty-verification-data-privacy
 
@@ -4349,13 +4645,20 @@ that person met it, is the agency's decision, and nothing here decides it.
 ### frailty-verification-uses-no-information-older-than-12-months
 
 - Rule: The preamble says States may not consider information older than 12 months when verifying medical frailty
-  or other special medical needs, because older information may not reflect the individual's current condition.
-- Citation: Preamble to 42 CFR 435.557(f)(1); 91 FR 33405
+  or other special medical needs, because older information may not reflect the individual's current condition. On
+  2026-12-28 a federal court, in Taylor v. Kennedy, vacated this statement, by HourKeep's reading of its order, which
+  names 91 FR 33405, with its memorandum opinion, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records. Whether that vacatur reaches every
+  state, in CMS's practice, is an open question.
+- Citation: Preamble to 42 CFR 435.557(f)(1); 91 FR 33405; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90,
+  p. 2
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1931 "States may not consider information older than 12 months when verifying medical frailty or other special medical needs, because older information may not reflect the individual's current condition."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1931 "we provide that the State must attempt to verify that an individual is a specified excluded individual on the basis that the individual is medically frail"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: preamble
 - State election: no
-- Verified: 2026-10-29, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; court ruling: a ruling in Taylor v. Kennedy, D. Md. 1:26-cv-03705, or an
   appeal, a stay or a new order in Massachusetts v. Oz; CMS guidance
@@ -4370,12 +4673,21 @@ that person met it, is the agency's decision, and nothing here decides it.
   (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-149.txt:19 "partial judgment in favor of" and :20
   "defendants as to Count II."), by 2026-12-28, the time to appeal medically-frail-impairment-phrase-vacated gives.
   Taylor v. Kennedy, D.
-  Md. 1:26-cv-03705, still challenges the 12-month window (ledger L1-12), and on 2026-10-29 its docket held no order
-  on a challenged provision, as the delivery plan's section 2.2 records. Line 1931 is on 91 FR 33405, after the page
+  Md. 1:26-cv-03705, vacated the 12-month window on 2026-12-28, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records; under decision record 0013 that
+  vacatur governs within its reach, and the ruling in Massachusetts v. Oz that upholds the window changes no row. Line
+  1931 is on 91 FR 33405, after the page
   marker on line 1884. (Added 2026-12-14: what date the 12 months count back from is the open question "Which date do
   the 12 months of claims and encounter data in 42 CFR 435.557(a)(vii) and (a)(viii) count back from?"; full review
   2026-12-14, corpus R3-4.) Whether the State's information shows a person is medically frail is the agency's
   determination.
+- Corrected: 2026-12-29: the Rule ended "information may not reflect the individual's current condition.", the Citation
+  said "Preamble to 42 CFR 435.557(f)(1); 91 FR 33405", Verified said "2026-10-29, read in source" and the Note said
+  "Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the 12-month window (ledger L1-12), and on 2026-10-29 its
+  docket held no order on a challenged provision, as the delivery plan's section 2.2 records."; the order of 2026-12-28
+  in Taylor v. Kennedy, D. Md. 1:26-cv-03705, read with its memorandum opinion on 2026-12-28; decision record 0013; read
+  in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96.
 
 ### frailty-checked-in-state-records-before-person-asked
 
@@ -4386,17 +4698,24 @@ that person met it, is the agency's decision, and nothing here decides it.
   and at each verification after it, States must attempt the verification using adjudicated claims or encounter
   data, as relevant to the individual, for the preceding 12 months, before requesting documentation from the
   individual. It says States should consider plain language screening questions in applications and forms used at
-  application and renewal.
-- Citation: Preamble to 42 CFR 435.557(f)(1); 91 FR 33405; 91 FR 33407
+  application and renewal. On 2026-12-28 a federal court, in Taylor v. Kennedy, vacated the limit to the preceding 12
+  months and § 435.557(f)(1)(ii), from which the second sentence's verification at renewal comes, by HourKeep's reading
+  of its order with its memorandum opinion, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records. Whether that vacatur reaches every
+  state, in CMS's practice, is an open question.
+- Citation: Preamble to 42 CFR 435.557(f)(1); 91 FR 33405; 91 FR 33407; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705,
+  docket entry 90, p. 2
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1933 "If an individual is identified as potentially medically frail or otherwise having other special medical needs based on the initial screening questions, the State must attempt to verify medical frailty using reliable information available to the State prior to seeking documentation or other information from the individual"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1933 "States should consider incorporating plain language screening questions in Medicaid applications and other program applications and forms for use at application and renewal"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1952 "requires, beginning January 1, 2028, that the individual's medical frailty status must be reverified at the next regular renewal"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1952 "States must attempt this verification and each verification thereafter using adjudicated claims or encounter data as relevant to the individual for the preceding 12 months, before requesting documentation from the individual."
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: preamble
 - State election: yes; the state chooses whether to use plain language screening questions at application and
   renewal; where it has not chosen, the State must still attempt verification from reliable information available
   to it before asking the individual
-- Verified: 2026-10-29, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; court ruling: a ruling in Taylor v. Kennedy, D. Md. 1:26-cv-03705, or an
   appeal, a stay or a new order in Massachusetts v. Oz; CMS guidance
@@ -4413,11 +4732,19 @@ that person met it, is the agency's decision, and nothing here decides it.
   appeal Count II, on which the judgment gave the defendants partial judgment
   (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-149.txt:19 "partial judgment in favor of" and :20
   "defendants as to Count II."), by 2026-12-28, the time to appeal medically-frail-impairment-phrase-vacated gives.
-  Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the 12-month window (ledger L1-12); on 2026-10-29 its
-  docket held no order
-  on a challenged provision, as the delivery plan's section 2.2 records. Lines 1933 and 1952 are on 91 FR 33405 and
+  Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated the 12-month window on 2026-12-28, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records; under decision record 0013 that
+  vacatur governs within its reach, and the ruling in Massachusetts v. Oz that upholds the window changes no row. Lines
+  1933 and 1952 are on 91 FR 33405 and
   33407, after the page markers on lines 1884 and 1945. Whether a person is medically frail is the agency's
   determination.
+- Corrected: 2026-12-29: the Rule ended "applications and forms used at application and renewal.", the Citation said
+  "Preamble to 42 CFR 435.557(f)(1); 91 FR 33405; 91 FR 33407", Verified said "2026-10-29, read in source" and the Note
+  said "Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the 12-month window (ledger L1-12); on 2026-10-29 its
+  docket held no order on a challenged provision, as the delivery plan's section 2.2 records."; the order of 2026-12-28
+  in Taylor v. Kennedy, D. Md. 1:26-cv-03705, read with its memorandum opinion on 2026-12-28; decision record 0013; read
+  in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96.
 
 ### missing-claims-cannot-defeat-frailty-exclusion
 
@@ -4445,7 +4772,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   diagnosis and medical services, but the claims data are lagging", and it says the same of new applicants and new
   conditions (:1940, 91 FR 33406). The court quoted the sentence on missing claims among the Government's reasons
   for the twelve-month lookback period it upheld
-  (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:294 to :304, pp. 12-13). The States may
+  (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:294 to :304, pp. 12-13); on 2026-12-28 the court
+  in Taylor v. Kennedy vacated that lookback for verifying medical frailty, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records. The States may
   appeal Count II, on which the judgment gave the defendants partial judgment
   (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-149.txt:19 "partial judgment in favor of" and :20
   "defendants as to Count II."), by 2026-12-28, the time to appeal medically-frail-impairment-phrase-vacated gives.
@@ -4457,6 +4786,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   condition is not on the State's list can ask to be considered, as request-consideration-when-condition-not-listed
   says. Line 1937 is on 91 FR 33406, after the page marker on line 1936. Whether a person is medically frail is the
   agency's determination.
+- Corrected: 2026-12-29: the Note ended its sentence on the lookback at "pp. 12-13)."; full review 2026-12-29, red team
+  S7; decision record 0013; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40.
 
 ### frailty-documentation-from-many-kinds-of-practitioner
 
@@ -4738,12 +5069,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   disabled under section 1614 when this paragraph rules it out may not meet one that does. This paragraph narrows
   only the group of an individual who is blind or disabled. An individual only needs to fit within one of the five
   groups (docs/domain/cms-2454-ifc/2026-11094.xml:1020, 91 FR 33373), and an individual with a substance use
-  disorder who is not in stable recovery is in the group medically-frail-substance-use-disorder rows. A person
+  disorder who is not in stable recovery is in the group medically-frail-substance-use-disorder rows, and where the
+  vacatur of the stable recovery carve-out on 2026-12-28 reaches, so is one in stable recovery, as
+  taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out records. A person
   participating in a drug addiction or alcoholic treatment and rehabilitation program may also be excluded under
   § 435.554(c)(8), as treatment-program-participant-excluded says. Whether alcoholism or drug addiction is material
   to a finding of disability, and whether a person is in any group, is the agency's determination.
 - Corrected: 2026-12-26: the Recheck said "final rule; court ruling; CMS guidance"; decision record 0036, which takes
   2.5b's call 19: every statute row's Recheck names an amendment of the statute, an event the skill's watch list holds.
+- Corrected: 2026-12-29: the Note ended its sentence on the group at "medically-frail-substance-use-disorder rows.";
+  full review 2026-12-29, red team S7; decision record 0013; read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40.
 
 ### state-may-check-exclusions-in-own-records-first
 
@@ -4835,15 +5171,21 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Rule: CMS's frailty deck reads the exclusion of individuals in stable recovery from the substance use disorder
   group of 42 CFR 435.554(c)(5)(i)(B) as meaning that an individual who is in recovery from a substance use
   disorder for 5 or more consecutive years would not be considered medically frail under that group. The
-  regulation says an individual who is in recovery for 5 or more years.
-- Citation: CMS, Implementing Medical Frailty Under Community Engagement, slide 31
+  regulation says an individual who is in recovery for 5 or more years. On 2026-12-28 a federal court, in Taylor v.
+  Kennedy, vacated the carve-out the deck reads, by HourKeep's reading of its order with its memorandum opinion, as
+  taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out records; where that vacatur reaches, the
+  deck's reading explains words no longer in force.
+- Citation: CMS, Implementing Medical Frailty Under Community Engagement, slide 31; Taylor v. Kennedy, D. Md. No.
+  1:26-cv-03705, docket entry 90, p. 2
 - Source: docs/domain/sources/cms/implementing-medical-frailty-deck-2026-09-08.txt:745 "42 CFR 435.554(c)(5)(i)(B) excludes individuals in stable recovery from the SUD category of"
 - Source: docs/domain/sources/cms/implementing-medical-frailty-deck-2026-09-08.txt:746 "medically frail, which means an individual who is in recovery from an SUD for 5 or more"
 - Source: docs/domain/sources/cms/implementing-medical-frailty-deck-2026-09-08.txt:747 "consecutive years would not be considered medically frail under the SUD category."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:3680 "(which means, an individual who is in recovery for 5 or more years)"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: agency guidance
 - State election: no
-- Verified: 2026-10-29, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: CMS guidance: a revised deck; court ruling: a ruling in Taylor v. Kennedy, D. Md. 1:26-cv-03705, or an
   appeal, a stay or a new order in Massachusetts v. Oz; final rule; correction notice
@@ -4860,8 +5202,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   carries; and that CMS, as of the date of the presentation, anticipates allowing States to use claims and
   encounter data from the preceding 5 years to verify that an individual is not in stable recovery (lines 755 to
   758), which is CMS's intention, gets no row and goes on the skill's watch list. Taylor v. Kennedy, D. Md.
-  1:26-cv-03705, challenges the stable recovery carve-out (ledger L1-12). Whether a person is in stable recovery is
+  1:26-cv-03705, vacated the carve-out on 2026-12-28, as
+  taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out records. Whether a person is in stable
+  recovery is
   the agency's determination.
+- Corrected: 2026-12-29: the Rule ended "is in recovery for 5 or more years.", the Citation said "CMS, Implementing
+  Medical Frailty Under Community Engagement, slide 31", Verified said "2026-10-29, read in source" and the Note said
+  "Taylor v. Kennedy, D. Md. 1:26-cv-03705, challenges the stable recovery carve-out (ledger L1-12)."; the order of
+  2026-12-28 in Taylor v. Kennedy, D. Md. 1:26-cv-03705, read with its memorandum opinion on 2026-12-28; decision record
+  0013; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96.
 
 ### preamble-says-the-abp-medically-frail-definition-is-separate-from-the-community-engagement-one
 
@@ -4919,15 +5269,20 @@ that person met it, is the agency's decision, and nothing here decides it.
   treatment program, and to include individuals who are in recovery from a substance use disorder, including individuals
   who are in early or sustained recovery, but not individuals in stable recovery, which means individuals who are in
   recovery for 5 or more years. It says that generally, individuals in early recovery have been in recovery for less
-  than 12 months, and individuals in sustained recovery for 1 to less than 5 years.
-- Citation: Preamble to 42 CFR 435.554(c)(5)(i)(B); 91 FR 33374
+  than 12 months, and individuals in sustained recovery for 1 to less than 5 years. On 2026-12-28 a federal court, in
+  Taylor v. Kennedy, vacated the stable recovery carve-out this reading follows, by HourKeep's reading of its order with
+  its memorandum opinion, as taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out records.
+- Citation: Preamble to 42 CFR 435.554(c)(5)(i)(B); 91 FR 33374; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket
+  entry 90, p. 2
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1087 "We interpret the statutory reference to this medically frail category to apply to individuals with an SUD regardless of whether they are in an active treatment program."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1087 "We also interpret the statutory reference to individuals with an SUD to include individuals who are in recovery from an SUD, including individuals who are in early or sustained recovery."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1087 "it is inappropriate to include individuals with an SUD who are in stable recovery (which means individuals who are in recovery for 5 or more years) in the medically frail exclusion"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:1059 "Generally, individuals in early recovery have been in recovery for less than 12 months, individuals in sustained recovery have been in recovery for 1 to less than 5 years"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: preamble
 - State election: no
-- Verified: 2026-12-22, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; court ruling: a ruling in Taylor v. Kennedy, D. Md. 1:26-cv-03705, or an
   appeal, a stay or a new order in Massachusetts v. Oz; CMS guidance
@@ -4943,11 +5298,19 @@ that person met it, is the agency's decision, and nothing here decides it.
   as consecutive, stable-recovery-read-as-five-consecutive-years. The court's memorandum says the agency lacked
   authority to exclude any subset of individuals in the five groups
   (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:252), and its order vacated only the definition's
-  opening words, as medically-frail-substance-use-disorder records, so the carve-out stands as printed; Taylor v.
-  Kennedy, D. Md. 1:26-cv-03705, challenges it (ledger L1-12). Lines 1059, 1087 and 1090 are on 91 FR 33374, after the
+  opening words, as medically-frail-substance-use-disorder records, so that order left the carve-out as printed; Taylor
+  v. Kennedy, D. Md. 1:26-cv-03705, vacated it on 2026-12-28, as
+  taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out records. Lines 1059, 1087 and 1090 are on 91
+  FR 33374, after the
   page marker on line 1026. A person participating in a treatment program may also be excluded under § 435.554(c)(8), as
   treatment-program-participant-excluded says. Whether a person has a substance use disorder, and whether they are in
   stable recovery, is the agency's determination.
+- Corrected: 2026-12-29: the Rule ended "recovery for 1 to less than 5 years.", the Citation said "Preamble to 42 CFR
+  435.554(c)(5)(i)(B); 91 FR 33374", Verified said "2026-12-22, read in source" and the Note said "so the carve-out
+  stands as printed; Taylor v. Kennedy, D. Md. 1:26-cv-03705, challenges it (ledger L1-12)."; the order of 2026-12-28 in
+  Taylor v. Kennedy, D. Md. 1:26-cv-03705, read with its memorandum opinion on 2026-12-28; decision record 0013; read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96.
 
 ### preamble-says-states-must-let-people-identify-as-having-an-sud-including-after-a-relapse
 
@@ -10941,8 +11304,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   necessary for determining eligibility to which the agency has access or should have access" (line 29 of the June 29
   correction), which increment 2.6a rows under decision record 0017. Its (a)(vii) and (a)(viii), the 12-month limits on
   claims and encounter data, are what decision record 0007 says the States' motion in Massachusetts v. Oz pressed and
-  Taylor v. Kennedy challenges, and the court in Massachusetts v. Oz upheld the twelve-month lookback, as
-  frailty-verification-uses-no-information-older-than-12-months says; the rows on them are 2.6a's. The definition is
+  Taylor v. Kennedy challenged; the court in Massachusetts v. Oz upheld the twelve-month lookback, as
+  frailty-verification-uses-no-information-older-than-12-months says, and the court in Taylor v. Kennedy vacated it for
+  verifying medical frailty on 2026-12-28, by HourKeep's reading, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records; the rows on them
+  are 2.6a's. The definition is
   reliable-information-available-to-the-state-defined, and (a)(vii) and (a)(viii) are
   reliable-information-includes-claims-adjudicated-in-preceding-12-months and
   reliable-information-includes-encounter-data-for-preceding-12-months, in the topic on how the state verifies. (Added
@@ -10951,6 +11317,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   specified-excluded-individual-not-subject-to-community-engagement says such a person is not subject to the
   requirement. Paragraph (d)(2) is on 91 FR 39029. Whether a person newly qualifies as a specified excluded individual
   is the agency's determination.
+- Corrected: 2026-12-29: the Note said "and Taylor v. Kennedy challenges, and the court in Massachusetts v. Oz upheld
+  the twelve-month lookback, as frailty-verification-uses-no-information-older-than-12-months says;"; the order of
+  2026-12-28 in Taylor v. Kennedy, D. Md. 1:26-cv-03705, read with its memorandum opinion on 2026-12-28; decision record
+  0013; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96.
 
 ### more-frequent-check-uses-all-reliable-information-before-asking
 
@@ -12201,7 +12572,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   elected the period. The footnote speaks only of the obligation of states using the period, and does not name the
   portion vacated or the states it reaches. The order the corpus holds is medically-frail-impairment-phrase-vacated, of
   2026-10-29, which vacated and set aside words of 42 CFR 435.554(c)(5)(i); that the footnote means it is a reading of
-  its date and case name, which the row does not make. The footnote prints the case number as "No. 26-12692-RGS", split
+  its date and case name, which the row does not make. A second order, of 2026-12-28 in Taylor v. Kennedy, which
+  taylor-v-kennedy-vacated-impairment-words-and-stable-recovery-carve-out and
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement record, came after the letter of
+  2026-11-13. The footnote prints the case number as "No. 26-12692-RGS", split
   across lines 87 and 88 by the text extraction and read whole on the rendered page, as the manifest records; the docket
   the corpus cites is 1:26-cv-12962. Its pin cite, at *5 and *6 of the Westlaw report, is to a copy not stored. Whether
   the vacatur reaches the states that did not sue is the open question "Does the vacatur of the impairment words in the
@@ -12211,6 +12585,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   text at the start of line 68, after the sentence on lines 66 and 67, and the footnote is on lines 86 to 88, on page 2.
   Whether a person is medically frail is the agency's determination.
 - Corrected: 2026-12-10: the Note said "and this row answers none of it"; full review 2026-12-10, rows R1-3.
+- Corrected: 2026-12-29: the Note named no order after the letter, its sentence on the footnote ending "which the row
+  does not make."; full review 2026-12-29, red team N6; read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40.
 
 ### hold-harmless-state-must-still-assess-every-application-and-renewal
 
@@ -37644,11 +38021,14 @@ that person met it, is the agency's decision, and nothing here decides it.
 - State election: no
 - Verified: 2026-12-14, read in source
 - Error direction: dangerous
-- Recheck: final rule; correction notice; eCFR amendment
+- Recheck: final rule; correction notice; eCFR amendment; court ruling: an appeal, a stay or a new order in Taylor v.
+  Kennedy, D. Md. 1:26-cv-03705
 - Note: Could go either way, so dangerous: a person told that a renewal, a new eligibility period or a move to another
   eligibility group starts a new period of enrollment may count on a second statement under penalty of perjury from
-  2028, where one-sworn-statement-per-period-of-enrollment-from-2028 lets the agency accept one only once during the
-  period, and a person told their period of enrollment runs on after they were disenrolled may gather other proof where
+  2028, where one-sworn-statement-per-period-of-enrollment-from-2028, as printed, lets the agency accept one only once
+  during the period, a limit a federal court vacated on 2026-12-28, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records, and a person told their period of
+  enrollment runs on after they were disenrolled may gather other proof where
   a new period has begun. The lead-in of paragraph (a), docs/domain/sources/federal-register/C1-2026-11094.xml:20 "For
   purposes of this section", is folded into this Rule and into reliable-information-available-to-the-state-defined,
   since it states no rule without one of the definitions under it, as the lead-ins are folded in
@@ -37659,6 +38039,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   second-frailty-claim-after-sworn-statement-needs-other-proof, in the topic on people who are medically frail, quote
   this definition. Lines 17 to 26 are on 91 FR 39028. Whether a person was disenrolled, and when their period of
   enrollment began, are the agency's determination.
+- Corrected: 2026-12-29: the Recheck said "final rule; correction notice; eCFR amendment" and the Note said "where
+  one-sworn-statement-per-period-of-enrollment-from-2028 lets the agency accept one only once during the period,"; full
+  review 2026-12-29, red team S4; decision record 0013; read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40.
 
 ### reliable-information-available-to-the-state-defined
 
@@ -37813,13 +38197,21 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Rule: For purposes of § 435.557, and of verifying compliance, deemed compliance or exclusion from the community
   engagement requirement in accordance with §§ 435.550 through 435.563, reliable information available to the State
   includes claims relevant to the individual that have been adjudicated in the preceding 12 months, including those that
-  have been paid, pended or denied.
-- Citation: 42 CFR 435.557(a)(vii); 91 FR 39028
+  have been paid, pended or denied. On 2026-12-28 a federal court, in Taylor v. Kennedy, vacated the 12-month limit for
+  verifying medical frailty, by HourKeep's reading of its order with its memorandum opinion, which describes the limit
+  only as one on verifying medical frailty, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records, so where that vacatur reaches,
+  such claims are reliable information for medical frailty whatever their age; for any other verification this paragraph
+  stands as printed. Whether that vacatur reaches every state, in CMS's practice,
+  is an open question.
+- Citation: 42 CFR 435.557(a)(vii); 91 FR 39028; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:29 "means, for purposes of verifying compliance, deemed compliance or exclusion from the community engagement requirement in accordance with"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:37 "(vii) Claim(s) relevant to the individual that have been adjudicated in the preceding 12 months, including those that have been paid, pended or denied; and"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
 - State election: no
-- Verified: 2026-12-14, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling: an appeal, a stay or a new order in
   Massachusetts v. Oz, or a ruling in Taylor v. Kennedy, on § 435.557(a)(vii) or (a)(viii)
@@ -37841,10 +38233,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   description. At the docket check of 2026-12-14 from 13:22:54 to 13:37:26 UTC, Massachusetts v. Oz held no entry after
   151 and no notice of appeal, no motion of a kind Federal Rule of Appellate Procedure 4(a)(4)(A) lists and no stay, and
   no First Circuit docket was found; the time to appeal runs for every party, to 2026-12-28 and in some cases past it,
-  as decision record 0014 sets out. Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the 12-month window
-  (ledger L1-12), and research L3 lists (a)(vii) and (a)(viii) among its claims
-  (docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:132); at the same check its docket ended at entry 88
-  and held no order on them. Neither (a)(vii) nor (a)(viii) says what date the 12 months precede: the memorandum says
+  as decision record 0014 sets out. Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated the 12-month window for verifying
+  medical frailty on 2026-12-28, by HourKeep's reading,
+  as taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records; under decision record 0013 that
+  vacatur governs within its reach, and the ruling in Massachusetts v. Oz that upholds the window changes no row.
+  Neither (a)(vii) nor (a)(viii) says what date the 12 months precede: the memorandum says
   the date an application is filed (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:109), and the
   preamble says "from the last 12 months", docs/domain/cms-2454-ifc/2026-11094.xml:1748 "relevant to an individual's
   medical condition from the last 12 months"; the stored sources do not settle it, which is the open question "Which
@@ -37861,18 +38254,34 @@ that person met it, is the agency's decision, and nothing here decides it.
   verification-plan-supplement-lists-data-sources-a-state-may-or-must-use-for-exclusions, in the topic on how each
   activity and exclusion is verified, as that row says with what the footnote leaves out; read in
   docs/domain/sources/cms/magi-verification-plan-supplement-ce-2026-12-16.txt:734 and :735.)
+- Corrected: 2026-12-29: the Rule ended "those that have been paid, pended or denied.", the Citation said "42 CFR
+  435.557(a)(vii); 91 FR 39028", Verified said "2026-12-14, read in source" and the Note said "Taylor v. Kennedy, D. Md.
+  1:26-cv-03705, still challenges the 12-month window (ledger L1-12), and research L3 lists (a)(vii) and (a)(viii) among
+  its claims (docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:132); at the same check its docket ended
+  at entry 88 and held no order on them."; the order of 2026-12-28 in Taylor v. Kennedy, D. Md. 1:26-cv-03705, read with
+  its memorandum opinion on 2026-12-28; decision record 0013; read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96.
 
 ### reliable-information-includes-encounter-data-for-preceding-12-months
 
 - Rule: For purposes of § 435.557, and of verifying compliance, deemed compliance or exclusion from the community
   engagement requirement in accordance with §§ 435.550 through 435.563, reliable information available to the State
-  includes encounter data, as relevant to the individual, for the preceding 12 months.
-- Citation: 42 CFR 435.557(a)(viii); 91 FR 39028
+  includes encounter data, as relevant to the individual, for the preceding 12 months. On 2026-12-28 a federal court, in
+  Taylor v. Kennedy, vacated the 12-month limit for verifying medical frailty, by HourKeep's reading of its order with
+  its memorandum opinion, which describes the limit only as one on verifying medical frailty, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records, so where that vacatur reaches,
+  such encounter data are reliable information for medical frailty whatever their age; for any other verification this
+  paragraph stands as printed. Whether that vacatur reaches
+  every state, in CMS's practice, is an open question.
+- Citation: 42 CFR 435.557(a)(viii); 91 FR 39028; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:29 "means, for purposes of verifying compliance, deemed compliance or exclusion from the community engagement requirement in accordance with"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:38 "(viii) Encounter data, as relevant to the individual, for the preceding 12 months."
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:39 "Rule at 42 C.F.R. §§ 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1),"
+- Source: docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:40 "435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at 33405 are VACATED;"
 - Tier: regulation
 - State election: no
-- Verified: 2026-12-14, read in source
+- Verified: 2026-12-29, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling: an appeal, a stay or a new order in
   Massachusetts v. Oz, or a ruling in Taylor v. Kennedy, on § 435.557(a)(vii) or (a)(viii)
@@ -37899,10 +38308,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   description. At the docket check of 2026-12-14 from 13:22:54 to 13:37:26 UTC, Massachusetts v. Oz held no entry after
   151 and no notice of appeal, no motion of a kind Federal Rule of Appellate Procedure 4(a)(4)(A) lists and no stay, and
   no First Circuit docket was found; the time to appeal runs for every party, to 2026-12-28 and in some cases past it,
-  as decision record 0014 sets out. Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the 12-month window
-  (ledger L1-12), and research L3 lists (a)(vii) and (a)(viii) among its claims
-  (docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:132); at the same check its docket ended at entry 88
-  and held no order on them. Neither (a)(vii) nor (a)(viii) says what date the 12 months precede: the memorandum says
+  as decision record 0014 sets out. Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated the 12-month window for verifying
+  medical frailty on 2026-12-28, by HourKeep's reading,
+  as taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records; under decision record 0013 that
+  vacatur governs within its reach, and the ruling in Massachusetts v. Oz that upholds the window changes no row.
+  Neither (a)(vii) nor (a)(viii) says what date the 12 months precede: the memorandum says
   the date an application is filed (docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-147.txt:109), and the
   preamble says "from the last 12 months", docs/domain/cms-2454-ifc/2026-11094.xml:1748 "relevant to an individual's
   medical condition from the last 12 months"; the stored sources do not settle it, which is the open question "Which
@@ -37920,6 +38330,14 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-18: the Note said "§ 438.2's definition of enrollee encounter data is increment 2.6b's, and § 438.2
   is not stored."; increment 2.6b stored § 438.2 at docs/domain/sources/ecfr/2026-12-10/42-cfr-438.2.xml and, as its
   section of the delivery plan says under Deliberately not, quotes the definition in this Note and gives it no row.
+- Corrected: 2026-12-29: the Rule ended "to the individual, for the preceding 12 months.", the Citation said "42 CFR
+  435.557(a)(viii); 91 FR 39028", Verified said "2026-12-14, read in source" and the Note said "Taylor v. Kennedy, D.
+  Md. 1:26-cv-03705, still challenges the 12-month window (ledger L1-12), and research L3 lists (a)(vii) and (a)(viii)
+  among its claims (docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:132); at the same check its docket
+  ended at entry 88 and held no order on them."; the order of 2026-12-28 in Taylor v. Kennedy, D. Md. 1:26-cv-03705,
+  read with its memorandum opinion on 2026-12-28; decision record 0013; read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40 and
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:79 to :96.
 
 ### state-must-have-a-process-to-get-reliable-information-without-asking-the-person
 
@@ -37979,13 +38397,19 @@ that person met it, is the agency's decision, and nothing here decides it.
   claims, the exclusions and exceptions the records serve and the duty to build systems, none of which (a)(vi), (a)(vii)
   or (a)(viii) states. The 12 months are those of
   reliable-information-includes-claims-adjudicated-in-preceding-12-months and
-  reliable-information-includes-encounter-data-for-preceding-12-months, which give the two suits that challenge them,
+  reliable-information-includes-encounter-data-for-preceding-12-months, which give the two suits, the one that upheld
+  them and the one whose order of 2026-12-28 vacated their 12 months for verifying medical frailty,
   the memorandum's description of them as limits for verifying medical frailty, and the date the 12 months precede,
   which the stored sources do not settle; this paragraph names other exclusions and exceptions as well, and this row
   picks no side on the memorandum's description. Under decision record 0013 the ruling that upheld the 12 months changes
-  no row. The exclusions it names are in the topics on who the requirement applies to and on people who are medically
+  no row, and Taylor v. Kennedy's vacatur governs within its reach, as
+  taylor-v-kennedy-vacated-12-month-data-limit-and-once-only-sworn-statement records. The exclusions it names are in the
+  topics on who the requirement applies to and on people who are medically
   frail, and hospitalization in the topic on exceptions for a month. Line 1748 is on 91 FR 33394, after the page marker
   on line 1744. Whether a record is useful for a person, and what it shows, are the agency's determination.
+- Corrected: 2026-12-29: the Note said "which give the two suits that challenge them," and "Under decision record 0013
+  the ruling that upheld the 12 months changes no row."; full review 2026-12-29, red team S7; decision record 0013; read
+  in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40.
 
 ### state-must-verify-from-reliable-information-before-asking-the-person
 

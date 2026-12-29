@@ -607,7 +607,11 @@ docs/domain/community-engagement-extract.md (2026-10-29).
 - From January 1, 2028, the reverification at the first regular renewal after a penalty-of-perjury statement "could
   be **6 months**" from the last verification even in a State that otherwise reverifies annually (91 FR 33407).
   (Corrected 2026-10-29: said "And the 12-month reverification "could be **6 months**" from the last verification
-  even in a State that otherwise reverifies annually."; read in docs/domain/cms-2454-ifc/2026-11094.xml:1952.)
+  even in a State that otherwise reverifies annually."; read in docs/domain/cms-2454-ifc/2026-11094.xml:1952.) (Added
+  2026-12-29: Taylor v. Kennedy vacated the limits of § 435.557(f)(1)(ii) on 2026-12-28, this reverification, its (A),
+  among them, by
+  HourKeep's reading of the order with its memorandum opinion; read in
+  docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40; full review 2026-12-29, red team S5.)
 
 ### 7.8 Mandatory exception verification — § 435.557(g)
 
@@ -916,9 +920,11 @@ These are the axes for HourKeep's policy-profile module.
   Whether the vacatur reaches the States that did not sue, in CMS's practice, is an open question in
   docs/domain/open-questions.md. (Added 2026-10-29; decision record 0013; read in
   docs/domain/sources/courts/massachusetts-v-oz-1-26-cv-12962-148.txt:23 and :29.) A second
-  suit, *Taylor v. Kennedy, Jr.*, No. 1:26-cv-03705 (D. Md.), filed 2026-09-18 by 12 plaintiffs, challenges the
-  gate, the "stable recovery" carve-out for substance use disorder, the 12-month claims window and the attestation
-  limit. On 2026-10-14 (ECF 28) that court set a summary judgment schedule and declined to commit to a ruling before
+  suit, *Taylor v. Kennedy, Jr.*, No. 1:26-cv-03705 (D. Md.), filed 2026-09-18 by 12 plaintiffs, challenged the gate,
+  the "stable recovery" carve-out for substance use disorder, the 12-month claims window and the attestation limit, and
+  its court vacated them on 2026-12-28, by HourKeep's reading of the order with its memorandum opinion. (Corrected
+  2026-12-29: said "challenges the"; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to
+  :40.) On 2026-10-14 (ECF 28) that court set a summary judgment schedule and declined to commit to a ruling before
   2027-01-01. (Added 2026-10-23; L3-6, L1-12, L3-5.) On 2026-10-23, CourtListener's RECAP copy of the
   Massachusetts docket page, read at about 00:37 UTC, and RECAP's search index, queried then and at about 03:09 UTC,
   showed no entry after 144, a notice of appearance filed 2026-10-21, and no entry recording the October 22 hearing

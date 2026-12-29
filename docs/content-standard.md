@@ -247,8 +247,11 @@ The package is what a person sends to the state, reads to a caseworker on the ph
 - The first page summarizes the package and names the HourKeep release that made it (Proposed).
 - Every page and document has a number (Proposed).
 - The screen and the printout match page for page (Proposed).
-- It ends with a plain line for a signature and a date, not a sworn statement. From 2028 a sworn statement of medical
-  frailty can be accepted only once per period of enrollment (42 CFR 435.557(f)(1)(ii)).
+- It ends with a plain line for a signature and a date, not a sworn statement, because the package states no one's
+  status. (Corrected 2026-12-29: said "From 2028 a sworn statement of medical frailty can be accepted only once per
+  period of enrollment (42 CFR 435.557(f)(1)(ii))."; Taylor v. Kennedy vacated the limit of once per period of
+  enrollment in that paragraph on 2026-12-28, by HourKeep's reading of its order; full review 2026-12-29, red team S1
+  and fix checks S2 and S1.)
 
 Report hours against the threshold and add no conclusion: `Logged: 85 hours. Threshold: 80 hours.`
 

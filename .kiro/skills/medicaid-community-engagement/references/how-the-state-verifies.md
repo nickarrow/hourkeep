@@ -67,33 +67,37 @@ that requires documentation under 42 CFR 435.557(b)(2)(i)?", "What makes documen
 435.557(b)(2)?" and "Is a person's own statement information other than documentation under 42 CFR 435.557(b)(2), and
 must it be made under penalty of perjury?". They also rely on "Until when may a State accept other information to verify
 a dependent's relationship for the travel hardship when documentation is reasonably available?", which the topic on
-exceptions for a month raised first. None of these questions holds a working answer.
+exceptions for a month raised first. Two of them hold a working answer, restated in the topics on how each activity and
+exclusion is verified and on what a person may be asked for: "What makes documentation reasonably available under 42 CFR
+435.557(b)(2)?" and "Is a person's own statement information other than documentation under 42 CFR 435.557(b)(2), and
+must it be made under penalty of perjury?"; the second concerns § 435.557(b)(2), which excepts medical frailty, and does
+not answer the open question "From January 1, 2028, may a State accept a statement under penalty of perjury to verify
+medical frailty, and how often, where the vacatur of 42 CFR 435.557(f)(1)(ii) reaches?". The others hold none.
+(Corrected 2026-12-29: said "None of these questions holds a working answer."; full review 2026-12-29, cold reader B1.)
 ## Definitions, and what counts as reliable information
-The items on claims and encounter data for the preceding 12 months restate 42 CFR 435.557(a)(vii) and (a)(viii) as in
-force. In Massachusetts v. Oz, D. Mass. 1:26-cv-12962, the court's memorandum, docket entry 147, upheld them against the
-States' objections to the twelve-month lookback, and under decision record 0013 a ruling that upholds a provision
-changes no row. The memorandum describes them as limits for verifying medical frailty, and the definition's opening
-words reach every verification under §§ 435.550 through 435.563; these items pick no side on that description. At the
-docket check of 2026-12-14 the case held no notice of appeal and no stay, and the time to appeal runs for every party,
-to 2026-12-28 and in some cases past it, as decision record 0014 sets out. On 2026-12-28 a second court, in Taylor v.
-Kennedy, D. Md. 1:26-cv-03705, vacated "the challenged provisions of the Interim Final Rule at 42 C.F.R. §§
+The items on claims and encounter data for the preceding 12 months restate 42 CFR 435.557(a)(vii) and (a)(viii) as
+printed, and say what is in force where Taylor v. Kennedy's vacatur reaches. (Corrected 2026-12-29: said "as in force";
+decision record 0013.) In Massachusetts v. Oz, D. Mass. 1:26-cv-12962, the court's memorandum, docket entry 147, upheld
+them against the States' objections to the twelve-month lookback, and under decision record 0013 a ruling that upholds a
+provision changes no row. The memorandum describes them as limits for verifying medical frailty, and the definition's
+opening words reach every verification under §§ 435.550 through 435.563; these items pick no side on that description.
+At the docket check of 2026-12-14 the case held no notice of appeal and no stay, and the time to appeal runs for every
+party, to 2026-12-28 and in some cases past it, as decision record 0014 sets out. On 2026-12-28 a second court, in
+Taylor v. Kennedy, D. Md. 1:26-cv-03705, vacated "the challenged provisions of the Interim Final Rule at 42 C.F.R. §§
 435.554(c)(5)(i), 435.554(c)(5)(i)(B), 435.557(f)(1), 435.557(f)(1)(ii), 435.557(a)(vii), (viii), and 91 Fed. Reg. at
-33405", as the clerk wrote it in the docket text of entry 90, which the skill's watch list quotes. HourKeep has read
-only that docket text, and neither the order nor the memorandum opinion, entry 89, is stored. No State is a party: the
-plaintiffs are five enrollees, six doctors' groups and medical societies, and the City of Columbus, by research L3's
-account, docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:125 to :127. Whether the order reaches anyone
-beyond its parties, in Colorado or elsewhere, and whether it is stayed, are not known, so these items still give
-(a)(vii) and (a)(viii) as printed. The owner's working assumption, which rests on no statement by CMS about this ruling,
-is that the order reaches every state, and until the order is read a session tells no one that a provision is gone in
-their state. A session says HourKeep has not read the order and gives the person these next steps: if their condition is
-one the definition's five groups list, a substance use disorder among them even in recovery for 5 years or more, claim
-the medically frail exclusion; send the agency any record of the condition, whatever its age, and ask it to use the
-record; ask the agency to confirm the exclusion by the date on any letter; and until it does, keep a record of any hours
-and, where they can, find hours for each month. (Corrected 2026-12-28: said "Taylor v. Kennedy, D. Md. 1:26-cv-03705,
-still challenges the 12-month window, and at the same check its docket held no order on it."; docket text of Taylor v.
-Kennedy, entry 90, at the docket and watch check of 2026-12-28 from 19:18:13 UTC, not stored; research L3 on the
-parties; the owner's ruling of 2026-12-28; the close-out's review of 2026-12-28, red team findings 1 to 4; decision
-record 0036.) (Added 2026-12-23: at the
+33405", by its order, docket entry 90. Read with its memorandum opinion, as HourKeep reads them, these include the words
+of (a)(vii) and (a)(viii) that limit claims and encounter data to the preceding 12 months, for verifying medical
+frailty; for any other verification the paragraphs stand as printed. It enjoins no one, and no State is a party, so
+whether the vacatur reaches every state, in CMS's practice, is an open question, on which HourKeep holds a working
+answer, restated in the topic on people who are medically frail. (Corrected 2026-12-29: said "HourKeep has read only
+that docket text, and neither the order nor the memorandum opinion, entry 89, is stored." and "so these items still give
+(a)(vii) and (a)(viii) as printed"; read in docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-90.txt:38 to :40
+and docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:89 to :96; the owner's answer of 2026-12-28;
+decision record 0013.) (Corrected 2026-12-28: said "Taylor v. Kennedy, D. Md. 1:26-cv-03705, still challenges the
+12-month window, and at the same check its docket held no order on it."; docket text of Taylor v. Kennedy, entry 90, at
+the docket and watch check of 2026-12-28 from 19:18:13 UTC, not stored; research L3 on the parties; the owner's ruling
+of 2026-12-28; the close-out's review of 2026-12-28, red team findings 1 to 4; decision record 0036.) (Added 2026-12-23:
+at the
 docket and watch check of 2026-12-23 Massachusetts v. Oz held docket entry 152, the defendants' notice of appeal of
 2026-12-22 to the First Circuit, and no stay, as the skill's watch list records; the orchestrator's ruling A1 of
 2026-12-23.) The skill's watch list holds both suits. What date the 12 months count back from is the open question
@@ -124,12 +128,23 @@ docket and watch check of 2026-12-23 Massachusetts v. Oz held docket entry 152, 
 - For purposes of § 435.557, and of verifying compliance, deemed compliance or exclusion from the community engagement
   requirement in accordance with §§ 435.550 through 435.563, reliable information available to the State includes claims
   relevant to the individual that have been adjudicated in the preceding 12 months, including those that have been paid,
-  pended or denied. [reliable-information-includes-claims-adjudicated-in-preceding-12-months] 42 CFR 435.557(a)(vii); 91
-  FR 39028
+  pended or denied. On 2026-12-28 a federal court, in Taylor v. Kennedy, vacated the 12-month limit for verifying
+  medical frailty, by HourKeep's reading of its order with its memorandum opinion, which describes the limit only as one
+  on verifying medical frailty, so where that vacatur reaches, such claims are reliable information for medical frailty
+  whatever their age, and for any other verification the paragraph stands as printed; and whether that vacatur reaches
+  every state, in CMS's practice, is an open
+  question. [reliable-information-includes-claims-adjudicated-in-preceding-12-months] 42 CFR 435.557(a)(vii); 91 FR
+  39028; Taylor v. Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - For purposes of § 435.557, and of verifying compliance, deemed compliance or exclusion from the community engagement
   requirement in accordance with §§ 435.550 through 435.563, reliable information available to the State includes
   encounter data, as relevant to the individual, for the preceding 12 months.
-  [reliable-information-includes-encounter-data-for-preceding-12-months] 42 CFR 435.557(a)(viii); 91 FR 39028
+  On 2026-12-28 a federal court, in Taylor v. Kennedy, vacated the 12-month limit for verifying medical frailty, by
+  HourKeep's reading of its order with its memorandum opinion, which describes the limit only as one on verifying
+  medical frailty, so where that vacatur reaches, such encounter data are reliable information for medical frailty
+  whatever their age, and for any other verification the paragraph stands as printed; and whether that vacatur reaches
+  every state, in CMS's practice, is an open question.
+  [reliable-information-includes-encounter-data-for-preceding-12-months] 42 CFR 435.557(a)(viii); 91 FR 39028; Taylor v.
+  Kennedy, D. Md. No. 1:26-cv-03705, docket entry 90, p. 2
 - The preamble says States must have a process to obtain the information defined as reliable information available to
   the State without seeking information from the individual, and that the process may be automated, such as through an
   Application Programming Interface (API) or other electronic interface, or could require a worker to manually obtain
