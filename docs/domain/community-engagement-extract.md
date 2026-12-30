@@ -155,20 +155,22 @@ that person met it, is the agency's decision, and nothing here decides it.
   as lost and not answer. The statute's own words run only to the 30-day period:
   docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15636 "continue to provide such individual" and :15637 "with
   medical assistance during such 30-calendar-" and :15638 "day period" (SSA 1902(xx)(6)(A)(ii)(II)). The regulation's
-  words run to the determination of ineligibility under § 435.930(b), which is not stored and was not read for this row.
-  CMS's letter SMD 26-006 says that states that elect its optional hold harmless period, through June 30, 2027 or a
-  shorter period, "may suspend denials of eligibility and disenrollments when applicable individuals do not demonstrate
-  compliance with community engagement" (docs/domain/sources/cms/smd-26-006.txt:51 and :52),
-  cms-offers-optional-hold-harmless-period-through-june-30-2027, where 42 CFR 435.558(d)(2) has the State disenroll a
-  beneficiary determined ineligible after making no satisfactory showing,
-  disenroll-with-advance-notice-and-hearing-rights. The letter and the rule say different things on a beneficiary who
-  has not shown compliance during a state's period, and this row takes no side: which governs is the open question
-  "During a state's hold harmless period, which governs a person who has not shown compliance: the denial and
-  disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's suspension?".
-  (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:50 to :52.)
+  words run to the determination of ineligibility under § 435.930(b), which was not read for this row and is
+  medicaid-continues-until-found-ineligible, in the topic on what follows a denial. CMS's letter SMD 26-006 says that
+  states that elect its optional hold harmless period, through June 30, 2027 or a shorter period, "may suspend denials
+  of eligibility and disenrollments when applicable individuals do not demonstrate compliance with community engagement"
+  (docs/domain/sources/cms/smd-26-006.txt:51 and :52), cms-offers-optional-hold-harmless-period-through-june-30-2027,
+  where 42 CFR 435.558(d)(2) has the State disenroll a beneficiary determined ineligible after making no satisfactory
+  showing, disenroll-with-advance-notice-and-hearing-rights. The letter and the rule say different things on a
+  beneficiary who has not shown compliance during a state's period, and this row takes no side: which governs is the
+  open question "During a state's hold harmless period, which governs a person who has not shown compliance: the denial
+  and disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's
+  suspension?". (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:50 to :52.)
 - Corrected: 2026-12-29: the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:644 "continue to provide such
   individual with medical assistance during such 30-calendar-day period""; the stored slip law of Public Law 119-21
   holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
+- Corrected: 2026-12-29: the Note said "under § 435.930(b), which is not stored and was not read for this row.";
+  increment 3b stored the section and rows it; decision record 0037.
 
 ### unable-to-verify-at-application
 
@@ -767,10 +769,13 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Verified: 2026-10-17, read in source
 - Error direction: burdensome
 - Recheck: final rule; correction notice; eCFR amendment
-- Note: This row carries only the cross-reference. § 435.905(b) is not stored and was not read, so the row says
-  nothing about what it requires; increment 3 stores and covers the section. The direction follows the 2026-10-16
-  ledger, which rated as burdensome its finding that the corpus lacked, with two other items, that notices meet
-  §§ 435.905(b) and 435.918(b) (ledger L8-19).
+- Note: This row carries only the cross-reference. What § 435.905(b) requires is in
+  program-information-in-plain-language-accessible-and-timely and the three rows after it, in the topic on the other
+  letters a person holds. The direction follows the 2026-10-16 ledger, which rated as burdensome its finding that the
+  corpus lacked, with two other items, that notices meet §§ 435.905(b) and 435.918(b) (ledger L8-19).
+- Corrected: 2026-12-29: the Note said "§ 435.905(b) is not stored and was not read, so the row says nothing about what
+  it requires; increment 3 stores and covers the section."; increment 3b stored the section and rows it; decision record
+  0037.
 
 ### electronic-notice-follows-section-435-918b
 
@@ -783,10 +788,13 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Verified: 2026-10-17, read in source
 - Error direction: burdensome
 - Recheck: final rule; correction notice; eCFR amendment
-- Note: This row carries only the cross-reference. § 435.918(b) is not stored and was not read, so the row says
-  nothing about what it requires; increment 3 stores and covers the section. The direction follows the 2026-10-16
-  ledger, which rated as burdensome its finding that the corpus lacked, with two other items, that notices meet
-  §§ 435.905(b) and 435.918(b) (ledger L8-19).
+- Note: This row carries only the cross-reference. What § 435.918(b) requires is in
+  electronic-election-confirmed-by-regular-mail and the five rows after it, in the topic on the other letters a person
+  holds. The direction follows the 2026-10-16 ledger, which rated as burdensome its finding that the corpus lacked, with
+  two other items, that notices meet §§ 435.905(b) and 435.918(b) (ledger L8-19).
+- Corrected: 2026-12-29: the Note said "§ 435.918(b) is not stored and was not read, so the row says nothing about what
+  it requires; increment 3 stores and covers the section."; increment 3b stored the section and rows it; decision record
+  0037.
 
 ### notice-presumed-received-after-5-days
 
@@ -859,21 +867,24 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Error direction: dangerous
 - Recheck: final rule; correction notice; eCFR amendment; court ruling
 - Note: A person not told that a denial carries hearing rights may not ask for a hearing. The statute is
-  SSA 1902(xx)(6)(A)(iii)(II). §§ 435.917 and 435.918 are not stored and were not read for this row; increment 3
-  takes them. The hearing rights under part 431, subpart E have their own rows in this topic. CMS's letter SMD 26-006
-  says that states that elect its optional hold harmless period, through June 30, 2027 or a shorter period, "may
-  suspend denials of eligibility and disenrollments when applicable individuals do not demonstrate compliance with
-  community engagement" (docs/domain/sources/cms/smd-26-006.txt:51 and :52),
+  SSA 1902(xx)(6)(A)(iii)(II). §§ 435.917 and 435.918 were not read for this row; they are rowed in the topic on the
+  other letters a person holds, from written-notice-of-every-decision-affecting-eligibility and
+  choice-of-electronic-notices-or-regular-mail. The hearing rights under part 431, subpart E have their own rows in this
+  topic. CMS's letter SMD 26-006 says that states that elect its optional hold harmless period, through June 30, 2027 or
+  a shorter period, "may suspend denials of eligibility and disenrollments when applicable individuals do not
+  demonstrate compliance with community engagement" (docs/domain/sources/cms/smd-26-006.txt:51 and :52),
   cms-offers-optional-hold-harmless-period-through-june-30-2027, and that for applications submitted and renewals
   initiated after a state's period ends, the state "must deny or terminate eligibility (as applicable)" (line 95),
   after-hold-harmless-ends-state-must-deny-or-terminate. The letter and this paragraph say different things on an
-  applicant who has not shown compliance during a state's period, and this row takes no side: which governs is the
-  open question "During a state's hold harmless period, which governs a person who has not shown compliance: the denial
-  and disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's
-  suspension?". (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:50 to :52 and :94 and :95.)
+  applicant who has not shown compliance during a state's period, and this row takes no side: which governs is the open
+  question "During a state's hold harmless period, which governs a person who has not shown compliance: the denial and
+  disenrollment of 42 CFR 435.558(d)(2) and the condition of eligibility of § 435.559(a), or SMD 26-006's suspension?".
+  (Added 2026-12-02; read in docs/domain/sources/cms/smd-26-006.txt:50 to :52 and :94 and :95.)
 - Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 650, and Verified said
   2026-10-18, read in source; the stored slip law of Public Law 119-21 holds the same words, quoted line by line, and
   increment 3a retires hr1/; decision record 0037.
+- Corrected: 2026-12-29: the Note said "§§ 435.917 and 435.918 are not stored and were not read for this row; increment
+  3 takes them."; increment 3b stored the sections and rows them; decision record 0037.
 
 ### disenroll-with-advance-notice-and-hearing-rights
 
@@ -1087,9 +1098,11 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Recheck: eCFR amendment; final rule
 - Note: A person not told they may bring legal counsel, a relative, a friend, or other spokesman, or ask for an
   expedited hearing, may not use either right. One row for (b)(1) to (b)(4), cited by (b), which holds all four. The
-  paragraph says "he" and "his or her"; the Rule says "they". § 431.244(f), which sets the time frames, is not stored
-  and was not read, so the row gives no number of days. The paragraph does not say when an expedited fair hearing is
-  granted.
+  paragraph says "he" and "his or her"; the Rule says "they". § 431.244(f), which sets the time frames, was not read for
+  this row, which gives no number of days; its (f)(1) is hearing-decided-ordinarily-within-90-days-of-the-request, in
+  the topic on what follows a denial. The paragraph does not say when an expedited fair hearing is granted.
+- Corrected: 2026-12-29: the Note said "§ 431.244(f), which sets the time frames, is not stored and was not read, so the
+  row gives no number of days."; increment 3b stored the section and rows its (f)(1); decision record 0037.
 
 ### hearing-rights-at-application
 
@@ -1125,15 +1138,17 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Error direction: dangerous
 - Recheck: eCFR amendment; final rule
 - Note: A person who thinks a denial or a disenrollment for noncompliance carries no hearing right may not ask for
-  one. § 431.201, which defines an action, is not stored and was not read, so the row does not list what counts as
-  one. That a denial or disenrollment under § 435.558(d) comes with fair hearing rights under part 431, subpart E is
-  § 435.558(d)(2)'s own words, in deny-application-with-notice-and-hearing-rights and
-  disenroll-with-advance-notice-and-hearing-rights. The preamble calls the loss of a beneficiary's status as a
-  specified excluded individual an action under § 431.201 (docs/domain/cms-2454-ifc/2026-11094.xml:1712, 91 FR
-  33392), and the deselection of the short-term hardship exception option and the expiration of a short-term hardship
-  event as well (:1352, 91 FR 33380). Paragraphs (c)(3) and (c)(4), on nursing facility transfers and discharges and
-  on preadmission screening, get no row in this topic. Whether a given decision is an action is the agency's
-  determination, and the person may ask for a fair hearing on it.
+  one. The row does not list what counts as an action; § 431.201 defines one, in action-defined, in the topic on what
+  follows a denial. That a denial or disenrollment under § 435.558(d) comes with fair hearing rights under part 431,
+  subpart E is § 435.558(d)(2)'s own words, in deny-application-with-notice-and-hearing-rights and
+  disenroll-with-advance-notice-and-hearing-rights. The preamble calls the loss of a beneficiary's status as a specified
+  excluded individual an action under § 431.201 (docs/domain/cms-2454-ifc/2026-11094.xml:1712, 91 FR 33392), and the
+  deselection of the short-term hardship exception option and the expiration of a short-term hardship event as well
+  (:1352, 91 FR 33380). Paragraphs (c)(3) and (c)(4), on nursing facility transfers and discharges and on preadmission
+  screening, get no row in this topic. Whether a given decision is an action is the agency's determination, and the
+  person may ask for a fair hearing on it.
+- Corrected: 2026-12-29: the Note said "§ 431.201, which defines an action, is not stored and was not read, so the row
+  does not list what counts as one."; increment 3b stored the section and rows it; decision record 0037.
 
 ### hearing-before-agency-instead-of-exchange
 
@@ -1181,12 +1196,16 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Error direction: dangerous
 - Recheck: eCFR amendment; final rule
 - Note: A person told that hearing information comes only in English, or only in one form, may not ask for it in a
-  form they can read. The paragraph's "this subpart" is part 431, subpart E. §§ 435.905(b) and 435.918 are not
-  stored and were not read, so the row says nothing about what makes the information accessible or what an
-  electronic format requires; increment 3 stores and covers them. The ledger rated as burdensome the missing
-  cross-references in § 435.558(c)(2) and (c)(3) (ledger L8-19), which notice-follows-section-435-905b and
-  electronic-notice-follows-section-435-918b carry; this row is rated on its own words, which name the two groups of
-  people the information must reach.
+  form they can read. The paragraph's "this subpart" is part 431, subpart E. The row says nothing about what makes the
+  information accessible or what an electronic format requires; § 435.905(b) is
+  program-information-in-plain-language-accessible-and-timely and the three rows after it, and § 435.918 is
+  choice-of-electronic-notices-or-regular-mail and the six rows after it, in the topic on the other letters a person
+  holds. The ledger rated as burdensome the missing cross-references in § 435.558(c)(2) and (c)(3) (ledger L8-19), which
+  notice-follows-section-435-905b and electronic-notice-follows-section-435-918b carry; this row is rated on its own
+  words, which name the two groups of people the information must reach.
+- Corrected: 2026-12-29: the Note said "§§ 435.905(b) and 435.918 are not stored and were not read, so the row says
+  nothing about what makes the information accessible or what an electronic format requires; increment 3 stores and
+  covers them."; increment 3b stored the sections and rows them; decision record 0037.
 
 ### notice-of-action-states-action-and-effective-date
 
@@ -1284,13 +1303,18 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Recheck: eCFR amendment; final rule
 - Note: A person who does not know the notice must come at least 10 days before the date of action may not ask for a
   hearing before that date, which is what keeps coverage under § 431.230(a). The section has no paragraphs, so the
-  citation is the section. The date of action is defined in § 431.201, which is not stored and was not read. Of the
-  exceptions, § 431.213(d) as the interim final rule revised it is in the June 3 printing
-  (docs/domain/cms-2454-ifc/2026-11094.xml:3408) and was not read for this row; the rest of § 431.213, and
-  § 431.214, are not stored. The section does not say whether the 10 days are calendar days, and that is an open
-  question. The preamble says that in the case of eligibility terminations "such notice must be provided at least 10
-  days in advance of the date of action" (docs/domain/cms-2454-ifc/2026-11094.xml:1710, 91 FR 33392). Whether an
-  exception applies to a person is the agency's determination.
+  citation is the section. The date of action is defined in § 431.201, in date-of-action-defined, in the topic on what
+  follows a denial. Of the exceptions, § 431.213(d) as the interim final rule revised it is in the June 3 printing
+  (docs/domain/cms-2454-ifc/2026-11094.xml:3408) and was not read for this row; § 431.213(a) to (e) and § 431.214 are
+  the rows from notice-on-the-date-of-action-on-confirmed-death to advance-notice-may-be-5-days-on-probable-fraud, in
+  the topic on what follows a denial, which names the rest of § 431.213. The section does not say whether the 10 days
+  are calendar days, and that is an open question. The preamble says that in the case of eligibility terminations "such
+  notice must be provided at least 10 days in advance of the date of action"
+  (docs/domain/cms-2454-ifc/2026-11094.xml:1710, 91 FR 33392). Whether an exception applies to a person is the agency's
+  determination.
+- Corrected: 2026-12-29: the Note said "The date of action is defined in § 431.201, which is not stored and was not
+  read." and "and was not read for this row; the rest of § 431.213, and § 431.214, are not stored."; increment 3b stored
+  §§ 431.201, 431.213 and 431.214 and rows them; decision record 0037.
 
 ### hearing-required-on-request
 
@@ -1466,11 +1490,14 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: A person who does not know that a request made before the date of action keeps services going may wait and
   lose them. (a)(1) ends "; and", so services may stop before the decision only when both (a)(1) and (a)(2) hold
   (read in source). The paragraph names the beneficiary and says nothing of an applicant. The 10-day notice is
-  advance-notice-at-least-10-days; § 431.214, the 5-day notice, and § 431.201, which defines the date of action, are
-  not stored and were not read. notice-of-action-explains-continued-coverage requires the notice to explain these
-  circumstances. Nothing read for this row says whether a notice of noncompliance under § 435.558(a)(1) is a 10-day
-  notice under § 431.211. Whether a request came before the date of action is the agency's determination, and
-  whether the sole issue is one of law or policy is determined at the hearing.
+  advance-notice-at-least-10-days; § 431.214, the 5-day notice, is advance-notice-may-be-5-days-on-probable-fraud, and
+  § 431.201, which defines the date of action, is date-of-action-defined, both in the topic on what follows a denial.
+  notice-of-action-explains-continued-coverage requires the notice to explain these circumstances. Nothing read for this
+  row says whether a notice of noncompliance under § 435.558(a)(1) is a 10-day notice under § 431.211. Whether a request
+  came before the date of action is the agency's determination, and whether the sole issue is one of law or policy is
+  determined at the hearing.
+- Corrected: 2026-12-29: the Note said "§ 431.214, the 5-day notice, and § 431.201, which defines the date of action,
+  are not stored and were not read."; increment 3b stored the sections and rows them; decision record 0037.
 
 ### recovery-if-action-upheld
 
@@ -1505,10 +1532,12 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Error direction: dangerous
 - Recheck: eCFR amendment; final rule; state rule
 - Note: It could go wrong either way. Told reinstatement is certain, a person may not ask before the date of action;
-  told nothing, a person who missed the date of action may not ask at all. § 431.201, which defines the date of
-  action, is not stored and was not read. The paragraph does not say whether the 10 days are calendar days, and that
-  is an open question. A State's own choice goes in its state facts file. Whether a request came within the 10 days
-  is the agency's determination.
+  told nothing, a person who missed the date of action may not ask at all. § 431.201, which defines the date of action,
+  is date-of-action-defined, in the topic on what follows a denial. The paragraph does not say whether the 10 days are
+  calendar days, and that is an open question. A State's own choice goes in its state facts file. Whether a request came
+  within the 10 days is the agency's determination.
+- Corrected: 2026-12-29: the Note said "§ 431.201, which defines the date of action, is not stored and was not read.";
+  increment 3b stored the section and rows it; decision record 0037.
 
 ### reinstated-services-continue-until-decision
 
@@ -1546,17 +1575,19 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Error direction: dangerous
 - Recheck: eCFR amendment; final rule
 - Note: A person cut off without advance notice who is not told of this may not ask within the 10 days. (c)(1) ends
-  with a semicolon and (c)(2) with "; and", so all three conditions must hold (read in source). § 431.214 is not
-  stored and was not read; the 10-day notice is advance-notice-at-least-10-days. The paragraph does not say whether
-  the 10 days are calendar days, or whether the 5 days after which the notice counts as received are, and both are
-  open questions, the 10 days with the other 10-day and 90-day periods and the 5 days with the 5-day presumption of
-  notice-presumed-received-after-5-days. The preamble calls the 5-day presumption in
-  notice-presumed-received-after-5-days consistent with this one: "This is consistent with established timelines for
-  receipt of a notice of action" (docs/domain/cms-2454-ifc/2026-11094.xml:2091, 91 FR 33413). Whether the action
-  resulted from other than the application of law or policy is the agency's determination, by the paragraph's own
-  words, and so is whether a person showed they did not receive the notice within the 5-day period.
+  with a semicolon and (c)(2) with "; and", so all three conditions must hold (read in source). § 431.214 is
+  advance-notice-may-be-5-days-on-probable-fraud, in the topic on what follows a denial; the 10-day notice is
+  advance-notice-at-least-10-days. The paragraph does not say whether the 10 days are calendar days, or whether the 5
+  days after which the notice counts as received are, and both are open questions, the 10 days with the other 10-day and
+  90-day periods and the 5 days with the 5-day presumption of notice-presumed-received-after-5-days. The preamble calls
+  the 5-day presumption in notice-presumed-received-after-5-days consistent with this one: "This is consistent with
+  established timelines for receipt of a notice of action" (docs/domain/cms-2454-ifc/2026-11094.xml:2091, 91 FR 33413).
+  Whether the action resulted from other than the application of law or policy is the agency's determination, by the
+  paragraph's own words, and so is whether a person showed they did not receive the notice within the 5-day period.
 - Corrected: 2026-10-19: the Note said "the 5 days before the notice counts as received"; full review 2026-10-19,
   cold reader b3: the words read as days before the notice exists.
+- Corrected: 2026-12-29: the Note said "§ 431.214 is not stored and was not read; the 10-day notice"; increment 3b
+  stored the section and rows it; decision record 0037.
 
 ### reinstate-when-whereabouts-become-known
 
@@ -1851,14 +1882,17 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Error direction: dangerous
 - Recheck: CMS guidance; final rule; eCFR amendment
 - Note: A person not told that a shorter period is an action they can appeal may not ask for a hearing in time. The
-  notice follows from reducing the period, not from moving a renewal date as such. § 431.201, which defines an
-  action, is not stored and was not read; the 10 days are those of advance-notice-at-least-10-days (§ 431.211, which
-  names the State or local agency), and whether they are calendar days is the open question named there. Footnote
-  18 (:372 to :376) likens the reduction to a move from the parents and caretaker relatives group to transitional
-  medical assistance. Page 6 says, for people who fail to demonstrate community engagement at renewal, that states
-  must follow the statute's noncompliance procedures and notice requirements: docs/domain/sources/cms/smd-26-001.txt:214
-  "engagement at renewal, states must follow the procedures and notice requirements for non-". Page 9 was read on
-  the rendered PDF on 2026-10-17. Whether a person's eligibility period was reduced is the agency's determination.
+  notice follows from reducing the period, not from moving a renewal date as such. § 431.201, which defines an action,
+  is action-defined, in the topic on what follows a denial; the 10 days are those of advance-notice-at-least-10-days
+  (§ 431.211, which names the State or local agency), and whether they are calendar days is the open question named
+  there. Footnote 18 (:372 to :376) likens the reduction to a move from the parents and caretaker relatives group to
+  transitional medical assistance. Page 6 says, for people who fail to demonstrate community engagement at renewal, that
+  states must follow the statute's noncompliance procedures and notice requirements:
+  docs/domain/sources/cms/smd-26-001.txt:214 "engagement at renewal, states must follow the procedures and notice
+  requirements for non-". Page 9 was read on the rendered PDF on 2026-10-17. Whether a person's eligibility period was
+  reduced is the agency's determination.
+- Corrected: 2026-12-29: the Note said "§ 431.201, which defines an action, is not stored and was not read;"; increment
+  3b stored the section and rows it; decision record 0037.
 
 ### preamble-gives-hospital-mail-on-hold-or-away-from-home-as-examples-of-a-notice-not-received-in-5-days
 
@@ -3431,6 +3465,26 @@ that person met it, is the agency's decision, and nothing here decides it.
   agency's determination, made with the SNAP agency, as the preamble asks (:1246).
 - Corrected: 2026-12-02: the Note said "the deck is not stored, and the preamble lines here say the same."; increment
   2.7b-1 stored the deck; read in docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:284.
+
+### snap-bars-quitting-or-cutting-work-below-30-hours-without-good-cause
+
+- Rule: As a condition of eligibility for SNAP benefits, each household member not exempt under 7 CFR 273.7(b)(1) must
+  not voluntarily and without good cause quit a job of 30 or more hours a week or reduce work effort to less than 30
+  hours a week, in accordance with 7 CFR 273.7(j).
+- Citation: 7 CFR 273.7(a)(1), (a)(1)(vii); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/7-cfr-273.7.xml:4 "As a condition of eligibility for SNAP benefits, each household member not exempt under paragraph"
+- Source: docs/domain/sources/ecfr/2026-12-23/7-cfr-273.7.xml:11 "Do not voluntarily and without good cause quit a job of 30 or more hours a week or reduce work effort to less than 30 hours a week, in accordance with paragraph (j) of this section."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule; statute amendment: 7 U.S.C. 2015
+- Note: A person in a SNAP household who cuts their hours to the 80 a month Medicaid asks may lose SNAP, which is why
+  HourKeep warns SNAP households (docs/design.md, on SNAP). The rule is SNAP's, not Medicaid's, and HourKeep never says
+  whether a person meets it. The rest of § 273.7, among it the rest of (a)(1), (b)(1), on who is exempt, and (j), on
+  voluntary quit and reduced work effort, is named, and not rowed, in increment 3b under decision record 0037. The SNAP
+  exclusion from the Medicaid requirement is snap-household-member-not-exempt-from-work-requirement-excluded. Whether a
+  person had good cause is the SNAP agency's determination.
 
 ### treatment-program-participant-excluded
 
@@ -6764,21 +6818,25 @@ that person met it, is the agency's decision, and nothing here decides it.
   § 435.557(b)(4), which the paragraph names, says:
   docs/domain/sources/federal-register/C1-2026-11094.xml:56 "The agency must accept information and documentation
   related to the community engagement requirement under this subpart from the individuals and via the modalities
-  specified at" § 435.907(a), which increment 3 takes. § 435.557(a) defines reliable information available to the
-  State: :29 "information necessary for determining eligibility to which the agency has access or should have
-  access". The statute, SSA 1902(xx)(3)(A), which has no row of its own under decision record 0037, lets the State
-  "elect to not require an individual to verify information resulting in such deeming"
-  (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15488 to :15496); the preamble says CMS interprets it to
-  allow this only where the individual so indicated and there is no reliable information available to the State
-  (docs/domain/cms-2454-ifc/2026-11094.xml:1997, 91 FR 33409). The preamble also says States may require documentation,
-  if it is reasonably available, where there is no reliable information available to the State, and are encouraged to do
-  so (:1997). No state fact records whether Colorado elected the option. Whether a person qualifies for an exception is
-  the agency's determination.
+  specified at" § 435.907(a), which is
+  application-accepted-from-applicant-household-adult-representative-or-someone-acting-responsibly and
+  application-accepted-online-by-telephone-by-mail-in-person-or-electronically, in the topic on the other letters a
+  person holds. § 435.557(a) defines reliable information available to the State: :29 "information necessary for
+  determining eligibility to which the agency has access or should have access". The statute, SSA 1902(xx)(3)(A), which
+  has no row of its own under decision record 0037, lets the State "elect to not require an individual to verify
+  information resulting in such deeming" (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15488 to :15496); the
+  preamble says CMS interprets it to allow this only where the individual so indicated and there is no reliable
+  information available to the State (docs/domain/cms-2454-ifc/2026-11094.xml:1997, 91 FR 33409). The preamble also says
+  States may require documentation, if it is reasonably available, where there is no reliable information available to
+  the State, and are encouraged to do so (:1997). No state fact records whether Colorado elected the option. Whether a
+  person qualifies for an exception is the agency's determination.
 - Corrected: 2026-12-29: a Source cited docs/domain/hr1/119hr1enr-title7-part3.md at line 592, and Verified said
   2026-11-13, read in source; the Note said "docs/domain/hr1/119hr1enr-title7-part3.md:592"; the stored slip law of
   Public Law 119-21 holds the same words, quoted line by line, and increment 3a retires hr1/; decision record 0037.
 - Corrected: 2026-12-29: the Note said "The statute, SSA 1902(xx)(3)(A), which increment 3 takes,"; decision record 0037
   gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
+- Corrected: 2026-12-29: the Note said "§ 435.907(a), which increment 3 takes."; increment 3b rows it; decision record
+  0037.
 
 ### mandatory-exception-covers-a-reviewed-month-after-an-exclusion-ends
 
@@ -7062,15 +7120,18 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a person in the hospital whose spouse is told only the person can ask for
   the exception may lose the month, and a friend with no standing, told anyone may ask, may send a request the State
   need not accept. The term is used where an individual acting on behalf may request the exception, in
-  § 435.555(c)(2)(i) and (v) and (d). § 435.907(a) is increment 3's and is stored at
-  docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:4. The preamble lists the individuals it describes: "the
-  applicable individual; an adult in the applicable individual's household, as defined in" § 435.603(f), "or family, as
-  defined in section 36B(d)(1) of the Code; an authorized representative of the applicable individual; or, if the"
-  applicable individual is a minor or incapacitated, "someone acting responsibly" on their behalf
-  (docs/domain/cms-2454-ifc/2026-11094.xml:1410 and :1412, 91 FR 33381-33382). That list is the preamble's, not the
-  regulation's. Whether a person may act on another's behalf is the agency's determination.
+  § 435.555(c)(2)(i) and (v) and (d). § 435.907(a) is stored at docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:4
+  and is application-accepted-from-applicant-household-adult-representative-or-someone-acting-responsibly, in the topic
+  on the other letters a person holds. The preamble lists the individuals it describes: "the applicable individual; an
+  adult in the applicable individual's household, as defined in" § 435.603(f), "or family, as defined in section
+  36B(d)(1) of the Code; an authorized representative of the applicable individual; or, if the" applicable individual is
+  a minor or incapacitated, "someone acting responsibly" on their behalf (docs/domain/cms-2454-ifc/2026-11094.xml:1410
+  and :1412, 91 FR 33381-33382). That list is the preamble's, not the regulation's. Whether a person may act on
+  another's behalf is the agency's determination.
 - Corrected: 2026-12-29: the Note said "§ 435.907(a) is increment 3's and is not stored."; increment 3a stores eCFR's
   XML of § 435.907; decision record 0037.
+- Corrected: 2026-12-29: the Note said "§ 435.907(a) is increment 3's and is stored at
+  docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:4."; increment 3b rows it; decision record 0037.
 
 ### hardship-procedures-part-of-noncompliance-procedures
 
@@ -8757,9 +8818,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   hearing is held may not meet the requirement for the months after it ends. The regulation's procedures in
   § 435.555(c) do not say this themselves; it is the preamble's reading of § 431.201. The 10 days are
   advance-notice-at-least-10-days, and the hearing right is hearing-rights-at-denial-or-action, both in the topic on
-  notices of noncompliance and fair hearings; § 431.201, which defines an action, is not stored and was not read.
-  Outreach under § 435.561, its (b)(3)(iv)(A) and (B) and (c) included, is increment 2.8's. (Added 2026-12-21:
-  § 435.561(b)(3)(iv)(A) and (B) are rowed in
+  notices of noncompliance and fair hearings; § 431.201, which defines an action, is action-defined, in the topic on
+  what follows a denial. Outreach under § 435.561, its (b)(3)(iv)(A) and (B) and (c) included, is increment 2.8's.
+  (Added 2026-12-21: § 435.561(b)(3)(iv)(A) and (B) are rowed in
   outreach-notice-with-the-advance-notice-on-deselection-of-the-short-term-hardship-exception and
   outreach-notice-with-the-advance-notice-on-the-anticipated-expiration-of-a-short-term-hardship-event, in the topic on
   outreach about the requirement, each of which names this row; § 435.561(c) is increment 2.8b's; decision record 0026.)
@@ -8767,16 +8828,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state and the rows
   after it on (c), in the topic on outreach about the requirement, among them
   outreach-notice-says-how-to-report-a-status-change-for-a-short-term-hardship-exception-if-elected, which names this
-  row; full review 2026-12-21, red team R4-7.)
-  The preamble says the
-  same of an exception's end once its calendar date is known (:1406, 91 FR 33381), as
-  notice-of-the-hardship-determination-and-end-date sets out, and says a State deselects the option through a State
-  plan amendment (:1350), as electing-state-offers-every-hardship-event sets out. Line 1352 is on 91 FR 33380,
-  before the page marker on line 1369. Whether an exception has ended, and whether a hearing is granted, are the
-  agency's or a hearing officer's determinations.
+  row; full review 2026-12-21, red team R4-7.) The preamble says the same of an exception's end once its calendar date
+  is known (:1406, 91 FR 33381), as notice-of-the-hardship-determination-and-end-date sets out, and says a State
+  deselects the option through a State plan amendment (:1350), as electing-state-offers-every-hardship-event sets out.
+  Line 1352 is on 91 FR 33380, before the page marker on line 1369. Whether an exception has ended, and whether a
+  hearing is granted, are the agency's or a hearing officer's determinations.
 - Corrected: 2026-12-21: the Rule said "and the advance notice must include the outreach content of § 435.561(c)."; full
   review 2026-12-21, ledger L-2: the Rule left out "Consistent with new" § 435.561(b)(3)(iv)(A) "and (B)" and "in these
   circumstances", which limit the sentence at docs/domain/cms-2454-ifc/2026-11094.xml:1352.
+- Corrected: 2026-12-29: the Note said "§ 431.201, which defines an action, is not stored and was not read."; increment
+  3b stored the section and rows it; decision record 0037.
 
 ### state-identifies-noninstitutional-services-by-category-or-individually
 
@@ -11004,32 +11065,34 @@ that person met it, is the agency's decision, and nothing here decides it.
   part of such regularly scheduled redetermination of eligibility)", in the stored Public Law at lines 15447 to 15453.
   When a renewal is due is set by SSA 1902(e)(14)(L), whose 6-month renewal is increment 2.7b's: "a State shall make
   such a redetermination once every 6 months for the following individuals"
-  (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14712 to :14713), and by § 435.916, increment 3's to row,
-  which the interim final rule reprints from line 4232. The open question "For the adult expansion group from 2027,
-  which governs how often eligibility is renewed: the regulation's 12 months or the statute's 6?" asks how long the
-  period is. The State starts a renewal before it is due, and the open question "When a State starts a renewal before
-  the date it is due, which months of the review period does it assess?" asks which months it may then count. Decision
-  record 0007 says the Massachusetts v. Oz complaint names § 435.556(a)(1) and (2), and the research lists the
-  renewal-timing claim on this paragraph among those dropped
-  (docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:18 and :101; ledger L3-3). (Unverified 2026-12-01: no
-  stored source holds this; searched docs/domain/sources/courts/.) The preamble calls the period between the effective
-  date of the last determination or redetermination and the date the renewal is due the individual's eligibility period,
-  and says that for beneficiaries it is the review period at renewal when the State does not verify more often
-  (docs/domain/cms-2454-ifc/2026-11094.xml:1676, 91 FR 33390). That the redetermination here is the periodic renewal,
-  not one on a change in circumstances, is redetermination-means-periodic-renewal-not-change-in-circumstances. No stored
-  source sets the State's start date as a floor on the period, so, read as the words stand, months before the start date
-  that fall after the effective date of the most recent determination or redetermination at renewal fall in it (a
-  reading of the words). CMS's letter SMD 26-001, increment 2.7b's to row under decision record 0015, says that "Any
-  months of coverage provided prior to that date under the retroactive eligibility period, per sections 1902(a)(34) and
-  1905(a) of the Act, would not be included in an individual’s eligibility period"
-  (docs/domain/sources/cms/smd-26-001.txt:229 to :231), that date being the individual's effective date of coverage
-  (lines 226 to 228), as the row eligibility-may-start-first-day-of-month quotes. Line 3798 is on 91 FR 33474, after the
-  page marker on line 3795. The statute's words quoted above are clause (i) of SSA 1902(e)(14)(L),
-  six-month-redeterminations-scheduled-from-first-quarter-after-2026, and the letter's are
+  (docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14712 to :14713), and by § 435.916, which the interim final
+  rule reprints from line 4232 and whose (a)(1) is renewal-of-magi-based-eligibility-once-every-12-months, in the topic
+  on the other letters a person holds. The open question "For the adult expansion group from 2027, which governs how
+  often eligibility is renewed: the regulation's 12 months or the statute's 6?" asks how long the period is. The State
+  starts a renewal before it is due, and the open question "When a State starts a renewal before the date it is due,
+  which months of the review period does it assess?" asks which months it may then count. Decision record 0007 says the
+  Massachusetts v. Oz complaint names § 435.556(a)(1) and (2), and the research lists the renewal-timing claim on this
+  paragraph among those dropped (docs/domain/research/2026-10-16-policy/L3-statute-litigation.md:18 and :101; ledger
+  L3-3). (Unverified 2026-12-01: no stored source holds this; searched docs/domain/sources/courts/.) The preamble calls
+  the period between the effective date of the last determination or redetermination and the date the renewal is due the
+  individual's eligibility period, and says that for beneficiaries it is the review period at renewal when the State
+  does not verify more often (docs/domain/cms-2454-ifc/2026-11094.xml:1676, 91 FR 33390). That the redetermination here
+  is the periodic renewal, not one on a change in circumstances, is
+  redetermination-means-periodic-renewal-not-change-in-circumstances. No stored source sets the State's start date as a
+  floor on the period, so, read as the words stand, months before the start date that fall after the effective date of
+  the most recent determination or redetermination at renewal fall in it (a reading of the words). CMS's letter SMD
+  26-001, increment 2.7b's to row under decision record 0015, says that "Any months of coverage provided prior to that
+  date under the retroactive eligibility period, per sections 1902(a)(34) and 1905(a) of the Act, would not be included
+  in an individual’s eligibility period" (docs/domain/sources/cms/smd-26-001.txt:229 to :231), that date being the
+  individual's effective date of coverage (lines 226 to 228), as the row eligibility-may-start-first-day-of-month
+  quotes. Line 3798 is on 91 FR 33474, after the page marker on line 3795. The statute's words quoted above are clause
+  (i) of SSA 1902(e)(14)(L), six-month-redeterminations-scheduled-from-first-quarter-after-2026, and the letter's are
   applicants-from-2027-get-6-month-eligibility-period-from-effective-date, each of whose Sources quotes them. (Added
   2026-12-03; read in docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14712 and
   docs/domain/sources/cms/smd-26-001.txt:229.) When a person's renewal is due, and whether they met the requirement, is
   the agency's determination.
+- Corrected: 2026-12-29: the Note said "and by § 435.916, increment 3's to row, which the interim final rule reprints
+  from line 4232."; increment 3b rows it in part; decision record 0037.
 
 ### enrollee-review-period-with-more-frequent-checks
 
@@ -11193,13 +11256,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   include eligibility approvals, denials, and terminations. The contents of a notice of action
   under § 431.210(a) and (b) are increment 1's notice-of-action-states-action-and-effective-date and
   notice-of-action-states-specific-reasons, and § 431.211's 10 days is advance-notice-at-least-10-days. §§ 435.917 and
-  435.918 and § 431.201 are increment 3's, not stored; the rest of part 431, subpart E is increment 1's or increment
-  3b's, as the plan's increment 3b Delivers gives it, increment 3b naming the rest under decision record 0037. What the
-  notice must specify is eligibility-notice-says-whether-specified-excluded and
+  435.918 are rowed in the topic on the other letters a person holds, and § 431.201 in the topic on what follows a
+  denial; the rest of part 431, subpart E is increment 1's or increment 3b's, as the plan's increment 3b Delivers gives
+  it, increment 3b naming the rest under decision record 0037. What the notice must specify is
+  eligibility-notice-says-whether-specified-excluded and
   eligibility-notice-says-whether-applicable-and-whether-months-met. Line 3803 is on 91 FR 33474, after the page marker
   on line 3795. Whether a person is eligible is the agency's determination.
 - Corrected: 2026-12-29: the Note said "is increment 1's or increment 3's, as the plan's increment 3 Delivers gives it";
   decision record 0037 gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
+- Corrected: 2026-12-29: the Note said "§§ 435.917 and 435.918 and § 431.201 are increment 3's, not stored;"; increment
+  3b stored the sections and rows them; decision record 0037.
 
 ### eligibility-notice-says-whether-specified-excluded
 
@@ -11379,16 +11445,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   determination or redetermination of eligibility"; 42 CFR 435.556(a)(2)(i) and (iii) say "most recent determination or
   redetermination at renewal, as applicable", enrollee-review-period-at-renewal-without-more-frequent-checks. The
   preamble's reason for leaving out a redetermination of one factor is that it could shorten the review period for a
-  change unrelated to community engagement. § 435.916(a) is increment 3b's to row in part and (d) is named, and not
-  rowed, in increment 3b under decision record 0037, and the interim final rule reprints the section from line 4232. The
-  6-month renewal of SSA 1902(e)(14)(L) is increment 2.7b's. § 435.916(d)(1)(ii), as the interim final rule prints it at
-  line 4272, says "If the agency has enough information available to it to renew eligibility with respect to all
-  eligibility criteria, the agency may begin a new 12-month renewal period under paragraph (a) or (b) of this section.",
-  and where the review period starts after such a redetermination is the open question "Where does the review period
-  start after a redetermination on a change in circumstances that begins a new renewal period?". A person who becomes an
-  applicable individual through a change in circumstances has the period of
-  review-period-on-becoming-applicable-after-change-in-circumstances. Decision record 0007's account of the
-  Massachusetts v. Oz complaint, which names § 435.556(a)(1) and (2), is in
+  change unrelated to community engagement. § 435.916(a) is rowed in part in the topic on the other letters a person
+  holds, and (d) is named, and not rowed, in increment 3b under decision record 0037, and the interim final rule
+  reprints the section from line 4232. The 6-month renewal of SSA 1902(e)(14)(L) is increment 2.7b's.
+  § 435.916(d)(1)(ii), as the interim final rule prints it at line 4272, says "If the agency has enough information
+  available to it to renew eligibility with respect to all eligibility criteria, the agency may begin a new 12-month
+  renewal period under paragraph (a) or (b) of this section.", and where the review period starts after such a
+  redetermination is the open question "Where does the review period start after a redetermination on a change in
+  circumstances that begins a new renewal period?". A person who becomes an applicable individual through a change in
+  circumstances has the period of review-period-on-becoming-applicable-after-change-in-circumstances. Decision record
+  0007's account of the Massachusetts v. Oz complaint, which names § 435.556(a)(1) and (2), is in
   applicant-shows-one-to-three-consecutive-months-before-application. Line 1678 is on 91 FR 33390, after the page marker
   on line 1675. The 6-month renewal of SSA 1902(e)(14)(L) is
   six-month-redeterminations-scheduled-from-first-quarter-after-2026, and SMD 26-001's reminder that the state must
@@ -11398,6 +11464,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   :312.) When a person's last renewal took effect is the agency's determination.
 - Corrected: 2026-12-29: the Note said "§ 435.916(a) and (d) are increment 3's to row"; decision record 0037 gives
   increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
+- Corrected: 2026-12-29: the Note said "§ 435.916(a) is increment 3b's to row in part and (d) is named"; increment 3b
+  rows it in part; decision record 0037.
 
 ### review-period-runs-between-verifications-including-renewal
 
@@ -11582,20 +11650,22 @@ that person met it, is the agency's decision, and nothing here decides it.
   may not ask for a hearing in time, and a parent told the notice gives them 10 days to meet the requirement may look in
   a hurry for hours that months deemed met do not need. The 10 days are § 431.211, advance-notice-at-least-10-days, and
   the right to a hearing is hearing-required-on-request, both in the topic on notices of noncompliance and fair
-  hearings; §§ 431.201, 435.917 and 435.918 are increment 3's, not stored. The preamble adds that "The advance notice
-  must include the outreach material at" § 435.561(c), consistent with § 435.561(b)(3)(iv)(C) (line 1712), which is
-  increment 2.8's. (Added 2026-12-21: § 435.561(b)(3)(iv)(C) is rowed in
+  hearings; § 431.201 is action-defined, in the topic on what follows a denial, and §§ 435.917 and 435.918 are rowed in
+  the topic on the other letters a person holds. The preamble adds that "The advance notice must include the outreach
+  material at" § 435.561(c), consistent with § 435.561(b)(3)(iv)(C) (line 1712), which is increment 2.8's. (Added
+  2026-12-21: § 435.561(b)(3)(iv)(C) is rowed in
   outreach-notice-with-the-advance-notice-on-the-loss-of-specified-excluded-status, in the topic on outreach about the
-  requirement, which names this row; § 435.561(c) is increment 2.8b's; decision record 0026.) (Added 2026-12-22: §
-  435.561(c) is rowed in
+  requirement, which names this row; § 435.561(c) is increment 2.8b's; decision record 0026.) (Added 2026-12-22:
+  § 435.561(c) is rowed in
   outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state and the rows
   after it on (c), in the topic on outreach about the requirement, among them
   outreach-notice-says-how-to-report-a-status-change-as-a-specified-excluded-individual and
   preamble-says-states-must-tell-excluded-individuals-no-additional-actions-are-required-at-that-time, each of which
-  names this row; full review 2026-12-21, red team R4-7.) Which months are then
-  assessed is losing-excluded-status-uses-the-change-review-period. Line 1712 is
-  on 91 FR 33392, after the page marker on line 1704. Whether and when a person lost the status is the agency's
-  determination.
+  names this row; full review 2026-12-21, red team R4-7.) Which months are then assessed is
+  losing-excluded-status-uses-the-change-review-period. Line 1712 is on 91 FR 33392, after the page marker on line 1704.
+  Whether and when a person lost the status is the agency's determination.
+- Corrected: 2026-12-29: the Note said "§§ 431.201, 435.917 and 435.918 are increment 3's, not stored."; increment 3b
+  stored the sections and rows them; decision record 0037.
 
 ### state-may-check-more-often-than-each-renewal
 
@@ -12215,28 +12285,29 @@ that person met it, is the agency's decision, and nothing here decides it.
   0015, which says CMS interprets "scheduled" "to refer to the date when the state initiates the" renewal process,
   "because the renewal process is not a single moment or day and can take several weeks or months"
   (docs/domain/sources/cms/smd-26-001.txt:268 to :270). § 435.916(a)(2), the renewal on the basis of information
-  available to the agency, is increment 3's to row: "The agency must make a redetermination of eligibility without
-  requiring information from the individual if able to do so" (docs/domain/cms-2454-ifc/2026-11094.xml:4240, 91 FR
-  33480). Which months a State assesses when it initiates a renewal before the date it is due is the open question "When
-  a State starts a renewal before the date it is due, which months of the review period does it assess?", which CMS's
-  deck of December 2026 on community engagement and inmates of a public institution narrows. In its scenario 4, in a
-  state that initiates renewals approximately 75 days before the renewal is due, a renewal due in December is initiated
-  in October and July is assessed; in its scenario 5, in a state that initiates renewals approximately 3 months before
-  the renewal is due, a renewal is initiated at the beginning of October and July, August and September are assessed
+  available to the agency, is renewal-without-asking-when-the-agency-has-the-information, in the topic on the other
+  letters a person holds: "The agency must make a redetermination of eligibility without requiring information from the
+  individual if able to do so" (docs/domain/cms-2454-ifc/2026-11094.xml:4240, 91 FR 33480). Which months a State
+  assesses when it initiates a renewal before the date it is due is the open question "When a State starts a renewal
+  before the date it is due, which months of the review period does it assess?", which CMS's deck of December 2026 on
+  community engagement and inmates of a public institution narrows. In its scenario 4, in a state that initiates
+  renewals approximately 75 days before the renewal is due, a renewal due in December is initiated in October and July
+  is assessed; in its scenario 5, in a state that initiates renewals approximately 3 months before the renewal is due, a
+  renewal is initiated at the beginning of October and July, August and September are assessed
   (docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt:199 to :204 and :222 to :228,
-  pages 18 and 20). The months are in the tables on pages 19 and 21, which the text extraction leaves out, and were
-  read on those pages rendered. Every month assessed comes before the renewal is initiated, and the deck states no rule
-  on the months between initiation and the due date; the question stays open. The rule this
-  reads is enrollee-first-checked-at-first-renewal-initiated-on-or-after-start. Lines 2144 to 2156 are on 91 FR 33416,
-  after the page marker on line 2139. The letter's reading of "scheduled" is
-  scheduled-means-when-the-state-initiates-the-renewal, whose Sources quote lines 268 to 270; that row sets it beside
-  this one and does not merge the two, the letter's word being "scheduled" in SSA 1902(e)(14)(L)(i) and this row's
-  "initiated" in 42 CFR 435.559(c). (Added 2026-12-03; read in docs/domain/sources/cms/smd-26-001.txt:268.) When a
-  person's renewal was initiated is the agency's determination.
+  pages 18 and 20). The months are in the tables on pages 19 and 21, which the text extraction leaves out, and were read
+  on those pages rendered. Every month assessed comes before the renewal is initiated, and the deck states no rule on
+  the months between initiation and the due date; the question stays open. The rule this reads is
+  enrollee-first-checked-at-first-renewal-initiated-on-or-after-start. Lines 2144 to 2156 are on 91 FR 33416, after the
+  page marker on line 2139. The letter's reading of "scheduled" is scheduled-means-when-the-state-initiates-the-renewal,
+  whose Sources quote lines 268 to 270; that row sets it beside this one and does not merge the two, the letter's word
+  being "scheduled" in SSA 1902(e)(14)(L)(i) and this row's "initiated" in 42 CFR 435.559(c). (Added 2026-12-03; read in
+  docs/domain/sources/cms/smd-26-001.txt:268.) When a person's renewal was initiated is the agency's determination.
 - Corrected: 2026-12-09: the Note said "which months of the review period does it assess?". The rule this"; CMS's deck
   of December 2026 on community engagement and inmates of a public institution, stored in increment 2.9, narrows the
   question under decision record 0022, and it stays open; read in
   docs/domain/sources/cms/comm-engagement-inmates-public-institutions-2026-12-08.txt:201 and :224.
+- Corrected: 2026-12-29: the Note said "is increment 3's to row:"; increment 3b rows it; decision record 0037.
 
 ### cms-may-temporarily-exempt-a-state-showing-good-faith-effort
 
@@ -13086,8 +13157,11 @@ that person met it, is the agency's decision, and nothing here decides it.
   told the period does not reach other factors is told what the letter says, and is not led to do more than their
   renewal asks. Age and household income are the letter's examples, not a list. Before a denial or disenrollment for
   community engagement the State considers all other bases of eligibility, consider-all-other-bases-before-denial, which
-  the letter does not change. The renewal's own steps, under 42 CFR 435.916, are increment 3's to row. Lines 79 to 83
-  are on page 2. Whether a person meets a factor of eligibility is the agency's determination.
+  the letter does not change. The renewal's own steps, under 42 CFR 435.916, are rowed in the topic on the other letters
+  a person holds. Lines 79 to 83 are on page 2. Whether a person meets a factor of eligibility is the agency's
+  determination.
+- Corrected: 2026-12-29: the Note said "The renewal's own steps, under 42 CFR 435.916, are increment 3's to row.";
+  increment 3b rows them; decision record 0037.
 
 ### after-hold-harmless-ends-state-must-deny-or-terminate
 
@@ -14408,20 +14482,23 @@ that person met it, is the agency's decision, and nothing here decides it.
   §§ 435.917 and 435.918 and 42 CFR part 431 subpart E (lines 209 to 211, footnote 14 on line 245), has no row: the 10
   days and the hearing rights are increment 1's advance-notice-at-least-10-days, hearing-rights-at-denial-or-action and
   hearing-required-on-request, all bases is, for a person who has not shown compliance,
-  consider-all-other-bases-before-denial, and §§ 435.916(f), 435.917 and 435.918 are increment 3's, so a row here would
-  row those rules twice. The next sentence, that for individuals who fail to demonstrate community engagement at renewal
-  states must follow the procedures and notice requirements for noncompliance at SSA 1902(xx)(6) (lines 212 to 215), is
-  increment 1's rows on 42 CFR 435.558. Page 8's reminder, that regardless of when a beneficiary transitions to a
-  6-month renewal schedule the state must redetermine eligibility between regular renewals when someone experiences a
-  change in circumstances that potentially affects eligibility, as further described in § 435.916(d) (2023) (lines 309
-  to 312), has no row either: § 435.916(d) is named, and not rowed, in increment 3b under decision record 0037, its 2023
-  text is not stored, and the words here are the letter's; 2.7a's
-  review-period-on-becoming-applicable-after-change-in-circumstances and
+  consider-all-other-bases-before-denial, and § 435.916(f) is
+  all-bases-of-eligibility-considered-before-ineligibility-at-renewal and §§ 435.917 and 435.918 are rowed, all in the
+  topic on the other letters a person holds, so a row here would row those rules twice. The next sentence, that for
+  individuals who fail to demonstrate community engagement at renewal states must follow the procedures and notice
+  requirements for noncompliance at SSA 1902(xx)(6) (lines 212 to 215), is increment 1's rows on 42 CFR 435.558. Page
+  8's reminder, that regardless of when a beneficiary transitions to a 6-month renewal schedule the state must
+  redetermine eligibility between regular renewals when someone experiences a change in circumstances that potentially
+  affects eligibility, as further described in § 435.916(d) (2023) (lines 309 to 312), has no row either: § 435.916(d)
+  is named, and not rowed, in increment 3b under decision record 0037, its 2023 text is not stored, and the words here
+  are the letter's; 2.7a's review-period-on-becoming-applicable-after-change-in-circumstances and
   redetermination-means-periodic-renewal-not-change-in-circumstances carry what a change in circumstances does to the
   months checked. Whether a person's renewal follows each step is the agency's determination.
 - Corrected: 2026-12-29: the Note said "increment 3 rows § 435.916 under decision record 0015" and "row either:
   § 435.916(d) is increment 3's"; decision record 0037 gives increment 3 no statute topic and has increment 3b row only
   the paragraphs its plan lists.
+- Corrected: 2026-12-29: the Note said "and §§ 435.916(f), 435.917 and 435.918 are increment 3's, so a row here would
+  row those rules twice."; increment 3b rows them; decision record 0037.
 
 ### renewal-begins-ex-parte-then-form-with-30-days-to-return
 
@@ -14458,15 +14535,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   the 30 days of the notice of noncompliance are told apart in increment 1's renewal-form-and-notice-give-two-periods.
   Footnote 12 cites §§ 435.916(a)(3) (2023) and 435.952(a)-(d), and footnote 13 cites § 435.916(a)(3)(i)(B) (2023)
   (lines 205 and 206, page 5). The 2023 text of § 435.916 is not stored, so the words here are the letter's, and
-  § 435.916 is increment 3's under decision record 0015 and § 435.952(b) to (d) increment 2.6c's under decision record
-  0025, in the rows from state-must-determine-or-renew-eligibility-on-reasonably-compatible-information to
+  § 435.916, as the interim final rule reprints it, is rowed in part in the topic on the other letters a person holds,
+  and § 435.952(b) to (d) increment 2.6c's under decision record 0025, in the rows from
+  state-must-determine-or-renew-eligibility-on-reasonably-compatible-information to
   paragraph-d-covers-every-verification-rule-and-does-not-preclude-approval-on-electronic-data, in the topic on what a
   person may be asked for; the footnote's "435.952(a)-(d)" includes paragraph (a), which that topic leaves out under
-  decision record 0015's first exception.
-  The row is kept apart from
-  renewal-steps-unchanged-by-six-month-renewals, rather than folded into its Note, since the 30 days is a time a person
-  must meet; it restates the letter, and no row here says what § 435.916 itself provides. Whether a person's eligibility
-  can be renewed from the information the State holds is the agency's determination.
+  decision record 0015's first exception. The row is kept apart from renewal-steps-unchanged-by-six-month-renewals,
+  rather than folded into its Note, since the 30 days is a time a person must meet; it restates the letter, and no row
+  here says what § 435.916 itself provides. Whether a person's eligibility can be renewed from the information the State
+  holds is the agency's determination.
 - Corrected: 2026-12-14: the Note said "and §§ 435.916 and 435.952 are increment 3's under decision record 0015.";
   decision record 0025, which gives § 435.952(b) to (d) to increment 2.6c, whose own correction of this row names the
   rows that carry them.
@@ -14474,6 +14551,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   "435.952(a)-(d)" includes paragraph (a), which the topic on what a person may be asked for leaves out under decision
   record 0015's first exception, and decision record 0027 keeps § 435.952(b) to (d) in increment 2.6c, whose rows the
   Note now names.
+- Corrected: 2026-12-29: the Note said "and § 435.916 is increment 3's under decision record 0015 and § 435.952(b)";
+  increment 3b rows it in part; decision record 0037.
 
 ### renewal-completed-by-end-of-eligibility-period
 
@@ -14497,34 +14576,38 @@ that person met it, is the agency's decision, and nothing here decides it.
   the period's last day may stop answering a renewal or a notice still under way. The letter's "generally" is kept. The
   preamble, on the outer bound 42 CFR 435.558(d)(2)(ii) sets for when an individual who does not make a satisfactory
   showing must be disenrolled (docs/domain/cms-2454-ifc/2026-11094.xml:2095), says "it does not change the requirement
-  for States to conduct periodic renewals of eligibility consistent with section 1902(e)(14)(L) of the Act and" §
-  435.916, "and therefore, the time frame to complete the disenrollment should not be used as a waiting period to
+  for States to conduct periodic renewals of eligibility consistent with section 1902(e)(14)(L) of the Act and"
+  § 435.916, "and therefore, the time frame to complete the disenrollment should not be used as a waiting period to
   provide coverage beyond the end of an individual's eligibility period" (line 2097, 91 FR 33414). The outer bound is
   increment 1's disenroll-with-advance-notice-and-hearing-rights, and § 435.558(a)(3), which has the State continue to
-  furnish Medicaid for an enrolled beneficiary until the individual is determined ineligible consistent with §
-  435.930(b), is coverage-continues-during-noncompliance. The preamble also says that a State that receives a completed
-  renewal form and any requested information after the timeframe it gave, but prior to the end of an individual's
-  eligibility period, must promptly redetermine eligibility and have a mechanism in place to ensure that eligibility and
-  coverage continue, consistent with § 435.930(b), until a final redetermination is made (line 2056, 91 FR 33412), and
-  CMS's overview deck says that at renewal the noncompliance notice and the 30-calendar day response period must be
-  completed by the end of the eligibility period (docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:618 and
-  :619, page 39). The preamble, on the procedures of § 435.558, says that "the regulations at § 435.930(b) require
-  that a State maintain coverage for beneficiaries unless and until they are determined ineligible for medical
-  assistance" (docs/domain/cms-2454-ifc/2026-11094.xml:2013, 91 FR 33410), and that States are not permitted to
-  terminate coverage for an individual sent a notice of noncompliance during the 30-calendar day response period or
-  until the State determines the individual is ineligible, whichever is later
-  (docs/domain/cms-2454-ifc/2026-11094.xml:2023, 91 FR 33411). § 435.930(b) itself is not stored. The letter and the
-  deck say nothing more of a renewal the State has not completed by the end of the eligibility period (a search of the
-  stored sources and the rule's XML for end of the eligibility period, end of an individual's eligibility period,
-  beyond the end of and 435.930, 2026-12-02). This row reads the preamble as answering what becomes of coverage then,
-  an inference, since § 435.930(b) is not stored: coverage continues until the State determines the person
-  ineligible, consistent with § 435.930(b) as the preamble describes it (docs/domain/cms-2454-ifc/2026-11094.xml:2013,
-  and :2056 for a form returned late but before the period ends), while the time frame to complete a disenrollment is
-  not a waiting period to provide coverage beyond the end of the eligibility period (:2097). It raises no question on
-  that reading. 2.7b-1's open question
-  "How long does a person whose denial or disenrollment was suspended in the hold harmless period stay enrolled?" quotes
-  these lines of the letter and line 2097 of the preamble; this row answers it no more than they do. Whether a person's
-  renewal was completed in time, and when their eligibility period ends, is the agency's determination.
+  furnish Medicaid for an enrolled beneficiary until the individual is determined ineligible consistent with
+  § 435.930(b), is coverage-continues-during-noncompliance. The preamble also says that a State that receives a
+  completed renewal form and any requested information after the timeframe it gave, but prior to the end of an
+  individual's eligibility period, must promptly redetermine eligibility and have a mechanism in place to ensure that
+  eligibility and coverage continue, consistent with § 435.930(b), until a final redetermination is made (line 2056, 91
+  FR 33412), and CMS's overview deck says that at renewal the noncompliance notice and the 30-calendar day response
+  period must be completed by the end of the eligibility period
+  (docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:618 and :619, page 39). The preamble, on the
+  procedures of § 435.558, says that "the regulations at § 435.930(b) require that a State maintain coverage for
+  beneficiaries unless and until they are determined ineligible for medical assistance"
+  (docs/domain/cms-2454-ifc/2026-11094.xml:2013, 91 FR 33410), and that States are not permitted to terminate coverage
+  for an individual sent a notice of noncompliance during the 30-calendar day response period or until the State
+  determines the individual is ineligible, whichever is later (docs/domain/cms-2454-ifc/2026-11094.xml:2023, 91 FR
+  33411). § 435.930(b) itself is medicaid-continues-until-found-ineligible, in the topic on what follows a denial. The
+  letter and the deck say nothing more of a renewal the State has not completed by the end of the eligibility period (a
+  search of the stored sources and the rule's XML for end of the eligibility period, end of an individual's eligibility
+  period, beyond the end of and 435.930, 2026-12-02). This row reads the preamble as answering what becomes of coverage
+  then, an inference, since neither the preamble nor § 435.930(b) says what becomes of coverage when a renewal is not
+  completed by the end of the eligibility period: coverage continues until the State determines the person ineligible,
+  consistent with § 435.930(b) as the preamble describes it (docs/domain/cms-2454-ifc/2026-11094.xml:2013, and :2056 for
+  a form returned late but before the period ends), while the time frame to complete a disenrollment is not a waiting
+  period to provide coverage beyond the end of the eligibility period (:2097). It raises no question on that reading.
+  2.7b-1's open question "How long does a person whose denial or disenrollment was suspended in the hold harmless period
+  stay enrolled?" quotes these lines of the letter and line 2097 of the preamble; this row answers it no more than they
+  do. Whether a person's renewal was completed in time, and when their eligibility period ends, is the agency's
+  determination.
+- Corrected: 2026-12-29: the Note said "§ 435.930(b) itself is not stored." and "an inference, since § 435.930(b) is not
+  stored:"; increment 3b stored the section and rows it; decision record 0037.
 
 ### applicants-from-2027-get-6-month-eligibility-period-from-effective-date
 
@@ -14887,21 +14970,22 @@ that person met it, is the agency's decision, and nothing here decides it.
   states complete a redetermination of eligibility based on available information for each individual in the
   household, regardless of the eligibility of others in the household unit, quoting 42 CFR 435.916(a)(2) (2023), and
   that § 435.916(b) (2023) has the same for individuals whose eligibility is determined on a basis other than MAGI, if
-  sufficient information is available, with § 435.911(c) (2023). 42 CFR 435.916 is increment 3's to row, no stored
-  copy holds its 2023 text, and this row gives it in the letter's words only, under decision record 0015's third
-  exception. The letter names SSA 1902(e)(14)(L) and 42 CFR 435.916(a) (2023) together; for the adult expansion group
-  from 2027, which of the two governs how often eligibility is renewed is the open question "For the adult expansion
-  group from 2027, which governs how often eligibility is renewed: the regulation's 12 months or the statute's 6?",
-  and this row takes no side. The next paragraph (lines 426 to 429) says that if the beneficiary whose eligibility is
-  being renewed provides information that affects the eligibility of other household members, such as a change in income
-  or household composition, the state must promptly act on that information for the affected household member and
-  redetermine eligibility per 42 CFR 435.916(d) (2023). It restates § 435.916(d), which increment 3b names and does not
-  row under decision record 0037, so it is folded here and gets no row of its own, as
-  renewal-steps-unchanged-by-six-month-renewals gives the letter's account of a change in circumstances. SSA 1902(e)(8),
-  which the letter names, lets a State provide for determinations that a person is a qualified Medicare beneficiary more
-  often than every 12 months: docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:368 "but not more
-  frequently than once every 6 months for an individual". It gets no row, under decision record 0015's first exception:
-  the adult expansion group of SSA 1902(a)(10)(A)(i)(VIII) leaves out anyone entitled to Part A,
+  sufficient information is available, with § 435.911(c) (2023). 42 CFR 435.916 is rowed in part in the topic on the
+  other letters a person holds, no stored copy holds its 2023 text, and this row gives it in the letter's words only,
+  under decision record 0015's third exception. The letter names SSA 1902(e)(14)(L) and 42 CFR 435.916(a) (2023)
+  together; for the adult expansion group from 2027, which of the two governs how often eligibility is renewed is the
+  open question "For the adult expansion group from 2027, which governs how often eligibility is renewed: the
+  regulation's 12 months or the statute's 6?", and this row takes no side. The next paragraph (lines 426 to 429) says
+  that if the beneficiary whose eligibility is being renewed provides information that affects the eligibility of other
+  household members, such as a change in income or household composition, the state must promptly act on that
+  information for the affected household member and redetermine eligibility per 42 CFR 435.916(d) (2023). It restates
+  § 435.916(d), which increment 3b names and does not row under decision record 0037, so it is folded here and gets no
+  row of its own, as renewal-steps-unchanged-by-six-month-renewals gives the letter's account of a change in
+  circumstances. SSA 1902(e)(8), which the letter names, lets a State provide for determinations that a person is a
+  qualified Medicare beneficiary more often than every 12 months:
+  docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:368 "but not more frequently than once every 6
+  months for an individual". It gets no row, under decision record 0015's first exception: the adult expansion group of
+  SSA 1902(a)(10)(A)(i)(VIII) leaves out anyone entitled to Part A,
   docs/domain/sources/govinfo/42-usc-1396a-2024-edition-2026-11-13.html:51 "not entitled to, or enrolled for, benefits
   under part A of subchapter XVIII", so the election cannot change whether the requirement applies to a person in that
   group, whether they meet it or what they must do. It stays in State election because the letter names it for
@@ -14909,6 +14993,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   renewal is, are the agency's determination.
 - Corrected: 2026-12-29: the Note said "It restates § 435.916(d), increment 3's,"; decision record 0037 gives increment
   3 no statute topic and has increment 3b row only the paragraphs its plan lists.
+- Corrected: 2026-12-29: the Note said "42 CFR 435.916 is increment 3's to row, no stored copy holds its 2023 text,";
+  increment 3b rows it in part; decision record 0037.
 
 ### all-bases-considered-at-renewal-and-new-group-period-applies
 
@@ -14989,14 +15075,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   reduction in the length of an eligibility period; this row's event is a move between groups at renewal, so it is a
   row of its own. The 10 days are those of advance-notice-at-least-10-days, and hearing rights at an action are
   hearing-rights-at-denial-or-action. §§ 435.917 and 435.918, and the paragraphs of part 431 subpart E that the plan's
-  increment 3b section lists, are increment 3b's to row under decision record 0037, which names the rest of subpart E
-  and rows none of it, and all are named here in the letter's words under decision record 0015's third exception, and
-  § 431.201 is not stored. The sentence's footnote 21 (line 462), whose marker was read on the rendered page 11, reads,
-  as printed, "See Footnote 17 above". Footnote 17 (lines 292 and 293) says that when a state determines an individual
-  eligible for Medicaid and grants a new eligibility period, the state is considered to have scheduled the initiation
-  date for the next renewal, scheduled-means-when-the-state-initiates-the-renewal. Footnote 18 (lines 372 to 376), on
-  page 9's reduction of an eligibility period, likens it to a move from the parents and other caretaker relatives group
-  to transitional medical assistance. This row quotes footnote 21 as printed and does not say which footnote the letter
+  increment 3b section lists, are rowed in the topics on the other letters a person holds and on what follows a denial
+  under decision record 0037, which names the rest of subpart E and rows none of it, and all are named here in the
+  letter's words under decision record 0015's third exception; § 431.201's terms are action-defined and the three rows
+  after it. The sentence's footnote 21 (line 462), whose marker was read on the rendered page 11, reads, as printed,
+  "See Footnote 17 above". Footnote 17 (lines 292 and 293) says that when a state determines an individual eligible for
+  Medicaid and grants a new eligibility period, the state is considered to have scheduled the initiation date for the
+  next renewal, scheduled-means-when-the-state-initiates-the-renewal. Footnote 18 (lines 372 to 376), on page 9's
+  reduction of an eligibility period, likens it to a move from the parents and other caretaker relatives group to
+  transitional medical assistance. This row quotes footnote 21 as printed and does not say which footnote the letter
   meant. Example 6 (lines 450 to 460) gives the notice before the effective date of the change,
   postpartum-move-to-adult-group-notice-before-effective-date-then-6-months. The 6-month period sits beside 42 CFR
   435.916(a)(1)'s 12 months, and which governs is the open question "For the adult expansion group from 2027, which
@@ -15004,6 +15091,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   Whether a person moved between groups, and when a notice was received, are the agency's determination.
 - Corrected: 2026-12-29: the Note said "§§ 435.917 and 435.918 and part 431 subpart E are increment 3's to row, named
   here"; decision record 0037 has increment 3b row only the paragraphs its plan lists.
+- Corrected: 2026-12-29: the Note said "are increment 3b's to row under decision record 0037, which names the rest of
+  subpart E and rows none of it, and all are named here in the letter's words under decision record 0015's third
+  exception, and § 431.201 is not stored."; increment 3b stored the sections and rows them; decision record 0037.
 
 ### postpartum-move-to-adult-group-notice-before-effective-date-then-6-months
 
@@ -15125,12 +15215,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   Secretary must issue eligibility-related disallowances, and establishes new restrictions on the Secretary's authority
   to issue good faith waivers for states with Medicaid eligibility-related error rates exceeding 3 percent, and that
   CMS expects to provide additional guidance on it. Section 71106 is in the stored Public Law,
-  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, from line 14658; 42 U.S.C. 1396b, SSA 1903, is not stored.
-  Neither gets a row, under decision record 0015's first exception: both govern CMS's payments to the State and cannot
-  change whether the requirement applies to a person, whether they meet it or what they must do. The letter does not
-  tie footnote 22's good faith waivers to the good faith effort exemption of
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html, from line 14658; 42 U.S.C. 1396b, SSA 1903, is stored as the
+  2024 Edition, docs/domain/sources/govinfo/42-usc-1396b-2024-edition-2026-12-29.html, which predates section 71106, and
+  was not read for this row. Neither gets a row, under decision record 0015's first exception: both govern CMS's
+  payments to the State and cannot change whether the requirement applies to a person, whether they meet it or what they
+  must do. The letter does not tie footnote 22's good faith waivers to the good faith effort exemption of
   cms-may-temporarily-exempt-a-state-showing-good-faith-effort, and this row ties them to nothing. How long a State
   takes to process a person's application or renewal is the agency's own work, not a rule a person meets.
+- Corrected: 2026-12-29: the Note said "42 U.S.C. 1396b, SSA 1903, is not stored."; increment 3b stored the section;
+  decision record 0037.
 
 ### states-should-keep-fair-hearing-requests-timely
 
@@ -39614,21 +39707,26 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Recheck: final rule; correction notice; eCFR amendment: an amendment of 42 CFR 435.907(a)
 - Note: Could go either way, so dangerous: a person told only they may send information, or only by one means, may miss
   a deadline that a family member or another channel could have met, and a person told anyone may send it by any means
-  may rely on a sender or a channel § 435.907(a) does not name. § 435.907(a) is increment 3's and is stored at
-  docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:4, but was not read for this row, so this row does not say
-  which individuals or modalities it names, nor whether it leaves a State any choice; State election is no on the
-  paragraph's own words. The preamble's list of who may submit and how is who-may-submit-information-and-how, and the
-  preamble's list for the short-term hardship request is in individual-acting-on-behalf-defined, which also names
-  § 435.907(a). The preamble says there docs/domain/cms-2454-ifc/2026-11094.xml:1412 "Section 435.907(a) requires that
-  States accept from the particular individuals described in that regulation" any documentation required to establish
-  eligibility. (Added 2026-12-15: the 2012 preamble's words at docs/domain/sources/federal-register/2012-6560.xml:1678
-  "individuals must be able to submit documents needed for verification purposes in the same manner as the application"
-  are quoted in agency-must-provide-a-reasonable-period-to-furnish-additional-information; decision record 0027.)
-  Paragraph (b)(4) is also named by § 435.557(g)(1), on a change report, in
-  state-may-elect-not-to-seek-more-on-a-mandatory-exception. Line 56 is on 91 FR 39028. Whether a given person may
-  submit for another is the agency's determination.
+  may rely on a sender or a channel § 435.907(a) does not name. § 435.907(a) is stored at
+  docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:4 and is
+  application-accepted-from-applicant-household-adult-representative-or-someone-acting-responsibly and
+  application-accepted-online-by-telephone-by-mail-in-person-or-electronically, in the topic on the other letters a
+  person holds, but was not read for this row, so this row does not say which individuals or modalities it names, nor
+  whether it leaves a State any choice; State election is no on the paragraph's own words. The preamble's list of who
+  may submit and how is who-may-submit-information-and-how, and the preamble's list for the short-term hardship request
+  is in individual-acting-on-behalf-defined, which also names § 435.907(a). The preamble says there
+  docs/domain/cms-2454-ifc/2026-11094.xml:1412 "Section 435.907(a) requires that States accept from the particular
+  individuals described in that regulation" any documentation required to establish eligibility. (Added 2026-12-15: the
+  2012 preamble's words at docs/domain/sources/federal-register/2012-6560.xml:1678 "individuals must be able to submit
+  documents needed for verification purposes in the same manner as the application" are quoted in
+  agency-must-provide-a-reasonable-period-to-furnish-additional-information; decision record 0027.) Paragraph (b)(4) is
+  also named by § 435.557(g)(1), on a change report, in state-may-elect-not-to-seek-more-on-a-mandatory-exception. Line
+  56 is on 91 FR 39028. Whether a given person may submit for another is the agency's determination.
 - Corrected: 2026-12-29: the Note said "§ 435.907(a) is increment 3's and is not stored, so this row" and "which also
   names § 435.907(a) as not stored."; increment 3a stores eCFR's XML of § 435.907; decision record 0037.
+- Corrected: 2026-12-29: the Note said "§ 435.907(a) is increment 3's and is stored at
+  docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:4, but was not read for this row,"; increment 3b rows it;
+  decision record 0037.
 
 ### documentation-generally-reasonably-available-such-as-paystubs
 
@@ -39827,8 +39925,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Note: Could go either way, so dangerous: a person told only they may send information, or only by mail, may miss a
   deadline a household adult or another channel could have met, and a person told anyone may send it may rely on a
   sender the list does not name. Every item of the passage's two lists is in the Rule. The list is the preamble's; the
-  regulation names "the individuals" and "the modalities" of § 435.907(a), which is increment 3's and is stored at
-  docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml, in
+  regulation names "the individuals" and "the modalities" of § 435.907(a), which is stored at
+  docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml and rowed in the topic on the other letters a person holds, in
   state-must-accept-information-from-the-individuals-and-by-the-modalities-of-the-application. The household of
   § 435.603(f) is rowed in the topic on household income, from household-of-taxpayer-not-claimed-as-tax-dependent to
   taxpayer-unable-to-establish-tax-dependent-household-under-nonfiler-rules, under decision record 0015's third
@@ -39843,6 +39941,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   person may submit for another is the agency's determination.
 - Corrected: 2026-12-29: the Note said "of § 435.907(a), which is increment 3's and is not stored, in"; increment 3a
   stores eCFR's XML of § 435.907; decision record 0037.
+- Corrected: 2026-12-29: the Note said "§ 435.907(a), which is increment 3's and is stored at
+  docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml, in"; increment 3b rows it; decision record 0037.
 
 ### state-must-not-limit-reliable-information-checked-and-must-check-until-verified
 
@@ -41105,15 +41205,17 @@ that person met it, is the agency's decision, and nothing here decides it.
   "individuals must be able to submit documents needed for verification purposes in the same manner as the application."
   and :1678 "We have revised" § 435.907(a) "accordingly." That response is folded into this row and gets none: it says
   how a person sends what this paragraph gives them time to furnish and adds no condition to the period; § 435.907(a) is
-  increment 3's and stored at docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml, and for community engagement
-  § 435.557(b)(4), docs/domain/sources/federal-register/C1-2026-11094.xml:56 "The agency must accept information and
-  documentation related to the community engagement requirement under this subpart from the individuals and via the
-  modalities specified at" § 435.907(a), is rowed as
+  stored at docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml and rowed in the topic on the other letters a person
+  holds, and for community engagement § 435.557(b)(4), docs/domain/sources/federal-register/C1-2026-11094.xml:56 "The
+  agency must accept information and documentation related to the community engagement requirement under this subpart
+  from the individuals and via the modalities specified at" § 435.907(a), is rowed as
   state-must-accept-information-from-the-individuals-and-by-the-modalities-of-the-application. Line 1678 is on 77 FR
   17179, after the page marker on line 1643. Whether a period given to a person is reasonable is the agency's
   determination.
 - Corrected: 2026-12-29: the Note said "§ 435.907(a) is increment 3's and not stored, and"; increment 3a stores eCFR's
   XML of § 435.907; decision record 0037.
+- Corrected: 2026-12-29: the Note said "§ 435.907(a) is increment 3's and stored at
+  docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml, and for"; increment 3b rows it; decision record 0037.
 
 ### agency-must-permit-case-by-case-self-attestation-when-documentation-does-not-exist-or-is-not-reasonably-available
 
@@ -41462,16 +41564,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   be added to it, docs/domain/sources/federal-register/2012-6560.xml:1696 "We have provided additional guidance at
   redesignated" § 435.912 "regarding the timeliness standards which States are required to establish." and :1698
   "already provide that any time standards adopted by the State agency may not be used as a waiting period to delay
-  eligibility."; § 435.912 is increment 3b's only in its (c)(3), under decision record 0037, printed in the stored
-  interim final rule at 91 FR 33480, with no row. To comments that the protection of the deleted § 435.955(f) be kept,
-  :1706 "The language cited by the commenters is maintained in" § 435.952(d) and :1706 "of that subpart contains the
-  protection at issue in the comment.", the subpart being subpart E of part 431 and the section named § 431.211 (written
-  "Section" and then the section sign, as printed), stored as docs/domain/sources/ecfr/2026-10-15/42-cfr-431.211.xml and
-  rowed by increment 1 as advance-notice-at-least-10-days. To comments that a person who does not respond be suspended
-  rather than terminated, :1714 "We do not believe it is appropriate to require States to suspend rather than terminate
-  Medicaid eligibility once timely and appropriate notice has been provided." and :1714 "If a beneficiary seeks a timely
-  hearing, benefits are continued in accordance with" § 431.230, stored as
-  docs/domain/sources/ecfr/2026-10-15/42-cfr-431.230.xml and rowed by increment 1 as
+  eligibility."; § 435.912, printed in the stored interim final rule at 91 FR 33480, is rowed only in its (c)(3),
+  eligibility-decided-within-90-days-on-disability-and-45-days-otherwise, under decision record 0037. To comments that
+  the protection of the deleted § 435.955(f) be kept, :1706 "The language cited by the commenters is maintained in"
+  § 435.952(d) and :1706 "of that subpart contains the protection at issue in the comment.", the subpart being subpart E
+  of part 431 and the section named § 431.211 (written "Section" and then the section sign, as printed), stored as
+  docs/domain/sources/ecfr/2026-10-15/42-cfr-431.211.xml and rowed by increment 1 as advance-notice-at-least-10-days. To
+  comments that a person who does not respond be suspended rather than terminated, :1714 "We do not believe it is
+  appropriate to require States to suspend rather than terminate Medicaid eligibility once timely and appropriate notice
+  has been provided." and :1714 "If a beneficiary seeks a timely hearing, benefits are continued in accordance with"
+  § 431.230, stored as docs/domain/sources/ecfr/2026-10-15/42-cfr-431.230.xml and rowed by increment 1 as
   services-maintained-when-hearing-requested-before-action, whose conditions are § 431.230(a)'s. Line 1696 is on 77 FR
   17179, after the page marker on line 1643, and lines 1698 to 1714 on 77 FR 17180, after the page marker on line 1697.
   Whether the agency has sought additional information as paragraph (c) provides, whether notice and hearing rights were
@@ -41480,6 +41582,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   § 435.912 in full at docs/domain/cms-2454-ifc/2026-11094.xml:4197; full review 2026-12-22, rows R1b-1.
 - Corrected: 2026-12-29: the Note said "delay eligibility."; § 435.912 is increment 3's"; decision record 0037 gives
   increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
+- Corrected: 2026-12-29: the Note said "§ 435.912 is increment 3b's only in its (c)(3), under decision record 0037,
+  printed in the stored interim final rule at 91 FR 33480, with no row."; increment 3b rows its (c)(3); decision record
+  0037.
 
 ### no-denial-or-termination-on-data-matches-without-an-opportunity-to-validate-or-dispute
 
@@ -41912,12 +42017,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   requested clarification that a determination may be made based on self-attested information subject to a later request
   for further information if financial information cannot otherwise be verified." The parenthetical "(including
   documentation from the individual)" and the condition "subject to timeliness standards established in accordance with"
-  § 435.912 are kept; § 435.912 is increment 3b's only in its (c)(3), under decision record 0037, printed in the stored
-  interim final rule at 91 FR 33480, with no row. The response goes on, :1353 "permits States to accept self-attestation
-  of most elements of Medicaid eligibility", of § 435.945(a), and :1353 "provides that States must request and use
-  information relevant to determining eligibility in accordance with" §§ 435.948 through 435.956, of § 435.945(b);
-  § 435.945 is increment 2.6b's under decision record 0027, stored as of 2026-12-10 at
-  docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, with (a) and (b) rowed as
+  § 435.912 are kept; § 435.912, printed in the stored interim final rule at 91 FR 33480, is rowed only in its (c)(3),
+  eligibility-decided-within-90-days-on-disability-and-45-days-otherwise, under decision record 0037. The response goes
+  on, :1353 "permits States to accept self-attestation of most elements of Medicaid eligibility", of § 435.945(a), and
+  :1353 "provides that States must request and use information relevant to determining eligibility in accordance with"
+  §§ 435.948 through 435.956, of § 435.945(b); § 435.945 is increment 2.6b's under decision record 0027, stored as of
+  2026-12-10 at docs/domain/sources/ecfr/2026-12-10/42-cfr-435.945.xml, with (a) and (b) rowed as
   agency-may-accept-attestation-except-where-the-law-requires-other-procedures and
   agency-must-request-and-use-information-in-accordance-with-sections-435-948-to-435-956, and this row states no rule of
   it. The usefulness the response names is the State's choice in
@@ -41951,6 +42056,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   § 435.912 in full at docs/domain/cms-2454-ifc/2026-11094.xml:4197; full review 2026-12-22, rows R1b-1.
 - Corrected: 2026-12-29: the Note said "are kept; § 435.912 is increment 3's"; decision record 0037 gives increment 3 no
   statute topic and has increment 3b row only the paragraphs its plan lists.
+- Corrected: 2026-12-29: the Note said "§ 435.912 is increment 3b's only in its (c)(3), under decision record 0037,
+  printed in the stored interim final rule at 91 FR 33480, with no row."; increment 3b rows its (c)(3); decision record
+  0037.
 
 ### agency-must-accept-self-attestation-of-pregnancy-unless-it-has-information-not-reasonably-compatible
 
@@ -43944,17 +44052,25 @@ that person met it, is the agency's decision, and nothing here decides it.
   is responsible for providing or arranging for coverage of" :15942 "medical assistance for individuals enrolled with
   the entity pursuant to" :15943 "a contract with such State.", quoted under decision record 0015's third exception and
   not rowed here. Section 1903(m)(9)(D) of the Act, on which the statute's terms rest and which the preamble's footnote
-  118 names, docs/domain/cms-2454-ifc/2026-11094.xml:2358 "Section 1903(m)(9)(D) of the Act.", is not stored. The stored
-  sources do not say whether the regulation's MCO, PIHP and PAHP reach every entity the statute's Medicaid managed care
-  entity or other specified entity reaches, and this row picks no side; storing section 1903(m)(9)(D) and reading it
-  against the regulation's terms is left to increment 3b, as the plan's 2.6b section says and its 3b section keeps under
-  decision record 0037; the Rule gives the regulation's words, whose exception says "the entity is not, and" where the
-  statute's says "the contractor". The preamble's paragraph on the amendment, :2350 to :2353, folds into this row: it
-  restates the paragraph, with :2353 "of this title" for its "of this subchapter", and adds :2353 "This provision is
-  consistent with conflict-of-interest protections applied to enrollment brokers and their subcontractors as specified
-  at" § 438.810(b)(2)(i), not stored and named under decision record 0015's first exception, and that CMS believes the
-  prohibition :2353 "an important safeguard to prevent program integrity concerns in the implementation of the community
-  engagement requirement."; none of it adds a condition. Its last sentence, on § 431.10, is
+  118 names, docs/domain/cms-2454-ifc/2026-11094.xml:2358 "Section 1903(m)(9)(D) of the Act.", is 42
+  U.S.C. 1396b(m)(9)(D), stored as docs/domain/sources/govinfo/42-usc-1396b-2024-edition-2026-12-29.html. Its (i) says
+  :334 "means a medicaid managed care organization described in section 1396u" and its (iii) names :337 "a prepaid
+  inpatient health plan, as defined in section 438.2 of title 42, Code of Federal Regulations (or any successor
+  regulation); and" and :338 "a prepaid ambulatory health plan, as defined in such section (or any successor
+  regulation).", so the statute's PIHP and PAHP are § 438.2's, the definitions the preamble's footnote 114 gives the
+  regulation's terms. The term its (i) defines is managed care entity, where § 71119(c) says Medicaid managed care
+  entity, and this row reads the two as one term (a reading). A medicaid managed care organization is defined at :232 by
+  the kind of organization it is, its access and its provision against insolvency, with no word of a risk contract,
+  where § 438.2's MCO has, or is seeking to qualify for, a comprehensive risk contract; and 42
+  U.S.C. 1396u-2(a)(1)(B)(i), which (i) names, is not stored, so the stored sources do not say whether § 438.2's MCO
+  reaches every organization (i) describes; this row picks no side and raises no question on it, since a person's next
+  step is the same either way; the Rule gives the regulation's words, whose exception says "the entity is not, and"
+  where the statute's says "the contractor". The preamble's paragraph on the amendment, :2350 to :2353, folds into this
+  row: it restates the paragraph, with :2353 "of this title" for its "of this subchapter", and adds :2353 "This
+  provision is consistent with conflict-of-interest protections applied to enrollment brokers and their subcontractors
+  as specified at" § 438.810(b)(2)(i), not stored and named under decision record 0015's first exception, and that CMS
+  believes the prohibition :2353 "an important safeguard to prevent program integrity concerns in the implementation of
+  the community engagement requirement."; none of it adds a condition. Its last sentence, on § 431.10, is
   medicaid-agency-may-delegate-eligibility-determinations-only-to-a-government-agency-with-merit-personnel-standards;
   the preamble does not say how that paragraph and this one's "unless" sit together, the open question "May a State use
   a contractor that is not, and has no direct or indirect financial relationship with, an MCO, PIHP or PAHP to determine
@@ -43973,6 +44089,13 @@ that person met it, is the agency's decision, and nothing here decides it.
   increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
 - Corrected: 2026-12-29: the Note said "is left to increment 3, which stores the statute, as the plan's 2.6b section
   says"; decision record 0037 gives increment 3 no statute topic.
+- Corrected: 2026-12-29: the Note said "Section 1903(m)(9)(D) of the Act, on which the statute's terms rest and which
+  the preamble's footnote 118 names, docs/domain/cms-2454-ifc/2026-11094.xml:2358 "Section 1903(m)(9)(D) of the Act.",
+  is not stored. The stored sources do not say whether the regulation's MCO, PIHP and PAHP reach every entity the
+  statute's Medicaid managed care entity or other specified entity reaches, and this row picks no side; storing section
+  1903(m)(9)(D) and reading it against the regulation's terms is left to increment 3b, as the plan's 2.6b section says
+  and its 3b section keeps under decision record 0037;"; increment 3b stored section 1903 of the Act and read its
+  (m)(9)(D) against the paragraph; decision record 0037.
 
 ### medicaid-agency-may-delegate-eligibility-determinations-only-to-a-government-agency-with-merit-personnel-standards
 
@@ -45857,15 +45980,19 @@ that person met it, is the agency's decision, and nothing here decides it.
   points to a page of the HHS Office for Civil Rights on 42 CFR part 2 and is not rowed. One candidate folds into this
   row: the paragraph's last sentence, :1960 "In addition, States must comply with notice requirements at § 435.917(a)
   and must provide assistance to individuals seeking help with the application or renewal process in accordance with"
-  § 435.908(a), reminds States of duties §§ 435.917(a) and 435.908(a) set, which are not stored, and of which increment
-  3b rows § 435.917(a) and names § 435.908(a) under decision record 0037, and adds no rule of its own. The paragraph
-  reaches applicable individuals who do not qualify for an exclusion or exception, so it adds to no row on an exclusion
-  or an exception. Lines 1957 and 1960 are on 91 FR 33407, after the page marker on line 1945; line 1958 is the footnote
+  § 435.908(a), reminds States of duties §§ 435.917(a) and 435.908(a) set, of which § 435.917(a) is
+  written-notice-of-every-decision-affecting-eligibility, in the topic on the other letters a person holds, and
+  § 435.908(a), not stored, is named under decision record 0037, and adds no rule of its own. The paragraph reaches
+  applicable individuals who do not qualify for an exclusion or exception, so it adds to no row on an exclusion or an
+  exception. Lines 1957 and 1960 are on 91 FR 33407, after the page marker on line 1945; line 1958 is the footnote
   number and lines 1956 and 1961 are blank. Whether a person has a disability under any of these laws and whether a
   modification is reasonable and necessary are the agency's determinations.
 - Corrected: 2026-12-29: the Note said "set, which are increment 3's under decision record 0015's third exception and
   are not stored,"; decision record 0037 gives increment 3 no statute topic and has increment 3b row only the paragraphs
   its plan lists.
+- Corrected: 2026-12-29: the Note said "set, which are not stored, and of which increment 3b rows § 435.917(a) and names
+  § 435.908(a) under decision record 0037, and adds no rule of its own."; increment 3b stored § 435.917 and rows its
+  (a); decision record 0037.
 
 ### state-must-have-a-process-to-obtain-information-from-the-tanf-and-snap-agencies
 
@@ -47559,12 +47686,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   limited to applicable individuals. The reason given is :2273 "This targeted approach ensures that affected individuals
   are aware of the applicability of the community engagement requirement." The preamble also says :2273 "States must
   also provide information on eligibility requirements, including community engagement, to all other individuals who
-  request it per" § 435.905(a), which, with the sentence on § 435.905(a) at :2271, folds here: § 435.905(a) is named,
-  and not rowed, in increment 3b under decision record 0037 and not stored, and this row quotes none of it. CMS's deck
-  on the rule says the same of the person, docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:675 "States
-  must provide beneficiary-specific outreach", and CMS's bulletin of 2025-12-08 has States
-  docs/domain/sources/cms/cib-2025-12-08.txt:331 "notify beneficiaries", each folding here. The State's website must
-  still carry information on the requirement,
+  request it per" § 435.905(a), which, with the sentence on § 435.905(a) at :2271, folds here: § 435.905(a), stored at
+  docs/domain/sources/ecfr/2026-12-23/42-cfr-435.905.xml:4, is named, and not rowed, in increment 3b under decision
+  record 0037, and this row quotes none of it. CMS's deck on the rule says the same of the person,
+  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:675 "States must provide beneficiary-specific
+  outreach", and CMS's bulletin of 2025-12-08 has States docs/domain/sources/cms/cib-2025-12-08.txt:331 "notify
+  beneficiaries", each folding here. The State's website must still carry information on the requirement,
   preamble-says-state-website-must-include-information-on-community-engagement; the two fit, since the website informs
   the public and does not take the place of the notice (a reading). Who must be sent the notice is in
   state-must-notify-those-eligible-for-or-enrolled-in-the-adult-group-of-the-requirement and the four rows after it, and
@@ -47577,6 +47704,8 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-29: the Note said "community engagement." SSA 1902(xx)(8)(A) is increment 3's" and "folds here:
   § 435.905(a) is increment 3's"; decision record 0037 gives increment 3 no statute topic and has increment 3b row only
   the paragraphs its plan lists.
+- Corrected: 2026-12-29: the Note said "§ 435.905(a) is named, and not rowed, in increment 3b under decision record 0037
+  and not stored, and this row quotes none of it."; increment 3b stored the section; decision record 0037.
 
 ### preamble-says-state-website-must-include-information-on-community-engagement
 
@@ -48046,32 +48175,32 @@ that person met it, is the agency's decision, and nothing here decides it.
   name no occasion of their own and end in a dash its subparagraphs complete; (b)(3)(iv)(C) ends "; and" (:4072) before
   (v), so the State notifies on every occasion the paragraph lists, each adding to the others. The renewal is the one of
   section 1902(e)(14)(L) of the Act, six-month-redeterminations-for-adult-group-enrollees, in the topic on renewals
-  every 6 months, and § 435.916, increment 3's; the redetermination on a change in circumstances is § 435.916(d), as
-  review-period-on-becoming-applicable-after-change-in-circumstances says, in the topic on which months are checked.
-  What this row adds to both is the outreach notice on each such determination. The preamble says, at
-  docs/domain/cms-2454-ifc/2026-11094.xml:2281 "We also require States to notify all individuals described at"
-  § 435.561(a) "on a periodic basis thereafter", the modalities it names there being § 435.561(d)'s and increment
-  2.8b's, and defines "periodic basis thereafter" by a list whose first item is "following a determination or
-  redetermination of eligibility at application, at renewal described at section 1902(e)(14)(L) of the Act and"
-  § 435.916 "and based on a change in circumstances" (91 FR 33420); the regulatory impact analysis gives the same first
-  item at :3332 (91 FR 33466, after the page marker on line 3311). (Added 2026-12-22: § 435.561(d)'s modalities are
-  rowed in outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual and the rows after it on (d),
-  and the preamble's reading of them as at least two different modalities in
+  every 6 months, and § 435.916, rowed in part in the topic on the other letters a person holds; the redetermination on
+  a change in circumstances is § 435.916(d), as review-period-on-becoming-applicable-after-change-in-circumstances says,
+  in the topic on which months are checked. What this row adds to both is the outreach notice on each such
+  determination. The preamble says, at docs/domain/cms-2454-ifc/2026-11094.xml:2281 "We also require States to notify
+  all individuals described at" § 435.561(a) "on a periodic basis thereafter", the modalities it names there being
+  § 435.561(d)'s and increment 2.8b's, and defines "periodic basis thereafter" by a list whose first item is "following
+  a determination or redetermination of eligibility at application, at renewal described at section 1902(e)(14)(L) of
+  the Act and" § 435.916 "and based on a change in circumstances" (91 FR 33420); the regulatory impact analysis gives
+  the same first item at :3332 (91 FR 33466, after the page marker on line 3311). (Added 2026-12-22: § 435.561(d)'s
+  modalities are rowed in outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual and the rows
+  after it on (d), and the preamble's reading of them as at least two different modalities in
   preamble-says-outreach-notices-go-by-at-least-two-different-modalities; full review 2026-12-21, red team R4-7.) Both
-  fold here. The list says "and based on" where
-  the rule says "or based on", and the row reads each as an occasion of its own and keeps the rule's words (a reading).
-  The list also says "of eligibility" where the rule says "eligible"; the row reads the list as the rule's occasions, a
-  determination or redetermination that a person is eligible, and keeps the rule's words (a reading). The list is
-  numbered (1) to (4) and (6), with no (5), and its (4) and (6) follow (b)(3)(iv) and (v), so the row reads the
-  numbering as leaving nothing out (a reading). The preamble also says, at :1408, that under § 435.561 "States must
-  notify individuals of the community engagement requirement, including an explanation of the exceptions to the
-  requirement, when the State provides an individual enrolled in the adult group at" § 435.119 "or an applicable section
-  1115 demonstration an eligibility determination notice at application or renewal of eligibility, or when moving into
-  one of these groups based on a change in circumstances." (91 FR 33381, after the page marker on line 1369); the
-  explanation of the exceptions is § 435.561(c)(1)'s and increment 2.8b's, and its "when moving into one of these
-  groups" names one change in circumstances, where (b)(3)(i) reaches a determination or redetermination on any, so it
-  folds here and the row keeps the rule's words (a reading). (Added 2026-12-22: the explanation of the exceptions is
-  rowed in outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state, on
+  fold here. The list says "and based on" where the rule says "or based on", and the row reads each as an occasion of
+  its own and keeps the rule's words (a reading). The list also says "of eligibility" where the rule says "eligible";
+  the row reads the list as the rule's occasions, a determination or redetermination that a person is eligible, and
+  keeps the rule's words (a reading). The list is numbered (1) to (4) and (6), with no (5), and its (4) and (6) follow
+  (b)(3)(iv) and (v), so the row reads the numbering as leaving nothing out (a reading). The preamble also says, at
+  :1408, that under § 435.561 "States must notify individuals of the community engagement requirement, including an
+  explanation of the exceptions to the requirement, when the State provides an individual enrolled in the adult group
+  at" § 435.119 "or an applicable section 1115 demonstration an eligibility determination notice at application or
+  renewal of eligibility, or when moving into one of these groups based on a change in circumstances." (91 FR 33381,
+  after the page marker on line 1369); the explanation of the exceptions is § 435.561(c)(1)'s and increment 2.8b's, and
+  its "when moving into one of these groups" names one change in circumstances, where (b)(3)(i) reaches a determination
+  or redetermination on any, so it folds here and the row keeps the rule's words (a reading). (Added 2026-12-22: the
+  explanation of the exceptions is rowed in
+  outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state, on
   § 435.561(c)(1)(i); full review 2026-12-21, red team R4-7.) The preamble's example of a beneficiary who becomes an
   applicable individual at renewal, when a dependent child turns 14, says at :711 "this notice would be accompanied by
   the outreach notice content described at new" § 435.561(c) and "consistent with" § 435.561(b) (91 FR 33364, after the
@@ -48103,6 +48232,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   notices of noncompliance and fair hearings. Line 4055 is on 91 FR 33478, after the page marker on line 3976, and lines
   4065 to 4073 on 91 FR 33479, after the page marker on line 4061. Whether and when a person was determined or
   redetermined eligible, and whether or when a State notified them, are the agency's determinations.
+- Corrected: 2026-12-29: the Note said "in the topic on renewals every 6 months, and § 435.916, increment 3's;";
+  increment 3b rows it in part; decision record 0037.
 
 ### outreach-notice-when-the-state-elects-the-short-term-hardship-exception
 
@@ -48538,9 +48669,9 @@ that person met it, is the agency's decision, and nothing here decides it.
   the one that comes with a determination notice and miss what it says, and a person told a notice with a determination
   means the requirement applies to them may gather proof they need not. The preamble's words describe its definition of
   "periodic basis thereafter", which it gives at docs/domain/cms-2454-ifc/2026-11094.xml:2281 (91 FR 33420) and says
-  will allow States to align outreach notices with eligibility determination notices under § 435.917, not stored; the
-  alignment and the combining of the two notices are § 435.561(e)(1)'s and increment 2.8b's. (Added 2026-12-22: §
-  435.561(e)(1) is rowed in
+  will allow States to align outreach notices with eligibility determination notices under § 435.917, rowed in the topic
+  on the other letters a person holds; the alignment and the combining of the two notices are § 435.561(e)(1)'s and
+  increment 2.8b's. (Added 2026-12-22: § 435.561(e)(1) is rowed in
   outreach-notice-may-be-provided-with-an-eligibility-determination-notice-or-other-communication, which folds the
   preamble's words on aligning and combining the two notices, at lines 2281 and 2283, and names this row; full review
   2026-12-21, red team R4-7.) The rule's occasions are
@@ -48554,6 +48685,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   line 3333), and it folds here. An outreach notice starts no clock (docs/design.md, "The letter"). Line 2283 is on 91
   FR 33421, after the page marker on line 2282. Whether a person was provided a determination notice, and whether or
   when a State notified them, are the agency's determinations.
+- Corrected: 2026-12-29: the Note said "eligibility determination notices under § 435.917, not stored;"; increment 3b
+  stored the section and rows it; decision record 0037.
 
 ### preamble-says-states-may-conduct-additional-outreach-on-an-ad-hoc-or-routine-basis
 
@@ -48660,14 +48793,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   Rule keeping them, for the same reason. Its "including" lists what how to comply includes and not all of it, and
   preamble-says-how-to-comply-includes-how-to-demonstrate-compliance-and-the-activities-that-count gives the preamble's
   addition (a reading). Paragraph (c)(1)(iii) ends "; and" (:4082) and (c)(2) ends "; and" (:4084), so the notice
-  includes every item (c) lists. § 435.905(b) is increment 3's and not stored, and this row quotes none of it; the
-  preamble calls it, at :2785, "the plain language and accessibility standards at" § 435.905(b) (91 FR 33441, after the
-  page marker on line 2777), and says at :2286 "we require that outreach notices must be provided in a manner consistent
+  includes every item (c) lists. § 435.905(b) is program-information-in-plain-language-accessible-and-timely and the
+  three rows after it, in the topic on the other letters a person holds, and this row quotes none of it; the preamble
+  calls it, at :2785, "the plain language and accessibility standards at" § 435.905(b) (91 FR 33441, after the page
+  marker on line 2777), and says at :2286 "we require that outreach notices must be provided in a manner consistent
   with" § 435.905(b) ", to align with requirements for all other program information and notices." and that the content
-  is to :2286 "ensure that individuals are notified of their rights and responsibilities in accordance with" §
-  435.905(a), also named, and not rowed, in increment 3b under decision record 0037 and not stored (91 FR 33421); each
-  restates the paragraph or gives its reason, so each folds here. The notice of noncompliance is held to the same manner
-  by notice-follows-section-435-905b, in the topic on notices of noncompliance and fair hearings. The exceptions are
+  is to :2286 "ensure that individuals are notified of their rights and responsibilities in accordance with"
+  § 435.905(a), named, and not rowed, in increment 3b under decision record 0037 (91 FR 33421); each restates the
+  paragraph or gives its reason, so each folds here. The notice of noncompliance is held to the same manner by
+  notice-follows-section-435-905b, in the topic on notices of noncompliance and fair hearings. The exceptions are
   § 435.553's, mandatory-exception-deemed-to-have-met-the-requirement-for-the-month and the rows after it on each, in
   the topic on exceptions for a month, and the short-term hardship exception is
   state-may-elect-the-short-term-hardship-exception and the rows after it, in the same topic, where
@@ -48719,6 +48853,9 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-29: the Note said "accordance with" § 435.905(a), also increment 3's" and "statute's words, SSA
   1902(xx)(8)(A)(i), are increment 3's"; decision record 0037 gives increment 3 no statute topic and has increment 3b
   row only the paragraphs its plan lists.
+- Corrected: 2026-12-29: the Note said "§ 435.905(b) is increment 3's and not stored, and this row quotes none of it;"
+  and "§ 435.905(a), also named, and not rowed, in increment 3b under decision record 0037 and not stored (91 FR
+  33421);"; increment 3b stored the section and rows its (b); decision record 0037.
 
 ### outreach-notice-explains-who-is-an-applicable-individual-and-the-exclusions
 
@@ -49265,15 +49402,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   outreach-notice-in-an-additional-modality-the-individuals-electronic-account and the three rows after it carry. The
   words "if elected by the individual" give the individual's choice and not the State's: the State does not make it for
   them, and the row puts no duty on a person to make it; where they have not elected an electronic format, the notice
-  goes by regular mail. § 435.918 is increment 3's and not stored, and this row quotes none of it. A notice of
-  noncompliance provided in electronic format must comply with § 435.918(b) under
-  electronic-notice-follows-section-435-918b, in the topic on notices of noncompliance and fair hearings; what this row
-  adds is that the outreach notice goes by regular mail or, if the individual elected it, in an electronic format
-  consistent with § 435.918, the rule naming the section and not one paragraph of it. The preamble restates the
-  paragraph at :2293 "to provide the outreach notice by regular mail or, if elected by the individual, in an electronic
-  format consistent with" § 435.918 (91 FR 33421, after the page marker on line 2282). Its next sentence, that where an
-  individual has elected electronic notices the State must post the outreach notice via the individual's preferred
-  electronic format, is
+  goes by regular mail. § 435.918 is choice-of-electronic-notices-or-regular-mail and the six rows after it, in the
+  topic on the other letters a person holds, and this row quotes none of it. A notice of noncompliance provided in
+  electronic format must comply with § 435.918(b) under electronic-notice-follows-section-435-918b, in the topic on
+  notices of noncompliance and fair hearings; what this row adds is that the outreach notice goes by regular mail or, if
+  the individual elected it, in an electronic format consistent with § 435.918, the rule naming the section and not one
+  paragraph of it. The preamble restates the paragraph at :2293 "to provide the outreach notice by regular mail or, if
+  elected by the individual, in an electronic format consistent with" § 435.918 (91 FR 33421, after the page marker on
+  line 2282). Its next sentence, that where an individual has elected electronic notices the State must post the
+  outreach notice via the individual's preferred electronic format, is
   preamble-says-state-must-post-the-outreach-notice-via-the-individuals-preferred-electronic-format, a row of its own,
   since its "must" adds to this row's Rule for such an individual (a reading). It says at :2788 "Since mailing paper
   notices is the default modality under" § 435.561(d) (91 FR 33441, after the page marker on line 2777), and at :2644
@@ -49314,6 +49451,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   holds.
 - Corrected: 2026-12-29: the Note said "statute's words, SSA 1902(xx)(8)(B)(i), are increment 3's"; decision record 0037
   gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
+- Corrected: 2026-12-29: the Note said "§ 435.918 is increment 3's and not stored, and this row quotes none of it.";
+  increment 3b stored the section and rows it; decision record 0037.
 
 ### outreach-notice-in-an-additional-modality-the-individuals-electronic-account
 
@@ -49374,15 +49513,19 @@ that person met it, is the agency's decision, and nothing here decides it.
   it is agency guidance, and the rows on the regulation it restates govern over it. The preamble says at
   docs/domain/cms-2454-ifc/2026-11094.xml:2787 that § 435.561(d)(2)(i) :2787 "(delivery through the individual's
   electronic account) extends State's Medicaid website obligations under" § 435.1200(f) :2787 ", including accessibility
-  consistent with" § 435.905(b) (91 FR 33441, after the page marker on line 2777). § 435.1200(f) and § 435.905(b) are
-  not stored, and this row quotes neither: § 435.905(b) is increment 3's, and § 435.1200(f) is left out under decision
-  record 0015's first exception, as preamble-says-state-website-must-include-information-on-community-engagement leaves
-  it, so the passage folds here. The row says what the State must send and how, not that a person will get the notice in
-  their account. An outreach notice starts no clock (docs/design.md, "The letter"). Line 4096 is on 91 FR 33479, after
-  the page marker on line 4061. Whether a person has an electronic account, and which modalities a State uses, are facts
-  the State holds.
+  consistent with" § 435.905(b) (91 FR 33441, after the page marker on line 2777). This row quotes neither § 435.1200(f)
+  nor § 435.905(b): § 435.905(b) is program-information-in-plain-language-accessible-and-timely and the three rows after
+  it, in the topic on the other letters a person holds, and § 435.1200(f), not stored, is left out under decision record
+  0015's first exception, as preamble-says-state-website-must-include-information-on-community-engagement leaves it, so
+  the passage folds here. The row says what the State must send and how, not that a person will get the notice in their
+  account. An outreach notice starts no clock (docs/design.md, "The letter"). Line 4096 is on 91 FR 33479, after the
+  page marker on line 4061. Whether a person has an electronic account, and which modalities a State uses, are facts the
+  State holds.
 - Corrected: 2026-12-29: the Note said "The statute's SSA 1902(xx)(8)(B)(ii), increment 3's,"; decision record 0037
   gives increment 3 no statute topic and has increment 3b row only the paragraphs its plan lists.
+- Corrected: 2026-12-29: the Note said "§ 435.1200(f) and § 435.905(b) are not stored, and this row quotes neither:
+  § 435.905(b) is increment 3's, and § 435.1200(f) is left out"; increment 3b stored § 435.905 and rows its (b);
+  decision record 0037.
 
 ### outreach-notice-in-an-additional-modality-by-telephone
 
@@ -49519,9 +49662,10 @@ that person met it, is the agency's decision, and nothing here decides it.
   "by regular mail, or, if elected by the individual, in an electronic format" this sentence restates, and what this row
   adds is the preamble's "must post": for an individual who elected electronic notices, the State must post the notice
   in that format. Its "preferred electronic format" this row reads as the electronic format the individual elected,
-  consistent with § 435.918 (a reading); § 435.918 is increment 3's and not stored, and this row quotes none of it. The
-  election is the individual's and not the State's, and the row puts no duty on a person to make it. The sentence before
-  it, docs/domain/cms-2454-ifc/2026-11094.xml:2293 "to provide the outreach notice by regular mail or, if elected by the
+  consistent with § 435.918 (a reading); § 435.918 is choice-of-electronic-notices-or-regular-mail and the six rows
+  after it, in the topic on the other letters a person holds, and this row quotes none of it. The election is the
+  individual's and not the State's, and the row puts no duty on a person to make it. The sentence before it,
+  docs/domain/cms-2454-ifc/2026-11094.xml:2293 "to provide the outreach notice by regular mail or, if elected by the
   individual, in an electronic format consistent with" § 435.918, is quoted in
   outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual. The additional modality for such an
   individual is preamble-says-the-additional-modality-cannot-be-the-same-electronic-modality-the-individual-elected. The
@@ -49529,6 +49673,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   notice starts no clock (docs/design.md, "The letter"). Line 2293 is on 91 FR 33421, after the page marker on line
   2282. Whether a person elected electronic notices, and whether and how a State sent them a notice, are facts the State
   holds.
+- Corrected: 2026-12-29: the Note said "§ 435.918 is increment 3's and not stored, and this row quotes none of it.";
+  increment 3b stored the section and rows it; decision record 0037.
 
 ### preamble-says-outreach-notices-go-by-at-least-two-different-modalities
 
@@ -49604,11 +49750,14 @@ that person met it, is the agency's decision, and nothing here decides it.
   "In one or more of the following additional modalities:", and this row is the preamble's reading of "additional", at
   its tier; the rule's paragraphs are outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual and
   outreach-notice-in-an-additional-modality-the-individuals-electronic-account, and what this row adds is that the
-  additional modality must differ from the electronic one the individual elected. § 435.918 is increment 3's and not
-  stored, and this row quotes none of it. The row says what the State must send and how, not that a person will get the
+  additional modality must differ from the electronic one the individual elected. § 435.918 is
+  choice-of-electronic-notices-or-regular-mail and the six rows after it, in the topic on the other letters a person
+  holds, and this row quotes none of it. The row says what the State must send and how, not that a person will get the
   notice in any of these ways. An outreach notice starts no clock (docs/design.md, "The letter"). Line 2293 is on 91 FR
   33421, after the page marker on line 2282. Whether a person elected electronic notices, and which modalities a State
   used, are facts the State holds.
+- Corrected: 2026-12-29: the Note said "§ 435.918 is increment 3's and not stored, and this row quotes none of it.";
+  increment 3b stored the section and rows it; decision record 0037.
 
 ### preamble-says-the-internet-website-modality-means-the-individuals-electronic-account-not-the-public-website
 
@@ -49639,14 +49788,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   public.", which preamble-says-outreach-notice-goes-to-the-affected-individual-and-a-web-page-does-not-satisfy-it
   carries, and :2297 "States are reminded that general program information, including the community engagement
   requirement, must be separately posted to the State agency's websites in accordance with" § 435.905(a), which
-  preamble-says-state-website-must-include-information-on-community-engagement carries, both in this topic; § 435.905(a)
-  is named, and not rowed, in increment 3b under decision record 0037 and not stored, and this row quotes none of it.
-  Each restates a rule another row holds, so each folds here. An outreach notice starts no clock (docs/design.md, "The
-  letter"). Line 2297 is on 91 FR 33422, after the page marker on line 2294. Whether a person has an electronic account
-  is a fact the State holds.
+  preamble-says-state-website-must-include-information-on-community-engagement carries, both in this topic;
+  § 435.905(a), stored at docs/domain/sources/ecfr/2026-12-23/42-cfr-435.905.xml:4, is named, and not rowed, in
+  increment 3b under decision record 0037, and this row quotes none of it. Each restates a rule another row holds, so
+  each folds here. An outreach notice starts no clock (docs/design.md, "The letter"). Line 2297 is on 91 FR 33422, after
+  the page marker on line 2294. Whether a person has an electronic account is a fact the State holds.
 - Corrected: 2026-12-29: the Note said "The statute's SSA 1902(xx)(8)(B)(ii), increment 3's," and "this topic;
   § 435.905(a) is increment 3's"; decision record 0037 gives increment 3 no statute topic and has increment 3b row only
   the paragraphs its plan lists.
+- Corrected: 2026-12-29: the Note said "§ 435.905(a) is named, and not rowed, in increment 3b under decision record 0037
+  and not stored, and this row quotes none of it."; increment 3b stored the section; decision record 0037.
 
 ### preamble-says-without-an-electronic-account-the-state-must-use-a-different-additional-modality
 
@@ -49711,15 +49862,16 @@ that person met it, is the agency's decision, and nothing here decides it.
   rows on what the notice says start at
   outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state, and the rows
   on how it is sent at outreach-notice-by-regular-mail-or-electronically-if-elected-by-the-individual. § 435.917, on
-  eligibility determination notices, is increment 3's and not stored, and this row quotes none of it. The preamble
-  restates the paragraph at :2298 "Section 1902(xx)(8) of the Act does not preclude States from including the outreach
-  notice described in this section or incorporating the content of the outreach notice in another notice or
-  communication that the State provides to the individual." and :2298 "As such, we specify at" § 435.561(e)(1) :2298
-  "that States may include the outreach notice required at" § 435.561(a) :2298 "with an eligibility determination notice
-  described at" § 435.917 :2298 "or with other communication from the State to the individual." (91 FR 33422, after the
-  page marker on line 2294). This row reads its "incorporating the content of the outreach notice" as one way of
-  providing the notice with another, and its "required at" § 435.561(a) as naming the same notice (a reading); the
-  rule's words govern, and it folds here. Its example, of the notice at renewal, is
+  eligibility determination notices, is rowed in the topic on the other letters a person holds, from
+  written-notice-of-every-decision-affecting-eligibility, and this row quotes none of it. The preamble restates the
+  paragraph at :2298 "Section 1902(xx)(8) of the Act does not preclude States from including the outreach notice
+  described in this section or incorporating the content of the outreach notice in another notice or communication that
+  the State provides to the individual." and :2298 "As such, we specify at" § 435.561(e)(1) :2298 "that States may
+  include the outreach notice required at" § 435.561(a) :2298 "with an eligibility determination notice described at"
+  § 435.917 :2298 "or with other communication from the State to the individual." (91 FR 33422, after the page marker on
+  line 2294). This row reads its "incorporating the content of the outreach notice" as one way of providing the notice
+  with another, and its "required at" § 435.561(a) as naming the same notice (a reading); the rule's words govern, and
+  it folds here. Its example, of the notice at renewal, is
   preamble-says-outreach-content-with-the-eligibility-notice-at-renewal-meets-the-periodic-notice-at-renewal. The
   preamble also says at :2281 "We believe this will allow States to align outreach notices with eligibility
   determination notices under" § 435.917 :2281 ", since States must already provide information to individuals about
@@ -49748,6 +49900,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   The row says what the agency may do, not that a person will get the notice in a given letter. Lines 4102 to 4105 are
   on 91 FR 33479, after the page marker on line 4061. Whether a State provides the notice with another, and with which,
   are facts the State holds.
+- Corrected: 2026-12-29: the Note said "§ 435.917, on eligibility determination notices, is increment 3's and not
+  stored, and this row quotes none of it."; increment 3b stored the section and rows it; decision record 0037.
 
 ### outreach-notice-through-mcos-pihps-pahps-pccms-and-pccm-entities-to-their-enrollees-in-the-additional-modalities
 
@@ -49887,11 +50041,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   renewal under § 435.561(b)(3)(i). 2.8a's
   preamble-says-periodic-outreach-each-time-an-eligibility-determination-notice-is-provided gives the preamble's
   outreach each time an eligibility determination notice is provided. § 435.917, on eligibility determination notices,
-  is increment 3's and not stored, and this row quotes none of it. The row says what the State may do, not that a
-  person's renewal notice will carry the outreach. An outreach notice starts no clock (docs/design.md, "The letter"),
-  and the renewal notice it comes with keeps whatever its own rules give it. Line 2298 is on 91 FR 33422, after the page
-  marker on line 2294. Whether a person was redetermined eligible at renewal is the agency's determination, and whether
-  a State includes the outreach content with its renewal notices is a fact the State holds.
+  is rowed in the topic on the other letters a person holds, from
+  written-notice-of-every-decision-affecting-eligibility, and this row quotes none of it. The row says what the State
+  may do, not that a person's renewal notice will carry the outreach. An outreach notice starts no clock
+  (docs/design.md, "The letter"), and the renewal notice it comes with keeps whatever its own rules give it. Line 2298
+  is on 91 FR 33422, after the page marker on line 2294. Whether a person was redetermined eligible at renewal is the
+  agency's determination, and whether a State includes the outreach content with its renewal notices is a fact the State
+  holds.
+- Corrected: 2026-12-29: the Note said "§ 435.917, on eligibility determination notices, is increment 3's and not
+  stored, and this row quotes none of it."; increment 3b stored the section and rows it; decision record 0037.
 
 ### preamble-says-states-using-managed-care-plans-are-expected-to-direct-who-gets-the-notice-how-often-and-its-content
 
@@ -49958,7 +50116,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   covered through specified section 1115 demonstrations." The same sentence goes on :2785 "States must send outreach at
   the times specified at" § 435.561(b) :2785 ", include the content required by" § 435.561(c) :2785 ", and deliver
   outreach notices through at least two modalities as required by" § 435.561(d), consistent with the plain language and
-  accessibility standards at § 435.905(b), increment 3's and not stored; its words on the times, the content and the two
+  accessibility standards at § 435.905(b), program-information-in-plain-language-accessible-and-timely and the three
+  rows after it, in the topic on the other letters a person holds; its words on the times, the content and the two
   modalities restate the rows on § 435.561(b), (c) and (d), its closing words are quoted in
   outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state and its two
   modalities in preamble-says-outreach-notices-go-by-at-least-two-different-modalities, so they fold there; its next
@@ -49972,6 +50131,8 @@ that person met it, is the agency's decision, and nothing here decides it.
   4's, and no model or template outreach notice is stored. A model or template notice from CMS would be CMS guidance on
   outreach, which the Recheck names. Line 2785 is on 91 FR 33441, after the page marker on line 2777. Whether a State
   uses a template of its own is a fact the State holds.
+- Corrected: 2026-12-29: the Note said "the plain language and accessibility standards at § 435.905(b), increment 3's
+  and not stored;"; increment 3b stored the section and rows its (b); decision record 0037.
 
 ## What states report to CMS
 
@@ -50419,38 +50580,41 @@ that person met it, is the agency's decision, and nothing here decides it.
   in this row is a deadline for a person, and none sets how long the State has to decide their case. The rule does not
   say whether the data a State sends identify a person, and the row says nothing of a person's record either way. The
   rule names no section for the timeliness standards, and the row brings none in; § 435.912, on timely determination of
-  eligibility, is increment 3b's only in its (c)(3), under decision record 0037 and has no row, and this row does not
-  read it into (d)(2); the interim final rule revises it at docs/domain/cms-2454-ifc/2026-11094.xml:4197 "10. Section
-  435.912 is revised to read as follows:" (91 FR 33480); its (a)(1), :4202 "Timeliness standards refer to the maximum
-  period of time in which every applicant is entitled to a determination of eligibility, subject to the exceptions in
-  paragraph (e) of this section.", defines the term for purposes of § 435.912, and its (e)(3), :4221 "When the agency is
-  unable to meet the standards for applicants who are provided a notice of noncompliance to demonstrate community
-  engagement", is likewise named, and not rowed, in increment 3b under decision record 0037, both on 91 FR 33480, and
-  the row reads neither into (d)(2). The preamble gives the category as :2395 "(2) application and renewal processing,
-  timeliness, and backlogs;" (91 FR 33425), and its collection of information requirements as :2474 "Application and
-  renewal processing timeliness, and backlogs." (91 FR 33427). CMS's deck on the rule, slide 50, lists
-  docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:762 "Application and renewal processing, timeliness,
-  and backlogs;". Backlogs is the preamble's and the deck's word; the rule's words, including information, if relevant,
-  about pending applications and renewals that exceed the timeliness standards, govern, and the row reads backlogs as
-  those pending applications and renewals, with the rule's "if relevant" kept (a reading). CMS's Key Functional
-  Requirements for Community Engagement Implementation, page 6, lists among the required reporting categories a State
-  system's reporting fields roll up to docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:217 "Application
-  and renewal processing and timeliness", without the rule's words on pending applications and renewals; the rule's
-  words govern. Each restatement adds no rule, so each folds here; the restatements of (d)'s opening words fold into
-  monitoring-data-include-enrollment-totals. The document is CMS's :2 "Key Functional Requirements for Community
-  Engagement Implementation", as the rows of the topic on how each activity and exclusion is verified cite it: its face
-  names no author, each page's footer gives only :28 "Updated Aug. 2026" and the page's number, it says of itself :24
-  "Completion of all items does not guarantee CMS policy" :25 "compliance or systems approval; it is intended as an
-  optional tool", and that it is CMS's rests on the page that hosts it,
-  docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:657 "This site is maintained by the
-  CMCS Data and Systems Group.", and on its address. It is agency guidance, and the rows on the regulation it restates
-  govern over it. Lines 4144 and 4147 are on 91 FR 33479, after the page marker on line 4061, and line 4197 on 91 FR
-  33480, after the page marker on line 4165; line 2395 is on 91 FR 33425, after the page marker on line 2391, and line
-  2474 on 91 FR 33427, after the page marker on line 2454. How a State processed a person's application or renewal, and
-  how long it took, are facts the State holds, and whether a State's data are timely is CMS's determination.
+  eligibility, is rowed only in its (c)(3), eligibility-decided-within-90-days-on-disability-and-45-days-otherwise,
+  under decision record 0037, and this row does not read it into (d)(2); the interim final rule revises it at
+  docs/domain/cms-2454-ifc/2026-11094.xml:4197 "10. Section 435.912 is revised to read as follows:" (91 FR 33480); its
+  (a)(1), :4202 "Timeliness standards refer to the maximum period of time in which every applicant is entitled to a
+  determination of eligibility, subject to the exceptions in paragraph (e) of this section.", defines the term for
+  purposes of § 435.912, and its (e)(3), :4221 "When the agency is unable to meet the standards for applicants who are
+  provided a notice of noncompliance to demonstrate community engagement", is likewise named, and not rowed, in
+  increment 3b under decision record 0037, both on 91 FR 33480, and the row reads neither into (d)(2). The preamble
+  gives the category as :2395 "(2) application and renewal processing, timeliness, and backlogs;" (91 FR 33425), and its
+  collection of information requirements as :2474 "Application and renewal processing timeliness, and backlogs." (91 FR
+  33427). CMS's deck on the rule, slide 50, lists docs/domain/sources/cms/ce-requirement-ifc-deck-2026-07-27.txt:762
+  "Application and renewal processing, timeliness, and backlogs;". Backlogs is the preamble's and the deck's word; the
+  rule's words, including information, if relevant, about pending applications and renewals that exceed the timeliness
+  standards, govern, and the row reads backlogs as those pending applications and renewals, with the rule's "if
+  relevant" kept (a reading). CMS's Key Functional Requirements for Community Engagement Implementation, page 6, lists
+  among the required reporting categories a State system's reporting fields roll up to
+  docs/domain/sources/cms/key-functional-reqs-ce-2026-11-12.txt:217 "Application and renewal processing and timeliness",
+  without the rule's words on pending applications and renewals; the rule's words govern. Each restatement adds no rule,
+  so each folds here; the restatements of (d)'s opening words fold into monitoring-data-include-enrollment-totals. The
+  document is CMS's :2 "Key Functional Requirements for Community Engagement Implementation", as the rows of the topic
+  on how each activity and exclusion is verified cite it: its face names no author, each page's footer gives only :28
+  "Updated Aug. 2026" and the page's number, it says of itself :24 "Completion of all items does not guarantee CMS
+  policy" :25 "compliance or systems approval; it is intended as an optional tool", and that it is CMS's rests on the
+  page that hosts it, docs/domain/sources/cms/wftca-section-71119-community-engagement-2026-12-19.html:657 "This site is
+  maintained by the CMCS Data and Systems Group.", and on its address. It is agency guidance, and the rows on the
+  regulation it restates govern over it. Lines 4144 and 4147 are on 91 FR 33479, after the page marker on line 4061, and
+  line 4197 on 91 FR 33480, after the page marker on line 4165; line 2395 is on 91 FR 33425, after the page marker on
+  line 2391, and line 2474 on 91 FR 33427, after the page marker on line 2454. How a State processed a person's
+  application or renewal, and how long it took, are facts the State holds, and whether a State's data are timely is
+  CMS's determination.
 - Corrected: 2026-12-29: the Note said "timely determination of eligibility, is increment 3's" and "community
   engagement", is increment 3's too"; decision record 0037 gives increment 3 no statute topic and has increment 3b row
   only the paragraphs its plan lists.
+- Corrected: 2026-12-29: the Note said "§ 435.912, on timely determination of eligibility, is increment 3b's only in its
+  (c)(3), under decision record 0037 and has no row,"; increment 3b rows its (c)(3); decision record 0037.
 
 ### monitoring-data-include-outcomes-of-determinations-and-redeterminations
 
@@ -51258,3 +51422,1133 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Corrected: 2026-12-26: the Note said "decides nothing on a person's case." and "changes no decision on a person's
   case."; decision record 0036, which takes 2.8c's call 9 and labels each clause a reading, as the open question "Do the
   data a State submits to CMS under 42 CFR 435.562 identify the individuals they are about?" labels it.
+
+## The other letters a person holds
+
+### renewal-of-magi-based-eligibility-once-every-12-months
+
+- Rule: Except as 42 CFR 435.916(d) provides, the eligibility of Medicaid beneficiaries whose financial eligibility is
+  determined using MAGI-based income must be renewed once every 12 months, and no more frequently than once every 12
+  months.
+- Citation: 42 CFR 435.916(a)(1); 91 FR 33480
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4237 "the eligibility of Medicaid beneficiaries whose financial eligibility is determined using MAGI-based income must be renewed once every 12 months, and no more frequently than once every 12 months"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: CMS guidance: guidance or rulemaking that reconciles 42 CFR 435.916(a)(1) with SSA 1902(e)(14)(L), in the
+  skill's watch item on a CMS model notice or further CMS guidance; final rule; correction notice; statute amendment: an
+  Act amending SSA 1902(e)(14)(L)
+- Note: Could go either way, so dangerous: a person in the adult group who expects their next renewal 12 months away may
+  miss one scheduled 6 months away, and a person outside it told every renewal comes at 6 months may answer a form that
+  is not yet due. SSA 1902(e)(14)(L)(i), which section 71107 of Pub. L. 119-21 adds, has a State redetermine the
+  eligibility of the individuals it lists once every 6 months, in the topic on renewals every 6 months; which governs
+  for the adult group from 2027 is the open question "For the adult expansion group from 2027, which governs how often
+  eligibility is renewed: the regulation's 12 months or the statute's 6?", and this row picks no side. Of § 435.916,
+  paragraphs (a)(3)(ii), on verifying what the person sends, (a)(3)(iv), on no in-person interview at renewal, (b), on
+  people whose eligibility is not based on MAGI, (c), on procedures for reporting changes, (d), on changes in
+  circumstances, and (h), the sunset on October 1, 2034, are named, and not rowed, in increment 3b under decision record
+  0037; its (a)(3)(iii), the reconsideration within 90 days, is
+  reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form, and
+  reconsideration-after-disenrollment takes its period for a disenrollment after a notice of noncompliance. Line 4237 is
+  on 91 FR 33480. When a person's renewal is due is the agency's determination.
+
+### renewal-without-asking-when-the-agency-has-the-information
+
+- Rule: The agency must make a redetermination of eligibility without requiring information from the individual if able
+  to do so based on reliable information contained in the individual's account or other more current information
+  available to the agency, including information accessed through the data bases the agency accesses under §§ 435.948,
+  435.949 and 435.956.
+- Citation: 42 CFR 435.916(a)(2); 91 FR 33480-33481
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4240 "The agency must make a redetermination of eligibility without requiring information from the individual if able to do so based on reliable information contained in the individual's account or other more"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4242 "current information available to the agency, including but not limited to information accessed through any data bases accessed by the agency under"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice
+- Note: Could go either way, so dangerous: a person who thinks the agency renews only on a returned form may send what
+  it already holds, and a person who thinks it always renews on its own records may set aside a renewal form that comes
+  when it cannot. The data bases are those §§ 435.948, 435.949 and 435.956 name, which the row names and does not
+  restate. SMD 26-001's account of the same order, a renewal that begins ex parte and then a form with 30 days to return
+  it, is renewal-begins-ex-parte-then-form-with-30-days-to-return, agency guidance. Line 4240 is on 91 FR 33480 and line
+  4242 on 91 FR 33481, either side of the page marker on line 4241. Whether the agency holds enough reliable information
+  to renew a person is its determination.
+
+### ex-parte-renewal-notice-gives-the-decision-and-asks-for-corrections
+
+- Rule: If the agency is able to renew eligibility based on such information, it must, consistent with the requirements
+  of the subpart and part 431, subpart E, notify the individual of the eligibility determination, and basis; and that
+  the individual must inform the agency, through any of the modes permitted for submission of applications under
+  § 435.907(a), if any of the information contained in the notice is inaccurate, but that the individual is not required
+  to sign and return the notice if all information provided on it is accurate.
+- Citation: 42 CFR 435.916(a)(2), (a)(2)(i), (a)(2)(ii); 91 FR 33481
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4242 "If the agency is able to renew eligibility based on such information, the agency must, consistent with the requirements of this subpart and part"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4244 "Of the eligibility determination, and basis; and"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4245 "That the individual must inform the agency, through any of the modes permitted for submission of applications under"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4245 "but that the individual is not required to sign and return such notice if all information provided on such notice is"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice
+- Note: Could go either way, so dangerous: a person who reads the notice as needing no answer may leave a wrong fact in
+  it uncorrected, and a person who thinks they must sign and return a notice that is right may wait on a step the rule
+  does not ask for. The modes of § 435.907(a) are in
+  application-accepted-online-by-telephone-by-mail-in-person-or-electronically. Lines 4242 to 4245 are on 91 FR 33481.
+  Whether the information in a notice is accurate is the agency's determination on what the person tells it.
+
+### renewal-form-when-the-agency-cannot-renew-on-its-own-information
+
+- Rule: If the agency cannot renew eligibility under 42 CFR 435.916(a)(2), it must provide the individual with a renewal
+  form containing information, as specified by the Secretary, available to the agency that is needed to renew
+  eligibility.
+- Citation: 42 CFR 435.916(a)(3), (a)(3)(i)(A); 91 FR 33481
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4246 "If the agency cannot renew eligibility in accordance with paragraph (a)(2) of this section, the agency must"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4248 "A renewal form containing information, as specified by the Secretary, available to the agency that is needed to renew eligibility."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice; CMS guidance: what the Secretary specifies for the renewal form
+- Note: A person who expects no form, or a blank one, may not read the one that comes, and may lose coverage when it
+  goes unanswered. What the Secretary has specified the form holds is not in a stored source read for this row. Lines
+  4246 and 4248 are on 91 FR 33481. Whether the agency could renew a person without a form is its determination.
+
+### at-least-30-days-to-return-the-renewal-form
+
+- Rule: The agency must give the individual at least 30 days from the date of the renewal form to respond and provide
+  any necessary information through any of the modes of submission specified in § 435.907(a), and to sign the renewal
+  form in a manner consistent with § 435.907(f).
+- Citation: 42 CFR 435.916(a)(3)(i)(B); 91 FR 33481
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4249 "At least 30 days from the date of the renewal form to respond and provide any necessary information through any of the modes of submission specified in"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4249 "and to sign the renewal form in a manner consistent with"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice
+- Note: A person who counts the days from when the form reached them, or who thinks it must go back by one route only,
+  may send it late or not at all. The days run from the date of the form. § 435.907(f), which has the agency accept
+  electronic, telephonically recorded and handwritten signatures sent electronically, is
+  docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:24, named, and not rowed, in increment 3b under decision record
+  0037. SMD 26-001's words are in renewal-begins-ex-parte-then-form-with-30-days-to-return. Line 4249 is on 91 FR 33481.
+  Whether a returned form came within the period is the agency's determination.
+
+### notice-of-the-renewal-decision-under-the-hearing-rules
+
+- Rule: When the agency cannot renew eligibility under § 435.916(a)(2) and so sends a renewal form, it must give the
+  individual notice of its decision concerning the renewal of eligibility in accordance with part 431, subpart E.
+- Citation: 42 CFR 435.916(a)(3)(i)(C); 91 FR 33481
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4246 "If the agency cannot renew eligibility in accordance with paragraph (a)(2) of this section, the agency must"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4250 "Notice of the agency's decision concerning the renewal of eligibility in accordance with part 431, subpart E of this subchapter"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice
+- Note: A person who thinks a renewal can end without a written decision may not look for one, or for the hearing rights
+  it carries. What a notice of denial or termination must hold is § 435.917(b)(2)'s, in
+  adverse-action-notice-consistent-with-431-210, and the hearing rules are increment 1's rows in the topic on notices of
+  noncompliance and fair hearings. Lines 4246 and 4250 are on 91 FR 33481.
+
+### reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form
+
+- Rule: When the agency cannot renew eligibility under § 435.916(a)(2), it must reconsider in a timely manner the
+  eligibility of an individual who is terminated for failure to submit the renewal form or necessary information, if the
+  individual subsequently submits the renewal form within 90 days after the date of termination, or a longer period
+  elected by the State, without requiring a new application.
+- Citation: 42 CFR 435.916(a)(3), (a)(3)(iii); 91 FR 33481
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4246 "If the agency cannot renew eligibility in accordance with paragraph (a)(2) of this section, the agency must"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4252 "Reconsider in a timely manner the eligibility of an individual who is terminated for failure to submit the renewal form or necessary information, if the individual subsequently submits the renewal form within 90 days after the date of termination, or a longer period elected by the State, without requiring a new application"
+- Tier: regulation
+- State election: yes; the state chooses a reconsideration period longer than 90 days after the date of termination;
+  where it has not chosen, 90 days after the date of termination
+- Verified: 2026-12-30, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice
+- Note: A person whose coverage ended because they did not return the renewal form may think they must apply again, or
+  that it is too late, and not send the form within the 90 days. For a person disenrolled for not answering a notice of
+  noncompliance, § 435.558(f) uses the same period, in reconsideration-after-disenrollment, in the topic on notices of
+  noncompliance and fair hearings. The paragraph does not say whether the 90 days are calendar days. The interim final
+  rule restores § 435.916 as it stood before the 2024 rule, for the time section 71102 bars enforcing that rule's
+  changes to it, until October 1, 2034, as the preamble says at lines 368 and 371. Lines 4246 and 4252 are on 91 FR
+  33481. Whether a person was terminated for that reason, and whether they sent the form in time, are the agency's
+  determinations.
+
+### renewal-asks-only-for-information-needed-to-renew
+
+- Rule: The agency may request from beneficiaries only the information needed to renew eligibility, and requests for
+  non-applicant information must be conducted in accordance with § 435.907(e).
+- Citation: 42 CFR 435.916(e); 91 FR 33481
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4277 "The agency may request from beneficiaries only the information needed to renew eligibility. Requests for non-applicant information must be conducted in accordance with"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice
+- Note: Could go either way, so dangerous: a person who thinks they may refuse any request may not send what renewal
+  needs, and a person who thinks they must answer every question may send what renewal does not need. § 435.907(e), on
+  the limits on information and a non-applicant's Social Security number, is
+  docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:18 to :23, named, and not rowed, in increment 3b under decision
+  record 0037. What the agency may ask for on community engagement is in the topic on what a person may be asked for.
+  Line 4277 is on 91 FR 33481. What renewal needs is the agency's determination.
+
+### all-bases-of-eligibility-considered-before-ineligibility-at-renewal
+
+- Rule: Prior to making a determination of ineligibility, the agency must consider all bases of eligibility, consistent
+  with § 435.911.
+- Citation: 42 CFR 435.916(f)(1); 91 FR 33481
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4284 "Prior to making a determination of ineligibility, the agency must consider all bases of eligibility, consistent with"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice
+- Note: A person who thinks failing one group's test ends their coverage may not tell the agency of a condition that
+  makes them eligible on another basis. consider-all-other-bases-before-denial carries the same duty where the
+  requirement leads to a denial. § 435.911 is named, and not rowed, in increment 3b under decision record 0037; the
+  plan's list named its (c)(4), the sunset on October 1, 2034 of its paragraph (c), and the inventory dropped it as
+  changing no step a person takes. Line 4284 is on 91 FR 33481. Whether a person is eligible on another basis is the
+  agency's determination.
+
+### ineligible-person-assessed-for-other-insurance-affordability-programs
+
+- Rule: For individuals determined ineligible for Medicaid, the agency must determine potential eligibility for other
+  insurance affordability programs and comply with the procedures set forth in § 435.1200(e).
+- Citation: 42 CFR 435.916(f)(2); 91 FR 33481
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4285 "For individuals determined ineligible for Medicaid, the agency must determine potential eligibility for other insurance affordability programs and comply with the procedures set forth in"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice
+- Note: A person told they are ineligible may not know their account goes on to another program, and may not answer it.
+  § 435.1200(e), on transferring the person's electronic account, is not stored and was not read. The interim final rule
+  amends its (e)(1) to take out its words on regularly scheduled renewals and on § 435.919, at
+  docs/domain/cms-2454-ifc/2026-11094.xml:4317, and removes § 435.919, on changes in circumstances, at line 4303; both
+  are named, and not rowed, in increment 3b under decision record 0037. For a person denied for not meeting the
+  requirement, SSA 1902(xx)(7)(B) treats them as eligible for Medicaid for the premium tax credit, in
+  denial-for-not-meeting-the-requirement-counts-as-medicaid-eligibility-for-the-tax-credit, so the assessment may find
+  no credit. Line 4285 is on 91 FR 33481. Potential eligibility for another program is that program's and the agency's
+  determination.
+
+### renewal-form-and-notice-accessible
+
+- Rule: Any renewal form or notice must be accessible to persons who are limited English proficient and persons with
+  disabilities, consistent with § 435.905(b).
+- Citation: 42 CFR 435.916(g); 91 FR 33481
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4289 "Any renewal form or notice must be accessible to persons who are limited English proficient and persons with disabilities, consistent with"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice
+- Note: A person who cannot read the form and does not know it must be made accessible to them may not ask for it in
+  their language or format, and may miss its 30 days. § 435.905(b) is
+  program-information-in-plain-language-accessible-and-timely and the three rows after it. Line 4289 is on 91 FR 33481.
+
+### written-notice-of-every-decision-affecting-eligibility
+
+- Rule: Consistent with §§ 431.206 through 431.214, the agency must provide all applicants and beneficiaries with timely
+  and adequate written notice of any decision affecting their eligibility, including an approval, denial, termination or
+  suspension of eligibility, or a denial or change in benefits and services.
+- Citation: 42 CFR 435.917(a); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:4 "Consistent with §§ 431.206 through 431.214 of this chapter"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:4 "the agency must provide all applicants and beneficiaries with timely and adequate written notice of any decision affecting their eligibility"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:4 "including an approval, denial, termination or suspension of eligibility, or a denial or change in benefits and services"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who thinks a decision on their coverage can come without a written notice may take a call, a portal
+  status or silence for one, and miss the time to ask for a hearing. §§ 431.206 to 431.214 are increment 1's rows in the
+  topic on notices of noncompliance and fair hearings, among them advance-notice-at-least-10-days, and this increment's
+  on §§ 431.213 and 431.214. A denial or disenrollment for not meeting the requirement comes with notice and fair
+  hearing rights under § 435.558(d)(2), in deny-application-with-notice-and-hearing-rights and
+  disenroll-with-advance-notice-and-hearing-rights. Whether a decision affects eligibility is the agency's
+  determination.
+
+### eligibility-notice-plain-accessible-and-electronic-under-435-918b
+
+- Rule: The notice must be written in plain language; be accessible to persons who are limited English proficient and
+  individuals with disabilities, consistent with § 435.905(b); and, if provided in electronic format, comply with
+  § 435.918(b).
+- Citation: 42 CFR 435.917(a)(1), (a)(2), (a)(3); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:5 "Be written in plain language;"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:6 "Be accessible to persons who are limited English proficient and individuals with disabilities, consistent with"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:7 "If provided in electronic format, comply with"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who cannot read a notice and does not know it must be plain and accessible may not ask for it in a form
+  they can use. § 435.905(b) is program-information-in-plain-language-accessible-and-timely and the three rows after it,
+  and § 435.918(b) electronic-election-confirmed-by-regular-mail and the five rows after it. The rule's own tie for a
+  notice of noncompliance is electronic-notice-follows-section-435-918b. Whether a notice is plain is left to the
+  agency, and to a fair hearing if the person says it was not.
+
+### approval-notice-gives-basis-and-effective-date
+
+- Rule: Any notice of an approval of Medicaid eligibility must include clear statements containing the basis and
+  effective date of eligibility.
+- Citation: 42 CFR 435.917(b)(1), (b)(1)(i); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:8 "Any notice of an approval of Medicaid eligibility must include, but is not limited to, clear statements containing the following information"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:9 "The basis and effective date of eligibility;"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who does not know an approval notice states the basis of eligibility may not check which group they
+  were approved in, and so whether the requirement reaches them. Of (b)(1), its (ii), on when and how to report changes,
+  (iii), on medical expenses to be incurred, and (iv)(A) to (C), on coverage, premiums and cost sharing and further
+  information on benefits, are named, and not rowed, in increment 3b under decision record 0037. The basis on which a
+  person is eligible is the agency's determination.
+
+### approval-notice-explains-any-right-to-appeal
+
+- Rule: Any notice of an approval of Medicaid eligibility must include basic information on the level of benefits and
+  services available based on the individual's eligibility, including, if applicable, an explanation of any right to
+  appeal the eligibility status or level of benefits and services approved.
+- Citation: 42 CFR 435.917(b)(1), (b)(1)(iv), (b)(1)(iv)(D); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:8 "Any notice of an approval of Medicaid eligibility must include"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:12 "Basic information on the level of benefits and services available based on the individual"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:12 "including, if applicable"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:16 "An explanation of any right to appeal the eligibility status or level of benefits and services approved."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person approved on terms they think wrong may not know they can appeal an approval, and may let the time to
+  ask pass. When a hearing must be given is § 431.220(a), in increment 1's rows. Whether a right to appeal an approval
+  applies to a person is the agency's determination, and a fair hearing's.
+
+### adverse-action-notice-consistent-with-431-210
+
+- Rule: Any notice of denial, termination or suspension of Medicaid eligibility, or, in the case of beneficiaries
+  receiving medical assistance, denial of or change in benefits or services, must be consistent with § 431.210.
+- Citation: 42 CFR 435.917(b)(2); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:17 "Any notice of denial, termination, or suspension of Medicaid eligibility"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:17 "denial of or change in benefits or services must be consistent with"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who does not know what a denial notice must say may not notice what is missing from one. What § 431.210
+  asks of a notice is increment 1's rows notice-of-action-states-action-and-effective-date,
+  notice-of-action-states-specific-reasons, notice-of-action-cites-regulations, notice-of-action-explains-hearing-right
+  and notice-of-action-explains-continued-coverage. Whether a notice met § 431.210 is for a fair hearing to decide.
+
+### notice-on-the-magi-standard-gives-other-bases-of-eligibility
+
+- Rule: Whenever an approval, denial or termination of eligibility is based on an applicant's or beneficiary's having
+  household income at or below the applicable modified adjusted gross income standard in accordance with § 435.911, the
+  eligibility notice must contain information regarding bases of eligibility other than that standard and the benefits
+  and services afforded to individuals eligible on such other bases, sufficient to enable the individual to make an
+  informed choice as to whether to request a determination on such other bases.
+- Citation: 42 CFR 435.917(c), (c)(1); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:18 "Whenever an approval, denial, or termination of eligibility is based on an applicant"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:18 "having household income at or below the applicable modified adjusted gross income standard in accordance with"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:19 "Information regarding bases of eligibility other than the applicable modified adjusted gross income standard"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:19 "sufficient to enable the individual to make an informed choice as to whether to request a determination on such other bases"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person whose approval, denial or termination rests on income at or below the MAGI standard may be eligible on
+  another basis, such as disability, and one who does not know the notice must say so may not ask for a determination on
+  it. No stored line says whether the paragraph reaches a denial or disenrollment for not meeting the requirement, which
+  rests on § 435.558(d)(2), and this row says nothing of it. The agency considers every basis before finding a person
+  ineligible, in all-bases-of-eligibility-considered-before-ineligibility-at-renewal and
+  consider-all-other-bases-before-denial. § 435.911 is named, and not rowed, in increment 3b under decision record 0037.
+  Whether a person is eligible on another basis is the agency's determination.
+
+### notice-says-how-to-request-a-determination-on-other-bases
+
+- Rule: An eligibility notice whose approval, denial or termination is based on household income at or below the
+  applicable modified adjusted gross income standard must contain information on how to request a determination on such
+  other bases.
+- Citation: 42 CFR 435.917(c), (c)(2); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:20 "Information on how to request a determination on such other bases"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who does not know how to ask for a determination on another basis may not ask, and stay without
+  coverage they could have. The other bases are those notice-on-the-magi-standard-gives-other-bases-of-eligibility
+  names. Whether a request is made and what follows is the agency's determination.
+
+### combined-eligibility-notice-can-give-the-notice
+
+- Rule: The agency's responsibility to provide notice under 42 CFR 435.917 is satisfied by a combined eligibility
+  notice, as defined in § 435.4, provided by the Exchange or other insurance affordability program in accordance with an
+  agreement between the agency and such program under § 435.1200(b)(3), except that, if the information in
+  § 435.917(b)(1)(iii) and (iv) is not included in it, the agency must provide the individual with a supplemental notice
+  of that information.
+- Citation: 42 CFR 435.917(d); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:21 "is satisfied by a combined eligibility notice, as defined in"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:21 "provided by the Exchange or other insurance affordability program in accordance with an agreement between the agency and such program"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml:21 "the agency must provide the individual with a supplemental notice of such information, consistent with this section"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who gets a notice from the Exchange may set it aside as not the State's decision, and miss the time to
+  ask for a hearing on it. § 435.4 defines a combined eligibility notice as one that tells a person of eligibility for
+  each insurance affordability program and for enrollment in a qualified health plan through the Exchange,
+  docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml:23 "as well as any right to request a fair hearing or appeal
+  related to the determination made for each program", and says :23 "A combined notice must meet the requirements of"
+  § 435.917(a) and :23 "contain the content described in" § 435.917(b) and (c), and :23 "A combined eligibility notice
+  must be issued in accordance with the agreement(s) consummated by the agency in accordance with" § 435.1200(b)(3). The
+  paragraph gives the State no choice, so State election is no. § 435.1200 is not stored, so this row does not say when
+  the agreement or a combined notice is required. Which program sent a person's notice, and under what agreement, is a
+  fact the agency holds.
+
+### program-information-in-plain-language-accessible-and-timely
+
+- Rule: The program information 42 CFR 435.905 has the agency furnish must be provided to applicants and beneficiaries
+  in plain language and in a manner that is accessible and timely to individuals who are limited English proficient and
+  individuals living with disabilities, as § 435.905(b)(1) to (3) set out.
+- Citation: 42 CFR 435.905(b); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.905.xml:8 "Such information must be provided to applicants and beneficiaries in plain language and in a manner that is accessible and timely to"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who does not know the information must reach them in a way they can use may not ask for it, and act on
+  less than the rules give them. The information is (a)'s, at line 4: the eligibility requirements, the Medicaid
+  services available and applicants' and beneficiaries' rights and responsibilities, named, and not rowed, in increment
+  3b under decision record 0037. §§ 435.916(g), 435.917(a)(2) and 431.205(e) apply (b) to renewal forms, notices and the
+  hearing system, in renewal-form-and-notice-accessible,
+  eligibility-notice-plain-accessible-and-electronic-under-435-918b and
+  hearing-system-accessible-for-limited-english-and-disabilities.
+
+### free-language-services-for-limited-english-proficient-individuals
+
+- Rule: For individuals who are limited English proficient, the information must be made accessible through the
+  provision of language services at no cost to the individual, including oral interpretation and written translations.
+- Citation: 42 CFR 435.905(b)(1); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.905.xml:9 "Individuals who are limited English proficient through the provision of language services at no cost to the individual including, oral interpretation and written translations"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who thinks they must pay for an interpreter, or find one, may not ask for the free one, and may answer
+  a letter late or not at all. Which languages a State serves is not in a stored source.
+
+### free-auxiliary-aids-and-services-for-individuals-with-disabilities
+
+- Rule: For individuals living with disabilities, the information must be made accessible through the provision of
+  auxiliary aids and services at no cost to the individual in accordance with the Americans with Disabilities Act and
+  section 504 of the Rehabilitation Act.
+- Citation: 42 CFR 435.905(b)(2); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.905.xml:10 "Individuals living with disabilities through the provision of auxiliary aids and services at no cost to the individual in accordance with the Americans with Disabilities Act and section 504 of the Rehabilitation Act"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who does not know auxiliary aids and services are free may not ask for a letter in a format they can
+  read, or for help at a hearing. The Americans with Disabilities Act and section 504 are named and not stored here; 28
+  CFR 35.108's definition of disability is in the topic on who the requirement applies to.
+
+### people-told-of-language-services-and-accessible-information
+
+- Rule: Individuals must be informed of the availability of the accessible information and language services and how to
+  access such information and services, at a minimum through taglines in non-English languages indicating the
+  availability of language services.
+- Citation: 42 CFR 435.905(b)(3); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.905.xml:11 "Individuals must be informed of the availability of the accessible information and language services described in this paragraph and how to access such information and services, at a minimum through providing taglines in non-English languages indicating the availability of language services"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who misses the tagline on a letter may not know free help is there. The tagline is the minimum the rule
+  sets; how a State tells people more is not in a stored source.
+
+### choice-of-electronic-notices-or-regular-mail
+
+- Rule: The agency must provide individuals with a choice to receive notices and information required under part 435 or
+  subpart E of part 431 in electronic format or by regular mail, and must permit them to change that election.
+- Citation: 42 CFR 435.918(a); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.918.xml:4 "the agency must provide individuals with a choice to receive notices and information required under this part or subpart E of part 431 of this chapter in electronic format or by regular mail and must be permitted to change such election"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who does not know they chose electronic notices, or that they may change back, may not look in the
+  account where a notice waits, and miss its deadline. The paragraph's own dates, no earlier than October 1, 2013 and no
+  later than January 1, 2015, are when the choice had to start, and have passed. Which way a person chose is a fact the
+  agency holds.
+
+### electronic-election-confirmed-by-regular-mail
+
+- Rule: If the individual elects to receive communications from the agency electronically, the agency must ensure that
+  the election is confirmed by regular mail.
+- Citation: 42 CFR 435.918(b), (b)(1); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.918.xml:5 "If the individual elects to receive communications from the agency electronically, the agency must"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.918.xml:6 "Ensure that the individual's election to receive notices electronically is confirmed by regular mail."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who gets a letter confirming an election they did not make may not know to change it back, and may miss
+  notices sent to an account they do not check. Whether a person elected electronic notices is a fact the agency holds.
+
+### told-of-the-right-to-change-back-to-regular-mail
+
+- Rule: If the individual elects to receive communications electronically, the agency must ensure that the individual is
+  informed of the right to change that election to receive notices through regular mail.
+- Citation: 42 CFR 435.918(b), (b)(2); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.918.xml:5 "If the individual elects to receive communications from the agency electronically, the agency must"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.918.xml:7 "Ensure that the individual is informed of his or her right to change such election to receive notices through regular mail."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who loses access to their account and does not know they may go back to mail may miss every notice
+  after. choice-of-electronic-notices-or-regular-mail is the right itself.
+
+### notice-posted-to-the-electronic-account-within-1-business-day
+
+- Rule: If the individual elects to receive communications electronically, the agency must post notices to the
+  individual's electronic account within 1 business day of notice generation.
+- Citation: 42 CFR 435.918(b), (b)(3); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.918.xml:5 "If the individual elects to receive communications from the agency electronically, the agency must"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.918.xml:8 "Post notices to the individual's electronic account within 1 business day of notice generation."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who expects a notice in their account days after a decision may not check soon enough. § 435.918 does
+  not say when a posted notice counts as received; for a notice of noncompliance alone,
+  notice-presumed-received-after-5-days, in the topic on notices of noncompliance and fair hearings, gives it, and this
+  row says nothing of any other notice. The electronic account is the one § 435.4 defines, in
+  docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml, not read for this row.
+
+### alert-sent-when-a-notice-is-posted-with-no-confidential-information
+
+- Rule: If the individual elects to receive communications electronically, the agency must send an email or other
+  electronic communication alerting the individual that a notice has been posted to the account, and may not include
+  confidential information in it.
+- Citation: 42 CFR 435.918(b), (b)(4); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.918.xml:5 "If the individual elects to receive communications from the agency electronically, the agency must"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.918.xml:9 "Send an email or other electronic communication alerting the individual that a notice has been posted to his or her account. The agency may not include confidential information in the email or electronic alert."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who expects the notice itself in an email may read the alert as all there is, and not open the account.
+  The alert holds no confidential information, so the notice is only in the account.
+
+### mailed-notice-within-three-business-days-when-electronic-communication-fails
+
+- Rule: If the individual elects to receive communications electronically, the agency must send a notice by regular mail
+  within three business days of the date of a failed electronic communication if an electronic communication is
+  undeliverable.
+- Citation: 42 CFR 435.918(b), (b)(5); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.918.xml:5 "If the individual elects to receive communications from the agency electronically, the agency must"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.918.xml:10 "Send a notice by regular mail within three business days of the date of a failed electronic communication if an electronic communication is undeliverable."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person whose email bounced may not know a paper copy follows, and may not look for it. Whether an electronic
+  communication failed is a fact the agency holds.
+
+### mailed-copy-of-a-posted-notice-on-request
+
+- Rule: If the individual elects to receive communications electronically, the agency must, at the individual's request,
+  provide through regular mail any notice posted to the individual's electronic account.
+- Citation: 42 CFR 435.918(b), (b)(6); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.918.xml:5 "If the individual elects to receive communications from the agency electronically, the agency must"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.918.xml:11 "At the individual's request, provide through regular mail any notice posted to the individual's electronic account."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who needs a paper copy, to keep or to bring to a hearing, may not know they can ask for one. The
+  electronic account is the one § 435.4 defines, in docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml, not read for
+  this row.
+
+### application-accepted-from-applicant-household-adult-representative-or-someone-acting-responsibly
+
+- Rule: In accordance with section 1413(b)(1)(A) of the Affordable Care Act, the agency must accept an application, and
+  any documentation required to establish eligibility, from the applicant, an adult who is in the applicant's household,
+  as defined in § 435.603(f), or family, as defined in section 36B(d)(1) of the Code, an authorized representative, or,
+  if the applicant is a minor or incapacitated, someone acting responsibly for the applicant.
+- Citation: 42 CFR 435.907(a); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:4 "the agency must accept an application from the applicant, an adult who is in the applicant"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:4 "an authorized representative, or if the applicant is a minor or incapacitated, someone acting responsibly for the applicant, and any documentation required to establish eligibility"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who thinks only they may send their application or papers may not let a household adult or
+  representative send them when they cannot. § 435.557(b)(4) has the agency accept community engagement information from
+  the same individuals, in state-must-accept-information-from-the-individuals-and-by-the-modalities-of-the-application,
+  and individual-acting-on-behalf-defined names who may act for a person. § 435.603(f) is in the topic on household
+  income; section 36B(d)(1), in docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html, and section
+  1413(b)(1)(A), not stored, are named and not read for this row. Who counts as an authorized representative is
+  § 435.923's, which is not stored.
+
+### application-accepted-online-by-telephone-by-mail-in-person-or-electronically
+
+- Rule: The agency must accept the application and documentation via the internet Web site described in § 435.1200(f),
+  by telephone, via mail, in person, and through other commonly available electronic means.
+- Citation: 42 CFR 435.907(a), (a)(1) to (a)(5); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:5 "Via the internet Web site described in"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:6 "By telephone;"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:7 "Via mail;"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:8 "In person; and"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:9 "Through other commonly available electronic means."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person told of one route only may not use another when that one fails them. The same modes carry a renewal
+  form and a correction of an ex parte notice, under § 435.916(a)(2)(ii) and (a)(3)(i)(B), and community engagement
+  information under § 435.557(b)(4). § 435.1200(f) is not stored and was not read.
+
+### no-in-person-interview-for-a-magi-application
+
+- Rule: The agency may not require an in-person interview as part of the application process for a determination of
+  eligibility using MAGI-based income; the paragraph sunsets on October 1, 2034.
+- Citation: 42 CFR 435.907(d); 91 FR 33480
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4179 "The agency may not require an in-person interview as part of the application process for a determination of eligibility using MAGI-based income. This paragraph (d) sunsets on October 1, 2034."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: burdensome
+- Recheck: final rule; correction notice
+- Note: A person who thinks they must come in for an interview may lose a day's work, or put off applying. The interim
+  final rule revises (d), and removes (c)(4), on accepting non-MAGI application forms, at lines 4167 to 4169, on 91 FR
+  33480, as the preamble says at line 373. Renewal's own bar on an in-person interview, § 435.916(a)(3)(iv), is named,
+  and not rowed, in increment 3b under decision record 0037. So are § 435.907(b) and (c), on the application form, (g),
+  on an accessible application, and (h), on reinstating an application withdrawn at the Exchange; its (e) and (f) are
+  named in the Notes of renewal-asks-only-for-information-needed-to-renew and
+  at-least-30-days-to-return-the-renewal-form.
+
+## What follows a denial
+
+### action-defined
+
+- Rule: For part 431, subpart E, an action means a termination, suspension of, or reduction in covered benefits or
+  services, including benefits or services for which there is a current approved prior authorization; a termination,
+  suspension of, or reduction in Medicaid eligibility, or an increase in beneficiary liability, including a
+  determination that a beneficiary must incur a greater amount of medical expenses to establish income eligibility under
+  § 435.121(e)(4) or § 435.831; a determination that a beneficiary is subject to an increase in premiums or cost-sharing
+  charges under subpart A of part 447; or a determination by a skilled nursing facility or nursing facility to transfer
+  or discharge a resident and an adverse determination by a State on preadmission screening and resident review.
+- Citation: 42 CFR 431.201; eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.201.xml:4 "For purposes of this subpart:"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.201.xml:5 "Action</I> means one of the following:"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.201.xml:6 "A termination, suspension of, or reduction in covered benefits or services, including benefits or services for which there is a current approved prior authorization"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.201.xml:7 "A termination, suspension of, or reduction in Medicaid eligibility, or an increase in beneficiary liability, including a determination that a beneficiary must incur a greater amount of medical expenses to establish income eligibility in accordance with"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.201.xml:8 "A determination that a beneficiary is subject to an increase in premiums or cost-sharing charges under subpart A of part 447 of this chapter"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.201.xml:9 "A determination by a skilled nursing facility or nursing facility to transfer or discharge a resident and an adverse determination by a State regarding the preadmission screening and resident review requirements"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who thinks losing coverage for not meeting the requirement is not an action may not use the advance
+  notice and hearing rights an action carries, in advance-notice-at-least-10-days and
+  hearing-rights-at-denial-or-action. § 431.201's other definitions, of adverse determination, de novo hearing,
+  evidentiary hearing, joint fair hearing request, local evidentiary hearing, notice, which must meet § 431.210, and
+  service authorization request, are named, and not rowed, in increment 3b under decision record 0037. The preamble
+  calls the loss of a person's status as a specified excluded individual an action under § 431.201, in
+  losing-excluded-status-is-an-action-with-advance-notice. §§ 435.121(e)(4) and 435.831, which its (2) names, are not
+  stored. A denial at application is not in the list; its hearing right is § 431.220(a), in increment 1's rows. Whether
+  a decision is an action is the agency's determination, and a fair hearing's.
+
+### date-of-action-defined
+
+- Rule: The date of action is the intended date on which a termination, suspension, reduction, transfer or discharge
+  becomes effective, and also the date of a State's determination on preadmission screening and annual resident review.
+- Citation: 42 CFR 431.201; eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.201.xml:11 "Date of action</I> means the intended date on which a termination, suspension, reduction, transfer or discharge becomes effective."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who counts the 10 days of advance notice from the wrong date may ask for a hearing too late to keep
+  coverage while it runs. advance-notice-at-least-10-days counts from this date. Whether the 10 days are calendar days
+  is the open question "Are the 10 days of advance notice and of reinstatement, and the 90 days to ask for a hearing,
+  calendar days?". The date of action a notice gives is the agency's.
+
+### request-for-a-hearing-defined
+
+- Rule: A request for a hearing is a clear expression by the applicant or beneficiary, or an authorized representative,
+  that they want the opportunity to present their case to a reviewing authority.
+- Citation: 42 CFR 431.201; eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.201.xml:17 "Request for a hearing</I> means a clear expression by the applicant or beneficiary, or his authorized representative, that he wants the opportunity to present his case to a reviewing authority."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who thinks a hearing request needs a set form or legal words may not send the plain one that counts.
+  How a request may be made is hearing-request-by-any-modality, and how long a person has is
+  hearing-request-window-at-most-90-days. Whether a person's words are a clear expression is the agency's determination,
+  and a fair hearing's.
+
+### send-defined
+
+- Rule: To send means to deliver by mail or in electronic format consistent with § 435.918.
+- Citation: 42 CFR 431.201; eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.201.xml:18 "Send</I> means deliver by mail or in electronic format consistent with"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who looks only in the mail for a notice they chose to get electronically may miss it. The electronic
+  rules are choice-of-electronic-notices-or-regular-mail and the six rows after it.
+
+### notice-on-the-date-of-action-on-confirmed-death
+
+- Rule: The agency may send a notice not later than the date of action if it has factual information confirming the
+  death of a beneficiary.
+- Citation: 42 CFR 431.213(a); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.213.xml:4 "The agency may send a notice not later than the date of action if"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.213.xml:5 "The agency has factual information confirming the death of a beneficiary;"
+- Tier: regulation
+- State election: yes; the state chooses whether to send the notice not later than the date of action in the case the
+  paragraph names; where it has not chosen, the notice comes at least 10 days before the date of action under § 431.211
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A household told a member's coverage ended without advance notice may not know the exception reaches only a
+  confirmed death, and not ask for a hearing when the record is wrong. Of § 431.213, (f), on a physician's change in
+  level of care, (g), on preadmission screening, and (h), on nursing facility transfers, are named, and not rowed, in
+  increment 3b under decision record 0037. Whether the agency holds factual information confirming a death is its
+  determination.
+
+### notice-on-the-date-of-action-on-a-signed-statement
+
+- Rule: The agency may send a notice not later than the date of action if it receives a clear written statement signed
+  by a beneficiary that they no longer wish services, or that gives information that requires termination or reduction
+  of services and indicates that they understand that this must be the result of supplying that information.
+- Citation: 42 CFR 431.213(b), (b)(1), (b)(2); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.213.xml:4 "The agency may send a notice not later than the date of action if"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.213.xml:6 "The agency receives a clear written statement signed by a beneficiary that"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.213.xml:7 "He no longer wishes services; or"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.213.xml:8 "Gives information that requires termination or reduction of services and indicates that he understands that this must be the result of supplying that information"
+- Tier: regulation
+- State election: yes; the state chooses whether to send the notice not later than the date of action in the case the
+  paragraph names; where it has not chosen, the notice comes at least 10 days before the date of action under § 431.211
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who signs a statement that their hours fell or that they took a job may not know it can end their
+  coverage with no advance notice. Whether a statement meets the paragraph is the agency's determination, and a fair
+  hearing's.
+
+### notice-on-the-date-of-action-on-admission-to-an-institution
+
+- Rule: The agency may send a notice not later than the date of action if the beneficiary has been admitted to an
+  institution where they are ineligible under the plan for further services.
+- Citation: 42 CFR 431.213(c); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.213.xml:4 "The agency may send a notice not later than the date of action if"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.213.xml:9 "The beneficiary has been admitted to an institution where he is ineligible under the plan for further services;"
+- Tier: regulation
+- State election: yes; the state chooses whether to send the notice not later than the date of action in the case the
+  paragraph names; where it has not chosen, the notice comes at least 10 days before the date of action under § 431.211
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person admitted to an institution where they are ineligible under the plan for further services, who thinks a
+  notice must come 10 days before the date of action may treat one that came later as no notice, and not ask for a
+  hearing in time. The paragraph says "he"; the Rule says "they", and it names no kind of institution. For a jail or a
+  prison, CMS's letter SHO 16-007 says docs/domain/sources/cms/sho-16-007.txt:184 "The inmate exclusion is a general
+  coverage exclusion; it is not an eligibility" and that the state :190 "may place the inmate in a suspended eligibility
+  status", so whether this paragraph reaches a person entering one turns on the State plan. Being an inmate of a public
+  institution makes a person a specified excluded individual, in inmate-of-public-institution-excluded, in the topic on
+  who the requirement applies to, and a mandatory exception for the 3 months that follow, in
+  inmate-in-the-3-months-before-the-month-is-a-mandatory-exception, in the topic on exceptions for a month. Which
+  institutions make a person ineligible for further services is the State plan's, which is not stored, and whether a
+  person was admitted to one is the agency's determination.
+
+### notice-on-the-date-of-action-when-mail-comes-back-with-no-forwarding-address
+
+- Rule: The agency may send a notice not later than the date of action if the beneficiary's whereabouts are unknown and
+  the post office returns agency mail directed to them indicating no forwarding address; § 431.231(d) gives the
+  procedure if their whereabouts become known, and the paragraph sunsets on October 1, 2034.
+- Citation: 42 CFR 431.213(d); 91 FR 33469
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.213.xml:4 "The agency may send a notice not later than the date of action if"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:3413 "whereabouts are unknown and the post office returns agency mail directed to him indicating no forwarding address"
+- Tier: regulation
+- State election: yes; the state chooses whether to send the notice not later than the date of action in the case the
+  paragraph names; where it has not chosen, the notice comes at least 10 days before the date of action under § 431.211
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice
+- Note: A person who moved without a forwarding address may find their coverage ended with no advance notice, and not
+  know that § 431.231(d) has the agency act again once it learns where they are. The interim final rule revises (d) at
+  line 3408, on 91 FR 33469; the eCFR copy prints the same words at line 10 of
+  docs/domain/sources/ecfr/2026-12-23/42-cfr-431.213.xml. Whether a person's whereabouts are unknown is the agency's
+  determination.
+
+### notice-on-the-date-of-action-when-accepted-elsewhere
+
+- Rule: The agency may send a notice not later than the date of action if it establishes the fact that the beneficiary
+  has been accepted for Medicaid services by another local jurisdiction, State, territory or commonwealth.
+- Citation: 42 CFR 431.213(e); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.213.xml:4 "The agency may send a notice not later than the date of action if"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.213.xml:11 "The agency establishes the fact that the beneficiary has been accepted for Medicaid services by another local jurisdiction, State, territory, or commonwealth"
+- Tier: regulation
+- State election: yes; the state chooses whether to send the notice not later than the date of action in the case the
+  paragraph names; where it has not chosen, the notice comes at least 10 days before the date of action under § 431.211
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who moved to another State and was accepted there may lose the first State's coverage with no advance
+  notice. Whether a person was accepted elsewhere is the agency's determination.
+
+### advance-notice-may-be-5-days-on-probable-fraud
+
+- Rule: The agency may shorten the period of advance notice to 5 days before the date of action if it has facts
+  indicating that action should be taken because of probable fraud by the beneficiary, and the facts have been verified,
+  if possible, through secondary sources.
+- Citation: 42 CFR 431.214(a), (b); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.214.xml:4 "The agency may shorten the period of advance notice to 5 days before the date of action if"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.214.xml:5 "The agency has facts indicating that action should be taken because of probable fraud by the beneficiary; and"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.214.xml:6 "The facts have been verified, if possible, through secondary sources."
+- Tier: regulation
+- State election: yes; the state chooses whether to shorten the advance notice to 5 days on probable fraud; where it has
+  not chosen, the notice comes at least 10 days before the date of action under § 431.211
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person given 5 days who counts on 10 may ask for a hearing too late to keep coverage while it runs. Whether
+  the facts indicate probable fraud is the agency's determination, and a fair hearing's.
+
+### medicaid-continues-until-found-ineligible
+
+- Rule: The agency must continue to furnish Medicaid regularly to all eligible individuals until they are found to be
+  ineligible.
+- Citation: 42 CFR 435.930(b); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.930.xml:4 "The agency must"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-435.930.xml:6 "Continue to furnish Medicaid regularly to all eligible individuals until they are found to be ineligible; and"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who thinks coverage stops when a notice of noncompliance arrives may stop using care they still have.
+  coverage-continues-during-noncompliance is the requirement's own words for the 30 days. Of § 435.930, (a), on
+  furnishing Medicaid promptly, and (c), on emergency care at all hours, are named, and not rowed, in increment 3b under
+  decision record 0037. Whether a person is found ineligible is the agency's determination.
+
+### eligibility-decided-within-90-days-on-disability-and-45-days-otherwise
+
+- Rule: Except as 42 CFR 435.912(e) provides, the determination of eligibility for any applicant may not exceed 90 days
+  for applicants who apply for Medicaid on the basis of disability, and 45 days for all other applicants.
+- Citation: 42 CFR 435.912(c)(3); 91 FR 33480
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4214 "Except as provided in paragraph (e) of this section, the determination of eligibility for any applicant may not exceed"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4215 "90 days for applicants who apply for Medicaid on the basis of disability; and"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4216 "45 days for all other applicants."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: final rule; correction notice
+- Note: An applicant who expects a decision sooner may think the agency has lost their application and give up, and one
+  who expects it later may not follow up. Paragraph (e)(3) lets the agency pass the standards for an applicant given a
+  notice of noncompliance, because of the notice's 30 days under § 435.558, at line 4221. Of § 435.912, (a), defining
+  timeliness and performance standards, (b), (c)(1) and (c)(2), on the standards the State sets, (d), on telling
+  applicants of them, (e), (e)(1) and (e)(2), on unusual circumstances, delays and emergencies, (e)(3), (f), on
+  recording the reason for a delay, (g), which bars using the standards as a waiting period or as a reason to deny, and
+  (h), the sunset on October 1, 2034, are named, and not rowed, in increment 3b under decision record 0037. Lines 4214
+  to 4216 are on 91 FR 33480. When a person's application is decided is the agency's.
+
+### hearing-system-accessible-for-limited-english-and-disabilities
+
+- Rule: The hearing system must be accessible to persons who are limited English proficient and persons who have
+  disabilities, consistent with § 435.905(b).
+- Citation: 42 CFR 431.205(e); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.205.xml:12 "The hearing system must be accessible to persons who are limited English proficient and persons who have disabilities, consistent with"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who thinks they must manage a hearing in English or without an accommodation may not ask for one, or
+  may not ask for help to take part. § 435.905(b) is program-information-in-plain-language-accessible-and-timely and the
+  three rows after it. Of § 431.205, (a) to (d) and (f), on the hearing system, local hearings, due process and the laws
+  it complies with, are named, and not rowed, in increment 3b under decision record 0037; the hearing before an Exchange
+  is hearing-before-agency-instead-of-exchange.
+
+### hearing-request-may-be-dismissed-when-withdrawn
+
+- Rule: The agency may deny or dismiss a request for a hearing if the applicant or beneficiary withdraws it; the agency
+  must accept a withdrawal via any of the modalities available under § 431.221(a)(1)(i), must record the statement and
+  telephonic signature of a withdrawal by telephone, and must send written confirmation of a telephonic, online or other
+  electronic withdrawal by regular mail or electronic notification in accordance with the individual's election under
+  § 435.918(a).
+- Citation: 42 CFR 431.223(a); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.223.xml:4 "The agency may deny or dismiss a request for a hearing if"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.223.xml:5 "The applicant or beneficiary withdraws the request. The agency must accept withdrawal of a fair hearing request via any of the modalities available per"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.223.xml:5 "For telephonic hearing withdrawals, the agency must record the individual's statement and telephonic signature."
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.223.xml:5 "the agency must send the affected individual written confirmation, via regular mail or electronic notification in accordance with the individual's election under"
+- Tier: regulation
+- State election: yes; the state chooses whether to deny or dismiss a request the person withdraws; where it has not
+  chosen, this row names no default
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who withdraws a request in a call they took for a question, or is asked to, may lose a hearing they
+  meant to keep; the written confirmation is how they would see it. The modalities of § 431.221(a)(1)(i) are
+  hearing-request-by-any-modality. Colorado's rule says
+  docs/domain/sources/colorado/10-ccr-2505-10-8.000-effective-2026-07-10.txt:2948 "The request for hearing shall be
+  denied or dismissed if:", for a withdrawal among other cases; it is a state fact, for increment 4. Whether a person
+  withdrew a request is the agency's determination, and a fair hearing's.
+
+### hearing-request-may-be-dismissed-on-a-missed-hearing-without-good-cause
+
+- Rule: The agency may deny or dismiss a request for a hearing if the applicant or beneficiary fails to appear at a
+  scheduled hearing without good cause.
+- Citation: 42 CFR 431.223(b); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.223.xml:4 "The agency may deny or dismiss a request for a hearing if"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.223.xml:6 "The applicant or beneficiary fails to appear at a scheduled hearing without good cause."
+- Tier: regulation
+- State election: yes; the state chooses whether to deny or dismiss a request when the person misses the hearing without
+  good cause; where it has not chosen, this row names no default
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who misses a hearing and does not say why may lose it; one who had a reason may not know to give it.
+  The section does not say what good cause is, and the row does not; the State's own rule, or the hearing officer,
+  decides it. Colorado's rule says the request
+  docs/domain/sources/colorado/10-ccr-2505-10-8.000-effective-2026-07-10.txt:2948 "shall be denied or dismissed",
+  defines good cause, :2960 "Good cause shall mean a sudden severe illness, an accident,", and gives the person :2967
+  "ten (10) calendar days from the date" of the notice of dismissal :2968 "to explain, in a letter to the" :2969
+  "Administrative Law Judge, the reason for their failure to appear."; it is a state fact, for increment 4. Whether a
+  person had good cause is for whoever holds the hearing, under the State's rule.
+
+### person-may-see-the-case-file-and-the-agency-documents-before-and-at-the-hearing
+
+- Rule: The applicant or beneficiary, or their representative, must be given an opportunity to examine, at a reasonable
+  time before the date of the hearing and during the hearing, the content of the applicant's or beneficiary's case file
+  and electronic account, as defined in § 435.4, and all documents and records to be used by the State or local agency
+  or the skilled nursing facility or nursing facility at the hearing.
+- Citation: 42 CFR 431.242(a), (a)(1), (a)(2); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.242.xml:4 "The applicant or beneficiary, or his representative, must be given an opportunity to"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.242.xml:5 "Examine at a reasonable time before the date of the hearing and during the hearing:"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.242.xml:6 "The content of the applicant's or beneficiary's case file and electronic account, as defined in"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.242.xml:7 "All documents and records to be used by the State or local agency or the skilled nursing facility or nursing facility at the hearing;"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who does not know they may see their file before the hearing may come without the record the agency
+  used, and without the papers to answer it; seeing it is what the package HourKeep builds is for. The electronic
+  account is § 435.4's, in docs/domain/sources/ecfr/2026-11-12/42-cfr-435.4.xml, not read for this row. What a
+  reasonable time is the section does not say. Whether the opportunity was given is a fair hearing's to decide.
+
+### person-may-bring-witnesses
+
+- Rule: The applicant or beneficiary, or their representative, must be given an opportunity to bring witnesses.
+- Citation: 42 CFR 431.242(b); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.242.xml:4 "The applicant or beneficiary, or his representative, must be given an opportunity to"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.242.xml:8 "Bring witnesses;"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who does not know they may bring witnesses may come without the employer, teacher or volunteer
+  coordinator who could say they met the requirement.
+
+### person-may-establish-the-facts-and-present-an-argument
+
+- Rule: The applicant or beneficiary, or their representative, must be given an opportunity to establish all pertinent
+  facts and circumstances, and to present an argument without undue interference.
+- Citation: 42 CFR 431.242(c), (d); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.242.xml:4 "The applicant or beneficiary, or his representative, must be given an opportunity to"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.242.xml:9 "Establish all pertinent facts and circumstances;"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.242.xml:10 "Present an argument without undue interference; and"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who thinks the hearing only reviews the agency's file may not bring the facts that were never in it,
+  such as hours the agency's data missed. § 431.222, on group hearings, § 431.240, on conducting the hearing, and
+  § 431.241(a), on the matters it covers, are named, and not rowed, in increment 3b under decision record 0037, and none
+  is stored. What is pertinent is the hearing officer's to decide.
+
+### person-may-question-or-refute-evidence-and-cross-examine
+
+- Rule: The applicant or beneficiary, or their representative, must be given an opportunity to question or refute any
+  testimony or evidence, including an opportunity to confront and cross-examine adverse witnesses.
+- Citation: 42 CFR 431.242(e); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.242.xml:4 "The applicant or beneficiary, or his representative, must be given an opportunity to"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.242.xml:11 "Question or refute any testimony or evidence, including opportunity to confront and cross-examine adverse witnesses."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who thinks the agency's records must be taken as true may not challenge a wrong one, such as a data
+  match that missed their work.
+
+### person-may-request-an-expedited-fair-hearing
+
+- Rule: The applicant or beneficiary, or their representative, must be given an opportunity to request an expedited fair
+  hearing.
+- Citation: 42 CFR 431.242(f); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.242.xml:4 "The applicant or beneficiary, or his representative, must be given an opportunity to"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.242.xml:12 "Request an expedited fair hearing."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person whose health cannot wait for a standard hearing may not know they can ask for a faster one. When one is
+  granted is § 431.224, named, and not rowed, in increment 3b under decision record 0037; how to ask is
+  expedited-hearing-request. Whether a request is granted is the agency's determination.
+
+### hearing-decision-rests-only-on-evidence-at-the-hearing
+
+- Rule: Hearing recommendations or decisions must be based exclusively on evidence introduced at the hearing.
+- Citation: 42 CFR 431.244(a); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.244.xml:4 "Hearing recommendations or decisions must be based exclusively on evidence introduced at the hearing."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who thinks the decision will weigh what they told a caseworker, or sent before, may not bring it to the
+  hearing, where alone it counts. Of § 431.244, (b), on what the record holds, (d) and (e), on the written decision,
+  (f)(1)(i), on managed care appeals, (f)(2) and (f)(3), on expedited hearings, (f)(4), on delays, and (g), on public
+  access to decisions, are named, and not rowed, in increment 3b under decision record 0037.
+
+### person-may-see-the-hearing-record
+
+- Rule: The applicant or beneficiary must have access to the record at a convenient place and time.
+- Citation: 42 CFR 431.244(c); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.244.xml:9 "The applicant or beneficiary must have access to the record at a convenient place and time."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who wants to appeal a hearing decision further may not know they can see the record it rests on. What
+  the record holds is (b), named, and not rowed, in increment 3b under decision record 0037.
+
+### hearing-decided-ordinarily-within-90-days-of-the-request
+
+- Rule: For a fair hearing other than one on an MCO, PIHP or PAHP appeal, the agency must ordinarily take final
+  administrative action within 90 days from the date it receives the request for a fair hearing in accordance with
+  § 431.221(a)(1).
+- Citation: 42 CFR 431.244(f), (f)(1), (f)(1)(ii); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.244.xml:16 "The agency must take final administrative action as follows:"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.244.xml:17 "Ordinarily, within 90 days from:"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.244.xml:19 "For all other fair hearings, the date the agency receives a request for a fair hearing in accordance with"
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who expects a decision within weeks may think their request was lost, and one who expects no limit may
+  not follow up. The 90 days run from when the agency receives the request, not from the notice. (f)(4) lets the agency
+  go past it in unusual circumstances, such as the person asking for a delay, and is named, and not rowed, in increment
+  3b under decision record 0037. A hearing the agency grants as expedited under § 431.224(a) may have a shorter limit:
+  for a claim on eligibility, (f)(3)(i) says docs/domain/sources/ecfr/2026-12-23/42-cfr-431.244.xml:24 "as expeditiously
+  as possible and, effective no later than the date described in" § 435.1200(i), :24 "no later than 7 working days after
+  the agency receives a request for expedited fair hearing"; (f)(3) is named, and not rowed, in increment 3b under
+  decision record 0037, and § 435.1200(i), whose date it names, is not stored, so this row does not say whether the 7
+  working days apply yet. When a decision is due is the agency's to track.
+
+### written-notice-of-the-hearing-decision-and-of-further-review
+
+- Rule: The agency must notify the applicant or beneficiary in writing of the decision, and of the right to request a
+  State agency hearing or seek judicial review, to the extent that either is available.
+- Citation: 42 CFR 431.245(a), (b); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.245.xml:4 "The agency must notify the applicant or beneficiary in writing of"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.245.xml:5 "The decision; and"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.245.xml:6 "right to request a State agency hearing or seek judicial review, to the extent that either is available to him."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who loses at a hearing may not know a further hearing or a court is open to them, and let the time
+  pass. §§ 431.232 and 431.233, on a State agency hearing after a local evidentiary hearing, are named, and not rowed,
+  in increment 3b under decision record 0037, and neither is stored. Whether either is available, and by when, is the
+  State's law and the notice's to say.
+
+### corrective-payments-back-to-the-incorrect-action-when-the-person-wins
+
+- Rule: The agency must promptly make corrective payments, retroactive to the date an incorrect action was taken, and,
+  if appropriate, provide for admission or readmission of an individual to a facility, if the hearing decision is
+  favorable to the applicant or beneficiary or the agency decides in their favor before the hearing.
+- Citation: 42 CFR 431.246(a), (b); eCFR 2026-12-23
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.246.xml:4 "The agency must promptly make corrective payments, retroactive to the date an incorrect action was taken"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.246.xml:5 "The hearing decision is favorable to the applicant or beneficiary; or"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.246.xml:6 "The agency decides in the applicant's or beneficiary's favor before the hearing."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: eCFR amendment; final rule
+- Note: A person who wins may not keep the bills for care in the gap, which corrective payments reach back to.
+  must-reinstate-after-action-without-advance-notice is the reinstatement rule in increment 1's rows. What is paid back
+  is the agency's determination.
+
+### denial-for-not-meeting-the-requirement-counts-as-medicaid-eligibility-for-the-tax-credit
+
+- Rule: For purposes of section 36B(c)(2)(B) of the Internal Revenue Code, an individual is deemed to be eligible for
+  minimum essential coverage described in section 5000A(f)(1)(A)(ii) for a month if they would have been eligible for
+  medical assistance under a State plan or waiver but for a failure to meet the requirement to demonstrate community
+  engagement.
+- Citation: SSA 1902(xx)(7)(B); Pub. L. 119-21, sec. 71119
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15690 "Other provisions.--For purposes of section"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15691 "36B(c)(2)(B) of the Internal Revenue Code of 1986, an"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15692 "individual shall be deemed to be eligible for minimum"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15693 "essential coverage described in section"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15694 "5000A(f)(1)(A)(ii) of such Code for a month if such"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15695 "individual would have been eligible for medical"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15696 "assistance under a State plan (or a waiver of such plan)"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15697 "under this title but for a failure to meet"
+- Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15701 "the requirement to demonstrate community engagement"
+- Tier: statute
+- State election: no
+- Verified: 2026-12-29, read in source
+- Error direction: dangerous
+- Recheck: statute amendment: an Act amending SSA 1902(xx)(7), 26 U.S.C. 36B(c)(2)(B) or 5000A(f)(1)(A); final rule:
+  CMS's, or the IRS's on its proposed rule at 91 FR 65494 on the premium tax credit bar
+- Note: A person denied Medicaid for not meeting the requirement who expects a premium tax credit on the Exchange may
+  buy coverage they cannot afford, or go without it. Section 36B(c)(2)(B)(i), stored as
+  docs/domain/sources/govinfo/26-usc-36b-2024-edition-2026-12-13.html:164, says a coverage month, for the credit, does
+  not include any month the individual is eligible for minimum essential coverage other than coverage in the individual
+  market, and section 5000A(f)(1)(A)(ii), stored as
+  docs/domain/sources/govinfo/26-usc-5000a-2024-edition-2026-12-02.html:131, names the Medicaid program as such
+  coverage; so the deeming takes such a month out of the person's coverage months. The row does not say what a person's
+  credit would be. (xx)(7)(A), on the State's federal match, is named, and not rowed, in increment 3b under decision
+  record 0037. The statute is GovInfo's text of Public Law 119-21; whether a person was denied for that reason is the
+  agency's determination, and their tax credit the Exchange's and the IRS's.

@@ -101,11 +101,14 @@ is a "Verification Request" (research L6-8). HourKeep asks what the letter says,
 People hold other letters as well: outreach letters that start no clock, renewal forms, requests for more
 information, status messages, and denial or termination notices (research L6-8, L6-9). The 30 days start only with a
 notice of noncompliance, whatever the state calls it, and a denial or termination starts the time to ask for a
-hearing, so HourKeep's first questions about a letter work out which kind it is. The rules for the other letters are a
-later topic of the corpus epic. One letter may be more than one kind: an outreach notice may come inside a renewal or
-other eligibility notice, or with an advance notice (42 CFR 435.561(b)(3)(iv), (e)(1)), and each kind keeps what its own
-rules require. An advance notice, for one, is sent at least 10 days before the date of action, except where 431.213 and
-431.214 allow less, and explains the right to a hearing (431.211, 431.210(d)). (Added 2026-12-26; decision record 0036.)
+hearing, so HourKeep's first questions about a letter work out which kind it is. The rules for the other letters, such
+as renewal forms and the notice of any eligibility decision, are the corpus topic on the other letters a person holds,
+and what follows a denial, such as the hearing and its decision, is a topic of its own. (Corrected 2026-12-29: said "The
+rules for the other letters are a later topic of the corpus epic."; increment 3b; decision record 0037.) One letter may
+be more than one kind: an outreach notice may come inside a renewal or other eligibility notice, or with an advance
+notice (42 CFR 435.561(b)(3)(iv), (e)(1)), and each kind keeps what its own rules require. An advance notice, for one,
+is sent at least 10 days before the date of action, except where 431.213 and 431.214 allow less, and explains the right
+to a hearing (431.211, 431.210(d)). (Added 2026-12-26; decision record 0036.)
 
 If the state denies or ends coverage, the person can ask for a fair hearing, usually within a time limit their letter
 gives, up to 90 days from the date the notice of action is mailed (42 CFR 431.220(a)(1), 431.221(d)). Asked before

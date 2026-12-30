@@ -631,6 +631,16 @@ Two terms run through this page. A person the requirement applies to is what the
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=snap-exclusion-covers-general-and-time-limit-work-requirements&title=Review:%20snap-exclusion-covers-general-and-time-limit-work-requirements), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=snap-exclusion-covers-general-and-time-limit-work-requirements), [by email](mailto:policy@hourkeep.app?subject=Review:%20snap-exclusion-covers-general-and-time-limit-work-requirements)
 - Full row, with its sources and notes: [snap-exclusion-covers-general-and-time-limit-work-requirements in the rule extract](../domain/community-engagement-extract.md#snap-exclusion-covers-general-and-time-limit-work-requirements)
 
+### snap-bars-quitting-or-cutting-work-below-30-hours-without-good-cause
+
+- The rule: As a condition of eligibility for SNAP benefits, each household member not exempt under 7 CFR 273.7(b)(1) must not voluntarily and without good cause quit a job of 30 or more hours a week or reduce work effort to less than 30 hours a week, in accordance with 7 CFR 273.7(j).
+- From: 7 CFR 273.7(a)(1), (a)(1)(vii); eCFR 2026-12-23
+- Can a state choose differently? No.
+- If this row were wrong: a person on Medicaid could do less than the rules ask of them.
+- Checked: 2026-12-29 by an AI agent reading the stored text.
+- Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=snap-bars-quitting-or-cutting-work-below-30-hours-without-good-cause&title=Review:%20snap-bars-quitting-or-cutting-work-below-30-hours-without-good-cause), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=snap-bars-quitting-or-cutting-work-below-30-hours-without-good-cause), [by email](mailto:policy@hourkeep.app?subject=Review:%20snap-bars-quitting-or-cutting-work-below-30-hours-without-good-cause)
+- Full row, with its sources and notes: [snap-bars-quitting-or-cutting-work-below-30-hours-without-good-cause in the rule extract](../domain/community-engagement-extract.md#snap-bars-quitting-or-cutting-work-below-30-hours-without-good-cause)
+
 ### treatment-program-participant-excluded
 
 - The rule: An individual is a specified excluded individual if they are participating in a drug addiction or alcoholic treatment and rehabilitation program, as defined in section 3(h) of the Food and Nutrition Act of 2008 (7 U.S.C. 2012(h)). States may establish a minimum time commitment, consistent with appropriate clinical guidelines, for participation in such a program.

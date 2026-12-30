@@ -148,24 +148,29 @@ answer where it holds a working answer; they restate its title and fields for po
 - Summary: A state must send advance notice at least 10 days before it acts on a person's case, with some exceptions. It
   may restore coverage on a hearing request within 10 days after the action, and must in some cases, counted from
   receipt. The time to ask for a hearing can be at most 90 days from the date the notice is mailed. None of the rules
-  HourKeep has read says calendar days, and one it has not read might settle it. The answer can move the last day a
-  person has for each, and CMS could settle it.
+  HourKeep has read says calendar days, the one that defines the date of action among them. The answer can move the last
+  day a person has for each, and CMS could settle it.
 - Plain working answer: HourKeep counts the 10 days to restore coverage and the 90 days to ask for a hearing as calendar
   days. A state's shorter time, such as Colorado's 60 calendar days, and the date a notice gives to ask still come
   first. This answer is HourKeep's own, not published by CMS, and gives way when CMS or another source publishes an
   answer.
-- Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. None of the
-  four stored paragraphs of 42 CFR 431.211, 431.221 and 431.231 says calendar days, and 42 CFR 431.201, which
-  § 431.206(c)(2) cites for what an action is, is not stored and was not read.
+- Why it is open: the sources are silent. (Corrected 2026-12-29: said "the sources are silent; the answer may be in a
+  provision the corpus has not stored."; increment 3b stored 42 CFR 431.201; decision record 0037.) None of the four
+  stored paragraphs of 42 CFR 431.211, 431.221 and 431.231 says calendar days. (Corrected 2026-12-29: said "431.231 says
+  calendar days, and 42 CFR 431.201, which § 431.206(c)(2) cites for what an action is, is not stored and was not
+  read."; decision record 0037.) Narrowed on 2026-12-29 by docs/domain/sources/ecfr/2026-12-23/42-cfr-431.201.xml:11:
+  § 431.201 defines the date of action as the intended date on which a termination, suspension, reduction, transfer or
+  discharge becomes effective, in date-of-action-defined, and says nothing of calendar days.
 - Who can answer: CMS
 - Raised: 2026-10-17, by rows advance-notice-at-least-10-days, agency-may-reinstate-within-10-days-after-action,
   must-reinstate-after-action-without-advance-notice, hearing-request-window-at-most-90-days and
   shortened-renewal-period-needs-advance-notice, and the federal facts for advance-notice-at-least-10-days and
-  hearing-request-window-at-most-90-days
+  hearing-request-window-at-most-90-days; 2026-12-29, by row date-of-action-defined
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-431.211.xml:4 "at least 10 days before the date of action"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-431.231.xml:4 "not more than 10 days after the date of action"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-431.231.xml:8 "within 10 days from the date that the individual receives the notice of action"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-431.221.xml:10 "not to exceed 90 days from the date that notice of action is mailed"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.201.xml:11 "means the intended date on which a termination, suspension, reduction, transfer or discharge becomes effective"
 - Working answer: 2026-12-10: HourKeep counts the 10 days of 42 CFR 431.231 for reinstating coverage and the 90 days of
   42 CFR 431.221(d) to ask for a hearing as calendar days, which gives the earliest date for each, resting on those
   sections alone. The 90 days are the most a state may allow, so a state's own shorter time, such as Colorado's 60
@@ -176,8 +181,10 @@ answer where it holds a working answer; they restate its title and fields for po
   gives for asking. If the notice gives no date, ask the office that sent it how long you have. If you are enrolled and
   ask before the date of action, your coverage can continue until the hearing decision, and if the hearing upholds the
   state's action, the state may ask you to pay back the cost of services you got only because your coverage continued.
-- Note: None of the four paragraphs says calendar days. 42 CFR 431.201, which § 431.206(c)(2) cites for what an
-  action is, is not stored and was not read, so whether it settles this is not known.
+- Note: None of the four paragraphs says calendar days, and neither does 42 CFR 431.201, which § 431.206(c)(2) cites for
+  what an action is, in date-of-action-defined. (Corrected 2026-12-29: said "42 CFR 431.201, which § 431.206(c)(2) cites
+  for what an action is, is not stored and was not read, so whether it settles this is not known."; increment 3b stored
+  it; decision record 0037.)
 
 ### Is a notice of noncompliance itself a notice of action under 42 CFR 431.210?
 
@@ -186,24 +193,31 @@ answer where it holds a working answer; they restate its title and fields for po
 - Summary: A notice of noncompliance says a state could not verify that a person met the work requirement. Nothing
   HourKeep has read says whether it is also a notice of action, a letter about an action on a person's case. If it is,
   it must explain the right to a fair hearing. The time to ask for one, at most 90 days, would also run from the day it
-  is mailed. CMS could settle it, and so might the rule that defines an action, which HourKeep has not stored or read.
+  is mailed. CMS could settle it, and the rule that defines an action does not.
 - Plain working answer: HourKeep treats a notice of noncompliance as a request to answer, and shows any date it gives to
   ask for a hearing. To HourKeep, the time to ask for a hearing starts with the later notice that denies or ends
   coverage. This answer is HourKeep's own, not published by CMS, and gives way when CMS or another source publishes an
   answer.
-- Why it is open: the sources are silent; the answer may be in a provision the corpus has not stored. 42 CFR 431.210
+- Why it is open: the sources are silent. (Corrected 2026-12-29: said "the sources are silent; the answer may be in a
+  provision the corpus has not stored."; increment 3b stored 42 CFR 431.201; decision record 0037.) 42 CFR 431.210
   covers notices required under § 431.206(c)(2), (c)(3) or (c)(4), and nothing read says whether the notice of
-  noncompliance is one of them. 42 CFR 431.201, which § 431.206 cites for what an action is, is not stored and was
-  not read.
+  noncompliance is one of them. (Corrected 2026-12-29: said "42 CFR 431.201, which § 431.206 cites for what an action
+  is, is not stored and was not read."; decision record 0037.) Narrowed on 2026-12-29 by
+  docs/domain/sources/ecfr/2026-12-23/42-cfr-431.201.xml:5: § 431.201 defines an action, at lines 5 to 9, as a
+  termination, suspension or reduction of covered benefits or services or of Medicaid eligibility, among others, in
+  action-defined, and a notice, at line 16, as a written statement that meets the requirements of § 431.210, and names
+  no notice of noncompliance.
 - Who can answer: CMS
 - Raised: 2026-10-17, by rows notice-of-action-states-action-and-effective-date,
-  notice-of-action-states-specific-reasons, notice-of-action-cites-regulations,
-  notice-of-action-explains-hearing-right, notice-of-action-explains-continued-coverage,
-  adverse-notice-names-both-failures and hearing-request-window-at-most-90-days
+  notice-of-action-states-specific-reasons, notice-of-action-cites-regulations, notice-of-action-explains-hearing-right,
+  notice-of-action-explains-continued-coverage, adverse-notice-names-both-failures and
+  hearing-request-window-at-most-90-days; 2026-12-29, by row action-defined
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:135 "Provide such individual with the notice of noncompliance described in paragraph (c) of this section"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-431.210.xml:4 "of this subpart must contain"
 - Source: docs/domain/sources/ecfr/2026-10-15/42-cfr-431.206.xml:11 "or takes other action, as defined at"
 - Source: docs/domain/sources/federal-register/C1-2026-11094.xml:184 "Include in the clear statement of the specific reasons supporting the intended action"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.201.xml:5 "Action</I> means one of the following:"
+- Source: docs/domain/sources/ecfr/2026-12-23/42-cfr-431.201.xml:16 "means a written statement that meets the requirements of"
 - Working answer: 2026-12-10: HourKeep treats a notice of noncompliance as a request to answer, and the later notice
   that denies or ends coverage as the notice that starts the time to ask for a hearing, resting on 42 CFR 435.558(a)(1),
   (d)(2)(iii) and 431.210 alone. Where a notice of noncompliance itself gives a date for asking for a hearing, HourKeep
@@ -214,8 +228,11 @@ answer where it holds a working answer; they restate its title and fields for po
 - Note: § 431.210 covers notices required under § 431.206(c)(2), (c)(3) or (c)(4). Nothing read says whether the
   notice of noncompliance is one of them, or whether only the later denial or disenrollment notice is, which
   § 435.558(d)(2)(iii) ties to § 431.210(b). One reading is that only the later notice is, because the notice of
-  noncompliance comes before any action; that is inference, and no stored line says it. 42 CFR 431.201 is not stored
-  and was not read.
+  noncompliance comes before any action; that is inference, and no stored line says it. 42 CFR 431.201, stored since
+  increment 3b, defines a notice as docs/domain/sources/ecfr/2026-12-23/42-cfr-431.201.xml:16 "a written statement that
+  meets the requirements of" § 431.210, and an action in action-defined, and says nothing of a notice of noncompliance.
+  (Corrected 2026-12-29: said "42 CFR 431.201 is not stored and was not read."; increment 3b stored it; decision record
+  0037.)
 
 ### May an Exchange appeals entity hear a community engagement denial where a state has delegated its hearings?
 
@@ -475,7 +492,8 @@ answer where it holds a working answer; they restate its title and fields for po
   all-bases-considered-at-renewal-and-new-group-period-applies,
   move-from-12-month-to-6-month-group-needs-advance-notice,
   postpartum-move-to-adult-group-notice-before-effective-date-then-6-months and
-  household-members-keep-individual-eligibility-periods-at-renewal
+  household-members-keep-individual-eligibility-periods-at-renewal; 2026-12-29, by row
+  renewal-of-magi-based-eligibility-once-every-12-months
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4237 "must be renewed once every 12 months, and no more frequently than once every 12 months"
 - Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14712 "a State shall make such a redetermination once"
 - Source: docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:14713 "every 6 months for the following individuals:"

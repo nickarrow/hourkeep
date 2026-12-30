@@ -329,9 +329,10 @@ before this mark moved, since that row's Rule and State election do not hold the
   used as a waiting period to provide coverage beyond the end of an individual's eligibility period, and that the
   regulations require that a State maintain coverage for beneficiaries unless and until they are determined ineligible
   for medical assistance. The row reads the preamble as answering what becomes of coverage when a renewal is not
-  completed by the end of the period, an inference, since the regulation the preamble cites is not stored: coverage
-  continues until the State determines the person ineligible, while the time frame to complete a disenrollment is not a
-  waiting period to provide coverage beyond the end of the eligibility period.
+  completed by the end of the period, an inference, since neither the preamble nor the regulation it cites, in
+  medicaid-continues-until-found-ineligible, says what becomes of coverage when a renewal is not completed by then:
+  coverage continues until the State determines the person ineligible, while the time frame to complete a disenrollment
+  is not a waiting period to provide coverage beyond the end of the eligibility period.
   [renewal-completed-by-end-of-eligibility-period] CMS SMD 26-001, p. 6
 ## Renewals for people who apply from 2027, and renewals already set for 2027
 The conflict at the start of the group on renewals every 6 months under the statute reaches

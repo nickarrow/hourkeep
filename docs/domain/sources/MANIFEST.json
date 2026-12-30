@@ -1801,6 +1801,166 @@
       "note": "eCFR date 2026-12-10. In https://www.ecfr.gov/api/versioner/v1/titles.json, read at 2026-12-19T20:45:35Z, before the fetch, title 28's up_to_date_as_of was 2026-12-17, with latest_amended_on 2026-12-14 and latest_issue_date 2026-12-14, and title 45's up_to_date_as_of was 2026-12-17, with latest_amended_on 2026-12-11 and latest_issue_date 2026-12-11; the response's meta said import_in_progress false, with date 2026-12-17. The date 2026-12-10 is kept so that 28 CFR 35.130, 45 CFR 84.68 and 45 CFR 92.205 share one stated eCFR date with the copies of increments 2.6b and 2.6c, as increment 2.6d's plan decides, since no version of any of the three falls between 2026-12-10 and 2026-12-11, the date increment 2.6c's inventory read them. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-45.json?part=92&section=92.205, read at 2026-12-19T20:45:41Z, gave latest_amendment_date 2024-07-05, latest_issue_date 2024-07-05 and three versions, dated 2016-12-30, 2020-08-18 (marked removed) and 2024-07-05, each marked substantive; none after 2024-07-05. The XML names no date of its own (_SUBSTITUTE_DATE_, line 2). It answered 200, text/xml, with no redirect; curl's size_download printed 550, the compressed transfer. Section 92.205, Requirement to make reasonable modifications, in HHS's regulation under section 1557 of the Patient Protection and Affordable Care Act: the section head is line 3, and its one paragraph, line 4, holds the reasonable-modification sentence, 'A covered entity must make reasonable modifications to policies, practices, or procedures in its health programs and activities when such modifications are necessary to avoid discrimination on the basis of disability, unless the covered entity can demonstrate that making the modifications would fundamentally alter the nature of the health program or activity.', and then says the term 'reasonable modifications' 'shall be interpreted in a manner consistent with the term as set forth in the ADA title II regulation at 28 CFR 35.130(b)(7).' The section carries no 'regarded as' limit of its own; the paragraph it names, 28 CFR 35.130(b)(7), carries it at line 24 of docs/domain/sources/ecfr/2026-12-10/28-cfr-35.130.xml. The served section carries no source note. 6 lines by Python's split, 5 by wc -l, no em or en dash. The bytes match by SHA-256 the copy increment 2.6c's inventory read for 2026-12-11 (its section F), e6bec1a495bea58cd2988990687e7d3f882d1214368b6a5f251527b9ec86eda2, 864 bytes. Stored in increment 2.6d for the Note of its row on the interim final rule's preamble paragraph on reasonable modifications (docs/domain/cms-2454-ifc/2026-11094.xml:1957 and :1960, 91 FR 33407), which quotes its reasonable-modification sentences and the 'regarded as' limit; it has no rows of its own, as the owner decided on 2026-12-15 (his option 2). No HourKeep document cites an address for this file. The stored file is 864 bytes."
     },
     {
+      "path": "docs/domain/sources/ecfr/2026-12-23/42-cfr-431.201.xml",
+      "sha256": "a93ca74c65fd5d7d292446d0f19b27d4dcd51435779e630d4f0e6136151ffc7f",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.201",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-23/42-cfr-431.201.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.201'",
+          "retrieved": "2026-12-29T22:50:28Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-23",
+      "note": "eCFR date 2026-12-23 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T22:50:16Z, where latest_amended_on was 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 1451, the compressed transfer. § 431.201 Definitions.: the section head is line 3, its paragraphs run from line 4 to line 19, and the source note is line 20, [44 FR 17932, Mar. 29, 1979, as amended at 57 FR 56505, Nov. 30, 1992; 67 FR 41095, June 14, 2002; 78 FR 42301, July 15,. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=431&section=431.201, read at 2026-12-29T22:51:16Z, gave its latest amendment_date as 2024-04-08. Stored for increment 3b's rows (decision record 0037)."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-23/42-cfr-431.205.xml",
+      "sha256": "57eb5dc35af128081ee39bda3adc19752663923b6700c1f7d87012149bbb4b80",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.205",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-23/42-cfr-431.205.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.205'",
+          "retrieved": "2026-12-29T22:50:33Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-23",
+      "note": "eCFR date 2026-12-23 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T22:50:16Z, where latest_amended_on was 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 1138, the compressed transfer. § 431.205 Provision of hearing system.: the section head is line 3, its paragraphs run from line 4 to line 13, and the source note is line 14, [44 FR 17932, Mar. 29, 1979, as amended at 78 FR 42301, July 15, 2013; 81 FR 86448, Nov. 30, 2016]. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=431&section=431.205, read at 2026-12-29T22:51:18Z, gave its latest amendment_date as 2017-01-20. Stored for increment 3b's rows (decision record 0037)."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-23/42-cfr-431.213.xml",
+      "sha256": "143f73a16cf004ecc0f9aad3226411ed1a453fa2128a8126084e2a54d0faa0c1",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.213",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-23/42-cfr-431.213.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.213'",
+          "retrieved": "2026-12-29T22:50:35Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-23",
+      "note": "eCFR date 2026-12-23 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T22:50:16Z, where latest_amended_on was 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 1200, the compressed transfer. § 431.213 Exceptions from advance notice.: the section head is line 3, its paragraphs run from line 4 to line 14, and the source note is line 15, [44 FR 17932, Mar. 29, 1979, as amended at 57 FR 56505, Nov. 30, 1992; 58 FR 25784, Apr. 28, 1993; 78 FR 42301, July 15,. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=431&section=431.213, read at 2026-12-29T22:51:20Z, gave its latest amendment_date as 2026-07-31. Stored for increment 3b's rows (decision record 0037)."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-23/42-cfr-431.214.xml",
+      "sha256": "297dcadbe2e6c7e6bc9d67d1b5cb68d5b8ed2889b1be4b1676ebd7444d669cce",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.214",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-23/42-cfr-431.214.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.214'",
+          "retrieved": "2026-12-29T22:50:40Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-23",
+      "note": "eCFR date 2026-12-23 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T22:50:16Z, where latest_amended_on was 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 426, the compressed transfer. § 431.214 Notice in cases of probable fraud.: the section head is line 3, its paragraphs run from line 4 to line 6, and it has no source note line. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=431&section=431.214, read at 2026-12-29T22:51:22Z, gave its latest amendment_date as 2017-01-01. Stored for increment 3b's rows (decision record 0037)."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-23/42-cfr-431.223.xml",
+      "sha256": "ac7c685a31890e39b36a86050487794deb372ebf326cbd87bc66ce957e887c79",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.223",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-23/42-cfr-431.223.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.223'",
+          "retrieved": "2026-12-29T22:50:42Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-23",
+      "note": "eCFR date 2026-12-23 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T22:50:16Z, where latest_amended_on was 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 648, the compressed transfer. § 431.223 Denial or dismissal of request for a hearing.: the section head is line 3, its paragraphs run from line 4 to line 6, and the source note is line 7, [44 FR 17932, Mar. 29, 1979, as amended at 81 FR 86449, Nov. 30, 2016]. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=431&section=431.223, read at 2026-12-29T22:51:25Z, gave its latest amendment_date as 2017-01-20. Stored for increment 3b's rows (decision record 0037)."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-23/42-cfr-431.242.xml",
+      "sha256": "5ddd83136f4244bb2aa480d389e8f49fe174b7287c27cffa5bb73e7092575e44",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.242",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-23/42-cfr-431.242.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.242'",
+          "retrieved": "2026-12-29T22:50:44Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-23",
+      "note": "eCFR date 2026-12-23 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T22:50:16Z, where latest_amended_on was 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 742, the compressed transfer. § 431.242 Procedural rights of the applicant or beneficiary.: the section head is line 3, its paragraphs run from line 4 to line 12, and the source note is line 13, [44 FR 17932, Mar. 29, 1979, as amended at 57 FR 56506, Nov. 30, 1992; 81 FR 86449, Nov. 30, 2016]. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=431&section=431.242, read at 2026-12-29T22:51:27Z, gave its latest amendment_date as 2017-01-20. Stored for increment 3b's rows (decision record 0037)."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-23/42-cfr-431.244.xml",
+      "sha256": "6249bd52b127b3fd4c782b5f19b62f552a9923668baaf3c19b551367433eb304",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.244",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-23/42-cfr-431.244.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.244'",
+          "retrieved": "2026-12-29T22:50:47Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-23",
+      "note": "eCFR date 2026-12-23 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T22:50:16Z, where latest_amended_on was 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 1606, the compressed transfer. § 431.244 Hearing decisions.: the section head is line 3, its paragraphs run from line 4 to line 31, and the source note is line 32, [44 FR 17932, Mar. 29, 1979, as amended at 67 FR 41095, June 14, 2002; 81 FR 27853, May 6, 2016; 81 FR 86449, Nov. 30, 2. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=431&section=431.244, read at 2026-12-29T22:51:29Z, gave its latest amendment_date as 2017-01-20. Stored for increment 3b's rows (decision record 0037)."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-23/42-cfr-431.245.xml",
+      "sha256": "020ac724b7824c9b260f8680360d898e749edf86b9d269ffc66c72716ca33766",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.245",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-23/42-cfr-431.245.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.245'",
+          "retrieved": "2026-12-29T22:50:49Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-23",
+      "note": "eCFR date 2026-12-23 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T22:50:16Z, where latest_amended_on was 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 395, the compressed transfer. § 431.245 Notifying the applicant or beneficiary of a State agency decision.: the section head is line 3, its paragraphs run from line 4 to line 6, and it has no source note line. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=431&section=431.245, read at 2026-12-29T22:51:31Z, gave its latest amendment_date as 2017-01-01. Stored for increment 3b's rows (decision record 0037)."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-23/42-cfr-431.246.xml",
+      "sha256": "6377b6285c17021616109913a10a4f0628eae9ceb8ae47ee0977df943d162574",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.246",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-23/42-cfr-431.246.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=431&section=431.246'",
+          "retrieved": "2026-12-29T22:50:52Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-23",
+      "note": "eCFR date 2026-12-23 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T22:50:16Z, where latest_amended_on was 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 477, the compressed transfer. § 431.246 Corrective action.: the section head is line 3, its paragraphs run from line 4 to line 6, and the source note is line 7, [57 FR 56506, Nov. 30, 1992]. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=431&section=431.246, read at 2026-12-29T22:51:33Z, gave its latest amendment_date as 2017-01-01. Stored for increment 3b's rows (decision record 0037)."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-23/42-cfr-435.905.xml",
+      "sha256": "cefda910f313fd8239dcec65b521485bf71fbb5a132031708f380c7218de0304",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=435&section=435.905",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-23/42-cfr-435.905.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=435&section=435.905'",
+          "retrieved": "2026-12-29T22:50:16Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-23",
+      "note": "eCFR date 2026-12-23 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T22:50:16Z, where latest_amended_on was 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 871, the compressed transfer. § 435.905 Availability and accessibility of program information.: the section head is line 3, its paragraphs run from line 4 to line 11, and the source note is line 12, [77 FR 17208, Mar. 23, 2012, as amended at 81 FR 86457, Nov. 30, 2016]. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=435&section=435.905, read at 2026-12-29T22:51:07Z, gave its latest amendment_date as 2017-01-20. Stored for increment 3b's rows (decision record 0037)."
+    },
+    {
       "path": "docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml",
       "sha256": "35cf594c971d7a5a08a37edb32985c4899d155388c50a6684b551ec67dd0233e",
       "kind": "verbatim",
@@ -1847,6 +2007,54 @@
       "superseded": [],
       "ecfr_date": "2026-12-23",
       "note": "eCFR date 2026-12-23 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T21:08:59Z, where latest_amended_on was 2026-12-07 and latest_issue_date 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 897, the compressed transfer. Section 435.110, Parents and other caretaker relatives: the section head is line 3; paragraph (a), Basis, is line 4; (b), Scope, line 5; (c), Income standard, line 6. The source note on line 11 ends with 78 FR 42302, July 15, 2013. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=435&section=435.110, read at 2026-12-29T21:10:01Z, gave its latest amendment_date as 2017-01-01. Stored by increment 3a so that docs/domain/supporting-regs/42cfr-supporting-sections.txt can retire (decision record 0037)."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml",
+      "sha256": "627954d7b79f2ff25c27895eedfa81da447a69e89da73971b3a1cf3037a1e9ff",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=435&section=435.917",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-23/42-cfr-435.917.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=435&section=435.917'",
+          "retrieved": "2026-12-29T22:50:18Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-23",
+      "note": "eCFR date 2026-12-23 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T22:50:16Z, where latest_amended_on was 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 1717, the compressed transfer. § 435.917 Notice of agency's decision concerning eligibility, benefits, or services.: the section head is line 3, its paragraphs run from line 4 to line 21, and the source note is line 22, [81 FR 86458, Nov. 30, 2016, as amended at 89 FR 8980, Feb. 8, 2024]. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=435&section=435.917, read at 2026-12-29T22:51:09Z, gave its latest amendment_date as 2024-04-08. Stored for increment 3b's rows (decision record 0037)."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-23/42-cfr-435.918.xml",
+      "sha256": "20206035dad2ff11d2c0a72e27d74a911f3a581f6bba262a40a6a8ab8bc7335b",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=435&section=435.918",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-23/42-cfr-435.918.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=435&section=435.918'",
+          "retrieved": "2026-12-29T22:50:20Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-23",
+      "note": "eCFR date 2026-12-23 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T22:50:16Z, where latest_amended_on was 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 781, the compressed transfer. § 435.918 Use of electronic notices.: the section head is line 3, its paragraphs run from line 4 to line 11, and the source note is line 12, [78 FR 42303, July 15, 2013]. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=435&section=435.918, read at 2026-12-29T22:51:11Z, gave its latest amendment_date as 2017-01-01. Stored for increment 3b's rows (decision record 0037)."
+    },
+    {
+      "path": "docs/domain/sources/ecfr/2026-12-23/42-cfr-435.930.xml",
+      "sha256": "e28f914da866b908d98c55cbe7438233fdae2131d9c255b531adfc72d9fbb6c4",
+      "kind": "verbatim",
+      "cited_url": "not recorded",
+      "retrievals": [
+        {
+          "served_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=435&section=435.930",
+          "command": "curl -sS --fail --compressed -L --max-time 60 -o docs/domain/sources/ecfr/2026-12-23/42-cfr-435.930.xml -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.ecfr.gov/api/versioner/v1/full/2026-12-23/title-42.xml?part=435&section=435.930'",
+          "retrieved": "2026-12-29T22:50:25Z"
+        }
+      ],
+      "superseded": [],
+      "ecfr_date": "2026-12-23",
+      "note": "eCFR date 2026-12-23 is title 42's up_to_date_as_of in https://www.ecfr.gov/api/versioner/v1/titles.json at 2026-12-29T22:50:16Z, where latest_amended_on was 2026-12-07; the response's meta said import_in_progress false, with date 2026-12-23. The XML names no date of its own (_SUBSTITUTE_DATE_). It answered 200, text/xml, with no redirect; curl's size_download printed 473, the compressed transfer. § 435.930 Furnishing Medicaid.: the section head is line 3, its paragraphs run from line 4 to line 7, and it has no source note line. eCFR's versions API, https://www.ecfr.gov/api/versioner/v1/versions/title-42.json?part=435&section=435.930, read at 2026-12-29T22:51:14Z, gave its latest amendment_date as 2017-01-01. Stored for increment 3b's rows (decision record 0037)."
     },
     {
       "path": "docs/domain/sources/ecfr/2026-12-23/7-cfr-273.7.xml",
@@ -3093,6 +3301,21 @@
       ],
       "superseded": [],
       "note": "42 U.S.C. 1396a, State plans for medical assistance, which is section 1902 of the Social Security Act (source credit, line 1019: \"title XIX, &sect;1902\"), in the United States Code, 2024 Edition (line 3), whose comment on line 9 gives currentthrough:20250106. The address answered 200 text/html, 923,562 bytes, with no redirect. Paragraph (a)(10) opens on line 41, (A) on 42 and clause (i) on 43; subclauses (I) to (V) are lines 44 to 48. The latest amendment the source credit gives is Pub. L. 118-42, of 2024-03-09. This edition predates Public Law 119-21 and holds no subsection (xx) (grep -c '(xx)' prints 0), so it cannot stand for that law's text. A search of docs/domain/hr1/119hr1enr.md, Public Law 119-21 as enrolled, for '1902(a)(10)(A)(i)' with subclauses (I) to (V) found no amendment to it, a search for strings and not a reading of the law. At 2026-11-13T22:42:48Z the 2025 edition's address, https://www.govinfo.gov/content/pkg/USCODE-2025-title42/html/USCODE-2025-title42-chap7-subchapXIX-sec1396a.htm, redirected once to https://www.govinfo.gov/error, so the 2024 edition is the latest govinfo serves for the section. The bytes match, by SHA-256, the sizing copy fetched from the same address at about 21:48 UTC that day (.agents/sizing-2026-11-13/fetched/2.3/, scratch). No HourKeep document cites an address for this file."
+    },
+    {
+      "path": "docs/domain/sources/govinfo/42-usc-1396b-2024-edition-2026-12-29.html",
+      "sha256": "895791c5c79565df5513b62660a4fa6ba3c13c2ba6b7e7bd1f218dc2072ac2ef",
+      "kind": "verbatim",
+      "cited_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396b.htm",
+      "retrievals": [
+        {
+          "served_url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396b.htm",
+          "command": "curl -sS --fail -L --max-time 120 -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15' -o docs/domain/sources/govinfo/42-usc-1396b-2024-edition-2026-12-29.html -w '%{http_code} %{content_type} %{size_download} %{num_redirects} %{url_effective}\\n' 'https://www.govinfo.gov/link/uscode/42/1396b?type=usc&year=2024&link-type=html'",
+          "retrieved": "2026-12-29T23:29:56Z"
+        }
+      ],
+      "superseded": [],
+      "note": "42 U.S.C. 1396b, Payment to States, section 1903 of the Social Security Act, in the United States Code, 2024 Edition, whose comment on line 9 gives currentthrough:20250106, so the edition is current through 2025-01-06. It answered 200, text/html, after one redirect to the served address; curl's size_download printed 404176. The section head is line 14. Line 231 heads subsection (m) and line 232 defines a medicaid managed care organization in (m)(1)(A); lines 333 to 338 are (m)(9)(D), whose (i) defines a managed care entity and whose (iii) an other specified entity; line 869 notes that Pub. L. 115-271, section 4001, added paragraph (9). Pub. L. 119-21 was searched and does not amend section 1903(m); no later law was searched. Stored by increment 3b, which reads (m)(9)(D) against 42 CFR 438.58(b), as the plan's 3b section keeps from its 2.6b section; decision record 0037."
     },
     {
       "path": "docs/domain/sources/govinfo/42-usc-1396d-2024-edition-2026-11-14.html",

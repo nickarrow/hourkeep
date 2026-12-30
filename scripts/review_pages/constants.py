@@ -3830,6 +3830,9 @@ ORIENTATION = {
     # (Corrected 2026-12-29: paragraph 20 said "vacated provisions at 91 FR 33405, the page these veteran rows cite, by
     # its docket text. HourKeep has not read the order, and its reach is not known."; read in
     # docs/domain/sources/courts/taylor-v-kennedy-1-26-cv-03705-89.txt:94, :234, :1372 and :1387; decision record 0013.)
+    # (Corrected 2026-12-29: paragraph 13 said "The text of § 435.905(b) is not stored, nor that of § 435.917 or
+    # § 435.918, which paragraphs (d) and (e) name, so no row quotes them."; increment 3b stored them; decision
+    # record 0037.)
     "outreach-about-the-requirement": (
         "This page holds outreach about the Medicaid work requirements, also called community engagement. Outreach "
         "here is the notice of the requirement that the State must send under 42 CFR 435.561. The rule calls it an "
@@ -3958,10 +3961,10 @@ ORIENTATION = {
         ".\n\n"
         "Paragraph (c) of § 435.561 says what the notice must include, and that the notice must be provided in a "
         "manner consistent with § 435.905(b). The preamble calls the standards there the plain language and "
-        "accessibility standards. The text of § 435.905(b) is not stored, nor that of § 435.917 or § 435.918, which "
-        "paragraphs (d) and (e) name, so no row quotes them. The notice must include information on how to comply with "
-        "the requirement. That includes an explanation of the exceptions under § 435.553, including the hardship "
-        "exceptions under § 435.555, if elected by the State. That is in "
+        "accessibility standards. Those of § 435.905(b), and of § 435.917 and § 435.918, which paragraphs (d) and (e) "
+        "name, are rowed on the page on the other letters a person holds. The notice must include information on how "
+        "to comply with the requirement. That includes an explanation of the exceptions under § 435.553, including the "
+        "hardship exceptions under § 435.555, if elected by the State. That is in "
         "outreach-notice-explains-the-exceptions-including-short-term-hardship-exceptions-if-elected-by-the-state. It "
         "includes who is an applicable individual as defined at § 435.551, including an explanation of exclusions from "
         "that definition under § 435.554. That is in "
@@ -4301,6 +4304,63 @@ ORIENTATION = {
         "or when its first report is due. Whether a State elects the hardship exception of § 435.555 decides "
         "whether metric 11 applies to it."
     ),
+    "the-other-letters-a-person-holds": (
+        "This page holds the rules for the other letters and forms a person gets, besides a notice of noncompliance. "
+        "They are Medicaid's general rules. They reach a person the requirement applies to just as they reach anyone "
+        "else.\n\n"
+        "Its rows come from five sections of 42 CFR part 435. They are § 435.916, on renewal, and § 435.917, on the "
+        "notice of a decision. They are also § 435.905(b), on language help and disability access, § 435.918, on "
+        "notices sent electronically, and § 435.907, on how a person applies. Each paragraph of these sections with "
+        "no row is named in a row's Note. The interim final rule restores §§ 435.907 and 435.916 as they stood before "
+        "the 2024 eligibility and enrollment rule. Section 71102 of Public Law 119-21 bars enforcing that rule's "
+        "changes to them until October 1, 2034.\n\n"
+        "At renewal the agency must renew a person without asking them for anything when the reliable information it "
+        "has is enough. When it is not, it sends a renewal form. The person has at least 30 days from the form's date "
+        "to answer. That is renewal-without-asking-when-the-agency-has-the-information and the three rows after it. "
+        "If coverage ends because the form did not come back, the person may send it within 90 days after the "
+        "coverage ends and be reconsidered without a new application. That is "
+        "reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form.\n\n"
+        "The regulation renews eligibility based on MAGI-based income once every 12 months, in "
+        "renewal-of-magi-based-eligibility-once-every-12-months. MAGI-based income is income counted by tax rules. "
+        "The statute has a State renew the adult expansion group every 6 months from 2027. The two conflict. Which "
+        "governs is an open question, and no row here picks an answer.\n\n"
+        "Each decision affecting a person's eligibility must come with a timely and adequate written notice, in plain "
+        "language. That is written-notice-of-every-decision-affecting-eligibility. A notice must be accessible to "
+        "people who are limited English proficient and people with disabilities. The language services and the aids "
+        "cost the person nothing.\n\n"
+        "A person may choose to get notices by regular mail or electronically, and may change that choice later. If "
+        "an email or other message to them does not get through, the agency must mail the notice within three "
+        "business days.\n\n"
+        "Whether the letters in a person's case met these rules is the agency's determination, and then a hearing's."
+    ),
+    "what-follows-a-denial": (
+        "This page holds what follows a denial or a disenrollment. It gives the words the hearing rules use and when "
+        "a notice may come with less than 10 days. It also holds a person's rights at a fair hearing, the hearing "
+        "decision and what follows it.\n\n"
+        "Most of its rows come from the hearing rules of 42 CFR part 431, subpart E. They are §§ 431.201, 431.205, "
+        "431.213, 431.214, 431.223, 431.242 and 431.244 to 431.246. Two come from §§ 435.912 and 435.930, and one "
+        "from the statute. Each paragraph of those sections of the rules with no row is named in a row's Note. The "
+        "interim final rule restores § 435.912 and § 431.213(d) as they stood before the 2024 eligibility and "
+        "enrollment rule. Section 71102 of Public Law 119-21 bars enforcing that rule's changes to them until October "
+        "1, 2034.\n\n"
+        "Most notices of an action, such as ending coverage, come at least 10 days before the date of action. That is "
+        "advance-notice-at-least-10-days on the page on notices. A denial at application is not an action, as the "
+        "Note of action-defined says. In a few cases the agency may send a notice as late as the date of action. On "
+        "probable fraud it may send one 5 days before. Whether the 10 days are calendar days is an open question.\n\n"
+        "Medicaid goes on for an eligible person until they are found ineligible, in "
+        "medicaid-continues-until-found-ineligible. Whether it goes on past the date of action during an appeal turns "
+        "on when the person asks for a hearing. That is services-maintained-when-hearing-requested-before-action, and "
+        "after that date agency-may-reinstate-within-10-days-after-action, both on the page on notices.\n\n"
+        "At a hearing a person may see their case file and the agency's documents, bring witnesses and question the "
+        "evidence. The decision rests only on the evidence brought in at the hearing. For a hearing that is not on a "
+        "managed care plan's appeal, the agency ordinarily takes final action within 90 days of getting the request. "
+        "An expedited hearing on eligibility is due sooner.\n\n"
+        "For the premium tax credit, a person who would be eligible for Medicaid but for not meeting the requirement "
+        "is treated as eligible for Medicaid's minimum essential coverage that month. That does not make them "
+        "eligible for Medicaid. It does mean no premium tax credit for their own coverage that month, as the Note of "
+        "denial-for-not-meeting-the-requirement-counts-as-medicaid-eligibility-for-the-tax-credit explains.\n\n"
+        "Whether a person's case meets any of these rules is the agency's determination, and then a hearing's."
+    ),
 }
 # The open questions an orientation names, keyed by topic file, each by its title, in the order the words "open
 # question" stand in the orientation; each of those links to its question's heading on the open questions page. An
@@ -4572,6 +4632,13 @@ ORIENTATION_QUESTIONS = {
         "Do the data a State submits to CMS under 42 CFR 435.562 identify the individuals they are about?",
         "Does a State's failure to send the outreach notice of 42 CFR 435.561 affect a denial or disenrollment for not "
         "meeting the requirement?",
+    ),
+    "the-other-letters-a-person-holds": (
+        "For the adult expansion group from 2027, which governs how often eligibility is renewed: the regulation's 12 "
+        "months or the statute's 6?",
+    ),
+    "what-follows-a-denial": (
+        "Are the 10 days of advance notice and of reinstatement, and the 90 days to ask for a hearing, calendar days?",
     ),
 }
 
@@ -4931,5 +4998,42 @@ START_HERE = {
         "preamble-says-cms-reviews-a-states-data-month-over-month-and-against-other-states",
         "preamble-says-cms-gives-reasonable-notice-and-opportunity-for-hearing-before-any-financial-withholding",
         "transcript-says-new-metrics-9-to-13-are-sub-metrics-of-renewal-outcomes-collected-original-and-updated",
+    ),
+    "the-other-letters-a-person-holds": (
+        "renewal-of-magi-based-eligibility-once-every-12-months",
+        "renewal-without-asking-when-the-agency-has-the-information",
+        "ex-parte-renewal-notice-gives-the-decision-and-asks-for-corrections",
+        "renewal-form-when-the-agency-cannot-renew-on-its-own-information",
+        "at-least-30-days-to-return-the-renewal-form",
+        "notice-of-the-renewal-decision-under-the-hearing-rules",
+        "reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form",
+        "all-bases-of-eligibility-considered-before-ineligibility-at-renewal",
+        "written-notice-of-every-decision-affecting-eligibility",
+        "adverse-action-notice-consistent-with-431-210",
+        "notice-on-the-magi-standard-gives-other-bases-of-eligibility",
+        "free-language-services-for-limited-english-proficient-individuals",
+        "free-auxiliary-aids-and-services-for-individuals-with-disabilities",
+        "choice-of-electronic-notices-or-regular-mail",
+        "mailed-notice-within-three-business-days-when-electronic-communication-fails",
+        "application-accepted-from-applicant-household-adult-representative-or-someone-acting-responsibly",
+        "application-accepted-online-by-telephone-by-mail-in-person-or-electronically",
+    ),
+    "what-follows-a-denial": (
+        "action-defined",
+        "date-of-action-defined",
+        "request-for-a-hearing-defined",
+        "notice-on-the-date-of-action-on-a-signed-statement",
+        "notice-on-the-date-of-action-when-mail-comes-back-with-no-forwarding-address",
+        "medicaid-continues-until-found-ineligible",
+        "hearing-request-may-be-dismissed-when-withdrawn",
+        "hearing-request-may-be-dismissed-on-a-missed-hearing-without-good-cause",
+        "person-may-see-the-case-file-and-the-agency-documents-before-and-at-the-hearing",
+        "person-may-bring-witnesses",
+        "person-may-establish-the-facts-and-present-an-argument",
+        "hearing-decision-rests-only-on-evidence-at-the-hearing",
+        "hearing-decided-ordinarily-within-90-days-of-the-request",
+        "written-notice-of-the-hearing-decision-and-of-further-review",
+        "corrective-payments-back-to-the-incorrect-action-when-the-person-wins",
+        "denial-for-not-meeting-the-requirement-counts-as-medicaid-eligibility-for-the-tax-credit",
     ),
 }

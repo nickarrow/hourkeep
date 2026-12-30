@@ -473,6 +473,11 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   reopens comments to 2027-01-22, as the docket and watch check during increment 2.5c's review read it; it corrects
   applicability paragraphs of the proposed 26 CFR 1.36B-1, 1.36B-2 and 1.36B-4 and changes no row. (Added 2026-12-23;
   full review 2026-12-23, corpus R3-13; Federal Register API, read 2026-12-23, not stored.)
+  Row also: `denial-for-not-meeting-the-requirement-counts-as-medicaid-eligibility-for-the-tax-credit`, increment 3b's
+  row on SSA 1902(xx)(7)(B), in the topic on what follows a denial, which deems a person denied for not meeting the
+  requirement eligible for Medicaid's minimum essential coverage for section 36B(c)(2)(B), and whose Recheck names the
+  IRS rule. (Added 2026-12-29; increment 3b; the review's red team; read in the row's Rule and Recheck in
+  docs/domain/community-engagement-extract.md.)
 - 2026-11-27: on a proposed timeline, updated draft language of 10 CCR 2505-10 8.100 is to be submitted to Colorado's
   Medical Services Board; the timeline then has an emergency rule reading at the Board's meeting of 2026-12-11, a
   proposed effective date of 2027-01-01 and permanent adoption 2027-02-12 (ledger L5-1, from an HCPF deck that is not
@@ -525,6 +530,15 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
 - 2034-10-01: 42 CFR 431.231(d) sunsets, and the paragraph says CMS will follow rulemaking procedures so that
   replacement policies take effect that day.
   Row: `reinstate-when-whereabouts-become-known`.
+  On the same day 42 CFR 431.213(d) and 435.907(d) sunset, and §§ 435.912 and 435.916 whole, as the interim final rule
+  prints them (docs/domain/cms-2454-ifc/2026-11094.xml:3413, :4179, :4226 and :4294). Rows also:
+  `notice-on-the-date-of-action-when-mail-comes-back-with-no-forwarding-address`,
+  `no-in-person-interview-for-a-magi-application`,
+  `eligibility-decided-within-90-days-on-disability-and-45-days-otherwise`, `reconsideration-after-disenrollment`, and
+  the 11 rows of the topic on the other letters a person holds from
+  `renewal-of-magi-based-eligibility-once-every-12-months` to `renewal-form-and-notice-accessible`. (Added 2026-12-29;
+  increment 3b; read in docs/domain/cms-2454-ifc/2026-11094.xml:3413, :4179, :4226 and :4294 and in the rows' Citations
+  in docs/domain/community-engagement-extract.md.)
 - 2026-12-10: comments close on SNAP's proposed rules 2026-22936, "Supplemental Nutrition Assistance Program:
   Reforming Categorical Eligibility", RIN 0584-AF10, published 2026-11-10, and 2026-22944, "Modification to Work
   Requirements for Able-Bodied Adults", RIN 0584-AF09, which changes the time limit's exceptions, both in 7 CFR 273.
@@ -834,6 +848,13 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   words, and no other row this item names changes; read in
   docs/domain/sources/govinfo/bills-119hr2347enr-2026-12-26.html:9876 to :9913 and
   docs/domain/sources/govinfo/billstatus-119hr2347-2026-12-26.xml:256 and :257.)
+  Event also: an Act amending 26 U.S.C. 36B(c)(2)(B) or 5000A(f)(1)(A), stored in the same edition, or a later edition
+  of the United States Code that shows one. Row:
+  `denial-for-not-meeting-the-requirement-counts-as-medicaid-eligibility-for-the-tax-credit`, whose Note reads
+  36B(c)(2)(B)(i) and 5000A(f)(1)(A)(ii) and whose Recheck names the amendment; Public Law 119-21 amends section 36B but
+  not its (c)(2), by a search of the stored law for "36B(c)", and no later law was searched for either. (Added
+  2026-12-29; increment 3b; the review's red team and its first fix check; read in
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html.)
 - The IRS's amounts for each taxable year that set the filing thresholds of 26 U.S.C. 6012(a)(1): the exemption amount,
   which (a)(1)(D)(ii) gives the meaning of 26 U.S.C. 151(d), and the standard deduction, basic standard deduction and
   additional standard deduction, which (a)(1)(D)(i) gives the meanings of 26 U.S.C. 63(c). Section 63 is stored, in
@@ -1316,6 +1337,9 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   (Added 2026-12-26; read in the manifest entries of the stored sections in docs/domain/sources/MANIFEST.json and in the
   rows' Recheck and Notes in docs/domain/community-engagement-extract.md; decision record 0036, which takes 2.5b's call
   19.)
+  Row also: `renewal-of-magi-based-eligibility-once-every-12-months`, increment 3b's row on 42 CFR 435.916(a)(1), whose
+  Note sets SSA 1902(e)(14)(L)(i) beside it and whose Recheck names the amendment last. (Added 2026-12-29; increment 3b;
+  the review's red team; read in the row's Recheck and Note in docs/domain/community-engagement-extract.md.)
 - A CMS model notice of noncompliance, which the research found none of (ledger L2-17, research L6 finding 1), or
   further CMS guidance. The seven rows
   for what the notice must say, from `notice-says-how-to-show-compliance` to
@@ -1361,6 +1385,8 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   and disenrollments.
   Such guidance on a notice in the period could change it (an inference). (Added 2026-12-22; read in the question's
   Raised in docs/domain/open-questions.md and in the row's Note in docs/domain/community-engagement-extract.md.)
+  Row also: `renewal-of-magi-based-eligibility-once-every-12-months`, increment 3b's row on 42 CFR 435.916(a)(1), whose
+  Recheck names such guidance. (Added 2026-12-29; increment 3b; the review's red team.)
 - A proposed rule changing 42 CFR 435.915, which CMS's bulletin of 2026-11-18 says CMS intends to propose to align the
   regulations with SSA 1902(a)(34), as Public Law 119-21 section 71112 amends it, and a final rule on it. The bulletin
   says that if a final rule on this topic is not effective before January 1, 2027, CMS anticipates that it would not
@@ -1867,6 +1893,25 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   docs/domain/cms-2454-ifc/2026-11094.xml:2392 and :2470, in
   docs/domain/sources/cms/sdis-elig-transcript-2026-11-20.txt:266 and its manifest entry, in the rows' Recheck in
   docs/domain/community-engagement-extract.md and in the question's Raised in docs/domain/open-questions.md.)
+- An amendment of a section increment 3b rows, or of the one a row's Note reads: 42 CFR 431.201, 431.205, 431.213,
+  431.214, 431.223, 431.242, 431.244, 431.245, 431.246, 435.905, 435.917, 435.918 and 435.930 on eCFR, stored as of
+  2026-12-23 in docs/domain/sources/ecfr/2026-12-23/, with 42 CFR 435.907 and 435.916 and 7 CFR 273.7, which increment
+  3a stored there; SSA 1902(xx)(7)(B), from the stored Public Law 119-21,
+  docs/domain/sources/govinfo/pub-l-119-21-2026-12-01.html:15690 to :15701; and 42 U.S.C. 1396b(m)(9)(D), section
+  1903(m)(9)(D) of the Act, stored as the 2024 Edition in
+  docs/domain/sources/govinfo/42-usc-1396b-2024-edition-2026-12-29.html, current through 2025-01-06. The rows on
+  §§ 435.907(d), 435.912 and 435.916 and on § 431.213(d) cite the interim final rule's printing, which the item on a
+  final rule or a further correction notice covers. Event: eCFR shows an amendment of one of the eCFR sections, or an
+  Act amends SSA 1902(xx)(7) or 1903(m)(9), or a later edition of the United States Code shows one. Rows: the 33 of the
+  topic on the other letters a person holds and the 26 of the topic on what follows a denial, each citing its section;
+  `snap-bars-quitting-or-cutting-work-below-30-hours-without-good-cause`, on 7 CFR 273.7; and
+  `state-may-not-use-an-mco-pihp-pahp-or-other-contractor-to-determine-compliance-unless-not-one-and-not-tied-to-one`,
+  whose Note reads section 1903(m)(9)(D). An amendment of 42 CFR 431.201 is also an event of the item on the open
+  questions that hold a working answer or an understanding, the last on this list, for "Are the 10 days of advance
+  notice and of reinstatement, and the 90 days to ask for a hearing, calendar days?" and "Is a notice of noncompliance
+  itself a notice of action under 42 CFR 431.210?", each narrowed by it on 2026-12-29. (Added 2026-12-29; increment 3b;
+  read in the manifest entries of the stored sections in docs/domain/sources/MANIFEST.json, in the rows' Citations in
+  docs/domain/community-engagement-extract.md and in docs/domain/open-questions.md.)
 - A published text, from CMS, a court or a state, that speaks to an open question holding a working answer or an
   understanding (decision record 0023). (Added 2026-12-26: a text from a state here means one from the person's own
   State, and it speaks only to that State's people; decision record 0036, which takes 2.10's call 6.)

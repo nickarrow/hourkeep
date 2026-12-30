@@ -30,7 +30,7 @@ Status: In progress, since 2026-10-17. What the epic changes and why, and the fo
 - [x] 2.5e Health coverage, dependent care and adoption assistance from an employer
 - [x] 2.5f Other exclusions from gross income, the rest of part III: meals, fringe benefits, cancelled debts and more
 - [x] 3a Retiring the old copies, and storing what the rows cite
-- [ ] 3b The other letters a person holds, and what follows a denial
+- [x] 3b The other letters a person holds, and what follows a denial
 - [ ] 4. Federal and Colorado facts
 - [ ] 5. The domain skill, complete
 
@@ -30925,9 +30925,12 @@ changes matched before and after both reviewers. Every check was made by an AI a
   - The other letters: 42 CFR 435.916(a)(1), on how often renewal comes, against the statute's 6 months; (a)(2), the
     renewal on information the agency has; (a)(3)(i), the prepopulated form and at least 30 days to respond; (e), the
     limits on what may be asked; (f), other bases before ineligibility; and (g), an accessible form. Its (a)(3)(iii),
-    the 90-day reconsideration, is rowed already. § 435.917(a), (b)(1)(i) and (iv)(D), (b)(2), (c) and (d), on decision
-    notices. § 435.905(b), on free language help and disability access. § 435.918, on electronic notices and a mailed
-    copy when one fails. § 435.907(a) and (d), on how a person applies and sends, and no interview.
+    the 90-day reconsideration, for a termination for not returning the renewal form. (Corrected 2026-12-30: said "Its
+    (a)(3)(iii), the 90-day reconsideration, is rowed already."; reconsideration-after-disenrollment takes only the
+    period § 435.558(f) refers to; the review of increment 3b, cold reader B1.) § 435.917(a), (b)(1)(i) and (iv)(D),
+    (b)(2), (c) and (d), on decision notices. § 435.905(b), on free language help and disability access. § 435.918, on
+    electronic notices and a mailed copy when one fails. § 435.907(a) and (d), on how a person applies and sends, and no
+    interview.
   - What follows a denial: 42 CFR 431.201's action, date of action, request for a hearing and send; § 431.213, the
     exceptions to advance notice that can reach a case under the requirement, above all (d), mail returned with no
     forwarding address; § 431.214, the 5 days; § 435.930(b), coverage until a person is found ineligible;
@@ -31006,6 +31009,202 @@ of a listed section is named in a row's Note; for 7 CFR 273.7, a Note naming the
 Nothing beyond decision record 0037, unless the inventory passes 64 rows or a topic file would pass 800 lines, when a
 decision record comes first. (Added 2026-12-29; decision record 0037.)
 
+### Done, 2026-12-30
+
+In plain words. Increment 3b adds the rules for the other letters a person holds and for what follows a denial, as
+decision record 0037 sets out, and so completes increment 3. The other letters: renewal, with its form, the form's 30
+days and the 90 days to send it after coverage ends; what the notice of any eligibility decision must say; free language
+help and disability access; notices sent electronically; and how a person applies. What follows a denial: the words the
+hearing rules use, when a notice may come with less than 10 days, coverage until a person is found ineligible, a
+person's rights at a hearing, the decision and what follows it, and the premium tax credit after a denial for not
+meeting the requirement. One SNAP row joins the topic on who the requirement applies to. It also corrects the Notes and
+files these rows made untrue.
+For the owner, a reading route: his calls first, under "The owner's calls" at the end; then the judgment calls; the rest
+is the record.
+What changed, counted by script against 56c091e:
+- Sources: 234 before, 248 after. Stored: eCFR's text of 2026-12-23 of 42 CFR 431.201, 431.205, 431.213, 431.214,
+  431.223, 431.242, 431.244, 431.245, 431.246, 435.905, 435.917, 435.918 and 435.930, in
+  `docs/domain/sources/ecfr/2026-12-23/`, and 42 U.S.C. 1396b, section 1903 of the Act, from the 2024 Edition, as
+  `docs/domain/sources/govinfo/42-usc-1396b-2024-edition-2026-12-29.html`. Each new manifest entry sits in path order
+  among its neighbours. Six pairs of main's entries are out of path order, which the Formats ask for and the checker
+  does not check, and they are left: 34 CFR 99.5 and 99.30, 42 CFR 435.956 and 435.945, 42 CFR 438.2 and 28 CFR 35.130,
+  42 CFR 435.916 and 435.110, 42 U.S.C. 909 and 1396c, and Public Laws 119-21 and 119-111.
+- Rows: 978 before, 1038 after, 60 new: 33 under `## The other letters a person holds`, 26 under `## What follows a
+  denial`, and `snap-bars-quitting-or-cutting-work-below-30-hours-without-good-cause` in the topic on who the
+  requirement applies to, which now holds 65 rows. 47 landed rows changed in a Note, each with a dated Corrected field:
+  45 where a Note called a section 3b stores not stored or not read, or left a provision 3b rows to increment 3 (48
+  places); the row on 42 CFR 438.58(b), whose Note now reads section 1903(m)(9)(D); and
+  `states-should-keep-applications-and-renewals-timely`, which said 42 U.S.C. 1396b is not stored.
+- Topic files: 21 before, 23 after, `the-other-letters-a-person-holds.md` (128 lines) and `what-follows-a-denial.md`
+  (110 lines), both linked in `SKILL.md`; the SNAP item joins `who-the-requirement-applies-to.md` (307 lines). Rewritten
+  to match their rows: two items and the group prose under `## Hearing rights and the notice of action` and `## Keeping
+  coverage during an appeal` in `notices-and-fair-hearings.md`, one item in `renewals-every-6-months.md`, and the
+  opening of `outreach-about-the-requirement.md`. The prose carries dated marks; the items carry none, as no item on
+  main does, and their rows carry the Corrected fields.
+- Open questions: 115 before and after. Two that named 42 CFR 431.201 as unread are narrowed by it, "Are the 10 days of
+  advance notice and of reinstatement, and the 90 days to ask for a hearing, calendar days?" and "Is a notice of
+  noncompliance itself a notice of action under 42 CFR 431.210?": each loses the reason "the answer may be in a
+  provision the corpus has not stored", with a dated mark, as one question did on 2026-12-09, and gains a Source field
+  and a Narrowed sentence, and its Summary is revised to match, with no mark, since decision record 0028 has plain
+  fields follow their fields. Their Raised fields name date-of-action-defined and action-defined, and the question on 12
+  or 6 months names renewal-of-magi-based-eligibility-once-every-12-months.
+- Review pages: 24 before, 26 after. Each new page has an orientation, its open question and its start-here rows; the
+  outreach page's orientation, paragraph 13, is corrected with a comment mark.
+- Elsewhere: the federal fact for advance-notice-at-least-10-days; `docs/design.md`'s "The letter", which called the
+  other letters a later topic; the epic design's topic-title sentence; the watch list, with an item for the sections 3b
+  rows and rows added to the items on the 2034-10-01 sunsets, the IRS proposed rule at 91 FR 65494, amendments of the
+  provisions Public Law 119-21 adds to the Act, CMS guidance on renewals and 26 U.S.C. 36B; and this plan's 3b list,
+  which said the 90-day reconsideration was rowed already, and increment 4's Delivers, which gains Colorado's 8.057.6.
+The inventory was drafted with the rows, not before the first row as the plan's first Delivers item asks. The docket and
+watch check ended at 22:56:43 UTC on 2026-12-29, the first rows were drafted at 22:56:53, built into the extract at
+23:02:00, and the first script check that every paragraph is rowed or named ran at 23:13:01. The 64-row and 800-line
+stops were checked after the rows existed, and both held: 60 rows, and files of 128 and 110 lines. Every paragraph the
+plan's 3b list names has a row but one, § 435.911(c)(4), the sunset of § 435.911(c), dropped as changing no step a
+person takes and named in the Note of all-bases-of-eligibility-considered-before-ineligibility-at-renewal. Two rows go
+past the list. § 435.916(a)(3)(iii), the 90 days to send a renewal form after coverage ends, which the list called rowed
+already, though reconsideration-after-disenrollment takes from it only the period § 435.558(f) uses. § 431.213(c),
+admission to an institution where a person is ineligible under the plan for further services, which the inventory first
+named in a Note as on institutions; the review showed it can reach a person subject to the requirement, as the four
+exceptions rowed do, and whether it reaches a person entering a jail or prison turns on the State plan. Each other
+paragraph of a listed section is named in a row's Note; §§ 431.222, 431.224, 431.232, 431.233, 431.240 and 431.241(a),
+and 42 U.S.C. 1396u-2(a)(1)(B)(i), are named and not stored. §§ 435.918 and 435.905(b) are rowed whole, as the list
+names them, and three of their rows change a person's step less than the rest:
+told-of-the-right-to-change-back-to-regular-mail, people-told-of-language-services-and-accessible-information and
+notice-posted-to-the-electronic-account-within-1-business-day.
+The rows where a wrong answer costs a person most, from which each new page takes its start-here rows under decision
+record 0036; this list is the plan line each comes from, and with fewer than 20 a page, every row listed is on its page.
+First, under decision record 0006's rule,
+denial-for-not-meeting-the-requirement-counts-as-medicaid-eligibility-for-the-tax-credit, the row on research ledger
+finding L1-9, which the ledger rates dangerous. Then, by topic file group, in the file's order:
+- The other letters a person holds, 17. Renewal letters and forms:
+  renewal-of-magi-based-eligibility-once-every-12-months, renewal-without-asking-when-the-agency-has-the-information,
+  ex-parte-renewal-notice-gives-the-decision-and-asks-for-corrections,
+  renewal-form-when-the-agency-cannot-renew-on-its-own-information, at-least-30-days-to-return-the-renewal-form,
+  notice-of-the-renewal-decision-under-the-hearing-rules,
+  reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form and
+  all-bases-of-eligibility-considered-before-ineligibility-at-renewal. The notice of a decision:
+  written-notice-of-every-decision-affecting-eligibility, adverse-action-notice-consistent-with-431-210 and
+  notice-on-the-magi-standard-gives-other-bases-of-eligibility. Language help and disability access:
+  free-language-services-for-limited-english-proficient-individuals and
+  free-auxiliary-aids-and-services-for-individuals-with-disabilities. Notices sent electronically:
+  choice-of-electronic-notices-or-regular-mail and
+  mailed-notice-within-three-business-days-when-electronic-communication-fails. How a person applies and sends
+  information: application-accepted-from-applicant-household-adult-representative-or-someone-acting-responsibly and
+  application-accepted-online-by-telephone-by-mail-in-person-or-electronically.
+- What follows a denial, 16. The words the hearing rules use: action-defined, date-of-action-defined and
+  request-for-a-hearing-defined. When a notice may come with less than 10 days:
+  notice-on-the-date-of-action-on-a-signed-statement and
+  notice-on-the-date-of-action-when-mail-comes-back-with-no-forwarding-address. Coverage until a person is found
+  ineligible, and the time to decide an application: medicaid-continues-until-found-ineligible. The hearing:
+  hearing-request-may-be-dismissed-when-withdrawn,
+  hearing-request-may-be-dismissed-on-a-missed-hearing-without-good-cause,
+  person-may-see-the-case-file-and-the-agency-documents-before-and-at-the-hearing, person-may-bring-witnesses and
+  person-may-establish-the-facts-and-present-an-argument. The hearing decision:
+  hearing-decision-rests-only-on-evidence-at-the-hearing, hearing-decided-ordinarily-within-90-days-of-the-request,
+  written-notice-of-the-hearing-decision-and-of-further-review and
+  corrective-payments-back-to-the-incorrect-action-when-the-person-wins. The premium tax credit after a denial: the row
+  named first.
+Section 1903(m)(9)(D) of the Act, stored now, read against 42 CFR 438.58(b), as this plan's 2.6b section left to
+increment 3: its other specified entity is a PIHP and a PAHP as 42 CFR 438.2 defines them, the definitions the preamble
+gives the regulation's terms, and its managed care entity is a medicaid managed care organization described in 42
+U.S.C. 1396u-2(a)(1)(B)(i), which is not stored. The stored text shows three differences of wording: the statute's
+Medicaid managed care entity where (m)(9)(D)(i) defines a managed care entity; § 1396b(m)(1)(A)'s organization, defined
+with no risk contract, where § 438.2's MCO has or seeks a comprehensive risk contract; and "the contractor" where the
+regulation says "the entity is not, and". None shows a difference in whom the bar reaches, and no open question is
+raised; the owner's calls hold it.
+The docket and watch check, a scoped one run by an AI agent from 22:48:59 to 22:56:43 UTC on 2026-12-29, before the
+rows, found nothing new since the full check that ended at 20:57:34: no entry in Taylor v. Kennedy after 90 or in
+Massachusetts v. Oz after 154, no First or Fourth Circuit docket, no Federal Register document amending a section 3b
+rows, the eCFR's latest amendment of each before the stock-take's copies of 2026-12-22, no new Public Law, and no change
+on the three medicaid.gov pages it reads. Since then, the review against the sources found no amendment of §§ 435.905,
+435.917 or 435.918 published after 2026-12-23, and the red team read SNAP's proposed rule 2026-22944, which amends 7 CFR
+273.24 and not 273.7. TD 10062 stays as the owner left it. It stands for edits begun by 2026-12-30T10:48Z.
+Review, the full fan-out, all by AI agents, two at a time on two model families, each against its own source, then two
+fix checks; each finding was opened in the file before it was acted on.
+- Against the sources, part A (the other letters, the SNAP row and section 1903(m)(9)(D)), Claude Opus 5.5: 1 blocking,
+  3 should fix and 10 notes. Fixed: the State election of combined-eligibility-notice-can-give-the-notice, which said
+  yes, is no, since § 435.917(d) gives the State no choice; the Notes of the rows on a posted notice and on the notice
+  under the MAGI standard, and the renewal decision's Rule, which lacked its condition; and 9 of the notes. Not taken:
+  the statute's start date in the renewal group's prose, which picks no side either way. It found all 65 quotes on their
+  lines and no amendment of §§ 435.905, 435.917 or 435.918 published after 2026-12-23.
+- Against the sources, part B (what follows a denial, the corrected Notes and the open questions), GPT-5.6 Sol: 2
+  blocking and 4 should fix, all fixed: the notices file called the 5-day notice required, where § 431.214 permits it;
+  the denial orientation said the tax-credit deeming makes a person eligible for Medicaid; six items dropped words their
+  rows carry; action-defined's Rule left out two inclusions; the § 435.912 Note named "the rest" of the section, not
+  each paragraph; and the narrowed questions lacked Source fields.
+- Against the mechanism, the checker, the generator and the Formats, GPT-5.6 Sol: 1 blocking and 2 should fix. Fixed: a
+  Note counted § 431.244(f)(1)(ii), which has a row, among the paragraphs without one; and a Corrected field quoted an
+  unbalanced span. Taken in part: the new manifest entries are in path order, and main's six older pairs out of order
+  are left. It found that the pages render as the generator builds them and that no test needs changing.
+- Red team, against this plan and decision record 0037, Claude Opus 5.5: 0 blocking, 6 should fix and 8 notes. Fixed:
+  § 431.213(c) rowed; the expedited hearing's time named in the 90-day row's Note; the § 431.223 rows' defaults; the
+  Note that said 42 U.S.C. 1396b is not stored; two rows named under three watch items; and this entry's record of the
+  inventory, the drop and the unstored sections of subpart E. Of the notes, the start-here additions and the watch on 26
+  U.S.C. 36B were taken; the three rows that change a step less stay, since the list names their sections whole; Notes
+  that say a section "was not read for this row" with no pointer are true and left; § 435.911(c)'s sunset was not added
+  for consider-all-other-bases-before-denial, which cites § 435.558(d)(1); and § 435.916(a)(3)(iv) and (d)(1)(i) are
+  among the owner's calls.
+- Cold, as a policy expert reading the pages and as a session answering six questions from the skill, Claude Opus 5.5: 1
+  blocking, 7 should fix and notes. Fixed: § 435.916(a)(3)(iii) had no row of its own; three items still said a section
+  was not covered or not stored; the heading "Coverage while the agency decides"; the tax-credit item now says there is
+  no credit for that month; the missed-hearing item, with Colorado's 8.057.6; section 71102's moratorium named; and a
+  denial at application is not an action. Rejected: the State election's yes read as a plan election, which is the
+  Formats' form; that no row makes a notice's effective date the date of action, still true; the gloss on MAGI-based
+  income, which the open question's summary uses; whether the renewal form's 30 days are calendar days, not raised,
+  since the printed date comes first; and the README's undefined words, not 3b's.
+- Do it, in a scratch clone, GPT-5.6 Sol: 0 blocking and 1 should fix, this entry, then absent. Both suites passed, 651
+  tests each, both checkers exited 0, a rebuild changed no page, every pointer, count and hash held, and GovInfo's copy
+  of 42 U.S.C. 1396b came back byte for byte.
+- Fix check against the sources, GPT-5.6 Sol: 1 blocking and 2 should fix, all fixed: the § 431.213(c) row's Note named
+  a jail or a prison as such an institution where the paragraph names none, and now gives CMS's letter SHO 16-007 and
+  says it turns on the State plan; the expedited hearing's 7 working days "may" apply, since the date in § 435.1200(i)
+  is not stored; and the 36B watch item gained an event of its own. It confirmed the other fixes and the 60 rows.
+- Fix check as the reader and against the mechanism, Claude Opus 5.5: 0 blocking, 4 should fix and 7 notes, all taken:
+  coverage during an appeal also turns on reinstatement after the date of action; the renewal item and its row's Note
+  said the preamble does not speak of the period's end, where it does; `SKILL.md`'s topic line still said "coverage
+  while the agency decides"; good cause in Colorado is the Administrative Law Judge's, on a letter; and seven smaller
+  wordings, this plan's two marks among them.
+No blocking or should-fix finding was rejected outright; the notes not taken are named above, each with its reason.
+Judgment calls made without asking: the inventory drafted with the rows, above; § 435.916(a)(3)(iii) and § 431.213(c)
+rowed past the plan's list, after review; the State elections yes of the § 431.213 rows, the § 431.214 row, the two
+§ 431.223 rows and the 90-day reconsideration, each where the paragraph says the agency may or lets the State elect a
+longer period, the § 431.223 rows naming no default; an orientation, its open question and start-here rows for each new
+page, which decision record 0036 leaves open, and 17 and 16 start-here rows, which the cold reader found long for a
+reviewer with little time, under 0036's cap of 20; §§ 431.222, 431.224, 431.232, 431.233, 431.240 and 431.241(a) left
+unstored, where the plan's item on subpart E says "stored as eCFR XML" and its mark of 2026-12-29 limits only the rows;
+42 U.S.C. 1396u-2 left unstored, so section 1903(m)(9)(D)'s managed care entity is read as far as § 1396b holds it; the
+reason "the answer may be in a provision the corpus has not stored" taken out of two questions, and their Summaries
+revised with no mark; the two new topic files laid out with no blank lines, as most topic files are; three items
+rewritten to match their rows with no mark, since the checker bars a number an item's row lacks and no item on main
+carries a mark, their old words being "The notice of noncompliance must be provided in a manner consistent with the
+general notice rule the regulation cross-refers to, which the extract does not yet cover.", "A notice of noncompliance
+sent electronically must comply with the electronic notice rule the regulation cross-refers to, which the extract does
+not yet cover." and "an inference, since the regulation the preamble cites is not stored:"; `SKILL.md`'s description
+left as it is, at 1013 of 1024 characters, since it already names the letters, appeals and fair hearings and the 2027
+renewal changes, and increments 2.8a and 2.8c added no words to it either; "named, and not rowed, in increment 3b under
+decision record 0037" as the words for a paragraph 3b does not row; the topic on who the requirement applies to at 65
+rows, reading the 64 of decision records 0006 and 0015 as a stop on an increment's inventory, as the topics on notices
+(66), exceptions for a month (96) and household income (68) already pass it; main's six manifest pairs out of path order
+left; Colorado's 8.057.6 quoted in two Notes and left to increment 4's facts, with a mark in its Delivers; whether the
+renewal form's 30 days and the reconsideration's 90 are calendar days, not raised as an open question, since the printed
+date comes first; and whether § 435.917(c) reaches a denial for not meeting the requirement, which the row's Note says
+no stored line says, with no question raised.
+The owner's calls:
+- The push. Main will hold this commit, not yet on GitHub. Recommend pushing it, then checking GitHub's run.
+- Section 1903(m)(9)(D) against 42 CFR 438.58(b), which this plan's item of 2026-12-19 asks to raise as a question if
+  they differ. The stored text differs in wording, not in whom the bar reaches, and in every reading a person's step is
+  the same: answer the agency and ask it for a hearing. Recommend no open question.
+- A small fix after this lands, on its own branch, with a review sized to it: one row for § 435.916(a)(3)(iv), that
+  renewal may not require an in-person interview, burdensome, since the same bar at application is rowed and renewals
+  come every 6 months from 2027 (decision record 0037's review dropped it from the list as outside the stock-take's band
+  2); a sentence in the Note of review-period-on-becoming-applicable-after-change-in-circumstances on
+  § 435.916(d)(1)(i), under which the agency may ask between renewals only for information about the change; and the
+  manifest sorted by path, as the Formats ask. Recommend all three.
+Checks: both checkers exit 0 under Python 3.9.6 and 3.14.6 (1038 rows, 248 sources, 1038 skill items, 3 accepted
+warnings), and 651 tests pass under both, on runs begun after the last edit to a file they read, whose times the commit
+message gives; the edits since are to this entry, which neither reads. The do-it reviewer's clone matched the checkout's
+snapshot before and after its run, and the checkout showed only the expected files. Every check was made by an AI agent.
+
 ## 4. Federal and Colorado facts
 
 (Added 2026-12-29: increment 4 comes after Colorado adopts its rule; decision record 0037.)
@@ -31031,6 +31230,10 @@ reports Colorado as seeking the hold harmless period, citing an Axios report of 
 requesting a good faith effort exemption, in the multi-state request. Both are leads for Colorado's facts, each
 checked against Colorado's own sources before a fact rests on it. HCPF's two pages on the requirement are dated
 2026-11-18, as the skill's watch list records from a reading of 2026-12-01. (Added 2026-12-01; decision record 0017.)
+(Added 2026-12-30: the facts also take Colorado's 10 CCR 2505-10 8.057.6, on denying or dismissing a request for a
+hearing, what good cause means and the 10 calendar days to explain a missed hearing, stored in
+docs/domain/sources/colorado/10-ccr-2505-10-8.000-effective-2026-07-10.txt from line 2947, which the Notes of increment
+3b's rows on 42 CFR 431.223 quote and leave to the state facts; the review of increment 3b, cold reader S4 and Q6.)
 
 Every Colorado fact marked `not published` or `inferred`, those increments 2.1 to 2.8 wrote included, is rechecked
 against every Colorado source this increment stores, and its note gains the recheck's date and result. A fact a newly

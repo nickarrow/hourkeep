@@ -255,6 +255,9 @@ record 0023.)
 - The preamble says the State need not confirm compliance with SNAP's work rules, and being not exempt from the
   general work requirement, the time limit work requirement, or both is enough.
   [snap-exclusion-covers-general-and-time-limit-work-requirements] Preamble to 42 CFR 435.554(c)(7); 91 FR 33377
+- SNAP's own rule has a household member who is not exempt keep from quitting a job of 30 hours a week or more, or
+  cutting work below 30 hours a week, voluntarily and without good cause, as 7 CFR 273.7(j) sets out.
+  [snap-bars-quitting-or-cutting-work-below-30-hours-without-good-cause] 7 CFR 273.7(a)(1), (a)(1)(vii); eCFR 2026-12-23
 - Someone participating in a drug addiction or alcoholic treatment and rehabilitation program, as the Food and
   Nutrition Act of 2008 defines one, is a specified excluded individual. A state may set a minimum time commitment
   for participation; name whether it has. [treatment-program-participant-excluded] 42 CFR 435.554(c)(8);

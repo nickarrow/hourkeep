@@ -56,7 +56,7 @@
       "value": "The State or local agency must send a notice at least 10 days before the date of action, except as permitted under §§ 431.213 and 431.214",
       "counts_from": "the date of action, counted backward",
       "status": "known",
-      "note": "The exceptions are 42 CFR 431.213 and 431.214. Of those, only 431.213(d) is stored, in the June 3 printing, and it was not read for this fact; 431.214, and 431.201, which defines the date of action, are not stored. The section does not say whether the 10 days are calendar days; that is an open question. The eCFR XML prints no date of its own; the eCFR date is in the citation. Whether an exception applies to a person is the agency's determination.",
+      "note": "The exceptions are 42 CFR 431.213 and 431.214. Both are stored, in eCFR's text of 2026-12-23, and rowed in the topic on what follows a denial, 431.213 in its (a) to (e) only, and 431.201, which defines the date of action, is date-of-action-defined there; none was read for this fact. (Corrected 2026-12-29: said \"Of those, only 431.213(d) is stored, in the June 3 printing, and it was not read for this fact; 431.214, and 431.201, which defines the date of action, are not stored.\"; increment 3b stored them; decision record 0037.) The section does not say whether the 10 days are calendar days; that is an open question. The eCFR XML prints no date of its own; the eCFR date is in the citation. Whether an exception applies to a person is the agency's determination.",
       "citation": "42 CFR 431.211; eCFR 2026-10-15",
       "sources": [
         {

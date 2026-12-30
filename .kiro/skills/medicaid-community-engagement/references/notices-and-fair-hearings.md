@@ -124,12 +124,13 @@ stored source says which choice for checks between renewals applies, which is an
 - In a state that has elected the short-term hardship exception, the notice of noncompliance must include the
   information about short-term hardship events the regulation describes.
   [notice-gives-hardship-information-where-elected] 42 CFR 435.558(c)(1)(vii); 91 FR 39031
-- The notice of noncompliance must be provided in a manner consistent with the general notice rule the regulation
-  cross-refers to, which the extract does not yet cover.
-  [notice-follows-section-435-905b] 42 CFR 435.558(c)(2); 91 FR 39031
-- A notice of noncompliance sent electronically must comply with the electronic notice rule the regulation
-  cross-refers to, which the extract does not yet cover.
-  [electronic-notice-follows-section-435-918b] 42 CFR 435.558(c)(3); 91 FR 39031
+- The notice of noncompliance must be provided in a manner consistent with the plain language and accessibility rule the
+  regulation cross-refers to, § 435.905(b), in program-information-in-plain-language-accessible-and-timely and the three
+  rows after it, in the topic on the other letters a person holds. [notice-follows-section-435-905b] 42 CFR
+  435.558(c)(2); 91 FR 39031
+- A notice of noncompliance sent electronically must comply with the electronic notice rule the regulation cross-refers
+  to, § 435.918(b), in electronic-election-confirmed-by-regular-mail and the five rows after it, in the topic on the
+  other letters a person holds. [electronic-notice-follows-section-435-918b] 42 CFR 435.558(c)(3); 91 FR 39031
 
 ## The 30 days to answer a notice of noncompliance
 
@@ -249,14 +250,20 @@ docs/domain/sources/federal-register/C1-2026-11094.xml:191.)
 
 ## Hearing rights and the notice of action
 
-Some items below and in Keeping coverage during an appeal, from 42 CFR 431.211, 431.230 and 431.231, depend on
-sections the corpus has not read. The rules in these items are stored and were read. What is missing is the
-definition of the date of action, in 42 CFR 431.201, and the exceptions to the 10 days of advance notice
-[advance-notice-at-least-10-days], in 42 CFR 431.213 and 431.214; the 5-day notice is the one required under 42 CFR
-431.214. A notice of action has to state the date the action takes effect
-[notice-of-action-states-action-and-effective-date], but the corpus has not confirmed that this is the date of action
-42 CFR 431.201 defines, and it cannot say when either exception applies. When an answer turns on the date of action
-or on an exception, say so, point the person to the dates on their own notice, and name the agency as the one to ask.
+Some items below and in Keeping coverage during an appeal, from 42 CFR 431.211, 431.230 and 431.231, use the date of
+action, which 42 CFR 431.201 defines as the intended date on which a termination, suspension, reduction, transfer or
+discharge becomes effective [date-of-action-defined]. The exceptions to the 10 days of advance notice
+[advance-notice-at-least-10-days] are in 42 CFR 431.213 and 431.214, in the topic on what follows a denial; the 5-day
+notice is the one 42 CFR 431.214 permits [advance-notice-may-be-5-days-on-probable-fraud]. A notice of action has to
+state the date the action takes effect [notice-of-action-states-action-and-effective-date], and no row says that this is
+the date of action 42 CFR 431.201 defines. Whether an exception applies to a person is the agency's determination. When
+an answer turns on the date of action or on an exception, say so, point the person to the dates on their own notice, and
+name the agency as the one to ask. (Corrected 2026-12-29: said "depend on sections the corpus has not read. The rules in
+these items are stored and were read. What is missing is the definition of the date of action, in 42 CFR 431.201, and
+the exceptions to the 10 days of advance notice [advance-notice-at-least-10-days], in 42 CFR 431.213 and 431.214; the
+5-day notice is the one required under 42 CFR 431.214." and "but the corpus has not confirmed that this is the date of
+action 42 CFR 431.201 defines, and it cannot say when either exception applies."; increment 3b stored §§ 431.201,
+431.213 and 431.214; decision record 0037.)
 
 - The agency must issue and publicize its hearing procedures.
   [publicize-hearing-procedures] 42 CFR 431.206(a); eCFR 2026-10-15
@@ -322,8 +329,9 @@ or on an exception, say so, point the person to the dates on their own notice, a
 
 ## Keeping coverage during an appeal
 
-The items here that use the date of action or the 5-day notice depend on sections the corpus has not read, which
-the paragraph at the start of Hearing rights and the notice of action explains.
+The items here that use the date of action or the 5-day notice rest on 42 CFR 431.201 and 431.214, which the paragraph
+at the start of Hearing rights and the notice of action explains. (Corrected 2026-12-29: said "depend on sections the
+corpus has not read, which"; increment 3b stored them; decision record 0037.)
 
 Two sources conflict here. Colorado's rule reinstates a member's services back to the date of action and continues them
 until a final agency decision after the hearing "Where the member requests a hearing not more than ten (10) days after

@@ -135,6 +135,14 @@ cross-check.
 - [What states report to CMS](references/what-states-report-to-cms.md): the data each state must send CMS on people who
   apply for and get Medicaid, including those subject to the requirement, how good the data must be, and what CMS may do
   when they fall short or show a problem, such as requiring more outreach notices. Read it before answering those.
+- [The other letters a person holds](references/the-other-letters-a-person-holds.md): the letters and forms
+  besides a notice of noncompliance: renewal forms and renewal notices, what any notice of an eligibility decision must
+  say, free language help and disability access, notices sent electronically, and how a person applies and sends
+  information. Read it before answering those.
+- [What follows a denial](references/what-follows-a-denial.md): what the hearing rules' words mean, when a notice may
+  come with less than 10 days, coverage until a person is found ineligible, a person's rights at a fair hearing, the hearing
+  decision and what follows it, and the premium tax credit after a denial for not meeting the requirement. Read it
+  before answering those.
 
 ## Precedence
 

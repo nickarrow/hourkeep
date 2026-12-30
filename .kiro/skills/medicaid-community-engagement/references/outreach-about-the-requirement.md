@@ -23,11 +23,14 @@ section 1902(xx)(8) of the Act, which has no row of its own. (Corrected 2026-12-
 decision record 0037.) Its (a) brings in § 435.119, the adult group, and
 demonstration projects under section 1115(a)(2) of the Act with § 435.4's minimum essential coverage, and its (b) brings
 in other sections, each rowed in the topic its row's Note names or to be rowed by a later increment. § 435.1200(f), on
-the State's website, and § 435.905(a) are not stored, and no row quotes them. Nor are § 435.905(b), on accessibility
-and plain language, § 435.917, on eligibility determination notices, and § 435.918, on electronic notices, which (c)
-to (e) name and whose rows are increment 3's. Paragraphs (c) to (e) also bring in §§ 435.551, 435.553, 435.554, 435.555
-and 435.556(a)(2), each rowed in the topic its row's Note names, and § 438.2's definitions of the entities (e)(2) names,
-quoted in that row's Note, since whether an entity is one of them is a fact the State's contracts with it fix.
+the State's website, is not stored, § 435.905(a) has no row, and no row here quotes either. § 435.905(b), on
+accessibility and plain language, § 435.917, on eligibility determination notices, and § 435.918, on electronic notices,
+which (c) to (e) name, are rowed in the topic on the other letters a person holds. (Corrected 2026-12-29: said
+"§ 435.1200(f), on the State's website, and § 435.905(a) are not stored, and no row quotes them. Nor are" and "which (c)
+to (e) name and whose rows are increment 3's."; increment 3b stored §§ 435.905, 435.917 and 435.918; decision record
+0037.) Paragraphs (c) to (e) also bring in §§ 435.551, 435.553, 435.554, 435.555 and 435.556(a)(2), each rowed in the
+topic its row's Note names, and § 438.2's definitions of the entities (e)(2) names, quoted in that row's Note, since
+whether an entity is one of them is a fact the State's contracts with it fix.
 The deck's slide and the bulletin name the requirement, and the bulletin came before the rule. The bulletin says
 "applicable individuals", the statute's group, and so does the slide under its heading "Statutory Requirement"; under
 "Additional Details" the slide says all individuals enrolled in the adult group or an applicable section 1115

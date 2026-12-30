@@ -572,9 +572,11 @@ state's data sources and its verification plan and on how each activity and excl
 for two more, on outreach about the requirement and on what states report to CMS, decision record 0033 for the
 sixteenth, on what else counts as income, decision record 0034 for the seventeenth, on pay put into a retirement
 plan, the owner's answer on 2.5e's D1 of 2026-12-24, recorded in the plan's 2.5e section, for the eighteenth, on
-health coverage, dependent care and adoption assistance from an employer, and decision record 0035 for the nineteenth,
+health coverage, dependent care and adoption assistance from an employer, decision record 0035 for the nineteenth,
 twentieth and twenty-first, on other exclusions from gross income, on death benefits, injury payments and disaster
-relief, and on more exclusions from gross income, cannot drift between the two.
+relief, and on more exclusions from gross income, and the plan's 3b section, under decision record 0037, for the
+twenty-second and twenty-third, on the other letters a person holds and on what follows a denial, cannot drift between
+the two.
 (Corrected 2026-12-04: said "which decision record 0006 sets"; decision record 0019; fix check 2026-12-04,
 FC-O-6.) (Corrected 2026-12-13: said "which decision record 0006 sets for eight topics and decision record 0019 for the
 ninth, on renewals every 6 months,"; decision record 0020.) (Corrected 2026-12-14: said "which decision record 0006 sets
@@ -590,6 +592,9 @@ decision record 0034.) (Corrected 2026-12-24: said "and decision record 0034 for
 retirement plan,"; the owner's answer on 2.5e's D1 of 2026-12-24.) (Corrected 2026-12-25: said "and the owner's answer
 on 2.5e's D1 of 2026-12-24, recorded in the plan's 2.5e section, for the eighteenth, on health coverage, dependent care
 and adoption assistance from an employer,"; decision record 0035.)
+(Corrected 2026-12-29: said "and decision record 0035 for the nineteenth, twentieth and twenty-first, on other
+exclusions from gross income, on death benefits, injury payments and disaster relief, and on more exclusions from gross
+income,"; decision record 0037.)
 No two topic files share a title.
 Every `.md` file directly in `references/` is linked from `## Topics`, and every link there names a file that exists.
 `## Topics` links the topic files in the order of the extract's `##` headings. (Added 2026-12-27; decision record 0036,

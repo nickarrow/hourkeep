@@ -36,6 +36,8 @@ One row helps. If you have a few minutes, start with these rows:
 - [How each activity and exclusion is verified: start here](how-each-activity-and-exclusion-is-verified.md#start-here)
 - [Outreach about the requirement: start here](outreach-about-the-requirement.md#start-here)
 - [What states report to CMS: start here](what-states-report-to-cms.md#start-here)
+- [The other letters a person holds: start here](the-other-letters-a-person-holds.md#start-here)
+- [What follows a denial: start here](what-follows-a-denial.md#start-here)
 
 For each row, check three things:
 
@@ -114,5 +116,7 @@ HourKeep is not part of any government. It cannot see or change anyone's Medicai
 - [How each activity and exclusion is verified](how-each-activity-and-exclusion-is-verified.md)
 - [Outreach about the requirement](outreach-about-the-requirement.md)
 - [What states report to CMS](what-states-report-to-cms.md)
+- [The other letters a person holds](the-other-letters-a-person-holds.md)
+- [What follows a denial](what-follows-a-denial.md)
 - [Open questions](open-questions.md)
 - [State facts](state-facts.md)
