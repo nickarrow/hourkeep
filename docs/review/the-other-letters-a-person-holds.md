@@ -8,9 +8,9 @@ This page holds the rules for the other letters and forms a person gets, besides
 
 Its rows come from five sections of 42 CFR part 435. They are § 435.916, on renewal, and § 435.917, on the notice of a decision. They are also § 435.905(b), on language help and disability access, § 435.918, on notices sent electronically, and § 435.907, on how a person applies. Each paragraph of these sections with no row is named in a row's Note. The interim final rule restores §§ 435.907 and 435.916 as they stood before the 2024 eligibility and enrollment rule. Section 71102 of Public Law 119-21 bars enforcing that rule's changes to them until October 1, 2034.
 
-At renewal the agency must renew a person without asking them for anything when the reliable information it has is enough. When it is not, it sends a renewal form. The person has at least 30 days from the form's date to answer. That is [renewal-without-asking-when-the-agency-has-the-information](the-other-letters-a-person-holds.md#renewal-without-asking-when-the-agency-has-the-information) and the three rows after it. If coverage ends because the form did not come back, the person may send it within 90 days after the coverage ends and be reconsidered without a new application. That is [reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form](the-other-letters-a-person-holds.md#reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form).
+These renewal rules are for a person whose eligibility rests on income counted by tax rules, called MAGI-based income. At renewal the agency must renew them without asking for anything when the reliable information it has is enough. When it is not, it sends a renewal form. The person has at least 30 days from the form's date to answer. That is [renewal-without-asking-when-the-agency-has-the-information](the-other-letters-a-person-holds.md#renewal-without-asking-when-the-agency-has-the-information) and the three rows after it. If coverage ends because the form did not come back, the person may send it within 90 days after the coverage ends and be reconsidered without a new application. That is [reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form](the-other-letters-a-person-holds.md#reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form). The agency may not make such a person come in for an interview, in [no-in-person-interview-at-renewal](the-other-letters-a-person-holds.md#no-in-person-interview-at-renewal).
 
-The regulation renews eligibility based on MAGI-based income once every 12 months, in [renewal-of-magi-based-eligibility-once-every-12-months](the-other-letters-a-person-holds.md#renewal-of-magi-based-eligibility-once-every-12-months). MAGI-based income is income counted by tax rules. The statute has a State renew the adult expansion group every 6 months from 2027. The two conflict. Which governs is an [open question](open-questions.md#for-the-adult-expansion-group-from-2027-which-governs-how-often-eligibility-is-renewed-the-regulations-12-months-or-the-statutes-6), and no row here picks an answer.
+The regulation renews eligibility based on MAGI-based income once every 12 months, in [renewal-of-magi-based-eligibility-once-every-12-months](the-other-letters-a-person-holds.md#renewal-of-magi-based-eligibility-once-every-12-months). The statute has a State renew the adult expansion group every 6 months from 2027. The two conflict. Which governs is an [open question](open-questions.md#for-the-adult-expansion-group-from-2027-which-governs-how-often-eligibility-is-renewed-the-regulations-12-months-or-the-statutes-6), and no row here picks an answer.
 
 Each decision affecting a person's eligibility must come with a timely and adequate written notice, in plain language. That is [written-notice-of-every-decision-affecting-eligibility](the-other-letters-a-person-holds.md#written-notice-of-every-decision-affecting-eligibility). A notice must be accessible to people who are limited English proficient and people with disabilities. The language services and the aids cost the person nothing.
 
@@ -58,64 +58,74 @@ Whether the letters in a person's case met these rules is the agency's determina
 
 ### renewal-without-asking-when-the-agency-has-the-information
 
-- The rule: The agency must make a redetermination of eligibility without requiring information from the individual if able to do so based on reliable information contained in the individual's account or other more current information available to the agency, including information accessed through the data bases the agency accesses under §§ 435.948, 435.949 and 435.956.
-- From: [42 CFR 435.916(a)(2)](https://www.ecfr.gov/current/title-42/section-435.916#p-435.916%28a%29%282%29); [91 FR 33480-33481](https://www.federalregister.gov/citation/91-FR-33480)
+- The rule: For an individual whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI), the agency must make a redetermination of eligibility without requiring information from the individual if able to do so based on reliable information contained in the individual's account or other more current information available to the agency, including information accessed through the data bases the agency accesses under §§ 435.948, 435.949 and 435.956.
+- From: [42 CFR 435.916(a)](https://www.ecfr.gov/current/title-42/section-435.916#p-435.916%28a%29), (a)(2); [91 FR 33480-33481](https://www.federalregister.gov/citation/91-FR-33480)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-12-29 by an AI agent reading the stored text.
+- Checked: 2026-12-30 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=renewal-without-asking-when-the-agency-has-the-information&title=Review:%20renewal-without-asking-when-the-agency-has-the-information), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=renewal-without-asking-when-the-agency-has-the-information), [by email](mailto:policy@hourkeep.app?subject=Review:%20renewal-without-asking-when-the-agency-has-the-information)
 - Full row, with its sources and notes: [renewal-without-asking-when-the-agency-has-the-information in the rule extract](../domain/community-engagement-extract.md#renewal-without-asking-when-the-agency-has-the-information)
 
 ### ex-parte-renewal-notice-gives-the-decision-and-asks-for-corrections
 
-- The rule: If the agency is able to renew eligibility based on such information, it must, consistent with the requirements of the subpart and part 431, subpart E, notify the individual of the eligibility determination, and basis; and that the individual must inform the agency, through any of the modes permitted for submission of applications under § 435.907(a), if any of the information contained in the notice is inaccurate, but that the individual is not required to sign and return the notice if all information provided on it is accurate.
-- From: [42 CFR 435.916(a)(2)](https://www.ecfr.gov/current/title-42/section-435.916#p-435.916%28a%29%282%29), (a)(2)(i), (a)(2)(ii); [91 FR 33481](https://www.federalregister.gov/citation/91-FR-33481)
+- The rule: For an individual whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI), if the agency is able to renew eligibility based on such information, it must, consistent with the requirements of the subpart and part 431, subpart E, notify the individual of the eligibility determination, and basis; and that the individual must inform the agency, through any of the modes permitted for submission of applications under § 435.907(a), if any of the information contained in the notice is inaccurate, but that the individual is not required to sign and return the notice if all information provided on it is accurate.
+- From: [42 CFR 435.916(a)](https://www.ecfr.gov/current/title-42/section-435.916#p-435.916%28a%29), (a)(2), (a)(2)(i), (a)(2)(ii); [91 FR 33480-33481](https://www.federalregister.gov/citation/91-FR-33480)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-12-29 by an AI agent reading the stored text.
+- Checked: 2026-12-30 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=ex-parte-renewal-notice-gives-the-decision-and-asks-for-corrections&title=Review:%20ex-parte-renewal-notice-gives-the-decision-and-asks-for-corrections), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=ex-parte-renewal-notice-gives-the-decision-and-asks-for-corrections), [by email](mailto:policy@hourkeep.app?subject=Review:%20ex-parte-renewal-notice-gives-the-decision-and-asks-for-corrections)
 - Full row, with its sources and notes: [ex-parte-renewal-notice-gives-the-decision-and-asks-for-corrections in the rule extract](../domain/community-engagement-extract.md#ex-parte-renewal-notice-gives-the-decision-and-asks-for-corrections)
 
 ### renewal-form-when-the-agency-cannot-renew-on-its-own-information
 
-- The rule: If the agency cannot renew eligibility under 42 CFR 435.916(a)(2), it must provide the individual with a renewal form containing information, as specified by the Secretary, available to the agency that is needed to renew eligibility.
-- From: [42 CFR 435.916(a)(3)](https://www.ecfr.gov/current/title-42/section-435.916#p-435.916%28a%29%283%29), (a)(3)(i)(A); [91 FR 33481](https://www.federalregister.gov/citation/91-FR-33481)
+- The rule: For an individual whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI), if the agency cannot renew eligibility under 42 CFR 435.916(a)(2), it must provide the individual with a renewal form containing information, as specified by the Secretary, available to the agency that is needed to renew eligibility.
+- From: [42 CFR 435.916(a)](https://www.ecfr.gov/current/title-42/section-435.916#p-435.916%28a%29), (a)(3), (a)(3)(i)(A); [91 FR 33480-33481](https://www.federalregister.gov/citation/91-FR-33480)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-12-29 by an AI agent reading the stored text.
+- Checked: 2026-12-30 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=renewal-form-when-the-agency-cannot-renew-on-its-own-information&title=Review:%20renewal-form-when-the-agency-cannot-renew-on-its-own-information), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=renewal-form-when-the-agency-cannot-renew-on-its-own-information), [by email](mailto:policy@hourkeep.app?subject=Review:%20renewal-form-when-the-agency-cannot-renew-on-its-own-information)
 - Full row, with its sources and notes: [renewal-form-when-the-agency-cannot-renew-on-its-own-information in the rule extract](../domain/community-engagement-extract.md#renewal-form-when-the-agency-cannot-renew-on-its-own-information)
 
 ### at-least-30-days-to-return-the-renewal-form
 
-- The rule: The agency must give the individual at least 30 days from the date of the renewal form to respond and provide any necessary information through any of the modes of submission specified in § 435.907(a), and to sign the renewal form in a manner consistent with § 435.907(f).
-- From: [42 CFR 435.916(a)(3)(i)(B)](https://www.ecfr.gov/current/title-42/section-435.916#p-435.916%28a%29%283%29%28i%29%28B%29); [91 FR 33481](https://www.federalregister.gov/citation/91-FR-33481)
+- The rule: For an individual whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI), the agency must give the individual at least 30 days from the date of the renewal form to respond and provide any necessary information through any of the modes of submission specified in § 435.907(a), and to sign the renewal form in a manner consistent with § 435.907(f).
+- From: [42 CFR 435.916(a)](https://www.ecfr.gov/current/title-42/section-435.916#p-435.916%28a%29), (a)(3)(i)(B); [91 FR 33480-33481](https://www.federalregister.gov/citation/91-FR-33480)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-12-29 by an AI agent reading the stored text.
+- Checked: 2026-12-30 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=at-least-30-days-to-return-the-renewal-form&title=Review:%20at-least-30-days-to-return-the-renewal-form), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=at-least-30-days-to-return-the-renewal-form), [by email](mailto:policy@hourkeep.app?subject=Review:%20at-least-30-days-to-return-the-renewal-form)
 - Full row, with its sources and notes: [at-least-30-days-to-return-the-renewal-form in the rule extract](../domain/community-engagement-extract.md#at-least-30-days-to-return-the-renewal-form)
 
 ### notice-of-the-renewal-decision-under-the-hearing-rules
 
-- The rule: When the agency cannot renew eligibility under § 435.916(a)(2) and so sends a renewal form, it must give the individual notice of its decision concerning the renewal of eligibility in accordance with part 431, subpart E.
-- From: [42 CFR 435.916(a)(3)(i)(C)](https://www.ecfr.gov/current/title-42/section-435.916#p-435.916%28a%29%283%29%28i%29%28C%29); [91 FR 33481](https://www.federalregister.gov/citation/91-FR-33481)
+- The rule: For an individual whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI), when the agency cannot renew eligibility under § 435.916(a)(2) and so sends a renewal form, it must give the individual notice of its decision concerning the renewal of eligibility in accordance with part 431, subpart E.
+- From: [42 CFR 435.916(a)](https://www.ecfr.gov/current/title-42/section-435.916#p-435.916%28a%29), (a)(3)(i)(C); [91 FR 33480-33481](https://www.federalregister.gov/citation/91-FR-33480)
 - Can a state choose differently? No.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
-- Checked: 2026-12-29 by an AI agent reading the stored text.
+- Checked: 2026-12-30 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=notice-of-the-renewal-decision-under-the-hearing-rules&title=Review:%20notice-of-the-renewal-decision-under-the-hearing-rules), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=notice-of-the-renewal-decision-under-the-hearing-rules), [by email](mailto:policy@hourkeep.app?subject=Review:%20notice-of-the-renewal-decision-under-the-hearing-rules)
 - Full row, with its sources and notes: [notice-of-the-renewal-decision-under-the-hearing-rules in the rule extract](../domain/community-engagement-extract.md#notice-of-the-renewal-decision-under-the-hearing-rules)
 
 ### reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form
 
-- The rule: When the agency cannot renew eligibility under § 435.916(a)(2), it must reconsider in a timely manner the eligibility of an individual who is terminated for failure to submit the renewal form or necessary information, if the individual subsequently submits the renewal form within 90 days after the date of termination, or a longer period elected by the State, without requiring a new application.
-- From: [42 CFR 435.916(a)(3)](https://www.ecfr.gov/current/title-42/section-435.916#p-435.916%28a%29%283%29), (a)(3)(iii); [91 FR 33481](https://www.federalregister.gov/citation/91-FR-33481)
+- The rule: For an individual whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI), when the agency cannot renew eligibility under § 435.916(a)(2), it must reconsider in a timely manner the eligibility of an individual who is terminated for failure to submit the renewal form or necessary information, if the individual subsequently submits the renewal form within 90 days after the date of termination, or a longer period elected by the State, without requiring a new application.
+- From: [42 CFR 435.916(a)](https://www.ecfr.gov/current/title-42/section-435.916#p-435.916%28a%29), (a)(3), (a)(3)(iii); [91 FR 33480-33481](https://www.federalregister.gov/citation/91-FR-33480)
 - Can a state choose differently? Yes. The state chooses a reconsideration period longer than 90 days after the date of termination.
 - If the state has not chosen: 90 days after the date of termination.
 - If this row were wrong: a person on Medicaid could do less than the rules ask of them.
 - Checked: 2026-12-30 by an AI agent reading the stored text.
 - Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form&title=Review:%20reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form), [by email](mailto:policy@hourkeep.app?subject=Review:%20reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form)
 - Full row, with its sources and notes: [reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form in the rule extract](../domain/community-engagement-extract.md#reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form)
+
+### no-in-person-interview-at-renewal
+
+- The rule: For an individual whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI), when the agency cannot renew eligibility under § 435.916(a)(2), it must not require the individual to complete an in-person interview as part of the renewal process.
+- From: [42 CFR 435.916(a)](https://www.ecfr.gov/current/title-42/section-435.916#p-435.916%28a%29), (a)(3), (a)(3)(iv); [91 FR 33480-33481](https://www.federalregister.gov/citation/91-FR-33480)
+- Can a state choose differently? No.
+- If this row were wrong: a person on Medicaid could do more than the rules ask of them.
+- Checked: 2026-12-30 by an AI agent reading the stored text.
+- Comment: [on GitHub](https://github.com/nickarrow/hourkeep/issues/new?template=row-review.yml&row=no-in-person-interview-at-renewal&title=Review:%20no-in-person-interview-at-renewal), [on Google Forms (no account needed)](https://docs.google.com/forms/d/e/1FAIpQLSfmdg1bA4lF_frlMIl8LGIjwUS0ymtHKcqar2aB_h0evB97yQ/viewform?usp=pp_url&entry.399684664=no-in-person-interview-at-renewal), [by email](mailto:policy@hourkeep.app?subject=Review:%20no-in-person-interview-at-renewal)
+- Full row, with its sources and notes: [no-in-person-interview-at-renewal in the rule extract](../domain/community-engagement-extract.md#no-in-person-interview-at-renewal)
 
 ### renewal-asks-only-for-information-needed-to-renew
 

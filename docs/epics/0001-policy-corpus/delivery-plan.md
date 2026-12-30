@@ -31200,6 +31200,9 @@ The owner's calls:
   2); a sentence in the Note of review-period-on-becoming-applicable-after-change-in-circumstances on
   § 435.916(d)(1)(i), under which the agency may ask between renewals only for information about the change; and the
   manifest sorted by path, as the Formats ask. Recommend all three.
+(Added 2026-12-30: the owner answered, in the turn whose first command printed 02:50:13Z on 2026-12-30, "Your
+recommendations to all 3". e39e1e5 was pushed; no open question is raised on section 1903(m)(9)(D); and the small fix is
+the next commit on main, which also gives the renewal rows on § 435.916(a) the MAGI scope of its heading.)
 Checks: both checkers exit 0 under Python 3.9.6 and 3.14.6 (1038 rows, 248 sources, 1038 skill items, 3 accepted
 warnings), and 651 tests pass under both, on runs begun after the last edit to a file they read, whose times the commit
 message gives; the edits since are to this entry, which neither reads. The do-it reviewer's clone matched the checkout's

@@ -535,10 +535,11 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   `notice-on-the-date-of-action-when-mail-comes-back-with-no-forwarding-address`,
   `no-in-person-interview-for-a-magi-application`,
   `eligibility-decided-within-90-days-on-disability-and-45-days-otherwise`, `reconsideration-after-disenrollment`, and
-  the 11 rows of the topic on the other letters a person holds from
+  the 12 rows of the topic on the other letters a person holds from
   `renewal-of-magi-based-eligibility-once-every-12-months` to `renewal-form-and-notice-accessible`. (Added 2026-12-29;
   increment 3b; read in docs/domain/cms-2454-ifc/2026-11094.xml:3413, :4179, :4226 and :4294 and in the rows' Citations
-  in docs/domain/community-engagement-extract.md.)
+  in docs/domain/community-engagement-extract.md.) (Corrected 2026-12-30: said "the 11 rows"; the fix after increment 3b
+  adds no-in-person-interview-at-renewal.)
 - 2026-12-10: comments close on SNAP's proposed rules 2026-22936, "Supplemental Nutrition Assistance Program:
   Reforming Categorical Eligibility", RIN 0584-AF10, published 2026-11-10, and 2026-22944, "Modification to Work
   Requirements for Able-Bodied Adults", RIN 0584-AF09, which changes the time limit's exceptions, both in 7 CFR 273.
@@ -1902,7 +1903,7 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   docs/domain/sources/govinfo/42-usc-1396b-2024-edition-2026-12-29.html, current through 2025-01-06. The rows on
   §§ 435.907(d), 435.912 and 435.916 and on § 431.213(d) cite the interim final rule's printing, which the item on a
   final rule or a further correction notice covers. Event: eCFR shows an amendment of one of the eCFR sections, or an
-  Act amends SSA 1902(xx)(7) or 1903(m)(9), or a later edition of the United States Code shows one. Rows: the 33 of the
+  Act amends SSA 1902(xx)(7) or 1903(m)(9), or a later edition of the United States Code shows one. Rows: the 34 of the
   topic on the other letters a person holds and the 26 of the topic on what follows a denial, each citing its section;
   `snap-bars-quitting-or-cutting-work-below-30-hours-without-good-cause`, on 7 CFR 273.7; and
   `state-may-not-use-an-mco-pihp-pahp-or-other-contractor-to-determine-compliance-unless-not-one-and-not-tied-to-one`,
@@ -1911,7 +1912,8 @@ ledger, `docs/domain/research/2026-10-16-policy/ledger.md`, or from a stored sou
   notice and of reinstatement, and the 90 days to ask for a hearing, calendar days?" and "Is a notice of noncompliance
   itself a notice of action under 42 CFR 431.210?", each narrowed by it on 2026-12-29. (Added 2026-12-29; increment 3b;
   read in the manifest entries of the stored sections in docs/domain/sources/MANIFEST.json, in the rows' Citations in
-  docs/domain/community-engagement-extract.md and in docs/domain/open-questions.md.)
+  docs/domain/community-engagement-extract.md and in docs/domain/open-questions.md.) (Corrected 2026-12-30: said "the 33
+  of the topic"; the fix after increment 3b adds no-in-person-interview-at-renewal.)
 - A published text, from CMS, a court or a state, that speaks to an open question holding a working answer or an
   understanding (decision record 0023). (Added 2026-12-26: a text from a state here means one from the person's own
   State, and it speaks only to that State's people; decision record 0036, which takes 2.10's call 6.)

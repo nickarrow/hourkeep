@@ -1061,8 +1061,12 @@ that person met it, is the agency's decision, and nothing here decides it.
   paragraph speaks of a person terminated for failure to submit the renewal form or necessary information; this row
   takes from it only the period that § 435.558(f) refers to. It does not say whether the 90 days are calendar days
   or how a State records a longer period. Shown 90 days where the State gives more, a person
-  may rush; shown more than their State gives, they may send the information too late. The paragraph does not spell
-  out MAGI. Whether the information shows the person eligible is the agency's determination.
+  may rush; shown more than their State gives, they may send the information too late. § 435.558(f) does not spell out
+  MAGI, and § 435.916(a)(3)(iii) sits under § 435.916(a), whose heading, docs/domain/cms-2454-ifc/2026-11094.xml:4236,
+  limits it to individuals whose Medicaid eligibility is based on MAGI methods. Whether the information shows the person
+  eligible is the agency's determination.
+- Corrected: 2026-12-30: the Note said "The paragraph does not spell out MAGI."; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:4236.
 
 ### publicize-hearing-procedures
 
@@ -11154,12 +11158,15 @@ that person met it, is the agency's decision, and nothing here decides it.
   redetermination on a change in circumstances is § 435.916(d), which increment 3b names and does not row under decision
   record 0037, which the interim final rule reprints from line 4232; the preamble describes it as the State's duty to
   "promptly act on any changes in circumstances that may affect eligibility"
-  (docs/domain/cms-2454-ifc/2026-11094.xml:1696, 91 FR 33391). The preamble applies this period both to a person who
-  moves into the adult group or a section 1115 demonstration subject to the requirement (:1699, 91 FR 33391) and to a
-  person who loses their status as a specified excluded individual (:1707, 91 FR 33392). Having been a specified
-  excluded individual for all or part of a month deems that month met, under § 435.553(a)(4),
-  specified-excluded-individual-is-a-mandatory-exception. Decision record 0007 says the Massachusetts v. Oz complaint
-  names § 435.556(a)(1) and (2) and the States' motion does not press them, as
+  (docs/domain/cms-2454-ifc/2026-11094.xml:1696, 91 FR 33391). Its (d)(1)(i), for a beneficiary whose financial
+  eligibility is determined using MAGI-based income, has the agency docs/domain/cms-2454-ifc/2026-11094.xml:4271 "limit
+  any requests for additional information from the individual to information relating to such change in circumstance";
+  it is named, and not rowed. (Added 2026-12-30: the owner's answer of 2026-12-30 to increment 3b's third call.) The
+  preamble applies this period both to a person who moves into the adult group or a section 1115 demonstration subject
+  to the requirement (:1699, 91 FR 33391) and to a person who loses their status as a specified excluded individual
+  (:1707, 91 FR 33392). Having been a specified excluded individual for all or part of a month deems that month met,
+  under § 435.553(a)(4), specified-excluded-individual-is-a-mandatory-exception. Decision record 0007 says the
+  Massachusetts v. Oz complaint names § 435.556(a)(1) and (2) and the States' motion does not press them, as
   applicant-shows-one-to-three-consecutive-months-before-application says. The preamble ends the period with the month
   before the month in which the individual enrolls in coverage in a group subject to the requirement,
   change-review-period-counts-the-lesser-number-of-months, and the open question "Does the review period after a change
@@ -51445,26 +51452,31 @@ that person met it, is the agency's decision, and nothing here decides it.
   eligibility of the individuals it lists once every 6 months, in the topic on renewals every 6 months; which governs
   for the adult group from 2027 is the open question "For the adult expansion group from 2027, which governs how often
   eligibility is renewed: the regulation's 12 months or the statute's 6?", and this row picks no side. Of § 435.916,
-  paragraphs (a)(3)(ii), on verifying what the person sends, (a)(3)(iv), on no in-person interview at renewal, (b), on
-  people whose eligibility is not based on MAGI, (c), on procedures for reporting changes, (d), on changes in
-  circumstances, and (h), the sunset on October 1, 2034, are named, and not rowed, in increment 3b under decision record
-  0037; its (a)(3)(iii), the reconsideration within 90 days, is
-  reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form, and
-  reconsideration-after-disenrollment takes its period for a disenrollment after a notice of noncompliance. Line 4237 is
-  on 91 FR 33480. When a person's renewal is due is the agency's determination.
+  paragraphs (a)(3)(ii), on verifying what the person sends, (b), on people whose eligibility is not based on MAGI, (c),
+  on procedures for reporting changes, (d), on changes in circumstances, and (h), the sunset on October 1, 2034, are
+  named, and not rowed, in increment 3b under decision record 0037; its (a)(3)(iii), the reconsideration within 90 days,
+  is reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form, and
+  reconsideration-after-disenrollment takes its period for a disenrollment after a notice of noncompliance; its
+  (a)(3)(iv), the bar on an in-person interview, is no-in-person-interview-at-renewal. Line 4237 is on 91 FR 33480. When
+  a person's renewal is due is the agency's determination.
+- Corrected: 2026-12-30: the Note said "(a)(3)(iv), on no in-person interview at renewal, (b),"; the fix after increment
+  3b rows (a)(3)(iv) in no-in-person-interview-at-renewal, the owner's answer of 2026-12-30 to increment 3b's third
+  call; decision record 0037.
 
 ### renewal-without-asking-when-the-agency-has-the-information
 
-- Rule: The agency must make a redetermination of eligibility without requiring information from the individual if able
-  to do so based on reliable information contained in the individual's account or other more current information
-  available to the agency, including information accessed through the data bases the agency accesses under §§ 435.948,
-  435.949 and 435.956.
-- Citation: 42 CFR 435.916(a)(2); 91 FR 33480-33481
+- Rule: For an individual whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI), the
+  agency must make a redetermination of eligibility without requiring information from the individual if able to do so
+  based on reliable information contained in the individual's account or other more current information available to the
+  agency, including information accessed through the data bases the agency accesses under §§ 435.948, 435.949 and
+  435.956.
+- Citation: 42 CFR 435.916(a), (a)(2); 91 FR 33480-33481
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4236 "Renewal of individuals whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI)."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4240 "The agency must make a redetermination of eligibility without requiring information from the individual if able to do so based on reliable information contained in the individual's account or other more"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4242 "current information available to the agency, including but not limited to information accessed through any data bases accessed by the agency under"
 - Tier: regulation
 - State election: no
-- Verified: 2026-12-29, read in source
+- Verified: 2026-12-30, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice
 - Note: Could go either way, so dangerous: a person who thinks the agency renews only on a returned form may send what
@@ -51474,22 +51486,28 @@ that person met it, is the agency's decision, and nothing here decides it.
   it, is renewal-begins-ex-parte-then-form-with-30-days-to-return, agency guidance. Line 4240 is on 91 FR 33480 and line
   4242 on 91 FR 33481, either side of the page marker on line 4241. Whether the agency holds enough reliable information
   to renew a person is its determination.
+- Corrected: 2026-12-30: the Rule began "The agency must make", the Citation said "42 CFR 435.916(a)(2); 91 FR
+  33480-33481" and Verified said 2026-12-29, read in source; the heading of § 435.916(a) limits the paragraph to
+  individuals whose Medicaid eligibility is based on MAGI methods, which the Rule left out; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:4236.
 
 ### ex-parte-renewal-notice-gives-the-decision-and-asks-for-corrections
 
-- Rule: If the agency is able to renew eligibility based on such information, it must, consistent with the requirements
-  of the subpart and part 431, subpart E, notify the individual of the eligibility determination, and basis; and that
-  the individual must inform the agency, through any of the modes permitted for submission of applications under
+- Rule: For an individual whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI), if the
+  agency is able to renew eligibility based on such information, it must, consistent with the requirements of the
+  subpart and part 431, subpart E, notify the individual of the eligibility determination, and basis; and that the
+  individual must inform the agency, through any of the modes permitted for submission of applications under
   § 435.907(a), if any of the information contained in the notice is inaccurate, but that the individual is not required
   to sign and return the notice if all information provided on it is accurate.
-- Citation: 42 CFR 435.916(a)(2), (a)(2)(i), (a)(2)(ii); 91 FR 33481
+- Citation: 42 CFR 435.916(a), (a)(2), (a)(2)(i), (a)(2)(ii); 91 FR 33480-33481
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4236 "Renewal of individuals whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI)."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4242 "If the agency is able to renew eligibility based on such information, the agency must, consistent with the requirements of this subpart and part"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4244 "Of the eligibility determination, and basis; and"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4245 "That the individual must inform the agency, through any of the modes permitted for submission of applications under"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4245 "but that the individual is not required to sign and return such notice if all information provided on such notice is"
 - Tier: regulation
 - State election: no
-- Verified: 2026-12-29, read in source
+- Verified: 2026-12-30, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice
 - Note: Could go either way, so dangerous: a person who reads the notice as needing no answer may leave a wrong fact in
@@ -51497,35 +51515,46 @@ that person met it, is the agency's decision, and nothing here decides it.
   does not ask for. The modes of § 435.907(a) are in
   application-accepted-online-by-telephone-by-mail-in-person-or-electronically. Lines 4242 to 4245 are on 91 FR 33481.
   Whether the information in a notice is accurate is the agency's determination on what the person tells it.
+- Corrected: 2026-12-30: the Rule began "If the agency is able", the Citation said "42 CFR 435.916(a)(2), (a)(2)(i),
+  (a)(2)(ii); 91 FR 33481" and Verified said 2026-12-29, read in source; the heading of § 435.916(a) limits the
+  paragraph to individuals whose Medicaid eligibility is based on MAGI methods, which the Rule left out; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:4236.
 
 ### renewal-form-when-the-agency-cannot-renew-on-its-own-information
 
-- Rule: If the agency cannot renew eligibility under 42 CFR 435.916(a)(2), it must provide the individual with a renewal
-  form containing information, as specified by the Secretary, available to the agency that is needed to renew
-  eligibility.
-- Citation: 42 CFR 435.916(a)(3), (a)(3)(i)(A); 91 FR 33481
+- Rule: For an individual whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI), if the
+  agency cannot renew eligibility under 42 CFR 435.916(a)(2), it must provide the individual with a renewal form
+  containing information, as specified by the Secretary, available to the agency that is needed to renew eligibility.
+- Citation: 42 CFR 435.916(a), (a)(3), (a)(3)(i)(A); 91 FR 33480-33481
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4236 "Renewal of individuals whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI)."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4246 "If the agency cannot renew eligibility in accordance with paragraph (a)(2) of this section, the agency must"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4248 "A renewal form containing information, as specified by the Secretary, available to the agency that is needed to renew eligibility."
 - Tier: regulation
 - State election: no
-- Verified: 2026-12-29, read in source
+- Verified: 2026-12-30, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice; CMS guidance: what the Secretary specifies for the renewal form
 - Note: A person who expects no form, or a blank one, may not read the one that comes, and may lose coverage when it
   goes unanswered. What the Secretary has specified the form holds is not in a stored source read for this row. Lines
   4246 and 4248 are on 91 FR 33481. Whether the agency could renew a person without a form is its determination.
+- Corrected: 2026-12-30: the Rule began "If the agency cannot", the Citation said "42 CFR 435.916(a)(3), (a)(3)(i)(A);
+  91 FR 33481" and Verified said 2026-12-29, read in source; the heading of § 435.916(a) limits the paragraph to
+  individuals whose Medicaid eligibility is based on MAGI methods, which the Rule left out; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:4236.
 
 ### at-least-30-days-to-return-the-renewal-form
 
-- Rule: The agency must give the individual at least 30 days from the date of the renewal form to respond and provide
-  any necessary information through any of the modes of submission specified in § 435.907(a), and to sign the renewal
-  form in a manner consistent with § 435.907(f).
-- Citation: 42 CFR 435.916(a)(3)(i)(B); 91 FR 33481
+- Rule: For an individual whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI), the
+  agency must give the individual at least 30 days from the date of the renewal form to respond and provide any
+  necessary information through any of the modes of submission specified in § 435.907(a), and to sign the renewal form
+  in a manner consistent with § 435.907(f).
+- Citation: 42 CFR 435.916(a), (a)(3)(i)(B); 91 FR 33480-33481
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4236 "Renewal of individuals whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI)."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4249 "At least 30 days from the date of the renewal form to respond and provide any necessary information through any of the modes of submission specified in"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4249 "and to sign the renewal form in a manner consistent with"
 - Tier: regulation
 - State election: no
-- Verified: 2026-12-29, read in source
+- Verified: 2026-12-30, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice
 - Note: A person who counts the days from when the form reached them, or who thinks it must go back by one route only,
@@ -51534,31 +51563,43 @@ that person met it, is the agency's decision, and nothing here decides it.
   docs/domain/sources/ecfr/2026-12-23/42-cfr-435.907.xml:24, named, and not rowed, in increment 3b under decision record
   0037. SMD 26-001's words are in renewal-begins-ex-parte-then-form-with-30-days-to-return. Line 4249 is on 91 FR 33481.
   Whether a returned form came within the period is the agency's determination.
+- Corrected: 2026-12-30: the Rule began "The agency must give", the Citation said "42 CFR 435.916(a)(3)(i)(B); 91 FR
+  33481" and Verified said 2026-12-29, read in source; the heading of § 435.916(a) limits the paragraph to individuals
+  whose Medicaid eligibility is based on MAGI methods, which the Rule left out; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:4236.
 
 ### notice-of-the-renewal-decision-under-the-hearing-rules
 
-- Rule: When the agency cannot renew eligibility under § 435.916(a)(2) and so sends a renewal form, it must give the
-  individual notice of its decision concerning the renewal of eligibility in accordance with part 431, subpart E.
-- Citation: 42 CFR 435.916(a)(3)(i)(C); 91 FR 33481
+- Rule: For an individual whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI), when the
+  agency cannot renew eligibility under § 435.916(a)(2) and so sends a renewal form, it must give the individual notice
+  of its decision concerning the renewal of eligibility in accordance with part 431, subpart E.
+- Citation: 42 CFR 435.916(a), (a)(3)(i)(C); 91 FR 33480-33481
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4236 "Renewal of individuals whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI)."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4246 "If the agency cannot renew eligibility in accordance with paragraph (a)(2) of this section, the agency must"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4250 "Notice of the agency's decision concerning the renewal of eligibility in accordance with part 431, subpart E of this subchapter"
 - Tier: regulation
 - State election: no
-- Verified: 2026-12-29, read in source
+- Verified: 2026-12-30, read in source
 - Error direction: dangerous
 - Recheck: final rule; correction notice
 - Note: A person who thinks a renewal can end without a written decision may not look for one, or for the hearing rights
   it carries. What a notice of denial or termination must hold is § 435.917(b)(2)'s, in
   adverse-action-notice-consistent-with-431-210, and the hearing rules are increment 1's rows in the topic on notices of
   noncompliance and fair hearings. Lines 4246 and 4250 are on 91 FR 33481.
+- Corrected: 2026-12-30: the Rule began "When the agency cannot", the Citation said "42 CFR 435.916(a)(3)(i)(C); 91 FR
+  33481" and Verified said 2026-12-29, read in source; the heading of § 435.916(a) limits the paragraph to individuals
+  whose Medicaid eligibility is based on MAGI methods, which the Rule left out; read in
+  docs/domain/cms-2454-ifc/2026-11094.xml:4236.
 
 ### reconsideration-within-90-days-of-a-termination-for-not-returning-the-renewal-form
 
-- Rule: When the agency cannot renew eligibility under § 435.916(a)(2), it must reconsider in a timely manner the
-  eligibility of an individual who is terminated for failure to submit the renewal form or necessary information, if the
-  individual subsequently submits the renewal form within 90 days after the date of termination, or a longer period
-  elected by the State, without requiring a new application.
-- Citation: 42 CFR 435.916(a)(3), (a)(3)(iii); 91 FR 33481
+- Rule: For an individual whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI), when the
+  agency cannot renew eligibility under § 435.916(a)(2), it must reconsider in a timely manner the eligibility of an
+  individual who is terminated for failure to submit the renewal form or necessary information, if the individual
+  subsequently submits the renewal form within 90 days after the date of termination, or a longer period elected by the
+  State, without requiring a new application.
+- Citation: 42 CFR 435.916(a), (a)(3), (a)(3)(iii); 91 FR 33480-33481
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4236 "Renewal of individuals whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI)."
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4246 "If the agency cannot renew eligibility in accordance with paragraph (a)(2) of this section, the agency must"
 - Source: docs/domain/cms-2454-ifc/2026-11094.xml:4252 "Reconsider in a timely manner the eligibility of an individual who is terminated for failure to submit the renewal form or necessary information, if the individual subsequently submits the renewal form within 90 days after the date of termination, or a longer period elected by the State, without requiring a new application"
 - Tier: regulation
@@ -51575,6 +51616,29 @@ that person met it, is the agency's decision, and nothing here decides it.
   changes to it, until October 1, 2034, as the preamble says at lines 368 and 371. Lines 4246 and 4252 are on 91 FR
   33481. Whether a person was terminated for that reason, and whether they sent the form in time, are the agency's
   determinations.
+- Corrected: 2026-12-30: the Rule began "When the agency cannot", the Citation said "42 CFR 435.916(a)(3), (a)(3)(iii);
+  91 FR 33481"; the heading of § 435.916(a) limits the paragraph to individuals whose Medicaid eligibility is based on
+  MAGI methods, which the Rule left out; read in docs/domain/cms-2454-ifc/2026-11094.xml:4236.
+
+### no-in-person-interview-at-renewal
+
+- Rule: For an individual whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI), when the
+  agency cannot renew eligibility under § 435.916(a)(2), it must not require the individual to complete an in-person
+  interview as part of the renewal process.
+- Citation: 42 CFR 435.916(a), (a)(3), (a)(3)(iv); 91 FR 33480-33481
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4236 "Renewal of individuals whose Medicaid eligibility is based on modified adjusted gross income methods (MAGI)."
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4246 "If the agency cannot renew eligibility in accordance with paragraph (a)(2) of this section, the agency must"
+- Source: docs/domain/cms-2454-ifc/2026-11094.xml:4253 "Not require an individual to complete an in-person interview as part of the renewal process."
+- Tier: regulation
+- State election: no
+- Verified: 2026-12-30, read in source
+- Error direction: burdensome
+- Recheck: final rule; correction notice
+- Note: A person who thinks they must come in for an interview to renew may lose a day's work, or put off sending the
+  form. The same bar at application is no-in-person-interview-for-a-magi-application. Line 4236 is on 91 FR 33480, and
+  lines 4246 and 4253 on 91 FR 33481. The interim final rule restores § 435.916 as it stood before the 2024 rule, for
+  the time section 71102 bars enforcing that rule's changes to it, until October 1, 2034, as the preamble says at lines
+  368 and 371. Whether a person's renewal comes under the paragraph is the agency's determination.
 
 ### renewal-asks-only-for-information-needed-to-renew
 
@@ -52043,11 +52107,14 @@ that person met it, is the agency's decision, and nothing here decides it.
 - Recheck: final rule; correction notice
 - Note: A person who thinks they must come in for an interview may lose a day's work, or put off applying. The interim
   final rule revises (d), and removes (c)(4), on accepting non-MAGI application forms, at lines 4167 to 4169, on 91 FR
-  33480, as the preamble says at line 373. Renewal's own bar on an in-person interview, § 435.916(a)(3)(iv), is named,
-  and not rowed, in increment 3b under decision record 0037. So are § 435.907(b) and (c), on the application form, (g),
-  on an accessible application, and (h), on reinstating an application withdrawn at the Exchange; its (e) and (f) are
-  named in the Notes of renewal-asks-only-for-information-needed-to-renew and
+  33480, as the preamble says at line 373. Renewal's own bar on an in-person interview, § 435.916(a)(3)(iv), is
+  no-in-person-interview-at-renewal. § 435.907(b) and (c), on the application form, (g), on an accessible application,
+  and (h), on reinstating an application withdrawn at the Exchange, are named, and not rowed, in increment 3b under
+  decision record 0037; its (e) and (f) are named in the Notes of renewal-asks-only-for-information-needed-to-renew and
   at-least-30-days-to-return-the-renewal-form.
+- Corrected: 2026-12-30: the Note said "Renewal's own bar on an in-person interview, § 435.916(a)(3)(iv), is named, and
+  not rowed, in increment 3b under decision record 0037. So are"; the fix after increment 3b rows it, the owner's answer
+  of 2026-12-30 to increment 3b's third call; decision record 0037.
 
 ## What follows a denial
 
